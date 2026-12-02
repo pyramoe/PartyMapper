@@ -9,7 +9,7 @@ const FILES = ['data/parties.json', 'data/curated-left.json', 'data/territory-pa
 const GOVERNMENTS = {
   AL: { mainGov: ['al-ps'], gov: [], mainOpp: ['al-pd'] },
   AD: { mainGov: ['ad-da'], gov: ['ad-cc'], mainOpp: ['ad-concordia'] },
-  AM: { mainGov: ['am-kp'], gov: [], mainOpp: ['am-armenia-alliance'] },
+  AM: { mainGov: ['am-kp'], gov: [], mainOpp: ['am-uzh'] },
   AT: { mainGov: ['at-ovp'], gov: ['at-spo', 'at-neos'], mainOpp: ['at-fpo'] },
   AZ: { mainGov: ['az-yap'], gov: [], mainOpp: ['az-vhp'] },
   BY: { mainGov: ['by-br'], gov: ['by-kpb', 'by-rpts'], mainOpp: [] },
@@ -17,7 +17,7 @@ const GOVERNMENTS = {
   BA: { mainGov: ['ba-hdz-bih'], gov: ['ba-sdp-bih', 'ba-snsd'], mainOpp: ['ba-sda'] },
   BG: { mainGov: ['bg-pb'], gov: [], mainOpp: ['bg-gerb-sds'] },
   HR: { mainGov: ['hr-hdz'], gov: ['hr-dp'], mainOpp: ['hr-sdp'] },
-  CY: { mainGov: ['cy-diko'], gov: ['cy-edek', 'cy-depa'], mainOpp: ['cy-disy'] },
+  CY: { mainGov: ['cy-diko'], gov: ['cy-depa'], mainOpp: ['cy-disy'] },
   NC: { mainGov: ['cy-nc-ubp', 'nc-ubp'], gov: ['cy-nc-dp', 'nc-dp', 'cy-nc-ydp', 'nc-ydp'], mainOpp: ['cy-nc-ctp', 'nc-ctp'] },
   CZ: { mainGov: ['cz-ano'], gov: ['cz-spd', 'cz-motoriste'], mainOpp: ['cz-ods'] },
   DK: { mainGov: ['dk-a'], gov: ['dk-f', 'dk-m', 'dk-b'], mainOpp: ['dk-v'] },
@@ -25,7 +25,7 @@ const GOVERNMENTS = {
   GL: { mainGov: ['dk-gl-d', 'gl-demokraatit'], gov: ['dk-ia', 'gl-inuit-ataqatigiit', 'dk-gl-s', 'gl-siumut', 'dk-gl-a', 'gl-atassut'], mainOpp: ['dk-naleraq', 'gl-naleraq'] },
   EE: { mainGov: ['ee-ref'], gov: ['ee-e200'], mainOpp: ['ee-ekre'] },
   FI: { mainGov: ['fi-kok'], gov: ['fi-ps', 'fi-sfp', 'fi-kd'], mainOpp: ['fi-sdp'] },
-  AX: { mainGov: ['ax-liberalerna'], gov: ['ax-center', 'ax-s'], mainOpp: ['ax-moderat'] },
+  AX: { mainGov: ['ax-liberalerna'], gov: ['ax-center', 'ax-s'], mainOpp: ['ax-obunden'] },
   FR: { mainGov: ['epm-fr-ren'], gov: ['fr-epr', 'epm-fr-modem', 'epm-fr-hor'], mainOpp: ['fr-rn'] },
   GE: { mainGov: ['ge-gd'], gov: [], mainOpp: ['ge-coalition-for-change'] },
   DE: { mainGov: ['de-cdu'], gov: ['de-csu', 'de-spd'], mainOpp: ['de-afd'] },
@@ -34,7 +34,7 @@ const GOVERNMENTS = {
   IS: { mainGov: ['is-s'], gov: ['is-c', 'is-f'], mainOpp: ['is-d'] },
   IE: { mainGov: ['ie-ff'], gov: ['ie-fg'], mainOpp: ['ie-sf'] },
   IT: { mainGov: ['it-fdi'], gov: ['it-lega', 'it-fi', 'it-nm'], mainOpp: ['it-pd'] },
-  KZ: { mainGov: ['kz-amanat'], gov: [], mainOpp: ['kz-auyl-people-s-democratic-patriotic-party'] },
+  KZ: { mainGov: ['kz-adilet'], gov: [], mainOpp: ['kz-auyl-people-s-democratic-patriotic-party'] },
   XK: { mainGov: ['xk-lvv'], gov: [], mainOpp: ['xk-pdk'] },
   LV: { mainGov: ['lv-as'], gov: ['lv-na'], mainOpp: ['lv-lpv'] },
   LI: { mainGov: ['li-vu'], gov: ['li-fbp'], mainOpp: ['li-dpl'] },
@@ -46,20 +46,20 @@ const GOVERNMENTS = {
   MC: { mainGov: ['mc-unm'], gov: [], mainOpp: [] },
   ME: { mainGov: ['me-pes'], gov: ['me-zbcg', 'me-dcg'], mainOpp: ['me-dps'] },
   NL: { mainGov: ['nl-d66'], gov: ['nl-vvd', 'nl-cda'], mainOpp: ['nl-pro'] },
-  MK: { mainGov: ['mk-vmro-dpmne'], gov: [], mainOpp: ['mk-sdsm'] },
+  MK: { mainGov: ['mk-vmro-dpmne'], gov: ['mk-your-macedonia'], mainOpp: ['mk-sdsm'] },
   NO: { mainGov: ['no-ap'], gov: [], mainOpp: ['no-frp'] },
   PL: { mainGov: ['pl-ko'], gov: ['pl-psl', 'pl-pl2050', 'pl-nl'], mainOpp: ['pl-pis'] },
   PT: { mainGov: ['pt-ppd-psd'], gov: ['pt-ad', 'pt-cds-pp'], mainOpp: ['pt-ch'] },
   RO: { mainGov: ['ro-psd'], gov: ['ro-pnl', 'ro-udmr'], mainOpp: ['ro-aur'] },
-  RU: { mainGov: ['ru-ur'], gov: [], mainOpp: ['ru-cprf'] },
+  RU: { mainGov: ['ru-ur'], gov: [], mainOpp: ['ru-cprf', 'ru-kprf'] },
   SM: { mainGov: ['sm-pdcs'], gov: ['epm-sm-libera', 'sm-psd'], mainOpp: ['sm-rf'] },
   RS: { mainGov: ['epm-rs-studlist'], gov: [], mainOpp: ['rs-sns'] },
   SK: { mainGov: ['sk-smer'], gov: ['sk-hlas', 'sk-sns'], mainOpp: ['sk-ps'] },
-  SI: { mainGov: ['si-sds'], gov: ['si-nsi', 'si-dem', 'si-fokus'], mainOpp: ['si-gs'] },
+  SI: { mainGov: ['si-sds'], gov: ['si-nsi', 'si-dem', 'si-fokus', 'si-coalition-of-nsi-sls-and-fokus'], mainOpp: ['si-gs'] },
   ES: { mainGov: ['es-pp'], gov: ['es-vox'], mainOpp: ['es-psoe'] },
   SE: { mainGov: ['se-m'], gov: ['se-c', 'se-kd', 'se-l'], mainOpp: ['se-s'] },
   CH: { mainGov: ['ch-svp'], gov: ['ch-sp', 'ch-mitte', 'ch-fdp'], mainOpp: ['ch-gps'] },
-  TR: { mainGov: ['tr-ak-parti'], gov: ['tr-mhp'], mainOpp: ['tr-chp'] },
+  TR: { mainGov: ['tr-ak-parti'], gov: ['tr-mhp'], mainOpp: ['tr-yeni-parti'] },
   UA: { mainGov: ['ua-sn'], gov: [], mainOpp: ['ua-yes'] },
   GB: { mainGov: ['gb-lab'], gov: [], mainOpp: ['gb-con'] },
   GI: { mainGov: ['gi-gslp'], gov: ['gi-liberal'], mainOpp: ['gi-gsd'] },
@@ -68,7 +68,7 @@ const GOVERNMENTS = {
   IM: { mainGov: ['im-labour'], gov: [], mainOpp: [] },
 };
 
-const NON_NAT = /municipal|local|councillor|city council|city assembl|town council|county|district council|borough council|parish|regional|regions\b|provinc|canton|prefect|parlament.*catal|scottish|senedd|northern ireland|european parliament|senate|senat\b|bundesrat|house of lords|upper house|ständerat|eerste kamer|conseil de|asamblea|cortes de|parlamento de|consiglio regionale|conseil régional|assemblea|mayor|alcalde|burgomaster|kommun|regionfullmäktige|fylkesting|amtsråd|byråd|gemeinderat|stadtrat|bezirk|voivodeship|sejmik|oblast|krai|okrug|governor|juntas generales|zagreb|budapest|prague|sofia|ward|commune|dept|département|departamental|metropolitan|assembly of vojvod|general assembly of|flemish parliament|walloon parliament|brussels parliament|state parliament|landtage|landtag seats|landtag of (?!liechtenstein)|corsican|canarian|cabildo|benelux/i;
+const NON_NAT = /municipal|local|councillor|city council|city assembl|town council|council seats|county|district council|borough council|parish|regional|regions\b|provinc|canton|prefect|parlament.*catal|scottish|senedd|northern ireland|european parliament|senate|senat\b|bundesrat|house of lords|upper house|ständerat|eerste kamer|federation council|conseil de|asamblea|cortes de|parlamento de|consiglio regionale|conseil régional|assemblea|mayor|alcalde|burgomaster|kommun|regionfullmäktige|fylkesting|amtsråd|byråd|gemeinderat|stadtrat|bezirk|voivodeship|sejmik|oblast|krai|okrug|governor|juntas generales|zagreb|budapest|prague|sofia|ward|commune|dept|département|departamental|metropolitan|assembly of vojvod|general assembly of|flemish parliament|walloon parliament|brussels parliament|parliament of the french community|parliament of the german-speaking community|state parliament|landtage|landtag seats|landtag of (?!liechtenstein)|corsican|canarian|cabildo|island councils|water board|states-provincial|benelux/i;
 
 const hasNatSeats = p => (p.parliamentaryRepresentation || []).some(r => r.seats > 0 && !NON_NAT.test(r.chamber || ''));
 
@@ -76,14 +76,23 @@ const mainGovIds = new Set(Object.values(GOVERNMENTS).flatMap(c => c.mainGov));
 const govIds = new Set(Object.values(GOVERNMENTS).flatMap(c => c.gov));
 const mainOppIds = new Set(Object.values(GOVERNMENTS).flatMap(c => c.mainOpp));
 
-// Targeted parliamentary seat updates (Oct 2025 CZ SPOLU breakdown & Nov 29, 2026 ES snap election)
+// Targeted parliamentary seat updates
 const SEAT_UPDATES = {
+  'be-n-va': { chamber: 'Chamber of Representatives', seats: 24, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2024_Belgian_federal_election' },
+  'be-vb': { chamber: 'Chamber of Representatives', seats: 20, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2024_Belgian_federal_election' },
+  'be-mr': { chamber: 'Chamber of Representatives', seats: 20, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2024_Belgian_federal_election' },
+  'be-le': { chamber: 'Chamber of Representatives', seats: 14, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2024_Belgian_federal_election' },
+  'be-cd-v': { chamber: 'Chamber of Representatives', seats: 11, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2024_Belgian_federal_election' },
   'cz-ods': { chamber: 'Chamber of Deputies', seats: 27, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election' },
   'cz-kdu-csl': { chamber: 'Chamber of Deputies', seats: 16, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election' },
   'cz-top-09': { chamber: 'Chamber of Deputies', seats: 9, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election' },
   'es-pp': { chamber: 'Congress of Deputies', seats: 133, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2026_Spanish_general_election' },
   'es-psoe': { chamber: 'Congress of Deputies', seats: 116, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2026_Spanish_general_election' },
   'es-vox': { chamber: 'Congress of Deputies', seats: 52, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2026_Spanish_general_election' },
+  'hu-fidesz-kdnp': { chamber: 'National Assembly', seats: 52, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election' },
+  'am-kp': { chamber: 'National Assembly', seats: 61, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election' },
+  'am-uzh': { chamber: 'National Assembly', seats: 28, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election' },
+  'am-armenia-alliance': { chamber: 'National Assembly', seats: 11, checkedAt: '2026-12-02', url: 'https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election' },
 };
 
 const datasets = FILES.map(file => {

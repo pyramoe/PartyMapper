@@ -1899,12 +1899,12 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Assembly",
-        "seats": 12,
+        "seats": 11,
         "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Armenia_Alliance"
+        "url": "https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "opposition"
   },
   {
     "id": "am-bhk",
@@ -2196,9 +2196,9 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Assembly",
-        "seats": 64,
+        "seats": 61,
         "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Civil_Contract_(Armenia)"
+        "url": "https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election"
       },
       {
         "chamber": "Yerevan City Council",
@@ -2376,12 +2376,15 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Assembly",
-        "seats": 29,
-        "checkedAt": "2026-06-07",
-        "url": "https://elect.am/en/parliamentary/2026"
+        "seats": 28,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition"
+    "aliasIds": [
+      "epm-am-strong"
+    ],
+    "governmentRole": "main-opposition"
   },
   {
     "id": "at-dna",
@@ -6077,6 +6080,12 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
+        "chamber": "Chamber of Representatives",
+        "seats": 11,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election"
+      },
+      {
         "chamber": "Flemish Parliament",
         "seats": 16,
         "checkedAt": "2026-12-02",
@@ -6198,8 +6207,7 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "epGroup": "EPP",
-    "governmentRole": "opposition"
+    "epGroup": "EPP"
   },
   {
     "id": "be-defi",
@@ -6693,6 +6701,12 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
+        "chamber": "Chamber of Representatives",
+        "seats": 14,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election"
+      },
+      {
         "chamber": "Walloon Parliament",
         "seats": 17,
         "checkedAt": "2026-12-02",
@@ -6858,6 +6872,12 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
+        "chamber": "Chamber of Representatives",
+        "seats": 20,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election"
+      },
+      {
         "chamber": "Walloon Parliament",
         "seats": 20,
         "checkedAt": "2026-12-02",
@@ -7001,6 +7021,12 @@
     "aliases": [],
     "formerNames": [],
     "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Representatives",
+        "seats": 24,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election"
+      },
       {
         "chamber": "Flemish Parliament",
         "seats": 31,
@@ -7599,6 +7625,12 @@
     "aliases": [],
     "formerNames": [],
     "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Representatives",
+        "seats": 20,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election"
+      },
       {
         "chamber": "Flemish Parliament",
         "seats": 31,
@@ -12447,8 +12479,7 @@
         "url": "https://en.wikipedia.org/wiki/Movement_for_Social_Democracy"
       }
     ],
-    "epGroup": "S&D",
-    "governmentRole": "government"
+    "epGroup": "S&D"
   },
   {
     "id": "cy-elam",
@@ -21879,8 +21910,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Nisma_Thurje"
       }
-    ],
-    "governmentRole": "opposition"
+    ]
   },
   {
     "id": "epm-al-lzhk",
@@ -21935,8 +21965,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Movement_for_National_Development"
       }
-    ],
-    "governmentRole": "opposition"
+    ]
   },
   {
     "id": "epm-al-nsb",
@@ -23050,66 +23079,6 @@
     "formerNames": []
   },
   {
-    "id": "epm-am-strong",
-    "country": "AM",
-    "regions": [],
-    "nativeName": "Ուժեղ Հայաստան",
-    "englishName": "Strong Armenia",
-    "abbreviation": "SA",
-    "qid": "Q139265655",
-    "aliases": [],
-    "founded": "2025-12-08",
-    "color": "#001489",
-    "ideologies": [
-      "Conservatism",
-      "Populism",
-      "Conservative populism",
-      "Armenian nationalism",
-      "Economic liberalism"
-    ],
-    "europeanAffiliations": [],
-    "website": "https://strongarmenia.am",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
-    "sources": [
-      {
-        "url": "https://europepartymap.app/parties.js?v=391813f35a66",
-        "label": "EuropePartyMap party listing"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Strong_Armenia",
-        "label": "Wikipedia reference linked by EuropePartyMap"
-      },
-      {
-        "url": "https://strongarmenia.am",
-        "label": "Official website"
-      }
-    ],
-    "sourceRecords": [
-      {
-        "source": "europe-party-map",
-        "sourceId": "AM:strong"
-      }
-    ],
-    "transliteration": "Uzhegh Hayastan",
-    "position": "centre-right",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Strong_Armenia"
-    ],
-    "internationalAffiliations": [],
-    "formerNames": [],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Assembly",
-        "seats": 29,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Strong_Armenia"
-      }
-    ],
-    "governmentRole": "opposition"
-  },
-  {
     "id": "epm-am-wings",
     "country": "AM",
     "regions": [],
@@ -23776,12 +23745,6 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
-        "chamber": "National Assembly of Armenia",
-        "seats": 15,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Armenian_Revolutionary_Federation"
-      },
-      {
         "chamber": "Parliament of Lebanon",
         "seats": 2,
         "checkedAt": "2026-12-02",
@@ -24226,15 +24189,7 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Assembly",
-        "seats": 16,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Free_Motherland"
-      }
-    ],
-    "governmentRole": "opposition"
+    "parliamentaryRepresentation": []
   },
   {
     "id": "epm-az-gip",
@@ -26558,8 +26513,7 @@
         "url": "https://en.wikipedia.org/wiki/Perspectives._Freedom._Progress."
       }
     ],
-    "epGroup": "Renew",
-    "governmentRole": "opposition"
+    "epGroup": "Renew"
   },
   {
     "id": "epm-be-prodg",
@@ -26620,8 +26574,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/ProDG_(Belgium)"
       }
-    ],
-    "governmentRole": "opposition"
+    ]
   },
   {
     "id": "epm-be-tfa",
@@ -26862,8 +26815,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Vivant"
       }
-    ],
-    "governmentRole": "opposition"
+    ]
   },
   {
     "id": "epm-be-vivapal",
@@ -32840,8 +32792,7 @@
         "url": "https://en.wikipedia.org/wiki/New_Canaries"
       }
     ],
-    "epGroup": "Greens/EFA",
-    "governmentRole": "opposition"
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-es-pa",
@@ -33349,8 +33300,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/United_for_Gran_Canaria"
       }
-    ],
-    "governmentRole": "opposition"
+    ]
   },
   {
     "id": "epm-es-verdesequo",
@@ -48574,15 +48524,7 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Council",
-        "seats": 8,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Horizon_Monaco"
-      }
-    ],
-    "governmentRole": "opposition"
+    "parliamentaryRepresentation": []
   },
   {
     "id": "epm-mc-nim",
@@ -48682,15 +48624,7 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Council",
-        "seats": 13,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Priorit%C3%A9_Monaco"
-      }
-    ],
-    "governmentRole": "opposition"
+    "parliamentaryRepresentation": []
   },
   {
     "id": "epm-mc-um",
@@ -61263,8 +61197,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Canarian_Coalition"
       }
-    ],
-    "governmentRole": "opposition"
+    ]
   },
   {
     "id": "es-cha",
@@ -74890,12 +74823,6 @@
     "founded": "2010-11-23",
     "parliamentaryRepresentation": [
       {
-        "chamber": "Sabor (2024)",
-        "seats": 42,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Restart_Coalition"
-      },
-      {
         "chamber": "European Parliament,",
         "seats": 4,
         "checkedAt": "2026-12-02",
@@ -74907,8 +74834,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Restart_Coalition"
       }
-    ],
-    "governmentRole": "opposition"
+    ]
   },
   {
     "id": "hr-rf",
@@ -75579,6 +75505,12 @@
     "internationalAffiliations": [],
     "formerNames": [],
     "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 52,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election"
+      },
       {
         "chamber": "County Assemblies",
         "seats": 227,
@@ -81880,7 +81812,7 @@
       }
     ],
     "founded": "2026-05-07",
-    "governmentRole": "opposition"
+    "governmentRole": "main-government"
   },
   {
     "id": "kz-alga",
@@ -81995,7 +81927,7 @@
       }
     ],
     "founded": "1999",
-    "governmentRole": "main-government"
+    "governmentRole": "opposition"
   },
   {
     "id": "kz-auyl-people-s-democratic-patriotic-party",
@@ -91112,7 +91044,7 @@
       }
     ],
     "founded": "1998",
-    "governmentRole": "opposition"
+    "governmentRole": "government"
   },
   {
     "id": "mk-znam",
@@ -106568,7 +106500,7 @@
         "url": "https://en.wikipedia.org/wiki/Skupaj_v_Akcijo"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "government"
   },
   {
     "id": "si-concretely",
@@ -110934,7 +110866,7 @@
         "url": "https://en.wikipedia.org/wiki/Republican_People's_Party"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "opposition"
   },
   {
     "country": "TR",
@@ -112694,7 +112626,7 @@
         "url": "https://en.wikipedia.org/wiki/New_Party_(Turkey%2C_2026)"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "main-opposition"
   },
   {
     "country": "TR",

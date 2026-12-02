@@ -576,3 +576,18 @@
 - Set `epm-rs-studlist` (*Student List – Students Are Winning*, **140** National Assembly seats, 53.69% in the Oct 25, 2026 snap parliamentary election) as `main-government` and `rs-sns` (*Serbian Progressive Party*, 91 seats / 103 in United Serbia coalition) as `main-opposition` in `scripts/populate-government-roles.mjs` and `data/parties.json`.
 - Recorded the 2026-10-25 election result on `epm-rs-studlist` and cleared stale 2023 National Assembly seats from `rs-spn` (*Srbija protiv nasilja*).
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Comprehensive 59-territory audit of latest elections, parliament seats, and government/opposition roles
+
+- Tightened `NON_NATIONAL_CHAMBER` (`web/app.js`) and `NON_NAT` (`scripts/populate-government-roles.mjs`) to exclude `Council Seats`, `Water board`, `States-Provincial`, `Island councils`, `Parliament of the French Community`, `Parliament of the German-speaking Community`, and `Federation Council` — fixing false non-national seat leaks in Albania (`al-ps` 81 not 757, `al-pd` 41 not 414), the Netherlands (`nl-bbb` 3 not 118; `nl-d66` 26 is #1), Spain (`es-cc`), and Belgium (`be-mr` / `be-le`).
+- Updated 2025–2026 parliamentary seats and government/opposition roles across Europe in `data/parties.json`, `data/curated-left.json`, and `scripts/populate-government-roles.mjs`:
+  - **Turkey (`TR`)**: set `tr-yeni-parti` (*Yeni Parti*, 90 seats, formed July 2026 under Özgür Özel) as `main-opposition` (replacing remnant `tr-chp`, 43 seats).
+  - **Kazakhstan (`KZ`)**: set `kz-adilet` (*Ädilet*, 110 / 145 Kurultai seats after absorbing Amanat and winning the Aug 23, 2026 election) as `main-government`.
+  - **Armenia (`AM`)**: updated June 7, 2026 election seats (`am-kp` 61 `main-government`, `am-uzh` *Strong Armenia* 28 `main-opposition`, `am-armenia-alliance` 11 `opposition`) and merged duplicate `epm-am-strong` into `am-uzh`.
+  - **Belgium (`BE`)**: added missing 2024 Chamber of Representatives seats (`be-n-va` 24, `be-vb` 20, `be-mr` 20, `be-le` 14, `be-cd-v` 11).
+  - **Hungary (`HU`)**: added April 12, 2026 National Assembly seats for `hu-fidesz-kdnp` (52 seats, `main-opposition` alongside `hu-tisza` 141 `main-government`).
+  - **Cyprus (`CY`)**: updated May 24, 2026 legislative election government list (removed `cy-edek`, which won 0 seats).
+  - **Russia (`RU`)**: matched `ru-kprf` alongside `ru-cprf` across `curated-left.json` so **CPRF** (37 seats) resolves as `main-opposition`.
+  - **Åland (`AX`)**: set `ax-obunden` (5 seats) as `main-opposition`.
+  - **North Macedonia (`MK`) & Slovenia (`SI`)**: tagged governing coalition wrappers (`mk-your-macedonia`, `si-coalition-of-nsi-sls-and-fokus`) as `government`; cleared stale/foreign National Assembly entries in `AZ`, `HR`, and `MC`.
+- Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
