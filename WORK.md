@@ -359,3 +359,8 @@
   - Added **Solidaritet** (`se-solidaritet`, `solidariteten.se`), **Allt åt alla** (`se-allt-at-alla`, `alltatalla.se`, QID `Q18330986`), **Kommunistiska Arbetarföreningen** (`se-kaf`, `arbetarforeningen.se`), **Arbetarbildning** (`se-arbetarbildning`, `arbetarbildning.se`), and **Kompassgruppen** (`se-kompassgruppen`, `leftcom.org/sv` / `linktr.ee/kompassgruppen`) to `data/curated-left.json` with downloaded official logos.
   - Enriched existing Swedish entries: updated `epm-se-fi` to **Feministerna (`F!`)** (preserving *Feministiskt initiativ* in `formerNames`/`aliases`), added `founded: "2024"` on `se-rkp` and `se-framtidens-vanster`, `abbreviation: "AM"` & `founded: "1994"` on `se-workers-power`, and `abbreviation: "KF"` & `founded: "2014"` on `se-communist-association`.
 - Validation: `npm run build:pages` (3,071 referenced logos), `npm test` (54/54), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Fixed DKP (Germany) logo
+
+- Replaced `de-dkp` (*Deutsche Kommunistische Partei*) scraped `dkp.de` JPEG with the official Public Domain Wikimedia Commons SVG (`File:Deutsche_Kommunistische_Partei_Logo.svg`, sanitized) in `data/logo-index.json`.
+- Validation: `npm run build:pages`, `npm test` (54/54), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
