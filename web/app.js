@@ -974,7 +974,8 @@ const fields = [
     ['logoSize', 'Logo size', 'number', 6, 90, 1], ['fontSize', 'Font size', 'number', 8, 40, 1],
     ['font', 'Font', { 'system-ui': 'System', Georgia: 'Georgia', Arial: 'Arial', Verdana: 'Verdana' }],
     ['legendPlacement', 'Legend placement', { left: 'Left', right: 'Right', bottom: 'Bottom' }],
-    ['legendGroup', 'Group legend by', { country: 'Country', ideology: 'Ideology', affiliation: 'Affiliation' }]
+    ['legendGroup', 'Group legend by', { country: 'Country', ideology: 'Ideology', affiliation: 'Affiliation' }],
+    ['legendCountryStyle', 'Legend country display', { 'flag-code': 'Flag + code', 'flag-name': 'Flag + full name', code: 'Code only', name: 'Full name only', flag: 'Flag only' }]
   ]
 ];
 

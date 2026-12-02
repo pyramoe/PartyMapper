@@ -5,7 +5,7 @@ export const defaults = Object.freeze({
   declutter: true,
   fitLogos: true, logoAbbreviations: false,
   colourMode: 'party',
-  legend: true, legendPlacement: 'right', legendGroup: 'country',
+  legend: true, legendPlacement: 'right', legendGroup: 'country', legendCountryStyle: 'flag-code',
   font: 'system-ui', fontSize: 13, title: '', subtitle: '', width: 1920, height: 1440,
   transparent: false, projection: 'lambert'
 });
@@ -54,6 +54,7 @@ export function normalizeMap(raw, fallbackName = 'Imported map') {
   const choices = {
     legendPlacement: ['left', 'right', 'bottom'],
     legendGroup: ['country', 'ideology', 'affiliation'],
+    legendCountryStyle: ['flag-code', 'flag-name', 'code', 'name', 'flag'],
     font: ['system-ui', 'Georgia', 'Arial', 'Verdana'],
     projection: ['lambert', 'equirectangular'],
     colourMode: ['party', 'ep', 'spectrum'],

@@ -1,0 +1,255 @@
+const NS = 'http://www.w3.org/2000/svg';
+
+function el(tag, attrs = {}) {
+  const node = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) if (v != null) node.setAttribute(k, String(v));
+  return node;
+}
+
+// Compact geometric descriptors for European flags inside a 15x10 viewBox.
+// Formats:
+//   ['h', c1, c2, ...]          horizontal stripes
+//   ['v', c1, c2, ...]          vertical stripes
+//   ['hb', c1, c2, c3]          1:2:1 horizontal band (ES, LV, etc.)
+//   ['cross', bg, fg, outline?] Nordic cross
+//   ['saltire', bg, fg]         diagonal cross
+//   ['canton', bg, cBg, cFg]    simple canton / square
+//   ['custom', fn]              custom drawing function(g)
+const H = (...c) => ['h', ...c];
+const V = (...c) => ['v', ...c];
+const CROSS = (bg, fg, out) => ['cross', bg, fg, out];
+
+const FLAGS = {
+  AD: ['v', '#10069F', '#FEDD00', '#D50032'],
+  AL: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#DA291C' }));
+    g.append(el('polygon', { points: '7.5,2.5 5.2,4.5 6.2,7.5 7.5,6.5 8.8,7.5 9.8,4.5', fill: '#111111' }));
+  }],
+  AM: H('#D90012', '#0033A0', '#F2A800'),
+  AT: H('#ED2939', '#FFFFFF', '#ED2939'),
+  AX: CROSS('#0053A5', '#D21034', '#FFCE00'),
+  AZ: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#00B5E2' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#EF3340' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#509E2F' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 1.2, fill: '#FFFFFF' }));
+  }],
+  BA: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#002395' }));
+    g.append(el('polygon', { points: '4,0 12,0 12,10', fill: '#FECB00' }));
+  }],
+  BE: V('#111111', '#FDDA24', '#EF3340'),
+  BG: H('#FFFFFF', '#00966E', '#D62612'),
+  BY: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 6.7, fill: '#C8313E' }));
+    g.append(el('rect', { y: 6.7, width: 15, height: 3.3, fill: '#4AA657' }));
+    g.append(el('rect', { width: 2.2, height: 10, fill: '#FFFFFF' }));
+  }],
+  CH: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#DA291C' }));
+    g.append(el('rect', { x: 6.4, y: 2, width: 2.2, height: 6, fill: '#FFFFFF' }));
+    g.append(el('rect', { x: 4.5, y: 3.9, width: 6, height: 2.2, fill: '#FFFFFF' }));
+  }],
+  CY: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
+    g.append(el('ellipse', { cx: 7.5, cy: 4.6, rx: 3.4, ry: 2, fill: '#D57800' }));
+    g.append(el('rect', { x: 5.2, y: 7.5, width: 4.6, height: 0.9, rx: 0.4, fill: '#4E5B31' }));
+  }],
+  CZ: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 5, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 5, width: 15, height: 5, fill: '#D7141A' }));
+    g.append(el('polygon', { points: '0,0 7.5,5 0,10', fill: '#11457E' }));
+  }],
+  DE: H('#111111', '#DD0000', '#FFCE00'),
+  DK: CROSS('#C60C30', '#FFFFFF'),
+  EE: H('#0072CE', '#111111', '#FFFFFF'),
+  ES: ['hb', '#AA151B', '#F1BF00', '#AA151B'],
+  FI: CROSS('#FFFFFF', '#003580'),
+  FO: CROSS('#FFFFFF', '#ED2939', '#0065BD'),
+  FR: V('#002395', '#FFFFFF', '#ED2939'),
+  GB: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#012169' }));
+    g.append(el('path', { d: 'M0 0L15 10M15 0L0 10', stroke: '#FFFFFF', 'stroke-width': 2.1 }));
+    g.append(el('path', { d: 'M0 0L15 10M15 0L0 10', stroke: '#C8102E', 'stroke-width': 0.9 }));
+    g.append(el('path', { d: 'M7.5 0V10M0 5H15', stroke: '#FFFFFF', 'stroke-width': 3 }));
+    g.append(el('path', { d: 'M7.5 0V10M0 5H15', stroke: '#C8102E', 'stroke-width': 1.7 }));
+  }],
+  GE: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
+    g.append(el('path', { d: 'M7.5 0V10M0 5H15', stroke: '#FF0000', 'stroke-width': 2 }));
+    for (const [cx, cy] of [[3.2, 2.2], [11.8, 2.2], [3.2, 7.8], [11.8, 7.8]]) {
+      g.append(el('rect', { x: cx - 0.8, y: cy - 0.3, width: 1.6, height: 0.6, fill: '#FF0000' }));
+      g.append(el('rect', { x: cx - 0.3, y: cy - 0.8, width: 0.6, height: 1.6, fill: '#FF0000' }));
+    }
+  }],
+  GG: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
+    g.append(el('path', { d: 'M7.5 0V10M0 5H15', stroke: '#E8112D', 'stroke-width': 2.4 }));
+    g.append(el('path', { d: 'M7.5 1.2V8.8M2 5H13', stroke: '#F9DD16', 'stroke-width': 1 }));
+  }],
+  GI: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 6.7, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6.7, width: 15, height: 3.3, fill: '#DA000C' }));
+    g.append(el('rect', { x: 5.5, y: 2.3, width: 4, height: 4.4, fill: '#DA000C' }));
+  }],
+  GL: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 5, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 5, width: 15, height: 5, fill: '#D00C33' }));
+    g.append(el('path', { d: 'M3 5A3 3 0 0 1 9 5Z', fill: '#D00C33' }));
+    g.append(el('path', { d: 'M3 5A3 3 0 0 0 9 5Z', fill: '#FFFFFF' }));
+  }],
+  GR: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#0D5EAF' }));
+    for (let i = 1; i < 9; i += 2) g.append(el('rect', { y: (i * 10) / 9, width: 15, height: 10 / 9, fill: '#FFFFFF' }));
+    g.append(el('rect', { width: 5.6, height: 5.6, fill: '#0D5EAF' }));
+    g.append(el('path', { d: 'M2.8 0V5.6M0 2.8H5.6', stroke: '#FFFFFF', 'stroke-width': 1.1 }));
+  }],
+  HR: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#FF0000' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#171796' }));
+    g.append(el('rect', { x: 6.1, y: 3.2, width: 2.8, height: 3.6, rx: 0.4, fill: '#FF0000' }));
+  }],
+  HU: H('#CD2A3E', '#FFFFFF', '#436F4D'),
+  IE: V('#169B62', '#FFFFFF', '#FF883E'),
+  IM: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#CF142B' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 2.2, fill: '#FFFFFF' }));
+  }],
+  IS: CROSS('#02529C', '#DC1E35', '#FFFFFF'),
+  IT: V('#009246', '#FFFFFF', '#CE2B37'),
+  JE: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
+    g.append(el('path', { d: 'M0 0L15 10M15 0L0 10', stroke: '#DA121A', 'stroke-width': 1.8 }));
+  }],
+  KZ: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#00AFCA' }));
+    g.append(el('circle', { cx: 7.8, cy: 5, r: 2, fill: '#FEC50C' }));
+    g.append(el('rect', { x: 0.8, y: 0.8, width: 1.2, height: 8.4, fill: '#FEC50C' }));
+  }],
+  LI: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 5, fill: '#002B7F' }));
+    g.append(el('rect', { y: 5, width: 15, height: 5, fill: '#CE1126' }));
+    g.append(el('circle', { cx: 3.2, cy: 2.5, r: 1.1, fill: '#FFD83D' }));
+  }],
+  LT: H('#FDB913', '#006A44', '#C1272D'),
+  LU: H('#EA141D', '#FFFFFF', '#51ADDA'),
+  LV: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 4, fill: '#9E3039' }));
+    g.append(el('rect', { y: 4, width: 15, height: 2, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6, width: 15, height: 4, fill: '#9E3039' }));
+  }],
+  MC: H('#CE1126', '#FFFFFF'),
+  MD: ['custom', g => {
+    g.append(el('rect', { width: 5, height: 10, fill: '#0046AE' }));
+    g.append(el('rect', { x: 5, width: 5, height: 10, fill: '#FFD200' }));
+    g.append(el('rect', { x: 10, width: 5, height: 10, fill: '#CC092F' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 1.2, fill: '#8B4513' }));
+  }],
+  ME: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#D4AF37' }));
+    g.append(el('rect', { x: 0.8, y: 0.8, width: 13.4, height: 8.4, fill: '#C40308' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 1.8, fill: '#D4AF37' }));
+  }],
+  MK: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#D20000' }));
+    g.append(el('path', { d: 'M0 0L15 10M15 0L0 10M7.5 0V10M0 5H15', stroke: '#FFE600', 'stroke-width': 1.4 }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 2.1, fill: '#FFE600', stroke: '#D20000', 'stroke-width': 0.5 }));
+  }],
+  MT: ['custom', g => {
+    g.append(el('rect', { width: 7.5, height: 10, fill: '#FFFFFF' }));
+    g.append(el('rect', { x: 7.5, width: 7.5, height: 10, fill: '#CF142B' }));
+    g.append(el('rect', { x: 1.4, y: 1.4, width: 1.8, height: 1.8, fill: '#CCCCCC', stroke: '#CF142B', 'stroke-width': 0.3 }));
+  }],
+  NC: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 1, width: 15, height: 1.2, fill: '#E30A17' }));
+    g.append(el('rect', { y: 7.8, width: 15, height: 1.2, fill: '#E30A17' }));
+    g.append(el('circle', { cx: 7.2, cy: 5, r: 1.6, fill: '#E30A17' }));
+    g.append(el('circle', { cx: 7.7, cy: 5, r: 1.25, fill: '#FFFFFF' }));
+  }],
+  NL: H('#AE1C28', '#FFFFFF', '#21468B'),
+  NO: CROSS('#BA0C2F', '#00205B', '#FFFFFF'),
+  PL: H('#FFFFFF', '#DC143C'),
+  PMR: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#DE0000' }));
+    g.append(el('rect', { y: 3.7, width: 15, height: 2.6, fill: '#009933' }));
+  }],
+  PT: ['custom', g => {
+    g.append(el('rect', { width: 6, height: 10, fill: '#006600' }));
+    g.append(el('rect', { x: 6, width: 9, height: 10, fill: '#FF0000' }));
+    g.append(el('circle', { cx: 6, cy: 5, r: 1.9, fill: '#FFCC00' }));
+  }],
+  RO: V('#002B7F', '#FCD116', '#CE1126'),
+  RS: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#C6363C' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#0C4076' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#FFFFFF' }));
+    g.append(el('rect', { x: 4, y: 2.8, width: 2.2, height: 3.6, rx: 0.4, fill: '#E5B80B' }));
+  }],
+  RU: H('#FFFFFF', '#0039A6', '#D52B1E'),
+  SE: CROSS('#006AA7', '#FECC00'),
+  SI: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#005DA4' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#ED1C24' }));
+    g.append(el('rect', { x: 3.2, y: 2.1, width: 2, height: 2.4, rx: 0.4, fill: '#005DA4', stroke: '#ED1C24', 'stroke-width': 0.35 }));
+  }],
+  SK: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#0B4EA2' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#EE1C25' }));
+    g.append(el('rect', { x: 3.4, y: 2.6, width: 2.4, height: 3.8, rx: 0.5, fill: '#EE1C25', stroke: '#FFFFFF', 'stroke-width': 0.35 }));
+  }],
+  SM: H('#FFFFFF', '#5EB6E4'),
+  TR: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#E30A17' }));
+    g.append(el('circle', { cx: 6.2, cy: 5, r: 2.3, fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 6.9, cy: 5, r: 1.85, fill: '#E30A17' }));
+    g.append(el('circle', { cx: 9.6, cy: 5, r: 0.8, fill: '#FFFFFF' }));
+  }],
+  UA: H('#0057B7', '#FFD700'),
+  VA: ['custom', g => {
+    g.append(el('rect', { width: 7.5, height: 10, fill: '#FFE000' }));
+    g.append(el('rect', { x: 7.5, width: 7.5, height: 10, fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 11.2, cy: 5, r: 1.4, fill: '#D4AF37' }));
+  }],
+  XK: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#244AA5' }));
+    g.append(el('polygon', { points: '7.5,3 10.2,5.6 7.5,8.2 4.8,5.6', fill: '#D0A650' }));
+  }],
+};
+
+export function flagIcon(code, x, y, width = 13.5, height = 9) {
+  const key = String(code || '').toUpperCase().replace(/^(?:DK|FI|CY|MD)-/, '');
+  const spec = FLAGS[key];
+  if (!spec) return null;
+  const outer = el('svg', { x, y, width, height, viewBox: '0 0 15 10', preserveAspectRatio: 'none', 'aria-hidden': 'true' });
+  const type = spec[0];
+  if (type === 'h') {
+    const colors = spec.slice(1);
+    const sh = 10 / colors.length;
+    colors.forEach((fill, i) => outer.append(el('rect', { y: i * sh, width: 15, height: sh + 0.05, fill })));
+  } else if (type === 'v') {
+    const colors = spec.slice(1);
+    const sw = 15 / colors.length;
+    colors.forEach((fill, i) => outer.append(el('rect', { x: i * sw, width: sw + 0.05, height: 10, fill })));
+  } else if (type === 'hb') {
+    outer.append(el('rect', { y: 0, width: 15, height: 2.55, fill: spec[1] }));
+    outer.append(el('rect', { y: 2.5, width: 15, height: 5.05, fill: spec[2] }));
+    outer.append(el('rect', { y: 7.5, width: 15, height: 2.55, fill: spec[3] }));
+  } else if (type === 'cross') {
+    const [, bg, fg, outline] = spec;
+    outer.append(el('rect', { width: 15, height: 10, fill: bg }));
+    if (outline) {
+      outer.append(el('rect', { x: 4.1, y: 0, width: 3.2, height: 10, fill: outline }));
+      outer.append(el('rect', { x: 0, y: 3.4, width: 15, height: 3.2, fill: outline }));
+    }
+    outer.append(el('rect', { x: 4.8, y: 0, width: 1.8, height: 10, fill: fg }));
+    outer.append(el('rect', { x: 0, y: 4.1, width: 15, height: 1.8, fill: fg }));
+  } else if (type === 'custom') {
+    spec[1](outer);
+  }
+  outer.append(el('rect', { x: 0.25, y: 0.25, width: 14.5, height: 9.5, fill: 'none', stroke: 'rgba(0,0,0,0.22)', 'stroke-width': 0.5 }));
+  return outer;
+}

@@ -5,6 +5,8 @@ import { placeLabels } from './label-layout.js';
 import { preferredLogo, logoBackground, logoBackgroundMode, mapLogoPresentation, trackLogoTreatment, logoAspectRatio } from './logo-style.js';
 import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement } from './logo-placement.js';
 
+import { flagIcon } from './flags.js';
+
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const RAD = Math.PI / 180;
 const VIEW_WIDTH = 1120;
@@ -255,15 +257,18 @@ function legendRows(territories,parties,settings) {
     const party = parties.get(territory.partyId);
     if (!party) continue;
     const fill = colorOr(territory.color,partyFill(party, settings));
-    const key = territory.country.id+'|'+party.id+'|'+fill;
+    const separate = isSeparateTerritory(territory);
+    const code = separate ? territory.id.replace(/^(?:DK|FI|CY|MD)-/, '') : territory.country.id;
+    const countryName = separate ? territory.name : territory.country.name;
+    const key = code+'|'+party.id+'|'+fill;
     if (!selected.has(key)) {
       const names = [party.abbreviation,party.nativeName,party.englishName,party.name].filter(Boolean);
       selected.set(key,{
-        country:territory.country.name, code:territory.country.id, colors:fill,
+        country:countryName, code, colors:fill,
         label:names[0] ?? party.id, fullName:party.nativeName ?? party.name ?? names[0] ?? party.id,
         group:settings.colourMode==='ep' ? epGroup(party) : settings.colourMode==='spectrum' ? spectrumGroup(party) : settings.legendGroup==='ideology' ? party.ideologies?.[0] ?? 'Unclassified'
           : settings.legendGroup==='affiliation' ? affiliationLabel(party)
-            : territory.country.name,
+            : countryName,
       });
     }
   }
@@ -275,6 +280,8 @@ function legendRows(territories,parties,settings) {
 
 function addLegend(svg,rows,frame,settings,font,ink) {
   if (!rows.length) return;
+  const countryStyle = settings.legendCountryStyle || 'flag-code';
+  const showFlag = countryStyle === 'flag-code' || countryStyle === 'flag-name' || countryStyle === 'flag';
   const right = ['left','right'].includes(settings.legendPlacement);
   const columns = right ? Math.ceil(rows.length/Math.max(1,Math.floor((frame.h-48)/20)))
     : Math.ceil(Math.sqrt(rows.length*6));
@@ -282,9 +289,12 @@ function addLegend(svg,rows,frame,settings,font,ink) {
   const perColumn = Math.ceil(rows.length/columns);
   const lineHeight = Math.min(20,(frame.h-30)/perColumn);
   const fontSize = Math.min(12, itemWidth/8, lineHeight*0.68);
+  const flagW = showFlag ? Math.min(13.5, Math.max(9, fontSize * 1.15)) : 0;
+  const flagH = flagW * (10 / 15);
+  const textOffset = showFlag ? 14 + flagW + 4 : 15;
   const group = svgNode('g',{'aria-label':'Map legend'});
   group.append(textNode(frame.x+12,frame.y+17,'Selected parties',{ font,size:12,fill:ink,weight:700 }));
-  const characterLimit = Math.max(5,Math.floor((itemWidth-17)/(fontSize*0.54)));
+  const characterLimit = Math.max(5,Math.floor((itemWidth-textOffset-2)/(fontSize*0.54)));
   for (const [index,row] of rows.entries()) {
     const column = Math.floor(index/perColumn);
     const line = index%perColumn;
@@ -295,12 +305,17 @@ function addLegend(svg,rows,frame,settings,font,ink) {
       group.append(textNode(x,y,heading,{font,size:fontSize,fill:ink,weight:800}));
       continue;
     }
-    const label = (settings.legendGroup==='country'?row.country:row.code)+' · '+row.label;
+    const prefix = countryStyle === 'flag' ? ''
+      : (countryStyle === 'flag-name' || countryStyle === 'name') ? row.country + ' · '
+        : row.code + ' · ';
+    const label = prefix + row.label;
     const trimmed = label.length>characterLimit ? label.slice(0,characterLimit-1)+'…' : label;
     const item = svgNode('g');
     item.append(svgNode('title',{},row.country+' · '+row.fullName),
-      svgNode('rect',{x,y:y-8,width:9,height:9,rx:1.75,fill:row.colors}),
-      textNode(x+15,y,trimmed,{font,size:fontSize,fill:ink,weight:650}));
+      svgNode('rect',{x,y:y-8,width:9,height:9,rx:1.75,fill:row.colors}));
+    const flag = showFlag ? flagIcon(row.code, x + 13, y - flagH + 0.5, flagW, flagH) : null;
+    if (flag) item.append(flag);
+    item.append(textNode(x + (flag ? textOffset : 15), y, trimmed, {font,size:fontSize,fill:ink,weight:650}));
     group.append(item);
   }
   svg.append(group);
