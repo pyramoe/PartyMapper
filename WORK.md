@@ -524,3 +524,13 @@
 - Moved `se-communist-workers-group` (*Kommunistiska Arbetargruppen*) from `data/parties.json` to `data/excluded.json`.
 - Updated `se-communist-association` (*Kommunistiska Föreningen*) color to `#CC0000` in `data/parties.json` and installed the user-supplied yellow (`#FFE000`) hammer-and-sickle emblem on a transparent background (`444×415`, `data/logos/5170167baedd652e1fd4ca45d4cc4d575afe700c1532ad30dec3e32285cc5e82.png`) in `data/logo-index.json`.
 - Validation: `npm run build:pages`, `npm test` (56/56), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Region-aware Largest Party (#1) and Runner-up (#2) Auto-fill across Germany, Belgium, UK, Spain, France, and Italy
+
+- Added `REGIONAL_LEADERS` and `pickRankedForTerritory()` in `web/app.js` so **Auto-fill → Largest party (#1)** and **Runner-up (#2)** reflect true regional winners rather than nationwide seat totals in subdivided countries (both in Regional mode and for National-mode remainder regions like Bavaria `DE-BY`):
+  - **Germany (`DE`, all 16 states)**: `DE-BY` → **CSU** (#1) / AfD (#2); `DE-BW` → **Grüne** / CDU; `DE-TH` → **AfD** / CDU; `DE-BE`/`DE-HE`/`DE-NW`/`DE-SN`/`DE-ST`/`DE-SH` → **CDU**; `DE-BB`/`DE-HB`/`DE-HH`/`DE-MV`/`DE-NI`/`DE-RP`/`DE-SL` → **SPD**.
+  - **Belgium (`BE`, all 4 regions)**: `BE-VLG` → **N-VA** / VB; `BE-WAL` & `BE-BRU` → **MR** / PS; `BE-DE` → **ProDG** / CSP.
+  - **United Kingdom (`GB`, all 4 nations)**: `GB-ENG` → **Labour** / Con; `GB-SCT` → **SNP** / Scottish Labour; `GB-WLS` → **Welsh Labour** / Plaid Cymru; `GB-NIR` → **Sinn Féin** / DUP.
+  - **Spain (`ES`, all 19 communities/cities)**: `ES-CT` → **PSC** / Junts; `ES-PV` → **PNV** / EH Bildu; `ES-NC` → **UPN** / PSOE; `ES-GA` → **PP** / BNG; `ES-CN`/`ES-AS`/`ES-CM` → **PSOE**; remaining communities → **PP**.
+  - **Autonomous regions (`FR`, `IT`)**: `FR-COR` → **Femu a Corsica**; `IT-23` → **Union Valdôtaine**; `IT-32` → **SVP**.
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
