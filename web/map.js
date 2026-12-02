@@ -729,8 +729,22 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     if (drag && !drag.moved) finishDrag(event);
   });
 
+  function focusTerritory(id) {
+    if (!id || !cameraLayer) return false;
+    const node = cameraLayer.querySelector('[data-territory="' + CSS.escape(id) + '"]');
+    if (!node || typeof node.getBBox !== 'function') return false;
+    const box = node.getBBox();
+    if (!Number.isFinite(box.width) || !Number.isFinite(box.height)) return false;
+    const zoom = clamp(Math.min((frame.w * 0.42) / Math.max(box.width, 18), (frame.h * 0.42) / Math.max(box.height, 18)), 1.5, 8);
+    const x = frame.x + frame.w / 2 - (box.x + box.width / 2) * zoom;
+    const y = frame.y + frame.h / 2 - (box.y + box.height / 2) * zoom;
+    adjustView({ zoom, x, y });
+    onViewChange?.({ ...view });
+    return true;
+  }
+
   return {
-    svg,render,zoomBy,
+    svg,render,zoomBy,focusTerritory,
     getView:()=>({...view}),
     setView:next=>adjustView(next??{zoom:1,x:0,y:0}),
     resetView:()=>{

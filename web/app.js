@@ -330,6 +330,153 @@ function renderStats() {
   addChipSection('European & international affiliations', affCounts);
 }
 
+function buildStatsSummaryText() {
+  const current = config();
+  const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
+  const picked = visible.filter(unit => activeParty(unit.partyId));
+  const pct = visible.length ? Math.round((picked.length / visible.length) * 100) : 0;
+  const epCounts = new Map();
+  const posCounts = new Map();
+  for (const unit of picked) {
+    const party = activeParty(unit.partyId);
+    const ep = party.epGroup || 'Unaffiliated';
+    epCounts.set(ep, (epCounts.get(ep) ?? 0) + 1);
+    const posRaw = String(party.position || '').toLowerCase().trim();
+    const posEntry = POSITION_ORDER.find(([k]) => k === posRaw) ?? POSITION_ORDER.at(-1);
+    posCounts.set(posEntry[1], (posCounts.get(posEntry[1]) ?? 0) + 1);
+  }
+  const lines = [
+    `${current.name} — PartyMapper (${picked.length}/${visible.length} territories, ${pct}%)`,
+    '',
+    'EP Groups:',
+    ...[...epCounts.entries()].sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v}`),
+    '',
+    'Political Spectrum:',
+    ...[...posCounts.entries()].sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v}`),
+  ];
+  return lines.join('\n');
+}
+
+function partySeats(party) {
+  const reps = Array.isArray(party?.parliamentaryRepresentation) ? party.parliamentaryRepresentation : [];
+  let max = 0;
+  for (const r of reps) {
+    if (Number.isFinite(r?.seats) && r.seats > max) max = r.seats;
+  }
+  return max;
+}
+
+function populateAutofillAffiliations() {
+  const select = $('autofill-affiliation');
+  if (!select) return;
+  const counts = new Map();
+  for (const party of new Set(catalog.parties.values())) {
+    if (party.status !== 'active' || party.mergedInto || party.archived) continue;
+    for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
+      counts.set(aff, (counts.get(aff) ?? 0) + 1);
+    }
+  }
+  const options = [...counts.entries()]
+    .filter(([, n]) => n >= 2)
+    .sort((a, b) => b[1] - a[1] || sortNames.compare(a[0], b[0]))
+    .map(([name, n]) => new Option(`${name} (${n})`, name));
+  select.replaceChildren(...options);
+}
+
+function runAutofill(label, pickBest) {
+  const emptyOnly = $('autofill-empty-only')?.checked ?? true;
+  const current = config();
+  const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
+  const allActive = [...new Set(catalog.parties.values())].filter(p => p.status === 'active' && !p.mergedInto && !p.archived);
+  const seenIds = new Set();
+  const assignments = [];
+  for (const unit of visible) {
+    const targetId = unit.selectionId;
+    if (seenIds.has(targetId)) continue;
+    seenIds.add(targetId);
+    const territory = territories.get(targetId);
+    if (!territory) continue;
+    if (emptyOnly && effectiveParty(current, territory.id, territory.country)) continue;
+    const isNational = territory.id === territory.country && !isSeparateTerritory(territory);
+    const eligible = allActive.filter(p => {
+      if (!partyIsAvailable(p, territory)) return false;
+      if (isNational && Array.isArray(p.regions) && p.regions.length > 0) return false;
+      return true;
+    });
+    const chosen = pickBest(eligible, territory);
+    if (chosen) assignments.push([targetId, chosen.id]);
+  }
+  if (!assignments.length) {
+    showToast(`No matching ${emptyOnly ? 'unselected ' : ''}territories for ${label}`);
+    return;
+  }
+  updateMap(item => {
+    for (const [tid, pid] of assignments) item.selections[tid] = pid;
+  });
+  $('autofill-dialog')?.close();
+  showToast(`Filled ${assignments.length} ${assignments.length === 1 ? 'territory' : 'territories'} (${label}) — Ctrl+Z to undo`);
+}
+
+function closeContextMenu() {
+  const menu = $('map-context-menu');
+  if (menu) menu.hidden = true;
+}
+
+function openContextMenu(event, id) {
+  const menu = $('map-context-menu');
+  const item = territories.get(id);
+  if (!menu || !item) return;
+  const current = config();
+  const parent = countryFor(item);
+  const isSeparate = isSeparateTerritory(item);
+  const party = activeParty(effectiveParty(current, item.id, item.country));
+  const hasRegularRegions = Boolean(!isSeparate && parent?.regions?.some(r => !isSeparateTerritory(r) && (!r.selectionId || r.selectionId === r.id)));
+  menu.replaceChildren();
+  const header = document.createElement('div');
+  header.className = 'context-menu-header';
+  const title = document.createElement('strong');
+  title.textContent = item.name;
+  const sub = document.createElement('span');
+  sub.textContent = party ? (party.nativeName || party.englishName) : 'Unselected';
+  header.append(title, sub);
+  menu.append(header);
+
+  const addAction = (label, fn, danger = false) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.role = 'menuitem';
+    btn.className = 'context-menu-item' + (danger ? ' danger' : '');
+    btn.textContent = label;
+    btn.onclick = () => { closeContextMenu(); fn(); };
+    menu.append(btn);
+  };
+
+  addAction('Select in panel', () => openTerritory(id));
+  if (!item.inset) addAction('Zoom to territory', () => { openTerritory(id); map.focusTerritory(id); });
+  addAction('Customize color & label', () => { openTerritory(id); $('territory-style').click(); });
+  if (hasRegularRegions) {
+    const isSub = subdivided(current, parent.id);
+    addAction(isSub ? `Collapse ${parent.name} regions` : `Show ${parent.name} regions`, () => {
+      openTerritory(id);
+      $('country-mode').checked = !isSub;
+      $('country-mode').dispatchEvent(new Event('change'));
+    });
+  }
+  if (party) {
+    addAction('Clear selection', () => {
+      updateMap(mapState => { delete mapState.selections[item.id]; });
+      showToast(`Cleared ${item.name}`);
+    }, true);
+  }
+
+  menu.hidden = false;
+  const rect = menu.getBoundingClientRect();
+  const left = Math.min(event.clientX, window.innerWidth - rect.width - 10);
+  const top = Math.min(event.clientY, window.innerHeight - rect.height - 10);
+  menu.style.left = Math.max(8, left) + 'px';
+  menu.style.top = Math.max(8, top) + 'px';
+}
+
 function render(redrawPanel = true) {
   const current = config();
   document.documentElement.dataset.theme = state.theme;
@@ -599,6 +746,22 @@ function bindEvents() {
     });
     $('map-canvas').addEventListener('pointerleave', () => { hoverPill.hidden = true; });
   }
+  $('map-canvas').addEventListener('contextmenu', event => {
+    const target = event.target.closest?.('[data-territory]');
+    if (!target) return;
+    event.preventDefault();
+    openContextMenu(event, target.dataset.territory);
+  });
+  $('map-canvas').addEventListener('dblclick', event => {
+    const target = event.target.closest?.('[data-territory]');
+    if (!target) return;
+    const id = target.dataset.territory;
+    if (territories.has(id)) { openTerritory(id); map.focusTerritory(id); }
+  });
+  document.addEventListener('click', event => {
+    if (!event.target.closest?.('#map-context-menu')) closeContextMenu();
+  });
+  window.addEventListener('resize', closeContextMenu);
   window.addEventListener('keydown', event => {
     const tag = document.activeElement?.tagName;
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || document.querySelector('dialog[open]')) return;
@@ -626,6 +789,7 @@ function bindEvents() {
         showToast(`Cleared ${item.name}`);
       }
     } else if (event.key === 'Escape') {
+      closeContextMenu();
       if (databaseMode) { databaseMode = false; render(); }
       else if (activeTerritory) { activeTerritory = null; render(); }
     }
@@ -664,6 +828,50 @@ function bindEvents() {
   };
   $('open-db').onclick = () => { databaseMode = true; render(); };
   $('open-stats').onclick = () => { renderStats(); $('stats-dialog').showModal(); };
+  if ($('copy-stats')) {
+    $('copy-stats').onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(buildStatsSummaryText());
+        showToast('Map summary copied to clipboard');
+      } catch {
+        showToast('Could not copy summary');
+      }
+    };
+  }
+  if ($('open-autofill')) {
+    $('open-autofill').onclick = () => { populateAutofillAffiliations(); $('autofill-dialog').showModal(); };
+  }
+  const sortByStrength = list => [...list].sort((a, b) => partySeats(b) - partySeats(a) || (b.epGroup ? 1 : 0) - (a.epGroup ? 1 : 0));
+  if ($('autofill-largest')) {
+    $('autofill-largest').onclick = () => runAutofill('Largest parliamentary party', list => {
+      const ranked = list.filter(p => partySeats(p) > 0).sort((a, b) => partySeats(b) - partySeats(a));
+      return ranked[0] ?? null;
+    });
+  }
+  if ($('autofill-random')) {
+    $('autofill-random').onclick = () => runAutofill('Random', list => list.length ? list[Math.floor(Math.random() * list.length)] : null);
+  }
+  if ($('autofill-ep-apply')) {
+    $('autofill-ep-apply').onclick = () => {
+      const ep = $('autofill-ep').value;
+      runAutofill(ep, list => sortByStrength(list.filter(p => p.epGroup === ep))[0] ?? null);
+    };
+  }
+  if ($('autofill-affiliation-apply')) {
+    $('autofill-affiliation-apply').onclick = () => {
+      const aff = $('autofill-affiliation').value;
+      if (!aff) return;
+      runAutofill(aff.split(' / ')[0], list => sortByStrength(list.filter(p =>
+        (p.europeanAffiliations ?? []).includes(aff) || (p.internationalAffiliations ?? []).includes(aff)
+      ))[0] ?? null);
+    };
+  }
+  if ($('autofill-position-apply')) {
+    $('autofill-position-apply').onclick = () => {
+      const pos = $('autofill-position').value;
+      runAutofill(pos, list => sortByStrength(list.filter(p => String(p.position || '').toLowerCase() === pos))[0] ?? null);
+    };
+  }
   $('undo').onclick = () => traverseHistory('undo');
   $('redo').onclick = () => traverseHistory('redo');
   $('reset').onclick = () => {

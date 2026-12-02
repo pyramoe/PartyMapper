@@ -416,3 +416,11 @@
 - Fixed territory and selection counters to include separate-ballot territories and display exact completion (`X / Y picked (Z%)`).
 - Added OpenGraph, Twitter Card, and description meta tags in `web/index.html` for rich link previews when sharing `https://partymapper.pyramoe.com`.
 - Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Auto-fill presets, right-click context menu, zoom-to-territory, and Stats summary copy
+
+- Added **Auto-fill (`#autofill-dialog`, `#open-autofill`)** in `web/index.html`, `web/app.js`, and `web/style.css`: one-click Europe-wide presets for **Largest parliamentary party** (using verified `parliamentaryRepresentation` seat counts across 57 territories), **Randomize Europe**, **European Parliament group**, **European / International affiliation** (all affiliations with 2+ active parties), and **Political position**, with an **Only fill unselected territories** option and full single-step `Ctrl+Z` undo.
+- Added `focusTerritory(id)` in `web/map.js` and wired **double-click on any map territory** to smoothly zoom and center on it (ideal for microstates and small regions).
+- Added a **right-click context menu (`#map-context-menu`)** on map territories with quick actions: Select in panel, Zoom to territory, Customize color & label, Toggle subdivisions, and Clear selection.
+- Added a **Copy summary** button inside the **Map breakdown (`Stats`)** modal to copy a formatted text breakdown of the map to the clipboard.
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.

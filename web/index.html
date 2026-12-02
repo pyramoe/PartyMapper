@@ -68,6 +68,7 @@
             <button type="button" data-colour-choice="party" aria-pressed="true" title="Color territories by party">Party</button>
             <button type="button" data-colour-choice="ep" aria-pressed="false" title="Color territories by European Parliament group">EP group</button>
           </div>
+          <button id="open-autofill" class="button" title="Auto-fill Europe by largest party, EP group, affiliation, or position">Auto-fill</button>
           <button id="open-stats" class="button" title="View map breakdown by EP group, position, and ideology">Stats</button>
           <button id="undo" class="button icon-button" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button>
           <button id="redo" class="button icon-button" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>
@@ -138,9 +139,63 @@
     </div>
   </dialog>
   <dialog id="stats-dialog" aria-labelledby="stats-title">
-    <div class="dialog-header"><h2 id="stats-title">Map breakdown</h2><button class="button icon-button" data-close aria-label="Close stats">×</button></div>
+    <div class="dialog-header"><h2 id="stats-title">Map breakdown</h2><div class="dialog-header-actions"><button id="copy-stats" class="button">Copy summary</button><button class="button icon-button" data-close aria-label="Close stats">×</button></div></div>
     <div id="stats-body" class="dialog-body stats-body"></div>
   </dialog>
+  <dialog id="autofill-dialog" aria-labelledby="autofill-title">
+    <div class="dialog-header"><h2 id="autofill-title">Auto-fill map</h2><button class="button icon-button" data-close aria-label="Close auto-fill">×</button></div>
+    <div class="dialog-body autofill-body">
+      <p class="autofill-lead">Fill matching European territories in one click. Every action can be undone with <kbd>Ctrl+Z</kbd>.</p>
+      <label class="check"><input type="checkbox" id="autofill-empty-only" checked> Only fill unselected territories</label>
+      <div class="autofill-group">
+        <h3>Quick presets</h3>
+        <div class="autofill-row">
+          <button type="button" id="autofill-largest" class="button primary">Largest parliamentary party</button>
+          <button type="button" id="autofill-random" class="button">Randomize Europe</button>
+        </div>
+      </div>
+      <div class="autofill-group">
+        <h3>By European Parliament group</h3>
+        <div class="autofill-row">
+          <select id="autofill-ep">
+            <option value="EPP">EPP — European People's Party</option>
+            <option value="S&D">S&amp;D — Socialists &amp; Democrats</option>
+            <option value="Renew">Renew Europe</option>
+            <option value="Greens/EFA">Greens / EFA</option>
+            <option value="ECR">ECR — Conservatives &amp; Reformists</option>
+            <option value="PfE">PfE — Patriots for Europe</option>
+            <option value="The Left">The Left</option>
+            <option value="ESN">ESN — Europe of Sovereign Nations</option>
+            <option value="NI">NI — Non-Inscrits</option>
+          </select>
+          <button type="button" id="autofill-ep-apply" class="button">Fill</button>
+        </div>
+      </div>
+      <div class="autofill-group">
+        <h3>By European or international affiliation</h3>
+        <div class="autofill-row">
+          <select id="autofill-affiliation"></select>
+          <button type="button" id="autofill-affiliation-apply" class="button">Fill</button>
+        </div>
+      </div>
+      <div class="autofill-group">
+        <h3>By political position</h3>
+        <div class="autofill-row">
+          <select id="autofill-position">
+            <option value="far-left">Far-left</option>
+            <option value="left">Left</option>
+            <option value="centre-left">Centre-left</option>
+            <option value="centre">Centre</option>
+            <option value="centre-right">Centre-right</option>
+            <option value="right">Right</option>
+            <option value="far-right">Far-right</option>
+          </select>
+          <button type="button" id="autofill-position-apply" class="button">Fill</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <div id="map-context-menu" class="context-menu" role="menu" hidden></div>
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   <noscript>Enable JavaScript to run PartyMapper.</noscript>
 </body>
