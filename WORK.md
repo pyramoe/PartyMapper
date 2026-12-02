@@ -602,3 +602,10 @@
 
 - Changed `.pm-regional-picks` in `web/parties.js` and `web/parties.css` to a collapsible `<details>` (auto-collapsed with a compact one-line summary like `15 regional selections · CDU (15)` when more than 3 regions are selected, open by default for ≤3) and capped `.pm-regional-picks-list` to `max-height: 7.5rem; overflow-y: auto` so selecting CDU across 15 German states never crowds out the party list in the sidebar.
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 3 December 2026 — Verified and completed all 158 requested European left, socialist, communist, and green parties
+
+- Added `scripts/sync-requested-left-parties.mjs` and verified all 158 requested parties across 46 European countries:
+  - Added 12 missing parties to `data/curated-left.json`: `az-haqiqat` (*HAQİQAT*), `az-akp` (*Azərbaycan Kommunist Partiyası*), `by-fair-world` (*Беларуская партыя левых «Справядлівы свет»*, `legalStatus: "banned"`), `by-greens` (*Беларуская партыя «Зялёныя»*, `legalStatus: "banned"`), `ba-rkp-bih` (*Radničko-komunistička partija Bosne i Hercegovine*), `bg-skb` (*Съюз на комунистите в България*), `ge-msd` (*მოძრაობა სოციალური დემოკრატიისთვის* / *Movement for Social Democracy*), `it-possibile` (*Possibile*), `lt-slf` (*Socialistinis liaudies frontas*), `me-rks` (*Revolucionarni komunistički savez*), `ro-mdl` (*Mâna de Lucru*), and `ru-rrp` (*Революционная рабочая партия*).
+  - Enriched 27 existing records (`founded`, `color`, `position`, `qid`, `website`, `aliases`, and logos — including adding `"Komunistická avantgarda"` alias to `cz-vanguard`, setting RCI section colors `#CC0000` and founding year `2024`, and syncing RKS logos for `me-rks` and `hr-rks`).
+- Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
