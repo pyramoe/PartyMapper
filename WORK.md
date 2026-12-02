@@ -399,3 +399,9 @@
 - Cleared incomplete 3-region lists (`["BE-BRU","BE-VLG","BE-WAL"]` → `[]`) on Belgian national parties (`epm-be-volt` *Volt België*, `epm-be-bub` *Belgische Unie - Union belge*, `epm-be-dieranimal` *DierAnimal*) and added `BE-DE` to `be-ecolo` (*Ecolo*) in `data/parties.json`.
 - Added a permanent normalization rule in `scripts/import.mjs` so Belgian parties covering Brussels, Flanders, and Wallonia are always treated as nationwide (`[]`, including `BE-DE`) across future `npm run update:parties` rebuilds.
 - Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Added GNU AGPL-3.0 license and copyright attribution
+
+- Added official GNU Affero General Public License v3.0 (`LICENSE`, `AGPL-3.0-or-later`).
+- Added copyright attribution (`Copyright © 2026 Moaaz Saadsson`) and AGPL-3.0 license metadata across `package.json`, `README.md`, and the web UI footer & `<meta>` tags (`web/index.html`, `web/style.css`).
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.

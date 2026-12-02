@@ -1,6 +1,13 @@
 {
   "name": "party-mapper",
   "version": "1.0.0",
+  "author": "Moaaz Saadsson",
+  "license": "AGPL-3.0-or-later",
+  "homepage": "https://partymapper.pyramoe.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pyramoe/PartyMapper.git"
+  },
   "private": true,
   "type": "module",
   "engines": {

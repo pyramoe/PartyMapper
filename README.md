@@ -43,3 +43,13 @@ Export the visible map as vector SVG or as PNG, JPEG, WebP, or PDF. Use custom d
 
 Run `npm test` for Node.js checks and `npm run test:browser` for the integrated Chromium workflow. Set `PARTYMAPPER_BROWSER` if Chromium, Edge, or Chrome is in a custom path. A restricted development sandbox may require `PARTYMAPPER_TEST_NO_SANDBOX=1` for the isolated browser test process. The application does not need that setting.
 
+## Copyright & License
+
+Copyright © 2026 **Moaaz Saadsson**.
+
+The PartyMapper source code is free software licensed under the **GNU Affero General Public License v3.0 or later (`AGPL-3.0-or-later`)** — see [LICENSE](LICENSE) for the full text. If you modify and host PartyMapper as a network service, you must make the corresponding source code available under the same license.
+
+Third-party political party logos, geographic boundary datasets, and reference data remain subject to their respective licenses and attributions (documented in `data/logo-index.json` and `docs/`).
+
+Live site: [partymapper.pyramoe.com](https://partymapper.pyramoe.com) · Source: [github.com/pyramoe/PartyMapper](https://github.com/pyramoe/PartyMapper)
+
