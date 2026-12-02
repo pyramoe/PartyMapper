@@ -563,3 +563,10 @@
   - **Belgium (`BE`)**: added `BE-DE` to `be-mr` and `be-le` (Liège federal constituency) so `BE-WAL` and `BE-DE` automatically fall back to **MR** (largest voteable government party) and **PS** (largest voteable opposition party) when `be-n-va` / `be-vb` are not voteable there.
 - Fixed Bavaria (`DE-BY`) showing **SPD** on **Auto-fill → Main government party**: added `REGIONAL_GOV_FALLBACK = { 'DE-BY': 'de-csu' }` in `web/app.js` so Bavaria picks **CSU** (the Bavarian Union sister party) rather than nationwide-seat **SPD** when `de-cdu` is not voteable in Bavaria.
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Fixed French parliamentary party data (Renaissance, Ensemble, RN, LFI, PS, LR, MoDem, Horizons, etc.)
+
+- Renamed `epm-fr-ren` `nativeName` from the pre-2022 `"La République en marche !"` to `"Renaissance"` (preserving `"La République en marche !"` and `"En marche !"` in `formerNames` and `aliases`).
+- Merged duplicate `fr-ens` (`Ensemble`, which lacked a QID, had a generated monogram logo, and was erroneously tagged `opposition`) into `fr-epr` (`Ensemble pour la République`, `aliasIds: ["fr-ens"]`, `government`).
+- Updated 17th Legislature French National Assembly & 10th European Parliament seats and `governmentRole` across all major French parliamentary parties (`fr-rn`: 123 NA / 30 EP `main-opposition`; `epm-fr-ren`: 92 NA / 6 EP `main-government`; `fr-epr`: 92 NA / 13 EP `government`; `fr-lfi`: 71 NA / 9 EP — fixed from double-counted 18 EP — `opposition`; `fr-ps`: 69 NA / 10 EP `opposition`; `fr-lr`: 49 NA / 6 EP `opposition`; `fr-le`: 38 NA / 5 EP `opposition`; `epm-fr-modem`: 36 NA / 3 EP `government`; `epm-fr-hor`: 34 NA / 2 EP `government`; `epm-fr-udr`: 17 NA `opposition`; `fr-pcf`: 9 NA `opposition`; `epm-fr-pp`: 1 NA / 3 EP `opposition`).
+- Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.

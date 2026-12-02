@@ -35294,6 +35294,18 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
+        "chamber": "European Parliament",
+        "seats": 2,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      },
+      {
+        "chamber": "National Assembly",
+        "seats": 34,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+      },
+      {
         "chamber": "Communes with over 30,000 inhabitants",
         "seats": 14,
         "checkedAt": "2026-12-02",
@@ -35969,6 +35981,18 @@
     "internationalAffiliations": [],
     "formerNames": [],
     "parliamentaryRepresentation": [
+      {
+        "chamber": "European Parliament",
+        "seats": 3,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      },
+      {
+        "chamber": "National Assembly",
+        "seats": 36,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+      },
       {
         "chamber": "Presidency of Departmental Councils",
         "seats": 1,
@@ -36912,7 +36936,22 @@
       "Black"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "European Parliament",
+        "seats": 3,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      },
+      {
+        "chamber": "National Assembly",
+        "seats": 1,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+      }
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "epm-fr-ppld",
@@ -37271,7 +37310,7 @@
     "id": "epm-fr-ren",
     "country": "FR",
     "regions": [],
-    "nativeName": "La République en marche !",
+    "nativeName": "Renaissance",
     "englishName": "Renaissance",
     "abbreviation": "RE",
     "qid": "Q23731823",
@@ -37280,7 +37319,10 @@
       "En Marche !",
       "LREM",
       "LRM",
-      "LaREM"
+      "LaREM",
+      "La République en marche !",
+      "En marche !",
+      "RE"
     ],
     "founded": "2016-04-06",
     "color": "#FFD600",
@@ -37323,11 +37365,23 @@
       "#03215A"
     ],
     "formerNames": [
-      "En marche !",
-      "La République en marche !"
+      "La République en marche !",
+      "En marche !"
     ],
     "internationalAffiliations": [],
     "parliamentaryRepresentation": [
+      {
+        "chamber": "European Parliament",
+        "seats": 6,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      },
+      {
+        "chamber": "National Assembly",
+        "seats": 92,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+      },
       {
         "chamber": "Presidency of departmental councils",
         "seats": 2,
@@ -37891,7 +37945,16 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "epGroup": "PfE"
+    "epGroup": "PfE",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 17,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+      }
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "epm-fr-unser",
@@ -65630,78 +65693,6 @@
     ]
   },
   {
-    "id": "fr-ens",
-    "country": "FR",
-    "regions": [],
-    "nativeName": "Ensemble",
-    "englishName": "Together!",
-    "abbreviation": "ENS",
-    "founded": "2021",
-    "status": "active",
-    "results": [
-      {
-        "date": "2024-06-30",
-        "election": "Parliamentary election",
-        "voteShare": 20.04,
-        "seats": 150,
-        "source": "https://www.atlaselections.com/explore/countries/france/elections"
-      }
-    ],
-    "representation": {
-      "seats": 150
-    },
-    "sources": [
-      {
-        "url": "https://www.atlaselections.com/explore/countries/france/parties",
-        "label": "ATLAS active-party directory"
-      },
-      {
-        "url": "https://www.atlaselections.com/explore/countries/france/elections",
-        "label": "ATLAS parliamentary election results"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Ensemble!_(France)",
-        "label": "Wikipedia"
-      },
-      {
-        "url": "https://ensemble-fdg.org",
-        "label": "Official website"
-      }
-    ],
-    "verifiedAt": "2026-12-02",
-    "quality": "source-checked",
-    "color": "#FFD600",
-    "ideologies": [
-      "Marxism",
-      "Socialism",
-      "Green politics",
-      "Eco-socialism",
-      "Revolutionary Marxism"
-    ],
-    "position": "left",
-    "internationalAffiliations": [
-      "FI / Fourth International"
-    ],
-    "website": "https://ensemble-fdg.org",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Ensemble!_(France)"
-    ],
-    "aliases": [
-      "Ensemble !"
-    ],
-    "europeanAffiliations": [],
-    "formerNames": [],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Assembly",
-        "seats": 150,
-        "checkedAt": "2024-06-30",
-        "url": "https://www.atlaselections.com/explore/countries/france/elections"
-      }
-    ],
-    "governmentRole": "opposition"
-  },
-  {
     "id": "fr-epr",
     "country": "FR",
     "regions": [],
@@ -65735,7 +65726,8 @@
     "aliases": [
       "Citizens Together",
       "Ensemble citoyens",
-      "Ensemble !"
+      "Ensemble !",
+      "Ensemble"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -65744,9 +65736,9 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Assembly",
-        "seats": 159,
+        "seats": 92,
         "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Ensemble_(political_coalition)"
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
       },
       {
         "chamber": "Senate",
@@ -65758,10 +65750,13 @@
         "chamber": "European Parliament",
         "seats": 13,
         "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
       }
     ],
     "epGroup": "Renew",
+    "aliasIds": [
+      "fr-ens"
+    ],
     "governmentRole": "government"
   },
   {
@@ -66042,10 +66037,16 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
+        "chamber": "National Assembly",
+        "seats": 38,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+      },
+      {
         "chamber": "European Parliament",
         "seats": 5,
         "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
       }
     ],
     "results": [
@@ -66063,7 +66064,8 @@
         "seats": 5,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "fr-lfi",
@@ -66136,12 +66138,19 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
-        "chamber": "European Parliament",
-        "seats": 18,
+        "chamber": "National Assembly",
+        "seats": 71,
         "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+      },
+      {
+        "chamber": "European Parliament",
+        "seats": 9,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "fr-lr",
@@ -66225,6 +66234,12 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
+        "chamber": "National Assembly",
+        "seats": 49,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+      },
+      {
         "chamber": "Presidencies of regional councils",
         "seats": 3,
         "checkedAt": "2026-12-02",
@@ -66240,7 +66255,7 @@
         "chamber": "European Parliament",
         "seats": 6,
         "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
       }
     ],
     "governmentRole": "opposition"
@@ -66422,7 +66437,16 @@
     "aliases": [
       "Communist Party of France"
     ],
-    "formerNames": []
+    "formerNames": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 9,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+      }
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "fr-pcof",
@@ -66615,6 +66639,12 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
+        "chamber": "National Assembly",
+        "seats": 69,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+      },
+      {
         "chamber": "Presidency of Regional Councils",
         "seats": 5,
         "checkedAt": "2026-12-02",
@@ -66628,9 +66658,9 @@
       },
       {
         "chamber": "European Parliament",
-        "seats": 13,
+        "seats": 10,
         "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
       }
     ],
     "results": [
@@ -66992,9 +67022,9 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Assembly",
-        "seats": 125,
-        "checkedAt": "2024-06-30",
-        "url": "https://www.atlaselections.com/explore/countries/france/elections"
+        "seats": 123,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
       },
       {
         "chamber": "Regional Councillors",
@@ -67012,7 +67042,7 @@
         "chamber": "European Parliament",
         "seats": 30,
         "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
       }
     ],
     "governmentRole": "main-opposition"
