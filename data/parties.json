@@ -3813,7 +3813,8 @@
         "url": "https://en.wikipedia.org/wiki/2024_Azerbaijani_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "qid": "Q12837956"
   },
   {
     "id": "az-bqp",
@@ -4211,7 +4212,9 @@
     "englishName": "Unity Party",
     "abbreviation": "VP",
     "color": "#B48B1F",
-    "ideologies": [],
+    "ideologies": [
+      "Political union"
+    ],
     "sources": [
       {
         "url": "https://api.data.ipu.org/v1/elections/AZ-LC01-E20200209",
@@ -4736,7 +4739,13 @@
     "aliasIds": [
       "epm-ba-hdz1990"
     ],
-    "ideologies": [],
+    "ideologies": [
+      "Christian democracy",
+      "Conservatism",
+      "Croatian&nbsp;nationalism",
+      "Federalism",
+      "Pro-Europeanism"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
@@ -4748,7 +4757,9 @@
         "url": "https://www.atlaselections.com/explore/countries/bosnia-and-herzegovina/elections"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "qid": "Q1617635",
+    "position": "centre-right"
   },
   {
     "id": "ba-hdz-bih",
@@ -7233,7 +7244,7 @@
       "BE-DE"
     ],
     "nativeName": "Parti Socialiste",
-    "englishName": null,
+    "englishName": "Socialist Party",
     "abbreviation": "PS",
     "founded": "1978",
     "status": "active",
@@ -7288,7 +7299,10 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#FF0000",
-    "ideologies": [],
+    "ideologies": [
+      "democratic socialism",
+      "social democracy"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [
@@ -7316,7 +7330,8 @@
       "epm-be-sp"
     ],
     "position": "centre-left",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "website": "http://www.ps.be"
   },
   {
     "id": "be-pvda-ptb",
@@ -10152,7 +10167,12 @@
         "url": "https://ws.parlament.ch/odata.svc/MemberCouncil?$filter=Active%20eq%20true%20and%20Language%20eq%20%27DE%27&$select=Council,Party,PartyName,PartyAbbreviation&$format=json"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "qid": "Q438397",
+    "englishName": "Thomas Hammarberg",
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Thomas_Hammarberg"
+    }
   },
   {
     "id": "ch-bfs-mps",
@@ -10904,7 +10924,12 @@
         "url": "https://ws.parlament.ch/odata.svc/MemberCouncil?$filter=Active%20eq%20true%20and%20Language%20eq%20%27DE%27&$select=Council,Party,PartyName,PartyAbbreviation&$format=json"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "qid": "Q1822974",
+    "englishName": "Nubarashen District",
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Nubarashen_District"
+    }
   },
   {
     "id": "ch-lega",
@@ -12888,7 +12913,8 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "qid": "Q1185950"
   },
   {
     "id": "cy-nc-tdp",
@@ -20430,7 +20456,7 @@
     "formerNames": [],
     "founded": "2018-07-21",
     "status": "active",
-    "position": null,
+    "position": "centre",
     "ideologies": [
       "Social liberalism",
       "Pan-Europeanism"
@@ -27745,7 +27771,10 @@
     "aliases": [],
     "founded": "2024-04-23",
     "color": "#B71F34",
-    "ideologies": [],
+    "ideologies": [
+      "Centre-left",
+      "left-wing"
+    ],
     "europeanAffiliations": [],
     "website": "https://solidbul.eu/",
     "status": "active",
@@ -34027,7 +34056,8 @@
         "url": "https://en.wikipedia.org/wiki/French_Future"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "position": "right"
   },
   {
     "id": "epm-fr-ar",
@@ -36277,13 +36307,17 @@
     "nativeName": "New Anticapitalist Party",
     "englishName": "New Anticapitalist Party",
     "abbreviation": "NPA",
-    "qid": null,
+    "qid": "Q1045425",
     "aliases": [],
-    "founded": null,
+    "founded": "2009",
     "color": "#C0081F",
-    "ideologies": [],
+    "ideologies": [
+      "anti-capitalism",
+      "socialist feminism",
+      "eco-socialism"
+    ],
     "europeanAffiliations": [],
-    "website": null,
+    "website": "https://nouveaupartianticapitaliste.org/",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -36305,7 +36339,8 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "epGroup": "The Left"
+    "epGroup": "The Left",
+    "position": "far-left"
   },
   {
     "id": "epm-fr-olf",
@@ -40090,7 +40125,8 @@
         "url": "https://en.wikipedia.org/wiki/Scottish_Liberal_Democrats"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "position": "centre"
   },
   {
     "id": "epm-gb-slp",
@@ -40714,7 +40750,8 @@
         "url": "https://en.wikipedia.org/wiki/Welsh_Liberal_Democrats"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "position": "centre"
   },
   {
     "id": "epm-gb-yorks",
@@ -40828,7 +40865,7 @@
     "abbreviation": "Aitaira",
     "qid": "Q3596051",
     "aliases": [],
-    "founded": null,
+    "founded": "2001",
     "color": "#320064",
     "ideologies": [
       "Anti-Khajimba",
@@ -42615,11 +42652,13 @@
     "nativeName": "Democrats",
     "englishName": "Democrats",
     "abbreviation": "Dimokrates",
-    "qid": null,
+    "qid": "Q124742081",
     "aliases": [],
-    "founded": null,
+    "founded": "2024",
     "color": "#FF6600",
-    "ideologies": [],
+    "ideologies": [
+      "Pro-Europeanism"
+    ],
     "europeanAffiliations": [],
     "website": null,
     "status": "active",
@@ -42643,7 +42682,8 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "epGroup": "Renew"
+    "epGroup": "Renew",
+    "position": "centre"
   },
   {
     "id": "epm-gr-dnra",
@@ -43873,7 +43913,7 @@
       "Centrism"
     ],
     "europeanAffiliations": [],
-    "website": null,
+    "website": "https://vijesti.hrt.hr/hrvatska/nova-stranka-na-hrvatskoj-politickoj-sceni-drito-12614097",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -45076,7 +45116,7 @@
       "Socialism"
     ],
     "europeanAffiliations": [],
-    "website": null,
+    "website": "http://www.parties-and-elections.eu/ireland.html",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -48809,7 +48849,8 @@
         "source": "https://en.wikipedia.org/wiki/2025_Moldovan_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "position": "centre-left"
   },
   {
     "id": "epm-md-pcp",
@@ -52589,15 +52630,21 @@
     "nativeName": "German Minority Electoral Committee",
     "englishName": "German Minority Electoral Committee",
     "abbreviation": "MN",
-    "qid": null,
+    "qid": "Q679300",
     "aliases": [],
-    "founded": null,
+    "founded": "1990",
     "color": "#237FC2",
-    "ideologies": [],
+    "ideologies": [
+      "German",
+      "minority interests",
+      "Regionalism",
+      "Christian democracy",
+      "Social market economy"
+    ],
     "europeanAffiliations": [
       "EPP / European People's Party"
     ],
-    "website": null,
+    "website": "https://eurofamnet.eu/system/files/wg2_childandfamilysupportpoliciesacrosseurope_2.pdf",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -52619,7 +52666,8 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "epGroup": "EPP"
+    "epGroup": "EPP",
+    "position": "centre-right"
   },
   {
     "id": "epm-pl-ndt",
@@ -54261,7 +54309,7 @@
     "nativeName": "Conservative Action Party",
     "englishName": "Conservative Action Party",
     "abbreviation": "PAC",
-    "qid": null,
+    "qid": "Q122713690",
     "aliases": [],
     "founded": null,
     "color": "#1F3356",
@@ -71021,7 +71069,8 @@
         "url": "https://en.wikipedia.org/wiki/2024_Georgian_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "position": "centre-right"
   },
   {
     "id": "ge-unm",
@@ -74943,7 +74992,8 @@
         "url": "https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "founded": "2010"
   },
   {
     "id": "hr-rks",
@@ -75982,7 +76032,7 @@
       "seats": 0,
       "chamber": "Országgyűlés"
     },
-    "founded": null,
+    "founded": "1995",
     "website": "http://www.ldu.hu/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -80896,7 +80946,7 @@
     "formerNames": [],
     "founded": "2023-07-19",
     "status": "active",
-    "position": null,
+    "position": "centre-right",
     "ideologies": [
       "Christian democracy",
       "Popolarismo"
@@ -89727,7 +89777,8 @@
         "url": "https://en.wikipedia.org/wiki/2023_Montenegrin_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "qid": "Q120046281"
   },
   {
     "id": "me-ura",
@@ -90203,7 +90254,8 @@
       }
     ],
     "founded": "2024",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "website": "https://www.slobodenpecat.mk/en/evropski-front-evropska-makedonija-tvoja-makedonija-se-okrupnuvaat-predizbornite-koalicii/"
   },
   {
     "id": "mk-kpm",
@@ -91098,7 +91150,8 @@
         "url": "https://www.atlaselections.com/explore/countries/north-macedonia/elections"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "qid": "Q123338990"
   },
   {
     "id": "mt-ad-pd",
@@ -99873,8 +99926,13 @@
     "formerNames": [],
     "founded": "1990-01-04",
     "status": "active",
-    "position": null,
-    "ideologies": [],
+    "position": "centre-right",
+    "ideologies": [
+      "Slovak",
+      "minority politics",
+      "Czech",
+      "Christian democracy"
+    ],
     "epGroup": null,
     "europeanAffiliations": [
       "ECPM / European Christian Political Movement"
@@ -101549,7 +101607,8 @@
         "url": "https://www.atlaselections.com/explore/countries/serbia/elections"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "website": "http://www.ipu.org/parline-e/reports/2385_E.htm"
   },
   {
     "id": "rs-aleksandar-vucic-ujedinjena-srbija",
@@ -114226,7 +114285,8 @@
         "url": "https://www.atlaselections.com/explore/countries/kosovo/elections"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "qid": "Q4804998"
   },
   {
     "id": "xk-fjala",
