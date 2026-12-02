@@ -411,6 +411,12 @@ function partySeats(party) {
   return 0;
 }
 
+function partyEpSeats(party) {
+  const reps = Array.isArray(party?.parliamentaryRepresentation) ? party.parliamentaryRepresentation : [];
+  const ep = reps.find(r => /^european parliament$/i.test(String(r?.chamber || '').trim()) && Number.isFinite(r?.seats) && r.seats > 0);
+  return ep ? ep.seats : 0;
+}
+
 function foundedYear(party) {
   const m = String(party?.founded || '').match(/\b(1[789]\d{2}|20\d{2})\b/);
   return m ? Number(m[1]) : null;
@@ -1152,6 +1158,12 @@ function bindEvents() {
     $('autofill-second').onclick = () => runAutofill('Runner-up (#2)', list => {
       const ranked = list.filter(p => partySeats(p) > 0).sort((a, b) => partySeats(b) - partySeats(a));
       return ranked[1] ?? null;
+    });
+  }
+  if ($('autofill-ep-largest')) {
+    $('autofill-ep-largest').onclick = () => runAutofill('Largest EP party (EU-27)', list => {
+      const ranked = list.filter(p => partyEpSeats(p) > 0).sort((a, b) => partyEpSeats(b) - partyEpSeats(a));
+      return ranked[0] ?? null;
     });
   }
   if ($('autofill-oldest')) {

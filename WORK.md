@@ -500,3 +500,9 @@
   - Filled **+29** missing founding dates, **+7** ideology lists, and **+3** official websites from English Wikipedia infoboxes.
 - Post-polish parliamentary coverage (922 parties): **100%** verified colors (`922/922`), **99.0%** ideologies (`913/922`), **98.5%** founding dates (`908/922`), **96.1%** canonical political positions (`886/922`, 0 non-canonical), **95.4%** official websites (`880/922`), and **0** dirty chamber names.
 - Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Complete 10th European Parliament (2024–2029) data across all 27 EU member states
+
+- Added `scripts/sync-ep-seats.mjs` to parse the complete 10th European Parliament country-by-group delegation table (`2024_European_Parliament_election`, 720 MEPs across all 27 EU member states), resolve Wikidata QIDs, and sync exact `European Parliament` MEP seat counts and canonical `epGroup` assignments (`EPP`, `S&D`, `PfE`, `ECR`, `Renew`, `Greens/EFA`, `The Left`, `ESN`, `NI`) across **200** active EU party records (**27 / 27** EU states covered, mapping all 716 party-affiliated MEPs including coalition delegations in CZ, HU, RO, and ES).
+- Added a **Largest EP party (EU-27)** quick preset (`#autofill-ep-largest`) in the Auto-fill dialog (`web/index.html`, `web/app.js`).
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
