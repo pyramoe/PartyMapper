@@ -652,4 +652,5 @@
 
 - Added `de-rjd` (*Rote Jugend Deutschland*, `RJD`, founded 2021, `https://rotejugend.net/`, official SVG `logo_symbol.svg` saved locally) and `de-revolinks` (*Revolutionäre Linke*, `RL`, founded 2023, `https://www.revolinks.de/`, official `revoli-logo.png` saved locally) to `data/curated-left.json` and `data/logo-index.json`.
 - Updated `de-sav` (*Sozialistische Alternative*) color in `data/parties.json` from `#9FD7F2` to its official brand red `#E30613`.
+- Upgraded `se-sav` (*Socialistiskt Alternativ*, Sweden) logo in `data/logo-index.json` to the high-resolution `2000×754` Wikimedia Commons PNG (`File:Logo of the Swedish political party Socialistiskt Alternativ.png`, `data/logos/d91d2e59c43634924f9e65cc607a51aae04a40b95df323f37130879220758c6a.png`).
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
