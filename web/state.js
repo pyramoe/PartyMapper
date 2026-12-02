@@ -158,7 +158,7 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
     const incoming = Object.fromEntries(entries(party).filter(([, value]) => value !== null && value !== undefined));
     const prior = parties.get(existing);
     const merged = { ...prior, ...incoming, id: existing };
-    for (const key of ['aliases', 'aliasIds', 'formerNames', 'ideologies', 'europeanAffiliations', 'internationalAffiliations']) {
+    for (const key of ['aliases', 'aliasIds', 'formerNames', 'ideologies', 'epGroups', 'europeanAffiliations', 'internationalAffiliations']) {
       if (Array.isArray(prior?.[key]) && Array.isArray(incoming[key])) merged[key] = [...new Set([...prior[key], ...incoming[key]])];
     }
     if (prior && prior.country === incoming.country && Array.isArray(prior.regions) && Array.isArray(incoming.regions)) {

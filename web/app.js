@@ -221,6 +221,12 @@ const POSITION_ORDER = [
   ['syncretic', 'Syncretic / Other', '#8B5CF6']
 ];
 
+function partyEpGroups(party) {
+  if (Array.isArray(party?.epGroups) && party.epGroups.length) return party.epGroups;
+  const single = party?.epGroup || party?.europeanParliamentGroup;
+  return single ? [single] : [];
+}
+
 function renderStats() {
   const body = $('stats-body');
   if (!body) return;
@@ -234,8 +240,10 @@ function renderStats() {
   const affCounts = new Map();
   for (const unit of picked) {
     const party = activeParty(unit.partyId);
-    const ep = party.epGroup || 'Unaffiliated';
-    epCounts.set(ep, (epCounts.get(ep) ?? 0) + 1);
+    const groups = partyEpGroups(party);
+    for (const ep of (groups.length ? groups : ['Unaffiliated'])) {
+      epCounts.set(ep, (epCounts.get(ep) ?? 0) + 1);
+    }
     const posRaw = String(party.position || '').toLowerCase().trim();
     const posKey = POSITION_ORDER.some(([k]) => k === posRaw) ? posRaw : 'syncretic';
     posCounts.set(posKey, (posCounts.get(posKey) ?? 0) + 1);
@@ -282,9 +290,10 @@ function renderStats() {
     bar.className = 'stats-stacked-bar';
     const legend = document.createElement('div');
     legend.className = 'stats-legend';
+    const total = items.reduce((sum, item) => sum + item.count, 0) || 1;
     for (const { label, count, color } of items) {
       const seg = document.createElement('span');
-      seg.style.width = ((count / picked.length) * 100).toFixed(2) + '%';
+      seg.style.width = ((count / total) * 100).toFixed(2) + '%';
       seg.style.backgroundColor = color;
       seg.title = `${label}: ${count}`;
       bar.append(seg);
@@ -379,8 +388,10 @@ function buildStatsSummaryText() {
   const posCounts = new Map();
   for (const unit of picked) {
     const party = activeParty(unit.partyId);
-    const ep = party.epGroup || 'Unaffiliated';
-    epCounts.set(ep, (epCounts.get(ep) ?? 0) + 1);
+    const groups = partyEpGroups(party);
+    for (const ep of (groups.length ? groups : ['Unaffiliated'])) {
+      epCounts.set(ep, (epCounts.get(ep) ?? 0) + 1);
+    }
     const posRaw = String(party.position || '').toLowerCase().trim();
     const posEntry = POSITION_ORDER.find(([k]) => k === posRaw) ?? POSITION_ORDER.at(-1);
     posCounts.set(posEntry[1], (posCounts.get(posEntry[1]) ?? 0) + 1);
@@ -1012,10 +1023,10 @@ function safePortableParty(raw) {
   if (!raw || typeof raw !== 'object' || typeof raw.nativeName !== 'string' || !raw.nativeName.trim()) return null;
   if (typeof raw.id !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9_.:-]{0,159}$/.test(raw.id) || ['constructor', 'prototype', '__proto__'].includes(raw.id)) return null;
   if (typeof raw.country !== 'string' || !/^[A-Z]{2,3}$/.test(raw.country)) return null;
-  const scalar = ['id', 'qid', 'country', 'nativeName', 'englishName', 'abbreviation', 'englishAbbreviation', 'website', 'color', 'founded', 'status', 'legalStatus', 'verifiedAt', 'position', 'epGroup', 'referenceEpGroup', 'quality'];
+  const scalar = ['id', 'qid', 'country', 'nativeName', 'englishName', 'abbreviation', 'englishAbbreviation', 'website', 'color', 'founded', 'status', 'legalStatus', 'verifiedAt', 'position', 'epGroup', 'referenceEpGroup', 'governmentRole', 'quality'];
   const clone = Object.fromEntries(scalar.filter(key => typeof raw[key] === 'string').map(key => [key, raw[key]]));
   clone.status = ['active', 'inactive', 'defunct', 'uncertain'].includes(clone.status) ? clone.status : 'uncertain';
-  for (const key of ['regions', 'aliases', 'formerNames', 'ideologies', 'secondaryColors', 'europeanAffiliations', 'internationalAffiliations']) {
+  for (const key of ['regions', 'aliases', 'formerNames', 'ideologies', 'secondaryColors', 'epGroups', 'europeanAffiliations', 'internationalAffiliations']) {
     clone[key] = Array.isArray(raw[key]) ? raw[key].filter(value => typeof value === 'string') : [];
   }
   for (const key of ['sources', 'wikipedia', 'results', 'relationships']) {
@@ -1102,7 +1113,8 @@ function bindEvents() {
       hoverName.textContent = current.styles[id]?.label || item.name;
       if (party) {
         const label = party.nativeName || party.englishName || party.abbreviation;
-        const suffix = [party.abbreviation && party.abbreviation !== label ? `(${party.abbreviation})` : '', party.epGroup ? `[${party.epGroup}]` : ''].filter(Boolean).join(' ');
+        const groups = partyEpGroups(party);
+        const suffix = [party.abbreviation && party.abbreviation !== label ? `(${party.abbreviation})` : '', groups.length ? `[${groups.join(' / ')}]` : ''].filter(Boolean).join(' ');
         hoverParty.textContent = '· ' + label + (suffix ? ' ' + suffix : '');
       } else {
         hoverParty.textContent = '· Click to pick';
@@ -1242,6 +1254,22 @@ function bindEvents() {
   if ($('autofill-ep-largest')) {
     $('autofill-ep-largest').onclick = () => runAutofill('Largest EP party (EU-27)', (list, territory) => pickEpForTerritory(list, territory));
   }
+  if ($('autofill-main-gov')) {
+    $('autofill-main-gov').onclick = () => runAutofill('Main government party', list => {
+      const main = list.filter(p => p.governmentRole === 'main-government').sort((a, b) => partySeats(b) - partySeats(a));
+      if (main.length) return main[0];
+      const gov = list.filter(p => p.governmentRole === 'government').sort((a, b) => partySeats(b) - partySeats(a));
+      return gov[0] ?? null;
+    });
+  }
+  if ($('autofill-main-opp')) {
+    $('autofill-main-opp').onclick = () => runAutofill('Main opposition party', list => {
+      const main = list.filter(p => p.governmentRole === 'main-opposition').sort((a, b) => partySeats(b) - partySeats(a));
+      if (main.length) return main[0];
+      const opp = list.filter(p => p.governmentRole === 'opposition').sort((a, b) => partySeats(b) - partySeats(a));
+      return opp[0] ?? null;
+    });
+  }
   if ($('autofill-oldest')) {
     $('autofill-oldest').onclick = () => runAutofill('Oldest party', list => {
       const dated = list.filter(p => foundedYear(p) !== null).sort((a, b) => foundedYear(a) - foundedYear(b));
@@ -1266,7 +1294,7 @@ function bindEvents() {
   if ($('autofill-ep-apply')) {
     $('autofill-ep-apply').onclick = () => {
       const ep = $('autofill-ep').value;
-      runAutofill(ep, list => chooseFromMatches(list.filter(p => p.epGroup === ep)));
+      runAutofill(ep, list => chooseFromMatches(list.filter(p => partyEpGroups(p).includes(ep))));
     };
   }
   if ($('autofill-affiliation-apply')) {

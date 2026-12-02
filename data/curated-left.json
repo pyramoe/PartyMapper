@@ -46,10 +46,30 @@
     "representation": null,
     "results": [
       {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Austria",
+        "voteShare": 0.8,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Austria"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Austria",
+        "voteShare": 2.96,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Austria"
+      },
+      {
         "date": "2024-09-29",
         "election": "Parliamentary election",
         "voteShare": 2.39,
         "seats": 0
+      },
+      {
+        "date": "2024-09-29",
+        "election": "2024 Austrian legislative election",
+        "voteShare": 2.39,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Austrian_legislative_election"
       }
     ],
     "sources": [
@@ -126,7 +146,15 @@
       "Party of the European Left"
     ],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 Belgian federal election",
+        "voteShare": 0.02,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_Belgian_federal_election"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.appf.europa.eu/cmsdata/305287/European%20Left%20List%20of%20Full%20Members%202026-02-25.pdf",
@@ -197,10 +225,38 @@
     },
     "results": [
       {
+        "date": "2019-05-26",
+        "election": "2019 Belgian federal election",
+        "voteShare": 8.62,
+        "seats": 12,
+        "source": "https://en.wikipedia.org/wiki/2019_Belgian_federal_election"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Belgium",
+        "voteShare": 4.95,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Belgium"
+      },
+      {
         "date": "2024-06-09",
         "election": "Parliamentary election",
         "voteShare": 9.86,
         "seats": 15
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 Belgian federal election",
+        "voteShare": 9.86,
+        "seats": 15,
+        "source": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Belgium",
+        "voteShare": 8.12,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Belgium"
       }
     ],
     "sources": [
@@ -269,7 +325,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "bg-bulgarian-left",
@@ -370,7 +427,29 @@
       "Party of the European Left"
     ],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Croatia",
+        "voteShare": 0.24,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Croatia"
+      },
+      {
+        "date": "2024-04-17",
+        "election": "2024 Croatian parliamentary election",
+        "voteShare": 0.8,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Croatia",
+        "voteShare": 0.63,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Croatia"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.appf.europa.eu/cmsdata/305287/European%20Left%20List%20of%20Full%20Members%202026-02-25.pdf",
@@ -433,6 +512,13 @@
     ],
     "representation": null,
     "results": [
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in the Czech Republic",
+        "voteShare": 0.08,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_the_Czech_Republic"
+      },
       {
         "date": "2025-10-04",
         "election": "2025 Czech parliamentary election",
@@ -503,7 +589,29 @@
       "Party of the European Left"
     ],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Finland",
+        "voteShare": 0.19,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Finland"
+      },
+      {
+        "date": "2023-04-02",
+        "election": "2023 Finnish parliamentary election",
+        "voteShare": 0.1,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Finland",
+        "voteShare": 0.15,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Finland"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.appf.europa.eu/cmsdata/305287/European%20Left%20List%20of%20Full%20Members%202026-02-25.pdf",
@@ -623,7 +731,22 @@
       "Party of the European Left"
     ],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in France",
+        "voteShare": 2.49,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in France",
+        "voteShare": 2.36,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.appf.europa.eu/cmsdata/305287/European%20Left%20List%20of%20Full%20Members%202026-02-25.pdf",
@@ -691,10 +814,31 @@
     },
     "results": [
       {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany",
+        "voteShare": 5.5,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Germany"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Germany",
+        "voteShare": 2.74,
+        "seats": 3,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Germany"
+      },
+      {
         "date": "2025-02-23",
         "election": "Parliamentary election",
         "voteShare": 8.77,
         "seats": 64
+      },
+      {
+        "date": "2025-02-23",
+        "election": "2025 German federal election",
+        "voteShare": 8.77,
+        "seats": 58,
+        "source": "https://en.wikipedia.org/wiki/2025_German_federal_election"
       }
     ],
     "sources": [
@@ -739,7 +883,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "gr-nea-aristera",
@@ -782,7 +927,15 @@
       "Party of the European Left"
     ],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Greece",
+        "voteShare": 2.45,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Greece"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.appf.europa.eu/cmsdata/305287/European%20Left%20List%20of%20Full%20Members%202026-02-25.pdf",
@@ -847,10 +1000,31 @@
     },
     "results": [
       {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Greece",
+        "voteShare": 23.75,
+        "seats": 6,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Greece"
+      },
+      {
         "date": "2023-06-25",
         "election": "Parliamentary election",
         "voteShare": 17.83,
         "seats": 47
+      },
+      {
+        "date": "2023-06-25",
+        "election": "June 2023 Greek parliamentary election",
+        "voteShare": 17.83,
+        "seats": 47,
+        "source": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Greece",
+        "voteShare": 14.92,
+        "seats": 4,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Greece"
       }
     ],
     "sources": [
@@ -878,7 +1052,8 @@
         "checkedAt": "2023-06-25",
         "url": "https://en.wikipedia.org/wiki/Syriza"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "hu-europai-baloldal",
@@ -1038,10 +1213,31 @@
     },
     "results": [
       {
+        "date": "2018",
+        "election": "2018 Luxembourg general election",
+        "voteShare": 5.48,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2018_Luxembourg_general_election"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Luxembourg",
+        "voteShare": 4.83,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Luxembourg"
+      },
+      {
         "date": "2023-10-08",
         "election": "Parliamentary election",
         "voteShare": 3.62,
         "seats": 2
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Luxembourg",
+        "voteShare": 3.15,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Luxembourg"
       }
     ],
     "sources": [
@@ -1073,7 +1269,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/The_Left_(Luxembourg)"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "ro-psr",
@@ -1114,7 +1311,29 @@
       "Party of the European Left"
     ],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Romania",
+        "voteShare": 0.45,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Romania"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Romania",
+        "voteShare": 0.45,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Romania"
+      },
+      {
+        "date": "2024-12-01",
+        "election": "2024 Romanian parliamentary election",
+        "voteShare": 0.14,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Romanian_parliamentary_election"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.appf.europa.eu/cmsdata/305287/European%20Left%20List%20of%20Full%20Members%202026-02-25.pdf",
@@ -1175,6 +1394,27 @@
     },
     "results": [
       {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Slovenia",
+        "voteShare": 6.43,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Slovenia"
+      },
+      {
+        "date": "2022-04-24",
+        "election": "2022 Slovenian parliamentary election",
+        "voteShare": 4.46,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/wiki/2022_Slovenian_parliamentary_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Slovenia",
+        "voteShare": 4.81,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Slovenia"
+      },
+      {
         "date": "2026-03-22",
         "election": "Parliamentary election",
         "voteShare": 5.69,
@@ -1216,7 +1456,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/The_Left_(Slovenia)"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "es-euia",
@@ -1544,7 +1785,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Party_of_Communists_of_the_Republic_of_Moldova"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "tr-sol-parti",
@@ -1682,6 +1924,13 @@
     "representation": null,
     "results": [
       {
+        "date": "2019",
+        "election": "2019 Swiss federal election",
+        "voteShare": 1.05,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2019_Swiss_federal_election"
+      },
+      {
         "date": "2023-10-22",
         "election": "2023 Swiss federal election",
         "voteShare": 0.72,
@@ -1762,6 +2011,27 @@
     },
     "results": [
       {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Cyprus",
+        "voteShare": 27.49,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Cyprus"
+      },
+      {
+        "date": "2021-05-30",
+        "election": "2021 Cypriot legislative election",
+        "voteShare": 22.34,
+        "seats": 15,
+        "source": "https://en.wikipedia.org/wiki/2021_Cypriot_legislative_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Cyprus",
+        "voteShare": 21.49,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Cyprus"
+      },
+      {
         "date": "2026-05-24",
         "election": "Parliamentary election",
         "voteShare": 23.86,
@@ -1799,7 +2069,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/AKEL"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "cy-yeni-kibris-partisi",
@@ -2002,7 +2273,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Sortu"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "pt-bloco",
@@ -2094,7 +2366,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "dk-enhedslisten",
@@ -2146,6 +2419,34 @@
     },
     "results": [
       {
+        "date": "2019",
+        "election": "2019 Danish general election",
+        "voteShare": 6.94,
+        "seats": 13,
+        "source": "https://en.wikipedia.org/wiki/2019_Danish_general_election"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Denmark",
+        "voteShare": 5.51,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Denmark"
+      },
+      {
+        "date": "2022-11-01",
+        "election": "2022 Danish general election",
+        "voteShare": 5.13,
+        "seats": 9,
+        "source": "https://en.wikipedia.org/wiki/2022_Danish_general_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Denmark",
+        "voteShare": 7.04,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Denmark"
+      },
+      {
         "date": "2026-03-24",
         "election": "Parliamentary election",
         "voteShare": 6.34,
@@ -2188,7 +2489,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Red%E2%80%93Green_Alliance_(Denmark)"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "fr-lfi",
@@ -2233,7 +2535,22 @@
       "European Left Alliance for the People and the Planet"
     ],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in France",
+        "voteShare": 6.31,
+        "seats": 6,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in France",
+        "voteShare": 9.89,
+        "seats": 9,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      }
+    ],
     "sources": [
       {
         "url": "https://leftalliance.eu/about-us/",
@@ -2374,7 +2691,15 @@
       "European Left Alliance for the People and the Planet"
     ],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2023-10-15",
+        "election": "2023 Polish parliamentary election",
+        "voteShare": 2.18,
+        "seats": 7,
+        "source": "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election"
+      }
+    ],
     "sources": [
       {
         "url": "https://leftalliance.eu/about-us/",
@@ -2398,7 +2723,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Left_Together"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "it-sinistra-italiana",
@@ -2523,6 +2849,33 @@
     },
     "results": [
       {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in the Netherlands",
+        "voteShare": 3.37,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_the_Netherlands"
+      },
+      {
+        "date": "2021",
+        "election": "2021 Dutch general election",
+        "voteShare": 5.98,
+        "seats": 9,
+        "source": "https://en.wikipedia.org/wiki/2021_Dutch_general_election"
+      },
+      {
+        "date": "2023-11-22",
+        "election": "2023 Dutch general election",
+        "voteShare": 3.15,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/wiki/2023_Dutch_general_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in the Netherlands",
+        "voteShare": 2.2,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_the_Netherlands"
+      },
+      {
         "date": "2025-10-29",
         "election": "Parliamentary election",
         "voteShare": 1.89,
@@ -2564,7 +2917,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Socialist_Party_(Netherlands)"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "se-vansterpartiet",
@@ -2612,6 +2966,27 @@
       "seats": 30
     },
     "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Sweden",
+        "voteShare": 6.8,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
+      },
+      {
+        "date": "2022-09-11",
+        "election": "2022 Swedish general election",
+        "voteShare": 6.75,
+        "seats": 24,
+        "source": "https://en.wikipedia.org/wiki/2022_Swedish_general_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Sweden",
+        "voteShare": 11.06,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Sweden"
+      },
       {
         "date": "2026-09-13",
         "election": "Parliamentary election",
@@ -2661,7 +3036,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "fi-vasemmistoliitto",
@@ -2706,10 +3082,31 @@
     },
     "results": [
       {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Finland",
+        "voteShare": 6.89,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Finland"
+      },
+      {
         "date": "2023-04-02",
         "election": "Parliamentary election",
         "voteShare": 7.06,
         "seats": 11
+      },
+      {
+        "date": "2023-04-02",
+        "election": "2023 Finnish parliamentary election",
+        "voteShare": 7.06,
+        "seats": 11,
+        "source": "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Finland",
+        "voteShare": 17.32,
+        "seats": 3,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Finland"
       }
     ],
     "sources": [
@@ -2748,7 +3145,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "es-eh-bildu",
@@ -2851,7 +3249,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/EH_Bildu"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "no-sv",
@@ -2900,6 +3299,13 @@
         "election": "Parliamentary election",
         "voteShare": 5.63,
         "seats": 9
+      },
+      {
+        "date": "2025-09-08",
+        "election": "2025 Norwegian parliamentary election",
+        "voteShare": 5.63,
+        "seats": 9,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election"
       }
     ],
     "sources": [
@@ -2943,7 +3349,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Socialist_Left_Party_(Norway)"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "at-pda",
@@ -3182,10 +3589,31 @@
     },
     "results": [
       {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Greece",
+        "voteShare": 5.35,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Greece"
+      },
+      {
         "date": "2023-06-25",
         "election": "Parliamentary election",
         "voteShare": 7.69,
         "seats": 21
+      },
+      {
+        "date": "2023-06-25",
+        "election": "June 2023 Greek parliamentary election",
+        "voteShare": 7.69,
+        "seats": 21,
+        "source": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Greece",
+        "voteShare": 9.25,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Greece"
       }
     ],
     "sources": [
@@ -3223,7 +3651,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Greece"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "ie-workers-party",
@@ -3270,7 +3699,14 @@
       "European Communist Action"
     ],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Ireland",
+        "voteShare": 0.22,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Ireland"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.eurcomact.org/parties/index.html",
@@ -3528,11 +3964,25 @@
     "representation": null,
     "results": [
       {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Sweden",
+        "voteShare": 0.02,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
+      },
+      {
         "date": "2022-09-11",
         "election": "2022 Swedish general election",
         "voteShare": 0.02,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2022_Swedish_general_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Sweden",
+        "voteShare": 0.04,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Sweden"
       }
     ],
     "sources": [
@@ -4226,6 +4676,13 @@
         "election": "Parliamentary election",
         "voteShare": 5.32,
         "seats": 9
+      },
+      {
+        "date": "2025-09-08",
+        "election": "2025 Norwegian parliamentary election",
+        "voteShare": 5.32,
+        "seats": 9,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election"
       }
     ],
     "sources": [
@@ -4259,7 +4716,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Red_Party_(Norway)"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "is-sosialistaflokkur",
@@ -4298,10 +4756,24 @@
     "representation": null,
     "results": [
       {
+        "date": "2021",
+        "election": "2021 Icelandic parliamentary election",
+        "voteShare": 4.1,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2021_Icelandic_parliamentary_election"
+      },
+      {
         "date": "2024-11-30",
         "election": "Parliamentary election",
         "voteShare": 3.96,
         "seats": 0
+      },
+      {
+        "date": "2024-11-30",
+        "election": "2024 Icelandic parliamentary election",
+        "voteShare": 3.96,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Icelandic_parliamentary_election"
       }
     ],
     "sources": [
@@ -4648,7 +5120,15 @@
     ],
     "affiliations": [],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in the Czech Republic",
+        "voteShare": 6.94,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_the_Czech_Republic"
+      }
+    ],
     "sources": [
       {
         "url": "https://mv.gov.cz/seznam-politickych-stran?id=107",
@@ -4720,11 +5200,25 @@
     "representation": null,
     "results": [
       {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Slovakia",
+        "voteShare": 0.63,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Slovakia"
+      },
+      {
         "date": "2023-09-30",
         "election": "2023 Slovak parliamentary election",
         "voteShare": 0.33,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2023_Slovak_parliamentary_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Slovakia",
+        "voteShare": 0.15,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Slovakia"
       }
     ],
     "sources": [
@@ -4792,10 +5286,24 @@
     },
     "results": [
       {
+        "date": "2020",
+        "election": "2020 North Macedonian parliamentary election",
+        "voteShare": 4.1,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2020_North_Macedonian_parliamentary_election"
+      },
+      {
         "date": "2024-05-08",
         "election": "Parliamentary election",
         "voteShare": 7.01,
         "seats": 6
+      },
+      {
+        "date": "2024-05-08",
+        "election": "2024 North Macedonian parliamentary election",
+        "voteShare": 7.01,
+        "seats": 6,
+        "source": "https://en.wikipedia.org/wiki/2024_North_Macedonian_parliamentary_election"
       }
     ],
     "sources": [
@@ -4830,7 +5338,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/The_Left_(North_Macedonia)"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "de-dkp",
@@ -4869,7 +5378,22 @@
     ],
     "affiliations": [],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany",
+        "voteShare": 0.05,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Germany"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Germany",
+        "voteShare": 0.04,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Germany"
+      }
+    ],
     "sources": [
       {
         "url": "https://pcpe.es/internacional-reunion-de-partidos-comunistas-en-copenhague/",
@@ -5123,7 +5647,15 @@
     ],
     "affiliations": [],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Hungary",
+        "voteShare": 0.42,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Hungary"
+      }
+    ],
     "sources": [
       {
         "url": "https://pcpe.es/internacional-reunion-de-partidos-comunistas-en-copenhague/",
@@ -5407,7 +5939,22 @@
     ],
     "affiliations": [],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in France",
+        "voteShare": 0.78,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in France",
+        "voteShare": 0.49,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      }
+    ],
     "sources": [
       {
         "url": "https://portail.lutte-ouvriere.org/",
@@ -5468,7 +6015,15 @@
     ],
     "affiliations": [],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in France",
+        "voteShare": 0.15,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      }
+    ],
     "sources": [
       {
         "url": "https://fete.lutte-ouvriere.org/static/pdf/2026.pdf#page=23",
@@ -5569,7 +6124,15 @@
     "internationalAffiliations": [],
     "affiliations": [],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2023-05-14",
+        "election": "2023 Turkish parliamentary election",
+        "voteShare": 1.81,
+        "seats": 4,
+        "source": "https://en.wikipedia.org/wiki/2023_Turkish_parliamentary_election"
+      }
+    ],
     "sources": [
       {
         "url": "https://proletaren.se/artikel/fredskonferens-i-istanbul-samlade-nato-motstandare/",
@@ -5622,7 +6185,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Workers'_Party_of_Turkey_(2017)"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "ru-kprf",
@@ -5674,6 +6238,13 @@
     },
     "results": [
       {
+        "date": "2021-09-19",
+        "election": "2021 Russian legislative election",
+        "voteShare": 19.33,
+        "seats": 48,
+        "source": "https://en.wikipedia.org/wiki/2021_Russian_legislative_election"
+      },
+      {
         "date": "2026-09-20",
         "election": "Parliamentary election",
         "voteShare": 13.66,
@@ -5722,7 +6293,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_the_Russian_Federation"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "lv-progresivie",
@@ -5762,6 +6334,34 @@
     "representation": "Saeima",
     "results": [
       {
+        "date": "2018",
+        "election": "2018 Latvian parliamentary election",
+        "voteShare": 2.63,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2018_Latvian_parliamentary_election"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Latvia",
+        "voteShare": 2.91,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Latvia"
+      },
+      {
+        "date": "2022-10-01",
+        "election": "2022 Latvian parliamentary election",
+        "voteShare": 6.23,
+        "seats": 10,
+        "source": "https://en.wikipedia.org/wiki/2022_Latvian_parliamentary_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Latvia",
+        "voteShare": 7.53,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Latvia"
+      },
+      {
         "date": "2026-10-03",
         "election": "Saeima",
         "voteShare": 7.879,
@@ -5799,7 +6399,8 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "epGroup": "Greens/EFA"
+    "epGroup": "Greens/EFA",
+    "governmentRole": "opposition"
   },
   {
     "id": "ee-vasakliit",
@@ -5843,7 +6444,22 @@
     "internationalAffiliations": [],
     "affiliations": [],
     "representation": null,
-    "results": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Estonia",
+        "voteShare": 0.07,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Estonia"
+      },
+      {
+        "date": "2023-03-05",
+        "election": "2023 Estonian parliamentary election",
+        "voteShare": 2.39,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2023_Estonian_parliamentary_election"
+      }
+    ],
     "sources": [
       {
         "url": "https://news.err.ee/1610160556/left-alliance-to-participate-in-estonia-s-2027-general-elections",
@@ -5934,7 +6550,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Belarus"
       }
-    ]
+    ],
+    "governmentRole": "government"
   },
   {
     "id": "by-rpts",
@@ -6006,7 +6623,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Republican_Party_of_Labour_and_Justice"
       }
-    ]
+    ],
+    "governmentRole": "government"
   },
   {
     "id": "ad-ps",
@@ -6048,10 +6666,24 @@
     },
     "results": [
       {
+        "date": "2019",
+        "election": "2019 Andorran parliamentary election",
+        "voteShare": 30.62,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/wiki/2019_Andorran_parliamentary_election"
+      },
+      {
         "date": "2023-04-02",
         "election": "Parliamentary election",
         "voteShare": 21.05,
         "seats": 3
+      },
+      {
+        "date": "2023-04-02",
+        "election": "2023 Andorran parliamentary election",
+        "voteShare": 33.64,
+        "seats": 3,
+        "source": "https://en.wikipedia.org/wiki/2023_Andorran_parliamentary_election"
       }
     ],
     "sources": [
@@ -6077,7 +6709,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(Andorra)"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "li-freie-liste",
@@ -6113,10 +6746,24 @@
     "representation": "Landtag",
     "results": [
       {
+        "date": "2021",
+        "election": "2021 Liechtenstein general election",
+        "voteShare": 12.87,
+        "seats": 3,
+        "source": "https://en.wikipedia.org/wiki/2021_Liechtenstein_general_election"
+      },
+      {
         "date": "2025-02-09",
         "election": "Parliamentary election",
         "voteShare": 10.87,
         "seats": 2
+      },
+      {
+        "date": "2025-02-09",
+        "election": "2025 Liechtenstein general election",
+        "voteShare": 10.87,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2025_Liechtenstein_general_election"
       }
     ],
     "sources": [
@@ -6148,7 +6795,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Free_List_(Liechtenstein)"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "it-icp",
@@ -6468,6 +7116,22 @@
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Direct_Democrats_(Sweden)"
+    ],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Sweden",
+        "voteShare": 0.03,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
+      },
+      {
+        "date": "2022-09-11",
+        "election": "2022 Swedish general election",
+        "voteShare": 0.03,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2022_Swedish_general_election"
+      }
     ]
   },
   {
@@ -6576,6 +7240,15 @@
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Classical_Liberal_Party_(Sweden)"
+    ],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Sweden",
+        "voteShare": 0.02,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
+      }
     ]
   },
   {
@@ -6644,6 +7317,15 @@
         "label": "Official website",
         "url": "https://partietvandpunkt.se/",
         "retrievedAt": "2026-12-02T20:10:27.227Z"
+      }
+    ],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Sweden",
+        "voteShare": 0.12,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
       }
     ]
   },
@@ -6728,6 +7410,22 @@
         "seats": 27,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Independent_Rural_Party"
+      }
+    ],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Sweden",
+        "voteShare": 0.05,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
+      },
+      {
+        "date": "2022-09-11",
+        "election": "2022 Swedish general election",
+        "voteShare": 0.03,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2022_Swedish_general_election"
       }
     ]
   }

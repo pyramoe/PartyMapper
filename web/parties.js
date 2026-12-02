@@ -303,8 +303,27 @@ const EP_GROUP_FULL = {
   NI: "NI / Non-Inscrits",
 };
 
+const GOVERNMENT_ROLE_TAG = {
+  "main-government": "Main gov",
+  government: "Government",
+  "main-opposition": "Main opp",
+  opposition: "Opposition",
+};
+
+const GOVERNMENT_ROLE_DETAIL = {
+  "main-government": "Main government party",
+  government: "In government",
+  "main-opposition": "Main opposition party",
+  opposition: "In opposition",
+};
+
+function partyEpGroups(party) {
+  if (Array.isArray(party?.epGroups) && party.epGroups.length) return distinct(party.epGroups);
+  return distinct(textValues(party.epGroup || party.europeanParliamentGroup));
+}
+
 function formatAffiliation(party) {
-  const ep = textValues(party.epGroup || party.europeanParliamentGroup).map((value) => EP_GROUP_FULL[value] ?? value);
+  const ep = partyEpGroups(party).map((value) => EP_GROUP_FULL[value] ?? value);
   return distinct([...textValues(party.internationalAffiliations), ...textValues(party.europeanAffiliations), ...ep]);
 }
 
@@ -334,7 +353,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     if (fallbackWiki) wiki.push(sourceLink(fallbackWiki, "Wikipedia"));
   }
   const regionInfo = formatRegions(party, regionNames);
-  const ep = party.epGroup || party.europeanParliamentGroup;
+  const epList = partyEpGroups(party);
   const euAff = textValues(party.europeanAffiliations);
   const intlAff = textValues(party.internationalAffiliations);
   const secColors = array(party.secondaryColors).filter(Boolean);
@@ -346,7 +365,8 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Availability", regionInfo ? `Regional · ${regionInfo.full}` : null);
   add("Position", party.position ? titleCase(party.position) : null);
   add("Ideology", array(party.ideologies).join("; "));
-  add("EP group", ep || null);
+  add("EP group", epList.length ? epList.join(", ") : null);
+  add("Parliamentary role", GOVERNMENT_ROLE_DETAIL[party.governmentRole] ?? null);
   add("European", euAff.length ? euAff.join("; ") : null);
   add("International", intlAff.length ? intlAff.join("; ") : null);
   if (secColors.length) {
@@ -789,8 +809,16 @@ export function createPartyPanel(root, actions) {
         }, `Regional · ${regionInfo.short}`));
       }
       if (party.position) tags.push(el("span", { className: "pm-party-tag is-position" }, titleCase(party.position)));
-      const epTag = party.epGroup || party.europeanParliamentGroup;
-      if (epTag) tags.push(el("span", { className: "pm-party-tag is-ep" }, epTag));
+      for (const epTag of partyEpGroups(party)) {
+        tags.push(el("span", { className: "pm-party-tag is-ep" }, epTag));
+      }
+      if (GOVERNMENT_ROLE_TAG[party.governmentRole]) {
+        const isGov = party.governmentRole === "main-government" || party.governmentRole === "government";
+        tags.push(el("span", {
+          className: `pm-party-tag ${isGov ? "is-gov" : "is-opp"}`,
+          title: GOVERNMENT_ROLE_DETAIL[party.governmentRole],
+        }, GOVERNMENT_ROLE_TAG[party.governmentRole]));
+      }
       tags.push(...array(party.ideologies).slice(0, 3).map((value) => el("span", { className: "pm-party-tag" }, value)));
       if (party.parliamentaryRepresentation?.length) tags.push(el("span", { className: "pm-party-tag" }, "Parliament"));
       else if (hasRecordedRepresentation(party)) tags.push(el("span", { className: "pm-party-tag" }, "Seats recorded"));
