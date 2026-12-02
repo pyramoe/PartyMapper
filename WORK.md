@@ -437,3 +437,13 @@
 - Added a **European Political Tilt Meter** inside the **Map breakdown (`Stats`)** modal showing a visual Far-left → Far-right needle and alignment summary (*Revolutionary Red Europe*, *Social Democratic Heartland*, *Centrist Coalition*, *Polarized Continent*, etc.).
 - Added a **🎲 Random party** button in the territory inspector header (and `R` keyboard shortcut) to pick a random eligible party for the active territory.
 - Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Removed redundant regional branch (`es-eupv`) and fixed 20 unscoped regional parties
+
+- Moved **Esquerra Unida del País Valencià** (`es-eupv`, Valencian federation of *Izquierda Unida*) from `data/parties.json` to `data/excluded.json` and registered `es-eupv` in `es-iu`'s `aliasIds` so saved maps continue resolving cleanly.
+- Audited all 6 subdivided countries (`ES`, `IT`, `FR`, `DE`, `GB`, `BE`) and fixed **20 regional parties** that previously had empty `regions: []` (making them selectable nationwide):
+  - **Spain (`ES`)**: `epm-es-pa` (`ES-AN`), `es-asturian-andecha` (`ES-AS`), `es-communists-of-catalonia` (`ES-CT`), `es-erpv` (`ES-VC`), `es-idpv` (`ES-VC`), `es-mm` (`ES-MD`), `es-na` (`ES-AN`), `es-pcrg` (`ES-GA`), `es-pirates-of-catalonia` (`ES-CT`), `es-upg` (`ES-GA`).
+  - **France (`FR`)**: `epm-fr-ehbai` (*Euskal Herria Bai*, `FR-NAQ`, also fixed `nativeName`), `epm-fr-pb` (`FR-BRE`/`FR-PDL`), `fr-poc` (`FR-OCC`/`FR-NAQ`/`FR-PAC`/`FR-ARA`), `fr-the-left-corsica` (`FR-COR`), `fr-udb` (`FR-BRE`/`FR-PDL`).
+  - **Germany (`DE`)**: `epm-de-tg` (*Thüringen gerecht*, `DE-TH`).
+  - **United Kingdom (`GB`)**: `gb-grn` (*Green Party of England and Wales*, `GB-ENG`/`GB-WLS`), `gb-ecosocialist-scot` (`GB-SCT`), `gb-socialists-for-the-independence-of-scotland` (`GB-SCT`), `gb-srp` (`GB-SCT`).
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.

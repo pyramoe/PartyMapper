@@ -26625,7 +26625,9 @@
   {
     "id": "epm-de-tg",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-TH"
+    ],
     "nativeName": "Thüringen gerecht",
     "englishName": "Thüringen.Gerecht",
     "abbreviation": "TG",
@@ -28640,7 +28642,9 @@
   {
     "id": "epm-es-pa",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-AN"
+    ],
     "nativeName": "Partido Andalusí",
     "englishName": "Andalusi Party",
     "abbreviation": "PA",
@@ -30507,9 +30511,11 @@
   {
     "id": "epm-fr-ehbai",
     "country": "FR",
-    "regions": [],
-    "nativeName": "Basque Country Yes",
-    "englishName": "Euskal Herria Bai",
+    "regions": [
+      "FR-NAQ"
+    ],
+    "nativeName": "Euskal Herria Bai",
+    "englishName": "Basque Country Yes",
     "abbreviation": "EHBai",
     "qid": "Q668248",
     "aliases": [
@@ -32020,7 +32026,10 @@
   {
     "id": "epm-fr-pb",
     "country": "FR",
-    "regions": [],
+    "regions": [
+      "FR-BRE",
+      "FR-PDL"
+    ],
     "nativeName": "Parti breton",
     "englishName": "Breton Party",
     "abbreviation": "PB",
@@ -55589,7 +55598,9 @@
   {
     "id": "es-asturian-andecha",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-AS"
+    ],
     "nativeName": "Andecha Astur",
     "englishName": "Asturian Andecha",
     "abbreviation": null,
@@ -55965,7 +55976,9 @@
   {
     "id": "es-communists-of-catalonia",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-CT"
+    ],
     "nativeName": "Comunistes de Catalunya",
     "englishName": "Communists of Catalonia",
     "abbreviation": null,
@@ -56442,7 +56455,9 @@
   {
     "id": "es-erpv",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-VC"
+    ],
     "nativeName": "Esquerra Republicana del País Valencià",
     "englishName": "Republican Left of the Valencian Country",
     "abbreviation": "ERPV",
@@ -56482,70 +56497,6 @@
         "seats": 20,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Republican_Left_of_the_Valencian_Country"
-      }
-    ]
-  },
-  {
-    "id": "es-eupv",
-    "country": "ES",
-    "regions": [],
-    "nativeName": "Esquerra Unida del País Valencià",
-    "englishName": "United Left of the Valencian Country",
-    "abbreviation": "EUPV",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "source-checked",
-    "sources": [
-      {
-        "url": "https://en.wikipedia.org/wiki/United_Left_of_the_Valencian_Country",
-        "label": "Wikipedia"
-      },
-      {
-        "url": "https://eupv.org",
-        "label": "Official website"
-      }
-    ],
-    "qid": "Q3394396",
-    "ideologies": [
-      "Socialism",
-      "Democratic socialism",
-      "Communism"
-    ],
-    "position": "far-left",
-    "website": "https://eupv.org",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/United_Left_of_the_Valencian_Country"
-    ],
-    "color": "#732021",
-    "europeanAffiliations": [],
-    "internationalAffiliations": [],
-    "aliases": [],
-    "formerNames": [],
-    "founded": "1986",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "Congreso de los Diputados",
-        "seats": 1,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/United_Left_of_the_Valencian_Country"
-      },
-      {
-        "chamber": "Provincial deputations",
-        "seats": 1,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/United_Left_of_the_Valencian_Country"
-      },
-      {
-        "chamber": "Mayors",
-        "seats": 11,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/United_Left_of_the_Valencian_Country"
-      },
-      {
-        "chamber": "Local government",
-        "seats": 114,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/United_Left_of_the_Valencian_Country"
       }
     ]
   },
@@ -56785,7 +56736,9 @@
   {
     "id": "es-idpv",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-VC"
+    ],
     "nativeName": "Iniciativa del Poble Valencià",
     "englishName": "Valencian People's Initiative",
     "abbreviation": "IdPV",
@@ -56941,6 +56894,9 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/United_Left_(Spain)"
       }
+    ],
+    "aliasIds": [
+      "es-eupv"
     ]
   },
   {
@@ -57153,7 +57109,9 @@
   {
     "id": "es-mm",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-MD"
+    ],
     "nativeName": "Más Madrid",
     "englishName": "More Madrid",
     "abbreviation": "MM",
@@ -57229,7 +57187,9 @@
   {
     "id": "es-na",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-AN"
+    ],
     "nativeName": "Nación Andaluza",
     "englishName": "Andalusian Nation",
     "abbreviation": "NA",
@@ -57540,7 +57500,9 @@
   {
     "id": "es-pcrg",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-GA"
+    ],
     "nativeName": "Partido Comunista da República Galega",
     "englishName": "Communist Party of the Galician Republic",
     "abbreviation": "PCRG",
@@ -57573,7 +57535,9 @@
     "id": "es-pirates-of-catalonia",
     "qid": "Q1578082",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-CT"
+    ],
     "nativeName": "Pirates de Catalunya",
     "englishName": "Pirates of Catalonia",
     "abbreviation": "PIRATA.CAT",
@@ -58391,7 +58355,9 @@
   {
     "id": "es-upg",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-GA"
+    ],
     "nativeName": "Unión do Povo Galego",
     "englishName": "Galician People's Union",
     "abbreviation": "UPG",
@@ -60568,7 +60534,12 @@
   {
     "id": "fr-poc",
     "country": "FR",
-    "regions": [],
+    "regions": [
+      "FR-OCC",
+      "FR-NAQ",
+      "FR-PAC",
+      "FR-ARA"
+    ],
     "nativeName": "Partit occitan",
     "englishName": "Occitan Party",
     "abbreviation": "POc",
@@ -60990,7 +60961,9 @@
   {
     "id": "fr-the-left-corsica",
     "country": "FR",
-    "regions": [],
+    "regions": [
+      "FR-COR"
+    ],
     "nativeName": "A Manca",
     "englishName": "The Left (Corsica)",
     "abbreviation": null,
@@ -61024,7 +60997,10 @@
   {
     "id": "fr-udb",
     "country": "FR",
-    "regions": [],
+    "regions": [
+      "FR-BRE",
+      "FR-PDL"
+    ],
     "nativeName": "Union démocratique bretonne",
     "englishName": "Breton Democratic Union",
     "abbreviation": "UDB",
@@ -61758,7 +61734,9 @@
   {
     "id": "gb-ecosocialist-scot",
     "country": "GB",
-    "regions": [],
+    "regions": [
+      "GB-SCT"
+    ],
     "nativeName": "ecosocialist.scot",
     "englishName": "ecosocialist.scot",
     "abbreviation": null,
@@ -61906,7 +61884,10 @@
   {
     "id": "gb-grn",
     "country": "GB",
-    "regions": [],
+    "regions": [
+      "GB-ENG",
+      "GB-WLS"
+    ],
     "nativeName": "Green Party of England and Wales",
     "englishName": "Green Party of England and Wales",
     "abbreviation": "Grn",
@@ -63153,7 +63134,9 @@
   {
     "id": "gb-socialists-for-the-independence-of-scotland",
     "country": "GB",
-    "regions": [],
+    "regions": [
+      "GB-SCT"
+    ],
     "nativeName": "Socialists for the Independence of Scotland",
     "englishName": "Socialists for the Independence of Scotland",
     "abbreviation": null,
@@ -63266,7 +63249,9 @@
   {
     "id": "gb-srp",
     "country": "GB",
-    "regions": [],
+    "regions": [
+      "GB-SCT"
+    ],
     "nativeName": "Scottish Revolutionary Party",
     "englishName": "Scottish Revolutionary Party",
     "abbreviation": "SRP",

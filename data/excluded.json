@@ -710,5 +710,71 @@
     ],
     "verifiedAt": null,
     "quality": "needs-review"
+  },
+  {
+    "id": "es-eupv",
+    "country": "ES",
+    "regions": [],
+    "nativeName": "Esquerra Unida del País Valencià",
+    "englishName": "United Left of the Valencian Country",
+    "abbreviation": "EUPV",
+    "status": "merged",
+    "verifiedAt": "2026-12-02",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/United_Left_of_the_Valencian_Country",
+        "label": "Wikipedia"
+      },
+      {
+        "url": "https://eupv.org",
+        "label": "Official website"
+      }
+    ],
+    "qid": "Q3394396",
+    "ideologies": [
+      "Socialism",
+      "Democratic socialism",
+      "Communism"
+    ],
+    "position": "far-left",
+    "website": "https://eupv.org",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/United_Left_of_the_Valencian_Country"
+    ],
+    "color": "#732021",
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "aliases": [],
+    "formerNames": [],
+    "founded": "1986",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Congreso de los Diputados",
+        "seats": 1,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/United_Left_of_the_Valencian_Country"
+      },
+      {
+        "chamber": "Provincial deputations",
+        "seats": 1,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/United_Left_of_the_Valencian_Country"
+      },
+      {
+        "chamber": "Mayors",
+        "seats": 11,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/United_Left_of_the_Valencian_Country"
+      },
+      {
+        "chamber": "Local government",
+        "seats": 114,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/United_Left_of_the_Valencian_Country"
+      }
+    ],
+    "mergedInto": "es-iu",
+    "exclusionReason": "Valencian federation of Izquierda Unida (es-iu); not a separate nationwide party."
   }
 ]
