@@ -483,3 +483,10 @@
   - **Fill by party color family** (`Red/Crimson`, `Blue/Navy`, `Green/Teal`, `Yellow/Gold`, `Orange`, `Purple/Pink`, `Black/Charcoal` via HSL classification).
   - Added **Syncretic** to political position auto-fill and a **Pick randomly among matches** toggle (unchecked = strongest matching party by seats).
 - Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Comprehensive parliamentary seat refresh across all European territories
+
+- Added `scripts/refresh-parliament-seats.mjs` to resolve 39 missing English Wikipedia sitelinks from Wikidata and merge-safely refresh `parliamentaryRepresentation` across 1,514 English Wikipedia party infoboxes (**+155** newly populated parties, **238** updated seat counts, without erasing existing verified chambers).
+- Backfilled **+107** additional active parties' national lower-house `parliamentaryRepresentation` from their verified latest parliamentary election `results`, reaching **100% coverage across all 57 inhabited European countries & separate territories** (**704** national-parliamentary party records).
+- Upgraded `partySeats()` in `web/app.js` to prioritize national lower-house / unicameral parliaments (`Riksdag`, `Bundestag`, `House of Commons`, `Nationalrat`, `Seimas`, `Riigikogu`, `Congress of Deputies`, `Sejm`, `National Assembly`, etc.) over municipal/local/regional council counts so Auto-fill (**Largest party (#1)**, **Runner-up (#2)**, **Random parliamentary**) and tie-breakers rank accurately.
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.

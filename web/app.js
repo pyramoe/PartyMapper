@@ -397,13 +397,18 @@ function buildStatsSummaryText() {
   return lines.join('\n');
 }
 
+const NON_NATIONAL_CHAMBER = /municipal|local|councillor|city council|town council|county council|district council|borough council|parish council|regional council|provincial council|canton|prefect|provinc|regional|regions\b|parlament.*catal|scottish|senedd|northern ireland|european parliament|senate|senat\b|bundesrat|house of lords|upper house|ständerat|eerste kamer|conseil de|asamblea|cortes de|parlamento de|consiglio regionale|conseil régional|assemblea|mayor|alcalde|burgomaster|kommun|regionfullmäktige|fylkesting|amtsråd|byråd|gemeinderat|stadtrat|bezirk|voivodeship|sejmik|oblast|krai|okrug|governor|juntas generales|zagreb|budapest|parish|borough|district|ward|commune|dept|département|cantonal|metropolitan|assembly of vojvod|general assembly of|flemish parliament|walloon parliament|brussels parliament|state parliament|landtage|landtag seats|landtag of (?!liechtenstein)/i;
+const NATIONAL_LOWER_CHAMBER = /^(?:parliament|national assembly|chamber of deputies|chamber of representatives|congress of deputies|house of commons|house of representatives|national council|general council|grand and general council|supreme council|assembly|sabor|sejm|seimas|saeima|riigikogu|riksdag|folketing|storting|eduskunta|bundestag|tweede kamer|nationalrat|dáil éireann|alþingi|verkhovna rada|state duma|mazhilis|hellenic parliament|assembly of the republic|assembleia da república|camera deputaților|parlamentul|conseil national|lagtinget|løgting|inatsisartut|states assembly|states of guernsey|house of keys|türkiye büyük millet|grand national assembly|landtag)|(?:riksdag|folketing|storting|eduskunta|bundestag|house of commons|national assembly|chamber of deputies|chamber of representatives|congress of deputies|sejm|tweede kamer|house of representatives|nationalrat|national council|dáil éireann|alþingi|seimas|saeima|riigikogu|sabor|verkhovna rada|state duma|mazhilis|hellenic parliament|assembly of the republic|assembleia da república|camera deputaților|parlamentul|grand and general council|landtag of liechtenstein|conseil national|general council|lagtinget|løgting|inatsisartut|states assembly|states of guernsey|house of keys|supreme council|parliament of |assembly of kosovo|türkiye büyük millet|grand national assembly|national parliament|seats in parliament)/i;
+
 function partySeats(party) {
   const reps = Array.isArray(party?.parliamentaryRepresentation) ? party.parliamentaryRepresentation : [];
-  let max = 0;
-  for (const r of reps) {
-    if (Number.isFinite(r?.seats) && r.seats > max) max = r.seats;
-  }
-  return max;
+  const valid = reps.filter(r => Number.isFinite(r?.seats) && r.seats > 0);
+  if (!valid.length) return 0;
+  const exact = valid.filter(r => NATIONAL_LOWER_CHAMBER.test(r.chamber || '') && !NON_NATIONAL_CHAMBER.test(r.chamber || ''));
+  if (exact.length) return Math.max(...exact.map(r => r.seats));
+  const nonLocal = valid.filter(r => !NON_NATIONAL_CHAMBER.test(r.chamber || ''));
+  if (nonLocal.length) return Math.max(...nonLocal.map(r => r.seats));
+  return 0;
 }
 
 function foundedYear(party) {
