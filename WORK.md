@@ -469,3 +469,8 @@
 - Standardized all 15 Volt chapters (`at-volt`, `cy-volt`, `de-volt`, `dk-volt-denmark`, `epm-be-volt`, `epm-bg-volt`, `epm-cz-volt`, `epm-fr-volt`, `epm-mt-volt`, `es-volt`, `lu-volt`, `nl-volt`, `pt-vp`, `ro-volt`, `se-volt`) in `data/parties.json` and `data/curated-left.json`: set `epGroup: "Greens/EFA"`, `europeanAffiliations: ["Volt / Volt Europa"]` (removing duplicate `Greens/EFA` entries from `europeanAffiliations`), and `color: "#502379"`.
 - Unified all 15 Volt chapters in `data/logo-index.json` onto the same official Volt Europa SVG (`/data/logos/c8976b21fe4acf40e6d15475d8fa81bac513d75529cb19424aeb58ed5d5e1687.svg`).
 - Validation: `npm run build:pages` (3,074 referenced logos), `npm test` (56/56), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Removed false Volt Europa affiliations from 9 non-Volt parties
+
+- Removed erroneous `"Volt / Volt Europa"` entries from `europeanAffiliations` on 9 non-Volt electoral coalition partners (`bg-pp-db`, `epm-cz-sen21`, `epm-fr-mdp`, `epm-fr-mrc`, `epm-fr-prg`, `fr-r-ps`, `gr-kosmos`, `it-demos`, `it-pd`) in `data/parties.json`, leaving exclusively the 15 genuine Volt Europa chapters affiliated with Volt Europa.
+- Validation: `npm run build:pages`, `npm test` (56/56), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
