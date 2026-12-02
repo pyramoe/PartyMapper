@@ -75,3 +75,14 @@ test('separate-territory parties merge across parent-region and territory-code r
   assert.equal(merged.lookup('dk-fo-f').logo, '/data/logos/fo.svg');
   assert.equal(merged.lookup('nc-dp').id, 'cy-nc-dp');
 });
+
+test('same-country namesake records never shrink regional availability when merged', () => {
+  const merged = mergeCatalog([
+    { id: 'be-ps', country: 'BE', regions: ['BE-WAL', 'BE-BRU'], nativeName: 'Parti Socialiste', status: 'active' },
+    { id: 'be-ps-de', country: 'BE', regions: ['BE-DE'], nativeName: 'Parti Socialiste', status: 'active' },
+    { id: 'be-x', country: 'BE', regions: [], nativeName: 'Nationwide', status: 'active' },
+    { id: 'be-x2', country: 'BE', regions: ['BE-VLG'], nativeName: 'Nationwide', status: 'active' },
+  ], [], {}, {});
+  assert.deepEqual(merged.lookup('be-ps-de').regions, ['BE-WAL', 'BE-BRU', 'BE-DE']);
+  assert.deepEqual(merged.lookup('be-x2').regions, []);
+});

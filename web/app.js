@@ -438,6 +438,26 @@ const REGIONAL_LEADERS = {
   'IT-23': ['it-uv', 'it-fdi'], 'IT-32': ['it-svp', 'it-fdi'],
 };
 
+// Largest European Parliament list per region (2024 EP election regional winners).
+const REGIONAL_EP_LEADERS = {
+  'DE-BY': ['de-csu'],
+  'DE-SN': ['de-afd'], 'DE-TH': ['de-afd'], 'DE-BB': ['de-afd'], 'DE-ST': ['de-afd'], 'DE-MV': ['de-afd'],
+  'DE-BW': ['de-cdu'], 'DE-BE': ['de-cdu'], 'DE-HB': ['de-cdu'], 'DE-HH': ['de-cdu'], 'DE-HE': ['de-cdu'],
+  'DE-NI': ['de-cdu'], 'DE-NW': ['de-cdu'], 'DE-RP': ['de-cdu'], 'DE-SL': ['de-cdu'], 'DE-SH': ['de-cdu'],
+  'BE-VLG': ['be-n-va', 'be-vb'], 'BE-WAL': ['be-mr', 'be-ps'], 'BE-BRU': ['be-mr', 'be-ps'], 'BE-DE': ['be-csp'],
+  'ES-CT': ['epm-es-psc', 'es-psoe'], 'ES-PV': ['es-pnv', 'es-eh-bildu'],
+  'IT-32': ['it-svp'],
+};
+
+function pickEpForTerritory(list, territory) {
+  for (const id of REGIONAL_EP_LEADERS[territory?.id] ?? []) {
+    const hit = list.find(p => p.id === id);
+    if (hit) return hit;
+  }
+  const ranked = list.filter(p => partyEpSeats(p) > 0).sort((a, b) => partyEpSeats(b) - partyEpSeats(a));
+  return ranked[0] ?? null;
+}
+
 function pickRankedForTerritory(list, territory, rankIndex) {
   const regionalIds = REGIONAL_LEADERS[territory?.id];
   if (regionalIds?.[rankIndex]) {
@@ -1220,10 +1240,7 @@ function bindEvents() {
     $('autofill-second').onclick = () => runAutofill('Runner-up (#2)', (list, territory) => pickRankedForTerritory(list, territory, 1));
   }
   if ($('autofill-ep-largest')) {
-    $('autofill-ep-largest').onclick = () => runAutofill('Largest EP party (EU-27)', list => {
-      const ranked = list.filter(p => partyEpSeats(p) > 0).sort((a, b) => partyEpSeats(b) - partyEpSeats(a));
-      return ranked[0] ?? null;
-    });
+    $('autofill-ep-largest').onclick = () => runAutofill('Largest EP party (EU-27)', (list, territory) => pickEpForTerritory(list, territory));
   }
   if ($('autofill-oldest')) {
     $('autofill-oldest').onclick = () => runAutofill('Oldest party', list => {

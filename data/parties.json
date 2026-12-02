@@ -6679,7 +6679,8 @@
     "country": "BE",
     "regions": [
       "BE-WAL",
-      "BE-BRU"
+      "BE-BRU",
+      "BE-DE"
     ],
     "nativeName": "Parti Socialiste",
     "englishName": null,
@@ -6706,6 +6707,18 @@
       {
         "url": "https://www.atlaselections.com/explore/countries/belgium/elections",
         "label": "ATLAS parliamentary election results"
+      },
+      {
+        "url": "https://europepartymap.app/parties.js?v=391813f35a66",
+        "label": "EuropePartyMap party listing"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Socialist_Party_(Belgium)",
+        "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "url": "https://ps.be",
+        "label": "Official website"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -6714,7 +6727,10 @@
     "ideologies": [],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "aliases": [],
+    "aliases": [
+      "SP",
+      "Sozialistische Partei"
+    ],
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
@@ -6722,7 +6738,18 @@
         "seats": 16,
         "checkedAt": "2024-06-09",
         "url": "https://www.atlaselections.com/explore/countries/belgium/elections"
+      },
+      {
+        "chamber": "European Parliament",
+        "seats": 2,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
+    ],
+    "qid": "Q645787",
+    "epGroup": "S&D",
+    "aliasIds": [
+      "epm-be-sp"
     ]
   },
   {
@@ -18438,13 +18465,16 @@
     "regions": [],
     "nativeName": "Volt Danmark",
     "englishName": "Volt Denmark",
-    "abbreviation": null,
+    "abbreviation": "Volt",
     "aliases": [],
     "formerNames": [],
     "founded": "2018-07-21",
     "status": "active",
     "position": null,
-    "ideologies": [],
+    "ideologies": [
+      "Social liberalism",
+      "Pan-Europeanism"
+    ],
     "epGroup": "Greens/EFA",
     "europeanAffiliations": [
       "Volt / Volt Europa"
@@ -19614,7 +19644,7 @@
       "Koalicioni Euroatlantik",
       "Euroatlantic Coalition"
     ],
-    "founded": null,
+    "founded": "2024-06-14",
     "color": "#5A81CC",
     "ideologies": [
       "Conservatism",
@@ -24250,110 +24280,6 @@
         "seats": 8,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/ProDG_(Belgium)"
-      }
-    ]
-  },
-  {
-    "id": "epm-be-sp",
-    "country": "BE",
-    "regions": [
-      "BE-DE"
-    ],
-    "nativeName": "Parti Socialiste",
-    "englishName": "Socialist Party",
-    "abbreviation": "SP",
-    "qid": "Q645787",
-    "aliases": [],
-    "founded": "1978",
-    "color": "#FF0000",
-    "ideologies": [
-      "Social democracy",
-      "Democratic socialism"
-    ],
-    "europeanAffiliations": [
-      "PES / Party of European Socialists"
-    ],
-    "website": "https://ps.be",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
-    "sources": [
-      {
-        "url": "https://europepartymap.app/parties.js?v=391813f35a66",
-        "label": "EuropePartyMap party listing"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Socialist_Party_(Belgium)",
-        "label": "Wikipedia reference linked by EuropePartyMap"
-      },
-      {
-        "url": "https://ps.be",
-        "label": "Official website"
-      }
-    ],
-    "sourceRecords": [
-      {
-        "source": "europe-party-map",
-        "sourceId": "BE-DG:sp"
-      }
-    ],
-    "position": "centre-left",
-    "epGroup": "S&D",
-    "internationalAffiliations": [
-      "PA / Progressive Alliance",
-      "SI / Socialist International"
-    ],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Socialist_Party_(Belgium)"
-    ],
-    "results": [
-      {
-        "date": "2024-06-09",
-        "election": "Parliamentary election",
-        "voteShare": 8.04,
-        "seats": 16
-      }
-    ],
-    "representation": {
-      "seats": 16
-    },
-    "formerNames": [],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "Walloon Parliament",
-        "seats": 19,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Socialist_Party_(Belgium)"
-      },
-      {
-        "chamber": "Parliament of the French Community",
-        "seats": 28,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Socialist_Party_(Belgium)"
-      },
-      {
-        "chamber": "Brussels Parliament, (French-speaking seats)",
-        "seats": 16,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Socialist_Party_(Belgium)"
-      },
-      {
-        "chamber": "Brussels Parliament (French-speaking seats)",
-        "seats": 16,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Socialist_Party_(Belgium)"
-      },
-      {
-        "chamber": "Benelux Parliament",
-        "seats": 3,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Socialist_Party_(Belgium)"
-      },
-      {
-        "chamber": "European Parliament",
-        "seats": 2,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ]
   },
@@ -34009,7 +33935,7 @@
     "abbreviation": "POI",
     "qid": "Q2638999",
     "aliases": [],
-    "founded": null,
+    "founded": "2015-11-22",
     "color": "#941318",
     "ideologies": [
       "Communism",
@@ -34070,7 +33996,7 @@
     "abbreviation": "PP",
     "qid": "Q58366009",
     "aliases": [],
-    "founded": null,
+    "founded": "2018-11-06",
     "color": "#FFF100",
     "ideologies": [
       "Social democracy",
@@ -76005,7 +75931,10 @@
     "founded": "2017-03-18",
     "status": "active",
     "position": "centre",
-    "ideologies": [],
+    "ideologies": [
+      "Conservatism",
+      "Christian democracy"
+    ],
     "epGroup": "EPP",
     "europeanAffiliations": [
       "EPP / European People's Party"
@@ -76030,7 +75959,7 @@
     "regions": [],
     "nativeName": "Base Popolare",
     "englishName": "Popular Base",
-    "abbreviation": null,
+    "abbreviation": "BP",
     "aliases": [],
     "formerNames": [],
     "founded": "2023-07-19",
@@ -77182,7 +77111,8 @@
     "aliases": [],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2022-09-24"
   },
   {
     "id": "kz-jsdp",
@@ -77602,7 +77532,7 @@
     "regions": [],
     "nativeName": "Социал-демократы (Киргизия)",
     "englishName": "Social Democrats",
-    "abbreviation": null,
+    "abbreviation": "SDK",
     "aliases": [],
     "formerNames": [],
     "founded": "2019-12-23",
@@ -81042,7 +80972,7 @@
       }
     ],
     "aliases": [],
-    "founded": null,
+    "founded": "2014",
     "website": "http://latvijasregionuapvieniba.lv/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -81604,7 +81534,8 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "epGroup": "EPP"
+    "epGroup": "EPP",
+    "founded": "2010-01-01"
   },
   {
     "id": "lv-zzs",
@@ -82763,7 +82694,7 @@
     "regions": [],
     "nativeName": "Mișcarea Respect Moldova",
     "englishName": "Respect Moldova Movement",
-    "abbreviation": null,
+    "abbreviation": "MRM",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -82802,7 +82733,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Moldovan_parliamentary_election"
       }
-    ]
+    ],
+    "founded": "2023-07-19"
   },
   {
     "id": "md-revival",
@@ -82904,7 +82836,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Moldovan_parliamentary_election"
       }
-    ]
+    ],
+    "founded": "2024-04-14"
   },
   {
     "id": "md-ucsm",
@@ -82948,7 +82881,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Moldovan_parliamentary_election"
       }
-    ]
+    ],
+    "founded": "1996-12-06"
   },
   {
     "id": "me-aa",
@@ -86973,7 +86907,7 @@
     "aliases": [
       "NL PLAN"
     ],
-    "founded": null,
+    "founded": "2022",
     "website": "https://www.nlplan.nl/",
     "status": "active",
     "verifiedAt": "2026-12-02",

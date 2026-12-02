@@ -161,6 +161,9 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
     for (const key of ['aliases', 'aliasIds', 'formerNames', 'ideologies', 'europeanAffiliations', 'internationalAffiliations']) {
       if (Array.isArray(prior?.[key]) && Array.isArray(incoming[key])) merged[key] = [...new Set([...prior[key], ...incoming[key]])];
     }
+    if (prior && prior.country === incoming.country && Array.isArray(prior.regions) && Array.isArray(incoming.regions)) {
+      merged.regions = !prior.regions.length || !incoming.regions.length ? [] : [...new Set([...prior.regions, ...incoming.regions])];
+    }
     for (const [key, field] of [['sources', 'url'], ['relationships', null]]) {
       if (Array.isArray(prior?.[key]) && Array.isArray(incoming[key])) merged[key] = [...new Map([...prior[key], ...incoming[key]].map(value => [field ? value?.[field] ?? value : JSON.stringify(value), value])).values()];
     }
