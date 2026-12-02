@@ -1,4 +1,4 @@
-import { displayColor, inheritedParty } from './state.js';
+import { displayColor, inheritedParty, isSeparateTerritory } from './state.js';
 import { regionBoundaries, crossBorderBoundaries } from './region-boundaries.js';
 import { transnationalPartyKey } from './transnational.js';
 import { placeLabels } from './label-layout.js';
@@ -32,6 +32,16 @@ function subdivisionEnabled(config, country) {
 }
 
 function assignment(territory, country, config) {
+  if (isSeparateTerritory(territory)) {
+    const selectionId = territory.id;
+    const partyId = config.selections?.[selectionId] ?? null;
+    const regionalStyle = config.styles?.[selectionId] ?? {};
+    return {
+      selectionId, partyId,
+      color: regionalStyle.color,
+      customLabel: regionalStyle.label || undefined,
+    };
+  }
   const scoped = config.nationalScopes?.[country.id];
   const scopedNational = Boolean(scoped?.length && !subdivisionEnabled(config, country));
   const inScope = Boolean(scopedNational && scoped.includes(territory.id));
@@ -56,6 +66,7 @@ export function visibleTerritories(geography, config) {
     const regional = country.regions.map(region => ({
       ...region, ...assignment(region, country, config), country, regional: true,
     }));
+    if (country.regions.some(isSeparateTerritory)) return regional;
     if (config.nationalScopes?.[country.id] && regional.length) return regional;
     const matchesNational = regional.every(region => (
       region.partyId === national.partyId && region.color === national.color &&

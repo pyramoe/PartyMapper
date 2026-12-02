@@ -378,3 +378,13 @@
   - **Volt Sverige** (`se-volt`, linked to official Volt Europa SVG)
   - **Landsbygdspartiet Oberoende** (`se-lpo`, QID `Q11983079`, official PNG logo from `landsbygdspartiet.org`)
 - Validation: `npm run build:pages` (3,078 referenced logos), `npm test` (54/54), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Isolated separate-ballot territories from parent national parties
+
+- Treated territories with separate party systems where parent national parties cannot be voted for (**Greenland `DK-GL`**, **Faroe Islands `DK-FO`**, **Åland `FI-AX`**, **Northern Cyprus `CY-NC`**, and **Transnistria `MD-PMR`**) as independent territories in all map modes (`National`, `Regional`, and `Custom`):
+  - `web/state.js`: added `SEPARATE_TERRITORIES` / `isSeparateTerritory()` so `inheritedParty()` returns `undefined` for them, `effectiveParty()` always reads their own selection, and `visibleAssignments()` always includes them.
+  - `web/map.js`: `visibleTerritories()` and `assignment()` always render these territories separately from their parent country without inheriting parent party fill, logos, or custom styles.
+  - `web/parties.js`: `partyIsAvailable()` restricts separate territories to parties from their own `partyCountries` (or explicitly scoped to their region ID) and prevents parent national parties from appearing there, while excluding separate-territory parties from the parent country's national list.
+  - `web/app.js`: listed separate territories as standalone rows in the territory sidebar, kept them selectable in National mode without switching map mode, and isolated selection/clearing from parent `nationalScopes`.
+- Added unit tests in `tests/geography.test.mjs` and `tests/parties.test.mjs`.
+- Validation: `npm test` (55/55), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.

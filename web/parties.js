@@ -88,11 +88,19 @@ export function searchParty(party, query) {
 
 export function partyIsAvailable(party, territory) {
   const region = String(territory?.id || "").toUpperCase();
-  const expectedCountries = [territory?.country || region, ...array(territory?.partyCountries)].map((code) => String(code).toUpperCase());
-  if (party.status !== "active" || isArchived(party) || !expectedCountries.includes(String(party.country).toUpperCase())) return false;
+  const separate = Array.isArray(territory?.partyCountries) && territory.partyCountries.length > 0;
+  const partyCountry = String(party.country || "").toUpperCase();
   const regions = array(party.regions).map((code) => String(code).toUpperCase());
+  if (party.status !== "active" || isArchived(party)) return false;
+  if (separate) {
+    const allowedCountries = territory.partyCountries.map((code) => String(code).toUpperCase());
+    if (allowedCountries.includes(partyCountry)) return !regions.length || regions.includes(region);
+    return partyCountry === String(territory.country || "").toUpperCase() && regions.includes(region);
+  }
+  const expectedCountries = [territory?.country || region].map((code) => String(code).toUpperCase());
+  if (!expectedCountries.includes(partyCountry)) return false;
   return !regions.length || regions.includes(region) || Boolean(region === territory.country
-    && territory.regions?.some(unit => regions.includes(unit.id) && (!unit.selectionId || unit.selectionId === unit.id)));
+    && territory.regions?.some(unit => !unit.partyCountries?.length && regions.includes(unit.id) && (!unit.selectionId || unit.selectionId === unit.id)));
 }
 
 export function isCommunistOrSocialist(party) {

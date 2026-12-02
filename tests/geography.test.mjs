@@ -146,16 +146,53 @@ test('transnational parties merge across national borders into one contiguous ar
 });
 
 test('islands and exclaves hide duplicate logos when assigned the same party as the mainland', () => {
-  const finland = geography.countries.find(country => country.id === 'FI');
-  const sameParty = normalizeMap({ mode: 'regional', selections: { FI: 'fi-sdp' } });
-  const fiUnits = visibleTerritories(geography, sameParty).filter(unit => unit.country.id === 'FI');
-  const fiSame = regionBoundaries(finland, fiUnits);
-  assert.ok(fiSame.hideMarkers.has('FI-AX'));
-  assert.ok(!fiSame.hideMarkers.has('FI-0'));
+  const sameParty = normalizeMap({ mode: 'regional', selections: { ES: 'es-psoe' } });
+  const esUnits = visibleTerritories(geography, sameParty).filter(unit => unit.country.id === 'ES');
+  const esSame = regionBoundaries(spain, esUnits);
+  assert.ok(esSame.hideMarkers.has('ES-IB'));
+  assert.equal(esUnits.filter(u => !esSame.hideMarkers.has(u.id)).length, 1);
 
-  const diffParty = normalizeMap({ mode: 'regional', selections: { FI: 'fi-sdp', 'FI-AX': 'ax-lib' } });
-  const fiDiffUnits = visibleTerritories(geography, diffParty).filter(unit => unit.country.id === 'FI');
-  const fiDiff = regionBoundaries(finland, fiDiffUnits);
-  assert.ok(!fiDiff.hideMarkers.has('FI-AX'));
-  assert.ok(!fiDiff.hideMarkers.has('FI-0'));
+  const diffParty = normalizeMap({ mode: 'regional', selections: { ES: 'es-psoe', 'ES-IB': 'es-pp' } });
+  const esDiffUnits = visibleTerritories(geography, diffParty).filter(unit => unit.country.id === 'ES');
+  const esDiff = regionBoundaries(spain, esDiffUnits);
+  assert.ok(!esDiff.hideMarkers.has('ES-IB'));
+});
+
+test('separate-ballot territories stay independent and never inherit parent national parties', () => {
+  const config = normalizeMap({
+    mode: 'national',
+    selections: {
+      DK: 'dk-a',
+      'DK-GL': 'gl-ia',
+      FI: 'fi-sdp',
+      CY: 'cy-akel',
+      MD: 'md-pas',
+    },
+  });
+  const units = visibleTerritories(geography, config);
+  const byId = new Map(units.map(u => [u.id, u]));
+
+  assert.equal(byId.get('DK-0')?.partyId, 'dk-a');
+  assert.equal(byId.get('DK-0')?.selectionId, 'DK');
+  assert.equal(byId.get('DK-GL')?.partyId, 'gl-ia');
+  assert.equal(byId.get('DK-GL')?.selectionId, 'DK-GL');
+  assert.equal(byId.get('DK-FO')?.partyId, null);
+  assert.equal(byId.get('DK-FO')?.selectionId, 'DK-FO');
+
+  assert.equal(byId.get('FI-0')?.partyId, 'fi-sdp');
+  assert.equal(byId.get('FI-AX')?.partyId, null);
+
+  assert.equal(byId.get('CY-0')?.partyId, 'cy-akel');
+  assert.equal(byId.get('CY-NC')?.partyId, null);
+
+  assert.equal(byId.get('MD-0')?.partyId, 'md-pas');
+  assert.equal(byId.get('MD-PMR')?.partyId, null);
+
+  // Even in regional mode, parent national selections do not bleed into separate territories.
+  const regionalUnits = visibleTerritories(geography, { ...config, mode: 'regional' });
+  const regById = new Map(regionalUnits.map(u => [u.id, u]));
+  assert.equal(regById.get('DK-FO')?.partyId, null);
+  assert.equal(regById.get('FI-AX')?.partyId, null);
+  assert.equal(regById.get('CY-NC')?.partyId, null);
+  assert.equal(regById.get('MD-PMR')?.partyId, null);
 });

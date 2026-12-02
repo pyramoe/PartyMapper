@@ -78,6 +78,14 @@ export function normalizeMap(raw, fallbackName = 'Imported map') {
   return result;
 }
 
+export const SEPARATE_TERRITORIES = new Set(['DK-FO', 'DK-GL', 'FI-AX', 'CY-NC', 'MD-PMR']);
+
+export function isSeparateTerritory(regionOrId) {
+  if (!regionOrId) return false;
+  if (typeof regionOrId === 'string') return SEPARATE_TERRITORIES.has(regionOrId);
+  return Boolean(regionOrId.partyCountries?.length || SEPARATE_TERRITORIES.has(regionOrId.id));
+}
+
 export function subdivided(config, country) {
   return config.mode === 'regional' || (config.mode === 'custom' && Boolean(config.subdivisions[country]));
 }
@@ -88,7 +96,7 @@ export function scopedSplit(config, country) {
 }
 
 export function inheritedParty(config, id, country) {
-  if (id === country) return undefined;
+  if (id === country || isSeparateTerritory(id)) return undefined;
   const scoped = config.nationalScopes?.[country];
   if (scoped?.length) {
     if (scopedSplit(config, country)) return scoped.includes(id) ? undefined : config.selections[country];
@@ -98,6 +106,7 @@ export function inheritedParty(config, id, country) {
 }
 
 export function effectiveParty(config, id, country) {
+  if (isSeparateTerritory(id)) return config.selections[id];
   const scoped = config.nationalScopes?.[country];
   if (id === country) {
     if (!scoped?.length) return config.selections[id];
@@ -113,12 +122,10 @@ export function visibleAssignments(config, geography) {
     if (config.selections[country.id]) selected.add(config.selections[country.id]);
     const isSubdivided = subdivided(config, country.id);
     const scoped = config.nationalScopes?.[country.id];
-    if (isSubdivided || scoped?.length) {
-      for (const region of country.regions ?? []) {
-        if (!isSubdivided && !scoped?.includes(region.id)) continue;
-        const party = config.selections[region.id];
-        if (party) selected.add(party);
-      }
+    for (const region of country.regions ?? []) {
+      if (!isSubdivided && !scoped?.includes(region.id) && !isSeparateTerritory(region)) continue;
+      const party = config.selections[region.id];
+      if (party) selected.add(party);
     }
   }
   return selected;
