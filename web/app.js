@@ -406,21 +406,62 @@ function partySeats(party) {
   return max;
 }
 
+function foundedYear(party) {
+  const m = String(party?.founded || '').match(/\b(1[789]\d{2}|20\d{2})\b/);
+  return m ? Number(m[1]) : null;
+}
+
+function colorFamilyOf(hex) {
+  if (!/^#[0-9a-f]{6}$/i.test(hex || '')) return null;
+  const r = parseInt(hex.slice(1, 3), 16) / 255;
+  const g = parseInt(hex.slice(3, 5), 16) / 255;
+  const b = parseInt(hex.slice(5, 7), 16) / 255;
+  const max = Math.max(r, g, b), min = Math.min(r, g, b);
+  const l = (max + min) / 2;
+  const d = max - min;
+  const s = d === 0 ? 0 : d / (1 - Math.abs(2 * l - 1));
+  if (l < 0.22 || (s < 0.14 && l < 0.45)) return 'dark';
+  if (s < 0.14) return null;
+  let h = 0;
+  if (max === r) h = ((g - b) / d + (g < b ? 6 : 0)) * 60;
+  else if (max === g) h = ((b - r) / d + 2) * 60;
+  else h = ((r - g) / d + 4) * 60;
+  if (h < 15 || h >= 342) return 'red';
+  if (h < 42) return 'orange';
+  if (h < 68) return 'yellow';
+  if (h < 175) return 'green';
+  if (h < 258) return 'blue';
+  return 'purple';
+}
+
 function populateAutofillAffiliations() {
   const select = $('autofill-affiliation');
-  if (!select) return;
-  const counts = new Map();
+  const ideoSelect = $('autofill-ideology');
+  const affCounts = new Map();
+  const ideoCounts = new Map();
   for (const party of new Set(catalog.parties.values())) {
     if (party.status !== 'active' || party.mergedInto || party.archived) continue;
     for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
-      counts.set(aff, (counts.get(aff) ?? 0) + 1);
+      affCounts.set(aff, (affCounts.get(aff) ?? 0) + 1);
+    }
+    for (const ideo of party.ideologies ?? []) {
+      ideoCounts.set(ideo, (ideoCounts.get(ideo) ?? 0) + 1);
     }
   }
-  const options = [...counts.entries()]
-    .filter(([, n]) => n >= 2)
-    .sort((a, b) => b[1] - a[1] || sortNames.compare(a[0], b[0]))
-    .map(([name, n]) => new Option(`${name} (${n})`, name));
-  select.replaceChildren(...options);
+  if (select) {
+    const options = [...affCounts.entries()]
+      .filter(([, n]) => n >= 2)
+      .sort((a, b) => b[1] - a[1] || sortNames.compare(a[0], b[0]))
+      .map(([name, n]) => new Option(`${name} (${n})`, name));
+    select.replaceChildren(...options);
+  }
+  if (ideoSelect) {
+    const options = [...ideoCounts.entries()]
+      .filter(([, n]) => n >= 4)
+      .sort((a, b) => b[1] - a[1] || sortNames.compare(a[0], b[0]))
+      .map(([name, n]) => new Option(`${name} (${n})`, name));
+    ideoSelect.replaceChildren(...options);
+  }
 }
 
 function runAutofill(label, pickBest) {
@@ -1091,11 +1132,39 @@ function bindEvents() {
   if ($('open-autofill')) {
     $('open-autofill').onclick = () => { populateAutofillAffiliations(); $('autofill-dialog').showModal(); };
   }
-  const sortByStrength = list => [...list].sort((a, b) => partySeats(b) - partySeats(a) || (b.epGroup ? 1 : 0) - (a.epGroup ? 1 : 0));
+  const chooseFromMatches = list => {
+    if (!list.length) return null;
+    if ($('autofill-random-tie')?.checked) return list[Math.floor(Math.random() * list.length)];
+    return [...list].sort((a, b) => partySeats(b) - partySeats(a) || (b.epGroup ? 1 : 0) - (a.epGroup ? 1 : 0))[0];
+  };
   if ($('autofill-largest')) {
-    $('autofill-largest').onclick = () => runAutofill('Largest parliamentary party', list => {
+    $('autofill-largest').onclick = () => runAutofill('Largest party (#1)', list => {
       const ranked = list.filter(p => partySeats(p) > 0).sort((a, b) => partySeats(b) - partySeats(a));
       return ranked[0] ?? null;
+    });
+  }
+  if ($('autofill-second')) {
+    $('autofill-second').onclick = () => runAutofill('Runner-up (#2)', list => {
+      const ranked = list.filter(p => partySeats(p) > 0).sort((a, b) => partySeats(b) - partySeats(a));
+      return ranked[1] ?? null;
+    });
+  }
+  if ($('autofill-oldest')) {
+    $('autofill-oldest').onclick = () => runAutofill('Oldest party', list => {
+      const dated = list.filter(p => foundedYear(p) !== null).sort((a, b) => foundedYear(a) - foundedYear(b));
+      return dated[0] ?? null;
+    });
+  }
+  if ($('autofill-newest')) {
+    $('autofill-newest').onclick = () => runAutofill('Newest party', list => {
+      const dated = list.filter(p => foundedYear(p) !== null).sort((a, b) => foundedYear(b) - foundedYear(a));
+      return dated[0] ?? null;
+    });
+  }
+  if ($('autofill-random-parl')) {
+    $('autofill-random-parl').onclick = () => runAutofill('Random parliamentary', list => {
+      const parl = list.filter(p => partySeats(p) > 0);
+      return parl.length ? parl[Math.floor(Math.random() * parl.length)] : null;
     });
   }
   if ($('autofill-random')) {
@@ -1104,22 +1173,35 @@ function bindEvents() {
   if ($('autofill-ep-apply')) {
     $('autofill-ep-apply').onclick = () => {
       const ep = $('autofill-ep').value;
-      runAutofill(ep, list => sortByStrength(list.filter(p => p.epGroup === ep))[0] ?? null);
+      runAutofill(ep, list => chooseFromMatches(list.filter(p => p.epGroup === ep)));
     };
   }
   if ($('autofill-affiliation-apply')) {
     $('autofill-affiliation-apply').onclick = () => {
       const aff = $('autofill-affiliation').value;
       if (!aff) return;
-      runAutofill(aff.split(' / ')[0], list => sortByStrength(list.filter(p =>
+      runAutofill(aff.split(' / ')[0], list => chooseFromMatches(list.filter(p =>
         (p.europeanAffiliations ?? []).includes(aff) || (p.internationalAffiliations ?? []).includes(aff)
-      ))[0] ?? null);
+      )));
+    };
+  }
+  if ($('autofill-ideology-apply')) {
+    $('autofill-ideology-apply').onclick = () => {
+      const ideo = $('autofill-ideology').value;
+      if (!ideo) return;
+      runAutofill(ideo, list => chooseFromMatches(list.filter(p => (p.ideologies ?? []).includes(ideo))));
     };
   }
   if ($('autofill-position-apply')) {
     $('autofill-position-apply').onclick = () => {
       const pos = $('autofill-position').value;
-      runAutofill(pos, list => sortByStrength(list.filter(p => String(p.position || '').toLowerCase() === pos))[0] ?? null);
+      runAutofill(pos, list => chooseFromMatches(list.filter(p => String(p.position || '').toLowerCase() === pos)));
+    };
+  }
+  if ($('autofill-color-apply')) {
+    $('autofill-color-apply').onclick = () => {
+      const fam = $('autofill-color').value;
+      runAutofill(`Color: ${fam}`, list => chooseFromMatches(list.filter(p => colorFamilyOf(p.color) === fam)));
     };
   }
   $('undo').onclick = () => traverseHistory('undo');

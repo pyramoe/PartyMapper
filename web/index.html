@@ -148,12 +148,19 @@
     <div class="dialog-header"><h2 id="autofill-title">Auto-fill map</h2><button class="button icon-button" data-close aria-label="Close auto-fill">×</button></div>
     <div class="dialog-body autofill-body">
       <p class="autofill-lead">Fill matching European territories in one click. Every action can be undone with <kbd>Ctrl+Z</kbd>.</p>
-      <label class="check"><input type="checkbox" id="autofill-empty-only" checked> Only fill unselected territories</label>
+      <div class="autofill-options">
+        <label class="check"><input type="checkbox" id="autofill-empty-only" checked> Only fill unselected territories</label>
+        <label class="check"><input type="checkbox" id="autofill-random-tie"> Pick randomly among matches</label>
+      </div>
       <div class="autofill-group">
         <h3>Quick presets</h3>
-        <div class="autofill-row">
-          <button type="button" id="autofill-largest" class="button primary">Largest parliamentary party</button>
-          <button type="button" id="autofill-random" class="button">Randomize Europe</button>
+        <div class="autofill-grid">
+          <button type="button" id="autofill-largest" class="button primary">Largest party (#1)</button>
+          <button type="button" id="autofill-second" class="button">Runner-up (#2)</button>
+          <button type="button" id="autofill-oldest" class="button">Oldest party</button>
+          <button type="button" id="autofill-newest" class="button">Newest party</button>
+          <button type="button" id="autofill-random-parl" class="button">Random parliamentary</button>
+          <button type="button" id="autofill-random" class="button">Random (all)</button>
         </div>
       </div>
       <div class="autofill-group">
@@ -181,6 +188,13 @@
         </div>
       </div>
       <div class="autofill-group">
+        <h3>By ideology</h3>
+        <div class="autofill-row">
+          <select id="autofill-ideology"></select>
+          <button type="button" id="autofill-ideology-apply" class="button">Fill</button>
+        </div>
+      </div>
+      <div class="autofill-group">
         <h3>By political position</h3>
         <div class="autofill-row">
           <select id="autofill-position">
@@ -191,8 +205,24 @@
             <option value="centre-right">Centre-right</option>
             <option value="right">Right</option>
             <option value="far-right">Far-right</option>
+            <option value="syncretic">Syncretic</option>
           </select>
           <button type="button" id="autofill-position-apply" class="button">Fill</button>
+        </div>
+      </div>
+      <div class="autofill-group">
+        <h3>By party color family</h3>
+        <div class="autofill-row">
+          <select id="autofill-color">
+            <option value="red">Red / Crimson</option>
+            <option value="blue">Blue / Navy</option>
+            <option value="green">Green / Teal</option>
+            <option value="yellow">Yellow / Gold</option>
+            <option value="orange">Orange</option>
+            <option value="purple">Purple / Pink</option>
+            <option value="dark">Black / Charcoal</option>
+          </select>
+          <button type="button" id="autofill-color-apply" class="button">Fill</button>
         </div>
       </div>
     </div>

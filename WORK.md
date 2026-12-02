@@ -474,3 +474,12 @@
 
 - Removed erroneous `"Volt / Volt Europa"` entries from `europeanAffiliations` on 9 non-Volt electoral coalition partners (`bg-pp-db`, `epm-cz-sen21`, `epm-fr-mdp`, `epm-fr-mrc`, `epm-fr-prg`, `fr-r-ps`, `gr-kosmos`, `it-demos`, `it-pd`) in `data/parties.json`, leaving exclusively the 15 genuine Volt Europa chapters affiliated with Volt Europa.
 - Validation: `npm run build:pages`, `npm test` (56/56), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Expanded Auto-fill presets (Runner-up, Oldest/Newest, Ideology, Color family, Random tie-break)
+
+- Expanded `#autofill-dialog` in `web/index.html`, `web/app.js`, and `web/style.css` with:
+  - New quick presets: **Runner-up (#2 parliamentary party)**, **Oldest active party**, **Newest active party**, and **Random parliamentary party**.
+  - **Fill by ideology** (dynamically populated with all ideologies shared by 4+ active parties).
+  - **Fill by party color family** (`Red/Crimson`, `Blue/Navy`, `Green/Teal`, `Yellow/Gold`, `Orange`, `Purple/Pink`, `Black/Charcoal` via HSL classification).
+  - Added **Syncretic** to political position auto-fill and a **Pick randomly among matches** toggle (unchecked = strongest matching party by seats).
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
