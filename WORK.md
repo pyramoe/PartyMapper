@@ -506,3 +506,8 @@
 - Added `scripts/sync-ep-seats.mjs` to parse the complete 10th European Parliament country-by-group delegation table (`2024_European_Parliament_election`, 720 MEPs across all 27 EU member states), resolve Wikidata QIDs, and sync exact `European Parliament` MEP seat counts and canonical `epGroup` assignments (`EPP`, `S&D`, `PfE`, `ECR`, `Renew`, `Greens/EFA`, `The Left`, `ESN`, `NI`) across **200** active EU party records (**27 / 27** EU states covered, mapping all 716 party-affiliated MEPs including coalition delegations in CZ, HU, RO, and ES).
 - Added a **Largest EP party (EU-27)** quick preset (`#autofill-ep-largest`) in the Auto-fill dialog (`web/index.html`, `web/app.js`).
 - Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Updated PVDA-PTB logo to official current SVG from international.pvda-ptb.be
+
+- Replaced the older 2018–2021 PTB-PVDA logo on `be-pvda-ptb` and `be-ptb-pvda` in `data/logo-index.json` with the current official bilingual SVG from `https://international.pvda-ptb.be/themes/custom/bp_ptb/PVDAPTB-logo.svg` (sanitized, `data/logos/5ac7657218c6cd027220f4bce228af445a6971edd75de2209068fa2284e6f34b.svg`).
+- Validation: `npm run build:pages`, `npm test` (56/56), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
