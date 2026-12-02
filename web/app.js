@@ -422,42 +422,14 @@ function partySeats(party) {
   return 0;
 }
 
-const REGIONAL_LEADERS = {
-  // Germany (16 Bundesländer — Landtag / regional leaders)
-  'DE-BY': ['de-csu', 'de-afd'], 'DE-BW': ['de-grune', 'de-cdu'], 'DE-BE': ['de-cdu', 'de-spd'],
-  'DE-BB': ['de-spd', 'de-afd'], 'DE-HB': ['de-spd', 'de-cdu'], 'DE-HH': ['de-spd', 'de-cdu'],
-  'DE-HE': ['de-cdu', 'de-afd'], 'DE-MV': ['de-spd', 'de-afd'], 'DE-NI': ['de-spd', 'de-cdu'],
-  'DE-NW': ['de-cdu', 'de-spd'], 'DE-RP': ['de-spd', 'de-cdu'], 'DE-SL': ['de-spd', 'de-cdu'],
-  'DE-SN': ['de-cdu', 'de-afd'], 'DE-ST': ['de-cdu', 'de-afd'], 'DE-SH': ['de-cdu', 'de-grune'],
-  'DE-TH': ['de-afd', 'de-cdu'],
-  // Belgium (4 regions/communities)
-  'BE-VLG': ['be-n-va', 'be-vb'], 'BE-WAL': ['be-mr', 'be-ps'],
-  'BE-BRU': ['be-mr', 'be-ps'], 'BE-DE': ['epm-be-prodg', 'be-csp'],
-  // United Kingdom (4 constituent nations)
-  'GB-ENG': ['gb-lab', 'gb-con'], 'GB-SCT': ['gb-snp', 'epm-gb-slab'],
-  'GB-WLS': ['epm-gb-wlab', 'gb-pc'], 'GB-NIR': ['gb-sf', 'gb-dup'],
-  // Spain (19 autonomous communities & cities)
-  'ES-CT': ['epm-es-psc', 'es-junts'], 'ES-PV': ['es-pnv', 'es-eh-bildu'],
-  'ES-GA': ['es-pp', 'es-bng'], 'ES-NC': ['es-upn', 'es-psoe'], 'ES-CN': ['es-psoe', 'es-cc'],
-  'ES-AS': ['es-psoe', 'es-pp'], 'ES-CM': ['es-psoe', 'es-pp'],
-  'ES-MD': ['es-pp', 'es-psoe'], 'ES-AN': ['es-pp', 'es-psoe'], 'ES-VC': ['es-pp', 'es-psoe'],
-  'ES-AR': ['es-pp', 'es-psoe'], 'ES-CB': ['es-pp', 'es-psoe'], 'ES-CL': ['es-pp', 'es-psoe'],
-  'ES-EX': ['es-pp', 'es-psoe'], 'ES-IB': ['es-pp', 'es-psoe'], 'ES-MC': ['es-pp', 'es-psoe'],
-  'ES-RI': ['es-pp', 'es-psoe'], 'ES-CE': ['es-pp', 'es-psoe'], 'ES-ML': ['es-pp', 'es-psoe'],
-  // France & Italy autonomous regions
-  'FR-COR': ['epm-fr-femu', 'fr-rn'],
-  'IT-23': ['it-uv', 'it-fdi'], 'IT-32': ['it-svp', 'it-fdi'],
+// Regional fallbacks ONLY for regions where the country's largest party is NOT voteable
+// and nationwide seat totals of other parties would otherwise outrank the true regional leader (e.g. CSU in Bavaria).
+const REGIONAL_FALLBACK_LEADERS = {
+  'DE-BY': ['de-csu', 'de-afd'],
 };
 
-// Largest European Parliament list per region (2024 EP election regional winners).
-const REGIONAL_EP_LEADERS = {
-  'DE-BY': ['de-csu'],
-  'DE-SN': ['de-afd'], 'DE-TH': ['de-afd'], 'DE-BB': ['de-afd'], 'DE-ST': ['de-afd'], 'DE-MV': ['de-afd'],
-  'DE-BW': ['de-cdu'], 'DE-BE': ['de-cdu'], 'DE-HB': ['de-cdu'], 'DE-HH': ['de-cdu'], 'DE-HE': ['de-cdu'],
-  'DE-NI': ['de-cdu'], 'DE-NW': ['de-cdu'], 'DE-RP': ['de-cdu'], 'DE-SL': ['de-cdu'], 'DE-SH': ['de-cdu'],
-  'BE-VLG': ['be-n-va', 'be-vb'], 'BE-WAL': ['be-mr', 'be-ps'], 'BE-BRU': ['be-mr', 'be-ps'], 'BE-DE': ['be-csp'],
-  'ES-CT': ['epm-es-psc', 'es-psoe'], 'ES-PV': ['es-pnv', 'es-eh-bildu'],
-  'IT-32': ['it-svp'],
+const REGIONAL_EP_FALLBACK = {
+  'DE-BY': 'de-csu',
 };
 
 function partyVoteShare(party) {
@@ -481,8 +453,9 @@ function comparePartySize(a, b) {
 }
 
 function pickEpForTerritory(list, territory) {
-  for (const id of REGIONAL_EP_LEADERS[territory?.id] ?? []) {
-    const hit = list.find(p => p.id === id);
+  const fallbackId = REGIONAL_EP_FALLBACK[territory?.id];
+  if (fallbackId) {
+    const hit = list.find(p => p.id === fallbackId);
     if (hit) return hit;
   }
   const ranked = list.filter(p => partyEpSeats(p) > 0).sort((a, b) => partyEpSeats(b) - partyEpSeats(a) || comparePartySize(a, b));
@@ -490,9 +463,9 @@ function pickEpForTerritory(list, territory) {
 }
 
 function pickRankedForTerritory(list, territory, rankIndex) {
-  const regionalIds = REGIONAL_LEADERS[territory?.id];
-  if (regionalIds?.[rankIndex]) {
-    const hit = list.find(p => p.id === regionalIds[rankIndex]);
+  const fallbackIds = REGIONAL_FALLBACK_LEADERS[territory?.id];
+  if (fallbackIds?.[rankIndex]) {
+    const hit = list.find(p => p.id === fallbackIds[rankIndex]);
     if (hit) return hit;
   }
   const ranked = list.filter(p => partySeats(p) > 0).sort(comparePartySize);
