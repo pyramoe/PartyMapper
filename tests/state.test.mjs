@@ -59,3 +59,19 @@ test('portable map validation preserves selections and clamps export dimensions'
   assert.equal(normalizeMap({ selections: {}, settings: { declutter: false } }).settings.declutter, false);
   assert.equal(normalizeMap({ selections: {}, settings: { declutter: 'false' } }).settings.declutter, true);
 });
+
+test('separate-territory parties merge across parent-region and territory-code records', () => {
+  const imported = [
+    { id: 'dk-fo-f', country: 'DK', regions: ['DK-FO'], nativeName: 'Fólkaflokkurin', qid: 'Q932342', status: 'active' },
+    { id: 'cy-nc-dp', country: 'CY', regions: ['CY-NC'], nativeName: 'Demokrat Parti', status: 'active' },
+  ];
+  const territory = [
+    { id: 'fo-folkaflokkurin', country: 'FO', regions: [], nativeName: 'Fólkaflokkurin', qid: 'Q932342', status: 'active' },
+    { id: 'nc-dp', country: 'NC', regions: [], nativeName: 'Demokrat Parti', status: 'active' },
+  ];
+  const merged = mergeCatalog(imported, territory, {}, {}, { 'fo-folkaflokkurin': { logo: '/data/logos/fo.svg' } });
+  assert.equal(merged.parties.size, 2);
+  assert.equal(merged.lookup('fo-folkaflokkurin').id, 'dk-fo-f');
+  assert.equal(merged.lookup('dk-fo-f').logo, '/data/logos/fo.svg');
+  assert.equal(merged.lookup('nc-dp').id, 'cy-nc-dp');
+});

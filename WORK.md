@@ -388,3 +388,8 @@
   - `web/app.js`: listed separate territories as standalone rows in the territory sidebar, kept them selectable in National mode without switching map mode, and isolated selection/clearing from parent `nationalScopes`.
 - Added unit tests in `tests/geography.test.mjs` and `tests/parties.test.mjs`.
 - Validation: `npm test` (55/55), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Deduplicated separate-territory parties across parent-region and territory codes
+
+- Updated `mergeCatalog()` in `web/state.js` to normalize separate-territory records (`DK-FO` → `FO`, `DK-GL` → `GL`, `FI-AX` → `AX`, `CY-NC` → `NC`, `MD-PMR` → `PMR`) into a shared dedup scope and fall back to merged alias logos, eliminating all 17 duplicate pairs across Faroe Islands (7), Greenland (5), and Northern Cyprus (5) while preserving aliases for saved maps.
+- Added regression test in `tests/state.test.mjs`; verified `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages`; committed and pushed to `origin/main`.

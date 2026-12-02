@@ -131,8 +131,17 @@ export function visibleAssignments(config, geography) {
   return selected;
 }
 
+const SEPARATE_REGION_COUNTRY = { 'DK-FO': 'FO', 'DK-GL': 'GL', 'FI-AX': 'AX', 'CY-NC': 'NC', 'MD-PMR': 'PMR' };
+
+function catalogScope(party) {
+  if (Array.isArray(party?.regions) && party.regions.length === 1 && SEPARATE_REGION_COUNTRY[party.regions[0]]) {
+    return SEPARATE_REGION_COUNTRY[party.regions[0]];
+  }
+  return party?.country;
+}
+
 function identity(party) {
-  return [party.country, party.nativeName].join(':').normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ');
+  return [catalogScope(party), party.nativeName].join(':').normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ');
 }
 
 export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
@@ -142,7 +151,8 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
   const aliases = new Map();
   for (const party of [...imported, ...curated]) {
     if (!validPartyId(party?.id) || !party.nativeName || !party.country) continue;
-    const qidKey = party.qid ? `${party.country}:${party.qid}` : null;
+    const scope = catalogScope(party);
+    const qidKey = party.qid ? `${scope}:${party.qid}` : null;
     const existing = aliases.get(party.id) || (qidKey && byQid.get(qidKey)) || byName.get(identity(party)) || party.id;
     if (existing !== party.id) aliases.set(party.id, existing);
     const incoming = Object.fromEntries(entries(party).filter(([, value]) => value !== null && value !== undefined));
@@ -161,8 +171,14 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
       if (validPartyId(aliasId) && aliasId !== existing) aliases.set(aliasId, existing);
     }
   }
+  const reverseAliases = new Map();
+  for (const [alias, target] of aliases) {
+    if (!reverseAliases.has(target)) reverseAliases.set(target, []);
+    reverseAliases.get(target).push(alias);
+  }
   for (const [id, party] of parties) {
-    const logo = logos[id] ?? logos[party.qid];
+    const aliasLogo = (reverseAliases.get(id) ?? []).map(a => logos[a]).find(Boolean);
+    const logo = logos[id] ?? logos[party.qid] ?? aliasLogo;
     parties.set(id, { ...party, ...logo, ...(overrides[id] ?? {}) });
   }
   for (const [id, patch] of entries(overrides)) {
