@@ -623,3 +623,8 @@
 
 - Added `comparePartySize()` (`partySeats` → `partyEpSeats` → latest `voteShare` → `partyAnySeats` → EP group membership) in `web/app.js` and applied it consistently across every non-random Auto-fill preset: **Oldest party** (tie-breaks same founding year by largest party), **Newest party** (tie-breaks same founding year by largest party), **EP group**, **Affiliation**, **Ideology**, **Political position**, **Color family**, **Main government / Main opposition**, **Largest party (#1)**, **Runner-up (#2)**, and **Largest EP party (EU-27)**.
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 3 December 2026 — Default party list sorting set to Election result
+
+- Changed default party panel sort in `web/parties.js` from `"name"` to `"strength"` (`Election result`), moved `Election result` first in the sort selector, and added parliamentary seat tie-breaking (`seatStrength`) before alphabetical order.
+- Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.

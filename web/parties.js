@@ -694,7 +694,7 @@ export function createPartyPanel(root, actions) {
   root.classList.add("pm-party-panel");
 
   function emptyFilters() {
-    return { query: "", ideology: "", legal: "", affiliation: "", left: false, favorites: false, scope: "", sort: "name", active: "", databaseCountry: state?.territory?.country ?? "" };
+    return { query: "", ideology: "", legal: "", affiliation: "", left: false, favorites: false, scope: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
   }
 
   function displayEditor(id) {
@@ -760,7 +760,7 @@ export function createPartyPanel(root, actions) {
     const territories = distinct([...array(state.countries).map((country) => country.country || country.id || country), ...state.parties.map((party) => party.country)]).sort(collator.compare);
     tools.replaceChildren(
       el("div", { className: "pm-party-options" },
-        make("sort", "Sort parties", [["name", "Name"], ["strength", "Election result"], ["frequent", "Frequently used"], ...(state.relatedTo ? [["contact", "Latest contact"]] : [])]),
+        make("sort", "Sort parties", [["strength", "Election result"], ["name", "Name"], ["frequent", "Frequently used"], ...(state.relatedTo ? [["contact", "Latest contact"]] : [])]),
         databaseOpen && make("databaseCountry", "Filter by country", [["", "All countries"], ...territories.map((country) => [country, country])]),
         make("ideology", "Filter by ideology", [["", "Any ideology"], ...options((party) => array(party.ideologies))]),
         make("affiliation", "Filter by affiliation", [["", "Any affiliation"], ...options(formatAffiliation)]),
@@ -774,10 +774,14 @@ export function createPartyPanel(root, actions) {
       const share = latestResult(party)?.voteShare;
       return share == null || !Number.isFinite(Number(share)) ? -1 : Number(share);
     };
+    const seatStrength = (party) => {
+      const reps = array(party.parliamentaryRepresentation).filter((entry) => Number.isFinite(Number(entry?.seats)) && Number(entry.seats) > 0);
+      return reps.length ? Math.max(...reps.map((entry) => Number(entry.seats))) : 0;
+    };
     const quality = (party) => (state.usage?.[party.id] ?? 0) + (recentUsage.get(party.id) ?? 0);
     const contacts = filters.sort === "contact" ? new Map(ranked.map((party) => [party.id, latestContact(party, state.parties, state.relatedTo)?.date ?? ""])) : null;
     ranked.sort((a, b) => {
-      if (filters.sort === "strength") return strength(b) - strength(a) || partyOrder(a, b);
+      if (filters.sort === "strength") return strength(b) - strength(a) || seatStrength(b) - seatStrength(a) || partyOrder(a, b);
       if (filters.sort === "frequent") return quality(b) - quality(a) || partyOrder(a, b);
       if (contacts) return contacts.get(b.id).localeCompare(contacts.get(a.id)) || partyOrder(a, b);
       return partyOrder(a, b);
