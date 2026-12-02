@@ -651,4 +651,5 @@
 ## 3 December 2026 — Added Rote Jugend Deutschland and Revolutionäre Linke (Germany)
 
 - Added `de-rjd` (*Rote Jugend Deutschland*, `RJD`, founded 2021, `https://rotejugend.net/`, official SVG `logo_symbol.svg` saved locally) and `de-revolinks` (*Revolutionäre Linke*, `RL`, founded 2023, `https://www.revolinks.de/`, official `revoli-logo.png` saved locally) to `data/curated-left.json` and `data/logo-index.json`.
+- Updated `de-sav` (*Sozialistische Alternative*) color in `data/parties.json` from `#9FD7F2` to its official brand red `#E30613`.
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
