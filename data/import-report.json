@@ -452,7 +452,7 @@
   },
   "active": 1752,
   "catalogActive": 1834,
-  "review": 5176,
+  "review": 5183,
   "excluded": 32,
   "countries": [
     {
@@ -613,7 +613,7 @@
       "id": "IT",
       "name": "Italy",
       "active": 89,
-      "review": 66,
+      "review": 67,
       "logos": 89
     },
     {
@@ -774,7 +774,7 @@
       "id": "SE",
       "name": "Sweden",
       "active": 30,
-      "review": 684,
+      "review": 689,
       "logos": 30
     },
     {
@@ -802,7 +802,7 @@
       "id": "GB",
       "name": "United Kingdom",
       "active": 87,
-      "review": 106,
+      "review": 107,
       "logos": 87
     },
     {
@@ -13358,13 +13358,21 @@
   "changes": {
     "added": [],
     "updated": [],
-    "removed": []
+    "removed": [
+      "it-icp",
+      "gb-icp",
+      "se-solidaritet",
+      "se-allt-at-alla",
+      "se-kaf",
+      "se-arbetarbildning",
+      "se-kompassgruppen"
+    ]
   },
   "snapshotHashes": {
     "base-seed.jsonl": "ede72bb40960985f3c2fa2f032f79728e8733ec9cc453d5bacab08ba2ec29a52",
     "reference-snapshot.jsonl": "ea33f88bc39e8904aec06ad975319e4cbe49e1cfb210993a47ac7805030525d0",
     "picker-snapshot.jsonl": "d2788bceb1177a65172dd7f3d41f10ebdf977b3c529a5081fad2490b96b62f7d",
-    "curated-left.json": "fa934d989959fe2dd7f8263e584b6344f984fda976f8276e9a03d73ebd780a97",
+    "curated-left.json": "2480b7a1277f8b7abd746541a648500c9f03bd7009bdef4db64d7a9b225758ad",
     "territory-parties.json": "7eb3f15d110d1859e13ba53b71eb1d42ad0755601b0616638c8bc2e1e7e91157",
     "wikidata-snapshot.jsonl": "310f9e5140e3fa07c22f6d6aebe366249a0bfba09494576f7372e68aa92960af",
     "ppdb-snapshot.jsonl": "cbe8ada681eb25497da0dc6b2da183218c7b3c28378b9a370529eb5da0a8cdc9",

@@ -51977,11 +51977,13 @@
     "id": "epm-se-fi",
     "country": "SE",
     "regions": [],
-    "nativeName": "Feministiskt initiativ",
-    "englishName": "Feminist Initiative",
+    "nativeName": "Feministerna",
+    "englishName": "The Feminists",
     "abbreviation": "F!",
     "qid": "Q388981",
     "aliases": [
+      "Feministiskt initiativ",
+      "Feminist Initiative",
       "Fi",
       "F!"
     ],
@@ -92607,7 +92609,7 @@
     "regions": [],
     "nativeName": "Kommunistiska Föreningen",
     "englishName": "Communist Association",
-    "abbreviation": null,
+    "abbreviation": "KF",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -92618,15 +92620,21 @@
       }
     ],
     "ideologies": [
-      "Communism"
+      "Communism",
+      "Marxism",
+      "Marxism–Leninism"
     ],
     "position": "far-left",
     "website": "https://kommunisten.nu/",
     "color": "#28283A",
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "aliases": [],
-    "formerNames": []
+    "aliases": [
+      "KF",
+      "Kommunistiska Föreningen"
+    ],
+    "formerNames": [],
+    "founded": "2014"
   },
   {
     "id": "se-communist-workers-group",
@@ -93182,7 +93190,10 @@
       "Revolutionary Communist Party of Sweden"
     ],
     "europeanAffiliations": [],
-    "formerNames": []
+    "formerNames": [
+      "Revolution"
+    ],
+    "founded": "2024"
   },
   {
     "id": "se-s",
@@ -93560,7 +93571,7 @@
     "regions": [],
     "nativeName": "Arbetarmakt",
     "englishName": "Workers Power",
-    "abbreviation": null,
+    "abbreviation": "AM",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -93590,8 +93601,12 @@
     ],
     "color": "#CD0000",
     "europeanAffiliations": [],
-    "aliases": [],
-    "formerNames": []
+    "aliases": [
+      "AM",
+      "Arbetarmakt"
+    ],
+    "formerNames": [],
+    "founded": "1994"
   },
   {
     "id": "si-alternative-for-slovenia",
@@ -96799,8 +96814,8 @@
     "country": "TR",
     "regions": [],
     "nativeName": "Bolşevik Parti (Kuzey Kürdistan-Türkiye)",
-    "englishName": "Bolshevik Party (North Kurdistan-Turkey)",
-    "abbreviation": "BP (NK-T)",
+    "englishName": "Bolshevik Party (North Kurdistan – Turkey)",
+    "abbreviation": "BP(KK-T)",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96808,10 +96823,22 @@
       {
         "url": "https://en.wikipedia.org/wiki/Bolshevik_Party_(North_Kurdistan%E2%80%93Turkey)",
         "label": "Wikipedia"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bolshevik_Party_(North_Kurdistan_%E2%80%93_Turkey)",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://bolsevikparti.org/",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
       }
     ],
     "ideologies": [
-      "Marxism",
+      "Communism",
+      "Marxism–Leninism",
+      "Anti-revisionism",
       "Revolutionary Marxism"
     ],
     "internationalAffiliations": [
@@ -96820,10 +96847,22 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Bolshevik_Party_(North_Kurdistan%E2%80%93Turkey)"
     ],
-    "color": "#880E4F",
+    "color": "#CC0000",
     "europeanAffiliations": [],
-    "aliases": [],
-    "formerNames": []
+    "aliases": [
+      "BP (NK-T)",
+      "BP(KK-T)",
+      "Bolshevik Party (North Kurdistan-Turkey)",
+      "TKP/ML (Bolşevik)"
+    ],
+    "formerNames": [
+      "Türkiye Komünist Partisi/Marksist-Leninist (Bolşevik)"
+    ],
+    "founded": "1981",
+    "position": "far-left",
+    "epGroup": null,
+    "website": "https://bolsevikparti.org/",
+    "qid": "Q891583"
   },
   {
     "id": "tr-chp",

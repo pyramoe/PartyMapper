@@ -618,7 +618,7 @@
       "zeroRecordedSeats": 1,
       "representationUnknown": 53,
       "excludedDefunct": 0,
-      "review": 66,
+      "review": 67,
       "missingLogos": 0,
       "missingSources": 0,
       "potentialDuplicateGroups": 12,
@@ -1221,7 +1221,7 @@
       "zeroRecordedSeats": 0,
       "representationUnknown": 16,
       "excludedDefunct": 0,
-      "review": 684,
+      "review": 689,
       "missingLogos": 0,
       "missingSources": 0,
       "potentialDuplicateGroups": 36,
@@ -1328,7 +1328,7 @@
       "zeroRecordedSeats": 0,
       "representationUnknown": 50,
       "excludedDefunct": 0,
-      "review": 106,
+      "review": 107,
       "missingLogos": 0,
       "missingSources": 0,
       "potentialDuplicateGroups": 42,
@@ -211683,7 +211683,7 @@
     {
       "id": "epm-se-fi",
       "country": "SE",
-      "name": "Feministiskt initiativ",
+      "name": "Feministerna",
       "observedSources": [],
       "notObservedIn": [
         "europe-party-map",
@@ -214549,6 +214549,19 @@
       ],
       "notObservedIn": [
         "europe-party-map",
+        "ppdb",
+        "europe-vote",
+        "wikidata"
+      ]
+    },
+    {
+      "id": "gb-icp",
+      "country": "GB",
+      "name": "International Communist Party",
+      "observedSources": [],
+      "notObservedIn": [
+        "europe-party-map",
+        "political-party-picker",
         "ppdb",
         "europe-vote",
         "wikidata"
@@ -217682,6 +217695,19 @@
       "id": "it-iac",
       "country": "IT",
       "name": "Italia al Centro",
+      "observedSources": [],
+      "notObservedIn": [
+        "europe-party-map",
+        "political-party-picker",
+        "ppdb",
+        "europe-vote",
+        "wikidata"
+      ]
+    },
+    {
+      "id": "it-icp",
+      "country": "IT",
+      "name": "Partito Comunista Internazionale",
       "observedSources": [],
       "notObservedIn": [
         "europe-party-map",
@@ -223956,6 +223982,19 @@
       ]
     },
     {
+      "id": "se-allt-at-alla",
+      "country": "SE",
+      "name": "Allt åt alla",
+      "observedSources": [],
+      "notObservedIn": [
+        "europe-party-map",
+        "political-party-picker",
+        "ppdb",
+        "europe-vote",
+        "wikidata"
+      ]
+    },
+    {
       "id": "se-animals-party",
       "country": "SE",
       "name": "Djurens parti",
@@ -223972,6 +224011,19 @@
       "id": "se-ap",
       "country": "SE",
       "name": "Arbetarpartiet",
+      "observedSources": [],
+      "notObservedIn": [
+        "europe-party-map",
+        "political-party-picker",
+        "ppdb",
+        "europe-vote",
+        "wikidata"
+      ]
+    },
+    {
+      "id": "se-arbetarbildning",
+      "country": "SE",
+      "name": "Arbetarbildning",
       "observedSources": [],
       "notObservedIn": [
         "europe-party-map",
@@ -224039,6 +224091,19 @@
       ]
     },
     {
+      "id": "se-kaf",
+      "country": "SE",
+      "name": "Kommunistiska Arbetarföreningen",
+      "observedSources": [],
+      "notObservedIn": [
+        "europe-party-map",
+        "political-party-picker",
+        "ppdb",
+        "europe-vote",
+        "wikidata"
+      ]
+    },
+    {
       "id": "se-kd",
       "country": "SE",
       "name": "Kristdemokraterna",
@@ -224067,6 +224132,19 @@
         "europe-party-map",
         "political-party-picker",
         "europe-vote"
+      ]
+    },
+    {
+      "id": "se-kompassgruppen",
+      "country": "SE",
+      "name": "Kompassgruppen",
+      "observedSources": [],
+      "notObservedIn": [
+        "europe-party-map",
+        "political-party-picker",
+        "ppdb",
+        "europe-vote",
+        "wikidata"
       ]
     },
     {
@@ -224214,6 +224292,19 @@
         "political-party-picker",
         "ppdb",
         "europe-vote"
+      ]
+    },
+    {
+      "id": "se-solidaritet",
+      "country": "SE",
+      "name": "Solidaritet",
+      "observedSources": [],
+      "notObservedIn": [
+        "europe-party-map",
+        "political-party-picker",
+        "ppdb",
+        "europe-vote",
+        "wikidata"
       ]
     },
     {
@@ -228838,9 +228929,9 @@
     },
     {
       "country": "SE",
-      "name": "Feministiskt initiativ",
+      "name": "Feministerna",
       "ids": [
-        "candidate-0cea8f265b42f70816ed57e3",
+        "candidate-6c798c6ecaa2078b5308e160",
         "epm-se-fi"
       ],
       "reason": "Shared normalized full name and region scope; identity has not been established."

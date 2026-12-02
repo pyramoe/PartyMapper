@@ -175408,6 +175408,50 @@
     "quality": "needs-review"
   },
   {
+    "id": "gb-icp",
+    "country": "GB",
+    "nativeName": "International Communist Party",
+    "englishName": "International Communist Party",
+    "abbreviation": "ICP",
+    "aliases": [
+      "Partito Comunista Internazionale",
+      "The Communist"
+    ],
+    "formerNames": [],
+    "founded": "1952",
+    "status": "pending",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Left communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarianism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "website": "https://www.international-communist-party.org/",
+    "qid": null,
+    "color": "#B80000",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.international-communist-party.org/index.htm",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      },
+      {
+        "label": "ICP Addresses (UK/London)",
+        "url": "https://www.international-communist-party.org/OurAddre.htm",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      }
+    ],
+    "quality": "needs-review"
+  },
+  {
     "id": "gr-democrats",
     "country": "GR",
     "regions": [],
@@ -175785,6 +175829,59 @@
         "sourceId": "IE:i4c"
       }
     ]
+  },
+  {
+    "id": "it-icp",
+    "country": "IT",
+    "nativeName": "Partito Comunista Internazionale",
+    "englishName": "International Communist Party",
+    "abbreviation": "PCI",
+    "aliases": [
+      "ICP",
+      "International Communist Party",
+      "Il Programma Comunista",
+      "Partito Comunista Internazionalista"
+    ],
+    "formerNames": [
+      "Partito Comunista Internazionalista"
+    ],
+    "founded": "1952",
+    "status": "pending",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Left communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarianism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "website": "https://www.international-communist-party.org/",
+    "qid": "Q180435",
+    "color": "#B80000",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.international-communist-party.org/index.htm",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      },
+      {
+        "label": "Official Italian website",
+        "url": "https://www.partito-comunista-internazionale.org/",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_Party",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      }
+    ],
+    "quality": "needs-review"
   },
   {
     "id": "it-idv",
@@ -176540,6 +176637,197 @@
       }
     ],
     "verifiedAt": null,
+    "quality": "needs-review"
+  },
+  {
+    "id": "se-allt-at-alla",
+    "country": "SE",
+    "nativeName": "Allt åt alla",
+    "englishName": "Everything for Everyone",
+    "abbreviation": "AåA",
+    "aliases": [
+      "Förbundet Allt åt alla",
+      "Allt Åt Alla",
+      "AåA"
+    ],
+    "formerNames": [],
+    "founded": "2009",
+    "status": "pending",
+    "position": "far-left",
+    "ideologies": [
+      "Autonomous Marxism",
+      "Libertarian socialism",
+      "Revolutionary socialism",
+      "Anti-capitalism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "website": "https://alltatalla.se/",
+    "qid": "Q18330986",
+    "color": "#D32F2F",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://alltatalla.se/",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      },
+      {
+        "label": "Swedish Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/F%C3%B6rbundet_allt_%C3%A5t_alla",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      }
+    ],
+    "quality": "needs-review"
+  },
+  {
+    "id": "se-arbetarbildning",
+    "country": "SE",
+    "nativeName": "Arbetarbildning",
+    "englishName": "Workers' Education",
+    "abbreviation": null,
+    "aliases": [
+      "Radio Arbetarbildning"
+    ],
+    "formerNames": [],
+    "founded": "2016",
+    "status": "pending",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Revolutionary socialism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "website": "https://arbetarbildning.se/",
+    "qid": null,
+    "color": "#C62828",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://arbetarbildning.se/",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      }
+    ],
+    "quality": "needs-review"
+  },
+  {
+    "id": "se-kaf",
+    "country": "SE",
+    "nativeName": "Kommunistiska Arbetarföreningen",
+    "englishName": "Communist Workers' Association",
+    "abbreviation": "KAF",
+    "aliases": [
+      "KAF"
+    ],
+    "formerNames": [],
+    "founded": "2022",
+    "status": "pending",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Marxism–Leninism",
+      "Anti-revisionism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "website": "https://arbetarforeningen.se/",
+    "qid": null,
+    "color": "#B71C1C",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://arbetarforeningen.se/",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      }
+    ],
+    "quality": "needs-review"
+  },
+  {
+    "id": "se-kompassgruppen",
+    "country": "SE",
+    "nativeName": "Kompassgruppen",
+    "englishName": "Compass Group",
+    "abbreviation": null,
+    "aliases": [
+      "Kompass-gruppen",
+      "Kompass"
+    ],
+    "formerNames": [],
+    "founded": null,
+    "status": "pending",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Left communism",
+      "Proletarian internationalism",
+      "Anti-parliamentarianism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "ICT / Internationalist Communist Tendency"
+    ],
+    "website": "https://www.leftcom.org/sv",
+    "qid": null,
+    "color": "#B71C1C",
+    "regions": [],
+    "sources": [
+      {
+        "label": "ICT Swedish section",
+        "url": "https://www.leftcom.org/sv",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      },
+      {
+        "label": "Official Linktree",
+        "url": "https://linktr.ee/kompassgruppen",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      }
+    ],
+    "quality": "needs-review"
+  },
+  {
+    "id": "se-solidaritet",
+    "country": "SE",
+    "nativeName": "Solidaritet",
+    "englishName": "Solidarity",
+    "abbreviation": "Sol",
+    "aliases": [
+      "Partiet Solidaritet",
+      "Solidaritet"
+    ],
+    "formerNames": [],
+    "founded": "2024",
+    "status": "pending",
+    "position": "left",
+    "ideologies": [
+      "Socialism",
+      "Democratic socialism",
+      "Anti-capitalism",
+      "Anti-racism",
+      "Feminism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "website": "https://solidariteten.se/",
+    "qid": null,
+    "color": "#B91C1C",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://solidariteten.se/",
+        "retrievedAt": "2026-12-02T19:57:11.012Z"
+      }
+    ],
     "quality": "needs-review"
   },
   {

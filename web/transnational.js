@@ -22,6 +22,7 @@ const NAME_GROUPS = [
   [/^people\s+before\s+profit$/i, 'transnational:people-before-profit'],
   [/^(?:m[eé]ra25|μέρα25|diem25)$/i, 'transnational:mera25'],
   [/^armenian\s+revolutionary\s+federation$/i, 'transnational:arf'],
+  [/^(?:international\s+communist\s+party|partito\s+comunista\s+internazionale)$/i, 'transnational:icp'],
 ];
 
 export function transnationalPartyKey(party) {
