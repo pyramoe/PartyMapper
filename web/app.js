@@ -1254,10 +1254,18 @@ function bindEvents() {
   if ($('autofill-ep-largest')) {
     $('autofill-ep-largest').onclick = () => runAutofill('Largest EP party (EU-27)', (list, territory) => pickEpForTerritory(list, territory));
   }
+  const REGIONAL_GOV_FALLBACK = {
+    'DE-BY': 'de-csu',
+  };
   if ($('autofill-main-gov')) {
-    $('autofill-main-gov').onclick = () => runAutofill('Main government party', list => {
+    $('autofill-main-gov').onclick = () => runAutofill('Main government party', (list, territory) => {
       const main = list.filter(p => p.governmentRole === 'main-government').sort((a, b) => partySeats(b) - partySeats(a));
       if (main.length) return main[0];
+      const fallbackId = REGIONAL_GOV_FALLBACK[territory?.id];
+      if (fallbackId) {
+        const hit = list.find(p => p.id === fallbackId);
+        if (hit) return hit;
+      }
       const gov = list.filter(p => p.governmentRole === 'government').sort((a, b) => partySeats(b) - partySeats(a));
       return gov[0] ?? null;
     });

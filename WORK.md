@@ -550,3 +550,16 @@
 - Added `scripts/populate-government-roles.mjs` to populate `governmentRole` (`"main-government"`, `"government"`, `"main-opposition"`, `"opposition"`) across parliamentary parties in all European countries and autonomous territories (`64` main-government, `79` government, `55` main-opposition, `468` opposition).
 - Added government/opposition tags (`Main gov`, `Government`, `Main opp`, `Opposition`) and `Parliamentary role` details in `web/parties.js` and `web/parties.css`, preserved `governmentRole` and `epGroups` in portable map serialization (`web/app.js`), and added **Main government party** (`#autofill-main-gov`) and **Main opposition party** (`#autofill-main-opp`) presets in `#autofill-dialog` (`web/index.html`, `web/app.js`).
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Strict single main-gov / main-opp audit, Bavaria CSU fallback, and Dec 2026 European government updates
+
+- Enforced strictly **1** canonical `main-government` party and at most **1** canonical `main-opposition` party across all 59 European countries and separate-ballot territories (`0` violations in merged runtime catalog) in `scripts/populate-government-roles.mjs`:
+  - **Spain (`ES`)**: updated to reflect the Nov 29, 2026 snap election (`es-pp` 133 seats `main-government`, `es-vox` 52 seats `government`, `es-psoe` 116 seats `main-opposition`).
+  - **Faroe Islands (`FO`)**: updated to the April 2026 ABC coalition (`dk-fo-f` / Fólkaflokkurin `main-government`, `dk-sb` & `dk-jf` `government`, `dk-fo-t` / Tjóðveldi `main-opposition`).
+  - **Czechia (`CZ`)**: updated `cz-ods` (27 seats), `cz-kdu-csl` (16), `cz-top-09` (9) Chamber of Deputies seats and set `cz-ods` as `main-opposition` (largest opposition party).
+  - **France (`FR`) & Portugal (`PT`)**: removed duplicate `main-government` tags on coalition wrappers (`fr-epr`, `pt-ad`), leaving strictly `epm-fr-ren` (Renaissance) and `pt-ppd-psd` (PSD).
+  - **Bosnia & Herzegovina (`BA`)**: set `ba-hdz-bih` (Chairwoman Borjana Krišto) as `main-government` with `ba-sdp-bih` and `ba-snsd` as `government`.
+  - **Greenland (`GL`) & Northern Cyprus (`NC`)**: fixed ID matching so `dk-naleraq` and `cy-nc-ctp` are properly tagged `main-opposition`.
+  - **Belgium (`BE`)**: added `BE-DE` to `be-mr` and `be-le` (Liège federal constituency) so `BE-WAL` and `BE-DE` automatically fall back to **MR** (largest voteable government party) and **PS** (largest voteable opposition party) when `be-n-va` / `be-vb` are not voteable there.
+- Fixed Bavaria (`DE-BY`) showing **SPD** on **Auto-fill → Main government party**: added `REGIONAL_GOV_FALLBACK = { 'DE-BY': 'de-csu' }` in `web/app.js` so Bavaria picks **CSU** (the Bavarian Union sister party) rather than nationwide-seat **SPD** when `de-cdu` is not voteable in Bavaria.
+- Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.

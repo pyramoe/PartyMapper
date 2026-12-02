@@ -4860,7 +4860,7 @@
         "url": "https://en.wikipedia.org/wiki/Croatian_Democratic_Union_of_Bosnia_and_Herzegovina"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "main-government"
   },
   {
     "id": "ba-hrvatska-petorka",
@@ -5673,7 +5673,7 @@
         "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Bosnia_and_Herzegovina"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "government"
   },
   {
     "id": "ba-sds",
@@ -6624,7 +6624,8 @@
     "country": "BE",
     "regions": [
       "BE-WAL",
-      "BE-BRU"
+      "BE-BRU",
+      "BE-DE"
     ],
     "nativeName": "Les Engagés",
     "englishName": "The Committed Ones",
@@ -6775,7 +6776,8 @@
     "country": "BE",
     "regions": [
       "BE-WAL",
-      "BE-BRU"
+      "BE-BRU",
+      "BE-DE"
     ],
     "nativeName": "Mouvement Réformateur",
     "englishName": "Reformist Movement",
@@ -13505,6 +13507,12 @@
     },
     "parliamentaryRepresentation": [
       {
+        "chamber": "Chamber of Deputies",
+        "seats": 16,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election"
+      },
+      {
         "chamber": "Regional councils",
         "seats": 49,
         "checkedAt": "2026-12-02",
@@ -13537,7 +13545,8 @@
         "seats": 2,
         "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_the_Czech_Republic"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "cz-ksc",
@@ -13950,6 +13959,12 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
+        "chamber": "Chamber of Deputies",
+        "seats": 27,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election"
+      },
+      {
         "chamber": "Regional Councils",
         "seats": 76,
         "checkedAt": "2026-12-02",
@@ -13982,7 +13997,8 @@
         "seats": 4,
         "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_the_Czech_Republic"
       }
-    ]
+    ],
+    "governmentRole": "main-opposition"
   },
   {
     "id": "cz-ostravak",
@@ -14803,7 +14819,7 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "opposition"
   },
   {
     "id": "cz-top-09",
@@ -14899,6 +14915,12 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
+        "chamber": "Chamber of Deputies",
+        "seats": 9,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election"
+      },
+      {
         "chamber": "Regional councils",
         "seats": 16,
         "checkedAt": "2026-12-02",
@@ -14926,7 +14948,8 @@
         "seats": 3,
         "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_the_Czech_Republic"
       }
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "cz-trikolora",
@@ -18631,7 +18654,7 @@
         "url": "https://en.wikipedia.org/wiki/People's_Party_(Faroe_Islands)"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-government"
   },
   {
     "id": "dk-fo-fr",
@@ -18697,7 +18720,7 @@
         "url": "https://en.wikipedia.org/wiki/Progress_(Faroe_Islands)"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "opposition"
   },
   {
     "id": "dk-fo-mf",
@@ -18910,7 +18933,7 @@
         "url": "https://electionguide.org/elections/id/5111/"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "main-opposition"
   },
   {
     "id": "dk-gl-a",
@@ -19608,7 +19631,7 @@
         "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(Faroe_Islands)"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "government"
   },
   {
     "id": "dk-kaf",
@@ -20173,7 +20196,7 @@
         "url": "https://en.wikipedia.org/wiki/Union_Party_(Faroe_Islands)"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "government"
   },
   {
     "id": "dk-sk",
@@ -63341,9 +63364,9 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "Congress of Deputies",
-        "seats": 132,
-        "checkedAt": "2026-11-29",
-        "url": "https://www.atlaselections.com/explore/countries/spain/elections"
+        "seats": 133,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
       },
       {
         "chamber": "Regional parliaments",
@@ -63370,7 +63393,7 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-government"
   },
   {
     "id": "es-prc",
@@ -63533,8 +63556,8 @@
       {
         "chamber": "Congress of Deputies",
         "seats": 116,
-        "checkedAt": "2026-11-29",
-        "url": "https://www.atlaselections.com/explore/countries/spain/elections"
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
       },
       {
         "chamber": "Regional parliaments",
@@ -63561,7 +63584,7 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-opposition"
   },
   {
     "id": "es-ptd",
@@ -63789,8 +63812,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
-    ],
-    "governmentRole": "government"
+    ]
   },
   {
     "id": "es-te",
@@ -64207,8 +64229,8 @@
       {
         "chamber": "Congress of Deputies",
         "seats": 52,
-        "checkedAt": "2026-11-29",
-        "url": "https://www.atlaselections.com/explore/countries/spain/elections"
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
       },
       {
         "chamber": "Regional parliaments",
@@ -64241,7 +64263,7 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "government"
   },
   {
     "id": "fi-communist-league",
@@ -65740,7 +65762,7 @@
       }
     ],
     "epGroup": "Renew",
-    "governmentRole": "main-government"
+    "governmentRole": "government"
   },
   {
     "id": "fr-g-s",
@@ -97606,7 +97628,7 @@
       }
     ],
     "epGroup": "EPP",
-    "governmentRole": "main-government"
+    "governmentRole": "government"
   },
   {
     "id": "pt-adn",
