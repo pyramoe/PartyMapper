@@ -597,3 +597,8 @@
 - Added and ran `scripts/enrich-cohort-gaps.mjs` targeting all remaining metadata gaps across the 801 active parties currently or previously (since 2018) represented in national parliaments or the European Parliament (`+12` QIDs, `+12` political positions, `+8` ideology lists, `+7` official websites, `+6` founding dates, `+3` English names, `+2` Wikipedia links).
 - Final 801-party parliamentary/EP cohort coverage: color **100.0%**, English name **99.6%**, Wikidata QID **99.5%**, ideologies **99.3%**, founding date **98.8%**, real (non-monogram) logo **98.6%**, abbreviation **98.5%**, political position **98.5%**, Wikipedia **98.5%**, official website **95.6%**, election results **71.0%**.
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Made regional selections box collapsible & scrollable in sidebar
+
+- Changed `.pm-regional-picks` in `web/parties.js` and `web/parties.css` to a collapsible `<details>` (auto-collapsed with a compact one-line summary like `15 regional selections · CDU (15)` when more than 3 regions are selected, open by default for ≤3) and capped `.pm-regional-picks-list` to `max-height: 7.5rem; overflow-y: auto` so selecting CDU across 15 German states never crowds out the party list in the sidebar.
+- Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.

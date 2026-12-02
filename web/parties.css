@@ -114,8 +114,8 @@
   line-height: 1.4;
 }
 .pm-regional-picks {
-  margin-bottom: .7rem;
-  padding: .5rem .58rem;
+  margin-bottom: .6rem;
+  padding: .45rem .58rem;
   border: 1px solid var(--line, #364454);
   border-radius: .55rem;
   background: var(--surface, #16212b);
@@ -125,12 +125,29 @@
   align-items: baseline;
   justify-content: space-between;
   gap: .4rem;
+  cursor: pointer;
+  list-style: none;
+}
+.pm-regional-picks-head::-webkit-details-marker { display: none; }
+.pm-regional-picks-head::after {
+  content: "▸";
+  color: var(--muted, #929fb0);
+  font-size: .72rem;
+  flex-shrink: 0;
+}
+.pm-regional-picks[open] > .pm-regional-picks-head {
   margin-bottom: .35rem;
+}
+.pm-regional-picks[open] > .pm-regional-picks-head::after {
+  content: "▾";
 }
 .pm-regional-picks-list {
   display: flex;
   flex-direction: column;
   gap: .3rem;
+  max-height: 7.5rem;
+  overflow-y: auto;
+  padding-inline-end: .15rem;
 }
 .pm-regional-pick {
   display: flex;

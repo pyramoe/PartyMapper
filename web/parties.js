@@ -1016,24 +1016,36 @@ export function createPartyPanel(root, actions) {
       ),
       state.selectedId && actions.clear && button(clearLabel, () => run(actions.clear)),
     );
-    const regionalSummary = !databaseOpen && state.regionalPicks?.length && el("div", { className: "pm-regional-picks", data: { regionalPicks: territory?.id } },
-      el("div", { className: "pm-regional-picks-head" },
-        el("span", { className: "pm-party-caption" }, "Regional selections · choosing a national party applies to the rest of " + (territory?.name || "the country")),
-      ),
-      el("div", { className: "pm-regional-picks-list" }, state.regionalPicks.map(({ regionId, regionName, party }) => el("div", { className: "pm-regional-pick" },
-        el("button", {
-          type: "button", className: "pm-regional-pick-open", data: { openRegionPick: regionId },
-          onClick: () => actions.openRegion && run(actions.openRegion, regionId),
-        },
-          el("span", { className: "pm-regional-pick-dot", style: "background:" + displayColor(party) }),
-          el("span", { className: "pm-regional-pick-name" }, `${regionName}: ${partyName(party)}`),
+    const regionalSummary = !databaseOpen && state.regionalPicks?.length && (() => {
+      const picks = state.regionalPicks;
+      const byParty = new Map();
+      for (const { party } of picks) {
+        const label = party.abbreviation || partyName(party);
+        byParty.set(label, (byParty.get(label) ?? 0) + 1);
+      }
+      const summaryText = [...byParty.entries()].map(([name, n]) => n > 1 ? `${name} (${n})` : name).join(", ");
+      const compact = picks.length > 3;
+      return el("details", { className: "pm-regional-picks", open: !compact, data: { regionalPicks: territory?.id } },
+        el("summary", { className: "pm-regional-picks-head" },
+          el("span", { className: "pm-party-caption" },
+            `${picks.length} regional ${picks.length === 1 ? "selection" : "selections"} · ${summaryText} — choosing a party below applies to the rest of ${territory?.name || "the country"}`,
+          ),
         ),
-        actions.clearRegion && button("×", () => run(actions.clearRegion, regionId), {
-          className: "pm-party-icon", title: "Remove " + regionName + " selection",
-          "aria-label": "Remove " + regionName + " selection", data: { clearRegionPick: regionId },
-        }),
-      ))),
-    );
+        el("div", { className: "pm-regional-picks-list" }, picks.map(({ regionId, regionName, party }) => el("div", { className: "pm-regional-pick" },
+          el("button", {
+            type: "button", className: "pm-regional-pick-open", data: { openRegionPick: regionId },
+            onClick: () => actions.openRegion && run(actions.openRegion, regionId),
+          },
+            el("span", { className: "pm-regional-pick-dot", style: "background:" + displayColor(party) }),
+            el("span", { className: "pm-regional-pick-name" }, `${regionName}: ${partyName(party)}`),
+          ),
+          actions.clearRegion && button("×", () => run(actions.clearRegion, regionId), {
+            className: "pm-party-icon", title: "Remove " + regionName + " selection",
+            "aria-label": "Remove " + regionName + " selection", data: { clearRegionPick: regionId },
+          }),
+        ))),
+      );
+    })();
     root.replaceChildren(heading, banner || document.createDocumentFragment(), regionalSummary || document.createDocumentFragment(), status, search, chips(), tools, count, list);
     refreshList();
     if (oldSearchRange) {
