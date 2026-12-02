@@ -1,7 +1,7 @@
 import { displayColor, newMap, normalizeMap, subdivided, inheritedParty, effectiveParty, scopedSplit, isSeparateTerritory, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, visibleTerritories } from './map.js';
 import { createPartyPanel, partyIsAvailable, sanitizeLogo } from './parties.js';
-import { exportMap, exportJson, importJson, exportSelectedParties } from './export.js';
+import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties } from './export.js';
 
 const $ = id => document.getElementById(id);
 const selectionsHistory = new Map();
@@ -190,6 +190,146 @@ function nextUnpicked(current) {
     !unit.partyId && available.some(party => partyIsAvailable(party, territories.get(unit.selectionId))))?.selectionId;
 }
 
+let toastTimer = null;
+function showToast(message) {
+  const el = $('toast');
+  if (!el) return;
+  el.textContent = message;
+  el.hidden = false;
+  el.classList.add('visible');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    el.classList.remove('visible');
+    toastTimer = setTimeout(() => { el.hidden = true; }, 220);
+  }, 2400);
+}
+
+const EP_COLORS = {
+  'EPP': '#3399FF', 'S&D': '#E11D48', 'PfE': '#1E3A8A', 'ECR': '#0284C7',
+  'Renew': '#EAB308', 'Greens/EFA': '#16A34A', 'The Left': '#B91C1C',
+  'ESN': '#334155', 'NI': '#64748B', 'Unaffiliated': '#94A3B8'
+};
+const POSITION_ORDER = [
+  ['far-left', 'Far-left', '#991B1B'],
+  ['left', 'Left', '#DC2626'],
+  ['centre-left', 'Centre-left', '#F43F5E'],
+  ['centre', 'Centre', '#EAB308'],
+  ['centre-right', 'Centre-right', '#3B82F6'],
+  ['right', 'Right', '#1D4ED8'],
+  ['far-right', 'Far-right', '#1E293B'],
+  ['syncretic', 'Syncretic / Other', '#8B5CF6']
+];
+
+function renderStats() {
+  const body = $('stats-body');
+  if (!body) return;
+  const current = config();
+  const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
+  const picked = visible.filter(unit => activeParty(unit.partyId));
+  const uniqueParties = new Set(picked.map(u => activeParty(u.partyId).id));
+  const epCounts = new Map();
+  const posCounts = new Map();
+  const ideoCounts = new Map();
+  const affCounts = new Map();
+  for (const unit of picked) {
+    const party = activeParty(unit.partyId);
+    const ep = party.epGroup || 'Unaffiliated';
+    epCounts.set(ep, (epCounts.get(ep) ?? 0) + 1);
+    const posRaw = String(party.position || '').toLowerCase().trim();
+    const posKey = POSITION_ORDER.some(([k]) => k === posRaw) ? posRaw : 'syncretic';
+    posCounts.set(posKey, (posCounts.get(posKey) ?? 0) + 1);
+    for (const ideo of party.ideologies ?? []) ideoCounts.set(ideo, (ideoCounts.get(ideo) ?? 0) + 1);
+    for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
+      affCounts.set(aff, (affCounts.get(aff) ?? 0) + 1);
+    }
+  }
+  body.replaceChildren();
+  const kpi = document.createElement('div');
+  kpi.className = 'stats-kpis';
+  const pct = visible.length ? Math.round((picked.length / visible.length) * 100) : 0;
+  for (const [val, label] of [
+    [`${picked.length} / ${visible.length}`, `Territories (${pct}%)`],
+    [String(uniqueParties.size), 'Unique parties'],
+    [String([...epCounts.keys()].filter(k => k !== 'Unaffiliated').length), 'EP groups']
+  ]) {
+    const card = document.createElement('div');
+    card.className = 'stats-kpi';
+    const strong = document.createElement('strong');
+    strong.textContent = val;
+    const span = document.createElement('span');
+    span.textContent = label;
+    card.append(strong, span);
+    kpi.append(card);
+  }
+  body.append(kpi);
+
+  if (!picked.length) {
+    const empty = document.createElement('p');
+    empty.className = 'empty-note';
+    empty.textContent = 'Pick parties on the map to see a live breakdown by European Parliament group, political spectrum, and ideology.';
+    body.append(empty);
+    return;
+  }
+
+  const addBarSection = (title, items) => {
+    const sec = document.createElement('section');
+    sec.className = 'stats-section';
+    const h3 = document.createElement('h3');
+    h3.textContent = title;
+    sec.append(h3);
+    const bar = document.createElement('div');
+    bar.className = 'stats-stacked-bar';
+    const legend = document.createElement('div');
+    legend.className = 'stats-legend';
+    for (const { label, count, color } of items) {
+      const seg = document.createElement('span');
+      seg.style.width = ((count / picked.length) * 100).toFixed(2) + '%';
+      seg.style.backgroundColor = color;
+      seg.title = `${label}: ${count}`;
+      bar.append(seg);
+      const row = document.createElement('span');
+      row.className = 'stats-legend-item';
+      const dot = document.createElement('i');
+      dot.style.backgroundColor = color;
+      row.append(dot, `${label} `, Object.assign(document.createElement('b'), { textContent: String(count) }));
+      legend.append(row);
+    }
+    sec.append(bar, legend);
+    body.append(sec);
+  };
+
+  const epItems = [...epCounts.entries()]
+    .sort((a, b) => (a[0] === 'Unaffiliated') - (b[0] === 'Unaffiliated') || b[1] - a[1])
+    .map(([label, count]) => ({ label, count, color: EP_COLORS[label] ?? '#94A3B8' }));
+  addBarSection('European Parliament groups', epItems);
+
+  const posItems = POSITION_ORDER
+    .filter(([k]) => posCounts.has(k))
+    .map(([k, label, color]) => ({ label, count: posCounts.get(k), color }));
+  addBarSection('Political spectrum', posItems);
+
+  const addChipSection = (title, map) => {
+    const top = [...map.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10);
+    if (!top.length) return;
+    const sec = document.createElement('section');
+    sec.className = 'stats-section';
+    const h3 = document.createElement('h3');
+    h3.textContent = title;
+    const chips = document.createElement('div');
+    chips.className = 'stats-chips';
+    for (const [label, count] of top) {
+      const chip = document.createElement('span');
+      chip.className = 'stats-chip';
+      chip.textContent = `${label} · ${count}`;
+      chips.append(chip);
+    }
+    sec.append(h3, chips);
+    body.append(sec);
+  };
+  addChipSection('Top ideologies', ideoCounts);
+  addChipSection('European & international affiliations', affCounts);
+}
+
 function render(redrawPanel = true) {
   const current = config();
   document.documentElement.dataset.theme = state.theme;
@@ -208,12 +348,12 @@ function render(redrawPanel = true) {
   $('undo').disabled = !history().undo.length;
   $('redo').disabled = !history().redo.length;
   $('reset').disabled = !Object.keys(current.selections).length && !Object.keys(current.styles).length;
-  $('territory-count').textContent = geography.countries.length;
+  const separateCount = geography.countries.reduce((n, c) => n + (c.regions ?? []).filter(isSeparateTerritory).length, 0);
+  $('territory-count').textContent = geography.countries.length + separateCount;
   const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
   const pickedCount = visible.filter(unit => unit.partyId).length;
-  const count = Object.keys(current.selections).filter(id => id === territories.get(id)?.country || subdivided(current, territories.get(id)?.country)).length;
-  $('selection-count').textContent = count + (count === 1 ? ' visible selection' : ' visible selections');
   const pct = visible.length ? Math.round((pickedCount / visible.length) * 100) : 0;
+  $('selection-count').textContent = `${pickedCount} / ${visible.length} picked (${pct}%)`;
   if ($('progress-fill')) $('progress-fill').style.width = pct + '%';
   $('next-unpicked').disabled = !nextUnpicked(current);
   refreshTerritories();
@@ -403,8 +543,10 @@ function bindEvents() {
       if (fragment.length > mapLinkLimit) throw new Error('Use map JSON for a map this large.');
       await navigator.clipboard.writeText(location.origin + location.pathname + fragment);
       $('save-status').textContent = 'Map link copied';
+      showToast('Shareable map link copied to clipboard');
     } catch (error) {
       $('save-status').textContent = 'Could not copy the map link. ' + error.message;
+      showToast('Could not copy map link');
     }
   };
   window.addEventListener('hashchange', readMapLink);
@@ -446,7 +588,13 @@ function bindEvents() {
       const party = activeParty(pid);
       hoverDot.style.backgroundColor = current.styles[id]?.color || (party ? displayColor(party) : current.settings.neutral);
       hoverName.textContent = current.styles[id]?.label || item.name;
-      hoverParty.textContent = party ? '· ' + (party.nativeName || party.englishName || party.abbreviation) : '· Unselected';
+      if (party) {
+        const label = party.nativeName || party.englishName || party.abbreviation;
+        const suffix = [party.abbreviation && party.abbreviation !== label ? `(${party.abbreviation})` : '', party.epGroup ? `[${party.epGroup}]` : ''].filter(Boolean).join(' ');
+        hoverParty.textContent = '· ' + label + (suffix ? ' ' + suffix : '');
+      } else {
+        hoverParty.textContent = '· Click to pick';
+      }
       hoverPill.hidden = false;
     });
     $('map-canvas').addEventListener('pointerleave', () => { hoverPill.hidden = true; });
@@ -461,6 +609,25 @@ function bindEvents() {
     } else if (event.key.toLowerCase() === 'n') {
       const id = nextUnpicked(config());
       if (id) { event.preventDefault(); openTerritory(id); }
+    } else if (event.key === '+' || event.key === '=') {
+      event.preventDefault();
+      map.zoomBy(1.25);
+    } else if (event.key === '-') {
+      event.preventDefault();
+      map.zoomBy(0.8);
+    } else if (event.key === '0') {
+      event.preventDefault();
+      map.resetView();
+    } else if ((event.key === 'Delete' || event.key === 'Backspace') && activeTerritory && !databaseMode) {
+      const item = territories.get(activeTerritory);
+      if (item && effectiveParty(config(), item.id, item.country)) {
+        event.preventDefault();
+        updateMap(mapState => { delete mapState.selections[item.id]; });
+        showToast(`Cleared ${item.name}`);
+      }
+    } else if (event.key === 'Escape') {
+      if (databaseMode) { databaseMode = false; render(); }
+      else if (activeTerritory) { activeTerritory = null; render(); }
     }
   });
   $('parent-country').onclick = () => openTerritory(territories.get(activeTerritory)?.country);
@@ -496,9 +663,13 @@ function bindEvents() {
     render(false);
   };
   $('open-db').onclick = () => { databaseMode = true; render(); };
+  $('open-stats').onclick = () => { renderStats(); $('stats-dialog').showModal(); };
   $('undo').onclick = () => traverseHistory('undo');
   $('redo').onclick = () => traverseHistory('redo');
-  $('reset').onclick = () => updateMap(item => { item.selections = {}; item.nationalScopes = {}; item.styles = {}; });
+  $('reset').onclick = () => {
+    updateMap(item => { item.selections = {}; item.nationalScopes = {}; item.styles = {}; });
+    showToast('Map cleared — press Ctrl+Z to undo');
+  };
   $('zoom-in').onclick = () => map.zoomBy(1.25);
   $('zoom-out').onclick = () => map.zoomBy(0.8);
   $('reset-view').onclick = () => map.resetView();
@@ -562,10 +733,28 @@ function bindEvents() {
     try {
       await exportMap(map.svg, { ...exportDimensions(), filename: config().name, format: $('export-format').value.toLowerCase() });
       $('export-status').textContent = 'Download prepared.';
+      showToast('Map download started');
     } catch (error) {
       $('export-status').textContent = error.message;
     } finally { $('download-image').disabled = false; }
   };
+  if ($('copy-image')) {
+    $('copy-image').onclick = async () => {
+      $('copy-image').disabled = true;
+      $('export-status').textContent = 'Rendering PNG…';
+      try {
+        if (!navigator.clipboard?.write || typeof ClipboardItem === 'undefined') {
+          throw new Error('Clipboard image copy is not supported in this browser.');
+        }
+        const blob = await buildMapExport(map.svg, { ...exportDimensions(), format: 'png' });
+        await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
+        $('export-status').textContent = 'PNG copied to clipboard.';
+        showToast('PNG copied to clipboard');
+      } catch (error) {
+        $('export-status').textContent = error.message;
+      } finally { $('copy-image').disabled = false; }
+    };
+  }
   $('download-map').onclick = () => {
     const item = structuredClone(config());
     for (const [territory, id] of Object.entries(item.selections)) item.selections[territory] = activeParty(id)?.id ?? id;

@@ -5,7 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Moaaz Saadsson">
   <meta name="copyright" content="Copyright © 2026 Moaaz Saadsson">
-  <title>PartyMapper</title>
+  <meta name="description" content="Interactive European political party map editor with 1,850+ parties, regional subdivisions, border-fitted logos, and high-resolution SVG/PNG/PDF export.">
+  <meta property="og:title" content="PartyMapper — European Political Map Editor">
+  <meta property="og:description" content="Create, customize, and export European political party maps with 1,850+ parties, regional subdivisions, and border-fitted logos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://partymapper.pyramoe.com/">
+  <meta name="twitter:card" content="summary">
+  <title>PartyMapper — European Political Map Editor</title>
   <link rel="icon" href="/web/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/web/style.css">
   <link rel="stylesheet" href="/web/parties.css">
@@ -17,7 +23,7 @@
     <div class="top-actions">
       <button id="theme" class="button icon-button" title="Toggle color theme" aria-label="Toggle color theme">◐</button>
       <button id="open-settings" class="button">Map settings</button>
-      <button id="copy-map-link" class="button" title="Copy a link for this local PartyMapper installation">Copy map link</button>
+      <button id="copy-map-link" class="button" title="Copy a shareable link to this map">Copy map link</button>
       <button id="open-export" class="button primary">Export map <span aria-hidden="true">↗</span></button>
     </div>
   </header>
@@ -62,6 +68,7 @@
             <button type="button" data-colour-choice="party" aria-pressed="true" title="Color territories by party">Party</button>
             <button type="button" data-colour-choice="ep" aria-pressed="false" title="Color territories by European Parliament group">EP group</button>
           </div>
+          <button id="open-stats" class="button" title="View map breakdown by EP group, position, and ideology">Stats</button>
           <button id="undo" class="button icon-button" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button>
           <button id="redo" class="button icon-button" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>
           <button id="reset" class="button" title="Clear all territory selections and styles">Reset map</button>
@@ -79,7 +86,7 @@
       <footer class="canvas-footer">
         <span class="footer-progress"><span id="selection-count"></span><span class="progress-track" aria-hidden="true"><span id="progress-fill" class="progress-fill"></span></span></span>
         <button id="next-unpicked" class="link-button" disabled>Next unpicked →</button>
-        <span class="kbd-hints" aria-hidden="true"><kbd>/</kbd> search · <kbd>N</kbd> next</span>
+        <span class="kbd-hints" aria-hidden="true"><kbd>/</kbd> search · <kbd>N</kbd> next · <kbd>Del</kbd> clear</span>
         <span class="footer-credit">© 2026 Moaaz Saadsson · <a href="https://github.com/pyramoe/PartyMapper" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://github.com/pyramoe/PartyMapper/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0</a></span>
         <span id="save-status" role="status">Loading local data…</span>
       </footer>
@@ -107,7 +114,10 @@
         <label>Height<input id="export-height" type="number" min="120" max="8192"></label>
       </div>
       <label class="check"><input id="export-transparent" type="checkbox"> Transparent background</label>
-      <button id="download-image" class="button primary">Download image</button>
+      <div class="export-primary-actions">
+        <button id="download-image" class="button primary">Download image</button>
+        <button id="copy-image" class="button" title="Copy PNG image directly to clipboard">Copy PNG</button>
+      </div>
       <div class="export-other"><button id="download-map" class="button">Save map JSON</button><button id="import-map" class="button">Import map JSON</button><button id="download-csv" class="button">Selected parties CSV</button><button id="download-parties" class="button">Selected parties JSON</button></div>
       <input id="import-file" type="file" accept=".json,application/json" hidden>
       <p id="export-status" role="status"></p>
@@ -127,6 +137,11 @@
       <div class="dialog-actions"><button id="clear-territory-style" class="button">Use map defaults</button><button id="save-territory-style" class="button primary">Apply</button></div>
     </div>
   </dialog>
+  <dialog id="stats-dialog" aria-labelledby="stats-title">
+    <div class="dialog-header"><h2 id="stats-title">Map breakdown</h2><button class="button icon-button" data-close aria-label="Close stats">×</button></div>
+    <div id="stats-body" class="dialog-body stats-body"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   <noscript>Enable JavaScript to run PartyMapper.</noscript>
 </body>
 </html>

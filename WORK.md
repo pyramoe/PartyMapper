@@ -405,3 +405,14 @@
 - Added official GNU Affero General Public License v3.0 (`LICENSE`, `AGPL-3.0-or-later`).
 - Added copyright attribution (`Copyright © 2026 Moaaz Saadsson`) and AGPL-3.0 license metadata across `package.json`, `README.md`, and the web UI footer & `<meta>` tags (`web/index.html`, `web/style.css`).
 - Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — App & UX upgrades (Map breakdown stats, Copy PNG, shortcuts, toasts, metadata)
+
+- Added a live **Map breakdown (`Stats`)** modal (`#stats-dialog`, `#open-stats` in `web/index.html`, `web/app.js`, `web/style.css`) showing completion KPIs, a stacked **European Parliament groups** bar, a **Political spectrum** bar (`Far-left` → `Far-right`), and top **Ideologies** and **Affiliations** chips across picked territories.
+- Added **Copy PNG** directly to clipboard in the Export dialog using `buildMapExport()` (`web/export.js`).
+- Added non-intrusive **toast notifications** (`#toast`) for map link copy, PNG copy, clearing territories, and map reset (`Map cleared — press Ctrl+Z to undo`).
+- Added power-user keyboard shortcuts (`+`/`=` zoom in, `-` zoom out, `0` fit view, `Delete`/`Backspace` clear active territory, `Escape` deselect / exit database).
+- Upgraded the floating hover tooltip pill to display party abbreviations, EP group badges, and a `Click to pick` prompt for unselected territories.
+- Fixed territory and selection counters to include separate-ballot territories and display exact completion (`X / Y picked (Z%)`).
+- Added OpenGraph, Twitter Card, and description meta tags in `web/index.html` for rich link previews when sharing `https://partymapper.pyramoe.com`.
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
