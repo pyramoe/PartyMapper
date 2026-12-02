@@ -628,3 +628,8 @@
 
 - Changed default party panel sort in `web/parties.js` from `"name"` to `"strength"` (`Election result`), moved `Election result` first in the sort selector, and added parliamentary seat tie-breaking (`seatStrength`) before alphabetical order.
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 3 December 2026 — Fixed ÖVP logo contrast on black background
+
+- Updated `at-ovp` (*Österreichische Volkspartei*) logo in `data/logo-index.json` to a white-wordmark + `#63C3D1` turquoise-bar SVG (`data/logos/028530a238b71ee0ff6a331d62d6333e876739ab4a34795ab38d052d6faf29cb.svg`) so "Die Volkspartei" is crisp and legible on its `#000000` black party background on both the map and sidebar.
+- Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
