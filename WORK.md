@@ -518,3 +518,9 @@
 - Updated `runAutofill()` in `web/app.js` so majority-region parties (covering ≥50% of a country's regions, such as `de-cdu` across 15/16 German states) are eligible in National mode and automatically populate their covered regions alongside the best party for remaining regions (e.g. `CDU` in 15 states + `CSU` in Bavaria `DE-BY`).
 - Added `Chamber of Deputies: 80` to `cz-ano` (*ANO 2011*) in `data/parties.json`.
 - Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Removed Kommunistiska Arbetargruppen and updated Kommunistiska Föreningen logo
+
+- Moved `se-communist-workers-group` (*Kommunistiska Arbetargruppen*) from `data/parties.json` to `data/excluded.json`.
+- Updated `se-communist-association` (*Kommunistiska Föreningen*) color to `#CC0000` in `data/parties.json` and installed the user-supplied yellow (`#FFE000`) hammer-and-sickle emblem on a transparent background (`444×415`, `data/logos/5170167baedd652e1fd4ca45d4cc4d575afe700c1532ad30dec3e32285cc5e82.png`) in `data/logo-index.json`.
+- Validation: `npm run build:pages`, `npm test` (56/56), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
