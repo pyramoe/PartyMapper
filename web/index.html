@@ -21,6 +21,7 @@
   <header class="topbar">
     <a class="brand" href="/" aria-label="PartyMapper home"><img src="/web/mark.svg" alt=""><span>PartyMapper</span><span class="brand-badge">Europe</span></a>
     <div class="top-actions">
+      <button id="open-quiz" class="button" title="Play the European Party Logo Quiz">Logo quiz</button>
       <button id="theme" class="button icon-button" title="Toggle color theme" aria-label="Toggle color theme">◐</button>
       <button id="open-settings" class="button">Map settings</button>
       <button id="copy-map-link" class="button" title="Copy a shareable link to this map">Copy map link</button>
@@ -67,6 +68,7 @@
           <div class="segmented" role="group" aria-label="Colour mode" id="colour-segmented">
             <button type="button" data-colour-choice="party" aria-pressed="true" title="Color territories by party">Party</button>
             <button type="button" data-colour-choice="ep" aria-pressed="false" title="Color territories by European Parliament group">EP group</button>
+            <button type="button" data-colour-choice="spectrum" aria-pressed="false" title="Color territories by political spectrum (Far-left to Far-right)">Spectrum</button>
           </div>
           <button id="open-autofill" class="button" title="Auto-fill Europe by largest party, EP group, affiliation, or position">Auto-fill</button>
           <button id="open-stats" class="button" title="View map breakdown by EP group, position, and ideology">Stats</button>
@@ -87,13 +89,13 @@
       <footer class="canvas-footer">
         <span class="footer-progress"><span id="selection-count"></span><span class="progress-track" aria-hidden="true"><span id="progress-fill" class="progress-fill"></span></span></span>
         <button id="next-unpicked" class="link-button" disabled>Next unpicked →</button>
-        <span class="kbd-hints" aria-hidden="true"><kbd>/</kbd> search · <kbd>N</kbd> next · <kbd>Del</kbd> clear</span>
+        <span class="kbd-hints" aria-hidden="true"><kbd>/</kbd> search · <kbd>N</kbd> next · <kbd>R</kbd> random · <kbd>Del</kbd> clear</span>
         <span class="footer-credit">© 2026 Moaaz Saadsson · <a href="https://github.com/pyramoe/PartyMapper" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://github.com/pyramoe/PartyMapper/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0</a></span>
         <span id="save-status" role="status">Loading local data…</span>
       </footer>
     </section>
     <aside class="inspector" aria-label="Party selector">
-      <div class="inspector-header"><p class="field-label" id="territory-kind">Selection</p><h2 id="territory-name">Choose a territory</h2>
+      <div class="inspector-header"><div class="inspector-title-row"><div><p class="field-label" id="territory-kind">Selection</p><h2 id="territory-name">Choose a territory</h2></div><button id="random-party" class="button icon-button" title="Pick a random party here (R)" aria-label="Pick a random party" hidden>🎲</button></div>
         <button id="parent-country" class="link-button" hidden></button>
         <label id="country-mode-label" class="check compact" hidden><input type="checkbox" id="country-mode"> Enable subdivisions here</label>
       </div>
@@ -194,6 +196,20 @@
         </div>
       </div>
     </div>
+  </dialog>
+  <dialog id="quiz-dialog" aria-labelledby="quiz-title">
+    <div class="dialog-header">
+      <h2 id="quiz-title">European Party Logo Quiz</h2>
+      <div class="dialog-header-actions">
+        <select id="quiz-pool" aria-label="Quiz difficulty">
+          <option value="parliament">Parliamentary parties</option>
+          <option value="all">All Europe (Hard)</option>
+          <option value="left">Left &amp; Socialist</option>
+        </select>
+        <button class="button icon-button" data-close aria-label="Close quiz">×</button>
+      </div>
+    </div>
+    <div id="quiz-body" class="dialog-body quiz-body"></div>
   </dialog>
   <div id="map-context-menu" class="context-menu" role="menu" hidden></div>
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>

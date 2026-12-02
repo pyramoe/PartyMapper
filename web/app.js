@@ -152,6 +152,7 @@ function renderPanel() {
   $('country-mode-label').hidden = databaseMode || isSeparate || !hasRegularRegions;
   $('country-mode').checked = Boolean(parent && subdivided(current, parent.id));
   $('territory-style').hidden = databaseMode || !item;
+  if ($('random-party')) $('random-party').hidden = databaseMode || !item;
   const unique = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto || databaseMode);
   if (databaseMode) unique.push(...review.filter(party => !activeParty(party.id))
     .map(party => ({ ...party, ...(logos[party.id] ?? {}) })));
@@ -308,6 +309,45 @@ function renderStats() {
     .map(([k, label, color]) => ({ label, count: posCounts.get(k), color }));
   addBarSection('Political spectrum', posItems);
 
+  // Political Tilt Meter
+  const scoreMap = { 'far-left': -3, left: -2, 'centre-left': -1, centre: 0, 'centre-right': 1, right: 2, 'far-right': 3 };
+  const scored = picked.map(u => scoreMap[String(activeParty(u.partyId)?.position || '').toLowerCase().trim()]).filter(v => v !== undefined);
+  if (scored.length >= 2) {
+    const avg = scored.reduce((a, b) => a + b, 0) / scored.length;
+    const variance = scored.reduce((a, b) => a + (b - avg) ** 2, 0) / scored.length;
+    const tiltPct = Math.max(2, Math.min(98, ((avg + 3) / 6) * 100));
+    const vibe = variance > 3.2 ? 'Polarized Continent'
+      : avg <= -2.1 ? 'Revolutionary Red Europe'
+      : avg <= -1.2 ? 'Left-Wing Europe'
+      : avg <= -0.35 ? 'Social Democratic Heartland'
+      : avg <= 0.35 ? 'Centrist Coalition'
+      : avg <= 1.2 ? 'Centre-Right Europe'
+      : avg <= 2.1 ? 'Conservative Europe'
+      : 'Hard-Right Europe';
+    const sec = document.createElement('section');
+    sec.className = 'stats-section';
+    const h3 = document.createElement('h3');
+    h3.textContent = 'European political tilt';
+    const meter = document.createElement('div');
+    meter.className = 'tilt-meter';
+    const track = document.createElement('div');
+    track.className = 'tilt-track';
+    const needle = document.createElement('span');
+    needle.className = 'tilt-needle';
+    needle.style.left = tiltPct.toFixed(1) + '%';
+    track.append(needle);
+    const caption = document.createElement('div');
+    caption.className = 'tilt-caption';
+    const strong = document.createElement('strong');
+    strong.textContent = vibe;
+    const ends = document.createElement('span');
+    ends.textContent = `Avg: ${avg > 0 ? '+' : ''}${avg.toFixed(2)} (−3 Far-left · +3 Far-right)`;
+    caption.append(strong, ends);
+    meter.append(track, caption);
+    sec.append(h3, meter);
+    body.append(sec);
+  }
+
   const addChipSection = (title, map) => {
     const top = [...map.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10);
     if (!top.length) return;
@@ -415,6 +455,194 @@ function runAutofill(label, pickBest) {
   });
   $('autofill-dialog')?.close();
   showToast(`Filled ${assignments.length} ${assignments.length === 1 ? 'territory' : 'territories'} (${label}) — Ctrl+Z to undo`);
+}
+
+function pickRandomPartyForActive() {
+  const item = territories.get(activeTerritory);
+  if (!item || databaseMode) return;
+  const allActive = [...new Set(catalog.parties.values())].filter(p => p.status === 'active' && !p.mergedInto && !p.archived);
+  const isNational = item.id === item.country && !isSeparateTerritory(item);
+  const eligible = allActive.filter(p => partyIsAvailable(p, item) && (!isNational || !p.regions?.length));
+  if (!eligible.length) { showToast('No eligible parties here'); return; }
+  const currentId = effectiveParty(config(), item.id, item.country);
+  const pool = eligible.length > 1 ? eligible.filter(p => p.id !== currentId) : eligible;
+  const chosen = pool[Math.floor(Math.random() * pool.length)];
+  updateMap(mapState => { mapState.selections[item.id] = chosen.id; });
+  showToast(`🎲 ${item.name}: ${chosen.nativeName || chosen.englishName}`);
+}
+
+const quizState = {
+  score: 0, total: 0, streak: 0,
+  best: Number(localStorage.getItem('partymapper-quiz-best') || 0),
+  question: null, answered: false, hintShown: false
+};
+
+function territoryNameForParty(party) {
+  const separateCodeMap = { FO: 'DK-FO', GL: 'DK-GL', AX: 'FI-AX', NC: 'CY-NC', PMR: 'MD-PMR' };
+  const tid = separateCodeMap[party.country] ?? (party.regions?.length === 1 ? party.regions[0] : party.country);
+  return territories.get(tid)?.name ?? territories.get(party.country)?.name ?? party.country;
+}
+
+function territoryIdForParty(party) {
+  const separateCodeMap = { FO: 'DK-FO', GL: 'DK-GL', AX: 'FI-AX', NC: 'CY-NC', PMR: 'MD-PMR' };
+  if (separateCodeMap[party.country]) return separateCodeMap[party.country];
+  if (party.regions?.length === 1 && territories.has(party.regions[0])) return party.regions[0];
+  return territories.has(party.country) ? party.country : null;
+}
+
+function nextQuizQuestion() {
+  const poolMode = $('quiz-pool')?.value || 'parliament';
+  const allReal = [...new Set(catalog.parties.values())].filter(p =>
+    p.status === 'active' && !p.mergedInto && !p.archived && p.logo
+    && !String(p.evidence || '').includes('Generated vector monogram')
+  );
+  let pool = allReal;
+  if (poolMode === 'parliament') pool = allReal.filter(p => partySeats(p) > 0);
+  else if (poolMode === 'left') pool = allReal.filter(p => ['far-left', 'left'].includes(String(p.position || '').toLowerCase()));
+  if (pool.length < 4) pool = allReal;
+  const correct = pool[Math.floor(Math.random() * pool.length)];
+  const distractors = [];
+  const usedNames = new Set([(correct.nativeName || '').toLowerCase()]);
+  const shuffled = [...pool].sort(() => Math.random() - 0.5);
+  for (const cand of shuffled) {
+    if (distractors.length >= 3) break;
+    const key = (cand.nativeName || '').toLowerCase();
+    if (cand.id === correct.id || usedNames.has(key)) continue;
+    usedNames.add(key);
+    distractors.push(cand);
+  }
+  const options = [correct, ...distractors].sort(() => Math.random() - 0.5);
+  quizState.question = { correct, options };
+  quizState.answered = false;
+  quizState.hintShown = false;
+  renderQuiz();
+}
+
+function answerQuiz(choice) {
+  if (quizState.answered || !quizState.question) return;
+  quizState.answered = true;
+  quizState.total++;
+  const isRight = choice.id === quizState.question.correct.id;
+  if (isRight) {
+    quizState.score++;
+    quizState.streak++;
+    if (quizState.streak > quizState.best) {
+      quizState.best = quizState.streak;
+      try { localStorage.setItem('partymapper-quiz-best', String(quizState.best)); } catch { /* ignore */ }
+    }
+  } else {
+    quizState.streak = 0;
+  }
+  quizState.lastChoiceId = choice.id;
+  renderQuiz();
+}
+
+function renderQuiz() {
+  const body = $('quiz-body');
+  if (!body || !quizState.question) return;
+  const { correct, options } = quizState.question;
+  body.replaceChildren();
+
+  const bar = document.createElement('div');
+  bar.className = 'quiz-scoreboard';
+  for (const [label, val] of [
+    ['Score', `${quizState.score} / ${quizState.total}`],
+    ['Streak', `${quizState.streak}${quizState.streak >= 3 ? ' 🔥' : ''}`],
+    ['Best', String(quizState.best)]
+  ]) {
+    const item = document.createElement('span');
+    item.textContent = `${label}: `;
+    item.append(Object.assign(document.createElement('strong'), { textContent: val }));
+    bar.append(item);
+  }
+  body.append(bar);
+
+  const stage = document.createElement('div');
+  stage.className = 'quiz-logo-stage';
+  stage.style.backgroundColor = displayColor(correct);
+  const img = document.createElement('img');
+  img.src = correct.logo;
+  img.alt = 'Mystery party logo';
+  stage.append(img);
+  body.append(stage);
+
+  const hintRow = document.createElement('div');
+  hintRow.className = 'quiz-hint-row';
+  if (quizState.hintShown || quizState.answered) {
+    const hint = document.createElement('span');
+    hint.className = 'quiz-hint-text';
+    const parts = [territoryNameForParty(correct)];
+    if (correct.founded) parts.push(`Founded ${String(correct.founded).slice(0, 4)}`);
+    if (correct.position) parts.push(correct.position);
+    hint.textContent = parts.join(' · ');
+    hintRow.append(hint);
+  } else {
+    const hintBtn = document.createElement('button');
+    hintBtn.type = 'button';
+    hintBtn.className = 'link-button';
+    hintBtn.textContent = 'Show hint (country & era)';
+    hintBtn.onclick = () => { quizState.hintShown = true; renderQuiz(); };
+    hintRow.append(hintBtn);
+  }
+  body.append(hintRow);
+
+  const grid = document.createElement('div');
+  grid.className = 'quiz-options';
+  options.forEach((opt, idx) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'quiz-option';
+    if (quizState.answered) {
+      btn.disabled = true;
+      if (opt.id === correct.id) btn.classList.add('correct');
+      else if (opt.id === quizState.lastChoiceId) btn.classList.add('wrong');
+    }
+    const num = document.createElement('kbd');
+    num.textContent = String(idx + 1);
+    const labelWrap = document.createElement('span');
+    labelWrap.className = 'quiz-option-text';
+    const strong = document.createElement('strong');
+    strong.textContent = opt.nativeName || opt.englishName;
+    labelWrap.append(strong);
+    const subParts = [];
+    if (opt.englishName && opt.englishName !== opt.nativeName) subParts.push(opt.englishName);
+    if (quizState.answered) subParts.push(territoryNameForParty(opt));
+    if (subParts.length) {
+      const sub = document.createElement('small');
+      sub.textContent = subParts.join(' · ');
+      labelWrap.append(sub);
+    }
+    btn.append(num, labelWrap);
+    btn.onclick = () => answerQuiz(opt);
+    grid.append(btn);
+  });
+  body.append(grid);
+
+  if (quizState.answered) {
+    const footer = document.createElement('div');
+    footer.className = 'quiz-footer';
+    const tid = territoryIdForParty(correct);
+    if (tid) {
+      const pickBtn = document.createElement('button');
+      pickBtn.type = 'button';
+      pickBtn.className = 'button';
+      pickBtn.textContent = `Pick on map (${territoryNameForParty(correct)})`;
+      pickBtn.onclick = () => {
+        $('quiz-dialog').close();
+        openTerritory(tid);
+        updateMap(item => { item.selections[tid] = correct.id; });
+        map.focusTerritory(tid);
+      };
+      footer.append(pickBtn);
+    }
+    const nextBtn = document.createElement('button');
+    nextBtn.type = 'button';
+    nextBtn.className = 'button primary';
+    nextBtn.textContent = 'Next logo →';
+    nextBtn.onclick = nextQuizQuestion;
+    footer.append(nextBtn);
+    body.append(footer);
+  }
 }
 
 function closeContextMenu() {
@@ -565,7 +793,7 @@ const fields = [
     ['title', 'Map title', 'text'], ['subtitle', 'Map subtitle', 'text'],
     ['background', 'Canvas color', 'color'], ['sea', 'Sea color', 'color'],
     ['neutral', 'Unselected territory', 'color'], ['border', 'Country border', 'color'],
-    ['colourMode', 'Territory colors', { party: 'Party colors', ep: 'European Parliament groups' }],
+    ['colourMode', 'Territory colors', { party: 'Party colors', ep: 'European Parliament groups', spectrum: 'Political spectrum' }],
     ['regionBorder', 'Regional border', 'color'], ['borderWidth', 'Country border width', 'number', 0, 6, 0.1],
     ['regionBorderWidth', 'Regional border width', 'number', 0, 6, 0.1],
     ['projection', 'Projection', { lambert: 'Lambert', equirectangular: 'Equirectangular' }]
@@ -788,6 +1016,9 @@ function bindEvents() {
         updateMap(mapState => { delete mapState.selections[item.id]; });
         showToast(`Cleared ${item.name}`);
       }
+    } else if (event.key.toLowerCase() === 'r' && activeTerritory && !databaseMode) {
+      event.preventDefault();
+      pickRandomPartyForActive();
     } else if (event.key === 'Escape') {
       closeContextMenu();
       if (databaseMode) { databaseMode = false; render(); }
@@ -827,6 +1058,25 @@ function bindEvents() {
     render(false);
   };
   $('open-db').onclick = () => { databaseMode = true; render(); };
+  if ($('random-party')) $('random-party').onclick = pickRandomPartyForActive;
+  if ($('open-quiz')) {
+    $('open-quiz').onclick = () => {
+      if (!quizState.question) nextQuizQuestion();
+      else renderQuiz();
+      $('quiz-dialog').showModal();
+    };
+  }
+  if ($('quiz-pool')) $('quiz-pool').onchange = nextQuizQuestion;
+  $('quiz-dialog')?.addEventListener('keydown', event => {
+    if (!quizState.question) return;
+    if (!quizState.answered && ['1', '2', '3', '4'].includes(event.key)) {
+      const opt = quizState.question.options[Number(event.key) - 1];
+      if (opt) { event.preventDefault(); answerQuiz(opt); }
+    } else if (quizState.answered && (event.key === 'Enter' || event.key === ' ')) {
+      event.preventDefault();
+      nextQuizQuestion();
+    }
+  });
   $('open-stats').onclick = () => { renderStats(); $('stats-dialog').showModal(); };
   if ($('copy-stats')) {
     $('copy-stats').onclick = async () => {

@@ -429,3 +429,11 @@
 
 - Extracted the exact star color (`#F60808`) from the user-supplied Socialistisk Politik emblem, updated `se-sp` party color in `data/parties.json`, and saved the white-on-transparent anti-aliased PNG (`377×388`) to `data/logos/c7329b3718b143c32f20b9f5dd74a53eb5431d86be069fed311a4cb16ae260a3.png` in `data/logo-index.json`.
 - Validation: `npm run build:pages`, `npm test` (56/56), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — European Party Logo Quiz, Spectrum colour mode, Political Tilt Meter, and Random pick
+
+- Added **European Party Logo Quiz (`Logo quiz`, `#quiz-dialog`)** in `web/index.html`, `web/app.js`, and `web/style.css`: interactive 4-choice logo guessing game over real party logos with 3 pools (**Parliamentary parties**, **All Europe (Hard)**, **Left & Socialist**), optional country/era hint, persistent best streak (`localStorage`), keyboard shortcuts (`1`–`4`, `Enter`/`Space`), and a one-click **Pick on map** jump.
+- Added **`Spectrum` colour mode** (`Party | EP group | Spectrum`) across `web/state.js`, `web/map.js`, `web/index.html`, and `web/app.js`, coloring territories and grouping map legends by political position (`Far-left` → `Far-right` + `Syncretic`), and also fixed `The Left` EP group color lookup in `web/map.js`.
+- Added a **European Political Tilt Meter** inside the **Map breakdown (`Stats`)** modal showing a visual Far-left → Far-right needle and alignment summary (*Revolutionary Red Europe*, *Social Democratic Heartland*, *Centrist Coalition*, *Polarized Continent*, etc.).
+- Added a **🎲 Random party** button in the territory inspector header (and `R` keyboard shortcut) to pick a random eligible party for the active territory.
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.

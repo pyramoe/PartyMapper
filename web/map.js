@@ -167,19 +167,36 @@ function localLogo(value) {
 
 const epColors = new Map(Object.entries({
   EPP:'#2871b3', 'S&D':'#d52942', PfE:'#234f91', ECR:'#367c9f', Renew:'#e5af1e',
-  'Greens/EFA':'#288c44', Left:'#a02c40', ESN:'#277a83', NI:'#71717a',
+  'Greens/EFA':'#288c44', 'The Left':'#a02c40', Left:'#a02c40', ESN:'#277a83', NI:'#71717a',
+}));
+const spectrumColors = new Map(Object.entries({
+  'far-left':'#991B1B', left:'#DC2626', 'centre-left':'#F43F5E', centre:'#EAB308',
+  'centre-right':'#3B82F6', right:'#1D4ED8', 'far-right':'#1E293B', syncretic:'#8B5CF6',
+}));
+const spectrumLabels = new Map(Object.entries({
+  'far-left':'Far-left', left:'Left', 'centre-left':'Centre-left', centre:'Centre',
+  'centre-right':'Centre-right', right:'Right', 'far-right':'Far-right', syncretic:'Syncretic',
 }));
 function epGroup(party) {
   const group = party.epGroup || party.europeanParliamentGroup || party.referenceEpGroup;
   return epColors.has(group) ? group : 'No group';
 }
+function spectrumGroup(party) {
+  const pos = String(party?.position || '').toLowerCase().trim();
+  return spectrumLabels.get(pos) ?? 'Unclassified';
+}
 function partyFill(party, settings) {
-  return settings.colourMode === 'ep' ? epColors.get(epGroup(party)) ?? '#838a96' : displayColor(party);
+  if (settings.colourMode === 'ep') return epColors.get(epGroup(party)) ?? '#838a96';
+  if (settings.colourMode === 'spectrum') {
+    const pos = String(party?.position || '').toLowerCase().trim();
+    return spectrumColors.get(pos) ?? '#94A3B8';
+  }
+  return displayColor(party);
 }
 
 function addPartyLogo(group,party,settings,id,root,territoryFill) {
   const options = party.logoSettings ?? {};
-  const prepared = settings.colourMode !== 'ep' && (!party.mapLogoBase || party.logo === party.mapLogoBase) && !options.variant && (!options.contrast || options.contrast === 'auto')
+  const prepared = settings.colourMode === 'party' && (!party.mapLogoBase || party.logo === party.mapLogoBase) && !options.variant && (!options.contrast || options.contrast === 'auto')
     && logoBackgroundMode(options) !== 'custom' && localLogo(party.mapLogo);
   const source = prepared || localLogo(preferredLogo(party));
   if (!settings.logos || !source) return false;
@@ -244,7 +261,7 @@ function legendRows(territories,parties,settings) {
       selected.set(key,{
         country:territory.country.name, code:territory.country.id, colors:fill,
         label:names[0] ?? party.id, fullName:party.nativeName ?? party.name ?? names[0] ?? party.id,
-        group:settings.colourMode==='ep' ? epGroup(party) : settings.legendGroup==='ideology' ? party.ideologies?.[0] ?? 'Unclassified'
+        group:settings.colourMode==='ep' ? epGroup(party) : settings.colourMode==='spectrum' ? spectrumGroup(party) : settings.legendGroup==='ideology' ? party.ideologies?.[0] ?? 'Unclassified'
           : settings.legendGroup==='affiliation' ? affiliationLabel(party)
             : territory.country.name,
       });
@@ -252,7 +269,7 @@ function legendRows(territories,parties,settings) {
   }
   const rows = [...selected.values()].sort((a,b)=>a.group.localeCompare(b.group)||
     a.country.localeCompare(b.country)||a.label.localeCompare(b.label));
-  if (settings.colourMode!=='ep' && (!settings.legendGroup || settings.legendGroup==='country')) return rows;
+  if (settings.colourMode==='party' && (!settings.legendGroup || settings.legendGroup==='country')) return rows;
   return rows.flatMap((row,index)=>row.group===rows[index-1]?.group ? [row] : [{heading:row.group},row]);
 }
 

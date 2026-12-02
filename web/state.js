@@ -56,7 +56,7 @@ export function normalizeMap(raw, fallbackName = 'Imported map') {
     legendGroup: ['country', 'ideology', 'affiliation'],
     font: ['system-ui', 'Georgia', 'Arial', 'Verdana'],
     projection: ['lambert', 'equirectangular'],
-    colourMode: ['party', 'ep'],
+    colourMode: ['party', 'ep', 'spectrum'],
   };
   const bounds = { width: [120, 8192], height: [120, 8192], borderWidth: [0, 6], regionBorderWidth: [0, 6], logoSize: [6, 90], fontSize: [8, 40] };
   for (const [key, value] of entries(raw.settings)) {
