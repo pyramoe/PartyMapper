@@ -53,7 +53,7 @@ const GOVERNMENTS = {
   RO: { mainGov: ['ro-psd'], gov: ['ro-pnl', 'ro-udmr'], mainOpp: ['ro-aur'] },
   RU: { mainGov: ['ru-ur'], gov: [], mainOpp: ['ru-cprf'] },
   SM: { mainGov: ['sm-pdcs'], gov: ['epm-sm-libera', 'sm-psd'], mainOpp: ['sm-rf'] },
-  RS: { mainGov: ['rs-sns'], gov: ['rs-sps'], mainOpp: ['rs-spn'] },
+  RS: { mainGov: ['epm-rs-studlist'], gov: [], mainOpp: ['rs-sns'] },
   SK: { mainGov: ['sk-smer'], gov: ['sk-hlas', 'sk-sns'], mainOpp: ['sk-ps'] },
   SI: { mainGov: ['si-sds'], gov: ['si-nsi', 'si-dem', 'si-fokus'], mainOpp: ['si-gs'] },
   ES: { mainGov: ['es-pp'], gov: ['es-vox'], mainOpp: ['es-psoe'] },

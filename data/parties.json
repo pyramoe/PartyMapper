@@ -56564,7 +56564,16 @@
         "url": "https://en.wikipedia.org/wiki/Student_List"
       }
     ],
-    "governmentRole": "opposition"
+    "results": [
+      {
+        "election": "2026 Serbian parliamentary election",
+        "date": "2026-10-25",
+        "voteShare": 53.69,
+        "seats": 140,
+        "source": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election"
+      }
+    ],
+    "governmentRole": "main-government"
   },
   {
     "id": "epm-rs-uss",
@@ -102904,7 +102913,7 @@
         "url": "https://en.wikipedia.org/wiki/Serbian_Progressive_Party"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-opposition"
   },
   {
     "id": "rs-solidarity",
@@ -102986,15 +102995,7 @@
         "source": "https://en.wikipedia.org/wiki/2023_Serbian_parliamentary_election"
       }
     ],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Assembly",
-        "seats": 65,
-        "checkedAt": "2023-12-17",
-        "url": "https://en.wikipedia.org/wiki/2023_Serbian_parliamentary_election"
-      }
-    ],
-    "governmentRole": "main-opposition"
+    "parliamentaryRepresentation": []
   },
   {
     "id": "rs-spp",
@@ -103210,8 +103211,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/United_Serbia"
       }
-    ],
-    "governmentRole": "government"
+    ]
   },
   {
     "id": "rs-stranka-rusko-srpskog-jedinstva",

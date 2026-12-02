@@ -570,3 +570,9 @@
 - Merged duplicate `fr-ens` (`Ensemble`, which lacked a QID, had a generated monogram logo, and was erroneously tagged `opposition`) into `fr-epr` (`Ensemble pour la République`, `aliasIds: ["fr-ens"]`, `government`).
 - Updated 17th Legislature French National Assembly & 10th European Parliament seats and `governmentRole` across all major French parliamentary parties (`fr-rn`: 123 NA / 30 EP `main-opposition`; `epm-fr-ren`: 92 NA / 6 EP `main-government`; `fr-epr`: 92 NA / 13 EP `government`; `fr-lfi`: 71 NA / 9 EP — fixed from double-counted 18 EP — `opposition`; `fr-ps`: 69 NA / 10 EP `opposition`; `fr-lr`: 49 NA / 6 EP `opposition`; `fr-le`: 38 NA / 5 EP `opposition`; `epm-fr-modem`: 36 NA / 3 EP `government`; `epm-fr-hor`: 34 NA / 2 EP `government`; `epm-fr-udr`: 17 NA `opposition`; `fr-pcf`: 9 NA `opposition`; `epm-fr-pp`: 1 NA / 3 EP `opposition`).
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Updated Serbia to Oct 2026 election (Student List main-government, SNS main-opposition)
+
+- Set `epm-rs-studlist` (*Student List – Students Are Winning*, **140** National Assembly seats, 53.69% in the Oct 25, 2026 snap parliamentary election) as `main-government` and `rs-sns` (*Serbian Progressive Party*, 91 seats / 103 in United Serbia coalition) as `main-opposition` in `scripts/populate-government-roles.mjs` and `data/parties.json`.
+- Recorded the 2026-10-25 election result on `epm-rs-studlist` and cleared stale 2023 National Assembly seats from `rs-spn` (*Srbija protiv nasilja*).
+- Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
