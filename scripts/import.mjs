@@ -90,6 +90,10 @@ export function buildImport({ seed, previous = [], review = [], excluded: previo
   applyParliamentRosters(known, [...curated, ...territories], parliament, receipts);
   const parties = [], pending = [], excluded = [];
   for (const row of known.values()) {
+    if (row.country === 'BE' && Array.isArray(row.regions) && row.regions.length === 3
+      && row.regions.includes('BE-BRU') && row.regions.includes('BE-VLG') && row.regions.includes('BE-WAL')) {
+      row.regions = [];
+    }
     if (row.status === 'active' && row.verifiedAt && evidence(row).length) parties.push(row);
     else if (['defunct', 'dissolved', 'inactive', 'out-of-scope', 'merged'].includes(row.status)) excluded.push(row);
     else pending.push({ ...row, status: 'pending', quality: 'needs-review' });

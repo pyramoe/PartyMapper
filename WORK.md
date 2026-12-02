@@ -393,3 +393,9 @@
 
 - Updated `mergeCatalog()` in `web/state.js` to normalize separate-territory records (`DK-FO` → `FO`, `DK-GL` → `GL`, `FI-AX` → `AX`, `CY-NC` → `NC`, `MD-PMR` → `PMR`) into a shared dedup scope and fall back to merged alias logos, eliminating all 17 duplicate pairs across Faroe Islands (7), Greenland (5), and Northern Cyprus (5) while preserving aliases for saved maps.
 - Added regression test in `tests/state.test.mjs`; verified `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages`; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Fixed Belgian national parties and Ecolo in German-speaking Belgium (`BE-DE`)
+
+- Cleared incomplete 3-region lists (`["BE-BRU","BE-VLG","BE-WAL"]` → `[]`) on Belgian national parties (`epm-be-volt` *Volt België*, `epm-be-bub` *Belgische Unie - Union belge*, `epm-be-dieranimal` *DierAnimal*) and added `BE-DE` to `be-ecolo` (*Ecolo*) in `data/parties.json`.
+- Added a permanent normalization rule in `scripts/import.mjs` so Belgian parties covering Brussels, Flanders, and Wallonia are always treated as nationwide (`[]`, including `BE-DE`) across future `npm run update:parties` rebuilds.
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
