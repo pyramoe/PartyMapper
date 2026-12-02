@@ -609,3 +609,12 @@
   - Added 12 missing parties to `data/curated-left.json`: `az-haqiqat` (*HAQİQAT*), `az-akp` (*Azərbaycan Kommunist Partiyası*), `by-fair-world` (*Беларуская партыя левых «Справядлівы свет»*, `legalStatus: "banned"`), `by-greens` (*Беларуская партыя «Зялёныя»*, `legalStatus: "banned"`), `ba-rkp-bih` (*Radničko-komunistička partija Bosne i Hercegovine*), `bg-skb` (*Съюз на комунистите в България*), `ge-msd` (*მოძრაობა სოციალური დემოკრატიისთვის* / *Movement for Social Democracy*), `it-possibile` (*Possibile*), `lt-slf` (*Socialistinis liaudies frontas*), `me-rks` (*Revolucionarni komunistički savez*), `ro-mdl` (*Mâna de Lucru*), and `ru-rrp` (*Революционная рабочая партия*).
   - Enriched 27 existing records (`founded`, `color`, `position`, `qid`, `website`, `aliases`, and logos — including adding `"Komunistická avantgarda"` alias to `cz-vanguard`, setting RCI section colors `#CC0000` and founding year `2024`, and syncing RKS logos for `me-rks` and `hr-rks`).
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 3 December 2026 — Added remaining notable active European parties
+
+- Audited a 100+ notable 2024–2026 European party watchlist across the 1,839-party active catalog and added the 3 missing notable parties to `data/parties.json`:
+  - `al-shqiperia-behet` (*Lëvizja Shqipëria Bëhet* / *Albania Becomes Movement*, `Q133281891`, founded 2023, 1 Parliament seat, `opposition`).
+  - `at-bierpartei` (*Die Bierpartei* / *The Beer Party*, `Q68381794`, founded 2015, 2.02% in the 2024 Austrian legislative election).
+  - `gr-kinima-dimokratias` (*Κίνημα Δημοκρατίας* / *Movement for Democracy*, `Q131311160`, founded 2024, 6 Hellenic Parliament seats, `opposition`).
+- Filled missing founding year (`2025`) on `candidate-179f5ff93cc2641261855d20` (*Your Party*, UK).
+- Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.

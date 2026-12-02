@@ -9811,7 +9811,7 @@
     "abbreviation": "YP",
     "qid": "Q135510586",
     "aliases": [],
-    "founded": null,
+    "founded": "2025",
     "color": "#FF3131",
     "ideologies": [
       "Socialism",
@@ -115558,5 +115558,152 @@
       }
     ],
     "governmentRole": "opposition"
+  },
+  {
+    "id": "al-shqiperia-behet",
+    "country": "AL",
+    "qid": "Q133281891",
+    "nativeName": "Lëvizja Shqipëria Bëhet",
+    "englishName": "Albania Becomes Movement",
+    "abbreviation": "SHB",
+    "aliases": [
+      "Shqipëria Bëhet",
+      "Albania Becomes"
+    ],
+    "founded": "2023",
+    "color": "#D9232E",
+    "position": "centre",
+    "ideologies": [
+      "Anti-corruption",
+      "Pro-Europeanism",
+      "Civic nationalism",
+      "Populism"
+    ],
+    "website": "https://shqiperiabehet.al/",
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Albania_Becomes_Movement"
+    },
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Parliament",
+        "seats": 1,
+        "checkedAt": "2026-12-03",
+        "url": "https://en.wikipedia.org/wiki/2025_Albanian_parliamentary_election"
+      }
+    ],
+    "governmentRole": "opposition",
+    "status": "active",
+    "legalStatus": "registered",
+    "quality": "curated",
+    "verifiedAt": "2026-12-03",
+    "sources": [
+      {
+        "label": "Official site",
+        "url": "https://shqiperiabehet.al/"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Albania_Becomes_Movement"
+      }
+    ]
+  },
+  {
+    "id": "at-bierpartei",
+    "country": "AT",
+    "qid": "Q68381794",
+    "nativeName": "Die Bierpartei",
+    "englishName": "The Beer Party",
+    "abbreviation": "BIER",
+    "aliases": [
+      "Bierpartei",
+      "Bierpartei Österreich",
+      "BPÖ"
+    ],
+    "founded": "2015",
+    "color": "#F2C100",
+    "position": "centre-left",
+    "ideologies": [
+      "Satirical politics",
+      "Social liberalism",
+      "Pro-Europeanism",
+      "Progressivism"
+    ],
+    "website": "https://www.bierpartei.eu/",
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/The_Beer_Party_(Austria)"
+    },
+    "results": [
+      {
+        "election": "2024 Austrian legislative election",
+        "date": "2024-09-29",
+        "voteShare": 2.02,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Austrian_legislative_election"
+      }
+    ],
+    "status": "active",
+    "legalStatus": "registered",
+    "quality": "curated",
+    "verifiedAt": "2026-12-03",
+    "sources": [
+      {
+        "label": "Official site",
+        "url": "https://www.bierpartei.eu/"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Beer_Party_(Austria)"
+      }
+    ]
+  },
+  {
+    "id": "gr-kinima-dimokratias",
+    "country": "GR",
+    "qid": "Q131311160",
+    "nativeName": "Κίνημα Δημοκρατίας",
+    "englishName": "Movement for Democracy",
+    "transliteration": "Kinima Dimokratias",
+    "abbreviation": "ΚΔ",
+    "englishAbbreviation": "KD",
+    "aliases": [
+      "Kinima Dimokratias",
+      "Movement for Democracy"
+    ],
+    "founded": "2024",
+    "color": "#5B2C6F",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Progressivism",
+      "Social liberalism",
+      "Pro-Europeanism"
+    ],
+    "website": "https://kinimadimokratias.gr/",
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Movement_for_Democracy_(Greece)"
+    },
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Hellenic Parliament",
+        "seats": 6,
+        "checkedAt": "2026-12-03",
+        "url": "https://en.wikipedia.org/wiki/Movement_for_Democracy_(Greece)"
+      }
+    ],
+    "governmentRole": "opposition",
+    "status": "active",
+    "legalStatus": "registered",
+    "quality": "curated",
+    "verifiedAt": "2026-12-03",
+    "sources": [
+      {
+        "label": "Official site",
+        "url": "https://kinimadimokratias.gr/"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Movement_for_Democracy_(Greece)"
+      }
+    ]
   }
 ]
