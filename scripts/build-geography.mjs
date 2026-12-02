@@ -1,0 +1,301 @@
+import { readFile, writeFile } from 'node:fs/promises';
+
+const countryNames = {
+  AL:'Albania', AD:'Andorra', AM:'Armenia', AT:'Austria', AZ:'Azerbaijan', BY:'Belarus',
+  BE:'Belgium', BA:'Bosnia and Herzegovina', BG:'Bulgaria', HR:'Croatia', CY:'Cyprus',
+  CZ:'Czechia', DK:'Denmark', EE:'Estonia', FI:'Finland', FR:'France', GE:'Georgia',
+  DE:'Germany', GR:'Greece', HU:'Hungary', IS:'Iceland', IE:'Ireland', IT:'Italy',
+  KZ:'Kazakhstan', XK:'Kosovo', LV:'Latvia', LI:'Liechtenstein', LT:'Lithuania',
+  LU:'Luxembourg', MT:'Malta', MD:'Moldova', MC:'Monaco', ME:'Montenegro',
+  NL:'Netherlands', MK:'North Macedonia', NO:'Norway', PL:'Poland', PT:'Portugal',
+  RO:'Romania', RU:'Russia', SM:'San Marino', RS:'Serbia', SK:'Slovakia', SI:'Slovenia',
+  ES:'Spain', SE:'Sweden', CH:'Switzerland', TR:'Turkey', UA:'Ukraine', GB:'United Kingdom',
+  VA:'Vatican City', GI:'Gibraltar', JE:'Jersey', GG:'Guernsey', IM:'Isle of Man',
+};
+
+const regions = {
+  ES: {
+    ES11:'GA|Galicia', ES12:'AS|Asturias', ES13:'CB|Cantabria', ES21:'PV|Basque Country',
+    ES22:'NC|Navarre', ES23:'RI|La Rioja', ES24:'AR|Aragon', ES30:'MD|Madrid',
+    ES41:'CL|Castile and León', ES42:'CM|Castilla–La Mancha', ES43:'EX|Extremadura',
+    ES51:'CT|Catalonia', ES52:'VC|Valencian Community', ES53:'IB|Balearic Islands',
+    ES61:'AN|Andalusia', ES62:'MC|Murcia', ES63:'CE|Ceuta', ES64:'ML|Melilla',
+  },
+  DE: {
+    DE1:'BW|Baden-Württemberg', DE2:'BY|Bavaria', DE3:'BE|Berlin', DE4:'BB|Brandenburg',
+    DE5:'HB|Bremen', DE6:'HH|Hamburg', DE7:'HE|Hesse', DE8:'MV|Mecklenburg-Vorpommern',
+    DE9:'NI|Lower Saxony', DEA:'NW|North Rhine-Westphalia', DEB:'RP|Rhineland-Palatinate',
+    DEC:'SL|Saarland', DED:'SN|Saxony', DEE:'ST|Saxony-Anhalt', DEF:'SH|Schleswig-Holstein',
+    DEG:'TH|Thuringia',
+  },
+  FR: {
+    FR1:'IDF|Île-de-France', FRB:'CVL|Centre-Val de Loire', FRC:'BFC|Bourgogne-Franche-Comté',
+    FRD:'NOR|Normandy', FRE:'HDF|Hauts-de-France', FRF:'GES|Grand Est', FRG:'PDL|Pays de la Loire',
+    FRH:'BRE|Brittany', FRI:'NAQ|Nouvelle-Aquitaine', FRJ:'OCC|Occitanie',
+    FRK:'ARA|Auvergne-Rhône-Alpes', FRL:'PAC|Provence-Alpes-Côte d’Azur', FRM:'COR|Corsica',
+  },
+  IT: {
+    ITC1:'21|Piedmont', ITC2:'23|Aosta Valley', ITC3:'42|Liguria', ITC4:'25|Lombardy',
+    'ITH1,ITH2':'32|Trentino-Alto Adige/Südtirol', ITH3:'34|Veneto',
+    ITH4:'36|Friuli Venezia Giulia', ITH5:'45|Emilia-Romagna', ITI1:'52|Tuscany',
+    ITI2:'55|Umbria', ITI3:'57|Marche', ITI4:'62|Lazio', ITF1:'65|Abruzzo', ITF2:'67|Molise',
+    ITF3:'72|Campania', ITF4:'75|Apulia', ITF5:'77|Basilicata', ITF6:'78|Calabria',
+    ITG1:'82|Sicily', ITG2:'88|Sardinia',
+  },
+  BE: {
+    BE1:'BRU|Brussels', BE2:'VLG|Flanders', BE3:'WAL|Wallonia', BE336:'DE|German-speaking Community',
+  },
+};
+
+const sources = {
+  countries:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson',
+  subunits:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_map_subunits.geojson',
+  tiny:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_tiny_countries.geojson',
+  disputed:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_breakaway_disputed_areas.geojson',
+  nuts1:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2024/4326/20M/1.json',
+  nuts2:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2024/4326/20M/2.json',
+  nuts3:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2024/4326/20M/3.json',
+};
+
+const microstates = new Set(['AD','LI','LU','MC','SM','VA','GI','JE','GG','IM','MT']);
+const mainlandWindow = [-32, 25, 68, 81.5];
+const greenlandWindow = [-76, 59, -10, 84];
+const rounded = n => +n.toFixed(3);
+const samePoint = (a,b) => a[0] === b[0] && a[1] === b[1];
+
+function clipEdge(points, axis, limit, sign) {
+  const clipped = [];
+  if (!points.length) return clipped;
+  let previous = points.at(-1);
+  let previousIn = sign * (previous[axis] - limit) >= 0;
+  for (const point of points) {
+    const currentIn = sign * (point[axis] - limit) >= 0;
+    if (previousIn !== currentIn) {
+      const rate = (limit - previous[axis]) / (point[axis] - previous[axis]);
+      const other = 1 - axis;
+      const intersection = [0,0];
+      intersection[axis] = limit;
+      intersection[other] = previous[other] + (point[other] - previous[other]) * rate;
+      clipped.push(intersection);
+    }
+    if (currentIn) clipped.push(point);
+    previous = point;
+    previousIn = currentIn;
+  }
+  return clipped;
+}
+
+function simplify(points, tolerance) {
+  if (points.length <= 2) return points;
+  const keep = new Set([0,points.length - 1]);
+  const pending = [[0,points.length - 1]];
+  while (pending.length) {
+    const [start,end] = pending.pop();
+    const [x,y] = points[start];
+    const dx = points[end][0]-x;
+    const dy = points[end][1]-y;
+    const len = dx*dx+dy*dy;
+    let farthest = -1;
+    let maximum = tolerance*tolerance;
+    for (let i=start+1; i<end; i++) {
+      const [px,py] = points[i];
+      const ratio = len ? Math.max(0,Math.min(1,((px-x)*dx+(py-y)*dy)/len)) : 0;
+      const distance = (px-x-dx*ratio)**2+(py-y-dy*ratio)**2;
+      if (distance > maximum) {
+        maximum = distance;
+        farthest = i;
+      }
+    }
+    if (farthest !== -1) {
+      keep.add(farthest);
+      pending.push([start,farthest],[farthest,end]);
+    }
+  }
+  return points.filter((_,index)=>keep.has(index));
+}
+
+function packRings(rings, bounds = mainlandWindow, tolerance = 0.012) {
+  const [left,bottom,right,top] = bounds;
+  const packed = [];
+  for (const ring of rings) {
+    const simplified = simplify(ring,tolerance);
+    let points = clipEdge(simplified,0,left,1);
+    points = clipEdge(points,0,right,-1);
+    points = clipEdge(points,1,bottom,1);
+    points = clipEdge(points,1,top,-1).map(pair=>pair.map(rounded));
+    points = points.filter((point,index)=>index===0||!samePoint(points[index-1],point));
+    if (points.length && samePoint(points[0],points.at(-1))) points.pop();
+    if (points.length >= 3) packed.push(points.flat());
+  }
+  return packed;
+}
+
+function featureRings(feature) {
+  if (feature?.geometry?.type === 'Polygon') return feature.geometry.coordinates;
+  if (feature?.geometry?.type === 'MultiPolygon') return feature.geometry.coordinates.flat();
+  return [];
+}
+
+function naturalShape(feature, id, name, options={}) {
+  if (!feature) throw new Error('Missing geographic feature ' + id);
+  const props = feature.properties;
+  return {
+    id,name,
+    paths:packRings(featureRings(feature), options.inset ? greenlandWindow : mainlandWindow,
+      options.point ? 0.001 : 0.015),
+    label:options.label ?? [rounded(props.LABEL_X),rounded(props.LABEL_Y)],
+    ...(options.point ? {point:true} : {}),
+    ...(options.inset ? {inset:options.inset} : {}),
+    ...(options.partyCountries ? {partyCountries:options.partyCountries} : {}),
+    ...(options.selectionId ? {selectionId:options.selectionId} : {}),
+    ...(options.disputed ? {disputed:true} : {}),
+  };
+}
+
+function topologyReader(topology) {
+  const {scale,translate} = topology.transform;
+  const arcs = topology.arcs.map(arc=>{
+    let x=0,y=0;
+    return simplify(arc.map(([dx,dy])=>[
+      (x+=dx)*scale[0]+translate[0],(y+=dy)*scale[1]+translate[1],
+    ]),0.008);
+  });
+  const units = topology.objects.nutsrg.geometries;
+  const directed = index=>index<0?[...arcs[~index]].reverse():arcs[index];
+  const rings = indexes=>{
+    const coords=[];
+    for (const index of indexes) coords.push(...directed(index).slice(0,-1));
+    if (coords.length) coords.push(coords[0]);
+    return coords;
+  };
+  return function dissolve(ids, exclude = new Set()) {
+    const selected = units.filter(unit=>ids.some(code=>unit.properties.id.startsWith(code))
+      && !exclude.has(unit.properties.id));
+    if (!selected.length) throw new Error('Missing NUTS boundaries for ' + ids.join(', '));
+    const remaining = new Map();
+    for (const unit of selected) {
+      const polygons = unit.type==='MultiPolygon'?unit.arcs:[unit.arcs];
+      for (const index of polygons.flat(2)) {
+        const key = index<0?~index:index;
+        if (remaining.get(key)===~index) remaining.delete(key);
+        else remaining.set(key,index);
+      }
+    }
+    const starts = new Map();
+    const keyOf = ([x,y])=>x+','+y;
+    for (const index of remaining.values()) {
+      const key = keyOf(directed(index)[0]);
+      const atPoint = starts.get(key) ?? [];
+      atPoint.push(index);
+      starts.set(key,atPoint);
+    }
+    const result = [];
+    while (remaining.size) {
+      const first = remaining.values().next().value;
+      const ring = [first];
+      remaining.delete(first<0?~first:first);
+      const start = keyOf(directed(first)[0]);
+      let end = keyOf(directed(first).at(-1));
+      while (end !== start) {
+        const next = starts.get(end)?.find(index=>remaining.has(index<0?~index:index));
+        if (next === undefined) throw new Error('Open polygon ring for ' + ids.join(', '));
+        ring.push(next);
+        remaining.delete(next<0?~next:next);
+        end = keyOf(directed(next).at(-1));
+      }
+      result.push(rings(ring));
+    }
+    return result;
+  };
+}
+
+function centroid(paths) {
+  let best = -1;
+  let label = [0,0];
+  for (const ring of paths) {
+    let area=0,x=0,y=0;
+    for (let i=0;i<ring.length;i+=2) {
+      const j=(i+2)%ring.length;
+      const cross=ring[i]*ring[j+1]-ring[j]*ring[i+1];
+      area+=cross;
+      x+=(ring[i]+ring[j])*cross;
+      y+=(ring[i+1]+ring[j+1])*cross;
+    }
+    if (Math.abs(area)>best&&area!==0) {
+      best=Math.abs(area);
+      label=[rounded(x/(3*area)),rounded(y/(3*area))];
+    }
+  }
+  return label;
+}
+
+function buildGeography(raw) {
+  const byCode = (collection, property, code)=>collection.features.find(f=>f.properties[property]===code);
+  const nuts1Reader = topologyReader(raw.nuts1);
+  const nuts = {BE:topologyReader(raw.nuts3),DE:nuts1Reader,
+    ES:topologyReader(raw.nuts2),FR:nuts1Reader,IT:topologyReader(raw.nuts2)};
+  const nutsCountryOnly = new Set(['NL', 'LU']);
+  const countries = [];
+  for (const [id,name] of Object.entries(countryNames)) {
+    const shape = byCode(raw.countries,'ISO_A2_EH',id) ?? byCode(raw.tiny,'ISO_A2_EH',id);
+    const country = naturalShape(shape,id,name,{point:microstates.has(id),
+      label:id==='KZ'?[56.5,49.5]:undefined});
+    country.regions = [];
+    if (nuts[id]) {
+      country.paths = packRings(nuts[id]([id]), mainlandWindow,0);
+      country.regions = Object.entries(regions[id]).map(([code,descriptor])=>{
+        const [suffix,regionalName] = descriptor.split('|');
+        const paths = packRings(nuts[id](code.split(','),code==='BE3'?new Set(['BE336']):new Set()),mainlandWindow,0);
+        return {id:id+'-'+suffix,name:regionalName,paths,label:centroid(paths)};
+      });
+    } else if (nutsCountryOnly.has(id)) {
+      country.paths = packRings(nuts1Reader([id]), mainlandWindow, 0);
+      country.label = centroid(country.paths);
+    }
+    if (id==='ES') {
+      const canary = naturalShape(shape,'ES-CN','Canary Islands',{label:[-15.58,28.28]});
+      canary.paths = canary.paths.filter(ring=>ring[0]<-12&&ring[1]<31);
+      country.regions.push(canary);
+      country.paths.push(...canary.paths);
+    }
+    if (id==='GB') {
+      country.regions = [['ENG','England'],['SCT','Scotland'],['WLS','Wales'],['NIR','Northern Ireland']]
+        .map(([code,title])=>naturalShape(byCode(raw.subunits,'SU_A3',code),'GB-'+code,title));
+    }
+    const autonomous = {DK:[['FO','Faroe Islands'],['GL','Greenland']],FI:[['AX','Åland']],
+      CY:[['CYN','Northern Cyprus','CY-NC',['NC','TRNC']]],MD:[['PMR','Transnistria','MD-PMR',['PMR']]]};
+    if (autonomous[id]) {
+      country.regions.push({...country,id:id+'-0',selectionId:id,regions:undefined});
+      for (const [code,title,customId,partyCountries] of autonomous[id]) {
+        const feature=code==='PMR'?byCode(raw.disputed,'BRK_NAME',title)
+          : code==='CYN'?byCode(raw.countries,'ADM0_A3',code):byCode(raw.countries,'ISO_A2_EH',code);
+        const area=naturalShape(feature,customId??id+'-'+code,title,{
+          inset:code==='GL'?'greenland':undefined,partyCountries:partyCountries??[code],
+          point:code==='AX'||code==='FO',disputed:code==='CYN'||code==='PMR',
+          label:code==='GL'?[-43,72]:undefined,
+        });
+        country.regions.push(area);
+        if (code==='GL') country.insets=[area];
+        else if (code!=='PMR') country.paths=[...country.paths,...area.paths];
+      }
+    }
+    countries.push(country);
+  }
+  const context = raw.countries.features.filter(({properties:p})=>
+    !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
+    .map(feature=>packRings(featureRings(feature))).filter(paths=>paths.length)
+    .map(paths=>({paths}));
+  return {version:1,sources,bounds:mainlandWindow,countries,context};
+}
+
+const cachedPath = process.argv[2];
+const raw = cachedPath ? JSON.parse(await readFile(cachedPath,'utf8')) : Object.fromEntries(
+  await Promise.all(Object.entries(sources).map(async ([name,url])=>{
+    const response = await fetch(url,{signal:AbortSignal.timeout(60000)});
+    if (!response.ok) throw new Error(name+' download failed ('+response.status+')');
+    return [name,await response.json()];
+  })),
+);
+const geography = buildGeography(raw);
+await writeFile(new URL('../data/geography.json',import.meta.url),JSON.stringify(geography)+'\n');
+console.log('Generated geography for '+geography.countries.length+' territories.');

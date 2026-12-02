@@ -1,0 +1,61 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { newMap, effectiveParty, inheritedParty, subdivided, normalizeMap, mergeCatalog } from '../web/state.js';
+import { searchParty, partyIsAvailable, isCommunistOrSocialist } from '../web/parties.js';
+
+test('regional overrides survive disabling subdivisions globally or per country', () => {
+  const map = newMap();
+  map.selections = { ES: 'es-pce', 'ES-CT': 'es-cup' };
+  assert.equal(effectiveParty(map, 'ES-CT', 'ES'), 'es-pce');
+  map.mode = 'regional';
+  assert.equal(effectiveParty(map, 'ES-CT', 'ES'), 'es-cup');
+  assert.equal(effectiveParty(map, 'ES-GA', 'ES'), 'es-pce');
+  map.mode = 'custom';
+  assert.equal(effectiveParty(map, 'ES-CT', 'ES'), 'es-pce');
+  map.subdivisions.ES = true;
+  assert.equal(subdivided(map, 'ES'), true);
+  assert.equal(subdivided(map, 'FR'), false);
+  assert.equal(effectiveParty(map, 'ES-CT', 'ES'), 'es-cup');
+  delete map.selections['ES-CT'];
+  assert.equal(inheritedParty(map, 'ES-CT', 'ES'), 'es-pce');
+  assert.equal(effectiveParty(map, 'ES-CT', 'ES'), 'es-pce');
+});
+
+test('native text and party aliases are searchable across accents', () => {
+  const party = { nativeName: 'Lëvizja Bashkë', aliases: ['Bashkë'], abbreviation: 'LB', ideologies: ['Democratic socialism'] };
+  for (const name of ['levizja bashke', 'BASHKË', 'lb']) assert.equal(searchParty(party, name), true);
+  assert.equal(searchParty(party, 'other'), false);
+  assert.equal(isCommunistOrSocialist(party), true);
+});
+
+test('selectable parties match regional and verified activity constraints', () => {
+  const p = { country: 'ES', regions: ['ES-CT'], status: 'active' };
+  assert.equal(partyIsAvailable(p, { id: 'ES', country: 'ES' }), false);
+  assert.equal(partyIsAvailable(p, { id: 'ES-CT', country: 'ES' }), true);
+  assert.equal(partyIsAvailable(p, { id: 'ES-GA', country: 'ES' }), false);
+  assert.equal(partyIsAvailable({ ...p, status: 'defunct' }, { id: 'ES-CT', country: 'ES' }), false);
+});
+
+test('updates preserve overrides, custom parties, and stable alias resolution', () => {
+  const official = { id: 'se-dummy', qid: 'Q123', country: 'SE', nativeName: 'Example', color: '#ffffff', status: 'active' };
+  const duplicate = { ...official, id: 'se-alias', nativeName: 'Example party' };
+  const custom = { 'custom-id': { nativeName: 'Custom test', status: 'active' } };
+  const overrides = { 'se-dummy': { color: '#222222' } };
+  const before = mergeCatalog([official], [duplicate], overrides, custom);
+  const after = mergeCatalog([{ ...official, status: 'defunct' }], [], overrides, custom);
+  assert.equal(before.lookup('se-alias').id, official.id);
+  assert.equal(after.lookup(official.id).status, 'defunct');
+  assert.equal(after.lookup(official.id).color, '#222222');
+  assert.equal(after.lookup('custom-id').nativeName, 'Custom test');
+});
+
+test('portable map validation preserves selections and clamps export dimensions', () => {
+  const map = normalizeMap({ mode: 'custom', selections: { ES: 'es-pce', 'ES-CT': 'es-cup', bad: 6 }, styles: { ES: { color: 'x', label: 'Spain' } }, settings: { width: 9000, legendGroup: 'x' } });
+  assert.deepEqual(map.selections, { ES: 'es-pce', 'ES-CT': 'es-cup' });
+  assert.deepEqual(map.styles, { ES: { label: 'Spain' } });
+  assert.equal(map.settings.width, 8192);
+  assert.equal(map.settings.legendGroup, 'country');
+  assert.equal(map.settings.declutter, true);
+  assert.equal(normalizeMap({ selections: {}, settings: { declutter: false } }).settings.declutter, false);
+  assert.equal(normalizeMap({ selections: {}, settings: { declutter: 'false' } }).settings.declutter, true);
+});

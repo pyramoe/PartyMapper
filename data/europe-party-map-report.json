@@ -1,0 +1,10374 @@
+{
+  "sourceUrl": "https://europepartymap.app/",
+  "partiesUrl": "https://europepartymap.app/parties.js?v=391813f35a66",
+  "logosUrl": "https://europepartymap.app/logo-data.js?v=f0d6f797d5bf",
+  "capturedAt": "2026-12-02T12:34:10.311Z",
+  "partiesSha256": "dfb7322a42a0858026114325e50d6bb33639159394660f386bd5a6373870ed99",
+  "logosSha256": "b4fac438f4b49be90ecf0112a3f9dfba42b936e2a7aaac1324e9c271657374eb",
+  "rows": 1297,
+  "uniqueParties": 1276,
+  "addedParties": [
+    "epm-gr-kkeml",
+    "epm-it-civicatn"
+  ],
+  "matchedParties": [
+    {
+      "key": "de/cdu",
+      "ids": [
+        "de-cdu"
+      ]
+    },
+    {
+      "key": "de/afd",
+      "ids": [
+        "de-afd"
+      ]
+    },
+    {
+      "key": "de/spd",
+      "ids": [
+        "de-spd"
+      ]
+    },
+    {
+      "key": "de/gruene",
+      "ids": [
+        "de-grune"
+      ]
+    },
+    {
+      "key": "de/linke",
+      "ids": [
+        "de-linke",
+        "de-die-linke"
+      ]
+    },
+    {
+      "key": "de/bsw",
+      "ids": [
+        "epm-de-bsw"
+      ]
+    },
+    {
+      "key": "de/fdp",
+      "ids": [
+        "epm-de-fdp"
+      ]
+    },
+    {
+      "key": "de/fw",
+      "ids": [
+        "de-fw"
+      ]
+    },
+    {
+      "key": "de/volt",
+      "ids": [
+        "de-volt"
+      ]
+    },
+    {
+      "key": "de/partei",
+      "ids": [
+        "de-die-partei"
+      ]
+    },
+    {
+      "key": "de/tierschutz",
+      "ids": [
+        "epm-de-tierschutz"
+      ]
+    },
+    {
+      "key": "de/odp",
+      "ids": [
+        "de-odp"
+      ]
+    },
+    {
+      "key": "de/familie",
+      "ids": [
+        "de-familie"
+      ]
+    },
+    {
+      "key": "de/pdf",
+      "ids": [
+        "de-pdf"
+      ]
+    },
+    {
+      "key": "de/bd",
+      "ids": [
+        "epm-de-bd"
+      ]
+    },
+    {
+      "key": "de/wu",
+      "ids": [
+        "epm-de-wu"
+      ]
+    },
+    {
+      "key": "de/tg",
+      "ids": [
+        "epm-de-tg"
+      ]
+    },
+    {
+      "key": "de/ssw",
+      "ids": [
+        "de-ssw"
+      ]
+    },
+    {
+      "key": "de/csu",
+      "ids": [
+        "de-csu"
+      ]
+    },
+    {
+      "key": "fr/rn",
+      "ids": [
+        "fr-rn"
+      ]
+    },
+    {
+      "key": "fr/ren",
+      "ids": [
+        "epm-fr-ren"
+      ]
+    },
+    {
+      "key": "fr/lfi",
+      "ids": [
+        "fr-lfi"
+      ]
+    },
+    {
+      "key": "fr/ps",
+      "ids": [
+        "fr-ps"
+      ]
+    },
+    {
+      "key": "fr/lr",
+      "ids": [
+        "fr-lr"
+      ]
+    },
+    {
+      "key": "fr/eco",
+      "ids": [
+        "fr-le"
+      ]
+    },
+    {
+      "key": "fr/modem",
+      "ids": [
+        "epm-fr-modem"
+      ]
+    },
+    {
+      "key": "fr/hor",
+      "ids": [
+        "epm-fr-hor"
+      ]
+    },
+    {
+      "key": "fr/udr",
+      "ids": [
+        "epm-fr-udr"
+      ]
+    },
+    {
+      "key": "fr/udi",
+      "ids": [
+        "fr-udi"
+      ]
+    },
+    {
+      "key": "fr/rec",
+      "ids": [
+        "fr-rec"
+      ]
+    },
+    {
+      "key": "fr/pcf",
+      "ids": [
+        "fr-pcf"
+      ]
+    },
+    {
+      "key": "it/fdi",
+      "ids": [
+        "it-fdi"
+      ]
+    },
+    {
+      "key": "it/pd",
+      "ids": [
+        "it-pd"
+      ]
+    },
+    {
+      "key": "it/m5s",
+      "ids": [
+        "it-m5s"
+      ]
+    },
+    {
+      "key": "it/fi",
+      "ids": [
+        "it-fi"
+      ]
+    },
+    {
+      "key": "it/lega",
+      "ids": [
+        "it-lega"
+      ]
+    },
+    {
+      "key": "it/ev",
+      "ids": [
+        "epm-it-ev"
+      ]
+    },
+    {
+      "key": "it/si",
+      "ids": [
+        "it-sinistra-italiana"
+      ]
+    },
+    {
+      "key": "it/az",
+      "ids": [
+        "epm-it-az"
+      ]
+    },
+    {
+      "key": "it/iv",
+      "ids": [
+        "it-iv"
+      ]
+    },
+    {
+      "key": "it/nm",
+      "ids": [
+        "it-nm"
+      ]
+    },
+    {
+      "key": "it/scn",
+      "ids": [
+        "it-scn"
+      ]
+    },
+    {
+      "key": "it/fn",
+      "ids": [
+        "it-fn"
+      ]
+    },
+    {
+      "key": "es/pp",
+      "ids": [
+        "es-pp"
+      ]
+    },
+    {
+      "key": "es/psoe",
+      "ids": [
+        "es-psoe"
+      ]
+    },
+    {
+      "key": "es/vox",
+      "ids": [
+        "es-vox"
+      ]
+    },
+    {
+      "key": "es/sumar",
+      "ids": [
+        "es-sumar"
+      ]
+    },
+    {
+      "key": "es/podemos",
+      "ids": [
+        "es-podemos"
+      ]
+    },
+    {
+      "key": "es/iu",
+      "ids": [
+        "es-iu",
+        "es-izquierda-unida"
+      ]
+    },
+    {
+      "key": "es/salf",
+      "ids": [
+        "es-salf"
+      ]
+    },
+    {
+      "key": "es/ar",
+      "ids": [
+        "epm-es-ar"
+      ]
+    },
+    {
+      "key": "es/cs",
+      "ids": [
+        "epm-es-cs"
+      ]
+    },
+    {
+      "key": "es/pacma",
+      "ids": [
+        "epm-es-pacma"
+      ]
+    },
+    {
+      "key": "es/psc",
+      "ids": [
+        "epm-es-psc"
+      ]
+    },
+    {
+      "key": "es/junts",
+      "ids": [
+        "es-junts"
+      ]
+    },
+    {
+      "key": "es/erc",
+      "ids": [
+        "es-erc"
+      ]
+    },
+    {
+      "key": "es/comuns",
+      "ids": [
+        "epm-es-comuns"
+      ]
+    },
+    {
+      "key": "es/cup",
+      "ids": [
+        "es-cup"
+      ]
+    },
+    {
+      "key": "es/ac",
+      "ids": [
+        "epm-es-ac"
+      ]
+    },
+    {
+      "key": "es/pnv",
+      "ids": [
+        "es-pnv"
+      ]
+    },
+    {
+      "key": "es/bildu",
+      "ids": [
+        "es-eh-bildu"
+      ]
+    },
+    {
+      "key": "es/pse",
+      "ids": [
+        "epm-es-pse"
+      ]
+    },
+    {
+      "key": "es/bng",
+      "ids": [
+        "es-bng"
+      ]
+    },
+    {
+      "key": "es/do",
+      "ids": [
+        "epm-es-do"
+      ]
+    },
+    {
+      "key": "es/upn",
+      "ids": [
+        "es-upn"
+      ]
+    },
+    {
+      "key": "es/gb",
+      "ids": [
+        "epm-es-gb"
+      ]
+    },
+    {
+      "key": "es/cc",
+      "ids": [
+        "es-cc"
+      ]
+    },
+    {
+      "key": "es/nc",
+      "ids": [
+        "epm-es-nc"
+      ]
+    },
+    {
+      "key": "es/ahi",
+      "ids": [
+        "epm-es-ahi"
+      ]
+    },
+    {
+      "key": "pt/psd",
+      "ids": [
+        "pt-ppd-psd"
+      ]
+    },
+    {
+      "key": "pt/chega",
+      "ids": [
+        "pt-ch"
+      ]
+    },
+    {
+      "key": "pt/ps",
+      "ids": [
+        "pt-ps"
+      ]
+    },
+    {
+      "key": "pt/il",
+      "ids": [
+        "pt-il"
+      ]
+    },
+    {
+      "key": "pt/livre",
+      "ids": [
+        "pt-l"
+      ]
+    },
+    {
+      "key": "pt/pcp",
+      "ids": [
+        "pt-pcp"
+      ]
+    },
+    {
+      "key": "pt/be",
+      "ids": [
+        "pt-be",
+        "pt-bloco"
+      ]
+    },
+    {
+      "key": "pt/cds",
+      "ids": [
+        "pt-cds-pp"
+      ]
+    },
+    {
+      "key": "pt/pan",
+      "ids": [
+        "epm-pt-pan"
+      ]
+    },
+    {
+      "key": "pt/jpp",
+      "ids": [
+        "pt-jpp"
+      ]
+    },
+    {
+      "key": "pt/adn",
+      "ids": [
+        "pt-adn"
+      ]
+    },
+    {
+      "key": "gb/lab",
+      "ids": [
+        "gb-lab"
+      ]
+    },
+    {
+      "key": "gb/reform",
+      "ids": [
+        "gb-ref"
+      ]
+    },
+    {
+      "key": "gb/cons",
+      "ids": [
+        "gb-con"
+      ]
+    },
+    {
+      "key": "gb/ld",
+      "ids": [
+        "gb-ld"
+      ]
+    },
+    {
+      "key": "gb/green",
+      "ids": [
+        "gb-grn"
+      ]
+    },
+    {
+      "key": "gb/restore",
+      "ids": [
+        "gb-rb"
+      ]
+    },
+    {
+      "key": "gb/your",
+      "ids": [
+        "candidate-179f5ff93cc2641261855d20"
+      ]
+    },
+    {
+      "key": "gb/wpb",
+      "ids": [
+        "gb-wpb"
+      ]
+    },
+    {
+      "key": "gb/ia",
+      "ids": [
+        "epm-gb-ia"
+      ]
+    },
+    {
+      "key": "gb/sdp",
+      "ids": [
+        "epm-gb-sdp"
+      ]
+    },
+    {
+      "key": "gb/snp",
+      "ids": [
+        "gb-snp"
+      ]
+    },
+    {
+      "key": "gb/slab",
+      "ids": [
+        "epm-gb-slab"
+      ]
+    },
+    {
+      "key": "gb/scon",
+      "ids": [
+        "epm-gb-scon"
+      ]
+    },
+    {
+      "key": "gb/sld",
+      "ids": [
+        "epm-gb-sld"
+      ]
+    },
+    {
+      "key": "gb/sgp",
+      "ids": [
+        "epm-gb-sgp"
+      ]
+    },
+    {
+      "key": "gb/alba",
+      "ids": [
+        "epm-gb-alba"
+      ]
+    },
+    {
+      "key": "gb/plaid",
+      "ids": [
+        "gb-pc"
+      ]
+    },
+    {
+      "key": "gb/wlab",
+      "ids": [
+        "epm-gb-wlab"
+      ]
+    },
+    {
+      "key": "gb/wcon",
+      "ids": [
+        "epm-gb-wcon"
+      ]
+    },
+    {
+      "key": "gb/wld",
+      "ids": [
+        "epm-gb-wld"
+      ]
+    },
+    {
+      "key": "gb/wgreen",
+      "ids": [
+        "epm-gb-wgreen"
+      ]
+    },
+    {
+      "key": "gb/sf",
+      "ids": [
+        "gb-sf"
+      ]
+    },
+    {
+      "key": "gb/dup",
+      "ids": [
+        "gb-dup"
+      ]
+    },
+    {
+      "key": "gb/alliance",
+      "ids": [
+        "gb-apni"
+      ]
+    },
+    {
+      "key": "gb/uup",
+      "ids": [
+        "gb-uup"
+      ]
+    },
+    {
+      "key": "gb/sdlp",
+      "ids": [
+        "gb-sdlp"
+      ]
+    },
+    {
+      "key": "gb/tuv",
+      "ids": [
+        "gb-tuv"
+      ]
+    },
+    {
+      "key": "gb/pbp",
+      "ids": [
+        "epm-gb-pbp"
+      ]
+    },
+    {
+      "key": "im/mlp",
+      "ids": [
+        "im-labour"
+      ]
+    },
+    {
+      "key": "im/lvp",
+      "ids": [
+        "im-liberal-vannin"
+      ]
+    },
+    {
+      "key": "gg/fg",
+      "ids": [
+        "gg-forward"
+      ]
+    },
+    {
+      "key": "je/rj",
+      "ids": [
+        "je-reform"
+      ]
+    },
+    {
+      "key": "gi/gslp",
+      "ids": [
+        "gi-gslp"
+      ]
+    },
+    {
+      "key": "gi/gsd",
+      "ids": [
+        "gi-gsd"
+      ]
+    },
+    {
+      "key": "gi/lpg",
+      "ids": [
+        "gi-liberal"
+      ]
+    },
+    {
+      "key": "ie/ff",
+      "ids": [
+        "ie-ff"
+      ]
+    },
+    {
+      "key": "ie/fg",
+      "ids": [
+        "ie-fg"
+      ]
+    },
+    {
+      "key": "ie/sf",
+      "ids": [
+        "ie-sf"
+      ]
+    },
+    {
+      "key": "ie/lab",
+      "ids": [
+        "ie-lab"
+      ]
+    },
+    {
+      "key": "ie/sd",
+      "ids": [
+        "ie-sd"
+      ]
+    },
+    {
+      "key": "ie/ii",
+      "ids": [
+        "ie-ii"
+      ]
+    },
+    {
+      "key": "ie/gp",
+      "ids": [
+        "ie-gp"
+      ]
+    },
+    {
+      "key": "ie/pbp",
+      "ids": [
+        "epm-ie-pbp"
+      ]
+    },
+    {
+      "key": "ie/aontu",
+      "ids": [
+        "ie-aon"
+      ]
+    },
+    {
+      "key": "ie/redress",
+      "ids": [
+        "candidate-21ab4960492132693b0395e8"
+      ]
+    },
+    {
+      "key": "ie/i4c",
+      "ids": [
+        "epm-ie-i4c"
+      ]
+    },
+    {
+      "key": "nl/d66",
+      "ids": [
+        "nl-d66"
+      ]
+    },
+    {
+      "key": "nl/pvv",
+      "ids": [
+        "nl-pvv"
+      ]
+    },
+    {
+      "key": "nl/vvd",
+      "ids": [
+        "nl-vvd"
+      ]
+    },
+    {
+      "key": "nl/pro",
+      "ids": [
+        "epm-nl-pro"
+      ]
+    },
+    {
+      "key": "nl/cda",
+      "ids": [
+        "nl-cda"
+      ]
+    },
+    {
+      "key": "nl/ja21",
+      "ids": [
+        "nl-ja21"
+      ]
+    },
+    {
+      "key": "nl/fvd",
+      "ids": [
+        "epm-nl-fvd"
+      ]
+    },
+    {
+      "key": "nl/bbb",
+      "ids": [
+        "nl-bbb"
+      ]
+    },
+    {
+      "key": "nl/sp",
+      "ids": [
+        "nl-sp",
+        "nl-socialistische-partij"
+      ]
+    },
+    {
+      "key": "nl/pvdd",
+      "ids": [
+        "nl-pvdd"
+      ]
+    },
+    {
+      "key": "nl/cu",
+      "ids": [
+        "nl-cu"
+      ]
+    },
+    {
+      "key": "nl/sgp",
+      "ids": [
+        "nl-sgp"
+      ]
+    },
+    {
+      "key": "nl/denk",
+      "ids": [
+        "nl-denk"
+      ]
+    },
+    {
+      "key": "nl/50plus",
+      "ids": [
+        "epm-nl-50plus"
+      ]
+    },
+    {
+      "key": "nl/volt",
+      "ids": [
+        "nl-volt"
+      ]
+    },
+    {
+      "key": "nl/nsc",
+      "ids": [
+        "epm-nl-nsc"
+      ]
+    },
+    {
+      "key": "nl/bij1",
+      "ids": [
+        "nl-bij1"
+      ]
+    },
+    {
+      "key": "nl/dna",
+      "ids": [
+        "candidate-67c2333985434dd0a4d7de1d"
+      ]
+    },
+    {
+      "key": "nl/opnl",
+      "ids": [
+        "nl-opnl"
+      ]
+    },
+    {
+      "key": "be/nva",
+      "ids": [
+        "be-n-va"
+      ]
+    },
+    {
+      "key": "be/vb",
+      "ids": [
+        "be-vb"
+      ]
+    },
+    {
+      "key": "be/vooruit",
+      "ids": [
+        "be-vooruit"
+      ]
+    },
+    {
+      "key": "be/cdv",
+      "ids": [
+        "be-cd-v"
+      ]
+    },
+    {
+      "key": "be/anders",
+      "ids": [
+        "be-open-vld"
+      ]
+    },
+    {
+      "key": "be/groen",
+      "ids": [
+        "be-groen"
+      ]
+    },
+    {
+      "key": "be/pvdanl",
+      "ids": [
+        "be-pvda-ptb",
+        "be-ptb-pvda"
+      ]
+    },
+    {
+      "key": "be/tfa",
+      "ids": [
+        "epm-be-tfa"
+      ]
+    },
+    {
+      "key": "be/mr",
+      "ids": [
+        "be-mr"
+      ]
+    },
+    {
+      "key": "be/ps",
+      "ids": [
+        "be-ps"
+      ]
+    },
+    {
+      "key": "be/engages",
+      "ids": [
+        "be-csp",
+        "be-le"
+      ]
+    },
+    {
+      "key": "be/ecolo",
+      "ids": [
+        "be-ecolo"
+      ]
+    },
+    {
+      "key": "be/pvda",
+      "ids": [
+        "be-pvda-ptb",
+        "be-ptb-pvda"
+      ]
+    },
+    {
+      "key": "be/defi",
+      "ids": [
+        "epm-be-defi"
+      ]
+    },
+    {
+      "key": "be/trump",
+      "ids": [
+        "epm-be-trump"
+      ]
+    },
+    {
+      "key": "be/csp",
+      "ids": [
+        "epm-be-csp"
+      ]
+    },
+    {
+      "key": "be/prodg",
+      "ids": [
+        "epm-be-prodg"
+      ]
+    },
+    {
+      "key": "be/pff",
+      "ids": [
+        "epm-be-pff"
+      ]
+    },
+    {
+      "key": "be/sp",
+      "ids": [
+        "epm-be-sp"
+      ]
+    },
+    {
+      "key": "be/vivant",
+      "ids": [
+        "epm-be-vivant"
+      ]
+    },
+    {
+      "key": "lu/csv",
+      "ids": [
+        "lu-csv"
+      ]
+    },
+    {
+      "key": "lu/dp",
+      "ids": [
+        "lu-dp"
+      ]
+    },
+    {
+      "key": "lu/lsap",
+      "ids": [
+        "lu-lsap"
+      ]
+    },
+    {
+      "key": "lu/adr",
+      "ids": [
+        "lu-adr"
+      ]
+    },
+    {
+      "key": "lu/greng",
+      "ids": [
+        "lu-dg"
+      ]
+    },
+    {
+      "key": "lu/piraten",
+      "ids": [
+        "lu-pplu"
+      ]
+    },
+    {
+      "key": "lu/lenk",
+      "ids": [
+        "lu-dl",
+        "lu-dei-lenk"
+      ]
+    },
+    {
+      "key": "lu/fokus",
+      "ids": [
+        "lu-fokus"
+      ]
+    },
+    {
+      "key": "at/fpo",
+      "ids": [
+        "at-fpo"
+      ]
+    },
+    {
+      "key": "at/ovp",
+      "ids": [
+        "at-ovp"
+      ]
+    },
+    {
+      "key": "at/spo",
+      "ids": [
+        "at-spo"
+      ]
+    },
+    {
+      "key": "at/neos",
+      "ids": [
+        "epm-at-neos"
+      ]
+    },
+    {
+      "key": "at/gruene",
+      "ids": [
+        "epm-at-gruene"
+      ]
+    },
+    {
+      "key": "at/kpo",
+      "ids": [
+        "at-kpo"
+      ]
+    },
+    {
+      "key": "at/bier",
+      "ids": [
+        "epm-at-bier"
+      ]
+    },
+    {
+      "key": "at/mfg",
+      "ids": [
+        "epm-at-mfg"
+      ]
+    },
+    {
+      "key": "ch/svp",
+      "ids": [
+        "ch-svp"
+      ]
+    },
+    {
+      "key": "ch/sp",
+      "ids": [
+        "ch-sp"
+      ]
+    },
+    {
+      "key": "ch/fdp",
+      "ids": [
+        "epm-ch-fdp"
+      ]
+    },
+    {
+      "key": "ch/mitte",
+      "ids": [
+        "ch-mitte"
+      ]
+    },
+    {
+      "key": "ch/gps",
+      "ids": [
+        "ch-gps"
+      ]
+    },
+    {
+      "key": "ch/glp",
+      "ids": [
+        "ch-glp"
+      ]
+    },
+    {
+      "key": "ch/evp",
+      "ids": [
+        "ch-evp"
+      ]
+    },
+    {
+      "key": "ch/edu",
+      "ids": [
+        "ch-edu"
+      ]
+    },
+    {
+      "key": "ch/mcg",
+      "ids": [
+        "ch-mcg"
+      ]
+    },
+    {
+      "key": "li/vu",
+      "ids": [
+        "li-vu"
+      ]
+    },
+    {
+      "key": "li/fbp",
+      "ids": [
+        "li-fbp"
+      ]
+    },
+    {
+      "key": "li/dpl",
+      "ids": [
+        "li-dpl"
+      ]
+    },
+    {
+      "key": "li/fl",
+      "ids": [
+        "li-fl",
+        "li-freie-liste"
+      ]
+    },
+    {
+      "key": "mc/unm",
+      "ids": [
+        "mc-unm"
+      ]
+    },
+    {
+      "key": "sm/pdcs",
+      "ids": [
+        "sm-pdcs"
+      ]
+    },
+    {
+      "key": "sm/libera",
+      "ids": [
+        "epm-sm-libera"
+      ]
+    },
+    {
+      "key": "sm/psd",
+      "ids": [
+        "sm-psd"
+      ]
+    },
+    {
+      "key": "sm/rf",
+      "ids": [
+        "sm-rf"
+      ]
+    },
+    {
+      "key": "sm/ar",
+      "ids": [
+        "sm-ar"
+      ]
+    },
+    {
+      "key": "sm/dml",
+      "ids": [
+        "sm-dml"
+      ]
+    },
+    {
+      "key": "ad/da",
+      "ids": [
+        "ad-da"
+      ]
+    },
+    {
+      "key": "ad/psda",
+      "ids": [
+        "ad-ps"
+      ]
+    },
+    {
+      "key": "ad/ae",
+      "ids": [
+        "ad-ae"
+      ]
+    },
+    {
+      "key": "ad/concord",
+      "ids": [
+        "epm-ad-concord"
+      ]
+    },
+    {
+      "key": "ad/lda",
+      "ids": [
+        "epm-ad-lda"
+      ]
+    },
+    {
+      "key": "mt/pl",
+      "ids": [
+        "mt-pl"
+      ]
+    },
+    {
+      "key": "mt/pn",
+      "ids": [
+        "mt-pn"
+      ]
+    },
+    {
+      "key": "mt/adpd",
+      "ids": [
+        "mt-ad-pd"
+      ]
+    },
+    {
+      "key": "mt/momentum",
+      "ids": [
+        "mt-m"
+      ]
+    },
+    {
+      "key": "se/s",
+      "ids": [
+        "se-s"
+      ]
+    },
+    {
+      "key": "se/sd",
+      "ids": [
+        "se-sd"
+      ]
+    },
+    {
+      "key": "se/m",
+      "ids": [
+        "se-m"
+      ]
+    },
+    {
+      "key": "se/v",
+      "ids": [
+        "se-v",
+        "se-vansterpartiet"
+      ]
+    },
+    {
+      "key": "se/c",
+      "ids": [
+        "se-c"
+      ]
+    },
+    {
+      "key": "se/kd",
+      "ids": [
+        "se-kd"
+      ]
+    },
+    {
+      "key": "se/l",
+      "ids": [
+        "se-l"
+      ]
+    },
+    {
+      "key": "se/mp",
+      "ids": [
+        "se-mp"
+      ]
+    },
+    {
+      "key": "se/afs",
+      "ids": [
+        "epm-se-afs"
+      ]
+    },
+    {
+      "key": "se/orebro",
+      "ids": [
+        "epm-se-orebro"
+      ]
+    },
+    {
+      "key": "dk/a",
+      "ids": [
+        "dk-a"
+      ]
+    },
+    {
+      "key": "dk/f",
+      "ids": [
+        "dk-f"
+      ]
+    },
+    {
+      "key": "dk/v",
+      "ids": [
+        "dk-v"
+      ]
+    },
+    {
+      "key": "dk/i",
+      "ids": [
+        "dk-i"
+      ]
+    },
+    {
+      "key": "dk/m",
+      "ids": [
+        "dk-m"
+      ]
+    },
+    {
+      "key": "dk/c",
+      "ids": [
+        "dk-c"
+      ]
+    },
+    {
+      "key": "dk/o",
+      "ids": [
+        "dk-df"
+      ]
+    },
+    {
+      "key": "dk/æ",
+      "ids": [
+        "dk-ae"
+      ]
+    },
+    {
+      "key": "dk/ø",
+      "ids": [
+        "dk-enhedslisten"
+      ]
+    },
+    {
+      "key": "dk/b",
+      "ids": [
+        "epm-dk-b"
+      ]
+    },
+    {
+      "key": "dk/å",
+      "ids": [
+        "candidate-471520f49035a8446b4b3e38"
+      ]
+    },
+    {
+      "key": "dk/h",
+      "ids": [
+        "dk-h"
+      ]
+    },
+    {
+      "key": "gl/ia",
+      "ids": [
+        "gl-inuit-ataqatigiit"
+      ]
+    },
+    {
+      "key": "gl/siumut",
+      "ids": [
+        "gl-siumut"
+      ]
+    },
+    {
+      "key": "gl/dem",
+      "ids": [
+        "gl-demokraatit"
+      ]
+    },
+    {
+      "key": "gl/naleraq",
+      "ids": [
+        "gl-naleraq"
+      ]
+    },
+    {
+      "key": "gl/atassut",
+      "ids": [
+        "gl-atassut"
+      ]
+    },
+    {
+      "key": "fo/a",
+      "ids": [
+        "fo-folkaflokkurin"
+      ]
+    },
+    {
+      "key": "fo/b",
+      "ids": [
+        "fo-sambandsflokkurin"
+      ]
+    },
+    {
+      "key": "fo/c",
+      "ids": [
+        "fo-javnadarflokkurin"
+      ]
+    },
+    {
+      "key": "fo/e",
+      "ids": [
+        "fo-tjodveldi"
+      ]
+    },
+    {
+      "key": "fo/f",
+      "ids": [
+        "fo-framsokn"
+      ]
+    },
+    {
+      "key": "fo/h",
+      "ids": [
+        "fo-midflokkurin"
+      ]
+    },
+    {
+      "key": "fo/d",
+      "ids": [
+        "epm-fo-d"
+      ]
+    },
+    {
+      "key": "fi/kok",
+      "ids": [
+        "fi-kok"
+      ]
+    },
+    {
+      "key": "fi/ps",
+      "ids": [
+        "fi-ps"
+      ]
+    },
+    {
+      "key": "fi/sdp",
+      "ids": [
+        "fi-sdp"
+      ]
+    },
+    {
+      "key": "fi/kesk",
+      "ids": [
+        "fi-kesk"
+      ]
+    },
+    {
+      "key": "fi/vas",
+      "ids": [
+        "fi-vas",
+        "fi-vasemmistoliitto"
+      ]
+    },
+    {
+      "key": "fi/vihr",
+      "ids": [
+        "fi-vihr"
+      ]
+    },
+    {
+      "key": "fi/rkp",
+      "ids": [
+        "fi-sfp"
+      ]
+    },
+    {
+      "key": "fi/kd",
+      "ids": [
+        "fi-kd"
+      ]
+    },
+    {
+      "key": "fi/liik",
+      "ids": [
+        "fi-liik"
+      ]
+    },
+    {
+      "key": "ax/lib",
+      "ids": [
+        "ax-liberalerna"
+      ]
+    },
+    {
+      "key": "ax/c",
+      "ids": [
+        "ax-center"
+      ]
+    },
+    {
+      "key": "ax/m",
+      "ids": [
+        "ax-moderat"
+      ]
+    },
+    {
+      "key": "ax/s",
+      "ids": [
+        "ax-s"
+      ]
+    },
+    {
+      "key": "ax/ob",
+      "ids": [
+        "ax-obunden"
+      ]
+    },
+    {
+      "key": "ax/aaf",
+      "ids": [
+        "epm-ax-aaf"
+      ]
+    },
+    {
+      "key": "no/ap",
+      "ids": [
+        "no-ap"
+      ]
+    },
+    {
+      "key": "no/frp",
+      "ids": [
+        "no-frp"
+      ]
+    },
+    {
+      "key": "no/h",
+      "ids": [
+        "no-h"
+      ]
+    },
+    {
+      "key": "no/sp",
+      "ids": [
+        "no-sp"
+      ]
+    },
+    {
+      "key": "no/sv",
+      "ids": [
+        "no-sv"
+      ]
+    },
+    {
+      "key": "no/r",
+      "ids": [
+        "no-r",
+        "no-rodt"
+      ]
+    },
+    {
+      "key": "no/mdg",
+      "ids": [
+        "no-mdg"
+      ]
+    },
+    {
+      "key": "no/krf",
+      "ids": [
+        "no-krf"
+      ]
+    },
+    {
+      "key": "no/v",
+      "ids": [
+        "no-v"
+      ]
+    },
+    {
+      "key": "is/s",
+      "ids": [
+        "is-s"
+      ]
+    },
+    {
+      "key": "is/d",
+      "ids": [
+        "is-d"
+      ]
+    },
+    {
+      "key": "is/c",
+      "ids": [
+        "is-c"
+      ]
+    },
+    {
+      "key": "is/f",
+      "ids": [
+        "is-f"
+      ]
+    },
+    {
+      "key": "is/m",
+      "ids": [
+        "is-m"
+      ]
+    },
+    {
+      "key": "is/b",
+      "ids": [
+        "is-b"
+      ]
+    },
+    {
+      "key": "is/v",
+      "ids": [
+        "is-v"
+      ]
+    },
+    {
+      "key": "is/p",
+      "ids": [
+        "is-p"
+      ]
+    },
+    {
+      "key": "is/j",
+      "ids": [
+        "is-j",
+        "is-sosialistaflokkur"
+      ]
+    },
+    {
+      "key": "pl/ko",
+      "ids": [
+        "epm-pl-ko"
+      ]
+    },
+    {
+      "key": "pl/pis",
+      "ids": [
+        "pl-pis"
+      ]
+    },
+    {
+      "key": "pl/konf",
+      "ids": [
+        "pl-konfederacja"
+      ]
+    },
+    {
+      "key": "pl/kkp",
+      "ids": [
+        "pl-kkp"
+      ]
+    },
+    {
+      "key": "pl/lewica",
+      "ids": [
+        "epm-pl-lewica"
+      ]
+    },
+    {
+      "key": "pl/psl",
+      "ids": [
+        "pl-psl"
+      ]
+    },
+    {
+      "key": "pl/pl2050",
+      "ids": [
+        "epm-pl-pl2050"
+      ]
+    },
+    {
+      "key": "pl/razem",
+      "ids": [
+        "epm-pl-razem"
+      ]
+    },
+    {
+      "key": "pl/k15",
+      "ids": [
+        "pl-k-15"
+      ]
+    },
+    {
+      "key": "pl/rplus",
+      "ids": [
+        "pl-r"
+      ]
+    },
+    {
+      "key": "pl/uc",
+      "ids": [
+        "epm-pl-uc"
+      ]
+    },
+    {
+      "key": "cz/ano",
+      "ids": [
+        "epm-cz-ano"
+      ]
+    },
+    {
+      "key": "cz/ods",
+      "ids": [
+        "epm-cz-ods"
+      ]
+    },
+    {
+      "key": "cz/stan",
+      "ids": [
+        "cz-stan"
+      ]
+    },
+    {
+      "key": "cz/pirati",
+      "ids": [
+        "cz-pirati"
+      ]
+    },
+    {
+      "key": "cz/spd",
+      "ids": [
+        "cz-spd"
+      ]
+    },
+    {
+      "key": "cz/auto",
+      "ids": [
+        "cz-motoriste"
+      ]
+    },
+    {
+      "key": "cz/top09",
+      "ids": [
+        "cz-top-09"
+      ]
+    },
+    {
+      "key": "cz/kdu",
+      "ids": [
+        "cz-kdu-csl"
+      ]
+    },
+    {
+      "key": "cz/stacilo",
+      "ids": [
+        "epm-cz-stacilo"
+      ]
+    },
+    {
+      "key": "cz/prisaha",
+      "ids": [
+        "cz-prisaha"
+      ]
+    },
+    {
+      "key": "cz/sen21",
+      "ids": [
+        "epm-cz-sen21"
+      ]
+    },
+    {
+      "key": "cz/slk",
+      "ids": [
+        "epm-cz-slk"
+      ]
+    },
+    {
+      "key": "cz/zeleni",
+      "ids": [
+        "cz-z"
+      ]
+    },
+    {
+      "key": "sk/smer",
+      "ids": [
+        "sk-smer"
+      ]
+    },
+    {
+      "key": "sk/ps",
+      "ids": [
+        "sk-ps"
+      ]
+    },
+    {
+      "key": "sk/hlas",
+      "ids": [
+        "sk-hlas"
+      ]
+    },
+    {
+      "key": "sk/kdh",
+      "ids": [
+        "sk-kdh"
+      ]
+    },
+    {
+      "key": "sk/sas",
+      "ids": [
+        "sk-sas"
+      ]
+    },
+    {
+      "key": "sk/republika",
+      "ids": [
+        "epm-sk-republika"
+      ]
+    },
+    {
+      "key": "sk/sns",
+      "ids": [
+        "sk-sns"
+      ]
+    },
+    {
+      "key": "sk/slovensko",
+      "ids": [
+        "epm-sk-slovensko"
+      ]
+    },
+    {
+      "key": "sk/demokrati",
+      "ids": [
+        "sk-demokrati"
+      ]
+    },
+    {
+      "key": "sk/aliancia",
+      "ids": [
+        "sk-ma"
+      ]
+    },
+    {
+      "key": "hu/fidesz",
+      "ids": [
+        "epm-hu-fidesz"
+      ]
+    },
+    {
+      "key": "hu/tisza",
+      "ids": [
+        "epm-hu-tisza"
+      ]
+    },
+    {
+      "key": "hu/dk",
+      "ids": [
+        "hu-dk"
+      ]
+    },
+    {
+      "key": "hu/mihazank",
+      "ids": [
+        "hu-mh"
+      ]
+    },
+    {
+      "key": "hu/mkkp",
+      "ids": [
+        "epm-hu-mkkp"
+      ]
+    },
+    {
+      "key": "hu/mszp",
+      "ids": [
+        "hu-mszp"
+      ]
+    },
+    {
+      "key": "hu/jobbik",
+      "ids": [
+        "hu-jobbik"
+      ]
+    },
+    {
+      "key": "hu/mmm",
+      "ids": [
+        "epm-hu-mmm"
+      ]
+    },
+    {
+      "key": "hu/momentum",
+      "ids": [
+        "hu-mm"
+      ]
+    },
+    {
+      "key": "hu/lmp",
+      "ids": [
+        "epm-hu-lmp"
+      ]
+    },
+    {
+      "key": "hu/parbeszed",
+      "ids": [
+        "epm-hu-parbeszed"
+      ]
+    },
+    {
+      "key": "si/gs",
+      "ids": [
+        "si-gs"
+      ]
+    },
+    {
+      "key": "si/sds",
+      "ids": [
+        "si-sds"
+      ]
+    },
+    {
+      "key": "si/sd",
+      "ids": [
+        "si-sd"
+      ]
+    },
+    {
+      "key": "si/nsi",
+      "ids": [
+        "si-nsi"
+      ]
+    },
+    {
+      "key": "si/levica",
+      "ids": [
+        "si-l",
+        "si-levica"
+      ]
+    },
+    {
+      "key": "si/vesna",
+      "ids": [
+        "si-v"
+      ]
+    },
+    {
+      "key": "si/sls",
+      "ids": [
+        "si-sls"
+      ]
+    },
+    {
+      "key": "si/resnica",
+      "ids": [
+        "si-res"
+      ]
+    },
+    {
+      "key": "si/demokrati",
+      "ids": [
+        "epm-si-demokrati"
+      ]
+    },
+    {
+      "key": "si/pirati",
+      "ids": [
+        "si-pir"
+      ]
+    },
+    {
+      "key": "hr/hdz",
+      "ids": [
+        "hr-hdz"
+      ]
+    },
+    {
+      "key": "hr/sdp",
+      "ids": [
+        "hr-sdp"
+      ]
+    },
+    {
+      "key": "hr/mozemo",
+      "ids": [
+        "hr-mozemo"
+      ]
+    },
+    {
+      "key": "hr/most",
+      "ids": [
+        "hr-most"
+      ]
+    },
+    {
+      "key": "hr/dp",
+      "ids": [
+        "hr-dp"
+      ]
+    },
+    {
+      "key": "hr/hss",
+      "ids": [
+        "hr-hss"
+      ]
+    },
+    {
+      "key": "hr/ids",
+      "ids": [
+        "hr-ids"
+      ]
+    },
+    {
+      "key": "hr/hsls",
+      "ids": [
+        "epm-hr-hsls"
+      ]
+    },
+    {
+      "key": "hr/fokus",
+      "ids": [
+        "epm-hr-fokus"
+      ]
+    },
+    {
+      "key": "hr/sdss",
+      "ids": [
+        "hr-sdss"
+      ]
+    },
+    {
+      "key": "ee/reform",
+      "ids": [
+        "ee-ref"
+      ]
+    },
+    {
+      "key": "ee/isamaa",
+      "ids": [
+        "ee-isamaa"
+      ]
+    },
+    {
+      "key": "ee/ekre",
+      "ids": [
+        "ee-ekre"
+      ]
+    },
+    {
+      "key": "ee/kesk",
+      "ids": [
+        "ee-kesk"
+      ]
+    },
+    {
+      "key": "ee/sde",
+      "ids": [
+        "ee-sde"
+      ]
+    },
+    {
+      "key": "ee/e200",
+      "ids": [
+        "ee-e200"
+      ]
+    },
+    {
+      "key": "ee/parem",
+      "ids": [
+        "ee-parem"
+      ]
+    },
+    {
+      "key": "lv/jv",
+      "ids": [
+        "lv-jv"
+      ]
+    },
+    {
+      "key": "lv/na",
+      "ids": [
+        "lv-na"
+      ]
+    },
+    {
+      "key": "lv/zzs",
+      "ids": [
+        "lv-zzs"
+      ]
+    },
+    {
+      "key": "lv/as",
+      "ids": [
+        "lv-as"
+      ]
+    },
+    {
+      "key": "lv/prog",
+      "ids": [
+        "lv-pro",
+        "lv-progresivie"
+      ]
+    },
+    {
+      "key": "lv/lpv",
+      "ids": [
+        "lv-lpv"
+      ]
+    },
+    {
+      "key": "lv/stab",
+      "ids": [
+        "lv-st"
+      ]
+    },
+    {
+      "key": "lv/suv",
+      "ids": [
+        "lv-sv"
+      ]
+    },
+    {
+      "key": "lt/lsdp",
+      "ids": [
+        "lt-lsdp"
+      ]
+    },
+    {
+      "key": "lt/tslkd",
+      "ids": [
+        "lt-ts-lkd"
+      ]
+    },
+    {
+      "key": "lt/pn",
+      "ids": [
+        "lt-na"
+      ]
+    },
+    {
+      "key": "lt/dsvl",
+      "ids": [
+        "lt-dsvl"
+      ]
+    },
+    {
+      "key": "lt/lvzs",
+      "ids": [
+        "lt-lvzs"
+      ]
+    },
+    {
+      "key": "lt/ls",
+      "ids": [
+        "lt-ls"
+      ]
+    },
+    {
+      "key": "lt/lp",
+      "ids": [
+        "lt-lp"
+      ]
+    },
+    {
+      "key": "lt/awpl",
+      "ids": [
+        "lt-llra-kss"
+      ]
+    },
+    {
+      "key": "gr/nd",
+      "ids": [
+        "gr-nd"
+      ]
+    },
+    {
+      "key": "gr/pasok",
+      "ids": [
+        "gr-pasok"
+      ]
+    },
+    {
+      "key": "gr/syriza",
+      "ids": [
+        "gr-syriza"
+      ]
+    },
+    {
+      "key": "gr/kke",
+      "ids": [
+        "gr-kke"
+      ]
+    },
+    {
+      "key": "gr/el",
+      "ids": [
+        "gr-el"
+      ]
+    },
+    {
+      "key": "gr/niki",
+      "ids": [
+        "gr-niki"
+      ]
+    },
+    {
+      "key": "gr/pe",
+      "ids": [
+        "gr-pe"
+      ]
+    },
+    {
+      "key": "gr/na",
+      "ids": [
+        "gr-na",
+        "gr-nea-aristera"
+      ]
+    },
+    {
+      "key": "gr/fl",
+      "ids": [
+        "gr-fl"
+      ]
+    },
+    {
+      "key": "gr/mera25",
+      "ids": [
+        "gr-m25"
+      ]
+    },
+    {
+      "key": "gr/spartans",
+      "ids": [
+        "epm-gr-spartans"
+      ]
+    },
+    {
+      "key": "gr/dem",
+      "ids": [
+        "epm-gr-dem"
+      ]
+    },
+    {
+      "key": "gr/sye",
+      "ids": [
+        "epm-gr-sye"
+      ]
+    },
+    {
+      "key": "gr/paron",
+      "ids": [
+        "epm-gr-paron"
+      ]
+    },
+    {
+      "key": "gr/elpida",
+      "ids": [
+        "epm-gr-elpida"
+      ]
+    },
+    {
+      "key": "gr/elas",
+      "ids": [
+        "epm-gr-elas"
+      ]
+    },
+    {
+      "key": "cy/disy",
+      "ids": [
+        "cy-disy"
+      ]
+    },
+    {
+      "key": "cy/akel",
+      "ids": [
+        "cy-akel"
+      ]
+    },
+    {
+      "key": "cy/elam",
+      "ids": [
+        "cy-elam"
+      ]
+    },
+    {
+      "key": "cy/diko",
+      "ids": [
+        "cy-diko"
+      ]
+    },
+    {
+      "key": "cy/dd",
+      "ids": [
+        "epm-cy-dd"
+      ]
+    },
+    {
+      "key": "cy/alma",
+      "ids": [
+        "epm-cy-alma"
+      ]
+    },
+    {
+      "key": "cy/volt",
+      "ids": [
+        "epm-cy-volt"
+      ]
+    },
+    {
+      "key": "cy/edek",
+      "ids": [
+        "epm-cy-edek"
+      ]
+    },
+    {
+      "key": "cy/greens",
+      "ids": [
+        "cy-kosp"
+      ]
+    },
+    {
+      "key": "cy/ubp",
+      "ids": [
+        "cy-nc-ubp",
+        "nc-ubp"
+      ]
+    },
+    {
+      "key": "cy/ctp",
+      "ids": [
+        "cy-nc-ctp",
+        "nc-ctp"
+      ]
+    },
+    {
+      "key": "cy/dpn",
+      "ids": [
+        "cy-nc-dp",
+        "nc-dp"
+      ]
+    },
+    {
+      "key": "cy/hp",
+      "ids": [
+        "nc-hp"
+      ]
+    },
+    {
+      "key": "cy/tdp",
+      "ids": [
+        "cy-nc-tdp",
+        "nc-tdp"
+      ]
+    },
+    {
+      "key": "cy/ydp",
+      "ids": [
+        "cy-nc-ydp",
+        "nc-ydp"
+      ]
+    },
+    {
+      "key": "bg/gerb",
+      "ids": [
+        "epm-bg-gerb"
+      ]
+    },
+    {
+      "key": "bg/pp",
+      "ids": [
+        "bg-pp"
+      ]
+    },
+    {
+      "key": "bg/db",
+      "ids": [
+        "bg-db"
+      ]
+    },
+    {
+      "key": "bg/vaz",
+      "ids": [
+        "bg-vaz"
+      ]
+    },
+    {
+      "key": "bg/dps",
+      "ids": [
+        "bg-dps"
+      ]
+    },
+    {
+      "key": "bg/aps",
+      "ids": [
+        "bg-aps"
+      ]
+    },
+    {
+      "key": "bg/bsp",
+      "ids": [
+        "bg-bsp"
+      ]
+    },
+    {
+      "key": "bg/itn",
+      "ids": [
+        "bg-itn"
+      ]
+    },
+    {
+      "key": "bg/mech",
+      "ids": [
+        "bg-mech"
+      ]
+    },
+    {
+      "key": "bg/velichie",
+      "ids": [
+        "bg-velichie"
+      ]
+    },
+    {
+      "key": "ro/psd",
+      "ids": [
+        "ro-psd"
+      ]
+    },
+    {
+      "key": "ro/pnl",
+      "ids": [
+        "ro-pnl"
+      ]
+    },
+    {
+      "key": "ro/aur",
+      "ids": [
+        "ro-aur"
+      ]
+    },
+    {
+      "key": "ro/usr",
+      "ids": [
+        "ro-usr"
+      ]
+    },
+    {
+      "key": "ro/udmr",
+      "ids": [
+        "epm-ro-udmr"
+      ]
+    },
+    {
+      "key": "ro/sos",
+      "ids": [
+        "ro-sos"
+      ]
+    },
+    {
+      "key": "ro/pot",
+      "ids": [
+        "ro-pot"
+      ]
+    },
+    {
+      "key": "ro/pace",
+      "ids": [
+        "epm-ro-pace"
+      ]
+    },
+    {
+      "key": "ro/sens",
+      "ids": [
+        "epm-ro-sens"
+      ]
+    },
+    {
+      "key": "ro/psdu",
+      "ids": [
+        "epm-ro-psdu"
+      ]
+    },
+    {
+      "key": "ro/fd",
+      "ids": [
+        "ro-fd"
+      ]
+    },
+    {
+      "key": "ro/reper",
+      "ids": [
+        "ro-reper"
+      ]
+    },
+    {
+      "key": "md/pas",
+      "ids": [
+        "md-pas"
+      ]
+    },
+    {
+      "key": "md/psrm",
+      "ids": [
+        "md-psrm"
+      ]
+    },
+    {
+      "key": "md/pcrm",
+      "ids": [
+        "md-pcrm"
+      ]
+    },
+    {
+      "key": "md/ba",
+      "ids": [
+        "epm-md-ba"
+      ]
+    },
+    {
+      "key": "md/pn",
+      "ids": [
+        "md-pn"
+      ]
+    },
+    {
+      "key": "md/ppda",
+      "ids": [
+        "epm-md-ppda"
+      ]
+    },
+    {
+      "key": "md/obnovlenie",
+      "ids": [
+        "pmr-obnovlenie"
+      ]
+    },
+    {
+      "key": "rs/studlist",
+      "ids": [
+        "epm-rs-studlist"
+      ]
+    },
+    {
+      "key": "rs/sns",
+      "ids": [
+        "rs-sns"
+      ]
+    },
+    {
+      "key": "rs/sps",
+      "ids": [
+        "epm-rs-sps"
+      ]
+    },
+    {
+      "key": "rs/ssp",
+      "ids": [
+        "epm-rs-ssp"
+      ]
+    },
+    {
+      "key": "rs/zlf",
+      "ids": [
+        "epm-rs-zlf"
+      ]
+    },
+    {
+      "key": "rs/kp",
+      "ids": [
+        "rs-kp"
+      ]
+    },
+    {
+      "key": "rs/nps",
+      "ids": [
+        "epm-rs-nps"
+      ]
+    },
+    {
+      "key": "rs/dss",
+      "ids": [
+        "epm-rs-dss"
+      ]
+    },
+    {
+      "key": "rs/ds",
+      "ids": [
+        "rs-ds"
+      ]
+    },
+    {
+      "key": "rs/svm",
+      "ids": [
+        "rs-svm"
+      ]
+    },
+    {
+      "key": "rs/srce",
+      "ids": [
+        "epm-rs-srce"
+      ]
+    },
+    {
+      "key": "ba/sda",
+      "ids": [
+        "ba-sda"
+      ]
+    },
+    {
+      "key": "ba/sdp",
+      "ids": [
+        "ba-sdp-bih"
+      ]
+    },
+    {
+      "key": "ba/hdzbih",
+      "ids": [
+        "ba-hdz-bih"
+      ]
+    },
+    {
+      "key": "ba/nip",
+      "ids": [
+        "ba-nip"
+      ]
+    },
+    {
+      "key": "ba/ns",
+      "ids": [
+        "ba-ns"
+      ]
+    },
+    {
+      "key": "ba/df",
+      "ids": [
+        "ba-df"
+      ]
+    },
+    {
+      "key": "ba/snsd",
+      "ids": [
+        "ba-snsd"
+      ]
+    },
+    {
+      "key": "ba/sds",
+      "ids": [
+        "ba-sds"
+      ]
+    },
+    {
+      "key": "ba/pdp",
+      "ids": [
+        "ba-pdp"
+      ]
+    },
+    {
+      "key": "ba/dns",
+      "ids": [
+        "epm-ba-dns"
+      ]
+    },
+    {
+      "key": "ba/sp",
+      "ids": [
+        "epm-ba-sp"
+      ]
+    },
+    {
+      "key": "me/pes",
+      "ids": [
+        "epm-me-pes"
+      ]
+    },
+    {
+      "key": "me/dps",
+      "ids": [
+        "me-dps"
+      ]
+    },
+    {
+      "key": "me/nsd",
+      "ids": [
+        "epm-me-nsd"
+      ]
+    },
+    {
+      "key": "me/dnp",
+      "ids": [
+        "epm-me-dnp"
+      ]
+    },
+    {
+      "key": "me/dcg",
+      "ids": [
+        "me-dcg"
+      ]
+    },
+    {
+      "key": "me/bs",
+      "ids": [
+        "me-bs"
+      ]
+    },
+    {
+      "key": "me/ura",
+      "ids": [
+        "epm-me-ura"
+      ]
+    },
+    {
+      "key": "me/snp",
+      "ids": [
+        "me-snp"
+      ]
+    },
+    {
+      "key": "xk/vv",
+      "ids": [
+        "xk-lvv"
+      ]
+    },
+    {
+      "key": "xk/pdk",
+      "ids": [
+        "xk-pdk"
+      ]
+    },
+    {
+      "key": "xk/ldk",
+      "ids": [
+        "xk-ldk"
+      ]
+    },
+    {
+      "key": "xk/aak",
+      "ids": [
+        "xk-aak"
+      ]
+    },
+    {
+      "key": "xk/sl",
+      "ids": [
+        "xk-sl"
+      ]
+    },
+    {
+      "key": "mk/vmro",
+      "ids": [
+        "mk-vmro-dpmne"
+      ]
+    },
+    {
+      "key": "mk/sdsm",
+      "ids": [
+        "mk-sdsm"
+      ]
+    },
+    {
+      "key": "mk/dui",
+      "ids": [
+        "mk-dui"
+      ]
+    },
+    {
+      "key": "mk/vlen",
+      "ids": [
+        "epm-mk-vlen"
+      ]
+    },
+    {
+      "key": "mk/levica",
+      "ids": [
+        "mk-levica"
+      ]
+    },
+    {
+      "key": "mk/znam",
+      "ids": [
+        "mk-znam"
+      ]
+    },
+    {
+      "key": "al/ps",
+      "ids": [
+        "al-ps"
+      ]
+    },
+    {
+      "key": "al/pd",
+      "ids": [
+        "al-pd"
+      ]
+    },
+    {
+      "key": "al/pl",
+      "ids": [
+        "al-pl"
+      ]
+    },
+    {
+      "key": "al/mundesia",
+      "ids": [
+        "al-pm"
+      ]
+    },
+    {
+      "key": "al/nsb",
+      "ids": [
+        "epm-al-nsb"
+      ]
+    },
+    {
+      "key": "al/pdiu",
+      "ids": [
+        "al-pdiu"
+      ]
+    },
+    {
+      "key": "ua/sn",
+      "ids": [
+        "epm-ua-sn"
+      ]
+    },
+    {
+      "key": "ua/es",
+      "ids": [
+        "ua-yes"
+      ]
+    },
+    {
+      "key": "ua/bat",
+      "ids": [
+        "ua-batkivshchyna"
+      ]
+    },
+    {
+      "key": "ua/holos",
+      "ids": [
+        "ua-holos"
+      ]
+    },
+    {
+      "key": "ua/zm",
+      "ids": [
+        "epm-ua-zm"
+      ]
+    },
+    {
+      "key": "ua/svoboda",
+      "ids": [
+        "ua-svoboda"
+      ]
+    },
+    {
+      "key": "ua/rp",
+      "ids": [
+        "epm-ua-rp"
+      ]
+    },
+    {
+      "key": "by/br",
+      "ids": [
+        "by-br"
+      ]
+    },
+    {
+      "key": "by/kpb",
+      "ids": [
+        "by-kpb"
+      ]
+    },
+    {
+      "key": "by/ldpb",
+      "ids": [
+        "by-ldpb"
+      ]
+    },
+    {
+      "key": "by/rptc",
+      "ids": [
+        "by-rpts"
+      ]
+    },
+    {
+      "key": "ru/er",
+      "ids": [
+        "ru-ur"
+      ]
+    },
+    {
+      "key": "ru/kprf",
+      "ids": [
+        "ru-cprf",
+        "ru-kprf"
+      ]
+    },
+    {
+      "key": "ru/ldpr",
+      "ids": [
+        "epm-ru-ldpr"
+      ]
+    },
+    {
+      "key": "ru/sr",
+      "ids": [
+        "epm-ru-sr"
+      ]
+    },
+    {
+      "key": "ru/nl",
+      "ids": [
+        "epm-ru-nl"
+      ]
+    },
+    {
+      "key": "ru/yabloko",
+      "ids": [
+        "epm-ru-yabloko"
+      ]
+    },
+    {
+      "key": "tr/akp",
+      "ids": [
+        "tr-ak-parti"
+      ]
+    },
+    {
+      "key": "tr/yeni",
+      "ids": [
+        "epm-tr-yeni"
+      ]
+    },
+    {
+      "key": "tr/chp",
+      "ids": [
+        "tr-chp"
+      ]
+    },
+    {
+      "key": "tr/mhp",
+      "ids": [
+        "tr-mhp"
+      ]
+    },
+    {
+      "key": "tr/dem",
+      "ids": [
+        "tr-dem"
+      ]
+    },
+    {
+      "key": "tr/iyi",
+      "ids": [
+        "tr-iyi"
+      ]
+    },
+    {
+      "key": "tr/yrp",
+      "ids": [
+        "tr-yrp"
+      ]
+    },
+    {
+      "key": "tr/zafer",
+      "ids": [
+        "tr-zp"
+      ]
+    },
+    {
+      "key": "tr/deva",
+      "ids": [
+        "tr-deva"
+      ]
+    },
+    {
+      "key": "tr/gelecek",
+      "ids": [
+        "tr-gp"
+      ]
+    },
+    {
+      "key": "tr/saadet",
+      "ids": [
+        "tr-sp"
+      ]
+    },
+    {
+      "key": "tr/tip",
+      "ids": [
+        "tr-tip"
+      ]
+    },
+    {
+      "key": "ge/gd",
+      "ids": [
+        "epm-ge-gd"
+      ]
+    },
+    {
+      "key": "ge/unm",
+      "ids": [
+        "ge-unm"
+      ]
+    },
+    {
+      "key": "ge/cfc",
+      "ids": [
+        "ge-coalition-for-change"
+      ]
+    },
+    {
+      "key": "ge/sg",
+      "ids": [
+        "ge-strong-georgia"
+      ]
+    },
+    {
+      "key": "ge/gfg",
+      "ids": [
+        "ge-for-georgia"
+      ]
+    },
+    {
+      "key": "ge/girchi",
+      "ids": [
+        "epm-ge-girchi"
+      ]
+    },
+    {
+      "key": "ge/amtsakhara",
+      "ids": [
+        "epm-ge-amtsakhara"
+      ]
+    },
+    {
+      "key": "ge/fnua",
+      "ids": [
+        "epm-ge-fnua"
+      ]
+    },
+    {
+      "key": "ge/uo",
+      "ids": [
+        "epm-ge-uo"
+      ]
+    },
+    {
+      "key": "ge/nykhas",
+      "ids": [
+        "epm-ge-nykhas"
+      ]
+    },
+    {
+      "key": "am/cc",
+      "ids": [
+        "am-kp"
+      ]
+    },
+    {
+      "key": "am/aa",
+      "ids": [
+        "am-armenia-alliance"
+      ]
+    },
+    {
+      "key": "am/pa",
+      "ids": [
+        "epm-am-pa"
+      ]
+    },
+    {
+      "key": "am/arf",
+      "ids": [
+        "am-arf"
+      ]
+    },
+    {
+      "key": "am/bha",
+      "ids": [
+        "am-bhk"
+      ]
+    },
+    {
+      "key": "am/strong",
+      "ids": [
+        "epm-am-strong"
+      ]
+    },
+    {
+      "key": "az/yap",
+      "ids": [
+        "az-yap"
+      ]
+    },
+    {
+      "key": "az/musavat",
+      "ids": [
+        "epm-az-musavat"
+      ]
+    },
+    {
+      "key": "az/apfp",
+      "ids": [
+        "epm-az-apfp"
+      ]
+    },
+    {
+      "key": "az/cssp",
+      "ids": [
+        "az-vhp"
+      ]
+    },
+    {
+      "key": "az/fm",
+      "ids": [
+        "epm-az-fm"
+      ]
+    },
+    {
+      "key": "az/um",
+      "ids": [
+        "epm-az-um"
+      ]
+    },
+    {
+      "key": "az/arf",
+      "ids": [
+        "epm-az-arf"
+      ]
+    },
+    {
+      "key": "az/just",
+      "ids": [
+        "epm-az-just"
+      ]
+    },
+    {
+      "key": "az/dpa",
+      "ids": [
+        "epm-az-dpa"
+      ]
+    },
+    {
+      "key": "kz/adilet",
+      "ids": [
+        "epm-kz-adilet"
+      ]
+    },
+    {
+      "key": "kz/auyl",
+      "ids": [
+        "kz-auyl-people-s-democratic-patriotic-party"
+      ]
+    },
+    {
+      "key": "kz/respublica",
+      "ids": [
+        "kz-respublica"
+      ]
+    },
+    {
+      "key": "kz/akzhol",
+      "ids": [
+        "epm-kz-akzhol"
+      ]
+    },
+    {
+      "key": "kz/ppk",
+      "ids": [
+        "kz-qhp"
+      ]
+    },
+    {
+      "key": "kz/nsdp",
+      "ids": [
+        "kz-jsdp"
+      ]
+    },
+    {
+      "key": "es/ie",
+      "ids": [
+        "epm-es-ie"
+      ]
+    },
+    {
+      "key": "es/d21",
+      "ids": [
+        "epm-es-d21"
+      ]
+    },
+    {
+      "key": "ee/koos",
+      "ids": [
+        "epm-ee-koos"
+      ]
+    },
+    {
+      "key": "ee/eer",
+      "ids": [
+        "epm-ee-eer"
+      ]
+    },
+    {
+      "key": "ee/erk",
+      "ids": [
+        "epm-ee-erk"
+      ]
+    },
+    {
+      "key": "lv/mmn",
+      "ids": [
+        "epm-lv-mmn"
+      ]
+    },
+    {
+      "key": "lv/la",
+      "ids": [
+        "epm-lv-la"
+      ]
+    },
+    {
+      "key": "lv/saskana",
+      "ids": [
+        "epm-lv-saskana"
+      ]
+    },
+    {
+      "key": "lt/nacs",
+      "ids": [
+        "epm-lt-nacs"
+      ]
+    },
+    {
+      "key": "lt/plt",
+      "ids": [
+        "epm-lt-plt"
+      ]
+    },
+    {
+      "key": "lt/tts",
+      "ids": [
+        "epm-lt-tts"
+      ]
+    },
+    {
+      "key": "si/prerod",
+      "ids": [
+        "epm-si-prerod"
+      ]
+    },
+    {
+      "key": "si/sns",
+      "ids": [
+        "epm-si-sns"
+      ]
+    },
+    {
+      "key": "si/mi",
+      "ids": [
+        "epm-si-mi"
+      ]
+    },
+    {
+      "key": "hu/kdnp",
+      "ids": [
+        "epm-hu-kdnp"
+      ]
+    },
+    {
+      "key": "sk/lsns",
+      "ids": [
+        "epm-sk-lsns"
+      ]
+    },
+    {
+      "key": "sk/patriot",
+      "ids": [
+        "epm-sk-patriot"
+      ]
+    },
+    {
+      "key": "sk/zl",
+      "ids": [
+        "epm-sk-zl"
+      ]
+    },
+    {
+      "key": "sk/nova",
+      "ids": [
+        "epm-sk-nova"
+      ]
+    },
+    {
+      "key": "sk/ku",
+      "ids": [
+        "epm-sk-ku"
+      ]
+    },
+    {
+      "key": "sk/smerodina",
+      "ids": [
+        "epm-sk-smerodina"
+      ]
+    },
+    {
+      "key": "pl/zieloni",
+      "ids": [
+        "epm-pl-zieloni"
+      ]
+    },
+    {
+      "key": "pl/cdp",
+      "ids": [
+        "epm-pl-cdp"
+      ]
+    },
+    {
+      "key": "pl/onrp",
+      "ids": [
+        "epm-pl-onrp"
+      ]
+    },
+    {
+      "key": "pl/wr",
+      "ids": [
+        "epm-pl-wr"
+      ]
+    },
+    {
+      "key": "pl/wid",
+      "ids": [
+        "epm-pl-wid"
+      ]
+    },
+    {
+      "key": "by/latushka",
+      "ids": [
+        "epm-by-latushka"
+      ]
+    },
+    {
+      "key": "by/eurchoice",
+      "ids": [
+        "epm-by-eurchoice"
+      ]
+    },
+    {
+      "key": "by/volya",
+      "ids": [
+        "epm-by-volya"
+      ]
+    },
+    {
+      "key": "by/nastup",
+      "ids": [
+        "epm-by-nastup"
+      ]
+    },
+    {
+      "key": "by/ucp",
+      "ids": [
+        "epm-by-ucp"
+      ]
+    },
+    {
+      "key": "by/nebojsia",
+      "ids": [
+        "epm-by-nebojsia"
+      ]
+    },
+    {
+      "key": "by/tvajholas",
+      "ids": [
+        "epm-by-tvajholas"
+      ]
+    },
+    {
+      "key": "by/bya",
+      "ids": [
+        "epm-by-bya"
+      ]
+    },
+    {
+      "key": "ua/rou",
+      "ids": [
+        "epm-ua-rou"
+      ]
+    },
+    {
+      "key": "ua/dovira",
+      "ids": [
+        "epm-ua-dovira"
+      ]
+    },
+    {
+      "key": "ua/sic",
+      "ids": [
+        "epm-ua-sic"
+      ]
+    },
+    {
+      "key": "ua/uoh",
+      "ids": [
+        "epm-ua-uoh"
+      ]
+    },
+    {
+      "key": "ua/usg",
+      "ids": [
+        "epm-ua-usg"
+      ]
+    },
+    {
+      "key": "ua/nk",
+      "ids": [
+        "epm-ua-nk"
+      ]
+    },
+    {
+      "key": "ua/udar",
+      "ids": [
+        "epm-ua-udar"
+      ]
+    },
+    {
+      "key": "ua/smart",
+      "ids": [
+        "epm-ua-smart"
+      ]
+    },
+    {
+      "key": "ua/strong",
+      "ids": [
+        "epm-ua-strong"
+      ]
+    },
+    {
+      "key": "ua/samopomich",
+      "ids": [
+        "epm-ua-samopomich"
+      ]
+    },
+    {
+      "key": "ua/propozytsia",
+      "ids": [
+        "epm-ua-propozytsia"
+      ]
+    },
+    {
+      "key": "ua/zaluzhnyi",
+      "ids": [
+        "epm-ua-zaluzhnyi"
+      ]
+    },
+    {
+      "key": "ua/fedorov",
+      "ids": [
+        "epm-ua-fedorov"
+      ]
+    },
+    {
+      "key": "ua/budanov",
+      "ids": [
+        "epm-ua-budanov"
+      ]
+    },
+    {
+      "key": "ua/prytula",
+      "ids": [
+        "epm-ua-prytula"
+      ]
+    },
+    {
+      "key": "ua/azov",
+      "ids": [
+        "epm-ua-azov"
+      ]
+    },
+    {
+      "key": "ua/usyk",
+      "ids": [
+        "epm-ua-usyk"
+      ]
+    },
+    {
+      "key": "ua/goncharenko",
+      "ids": [
+        "epm-ua-goncharenko"
+      ]
+    },
+    {
+      "key": "md/pcp",
+      "ids": [
+        "epm-md-pcp"
+      ]
+    },
+    {
+      "key": "md/pdad",
+      "ids": [
+        "epm-md-pdad"
+      ]
+    },
+    {
+      "key": "md/mna",
+      "ids": [
+        "epm-md-mna"
+      ]
+    },
+    {
+      "key": "md/pacc",
+      "ids": [
+        "epm-md-pacc"
+      ]
+    },
+    {
+      "key": "md/pvm",
+      "ids": [
+        "epm-md-pvm"
+      ]
+    },
+    {
+      "key": "md/psde",
+      "ids": [
+        "epm-md-psde"
+      ]
+    },
+    {
+      "key": "hr/hns",
+      "ids": [
+        "epm-hr-hns"
+      ]
+    },
+    {
+      "key": "hr/hsu",
+      "ids": [
+        "epm-hr-hsu"
+      ]
+    },
+    {
+      "key": "hr/drito",
+      "ids": [
+        "epm-hr-drito"
+      ]
+    },
+    {
+      "key": "hr/centar",
+      "ids": [
+        "epm-hr-centar"
+      ]
+    },
+    {
+      "key": "hr/nps",
+      "ids": [
+        "epm-hr-nps"
+      ]
+    },
+    {
+      "key": "hr/glas",
+      "ids": [
+        "epm-hr-glas"
+      ]
+    },
+    {
+      "key": "hr/hs",
+      "ids": [
+        "epm-hr-hs"
+      ]
+    },
+    {
+      "key": "hr/dosip",
+      "ids": [
+        "epm-hr-dosip"
+      ]
+    },
+    {
+      "key": "hr/rf",
+      "ids": [
+        "hr-radnicka-fronta"
+      ]
+    },
+    {
+      "key": "hr/domino",
+      "ids": [
+        "epm-hr-domino"
+      ]
+    },
+    {
+      "key": "hr/pip",
+      "ids": [
+        "epm-hr-pip"
+      ]
+    },
+    {
+      "key": "ba/demos",
+      "ids": [
+        "epm-ba-demos"
+      ]
+    },
+    {
+      "key": "ba/us",
+      "ids": [
+        "epm-ba-us"
+      ]
+    },
+    {
+      "key": "ba/zpr",
+      "ids": [
+        "epm-ba-zpr"
+      ]
+    },
+    {
+      "key": "ba/npsrs",
+      "ids": [
+        "epm-ba-npsrs"
+      ]
+    },
+    {
+      "key": "ba/bhz",
+      "ids": [
+        "epm-ba-bhz"
+      ]
+    },
+    {
+      "key": "ba/bhi",
+      "ids": [
+        "epm-ba-bhi"
+      ]
+    },
+    {
+      "key": "ba/gs",
+      "ids": [
+        "epm-ba-gs"
+      ]
+    },
+    {
+      "key": "ba/nes",
+      "ids": [
+        "epm-ba-nes"
+      ]
+    },
+    {
+      "key": "ba/npd",
+      "ids": [
+        "epm-ba-npd"
+      ]
+    },
+    {
+      "key": "ba/sbih",
+      "ids": [
+        "epm-ba-sbih"
+      ]
+    },
+    {
+      "key": "ba/sdbih",
+      "ids": [
+        "epm-ba-sdbih"
+      ]
+    },
+    {
+      "key": "ba/pda",
+      "ids": [
+        "epm-ba-pda"
+      ]
+    },
+    {
+      "key": "rs/pups",
+      "ids": [
+        "epm-rs-pups"
+      ]
+    },
+    {
+      "key": "rs/sdps",
+      "ids": [
+        "epm-rs-sdps"
+      ]
+    },
+    {
+      "key": "rs/js",
+      "ids": [
+        "epm-rs-js"
+      ]
+    },
+    {
+      "key": "rs/rp",
+      "ids": [
+        "epm-rs-rp"
+      ]
+    },
+    {
+      "key": "rs/rsr",
+      "ids": [
+        "epm-rs-rsr"
+      ]
+    },
+    {
+      "key": "rs/uss",
+      "ids": [
+        "epm-rs-uss"
+      ]
+    },
+    {
+      "key": "rs/zs",
+      "ids": [
+        "epm-rs-zs"
+      ]
+    },
+    {
+      "key": "rs/ps",
+      "ids": [
+        "epm-rs-ps"
+      ]
+    },
+    {
+      "key": "rs/nls",
+      "ids": [
+        "epm-rs-nls"
+      ]
+    },
+    {
+      "key": "rs/nada",
+      "ids": [
+        "epm-rs-nada"
+      ]
+    },
+    {
+      "key": "rs/migin",
+      "ids": [
+        "epm-rs-migin"
+      ]
+    },
+    {
+      "key": "rs/psg",
+      "ids": [
+        "epm-rs-psg"
+      ]
+    },
+    {
+      "key": "rs/sdas",
+      "ids": [
+        "epm-rs-sdas"
+      ]
+    },
+    {
+      "key": "rs/pdd",
+      "ids": [
+        "epm-rs-pdd"
+      ]
+    },
+    {
+      "key": "rs/eu",
+      "ids": [
+        "epm-rs-eu"
+      ]
+    },
+    {
+      "key": "rs/misn",
+      "ids": [
+        "epm-rs-misn"
+      ]
+    },
+    {
+      "key": "rs/zeleni",
+      "ids": [
+        "epm-rs-zeleni"
+      ]
+    },
+    {
+      "key": "me/ucg",
+      "ids": [
+        "epm-me-ucg"
+      ]
+    },
+    {
+      "key": "me/ash",
+      "ids": [
+        "epm-me-ash"
+      ]
+    },
+    {
+      "key": "me/civis",
+      "ids": [
+        "epm-me-civis"
+      ]
+    },
+    {
+      "key": "me/ldsh",
+      "ids": [
+        "epm-me-ldsh"
+      ]
+    },
+    {
+      "key": "me/forca",
+      "ids": [
+        "epm-me-forca"
+      ]
+    },
+    {
+      "key": "me/udsh",
+      "ids": [
+        "epm-me-udsh"
+      ]
+    },
+    {
+      "key": "me/sd",
+      "ids": [
+        "epm-me-sd"
+      ]
+    },
+    {
+      "key": "me/hgi",
+      "ids": [
+        "epm-me-hgi"
+      ]
+    },
+    {
+      "key": "me/sdp",
+      "ids": [
+        "epm-me-sdp"
+      ]
+    },
+    {
+      "key": "me/pzp",
+      "ids": [
+        "epm-me-pzp"
+      ]
+    },
+    {
+      "key": "al/bashke",
+      "ids": [
+        "al-lb"
+      ]
+    },
+    {
+      "key": "mk/spm",
+      "ids": [
+        "epm-mk-spm"
+      ]
+    },
+    {
+      "key": "mk/nsdp",
+      "ids": [
+        "epm-mk-nsdp"
+      ]
+    },
+    {
+      "key": "mk/ldp",
+      "ids": [
+        "epm-mk-ldp"
+      ]
+    },
+    {
+      "key": "mk/ash",
+      "ids": [
+        "epm-mk-ash"
+      ]
+    },
+    {
+      "key": "mk/pdsh",
+      "ids": [
+        "epm-mk-pdsh"
+      ]
+    },
+    {
+      "key": "mk/tdp",
+      "ids": [
+        "epm-mk-tdp"
+      ]
+    },
+    {
+      "key": "bg/pb",
+      "ids": [
+        "bg-pb"
+      ]
+    },
+    {
+      "key": "bg/sds",
+      "ids": [
+        "epm-bg-sds"
+      ]
+    },
+    {
+      "key": "bg/siyanie",
+      "ids": [
+        "epm-bg-siyanie"
+      ]
+    },
+    {
+      "key": "gr/oakke",
+      "ids": [
+        "epm-gr-oakke"
+      ]
+    },
+    {
+      "key": "tr/hudapar",
+      "ids": [
+        "tr-huda-par"
+      ]
+    },
+    {
+      "key": "tr/dsp",
+      "ids": [
+        "epm-tr-dsp"
+      ]
+    },
+    {
+      "key": "tr/dbp",
+      "ids": [
+        "epm-tr-dbp"
+      ]
+    },
+    {
+      "key": "tr/emep",
+      "ids": [
+        "tr-emep"
+      ]
+    },
+    {
+      "key": "tr/dp",
+      "ids": [
+        "epm-tr-dp"
+      ]
+    },
+    {
+      "key": "tr/bbp",
+      "ids": [
+        "tr-bbp"
+      ]
+    },
+    {
+      "key": "tr/ap",
+      "ids": [
+        "epm-tr-ap"
+      ]
+    },
+    {
+      "key": "tr/sol",
+      "ids": [
+        "tr-sol-parti"
+      ]
+    },
+    {
+      "key": "cy/kekk",
+      "ids": [
+        "epm-cy-kekk"
+      ]
+    },
+    {
+      "key": "cy/dipa",
+      "ids": [
+        "epm-cy-dipa"
+      ]
+    },
+    {
+      "key": "am/ctl",
+      "ids": [
+        "epm-am-ctl"
+      ]
+    },
+    {
+      "key": "am/republic",
+      "ids": [
+        "am-republic-party"
+      ]
+    },
+    {
+      "key": "am/rpa",
+      "ids": [
+        "epm-am-rpa"
+      ]
+    },
+    {
+      "key": "am/wings",
+      "ids": [
+        "epm-am-wings"
+      ]
+    },
+    {
+      "key": "am/merit",
+      "ids": [
+        "epm-am-merit"
+      ]
+    },
+    {
+      "key": "am/epa",
+      "ids": [
+        "epm-am-epa"
+      ]
+    },
+    {
+      "key": "am/newpower",
+      "ids": [
+        "epm-am-newpower"
+      ]
+    },
+    {
+      "key": "am/bright",
+      "ids": [
+        "epm-am-bright"
+      ]
+    },
+    {
+      "key": "am/ndp",
+      "ids": [
+        "epm-am-ndp"
+      ]
+    },
+    {
+      "key": "am/sasna",
+      "ids": [
+        "epm-am-sasna"
+      ]
+    },
+    {
+      "key": "am/anc",
+      "ids": [
+        "epm-am-anc"
+      ]
+    },
+    {
+      "key": "az/nr",
+      "ids": [
+        "epm-az-nr"
+      ]
+    },
+    {
+      "key": "az/uap",
+      "ids": [
+        "epm-az-uap"
+      ]
+    },
+    {
+      "key": "az/hhd",
+      "ids": [
+        "az-hd"
+      ]
+    },
+    {
+      "key": "az/ralt",
+      "ids": [
+        "epm-az-ralt"
+      ]
+    },
+    {
+      "key": "az/dmp",
+      "ids": [
+        "epm-az-dmp"
+      ]
+    },
+    {
+      "key": "az/vatan",
+      "ids": [
+        "epm-az-vatan"
+      ]
+    },
+    {
+      "key": "az/boyuk",
+      "ids": [
+        "epm-az-boyuk"
+      ]
+    },
+    {
+      "key": "az/amip",
+      "ids": [
+        "epm-az-amip"
+      ]
+    },
+    {
+      "key": "az/mcp",
+      "ids": [
+        "epm-az-mcp"
+      ]
+    },
+    {
+      "key": "ge/ppg",
+      "ids": [
+        "epm-ge-ppg"
+      ]
+    },
+    {
+      "key": "ge/eus",
+      "ids": [
+        "epm-ge-eus"
+      ]
+    },
+    {
+      "key": "ge/aop",
+      "ids": [
+        "epm-ge-aop"
+      ]
+    },
+    {
+      "key": "ge/glp",
+      "ids": [
+        "epm-ge-glp"
+      ]
+    },
+    {
+      "key": "ge/ppso",
+      "ids": [
+        "epm-ge-ppso"
+      ]
+    },
+    {
+      "key": "ge/cpso",
+      "ids": [
+        "epm-ge-cpso"
+      ]
+    },
+    {
+      "key": "ge/unityso",
+      "ids": [
+        "epm-ge-unityso"
+      ]
+    },
+    {
+      "key": "ge/aitaira",
+      "ids": [
+        "epm-ge-aitaira"
+      ]
+    },
+    {
+      "key": "ge/apsny",
+      "ids": [
+        "epm-ge-apsny"
+      ]
+    },
+    {
+      "key": "ru/rodina",
+      "ids": [
+        "ru-rodina"
+      ]
+    },
+    {
+      "key": "ru/pensioners",
+      "ids": [
+        "epm-ru-pensioners"
+      ]
+    },
+    {
+      "key": "ru/rvc",
+      "ids": [
+        "epm-ru-rvc"
+      ]
+    },
+    {
+      "key": "ru/frl",
+      "ids": [
+        "epm-ru-frl"
+      ]
+    },
+    {
+      "key": "ge/aruaa",
+      "ids": [
+        "epm-ge-aruaa"
+      ]
+    },
+    {
+      "key": "lt/lrp",
+      "ids": [
+        "epm-lt-lrp"
+      ]
+    },
+    {
+      "key": "lt/lzp",
+      "ids": [
+        "epm-lt-lzp"
+      ]
+    },
+    {
+      "key": "cy/ykp",
+      "ids": [
+        "cy-yeni-kibris-partisi"
+      ]
+    },
+    {
+      "key": "cz/socdem",
+      "ids": [
+        "epm-cz-socdem"
+      ]
+    },
+    {
+      "key": "md/pevm",
+      "ids": [
+        "epm-md-pevm"
+      ]
+    },
+    {
+      "key": "it/piueuropa",
+      "ids": [
+        "epm-it-piueuropa"
+      ]
+    },
+    {
+      "key": "si/zelenislo",
+      "ids": [
+        "epm-si-zelenislo"
+      ]
+    },
+    {
+      "key": "mc/primo",
+      "ids": [
+        "epm-mc-primo"
+      ]
+    },
+    {
+      "key": "mc/horizon",
+      "ids": [
+        "epm-mc-horizon"
+      ]
+    },
+    {
+      "key": "mc/um",
+      "ids": [
+        "epm-mc-um"
+      ]
+    },
+    {
+      "key": "mc/nim",
+      "ids": [
+        "epm-mc-nim"
+      ]
+    },
+    {
+      "key": "sm/ps",
+      "ids": [
+        "epm-sm-ps"
+      ]
+    },
+    {
+      "key": "al/psd",
+      "ids": [
+        "epm-al-psd"
+      ]
+    },
+    {
+      "key": "mt/imperium",
+      "ids": [
+        "mt-ie"
+      ]
+    },
+    {
+      "key": "ua/plp",
+      "ids": [
+        "epm-ua-plp"
+      ]
+    },
+    {
+      "key": "ee/vasakliit",
+      "ids": [
+        "epm-ee-vasakliit"
+      ]
+    },
+    {
+      "key": "ro/pmp",
+      "ids": [
+        "epm-ro-pmp"
+      ]
+    },
+    {
+      "key": "ro/ema",
+      "ids": [
+        "epm-ro-ema"
+      ]
+    },
+    {
+      "key": "ro/pncr",
+      "ids": [
+        "epm-ro-pncr"
+      ]
+    },
+    {
+      "key": "ro/proro",
+      "ids": [
+        "epm-ro-proro"
+      ]
+    },
+    {
+      "key": "je/pf",
+      "ids": [
+        "je-people-first"
+      ]
+    },
+    {
+      "key": "je/vj",
+      "ids": [
+        "epm-je-vj"
+      ]
+    },
+    {
+      "key": "es/fa",
+      "ids": [
+        "es-fa"
+      ]
+    },
+    {
+      "key": "ad/sdp",
+      "ids": [
+        "epm-ad-sdp"
+      ]
+    },
+    {
+      "key": "ad/cc",
+      "ids": [
+        "epm-ad-cc"
+      ]
+    },
+    {
+      "key": "ad/acc",
+      "ids": [
+        "epm-ad-acc"
+      ]
+    },
+    {
+      "key": "lu/kpl",
+      "ids": [
+        "epm-lu-kpl"
+      ]
+    },
+    {
+      "key": "be/vooru",
+      "ids": [
+        "epm-be-vooru"
+      ]
+    },
+    {
+      "key": "be/bub",
+      "ids": [
+        "epm-be-bub"
+      ]
+    },
+    {
+      "key": "be/uf",
+      "ids": [
+        "epm-be-uf"
+      ]
+    },
+    {
+      "key": "be/collcit",
+      "ids": [
+        "epm-be-collcit"
+      ]
+    },
+    {
+      "key": "be/vivapal",
+      "ids": [
+        "epm-be-vivapal"
+      ]
+    },
+    {
+      "key": "nl/bvnl",
+      "ids": [
+        "nl-bvnl"
+      ]
+    },
+    {
+      "key": "no/pp",
+      "ids": [
+        "epm-no-pp"
+      ]
+    },
+    {
+      "key": "no/nd",
+      "ids": [
+        "epm-no-nd"
+      ]
+    },
+    {
+      "key": "no/gp",
+      "ids": [
+        "epm-no-gp"
+      ]
+    },
+    {
+      "key": "fi/vl",
+      "ids": [
+        "epm-fi-vl"
+      ]
+    },
+    {
+      "key": "lv/ajl",
+      "ids": [
+        "epm-lv-ajl"
+      ]
+    },
+    {
+      "key": "lv/ulsl",
+      "ids": [
+        "epm-lv-ulsl"
+      ]
+    },
+    {
+      "key": "lt/llp",
+      "ids": [
+        "epm-lt-llp"
+      ]
+    },
+    {
+      "key": "ch/pda",
+      "ids": [
+        "ch-parti-du-travail"
+      ]
+    },
+    {
+      "key": "ch/lega",
+      "ids": [
+        "epm-ch-lega"
+      ]
+    },
+    {
+      "key": "sm/rete",
+      "ids": [
+        "epm-sm-rete"
+      ]
+    },
+    {
+      "key": "li/du",
+      "ids": [
+        "epm-li-du"
+      ]
+    },
+    {
+      "key": "li/mim",
+      "ids": [
+        "epm-li-mim"
+      ]
+    },
+    {
+      "key": "sk/kss",
+      "ids": [
+        "sk-kss"
+      ]
+    },
+    {
+      "key": "sk/pirati",
+      "ids": [
+        "epm-sk-pirati"
+      ]
+    },
+    {
+      "key": "hr/buz",
+      "ids": [
+        "epm-hr-buz"
+      ]
+    },
+    {
+      "key": "hr/pernar",
+      "ids": [
+        "epm-hr-pernar"
+      ]
+    },
+    {
+      "key": "hr/kalisara",
+      "ids": [
+        "epm-hr-kalisara"
+      ]
+    },
+    {
+      "key": "hr/bz",
+      "ids": [
+        "hr-bosnjaci-zajedno"
+      ]
+    },
+    {
+      "key": "hr/republika",
+      "ids": [
+        "epm-hr-republika"
+      ]
+    },
+    {
+      "key": "ba/hdz1990",
+      "ids": [
+        "epm-ba-hdz1990"
+      ]
+    },
+    {
+      "key": "ba/hds",
+      "ids": [
+        "epm-ba-hds"
+      ]
+    },
+    {
+      "key": "ba/hnp",
+      "ids": [
+        "epm-ba-hnp"
+      ]
+    },
+    {
+      "key": "ba/zng",
+      "ids": [
+        "epm-ba-zng"
+      ]
+    },
+    {
+      "key": "ba/boss",
+      "ids": [
+        "epm-ba-boss"
+      ]
+    },
+    {
+      "key": "pl/nn",
+      "ids": [
+        "epm-pl-nn"
+      ]
+    },
+    {
+      "key": "pl/rn",
+      "ids": [
+        "epm-pl-rn"
+      ]
+    },
+    {
+      "key": "cy/by",
+      "ids": [
+        "nc-by"
+      ]
+    },
+    {
+      "key": "az/edalet",
+      "ids": [
+        "epm-az-edalet"
+      ]
+    },
+    {
+      "key": "ge/kpra",
+      "ids": [
+        "epm-ge-kpra"
+      ]
+    },
+    {
+      "key": "ru/navalny",
+      "ids": [
+        "epm-ru-navalny"
+      ]
+    },
+    {
+      "key": "ru/boak",
+      "ids": [
+        "epm-ru-boak"
+      ]
+    },
+    {
+      "key": "ie/ifp",
+      "ids": [
+        "ie-ifp"
+      ]
+    },
+    {
+      "key": "ie/na",
+      "ids": [
+        "epm-ie-na"
+      ]
+    },
+    {
+      "key": "ie/np",
+      "ids": [
+        "epm-ie-np"
+      ]
+    },
+    {
+      "key": "gb/gpni",
+      "ids": [
+        "epm-gb-gpni"
+      ]
+    },
+    {
+      "key": "gb/aontu",
+      "ids": [
+        "epm-gb-aontu"
+      ]
+    },
+    {
+      "key": "gb/pup",
+      "ids": [
+        "epm-gb-pup"
+      ]
+    },
+    {
+      "key": "gb/als",
+      "ids": [
+        "epm-gb-als"
+      ]
+    },
+    {
+      "key": "gb/sov",
+      "ids": [
+        "epm-gb-sov"
+      ]
+    },
+    {
+      "key": "gb/igv",
+      "ids": [
+        "epm-gb-igv"
+      ]
+    },
+    {
+      "key": "gb/sfp",
+      "ids": [
+        "epm-gb-sfp"
+      ]
+    },
+    {
+      "key": "gb/isp",
+      "ids": [
+        "epm-gb-isp"
+      ]
+    },
+    {
+      "key": "gb/ssp",
+      "ids": [
+        "epm-gb-ssp"
+      ]
+    },
+    {
+      "key": "gb/heritage",
+      "ids": [
+        "epm-gb-heritage"
+      ]
+    },
+    {
+      "key": "gb/propel",
+      "ids": [
+        "epm-gb-propel"
+      ]
+    },
+    {
+      "key": "gb/gwlad",
+      "ids": [
+        "epm-gb-gwlad"
+      ]
+    },
+    {
+      "key": "es/drago",
+      "ids": [
+        "epm-es-drago"
+      ]
+    },
+    {
+      "key": "es/ugc",
+      "ids": [
+        "epm-es-ugc"
+      ]
+    },
+    {
+      "key": "es/pnc",
+      "ids": [
+        "epm-es-pnc"
+      ]
+    },
+    {
+      "key": "es/ahora",
+      "ids": [
+        "epm-es-ahora"
+      ]
+    },
+    {
+      "key": "pt/rir",
+      "ids": [
+        "epm-pt-rir"
+      ]
+    },
+    {
+      "key": "pt/volt",
+      "ids": [
+        "pt-vp"
+      ]
+    },
+    {
+      "key": "pt/pctp",
+      "ids": [
+        "epm-pt-pctp"
+      ]
+    },
+    {
+      "key": "pt/nd",
+      "ids": [
+        "epm-pt-nd"
+      ]
+    },
+    {
+      "key": "es/fo",
+      "ids": [
+        "epm-es-fo"
+      ]
+    },
+    {
+      "key": "es/ev",
+      "ids": [
+        "epm-es-ev"
+      ]
+    },
+    {
+      "key": "es/rc",
+      "ids": [
+        "epm-es-rc"
+      ]
+    },
+    {
+      "key": "es/pumj",
+      "ids": [
+        "epm-es-pumj"
+      ]
+    },
+    {
+      "key": "es/pcte",
+      "ids": [
+        "es-pcte"
+      ]
+    },
+    {
+      "key": "it/cd",
+      "ids": [
+        "epm-it-cd"
+      ]
+    },
+    {
+      "key": "it/pld",
+      "ids": [
+        "epm-it-pld"
+      ]
+    },
+    {
+      "key": "it/ci",
+      "ids": [
+        "epm-it-ci"
+      ]
+    },
+    {
+      "key": "it/ora",
+      "ids": [
+        "epm-it-ora"
+      ]
+    },
+    {
+      "key": "it/pap",
+      "ids": [
+        "epm-it-pap"
+      ]
+    },
+    {
+      "key": "at/lmp",
+      "ids": [
+        "epm-at-lmp"
+      ]
+    },
+    {
+      "key": "at/gaza",
+      "ids": [
+        "epm-at-gaza"
+      ]
+    },
+    {
+      "key": "de/bp",
+      "ids": [
+        "epm-de-bp"
+      ]
+    },
+    {
+      "key": "de/basis",
+      "ids": [
+        "epm-de-basis"
+      ]
+    },
+    {
+      "key": "de/todenhofer",
+      "ids": [
+        "epm-de-todenhofer"
+      ]
+    },
+    {
+      "key": "de/mlpd",
+      "ids": [
+        "epm-de-mlpd"
+      ]
+    },
+    {
+      "key": "lu/konservativ",
+      "ids": [
+        "epm-lu-konservativ"
+      ]
+    },
+    {
+      "key": "lu/liberte",
+      "ids": [
+        "lu-lf"
+      ]
+    },
+    {
+      "key": "lu/volt",
+      "ids": [
+        "epm-lu-volt"
+      ]
+    },
+    {
+      "key": "be/bbb",
+      "ids": [
+        "epm-be-bbb"
+      ]
+    },
+    {
+      "key": "be/dieranimal",
+      "ids": [
+        "epm-be-dieranimal"
+      ]
+    },
+    {
+      "key": "be/volt",
+      "ids": [
+        "epm-be-volt"
+      ]
+    },
+    {
+      "key": "be/pvdabru",
+      "ids": [
+        "be-pvda-ptb",
+        "be-ptb-pvda"
+      ]
+    },
+    {
+      "key": "no/inp",
+      "ids": [
+        "epm-no-inp"
+      ]
+    },
+    {
+      "key": "no/k",
+      "ids": [
+        "epm-no-k"
+      ]
+    },
+    {
+      "key": "no/for",
+      "ids": [
+        "no-for"
+      ]
+    },
+    {
+      "key": "ax/hi",
+      "ids": [
+        "ax-hallbart"
+      ]
+    },
+    {
+      "key": "fi/liber",
+      "ids": [
+        "epm-fi-liber"
+      ]
+    },
+    {
+      "key": "fi/vkk",
+      "ids": [
+        "epm-fi-vkk"
+      ]
+    },
+    {
+      "key": "pl/bs",
+      "ids": [
+        "epm-pl-bs"
+      ]
+    },
+    {
+      "key": "pl/pjj",
+      "ids": [
+        "epm-pl-pjj"
+      ]
+    },
+    {
+      "key": "cz/nc",
+      "ids": [
+        "epm-cz-nc"
+      ]
+    },
+    {
+      "key": "cz/pro",
+      "ids": [
+        "epm-cz-pro"
+      ]
+    },
+    {
+      "key": "ua/pz",
+      "ids": [
+        "epm-ua-pz"
+      ]
+    },
+    {
+      "key": "sk/vidiecka",
+      "ids": [
+        "epm-sk-vidiecka"
+      ]
+    },
+    {
+      "key": "mt/ahwa",
+      "ids": [
+        "epm-mt-ahwa"
+      ]
+    },
+    {
+      "key": "gr/patriotes",
+      "ids": [
+        "epm-gr-patriotes"
+      ]
+    },
+    {
+      "key": "gr/pdy",
+      "ids": [
+        "epm-gr-pdy"
+      ]
+    },
+    {
+      "key": "gr/oikologoi",
+      "ids": [
+        "epm-gr-oikologoi"
+      ]
+    },
+    {
+      "key": "tr/genc",
+      "ids": [
+        "epm-tr-genc"
+      ]
+    },
+    {
+      "key": "tr/vatan",
+      "ids": [
+        "epm-tr-vatan"
+      ]
+    },
+    {
+      "key": "tr/millet",
+      "ids": [
+        "epm-tr-millet"
+      ]
+    },
+    {
+      "key": "tr/tkp",
+      "ids": [
+        "tr-tkp"
+      ]
+    },
+    {
+      "key": "az/drp",
+      "ids": [
+        "epm-az-drp"
+      ]
+    },
+    {
+      "key": "am/ftr",
+      "ids": [
+        "epm-am-ftr"
+      ]
+    },
+    {
+      "key": "am/npp",
+      "ids": [
+        "epm-am-npp"
+      ]
+    },
+    {
+      "key": "al/ead",
+      "ids": [
+        "epm-al-ead"
+      ]
+    },
+    {
+      "key": "al/hashtag",
+      "ids": [
+        "epm-al-hashtag"
+      ]
+    },
+    {
+      "key": "al/lzhk",
+      "ids": [
+        "epm-al-lzhk"
+      ]
+    },
+    {
+      "key": "ru/greens",
+      "ids": [
+        "epm-ru-greens"
+      ]
+    },
+    {
+      "key": "ru/kr",
+      "ids": [
+        "epm-ru-kr"
+      ]
+    },
+    {
+      "key": "ru/ppd",
+      "ids": [
+        "epm-ru-ppd"
+      ]
+    },
+    {
+      "key": "se/nyans",
+      "ids": [
+        "epm-se-nyans"
+      ]
+    },
+    {
+      "key": "se/ambition",
+      "ids": [
+        "epm-se-ambition"
+      ]
+    },
+    {
+      "key": "se/fv",
+      "ids": [
+        "se-framtidens-vanster"
+      ]
+    },
+    {
+      "key": "se/enhet",
+      "ids": [
+        "epm-se-enhet"
+      ]
+    },
+    {
+      "key": "de/dava",
+      "ids": [
+        "epm-de-dava"
+      ]
+    },
+    {
+      "key": "ro/psrom",
+      "ids": [
+        "ro-psr"
+      ]
+    },
+    {
+      "key": "ro/pac",
+      "ids": [
+        "epm-ro-pac"
+      ]
+    },
+    {
+      "key": "ro/per",
+      "ids": [
+        "epm-ro-per"
+      ]
+    },
+    {
+      "key": "ro/pv",
+      "ids": [
+        "epm-ro-pv"
+      ]
+    },
+    {
+      "key": "ro/ria",
+      "ids": [
+        "epm-ro-ria"
+      ]
+    },
+    {
+      "key": "ro/prm",
+      "ids": [
+        "epm-ro-prm"
+      ]
+    },
+    {
+      "key": "ro/pusl",
+      "ids": [
+        "epm-ro-pusl"
+      ]
+    },
+    {
+      "key": "bg/sb",
+      "ids": [
+        "epm-bg-sb"
+      ]
+    },
+    {
+      "key": "bg/solb",
+      "ids": [
+        "epm-bg-solb"
+      ]
+    },
+    {
+      "key": "bg/pz",
+      "ids": [
+        "epm-bg-pz"
+      ]
+    },
+    {
+      "key": "gr/dimokrates",
+      "ids": [
+        "epm-gr-dimokrates"
+      ]
+    },
+    {
+      "key": "gr/kosmos",
+      "ids": [
+        "gr-kosmos"
+      ]
+    },
+    {
+      "key": "gr/deb",
+      "ids": [
+        "epm-gr-deb"
+      ]
+    },
+    {
+      "key": "hu/mr",
+      "ids": [
+        "epm-hu-mr"
+      ]
+    },
+    {
+      "key": "hr/oip",
+      "ids": [
+        "hr-oip"
+      ]
+    },
+    {
+      "key": "at/dna",
+      "ids": [
+        "epm-at-dna"
+      ]
+    },
+    {
+      "key": "cz/svobodni",
+      "ids": [
+        "epm-cz-svobodni"
+      ]
+    },
+    {
+      "key": "cz/anocr",
+      "ids": [
+        "epm-cz-anocr"
+      ]
+    },
+    {
+      "key": "pl/polexit",
+      "ids": [
+        "epm-pl-polexit"
+      ]
+    },
+    {
+      "key": "pl/nk",
+      "ids": [
+        "epm-pl-nk"
+      ]
+    },
+    {
+      "key": "lt/lkdp",
+      "ids": [
+        "epm-lt-lkdp"
+      ]
+    },
+    {
+      "key": "lt/lcp",
+      "ids": [
+        "epm-lt-lcp"
+      ]
+    },
+    {
+      "key": "se/pp",
+      "ids": [
+        "epm-se-pp"
+      ]
+    },
+    {
+      "key": "se/ms",
+      "ids": [
+        "epm-se-ms"
+      ]
+    },
+    {
+      "key": "de/piraten",
+      "ids": [
+        "epm-de-piraten"
+      ]
+    },
+    {
+      "key": "de/tierschutzhier",
+      "ids": [
+        "epm-de-tierschutzhier"
+      ]
+    },
+    {
+      "key": "it/ptd",
+      "ids": [
+        "epm-it-ptd"
+      ]
+    },
+    {
+      "key": "fr/pa",
+      "ids": [
+        "epm-fr-pa"
+      ]
+    },
+    {
+      "key": "fr/eac",
+      "ids": [
+        "epm-fr-eac"
+      ]
+    },
+    {
+      "key": "fr/upr",
+      "ids": [
+        "epm-fr-upr"
+      ]
+    },
+    {
+      "key": "fr/lp",
+      "ids": [
+        "epm-fr-lp"
+      ]
+    },
+    {
+      "key": "fr/lo",
+      "ids": [
+        "fr-lutte-ouvriere"
+      ]
+    },
+    {
+      "key": "lu/mdv",
+      "ids": [
+        "epm-lu-mdv"
+      ]
+    },
+    {
+      "key": "pt/erguete",
+      "ids": [
+        "epm-pt-erguete"
+      ]
+    },
+    {
+      "key": "si/desus",
+      "ids": [
+        "epm-si-desus"
+      ]
+    },
+    {
+      "key": "gb/ukip",
+      "ids": [
+        "epm-gb-ukip"
+      ]
+    },
+    {
+      "key": "gb/yorks",
+      "ids": [
+        "epm-gb-yorks"
+      ]
+    },
+    {
+      "key": "gb/inet",
+      "ids": [
+        "epm-gb-inet"
+      ]
+    },
+    {
+      "key": "gb/rejoin",
+      "ids": [
+        "epm-gb-rejoin"
+      ]
+    },
+    {
+      "key": "gb/reclaim",
+      "ids": [
+        "epm-gb-reclaim"
+      ]
+    },
+    {
+      "key": "az/cpa",
+      "ids": [
+        "epm-az-cpa"
+      ]
+    },
+    {
+      "key": "az/ap2",
+      "ids": [
+        "epm-az-ap2"
+      ]
+    },
+    {
+      "key": "az/aum",
+      "ids": [
+        "epm-az-aum"
+      ]
+    },
+    {
+      "key": "gl/qulleq",
+      "ids": [
+        "gl-qulleq"
+      ]
+    },
+    {
+      "key": "fr/ppld",
+      "ids": [
+        "epm-fr-ppld"
+      ]
+    },
+    {
+      "key": "fr/udmf",
+      "ids": [
+        "epm-fr-udmf"
+      ]
+    },
+    {
+      "key": "de/big",
+      "ids": [
+        "epm-de-big"
+      ]
+    },
+    {
+      "key": "nl/nida",
+      "ids": [
+        "epm-nl-nida"
+      ]
+    },
+    {
+      "key": "es/pa",
+      "ids": [
+        "epm-es-pa"
+      ]
+    },
+    {
+      "key": "lv/gobzems",
+      "ids": [
+        "epm-lv-gobzems"
+      ]
+    },
+    {
+      "key": "lv/lks",
+      "ids": [
+        "epm-lv-lks"
+      ]
+    },
+    {
+      "key": "lv/jkp",
+      "ids": [
+        "epm-lv-jkp"
+      ]
+    },
+    {
+      "key": "gb/irsp",
+      "ids": [
+        "epm-gb-irsp"
+      ]
+    },
+    {
+      "key": "gb/ccla",
+      "ids": [
+        "epm-gb-ccla"
+      ]
+    },
+    {
+      "key": "gb/solidarity",
+      "ids": [
+        "epm-gb-solidarity"
+      ]
+    },
+    {
+      "key": "gb/nicon",
+      "ids": [
+        "epm-gb-nicon"
+      ]
+    },
+    {
+      "key": "im/change",
+      "ids": [
+        "epm-im-change"
+      ]
+    },
+    {
+      "key": "im/imgreen",
+      "ids": [
+        "im-green"
+      ]
+    },
+    {
+      "key": "im/imfirst",
+      "ids": [
+        "epm-im-imfirst"
+      ]
+    },
+    {
+      "key": "im/mv",
+      "ids": [
+        "epm-im-mv"
+      ]
+    },
+    {
+      "key": "gb/tusc",
+      "ids": [
+        "epm-gb-tusc"
+      ]
+    },
+    {
+      "key": "gb/advuk",
+      "ids": [
+        "epm-gb-advuk"
+      ]
+    },
+    {
+      "key": "gg/apg",
+      "ids": [
+        "epm-gg-apg"
+      ]
+    },
+    {
+      "key": "gg/gp",
+      "ids": [
+        "epm-gg-gp"
+      ]
+    },
+    {
+      "key": "je/aj",
+      "ids": [
+        "epm-je-aj"
+      ]
+    },
+    {
+      "key": "is/l",
+      "ids": [
+        "epm-is-l"
+      ]
+    },
+    {
+      "key": "gi/tg",
+      "ids": [
+        "gi-together"
+      ]
+    },
+    {
+      "key": "es/ecg",
+      "ids": [
+        "epm-es-ecg"
+      ]
+    },
+    {
+      "key": "es/amf",
+      "ids": [
+        "epm-es-amf"
+      ]
+    },
+    {
+      "key": "es/alhora",
+      "ids": [
+        "epm-es-alhora"
+      ]
+    },
+    {
+      "key": "es/fnc",
+      "ids": [
+        "epm-es-fnc"
+      ]
+    },
+    {
+      "key": "ad/ul",
+      "ids": [
+        "epm-ad-ul"
+      ]
+    },
+    {
+      "key": "ad/tv",
+      "ids": [
+        "epm-ad-tv"
+      ]
+    },
+    {
+      "key": "ad/unp",
+      "ids": [
+        "epm-ad-unp"
+      ]
+    },
+    {
+      "key": "mc/gen",
+      "ids": [
+        "epm-mc-gen"
+      ]
+    },
+    {
+      "key": "fr/volt",
+      "ids": [
+        "epm-fr-volt"
+      ]
+    },
+    {
+      "key": "fr/dp",
+      "ids": [
+        "epm-fr-dp"
+      ]
+    },
+    {
+      "key": "fr/rad",
+      "ids": [
+        "epm-fr-rad"
+      ]
+    },
+    {
+      "key": "fr/centristes",
+      "ids": [
+        "epm-fr-centristes"
+      ]
+    },
+    {
+      "key": "fr/ac",
+      "ids": [
+        "epm-fr-ac"
+      ]
+    },
+    {
+      "key": "fr/af",
+      "ids": [
+        "epm-fr-af"
+      ]
+    },
+    {
+      "key": "fr/idl",
+      "ids": [
+        "epm-fr-idl"
+      ]
+    },
+    {
+      "key": "fr/pg",
+      "ids": [
+        "epm-fr-pg"
+      ]
+    },
+    {
+      "key": "fr/npa",
+      "ids": [
+        "epm-fr-npa"
+      ]
+    },
+    {
+      "key": "fr/rev",
+      "ids": [
+        "epm-fr-rev"
+      ]
+    },
+    {
+      "key": "fr/pp",
+      "ids": [
+        "epm-fr-pp"
+      ]
+    },
+    {
+      "key": "fr/ehbai",
+      "ids": [
+        "epm-fr-ehbai"
+      ]
+    },
+    {
+      "key": "fr/gs",
+      "ids": [
+        "fr-g-s"
+      ]
+    },
+    {
+      "key": "fr/lapres",
+      "ids": [
+        "epm-fr-lapres"
+      ]
+    },
+    {
+      "key": "fr/ge",
+      "ids": [
+        "epm-fr-ge"
+      ]
+    },
+    {
+      "key": "fr/t44",
+      "ids": [
+        "epm-fr-t44"
+      ]
+    },
+    {
+      "key": "fr/debout",
+      "ids": [
+        "epm-fr-debout"
+      ]
+    },
+    {
+      "key": "fr/conv",
+      "ids": [
+        "epm-fr-conv"
+      ]
+    },
+    {
+      "key": "fr/grs",
+      "ids": [
+        "fr-grs"
+      ]
+    },
+    {
+      "key": "fr/encommun",
+      "ids": [
+        "epm-fr-encommun"
+      ]
+    },
+    {
+      "key": "fr/utiles",
+      "ids": [
+        "epm-fr-utiles"
+      ]
+    },
+    {
+      "key": "fr/agir",
+      "ids": [
+        "epm-fr-agir"
+      ]
+    },
+    {
+      "key": "fr/libres",
+      "ids": [
+        "epm-fr-libres"
+      ]
+    },
+    {
+      "key": "fr/olf",
+      "ids": [
+        "epm-fr-olf"
+      ]
+    },
+    {
+      "key": "fr/ne",
+      "ids": [
+        "epm-fr-ne"
+      ]
+    },
+    {
+      "key": "fr/nf",
+      "ids": [
+        "epm-fr-nf"
+      ]
+    },
+    {
+      "key": "fr/ges",
+      "ids": [
+        "epm-fr-ges"
+      ]
+    },
+    {
+      "key": "fr/pl",
+      "ids": [
+        "epm-fr-pl"
+      ]
+    },
+    {
+      "key": "fr/batisseurs",
+      "ids": [
+        "epm-fr-batisseurs"
+      ]
+    },
+    {
+      "key": "fr/poi",
+      "ids": [
+        "epm-fr-poi"
+      ]
+    },
+    {
+      "key": "fr/peps",
+      "ids": [
+        "epm-fr-peps"
+      ]
+    },
+    {
+      "key": "fr/dlf",
+      "ids": [
+        "fr-dlf"
+      ]
+    },
+    {
+      "key": "fr/prg",
+      "ids": [
+        "epm-fr-prg"
+      ]
+    },
+    {
+      "key": "fr/fed",
+      "ids": [
+        "epm-fr-fed"
+      ]
+    },
+    {
+      "key": "fr/fp",
+      "ids": [
+        "epm-fr-fp"
+      ]
+    },
+    {
+      "key": "fr/cnip",
+      "ids": [
+        "epm-fr-cnip"
+      ]
+    },
+    {
+      "key": "fr/cap21",
+      "ids": [
+        "epm-fr-cap21"
+      ]
+    },
+    {
+      "key": "fr/mr",
+      "ids": [
+        "epm-fr-mr"
+      ]
+    },
+    {
+      "key": "fr/mrc",
+      "ids": [
+        "epm-fr-mrc"
+      ]
+    },
+    {
+      "key": "fr/via",
+      "ids": [
+        "epm-fr-via"
+      ]
+    },
+    {
+      "key": "fr/uce",
+      "ids": [
+        "epm-fr-uce"
+      ]
+    },
+    {
+      "key": "fr/mei",
+      "ids": [
+        "epm-fr-mei"
+      ]
+    },
+    {
+      "key": "fr/ecosol",
+      "ids": [
+        "epm-fr-ecosol"
+      ]
+    },
+    {
+      "key": "fr/ideal",
+      "ids": [
+        "epm-fr-ideal"
+      ]
+    },
+    {
+      "key": "fr/lfh",
+      "ids": [
+        "epm-fr-lfh"
+      ]
+    },
+    {
+      "key": "fr/ecopos",
+      "ids": [
+        "epm-fr-ecopos"
+      ]
+    },
+    {
+      "key": "fr/nd",
+      "ids": [
+        "epm-fr-nd"
+      ]
+    },
+    {
+      "key": "fr/ads",
+      "ids": [
+        "epm-fr-ads"
+      ]
+    },
+    {
+      "key": "fr/mdc",
+      "ids": [
+        "epm-fr-mdc"
+      ]
+    },
+    {
+      "key": "fr/rdg",
+      "ids": [
+        "epm-fr-rdg"
+      ]
+    },
+    {
+      "key": "fr/ldm",
+      "ids": [
+        "epm-fr-ldm"
+      ]
+    },
+    {
+      "key": "fr/lvp",
+      "ids": [
+        "epm-fr-lvp"
+      ]
+    },
+    {
+      "key": "fr/tem",
+      "ids": [
+        "epm-fr-tem"
+      ]
+    },
+    {
+      "key": "fr/gc",
+      "ids": [
+        "epm-fr-gc"
+      ]
+    },
+    {
+      "key": "fr/rs",
+      "ids": [
+        "epm-fr-rs"
+      ]
+    },
+    {
+      "key": "fr/pdf",
+      "ids": [
+        "epm-fr-pdf"
+      ]
+    },
+    {
+      "key": "fr/cj",
+      "ids": [
+        "epm-fr-cj"
+      ]
+    },
+    {
+      "key": "fr/mnr",
+      "ids": [
+        "epm-fr-mnr"
+      ]
+    },
+    {
+      "key": "fr/ar",
+      "ids": [
+        "epm-fr-ar"
+      ]
+    },
+    {
+      "key": "fr/nat",
+      "ids": [
+        "epm-fr-nat"
+      ]
+    },
+    {
+      "key": "fr/sp",
+      "ids": [
+        "epm-fr-sp"
+      ]
+    },
+    {
+      "key": "fr/resistons",
+      "ids": [
+        "fr-resistons"
+      ]
+    },
+    {
+      "key": "fr/plib",
+      "ids": [
+        "epm-fr-plib"
+      ]
+    },
+    {
+      "key": "fr/unser",
+      "ids": [
+        "epm-fr-unser"
+      ]
+    },
+    {
+      "key": "fr/pb",
+      "ids": [
+        "epm-fr-pb"
+      ]
+    },
+    {
+      "key": "fr/equinoxe",
+      "ids": [
+        "epm-fr-equinoxe"
+      ]
+    },
+    {
+      "key": "fr/mdp",
+      "ids": [
+        "epm-fr-mdp"
+      ]
+    },
+    {
+      "key": "fr/pirate",
+      "ids": [
+        "epm-fr-pirate"
+      ]
+    },
+    {
+      "key": "fr/pt",
+      "ids": [
+        "epm-fr-pt"
+      ]
+    },
+    {
+      "key": "fr/revperm",
+      "ids": [
+        "epm-fr-revperm"
+      ]
+    },
+    {
+      "key": "fr/pcrf",
+      "ids": [
+        "epm-fr-pcrf"
+      ]
+    },
+    {
+      "key": "fr/prc",
+      "ids": [
+        "epm-fr-prc"
+      ]
+    },
+    {
+      "key": "fr/prcf",
+      "ids": [
+        "fr-prcf"
+      ]
+    },
+    {
+      "key": "pt/pls",
+      "ids": [
+        "pt-pls"
+      ]
+    },
+    {
+      "key": "pt/ppm",
+      "ids": [
+        "epm-pt-ppm"
+      ]
+    },
+    {
+      "key": "pt/nc",
+      "ids": [
+        "epm-pt-nc"
+      ]
+    },
+    {
+      "key": "pt/mpt",
+      "ids": [
+        "epm-pt-mpt"
+      ]
+    },
+    {
+      "key": "pt/ptp",
+      "ids": [
+        "epm-pt-ptp"
+      ]
+    },
+    {
+      "key": "ie/il",
+      "ids": [
+        "epm-ie-il"
+      ]
+    },
+    {
+      "key": "ie/rsf",
+      "ids": [
+        "epm-ie-rsf"
+      ]
+    },
+    {
+      "key": "ie/hda",
+      "ids": [
+        "epm-ie-hda"
+      ]
+    },
+    {
+      "key": "ie/r2c",
+      "ids": [
+        "epm-ie-r2c"
+      ]
+    },
+    {
+      "key": "ie/wua",
+      "ids": [
+        "epm-ie-wua"
+      ]
+    },
+    {
+      "key": "ie/lr",
+      "ids": [
+        "epm-ie-lr"
+      ]
+    },
+    {
+      "key": "ie/wp",
+      "ids": [
+        "ie-workers-party"
+      ]
+    },
+    {
+      "key": "gb/lpni",
+      "ids": [
+        "epm-gb-lpni"
+      ]
+    },
+    {
+      "key": "gb/nild",
+      "ids": [
+        "epm-gb-nild"
+      ]
+    },
+    {
+      "key": "gb/adf",
+      "ids": [
+        "epm-gb-adf"
+      ]
+    },
+    {
+      "key": "gb/slp",
+      "ids": [
+        "epm-gb-slp"
+      ]
+    },
+    {
+      "key": "gb/awp",
+      "ids": [
+        "epm-gb-awp"
+      ]
+    },
+    {
+      "key": "gb/aspp",
+      "ids": [
+        "epm-gb-aspp"
+      ]
+    },
+    {
+      "key": "gb/pow",
+      "ids": [
+        "epm-gb-pow"
+      ]
+    },
+    {
+      "key": "gb/bdp",
+      "ids": [
+        "epm-gb-bdp"
+      ]
+    },
+    {
+      "key": "sm/ad",
+      "ids": [
+        "epm-sm-ad"
+      ]
+    },
+    {
+      "key": "ch/cspow",
+      "ids": [
+        "epm-ch-cspow"
+      ]
+    },
+    {
+      "key": "ch/sol",
+      "ids": [
+        "epm-ch-sol"
+      ]
+    },
+    {
+      "key": "ch/csp",
+      "ids": [
+        "epm-ch-csp"
+      ]
+    },
+    {
+      "key": "ch/al",
+      "ids": [
+        "epm-ch-al"
+      ]
+    },
+    {
+      "key": "ch/alinke",
+      "ids": [
+        "epm-ch-alinke"
+      ]
+    },
+    {
+      "key": "ch/sd",
+      "ids": [
+        "epm-ch-sd"
+      ]
+    },
+    {
+      "key": "at/wandel",
+      "ids": [
+        "epm-at-wandel"
+      ]
+    },
+    {
+      "key": "de/mera",
+      "ids": [
+        "epm-de-mera"
+      ]
+    },
+    {
+      "key": "de/lg",
+      "ids": [
+        "epm-de-lg"
+      ]
+    },
+    {
+      "key": "de/pdh",
+      "ids": [
+        "epm-de-pdh"
+      ]
+    },
+    {
+      "key": "de/bc",
+      "ids": [
+        "epm-de-bc"
+      ]
+    },
+    {
+      "key": "de/v3",
+      "ids": [
+        "epm-de-v3"
+      ]
+    },
+    {
+      "key": "de/mw",
+      "ids": [
+        "epm-de-mw"
+      ]
+    },
+    {
+      "key": "de/heimat",
+      "ids": [
+        "epm-de-heimat"
+      ]
+    },
+    {
+      "key": "de/pdv",
+      "ids": [
+        "epm-de-pdv"
+      ]
+    },
+    {
+      "key": "de/abg",
+      "ids": [
+        "epm-de-abg"
+      ]
+    },
+    {
+      "key": "nl/co",
+      "ids": [
+        "epm-nl-co"
+      ]
+    },
+    {
+      "key": "nl/splinter",
+      "ids": [
+        "epm-nl-splinter"
+      ]
+    },
+    {
+      "key": "nl/lp",
+      "ids": [
+        "epm-nl-lp"
+      ]
+    },
+    {
+      "key": "is/grn",
+      "ids": [
+        "epm-is-grn"
+      ]
+    },
+    {
+      "key": "is/vin",
+      "ids": [
+        "epm-is-vin"
+      ]
+    },
+    {
+      "key": "is/ab",
+      "ids": [
+        "epm-is-ab"
+      ]
+    },
+    {
+      "key": "dk/nb",
+      "ids": [
+        "epm-dk-nb"
+      ]
+    },
+    {
+      "key": "dk/kd",
+      "ids": [
+        "epm-dk-kd"
+      ]
+    },
+    {
+      "key": "dk/q",
+      "ids": [
+        "epm-dk-q"
+      ]
+    },
+    {
+      "key": "dk/n",
+      "ids": [
+        "epm-dk-n"
+      ]
+    },
+    {
+      "key": "dk/sp",
+      "ids": [
+        "epm-dk-sp"
+      ]
+    },
+    {
+      "key": "no/ps",
+      "ids": [
+        "epm-no-ps"
+      ]
+    },
+    {
+      "key": "no/kyst",
+      "ids": [
+        "epm-no-kyst"
+      ]
+    },
+    {
+      "key": "no/kap",
+      "ids": [
+        "epm-no-kap"
+      ]
+    },
+    {
+      "key": "se/k",
+      "ids": [
+        "se-kommunistiska-partiet"
+      ]
+    },
+    {
+      "key": "se/li",
+      "ids": [
+        "epm-se-li"
+      ]
+    },
+    {
+      "key": "se/fi",
+      "ids": [
+        "epm-se-fi"
+      ]
+    },
+    {
+      "key": "ax/ad",
+      "ids": [
+        "epm-ax-ad"
+      ]
+    },
+    {
+      "key": "fi/kp",
+      "ids": [
+        "epm-fi-kp"
+      ]
+    },
+    {
+      "key": "fi/eop",
+      "ids": [
+        "epm-fi-eop"
+      ]
+    },
+    {
+      "key": "fi/pp",
+      "ids": [
+        "epm-fi-pp"
+      ]
+    },
+    {
+      "key": "fi/skp",
+      "ids": [
+        "fi-skp"
+      ]
+    },
+    {
+      "key": "fi/sml",
+      "ids": [
+        "epm-fi-sml"
+      ]
+    },
+    {
+      "key": "fi/sul",
+      "ids": [
+        "epm-fi-sul"
+      ]
+    },
+    {
+      "key": "fi/ske",
+      "ids": [
+        "epm-fi-ske"
+      ]
+    },
+    {
+      "key": "ee/enl",
+      "ids": [
+        "epm-ee-enl"
+      ]
+    },
+    {
+      "key": "lv/tzv",
+      "ids": [
+        "epm-lv-tzv"
+      ]
+    },
+    {
+      "key": "lv/lsp",
+      "ids": [
+        "lv-lsp"
+      ]
+    },
+    {
+      "key": "by/razam",
+      "ids": [
+        "epm-by-razam"
+      ]
+    },
+    {
+      "key": "by/bcd",
+      "ids": [
+        "epm-by-bcd"
+      ]
+    },
+    {
+      "key": "ua/justice",
+      "ids": [
+        "epm-ua-justice"
+      ]
+    },
+    {
+      "key": "ua/kernes",
+      "ids": [
+        "epm-ua-kernes"
+      ]
+    },
+    {
+      "key": "ua/apu",
+      "ids": [
+        "epm-ua-apu"
+      ]
+    },
+    {
+      "key": "ua/rukh",
+      "ids": [
+        "epm-ua-rukh"
+      ]
+    },
+    {
+      "key": "md/pmm",
+      "ids": [
+        "epm-md-pmm"
+      ]
+    },
+    {
+      "key": "md/prim",
+      "ids": [
+        "epm-md-prim"
+      ]
+    },
+    {
+      "key": "md/renastere",
+      "ids": [
+        "epm-md-renastere"
+      ]
+    },
+    {
+      "key": "md/pldm",
+      "ids": [
+        "epm-md-pldm"
+      ]
+    },
+    {
+      "key": "md/pl",
+      "ids": [
+        "epm-md-pl"
+      ]
+    },
+    {
+      "key": "md/alde",
+      "ids": [
+        "epm-md-alde"
+      ]
+    },
+    {
+      "key": "pl/tak",
+      "ids": [
+        "epm-pl-tak"
+      ]
+    },
+    {
+      "key": "pl/agro",
+      "ids": [
+        "epm-pl-agro"
+      ]
+    },
+    {
+      "key": "pl/pps",
+      "ids": [
+        "epm-pl-pps"
+      ]
+    },
+    {
+      "key": "pl/up",
+      "ids": [
+        "epm-pl-up"
+      ]
+    },
+    {
+      "key": "pl/ued",
+      "ids": [
+        "epm-pl-ued"
+      ]
+    },
+    {
+      "key": "pl/np",
+      "ids": [
+        "epm-pl-np"
+      ]
+    },
+    {
+      "key": "pl/mjn",
+      "ids": [
+        "epm-pl-mjn"
+      ]
+    },
+    {
+      "key": "pl/ndt",
+      "ids": [
+        "epm-pl-ndt"
+      ]
+    },
+    {
+      "key": "pl/mn",
+      "ids": [
+        "epm-pl-mn"
+      ]
+    },
+    {
+      "key": "pl/por",
+      "ids": [
+        "epm-pl-por"
+      ]
+    },
+    {
+      "key": "pl/lepsza",
+      "ids": [
+        "epm-pl-lepsza"
+      ]
+    },
+    {
+      "key": "pl/knp",
+      "ids": [
+        "epm-pl-knp"
+      ]
+    },
+    {
+      "key": "pl/sld",
+      "ids": [
+        "epm-pl-sld"
+      ]
+    },
+    {
+      "key": "pl/zmiana",
+      "ids": [
+        "epm-pl-zmiana"
+      ]
+    },
+    {
+      "key": "pl/korwin",
+      "ids": [
+        "epm-pl-korwin"
+      ]
+    },
+    {
+      "key": "pl/wir",
+      "ids": [
+        "epm-pl-wir"
+      ]
+    },
+    {
+      "key": "pl/front",
+      "ids": [
+        "epm-pl-front"
+      ]
+    },
+    {
+      "key": "pl/lpsp",
+      "ids": [
+        "epm-pl-lpsp"
+      ]
+    },
+    {
+      "key": "pl/nf",
+      "ids": [
+        "epm-pl-nf"
+      ]
+    },
+    {
+      "key": "pl/rdip",
+      "ids": [
+        "epm-pl-rdip"
+      ]
+    },
+    {
+      "key": "cz/trikolora",
+      "ids": [
+        "epm-cz-trikolora"
+      ]
+    },
+    {
+      "key": "cz/tabor",
+      "ids": [
+        "epm-cz-tabor"
+      ]
+    },
+    {
+      "key": "cz/promost",
+      "ids": [
+        "epm-cz-promost"
+      ]
+    },
+    {
+      "key": "cz/nez",
+      "ids": [
+        "epm-cz-nez"
+      ]
+    },
+    {
+      "key": "cz/sdsn",
+      "ids": [
+        "epm-cz-sdsn"
+      ]
+    },
+    {
+      "key": "cz/hg",
+      "ids": [
+        "epm-cz-hg"
+      ]
+    },
+    {
+      "key": "cz/cnpm",
+      "ids": [
+        "epm-cz-cnpm"
+      ]
+    },
+    {
+      "key": "cz/sd",
+      "ids": [
+        "epm-cz-sd"
+      ]
+    },
+    {
+      "key": "cz/csns",
+      "ids": [
+        "epm-cz-csns"
+      ]
+    },
+    {
+      "key": "cz/nsd",
+      "ids": [
+        "epm-cz-nsd"
+      ]
+    },
+    {
+      "key": "cz/voluntia",
+      "ids": [
+        "epm-cz-voluntia"
+      ]
+    },
+    {
+      "key": "cz/kc",
+      "ids": [
+        "epm-cz-kc"
+      ]
+    },
+    {
+      "key": "cz/volt",
+      "ids": [
+        "epm-cz-volt"
+      ]
+    },
+    {
+      "key": "sk/zzd",
+      "ids": [
+        "epm-sk-zzd"
+      ]
+    },
+    {
+      "key": "sk/mf",
+      "ids": [
+        "epm-sk-mf"
+      ]
+    },
+    {
+      "key": "hu/memo",
+      "ids": [
+        "epm-hu-memo"
+      ]
+    },
+    {
+      "key": "si/zzd",
+      "ids": [
+        "epm-si-zzd"
+      ]
+    },
+    {
+      "key": "si/not",
+      "ids": [
+        "epm-si-not"
+      ]
+    },
+    {
+      "key": "si/zaupanje",
+      "ids": [
+        "epm-si-zaupanje"
+      ]
+    },
+    {
+      "key": "si/sg",
+      "ids": [
+        "epm-si-sg"
+      ]
+    },
+    {
+      "key": "si/resitev",
+      "ids": [
+        "epm-si-resitev"
+      ]
+    },
+    {
+      "key": "hr/hds",
+      "ids": [
+        "epm-hr-hds"
+      ]
+    },
+    {
+      "key": "hr/blok",
+      "ids": [
+        "epm-hr-blok"
+      ]
+    },
+    {
+      "key": "hr/demokrati",
+      "ids": [
+        "epm-hr-demokrati"
+      ]
+    },
+    {
+      "key": "hr/hl",
+      "ids": [
+        "epm-hr-hl"
+      ]
+    },
+    {
+      "key": "hr/orah",
+      "ids": [
+        "epm-hr-orah"
+      ]
+    },
+    {
+      "key": "hr/nl",
+      "ids": [
+        "epm-hr-nl"
+      ]
+    },
+    {
+      "key": "hr/nsr",
+      "ids": [
+        "epm-hr-nsr"
+      ]
+    },
+    {
+      "key": "hr/sd",
+      "ids": [
+        "epm-hr-sd"
+      ]
+    },
+    {
+      "key": "ro/unit",
+      "ids": [
+        "epm-ro-unit"
+      ]
+    },
+    {
+      "key": "ro/gpmn",
+      "ids": [
+        "epm-ro-gpmn"
+      ]
+    },
+    {
+      "key": "ro/pntcd",
+      "ids": [
+        "epm-ro-pntcd"
+      ]
+    },
+    {
+      "key": "ro/demos",
+      "ids": [
+        "epm-ro-demos"
+      ]
+    },
+    {
+      "key": "ro/ad",
+      "ids": [
+        "epm-ro-ad"
+      ]
+    },
+    {
+      "key": "ro/pnrr",
+      "ids": [
+        "epm-ro-pnrr"
+      ]
+    },
+    {
+      "key": "ua/sr",
+      "ids": [
+        "ua-sotsialnyi-rukh"
+      ]
+    },
+    {
+      "key": "hu/szikra",
+      "ids": [
+        "epm-hu-szikra"
+      ]
+    },
+    {
+      "key": "lt/kartu",
+      "ids": [
+        "epm-lt-kartu"
+      ]
+    },
+    {
+      "key": "cz/budoucnost",
+      "ids": [
+        "epm-cz-budoucnost"
+      ]
+    },
+    {
+      "key": "ba/pokretda",
+      "ids": [
+        "epm-ba-pokretda"
+      ]
+    },
+    {
+      "key": "ba/hrs",
+      "ids": [
+        "epm-ba-hrs"
+      ]
+    },
+    {
+      "key": "ba/pomak",
+      "ids": [
+        "epm-ba-pomak"
+      ]
+    },
+    {
+      "key": "ba/sn",
+      "ids": [
+        "epm-ba-sn"
+      ]
+    },
+    {
+      "key": "ba/hss",
+      "ids": [
+        "epm-ba-hss"
+      ]
+    },
+    {
+      "key": "ba/pzp",
+      "ids": [
+        "epm-ba-pzp"
+      ]
+    },
+    {
+      "key": "ba/sbb",
+      "ids": [
+        "epm-ba-sbb"
+      ]
+    },
+    {
+      "key": "rs/snp",
+      "ids": [
+        "epm-rs-snp"
+      ]
+    },
+    {
+      "key": "rs/spo",
+      "ids": [
+        "epm-rs-spo"
+      ]
+    },
+    {
+      "key": "rs/nova",
+      "ids": [
+        "epm-rs-nova"
+      ]
+    },
+    {
+      "key": "rs/nss",
+      "ids": [
+        "epm-rs-nss"
+      ]
+    },
+    {
+      "key": "rs/sloga",
+      "ids": [
+        "epm-rs-sloga"
+      ]
+    },
+    {
+      "key": "rs/narodna",
+      "ids": [
+        "epm-rs-narodna"
+      ]
+    },
+    {
+      "key": "rs/ldp",
+      "ids": [
+        "epm-rs-ldp"
+      ]
+    },
+    {
+      "key": "rs/djb",
+      "ids": [
+        "epm-rs-djb"
+      ]
+    },
+    {
+      "key": "rs/ssz",
+      "ids": [
+        "epm-rs-ssz"
+      ]
+    },
+    {
+      "key": "rs/dveri",
+      "ids": [
+        "epm-rs-dveri"
+      ]
+    },
+    {
+      "key": "rs/sds",
+      "ids": [
+        "epm-rs-sds"
+      ]
+    },
+    {
+      "key": "rs/pss",
+      "ids": [
+        "epm-rs-pss"
+      ]
+    },
+    {
+      "key": "rs/srs",
+      "ids": [
+        "epm-rs-srs"
+      ]
+    },
+    {
+      "key": "mt/gharb",
+      "ids": [
+        "epm-mt-gharb"
+      ]
+    },
+    {
+      "key": "mt/floriana",
+      "ids": [
+        "epm-mt-floriana"
+      ]
+    },
+    {
+      "key": "mt/volt",
+      "ids": [
+        "epm-mt-volt"
+      ]
+    },
+    {
+      "key": "me/pd",
+      "ids": [
+        "epm-me-pd"
+      ]
+    },
+    {
+      "key": "me/dp",
+      "ids": [
+        "epm-me-dp"
+      ]
+    },
+    {
+      "key": "me/pcg",
+      "ids": [
+        "epm-me-pcg"
+      ]
+    },
+    {
+      "key": "me/dss",
+      "ids": [
+        "epm-me-dss"
+      ]
+    },
+    {
+      "key": "me/demos",
+      "ids": [
+        "epm-me-demos"
+      ]
+    },
+    {
+      "key": "me/lp",
+      "ids": [
+        "epm-me-lp"
+      ]
+    },
+    {
+      "key": "me/cpj",
+      "ids": [
+        "epm-me-cpj"
+      ]
+    },
+    {
+      "key": "me/nl",
+      "ids": [
+        "epm-me-nl"
+      ]
+    },
+    {
+      "key": "me/sep",
+      "ids": [
+        "epm-me-sep"
+      ]
+    },
+    {
+      "key": "me/preokret",
+      "ids": [
+        "epm-me-preokret"
+      ]
+    },
+    {
+      "key": "xk/guxo",
+      "ids": [
+        "epm-xk-guxo"
+      ]
+    },
+    {
+      "key": "xk/kdtp",
+      "ids": [
+        "epm-xk-kdtp"
+      ]
+    },
+    {
+      "key": "xk/alternativa",
+      "ids": [
+        "epm-xk-alternativa"
+      ]
+    },
+    {
+      "key": "xk/zspo",
+      "ids": [
+        "epm-xk-zspo"
+      ]
+    },
+    {
+      "key": "al/d1912",
+      "ids": [
+        "epm-al-d1912"
+      ]
+    },
+    {
+      "key": "al/pks",
+      "ids": [
+        "epm-al-pks"
+      ]
+    },
+    {
+      "key": "bg/da",
+      "ids": [
+        "epm-bg-da"
+      ]
+    },
+    {
+      "key": "bg/dsb",
+      "ids": [
+        "epm-bg-dsb"
+      ]
+    },
+    {
+      "key": "bg/ataka",
+      "ids": [
+        "epm-bg-ataka"
+      ]
+    },
+    {
+      "key": "bg/rusofili",
+      "ids": [
+        "epm-bg-rusofili"
+      ]
+    },
+    {
+      "key": "bg/bv",
+      "ids": [
+        "epm-bg-bv"
+      ]
+    },
+    {
+      "key": "bg/zd",
+      "ids": [
+        "epm-bg-zd"
+      ]
+    },
+    {
+      "key": "bg/vmro",
+      "ids": [
+        "bg-vmro"
+      ]
+    },
+    {
+      "key": "bg/ndsv",
+      "ids": [
+        "epm-bg-ndsv"
+      ]
+    },
+    {
+      "key": "bg/volt",
+      "ids": [
+        "epm-bg-volt"
+      ]
+    },
+    {
+      "key": "mk/dpsm",
+      "ids": [
+        "epm-mk-dpsm"
+      ]
+    },
+    {
+      "key": "mk/vmronp",
+      "ids": [
+        "epm-mk-vmronp"
+      ]
+    },
+    {
+      "key": "mk/dom",
+      "ids": [
+        "epm-mk-dom"
+      ]
+    },
+    {
+      "key": "mk/om",
+      "ids": [
+        "epm-mk-om"
+      ]
+    },
+    {
+      "key": "mk/grom",
+      "ids": [
+        "epm-mk-grom"
+      ]
+    },
+    {
+      "key": "mk/zhg",
+      "ids": [
+        "epm-mk-zhg"
+      ]
+    },
+    {
+      "key": "gr/palmos",
+      "ids": [
+        "epm-gr-palmos"
+      ]
+    },
+    {
+      "key": "gr/alpg",
+      "ids": [
+        "epm-gr-alpg"
+      ]
+    },
+    {
+      "key": "gr/antarsya",
+      "ids": [
+        "epm-gr-antarsya"
+      ]
+    },
+    {
+      "key": "gr/esy",
+      "ids": [
+        "epm-gr-esy"
+      ]
+    },
+    {
+      "key": "gr/dimiourgia",
+      "ids": [
+        "epm-gr-dimiourgia"
+      ]
+    },
+    {
+      "key": "gr/dnra",
+      "ids": [
+        "epm-gr-dnra"
+      ]
+    },
+    {
+      "key": "gr/mlkke",
+      "ids": [
+        "epm-gr-mlkke"
+      ]
+    },
+    {
+      "key": "gr/em",
+      "ids": [
+        "epm-gr-em"
+      ]
+    },
+    {
+      "key": "gr/laos",
+      "ids": [
+        "epm-gr-laos"
+      ]
+    },
+    {
+      "key": "gr/ek",
+      "ids": [
+        "epm-gr-ek"
+      ]
+    },
+    {
+      "key": "cy/dnm",
+      "ids": [
+        "epm-cy-dnm"
+      ]
+    },
+    {
+      "key": "cy/animal",
+      "ids": [
+        "epm-cy-animal"
+      ]
+    },
+    {
+      "key": "tr/abp",
+      "ids": [
+        "epm-tr-abp"
+      ]
+    },
+    {
+      "key": "tr/adalet",
+      "ids": [
+        "epm-tr-adalet"
+      ]
+    },
+    {
+      "key": "tr/btp",
+      "ids": [
+        "epm-tr-btp"
+      ]
+    },
+    {
+      "key": "tr/hakpar",
+      "ids": [
+        "epm-tr-hakpar"
+      ]
+    },
+    {
+      "key": "tr/hkp",
+      "ids": [
+        "epm-tr-hkp"
+      ]
+    },
+    {
+      "key": "tr/anahtar",
+      "ids": [
+        "epm-tr-anahtar"
+      ]
+    },
+    {
+      "key": "tr/ysp",
+      "ids": [
+        "epm-tr-ysp"
+      ]
+    },
+    {
+      "key": "am/heritage",
+      "ids": [
+        "epm-am-heritage"
+      ]
+    },
+    {
+      "key": "am/oek",
+      "ids": [
+        "epm-am-oek"
+      ]
+    },
+    {
+      "key": "am/apricot",
+      "ids": [
+        "epm-am-apricot"
+      ]
+    },
+    {
+      "key": "am/ramgavar",
+      "ids": [
+        "epm-am-ramgavar"
+      ]
+    },
+    {
+      "key": "am/sdhp",
+      "ids": [
+        "epm-am-sdhp"
+      ]
+    },
+    {
+      "key": "az/gip",
+      "ids": [
+        "epm-az-gip"
+      ]
+    },
+    {
+      "key": "az/mmp",
+      "ids": [
+        "epm-az-mmp"
+      ]
+    },
+    {
+      "key": "ge/ftp",
+      "ids": [
+        "epm-ge-ftp"
+      ]
+    },
+    {
+      "key": "ge/fsq",
+      "ids": [
+        "epm-ge-fsq"
+      ]
+    },
+    {
+      "key": "ge/edg",
+      "ids": [
+        "epm-ge-edg"
+      ]
+    },
+    {
+      "key": "ge/chven",
+      "ids": [
+        "epm-ge-chven"
+      ]
+    },
+    {
+      "key": "ge/ua",
+      "ids": [
+        "epm-ge-ua"
+      ]
+    },
+    {
+      "key": "ge/peda",
+      "ids": [
+        "epm-ge-peda"
+      ]
+    },
+    {
+      "key": "ge/ainar",
+      "ids": [
+        "epm-ge-ainar"
+      ]
+    },
+    {
+      "key": "ge/ppa",
+      "ids": [
+        "epm-ge-ppa"
+      ]
+    },
+    {
+      "key": "ge/sdpa",
+      "ids": [
+        "epm-ge-sdpa"
+      ]
+    },
+    {
+      "key": "ge/armcom",
+      "ids": [
+        "epm-ge-armcom"
+      ]
+    },
+    {
+      "key": "ge/irafarn",
+      "ids": [
+        "epm-ge-irafarn"
+      ]
+    },
+    {
+      "key": "ge/unityp",
+      "ids": [
+        "epm-ge-unityp"
+      ]
+    },
+    {
+      "key": "ge/fsp",
+      "ids": [
+        "epm-ge-fsp"
+      ]
+    },
+    {
+      "key": "ru/gp",
+      "ids": [
+        "epm-ru-gp"
+      ]
+    },
+    {
+      "key": "kz/baytaq",
+      "ids": [
+        "kz-baytaq-green-party"
+      ]
+    },
+    {
+      "key": "kz/dck",
+      "ids": [
+        "epm-kz-dck"
+      ]
+    },
+    {
+      "key": "hu/munkaspart",
+      "ids": [
+        "hu-munkaspart"
+      ]
+    },
+    {
+      "key": "hu/szolidaritas",
+      "ids": [
+        "epm-hu-szolidaritas"
+      ]
+    },
+    {
+      "key": "it/spazio",
+      "ids": [
+        "epm-it-spazio"
+      ]
+    },
+    {
+      "key": "it/tempinuovi",
+      "ids": [
+        "epm-it-tempinuovi"
+      ]
+    },
+    {
+      "key": "be/mcc",
+      "ids": [
+        "epm-be-mcc"
+      ]
+    },
+    {
+      "key": "es/cxg",
+      "ids": [
+        "epm-es-cxg"
+      ]
+    },
+    {
+      "key": "lv/kpar",
+      "ids": [
+        "epm-lv-kpar"
+      ]
+    },
+    {
+      "key": "ge/gpg",
+      "ids": [
+        "epm-ge-gpg"
+      ]
+    },
+    {
+      "key": "az/ayp",
+      "ids": [
+        "epm-az-ayp"
+      ]
+    },
+    {
+      "key": "bg/levica",
+      "ids": [
+        "epm-bg-levica"
+      ]
+    },
+    {
+      "key": "nl/fnp",
+      "ids": [
+        "epm-nl-fnp"
+      ]
+    },
+    {
+      "key": "cz/levice",
+      "ids": [
+        "cz-levice"
+      ]
+    },
+    {
+      "key": "ro/pntmm",
+      "ids": [
+        "epm-ro-pntmm"
+      ]
+    },
+    {
+      "key": "gb/coop",
+      "ids": [
+        "epm-gb-coop"
+      ]
+    },
+    {
+      "key": "gb/liberal",
+      "ids": [
+        "epm-gb-liberal"
+      ]
+    },
+    {
+      "key": "be/volksliga",
+      "ids": [
+        "epm-be-volksliga"
+      ]
+    },
+    {
+      "key": "it/svp",
+      "ids": [
+        "epm-it-svp"
+      ]
+    },
+    {
+      "key": "it/teamk",
+      "ids": [
+        "epm-it-teamk"
+      ]
+    },
+    {
+      "key": "it/stf",
+      "ids": [
+        "epm-it-stf"
+      ]
+    },
+    {
+      "key": "it/greensst",
+      "ids": [
+        "epm-it-greensst"
+      ]
+    },
+    {
+      "key": "it/freiheitl",
+      "ids": [
+        "epm-it-freiheitl"
+      ]
+    },
+    {
+      "key": "it/civicast",
+      "ids": [
+        "epm-it-civicast"
+      ]
+    },
+    {
+      "key": "it/jwa",
+      "ids": [
+        "epm-it-jwa"
+      ]
+    },
+    {
+      "key": "it/widmann",
+      "ids": [
+        "epm-it-widmann"
+      ]
+    },
+    {
+      "key": "it/vita",
+      "ids": [
+        "epm-it-vita"
+      ]
+    },
+    {
+      "key": "it/freefr",
+      "ids": [
+        "epm-it-freefr"
+      ]
+    },
+    {
+      "key": "it/wirbuerger",
+      "ids": [
+        "epm-it-wirbuerger"
+      ]
+    },
+    {
+      "key": "it/legaaa",
+      "ids": [
+        "epm-it-legaaa"
+      ]
+    },
+    {
+      "key": "it/campobase",
+      "ids": [
+        "epm-it-campobase"
+      ]
+    },
+    {
+      "key": "it/patt",
+      "ids": [
+        "epm-it-patt"
+      ]
+    },
+    {
+      "key": "it/fassa",
+      "ids": [
+        "epm-it-fassa"
+      ]
+    },
+    {
+      "key": "it/ual",
+      "ids": [
+        "epm-it-ual"
+      ]
+    },
+    {
+      "key": "it/casaaut",
+      "ids": [
+        "epm-it-casaaut"
+      ]
+    },
+    {
+      "key": "it/dsp",
+      "ids": [
+        "epm-it-dsp"
+      ]
+    },
+    {
+      "key": "it/alternativa",
+      "ids": [
+        "epm-it-alternativa"
+      ]
+    },
+    {
+      "key": "it/unpop",
+      "ids": [
+        "epm-it-unpop"
+      ]
+    },
+    {
+      "key": "it/uv",
+      "ids": [
+        "epm-it-uv"
+      ]
+    },
+    {
+      "key": "it/rv",
+      "ids": [
+        "epm-it-rv"
+      ]
+    },
+    {
+      "key": "it/adc",
+      "ids": [
+        "epm-it-adc"
+      ]
+    },
+    {
+      "key": "it/plauto",
+      "ids": [
+        "epm-it-plauto"
+      ]
+    },
+    {
+      "key": "it/retecivica",
+      "ids": [
+        "epm-it-retecivica"
+      ]
+    },
+    {
+      "key": "it/vdaaperta",
+      "ids": [
+        "epm-it-vdaaperta"
+      ]
+    },
+    {
+      "key": "it/vdafutura",
+      "ids": [
+        "epm-it-vdafutura"
+      ]
+    },
+    {
+      "key": "es/verdesequo",
+      "ids": [
+        "epm-es-verdesequo"
+      ]
+    },
+    {
+      "key": "es/adelante",
+      "ids": [
+        "es-ada"
+      ]
+    },
+    {
+      "key": "es/porand",
+      "ids": [
+        "epm-es-porand"
+      ]
+    },
+    {
+      "key": "es/cienxcien",
+      "ids": [
+        "epm-es-cienxcien"
+      ]
+    },
+    {
+      "key": "es/ipa",
+      "ids": [
+        "epm-es-ipa"
+      ]
+    },
+    {
+      "key": "es/andporsi",
+      "ids": [
+        "epm-es-andporsi"
+      ]
+    },
+    {
+      "key": "es/jaenmas",
+      "ids": [
+        "epm-es-jaenmas"
+      ]
+    },
+    {
+      "key": "fr/femu",
+      "ids": [
+        "epm-fr-femu"
+      ]
+    },
+    {
+      "key": "fr/ccb",
+      "ids": [
+        "epm-fr-ccb"
+      ]
+    },
+    {
+      "key": "fr/pnc",
+      "ids": [
+        "epm-fr-pnc"
+      ]
+    },
+    {
+      "key": "fr/corslib",
+      "ids": [
+        "epm-fr-corslib"
+      ]
+    },
+    {
+      "key": "fr/rinnovu",
+      "ids": [
+        "epm-fr-rinnovu"
+      ]
+    }
+  ],
+  "linked": [
+    "de-cdu",
+    "candidate-2071118484bb56405f65598a",
+    "de-spd",
+    "candidate-f1ec04a608715d537d298a1a",
+    "de-afd",
+    "candidate-487a65186a72bddedb27472b",
+    "de-grune",
+    "candidate-6e9af74e3867b71e9f5f3494",
+    "de-linke",
+    "de-die-linke",
+    "candidate-7aaaffe801dfe5e78b5bab3e",
+    "epm-de-bsw",
+    "candidate-e3de8ac921c2d16c8199d0cd",
+    "epm-de-fdp",
+    "candidate-042c31957b4fa6d6d8ae9cd3",
+    "de-fw",
+    "candidate-c6b820e8b5717703f6e74907",
+    "de-volt",
+    "candidate-ffcf6d9f600faa6184848d22",
+    "de-die-partei",
+    "epm-de-tierschutz",
+    "candidate-c284a25ad4e7f453396a09bf",
+    "de-odp",
+    "candidate-28de46429ff79fba8fb3c0ae",
+    "de-familie",
+    "candidate-da6557ef173bbfb2d43d80cd",
+    "de-pdf",
+    "candidate-158ae61cd0aabe2c971058e2",
+    "epm-de-bd",
+    "candidate-0765bd2d4a01a1c140498623",
+    "epm-de-wu",
+    "candidate-fc3076d50294d29cff8c8652",
+    "de-ssw",
+    "candidate-1ffc7e02a503d1dc23473ef5",
+    "epm-de-tg",
+    "candidate-d6c0a155d0f12f532f0d6dd3",
+    "de-csu",
+    "candidate-afe08fb371bd623c21e5cee7",
+    "fr-rn",
+    "candidate-65c182b1f1ccb1e14375fb13",
+    "fr-ps",
+    "candidate-8c9124dfc667c716bfe13c95",
+    "fr-lr",
+    "candidate-f35575418b2afce9b704881b",
+    "fr-le",
+    "epm-fr-ren",
+    "candidate-21ca94f40947d21261385556",
+    "fr-lfi",
+    "candidate-edfa7bb395fff040b5794873",
+    "epm-fr-modem",
+    "candidate-0390ade608c8b37f9647e864",
+    "epm-fr-udr",
+    "candidate-ec1ca4afc6d4a77811edb8bb",
+    "epm-fr-hor",
+    "candidate-fb4a2140f3e791da0363c5be",
+    "fr-udi",
+    "candidate-6bbe80e54b9cc98aa87a990a",
+    "fr-rec",
+    "fr-pcf",
+    "candidate-f3535442ceff1844d2bf77bf",
+    "it-fdi",
+    "candidate-787fd4e89ea51b8a2623b419",
+    "it-pd",
+    "candidate-175b278803b5775acc207a08",
+    "it-fi",
+    "it-m5s",
+    "candidate-7fccdeea8a37e7d091642875",
+    "it-lega",
+    "epm-it-ev",
+    "candidate-52b075eb1334a0a505d92a03",
+    "it-sinistra-italiana",
+    "candidate-06ecdf33ff006c59c024ddc7",
+    "epm-it-az",
+    "candidate-63dd2449059849a55014e8ae",
+    "it-iv",
+    "it-nm",
+    "candidate-91ba903d0a866589ff6aed7e",
+    "it-scn",
+    "candidate-2178a9a8c28c56f2b90a356e",
+    "it-fn",
+    "candidate-8933b236e4ac719df0cf77e6",
+    "es-pp",
+    "candidate-cc3744449b7823f8fb43ea14",
+    "es-psoe",
+    "candidate-958057d3edd6dd6a0db75f6f",
+    "es-vox",
+    "es-sumar",
+    "candidate-6ba6db161e6c9a97630f02b9",
+    "es-podemos",
+    "es-iu",
+    "es-izquierda-unida",
+    "candidate-1e88a44c3dab605280af1beb",
+    "es-salf",
+    "epm-es-ar",
+    "candidate-cfffdad6421d17eae1b878f5",
+    "epm-es-cs",
+    "candidate-09d28cb23c526df491f956f3",
+    "epm-es-pacma",
+    "candidate-853cee49d4d651e3cc708a97",
+    "epm-es-psc",
+    "candidate-c541d6475b52260ba85267d0",
+    "es-junts",
+    "candidate-5438e46d4fb0d626c3a54f23",
+    "es-erc",
+    "candidate-554bf2bdf4d60d31b6adb6c3",
+    "epm-es-comuns",
+    "candidate-db8a84749adad95dc44000ae",
+    "es-cup",
+    "candidate-1f5034addf740c494e0e73e2",
+    "epm-es-ac",
+    "candidate-925c3a2375ef8815861fcd87",
+    "es-pnv",
+    "candidate-952970be6145a186b429431b",
+    "epm-es-pse",
+    "candidate-a8827b2001bee1116c3885f3",
+    "es-eh-bildu",
+    "candidate-e7f19faeb21309f7e5cd34d1",
+    "candidate-361613da719803d0c507009a",
+    "es-bng",
+    "candidate-06ec808a2bc619a2d466bc84",
+    "epm-es-do",
+    "candidate-feb29dcffb5ee8b7a446c540",
+    "es-upn",
+    "candidate-36b401cc0bc4471f3716f95f",
+    "epm-es-gb",
+    "candidate-85d4edac6ae80b918220e9cb",
+    "es-cc",
+    "candidate-4d506172fef24a216671a1ca",
+    "epm-es-nc",
+    "candidate-9f7f157541848045c2d350e0",
+    "epm-es-ahi",
+    "candidate-1778d3fe0d32712edc4f3f60",
+    "pt-ppd-psd",
+    "candidate-67c992c9965d3b08d22e3218",
+    "pt-ch",
+    "pt-ps",
+    "candidate-76fb377a6aaab90859f7bb00",
+    "pt-l",
+    "pt-il",
+    "candidate-8b7c267d66886b14aa32d44c",
+    "pt-be",
+    "pt-bloco",
+    "pt-pcp",
+    "candidate-d58a45be940a1e7d09ea3703",
+    "candidate-fb634479cc5c87312ee02392",
+    "pt-cds-pp",
+    "candidate-5cee91acbd2a3eeb14036d93",
+    "pt-jpp",
+    "candidate-87f1d6f04acb4b419cce1e80",
+    "epm-pt-pan",
+    "candidate-b929e4bb3473a366a2e10f3e",
+    "pt-adn",
+    "candidate-8783e08c9486ed34500bda88",
+    "gb-lab",
+    "candidate-78519cc06f46f6968252e2f6",
+    "gb-ref",
+    "candidate-aaf4b5f9d55330d06aeff58c",
+    "candidate-6dbbc0c0c38089ac0d5e560e",
+    "candidate-ed478602d8575ae09b4406e8",
+    "gb-con",
+    "candidate-09c49b0b986f7f0ac5a36a03",
+    "gb-ld",
+    "candidate-8469fdc584b53ea7a72520f3",
+    "gb-grn",
+    "candidate-c82d18360d8a41430134147a",
+    "candidate-179f5ff93cc2641261855d20",
+    "gb-rb",
+    "candidate-81653ed6abc2bac7c67268d3",
+    "epm-gb-ia",
+    "candidate-5a5135b570e745fa4b2dde71",
+    "gb-wpb",
+    "candidate-b48c9d580a53c840a77a2598",
+    "epm-gb-sdp",
+    "candidate-19ea7572ffd7a587002109ba",
+    "gb-snp",
+    "epm-gb-slab",
+    "candidate-6992860f4077fd45c544dcdf",
+    "epm-gb-scon",
+    "candidate-cee23889f266810826208188",
+    "epm-gb-sld",
+    "candidate-97c9e335d9caebd8e10d5811",
+    "epm-gb-alba",
+    "epm-gb-sgp",
+    "candidate-3839d1b001d62e277d5e29bf",
+    "candidate-d518f520d04919bad13cfb52",
+    "gb-pc",
+    "epm-gb-wlab",
+    "candidate-c176f8a56200c9d00f369f5e",
+    "epm-gb-wcon",
+    "candidate-a405ade14f11ebbffa98ea19",
+    "epm-gb-wld",
+    "candidate-51f7e65a2fa31ea044e9cf36",
+    "epm-gb-wgreen",
+    "candidate-feafbe701891c2796d8df68c",
+    "gb-sf",
+    "gb-dup",
+    "gb-apni",
+    "candidate-322ece9a4a2b98e2575e40b2",
+    "gb-uup",
+    "gb-sdlp",
+    "epm-gb-pbp",
+    "candidate-f920c77389136b5449f76997",
+    "gb-tuv",
+    "im-labour",
+    "gg-forward",
+    "im-liberal-vannin",
+    "je-reform",
+    "gi-gslp",
+    "ie-sf",
+    "gi-gsd",
+    "gi-liberal",
+    "ie-ff",
+    "ie-lab",
+    "ie-fg",
+    "ie-sd",
+    "ie-ii",
+    "epm-ie-pbp",
+    "candidate-cba593e8736d4524176969b6",
+    "ie-gp",
+    "candidate-049306d964e64c6024c66099",
+    "ie-aon",
+    "candidate-21ab4960492132693b0395e8",
+    "epm-ie-i4c",
+    "candidate-6fade6245e5c3cdc193360e6",
+    "nl-d66",
+    "candidate-7a29b26cec2bf9f84773e1c5",
+    "nl-pvv",
+    "candidate-6f7fca1518186097d97ca478",
+    "nl-vvd",
+    "candidate-45feda2c10d5e410d22baaa2",
+    "epm-nl-pro",
+    "candidate-2d8fce779069596fc3cf63c7",
+    "nl-cda",
+    "candidate-04bd57c9171a4df7310e3de7",
+    "nl-ja21",
+    "epm-nl-fvd",
+    "candidate-b476e37e43318520b1da163c",
+    "nl-sp",
+    "nl-bbb",
+    "candidate-ec6c9e408d1cb6960ba7b452",
+    "nl-socialistische-partij",
+    "candidate-319ab7f9dae3bf42d81b6e22",
+    "nl-pvdd",
+    "candidate-16a48fc7d931e3fe1a7a8eaa",
+    "nl-sgp",
+    "candidate-0c06b335838143e0239b03ea",
+    "nl-cu",
+    "candidate-849f9e350d61058c9bfad74a",
+    "nl-volt",
+    "candidate-f2ec4eb1c6f65d9a5d91feee",
+    "nl-denk",
+    "epm-nl-50plus",
+    "candidate-1f147af654ecce4e0d910d9e",
+    "epm-nl-nsc",
+    "candidate-ff721f70d16c2be5f671470f",
+    "nl-bij1",
+    "candidate-67c2333985434dd0a4d7de1d",
+    "nl-opnl",
+    "candidate-6955c4076507136ec224043d",
+    "be-n-va",
+    "candidate-3d1c8d0725b30b50845acb29",
+    "be-vooruit",
+    "be-vb",
+    "candidate-493087582280e773093f5124",
+    "candidate-e3543172f316502684b30244",
+    "be-cd-v",
+    "candidate-18056f306730f8bdec5634ab",
+    "be-open-vld",
+    "candidate-6b152a0f48bcb76a63c4e323",
+    "be-groen",
+    "candidate-53c148cf6c5662d1f09b3b98",
+    "be-pvda-ptb",
+    "be-ptb-pvda",
+    "candidate-453f5c25169f816a747eab95",
+    "epm-be-tfa",
+    "candidate-25bdd2b3f4a97c5780884319",
+    "be-mr",
+    "candidate-cce1489bf380de887be20751",
+    "be-ps",
+    "candidate-794e1fb47d440317eccc7eed",
+    "candidate-2bd94dd9274ffd6fb14a9cef",
+    "be-csp",
+    "be-le",
+    "candidate-f1072905aeb00c0ab5ce43bb",
+    "be-ecolo",
+    "candidate-2e1a36b1d5dee94e780802d0",
+    "candidate-bf0f293a5bc0c8583da033fc",
+    "epm-be-defi",
+    "candidate-73377e861539664e0c70a484",
+    "epm-be-trump",
+    "candidate-a4960da0ab0a332e461a8f61",
+    "epm-be-csp",
+    "candidate-bb80563b47bff9dc173d24c3",
+    "epm-be-prodg",
+    "candidate-a9eda66fc22f88f60f11c906",
+    "epm-be-pff",
+    "candidate-02142555d72eb6faf69e9a5d",
+    "epm-be-sp",
+    "candidate-18b5ec42e8b8d34fdd353f6e",
+    "epm-be-vivant",
+    "candidate-2f39ddb3786dfd61f9a807e8",
+    "lu-csv",
+    "candidate-a9ceda2e7a045f98a910dadf",
+    "lu-dp",
+    "candidate-acad05cda82e9a4b0549bb13",
+    "lu-lsap",
+    "candidate-d0c22e8f7f7fe44b12952644",
+    "lu-adr",
+    "candidate-933bb03fce9ae30556236fdc",
+    "lu-dg",
+    "candidate-abc4f59af8f61b97f3aa2e27",
+    "lu-pplu",
+    "candidate-5402d7cf545bf106d9587a75",
+    "lu-fokus",
+    "lu-dl",
+    "lu-dei-lenk",
+    "candidate-c391b466bbbde18af5f204be",
+    "at-fpo",
+    "candidate-9e3b4cd7a82a4914c5be8221",
+    "at-ovp",
+    "candidate-41dbab97d6b22417942a74cc",
+    "at-spo",
+    "candidate-cca6430ef3665eb3bfeaa11a",
+    "epm-at-neos",
+    "candidate-4cf6e3709615db498622e080",
+    "epm-at-gruene",
+    "candidate-11891072b56f4451a1bc0e52",
+    "at-kpo",
+    "candidate-3a096e2ada5e28326ffd1df4",
+    "epm-at-mfg",
+    "candidate-3ec20633bb27c03243b2816c",
+    "ch-svp",
+    "candidate-daef7060ac750635fb548fa8",
+    "epm-at-bier",
+    "candidate-03e6bce086c321a93efe8192",
+    "ch-sp",
+    "candidate-c5614a687dad9fab7259215a",
+    "epm-ch-fdp",
+    "candidate-1e17746b223fc0158297cd52",
+    "ch-mitte",
+    "candidate-241b771ffa573a359c39b6f3",
+    "ch-gps",
+    "candidate-3d3ec16e16a228bafffb95f6",
+    "ch-glp",
+    "candidate-4916e1a4bf6b846d1736fc74",
+    "ch-evp",
+    "candidate-ac5ff0dcda6101225a2ffef2",
+    "ch-edu",
+    "candidate-11f317df86c125d57b8dbe94",
+    "ch-mcg",
+    "candidate-9483eb272c7130b1c1819201",
+    "li-vu",
+    "candidate-4e9728cce0cc3142b95646f1",
+    "li-dpl",
+    "candidate-e4c81984fddc375420084625",
+    "li-fbp",
+    "candidate-678d9cb9095f6006b8d5c50b",
+    "li-fl",
+    "li-freie-liste",
+    "candidate-f1415d482bcf61cd190d2ac1",
+    "epm-sm-libera",
+    "candidate-82e1c42c52288e0ac98aa440",
+    "sm-pdcs",
+    "candidate-72ec42203cc8df8e7f79c5a5",
+    "sm-psd",
+    "candidate-9bda0281824a1818f62fb0f0",
+    "mc-unm",
+    "candidate-ccd708c7d5373b6931005ece",
+    "sm-ar",
+    "candidate-658bc7891b1ca9b55f5892ce",
+    "sm-rf",
+    "candidate-d5c330c2f0d022e3958c9306",
+    "sm-dml",
+    "ad-da",
+    "candidate-0279bbf920c7d8b733ff66a2",
+    "ad-ps",
+    "candidate-98d31560a2afbc1679fefe83",
+    "ad-ae",
+    "epm-ad-concord",
+    "candidate-39d11fbf04b24f66022296a4",
+    "epm-ad-lda",
+    "candidate-f952e9f66a3f452c938aa433",
+    "mt-pl",
+    "candidate-0f5a595e0f29c27cdbf7aac3",
+    "mt-pn",
+    "candidate-8735d6b4b62df5d49454c886",
+    "mt-ad-pd",
+    "mt-m",
+    "se-s",
+    "candidate-39898e6eae5aa2ed90ac1fb8",
+    "se-sd",
+    "candidate-7f8f1069fb419c98ff0ef68c",
+    "se-m",
+    "candidate-25f760aa7412091f7a0239e4",
+    "se-c",
+    "candidate-c837a3e1d1e2c5e807d1c66f",
+    "se-kd",
+    "se-v",
+    "se-vansterpartiet",
+    "candidate-48f4155e9fd7d35d3f479fd8",
+    "candidate-6b7b452def15b3e33489face",
+    "se-l",
+    "candidate-7bbfb04cf455b31e0180ee46",
+    "se-mp",
+    "candidate-c7e6b4f3bcd2a6d7c02b1161",
+    "epm-se-afs",
+    "candidate-328671a5fe1b866c750c224f",
+    "epm-se-orebro",
+    "candidate-a73282c98c894ca60a48a882",
+    "dk-a",
+    "candidate-97a12c7f8db73c909bf09b84",
+    "dk-f",
+    "candidate-32b6a20fdabc8b6402813dc0",
+    "dk-v",
+    "candidate-cb27cb9d8f43d64bd12af0ea",
+    "dk-i",
+    "dk-m",
+    "candidate-c02953ec7f10580ede3003b0",
+    "dk-c",
+    "candidate-1bbeebd2a9789294fd6923a7",
+    "dk-df",
+    "candidate-5d22e45c8cd643858621bea4",
+    "dk-ae",
+    "candidate-d3b94123d3ff0d23f99595dc",
+    "epm-dk-b",
+    "candidate-660e47750e2203c07441417b",
+    "dk-enhedslisten",
+    "candidate-a414e5159253367d92f8f3af",
+    "candidate-471520f49035a8446b4b3e38",
+    "candidate-3c1174dab9caaa552a258b04",
+    "dk-h",
+    "candidate-cee6618485c07bfc49aaaeed",
+    "gl-inuit-ataqatigiit",
+    "gl-siumut",
+    "gl-demokraatit",
+    "candidate-adcadf9b7c5242a3839b3c02",
+    "gl-naleraq",
+    "gl-atassut",
+    "fo-folkaflokkurin",
+    "candidate-6917a914cd873368dfbbb9bf",
+    "fo-sambandsflokkurin",
+    "candidate-4e441ed7a765765555ef6b8f",
+    "fo-javnadarflokkurin",
+    "candidate-4fdfd9901da5f74df1d588a3",
+    "fo-tjodveldi",
+    "candidate-3f857af1f200be61dcf950c1",
+    "fo-framsokn",
+    "candidate-35023cd1d9b3b6aee4d7fcea",
+    "fo-midflokkurin",
+    "candidate-b16c44b4d9d0088fb9f62ba8",
+    "epm-fo-d",
+    "candidate-31be5c3af7edd273c8710f41",
+    "fi-kok",
+    "candidate-4090bba562252450bd620130",
+    "fi-ps",
+    "candidate-b81868645e7fc83a07cb4847",
+    "fi-sdp",
+    "candidate-44a5209451e6526a195ddfa7",
+    "fi-kesk",
+    "candidate-25c780007914d61367901e2e",
+    "fi-vas",
+    "fi-vasemmistoliitto",
+    "candidate-e476320c15456ea5ffd32db2",
+    "fi-vihr",
+    "candidate-1bb6ba6a26ab523359fb70b4",
+    "fi-sfp",
+    "candidate-7629669464ed03ebb28f3bc6",
+    "fi-kd",
+    "candidate-0bb3981e47f12d2d03a4d2b5",
+    "fi-liik",
+    "candidate-a0c50dff625572d9ee5ec3ef",
+    "ax-liberalerna",
+    "candidate-87f7b785656e99d0fd9052b1",
+    "ax-center",
+    "candidate-d6ffad01f42385d7d8598c41",
+    "ax-s",
+    "candidate-513334f81f8e138d40d05b26",
+    "ax-obunden",
+    "ax-moderat",
+    "candidate-1360091d8ac874dac375b776",
+    "candidate-89c6edf294635b4d2d3f3059",
+    "no-ap",
+    "candidate-90d4e7075bf01069973dbd18",
+    "epm-ax-aaf",
+    "candidate-61cf589132d25b5a521df8ff",
+    "no-frp",
+    "candidate-5e7c7353c4a4ad97a7867df7",
+    "no-h",
+    "candidate-b91a3d84fe90d11a7206909c",
+    "no-sp",
+    "candidate-62ff3da2f3f4ffec1b244e65",
+    "no-sv",
+    "candidate-56b857cd31a1371589be3d88",
+    "no-r",
+    "no-rodt",
+    "candidate-bc6b4622272c00ee52b66752",
+    "no-mdg",
+    "candidate-76d4dfb7f3fc09d06c27ebbb",
+    "no-krf",
+    "candidate-406ea860561007babe726642",
+    "no-v",
+    "candidate-c983b843c77cc1163ab9ba40",
+    "is-s",
+    "candidate-7661f91fb4e1d69029745c2c",
+    "is-d",
+    "candidate-202385615c2990d6167edc19",
+    "is-f",
+    "candidate-34e5878a400738817a315837",
+    "is-c",
+    "candidate-a7b2cd0d14c8a00630b912fc",
+    "is-m",
+    "candidate-e59875aa6f193696b5466d11",
+    "is-b",
+    "candidate-6de1f77aa77576a5b01aff9c",
+    "is-v",
+    "candidate-d54dadca8c9138d5fe431b49",
+    "is-p",
+    "candidate-ada195f7b21ce3a33c705b8a",
+    "is-j",
+    "is-sosialistaflokkur",
+    "candidate-e07e9ea10d57ac25a84f7cac",
+    "epm-pl-ko",
+    "candidate-765cf39f76b6b1dc95bf36d0",
+    "pl-pis",
+    "candidate-364dd077eecfca355ea663ad",
+    "pl-konfederacja",
+    "candidate-f303bad09daf649e9249cc25",
+    "pl-kkp",
+    "candidate-87250075cb9407497164c75d",
+    "pl-psl",
+    "candidate-93df36b57e37bce74ac9c422",
+    "epm-pl-pl2050",
+    "candidate-3c83bed1b7833087a518a508",
+    "epm-pl-razem",
+    "epm-pl-lewica",
+    "candidate-9d481d17cf9c2a5805614fce",
+    "candidate-b68bddb099cba38f0654214e",
+    "pl-k-15",
+    "pl-r",
+    "candidate-13bb682c6e37ddf1357e9a2a",
+    "epm-pl-uc",
+    "candidate-f62cc3be7706d5fcfe5be495",
+    "epm-cz-ano",
+    "candidate-4eec08eb908b1cb1d49d4bb4",
+    "epm-cz-ods",
+    "candidate-5bbb69249d39f21bc3521038",
+    "cz-pirati",
+    "candidate-45e184ae28bfc7e68630dfa3",
+    "cz-stan",
+    "candidate-ef7e81217a36befc8bd733b4",
+    "cz-spd",
+    "candidate-ee7f139f6052258e26f6b0fe",
+    "cz-motoriste",
+    "candidate-0cb271da3d83548ed81ac3fe",
+    "cz-top-09",
+    "cz-kdu-csl",
+    "epm-cz-stacilo",
+    "candidate-ff8e9390113335ce4edaa79a",
+    "cz-prisaha",
+    "candidate-fcec11e7112693f7ebb12a88",
+    "epm-cz-slk",
+    "candidate-bbc9d3486cedccc89159dd19",
+    "epm-cz-sen21",
+    "candidate-77b495c75edb0d090cfaa88c",
+    "cz-z",
+    "candidate-fdbd65ae5863555355782f2b",
+    "sk-smer",
+    "candidate-9ba9a5552d2aaf8ef568f22b",
+    "sk-ps",
+    "candidate-ab4ebb55ce632b0779486cbb",
+    "sk-hlas",
+    "candidate-e56bafc22da009c34b5c2a2f",
+    "sk-kdh",
+    "candidate-eefacb55defbc8581748c359",
+    "sk-sas",
+    "candidate-df809daad95320434b2cfc32",
+    "epm-sk-republika",
+    "candidate-2135df84d9e4860bfcb827dc",
+    "sk-sns",
+    "candidate-df6b99d762408f3bc3336b18",
+    "epm-sk-slovensko",
+    "candidate-126400cfa8e334c6aa9b476f",
+    "sk-demokrati",
+    "candidate-3e48dbf7ed3f1d1a11812f15",
+    "sk-ma",
+    "candidate-864833931a84e64edb32ce75",
+    "epm-hu-fidesz",
+    "candidate-6e4281725616a43e9895f899",
+    "epm-hu-tisza",
+    "candidate-5af46d9a2818a9ca6208fdf5",
+    "hu-dk",
+    "candidate-122e8bf0ec2e74b40c0223d7",
+    "hu-mh",
+    "candidate-367935453eaf5bf640198be4",
+    "epm-hu-mkkp",
+    "candidate-01d3aa74657ac1b781a05864",
+    "hu-mszp",
+    "candidate-ffacfc4eee37971e4b95dd9f",
+    "hu-jobbik",
+    "epm-hu-mmm",
+    "candidate-ec277f3968c8ffb25886c353",
+    "hu-mm",
+    "candidate-aaf8031de11fdb40ff5c5d30",
+    "epm-hu-lmp",
+    "candidate-190016fc7c20f08c1bdf0b48",
+    "si-gs",
+    "epm-hu-parbeszed",
+    "candidate-e198fbb177fd4534abda6b92",
+    "candidate-d153672c996976e776fafa0e",
+    "si-sds",
+    "candidate-29360ebd4a07a37152db8c79",
+    "si-sd",
+    "candidate-1dc3b45246dac3bbece1a667",
+    "si-nsi",
+    "candidate-ac0b7795928ade41cb0f7e63",
+    "si-l",
+    "si-levica",
+    "candidate-500174839b5d11a49a3caca4",
+    "si-v",
+    "candidate-791bfba6fb37021b35794d9f",
+    "si-sls",
+    "candidate-4368321b5b3d374060cb45c9",
+    "epm-si-demokrati",
+    "si-res",
+    "candidate-0e610ab2305be00999fceb44",
+    "hr-hdz",
+    "candidate-65e2a44eaf04b19bec4eb0db",
+    "si-pir",
+    "candidate-930bd33ec35ec407d5940ba9",
+    "hr-sdp",
+    "candidate-18369e04818930026be69e2b",
+    "hr-mozemo",
+    "candidate-ba9b69f377abe542a68e55ba",
+    "hr-most",
+    "candidate-2b0a2c71a34cae06b9fe5350",
+    "hr-dp",
+    "candidate-00f8c9a6bc40fb1492406151",
+    "hr-hss",
+    "candidate-cb0544e440ce26f5828625d8",
+    "hr-ids",
+    "candidate-46ab40e4ca73addd6e90ce62",
+    "epm-hr-hsls",
+    "candidate-e9ea7831d95766a8a2f8b586",
+    "hr-sdss",
+    "ee-ref",
+    "candidate-ba4f7435b509dd88f75846b0",
+    "epm-hr-fokus",
+    "candidate-0b445b49b4f09af767bdcd82",
+    "ee-isamaa",
+    "candidate-a87d73b46e4dcf43a0824817",
+    "ee-ekre",
+    "candidate-f421eccb7929bda54d1d205a",
+    "ee-sde",
+    "candidate-469532fcd51af7e9ef90f88f",
+    "ee-kesk",
+    "candidate-ce77a99d26b4a4742ad8c1b6",
+    "ee-e200",
+    "candidate-01afc5acab5646ff8ea7a9c7",
+    "lv-jv",
+    "candidate-5f59e1bdd0f933e1b2635e1e",
+    "lv-na",
+    "candidate-1ee8718289084bf2936f8912",
+    "lv-zzs",
+    "ee-parem",
+    "candidate-b8350d4b6e0ee63f264ec212",
+    "lv-as",
+    "candidate-a6a97af61576ec119aba713a",
+    "lv-pro",
+    "lv-progresivie",
+    "candidate-e80ab95b0176bd290068cc6c",
+    "lv-lpv",
+    "candidate-89f2a2f838ab47e140778601",
+    "lv-st",
+    "candidate-64310e232e9314a03d711898",
+    "lt-lsdp",
+    "candidate-c8c1ec5bbfdf0da0a3668cfe",
+    "lv-sv",
+    "candidate-a1be586c944da11861d253c1",
+    "lt-ts-lkd",
+    "candidate-3e53e496e028aaca7758e6bd",
+    "lt-na",
+    "candidate-7bd6c561adbef091f3dbeee5",
+    "lt-dsvl",
+    "candidate-ea0a25b90aed2fc12c469e2b",
+    "lt-lvzs",
+    "candidate-8a6fcb83e46557ef975cc9e7",
+    "lt-ls",
+    "candidate-bd5b3a18014257cc8d6bf409",
+    "lt-lp",
+    "candidate-a1ef521531cbc73882aec035",
+    "lt-llra-kss",
+    "candidate-234ec4a503ff0b3c4f95ae96",
+    "gr-nd",
+    "candidate-b37ccb3e531df27002e41e6e",
+    "gr-pasok",
+    "candidate-dfedeef1acb4456952c30d4a",
+    "gr-syriza",
+    "candidate-0d544d8c05e45624ee8e6b33",
+    "gr-kke",
+    "candidate-7f99ed86fe6f5aec42ac8b0e",
+    "gr-el",
+    "candidate-02b84dcffbc2170a4858be54",
+    "gr-niki",
+    "candidate-e4b6cb2ba6312e82c4359d90",
+    "gr-pe",
+    "candidate-6d8f45e33ea643afac11be58",
+    "gr-na",
+    "gr-nea-aristera",
+    "candidate-d39c6499ecd5f6d5cd4a9f80",
+    "gr-fl",
+    "candidate-09a00ba51b89f7a48cfd527c",
+    "gr-m25",
+    "candidate-f9181a373d05b22bc6e82fbf",
+    "epm-gr-spartans",
+    "candidate-eb176db423317982f5642979",
+    "epm-gr-dem",
+    "candidate-e114844e8ed8a46ea10ae361",
+    "epm-gr-sye",
+    "candidate-72404b982959f349936614b8",
+    "epm-gr-paron",
+    "candidate-c3c0b1542fd6041c61271628",
+    "epm-gr-elpida",
+    "candidate-dc182fa2048036f79d4bc6d7",
+    "epm-gr-elas",
+    "candidate-487088ac9e40cb619c102a92",
+    "cy-disy",
+    "candidate-774c1706851490470e045b0a",
+    "cy-akel",
+    "candidate-87b488866a93e2862808de91",
+    "cy-diko",
+    "candidate-4f34e7511daffb437a96d730",
+    "epm-cy-dd",
+    "candidate-53d21f2a6e48e7e7abc2d55f",
+    "cy-elam",
+    "candidate-c38728116950005ed9068d2e",
+    "epm-cy-alma",
+    "candidate-b54b4f5558c6329467d69e99",
+    "epm-cy-volt",
+    "candidate-2f78f929e62c4cfdbc82e3d4",
+    "cy-kosp",
+    "cy-kop-sp",
+    "epm-cy-edek",
+    "candidate-92a6777bb79f281b277c5de3",
+    "cy-nc-ubp",
+    "nc-ubp",
+    "candidate-f71d7dad41ea9b4b534bf917",
+    "cy-nc-dp",
+    "nc-dp",
+    "candidate-6850039387453f1c619df3cb",
+    "cy-nc-ctp",
+    "nc-ctp",
+    "candidate-74b4afa7267b11ebe41722fa",
+    "nc-hp",
+    "candidate-71539379ba44c785585f5384",
+    "cy-nc-tdp",
+    "nc-tdp",
+    "candidate-f66442069d742491bb7829b1",
+    "cy-nc-ydp",
+    "nc-ydp",
+    "candidate-7088de1b0b4eb94571c1e01b",
+    "epm-bg-gerb",
+    "candidate-da014984ad989fd0280c94c2",
+    "bg-pp",
+    "candidate-66539af717c1aa7032dffb5e",
+    "bg-db",
+    "candidate-072eefcffc33be041403f08a",
+    "bg-vaz",
+    "candidate-aede99bbc5fac05673bf1fe4",
+    "bg-dps",
+    "candidate-86513ce3ef511c6e6d9a25ba",
+    "bg-bsp",
+    "candidate-4a3c4e8bb49f121e33f2454d",
+    "bg-aps",
+    "candidate-364cb63d5e9920842db6a002",
+    "bg-itn",
+    "candidate-4f9c565161f5a96ee0f35caa",
+    "bg-velichie",
+    "candidate-c998156ea56f0eb30e450e8e",
+    "bg-mech",
+    "candidate-abd6fef141fe9200e28d025e",
+    "ro-psd",
+    "candidate-0d722140f13c238465c1bd73",
+    "ro-pnl",
+    "candidate-3a0ed2a16dbb6d5bdb03d3f5",
+    "ro-aur",
+    "candidate-30600aa323e25f334ae27cb8",
+    "ro-usr",
+    "candidate-e3de260548f9650efc6abc64",
+    "epm-ro-udmr",
+    "candidate-e56e625fb633b5f7dfccb752",
+    "ro-pot",
+    "ro-sos",
+    "candidate-62c7ae29da16d006711a6252",
+    "epm-ro-sens",
+    "candidate-8fc0a23eeb975dba75b25109",
+    "epm-ro-pace",
+    "candidate-0fd1739ccc591294e2181058",
+    "epm-ro-psdu",
+    "candidate-34b02ab6b89d433d266f2225",
+    "ro-fd",
+    "candidate-b2a2e60d637f4b320bf07269",
+    "ro-reper",
+    "candidate-7ed24561bc68479e491210c3",
+    "md-psrm",
+    "candidate-4c5a8dc466fc480897aafb11",
+    "md-pas",
+    "candidate-6676ee987cfcb216b3fac38b",
+    "md-pcrm",
+    "candidate-f5cd5bee2c00a01997b15bb5",
+    "epm-md-ba",
+    "candidate-d5018877dbcdf18a7e8a1b7a",
+    "md-pn",
+    "candidate-7184bf5563066deaa4410d4a",
+    "epm-md-ppda",
+    "candidate-70aa85bf366c47acffad67c9",
+    "pmr-obnovlenie",
+    "candidate-ba2faf8338021650e63d9793",
+    "epm-rs-studlist",
+    "candidate-288c1cdc4ec99331d46d6cb0",
+    "rs-sns",
+    "candidate-e1d41f52a3cd21334b3a2b89",
+    "epm-rs-sps",
+    "candidate-a43bf3db7a2b5db3ae3a224a",
+    "epm-rs-ssp",
+    "candidate-3093de44d452e6bc199a0738",
+    "rs-kp",
+    "epm-rs-nps",
+    "candidate-b19eb821402a15cef8919a47",
+    "epm-rs-zlf",
+    "candidate-102aae1f3a0b59da0aac70f3",
+    "epm-rs-dss",
+    "candidate-738bb87e081b61505c6d7db5",
+    "rs-ds",
+    "candidate-73732fae176c62d1088ff0a1",
+    "rs-svm",
+    "candidate-96d8b360fea055c994fb891e",
+    "epm-rs-srce",
+    "candidate-22d0c88b6e034514a59efe98",
+    "ba-sda",
+    "candidate-49454fa141d6d0fc56cd1562",
+    "ba-sdp-bih",
+    "candidate-f2ce2428d54de653043f81dd",
+    "ba-hdz-bih",
+    "candidate-d678e408efbaf7a8d76e492f",
+    "ba-nip",
+    "candidate-1972d828583f74ad1f7fb84e",
+    "ba-ns",
+    "candidate-1d181b0a6aac325bd18e26a0",
+    "ba-snsd",
+    "candidate-96177eb5a2bf526292966e59",
+    "candidate-08e0d7045f965763c9febd64",
+    "ba-df",
+    "candidate-bbc4987f4f02d461254ad8a5",
+    "ba-sds",
+    "candidate-32af4f15cc72464de63d0b05",
+    "ba-pdp",
+    "candidate-47caf4049183730844385b53",
+    "epm-ba-dns",
+    "candidate-11faef10ea036b6b58486094",
+    "epm-me-pes",
+    "candidate-a417e1071380aa43dd936705",
+    "epm-ba-sp",
+    "candidate-fdb145e8f4b938ac17be92f4",
+    "me-dps",
+    "candidate-b91506f4e957b2793c8d39a4",
+    "epm-me-nsd",
+    "candidate-3dd95c8de598b8259fefb2bc",
+    "epm-me-dnp",
+    "candidate-e6387f81be5e10f3543d8267",
+    "me-dcg",
+    "candidate-90901f13ba3e21bd18e73df9",
+    "me-bs",
+    "candidate-d2f86092a45b1ce8d9ad48ba",
+    "epm-me-ura",
+    "candidate-680fd846453ce19b60898069",
+    "xk-lvv",
+    "candidate-72c1f247f541734743f0c4ca",
+    "me-snp",
+    "candidate-7da6d1b05f9354a9dfcf6c07",
+    "xk-pdk",
+    "candidate-9161a49d74f057621fca1287",
+    "xk-ldk",
+    "candidate-6067963fef6c128fd2a29ec4",
+    "xk-aak",
+    "candidate-df1e58af864de3a8d75e5ee1",
+    "xk-sl",
+    "candidate-dfaf09ac2ae83974c03ed2b5",
+    "mk-vmro-dpmne",
+    "candidate-d5abd3ec9b7d87e68d2c7495",
+    "mk-sdsm",
+    "candidate-8b6e6a35c47fb1a03a5cff74",
+    "mk-dui",
+    "candidate-1081e27139f6b7e49f869cda",
+    "epm-mk-vlen",
+    "candidate-0805c113e844118d283daaad",
+    "mk-levica",
+    "candidate-a219d85e82c25fc5125964ad",
+    "mk-znam",
+    "candidate-80c15f7cee383682894f2320",
+    "al-pd",
+    "candidate-97199a098e353e9932497ad0",
+    "al-pl",
+    "al-ps",
+    "candidate-5d817c3c9210c05454390335",
+    "candidate-f697c114238174f70208c88c",
+    "al-pm",
+    "candidate-b394c5710cf97ef97648d7fc",
+    "epm-al-nsb",
+    "candidate-09326fd4158631b2d79d3960",
+    "al-pdiu",
+    "candidate-2ca763271df4ce384d2b6c86",
+    "epm-ua-sn",
+    "candidate-f1b4844c82d15f53829e0350",
+    "ua-yes",
+    "candidate-f041422c961076129d39b58a",
+    "ua-batkivshchyna",
+    "candidate-72cb1e1b1465a15173d667bf",
+    "ua-holos",
+    "candidate-75b19610e69b0ee08624fd78",
+    "epm-ua-zm",
+    "candidate-b548d42572c979b04cb49f4e",
+    "epm-ua-rp",
+    "candidate-36fe40a1ae33c823cf955417",
+    "ua-svoboda",
+    "candidate-c44f34a8ade67e8907d73bb2",
+    "by-br",
+    "candidate-259fae8529064519eb6d72ff",
+    "by-kpb",
+    "candidate-1a46a5aa8ebbc41b34351645",
+    "by-ldpb",
+    "candidate-db5b1b1f8d6f3899510e232a",
+    "by-rpts",
+    "candidate-a9c41398f463e1239a9fd61a",
+    "ru-ur",
+    "candidate-52dbf665776e798265d05503",
+    "ru-cprf",
+    "ru-kprf",
+    "candidate-6f362616845457093233a7e6",
+    "epm-ru-ldpr",
+    "candidate-dafa0cdcc7f09a0230d8abf9",
+    "epm-ru-nl",
+    "candidate-7855879bc2f1500dd656d00a",
+    "epm-ru-sr",
+    "candidate-a0b1ac9d568323cd61302ef8",
+    "epm-ru-yabloko",
+    "candidate-63b715f10008886438896a92",
+    "tr-ak-parti",
+    "candidate-900e92820208af5974bb1dc2",
+    "epm-tr-yeni",
+    "candidate-b5b7be71a075795ca41a1ad4",
+    "tr-chp",
+    "candidate-c598f7963a6d4f8c26a134c6",
+    "tr-dem",
+    "candidate-e3a3e07c970a64c65e129a61",
+    "tr-mhp",
+    "candidate-c8215b259c881d3559445347",
+    "tr-yrp",
+    "candidate-94565888ec37229ede94d2cd",
+    "tr-iyi",
+    "candidate-a6035bdee4c36f836b76f73b",
+    "tr-zp",
+    "candidate-ef938fbbce00104f116a7b24",
+    "tr-deva",
+    "candidate-ef1a0cf9f63e388b1d86c04f",
+    "tr-gp",
+    "candidate-815606ecda709771ac90335e",
+    "tr-sp",
+    "candidate-fb2fa6a0592b85b32707d263",
+    "tr-tip",
+    "candidate-17584ac7d789077a0f77be61",
+    "ge-unm",
+    "candidate-f4c38c1aa2200a8fb4531f79",
+    "ge-coalition-for-change",
+    "candidate-8d5198017d52bb75a9de2256",
+    "epm-ge-gd",
+    "candidate-cb65a112f2b14754ba716c41",
+    "ge-strong-georgia",
+    "candidate-342a77f1c4828a5d754d7750",
+    "ge-for-georgia",
+    "candidate-cc860c06a6d1a393b7b95adb",
+    "epm-ge-girchi",
+    "candidate-f42bad5aa6f909b2f4baf736",
+    "epm-ge-amtsakhara",
+    "candidate-78aef3c0702cbab72eb14718",
+    "epm-ge-fnua",
+    "candidate-63698814dab6081ae3e34a1b",
+    "epm-ge-uo",
+    "candidate-3255b00a266e4dd2c6e931c3",
+    "am-kp",
+    "candidate-4d3f077cfdb3754d9f0d24e2",
+    "epm-ge-nykhas",
+    "candidate-bf231e699d2ece35c6bcd7aa",
+    "am-armenia-alliance",
+    "candidate-a793bd768b87800fd4a9d7fe",
+    "epm-am-pa",
+    "candidate-15f8218625bbe385d215408d",
+    "am-arf",
+    "candidate-c028359100a5b3887d87ab31",
+    "am-bhk",
+    "candidate-734b139aea3fad391b9e5909",
+    "epm-am-strong",
+    "candidate-0fd52388ce61628f86c158df",
+    "az-yap",
+    "candidate-eadbf5d63b853c9cfa786467",
+    "epm-az-musavat",
+    "candidate-17c9c7698b534f8903143d00",
+    "epm-az-apfp",
+    "candidate-e1b43eb28a80349c8a88cca6",
+    "az-vhp",
+    "candidate-0dcf70094d0e1f2d9ead7f6b",
+    "epm-az-um",
+    "candidate-7c3387b5ee924d5c4cdb0536",
+    "epm-az-fm",
+    "candidate-5933ad4145633d653761e5e6",
+    "epm-az-arf",
+    "candidate-f3cab0962fc7b44b874f3e72",
+    "epm-az-dpa",
+    "candidate-b8f7e72890324cbf87f9c9c7",
+    "epm-az-just",
+    "candidate-bb8ed415cd35850e5526aeda",
+    "epm-kz-adilet",
+    "candidate-73cd4167db03c1bdcfe25198",
+    "kz-auyl-people-s-democratic-patriotic-party",
+    "candidate-e0190391583e9fb4e3666bf1",
+    "kz-respublica",
+    "epm-kz-akzhol",
+    "candidate-1bccc26538520cadec29c6e6",
+    "kz-qhp",
+    "candidate-423bbb645e1f348da2aa4868",
+    "kz-jsdp",
+    "candidate-9a9bebac2ba1da5982a598b8",
+    "epm-es-ie",
+    "candidate-457829ed4493530be7932d5c",
+    "epm-es-d21",
+    "candidate-1b820e06bda703bd4fcb3390",
+    "epm-ee-koos",
+    "candidate-80fca6453d0cb5d9362c648d",
+    "epm-ee-eer",
+    "candidate-22134a5f464be26ae0eb35b3",
+    "epm-ee-erk",
+    "candidate-19e325f47b1e40ba032fdd2e",
+    "epm-lv-mmn",
+    "candidate-20328ecd4ce90190aa34cd6a",
+    "epm-lv-saskana",
+    "candidate-a9dbae9adcc62c00535552d0",
+    "epm-lv-la",
+    "candidate-7a0bc3e1c0149efbccaf9e0e",
+    "epm-lt-nacs",
+    "candidate-5fb3f0910331abed90b68492",
+    "epm-lt-plt",
+    "candidate-88d117bce07fcf3dccc39835",
+    "epm-si-prerod",
+    "candidate-ba8f00c290296cc9eb6b3b78",
+    "epm-si-sns",
+    "epm-lt-tts",
+    "candidate-5f87d6bec51dfc09bbf3bcfe",
+    "candidate-0e3a521a44ecfd94d8e1ef3f",
+    "epm-si-mi",
+    "candidate-b05ab74a398854d93f907b63",
+    "epm-hu-kdnp",
+    "candidate-621c0a69efcb3a705b2ca0b2",
+    "epm-sk-lsns",
+    "candidate-c8dd50edaf245fce381a09b0",
+    "epm-sk-patriot",
+    "candidate-b10530bbf8579323dac8cbe5",
+    "epm-sk-zl",
+    "candidate-75c6b5e632b695528be3e090",
+    "epm-sk-ku",
+    "candidate-2e6d829bb163e231f62edb2f",
+    "epm-sk-smerodina",
+    "epm-sk-nova",
+    "candidate-0ae5183f5b9c54bf43f406de",
+    "candidate-9a0c8830b424be9bfe08bd63",
+    "epm-pl-cdp",
+    "candidate-ab29e98b1015bb593c93e909",
+    "epm-pl-zieloni",
+    "candidate-b37072321fb0512bab985bd0",
+    "epm-pl-onrp",
+    "candidate-f9990b418913c53e1bcdcb58",
+    "epm-pl-wid",
+    "candidate-8ccab806b19fdd6e4d1f640e",
+    "epm-by-ucp",
+    "candidate-0a0e7ca1dadbc2bfcd251b13",
+    "epm-ua-rou",
+    "candidate-96ee139cc38a231db596c3ef",
+    "epm-ua-dovira",
+    "candidate-23a1ef1cb3b4b221733ac5b0",
+    "epm-ua-sic",
+    "candidate-2f103c8fb6b121cc4aa5f223",
+    "epm-ua-nk",
+    "candidate-47e5567c46b838bf73515f35",
+    "epm-ua-uoh",
+    "candidate-6036c29b43cf1c7da332e44f",
+    "epm-ua-udar",
+    "epm-ua-usg",
+    "candidate-278dd04c73353373659f0368",
+    "candidate-6c38f734fcf68d07434ed23e",
+    "epm-ua-smart",
+    "candidate-72f16571b72e39c1009ad37d",
+    "epm-ua-strong",
+    "candidate-b24a437fde4bc67295c7d2bc",
+    "epm-ua-samopomich",
+    "candidate-6a46c06243cf6d8e4a6ab1e1",
+    "epm-ua-propozytsia",
+    "candidate-9e98d67d3ccf32a08f03084e",
+    "epm-md-pcp",
+    "candidate-df9a6541604aaf139deb1524",
+    "epm-md-mna",
+    "candidate-443ff01cec8858e8d12601d7",
+    "epm-md-pdad",
+    "candidate-7148b94432e097c48be8c166",
+    "epm-md-pacc",
+    "candidate-87f477448086371b9ed9860b",
+    "epm-md-pvm",
+    "candidate-2a427c76f3cb082bcd0da64e",
+    "epm-md-psde",
+    "candidate-19ab67a7c72566ca74464f50",
+    "epm-hr-hns",
+    "candidate-4c85650bb8926e6d8f90858c",
+    "epm-hr-hsu",
+    "candidate-cdd9e0fe826c5188eff8f868",
+    "epm-hr-drito",
+    "candidate-20e5692ecfba8b5becfd5aca",
+    "epm-hr-centar",
+    "candidate-15c65e091854b90cd9ccf3b3",
+    "epm-hr-nps",
+    "candidate-376017d1d1f3612bf7c1c969",
+    "epm-hr-glas",
+    "candidate-a10e80f9a7246cb756a40639",
+    "epm-hr-hs",
+    "candidate-31157cdd2141c0a22d35fd76",
+    "epm-hr-dosip",
+    "candidate-6080048e46e12f3a735a4217",
+    "hr-radnicka-fronta",
+    "candidate-dcfb98ce7b5fba1250ac4a67",
+    "epm-hr-domino",
+    "candidate-bd8d7a533ad453b9aaee55d5",
+    "epm-hr-pip",
+    "candidate-8a1160bb2afbf9510152a7da",
+    "epm-ba-demos",
+    "candidate-d881cffcb10f9db2e553fb00",
+    "candidate-ded2efd218628922a774d678",
+    "epm-ba-us",
+    "candidate-75be0d72d52e8bd33bd35607",
+    "candidate-77bd78c4ccbda0bf989ea77b",
+    "epm-ba-zpr",
+    "candidate-167abaaa259d5515c7e22884",
+    "candidate-549f08beb0493817d28758d7",
+    "epm-ba-bhz",
+    "candidate-d475d49ca5e483cab08f1e06",
+    "epm-ba-bhi",
+    "candidate-3b8267b65f1f07f7de72a0e4",
+    "epm-ba-gs",
+    "candidate-06f447f14933245ff8cf26e4",
+    "epm-ba-npd",
+    "candidate-0046bc6ab18a9b6c3f1b7c8d",
+    "epm-ba-nes",
+    "candidate-2625113ccfbfcbe156c9cdaa",
+    "epm-ba-sbih",
+    "candidate-388ac202097a5ac1643d0da3",
+    "epm-ba-pda",
+    "candidate-333a6e61ca8210bd11da604f",
+    "epm-ba-sdbih",
+    "candidate-0442ac44a22e408e96c8a598",
+    "epm-rs-pups",
+    "candidate-7d92b52c2916dcd7783631e0",
+    "epm-rs-sdps",
+    "candidate-0fa63f8e6ce20b78738637f1",
+    "epm-rs-js",
+    "candidate-a397c35c2f61974c3d6acd34",
+    "epm-rs-rp",
+    "candidate-d9ac9afcf21356747ceef509",
+    "epm-rs-rsr",
+    "candidate-720f79bc9e01a928e8a43309",
+    "epm-rs-uss",
+    "candidate-c94cbc2cdcbf6fdf5a10d96f",
+    "epm-rs-zs",
+    "candidate-8382a108faffb2fe6bc1cd3e",
+    "epm-rs-ps",
+    "candidate-9431542bc140ea4cb26380ef",
+    "epm-rs-nls",
+    "candidate-1b54fdbb2676f827aab29539",
+    "epm-rs-nada",
+    "candidate-1b43729d61a7c676ef23d152",
+    "epm-rs-sdas",
+    "candidate-cd2004a0aa534ccb097e2699",
+    "epm-rs-migin",
+    "candidate-3d4db140c4123bbb6da76546",
+    "epm-rs-psg",
+    "candidate-86016359f3a3abcf4dfd4115",
+    "epm-rs-pdd",
+    "candidate-e1f3b7ac1baa4b59f730dd9e",
+    "epm-rs-eu",
+    "candidate-500f35c4129313fe1b78b475",
+    "epm-rs-misn",
+    "candidate-8c5c47542c36a7c37dcc869a",
+    "epm-rs-zeleni",
+    "candidate-9f976d0f6bd6d904ec1cdc5a",
+    "epm-me-ucg",
+    "candidate-9fda2c057ed7a7b6409d059d",
+    "epm-me-civis",
+    "candidate-cc32cbacc064338cec0c0201",
+    "epm-me-forca",
+    "candidate-9207abaccf45d917fa6a685d",
+    "epm-me-ash",
+    "candidate-03a4a925d202d66fa95304d1",
+    "epm-me-ldsh",
+    "candidate-0534e39bf3467ed103a8afde",
+    "epm-me-udsh",
+    "candidate-84ea3980a153405642bb5444",
+    "epm-me-sd",
+    "candidate-e59f9e4b30a8a1ea9198af89",
+    "epm-me-hgi",
+    "candidate-11616e4e987c7d20a57e554a",
+    "epm-me-sdp",
+    "candidate-09a5879b841d32aed4422e0c",
+    "epm-me-pzp",
+    "candidate-d6622cb3ad78772bf8f9ad6f",
+    "al-lb",
+    "candidate-4b975f7fe3cc14c2c8f4de9e",
+    "epm-mk-spm",
+    "candidate-204c63fd3475c2746b0cb6d2",
+    "epm-mk-nsdp",
+    "candidate-3b5abe0efe83299ff3614f40",
+    "epm-mk-ldp",
+    "candidate-508428de40269150623669f2",
+    "epm-mk-ash",
+    "candidate-5f1f665508e9ff325d8035f0",
+    "epm-mk-pdsh",
+    "candidate-758ae26786f100a4ae65ae4e",
+    "epm-mk-tdp",
+    "candidate-6360a5789449f1be6212daee",
+    "bg-pb",
+    "candidate-4176bbcb177195034db5edd6",
+    "epm-bg-sds",
+    "candidate-b29991adea242dfcfeb726c9",
+    "epm-gr-oakke",
+    "candidate-807e91a7f90ec9c36e8d6d1d",
+    "epm-bg-siyanie",
+    "candidate-0630705ba227ed8e82d04792",
+    "tr-huda-par",
+    "candidate-413682b686e6aa0ca9a9a835",
+    "epm-tr-dsp",
+    "candidate-d7733969d175e4df9d8748f7",
+    "epm-tr-dbp",
+    "candidate-3cdcc3d267143423488a3bed",
+    "tr-emep",
+    "candidate-2bf4447e23b6c9afb3da57ce",
+    "epm-tr-dp",
+    "candidate-5efaa2cb013a1f8cab563ba9",
+    "tr-bbp",
+    "candidate-51a53b33a74177d5632a995c",
+    "epm-tr-ap",
+    "candidate-9d98c0073efbafa9290e3581",
+    "tr-sol-parti",
+    "candidate-b49b96a4be139bed6bf9dd44",
+    "epm-cy-kekk",
+    "candidate-4ab13d26050bba7ebaab63de",
+    "epm-cy-dipa",
+    "candidate-694cb9573a6df3ed9b9ed7bf",
+    "epm-am-ctl",
+    "candidate-c2bc98ad164ef48ff1a401b6",
+    "am-republic-party",
+    "candidate-ca45180252be81143cbc1a67",
+    "epm-am-wings",
+    "candidate-262ae6fa1288859282fa4fd1",
+    "epm-am-rpa",
+    "candidate-20fec9a4191fd166e25b4b1c",
+    "epm-am-merit",
+    "candidate-776ec7ff253f8874aeff199f",
+    "epm-am-epa",
+    "candidate-f8a899085285cedf4f26e8d4",
+    "epm-am-newpower",
+    "candidate-3f96b39568e663b2131d0726",
+    "epm-am-bright",
+    "candidate-3fce07f7d6771b23ad98a2df",
+    "epm-am-sasna",
+    "candidate-96deb68689652cee37eed02d",
+    "epm-am-ndp",
+    "candidate-1cdbd37949f07c6728004f9d",
+    "epm-am-anc",
+    "candidate-5e300b834f25c8efb42b156b",
+    "epm-az-nr",
+    "candidate-0687e51c7ddc728b949467ee",
+    "epm-az-uap",
+    "candidate-30eeb1e6ca97aa8c31a19177",
+    "az-hd",
+    "candidate-00a5033c02008b0e883eef6f",
+    "epm-az-ralt",
+    "candidate-c6263eed494e94d840218d60",
+    "epm-az-dmp",
+    "candidate-06175c967d3c051301689fa6",
+    "epm-az-vatan",
+    "candidate-57236e064d572f9619f62e7e",
+    "epm-az-boyuk",
+    "candidate-3af77c60daf65b47c37494bd",
+    "epm-az-amip",
+    "candidate-cda6f3f58623195e18f301a9",
+    "epm-az-mcp",
+    "candidate-93e648a7c06b3808f39dd847",
+    "epm-ge-eus",
+    "candidate-b34cc3c905722982f21fa674",
+    "epm-ge-ppg",
+    "candidate-a55fdc0b4d18cf71d4bd0801",
+    "epm-ge-aop",
+    "candidate-790cd1e14623c5c2d5d7c3f4",
+    "epm-ge-cpso",
+    "candidate-4debdd333fb872c56e348c4f",
+    "epm-ge-glp",
+    "candidate-243502ed32452aecda6ab448",
+    "epm-ge-ppso",
+    "candidate-3bcd1e94572c6b17bf3cc7a9",
+    "epm-ge-unityso",
+    "candidate-e2a1c35de3d75b4ade64c0f3",
+    "ru-rodina",
+    "candidate-0b8a335678d7c33bc7a1b0cc",
+    "epm-ge-aitaira",
+    "candidate-79e45dad7025e6bdb42bde6d",
+    "epm-ru-pensioners",
+    "candidate-267f05bae6ccb6652ac5b8a8",
+    "epm-ru-rvc",
+    "candidate-933c9017d3a54acbd3690f79",
+    "epm-ru-frl",
+    "candidate-f6e7974c26ec737a574734eb",
+    "epm-ge-aruaa",
+    "candidate-e86500164e3927a7e36bc3b6",
+    "epm-lt-lrp",
+    "candidate-bcecfbc72a81a5776b782c08",
+    "epm-lt-lzp",
+    "candidate-f040c67ddf3fa1d2157968cc",
+    "epm-cz-socdem",
+    "candidate-cf7152eda4961b1cfc9fae8f",
+    "cy-yeni-kibris-partisi",
+    "candidate-f3ba09b552593ffc65f7b49b",
+    "epm-md-pevm",
+    "candidate-a0f43966615dc4d697607cab",
+    "epm-it-piueuropa",
+    "candidate-c49564886be1e2caf90646aa",
+    "epm-mc-primo",
+    "candidate-507e28a5d4c08c69426e543a",
+    "epm-mc-horizon",
+    "candidate-04c5ee51c00b3cbdd29dcc99",
+    "epm-mc-nim",
+    "candidate-5cd255cf0b289f2081f9fd3a",
+    "epm-mc-um",
+    "candidate-f2b8b08b254c932e806b8c2e",
+    "epm-sm-ps",
+    "candidate-fb6a6b301746fd0f8e7e70e1",
+    "epm-al-psd",
+    "candidate-dd5215677f30b9c52e486f5c",
+    "mt-ie",
+    "epm-ee-vasakliit",
+    "candidate-91bb81c90a2e17ea1e6bb35e",
+    "epm-ua-plp",
+    "candidate-b9a004fef17b58a10e61fcba",
+    "epm-ro-pmp",
+    "candidate-ec200678ccd0de1ec846f9f8",
+    "epm-ro-ema",
+    "candidate-4755735b7a9e590ad8161292",
+    "epm-ro-pncr",
+    "candidate-77443a0bea2189f46323403a",
+    "epm-ro-proro",
+    "candidate-f34ed066c5b046ed80538c5a",
+    "je-people-first",
+    "epm-je-vj",
+    "candidate-78ebd631b8d30b5073cda07e",
+    "es-fa",
+    "epm-ad-sdp",
+    "candidate-4c0499b24d67996682fc25e7",
+    "epm-ad-cc",
+    "candidate-890967c85278461a79c292a3",
+    "epm-ad-acc",
+    "candidate-dc0af5af1575201d92189d36",
+    "epm-be-vooru",
+    "candidate-735b4b63d6a8e422c5e7af8e",
+    "candidate-a4001e58a26952239b59e6b4",
+    "epm-lu-kpl",
+    "candidate-66dc303fda00d2a26f0ee240",
+    "epm-be-bub",
+    "candidate-72c94ea1cf8acffb92b120d1",
+    "candidate-2cc940e644b90bda546bae4a",
+    "candidate-e2b66cf58310c5d68d91d0b8",
+    "epm-be-uf",
+    "candidate-f9a03e8508f8b8422510da0e",
+    "epm-be-collcit",
+    "candidate-d86df1856f29ff602e031cfe",
+    "candidate-473b8b6335d5922d5f31877d",
+    "epm-be-vivapal",
+    "candidate-e5bd08229825879bfdedd598",
+    "nl-bvnl",
+    "candidate-c6466f818d4ca4a44722fae5",
+    "epm-no-pp",
+    "candidate-e368595d045b88b932cd9b92",
+    "epm-no-gp",
+    "epm-no-nd",
+    "candidate-a9e16e1ffa466c0a733e08ce",
+    "candidate-81b6f932b56aaaeb47213c0a",
+    "epm-fi-vl",
+    "candidate-dec2289965c570851bcfa05c",
+    "epm-lv-ajl",
+    "candidate-d5ac8916f7f928d3edb2af2b",
+    "epm-lv-ulsl",
+    "candidate-34dd32e879a6b2bfb2264b77",
+    "epm-lt-llp",
+    "candidate-9a7b6fbf4e1686d7e06bf8a4",
+    "epm-li-du",
+    "epm-sm-rete",
+    "candidate-ec722ba9f475ffe660a06879",
+    "ch-parti-du-travail",
+    "candidate-74f4d3a5d912f968d15d76cb",
+    "epm-ch-lega",
+    "candidate-380efec73668126556c13b0f",
+    "candidate-2bf860c949838502d370510b",
+    "epm-li-mim",
+    "candidate-96eb25269502925548952886",
+    "sk-kss",
+    "candidate-aeec9eca970c9a1a5b2d096e",
+    "epm-sk-pirati",
+    "candidate-3f9894fd54be20bb5e470c65",
+    "epm-hr-buz",
+    "candidate-ebbebf262b5ae51140516361",
+    "epm-hr-pernar",
+    "candidate-99234f210d7f438dd5a69397",
+    "hr-bosnjaci-zajedno",
+    "candidate-9f609b1176e3d353c5a994b5",
+    "epm-hr-kalisara",
+    "candidate-893495b11f718eea5b12bed7",
+    "epm-hr-republika",
+    "candidate-e6e2fea5e9f1cbab85d7ced0",
+    "epm-ba-hdz1990",
+    "candidate-69b13dc3e953c3272044c0cb",
+    "epm-ba-hnp",
+    "candidate-0a2197f56683d0b346da0732",
+    "epm-ba-hds",
+    "candidate-b4445b6112cfa6d8c56b6f94",
+    "epm-ba-zng",
+    "candidate-6300083fb54f85ea1346711f",
+    "epm-pl-nn",
+    "candidate-d6066e325f7d023376590684",
+    "epm-ba-boss",
+    "candidate-9e02f511c27e06a3acc9dd8a",
+    "candidate-c9594edc4b1940c2e85dd884",
+    "epm-pl-rn",
+    "candidate-e59f482db17bf625faac8540",
+    "nc-by",
+    "candidate-5803c9a23bb32dd9a995a125",
+    "epm-ge-kpra",
+    "candidate-6255cf32b1f2e45c48bc0ec8",
+    "epm-az-edalet",
+    "candidate-a1e0ef1bc04deceb3bbad5cf",
+    "epm-ru-navalny",
+    "candidate-7d73979ddee3d023bb3f5304",
+    "epm-ru-boak",
+    "candidate-e8d43f96b274efdc191bfa11",
+    "ie-ifp",
+    "epm-ie-na",
+    "candidate-9c76a675e9d22bf3fc747669",
+    "epm-ie-np",
+    "candidate-007eb5fba1d63603a1a2f0c2",
+    "epm-gb-gpni",
+    "candidate-acaf12b7074dae8c9dfa00d4",
+    "epm-gb-aontu",
+    "candidate-4dba32de2780e49d26a1b7dd",
+    "epm-gb-pup",
+    "candidate-7750c9be6c268a06f795c84c",
+    "epm-gb-als",
+    "candidate-3cc2f7ef31df96a8d2d4d1ab",
+    "epm-gb-sov",
+    "candidate-89345b1d4f1ee84b08b5f98c",
+    "epm-gb-igv",
+    "candidate-53079979b0e086fd02d115a1",
+    "epm-gb-sfp",
+    "candidate-e8f6172cd176837b41a13f3d",
+    "epm-gb-isp",
+    "candidate-94ff646989f38d2757af7820",
+    "epm-gb-ssp",
+    "candidate-7a0ba46cc7f72e69417f31b9",
+    "epm-gb-heritage",
+    "candidate-d1ca5da87139e9f82c4f857b",
+    "epm-gb-gwlad",
+    "candidate-ac5d6d7f1b16282d048a3a65",
+    "epm-gb-propel",
+    "candidate-5b9074dcda8b4a320a5187a2",
+    "epm-es-drago",
+    "candidate-429b1a66610cefccdf57fe9d",
+    "epm-es-ugc",
+    "candidate-e32f80c3f3bf8de8bab06479",
+    "epm-es-pnc",
+    "candidate-71be53bc7a961ffe5bae15e6",
+    "epm-es-ahora",
+    "candidate-aefccb7a1e20a806723a38a5",
+    "epm-pt-rir",
+    "candidate-0816d6d225bf55c7a3d031be",
+    "pt-vp",
+    "epm-pt-pctp",
+    "candidate-ddfaa8fbe0dc1ad268d14c47",
+    "epm-pt-nd",
+    "candidate-82738a6f346ca101a26e3760",
+    "epm-es-fo",
+    "candidate-777d7544bc230516f6d9a20b",
+    "epm-es-ev",
+    "candidate-cbeeda68756676960a20002e",
+    "epm-es-rc",
+    "candidate-6cdd7a01fdb1b33ccd968bf1",
+    "epm-es-pumj",
+    "candidate-f0ae341ddc7c64ab9d6ecd23",
+    "es-pcte",
+    "candidate-78781ed1c1f3591d0c2db89c",
+    "epm-it-cd",
+    "candidate-cc235ce779976eea955b6e85",
+    "epm-it-ci",
+    "candidate-6f40cafa409fd5736e83b402",
+    "epm-it-ora",
+    "candidate-5bb3554c14ed2d9eea8bcfdc",
+    "epm-it-pld",
+    "candidate-b7741fe0760171f02ca156db",
+    "epm-it-pap",
+    "candidate-2a20e52759fac68f36b0eec7",
+    "epm-at-gaza",
+    "candidate-718ce4b4909b429776c13456",
+    "epm-at-lmp",
+    "candidate-f8c90c34ecf23a21433c1057",
+    "epm-de-bp",
+    "candidate-a61c3315eab030ea3dbe84aa",
+    "epm-de-basis",
+    "candidate-68cd8ed2276a177f4dbcd21e",
+    "epm-de-todenhofer",
+    "candidate-1c62c6907eed50981b86b385",
+    "epm-de-mlpd",
+    "candidate-b0fbf974bcd49cbf17b1a3d1",
+    "epm-lu-konservativ",
+    "candidate-ebb5f2ff9820fb5c196cb9a5",
+    "epm-lu-volt",
+    "candidate-c52857274ee9a9c5133799b1",
+    "lu-lf",
+    "epm-be-bbb",
+    "candidate-da334fb88169135fe30506eb",
+    "epm-be-dieranimal",
+    "candidate-dd82c23168f4ab61a85c9ff6",
+    "candidate-fdf65c9ed80fe7f38e9a3c84",
+    "candidate-e0fe3e7619c913775756aa30",
+    "epm-be-volt",
+    "candidate-ae69b8ac3bbd9ef6dab8d122",
+    "candidate-4d69f215af1edcffd7c53600",
+    "candidate-2cb4a6f579cc62abd7ac591f",
+    "candidate-28ffa26182e3bfa68c80b55f",
+    "epm-no-inp",
+    "candidate-9858aa4c1908ba8dfa54d1c1",
+    "epm-no-k",
+    "candidate-ae98c7e387b5e268993904d4",
+    "no-for",
+    "candidate-a3c90423a5449fe3c85a32f1",
+    "ax-hallbart",
+    "candidate-842e9e8b3ef1d55345870ed0",
+    "epm-fi-liber",
+    "candidate-03ad30c53d341f02b398b9c8",
+    "epm-fi-vkk",
+    "candidate-1b1312dd1e056abd57a0f8e2",
+    "epm-pl-bs",
+    "candidate-8752cde4e4c340ccb329fa2e",
+    "epm-pl-pjj",
+    "candidate-c2bca78921095d91e8482f1b",
+    "epm-cz-nc",
+    "candidate-3695278b4f8ec57bb28983a7",
+    "epm-cz-pro",
+    "candidate-1509b57a063dc560f8a8a6e7",
+    "epm-sk-vidiecka",
+    "candidate-66b3417f931225d1f03026e7",
+    "epm-ua-pz",
+    "candidate-df82a5a4c5cecea5fcb1d86c",
+    "epm-mt-ahwa",
+    "candidate-4573422ff7f4e70dc2f50d80",
+    "epm-gr-patriotes",
+    "candidate-0b8fbccef788f917db293219",
+    "epm-gr-pdy",
+    "candidate-eca2c3df6559cf4afb0f1b2f",
+    "epm-gr-oikologoi",
+    "candidate-28078f17c10aa607b2279f59",
+    "epm-tr-genc",
+    "candidate-be1c3bf9522857cf104db09b",
+    "epm-tr-millet",
+    "candidate-8384d4b1d94bdd2f63f82381",
+    "epm-tr-vatan",
+    "candidate-96dd611715105cc9f2f7e94c",
+    "tr-tkp",
+    "candidate-c967825b65e8827953a79974",
+    "epm-az-drp",
+    "candidate-96d2693c685f41f12ee2b0b3",
+    "epm-am-ftr",
+    "candidate-7a008befc7c3c97847be04af",
+    "epm-am-npp",
+    "candidate-b77fcd7468d418880d09a597",
+    "epm-al-ead",
+    "candidate-cc6aceb1cc2871fdd4fca049",
+    "epm-al-hashtag",
+    "candidate-8893dcabacde382df953179f",
+    "epm-al-lzhk",
+    "candidate-3c3b7ac88abce2a5ff4656f6",
+    "epm-ru-greens",
+    "candidate-4af0eaaeff65bb981c116117",
+    "epm-ru-kr",
+    "candidate-d337b2e7e911477839b2c219",
+    "epm-ru-ppd",
+    "candidate-eb11a6df2675396014966d68",
+    "epm-se-ambition",
+    "candidate-4d0a9b74cf6eb73a33d854a4",
+    "se-framtidens-vanster",
+    "candidate-44a5244ec3bd054e5269c77e",
+    "epm-se-nyans",
+    "candidate-90c5cf7fd25e90c5e97cb86d",
+    "epm-se-enhet",
+    "candidate-d9fe099068033dc30a983277",
+    "epm-de-dava",
+    "candidate-828f004610db0bb2d4d0f1a2",
+    "ro-psr",
+    "candidate-91e643308d06a8d07504305a",
+    "epm-ro-pac",
+    "candidate-95ef83935c7f55dfdde06db0",
+    "epm-ro-per",
+    "candidate-859fda6aaffd2794de90f7fe",
+    "epm-ro-pv",
+    "candidate-e3e000922f2779ea2b11b26f",
+    "epm-ro-ria",
+    "candidate-9207f3a1da70fbf5f923ad3c",
+    "epm-ro-pusl",
+    "candidate-9d3bf4baf6c28b8a00b139ac",
+    "epm-ro-prm",
+    "candidate-dc3c8a8713c053007432d0a0",
+    "epm-bg-sb",
+    "candidate-d776c1f3affacb15adbb06c1",
+    "epm-bg-solb",
+    "candidate-25a0c9e75b6c9307a26c1c10",
+    "epm-bg-pz",
+    "candidate-c6dd0789b40d793dccd803cb",
+    "epm-gr-dimokrates",
+    "candidate-15f718107b5b8f292fd69f5b",
+    "gr-kosmos",
+    "epm-gr-deb",
+    "candidate-8dba98f7a608d248f1e57b2c",
+    "epm-hu-mr",
+    "candidate-0d093a92e5a41b8f0ca257dc",
+    "hr-oip",
+    "candidate-6b3618fa55014c5b243df468",
+    "epm-at-dna",
+    "candidate-c2b1a7a33ce88edc6eec2051",
+    "epm-cz-anocr",
+    "candidate-e2661a65f404c2afe7cceecf",
+    "epm-cz-svobodni",
+    "candidate-320774bf12757b1608921f07",
+    "epm-pl-polexit",
+    "candidate-ef84975bacdd7f892e12edf9",
+    "epm-pl-nk",
+    "candidate-328a257cc9f3c19f17f7739b",
+    "epm-se-pp",
+    "candidate-b987d90be35436d205291b31",
+    "epm-se-ms",
+    "epm-lt-lcp",
+    "candidate-3d085086104fa9fa406dc9ad",
+    "candidate-0ae4bd32e4edd43c531c3626",
+    "epm-de-piraten",
+    "candidate-a32baf4874f6f69557c95eae",
+    "epm-de-tierschutzhier",
+    "candidate-53bdd4185123afaf1cee6df5",
+    "epm-it-ptd",
+    "candidate-9831c4fd1fd0ffb820565ce1",
+    "epm-fr-pa",
+    "candidate-9a631c633b54f83cb7e0363d",
+    "epm-fr-eac",
+    "candidate-747b4f837b65538570f3d84f",
+    "epm-fr-upr",
+    "candidate-c1f43c796bbc04fbc69a3e2d",
+    "epm-fr-lp",
+    "candidate-6fa5fc8b9160560474976688",
+    "fr-lutte-ouvriere",
+    "candidate-edd72a57f43efbdb40eaec26",
+    "epm-lu-mdv",
+    "candidate-bbd1246847215c070dbfeadf",
+    "epm-pt-erguete",
+    "candidate-9d17fd10f3429da598352c23",
+    "epm-si-desus",
+    "candidate-cba3c2ec233758caf22dd717",
+    "epm-gb-ukip",
+    "candidate-5e73a713a90475ed6a6bdbd4",
+    "epm-gb-yorks",
+    "candidate-b2a4e61cbf6a6ae77f0f9204",
+    "epm-gb-inet",
+    "candidate-eaf7ca6b11539645bba469a6",
+    "epm-gb-rejoin",
+    "candidate-262a5724a3f5e3ae03c47edd",
+    "epm-gb-reclaim",
+    "candidate-3bdb1f86a0a4b1169003d77b",
+    "epm-az-cpa",
+    "candidate-9c0278c88477805b07061186",
+    "gl-qulleq",
+    "epm-az-ap2",
+    "candidate-9f24bb0dea580a1b503d5f58",
+    "epm-az-aum",
+    "candidate-1d1061b69de3592f5c72f90a",
+    "epm-fr-udmf",
+    "candidate-2ef5346346ff0e0ee10a91fa",
+    "epm-de-big",
+    "candidate-f2221dcb6431f4e169a36734",
+    "epm-fr-ppld",
+    "candidate-38d2927a383d0c31be8c4905",
+    "epm-nl-nida",
+    "candidate-a51b7b212d261ed5469e7493",
+    "epm-lv-jkp",
+    "candidate-856dd2996edd5e318f92fc45",
+    "epm-lv-lks",
+    "candidate-5d979da8a95d292cb190e51e",
+    "epm-gb-irsp",
+    "candidate-d746b53967ca1a0c3184c9ab",
+    "epm-gb-solidarity",
+    "candidate-1dd84654023a31efed419a78",
+    "epm-gb-ccla",
+    "candidate-d069f98fb144017b4497c3ae",
+    "epm-gb-nicon",
+    "candidate-0ca78fc4c2431130e5ec2cdd",
+    "im-green",
+    "epm-im-change",
+    "candidate-a5f3a54ac701161b16a3094f",
+    "epm-im-imfirst",
+    "candidate-28c6456ee7dc4605f4895ce9",
+    "epm-gb-tusc",
+    "epm-im-mv",
+    "candidate-6c085fb6baae1c2347181ab2",
+    "candidate-9e7b5178ac8945eaa1843d14",
+    "epm-gb-advuk",
+    "candidate-f28e59f150b90e47a624ed96",
+    "epm-gg-gp",
+    "candidate-2a3f6c1b52d1ae24995db2c0",
+    "epm-gg-apg",
+    "candidate-9014dc3c42a050794707c439",
+    "epm-je-aj",
+    "candidate-c99ed5a8058a15fd2bff42fb",
+    "epm-is-l",
+    "candidate-ec5bca4f49f5ec73c1b1f219",
+    "epm-es-ecg",
+    "candidate-8873faf0fe19caf8b272c133",
+    "gi-together",
+    "epm-es-amf",
+    "candidate-a9ed507dffd27f9b4a3005ce",
+    "epm-es-alhora",
+    "candidate-e1b4e2bb27667bda8d4f5deb",
+    "epm-ad-ul",
+    "candidate-5b6196aa14cee435bfda8dbf",
+    "epm-es-fnc",
+    "candidate-6c40e0f652490232cc3997ef",
+    "epm-ad-tv",
+    "candidate-83e0c3971e8df90c90513f2d",
+    "epm-ad-unp",
+    "candidate-48ae87519624ca30262a1164",
+    "epm-mc-gen",
+    "candidate-7a05552c19a037f1635ed286",
+    "epm-fr-volt",
+    "candidate-2d13119fa393939f8e192eee",
+    "epm-fr-dp",
+    "candidate-0f6bc44b2ec4101295831d7f",
+    "epm-fr-centristes",
+    "candidate-449ef791f8b0402a584e2bb2",
+    "epm-fr-ac",
+    "candidate-3c9ebf9364061a6c333b7b50",
+    "epm-fr-rad",
+    "candidate-56c4f7a52e2a220a6d536909",
+    "epm-fr-af",
+    "candidate-1cf6de081528993bf98e7c0f",
+    "epm-fr-idl",
+    "candidate-658e2d995840880911a65717",
+    "epm-fr-pg",
+    "candidate-9e3af6a26e00c6167d0f8dd8",
+    "epm-fr-npa",
+    "candidate-6abdd730aec17d126a74ae2e",
+    "epm-fr-rev",
+    "candidate-40dd494f9fe4dbe3b2c5bce1",
+    "epm-fr-pp",
+    "candidate-3c2aa6c6f23d4387ac87fe7b",
+    "epm-fr-ehbai",
+    "candidate-c30c1b4840eff603c2cfc615",
+    "fr-g-s",
+    "epm-fr-lapres",
+    "candidate-2f0322996532d72e0c0862b6",
+    "epm-fr-ge",
+    "candidate-71e0fc411ec801a31b082832",
+    "epm-fr-t44",
+    "candidate-4ca5ac0c6c4d432076cc859d",
+    "epm-fr-conv",
+    "candidate-8787f8405ddb58cc3220fed9",
+    "epm-fr-debout",
+    "candidate-6c1295f55354f88abf2ac350",
+    "fr-grs",
+    "candidate-aacb5e6befd13d1c6ed6b36f",
+    "epm-fr-encommun",
+    "candidate-5c33d73517b80faa1cb3d9c2",
+    "epm-fr-utiles",
+    "candidate-4ca320a82213061931b52b76",
+    "epm-fr-agir",
+    "candidate-f99861ea8264764d5523a4ad",
+    "epm-fr-libres",
+    "candidate-794bb8bee877e4cba7b7ff59",
+    "epm-fr-olf",
+    "candidate-6b6ec49831acfd33ceb16733",
+    "epm-fr-ne",
+    "candidate-a15db36517669bf088629e2e",
+    "epm-fr-nf",
+    "candidate-236950b9bed9f35659410105",
+    "epm-fr-ges",
+    "candidate-69eca3da1b6119815584a52a",
+    "epm-fr-pl",
+    "candidate-1ae118ceb2ad838d398aa1b4",
+    "epm-fr-batisseurs",
+    "candidate-b1bab0c0232b36623e90d9e9",
+    "epm-fr-poi",
+    "candidate-0214f2af4b7caa8e700b60a6",
+    "epm-fr-peps",
+    "candidate-d746f926c09337c4842e37eb",
+    "epm-fr-fed",
+    "candidate-adfff715d4e1b1bf3d03fe4b",
+    "fr-dlf",
+    "epm-fr-prg",
+    "candidate-b0c6e303dc2c0a12f0bf1c20",
+    "epm-fr-fp",
+    "candidate-d5caaccca6634e78d3ddb264",
+    "epm-fr-cnip",
+    "candidate-01ac2e6f629c40d2a6fe7ed6",
+    "epm-fr-cap21",
+    "candidate-7e5b8fb215fa4380d19f50df",
+    "epm-fr-mr",
+    "candidate-fc14b1ab76b53269226bfde8",
+    "epm-fr-mrc",
+    "candidate-e663c1ebac4593785cce1c75",
+    "epm-fr-via",
+    "candidate-71c8fc412853e137e47907ba",
+    "epm-fr-uce",
+    "candidate-8c4ea0f5788709976d1f79df",
+    "epm-fr-mei",
+    "candidate-4ad47b1aa626bf4db944bad8",
+    "epm-fr-ecosol",
+    "candidate-9af4ef555c0068790b6e337b",
+    "epm-fr-lfh",
+    "candidate-62bf709dd719a9e8d99ff8a9",
+    "epm-fr-ideal",
+    "candidate-c1451a8077cbae7e8a854fb6",
+    "epm-fr-ecopos",
+    "candidate-9d3a404ded43506aba6e2bbc",
+    "epm-fr-nd",
+    "candidate-abbc4643a2f4eb16c5c205bc",
+    "epm-fr-mdc",
+    "candidate-e6519b9d98019f63e12c8134",
+    "epm-fr-ads",
+    "candidate-07c22463ca0fbf2b136383f1",
+    "epm-fr-rdg",
+    "candidate-a7d45a61749a805635c1ed73",
+    "epm-fr-ldm",
+    "candidate-bbf8a288dbb54679d3d5a6d8",
+    "epm-fr-lvp",
+    "candidate-4dcadda87a32cfb54e5f5384",
+    "epm-fr-tem",
+    "candidate-8290f6443b8075d9c41c3b0a",
+    "epm-fr-gc",
+    "candidate-42c0a226137743b7b59f2ebf",
+    "epm-fr-rs",
+    "candidate-fbced6248a48ecab3b255e98",
+    "epm-fr-pdf",
+    "candidate-a781c532659c8730ad3a04c7",
+    "epm-fr-mnr",
+    "candidate-69b46e2d3220464d7252bb9a",
+    "epm-fr-cj",
+    "candidate-d84ff5eb2aefb1f6c7603f6d",
+    "epm-fr-ar",
+    "candidate-b351a0ddf2807eb044b1d12f",
+    "epm-fr-nat",
+    "candidate-61c07d5ef6f93ab8530354d5",
+    "fr-resistons",
+    "epm-fr-sp",
+    "candidate-077f0af2bd7b44d1b8c3f135",
+    "epm-fr-plib",
+    "candidate-32374f1741bcacde27606dd7",
+    "epm-fr-unser",
+    "candidate-0bb9049b1ad037b2b6312f13",
+    "epm-fr-pb",
+    "candidate-8b61f3e819dec9317dbfd283",
+    "epm-fr-mdp",
+    "candidate-42fec2977e41d21ae962cf52",
+    "epm-fr-equinoxe",
+    "candidate-1d495116d4ed080be868f19d",
+    "epm-fr-pirate",
+    "candidate-854cdc1ec83713d675cc3209",
+    "epm-fr-revperm",
+    "candidate-48772b4852a8f09d08c8f7b9",
+    "epm-fr-pt",
+    "candidate-2652378105ff4c71ba4f9874",
+    "epm-fr-pcrf",
+    "candidate-9a3b4224148ccff4b518e3f9",
+    "epm-fr-prc",
+    "candidate-6ecca7cfa97df363f858ac6c",
+    "fr-prcf",
+    "candidate-0aa7d63d2d23e56d45bd0626",
+    "pt-pls",
+    "candidate-7f77dc4b9e3c78ce855d2c0d",
+    "epm-pt-ppm",
+    "candidate-6ba4c31b74b7dffd58637bc3",
+    "epm-pt-nc",
+    "candidate-7ed7f689367d764a1473b975",
+    "epm-pt-mpt",
+    "candidate-c9888628f3543a2bc94ca134",
+    "epm-pt-ptp",
+    "candidate-898bf4992f27c63c147fad5f",
+    "epm-ie-il",
+    "candidate-00dc39914de006f6bb616028",
+    "epm-ie-rsf",
+    "candidate-f7ca8d4c8edfd8e7a61a4b13",
+    "epm-ie-hda",
+    "candidate-80fecd0f8dfe5c54b28f4743",
+    "epm-ie-r2c",
+    "candidate-42f886bf1edbacfa35fe688b",
+    "epm-ie-lr",
+    "candidate-fc5c0d09cc8c84949b41e3be",
+    "ie-workers-party",
+    "candidate-50e69f8bc88196821ec225e4",
+    "epm-gb-lpni",
+    "candidate-b4c3725d60b9dbe81a9a445b",
+    "epm-gb-nild",
+    "candidate-5834918e40f7d9c7d58de898",
+    "epm-gb-adf",
+    "candidate-0ca20481325c45406ae4f5e3",
+    "epm-gb-slp",
+    "candidate-a13048fd7082c7fe11683fb7",
+    "epm-gb-aspp",
+    "candidate-b29ffde87ed122c63c0f2b52",
+    "epm-gb-awp",
+    "candidate-0c85bd1d809c2d8a99eb5438",
+    "epm-gb-pow",
+    "candidate-ec9684e57ea3fbcc6c56d6e2",
+    "epm-sm-ad",
+    "candidate-af12d1715968206f9131b9ef",
+    "epm-gb-bdp",
+    "candidate-94078ebb2826f6a86cd881c7",
+    "epm-ch-cspow",
+    "candidate-ca20882d8ef881bdb35ffe43",
+    "epm-ch-sol",
+    "candidate-66a2ca8846516c85ffc2f047",
+    "epm-ch-csp",
+    "candidate-f63b967a7062557d140030e4",
+    "epm-ch-al",
+    "candidate-a0f71059a39e79c38ff155d0",
+    "epm-ch-alinke",
+    "candidate-f234489d8e35032f59d14542",
+    "epm-ch-sd",
+    "candidate-60c7a2797f3ddcc7841d0ee4",
+    "epm-de-mera",
+    "candidate-046f69ce1490eea28d3a6d63",
+    "epm-at-wandel",
+    "candidate-9fb3a8fb57378f4e08419b21",
+    "epm-de-lg",
+    "candidate-3c291fa3aa2478d9c8c93950",
+    "epm-de-pdh",
+    "candidate-9c00055fbe2e468502395a11",
+    "epm-de-bc",
+    "candidate-8311200a7735f420a5fe5473",
+    "epm-de-mw",
+    "candidate-49462ffa3923697dce446843",
+    "epm-de-v3",
+    "candidate-874dc7f682af1b46a9fb713e",
+    "epm-de-heimat",
+    "candidate-267c48b11da5f82af6c48c22",
+    "epm-de-pdv",
+    "candidate-71db5ce61cff60034265f8cd",
+    "epm-de-abg",
+    "candidate-bf1d3feff16954a085587212",
+    "epm-nl-co",
+    "candidate-1f1357cec20e233cad3ba739",
+    "epm-nl-splinter",
+    "candidate-b75aeadc24165ba218465a93",
+    "epm-is-grn",
+    "candidate-0f24a2513409faf67ddee5db",
+    "epm-nl-lp",
+    "candidate-5afaef020cd411f62457d46d",
+    "epm-is-vin",
+    "candidate-79724df39eca0c9e27990d2d",
+    "epm-is-ab",
+    "candidate-30709eae0918a3684477279f",
+    "epm-dk-nb",
+    "candidate-6a79e1c8e4bd9fba92783d00",
+    "epm-dk-kd",
+    "candidate-bd7b1d043bfb3dc55106625e",
+    "epm-dk-q",
+    "candidate-3b6b193e21e60a1d1c907ddc",
+    "epm-dk-n",
+    "candidate-8c1f17d014b3001f291b1528",
+    "epm-dk-sp",
+    "candidate-4386eb192e22c86d6419473a",
+    "epm-no-kyst",
+    "candidate-ee8140e554262889e35c418f",
+    "epm-no-ps",
+    "candidate-61d7b17fe2e46ba7607e5276",
+    "epm-no-kap",
+    "candidate-3cf01c84c055a675ee33584e",
+    "se-kommunistiska-partiet",
+    "candidate-f5636692db8217e536f41198",
+    "epm-se-fi",
+    "candidate-c940b15af6bdb9cee4dac8e2",
+    "epm-se-li",
+    "candidate-0c78bc4af123d4335e6a4d3a",
+    "epm-ax-ad",
+    "candidate-ac96a973c35951ff9ba78007",
+    "epm-fi-kp",
+    "candidate-b9043ebeb49d0d0757f719b3",
+    "epm-fi-eop",
+    "candidate-89e553da93a820a6ed89882e",
+    "epm-fi-pp",
+    "candidate-da833251e65ed3fbad94065a",
+    "fi-skp",
+    "candidate-e02c45f545afa3cee6e16310",
+    "epm-fi-sml",
+    "candidate-f18be689db53f930b5c61b97",
+    "epm-ee-enl",
+    "epm-fi-sul",
+    "candidate-e58adbf36ffbcb6d0ba14a3d",
+    "epm-fi-ske",
+    "candidate-13b07ef4742d7d6a2c39bad3",
+    "candidate-eee957eb7bb34851b6f80400",
+    "epm-lv-tzv",
+    "candidate-7b515f40efa838e2f8542783",
+    "lv-lsp",
+    "candidate-c381155aef277925eb8e7e8a",
+    "epm-by-razam",
+    "candidate-9a60f25569a164514a21b33e",
+    "epm-by-bcd",
+    "candidate-ab4b682e9060d5d752a4295e",
+    "epm-ua-justice",
+    "candidate-7978d808b81980833337c7db",
+    "epm-ua-kernes",
+    "candidate-cc66bd505f53fb83a121822e",
+    "epm-ua-apu",
+    "candidate-f768983bacf509d3cb914d07",
+    "epm-ua-rukh",
+    "candidate-1a725984ad344dfdd76228fa",
+    "epm-md-pmm",
+    "candidate-aa0b0e1144ed28fb38dfe2ac",
+    "epm-md-prim",
+    "candidate-5b8956b4ef187bb2e8d775e6",
+    "epm-md-renastere",
+    "candidate-e6ce0195d74b5323dcb9a950",
+    "epm-md-pldm",
+    "candidate-cfd22d19eb09cbec61888dc6",
+    "epm-md-pl",
+    "candidate-8cf0fab99aac35cbea158197",
+    "epm-md-alde",
+    "candidate-4eb298577beb0f7d4842cddb",
+    "epm-pl-tak",
+    "candidate-0e6730a3e4a52b9af1192942",
+    "epm-pl-agro",
+    "candidate-f9ede1289d5bd604c0a5e4b2",
+    "epm-pl-pps",
+    "candidate-357bc0efe3cc900bbb063ffa",
+    "epm-pl-ued",
+    "candidate-248341aea33fee921ce1fb64",
+    "epm-pl-up",
+    "candidate-31baf7a9a9b81422fbc6549a",
+    "epm-pl-np",
+    "candidate-4b8cbd9c0db058ebea7ed74f",
+    "epm-pl-mjn",
+    "candidate-b376f28344e90a39b8175883",
+    "epm-pl-ndt",
+    "candidate-1fb3246ad2bbe08c2ea0f833",
+    "epm-pl-mn",
+    "candidate-d1dd8abcab0eb9160ced4339",
+    "epm-pl-por",
+    "candidate-389e61b21c3013f8f5477658",
+    "epm-pl-lepsza",
+    "candidate-0dc5ff0408c5a5b6dbd03f7e",
+    "epm-pl-knp",
+    "candidate-736cdd2fa937442af7e12eee",
+    "epm-pl-sld",
+    "candidate-9e0c19b048676f2e9be04cfb",
+    "epm-pl-zmiana",
+    "candidate-cc0cc140812c851e5dad44f4",
+    "epm-pl-wir",
+    "candidate-8f0dc77867a44890bf968ce6",
+    "epm-pl-front",
+    "candidate-1b8880a515254f4b218ed677",
+    "epm-pl-korwin",
+    "candidate-fb9aee4577fdc075dfef4456",
+    "epm-pl-lpsp",
+    "candidate-244d08299e117c3d41405045",
+    "epm-pl-nf",
+    "candidate-1fdb1df20f39ce26c423912a",
+    "epm-cz-trikolora",
+    "candidate-b1b7c9b8edfdd372cbe5205f",
+    "epm-pl-rdip",
+    "candidate-1729431f2b7e8779480511f1",
+    "epm-cz-tabor",
+    "candidate-ee3c831bb878fcc26ec9aa41",
+    "epm-cz-promost",
+    "candidate-bbe1d3c49815fc70be9f6cec",
+    "epm-cz-nez",
+    "candidate-4945967cb0282f21101a2ffb",
+    "epm-cz-sdsn",
+    "candidate-295a1ae79126261b801f3ba9",
+    "epm-cz-hg",
+    "candidate-b51d7dc2b813176845d8b9c9",
+    "epm-cz-cnpm",
+    "candidate-bfc1f4bb3e90bbf396a540a8",
+    "epm-cz-sd",
+    "candidate-f47144523aa0e6dd11ffa3d8",
+    "epm-cz-nsd",
+    "epm-cz-csns",
+    "candidate-3efb13110769a3f10fc3a17d",
+    "candidate-6035e4d35735ce2167a746d6",
+    "epm-cz-voluntia",
+    "candidate-7d6dffc90ee1e6cf991bddb9",
+    "epm-cz-volt",
+    "candidate-08a13c2aad2e2943d3a9767e",
+    "epm-cz-kc",
+    "candidate-2511b1ec65fcfca5cf4d3204",
+    "epm-sk-zzd",
+    "candidate-a07a3b4b932b60af8fbcd1c7",
+    "epm-hu-memo",
+    "candidate-3c8ea9fd4c78618531c799ae",
+    "epm-si-zzd",
+    "candidate-36f51a2a02b02a68ee660e84",
+    "epm-sk-mf",
+    "candidate-634683a4524e19c455889136",
+    "epm-si-not",
+    "candidate-6dedd7b6d079b82758d5d48b",
+    "epm-si-sg",
+    "candidate-e727bea29a4b73d845f7a3b7",
+    "epm-si-zaupanje",
+    "candidate-fae558677566c2c73828b72a",
+    "epm-si-resitev",
+    "candidate-ae78e7b095db1366fdf7944b",
+    "epm-hr-hds",
+    "candidate-fc0918a22bc8b06545609995",
+    "epm-hr-blok",
+    "candidate-c3a3a37b6a21206c347aa112",
+    "epm-hr-demokrati",
+    "candidate-25d1a93a1164bb17d0b32360",
+    "epm-hr-hl",
+    "candidate-768c3a353515f4a4cc13fbd9",
+    "epm-hr-orah",
+    "candidate-7c1039a2b45d56a63d1a6aa3",
+    "epm-hr-nl",
+    "candidate-7853d1893a48ab96ef1c6a89",
+    "epm-hr-nsr",
+    "candidate-fd07b1ec10b4d2e6f34dab13",
+    "epm-hr-sd",
+    "candidate-fa20f0407a5b46ae3dce6d63",
+    "epm-ro-unit",
+    "candidate-0535dd476cdc0cd08cdf35d7",
+    "epm-ro-pntcd",
+    "candidate-53b0099f7be3cdab9adb07ec",
+    "epm-ro-demos",
+    "candidate-ceff6489a4cbb85e130ec281",
+    "epm-ro-gpmn",
+    "candidate-6460599c44c1e5f5f1505432",
+    "epm-ro-ad",
+    "candidate-0870a8e291f1331cd6cac6e3",
+    "epm-ro-pnrr",
+    "candidate-ccecd697059aaf5db1fb3d2a",
+    "ua-sotsialnyi-rukh",
+    "candidate-fca747b5a242fb037344e300",
+    "epm-hu-szikra",
+    "candidate-9583b84472784bd220a8fe7d",
+    "epm-lt-kartu",
+    "candidate-0e0cf672ce95f555b0387ea5",
+    "epm-cz-budoucnost",
+    "candidate-546f97103c56ad106db657ab",
+    "epm-ba-pokretda",
+    "candidate-52a527f03434a640492b7e33",
+    "epm-ba-hrs",
+    "candidate-9afdaeaeabf37ab085ae8c6b",
+    "epm-ba-pomak",
+    "candidate-7b3dc89c6b96d3e08c8b3d21",
+    "epm-ba-sn",
+    "candidate-1885c39bc567eee4b22521ed",
+    "epm-ba-hss",
+    "candidate-016be31c321a322e2781f77c",
+    "epm-ba-pzp",
+    "candidate-a37918b0fc30d4ceb1dd88f3",
+    "epm-ba-sbb",
+    "candidate-0c9cf94488e4ec0d549ae21a",
+    "epm-rs-snp",
+    "candidate-607f6f0f894e8faf88769a07",
+    "epm-rs-spo",
+    "candidate-173ffe3324a68449d04aa605",
+    "epm-rs-nova",
+    "candidate-bafdcaffb9eb18e498961142",
+    "epm-rs-nss",
+    "candidate-64df78034d335d313e0eba24",
+    "epm-rs-sloga",
+    "candidate-dabf4c896249d6a5c71d26e3",
+    "epm-rs-narodna",
+    "candidate-1ed6bd84cc834f8c99d079c5",
+    "epm-rs-ldp",
+    "candidate-840bcee0faafb6d04c829b12",
+    "epm-rs-djb",
+    "candidate-46ed1443f5702629af8464df",
+    "epm-rs-ssz",
+    "candidate-99c78eb3b79695bf865c866f",
+    "epm-rs-dveri",
+    "candidate-cdebab7d6d4c8f9db99f3a17",
+    "epm-rs-sds",
+    "candidate-9f645705e38a36fbbe1605f0",
+    "epm-rs-pss",
+    "candidate-fbbc587380b4804372ecaea6",
+    "epm-mt-gharb",
+    "candidate-b5b606cc99daf4f39541abe4",
+    "epm-rs-srs",
+    "candidate-540a44a457d8c100f13d009b",
+    "epm-mt-floriana",
+    "candidate-2305c820f51edecaa8e997a9",
+    "epm-mt-volt",
+    "candidate-73d3b54d80d9be3a7ba12b2b",
+    "epm-me-pd",
+    "candidate-8ad78c7c42f0a01e12eeafeb",
+    "epm-me-pcg",
+    "candidate-ad82db47cb78e9cbc19bdee8",
+    "epm-me-dp",
+    "candidate-c9b31f92f1f62c65dfeee5e5",
+    "epm-me-dss",
+    "candidate-ecaba7292e59f2f1e5910d40",
+    "epm-me-demos",
+    "candidate-0350c7d6e1427c39c6353c30",
+    "epm-me-lp",
+    "candidate-9f48f91201bc4c6b6ccb1a54",
+    "epm-me-cpj",
+    "candidate-284f1bba2c2ee0a06b96a4fe",
+    "epm-me-nl",
+    "candidate-df339b7b1fcd097d0ef85bf5",
+    "epm-me-sep",
+    "candidate-a5001ea86ff299d6104f9587",
+    "epm-me-preokret",
+    "candidate-087adcfe19c3e7b3238d6a07",
+    "epm-xk-kdtp",
+    "epm-xk-guxo",
+    "candidate-68647dc392773bf597312278",
+    "candidate-f57ac4ff428ee0f4551bb1d9",
+    "epm-xk-alternativa",
+    "candidate-e660ad4233f4654279618110",
+    "epm-al-d1912",
+    "candidate-5306e197e73d24abaf919caa",
+    "epm-xk-zspo",
+    "candidate-fda60bc2d9900605d7ba13cc",
+    "epm-al-pks",
+    "candidate-e72ed6bd624ff786435250eb",
+    "epm-bg-da",
+    "candidate-280de42ce0156212e14517e4",
+    "epm-bg-dsb",
+    "candidate-16a6aad99a39e9012fcfa790",
+    "epm-bg-ataka",
+    "candidate-c456f5b69f7d81285106236d",
+    "epm-bg-rusofili",
+    "candidate-3a2b7db1c331b1a6a95c38a2",
+    "epm-bg-bv",
+    "candidate-3068f388895a03e70a684462",
+    "epm-bg-zd",
+    "candidate-83421e86bd60c78fe64bf720",
+    "bg-vmro",
+    "candidate-d892f4c93df898ff8e98130f",
+    "epm-bg-ndsv",
+    "candidate-5947cf0a67abad7b3d6e454b",
+    "epm-bg-volt",
+    "candidate-e9183b365a5898823bb9770c",
+    "epm-mk-dpsm",
+    "candidate-cef1fc0a6b076116de429901",
+    "epm-mk-dom",
+    "epm-mk-vmronp",
+    "candidate-f57f3e0da46378ec1e210892",
+    "candidate-ad9c9e9e8b7a3a470b8cb0e8",
+    "epm-mk-om",
+    "candidate-ee9e51c8684e122d8c33f1a2",
+    "epm-mk-grom",
+    "candidate-8e2260f1942834e4e9ad7af4",
+    "epm-mk-zhg",
+    "candidate-1e209f77a68bb3ebb195b02a",
+    "epm-gr-palmos",
+    "candidate-689b37958d69b649c2141c49",
+    "epm-gr-alpg",
+    "candidate-00cfb3b05b920983f318049c",
+    "epm-gr-antarsya",
+    "candidate-01809e891b91494a83775d8f",
+    "epm-gr-esy",
+    "candidate-1684f9ee8a48c302ce53c23f",
+    "epm-gr-kkeml",
+    "candidate-600cf48a525c43317841c066",
+    "epm-gr-dimiourgia",
+    "candidate-a2ecb3344aa5f53a78fdae3b",
+    "epm-gr-dnra",
+    "candidate-73fe377c83bcab1f607f35c3",
+    "epm-gr-mlkke",
+    "candidate-dc5455c873f94852fd944a2a",
+    "epm-gr-em",
+    "candidate-f9931139bd8a94b8f4b24390",
+    "epm-gr-laos",
+    "candidate-7b0add5f4ee0d72f0dddecbe",
+    "epm-gr-ek",
+    "candidate-82b5fa707602e3edf62fcc10",
+    "epm-cy-dnm",
+    "candidate-f64187c6c95077f51eeb4e6e",
+    "epm-cy-animal",
+    "candidate-91d3d25f835678e444ea6efa",
+    "epm-tr-abp",
+    "candidate-2683e7121430746304b389e9",
+    "epm-tr-btp",
+    "candidate-0b42a29aca14058b8f011e16",
+    "epm-tr-hakpar",
+    "candidate-c7812c7bb46f0fa12443aacc",
+    "epm-tr-hkp",
+    "candidate-4c325633bed59a1baa6d8c0f",
+    "epm-tr-anahtar",
+    "candidate-c6178d6c90665cc63c7a17db",
+    "epm-tr-ysp",
+    "candidate-9164dfa828773a68334e706f",
+    "epm-am-heritage",
+    "candidate-de3e16f0c11c0471a350516e",
+    "epm-am-oek",
+    "candidate-9867323f6fac7e4886f4007f",
+    "epm-am-apricot",
+    "candidate-32a9035230d716b65a3cdd7f",
+    "epm-am-ramgavar",
+    "candidate-7d295c0477a5f4ff3f34b6fa",
+    "epm-am-sdhp",
+    "candidate-3e340e1c3609dc6bf414616c",
+    "epm-az-gip",
+    "candidate-8d866d540f65e91fffc393b3",
+    "epm-az-mmp",
+    "candidate-7cbc077e7dca6d6a5e913294",
+    "epm-ge-ftp",
+    "candidate-182e4e362cf551a5a997c377",
+    "epm-ge-fsq",
+    "candidate-5fa76d9cda210f00c040033c",
+    "epm-ge-edg",
+    "candidate-191b04d0f87aa138b5b8e5e6",
+    "epm-ge-chven",
+    "candidate-5700b095a9010f4113e248cf",
+    "epm-ge-ua",
+    "candidate-556aa8418e9ad7f12c1cd937",
+    "epm-ge-peda",
+    "candidate-b434ae6298be486374c1de5e",
+    "epm-ge-ainar",
+    "candidate-231d25915f4fb52c484b0daa",
+    "epm-ge-ppa",
+    "candidate-5769eb2b626f458e97aaae53",
+    "epm-ge-armcom",
+    "candidate-e0e5c3ec5d9c79711f87641e",
+    "epm-ge-irafarn",
+    "candidate-0bbc4e89c242c77f9338654c",
+    "epm-ge-unityp",
+    "candidate-f2218f93c38202f410a63f1f",
+    "epm-ru-gp",
+    "candidate-707eb8dcd7892db5b2c18da1",
+    "epm-kz-dck",
+    "candidate-1adaa3115ce2ff07d34b3028",
+    "kz-baytaq-green-party",
+    "candidate-1ab4f00a65ebe08499bbbec4",
+    "hu-munkaspart",
+    "candidate-641d70a9ae26bd45fe249aeb",
+    "epm-hu-szolidaritas",
+    "candidate-ea7eed02565c112fb29882a3",
+    "epm-it-spazio",
+    "candidate-afb63fc526aeddc37c18ee3a",
+    "epm-it-tempinuovi",
+    "candidate-6a9cca0d44d7c256b18b032c",
+    "epm-be-mcc",
+    "candidate-a0f7dabc30991deb04dab13d",
+    "epm-es-cxg",
+    "candidate-e3a3be2c64f449b0e9b949d3",
+    "epm-lv-kpar",
+    "candidate-10a5a664c9b1b21ab7980b3b",
+    "epm-ge-gpg",
+    "candidate-8be963245e419cb05ab1f730",
+    "epm-az-ayp",
+    "candidate-e4ecab25e80878bdc35c6a93",
+    "epm-bg-levica",
+    "candidate-64cf522dba853a5130a78c17",
+    "cz-levice",
+    "candidate-eb72d3d7aa96764c0821ac44",
+    "epm-nl-fnp",
+    "candidate-ceba6e6f3d325fb831ff3137",
+    "epm-ro-pntmm",
+    "candidate-3d274bd7707cf8bca0b12b48",
+    "epm-gb-coop",
+    "candidate-b49efa1d48496fd169ffabdf",
+    "candidate-177b29591a1f9841740ab7c1",
+    "candidate-aefa70f70d80bd17020a18bd",
+    "epm-gb-liberal",
+    "candidate-fe3e9fd04c774da5dd11d885",
+    "candidate-9eda78f08ba53c5d944267eb",
+    "epm-be-volksliga",
+    "candidate-6b7cd6b3c9bdb1c3807eaa11",
+    "epm-it-svp",
+    "candidate-53aca51d17680d9fd48347ce",
+    "candidate-3c6f842f06ce8c47058a2abe",
+    "epm-it-teamk",
+    "candidate-eb59b26fbb109fc0a7c6e707",
+    "epm-it-stf",
+    "candidate-1968f43b8ac6bfb37f3da81c",
+    "epm-it-greensst",
+    "candidate-8a05381590af321fbe92b5e5",
+    "epm-it-freiheitl",
+    "candidate-7ab4f7be85178341f7c643d4",
+    "epm-it-civicast",
+    "candidate-a66409a9334ad3be51bb8421",
+    "epm-it-jwa",
+    "candidate-0e1519b54b3b6fbff0de56eb",
+    "epm-it-widmann",
+    "candidate-9e2b329a209446893d7acaf1",
+    "epm-it-freefr",
+    "candidate-2361bc83774ebe46f524470f",
+    "epm-it-wirbuerger",
+    "candidate-ed14c6cc74ce671958a219dd",
+    "epm-it-vita",
+    "candidate-bac67ca77f01ef2b9f5af6af",
+    "epm-it-legaaa",
+    "candidate-6b9b8f48029d8f0022a82750",
+    "epm-it-campobase",
+    "candidate-24b15dbbb02ae8b9398fc553",
+    "epm-it-patt",
+    "candidate-b3ad89f9c685436c3d1e6f0e",
+    "epm-it-fassa",
+    "candidate-978dc07fe343d9f843f472fc",
+    "epm-it-civicatn",
+    "candidate-6d6866dc0f519362ce895377",
+    "epm-it-ual",
+    "candidate-4d5fa28b2e490fe2432b0649",
+    "epm-it-casaaut",
+    "candidate-580d16f6e8a78d45d87b0144",
+    "epm-it-alternativa",
+    "epm-it-dsp",
+    "candidate-3815b8b40fafdd6edbe02ea5",
+    "candidate-1ff4942a162676fb7b669db6",
+    "epm-it-unpop",
+    "candidate-73e05c87b38e7a599f02fcd4",
+    "epm-it-uv",
+    "candidate-72ed7e2b3424b720a65739e8",
+    "epm-it-rv",
+    "candidate-025dcaebd2eebc1ce15bce82",
+    "epm-it-adc",
+    "candidate-c0d4f4de5710849c2bbd18bc",
+    "epm-it-plauto",
+    "candidate-083611179c556c3ba1add8fc",
+    "epm-it-retecivica",
+    "candidate-a9c540f76552b995522e5ea5",
+    "epm-it-vdaaperta",
+    "candidate-1bb49361776bf4fa0d49babf",
+    "epm-it-vdafutura",
+    "candidate-490c18a4cf004344b88cc887",
+    "es-ada",
+    "candidate-2c4a86ff4b537c65f408a2de",
+    "epm-es-verdesequo",
+    "candidate-36ad7a399a6673615350009d",
+    "epm-es-porand",
+    "candidate-3877ff3f65a0da39e0c2e63c",
+    "epm-es-cienxcien",
+    "candidate-60007320bcb1d065c36f9233",
+    "epm-es-ipa",
+    "candidate-a0419f19c9776ae3aa9be8c4",
+    "epm-es-andporsi",
+    "candidate-08168af2fdb46c8f9836e38e",
+    "epm-es-jaenmas",
+    "candidate-5d69b1b704cd08f85b1e7508",
+    "epm-fr-femu",
+    "candidate-48c3bd43736bf1841ff45d33",
+    "epm-fr-ccb",
+    "candidate-258d259c8c7d8135bb62bd02",
+    "epm-fr-pnc",
+    "candidate-fe771addbbb217cb2b4a8847",
+    "epm-fr-corslib",
+    "candidate-d2435d11af08a5fd70ff54ee",
+    "epm-fr-rinnovu",
+    "candidate-dba4e2ba0bf679ed8313d53a"
+  ],
+  "missingAssets": [
+    {
+      "id": "epm-pl-wr",
+      "key": "pl/wr"
+    },
+    {
+      "id": "candidate-791ac103e8c032aa4e222153",
+      "key": "pl/wr"
+    },
+    {
+      "id": "epm-by-latushka",
+      "key": "by/latushka"
+    },
+    {
+      "id": "candidate-59e15ad89ee947fd85827566",
+      "key": "by/latushka"
+    },
+    {
+      "id": "epm-by-eurchoice",
+      "key": "by/eurchoice"
+    },
+    {
+      "id": "candidate-9483efaa2ade1f5f9f3ce9da",
+      "key": "by/eurchoice"
+    },
+    {
+      "id": "epm-by-volya",
+      "key": "by/volya"
+    },
+    {
+      "id": "candidate-d33f52511b4582bf24ce3517",
+      "key": "by/volya"
+    },
+    {
+      "id": "epm-by-nastup",
+      "key": "by/nastup"
+    },
+    {
+      "id": "candidate-fc800a2362dcd11b3c6a9145",
+      "key": "by/nastup"
+    },
+    {
+      "id": "epm-by-nebojsia",
+      "key": "by/nebojsia"
+    },
+    {
+      "id": "candidate-ff1c03d0f7c7b74c9aadb5f9",
+      "key": "by/nebojsia"
+    },
+    {
+      "id": "epm-by-tvajholas",
+      "key": "by/tvajholas"
+    },
+    {
+      "id": "candidate-edb64536bb204a5e05ffe0c0",
+      "key": "by/tvajholas"
+    },
+    {
+      "id": "epm-by-bya",
+      "key": "by/bya"
+    },
+    {
+      "id": "candidate-36147b041b242ff3a02a6b78",
+      "key": "by/bya"
+    },
+    {
+      "id": "epm-ua-zaluzhnyi",
+      "key": "ua/zaluzhnyi"
+    },
+    {
+      "id": "candidate-e14db7f80e213601698eeae9",
+      "key": "ua/zaluzhnyi"
+    },
+    {
+      "id": "epm-ua-fedorov",
+      "key": "ua/fedorov"
+    },
+    {
+      "id": "candidate-b7f3679360c418768969621a",
+      "key": "ua/fedorov"
+    },
+    {
+      "id": "epm-ua-budanov",
+      "key": "ua/budanov"
+    },
+    {
+      "id": "candidate-d4052f32ed6702f1f51542cb",
+      "key": "ua/budanov"
+    },
+    {
+      "id": "epm-ua-prytula",
+      "key": "ua/prytula"
+    },
+    {
+      "id": "candidate-622b0808e091730376781c64",
+      "key": "ua/prytula"
+    },
+    {
+      "id": "epm-ua-azov",
+      "key": "ua/azov"
+    },
+    {
+      "id": "candidate-e03c8d03152b187434211e76",
+      "key": "ua/azov"
+    },
+    {
+      "id": "epm-ua-usyk",
+      "key": "ua/usyk"
+    },
+    {
+      "id": "candidate-98b02ec69612155e9acced28",
+      "key": "ua/usyk"
+    },
+    {
+      "id": "epm-ua-goncharenko",
+      "key": "ua/goncharenko"
+    },
+    {
+      "id": "candidate-97e1eeeeeb5d7d9777d7bb2f",
+      "key": "ua/goncharenko"
+    },
+    {
+      "id": "epm-ba-npsrs",
+      "key": "ba/npsrs"
+    },
+    {
+      "id": "candidate-67aa1e56725e0876efec17df",
+      "key": "ba/npsrs"
+    },
+    {
+      "id": "epm-ge-apsny",
+      "key": "ge/apsny"
+    },
+    {
+      "id": "candidate-0bafe4df46db394996f363ee",
+      "key": "ge/apsny"
+    },
+    {
+      "id": "epm-si-zelenislo",
+      "key": "si/zelenislo"
+    },
+    {
+      "id": "candidate-e46e18b1bf6dd267ebedfded",
+      "key": "si/zelenislo"
+    },
+    {
+      "id": "epm-lt-lkdp",
+      "key": "lt/lkdp"
+    },
+    {
+      "id": "candidate-dd79ef88f636c2e6b5d63a78",
+      "key": "lt/lkdp"
+    },
+    {
+      "id": "epm-es-pa",
+      "key": "es/pa"
+    },
+    {
+      "id": "candidate-d284ae775fa5576483017032",
+      "key": "es/pa"
+    },
+    {
+      "id": "epm-lv-gobzems",
+      "key": "lv/gobzems"
+    },
+    {
+      "id": "candidate-344427223e147cc494b5e3d8",
+      "key": "lv/gobzems"
+    },
+    {
+      "id": "epm-ie-wua",
+      "key": "ie/wua"
+    },
+    {
+      "id": "candidate-1da453e49c89f13fb5cdf161",
+      "key": "ie/wua"
+    },
+    {
+      "id": "epm-tr-adalet",
+      "key": "tr/adalet"
+    },
+    {
+      "id": "candidate-89561312c5a4a8634eceb3db",
+      "key": "tr/adalet"
+    },
+    {
+      "id": "epm-ge-sdpa",
+      "key": "ge/sdpa"
+    },
+    {
+      "id": "candidate-1feb635a935e233438094a02",
+      "key": "ge/sdpa"
+    },
+    {
+      "id": "epm-ge-fsp",
+      "key": "ge/fsp"
+    },
+    {
+      "id": "candidate-6a82d0c03bb524b8035ab860",
+      "key": "ge/fsp"
+    }
+  ],
+  "ambiguous": [],
+  "failures": [],
+  "partial": [
+    {
+      "id": "epm-pl-lewica",
+      "key": "pl/lewica",
+      "error": "SVG contains raster images; retain the raster fallback."
+    },
+    {
+      "id": "candidate-9d481d17cf9c2a5805614fce",
+      "key": "pl/lewica",
+      "error": "SVG contains raster images; retain the raster fallback."
+    }
+  ],
+  "identityFailures": [],
+  "unprocessed": 0
+}

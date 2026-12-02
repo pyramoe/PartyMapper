@@ -1,0 +1,57 @@
+{
+  "failures": [
+    {
+      "countries": [
+        "AL",
+        "AD",
+        "AM",
+        "AT",
+        "AZ",
+        "BY"
+      ],
+      "error": "Expected property name or '}' in JSON at position 305867 (line 11348 column 3)"
+    },
+    {
+      "countries": [
+        "BE",
+        "BA",
+        "BG",
+        "HR",
+        "CY",
+        "CZ"
+      ],
+      "error": "Unterminated string in JSON at position 841442 (line 31822 column 19)"
+    },
+    {
+      "countries": [
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "GE",
+        "DE"
+      ],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "countries": [
+        "UA",
+        "GB",
+        "VA",
+        "AX",
+        "FO",
+        "GL"
+      ],
+      "error": "Bad control character in string literal in JSON at position 710412 (line 26849 column 79)"
+    },
+    {
+      "countries": [
+        "GI",
+        "GG",
+        "JE",
+        "IM"
+      ],
+      "error": "Wikidata HTTP 429; cached snapshot retained."
+    }
+  ]
+}

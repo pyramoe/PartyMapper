@@ -1,0 +1,1046 @@
+import { sanitizeLogoSVG } from './svg-sanitize.js';
+import { preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoTreatment } from './logo-style.js';
+export { sanitizeLogoSVG } from './svg-sanitize.js';
+import { displayColor } from "./state.js";
+
+const OWN_LOGO = /^data:image\/(?:png|jpeg|webp|gif|svg\+xml)[;,]/i;
+
+const array = (value) => Array.isArray(value) ? value : value ? [value] : [];
+const distinct = (items) => [...new Set(items.filter(Boolean))];
+const textValues = (value) => array(value).map((item) => typeof item === "string" ? item : item?.label ?? item?.name ?? item?.title ?? item?.id).filter(Boolean);
+
+export function normalizeSearch(value) {
+  return String(value ?? "").normalize("NFKD").toLowerCase().replace(/\p{M}/gu, "")
+    .replace(/[øłđıß]/g, (letter) => ({ ø: "o", ł: "l", đ: "d", ı: "i", ß: "ss" })[letter])
+    .replace(/[’']/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
+export async function readPartyLogo(file) {
+  if (!file || file.size > 768 * 1024) throw new Error("Choose a logo smaller than 768 KB.");
+  if (file.type === "image/svg+xml" || /\.svg$/i.test(file.name)) {
+    return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(sanitizeLogoSVG(await file.text()));
+  }
+  const signatures = {
+    "image/png": (bytes) => [137, 80, 78, 71, 13, 10, 26, 10].every((value, i) => bytes[i] === value),
+    "image/jpeg": (bytes) => bytes[0] === 255 && bytes[1] === 216 && bytes[2] === 255,
+    "image/webp": (bytes) => String.fromCharCode(...bytes.slice(0, 4)) === "RIFF" && String.fromCharCode(...bytes.slice(8, 12)) === "WEBP",
+    "image/gif": (bytes) => ["GIF87a", "GIF89a"].includes(String.fromCharCode(...bytes.slice(0, 6))),
+  };
+  const bytes = new Uint8Array(await file.slice(0, 12).arrayBuffer());
+  const mime = Object.keys(signatures).find((type) => signatures[type](bytes));
+  if (!mime) throw new Error("Choose an SVG, PNG, JPEG, WebP or GIF logo.");
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.addEventListener("load", () => {
+      const image = new Image();
+      image.addEventListener("load", () => {
+        if (image.width * image.height > 16_000_000) {
+          reject(new Error("This logo has too many pixels."));
+        } else {
+          resolve(reader.result);
+        }
+      });
+      image.addEventListener("error", () => reject(new Error("This image could not be decoded.")));
+      image.src = reader.result;
+    });
+    reader.addEventListener("error", () => reject(new Error("This image could not be read.")));
+    reader.readAsDataURL(new Blob([file], { type: mime }));
+  });
+}
+
+
+const collator = new Intl.Collator(undefined, { sensitivity: "base", numeric: true });
+const digitOrNull = (value) => value === "" || value == null ? null : Number(value);
+const byNewest = (first, second) => String(second.date ?? "").localeCompare(String(first.date ?? ""));
+const partyName = (party) => party.nativeName || party.englishName || party.abbreviation || party.id;
+const englishSubtitle = (party) => {
+  const english = party?.englishName?.trim();
+  const primary = partyName(party);
+  return english && english.toLowerCase() !== primary.toLowerCase() ? english : null;
+};
+const validColor = (value, fallback = "#627396") => /^#[0-9a-f]{6}$/i.test(value ?? "") ? value : fallback;
+const usableLogo = (value) => typeof value === "string" && (OWN_LOGO.test(value) || /^(?:(?:\.\/|\/)?(?:(?:data|assets|public)\/)?logos\/)[a-z0-9._/-]+\.(?:png|jpe?g|webp|gif|svg)$/i.test(value)) && !value.includes("..");
+const logoFor = preferredLogo;
+const defunctStatuses = ["defunct", "dissolved", "merged"];
+const uncertainStatuses = ["uncertain", "pending", "unverified"];
+const isArchived = (party) => ["archived", "deleted"].includes(party.status) || party.archived === true || party.deleted === true;
+const titleCase = (label) => String(label ?? "").replace(/^./u, (character) => character.toUpperCase()).replace(/[-_]/g, " ");
+const latestResult = (party) => [...array(party.results)].filter(Boolean).sort(byNewest)[0];
+const valueAsJSON = (value) => value == null || (Array.isArray(value) && !value.length) ? "" : JSON.stringify(value, null, 2);
+
+function webAddress(value) {
+  try {
+    const url = new URL(value);
+    return ["https:", "http:"].includes(url.protocol) ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
+export function searchParty(party, query) {
+  const tokens = normalizeSearch(query).split(" ").filter(Boolean);
+  if (!tokens.length) return true;
+  const values = [party.nativeName, party.englishName, party.transliteration, party.abbreviation, party.englishAbbreviation, ...array(party.aliases), ...array(party.formerNames)]
+    .filter((value) => typeof value === "string").map(normalizeSearch);
+  const initials = values.map((value) => value.split(" ").map((word) => word[0]).join(""));
+  return tokens.every((token) => values.some((name) => name.includes(token)) || initials.includes(token));
+}
+
+export function partyIsAvailable(party, territory) {
+  const region = String(territory?.id || "").toUpperCase();
+  const expectedCountries = [territory?.country || region, ...array(territory?.partyCountries)].map((code) => String(code).toUpperCase());
+  if (party.status !== "active" || isArchived(party) || !expectedCountries.includes(String(party.country).toUpperCase())) return false;
+  const regions = array(party.regions).map((code) => String(code).toUpperCase());
+  return !regions.length || regions.includes(region) || Boolean(region === territory.country
+    && territory.regions?.some(unit => regions.includes(unit.id) && (!unit.selectionId || unit.selectionId === unit.id)));
+}
+
+export function isCommunistOrSocialist(party) {
+  const text = array(party.ideologies).map(normalizeSearch).join(" ");
+  return /communis|socialis|marxis|leninis|trotsky|maois|leftist|radical left|far left|anti capitalis|anarchis|eurocommunis/i.test(text
+    .replace(/anti\s*(?:communis|socialis|marxis)\w*|social democracy|social democratic|national socialism/g, ""));
+}
+
+function hasRecordedRepresentation(party) {
+  return array(party.representation).some((entry) => {
+    if (typeof entry === "boolean") return entry;
+    if (typeof entry === "number") return entry > 0;
+    if (typeof entry === "string") return !/^(?:extra[- ]?parliamentary|no|none|unknown|0)$/i.test(entry);
+    return Number(entry?.seats) > 0;
+  });
+}
+
+function latestContact(party, parties, subject) {
+  if (!subject || party.id === subject) return null;
+  return [...array(party.relationships), ...array(parties.find((item) => item.id === subject)?.relationships)]
+    .filter((event) => {
+      const participants = array(event?.parties);
+      return event?.date && webAddress(event.url) && event.status === "verified"
+        && participants.includes(party.id) && participants.includes(subject)
+        && !/membership|affiliation/i.test(event.type ?? "");
+    }).sort(byNewest)[0] ?? null;
+}
+
+function el(tag, props = {}, ...children) {
+  const element = document.createElement(tag);
+  for (const [key, value] of Object.entries(props)) {
+    if (value == null || value === false) continue;
+    if (key === "className") element.className = value;
+    else if (key === "onClick") element.addEventListener("click", value);
+    else if (key === "data") Object.assign(element.dataset, value);
+    else if (key === "value") element.value = value;
+    else element.setAttribute(key, value === true ? "" : value);
+  }
+  element.append(...children.flat().filter((item) => item != null && item !== false));
+  return element;
+}
+
+function button(label, onClick, attrs = {}) {
+  return el("button", { type: "button", className: "pm-party-button", onClick, ...attrs }, label);
+}
+
+function sourceLink(url, label) {
+  const safe = webAddress(url);
+  return safe ? el("a", { href: safe, target: "_blank", rel: "noreferrer" }, label || safe) : null;
+}
+
+function primaryWikipedia(party) {
+  if (typeof party.wikipedia === "string") return webAddress(party.wikipedia);
+  if (Array.isArray(party.wikipedia)) {
+    for (const item of party.wikipedia) {
+      const safe = webAddress(typeof item === "string" ? item : item?.url);
+      if (safe) return safe;
+    }
+  } else if (party.wikipedia && typeof party.wikipedia === "object") {
+    const preferred = party.wikipedia.en ? [party.wikipedia.en, ...Object.values(party.wikipedia)] : Object.values(party.wikipedia);
+    for (const url of preferred) {
+      const safe = webAddress(url);
+      if (safe) return safe;
+    }
+  }
+  for (const item of array(party.sources)) {
+    const url = typeof item === "string" ? item : item?.url;
+    if (typeof url === "string" && /^https?:\/\/[a-z-]+\.wikipedia\.org\/wiki\//i.test(url)) {
+      const safe = webAddress(url);
+      if (safe) return safe;
+    }
+  }
+  return null;
+}
+
+function globeIcon() {
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 16 16");
+  svg.setAttribute("width", "13");
+  svg.setAttribute("height", "13");
+  svg.setAttribute("fill", "none");
+  svg.setAttribute("stroke", "currentColor");
+  svg.setAttribute("stroke-width", "1.4");
+  svg.setAttribute("aria-hidden", "true");
+  const c = document.createElementNS(ns, "circle");
+  c.setAttribute("cx", "8"); c.setAttribute("cy", "8"); c.setAttribute("r", "6");
+  const e = document.createElementNS(ns, "ellipse");
+  e.setAttribute("cx", "8"); e.setAttribute("cy", "8"); e.setAttribute("rx", "2.8"); e.setAttribute("ry", "6");
+  const l = document.createElementNS(ns, "line");
+  l.setAttribute("x1", "2"); l.setAttribute("y1", "8"); l.setAttribute("x2", "14"); l.setAttribute("y2", "8");
+  svg.append(c, e, l);
+  return svg;
+}
+
+function partyMark(party) {
+  const source = logoFor(party);
+  const abbreviation = party.abbreviation || party.englishAbbreviation || partyName(party).slice(0, 3);
+  const settings = party.logoSettings ?? {};
+  const fallback = el("span", { className: "pm-party-monogram" }, abbreviation.toLocaleUpperCase());
+  const mark = el("span", { className: "pm-party-mark", "aria-hidden": "true" }, fallback);
+  const background = logoBackground(party);
+  mark.style.setProperty("--party-color", background ?? displayColor(party));
+  mark.style.setProperty("--party-ink", contrastingInk(background ?? displayColor(party)));
+  if (usableLogo(source)) {
+    fallback.hidden = true;
+    if (!background) mark.classList.add("is-transparent");
+    const image = el("img", { alt: "", loading: "lazy", src: source });
+    image.style.objectFit = settings.crop ? "cover" : "contain";
+    image.style.transform = "translate(" + (Number(settings.x) || 0) + "px, " + (Number(settings.y) || 0) + "px) scale(" + (Number(settings.scale) || 1) + ")";
+    image.style.padding = Math.max(0, Number(settings.padding ?? 3) || 0) + "px";
+    logoTreatment(source,background,settings.contrast).then(tone => {
+      image.dataset.logoTone = tone;
+      image.style.filter = tone === 'white' ? 'brightness(0) invert(1)' : tone === 'black' ? 'brightness(0)' : '';
+    });
+    image.addEventListener("error", () => {
+      image.remove();
+      fallback.hidden = false;
+      mark.classList.remove("is-transparent");
+    });
+    mark.append(image);
+  }
+  return mark;
+}
+
+function selectControl(name, label, options, value) {
+  const select = el("select", { name, "aria-label": label });
+  for (const option of options) {
+    const [optionValue, optionLabel] = Array.isArray(option) ? option : [option, titleCase(option)];
+    select.append(el("option", { value: optionValue }, optionLabel));
+  }
+  select.value = value ?? "";
+  return select;
+}
+
+function editorInput(label, name, value, options = {}) {
+  const { type = "text", hint, wide, ...attrs } = options;
+  const input = type === "textarea"
+    ? el("textarea", { name, rows: 4, ...attrs }, value ?? "")
+    : el("input", { name, type, value: value ?? "", ...attrs });
+  return el("label", { className: wide ? "pm-editor-wide" : null }, el("span", {}, label), input, hint && el("small", {}, hint));
+}
+
+function editorSelect(label, name, value, options) {
+  return el("label", {}, el("span", {}, label), selectControl(name, label, options, value));
+}
+
+function editorGroup(label, ...fields) {
+  return el("fieldset", { className: "pm-editor-group" }, el("legend", {}, label), ...fields);
+}
+
+function dataArray(value) {
+  return distinct(String(value ?? "").split(/\s*(?:,|\r?\n)\s*/).map((part) => part.trim()));
+}
+
+function newlineValues(value) {
+  return distinct(String(value ?? "").split(/\r?\n/).map((part) => part.trim()));
+}
+
+function numberedJSON(name, source) {
+  if (!source?.trim()) return null;
+  try {
+    return JSON.parse(source);
+  } catch {
+    throw new Error(name + " must contain valid JSON.");
+  }
+}
+
+function objectArray(name, source) {
+  const result = numberedJSON(name, source);
+  if (result === null) return [];
+  if (!Array.isArray(result) || !result.every((item) => item && typeof item === "object" && !Array.isArray(item))) {
+    throw new Error(name + " must be a JSON array of records.");
+  }
+  return result;
+}
+
+function withRelationshipSources(rows, partyId) {
+  for (const row of rows) {
+    if (!Array.isArray(row.parties) || !row.parties.includes(partyId) || row.parties.length < 2) {
+      throw new Error("Every relationship must list this party ID and at least one other party ID.");
+    }
+    if (!row.type?.trim() || !webAddress(row.url) || (row.date != null && !/^\d{4}(?:-\d{2}){0,2}$/.test(row.date))) {
+      throw new Error("Every relationship needs a type and an HTTP or HTTPS source. Use YYYY-MM-DD or a partial date.");
+    }
+    row.status ??= "unverified";
+  }
+  return rows;
+}
+
+const EP_GROUP_FULL = {
+  EPP: "EPP / European People's Party",
+  "S&D": "S&D / Progressive Alliance of Socialists and Democrats",
+  PfE: "PfE / Patriots for Europe",
+  ECR: "ECR / European Conservatives and Reformists",
+  Renew: "Renew / Renew Europe",
+  "Greens/EFA": "Greens/EFA / Greens–European Free Alliance",
+  "The Left": "The Left / The Left in the European Parliament",
+  ESN: "ESN / Europe of Sovereign Nations",
+  NI: "NI / Non-Inscrits",
+};
+
+function formatAffiliation(party) {
+  const ep = textValues(party.epGroup || party.europeanParliamentGroup).map((value) => EP_GROUP_FULL[value] ?? value);
+  return distinct([...textValues(party.internationalAffiliations), ...textValues(party.europeanAffiliations), ...ep]);
+}
+
+function formatRegions(party, regionNames = {}) {
+  const codes = array(party.regions).filter(Boolean);
+  if (!codes.length) return null;
+  const names = codes.map((code) => regionNames[code] ?? code);
+  const short = names.length <= 2 ? names.join(", ") : `${names[0]} +${names.length - 1}`;
+  return { codes, names, short, full: names.join(", ") };
+}
+
+function showPartyDetails(party, parties, relatedTo, regionNames) {
+  const contact = latestContact(party, parties, relatedTo);
+  const details = el("dl", { className: "pm-party-details" });
+  function add(label, content) {
+    if (content == null || content === "") return;
+    if (Array.isArray(content) && !content.filter(Boolean).length) return;
+    details.append(el("dt", {}, label), el("dd", {}, content));
+  }
+  const sources = array(party.sources).map((item) => sourceLink(item?.url ?? item, item?.label)).filter(Boolean);
+  const wiki = typeof party.wikipedia === "object" && !Array.isArray(party.wikipedia)
+    ? Object.entries(party.wikipedia ?? {}).map(([language, url]) => sourceLink(url, language))
+    : array(party.wikipedia).map((item) => sourceLink(item?.url ?? item, item?.label ?? "Wikipedia"));
+  const result = latestResult(party);
+  if (!wiki.length) {
+    const fallbackWiki = primaryWikipedia(party);
+    if (fallbackWiki) wiki.push(sourceLink(fallbackWiki, "Wikipedia"));
+  }
+  const regionInfo = formatRegions(party, regionNames);
+  const ep = party.epGroup || party.europeanParliamentGroup;
+  const euAff = textValues(party.europeanAffiliations);
+  const intlAff = textValues(party.internationalAffiliations);
+  const secColors = array(party.secondaryColors).filter(Boolean);
+  add("English name", englishSubtitle(party));
+  add("Transliteration", party.transliteration);
+  add("Abbreviation", [party.abbreviation, party.englishAbbreviation && party.englishAbbreviation !== party.abbreviation ? `EN: ${party.englishAbbreviation}` : null].filter(Boolean).join(" · "));
+  add("Aliases", array(party.aliases).join("; "));
+  add("Former names", array(party.formerNames).join("; "));
+  add("Availability", regionInfo ? `Regional · ${regionInfo.full}` : null);
+  add("Position", party.position ? titleCase(party.position) : null);
+  add("Ideology", array(party.ideologies).join("; "));
+  add("EP group", ep || null);
+  add("European", euAff.length ? euAff.join("; ") : null);
+  add("International", intlAff.length ? intlAff.join("; ") : null);
+  if (secColors.length) {
+    add("Secondary colours", secColors.map((c) => /^#[0-9a-f]{6}$/i.test(c)
+      ? el("span", { className: "pm-color-chip" }, el("span", { className: "pm-color-dot", style: `background:${c}` }), c)
+      : el("span", { className: "pm-color-chip" }, c)));
+  }
+  const chamberSeats = array(party.parliamentaryRepresentation).map((entry) => el("span", {},
+    entry.chamber + " · " + entry.seats + (entry.seats === 1 ? " seat" : " seats") + " · " + entry.checkedAt,
+    " ", sourceLink(entry.url, "Source")));
+  add("Parliament", chamberSeats.length ? chamberSeats : hasRecordedRepresentation(party) ? "Representation recorded" : null);
+  add("Latest result", result ? [result.election, result.date, voteLabel(result), result.seats != null ? `${result.seats} ${result.seats === 1 ? "seat" : "seats"}` : null, sourceLink(result.source, "Source")].filter(Boolean).map((entry) => el("span", {}, entry)) : null);
+  add("Last checked", party.verifiedAt);
+  add("Quality", party.quality ? titleCase(party.quality) : null);
+  add("Last documented contact", contact ? [contact.date + " · " + contact.type, sourceLink(contact.url, "Source")] : null);
+  add("Relationships", array(party.relationships).map((event) => sourceLink(event?.url, [event.date, event.type, ...array(event.parties).filter((id) => id !== party.id).map((id) => partyName(parties.find((item) => item.id === id) ?? { id }))].filter(Boolean).join(" · "))));
+  add("Website", sourceLink(party.website, "Official site"));
+  add("Wikipedia", wiki);
+  add("Sources", sources);
+  return details;
+}
+
+function voteLabel(result) {
+  return result?.voteShare != null && Number.isFinite(Number(result.voteShare)) ? Number(result.voteShare).toLocaleString(undefined, { maximumFractionDigits: 2 }) + "%" : null;
+}
+
+
+function buildEditor(party, state, actions, close) {
+  const territory = state.territory;
+  const draft = party ?? {
+    id: "custom-" + crypto.randomUUID(),
+    country: territory?.country ?? territory?.id ?? "",
+    regions: territory && territory.id !== territory.country ? [territory.id] : [],
+    status: "active",
+    quality: "manual",
+  };
+  const draftSettings = draft.logoSettings ?? {};
+  const variants = [...array(draftSettings.variants)];
+  let currentLogo = draft.logo ?? null;
+  let logoReading = false;
+  const notice = el("p", { className: "pm-party-issue", role: "alert", hidden: true });
+  const form = el("form", { className: "pm-party-editor" });
+  const officialColor = validColor(draft.color, null);
+  const colorField = editorInput("Primary color", "color", officialColor ?? "#627396", { type: "color" });
+  const explicitColor = el("input", { type: "checkbox", name: "hasColor", checked: officialColor !== null });
+  colorField.querySelector("input").addEventListener("input", () => { explicitColor.checked = true; });
+  let preview = el("div", {});
+  const previewWrap = el("div", { className: "pm-logo-preview", "aria-label": "Logo preview" }, preview);
+  const variantsSelect = selectControl("variant", "Logo variant", [], "");
+  const hasVariants = () => variants.length > 0;
+  function refreshVariants(current = draftSettings.variant) {
+    variantsSelect.replaceChildren(el("option", { value: "" }, "Default logo"));
+    variants.forEach((variant, index) => variantsSelect.append(el("option", { value: String(index) }, variant.name || "Variant " + (index + 1))));
+    const index = variants.findIndex((variant) => variant.src === current);
+    variantsSelect.value = index < 0 ? "" : String(index);
+    variantsSelect.disabled = !hasVariants();
+  }
+  refreshVariants();
+
+  function settingsFrom(data) {
+    return {
+      ...draftSettings,
+      scale: digitOrNull(data.get("scale")) ?? 1,
+      x: digitOrNull(data.get("x")) ?? 0,
+      y: digitOrNull(data.get("y")) ?? 0,
+      padding: digitOrNull(data.get("padding")) ?? 0,
+      crop: data.has("crop"),
+      transparent: data.get("backgroundMode") === "transparent",
+      backgroundMode: data.get("backgroundMode"),
+      contrast: data.get("contrast"),
+      background: data.get("logoBackground"),
+      variants: variants.filter((variant) => usableLogo(variant.src)),
+      variant: variants[data.get("variant")]?.src ?? null,
+    };
+  }
+  function showIssue(message) {
+    notice.hidden = !message;
+    notice.textContent = message || "";
+  }
+  function updatePreview() {
+    const data = new FormData(form);
+    const next = partyMark({ ...draft, color: data.has("hasColor") ? data.get("color") : null, abbreviation: data.get("abbreviation"), logo: currentLogo, logoSettings: settingsFrom(data) });
+    preview.replaceWith(next);
+    preview = next;
+  }
+  const upload = el("input", { type: "file", accept: ".svg,.png,.jpg,.jpeg,.webp,.gif", "aria-label": "Upload a logo" });
+  const saveVariant = el("input", { type: "text", "aria-label": "New variant name", placeholder: "Variant name (optional)", maxlength: 60 });
+  upload.addEventListener("change", async () => {
+    const file = upload.files[0];
+    if (!file) return;
+    showIssue("");
+    logoReading = true;
+    upload.disabled = true;
+    try {
+      const logo = await readPartyLogo(file);
+      const name = saveVariant.value.trim();
+      if (name) {
+        const previousIndex = variants.findIndex((variant) => variant.name.toLowerCase() === name.toLowerCase());
+        const variant = { name, src: logo };
+        if (previousIndex >= 0) variants[previousIndex] = variant;
+        else variants.push(variant);
+        refreshVariants(logo);
+        saveVariant.value = "";
+      } else {
+        currentLogo = logo;
+        variantsSelect.value = "";
+      }
+      updatePreview();
+    } catch (error) {
+      showIssue(error.message);
+    } finally {
+      upload.value = "";
+      upload.disabled = false;
+      logoReading = false;
+    }
+  });
+
+  const removeLogo = button("Remove logo", () => {
+    const index = variantsSelect.value;
+    if (index !== "") {
+      variants.splice(Number(index), 1);
+      refreshVariants(null);
+    } else {
+      currentLogo = null;
+    }
+    updatePreview();
+  });
+  const collapsible = (title, ...children) => el("details", { className: "pm-editor-section" }, el("summary", {}, title), ...children);
+  const countryCodes = distinct([...array(state.countries).map((country) => country.country || country.id || country), ...state.parties.map((item) => item.country), territory?.country]).sort(collator.compare);
+  const currentStatus = draft.status ?? "active";
+  const core = editorGroup("Identity",
+    editorInput("Native name", "nativeName", draft.nativeName, { required: true, maxlength: 250, wide: true }),
+    editorInput("English name", "englishName", draft.englishName, { maxlength: 250, wide: true }),
+    editorInput("Native abbreviation", "abbreviation", draft.abbreviation, { maxlength: 30 }),
+    editorInput("English abbreviation", "englishAbbreviation", draft.englishAbbreviation, { maxlength: 30 }),
+    editorInput("Country code", "country", draft.country, { required: true, list: "pm-country-codes", pattern: "[A-Za-z]{2,3}", maxlength: 3 }),
+    editorInput("Region codes", "regions", array(draft.regions).join(", "), { hint: "Separate codes with commas. Leave blank for nationwide availability." }),
+    editorInput("Ideologies", "ideologies", array(draft.ideologies).join(", "), { hint: "Separate tags with commas." }),
+    colorField,
+    el("div", { className: "pm-party-checks" }, el("label", {}, explicitColor, "Save this primary color")),
+    el("datalist", { id: "pm-country-codes" }, countryCodes.map((code) => el("option", { value: code }))),
+  );
+  const provenance = collapsible("Names, verification and sources", editorGroup("Provenance",
+    editorInput("Aliases", "aliases", array(draft.aliases).join(", ")),
+    editorInput("Former names", "formerNames", array(draft.formerNames).join(", ")),
+    editorInput("Wikidata ID", "qid", draft.qid, { placeholder: "Q123456", pattern: "Q[1-9][0-9]*" }),
+    editorInput("Founding date", "founded", draft.founded, { placeholder: "YYYY or YYYY-MM-DD" }),
+    editorInput("Last verification", "verifiedAt", draft.verifiedAt, { type: "date" }),
+    editorInput("Data quality", "quality", draft.quality ?? "manual"),
+    editorInput("Official website", "website", draft.website, { type: "url", wide: true }),
+    editorInput("Wikipedia links", "wikipedia", (Array.isArray(draft.wikipedia) ? draft.wikipedia : Object.values(draft.wikipedia ?? {})).map((item) => item?.url ?? item).join("\n"), { type: "textarea", hint: "One URL per line.", wide: true }),
+    editorInput("Sources", "sources", array(draft.sources).map((item) => typeof item === "string" ? item : item?.label ? item.label + " | " + item.url : item?.url).filter(Boolean).join("\n"), { type: "textarea", placeholder: "Label | https://example.org", hint: "Use one URL per line. A label is optional.", wide: true }),
+  ));
+  const profile = collapsible("Affiliations, elections and relationships", editorGroup("Political profile",
+    editorInput("Political positioning", "position", typeof draft.position === "string" ? draft.position : textValues(draft.position).join(", ")),
+    editorInput("European Parliament group", "epGroup", textValues(draft.epGroup).join(", ")),
+    editorInput("European affiliations", "europeanAffiliations", textValues(draft.europeanAffiliations).join(", ")),
+    editorInput("International affiliations", "internationalAffiliations", textValues(draft.internationalAffiliations).join(", ")),
+    editorInput("Parliamentary representation", "representation", valueAsJSON(draft.representation), { type: "textarea", hint: "Enter a JSON number, boolean, or record with seats.", wide: true }),
+    editorInput("Election results", "results", valueAsJSON(draft.results), { type: "textarea", placeholder: '[{"date":"2024-06-09","election":"European Parliament","voteShare":2.5,"seats":0,"source":"https://example.org"}]', wide: true }),
+    editorInput("Relationships", "relationships", valueAsJSON(draft.relationships), { type: "textarea", placeholder: '[{"parties":["' + draft.id + '","other-party-id"],"type":"bilateral meeting","date":"2025-01-02","url":"https://example.org","status":"verified"}]', hint: "Use a JSON array with party IDs, date, type, source URL and verification status.", wide: true }),
+  ));
+  const logoControls = collapsible("Logo and secondary colors", editorGroup("Logo",
+    previewWrap, el("div", { className: "pm-editor-upload" }, saveVariant, upload, removeLogo),
+    el("label", {}, el("span", {}, "Logo variant"), variantsSelect),
+    editorInput("Logo source URL", "logoSource", typeof draft.logoSource === "string" ? draft.logoSource : draft.logoSource?.url, { type: "url" }),
+    editorInput("Scale", "scale", draftSettings.scale ?? 1, { type: "number", min: 0.25, max: 3, step: 0.05 }),
+    editorInput("Horizontal offset", "x", draftSettings.x ?? 0, { type: "number", min: -50, max: 50, step: 1 }),
+    editorInput("Vertical offset", "y", draftSettings.y ?? 0, { type: "number", min: -50, max: 50, step: 1 }),
+    editorInput("Padding", "padding", draftSettings.padding ?? 3, { type: "number", min: 0, max: 30, step: 1 }),
+    editorInput("Custom background color", "logoBackground", validColor(draftSettings.background ?? draft.color), { type: "color" }),
+    el("div", { className: "pm-party-checks" },
+      el("label", {}, el("input", { name: "crop", type: "checkbox", checked: draftSettings.crop }), "Crop to fit"),
+      editorSelect("Logo background", "backgroundMode", logoBackgroundMode(draftSettings), [["party", "Party color"], ["transparent", "Transparent"], ["custom", "Custom color"]]),
+      editorSelect("Logo contrast", "contrast", draftSettings.contrast ?? "auto", [["auto", "Automatic"], ["original", "Original colors"], ["white", "White"], ["black", "Black"]]),
+    ),
+    editorInput("Secondary colors", "secondaryColors", array(draft.secondaryColors).join(", "), { placeholder: "#abcdef, #123456", wide: true }),
+  ));
+  const archiveNotice = el("div", { className: "pm-party-archive", hidden: true });
+  if (party && actions.archive && !isArchived(party)) {
+    archiveNotice.append("Archive this record from the selector? ", button("Archive party", async () => {
+      try {
+        await actions.archive(party.id);
+        close();
+      } catch (error) {
+        showIssue(error.message);
+      }
+    }), button("Cancel", () => { archiveNotice.hidden = true; }));
+  }
+
+  const footer = el("div", { className: "pm-party-editor-footer" },
+    el("button", { type: "submit", className: "pm-party-button pm-party-primary" }, "Save party"),
+    button("Cancel", close),
+    party && actions.archive && !isArchived(party) && button("Archive…", () => { archiveNotice.hidden = false; }),
+    party && actions.restore && isArchived(party) && button("Restore party", async () => {
+      try {
+        await actions.restore(party.id);
+        close();
+      } catch (error) {
+        showIssue(error.message);
+      }
+    }),
+  );
+  const mergeTo = selectControl("mergeTo", "Keep party record", [["", "Choose another record"], ...state.parties.filter((item) => item.id !== draft.id && item.country === draft.country && !isArchived(item)).sort((a, b) => collator.compare(partyName(a), partyName(b))).map((item) => [item.id, partyName(item)])], "");
+  const mergeSection = party && actions.merge && !isArchived(party) && collapsible("Resolve duplicate record",
+    el("p", {}, "Archive this record and use the selected entry for saved maps."),
+    el("div", { className: "pm-party-toolbar" }, mergeTo, button("Merge into selected record", async () => {
+      if (!mergeTo.value) {
+        showIssue("Choose the record to keep before merging.");
+        return;
+      }
+      try {
+        await actions.merge(party.id, mergeTo.value);
+        close();
+      } catch (error) {
+        showIssue(error.message);
+      }
+    })),
+  );
+  form.append(
+    el("header", { className: "pm-party-editor-title" }, el("h3", {}, party ? "Edit party" : "Add party"), el("code", {}, draft.id)),
+    notice, core, provenance, profile, logoControls, mergeSection || document.createDocumentFragment(), archiveNotice, footer,
+  );
+  form.addEventListener("input", (event) => {
+    if (["abbreviation", "color", "hasColor", "variant", "scale", "x", "y", "padding", "logoBackground", "crop", "backgroundMode", "contrast"].includes(event.target.name)) updatePreview();
+  });
+  form.addEventListener("invalid", (event) => {
+    const section = event.target.closest("details");
+    if (section) section.open = true;
+  }, true);
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    try {
+      if (logoReading) throw new Error("Wait for the logo to finish loading.");
+      const data = new FormData(form);
+      const string = (key) => String(data.get(key) ?? "").trim();
+      const nativeName = string("nativeName");
+      if (!nativeName) throw new Error("Enter the party’s native name.");
+      const country = string("country").toUpperCase();
+      const validURL = (key) => {
+        const value = string(key);
+        if (!value) return null;
+        const url = webAddress(value);
+        if (!url) throw new Error(titleCase(key) + " must start with http:// or https://.");
+        return url;
+      };
+      const checkedURL = (value) => {
+        const url = webAddress(value);
+        if (!url) throw new Error("Enter a full HTTP or HTTPS address for every source.");
+        return url;
+      };
+      const sources = newlineValues(string("sources")).map((line) => {
+        const [labelOrUrl, ...rest] = line.split(" | ");
+        const url = checkedURL(rest.length ? rest.join(" | ") : labelOrUrl);
+        const previous = array(draft.sources).find((item) => item?.url === url) ?? {};
+        return { ...previous, url, label: rest.length ? labelOrUrl : previous.label ?? "Source" };
+      });
+      const results = objectArray("Election results", string("results"));
+      for (const result of results) {
+        if (result.voteShare != null && (!Number.isFinite(Number(result.voteShare)) || Number(result.voteShare) < 0 || Number(result.voteShare) > 100)) throw new Error("Election vote shares must be between 0 and 100.");
+        if (result.source && !webAddress(result.source)) throw new Error("Election result sources must use an HTTP or HTTPS URL.");
+      }
+      const relationships = withRelationshipSources(objectArray("Relationships", string("relationships")), draft.id);
+      if (relationships.some((row) => row.parties.some((id) => typeof id !== "string" || (id !== draft.id && !state.parties.some((item) => item.id === id))))) throw new Error("Every relationship participant must use an existing party ID.");
+      const secondaryColors = dataArray(string("secondaryColors"));
+      if (secondaryColors.some((color) => !validColor(color, null))) throw new Error("Use six-digit hex values for secondary colors.");
+      const regions = dataArray(string("regions")).map((region) => region.toUpperCase());
+      if (regions.some((region) => !/^[A-Z0-9]+(?:-[A-Z0-9]+)*$/.test(region))) throw new Error("Enter valid region codes separated by commas.");
+      const wikipedia = newlineValues(string("wikipedia")).map(checkedURL);
+      const priorWiki = draft.wikipedia && !Array.isArray(draft.wikipedia) && typeof draft.wikipedia === "object" ? Object.values(draft.wikipedia) : null;
+      await actions.upsert({
+        ...draft,
+        nativeName, country, regions, relationships, sources, results, secondaryColors,
+        englishName: string("englishName") || null,
+        abbreviation: string("abbreviation") || null,
+        englishAbbreviation: string("englishAbbreviation") || null,
+        aliases: dataArray(string("aliases")),
+        formerNames: dataArray(string("formerNames")),
+        qid: string("qid") || null,
+        website: validURL("website"),
+        wikipedia: priorWiki && priorWiki.every((url, index) => webAddress(url) === wikipedia[index]) && priorWiki.length === wikipedia.length ? draft.wikipedia : wikipedia,
+        logo: currentLogo,
+        logoSource: validURL("logoSource"),
+        logoSettings: settingsFrom(data),
+        color: data.has("hasColor") ? validColor(string("color")) : null,
+        founded: string("founded") || null,
+        status: draft.status ?? "active",
+        verifiedAt: string("verifiedAt") || null,
+        ideologies: dataArray(string("ideologies")),
+        position: string("position") || null,
+        epGroup: string("epGroup") || null,
+        europeanAffiliations: dataArray(string("europeanAffiliations")),
+        internationalAffiliations: dataArray(string("internationalAffiliations")),
+        representation: numberedJSON("Parliamentary representation", string("representation")),
+        quality: string("quality") || "manual",
+      });
+      close();
+    } catch (error) {
+      showIssue(error.message);
+      notice.scrollIntoView({ block: "nearest" });
+    }
+  });
+  updatePreview();
+  return form;
+}
+
+
+const partyOrder = (a, b) => collator.compare(partyName(a), partyName(b));
+
+/** Attach the selector and database editor to one persistent DOM mount point. */
+export function createPartyPanel(root, actions) {
+  let state = null;
+  let databaseOpen = false;
+  let editor = null;
+  let expanded = null;
+  let filters = {};
+  let list;
+  let search;
+  let tools;
+  let count;
+  let status;
+  let visibleLimit = 90;
+  const recentUsage = new Map();
+
+  root.classList.add("pm-party-panel");
+
+  function emptyFilters() {
+    return { query: "", ideology: "", legal: "", affiliation: "", left: false, favorites: false, scope: "", sort: "name", active: "", databaseCountry: state?.territory?.country ?? "" };
+  }
+
+  function displayEditor(id) {
+    editor = id ?? "new";
+    render();
+    root.querySelector("[name=nativeName]")?.focus();
+  }
+
+  function closeEditor() {
+    editor = null;
+    render();
+  }
+
+  function partyActionError(error) {
+    status.hidden = false;
+    status.textContent = error?.message || "The change could not be saved.";
+  }
+
+  function run(action, ...args) {
+    try {
+      return Promise.resolve(action(...args)).catch(partyActionError);
+    } catch (error) {
+      partyActionError(error);
+      return Promise.resolve();
+    }
+  }
+
+  function allEligible() {
+    if (databaseOpen) return filters.databaseCountry ? state.parties.filter((party) => party.country === filters.databaseCountry) : state.parties;
+    return state.territory ? state.parties.filter((party) => partyIsAvailable(party, state.territory)) : [];
+  }
+
+  function searchMatches(party) {
+    if (!searchParty(party, filters.query)) return false;
+    if (filters.left && !isCommunistOrSocialist(party)) return false;
+    if (filters.favorites && !state.favorites.includes(party.id)) return false;
+    if (filters.scope === "national" && array(party.regions).length > 0) return false;
+    if (filters.scope === "regional" && array(party.regions).length === 0) return false;
+    if (filters.ideology && !array(party.ideologies).includes(filters.ideology)) return false;
+    if (filters.legal && party.legalStatus !== filters.legal) return false;
+    if (filters.affiliation && !formatAffiliation(party).includes(filters.affiliation)) return false;
+    if (!databaseOpen || !filters.active) return true;
+    if (filters.active === "archived") return isArchived(party);
+    if (filters.active === "defunct") return defunctStatuses.includes(party.status) && !isArchived(party);
+    if (filters.active === "uncertain") return uncertainStatuses.includes(party.status) && !isArchived(party);
+    return party.status === filters.active && !isArchived(party);
+  }
+
+  function refreshTools() {
+    const eligible = allEligible();
+    const options = (getValues) => distinct(eligible.flatMap(getValues)).sort(collator.compare).map((value) => [value, value]);
+    const make = (name, label, values) => {
+      const field = selectControl(name, label, values, filters[name]);
+      if (field.value !== filters[name]) filters[name] = field.value;
+      field.addEventListener("change", () => {
+        filters[name] = field.value;
+        visibleLimit = 90;
+        if (name === "databaseCountry") refreshTools();
+        refreshList();
+      });
+      return field;
+    };
+    const territories = distinct([...array(state.countries).map((country) => country.country || country.id || country), ...state.parties.map((party) => party.country)]).sort(collator.compare);
+    tools.replaceChildren(
+      el("div", { className: "pm-party-options" },
+        make("sort", "Sort parties", [["name", "Name"], ["strength", "Election result"], ["frequent", "Frequently used"], ...(state.relatedTo ? [["contact", "Latest contact"]] : [])]),
+        databaseOpen && make("databaseCountry", "Filter by country", [["", "All countries"], ...territories.map((country) => [country, country])]),
+        make("ideology", "Filter by ideology", [["", "Any ideology"], ...options((party) => array(party.ideologies))]),
+        make("affiliation", "Filter by affiliation", [["", "Any affiliation"], ...options(formatAffiliation)]),
+      ),
+    );
+  }
+
+  function refreshList() {
+    const ranked = allEligible().filter(searchMatches);
+    const strength = (party) => {
+      const share = latestResult(party)?.voteShare;
+      return share == null || !Number.isFinite(Number(share)) ? -1 : Number(share);
+    };
+    const quality = (party) => (state.usage?.[party.id] ?? 0) + (recentUsage.get(party.id) ?? 0);
+    const contacts = filters.sort === "contact" ? new Map(ranked.map((party) => [party.id, latestContact(party, state.parties, state.relatedTo)?.date ?? ""])) : null;
+    ranked.sort((a, b) => {
+      if (filters.sort === "strength") return strength(b) - strength(a) || partyOrder(a, b);
+      if (filters.sort === "frequent") return quality(b) - quality(a) || partyOrder(a, b);
+      if (contacts) return contacts.get(b.id).localeCompare(contacts.get(a.id)) || partyOrder(a, b);
+      return partyOrder(a, b);
+    });
+    count.textContent = ranked.length === 1 ? "1 party" : ranked.length + " parties";
+    if (!ranked.length) {
+      list.replaceChildren(el("p", { className: "pm-party-empty" }, filters.query || filters.left || filters.favorites || filters.affiliation || filters.legal || filters.ideology || filters.active
+        ? "No parties match your filters."
+        : databaseOpen ? "There are no party records for this country." : "No verified active parties are available for this territory."));
+      return;
+    }
+    const selected = !databaseOpen && (state.selectedId || state.inheritedId);
+    const rows = ranked.slice(0, visibleLimit).map((party) => {
+      const favorite = state.favorites.includes(party.id);
+      const result = latestResult(party);
+      const selectedHere = party.id === selected;
+      const description = distinct([
+        party.abbreviation,
+        englishSubtitle(party),
+        databaseOpen ? party.country : null,
+      ]).join(" · ");
+      const tags = [];
+      const regionInfo = formatRegions(party, state.regionNames);
+      if (regionInfo) {
+        tags.push(el("span", {
+          className: "pm-party-tag is-regional",
+          data: { regionalScope: regionInfo.codes.join(",") },
+          title: `Applies only to ${regionInfo.full}`,
+        }, `Regional · ${regionInfo.short}`));
+      }
+      if (party.position) tags.push(el("span", { className: "pm-party-tag is-position" }, titleCase(party.position)));
+      const epTag = party.epGroup || party.europeanParliamentGroup;
+      if (epTag) tags.push(el("span", { className: "pm-party-tag is-ep" }, epTag));
+      tags.push(...array(party.ideologies).slice(0, 3).map((value) => el("span", { className: "pm-party-tag" }, value)));
+      if (party.parliamentaryRepresentation?.length) tags.push(el("span", { className: "pm-party-tag" }, "Parliament"));
+      else if (hasRecordedRepresentation(party)) tags.push(el("span", { className: "pm-party-tag" }, "Seats recorded"));
+      const vote = voteLabel(result);
+      if (vote) tags.push(el("span", { className: "pm-party-tag", title: [result.election, result.date].filter(Boolean).join(" · ") }, vote));
+      if (contacts?.get(party.id)) tags.push(el("span", { className: "pm-party-tag" }, contacts.get(party.id)));
+      const nationalView = !databaseOpen && state.territory && state.territory.id === state.territory.country;
+      const choose = el("button", {
+        type: "button", className: "pm-party-choice", data: { partyChoice: party.id },
+        "aria-pressed": databaseOpen ? null : String(Boolean(selectedHere)),
+        title: nationalView && regionInfo ? `Applies only to ${regionInfo.full} (keeps the rest of ${state.territory.name} selectable as a whole)` : undefined,
+        onClick: () => {
+          if (databaseOpen) {
+            displayEditor(party.id);
+            return;
+          }
+          recentUsage.set(party.id, (recentUsage.get(party.id) ?? 0) + 1);
+          run(actions.select, party.id);
+        },
+      }, partyMark(party), el("span", { className: "pm-party-choice-copy" },
+        el("span", { className: "pm-party-name", dir: "auto" }, partyName(party)),
+        description && el("span", { className: "pm-party-description", dir: "auto" }, description),
+        tags.length > 0 && el("span", { className: "pm-party-tags" }, tags),
+      ));
+      const show = expanded === party.id;
+      const showDetails = button(show ? "−" : "⋯", () => {
+        expanded = show ? null : party.id;
+        refreshList();
+        [...list.querySelectorAll("[data-party-detail]")].find((item) => item.dataset.partyDetail === party.id)?.focus();
+      }, { className: "pm-party-icon", title: "Party details", "aria-label": "Details for " + partyName(party), "aria-expanded": String(show), data: { partyDetail: party.id } });
+      const siteHref = webAddress(party.website);
+      const wikiHref = primaryWikipedia(party);
+      const siteLink = siteHref && el("a", {
+        href: siteHref, target: "_blank", rel: "noreferrer",
+        className: "pm-party-icon pm-party-link",
+        title: "Official website",
+        "aria-label": "Official website for " + partyName(party),
+        data: { partyWebsite: party.id },
+      }, globeIcon());
+      const wikiLink = wikiHref && el("a", {
+        href: wikiHref, target: "_blank", rel: "noreferrer",
+        className: "pm-party-icon pm-party-link pm-party-wiki-link",
+        title: "Wikipedia article",
+        "aria-label": "Wikipedia article for " + partyName(party),
+        data: { partyWikipedia: party.id },
+      }, "W");
+      const row = el("div", { className: "pm-party-row" + (selectedHere ? " is-selected" : "") },
+        choose, el("div", { className: "pm-party-row-actions" },
+          siteLink,
+          wikiLink,
+          button(favorite ? "★" : "☆", () => run(actions.favorite, party.id), { className: "pm-party-icon pm-favorite", title: favorite ? "Remove favorite" : "Add favorite", "aria-label": (favorite ? "Remove " : "Favorite ") + partyName(party), "aria-pressed": String(favorite) }),
+          showDetails,
+        ),
+        show && el("div", { className: "pm-party-row-details" },
+          showPartyDetails(party, state.parties, state.relatedTo, state.regionNames),
+          button(isArchived(party) ? "View archived record" : "Edit party", () => displayEditor(party.id)),
+          isArchived(party) && actions.restore && button("Restore party", () => run(actions.restore, party.id)),
+        ),
+      );
+      return el("li", {}, row);
+    });
+    const more = ranked.length > visibleLimit && button("Show more parties", () => {
+      const previousLimit = visibleLimit;
+      visibleLimit += 90;
+      refreshList();
+      list.querySelectorAll(".pm-party-choice")[previousLimit]?.focus();
+    }, { className: "pm-party-button pm-party-more" });
+    list.replaceChildren(el("ol", { className: "pm-party-results" }, rows), more || document.createDocumentFragment());
+  }
+
+  function chips() {
+    function chip(key, label) {
+      const toggle = button(label, () => {
+        filters[key] = !filters[key];
+        visibleLimit = 90;
+        toggle.setAttribute("aria-pressed", String(filters[key]));
+        refreshList();
+      }, { className: "pm-party-chip", "aria-pressed": String(filters[key]) });
+      return toggle;
+    }
+    const eligible = allEligible();
+    const hasRegional = eligible.some((party) => array(party.regions).length > 0);
+    const hasNational = eligible.some((party) => array(party.regions).length === 0);
+    const scopeButtons = [];
+    if (hasRegional && hasNational) {
+      const makeScope = (value, label) => {
+        const toggle = button(label, () => {
+          filters.scope = filters.scope === value ? "" : value;
+          visibleLimit = 90;
+          for (const btn of scopeButtons) btn.setAttribute("aria-pressed", String(btn.dataset.scopeFilter === filters.scope));
+          refreshList();
+        }, { className: "pm-party-chip", "aria-pressed": String(filters.scope === value), data: { scopeFilter: value } });
+        scopeButtons.push(toggle);
+        return toggle;
+      };
+      makeScope("national", "National");
+      makeScope("regional", "Regional");
+    }
+    return el("div", { className: "pm-party-chips" }, ...scopeButtons, chip("favorites", "Favorites"));
+  }
+
+  function render(next) {
+    if (next) {
+      const changed = (next.territory?.id ?? null) !== (state?.territory?.id ?? null);
+      const databaseChanged = typeof next.database === "boolean" && next.database !== databaseOpen;
+      if (typeof next.database === "boolean") databaseOpen = next.database;
+      state = { parties: [], favorites: [], ...next };
+      if (changed || databaseChanged || filters.query == null) {
+        filters = emptyFilters();
+        visibleLimit = 90;
+        expanded = null;
+        if (!databaseOpen || databaseChanged) editor = null;
+      }
+    }
+    if (!state) return;
+    if (editor) {
+      const party = state.parties.find((item) => item.id === editor);
+      root.replaceChildren(buildEditor(party, state, actions, closeEditor));
+      return;
+    }
+
+    const territory = state.territory;
+    const label = databaseOpen ? "Party database" : territory?.name || "Select a territory";
+    const viewSwitch = button(databaseOpen ? "Back to map" : "Party database", () => {
+      const control = databaseOpen ? actions.closeDatabase : actions.openDatabase;
+      if (control) {
+        run(control);
+        return;
+      }
+      databaseOpen = !databaseOpen;
+      filters = emptyFilters();
+      visibleLimit = 90;
+      expanded = null;
+      render();
+      if (databaseOpen) search?.focus();
+    });
+    const add = actions.upsert && (territory || databaseOpen) ? button("Add party", () => displayEditor(), { className: "pm-party-button pm-party-primary" }) : null;
+    const sharedHeading = typeof actions.closeDatabase === "function" || typeof actions.openDatabase === "function";
+    const navigation = !sharedHeading || databaseOpen ? viewSwitch : null;
+    const heading = !sharedHeading || navigation || add ? el("div", { className: "pm-party-heading" },
+      sharedHeading ? null : el("h2", {}, label),
+      el("div", { className: "pm-party-heading-actions" }, navigation, add),
+    ) : document.createDocumentFragment();
+    status = el("p", { className: "pm-party-issue", role: "alert", hidden: true });
+    if (!territory && !databaseOpen) {
+      root.replaceChildren(heading, el("p", { className: "pm-party-empty" }, "Choose a country or region on the map to assign a party."));
+      return;
+    }
+
+    const oldSearchFocused = document.activeElement === search;
+    const oldSearchRange = oldSearchFocused ? [search.selectionStart, search.selectionEnd] : null;
+    search = el("input", { type: "search", placeholder: "Search parties", "aria-label": "Search parties", value: filters.query, autocomplete: "off" });
+    search.addEventListener("input", () => {
+      filters.query = search.value;
+      visibleLimit = 90;
+      refreshList();
+    });
+    function visibleChoices() {
+      return [...list.querySelectorAll(".pm-party-choice")];
+    }
+    search.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowDown" || event.key === "Enter") {
+        event.preventDefault();
+        visibleChoices()[0]?.focus();
+      }
+    });
+    list = el("div", { className: "pm-party-list" });
+    list.addEventListener("keydown", (event) => {
+      if (!["ArrowDown", "ArrowUp", "Home", "End"].includes(event.key)) return;
+      const choices = visibleChoices();
+      const index = choices.indexOf(event.target);
+      if (index < 0) return;
+      event.preventDefault();
+      if (event.key === "Home") choices[0]?.focus();
+      else if (event.key === "End") choices.at(-1)?.focus();
+      else if (event.key === "ArrowUp" && index === 0) search.focus();
+      else choices[index + (event.key === "ArrowDown" ? 1 : -1)]?.focus();
+    });
+    count = el("p", { className: "pm-party-count", "aria-live": "polite" });
+    tools = el("div", {});
+    refreshTools();
+    const selected = state.parties.find((party) => party.id === (state.selectedId || state.inheritedId));
+    const isRegion = Boolean(territory && String(territory.id).toUpperCase() !== String(territory.country).toUpperCase());
+    const clearLabel = isRegion ? (state.scopedNationalRegion ? "Remove regional pick" : "Remove override") : "Clear selection";
+    const selectionCaption = state.selectedId
+      ? (state.scopedNationalRegion ? "Regional selection (National mode)" : state.regionalPicks?.length ? "Selected for remaining regions" : "Selected party")
+      : "Inherited selection";
+    const bannerSub = selected ? distinct([selected.abbreviation, englishSubtitle(selected)]).join(" · ") : "";
+    const banner = !databaseOpen && selected && el("div", { className: "pm-party-selection" },
+      partyMark(selected),
+      el("div", {},
+        el("span", { className: "pm-party-caption" }, selectionCaption),
+        el("strong", { dir: "auto" }, partyName(selected)),
+        bannerSub && el("span", { className: "pm-party-caption", dir: "auto" }, bannerSub),
+      ),
+      state.selectedId && actions.clear && button(clearLabel, () => run(actions.clear)),
+    );
+    const regionalSummary = !databaseOpen && state.regionalPicks?.length && el("div", { className: "pm-regional-picks", data: { regionalPicks: territory?.id } },
+      el("div", { className: "pm-regional-picks-head" },
+        el("span", { className: "pm-party-caption" }, "Regional selections · choosing a national party applies to the rest of " + (territory?.name || "the country")),
+      ),
+      el("div", { className: "pm-regional-picks-list" }, state.regionalPicks.map(({ regionId, regionName, party }) => el("div", { className: "pm-regional-pick" },
+        el("button", {
+          type: "button", className: "pm-regional-pick-open", data: { openRegionPick: regionId },
+          onClick: () => actions.openRegion && run(actions.openRegion, regionId),
+        },
+          el("span", { className: "pm-regional-pick-dot", style: "background:" + displayColor(party) }),
+          el("span", { className: "pm-regional-pick-name" }, `${regionName}: ${partyName(party)}`),
+        ),
+        actions.clearRegion && button("×", () => run(actions.clearRegion, regionId), {
+          className: "pm-party-icon", title: "Remove " + regionName + " selection",
+          "aria-label": "Remove " + regionName + " selection", data: { clearRegionPick: regionId },
+        }),
+      ))),
+    );
+    root.replaceChildren(heading, banner || document.createDocumentFragment(), regionalSummary || document.createDocumentFragment(), status, search, chips(), tools, count, list);
+    refreshList();
+    if (oldSearchRange) {
+      search.focus();
+      search.setSelectionRange(...oldSearchRange);
+    }
+  }
+
+  return { render };
+}
+
+
+
+/** Validates the local or inline logo of a record being imported. */
+export function sanitizeLogo(logo) {
+  if (logo == null || logo === "") return null;
+  if (!usableLogo(logo)) throw new Error("A logo must be an inline image or a local logo asset.");
+  if (!OWN_LOGO.test(logo)) return logo;
+  if (logo.length > 3 * 1024 * 1024) throw new Error("An inline logo is too large.");
+  const match = /^data:image\/(png|jpeg|webp|gif|svg\+xml)((?:;[a-z0-9=-]+)*),([\s\S]*)$/i.exec(logo);
+  if (!match) throw new Error("An inline logo has an invalid data URI.");
+  const [, type, parameters, body] = match;
+  const isBase64 = /(?:^|;)base64(?:;|$)/i.test(parameters);
+  if (type.toLowerCase() === "svg+xml") {
+    const source = isBase64
+      ? new TextDecoder("utf-8", { fatal: true }).decode(Uint8Array.from(atob(body), (byte) => byte.charCodeAt(0)))
+      : decodeURIComponent(body);
+    return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(sanitizeLogoSVG(source));
+  }
+  if (!isBase64 || !/^[a-z0-9+/]+={0,2}$/i.test(body)) throw new Error("An inline raster logo must be valid Base64.");
+  const format = type.toLowerCase();
+  const header = atob(body.slice(0, 16));
+  const signature = {
+    png: header.startsWith("\x89PNG\r\n\x1a\n"),
+    jpeg: header.startsWith("\xff\xd8\xff"),
+    webp: header.startsWith("RIFF") && header.slice(8, 12) === "WEBP",
+    gif: header.startsWith("GIF87a") || header.startsWith("GIF89a"),
+  };
+  if (!signature[format]) throw new Error("An inline logo does not match its stated image format.");
+  return "data:image/" + format + ";base64," + body;
+}
+
+
+
+
+

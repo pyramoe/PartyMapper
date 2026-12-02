@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PartyMapper</title>
+  <link rel="icon" href="/web/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/web/style.css">
+  <link rel="stylesheet" href="/web/parties.css">
+  <script type="module" src="/web/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="PartyMapper home"><img src="/web/mark.svg" alt=""><span>PartyMapper</span><span class="brand-badge">Europe</span></a>
+    <div class="top-actions">
+      <button id="theme" class="button icon-button" title="Toggle color theme" aria-label="Toggle color theme">◐</button>
+      <button id="open-settings" class="button">Map settings</button>
+      <button id="copy-map-link" class="button" title="Copy a link for this local PartyMapper installation">Copy map link</button>
+      <button id="open-export" class="button primary">Export map <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+  <main class="workspace" aria-busy="true">
+    <aside class="navigator" aria-label="Maps and territories">
+      <div class="nav-top">
+        <label for="maps" class="field-label">Saved maps</label>
+        <div class="map-picker"><select id="maps"></select><button id="new-map" class="button icon-button" aria-label="New map" title="New map">+</button></div>
+        <div class="map-actions">
+          <button id="rename-map">Rename</button>
+          <button id="duplicate-map">Duplicate</button>
+          <button id="delete-map">Delete</button>
+        </div>
+      </div>
+      <div class="nav-geography">
+        <label for="mode" class="field-label">Geographic mode</label>
+        <div class="segmented" role="group" aria-label="Geographic mode" id="mode-segmented">
+          <button type="button" data-mode-choice="national" aria-pressed="true">National</button>
+          <button type="button" data-mode-choice="regional" aria-pressed="false">Regional</button>
+          <button type="button" data-mode-choice="custom" aria-pressed="false">Custom</button>
+        </div>
+        <select id="mode" class="mode-select-sr" aria-label="Geographic mode select">
+          <option value="national">National</option><option value="regional">Regional</option><option value="custom">Custom</option>
+        </select>
+        <label for="consolidate" class="check compact"><input type="checkbox" id="consolidate"> Consolidate matching regions</label>
+      </div>
+      <div class="nav-territories">
+        <div class="section-title"><h2>Territories</h2><span id="territory-count"></span></div>
+        <div class="territory-filter-row">
+          <input id="territory-search" type="search" placeholder="Find a territory…" aria-label="Find a territory">
+          <button id="unpicked-only" type="button" class="mini-pill" aria-pressed="false" title="Show only unpicked territories">Unpicked</button>
+        </div>
+        <div id="territory-list" class="territory-list" aria-label="Territories"></div>
+      </div>
+      <button id="open-db" class="button catalog-button"><span aria-hidden="true">▤</span> Party database</button>
+    </aside>
+    <section class="canvas" aria-label="Map editor">
+      <div class="canvas-header">
+        <div class="canvas-heading"><p class="field-label">Map editor</p><h1 id="map-name">Untitled map</h1></div>
+        <div class="history">
+          <div class="segmented" role="group" aria-label="Colour mode" id="colour-segmented">
+            <button type="button" data-colour-choice="party" aria-pressed="true" title="Color territories by party">Party</button>
+            <button type="button" data-colour-choice="ep" aria-pressed="false" title="Color territories by European Parliament group">EP group</button>
+          </div>
+          <button id="undo" class="button icon-button" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button>
+          <button id="redo" class="button icon-button" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>
+          <button id="reset" class="button" title="Clear all territory selections and styles">Reset map</button>
+        </div>
+      </div>
+      <div class="map-stage">
+        <div id="map-canvas" class="map-canvas"></div>
+        <div id="map-hover-pill" class="map-hover-pill" hidden aria-hidden="true"><span class="hover-dot"></span><span class="hover-name"></span><span class="hover-party"></span></div>
+        <div class="zoom" aria-label="Zoom controls">
+          <button id="zoom-in" aria-label="Zoom in" title="Zoom in (+)">+</button>
+          <button id="zoom-out" aria-label="Zoom out" title="Zoom out (−)">−</button>
+          <button id="reset-view" aria-label="Fit map" title="Fit map">⤢</button>
+        </div>
+      </div>
+      <footer class="canvas-footer">
+        <span class="footer-progress"><span id="selection-count"></span><span class="progress-track" aria-hidden="true"><span id="progress-fill" class="progress-fill"></span></span></span>
+        <button id="next-unpicked" class="link-button" disabled>Next unpicked →</button>
+        <span class="kbd-hints" aria-hidden="true"><kbd>/</kbd> search · <kbd>N</kbd> next</span>
+        <span id="save-status" role="status">Loading local data…</span>
+      </footer>
+    </section>
+    <aside class="inspector" aria-label="Party selector">
+      <div class="inspector-header"><p class="field-label" id="territory-kind">Selection</p><h2 id="territory-name">Choose a territory</h2>
+        <button id="parent-country" class="link-button" hidden></button>
+        <label id="country-mode-label" class="check compact" hidden><input type="checkbox" id="country-mode"> Enable subdivisions here</label>
+      </div>
+      <div id="party-panel"><p class="empty-note">Select a territory on the map or in the list to browse its parties.</p></div>
+      <button id="territory-style" class="button territory-style" hidden>Customize territory</button>
+    </aside>
+  </main>
+  <dialog id="settings-dialog" aria-labelledby="settings-title">
+    <div class="dialog-header"><h2 id="settings-title">Map settings</h2><button class="button icon-button" data-close aria-label="Close settings">×</button></div>
+    <div id="settings-fields" class="dialog-body"></div>
+  </dialog>
+  <dialog id="export-dialog" aria-labelledby="export-title">
+    <div class="dialog-header"><h2 id="export-title">Export map</h2><button class="button icon-button" data-close aria-label="Close export">×</button></div>
+    <div class="dialog-body">
+      <div class="export-form">
+        <label>Format<select id="export-format"><option>PNG</option><option>SVG</option><option>JPEG</option><option>WebP</option><option>PDF</option></select></label>
+        <label>Preset<select id="size-preset"><option value="">Custom</option><option value="1920,1080">Full HD</option><option value="3840,2160">4K</option><option value="7680,4320">8K</option></select></label>
+        <label>Width<input id="export-width" type="number" min="120" max="8192"></label>
+        <label>Height<input id="export-height" type="number" min="120" max="8192"></label>
+      </div>
+      <label class="check"><input id="export-transparent" type="checkbox"> Transparent background</label>
+      <button id="download-image" class="button primary">Download image</button>
+      <div class="export-other"><button id="download-map" class="button">Save map JSON</button><button id="import-map" class="button">Import map JSON</button><button id="download-csv" class="button">Selected parties CSV</button><button id="download-parties" class="button">Selected parties JSON</button></div>
+      <input id="import-file" type="file" accept=".json,application/json" hidden>
+      <p id="export-status" role="status"></p>
+    </div>
+  </dialog>
+  <dialog id="text-dialog" aria-labelledby="text-title">
+    <form method="dialog">
+      <div class="dialog-header"><h2 id="text-title"></h2><button class="button icon-button" value="cancel" aria-label="Close">×</button></div>
+      <div class="dialog-body"><label id="text-field">Map name<input id="text-value" maxlength="90"></label><p id="text-note" hidden></p>
+        <div class="dialog-actions"><button class="button" value="cancel">Cancel</button><button id="confirm-text" class="button primary" value="confirm">Save</button></div>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="territory-dialog" aria-labelledby="territory-style-title">
+    <div class="dialog-header"><h2 id="territory-style-title"></h2><button class="button icon-button" data-close aria-label="Close territory settings">×</button></div>
+    <div class="dialog-body"><label>Custom label<input id="custom-label" maxlength="80"></label><label>Custom color<input id="custom-color" type="color"></label>
+      <div class="dialog-actions"><button id="clear-territory-style" class="button">Use map defaults</button><button id="save-territory-style" class="button primary">Apply</button></div>
+    </div>
+  </dialog>
+  <noscript>Enable JavaScript to run PartyMapper.</noscript>
+</body>
+</html>

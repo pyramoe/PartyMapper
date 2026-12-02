@@ -1,0 +1,55 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { isCommunistOrSocialist, normalizeSearch, partyIsAvailable, sanitizeLogo, searchParty } from "../web/parties.js";
+
+test("searches native names, abbreviations, aliases, and former names", () => {
+  const party = {
+    nativeName: "Türkiye İşçi Partisi",
+    englishName: "Workers' Party of Turkey",
+    abbreviation: "TİP",
+    aliases: ["Tuerkiye Labour"],
+    formerNames: ["Previous Name"],
+  };
+  assert.equal(searchParty(party, "turkiye isci"), true);
+  assert.equal(searchParty(party, "TİP"), true);
+  assert.equal(searchParty(party, "workers turkey"), true);
+  assert.equal(searchParty(party, "labour previous"), true);
+  assert.equal(searchParty(party, "Denmark"), false);
+  assert.equal(normalizeSearch("Lëvizja Bashkë"), "levizja bashke");
+  assert.equal(searchParty({ nativeName: "Κομμουνιστικό Κόμμα Ελλάδας" }, "κομμουνιστικο ελλαδας"), true);
+});
+
+test("offers national parties and local parties only in available active territories", () => {
+  const spain = { id: "ES", country: "ES" };
+  const catalonia = { id: "ES-CT", country: "ES" };
+  const faroeIslands = { id: "DK-FO", country: "DK", partyCountries: ["FO"] };
+  const pce = { country: "ES", regions: [], status: "active" };
+  const cup = { country: "ES", regions: ["ES-CT"], status: "active" };
+  assert.equal(partyIsAvailable(pce, spain), true);
+  assert.equal(partyIsAvailable(pce, catalonia), true);
+  assert.equal(partyIsAvailable(cup, spain), false);
+  assert.equal(partyIsAvailable(cup, catalonia), true);
+  assert.equal(partyIsAvailable({ ...pce, status: "dissolved" }, spain), false);
+  assert.equal(partyIsAvailable({ ...pce, archived: true }, spain), false);
+  assert.equal(partyIsAvailable({ country: "FO", status: "active" }, faroeIslands), true);
+});
+
+test("places Marxist and democratic socialist tags in the dedicated left filter", () => {
+  assert.equal(isCommunistOrSocialist({ ideologies: ["Marxism–Leninism"] }), true);
+  assert.equal(isCommunistOrSocialist({ ideologies: ["Democratic socialism"] }), true);
+  assert.equal(isCommunistOrSocialist({ ideologies: ["Social democracy"] }), false);
+  assert.equal(isCommunistOrSocialist({ ideologies: ["National Socialism"] }), false);
+  assert.equal(isCommunistOrSocialist({ ideologies: ["Anti-communism", "Anti-socialism", "Anti-Marxism"] }), false);
+  assert.equal(isCommunistOrSocialist({ ideologies: ["Anti-communism", "Democratic socialism"] }), true);
+});
+
+test("validates imported local logo and inline raster paths", () => {
+  const png = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACklEQVR42mNgAAIAAAUAAen63NgAAAAASUVORK5CYII=";
+  assert.equal(sanitizeLogo(null), null);
+  assert.equal(sanitizeLogo("/data/logos/example.svg"), "/data/logos/example.svg");
+  assert.equal(sanitizeLogo(png), png);
+  assert.throws(() => sanitizeLogo("data:image/gif;base64," + png.split(",")[1]));
+  assert.throws(() => sanitizeLogo("/data/logos/../example.svg"));
+  assert.throws(() => sanitizeLogo("https://example.test/party.svg"));
+});
+

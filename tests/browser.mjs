@@ -1,0 +1,420 @@
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { existsSync } from 'node:fs';
+import { mkdtemp, readFile, realpath, rm, writeFile } from 'node:fs/promises';
+import { dirname, join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { once } from 'node:events';
+import { setTimeout as sleep } from 'node:timers/promises';
+import { makeServer } from '../server.mjs';
+
+const chromium = [
+  process.env.PARTYMAPPER_BROWSER,
+  'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+  'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
+  '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+  '/usr/bin/chromium', '/usr/bin/google-chrome'
+].find(path => path && existsSync(path));
+if (!chromium) throw new Error('Set PARTYMAPPER_BROWSER to a Chromium browser executable path.');
+
+const temp = await realpath(tmpdir());
+const profile = await mkdtemp(join(temp, 'partymapper-ui-'));
+let server = makeServer();
+server.listen(0, '127.0.0.1');
+await once(server, 'listening');
+const localPort = server.address().port;
+const origin = 'http://127.0.0.1:' + localPort;
+const browser = spawn(chromium, [
+  '--headless', '--disable-gpu', '--disable-dev-shm-usage', '--no-first-run',
+  '--disable-background-networking', '--remote-debugging-port=0', '--window-size=1440,900',
+  '--user-data-dir=' + profile,
+  ...(process.env.PARTYMAPPER_TEST_NO_SANDBOX === '1' ? ['--no-sandbox'] : []),
+  'about:blank'
+], { windowsHide: true, stdio: 'ignore' });
+
+async function eventually(fn, description, timeout = 12000) {
+  const deadline = Date.now() + timeout;
+  let error;
+  while (Date.now() < deadline) {
+    try {
+      const result = await fn();
+      if (result) return result;
+    } catch (caught) { error = caught; }
+    await sleep(100);
+  }
+  throw new Error('Timed out waiting for ' + description, { cause: error });
+}
+
+let socket;
+try {
+  const port = await eventually(async () => (await readFile(join(profile, 'DevToolsActivePort'), 'utf8')).split(/\r?\n/)[0], 'Chromium debugging port');
+  const pages = await (await fetch('http://127.0.0.1:' + port + '/json/list')).json();
+  socket = new WebSocket(pages.find(page => page.type === 'page').webSocketDebuggerUrl);
+  await once(socket, 'open');
+  let sequence = 0;
+  const pending = new Map();
+  socket.addEventListener('message', event => {
+    const message = JSON.parse(event.data);
+    if (!pending.has(message.id)) return;
+    const { resolve, reject } = pending.get(message.id);
+    pending.delete(message.id);
+    if (message.error) reject(new Error(message.error.message));
+    else resolve(message.result);
+  });
+  const call = (method, params = {}) => new Promise((resolve, reject) => {
+    const id = ++sequence;
+    const timer = setTimeout(() => {
+      pending.delete(id);
+      reject(new Error('Chromium command timed out: ' + method));
+    }, 45000);
+    pending.set(id, {
+      resolve(value) { clearTimeout(timer); resolve(value); },
+      reject(error) { clearTimeout(timer); reject(error); }
+    });
+    socket.send(JSON.stringify({ id, method, params }));
+  });
+  async function run(fn, ...args) {
+    const result = await call('Runtime.evaluate', {
+      expression: '(' + fn + ')(...'+ JSON.stringify(args) + ')',
+      awaitPromise: true, returnByValue: true
+    });
+    if (result.exceptionDetails) throw new Error(result.exceptionDetails.exception?.description ?? result.exceptionDetails.text);
+    return result.result.value;
+  }
+  const query = selector => run(selector => Boolean(document.querySelector(selector)), selector);
+  const click = selector => run(selector => {
+    const target = document.querySelector(selector);
+    if (!target) throw new Error('Missing ' + selector);
+    target.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+  }, selector);
+  const button = text => run(text => {
+    const target = [...document.querySelectorAll('button')].find(item => item.offsetWidth && item.textContent.trim() === text);
+    if (!target) throw new Error('Missing button ' + text);
+    target.click();
+  }, text);
+  const change = (selector, value, event = 'change') => run((selector, value, event) => {
+    const target = document.querySelector(selector);
+    if (!target) throw new Error('Missing ' + selector);
+    target.value = value;
+    target.dispatchEvent(new Event(event, { bubbles: true }));
+  }, selector, value, event);
+  const persisted = (awaitFn = () => true) => eventually(async () => {
+    const saved = await run(async () => {
+      const { openWorkspace } = await import('/web/state.js');
+      return (await openWorkspace()).state;
+    });
+    return awaitFn(saved) ? saved : false;
+  }, 'workspace save');
+  const current = saved => saved.maps.find(item => item.id === saved.activeId);
+
+  await call('Network.enable');
+  await call('Network.setBlockedURLs', { urls: ['https://*'] });
+  await call('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
+  await call('Page.navigate', { url: origin });
+  await eventually(() => query('.workspace[aria-busy=false]'), 'workspace startup');
+  assert.ok(await query('#map-canvas svg path'));
+  const logoRendering = await run(async () => {
+    const {createMap}=await import('/web/map.js');
+    const {defaults}=await import('/web/state.js');
+    const {settleLogoTreatments}=await import('/web/logo-style.js');
+    const {mapSvgArtwork}=await import('/web/logo-style.js');
+    const {buildMapExport}=await import('/web/export.js');
+    const source='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><rect width="40" height="20" fill="white"/><path fill="#c62828" d="M4 4H18V16H4Z"/><path fill="#00aa3c" d="M22 4H36V16H22Z"/></svg>';
+    const uri='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(source);
+    const party={id:'fixture',country:'DE',nativeName:'Logo fixture',color:'#c62828',status:'active',logo:uri};
+    const container=document.createElement('div');container.style.cssText='position:fixed;left:-10000px;top:0;width:800px;height:600px';document.body.append(container);
+    try {
+      const geography=await(await fetch('/data/geography.json')).json();
+      const map=createMap(container,{geography});
+      map.render({config:{mode:'national',selections:{DE:party.id},settings:{...defaults,legend:false}},parties:new Map([[party.id,party]])});
+      await settleLogoTreatments(map.svg);
+      const marker=map.svg.querySelector('[data-map-label="DE"]');
+      const image=marker.querySelector('image');
+      const art=new DOMParser().parseFromString(decodeURIComponent(image.getAttribute('href').split(',').slice(1).join(',')),'image/svg+xml');
+      const exported=await buildMapExport(map.svg,{format:'svg',width:3840,height:2160});
+      const vector=await exported.text();
+      const orange=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg"><path fill="#ed4c24" d="M0 0H10V10Z"/></svg>','#c90018'),'image/svg+xml');
+      return {backgrounds:marker.querySelectorAll('[data-logo-background]').length,whiteFrames:art.querySelectorAll('rect').length,nearColorInk:orange.querySelector('path').getAttribute('fill'),
+        colors:[...art.querySelectorAll('path')].map(path=>path.getAttribute('fill')),
+        width:Number(image.getAttribute('width')),noDuplicateAbbreviation:!marker.querySelector('text'),
+        sourcePreserved:source.includes('fill="#c62828"'),vectorLogo:vector.includes('data:image/svg+xml')};
+    } finally {container.remove();}
+  });
+  assert.equal(logoRendering.backgrounds,0);
+  assert.equal(logoRendering.whiteFrames,0);
+  assert.deepEqual(logoRendering.colors,['#ffffff','#00aa3c']);
+  assert.equal(logoRendering.nearColorInk,'#ffffff');
+  assert.ok(logoRendering.width>24,'National logos should fit the territory rather than use a tiny badge.');
+  assert.ok(logoRendering.noDuplicateAbbreviation&&logoRendering.sourcePreserved&&logoRendering.vectorLogo);
+
+  await click('#map-canvas [data-territory="ES"]');
+  assert.ok(await query('[data-scope-filter="national"]'));
+  assert.ok(await query('[data-scope-filter="regional"]'));
+  await change('input[aria-label="Search parties"]', 'Candidatura', 'input');
+  assert.ok(await query('[data-party-choice="es-cup"] [data-regional-scope="ES-CT"]'));
+  await click('[data-party-choice="es-cup"]');
+  await persisted(saved => current(saved).nationalScopes?.ES?.includes('ES-CT'));
+  assert.ok(await query('[data-regional-picks="ES"] [data-open-region-pick="ES-CT"]'));
+  assert.ok(await query('#map-canvas [data-territory="ES-CT"][data-party="es-cup"]'));
+  assert.ok(await query('#map-canvas [data-geometry-id="ES-GA"][data-territory="ES"]:not([data-party])'));
+  assert.equal(await run(() => document.getElementById('mode').value), 'national');
+  // Pressing on the rest of Spain keeps the whole remainder selected in national mode
+  await click('#map-canvas [data-geometry-id="ES-GA"]');
+  assert.ok(await query('#map-canvas [data-geometry-id="ES-MD"][data-territory="ES"][data-active="true"]'));
+  assert.equal(await run(() => document.getElementById('mode').value), 'national');
+  await change('input[aria-label="Search parties"]', 'Partido Comunista de España', 'input');
+  await click('[data-party-choice="es-pce"]');
+  await persisted(saved => current(saved).selections.ES === 'es-pce' && current(saved).selections['ES-CT'] === 'es-cup');
+  assert.ok(await query('#map-canvas [data-territory="ES-CT"][data-party="es-cup"]'));
+  assert.ok(await query('#map-canvas [data-geometry-id="ES-GA"][data-territory="ES"][data-party="es-pce"]'));
+  assert.ok(await query('#map-canvas [data-geometry-id="ES-MD"][data-territory="ES"][data-party="es-pce"]'));
+  assert.equal(await run(() => document.getElementById('mode').value), 'national');
+  await click('#undo');
+  await click('#undo');
+  await persisted(saved => !current(saved).nationalScopes?.ES && !current(saved).selections.ES);
+  assert.ok(await query('#map-canvas [data-territory="ES"]:not([data-party])'));
+  await change('input[aria-label="Search parties"]', 'Partido Comunista de España', 'input');
+  await click('[data-party-choice="es-pce"]');
+  await persisted(saved => current(saved).selections.ES === 'es-pce');
+  assert.equal(await run(() => document.querySelector('.pm-party-selection strong').textContent), 'Partido Comunista de España');
+
+  await change('#mode', 'regional');
+  await click('[data-territory="ES-CT"]');
+  assert.match(await run(() => document.querySelector('.pm-party-selection').textContent), /Inherited selection/);
+  await change('input[aria-label="Search parties"]', 'Candidatura', 'input');
+  await click('[data-party-choice="es-cup"]');
+  await persisted(saved => current(saved).selections['ES-CT'] === 'es-cup');
+  const markerLayout = () => run(() => {
+    const nodes = [...document.querySelectorAll('#map-canvas [data-map-label][data-label-country="ES"]')];
+    const visible = nodes.filter(node => node.getAttribute('visibility') === 'visible');
+    const overlaps = [];
+    for (let i = 0; i < visible.length; i++) {
+      const a = visible[i].getBoundingClientRect();
+      for (let j = i + 1; j < visible.length; j++) {
+        const b = visible[j].getBoundingClientRect();
+        if (a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top) {
+          overlaps.push([visible[i].dataset.mapLabel, visible[j].dataset.mapLabel]);
+        }
+      }
+    }
+    return { total: nodes.length, visible: visible.map(node => node.dataset.mapLabel).sort(),
+      hidden: nodes.filter(node => node.getAttribute('visibility') === 'hidden').map(node => node.dataset.mapLabel), overlaps };
+  });
+  const overviewLabels = await markerLayout();
+  assert.ok(overviewLabels.total < 10, 'A connected group of inherited regions shares a marker.');
+  assert.ok(overviewLabels.visible.includes('ES-CT'), 'The active regional override should remain visible.');
+  assert.deepEqual(overviewLabels.overlaps, []);
+  await click('#open-settings');
+  assert.equal(await run(() => document.getElementById('setting-declutter').checked), true);
+  await click('#setting-declutter');
+  await persisted(saved => current(saved).settings.declutter === false);
+  const allLabels = await markerLayout();
+  assert.ok(allLabels.visible.length >= overviewLabels.visible.length);
+  await click('#setting-declutter');
+  await persisted(saved => current(saved).settings.declutter === true);
+  await click('#settings-dialog [data-close]');
+  assert.deepEqual((await markerLayout()).visible, overviewLabels.visible);
+  await run(() => {
+    const svg = document.querySelector('#map-canvas svg');
+    const shape = svg.querySelector('[data-territory="ES-CM"] .territory-shape').getBoundingClientRect();
+    for (let i = 0; i < 2; i++) svg.dispatchEvent(new WheelEvent('wheel', {
+      clientX: shape.x + shape.width / 2, clientY: shape.y + shape.height / 2,
+      deltaY: -350, bubbles: true, cancelable: true,
+    }));
+  });
+  const detailLabels = await markerLayout();
+  assert.equal(detailLabels.total, overviewLabels.total);
+  assert.deepEqual(detailLabels.overlaps, []);
+  await click('#reset-view');
+  assert.deepEqual((await markerLayout()).visible, overviewLabels.visible);
+  const exportedLabels = await run(async () => {
+    const { buildMapExport } = await import('/web/export.js');
+    const svg = document.querySelector('#map-canvas svg');
+    const blob = await buildMapExport(svg, { format: 'svg', width: 3840, height: 2160 });
+    const clone = new DOMParser().parseFromString(await blob.text(), 'image/svg+xml');
+    const layout = root => [...root.querySelectorAll('[data-map-label]')].map(node => [node.dataset.mapLabel, node.getAttribute('visibility')]);
+    return { screen: layout(svg), exported: layout(clone) };
+  });
+  assert.deepEqual(exportedLabels.exported, exportedLabels.screen);
+  const afterLayout = await persisted(saved => current(saved).selections['ES-CT'] === 'es-cup');
+  assert.equal(current(afterLayout).selections.ES, 'es-pce');
+  await change('#mode', 'national');
+  assert.equal(await query('[data-territory="ES-CT"]'), false);
+  await change('#mode', 'regional');
+  await click('[data-territory="ES-CT"]');
+  assert.match(await run(() => document.querySelector('.pm-party-selection strong').textContent), /Candidatura/);
+  await button('Remove override');
+  await persisted(saved => current(saved).mode === 'regional' && !current(saved).selections['ES-CT']);
+  assert.match(await run(() => document.querySelector('.pm-party-selection').textContent), /Inherited selection/);
+  assert.ok(await query('#map-canvas [data-territory="ES-CT"]'));
+  const inherited = await run(() => {
+    const shape = id => document.querySelector('#map-canvas [data-territory="' + id + '"] .territory-shape');
+    return [shape('ES-CT')?.getAttribute('fill'), shape('ES-GA')?.getAttribute('fill')];
+  });
+  assert.ok(inherited[0] && inherited[0] === inherited[1]);
+  await run(() => document.getElementById('consolidate').click());
+  assert.equal(await query('#map-canvas [data-territory="ES-CT"]'), false);
+  assert.ok(await query('#map-canvas [data-territory="ES"]'));
+  if (process.env.PARTYMAPPER_SCREENSHOT) {
+    await change('#mode', 'national');
+    await click('#territory-list [data-territory="ES"]');
+    const capture = await call('Page.captureScreenshot', { format: 'png' });
+    await writeFile(process.env.PARTYMAPPER_SCREENSHOT, Buffer.from(capture.data, 'base64'));
+    await change('#mode', 'regional');
+  }
+
+  await click('[data-territory="SE"]');
+  await change('input[aria-label="Search parties"]', 'Kommunistiska Partiet', 'input');
+  const parties = await run(() => [...document.querySelectorAll('[data-party-choice]')].map(item => item.textContent));
+  assert.ok(parties.some(name => /Kommunistiska Partiet/i.test(name)), parties.join(', '));
+
+  await change('input[aria-label="Search parties"]', 'Socialdemokraterna', 'input');
+  await click('[data-party-detail="se-s"]');
+  assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /Riksdag · 99 seats · 2026-12-02/);
+  assert.ok(await query('.pm-party-details a[href^="https://data.riksdagen.se/personlista/"]'));
+
+  const candidate = await run(async () => (await (await fetch('/data/review.json')).json())
+    .find(party => party.country === 'SE' && party.status === 'pending'
+      && party.sourceRecords?.some(record => record.source === 'wikidata')));
+  assert.ok(candidate, 'Bundled Wikidata candidates should be available for review.');
+  await change('input[aria-label="Search parties"]', candidate.nativeName, 'input');
+  assert.equal(await query('[data-party-choice="' + candidate.id + '"]'), false);
+  await click('#open-db');
+  await change('select[name="databaseCountry"]', 'SE');
+  assert.equal(await query('select[name="active"]'), false);
+  assert.equal(await query('select[name="legal"]'), false);
+  assert.equal(await run(() => [...document.querySelectorAll('.pm-party-chip')].some(b => /Communist & socialist/i.test(b.textContent))), false);
+  await change('input[aria-label="Search parties"]', candidate.nativeName, 'input');
+  assert.ok(await query('[data-party-choice="' + candidate.id + '"]'));
+  await button('Back to map');
+
+  await button('Add party');
+  await change('input[name="nativeName"]', 'Test local party', 'input');
+  await button('Save party');
+  const custom = await persisted(saved => Object.values(saved.custom).some(party => party.nativeName === 'Test local party'));
+  const id = Object.values(custom.custom).find(party => party.nativeName === 'Test local party').id;
+  await new Promise(resolve => server.close(resolve));
+  server = makeServer();
+  server.listen(localPort, '127.0.0.1');
+  await once(server, 'listening');
+  await call('Page.reload', { ignoreCache: true });
+  await eventually(() => query('.workspace[aria-busy=false]'), 'workspace reload');
+  await click('[data-territory="SE"]');
+  await change('input[aria-label="Search parties"]', 'Test local party', 'input');
+  assert.ok(await query('[data-party-choice="' + id + '"]'));
+  const saved = await persisted(data => current(data).selections.ES === 'es-pce');
+  assert.equal(current(saved).mode, 'regional');
+
+  await click('[data-party-choice="' + id + '"]');
+  await persisted(data => current(data).selections.SE === id);
+  await run(() => document.getElementById('open-export').click());
+  await run(() => {
+    const file = new File([JSON.stringify({ version: 1, map: {
+      name: 'Portable map', mode: 'custom', selections: { ES: 'es-pce', 'ES-CT': 'es-cup' },
+      subdivisions: { ES: true }
+    } })], 'portable.json', { type: 'application/json' });
+    const data = new DataTransfer();
+    data.items.add(file);
+    const input = document.getElementById('import-file');
+    input.files = data.files;
+    input.dispatchEvent(new Event('change'));
+  });
+  const restored = await persisted(data => current(data).name === 'Portable map');
+  assert.equal(current(restored).selections['ES-CT'], 'es-cup');
+  assert.equal(current(restored).subdivisions.ES, true);
+  assert.ok(await query('#map-canvas [data-territory="ES-CT"]'));
+
+  const vector = await run(async () => {
+    const { buildMapExport } = await import('/web/export.js');
+    const blob = await buildMapExport(document.querySelector('#map-canvas svg'), { format: 'svg', width: 3840, height: 2160 });
+    const text = await blob.text();
+    return { type: blob.type, hasPaths: text.includes('<path'), dimensions: text.includes('width="3840"') && text.includes('height="2160"') };
+  });
+  assert.deepEqual(vector, { type: 'image/svg+xml', hasPaths: true, dimensions: true });
+
+  const raster = await run(async () => {
+    const { buildMapExport } = await import('/web/export.js');
+    const svg = document.querySelector('#map-canvas svg');
+    const png = await buildMapExport(svg, { format: 'png', width: 7680, height: 4320, transparent: true });
+    const bitmap = await createImageBitmap(png);
+    const dimensions = [bitmap.width, bitmap.height];
+    bitmap.close();
+    const outputs = {};
+    for (const format of ['jpeg', 'webp', 'pdf']) {
+      const file = await buildMapExport(svg, { format, width: 640, height: 360 });
+      outputs[format] = { type: file.type, nonEmpty: file.size > 200 };
+      if (format === 'pdf') {
+        const pdf = await file.text();
+        outputs.pdf.validPage = pdf.startsWith('%PDF-1.4') && pdf.includes('/MediaBox [0 0 480 270]');
+      }
+    }
+    return { dimensions, outputs };
+  });
+  assert.deepEqual(raster, {
+    dimensions: [7680, 4320],
+    outputs: {
+      jpeg: { type: 'image/jpeg', nonEmpty: true },
+      webp: { type: 'image/webp', nonEmpty: true },
+      pdf: { type: 'application/pdf', nonEmpty: true, validPage: true },
+    },
+  });
+
+  await run(() => {
+    const map = { name:'Linked regional choice', mode:'national', selections:{ES:'es-cup'},
+      nationalScopes:{ES:['ES-CT']}, settings:{colourMode:'ep'} };
+    location.hash = 'map=' + encodeURIComponent(JSON.stringify({version:1,map}));
+  });
+  const linked = await persisted(saved => current(saved).name === 'Linked regional choice');
+  assert.deepEqual(current(linked).nationalScopes.ES,['ES-CT']);
+  assert.equal(current(linked).settings.colourMode,'ep');
+  assert.ok(await query('#map-canvas [data-territory="ES-CT"][data-party="es-cup"]'));
+  assert.ok(await query('#map-canvas [data-geometry-id="ES-GA"][data-territory="ES"]:not([data-party])'));
+  assert.equal(await run(() => location.hash), '');
+
+  await click('#map-canvas [data-geometry-id="ES-GA"]');
+  assert.ok(await query('.pm-party-row [data-party-website]'));
+  assert.ok(await query('.pm-party-row [data-party-wikipedia]'));
+  const linkCheck = await run(() => {
+    const site = document.querySelector('.pm-party-row [data-party-website]');
+    const wiki = document.querySelector('.pm-party-row [data-party-wikipedia]');
+    return {
+      siteHref: site?.getAttribute('href') || null,
+      siteTarget: site?.getAttribute('target') || null,
+      wikiHref: wiki?.getAttribute('href') || null,
+      wikiTarget: wiki?.getAttribute('target') || null,
+    };
+  });
+  assert.match(linkCheck.siteHref ?? '', /^https?:\/\//);
+  assert.equal(linkCheck.siteTarget, '_blank');
+  assert.match(linkCheck.wikiHref ?? '', /^https?:\/\/[a-z-]+\.wikipedia\.org\/wiki\//);
+  assert.equal(linkCheck.wikiTarget, '_blank');
+
+  if (process.env.PARTYMAPPER_LOGO_SCREENSHOT) {
+    await run(() => {
+      const file=new File([JSON.stringify({version:1,map:{name:'Logo styling',mode:'national',selections:{SE:'se-kommunistiska-partiet',NO:'no-rodt',ES:'es-psoe',GR:'gr-kke'}}})],'logos.json',{type:'application/json'});
+      const transfer=new DataTransfer();transfer.items.add(file);
+      const input=document.getElementById('import-file');input.files=transfer.files;input.dispatchEvent(new Event('change'));
+    });
+    await persisted(saved=>current(saved).name==='Logo styling');
+    await run(async()=>{
+      const {settleLogoTreatments}=await import('/web/logo-style.js');await settleLogoTreatments(document.querySelector('#map-canvas svg'));
+      await Promise.all([...document.querySelectorAll('#map-canvas image')].map(async image=>{const decoded=new Image();decoded.src=image.getAttribute('href');await decoded.decode();}));
+      await new Promise(requestAnimationFrame);
+    });
+    const screenshot=await call('Page.captureScreenshot',{format:'png'});
+    await writeFile(process.env.PARTYMAPPER_LOGO_SCREENSHOT,Buffer.from(screenshot.data,'base64'));
+  }
+  if (process.env.PARTYMAPPER_TEST_SCREENSHOT) {
+    const screenshot = await call('Page.captureScreenshot', { format: 'png' });
+    await writeFile(process.env.PARTYMAPPER_TEST_SCREENSHOT, Buffer.from(screenshot.data, 'base64'));
+  }
+  console.log('Browser workflow passed with remote requests blocked.');
+} finally {
+  socket?.close();
+  browser.kill();
+  server.close();
+  const resolvedProfile = await realpath(profile);
+  if (dirname(resolvedProfile) === temp) {
+    await rm(resolvedProfile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }).catch(() => {});
+  }
+}

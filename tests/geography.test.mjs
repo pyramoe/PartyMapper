@@ -1,0 +1,161 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import test from 'node:test';
+import { countryForTerritory, visibleTerritories } from '../web/map.js';
+import { regionBoundaries, crossBorderBoundaries } from '../web/region-boundaries.js';
+import { transnationalPartyKey } from '../web/transnational.js';
+import { normalizeMap } from '../web/state.js';
+
+const geography = JSON.parse(await readFile(new URL('../data/geography.json',import.meta.url)));
+const spain = geography.countries.find(country=>country.id==='ES');
+const spanish = config=>visibleTerritories(geography,config).filter(unit=>unit.country.id==='ES');
+
+test('offline geography covers the complete project country list and local subdivision IDs',()=>{
+  const required = 'AL AD AM AT AZ BY BE BA BG HR CY CZ DK EE FI FR GE DE GR HU IS IE IT KZ XK LV LI LT LU MT MD MC ME NL MK NO PL PT RO RU SM RS SK SI ES SE CH TR UA GB VA GI JE GG IM'.split(' ');
+  for (const id of required) {
+    const territory = geography.countries.find(country=>country.id===id);
+    assert.ok(territory,id);
+    assert.ok(territory.paths.length || territory.point,id);
+  }
+  for (const [id,parent] of [['DK-GL','DK'],['DK-FO','DK'],['FI-AX','FI'],['GB-NIR','GB'],
+    ['BE-DE','BE'],['FR-COR','FR'],['IT-88','IT'],['ES-CT','ES'],['ES-CN','ES'],['DE-BE','DE'],
+    ['CY-NC','CY'],['MD-PMR','MD']]) {
+    const country = countryForTerritory(geography,id);
+    assert.equal(country.id,parent);
+    assert.ok(country.regions.find(region=>region.id===id)?.paths.length,id);
+  }
+  assert.equal(countryForTerritory(geography,null),null);
+});
+
+test('SVG territory inputs inherit national assignments and cannot erase a regional override',()=>{
+  const config = {
+    mode:'regional', selections:{ES:'pce','ES-CT':'cup'},
+    styles:{ES:{color:'#bb1122'},'ES-CT':{label:'Catalunya'}},
+  };
+  const regions = spanish(config);
+  assert.equal(regions.length,spain.regions.length);
+  assert.equal(regions.find(unit=>unit.id==='ES-CT').partyId,'cup');
+  assert.equal(regions.find(unit=>unit.id==='ES-CT').customLabel,'Catalunya');
+  assert.ok(Array.isArray(regions.find(unit=>unit.id==='ES-CT').label));
+  assert.equal(regions.find(unit=>unit.id==='ES-GA').partyId,'pce');
+  assert.equal(regions.find(unit=>unit.id==='ES-GA').color,'#bb1122');
+  assert.deepEqual(spanish({...config,mode:'national'}).map(unit=>[unit.id,unit.partyId]),[['ES','pce']]);
+  assert.equal(spanish({...config,mode:'custom',subdivisions:{ES:true}}).find(unit=>unit.id==='ES-CT').partyId,'cup');
+  assert.equal(spanish({...config,mode:'custom',subdivisions:{ES:false}}).length,1);
+});
+
+test('visually identical regions collapse while explicit styles and assignments remain recoverable',()=>{
+  const settings = {consolidate:true};
+  const config = {mode:'regional',selections:{ES:'pce','ES-CT':'pce'},settings};
+  assert.deepEqual(spanish(config).map(unit=>[unit.id,unit.partyId]),[['ES','pce']]);
+  const allRegionsExplicit = Object.fromEntries(spain.regions.map(region=>[region.id,'party-b']));
+  assert.deepEqual(spanish({...config,selections:allRegionsExplicit}).map(unit=>[unit.id,unit.partyId]),[['ES','party-b']]);
+  assert.equal(spanish({...config,styles:{'ES-CT':{label:'Catalunya'}}}).length,spain.regions.length);
+  assert.equal(spanish({...config,settings:{consolidate:false}}).find(unit=>unit.id==='ES-CT').partyId,'pce');
+});
+
+test('a national choice for a regional party only fills the covered regions and keeps the rest wholly selectable', () => {
+  const config = normalizeMap({ mode:'national', selections:{ ES:'cup', 'ES-GA':'old-override' },
+    nationalScopes:{ ES:['ES-CT','FR-COR','ES-CT'] } });
+  assert.deepEqual(config.nationalScopes.ES,['ES-CT']);
+  const units = spanish(config);
+  assert.deepEqual(units.filter(unit => unit.partyId).map(unit => [unit.id,unit.partyId]), [['ES-CT','cup']]);
+  assert.equal(units.find(unit => unit.id === 'ES-CT').selectionId, 'ES-CT');
+  assert.equal(units.find(unit => unit.id === 'ES-GA').selectionId, 'ES');
+  assert.equal(units.find(unit => unit.id === 'ES-MD').selectionId, 'ES');
+
+  const withRemainder = normalizeMap({ mode:'national', selections:{ ES:'pce', 'ES-CT':'cup' }, nationalScopes:{ ES:['ES-CT'] } });
+  const splitUnits = spanish(withRemainder);
+  assert.equal(splitUnits.find(unit => unit.id === 'ES-CT').partyId, 'cup');
+  assert.equal(splitUnits.find(unit => unit.id === 'ES-CT').selectionId, 'ES-CT');
+  assert.equal(splitUnits.find(unit => unit.id === 'ES-GA').partyId, 'pce');
+  assert.equal(splitUnits.find(unit => unit.id === 'ES-GA').selectionId, 'ES');
+  assert.equal(splitUnits.find(unit => unit.id === 'ES-MD').partyId, 'pce');
+});
+
+test('shared region edges disappear only between adjacent matching parties', () => {
+  const config = { mode:'regional', selections:{'ES-CT':'same','ES-AR':'same','ES-GA':'same'} };
+  const regions = spanish(config);
+  const { joins, hideMarkers, markerGroups } = regionBoundaries(spain, regions);
+  assert.ok(joins.some(edge => edge.owners.has('ES-CT') && edge.owners.has('ES-AR')));
+  assert.ok(!joins.some(edge => edge.owners.has('ES-GA')));
+  assert.equal(['ES-CT','ES-AR'].filter(id => hideMarkers.has(id)).length, 1);
+  const rep = ['ES-CT','ES-AR'].find(id => !hideMarkers.has(id));
+  const group = markerGroups.get(rep);
+  assert.ok(group && group.members.length === 2);
+  assert.ok(group.outerEdges.length > 0);
+  assert.ok(group.outerEdges.every(edge => !(edge.owners.has('ES-CT') && edge.owners.has('ES-AR'))));
+});
+
+test('transnational parties merge across national borders into one contiguous area and marker', () => {
+  const sfGb = { id: 'gb-sf', nativeName: 'Sinn Féin', color: '#326760' };
+  const sfIe = { id: 'ie-sf', nativeName: 'Sinn Féin', color: '#326760' };
+  const rsfIe = { id: 'epm-ie-rsf', nativeName: 'Republican Sinn Féin', color: '#008800' };
+  const voltDe = { id: 'de-volt', nativeName: 'Volt Deutschland', color: '#502379' };
+  const voltNl = { id: 'nl-volt', nativeName: 'Volt Nederland', color: '#502379' };
+  const voltBe = { id: 'epm-be-volt', nativeName: 'Volt Belgium', color: '#502379' };
+  const voltLu = { id: 'lu-volt', nativeName: 'Volt Lëtzebuerg', color: '#502379' };
+  const voltFr = { id: 'epm-fr-volt', nativeName: 'Volt France', color: '#502379' };
+  const voltCy = { id: 'cy-volt', nativeName: 'Volt Kypros', color: '#502379' };
+  const labGb = { id: 'gb-lab', nativeName: 'Labour Party', color: '#E41C3E' };
+  const labIe = { id: 'ie-lab', nativeName: 'Labour Party', color: '#CC0000' };
+
+  assert.equal(transnationalPartyKey(sfGb), 'transnational:sinn-fein');
+  assert.equal(transnationalPartyKey(sfIe), 'transnational:sinn-fein');
+  assert.notEqual(transnationalPartyKey(rsfIe), 'transnational:sinn-fein');
+  assert.equal(transnationalPartyKey(voltDe), 'transnational:volt');
+  assert.equal(transnationalPartyKey(voltNl), 'transnational:volt');
+  assert.equal(transnationalPartyKey(voltCy), 'transnational:volt');
+  assert.notEqual(transnationalPartyKey(labGb), transnationalPartyKey(labIe));
+
+  const partyMap = new Map([sfGb, sfIe, voltDe, voltNl, voltBe, voltLu, voltFr, voltCy].map(p => [p.id, p]));
+  const config = normalizeMap({
+    mode: 'national',
+    selections: {
+      'GB-NIR': 'gb-sf',
+      IE: 'ie-sf',
+      DE: 'de-volt',
+      NL: 'nl-volt',
+      BE: 'epm-be-volt',
+      LU: 'lu-volt',
+      FR: 'epm-fr-volt',
+      CY: 'cy-volt',
+    },
+    nationalScopes: { GB: ['GB-NIR'] },
+  });
+  const units = visibleTerritories(geography, config);
+  const { joins, hideMarkers, markerGroups } = crossBorderBoundaries(units, {
+    partyKey: id => transnationalPartyKey(partyMap.get(id)) ?? id,
+    fillOf: unit => partyMap.get(unit.partyId)?.color ?? null,
+  });
+
+  // Sinn Féin merges GB-NIR + IE into one contiguous island with one marker.
+  assert.ok(joins.some(j => j.fill === '#326760'));
+  assert.equal(['GB-NIR', 'IE'].filter(id => hideMarkers.has(id)).length, 1);
+  const sfLeader = ['GB-NIR', 'IE'].find(id => !hideMarkers.has(id));
+  assert.deepEqual(markerGroups.get(sfLeader)?.members.map(m => m.id).sort(), ['GB-NIR', 'IE']);
+
+  // Volt merges mainland DE+NL+BE+LU+FR into one contiguous area, while keeping island CY separate.
+  assert.ok(joins.some(j => j.fill === '#502379'));
+  const mainland = ['BE', 'DE', 'FR', 'LU', 'NL'];
+  assert.equal(mainland.filter(id => hideMarkers.has(id)).length, 4);
+  const voltLeader = mainland.find(id => !hideMarkers.has(id));
+  assert.deepEqual(markerGroups.get(voltLeader)?.members.map(m => m.id).sort(), mainland);
+  assert.ok(!hideMarkers.has('CY'));
+  assert.ok(!markerGroups.has('CY'));
+});
+
+test('islands and exclaves hide duplicate logos when assigned the same party as the mainland', () => {
+  const finland = geography.countries.find(country => country.id === 'FI');
+  const sameParty = normalizeMap({ mode: 'regional', selections: { FI: 'fi-sdp' } });
+  const fiUnits = visibleTerritories(geography, sameParty).filter(unit => unit.country.id === 'FI');
+  const fiSame = regionBoundaries(finland, fiUnits);
+  assert.ok(fiSame.hideMarkers.has('FI-AX'));
+  assert.ok(!fiSame.hideMarkers.has('FI-0'));
+
+  const diffParty = normalizeMap({ mode: 'regional', selections: { FI: 'fi-sdp', 'FI-AX': 'ax-lib' } });
+  const fiDiffUnits = visibleTerritories(geography, diffParty).filter(unit => unit.country.id === 'FI');
+  const fiDiff = regionBoundaries(finland, fiDiffUnits);
+  assert.ok(!fiDiff.hideMarkers.has('FI-AX'));
+  assert.ok(!fiDiff.hideMarkers.has('FI-0'));
+});

@@ -1,0 +1,32 @@
+# Logo artwork and map presentation
+
+PartyMapper keeps source artwork separate from its display treatment. The logo updater prefers genuine SVG originals from documented Commons sources, validates the license evidence, and sanitizes static SVG shapes, attributes and simple stylesheets. Unsupported SVG features fall back to a raster thumbnail. No fictional or unrelated replacement logos are generated.
+
+## Reference behavior
+
+The live [EuropePartyMap](https://europepartymap.app/) was inspected on 2 December 2026 after the user identified it as the desired reference. Its rendered map places unframed logos directly over party-colored territories. Its publicly accessible `app.js` and `logo-tweaks.js` describe separate original/sidebar and processed/map assets, background removal, color replacement, retained secondary colors, cropping and territory-dependent sizing. Source files were read as text for reference; no code was executed or incorporated into PartyMapper.
+
+PartyMapper implements that presentation independently: map artwork has no default tile behind it, and an interior placement search fits logos to the principal landmass. Logos grow with the map while zooming. Existing collision handling still prioritizes active regions and explicit regional choices. Abbreviations are used when no logo exists; showing them beneath existing logos is optional. The map's neutral sea/canvas settings are independent of party colors.
+
+## Originals and variants
+
+- `data/logo-index.json` records local assets, attribution, author/license metadata, retrieval time and hashes. Previous raster assets remain available as variants when upgraded.
+- SVG source bytes are preserved under `data/logo-originals/<hash>.bin`, which the local server does not serve as an image. The rendering asset is a sanitized SVG with its own hash. External DTD declarations without internal subsets are removed without fetching them; entity declarations remain rejected.
+- Imported and uploaded SVGs share an allowlist sanitizer. Scripts, event handlers, external references and unsupported elements cannot enter the rendering asset. Simple static class/ID styles are flattened into attributes so their colors survive sanitization.
+- SVG is preferred among default variants. An explicitly chosen manual variant takes precedence, including a raster choice. Genuine raster logos remain supported.
+
+## Contrast and backgrounds
+
+Automatic map treatment removes recognizable full-canvas white or matching-color SVG rectangles. For rasters, it can remove a connected flat white or party-colored outer background. Matching paint colors become contrasting white or black; unrelated colors remain intact. Transparent monochrome artwork with poor contrast is also adapted. Original artwork is retained and these operations create display derivatives only.
+
+The selector and editor preview default to a party-colored tile, with readable monochrome treatment where appropriate. Existing explicit transparent/custom background settings are honored. The editor offers **Automatic**, **Original colors**, **White** and **Black**, plus **Party color**, **Transparent** and **Custom color** background choices. A custom map-logo background is drawn only when explicitly selected. Unknown party colors continue to use the application's existing fallback palette rather than being presented as verified colors.
+
+SVG display derivatives retain vector paths; raster originals produce raster derivatives. Exports wait for pending logo processing and embed the same display artwork shown on the map. Font/rendering support remains viewer-dependent. Complex baked-in backgrounds, unusual SVG geometry or artist-specific cropping can need manual review; the automatic treatment is not a universal substitute for per-party artwork curation. White/black overrides work best with transparent artwork. Original colors restores unprocessed appearance.
+
+## Updating
+
+Run `npm run fetch:europe-party-map` for direct reference artwork. This importer stores separate catalog and prepared map files when both are published. It retains an existing SVG primary when the reference provides a raster. Explicit custom logo or contrast choices override the prepared map file. Source URLs and hashes are recorded in the index.
+
+Run `npm run update:logos`. Existing raster assets whose documented source is SVG are eligible for an SVG upgrade. Use `--limit=NUMBER` to bound work or `--refresh` for a broader refresh. Failed or unsupported downloads retain existing assets; the report records failures and SVG fallbacks. Logo acquisition does not verify party activity or change party IDs and map selections.
+
+Safe XML parsing in the updater uses `@xmldom/xmldom` 0.9.12, MIT licensed; its [license notice](licenses/xmldom.txt) is preserved. Install the pinned dependency with `npm ci --ignore-scripts` or Windows setup. Ordinary browser use remains local and offline.

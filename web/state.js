@@ -1,0 +1,197 @@
+export const defaults = Object.freeze({
+  consolidate: false, background: '#e8ede8', sea: '#e8ede8', neutral: '#faf8f0',
+  border: '#a5b1a7', borderWidth: 0.9, regionBorder: '#b5beb2', regionBorderWidth: 0.65,
+  logos: true, logoSize: 24, abbreviations: true, countryLabels: false,
+  declutter: true,
+  fitLogos: true, logoAbbreviations: false,
+  colourMode: 'party',
+  legend: true, legendPlacement: 'right', legendGroup: 'country',
+  font: 'system-ui', fontSize: 13, title: '', subtitle: '', width: 1920, height: 1440,
+  transparent: false, projection: 'lambert'
+});
+
+export function newMap(name = 'Untitled map') {
+  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults } };
+}
+
+const territoryCode = /^[A-Z0-9]{2,3}(?:-[A-Z0-9]{1,6})?$/;
+const partyId = /^[a-zA-Z0-9][a-zA-Z0-9_.:-]{0,159}$/;
+const color = /^#[0-9a-f]{6}$/i;
+const blocked = new Set(['__proto__', 'prototype', 'constructor']);
+
+const palette = ['#486b89', '#a05068', '#3e8070', '#9d7042', '#71649f', '#73773b', '#a35942', '#437f90', '#915e93', '#5a7953', '#87694f', '#5369a0'];
+
+export function displayColor(party) {
+  if (color.test(party?.color ?? '')) return party.color;
+  let hash = 0;
+  for (const char of (party?.id ?? '')) hash = (Math.imul(hash, 31) + char.codePointAt(0)) >>> 0;
+  return palette[hash % palette.length];
+}
+const validPartyId = id => typeof id === 'string' && partyId.test(id) && !blocked.has(id);
+const entries = value => value && typeof value === 'object' && !Array.isArray(value) ? Object.entries(value) : [];
+const limited = (value, limit) => typeof value === 'string' ? value.trim().slice(0, limit) : '';
+
+export function normalizeMap(raw, fallbackName = 'Imported map') {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) throw new Error('This file does not contain a map.');
+  const result = newMap(limited(raw.name, 90) || fallbackName);
+  if (!raw.selections || typeof raw.selections !== 'object' || Array.isArray(raw.selections)) throw new Error('The map has no selections object.');
+  if (['national', 'regional', 'custom'].includes(raw.mode)) result.mode = raw.mode;
+  if (raw.view && ['zoom', 'x', 'y'].every(key => Number.isFinite(raw.view[key]))) {
+    result.view = { zoom: raw.view.zoom, x: raw.view.x, y: raw.view.y };
+  }
+  result.selections = Object.fromEntries(entries(raw.selections).filter(([id, value]) => territoryCode.test(id) && validPartyId(value)));
+  result.nationalScopes = Object.fromEntries(entries(raw.nationalScopes).flatMap(([id, regions]) => {
+    if (!/^[A-Z]{2}$/.test(id) || !Array.isArray(regions)) return [];
+    const valid = [...new Set(regions.filter(region => typeof region === 'string' && territoryCode.test(region) && region.startsWith(id + '-')))];
+    if (!valid.length || (!result.selections[id] && !valid.some(region => result.selections[region]))) return [];
+    return [[id, valid]];
+  }));
+  result.subdivisions = Object.fromEntries(entries(raw.subdivisions).filter(([id, value]) => /^[A-Z]{2}$/.test(id) && typeof value === 'boolean'));
+  result.styles = Object.fromEntries(entries(raw.styles).filter(([id, value]) => territoryCode.test(id) && value && typeof value === 'object').map(([id, value]) => [id, {
+    ...(color.test(value.color) && { color: value.color }),
+    ...(typeof value.label === 'string' && { label: limited(value.label, 80) })
+  }]));
+  const choices = {
+    legendPlacement: ['left', 'right', 'bottom'],
+    legendGroup: ['country', 'ideology', 'affiliation'],
+    font: ['system-ui', 'Georgia', 'Arial', 'Verdana'],
+    projection: ['lambert', 'equirectangular'],
+    colourMode: ['party', 'ep'],
+  };
+  const bounds = { width: [120, 8192], height: [120, 8192], borderWidth: [0, 6], regionBorderWidth: [0, 6], logoSize: [6, 90], fontSize: [8, 40] };
+  for (const [key, value] of entries(raw.settings)) {
+    if (!Object.hasOwn(defaults, key)) continue;
+    if (choices[key]) {
+      if (choices[key].includes(value)) result.settings[key] = value;
+    } else if (bounds[key]) {
+      if (!Number.isFinite(value)) continue;
+      const [min, max] = bounds[key];
+      result.settings[key] = Math.min(max, Math.max(min, value));
+    } else if (typeof defaults[key] === 'boolean') {
+      if (typeof value === 'boolean') result.settings[key] = value;
+    } else if (key === 'title' || key === 'subtitle') {
+      result.settings[key] = limited(value, 160);
+    } else if (color.test(value)) {
+      result.settings[key] = value;
+    }
+  }
+  return result;
+}
+
+export function subdivided(config, country) {
+  return config.mode === 'regional' || (config.mode === 'custom' && Boolean(config.subdivisions[country]));
+}
+
+export function scopedSplit(config, country) {
+  const scoped = config.nationalScopes?.[country];
+  return Boolean(scoped?.length && scoped.some(region => config.selections?.[region] != null));
+}
+
+export function inheritedParty(config, id, country) {
+  if (id === country) return undefined;
+  const scoped = config.nationalScopes?.[country];
+  if (scoped?.length) {
+    if (scopedSplit(config, country)) return scoped.includes(id) ? undefined : config.selections[country];
+    return scoped.includes(id) ? config.selections[country] : undefined;
+  }
+  return config.selections[country];
+}
+
+export function effectiveParty(config, id, country) {
+  const scoped = config.nationalScopes?.[country];
+  if (id === country) {
+    if (!scoped?.length) return config.selections[id];
+    return scopedSplit(config, country) ? config.selections[id] : undefined;
+  }
+  const explicit = (subdivided(config, country) || scoped?.includes(id)) ? config.selections[id] : undefined;
+  return explicit ?? inheritedParty(config, id, country);
+}
+
+export function visibleAssignments(config, geography) {
+  const selected = new Set();
+  for (const country of geography.countries) {
+    if (config.selections[country.id]) selected.add(config.selections[country.id]);
+    const isSubdivided = subdivided(config, country.id);
+    const scoped = config.nationalScopes?.[country.id];
+    if (isSubdivided || scoped?.length) {
+      for (const region of country.regions ?? []) {
+        if (!isSubdivided && !scoped?.includes(region.id)) continue;
+        const party = config.selections[region.id];
+        if (party) selected.add(party);
+      }
+    }
+  }
+  return selected;
+}
+
+function identity(party) {
+  return [party.country, party.nativeName].join(':').normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ');
+}
+
+export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
+  const parties = new Map();
+  const byQid = new Map();
+  const byName = new Map();
+  const aliases = new Map();
+  for (const party of [...imported, ...curated]) {
+    if (!validPartyId(party?.id) || !party.nativeName || !party.country) continue;
+    const qidKey = party.qid ? `${party.country}:${party.qid}` : null;
+    const existing = aliases.get(party.id) || (qidKey && byQid.get(qidKey)) || byName.get(identity(party)) || party.id;
+    if (existing !== party.id) aliases.set(party.id, existing);
+    const incoming = Object.fromEntries(entries(party).filter(([, value]) => value !== null && value !== undefined));
+    const prior = parties.get(existing);
+    const merged = { ...prior, ...incoming, id: existing };
+    for (const key of ['aliases', 'aliasIds', 'formerNames', 'ideologies', 'europeanAffiliations', 'internationalAffiliations']) {
+      if (Array.isArray(prior?.[key]) && Array.isArray(incoming[key])) merged[key] = [...new Set([...prior[key], ...incoming[key]])];
+    }
+    for (const [key, field] of [['sources', 'url'], ['relationships', null]]) {
+      if (Array.isArray(prior?.[key]) && Array.isArray(incoming[key])) merged[key] = [...new Map([...prior[key], ...incoming[key]].map(value => [field ? value?.[field] ?? value : JSON.stringify(value), value])).values()];
+    }
+    parties.set(existing, merged);
+    if (qidKey) byQid.set(qidKey, existing);
+    byName.set(identity(party), existing);
+    for (const aliasId of Array.isArray(merged.aliasIds) ? merged.aliasIds : []) {
+      if (validPartyId(aliasId) && aliasId !== existing) aliases.set(aliasId, existing);
+    }
+  }
+  for (const [id, party] of parties) {
+    const logo = logos[id] ?? logos[party.qid];
+    parties.set(id, { ...party, ...logo, ...(overrides[id] ?? {}) });
+  }
+  for (const [id, patch] of entries(overrides)) {
+    const canonical = aliases.get(id);
+    if (canonical) parties.set(canonical, { ...parties.get(canonical), ...patch, id: canonical });
+  }
+  for (const [id, party] of entries(custom)) {
+    if (validPartyId(id) && party?.nativeName && !parties.has(id)) parties.set(id, { ...party, id, custom: true });
+  }
+  function lookup(id) { return parties.get(aliases.get(id) ?? id); }
+  return { parties, lookup, aliases };
+}
+
+export function freshWorkspace() {
+  const map = newMap();
+  return { maps: [map], activeId: map.id, favorites: [], overrides: {}, custom: {}, theme: 'light' };
+}
+
+export async function openWorkspace() {
+  const db = await new Promise((resolve, reject) => {
+    const request = indexedDB.open('partymapper', 1);
+    request.onupgradeneeded = () => request.result.createObjectStore('local');
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => reject(request.error);
+  });
+  const state = await new Promise((resolve, reject) => {
+    const request = db.transaction('local').objectStore('local').get('workspace');
+    request.onsuccess = () => resolve(request.result ?? freshWorkspace());
+    request.onerror = () => reject(request.error);
+  });
+  return { state, save(value) {
+    return new Promise((resolve, reject) => {
+      const transaction = db.transaction('local', 'readwrite');
+      transaction.objectStore('local').put(value, 'workspace');
+      transaction.oncomplete = resolve;
+      transaction.onabort = () => reject(transaction.error);
+    });
+  } };
+}

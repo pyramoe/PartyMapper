@@ -1,0 +1,102 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { preferredLogo, logoBackground, logoPixelTone, contrastingInk, mapRasterArtwork } from '../web/logo-style.js';
+import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement } from '../web/logo-placement.js';
+import { sanitizedSvgBytes, chooseCommonsImage } from '../scripts/logos.mjs';
+
+test('SVG variants are preferred while explicit logo choices remain authoritative', () => {
+  const party = { logo:'/data/logos/logo.png', logoSettings:{variants:[{src:'/data/logos/vector.svg'}]} };
+  assert.equal(preferredLogo(party),'/data/logos/vector.svg');
+  assert.equal(preferredLogo({...party,logoSettings:{...party.logoSettings,variant:party.logo}}),party.logo);
+  assert.equal(chooseCommonsImage({mime:'image/svg+xml',size:500,width:2000,height:2000,
+    url:'https://upload.wikimedia.org/logo.svg',thumburl:'https://upload.wikimedia.org/logo.png'}).url.href,'https://upload.wikimedia.org/logo.svg');
+});
+
+test('party-colored backgrounds are the default and manual backgrounds are preserved', () => {
+  const party = {id:'test',color:'#c62828'};
+  assert.equal(logoBackground(party),party.color);
+  assert.equal(logoBackground({...party,logoSettings:{transparent:true}}),null);
+  assert.equal(logoBackground({...party,logoSettings:{transparent:false,background:'#123456'}}),'#123456');
+  assert.equal(logoBackground({...party,logoSettings:{backgroundMode:'party',background:'#123456'}}),party.color);
+  assert.equal(contrastingInk('#c62828'),'#ffffff');
+  assert.equal(contrastingInk('#ffde00'),'#000000');
+});
+
+test('automatic contrast changes same-color transparent artwork without flattening multicolor or opaque logos', () => {
+  const pixels = (first,second=first) => new Uint8ClampedArray([...first,255,...second,255,0,0,0,0,0,0,0,0]);
+  assert.equal(logoPixelTone(pixels([198,40,40]),'#c62828'),'white');
+  assert.equal(logoPixelTone(pixels([255,222,0]),'#ffde00'),'black');
+  assert.equal(logoPixelTone(pixels([255,255,255]),'#c62828'),'original');
+  assert.equal(logoPixelTone(pixels([198,40,40],[0,0,255]),'#c62828'),'original');
+  assert.equal(logoPixelTone(new Uint8ClampedArray([198,40,40,255]),'#c62828'),'original');
+});
+
+test('downloaded SVGs retain vector paths and static colors while unsafe content is removed', () => {
+  const source = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><style>.brand {fill:#c62828}</style><script>alert(1)</script><path class="brand" d="M0 0H20V20Z" onload="alert(1)"/><use href="https://example.test/evil.svg#x"/></svg>';
+  const clean = sanitizedSvgBytes(Buffer.from(source)).toString();
+  assert.match(clean,/<path/);
+  assert.match(clean,/fill="#c62828"/);
+  assert.doesNotMatch(clean,/script|onload|example.test|<style/);
+  assert.throws(()=>sanitizedSvgBytes(Buffer.from('<!DOCTYPE svg><svg/>')),/XML declarations/);
+  assert.throws(()=>sanitizedSvgBytes(Buffer.from('<svg xmlns="http://www.w3.org/2000/svg"><image href="x"/></svg>')),/raster images/);
+  assert.throws(()=>sanitizedSvgBytes(Buffer.from('<svg><path></svg>')),/Invalid SVG/);
+});
+
+test('raster map derivatives remove white background and retain other logo colors', () => {
+  const white=[255,255,255,255],red=[198,40,40,255],green=[0,170,60,255];
+  const pixels=new Uint8ClampedArray([...white,...white,...white,...white,...red,...green,...white,...white,...white]);
+  const result=mapRasterArtwork(pixels,3,3,'#c62828');
+  assert.equal(result[3],0);
+  assert.deepEqual([...result.slice(16,20)],[255,255,255,255]);
+  assert.deepEqual([...result.slice(20,24)],green);
+  assert.deepEqual([...pixels.slice(0,4)],white);
+});
+
+test('auto contrast preserves party-colored badge backgrounds when contrasting internal elements exist', () => {
+  const clear=[0,0,0,0], red=[183,28,28,255], white=[255,255,255,255], yellow=[254,201,61,255];
+  const pixels=new Uint8ClampedArray([...clear,...red,...clear,...red,...white,...red,...clear,...red,...clear]);
+  const result=mapRasterArtwork(pixels,3,3,'#b71c1c');
+  // Red badge pixels must NOT turn white and swallow the white center element
+  assert.deepEqual([...result.slice(4,8)], red);
+  assert.deepEqual([...result.slice(16,20)], white);
+
+  // Multicolor red + yellow logo (e.g. KP Denmark) on red background stays as-is
+  const multi=new Uint8ClampedArray([...clear,...red,...clear,...red,...yellow,...red,...clear,...red,...clear]);
+  const multiResult=mapRasterArtwork(multi,3,3,'#b71c1c');
+  assert.deepEqual([...multiResult.slice(4,8)], red);
+  assert.deepEqual([...multiResult.slice(16,20)], yellow);
+});
+
+test('territory logo anchors favor the principal landmass and avoid holes', () => {
+  const square=[[0,0],[100,0],[100,100],[0,100]];
+  const placement=interiorLogoPlacement([square],[-50,-50]);
+  assert.ok(Math.abs(placement.x-50)<1 && Math.abs(placement.y-50)<1);
+  assert.ok(placement.radius>49);
+  const hole=[[40,40],[60,40],[60,60],[40,60]];
+  const inland=interiorLogoPlacement([square,hole],[50,50]);
+  assert.ok(inland.radius>0);
+  assert.ok(inland.x<40||inland.x>60||inland.y<40||inland.y>60);
+});
+
+test('contiguous multi-region logo anchors center on the combined area across shared edges', () => {
+  const left=[[[0,0],[50,0],[50,100],[0,100]]];
+  const right=[[[50,0],[100,0],[100,100],[50,100]]];
+  const outer=[[0,0,50,0],[50,0,100,0],[100,0,100,100],[100,100,50,100],[50,100,0,100],[0,100,0,0]];
+  const placement=interiorGroupPlacement([left,right],outer,[25,50]);
+  assert.ok(Math.abs(placement.x-50)<1 && Math.abs(placement.y-50)<1, `Expected center near (50,50), got (${placement.x},${placement.y})`);
+  assert.ok(placement.radius>49, `Expected combined radius > 49, got ${placement.radius}`);
+});
+
+test('wide logos rotate inside tall territories and stay upright inside wide territories', () => {
+  const tall = [[[[0,0],[40,0],[40,160],[0,160]]]];
+  const wide = [[[[0,0],[160,0],[160,40],[0,40]]]];
+  const inTall = interiorOrientedPlacement(tall, null, 3.2, [20, 80]);
+  assert.equal(inTall.angle, -90);
+  assert.ok(inTall.width > 100, `Expected rotated wide logo width > 100, got ${inTall.width}`);
+  assert.ok(inTall.height <= 40, `Expected rotated wide logo height <= 40, got ${inTall.height}`);
+
+  const inWide = interiorOrientedPlacement(wide, null, 3.2, [80, 20]);
+  assert.equal(inWide.angle, 0);
+  assert.ok(inWide.width > 100, `Expected upright wide logo width > 100, got ${inWide.width}`);
+  assert.ok(inWide.height <= 40, `Expected upright wide logo height <= 40, got ${inWide.height}`);
+});

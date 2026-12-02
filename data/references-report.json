@@ -1,0 +1,67 @@
+{
+  "runAt": "2026-12-02T11:42:02.559Z",
+  "refresh": false,
+  "sources": {
+    "ppdb": {
+      "source": "ppdb",
+      "status": "complete",
+      "revision": "90d51cdf5f9f6faac89bcfd1e4160109909b7297",
+      "blob": "f608d8765c906b4cc27eca7a4f506a5a9d27e682",
+      "records": 2628,
+      "sourceUrl": "https://github.com/PLATELru/ppdb/blob/90d51cdf5f9f6faac89bcfd1e4160109909b7297/data/PPDB%20database.xlsx",
+      "asset": {
+        "url": "https://raw.githubusercontent.com/PLATELru/ppdb/90d51cdf5f9f6faac89bcfd1e4160109909b7297/data/PPDB%20database.xlsx",
+        "retrievedAt": "2026-12-02T11:08:53.062Z",
+        "sha256": "72d48578b1f6b480f251554cb460e622a6c16a8b2c45d100508fe9e4ca3f70cc",
+        "bytes": 2404162,
+        "contentType": "application/octet-stream",
+        "cacheKey": "5e911e15094bf448c793f40bf5e4113eebadb82b9e8a4f811c7284d6658b51e3"
+      },
+      "repositoryListing": {
+        "url": "https://api.github.com/repos/PLATELru/ppdb/contents?ref=90d51cdf5f9f6faac89bcfd1e4160109909b7297",
+        "retrievedAt": "2026-12-02T11:08:50.763Z",
+        "sha256": "2956127754ddc690f9b9e0017e67223b6f913f95565f53c7dc267bcc3534f60e",
+        "bytes": 22368,
+        "contentType": "application/json; charset=utf-8",
+        "cacheKey": "5f61a672780fd07ff990e4b10480d9c914dff89f1425d201dbf72f8fa5c0eb5b"
+      },
+      "license": {
+        "status": "no-root-license-found",
+        "scope": "Root directory inspection only; no reuse permission inferred.",
+        "files": []
+      }
+    },
+    "europe-vote": {
+      "source": "europe-vote",
+      "status": "complete",
+      "revision": "d0527087f71ba5bdc2231be455bb93358be31b90",
+      "blob": "fdd086421dc718045c0774d5d3e45414b7165cbc",
+      "records": 513,
+      "sourceUrl": "https://github.com/OguHunter/EuropeVote/blob/d0527087f71ba5bdc2231be455bb93358be31b90/script.js",
+      "asset": {
+        "url": "https://raw.githubusercontent.com/OguHunter/EuropeVote/d0527087f71ba5bdc2231be455bb93358be31b90/script.js",
+        "retrievedAt": "2026-12-02T11:08:56.776Z",
+        "sha256": "9a13c4b3d203d63ef77664a89c3d17367d0a4c371d14a7deec5ae2d0dea70b72",
+        "bytes": 142909,
+        "contentType": "text/plain; charset=utf-8",
+        "cacheKey": "6e36fd4a0ff725d068dbf2e409c9dddc710659d361b402debf3da3957e2acd25"
+      },
+      "repositoryListing": {
+        "url": "https://api.github.com/repos/OguHunter/EuropeVote/contents?ref=d0527087f71ba5bdc2231be455bb93358be31b90",
+        "retrievedAt": "2026-12-02T11:08:54.772Z",
+        "sha256": "472b588220b1c2fb79735464baf9b50793ba3dfe8d1a9334f6b8fca3cb2a0f3b",
+        "bytes": 49477,
+        "contentType": "application/json; charset=utf-8",
+        "cacheKey": "26be7b87eb44be73f8441994d0bf7aac62cf64857070d42d9946d8b0ae10644c"
+      },
+      "license": {
+        "status": "no-root-license-found",
+        "scope": "Root directory inspection only; no reuse permission inferred.",
+        "files": []
+      }
+    }
+  },
+  "failures": [],
+  "activityVerified": false,
+  "previousReport": "reference-reports/f34f0798-708c-44d7-9f73-7f88dbfe9763.json"
+}

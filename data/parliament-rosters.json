@@ -1,0 +1,1726 @@
+[
+  {
+    "country": "AT",
+    "chamberId": "AT-LC01",
+    "chamber": "Nationalrat",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.parlament.gv.at/recherchieren/ausschuesse/ausschussmaterialien-nr/berechnung-dhondt",
+    "note": "Club distribution as published on 11 July 2026.",
+    "parties": [
+      {
+        "id": "at-fpo",
+        "name": "Freiheitliche Partei Österreichs",
+        "seats": 57
+      },
+      {
+        "id": "at-ovp",
+        "name": "Österreichische Volkspartei",
+        "seats": 51
+      },
+      {
+        "id": "at-spo",
+        "name": "Sozialdemokratische Partei Österreichs",
+        "seats": 41
+      },
+      {
+        "id": "at-neos",
+        "name": "NEOS – Das Neue Österreich und Liberales Forum",
+        "seats": 17
+      },
+      {
+        "id": "at-grune",
+        "name": "Die Grünen – Die Grüne Alternative",
+        "seats": 16
+      },
+      {
+        "name": "Ohne Klubzugehörigkeit",
+        "seats": 1,
+        "affiliation": "non-party or mixed group"
+      }
+    ]
+  },
+  {
+    "country": "AT",
+    "chamberId": "AT-UC01",
+    "chamber": "Bundesrat",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.parlament.gv.at/dokument/unterlagen/BR-Sitzplan_mit_Namen_Wappen.pdf",
+    "note": "Party affiliations on the November 2026 seat plan. Greens and NEOS are listed individually.",
+    "parties": [
+      {
+        "id": "at-fpo",
+        "name": "Freiheitliche Partei Österreichs",
+        "seats": 16
+      },
+      {
+        "id": "at-ovp",
+        "name": "Österreichische Volkspartei",
+        "seats": 22
+      },
+      {
+        "id": "at-spo",
+        "name": "Sozialdemokratische Partei Österreichs",
+        "seats": 18
+      },
+      {
+        "id": "at-neos",
+        "name": "NEOS – Das Neue Österreich und Liberales Forum",
+        "seats": 1
+      },
+      {
+        "id": "at-grune",
+        "name": "Die Grünen – Die Grüne Alternative",
+        "seats": 3
+      }
+    ]
+  },
+  {
+    "country": "CH",
+    "chamberId": "CH-LC01",
+    "chamber": "Nationalrat",
+    "checkedAt": "2026-12-02",
+    "url": "https://ws.parlament.ch/odata.svc/MemberCouncil?$filter=Active%20eq%20true%20and%20Language%20eq%20%27DE%27&$select=Council,Party,PartyName,PartyAbbreviation&$format=json",
+    "documentation": "https://www.parlament.ch/de/%C3%BCber-das-parlament/fakten-und-zahlen/open-data-web-services",
+    "note": "Party affiliation is taken from each active member record. Basel-Stadt and Zug geometry is unavailable for new cantonal party entries.",
+    "parties": [
+      {
+        "id": "ch-sp",
+        "name": "Sozialdemokratische Partei der Schweiz",
+        "seats": 41
+      },
+      {
+        "id": "ch-svp",
+        "name": "Schweizerische Volkspartei",
+        "seats": 62
+      },
+      {
+        "id": "ch-fdp",
+        "name": "FDP.Die Liberalen",
+        "seats": 26
+      },
+      {
+        "id": "ch-evp",
+        "name": "Evangelische Volkspartei",
+        "seats": 2
+      },
+      {
+        "id": "ch-gps",
+        "name": "Grüne Schweiz",
+        "seats": 22
+      },
+      {
+        "id": "ch-lega",
+        "name": "Lega dei Ticinesi",
+        "seats": 1
+      },
+      {
+        "id": "ch-edu",
+        "name": "Eidgenössisch-Demokratische Union",
+        "seats": 2
+      },
+      {
+        "id": "ch-glp",
+        "name": "Grünliberale Partei",
+        "seats": 11
+      },
+      {
+        "id": "ch-mcg",
+        "name": "Mouvement Citoyens Genevois",
+        "seats": 2
+      },
+      {
+        "id": "ch-mitte",
+        "name": "Die Mitte",
+        "seats": 29
+      },
+      {
+        "id": "ch-ldp",
+        "name": "Liberal-Demokratische Partei",
+        "seats": 1
+      },
+      {
+        "id": "ch-al-zug",
+        "name": "Alternative – die Grünen Kanton Zug",
+        "seats": 1
+      }
+    ],
+    "reuseTerms": "https://www.parlament.ch/centers/documents/de/Rahmenregeln%20Parlamentsdaten%20Website-de.pdf"
+  },
+  {
+    "country": "CH",
+    "chamberId": "CH-UC01",
+    "chamber": "Ständerat",
+    "checkedAt": "2026-12-02",
+    "url": "https://ws.parlament.ch/odata.svc/MemberCouncil?$filter=Active%20eq%20true%20and%20Language%20eq%20%27DE%27&$select=Council,Party,PartyName,PartyAbbreviation&$format=json",
+    "documentation": "https://www.parlament.ch/de/%C3%BCber-das-parlament/fakten-und-zahlen/open-data-web-services",
+    "parties": [
+      {
+        "id": "ch-sp",
+        "name": "Sozialdemokratische Partei der Schweiz",
+        "seats": 7
+      },
+      {
+        "id": "ch-svp",
+        "name": "Schweizerische Volkspartei",
+        "seats": 6
+      },
+      {
+        "id": "ch-fdp",
+        "name": "FDP.Die Liberalen",
+        "seats": 12
+      },
+      {
+        "id": "ch-gps",
+        "name": "Grüne Schweiz",
+        "seats": 3
+      },
+      {
+        "id": "ch-glp",
+        "name": "Grünliberale Partei",
+        "seats": 1
+      },
+      {
+        "id": "ch-mcg",
+        "name": "Mouvement Citoyens Genevois",
+        "seats": 1
+      },
+      {
+        "id": "ch-mitte",
+        "name": "Die Mitte",
+        "seats": 15
+      },
+      {
+        "name": "Parteilos",
+        "seats": 1,
+        "affiliation": "non-party or mixed group"
+      }
+    ],
+    "reuseTerms": "https://www.parlament.ch/centers/documents/de/Rahmenregeln%20Parlamentsdaten%20Website-de.pdf"
+  },
+  {
+    "country": "CY",
+    "chamberId": "CY-LC01",
+    "chamber": "House of Representatives",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.parliament.cy/el/general-information/composition/members-of-the-house/%CF%84%CE%B1-%CE%B5%CE%BD-%CF%84%CE%B7-%CE%B2%CE%BF%CF%85%CE%BB%CE%AE-%CE%BA%CF%8C%CE%BC%CE%BC%CE%B1%CF%84%CE%B1",
+    "parties": [
+      {
+        "id": "cy-disy",
+        "name": "Δημοκρατικός Συναγερμός",
+        "seats": 17
+      },
+      {
+        "id": "cy-akel",
+        "name": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+        "seats": 15
+      },
+      {
+        "id": "cy-elam",
+        "name": "Εθνικό Λαϊκό Μέτωπο",
+        "seats": 8
+      },
+      {
+        "id": "cy-diko",
+        "name": "Δημοκρατικό Κόμμα",
+        "seats": 8
+      },
+      {
+        "id": "cy-alma",
+        "name": "ALMA – Politotes gia tin Kypro",
+        "seats": 4
+      },
+      {
+        "id": "cy-adk",
+        "name": "Amesi Dimokratia Kyprou",
+        "seats": 4
+      }
+    ]
+  },
+  {
+    "country": "DE",
+    "chamberId": "DE-LC01",
+    "chamber": "Bundestag",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung?id=1048",
+    "documentation": "https://www.bundestag.de/dokumente/textarchiv/2025/kw11-bundeswahlausschuss-1056272",
+    "note": "Group membership counts on 27 November 2026. The published CDU/CSU split and SSW seat are corroborated by the coalition and individual member lists. AfD count describes the faction.",
+    "parties": [
+      {
+        "id": "de-cdu",
+        "name": "Christlich Demokratische Union Deutschlands",
+        "seats": 164
+      },
+      {
+        "id": "de-csu",
+        "name": "Christlich-Soziale Union in Bayern",
+        "seats": 44
+      },
+      {
+        "id": "de-afd",
+        "name": "Alternative für Deutschland",
+        "seats": 150
+      },
+      {
+        "id": "de-spd",
+        "name": "Sozialdemokratische Partei Deutschlands",
+        "seats": 120
+      },
+      {
+        "id": "de-grune",
+        "name": "Bündnis 90/Die Grünen",
+        "seats": 85
+      },
+      {
+        "id": "de-linke",
+        "name": "Die Linke",
+        "seats": 64
+      },
+      {
+        "id": "de-ssw",
+        "name": "Südschleswigscher Wählerverband",
+        "seats": 1
+      },
+      {
+        "name": "Other non-attached members",
+        "seats": 2,
+        "affiliation": "non-party or mixed group"
+      }
+    ]
+  },
+  {
+    "country": "DK",
+    "chamberId": "DK-LC01",
+    "chamber": "Folketing",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.ft.dk/da/medlemmer/mandatfordelingen",
+    "documentation": "https://www.ft.dk/da/partier/partier-i-folketinget",
+    "note": "Faroese and Greenlandic seats are linked to the existing Danish national records, whose regional eligibility is retained.",
+    "parties": [
+      {
+        "id": "dk-a",
+        "name": "Socialdemokratiet",
+        "seats": 38
+      },
+      {
+        "id": "dk-f",
+        "name": "Socialistisk Folkeparti",
+        "seats": 20
+      },
+      {
+        "id": "dk-v",
+        "name": "Venstre, Danmarks Liberale Parti",
+        "seats": 17
+      },
+      {
+        "id": "dk-df",
+        "name": "Dansk Folkeparti",
+        "seats": 16
+      },
+      {
+        "id": "dk-i",
+        "name": "Liberal Alliance",
+        "seats": 15
+      },
+      {
+        "id": "dk-m",
+        "name": "Moderaterne",
+        "seats": 14
+      },
+      {
+        "id": "dk-c",
+        "name": "Det Konservative Folkeparti",
+        "seats": 13
+      },
+      {
+        "id": "dk-enhedslisten",
+        "name": "Enhedslisten – De Rød-Grønne",
+        "seats": 11
+      },
+      {
+        "id": "dk-ae",
+        "name": "Danmarksdemokraterne – Inger Støjberg",
+        "seats": 10
+      },
+      {
+        "id": "dk-b",
+        "name": "Radikale Venstre",
+        "seats": 10
+      },
+      {
+        "id": "dk-h",
+        "name": "Borgernes Parti",
+        "seats": 1
+      },
+      {
+        "id": "dk-ia",
+        "name": "Inuit Ataqatigiit",
+        "seats": 1
+      },
+      {
+        "id": "dk-naleraq",
+        "name": "Naleraq",
+        "seats": 1
+      },
+      {
+        "id": "dk-jf",
+        "name": "Javnaðarflokkurin",
+        "seats": 1
+      },
+      {
+        "id": "dk-sb",
+        "name": "Sambandsflokkurin",
+        "seats": 1
+      },
+      {
+        "id": "candidate-471520f49035a8446b4b3e38",
+        "name": "Alternativet",
+        "seats": 5
+      },
+      {
+        "name": "Uden for folketingsgrupperne",
+        "seats": 5,
+        "affiliation": "non-party or mixed group"
+      }
+    ],
+    "reuseTerms": "https://www.ft.dk/da/dokumenter/aabne_data"
+  },
+  {
+    "country": "FI",
+    "chamberId": "FI-LC01",
+    "chamber": "Eduskunta",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+    "note": "The Swedish Parliamentary Group includes the Åland member. The group’s ten seats are recorded as nine SFP and one För Åland seat.",
+    "parties": [
+      {
+        "id": "fi-kok",
+        "name": "Kansallinen Kokoomus",
+        "seats": 48
+      },
+      {
+        "id": "fi-ps",
+        "name": "Perussuomalaiset",
+        "seats": 45
+      },
+      {
+        "id": "fi-sdp",
+        "name": "Suomen Sosialidemokraattinen Puolue",
+        "seats": 43
+      },
+      {
+        "id": "fi-kesk",
+        "name": "Suomen Keskusta",
+        "seats": 23
+      },
+      {
+        "id": "fi-vihr",
+        "name": "Vihreä liitto",
+        "seats": 13
+      },
+      {
+        "id": "fi-vas",
+        "name": "Vasemmistoliitto",
+        "seats": 11
+      },
+      {
+        "id": "fi-sfp",
+        "name": "Svenska folkpartiet i Finland",
+        "seats": 9
+      },
+      {
+        "id": "fi-for-aland",
+        "name": "För Åland",
+        "seats": 1
+      },
+      {
+        "id": "fi-kd",
+        "name": "Suomen Kristillisdemokraatit",
+        "seats": 5
+      },
+      {
+        "id": "fi-liik",
+        "name": "Liike Nyt",
+        "seats": 1
+      },
+      {
+        "name": "Parliamentary Group Timo Vornanen",
+        "seats": 1,
+        "affiliation": "non-party or mixed group"
+      }
+    ]
+  },
+  {
+    "country": "GB",
+    "chamberId": "GB-LC01",
+    "chamber": "House of Commons",
+    "checkedAt": "2026-12-02",
+    "url": "https://members-api.parliament.uk/api/Parties/StateOfTheParties/1/2026-12-02",
+    "documentation": "https://members-api.parliament.uk/index.html",
+    "note": "Party table categories for unaffiliated members, presiding officers, crossbenchers and bishops are retained as non-party affiliations. Sinn Féin seats are included.",
+    "parties": [
+      {
+        "id": "gb-lab",
+        "name": "Labour",
+        "seats": 404,
+        "sourceId": 15
+      },
+      {
+        "id": "gb-con",
+        "name": "Conservative",
+        "seats": 118,
+        "sourceId": 4
+      },
+      {
+        "id": "gb-ld",
+        "name": "Liberal Democrat",
+        "seats": 71,
+        "sourceId": 17
+      },
+      {
+        "name": "Independent",
+        "seats": 12,
+        "affiliation": "non-party or mixed group",
+        "sourceId": 8
+      },
+      {
+        "id": "gb-ref",
+        "name": "Reform UK",
+        "seats": 8,
+        "sourceId": 1036
+      },
+      {
+        "id": "gb-snp",
+        "name": "Scottish National Party",
+        "seats": 8,
+        "sourceId": 29
+      },
+      {
+        "id": "gb-sf",
+        "name": "Sinn Féin",
+        "seats": 7,
+        "sourceId": 30
+      },
+      {
+        "id": "gb-grn",
+        "name": "Green Party",
+        "seats": 5,
+        "sourceId": 44
+      },
+      {
+        "id": "gb-dup",
+        "name": "Democratic Unionist Party",
+        "seats": 4,
+        "sourceId": 7
+      },
+      {
+        "id": "gb-pc",
+        "name": "Plaid Cymru",
+        "seats": 4,
+        "sourceId": 22
+      },
+      {
+        "id": "gb-sdlp",
+        "name": "Social Democratic & Labour Party",
+        "seats": 2,
+        "sourceId": 31
+      },
+      {
+        "id": "candidate-179f5ff93cc2641261855d20",
+        "name": "Your Party",
+        "seats": 2,
+        "sourceId": 1115,
+        "regionalEligibility": {
+          "regions": [
+            "GB-ENG",
+            "GB-SCT",
+            "GB-WLS"
+          ],
+          "url": "https://www.yourparty.uk/nations/"
+        }
+      },
+      {
+        "id": "gb-apni",
+        "name": "Alliance",
+        "seats": 1,
+        "sourceId": 1
+      },
+      {
+        "id": "gb-rb",
+        "name": "Restore Britain",
+        "seats": 1,
+        "sourceId": 1117
+      },
+      {
+        "name": "Speaker",
+        "seats": 1,
+        "affiliation": "non-party or mixed group",
+        "sourceId": 47
+      },
+      {
+        "id": "gb-tuv",
+        "name": "Traditional Unionist Voice",
+        "seats": 1,
+        "sourceId": 158
+      },
+      {
+        "id": "gb-uup",
+        "name": "Ulster Unionist Party",
+        "seats": 1,
+        "sourceId": 38
+      }
+    ],
+    "reuseTerms": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/"
+  },
+  {
+    "country": "GB",
+    "chamberId": "GB-UC01",
+    "chamber": "House of Lords",
+    "checkedAt": "2026-12-02",
+    "url": "https://members-api.parliament.uk/api/Parties/StateOfTheParties/2/2026-12-02",
+    "documentation": "https://members-api.parliament.uk/index.html",
+    "note": "Party table categories for unaffiliated members, presiding officers, crossbenchers and bishops are retained as non-party affiliations. Sinn Féin seats are included.",
+    "parties": [
+      {
+        "id": "gb-con",
+        "name": "Conservative",
+        "seats": 245,
+        "sourceId": 4
+      },
+      {
+        "id": "gb-lab",
+        "name": "Labour",
+        "seats": 232,
+        "sourceId": 15
+      },
+      {
+        "name": "Crossbench",
+        "seats": 154,
+        "affiliation": "non-party or mixed group",
+        "sourceId": 6
+      },
+      {
+        "id": "gb-ld",
+        "name": "Liberal Democrat",
+        "seats": 79,
+        "sourceId": 17
+      },
+      {
+        "name": "Non-affiliated",
+        "seats": 45,
+        "affiliation": "non-party or mixed group",
+        "sourceId": 49
+      },
+      {
+        "name": "Bishops",
+        "seats": 25,
+        "affiliation": "non-party or mixed group",
+        "sourceId": 3
+      },
+      {
+        "id": "gb-dup",
+        "name": "Democratic Unionist Party",
+        "seats": 6,
+        "sourceId": 7
+      },
+      {
+        "id": "gb-uup",
+        "name": "Ulster Unionist Party",
+        "seats": 3,
+        "sourceId": 38
+      },
+      {
+        "id": "gb-grn",
+        "name": "Green Party",
+        "seats": 2,
+        "sourceId": 44
+      },
+      {
+        "id": "gb-pc",
+        "name": "Plaid Cymru",
+        "seats": 2,
+        "sourceId": 22
+      },
+      {
+        "name": "Conservative Independent",
+        "seats": 1,
+        "affiliation": "non-party or mixed group",
+        "sourceId": 5
+      },
+      {
+        "name": "Lord Speaker",
+        "seats": 1,
+        "affiliation": "non-party or mixed group",
+        "sourceId": 283
+      }
+    ],
+    "reuseTerms": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/"
+  },
+  {
+    "country": "GR",
+    "chamberId": "GR-LC01",
+    "chamber": "Hellenic Parliament",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.hellenicparliament.gr/vouleftes/ana-koinovouleftiki-omada/",
+    "note": "Group membership counts. Individual party affiliations among the 45 members outside groups still need verification.",
+    "parties": [
+      {
+        "id": "gr-nd",
+        "name": "Νέα Δημοκρατία",
+        "seats": 156
+      },
+      {
+        "id": "gr-pasok",
+        "name": "ΠΑΣΟΚ – Κίνημα Αλλαγής",
+        "seats": 37
+      },
+      {
+        "id": "gr-kke",
+        "name": "Κομμουνιστικό Κόμμα Ελλάδας",
+        "seats": 21
+      },
+      {
+        "id": "gr-syriza",
+        "name": "Συνασπισμός Ριζοσπαστικής Αριστεράς – Προοδευτική Συμμαχία",
+        "seats": 13
+      },
+      {
+        "id": "gr-el",
+        "name": "Ελληνική Λύση",
+        "seats": 11
+      },
+      {
+        "id": "gr-niki",
+        "name": "Νίκη",
+        "seats": 8
+      },
+      {
+        "id": "gr-pe",
+        "name": "Πλεύση Ελευθερίας",
+        "seats": 5
+      },
+      {
+        "name": "Ανεξάρτητοι",
+        "seats": 45,
+        "affiliation": "Unaffiliated to a parliamentary group"
+      }
+    ]
+  },
+  {
+    "country": "IE",
+    "chamberId": "IE-LC01",
+    "chamber": "Dáil Éireann",
+    "checkedAt": "2026-12-02",
+    "url": "https://api.oireachtas.ie/v1/members?chamber=dail&house_no=34&limit=250",
+    "documentation": "https://api.oireachtas.ie/",
+    "note": "Current memberships in the official API. People Before Profit–Solidarity is a registered party and reported in the API as a single affiliation.",
+    "parties": [
+      {
+        "id": "ie-aon",
+        "name": "Aontú",
+        "seats": 2
+      },
+      {
+        "id": "ie-ff",
+        "name": "Fianna Fáil",
+        "seats": 48
+      },
+      {
+        "id": "ie-fg",
+        "name": "Fine Gael",
+        "seats": 38
+      },
+      {
+        "id": "ie-gp",
+        "name": "Green Party / Comhaontas Glas",
+        "seats": 1
+      },
+      {
+        "id": "ie-ii",
+        "name": "Independent Ireland",
+        "seats": 4
+      },
+      {
+        "id": "ie-lab",
+        "name": "Labour Party",
+        "seats": 11
+      },
+      {
+        "id": "ie-pbp-s",
+        "name": "People Before Profit–Solidarity",
+        "seats": 3
+      },
+      {
+        "id": "ie-sf",
+        "name": "Sinn Féin",
+        "seats": 39
+      },
+      {
+        "id": "ie-sd",
+        "name": "Social Democrats",
+        "seats": 12
+      },
+      {
+        "id": "candidate-21ab4960492132693b0395e8",
+        "name": "100% Redress Party",
+        "seats": 1
+      },
+      {
+        "name": "Independent",
+        "seats": 15,
+        "affiliation": "non-party or mixed group"
+      }
+    ],
+    "reuseTerms": "https://www.oireachtas.ie/en/open-data/license/"
+  },
+  {
+    "country": "IE",
+    "chamberId": "IE-UC01",
+    "chamber": "Seanad Éireann",
+    "checkedAt": "2026-12-02",
+    "url": "https://api.oireachtas.ie/v1/members?chamber=seanad&house_no=27&limit=100",
+    "documentation": "https://api.oireachtas.ie/",
+    "parties": [
+      {
+        "id": "ie-aon",
+        "name": "Aontú",
+        "seats": 1
+      },
+      {
+        "id": "ie-ff",
+        "name": "Fianna Fáil",
+        "seats": 19
+      },
+      {
+        "id": "ie-fg",
+        "name": "Fine Gael",
+        "seats": 17
+      },
+      {
+        "id": "ie-gp",
+        "name": "Green Party / Comhaontas Glas",
+        "seats": 1
+      },
+      {
+        "id": "ie-lab",
+        "name": "Labour Party",
+        "seats": 2
+      },
+      {
+        "id": "ie-sf",
+        "name": "Sinn Féin",
+        "seats": 6
+      },
+      {
+        "id": "ie-sd",
+        "name": "Social Democrats",
+        "seats": 1
+      },
+      {
+        "name": "Independent",
+        "seats": 13,
+        "affiliation": "non-party or mixed group"
+      }
+    ],
+    "reuseTerms": "https://www.oireachtas.ie/en/open-data/license/"
+  },
+  {
+    "country": "IS",
+    "chamberId": "IS-LC01",
+    "chamber": "Alþingi",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.althingi.is/thingmenn/thingflokkar/thingflokkar/",
+    "parties": [
+      {
+        "id": "is-b",
+        "name": "Framsóknarflokkurinn",
+        "seats": 5
+      },
+      {
+        "id": "is-c",
+        "name": "Viðreisn",
+        "seats": 11
+      },
+      {
+        "id": "is-d",
+        "name": "Sjálfstæðisflokkurinn",
+        "seats": 14
+      },
+      {
+        "id": "is-f",
+        "name": "Flokkur fólksins",
+        "seats": 9
+      },
+      {
+        "id": "is-m",
+        "name": "Miðflokkurinn",
+        "seats": 8
+      },
+      {
+        "id": "is-s",
+        "name": "Samfylkingin",
+        "seats": 15
+      },
+      {
+        "name": "Utan þingflokka",
+        "seats": 1,
+        "affiliation": "non-party or mixed group"
+      }
+    ]
+  },
+  {
+    "country": "LI",
+    "chamberId": "LI-LC01",
+    "chamber": "Landtag",
+    "checkedAt": "2026-12-02",
+    "url": "https://landtag.li/mitglieder",
+    "parties": [
+      {
+        "id": "li-dpl",
+        "name": "Demokraten pro Liechtenstein",
+        "seats": 6
+      },
+      {
+        "id": "li-fbp",
+        "name": "Fortschrittliche Bürgerpartei",
+        "seats": 7
+      },
+      {
+        "id": "li-fl",
+        "name": "Freie Liste",
+        "seats": 2
+      },
+      {
+        "id": "li-vu",
+        "name": "Vaterländische Union",
+        "seats": 10
+      }
+    ]
+  },
+  {
+    "country": "LU",
+    "chamberId": "LU-LC01",
+    "chamber": "Chambre des députés",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.chd.lu/fr/groupes-et-sensibilites-politiques",
+    "parties": [
+      {
+        "id": "lu-adr",
+        "name": "Alternativ Demokratesch Reformpartei",
+        "seats": 5
+      },
+      {
+        "id": "lu-csv",
+        "name": "Chrëschtlech-Sozial Vollekspartei",
+        "seats": 21
+      },
+      {
+        "id": "lu-dg",
+        "name": "déi gréng",
+        "seats": 4
+      },
+      {
+        "id": "lu-dl",
+        "name": "déi Lénk",
+        "seats": 2
+      },
+      {
+        "id": "lu-dp",
+        "name": "Demokratesch Partei",
+        "seats": 14
+      },
+      {
+        "id": "lu-lsap",
+        "name": "Lëtzebuerger Sozialistesch Aarbechterpartei",
+        "seats": 12
+      },
+      {
+        "id": "lu-pplu",
+        "name": "Piratepartei Lëtzebuerg",
+        "seats": 2
+      }
+    ]
+  },
+  {
+    "country": "LV",
+    "chamberId": "LV-LC01",
+    "chamber": "Saeima",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/",
+    "note": "The source publishes faction totals. Apvienotais Saraksts, Jaunā Vienotība and the Suverēnā Vara / Apvienība Jaunlatvieši list include multiple constituent parties, whose seat splits require individual verification.",
+    "parties": [
+      {
+        "id": "lv-as",
+        "name": "Apvienotais saraksts",
+        "seats": 41
+      },
+      {
+        "id": "lv-lpv",
+        "name": "Latvija pirmajā vietā",
+        "seats": 17
+      },
+      {
+        "id": "lv-sv",
+        "name": "Suverēnā vara",
+        "seats": 15
+      },
+      {
+        "id": "lv-na",
+        "name": "Nacionālā apvienība",
+        "seats": 10
+      },
+      {
+        "id": "lv-pro",
+        "name": "Progresīvie",
+        "seats": 10
+      },
+      {
+        "id": "lv-jv",
+        "name": "Jaunā Vienotība",
+        "seats": 7
+      }
+    ]
+  },
+  {
+    "country": "MC",
+    "chamberId": "MC-LC01",
+    "chamber": "Conseil National",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.conseil-national.mc/elus-et-commissions/les-elus/?siege=01",
+    "parties": [
+      {
+        "id": "mc-unm",
+        "name": "Union Nationale Monégasque",
+        "seats": 24
+      }
+    ]
+  },
+  {
+    "country": "MD",
+    "chamberId": "MD-LC01",
+    "chamber": "Parlamentul Republicii Moldova",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.parlament.md/news/parliamentary-factions.nspx",
+    "note": "The parliamentary page reports 99 faction seats. Individual party membership within Alternativa and outside the listed factions requires separate verification.",
+    "parties": [
+      {
+        "id": "md-pas",
+        "name": "Partidul Acțiune și Solidaritate",
+        "seats": 55
+      },
+      {
+        "id": "md-psrm",
+        "name": "Partidul Socialiștilor din Republica Moldova",
+        "seats": 17
+      },
+      {
+        "id": "md-pcrm",
+        "name": "Partidul Comuniștilor din Republica Moldova",
+        "seats": 8
+      },
+      {
+        "id": "md-pn",
+        "name": "Partidul Nostru",
+        "seats": 6
+      },
+      {
+        "id": "md-ppda",
+        "name": "Partidul Politic Democrația Acasă",
+        "seats": 6
+      },
+      {
+        "name": "Alternativa",
+        "seats": 7,
+        "affiliation": "Multi-party faction"
+      }
+    ]
+  },
+  {
+    "country": "MT",
+    "chamberId": "MT-LC01",
+    "chamber": "House of Representatives",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.parlament.mt/15th-leg/political-groups/",
+    "parties": [
+      {
+        "id": "mt-pl",
+        "name": "Partit Laburista",
+        "seats": 42
+      },
+      {
+        "id": "mt-pn",
+        "name": "Partit Nazzjonalista",
+        "seats": 37
+      }
+    ]
+  },
+  {
+    "country": "NL",
+    "chamberId": "NL-LC01",
+    "chamber": "Tweede Kamer",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.tweedekamer.nl/kamerleden_en_commissies/fracties",
+    "documentation": "https://www.tweedekamer.nl/kamerstukken/detail?did=2026D27581&id=2026Z12161",
+    "note": "Parliament identifies De Nederlandse Alliantie as the party formed by Groep Markuszower, which remains the parliamentary group name.",
+    "parties": [
+      {
+        "id": "nl-50",
+        "name": "50+",
+        "seats": 2
+      },
+      {
+        "id": "nl-d66",
+        "name": "Democraten 66",
+        "seats": 26
+      },
+      {
+        "id": "nl-vvd",
+        "name": "Volkspartij voor Vrijheid en Democratie",
+        "seats": 22
+      },
+      {
+        "id": "nl-pro",
+        "name": "Progressief Nederland",
+        "seats": 20
+      },
+      {
+        "id": "nl-pvv",
+        "name": "Partij voor de Vrijheid",
+        "seats": 19
+      },
+      {
+        "id": "nl-cda",
+        "name": "Christen-Democratisch Appèl",
+        "seats": 18
+      },
+      {
+        "id": "nl-ja21",
+        "name": "JA21",
+        "seats": 9
+      },
+      {
+        "id": "nl-fvd",
+        "name": "Forum voor Democratie",
+        "seats": 7
+      },
+      {
+        "id": "nl-bbb",
+        "name": "BoerBurgerBeweging",
+        "seats": 3
+      },
+      {
+        "id": "nl-denk",
+        "name": "Denk",
+        "seats": 3
+      },
+      {
+        "id": "nl-sgp",
+        "name": "Staatkundig Gereformeerde Partij",
+        "seats": 3
+      },
+      {
+        "id": "nl-pvdd",
+        "name": "Partij voor de Dieren",
+        "seats": 3
+      },
+      {
+        "id": "nl-cu",
+        "name": "ChristenUnie",
+        "seats": 3
+      },
+      {
+        "id": "nl-sp",
+        "name": "Socialistische Partij",
+        "seats": 3
+      },
+      {
+        "id": "nl-volt",
+        "name": "Volt Nederland",
+        "seats": 1
+      },
+      {
+        "id": "candidate-67c2333985434dd0a4d7de1d",
+        "name": "Groep Markuszower",
+        "seats": 7
+      },
+      {
+        "name": "Lid Keijzer",
+        "seats": 1,
+        "affiliation": "non-party or mixed group"
+      }
+    ]
+  },
+  {
+    "country": "NL",
+    "chamberId": "NL-UC01",
+    "chamber": "Eerste Kamer",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.eerstekamer.nl/fracties",
+    "parties": [
+      {
+        "id": "nl-50",
+        "name": "50+",
+        "seats": 1
+      },
+      {
+        "id": "nl-pro",
+        "name": "Progressief Nederland",
+        "seats": 14
+      },
+      {
+        "id": "nl-bbb",
+        "name": "BoerBurgerBeweging",
+        "seats": 11
+      },
+      {
+        "id": "nl-vvd",
+        "name": "Volkspartij voor Vrijheid en Democratie",
+        "seats": 9
+      },
+      {
+        "id": "nl-d66",
+        "name": "Democraten 66",
+        "seats": 7
+      },
+      {
+        "id": "nl-cda",
+        "name": "Christen-Democratisch Appèl",
+        "seats": 6
+      },
+      {
+        "id": "nl-pvv",
+        "name": "Partij voor de Vrijheid",
+        "seats": 4
+      },
+      {
+        "id": "nl-sp",
+        "name": "Socialistische Partij",
+        "seats": 3
+      },
+      {
+        "id": "nl-cu",
+        "name": "ChristenUnie",
+        "seats": 3
+      },
+      {
+        "id": "nl-fvd",
+        "name": "Forum voor Democratie",
+        "seats": 3
+      },
+      {
+        "id": "nl-pvdd",
+        "name": "Partij voor de Dieren",
+        "seats": 2
+      },
+      {
+        "id": "nl-ja21",
+        "name": "JA21",
+        "seats": 2
+      },
+      {
+        "id": "nl-volt",
+        "name": "Volt Nederland",
+        "seats": 2
+      },
+      {
+        "id": "nl-sgp",
+        "name": "Staatkundig Gereformeerde Partij",
+        "seats": 2
+      },
+      {
+        "id": "nl-opnl",
+        "name": "Onafhankelijke Politiek Nederland",
+        "seats": 1
+      },
+      {
+        "name": "Fractie-Visseren-Hamakers",
+        "seats": 1,
+        "affiliation": "Personal parliamentary group, party status unverified"
+      },
+      {
+        "name": "Fractie-Beukering",
+        "seats": 1,
+        "affiliation": "Personal parliamentary group, party status unverified"
+      },
+      {
+        "name": "Fractie-Walenkamp",
+        "seats": 1,
+        "affiliation": "Personal parliamentary group, party status unverified"
+      },
+      {
+        "name": "Fractie-Van de Sanden",
+        "seats": 1,
+        "affiliation": "Personal parliamentary group, party status unverified"
+      },
+      {
+        "name": "Fractie-Van Gasteren",
+        "seats": 1,
+        "affiliation": "Personal parliamentary group, party status unverified"
+      }
+    ]
+  },
+  {
+    "country": "NO",
+    "chamberId": "NO-LC01",
+    "chamber": "Storting",
+    "checkedAt": "2026-12-02",
+    "url": "https://data.stortinget.no/eksport/dagensrepresentanter",
+    "documentation": "https://data.stortinget.no/dokumentasjon-og-hjelp/dagens-representanter/",
+    "note": "169 current representatives grouped by party ID.",
+    "parties": [
+      {
+        "id": "no-frp",
+        "name": "Fremskrittspartiet",
+        "seats": 47,
+        "sourceId": "FrP"
+      },
+      {
+        "id": "no-ap",
+        "name": "Arbeiderpartiet",
+        "seats": 53,
+        "sourceId": "A"
+      },
+      {
+        "id": "no-h",
+        "name": "Høyre",
+        "seats": 24,
+        "sourceId": "H"
+      },
+      {
+        "id": "no-krf",
+        "name": "Kristelig Folkeparti",
+        "seats": 7,
+        "sourceId": "KrF"
+      },
+      {
+        "id": "no-sv",
+        "name": "Sosialistisk Venstreparti",
+        "seats": 9,
+        "sourceId": "SV"
+      },
+      {
+        "id": "no-v",
+        "name": "Venstre",
+        "seats": 3,
+        "sourceId": "V"
+      },
+      {
+        "id": "no-mdg",
+        "name": "Miljøpartiet De Grønne",
+        "seats": 8,
+        "sourceId": "MDG"
+      },
+      {
+        "id": "no-r",
+        "name": "Rødt",
+        "seats": 9,
+        "sourceId": "R"
+      },
+      {
+        "id": "no-sp",
+        "name": "Senterpartiet",
+        "seats": 9,
+        "sourceId": "Sp"
+      }
+    ],
+    "reuseTerms": "https://data.stortinget.no/om-datatjenesten/bruksvilkar/"
+  },
+  {
+    "country": "PL",
+    "chamberId": "PL-LC01",
+    "chamber": "Sejm",
+    "checkedAt": "2026-12-02",
+    "url": "https://api.sejm.gov.pl/sejm/term10/clubs",
+    "documentation": "https://api.sejm.gov.pl/sejm.html",
+    "note": "Current club totals. Party affiliations inside coalition clubs and outside clubs still require individual verification.",
+    "parties": [
+      {
+        "id": "pl-ko",
+        "name": "Koalicja Obywatelska",
+        "seats": 155
+      },
+      {
+        "id": "pl-konfederacja",
+        "name": "Konfederacja Wolność i Niepodległość",
+        "seats": 17
+      },
+      {
+        "id": "pl-kkp",
+        "name": "Konfederacja Korony Polskiej",
+        "seats": 3
+      },
+      {
+        "id": "pl-lewica",
+        "name": "Lewica",
+        "seats": 21
+      },
+      {
+        "id": "pl-pis",
+        "name": "Prawo i Sprawiedliwość",
+        "seats": 147
+      },
+      {
+        "id": "pl-polska-2050",
+        "name": "Polska 2050 Rzeczypospolitej Polskiej",
+        "seats": 15
+      },
+      {
+        "id": "pl-psl",
+        "name": "Polskie Stronnictwo Ludowe",
+        "seats": 32
+      },
+      {
+        "id": "pl-razem",
+        "name": "Razem",
+        "seats": 4
+      },
+      {
+        "id": "pl-r",
+        "name": "Rozwój Plus",
+        "seats": 40
+      },
+      {
+        "name": "Klub Parlamentarny Centrum",
+        "seats": 15,
+        "affiliation": "Party identity not established"
+      },
+      {
+        "name": "Koło Poselskie Demokracja Bezpośrednia",
+        "seats": 3,
+        "affiliation": "Multiple political affiliations"
+      },
+      {
+        "name": "Posłowie niezrzeszeni",
+        "seats": 8,
+        "affiliation": "non-party or mixed group"
+      }
+    ]
+  },
+  {
+    "country": "PT",
+    "chamberId": "PT-LC01",
+    "chamber": "Assembleia da República",
+    "checkedAt": "2026-12-02",
+    "url": "https://espacojovem.parlamento.pt/glossario",
+    "note": "The source’s PS and PSD full names are transposed. The abbreviations and election results identify the 89 seats as PSD and 58 as PS.",
+    "parties": [
+      {
+        "id": "pt-ppd-psd",
+        "name": "Partido Social Democrata",
+        "seats": 89
+      },
+      {
+        "id": "pt-ch",
+        "name": "CHEGA",
+        "seats": 60
+      },
+      {
+        "id": "pt-ps",
+        "name": "Partido Socialista",
+        "seats": 58
+      },
+      {
+        "id": "pt-il",
+        "name": "Iniciativa Liberal",
+        "seats": 9
+      },
+      {
+        "id": "pt-l",
+        "name": "LIVRE",
+        "seats": 6
+      },
+      {
+        "id": "pt-pcp",
+        "name": "Partido Comunista Português",
+        "seats": 3
+      },
+      {
+        "id": "pt-cds-pp",
+        "name": "CDS – Partido Popular",
+        "seats": 2
+      },
+      {
+        "id": "pt-pan",
+        "name": "Pessoas-Animais-Natureza",
+        "seats": 1
+      },
+      {
+        "id": "pt-be",
+        "name": "Bloco de Esquerda",
+        "seats": 1
+      },
+      {
+        "id": "pt-jpp",
+        "name": "Juntos pelo Povo",
+        "seats": 1
+      }
+    ]
+  },
+  {
+    "country": "RO",
+    "chamberId": "RO-LC01",
+    "chamber": "Camera Deputaților",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.cdep.ro/ords/pls/parlam/structura.fp?leg=2024&idl=1&cam=2",
+    "note": "Counts use active names on the separate political formation pages. The Chamber lists UPR as a parliamentary group. Unaffiliated, minority organization and UPR categories are retained as published and can overlap.",
+    "parties": [
+      {
+        "id": "ro-sos",
+        "name": "S.O.S. România",
+        "seats": 13
+      },
+      {
+        "id": "ro-psd",
+        "name": "Partidul Social Democrat",
+        "seats": 85
+      },
+      {
+        "id": "ro-pnl",
+        "name": "Partidul Național Liberal",
+        "seats": 51
+      },
+      {
+        "id": "ro-usr",
+        "name": "Uniunea Salvați România",
+        "seats": 40
+      },
+      {
+        "id": "ro-aur",
+        "name": "Alianța pentru Unirea Românilor",
+        "seats": 61
+      },
+      {
+        "id": "ro-udmr",
+        "name": "Uniunea Democrată Maghiară din România",
+        "seats": 21
+      },
+      {
+        "id": "ro-pusl",
+        "name": "Partidul Umanist Social Liberal",
+        "seats": 3
+      },
+      {
+        "name": "Independenți",
+        "seats": 8,
+        "affiliation": "non-party or mixed group"
+      },
+      {
+        "name": "Fără adeziune",
+        "seats": 17,
+        "affiliation": "non-party or mixed group"
+      },
+      {
+        "name": "Organizaţii ale cetăţenilor aparţinând minorităţilor naţionale",
+        "seats": 17,
+        "affiliation": "Reserved electoral organizations"
+      },
+      {
+        "name": "Grupul parlamentar Uniţi pentru România",
+        "seats": 13,
+        "affiliation": "Parliamentary group"
+      }
+    ]
+  },
+  {
+    "country": "RO",
+    "chamberId": "RO-UC01",
+    "chamber": "Senatul",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.cdep.ro/ords/pls/parlam/structura.fp?leg=2024&idl=1&cam=1",
+    "note": "Counts use active names on the political formation pages. The figures describe individual recorded affiliations and differ from the Senate caucus counts.",
+    "parties": [
+      {
+        "id": "ro-pot",
+        "name": "Partidul Oamenilor Tineri",
+        "seats": 6
+      },
+      {
+        "id": "ro-sos",
+        "name": "S.O.S. România",
+        "seats": 9
+      },
+      {
+        "id": "ro-psd",
+        "name": "Partidul Social Democrat",
+        "seats": 36
+      },
+      {
+        "id": "ro-pnl",
+        "name": "Partidul Național Liberal",
+        "seats": 22
+      },
+      {
+        "id": "ro-usr",
+        "name": "Uniunea Salvați România",
+        "seats": 19
+      },
+      {
+        "id": "ro-aur",
+        "name": "Alianța pentru Unirea Românilor",
+        "seats": 28
+      },
+      {
+        "id": "ro-udmr",
+        "name": "Uniunea Democrată Maghiară din România",
+        "seats": 10
+      },
+      {
+        "name": "Independenți",
+        "seats": 1,
+        "affiliation": "non-party or mixed group"
+      },
+      {
+        "name": "Fără adeziune",
+        "seats": 4,
+        "affiliation": "non-party or mixed group"
+      }
+    ]
+  },
+  {
+    "country": "SE",
+    "chamberId": "SE-LC01",
+    "chamber": "Riksdag",
+    "checkedAt": "2026-12-02",
+    "url": "https://data.riksdagen.se/personlista/?utformat=json",
+    "note": "The default current-members feed returned 349 sitting members and serving substitutes. One count per listed person, grouped by party code.",
+    "parties": [
+      {
+        "id": "se-m",
+        "name": "Moderata samlingspartiet",
+        "seats": 70,
+        "sourceId": "M"
+      },
+      {
+        "id": "se-c",
+        "name": "Centerpartiet",
+        "seats": 25,
+        "sourceId": "C"
+      },
+      {
+        "id": "se-v",
+        "name": "Vänsterpartiet",
+        "seats": 30,
+        "sourceId": "V"
+      },
+      {
+        "id": "se-s",
+        "name": "Sveriges socialdemokratiska arbetareparti",
+        "seats": 99,
+        "sourceId": "S"
+      },
+      {
+        "id": "se-sd",
+        "name": "Sverigedemokraterna",
+        "seats": 62,
+        "sourceId": "SD"
+      },
+      {
+        "id": "se-kd",
+        "name": "Kristdemokraterna",
+        "seats": 22,
+        "sourceId": "KD"
+      },
+      {
+        "id": "se-l",
+        "name": "Liberalerna",
+        "seats": 19,
+        "sourceId": "L"
+      },
+      {
+        "id": "se-mp",
+        "name": "Miljöpartiet de gröna",
+        "seats": 22,
+        "sourceId": "MP"
+      }
+    ]
+  },
+  {
+    "country": "TR",
+    "chamberId": "TR-LC01",
+    "chamber": "Türkiye Büyük Millet Meclisi",
+    "checkedAt": "2026-12-02",
+    "url": "https://www.tbmm.gov.tr/SandalyeDagilimi",
+    "note": "TBMM lists Yeni Yol separately from its component parties. Seats are attributed according to the TBMM party table.",
+    "parties": [
+      {
+        "id": "tr-ak-parti",
+        "name": "Adalet ve Kalkınma Partisi",
+        "seats": 281
+      },
+      {
+        "id": "tr-dem",
+        "name": "Halkların Eşitlik ve Demokrasi Partisi",
+        "seats": 56
+      },
+      {
+        "id": "tr-mhp",
+        "name": "Milliyetçi Hareket Partisi",
+        "seats": 46
+      },
+      {
+        "id": "tr-chp",
+        "name": "Cumhuriyet Halk Partisi",
+        "seats": 43
+      },
+      {
+        "id": "tr-iyi",
+        "name": "İYİ Parti",
+        "seats": 26
+      },
+      {
+        "id": "tr-huda-par",
+        "name": "Hür Dava Partisi",
+        "seats": 4
+      },
+      {
+        "id": "tr-yrp",
+        "name": "Yeniden Refah Partisi",
+        "seats": 3
+      },
+      {
+        "id": "tr-tip",
+        "name": "Türkiye İşçi Partisi",
+        "seats": 3
+      },
+      {
+        "id": "tr-emep",
+        "name": "Emek Partisi",
+        "seats": 2
+      },
+      {
+        "id": "tr-sp",
+        "name": "Saadet Partisi",
+        "seats": 1
+      },
+      {
+        "id": "tr-yeni-parti",
+        "name": "Yeni Parti",
+        "seats": 90
+      },
+      {
+        "id": "tr-yeni-yol",
+        "name": "Yeni Yol Partisi",
+        "seats": 20
+      },
+      {
+        "id": "tr-dbp",
+        "name": "Demokratik Bölgeler Partisi",
+        "seats": 2
+      },
+      {
+        "id": "tr-dsp",
+        "name": "Demokratik Sol Parti",
+        "seats": 1
+      },
+      {
+        "id": "tr-dp",
+        "name": "Demokrat Parti",
+        "seats": 1
+      },
+      {
+        "name": "Bağımsız milletvekili",
+        "seats": 13,
+        "affiliation": "non-party or mixed group"
+      }
+    ]
+  }
+]

@@ -1,0 +1,749 @@
+import { displayColor, newMap, normalizeMap, subdivided, inheritedParty, effectiveParty, scopedSplit, mergeCatalog, openWorkspace } from './state.js';
+import { createMap, loadGeography, visibleTerritories } from './map.js';
+import { createPartyPanel, partyIsAvailable, sanitizeLogo } from './parties.js';
+import { exportMap, exportJson, importJson, exportSelectedParties } from './export.js';
+
+const $ = id => document.getElementById(id);
+const selectionsHistory = new Map();
+const territories = new Map();
+const sortNames = new Intl.Collator('en', { sensitivity: 'base' });
+let geography, store, state, map, partyPanel, catalog, imported, curated, review, logos;
+let activeTerritory = null;
+let databaseMode = false;
+let saveNumber = 0;
+const config = () => state.maps.find(item => item.id === state.activeId);
+const countryFor = item => territories.get(item.country);
+const activeParty = id => catalog.lookup(id);
+
+async function localData(path, fallback) {
+  const response = await fetch(path);
+  if (response.status === 404 && fallback !== undefined) return fallback;
+  if (!response.ok) throw new Error('Could not load ' + path + ' (' + response.status + ').');
+  return response.json();
+}
+
+function rebuildCatalog() {
+  const promoted = review.filter(party => Object.hasOwn(state.overrides, party.id));
+  const merged = mergeCatalog([...imported, ...promoted], curated, state.overrides, state.custom, logos);
+  for (const [alias, id] of merged.aliases) merged.parties.set(alias, merged.parties.get(id));
+  catalog = merged;
+}
+
+function refreshTerritories() {
+  const query = $('territory-search').value.trim().toLowerCase();
+  const unpickedOnly = $('unpicked-only')?.getAttribute('aria-pressed') === 'true';
+  const current = config();
+  const list = $('territory-list');
+  const fragment = document.createDocumentFragment();
+  for (const country of geography.countries) {
+    const children = subdivided(current, country.id)
+      ? (country.regions ?? []).filter(region => !region.selectionId || region.selectionId === region.id)
+      : (current.nationalScopes?.[country.id] ?? [])
+        .map(id => (country.regions ?? []).find(region => region.id === id && (!region.selectionId || region.selectionId === region.id)))
+        .filter(Boolean);
+    const matches = item => (!query || (item.name + ' ' + item.id).toLowerCase().includes(query))
+      && (!unpickedOnly || !effectiveParty(current, item.id, country.id));
+    if (!matches(country) && !children.some(matches)) continue;
+    const addRow = (item, isRegion) => {
+      const row = document.createElement('button');
+      row.type = 'button';
+      row.className = 'territory-row' + (isRegion ? ' region' : '');
+      row.dataset.territory = item.id;
+      if (item.id === activeTerritory && !databaseMode) row.setAttribute('aria-current', 'true');
+      const swatch = document.createElement('span');
+      swatch.className = 'swatch';
+      const party = activeParty(effectiveParty(current, item.id, country.id));
+      swatch.style.backgroundColor = current.styles[item.id]?.color || (party ? displayColor(party) : current.settings.neutral);
+      const name = document.createElement('span');
+      name.textContent = item.name;
+      row.append(swatch, name);
+      if (party) {
+        const abbreviation = document.createElement('small');
+        abbreviation.textContent = party.abbreviation || '✓';
+        row.append(abbreviation);
+      }
+      fragment.append(row);
+    };
+    addRow(country, false);
+    if (query || activeTerritory === country.id || territories.get(activeTerritory)?.country === country.id) {
+      for (const child of children.filter(item => !query || matches(country) || matches(item))) addRow(child, true);
+    }
+  }
+  const scroll = list.scrollTop;
+  const focused = document.activeElement?.dataset.territory;
+  list.replaceChildren(fragment);
+  if (focused) list.querySelector('[data-territory="' + CSS.escape(focused) + '"]')?.focus({ preventScroll: true });
+  list.scrollTop = scroll;
+}
+
+function history() {
+  if (!selectionsHistory.has(state.activeId)) selectionsHistory.set(state.activeId, { undo: [], redo: [] });
+  return selectionsHistory.get(state.activeId);
+}
+
+function persist() {
+  const sequence = ++saveNumber;
+  $('save-status').textContent = 'Saving…';
+  store.save(state).then(() => {
+    if (sequence === saveNumber) $('save-status').textContent = 'Saved locally';
+  }).catch(error => {
+    if (sequence === saveNumber) $('save-status').textContent = 'Save failed: ' + error.message;
+  });
+}
+
+function updateMap(change, redrawPanel = true) {
+  const current = config();
+  const previous = structuredClone(current);
+  change(current);
+  if (JSON.stringify(previous) === JSON.stringify(current)) return;
+  const journal = history();
+  journal.undo.push(previous);
+  journal.redo.length = 0;
+  if (journal.undo.length > 100) journal.undo.shift();
+  validateActiveTerritory();
+  persist();
+  render(redrawPanel);
+}
+
+function traverseHistory(direction) {
+  const journal = history();
+  const snapshot = journal[direction].pop();
+  if (!snapshot) return;
+  journal[direction === 'undo' ? 'redo' : 'undo'].push(config());
+  state.maps[state.maps.indexOf(config())] = snapshot;
+  validateActiveTerritory();
+  persist();
+  render();
+}
+
+function validateActiveTerritory() {
+  const item = territories.get(activeTerritory);
+  const current = config();
+  if (item && item.id !== item.country && !subdivided(current, item.country) && !current.nationalScopes?.[item.country]?.includes(item.id)) activeTerritory = item.country;
+}
+
+function openTerritory(id) {
+  if (!territories.has(id)) return;
+  activeTerritory = id;
+  databaseMode = false;
+  render();
+}
+
+function renderPanel() {
+  const item = territories.get(activeTerritory);
+  const current = config();
+  const parent = item && countryFor(item);
+  const isRegion = Boolean(item && item.id !== item.country);
+  const scopedList = item && !subdivided(current, item.country) ? (current.nationalScopes?.[item.country] ?? []) : [];
+  const hasScopedPicks = !isRegion && scopedList.length > 0;
+  const scopedNationalRegion = isRegion && scopedList.includes(item.id);
+  $('territory-name').textContent = databaseMode ? 'Party database' : item?.name || 'Choose a territory';
+  $('territory-kind').textContent = databaseMode ? 'Catalog' : scopedNationalRegion ? 'Region · National mode' : isRegion ? 'Region' : hasScopedPicks ? 'Country · remaining regions' : item ? 'Country or territory' : 'Selection';
+  $('parent-country').hidden = databaseMode || !isRegion;
+  $('parent-country').textContent = isRegion ? (scopedNationalRegion ? 'Rest of ' + parent.name : 'National selection · ' + parent.name) : '';
+  $('country-mode-label').hidden = databaseMode || !parent?.regions?.length;
+  $('country-mode').checked = Boolean(parent && subdivided(current, parent.id));
+  $('territory-style').hidden = databaseMode || !item;
+  const unique = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto || databaseMode);
+  if (databaseMode) unique.push(...review.filter(party => !activeParty(party.id))
+    .map(party => ({ ...party, ...(logos[party.id] ?? {}) })));
+  if (!databaseMode && !item) {
+    partyPanel.render({ territory: null, database: false, parties: [], favorites: [] });
+    return;
+  }
+  const relatedParty = unique.find(party => party.country === 'SE' && party.nativeName?.toLowerCase() === 'kommunistiska partiet');
+  const panelTerritory = databaseMode ? null : item;
+  const regionNames = Object.fromEntries(geography.countries.flatMap(country => (country.regions ?? []).map(region => [region.id, region.name])));
+  const explicitSelected = item && (item.id === item.country
+    ? effectiveParty(current, item.id, item.country)
+    : (subdivided(current, item.country) || current.nationalScopes?.[item.country]?.includes(item.id))
+      ? (current.selections[item.id] ?? (current.nationalScopes?.[item.country]?.includes(item.id) && !scopedSplit(current, item.country) ? current.selections[item.country] : undefined))
+      : undefined);
+  const regionalPicks = hasScopedPicks ? scopedList.map(regionId => {
+    const pid = effectiveParty(current, regionId, item.id);
+    const party = activeParty(pid);
+    return party ? { regionId, regionName: regionNames[regionId] ?? regionId, party } : null;
+  }).filter(Boolean) : [];
+  partyPanel.render({
+    territory: panelTerritory, database: databaseMode, parties: unique,
+    favorites: state.favorites, selectedId: activeParty(explicitSelected)?.id,
+    inheritedId: item && activeParty(inheritedParty(current, item.id, item.country))?.id,
+    relatedTo: relatedParty?.id, regionNames, regionalPicks, scopedNationalRegion,
+  });
+}
+
+function nextUnpicked(current) {
+  const units = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
+  const after = units.findIndex(unit => unit.selectionId === activeTerritory) + 1;
+  const available = [...new Set(catalog.parties.values())].filter(party => party.status === 'active' && !party.mergedInto);
+  return [...units.slice(after), ...units.slice(0, after)].find(unit =>
+    !unit.partyId && available.some(party => partyIsAvailable(party, territories.get(unit.selectionId))))?.selectionId;
+}
+
+function render(redrawPanel = true) {
+  const current = config();
+  document.documentElement.dataset.theme = state.theme;
+  $('maps').replaceChildren(...state.maps.map(item => new Option(item.name, item.id, false, item.id === current.id)));
+  $('map-name').textContent = current.name;
+  $('mode').value = current.mode;
+  for (const btn of document.querySelectorAll('[data-mode-choice]')) {
+    btn.setAttribute('aria-pressed', String(btn.dataset.modeChoice === current.mode));
+  }
+  const colourMode = current.settings.colourMode ?? 'party';
+  for (const btn of document.querySelectorAll('[data-colour-choice]')) {
+    btn.setAttribute('aria-pressed', String(btn.dataset.colourChoice === colourMode));
+  }
+  $('consolidate').checked = current.settings.consolidate;
+  $('consolidate').disabled = current.mode === 'national';
+  $('undo').disabled = !history().undo.length;
+  $('redo').disabled = !history().redo.length;
+  $('reset').disabled = !Object.keys(current.selections).length && !Object.keys(current.styles).length;
+  $('territory-count').textContent = geography.countries.length;
+  const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
+  const pickedCount = visible.filter(unit => unit.partyId).length;
+  const count = Object.keys(current.selections).filter(id => id === territories.get(id)?.country || subdivided(current, territories.get(id)?.country)).length;
+  $('selection-count').textContent = count + (count === 1 ? ' visible selection' : ' visible selections');
+  const pct = visible.length ? Math.round((pickedCount / visible.length) * 100) : 0;
+  if ($('progress-fill')) $('progress-fill').style.width = pct + '%';
+  $('next-unpicked').disabled = !nextUnpicked(current);
+  refreshTerritories();
+  map.render({ config: current, parties: catalog.parties, activeId: activeTerritory });
+  if (redrawPanel) renderPanel();
+}
+
+function switchMap(id) {
+  if (!state.maps.some(item => item.id === id)) return;
+  state.activeId = id;
+  if (config().view && map.setView) map.setView(config().view); 
+  else map.resetView();
+  validateActiveTerritory();
+  persist();
+  render();
+}
+
+function confirmMap({ title, name = '', note, action = 'Save' }, commit) {
+  const dialog = $('text-dialog');
+  dialog.returnValue = 'cancel';
+  $('text-title').textContent = title;
+  $('text-value').value = name;
+  $('text-field').hidden = Boolean(note);
+  $('text-note').hidden = !note;
+  $('text-note').textContent = note || '';
+  $('confirm-text').textContent = action;
+  dialog.addEventListener('close', () => {
+    const value = $('text-value').value.trim();
+    if (dialog.returnValue === 'confirm' && (value || note)) commit(value);
+  }, { once: true });
+  dialog.showModal();
+}
+
+function copyOrCreate(copy) {
+  const original = config();
+  confirmMap({
+    title: copy ? 'Duplicate map' : 'New map',
+    name: copy ? original.name.slice(0, 83) + ' copy' : 'Untitled map'
+  }, name => {
+    const item = copy ? { ...structuredClone(original), ...{ id: crypto.randomUUID(), name } } : newMap(name);
+    state.maps.push(item);
+    switchMap(item.id);
+  });
+}
+
+function editParty(party) {
+  const existing = activeParty(party.id) ?? review.find(candidate => candidate.id === party.id);
+  const id = existing?.id ?? party.id ?? 'custom-' + crypto.randomUUID();
+  if (existing && !existing.custom) {
+    const changed = Object.fromEntries(Object.entries(party).filter(([key, value]) => key !== 'id' && JSON.stringify(value) !== JSON.stringify(existing[key])));
+    state.overrides[id] = { ...state.overrides[id], ...changed };
+  } else {
+    state.custom[id] = { ...party, id, custom: true };
+  }
+  rebuildCatalog();
+  persist();
+  render();
+}
+
+const fields = [
+  [
+    ['title', 'Map title', 'text'], ['subtitle', 'Map subtitle', 'text'],
+    ['background', 'Canvas color', 'color'], ['sea', 'Sea color', 'color'],
+    ['neutral', 'Unselected territory', 'color'], ['border', 'Country border', 'color'],
+    ['colourMode', 'Territory colors', { party: 'Party colors', ep: 'European Parliament groups' }],
+    ['regionBorder', 'Regional border', 'color'], ['borderWidth', 'Country border width', 'number', 0, 6, 0.1],
+    ['regionBorderWidth', 'Regional border width', 'number', 0, 6, 0.1],
+    ['projection', 'Projection', { lambert: 'Lambert', equirectangular: 'Equirectangular' }]
+  ],
+  [
+    ['logos', 'Party logos', 'checkbox'], ['abbreviations', 'Party abbreviations', 'checkbox'],
+    ['countryLabels', 'Territory names', 'checkbox'], ['legend', 'Legend', 'checkbox'],
+    ['declutter', 'Avoid overlapping labels', 'checkbox'],
+    ['fitLogos', 'Fit logos to territories', 'checkbox'], ['logoAbbreviations', 'Abbreviations below logos', 'checkbox'],
+    ['logoSize', 'Logo size', 'number', 6, 90, 1], ['fontSize', 'Font size', 'number', 8, 40, 1],
+    ['font', 'Font', { 'system-ui': 'System', Georgia: 'Georgia', Arial: 'Arial', Verdana: 'Verdana' }],
+    ['legendPlacement', 'Legend placement', { left: 'Left', right: 'Right', bottom: 'Bottom' }],
+    ['legendGroup', 'Group legend by', { country: 'Country', ideology: 'Ideology', affiliation: 'Affiliation' }]
+  ]
+];
+
+function settingsFields() {
+  $('settings-fields').replaceChildren(...fields.map(group => {
+    const grid = document.createElement('div');
+    grid.className = 'settings-grid';
+    for (const [key, title, type, min, max, step] of group) {
+      const label = document.createElement('label');
+      const field = document.createElement(typeof type === 'object' ? 'select' : 'input');
+      field.id = 'setting-' + key;
+      if (typeof type === 'object') {
+        field.replaceChildren(...Object.entries(type).map(([id, name]) => new Option(name, id)));
+      } else {
+        field.type = type;
+        if (type === 'text') field.maxLength = 160;
+        if (type === 'number') Object.assign(field, { min, max, step });
+      }
+      if (type === 'checkbox') {
+        field.checked = config().settings[key] ?? defaults[key];
+        label.classList.add('check');
+        label.append(field, title);
+      } else {
+        field.value = config().settings[key];
+        label.append(title, field);
+      }
+      field.addEventListener('change', () => {
+        if (!field.checkValidity()) return;
+        const value = type === 'checkbox' ? field.checked : type === 'number' ? field.valueAsNumber : field.value;
+        if (type === 'number' && !Number.isFinite(value)) return;
+        updateMap(item => { item.settings[key] = value; }, false);
+      });
+      grid.append(label);
+    }
+    return grid;
+  }));
+}
+
+function selectedRecords() {
+  return [...new Set([...Object.values(config().selections)].map(activeParty).filter(Boolean))];
+}
+
+const mapLinkPrefix = '#map=';
+const mapLinkLimit = 120_000;
+function readMapLink() {
+  const fragment = location.hash;
+  if (!fragment.startsWith(mapLinkPrefix)) return;
+  try {
+    if (fragment.length > mapLinkLimit) throw new Error('This map link is too large.');
+    const snapshot = JSON.parse(decodeURIComponent(fragment.slice(mapLinkPrefix.length)));
+    if (snapshot.version !== 1) throw new Error('This map link version is unsupported.');
+    const item = normalizeMap(snapshot.map, 'Linked map');
+    state.maps.push(item);
+    historyReplaceFragment();
+    switchMap(item.id);
+  } catch (error) {
+    $('save-status').textContent = 'Could not open map link. ' + error.message;
+  }
+}
+
+function historyReplaceFragment() {
+  window.history.replaceState(null, '', location.pathname + location.search);
+}
+
+function safePortableParty(raw) {
+  if (!raw || typeof raw !== 'object' || typeof raw.nativeName !== 'string' || !raw.nativeName.trim()) return null;
+  if (typeof raw.id !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9_.:-]{0,159}$/.test(raw.id) || ['constructor', 'prototype', '__proto__'].includes(raw.id)) return null;
+  if (typeof raw.country !== 'string' || !/^[A-Z]{2,3}$/.test(raw.country)) return null;
+  const scalar = ['id', 'qid', 'country', 'nativeName', 'englishName', 'abbreviation', 'englishAbbreviation', 'website', 'color', 'founded', 'status', 'legalStatus', 'verifiedAt', 'position', 'epGroup', 'referenceEpGroup', 'quality'];
+  const clone = Object.fromEntries(scalar.filter(key => typeof raw[key] === 'string').map(key => [key, raw[key]]));
+  clone.status = ['active', 'inactive', 'defunct', 'uncertain'].includes(clone.status) ? clone.status : 'uncertain';
+  for (const key of ['regions', 'aliases', 'formerNames', 'ideologies', 'secondaryColors', 'europeanAffiliations', 'internationalAffiliations']) {
+    clone[key] = Array.isArray(raw[key]) ? raw[key].filter(value => typeof value === 'string') : [];
+  }
+  for (const key of ['sources', 'wikipedia', 'results', 'relationships']) {
+    clone[key] = Array.isArray(raw[key]) ? raw[key].filter(value => typeof value === 'string' || value && typeof value === 'object') : [];
+  }
+  clone.representation = raw.representation ?? null;
+  clone.parliamentaryRepresentation = Array.isArray(raw.parliamentaryRepresentation)
+    ? raw.parliamentaryRepresentation.filter((entry) => typeof entry?.chamber === 'string'
+      && typeof entry.checkedAt === 'string' && Number.isInteger(entry.seats) && entry.seats > 0)
+    : [];
+  clone.logoSource = typeof raw.logoSource === 'string' ? raw.logoSource : null;
+  try { clone.logo = sanitizeLogo(raw.logo); } catch { clone.logo = null; }
+  try { clone.mapLogo = sanitizeLogo(raw.mapLogo); } catch { clone.mapLogo = null; }
+  try { clone.mapLogoBase = sanitizeLogo(raw.mapLogoBase); } catch { clone.mapLogoBase = null; }
+  const settings = raw.logoSettings;
+  if (settings && typeof settings === 'object') {
+    clone.logoSettings = {};
+    for (const key of ['scale', 'x', 'y', 'padding']) if (Number.isFinite(settings[key])) clone.logoSettings[key] = settings[key];
+    for (const key of ['crop', 'transparent']) if (typeof settings[key] === 'boolean') clone.logoSettings[key] = settings[key];
+    if (['party', 'transparent', 'custom'].includes(settings.backgroundMode)) clone.logoSettings.backgroundMode = settings.backgroundMode;
+    if (['auto', 'original', 'white', 'black'].includes(settings.contrast)) clone.logoSettings.contrast = settings.contrast;
+    if (/^#[0-9a-f]{6}$/i.test(settings.background)) clone.logoSettings.background = settings.background;
+    try { clone.logoSettings.variant = sanitizeLogo(settings.variant); } catch { /* Invalid variant is dropped. */ }
+    if (Array.isArray(settings.variants)) clone.logoSettings.variants = settings.variants.flatMap(variant => {
+      try { return typeof variant.name === 'string' ? [{ name: variant.name, src: sanitizeLogo(variant.src) }] : []; } catch { return []; }
+    });
+  }
+  return clone;
+}
+
+function bindEvents() {
+  $('copy-map-link').onclick = async () => {
+    try {
+      const map = structuredClone(config());
+      for (const [territory, id] of Object.entries(map.selections)) map.selections[territory] = activeParty(id)?.id ?? id;
+      const fragment = mapLinkPrefix + encodeURIComponent(JSON.stringify({ version: 1, map }));
+      if (fragment.length > mapLinkLimit) throw new Error('Use map JSON for a map this large.');
+      await navigator.clipboard.writeText(location.origin + location.pathname + fragment);
+      $('save-status').textContent = 'Map link copied';
+    } catch (error) {
+      $('save-status').textContent = 'Could not copy the map link. ' + error.message;
+    }
+  };
+  window.addEventListener('hashchange', readMapLink);
+  $('next-unpicked').onclick = () => {
+    const id = nextUnpicked(config());
+    if (id) openTerritory(id);
+  };
+  $('territory-list').addEventListener('click', event => {
+    const button = event.target.closest('[data-territory]');
+    if (button) openTerritory(button.dataset.territory);
+  });
+  $('territory-search').addEventListener('input', refreshTerritories);
+  if ($('unpicked-only')) {
+    $('unpicked-only').onclick = () => {
+      const next = $('unpicked-only').getAttribute('aria-pressed') !== 'true';
+      $('unpicked-only').setAttribute('aria-pressed', String(next));
+      refreshTerritories();
+    };
+  }
+  for (const btn of document.querySelectorAll('[data-mode-choice]')) {
+    btn.onclick = () => updateMap(item => { item.mode = btn.dataset.modeChoice; });
+  }
+  for (const btn of document.querySelectorAll('[data-colour-choice]')) {
+    btn.onclick = () => updateMap(item => { item.settings.colourMode = btn.dataset.colourChoice; }, false);
+  }
+  const hoverPill = $('map-hover-pill');
+  if (hoverPill) {
+    const hoverDot = hoverPill.querySelector('.hover-dot');
+    const hoverName = hoverPill.querySelector('.hover-name');
+    const hoverParty = hoverPill.querySelector('.hover-party');
+    $('map-canvas').addEventListener('pointermove', event => {
+      const target = event.target.closest?.('[data-territory]');
+      if (!target) { hoverPill.hidden = true; return; }
+      const id = target.dataset.territory;
+      const item = territories.get(id);
+      if (!item) { hoverPill.hidden = true; return; }
+      const current = config();
+      const pid = target.dataset.party || effectiveParty(current, id, item.country);
+      const party = activeParty(pid);
+      hoverDot.style.backgroundColor = current.styles[id]?.color || (party ? displayColor(party) : current.settings.neutral);
+      hoverName.textContent = current.styles[id]?.label || item.name;
+      hoverParty.textContent = party ? '· ' + (party.nativeName || party.englishName || party.abbreviation) : '· Unselected';
+      hoverPill.hidden = false;
+    });
+    $('map-canvas').addEventListener('pointerleave', () => { hoverPill.hidden = true; });
+  }
+  window.addEventListener('keydown', event => {
+    const tag = document.activeElement?.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || document.querySelector('dialog[open]')) return;
+    if (event.metaKey || event.ctrlKey || event.altKey) return;
+    if (event.key === '/') {
+      event.preventDefault();
+      (document.querySelector('#party-panel input[type="search"]') ?? $('territory-search'))?.focus();
+    } else if (event.key.toLowerCase() === 'n') {
+      const id = nextUnpicked(config());
+      if (id) { event.preventDefault(); openTerritory(id); }
+    }
+  });
+  $('parent-country').onclick = () => openTerritory(territories.get(activeTerritory)?.country);
+  $('country-mode').onchange = event => {
+    const country = territories.get(activeTerritory)?.country;
+    if (!country) return;
+    updateMap(item => {
+      if (item.mode !== 'custom') {
+        const enabled = item.mode === 'regional';
+        for (const territory of geography.countries) {
+          if (territory.regions?.length) item.subdivisions[territory.id] = enabled;
+        }
+        item.mode = 'custom';
+      }
+      item.subdivisions[country] = event.target.checked;
+    });
+  };
+  $('consolidate').onchange = event => updateMap(item => { item.settings.consolidate = event.target.checked; });
+  $('mode').onchange = event => updateMap(item => { item.mode = event.target.value; });
+  $('maps').onchange = event => switchMap(event.target.value);
+  $('new-map').onclick = () => copyOrCreate(false);
+  $('duplicate-map').onclick = () => copyOrCreate(true);
+  $('rename-map').onclick = () => confirmMap({ title: 'Rename map', name: config().name }, name => updateMap(item => { item.name = name; }));
+  $('delete-map').onclick = () => confirmMap({ title: 'Delete map', note: 'Delete “' + config().name + '” from this device?', action: 'Delete' }, () => {
+    state.maps = state.maps.filter(item => item.id !== state.activeId);
+    selectionsHistory.delete(state.activeId);
+    if (!state.maps.length) state.maps.push(newMap());
+    switchMap(state.maps[0].id);
+  });
+  $('theme').onclick = () => {
+    state.theme = state.theme === 'dark' ? 'light' : 'dark';
+    persist();
+    render(false);
+  };
+  $('open-db').onclick = () => { databaseMode = true; render(); };
+  $('undo').onclick = () => traverseHistory('undo');
+  $('redo').onclick = () => traverseHistory('redo');
+  $('reset').onclick = () => updateMap(item => { item.selections = {}; item.nationalScopes = {}; item.styles = {}; });
+  $('zoom-in').onclick = () => map.zoomBy(1.25);
+  $('zoom-out').onclick = () => map.zoomBy(0.8);
+  $('reset-view').onclick = () => map.resetView();
+  document.addEventListener('keydown', event => {
+    if ((!event.ctrlKey && !event.metaKey) || event.altKey || event.target.matches?.('input, textarea, select, [contenteditable]') || document.querySelector('dialog[open]')) return;
+    const key = event.key.toLowerCase();
+    if (key !== 'z' && key !== 'y') return;
+    event.preventDefault();
+    traverseHistory(key === 'y' || event.shiftKey ? 'redo' : 'undo');
+  });
+  document.querySelectorAll('[data-close]').forEach(button => { button.onclick = () => button.closest('dialog').close(); });
+  $('open-settings').onclick = () => { settingsFields(); $('settings-dialog').showModal(); };
+  $('territory-style').onclick = () => {
+    const current = config();
+    const item = territories.get(activeTerritory);
+    const style = current.styles[item.id] ?? {};
+    $('territory-style-title').textContent = item.name + ' style';
+    $('custom-label').value = style.label ?? '';
+    const party = activeParty(effectiveParty(current, item.id, item.country));
+    $('custom-color').value = style.color ?? (party ? displayColor(party) : current.settings.neutral);
+    $('territory-dialog').showModal();
+  };
+  $('save-territory-style').onclick = () => {
+    updateMap(item => { item.styles[activeTerritory] = { color: $('custom-color').value, label: $('custom-label').value.trim() }; }, false);
+    $('territory-dialog').close();
+  };
+  $('clear-territory-style').onclick = () => {
+    updateMap(item => { delete item.styles[activeTerritory]; }, false);
+    $('territory-dialog').close();
+  };
+  $('open-export').onclick = () => {
+    const { width, height, transparent } = config().settings;
+    $('export-width').value = width;
+    $('export-height').value = height;
+    $('export-transparent').checked = transparent;
+    $('size-preset').value = [...$('size-preset').options].some(option => option.value === [width, height].join(',')) ? [width, height].join(',') : '';
+    $('export-status').textContent = '';
+    $('export-dialog').showModal();
+  };
+  $('size-preset').onchange = event => {
+    if (!event.target.value) return;
+    const [width, height] = event.target.value.split(',');
+    $('export-width').value = width;
+    $('export-height').value = height;
+  };
+  const exportDimensions = () => {
+    const width = $('export-width').valueAsNumber;
+    const height = $('export-height').valueAsNumber;
+    if (!Number.isInteger(width) || !Number.isInteger(height) || !$('export-width').checkValidity() || !$('export-height').checkValidity()) throw new Error('Enter whole-number dimensions from 120 to 8192 pixels.');
+    return { width, height, transparent: $('export-transparent').checked };
+  };
+  for (const id of ['size-preset', 'export-width', 'export-height', 'export-transparent']) {
+    $(id).addEventListener('change', () => {
+      if (id.startsWith('export-') && id !== 'export-transparent') $('size-preset').value = '';
+      try { updateMap(item => Object.assign(item.settings, exportDimensions()), false); } catch { /* Incomplete dimensions remain editable. */ }
+    });
+  }
+  $('download-image').onclick = async () => {
+    $('download-image').disabled = true;
+    $('export-status').textContent = 'Preparing image…';
+    try {
+      await exportMap(map.svg, { ...exportDimensions(), filename: config().name, format: $('export-format').value.toLowerCase() });
+      $('export-status').textContent = 'Download prepared.';
+    } catch (error) {
+      $('export-status').textContent = error.message;
+    } finally { $('download-image').disabled = false; }
+  };
+  $('download-map').onclick = () => {
+    const item = structuredClone(config());
+    for (const [territory, id] of Object.entries(item.selections)) item.selections[territory] = activeParty(id)?.id ?? id;
+    exportJson({ version: 1, map: item, parties: selectedRecords() }, item.name);
+  };
+  $('download-csv').onclick = () => exportSelectedParties(selectedRecords(), 'csv');
+  $('download-parties').onclick = () => exportSelectedParties(selectedRecords(), 'json');
+  $('import-map').onclick = () => $('import-file').click();
+  $('import-file').onchange = async event => {
+    const file = event.target.files[0];
+    event.target.value = '';
+    if (!file) return;
+    try {
+      const payload = await importJson(file);
+      if (payload.version !== undefined && payload.version !== 1) throw new Error('This map version is unsupported.');
+      const item = normalizeMap(payload.map ?? payload);
+      if (Array.isArray(payload.parties)) {
+        const packageIds = new Set(Object.values(item.selections));
+        for (const value of payload.parties) {
+          const party = safePortableParty(value);
+          if (party && packageIds.has(party.id) && !activeParty(party.id)) state.custom[party.id] = { ...party, custom: true };
+        }
+      }
+      rebuildCatalog();
+      state.maps.push(item);
+      switchMap(item.id);
+      $('export-dialog').close();
+    } catch (error) { $('export-status').textContent = error.message; }
+  };
+}
+
+async function start() {
+  const values = await Promise.all([
+    loadGeography(), openWorkspace(), localData('/data/parties.json', []),
+    localData('/data/curated-left.json', []), localData('/data/logo-index.json', {}),
+    localData('/data/review.json', []), localData('/data/territory-parties.json', [])
+  ]);
+  const [geo, database, seed, left, localLogos, candidates, localTerritories] = values;
+  geography = { ...geo, countries: [...geo.countries].sort((a, b) => sortNames.compare(a.name, b.name)) };
+  store = database;
+  state = store.state;
+  imported = Array.isArray(seed) ? seed : seed.parties ?? [];
+  curated = [...localTerritories, ...(Array.isArray(left) ? left : left.parties ?? [])];
+  logos = localLogos.logos ?? localLogos;
+  review = Array.isArray(candidates) ? candidates : candidates.parties ?? [];
+  for (const country of geography.countries) {
+    territories.set(country.id, { ...country, country: country.id });
+    for (const region of country.regions ?? []) territories.set(region.id, { ...region, country: country.id });
+  }
+  rebuildCatalog();
+  map = createMap($('map-canvas'), { geography, onSelect: openTerritory, onViewChange(view) {
+    config().view = view;
+    persist();
+  } });
+  partyPanel = createPartyPanel($('party-panel'), {
+    select(id) {
+      const party = activeParty(id);
+      const territory = territories.get(activeTerritory);
+      if (party?.status !== 'active' || !territory) return;
+      updateMap(item => {
+        item.nationalScopes ??= {};
+        const countryId = territory.country;
+        const country = territories.get(countryId);
+        const scoped = item.nationalScopes[countryId] ?? [];
+        if (territory.id === countryId) {
+          const eligible = country.regions.filter(region => party.regions?.includes(region.id) &&
+            (!region.selectionId || region.selectionId === region.id));
+          if (party.regions?.length && !eligible.length) return;
+          if (eligible.length) {
+            const eligibleIds = eligible.map(region => region.id);
+            if (!scoped.length && !item.selections[countryId]) {
+              item.nationalScopes[countryId] = eligibleIds;
+              for (const region of country.regions) delete item.selections[region.id];
+              item.selections[countryId] = party.id;
+            } else {
+              if (scoped.length && !scopedSplit(item, countryId)) {
+                for (const regionId of scoped) item.selections[regionId] = item.selections[countryId];
+                delete item.selections[countryId];
+              }
+              for (const regionId of eligibleIds) item.selections[regionId] = party.id;
+              item.nationalScopes[countryId] = [...new Set([...scoped, ...eligibleIds])];
+            }
+            return;
+          }
+          if (scoped.length) {
+            if (!scopedSplit(item, countryId)) {
+              for (const regionId of scoped) item.selections[regionId] = item.selections[countryId];
+            }
+            item.selections[countryId] = party.id;
+            return;
+          }
+          delete item.nationalScopes[countryId];
+          item.selections[countryId] = party.id;
+          return;
+        }
+        if (!subdivided(item, countryId)) {
+          if (scoped.includes(territory.id)) {
+            if (!scopedSplit(item, countryId)) {
+              for (const regionId of scoped) item.selections[regionId] = item.selections[countryId];
+              delete item.selections[countryId];
+            }
+            item.selections[territory.id] = party.id;
+            return;
+          }
+          item.subdivisions = Object.fromEntries(geography.countries.map(c => [c.id,
+            c.id === countryId || subdivided(item, c.id)]));
+          item.mode = 'custom';
+        }
+        item.selections[territory.id] = party.id;
+      });
+    },
+    clear() { updateMap(item => {
+      const territory = territories.get(activeTerritory);
+      if (!territory) return;
+      const countryId = territory.country;
+      const scoped = item.nationalScopes?.[countryId];
+      if (territory.id === countryId) {
+        if (scoped?.length && !scopedSplit(item, countryId)) {
+          delete item.selections[countryId];
+          delete item.nationalScopes[countryId];
+        } else {
+          delete item.selections[countryId];
+        }
+        return;
+      }
+      if (scoped?.includes(territory.id) && !subdivided(item, countryId)) {
+        if (!scopedSplit(item, countryId)) {
+          for (const regionId of scoped) item.selections[regionId] = item.selections[countryId];
+          delete item.selections[countryId];
+        }
+        delete item.selections[territory.id];
+        const remaining = scoped.filter(regionId => regionId !== territory.id);
+        if (remaining.length) item.nationalScopes[countryId] = remaining;
+        else delete item.nationalScopes[countryId];
+        return;
+      }
+      delete item.selections[activeTerritory];
+      if (item.nationalScopes) delete item.nationalScopes[activeTerritory];
+    }); },
+    favorite(id) {
+      state.favorites = state.favorites.includes(id) ? state.favorites.filter(item => item !== id) : [...state.favorites, id];
+      persist();
+      renderPanel();
+    },
+    upsert: editParty,
+    archive(id) { const party = activeParty(id); if (party) editParty({ ...party, archived: true, previousStatus: party.status, status: 'inactive' }); },
+    restore(id) { const party = activeParty(id); if (party) editParty({ ...party, archived: false, status: party.previousStatus ?? 'active', mergedInto: null }); },
+    merge(fromId, toId) {
+      const previous = activeParty(fromId);
+      const target = activeParty(toId);
+      if (!previous || !target || previous.id === target.id || previous.country !== target.country) return;
+      for (const item of state.maps) {
+        for (const [territory, id] of Object.entries(item.selections)) if (activeParty(id)?.id === previous.id) item.selections[territory] = target.id;
+      }
+      state.favorites = [...new Set(state.favorites.map(id => id === previous.id ? target.id : id))];
+      editParty({ ...previous, mergedInto: target.id, archived: true, previousStatus: previous.status, status: 'inactive' });
+    },
+    openRegion(regionId) { openTerritory(regionId); },
+    clearRegion(regionId) {
+      updateMap(item => {
+        const region = territories.get(regionId);
+        if (!region) return;
+        const countryId = region.country;
+        const scoped = item.nationalScopes?.[countryId];
+        if (!scoped?.includes(regionId)) return;
+        if (!scopedSplit(item, countryId)) {
+          for (const id of scoped) item.selections[id] = item.selections[countryId];
+          delete item.selections[countryId];
+        }
+        delete item.selections[regionId];
+        const remaining = scoped.filter(id => id !== regionId);
+        if (remaining.length) item.nationalScopes[countryId] = remaining;
+        else delete item.nationalScopes[countryId];
+      });
+    },
+    openDatabase() { databaseMode = true; render(); },
+    closeDatabase() { databaseMode = false; render(); }
+  });
+  bindEvents();
+  render();
+  if (config().view && map.setView) map.setView(config().view);
+  document.querySelector('.workspace').setAttribute('aria-busy', 'false');
+  $('save-status').textContent = 'Local workspace';
+  readMapLink();
+}
+
+start().catch(error => {
+  $('save-status').textContent = error.message;
+  $('party-panel').textContent = 'PartyMapper could not open the local workspace. ' + error.message;
+  console.error(error);
+});

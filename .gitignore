@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.wrangler/
+data/wikidata-cache/
+data/reference-cache/
+data/reference-inspection/
+data/logo-originals/
+data/reference-reports/
+*.tmp.html
+*.tmp.mjs
+*.log

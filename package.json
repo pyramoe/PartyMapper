@@ -1,0 +1,23 @@
+{
+  "name": "party-mapper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "update:parties": "node scripts/import.mjs",
+    "fetch:wikidata": "node scripts/wikidata.mjs",
+    "fetch:references": "node scripts/fetch-references.mjs",
+    "fetch:europe-party-map": "node scripts/fetch-europe-party-map.mjs",
+    "update:logos": "node scripts/logos.mjs"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12"
+  }
+}
