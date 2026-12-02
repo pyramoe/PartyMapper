@@ -264,7 +264,7 @@ function legendRows(territories,parties,settings) {
     if (!selected.has(key)) {
       const names = [party.abbreviation,party.nativeName,party.englishName,party.name].filter(Boolean);
       selected.set(key,{
-        country:countryName, code, colors:fill,
+        country:countryName, code, territoryId: separate ? territory.id : territory.country.id, colors:fill,
         label:names[0] ?? party.id, fullName:party.nativeName ?? party.name ?? names[0] ?? party.id,
         group:settings.colourMode==='ep' ? epGroup(party) : settings.colourMode==='spectrum' ? spectrumGroup(party) : settings.legendGroup==='ideology' ? party.ideologies?.[0] ?? 'Unclassified'
           : settings.legendGroup==='affiliation' ? affiliationLabel(party)
@@ -310,7 +310,7 @@ function addLegend(svg,rows,frame,settings,font,ink) {
         : row.code + ' · ';
     const label = prefix + row.label;
     const trimmed = label.length>characterLimit ? label.slice(0,characterLimit-1)+'…' : label;
-    const item = svgNode('g');
+    const item = svgNode('g', { 'data-territory': row.territoryId, class: 'legend-item', style: 'cursor:pointer' });
     item.append(svgNode('title',{},row.country+' · '+row.fullName),
       svgNode('rect',{x,y:y-8,width:9,height:9,rx:1.75,fill:row.colors}));
     const flag = showFlag ? flagIcon(row.code, x + 13, y - flagH + 0.5, flagW, flagH) : null;
@@ -332,6 +332,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   });
   const appearance = svgNode('style',{},[
     '.political-map [data-territory]{cursor:pointer}',
+    '.political-map .legend-item:hover text{text-decoration:underline}',
     '.political-map [data-territory]:focus-visible{outline:none}',
     '.political-map [data-territory]:hover .territory-shape,.political-map [data-territory][data-active] .territory-shape,.political-map [data-territory]:focus-visible .territory-shape{stroke:#5046be;stroke-width:2}',
     '.political-map [data-territory]:hover .territory-dot,.political-map [data-territory]:focus-visible .territory-dot{stroke:#5046be;stroke-width:2.5}',

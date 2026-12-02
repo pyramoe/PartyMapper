@@ -656,3 +656,11 @@
 - Simplified `pickRankedForTerritory()` and `pickEpForTerritory()` in `web/app.js` so the largest party in the whole country applies to every region where it is voteable (e.g. **CDU** across all 15 non-Bavarian German states, **N-VA** in Flanders & Brussels), falling back to a regional leader only where the country's largest party is not voteable (**CSU** in Bavaria `DE-BY`, **MR** in Wallonia & `BE-DE`).
 - Replaced `pt-ad` (*Aliança Democrática*, Portugal) logo in `data/logo-index.json` with the current 2025 official SVG (`File:Logo of the Democratic Alliance (Portugal, 2025).svg`, `data/logos/54a11626e47e9a88f32a51f7021819348129d0cf215de4858a193d40b1a5cd24.svg`).
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 3 December 2026 — Site-wide integrity audit, Kukiz'15 dark-bg logo fix, clickable legend, and Stats Gov/Opp breakdown
+
+- Audited all 1,844 active parties (`0` missing logo files, `0` broken SVGs, `0` bad colors, `0` duplicate names, `0` bad URLs) and exercised all interactive UI flows in headless Chromium (`0` console errors, `0` page errors, `0` failed requests, `0` broken images).
+- Fixed `pl-k-15` (*Kukiz'15*, Poland) SVG logo (`data/logos/bf170977c8068fca751308d40740fbb9766c6bdb36a1a6eeb66097960ec5f645.svg`) to white `"KUKIZ"` + red `"'15"` so it is clearly visible on its `#000000` black party background.
+- Made map legend items clickable (`data-territory`, hover underline) in `web/map.js` so clicking any country/flag in the legend jumps straight to that territory in the sidebar.
+- Added a **Government vs. opposition** stacked bar to the Map Stats modal and `H` keyboard shortcut for Hint in the European Party Logo Quiz (`web/app.js`).
+- Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), `npm run build:pages`, and live headless Chromium UI audit all passed; committed and pushed to `origin/main`.

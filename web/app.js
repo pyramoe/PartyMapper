@@ -236,14 +236,24 @@ function renderStats() {
   const uniqueParties = new Set(picked.map(u => activeParty(u.partyId).id));
   const epCounts = new Map();
   const posCounts = new Map();
+  const govCounts = new Map();
   const ideoCounts = new Map();
   const affCounts = new Map();
+  const GOV_ORDER = [
+    ['main-government', 'Main government', '#16A34A'],
+    ['government', 'In government', '#4ADE80'],
+    ['main-opposition', 'Main opposition', '#F59E0B'],
+    ['opposition', 'In opposition', '#FBBF24'],
+    ['extra', 'Extra-parliamentary', '#94A3B8'],
+  ];
   for (const unit of picked) {
     const party = activeParty(unit.partyId);
     const groups = partyEpGroups(party);
     for (const ep of (groups.length ? groups : ['Unaffiliated'])) {
       epCounts.set(ep, (epCounts.get(ep) ?? 0) + 1);
     }
+    const roleKey = GOV_ORDER.some(([k]) => k === party.governmentRole) ? party.governmentRole : 'extra';
+    govCounts.set(roleKey, (govCounts.get(roleKey) ?? 0) + 1);
     const posRaw = String(party.position || '').toLowerCase().trim();
     const posKey = POSITION_ORDER.some(([k]) => k === posRaw) ? posRaw : 'syncretic';
     posCounts.set(posKey, (posCounts.get(posKey) ?? 0) + 1);
@@ -317,6 +327,11 @@ function renderStats() {
     .filter(([k]) => posCounts.has(k))
     .map(([k, label, color]) => ({ label, count: posCounts.get(k), color }));
   addBarSection('Political spectrum', posItems);
+
+  const govItems = GOV_ORDER
+    .filter(([k]) => govCounts.has(k))
+    .map(([k, label, color]) => ({ label, count: govCounts.get(k), color }));
+  addBarSection('Government vs. opposition', govItems);
 
   // Political Tilt Meter
   const scoreMap = { 'far-left': -3, left: -2, 'centre-left': -1, centre: 0, 'centre-right': 1, right: 2, 'far-right': 3 };
@@ -1215,6 +1230,10 @@ function bindEvents() {
     if (!quizState.answered && ['1', '2', '3', '4'].includes(event.key)) {
       const opt = quizState.question.options[Number(event.key) - 1];
       if (opt) { event.preventDefault(); answerQuiz(opt); }
+    } else if (!quizState.answered && event.key.toLowerCase() === 'h' && !quizState.hintShown) {
+      event.preventDefault();
+      quizState.hintShown = true;
+      renderQuiz();
     } else if (quizState.answered && (event.key === 'Enter' || event.key === ' ')) {
       event.preventDefault();
       nextQuizQuestion();
