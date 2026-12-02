@@ -460,12 +460,32 @@ const REGIONAL_EP_LEADERS = {
   'IT-32': ['it-svp'],
 };
 
+function partyVoteShare(party) {
+  const results = Array.isArray(party?.results) ? party.results : [];
+  const sorted = [...results].filter(r => r && Number.isFinite(Number(r.voteShare))).sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+  return sorted.length ? Number(sorted[0].voteShare) : 0;
+}
+
+function partyAnySeats(party) {
+  const reps = Array.isArray(party?.parliamentaryRepresentation) ? party.parliamentaryRepresentation : [];
+  const valid = reps.filter(r => Number.isFinite(r?.seats) && r.seats > 0);
+  return valid.length ? Math.max(...valid.map(r => r.seats)) : 0;
+}
+
+function comparePartySize(a, b) {
+  return partySeats(b) - partySeats(a)
+    || partyEpSeats(b) - partyEpSeats(a)
+    || partyVoteShare(b) - partyVoteShare(a)
+    || partyAnySeats(b) - partyAnySeats(a)
+    || (partyEpGroups(b).length ? 1 : 0) - (partyEpGroups(a).length ? 1 : 0);
+}
+
 function pickEpForTerritory(list, territory) {
   for (const id of REGIONAL_EP_LEADERS[territory?.id] ?? []) {
     const hit = list.find(p => p.id === id);
     if (hit) return hit;
   }
-  const ranked = list.filter(p => partyEpSeats(p) > 0).sort((a, b) => partyEpSeats(b) - partyEpSeats(a));
+  const ranked = list.filter(p => partyEpSeats(p) > 0).sort((a, b) => partyEpSeats(b) - partyEpSeats(a) || comparePartySize(a, b));
   return ranked[0] ?? null;
 }
 
@@ -475,7 +495,7 @@ function pickRankedForTerritory(list, territory, rankIndex) {
     const hit = list.find(p => p.id === regionalIds[rankIndex]);
     if (hit) return hit;
   }
-  const ranked = list.filter(p => partySeats(p) > 0).sort((a, b) => partySeats(b) - partySeats(a));
+  const ranked = list.filter(p => partySeats(p) > 0).sort(comparePartySize);
   return ranked[rankIndex] ?? null;
 }
 
@@ -1243,7 +1263,7 @@ function bindEvents() {
   const chooseFromMatches = list => {
     if (!list.length) return null;
     if ($('autofill-random-tie')?.checked) return list[Math.floor(Math.random() * list.length)];
-    return [...list].sort((a, b) => partySeats(b) - partySeats(a) || (b.epGroup ? 1 : 0) - (a.epGroup ? 1 : 0))[0];
+    return [...list].sort(comparePartySize)[0];
   };
   if ($('autofill-largest')) {
     $('autofill-largest').onclick = () => runAutofill('Largest party (#1)', (list, territory) => pickRankedForTerritory(list, territory, 0));
@@ -1259,35 +1279,39 @@ function bindEvents() {
   };
   if ($('autofill-main-gov')) {
     $('autofill-main-gov').onclick = () => runAutofill('Main government party', (list, territory) => {
-      const main = list.filter(p => p.governmentRole === 'main-government').sort((a, b) => partySeats(b) - partySeats(a));
+      const main = list.filter(p => p.governmentRole === 'main-government').sort(comparePartySize);
       if (main.length) return main[0];
       const fallbackId = REGIONAL_GOV_FALLBACK[territory?.id];
       if (fallbackId) {
         const hit = list.find(p => p.id === fallbackId);
         if (hit) return hit;
       }
-      const gov = list.filter(p => p.governmentRole === 'government').sort((a, b) => partySeats(b) - partySeats(a));
+      const gov = list.filter(p => p.governmentRole === 'government').sort(comparePartySize);
       return gov[0] ?? null;
     });
   }
   if ($('autofill-main-opp')) {
     $('autofill-main-opp').onclick = () => runAutofill('Main opposition party', list => {
-      const main = list.filter(p => p.governmentRole === 'main-opposition').sort((a, b) => partySeats(b) - partySeats(a));
+      const main = list.filter(p => p.governmentRole === 'main-opposition').sort(comparePartySize);
       if (main.length) return main[0];
-      const opp = list.filter(p => p.governmentRole === 'opposition').sort((a, b) => partySeats(b) - partySeats(a));
+      const opp = list.filter(p => p.governmentRole === 'opposition').sort(comparePartySize);
       return opp[0] ?? null;
     });
   }
   if ($('autofill-oldest')) {
     $('autofill-oldest').onclick = () => runAutofill('Oldest party', list => {
-      const dated = list.filter(p => foundedYear(p) !== null).sort((a, b) => foundedYear(a) - foundedYear(b));
-      return dated[0] ?? null;
+      const dated = list.filter(p => foundedYear(p) !== null);
+      if (!dated.length) return null;
+      const minYear = Math.min(...dated.map(foundedYear));
+      return chooseFromMatches(dated.filter(p => foundedYear(p) === minYear));
     });
   }
   if ($('autofill-newest')) {
     $('autofill-newest').onclick = () => runAutofill('Newest party', list => {
-      const dated = list.filter(p => foundedYear(p) !== null).sort((a, b) => foundedYear(b) - foundedYear(a));
-      return dated[0] ?? null;
+      const dated = list.filter(p => foundedYear(p) !== null);
+      if (!dated.length) return null;
+      const maxYear = Math.max(...dated.map(foundedYear));
+      return chooseFromMatches(dated.filter(p => foundedYear(p) === maxYear));
     });
   }
   if ($('autofill-random-parl')) {

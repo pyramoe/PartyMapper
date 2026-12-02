@@ -618,3 +618,8 @@
   - `gr-kinima-dimokratias` (*Κίνημα Δημοκρατίας* / *Movement for Democracy*, `Q131311160`, founded 2024, 6 Hellenic Parliament seats, `opposition`).
 - Filled missing founding year (`2025`) on `candidate-179f5ff93cc2641261855d20` (*Your Party*, UK).
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 3 December 2026 — Consistent largest-party tie-breaking across all non-random Auto-fill criteria
+
+- Added `comparePartySize()` (`partySeats` → `partyEpSeats` → latest `voteShare` → `partyAnySeats` → EP group membership) in `web/app.js` and applied it consistently across every non-random Auto-fill preset: **Oldest party** (tie-breaks same founding year by largest party), **Newest party** (tie-breaks same founding year by largest party), **EP group**, **Affiliation**, **Ideology**, **Political position**, **Color family**, **Main government / Main opposition**, **Largest party (#1)**, **Runner-up (#2)**, and **Largest EP party (EU-27)**.
+- Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
