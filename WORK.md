@@ -447,3 +447,8 @@
   - **Germany (`DE`)**: `epm-de-tg` (*Thüringen gerecht*, `DE-TH`).
   - **United Kingdom (`GB`)**: `gb-grn` (*Green Party of England and Wales*, `GB-ENG`/`GB-WLS`), `gb-ecosocialist-scot` (`GB-SCT`), `gb-socialists-for-the-independence-of-scotland` (`GB-SCT`), `gb-srp` (`GB-SCT`).
 - Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Updated PVDA-PTB (Belgium) logo to bilingual PTB-PVDA SVG
+
+- Replaced the PTB-only EuropePartyMap logo on `be-pvda-ptb` and `be-ptb-pvda` in `data/logo-index.json` with the Public Domain bilingual Wikimedia Commons SVG (`File:PTB-PVDA_logo_(2018–2021).svg`, sanitized, `data/logos/82b61dce43fdf8a8fc18a698a4e82ba43e945b868a59cfcf2d34e131b136219b.svg`).
+- Validation: `npm run build:pages`, `npm test` (56/56), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
