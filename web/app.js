@@ -397,7 +397,7 @@ function buildStatsSummaryText() {
   return lines.join('\n');
 }
 
-const NON_NATIONAL_CHAMBER = /municipal|local|councillor|city council|town council|county council|district council|borough council|parish council|regional council|provincial council|canton|prefect|provinc|regional|regions\b|parlament.*catal|scottish|senedd|northern ireland|european parliament|senate|senat\b|bundesrat|house of lords|upper house|ständerat|eerste kamer|conseil de|asamblea|cortes de|parlamento de|consiglio regionale|conseil régional|assemblea|mayor|alcalde|burgomaster|kommun|regionfullmäktige|fylkesting|amtsråd|byråd|gemeinderat|stadtrat|bezirk|voivodeship|sejmik|oblast|krai|okrug|governor|juntas generales|zagreb|budapest|parish|borough|district|ward|commune|dept|département|cantonal|metropolitan|assembly of vojvod|general assembly of|flemish parliament|walloon parliament|brussels parliament|state parliament|landtage|landtag seats|landtag of (?!liechtenstein)/i;
+const NON_NATIONAL_CHAMBER = /municipal|local|councillor|city council|city assembl|town council|county|district council|borough council|parish|regional|regions\b|provinc|canton|prefect|parlament.*catal|scottish|senedd|northern ireland|european parliament|senate|senat\b|bundesrat|house of lords|upper house|ständerat|eerste kamer|conseil de|asamblea|cortes de|parlamento de|consiglio regionale|conseil régional|assemblea|mayor|alcalde|burgomaster|kommun|regionfullmäktige|fylkesting|amtsråd|byråd|gemeinderat|stadtrat|bezirk|voivodeship|sejmik|oblast|krai|okrug|governor|juntas generales|zagreb|budapest|prague|sofia|ward|commune|dept|département|departamental|metropolitan|assembly of vojvod|general assembly of|flemish parliament|walloon parliament|brussels parliament|state parliament|landtage|landtag seats|landtag of (?!liechtenstein)|corsican|canarian|cabildo|benelux/i;
 const NATIONAL_LOWER_CHAMBER = /^(?:parliament|national assembly|chamber of deputies|chamber of representatives|congress of deputies|house of commons|house of representatives|national council|general council|grand and general council|supreme council|assembly|sabor|sejm|seimas|saeima|riigikogu|riksdag|folketing|storting|eduskunta|bundestag|tweede kamer|nationalrat|dáil éireann|alþingi|verkhovna rada|state duma|mazhilis|hellenic parliament|assembly of the republic|assembleia da república|camera deputaților|parlamentul|conseil national|lagtinget|løgting|inatsisartut|states assembly|states of guernsey|house of keys|türkiye büyük millet|grand national assembly|landtag)|(?:riksdag|folketing|storting|eduskunta|bundestag|house of commons|national assembly|chamber of deputies|chamber of representatives|congress of deputies|sejm|tweede kamer|house of representatives|nationalrat|national council|dáil éireann|alþingi|seimas|saeima|riigikogu|sabor|verkhovna rada|state duma|mazhilis|hellenic parliament|assembly of the republic|assembleia da república|camera deputaților|parlamentul|grand and general council|landtag of liechtenstein|conseil national|general council|lagtinget|løgting|inatsisartut|states assembly|states of guernsey|house of keys|supreme council|parliament of |assembly of kosovo|türkiye büyük millet|grand national assembly|national parliament|seats in parliament)/i;
 
 function partySeats(party) {
@@ -482,6 +482,7 @@ function runAutofill(label, pickBest) {
   const allActive = [...new Set(catalog.parties.values())].filter(p => p.status === 'active' && !p.mergedInto && !p.archived);
   const seenIds = new Set();
   const assignments = [];
+  const scopedAssignments = [];
   for (const unit of visible) {
     const targetId = unit.selectionId;
     if (seenIds.has(targetId)) continue;
@@ -490,23 +491,50 @@ function runAutofill(label, pickBest) {
     if (!territory) continue;
     if (emptyOnly && effectiveParty(current, territory.id, territory.country)) continue;
     const isNational = territory.id === territory.country && !isSeparateTerritory(territory);
+    const regularRegions = isNational
+      ? (territory.regions ?? []).filter(r => !isSeparateTerritory(r) && (!r.selectionId || r.selectionId === r.id))
+      : [];
     const eligible = allActive.filter(p => {
       if (!partyIsAvailable(p, territory)) return false;
-      if (isNational && Array.isArray(p.regions) && p.regions.length > 0) return false;
+      if (isNational && Array.isArray(p.regions) && p.regions.length > 0) {
+        return regularRegions.length > 0 && p.regions.length >= Math.ceil(regularRegions.length / 2);
+      }
       return true;
     });
     const chosen = pickBest(eligible, territory);
-    if (chosen) assignments.push([targetId, chosen.id]);
+    if (!chosen) continue;
+    if (isNational && Array.isArray(chosen.regions) && chosen.regions.length > 0) {
+      const covered = regularRegions.filter(r => chosen.regions.includes(r.id)).map(r => r.id);
+      const uncovered = regularRegions.filter(r => !chosen.regions.includes(r.id));
+      const extraPicks = [];
+      for (const rem of uncovered) {
+        const remTerr = territories.get(rem.id);
+        if (!remTerr) continue;
+        const remBest = pickBest(allActive.filter(p => partyIsAvailable(p, remTerr)), remTerr);
+        if (remBest) extraPicks.push([rem.id, remBest.id]);
+      }
+      scopedAssignments.push({ countryId: targetId, covered, partyId: chosen.id, extraPicks });
+    } else {
+      assignments.push([targetId, chosen.id]);
+    }
   }
-  if (!assignments.length) {
+  const totalCount = assignments.length + scopedAssignments.length;
+  if (!totalCount) {
     showToast(`No matching ${emptyOnly ? 'unselected ' : ''}territories for ${label}`);
     return;
   }
   updateMap(item => {
+    item.nationalScopes ??= {};
     for (const [tid, pid] of assignments) item.selections[tid] = pid;
+    for (const { countryId, covered, partyId, extraPicks } of scopedAssignments) {
+      item.nationalScopes[countryId] = [...new Set([...covered, ...extraPicks.map(([r]) => r)])];
+      for (const rid of covered) item.selections[rid] = partyId;
+      for (const [rid, pid] of extraPicks) item.selections[rid] = pid;
+      delete item.selections[countryId];
+    }
   });
   $('autofill-dialog')?.close();
-  showToast(`Filled ${assignments.length} ${assignments.length === 1 ? 'territory' : 'territories'} (${label}) — Ctrl+Z to undo`);
+  showToast(`Filled ${totalCount} ${totalCount === 1 ? 'territory' : 'territories'} (${label}) — Ctrl+Z to undo`);
 }
 
 function pickRandomPartyForActive() {

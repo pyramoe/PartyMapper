@@ -511,3 +511,10 @@
 
 - Replaced the older 2018–2021 PTB-PVDA logo on `be-pvda-ptb` and `be-ptb-pvda` in `data/logo-index.json` with the current official bilingual SVG from `https://international.pvda-ptb.be/themes/custom/bp_ptb/PVDAPTB-logo.svg` (sanitized, `data/logos/5ac7657218c6cd027220f4bce228af445a6971edd75de2209068fa2284e6f34b.svg`).
 - Validation: `npm run build:pages`, `npm test` (56/56), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Fixed Auto-fill Largest Party ranking (Germany CDU/CSU, Hungary TISZA, Czechia ANO)
+
+- Tightened `NON_NATIONAL_CHAMBER` in `web/app.js` to exclude `County Assemblies`, `City Assemblies` (Prague/Sofia), `Corsican/Canarian/Cabildo`, and `Benelux` so `hu-tisza` (`National Assembly: 141`) properly outranks `Fidesz`'s `County Assemblies: 227`.
+- Updated `runAutofill()` in `web/app.js` so majority-region parties (covering ≥50% of a country's regions, such as `de-cdu` across 15/16 German states) are eligible in National mode and automatically populate their covered regions alongside the best party for remaining regions (e.g. `CDU` in 15 states + `CSU` in Bavaria `DE-BY`).
+- Added `Chamber of Deputies: 80` to `cz-ano` (*ANO 2011*) in `data/parties.json`.
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
