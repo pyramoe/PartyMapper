@@ -647,3 +647,8 @@
   - Replaced ISA and League for the Fifth International redirects with local-language Wikipedia articles: `at-slp` (`de`), `de-sav` (`de`), `nl-socialist-alternative` (`nl`), `ru-socialist-alternative` (`ru`), `se-sav` (`sv`), `at-soal` (`de`), `pl-socialist-alternative` (`pl`), `de-gam` (`de`), and `se-workers-power` (`sv`).
   - Fixed `epm-gb-solidarity` to `en:Solidarity_(Scotland)` and removed misleading international/wrong-country Wikipedia redirects on `gb-socialist-alternative`, `tr-socialist-alternative`, `epm-fr-pl`, `epm-fr-plib`, `hr-stranka-nezavisni`, `mk-dd`, and `sm-demos`.
 - Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 3 December 2026 — Added Rote Jugend Deutschland and Revolutionäre Linke (Germany)
+
+- Added `de-rjd` (*Rote Jugend Deutschland*, `RJD`, founded 2021, `https://rotejugend.net/`, official SVG `logo_symbol.svg` saved locally) and `de-revolinks` (*Revolutionäre Linke*, `RL`, founded 2023, `https://www.revolinks.de/`, official `revoli-logo.png` saved locally) to `data/curated-left.json` and `data/logo-index.json`.
+- Validation: `npm test` (57/57), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
