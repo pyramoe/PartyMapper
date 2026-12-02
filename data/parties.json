@@ -2344,7 +2344,8 @@
       "Red"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "ECR"
   },
   {
     "id": "at-fpo",
@@ -2630,7 +2631,6 @@
       "epm-at-gruene"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EGP / European Green Party"
     ],
     "qid": "Q193178",
@@ -2750,12 +2750,6 @@
     ],
     "formerNames": [],
     "parliamentaryRepresentation": [
-      {
-        "chamber": "Landtag seats }}",
-        "seats": 6,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Austria"
-      },
       {
         "chamber": "Landtag seats",
         "seats": 6,
@@ -2928,7 +2922,6 @@
       "epm-at-neos"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "qid": "Q13564543",
@@ -3102,7 +3095,7 @@
     "formerNames": [],
     "founded": "2006-07-31",
     "status": "active",
-    "position": "Centre-left",
+    "position": "centre-left",
     "ideologies": [],
     "epGroup": null,
     "europeanAffiliations": [
@@ -3792,7 +3785,7 @@
       "Pro-Europeanism",
       "Anti-statism"
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "website": "http://www.realpartiyasi.org",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Republican_Alternative_Party_(Azerbaijan)"
@@ -4980,7 +4973,7 @@
     "ideologies": [
       "Conservatism"
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "europeanAffiliations": [
       "EPP / European People's Party"
     ],
@@ -5780,7 +5773,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Christian_Social_Party_(Belgium)"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "be-defi",
@@ -7342,9 +7336,13 @@
     "formerNames": [],
     "founded": "2012-07-01",
     "status": "active",
-    "position": "Centre",
-    "ideologies": [],
-    "epGroup": null,
+    "position": "centre",
+    "ideologies": [
+      "Liberal conservatism",
+      "Liberalism",
+      "Conservatism"
+    ],
+    "epGroup": "EPP",
     "europeanAffiliations": [
       "EPP / European People's Party"
     ],
@@ -7518,7 +7516,8 @@
     ],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "EPP"
   },
   {
     "id": "bg-dps",
@@ -7673,7 +7672,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/GERB%E2%80%93SDS"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "bg-itn",
@@ -7712,7 +7712,7 @@
       "Antielitism",
       "Anti-corruption"
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "epGroup": "ECR",
     "europeanAffiliations": [
       "ECR / European Conservatives and Reformists"
@@ -8488,7 +8488,7 @@
       "Russophilia",
       "Euroscepticism"
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "website": "https://partiya.by/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Belaya_Rus"
@@ -8879,7 +8879,7 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
-    "position": "Single-issue party",
+    "position": "syncretic",
     "parliamentaryRepresentation": [
       {
         "chamberId": "IE-LC01",
@@ -9576,7 +9576,7 @@
       "Green politics",
       "Green liberalism"
     ],
-    "position": "centre-left to left",
+    "position": "left",
     "website": "https://grunliberale.ch",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Green_Liberal_Party_of_Switzerland"
@@ -10506,9 +10506,7 @@
     "ideologies": [
       "Direct democracy"
     ],
-    "europeanAffiliations": [
-      "NI / Non-Inscrits"
-    ],
+    "europeanAffiliations": [],
     "sourceRecords": [
       {
         "source": "europe-party-map",
@@ -10529,7 +10527,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://www.parliament.cy/el/general-information/composition/members-of-the-house/%CF%84%CE%B1-%CE%B5%CE%BD-%CF%84%CE%B7-%CE%B2%CE%BF%CF%85%CE%BB%CE%AE-%CE%BA%CF%8C%CE%BC%CE%BC%CE%B1%CF%84%CE%B1"
       }
-    ]
+    ],
+    "epGroup": "NI"
   },
   {
     "id": "cy-agronomos-agricultural-labour-party",
@@ -10701,9 +10700,7 @@
       "epm-cy-alma"
     ],
     "qid": "Q139552238",
-    "europeanAffiliations": [
-      "Renew / Renew Europe"
-    ],
+    "europeanAffiliations": [],
     "sourceRecords": [
       {
         "source": "europe-party-map",
@@ -10730,7 +10727,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://www.parliament.cy/el/general-information/composition/members-of-the-house/%CF%84%CE%B1-%CE%B5%CE%BD-%CF%84%CE%B7-%CE%B2%CE%BF%CF%85%CE%BB%CE%AE-%CE%BA%CF%8C%CE%BC%CE%BC%CE%B1%CF%84%CE%B1"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "cy-apc",
@@ -10774,7 +10772,6 @@
       "Animal welfare"
     ],
     "europeanAffiliations": [
-      "The Left / The Left in the European Parliament",
       "APEU / Animal Politics EU"
     ],
     "sourceRecords": [
@@ -10796,7 +10793,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2021_Cypriot_legislative_election"
       }
-    ]
+    ],
+    "epGroup": "The Left"
   },
   {
     "id": "cy-democratic-change",
@@ -10960,7 +10958,6 @@
       "epm-cy-dipa"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "sourceRecords": [
@@ -10990,7 +10987,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Democratic_Alignment_(Cyprus)"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "cy-disy",
@@ -11131,7 +11129,6 @@
       "epm-cy-edek"
     ],
     "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats",
       "PES / Party of European Socialists"
     ],
     "sourceRecords": [
@@ -11163,7 +11160,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Movement_for_Social_Democracy"
       }
-    ]
+    ],
+    "epGroup": "S&D"
   },
   {
     "id": "cy-elam",
@@ -12387,7 +12385,8 @@
         "checkedAt": "2025-10-04",
         "url": "https://www.atlaselections.com/explore/countries/czech-republic/elections"
       }
-    ]
+    ],
+    "epGroup": "PfE"
   },
   {
     "id": "cz-nase-cesko",
@@ -12824,7 +12823,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/P%C5%99%C3%ADsaha"
       }
-    ]
+    ],
+    "epGroup": "PfE"
   },
   {
     "id": "cz-pro",
@@ -12904,7 +12904,7 @@
     "formerNames": [],
     "founded": "1990",
     "status": "active",
-    "position": "Far-left",
+    "position": "far-left",
     "ideologies": [
       "Trotskyism",
       "Marxism",
@@ -12981,7 +12981,6 @@
       "epm-cz-socdem"
     ],
     "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats",
       "PES / Party of European Socialists"
     ],
     "qid": "Q341148",
@@ -13013,7 +13012,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Social_Democracy_(Czech_Republic)"
       }
-    ]
+    ],
+    "epGroup": "S&D"
   },
   {
     "id": "cz-socialist-solidarity",
@@ -13365,7 +13365,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/TOP_09"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "cz-trikolora",
@@ -13722,7 +13723,6 @@
       "epm-de-bp"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EFA / European Free Alliance"
     ],
     "sourceRecords": [
@@ -13762,7 +13762,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_German_federal_election"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "de-bsw",
@@ -13819,9 +13820,7 @@
     "aliasIds": [
       "epm-de-bsw"
     ],
-    "europeanAffiliations": [
-      "NI / Non-Inscrits"
-    ],
+    "europeanAffiliations": [],
     "sourceRecords": [
       {
         "source": "europe-party-map",
@@ -13834,7 +13833,7 @@
       "Populism",
       "Left-conservative populism"
     ],
-    "position": "left to far-left",
+    "position": "far-left",
     "epGroup": "NI",
     "website": "https://bsw-vg.de",
     "wikipedia": [
@@ -14324,7 +14323,6 @@
       "epm-de-fdp"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "sourceRecords": [
@@ -14992,7 +14990,6 @@
       "epm-de-piraten"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "PPEU / European Pirate Party"
     ],
     "sourceRecords": [
@@ -15028,7 +15025,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_German_federal_election"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "de-rep",
@@ -15067,7 +15065,7 @@
       "Hard Euroscepticism",
       "German nationalism"
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "website": "https://rep.de",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/The_Republicans_(Germany)"
@@ -15502,7 +15500,6 @@
       "Veganism"
     ],
     "europeanAffiliations": [
-      "The Left / The Left in the European Parliament",
       "APEU / Animal Politics EU"
     ],
     "sourceRecords": [
@@ -15841,7 +15838,7 @@
       "en": "https://en.wikipedia.org/wiki/Denmark_Democrats",
       "da": "https://da.wikipedia.org/wiki/Danmarksdemokraterne"
     },
-    "position": "Right-wing",
+    "position": "right",
     "parliamentaryRepresentation": [
       {
         "chamberId": "DK-LC01",
@@ -15936,7 +15933,6 @@
       "epm-dk-b"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "ideologies": [
@@ -17569,9 +17565,7 @@
     "aliasIds": [
       "epm-dk-n"
     ],
-    "europeanAffiliations": [
-      "The Left / The Left in the European Parliament"
-    ],
+    "europeanAffiliations": [],
     "ideologies": [
       "Euroscepticism",
       "Hard Euroscepticism",
@@ -18037,7 +18031,7 @@
       "en": "https://en.wikipedia.org/wiki/Venstre_(Denmark)",
       "da": "https://da.wikipedia.org/wiki/Venstre"
     },
-    "position": "Centre-right",
+    "position": "centre-right",
     "parliamentaryRepresentation": [
       {
         "chamberId": "DK-LC01",
@@ -18223,7 +18217,6 @@
       "epm-ee-eer"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EGP / European Green Party"
     ],
     "sourceRecords": [
@@ -18248,7 +18241,8 @@
     "internationalAffiliations": [
       "GG / Global Greens"
     ],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "ee-ekre",
@@ -18403,7 +18397,7 @@
       "en": "https://en.wikipedia.org/wiki/Isamaa",
       "et": "https://et.wikipedia.org/wiki/Isamaa_Erakond"
     },
-    "position": "Centre-right",
+    "position": "centre-right",
     "parliamentaryRepresentation": [
       {
         "chamber": "Riigikogu",
@@ -18877,7 +18871,6 @@
       "epm-ee-vasakliit"
     ],
     "europeanAffiliations": [
-      "The Left / The Left in the European Parliament",
       "PEL / Party of the European Left"
     ],
     "sourceRecords": [
@@ -18900,7 +18893,8 @@
     ],
     "internationalAffiliations": [],
     "qid": "Q281977",
-    "website": "https://vasakliit.ee"
+    "website": "https://vasakliit.ee",
+    "epGroup": "The Left"
   },
   {
     "id": "epm-ad-lda",
@@ -19279,7 +19273,7 @@
     "abbreviation": "#",
     "qid": "Q106777913",
     "aliases": [],
-    "founded": null,
+    "founded": "2013-12-12",
     "color": "#00798D",
     "ideologies": [
       "Centrizmi",
@@ -19988,7 +19982,7 @@
       }
     ],
     "transliteration": "Azgayin zhoghovrdavarakan bewerh",
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/National_Democratic_Pole"
     ],
@@ -20104,12 +20098,6 @@
     "internationalAffiliations": [],
     "formerNames": [],
     "parliamentaryRepresentation": [
-      {
-        "chamber": "Yerevan City Council }}",
-        "seats": 14,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/National_Progress_Party_of_Armenia"
-      },
       {
         "chamber": "Yerevan City Council",
         "seats": 14,
@@ -20908,7 +20896,7 @@
         "sourceId": "AX:ad"
       }
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/%C3%85landic_Democracy"
     ],
@@ -22658,7 +22646,7 @@
         "sourceId": "BA:nes"
       }
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/People's_European_Union_of_Bosnia_and_Herzegovina"
     ],
@@ -23036,7 +23024,7 @@
         "sourceId": "BA:sbih"
       }
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Party_for_Bosnia_and_Herzegovina"
     ],
@@ -23161,7 +23149,7 @@
         "sourceId": "BA:sn"
       }
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/People's_Power_(Bosnia_and_Herzegovina)"
     ],
@@ -23406,7 +23394,7 @@
         "sourceId": "BA:zpr"
       }
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/For_Justice_and_Order"
     ],
@@ -23629,7 +23617,6 @@
       "Animal rights"
     ],
     "europeanAffiliations": [
-      "The Left / The Left in the European Parliament",
       "APEU / Animal Politics EU"
     ],
     "website": "https://www.dieranimal.be/fr/",
@@ -23678,7 +23665,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election"
       }
-    ]
+    ],
+    "epGroup": "The Left"
   },
   {
     "id": "epm-be-mcc",
@@ -23761,7 +23749,6 @@
       "Liberalism"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "website": "https://www.pff.be",
@@ -23801,7 +23788,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Perspectives._Freedom._Progress."
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-be-prodg",
@@ -23882,7 +23870,6 @@
       "Democratic socialism"
     ],
     "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats",
       "PES / Party of European Socialists"
     ],
     "website": "https://ps.be",
@@ -24573,7 +24560,8 @@
       "Purple"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "EPP"
   },
   {
     "id": "epm-bg-dsb",
@@ -24625,7 +24613,8 @@
       "https://en.wikipedia.org/wiki/Democrats_for_a_Strong_Bulgaria"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "EPP"
   },
   {
     "id": "epm-bg-gerb",
@@ -24710,7 +24699,6 @@
       "Conservative liberalism"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "website": "http://www.ndsv.bg/",
@@ -24743,7 +24731,8 @@
       "https://en.wikipedia.org/wiki/National_Movement_for_Stability_and_Progress"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-bg-pz",
@@ -24836,7 +24825,7 @@
       }
     ],
     "transliteration": "Rusofili za v'zrazhdane na Otechestvoto",
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Russophiles_for_the_Revival_of_the_Fatherland"
     ],
@@ -24981,7 +24970,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Union_of_Democratic_Forces_(Bulgaria)"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "epm-bg-siyanie",
@@ -25019,7 +25009,7 @@
       }
     ],
     "transliteration": "Sianie",
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Siyanie"
     ],
@@ -25041,9 +25031,7 @@
     "founded": "2024-04-23",
     "color": "#B71F34",
     "ideologies": [],
-    "europeanAffiliations": [
-      "The Left / The Left in the European Parliament"
-    ],
+    "europeanAffiliations": [],
     "website": "https://solidbul.eu/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -25074,7 +25062,8 @@
       "https://en.wikipedia.org/wiki/Solidary_Bulgaria"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "The Left"
   },
   {
     "id": "epm-bg-volt",
@@ -25156,7 +25145,6 @@
       "Social liberalism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EGP / European Green Party"
     ],
     "website": "https://zelenodvizhenie.bg/",
@@ -25189,7 +25177,8 @@
       "https://en.wikipedia.org/wiki/Green_Movement_(Bulgaria)"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-by-bcd",
@@ -25933,7 +25922,7 @@
         "sourceId": "CH:sd"
       }
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Swiss_Democrats"
     ],
@@ -26668,7 +26657,8 @@
       "Yellow"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "ECR"
   },
   {
     "id": "epm-cz-sen21",
@@ -27171,7 +27161,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_German_federal_election"
       }
-    ]
+    ],
+    "epGroup": "ECR"
   },
   {
     "id": "epm-de-bd",
@@ -28001,7 +27992,7 @@
         "sourceId": "DE:wu"
       }
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Values_Union"
     ],
@@ -28102,7 +28093,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2022_Danish_general_election"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "epm-dk-q",
@@ -28184,7 +28176,6 @@
       "German minority interests"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EFA / European Free Alliance"
     ],
     "website": "https://slesvigsk-parti.dk",
@@ -28230,7 +28221,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Schleswig_Party"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-ee-enl",
@@ -28590,7 +28582,7 @@
         "sourceId": "ES-CT:alhora"
       }
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Alhora"
     ],
@@ -28842,7 +28834,6 @@
       "Republicanism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EGP / European Green Party"
     ],
     "website": "https://catalunyaencomu.cat",
@@ -28912,7 +28903,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Catalunya_en_Com%C3%BA"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-es-cs",
@@ -28933,7 +28925,6 @@
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "website": "https://ciudadanos-cs.org",
@@ -28960,7 +28951,7 @@
         "sourceId": "ES:cs"
       }
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Citizens_(Spanish_political_party)"
     ],
@@ -28976,7 +28967,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Citizens_(Spanish_political_party)"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-es-cxg",
@@ -29002,7 +28994,6 @@
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "EDP / European Democratic Party"
     ],
     "website": "https://compromisoxgalicia.my.canva.site/",
@@ -29048,7 +29039,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Commitment_to_Galicia"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-es-d21",
@@ -29141,7 +29133,7 @@
         "sourceId": "ES-GA:do"
       }
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Ourensan_Democracy"
     ],
@@ -29334,7 +29326,7 @@
         "sourceId": "ES:ev"
       }
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Espa%C3%B1a_Vaciada"
     ],
@@ -29682,7 +29674,7 @@
         "sourceId": "ES-AN:jaenmas"
       }
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Ja%C3%A9n_Merece_M%C3%A1s"
     ],
@@ -29708,7 +29700,6 @@
       "Social democracy"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EFA / European Free Alliance"
     ],
     "website": "https://nuevacanarias.org",
@@ -29766,7 +29757,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/New_Canaries"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-es-pa",
@@ -29931,7 +29923,6 @@
       "European values"
     ],
     "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats",
       "PES / Party of European Socialists"
     ],
     "website": "https://socialistes.cat",
@@ -30040,9 +30031,7 @@
       "Basque regionalism",
       "Federalism"
     ],
-    "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats"
-    ],
+    "europeanAffiliations": [],
     "website": "http://www.socialistasvascos.com",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -30110,7 +30099,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Socialist_Party_of_the_Basque_Country%E2%80%93Basque_Country_Left"
       }
-    ]
+    ],
+    "epGroup": "S&D"
   },
   {
     "id": "epm-es-pumj",
@@ -30155,7 +30145,7 @@
         "sourceId": "ES:pumj"
       }
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/For_a_Fairer_World"
     ],
@@ -30294,7 +30284,6 @@
       "Eco-socialism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EGP / European Green Party"
     ],
     "website": "https://verdesequo.es/",
@@ -30345,7 +30334,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Greens_Equo"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-fi-eop",
@@ -30364,7 +30354,6 @@
       "Veganism"
     ],
     "europeanAffiliations": [
-      "The Left / The Left in the European Parliament",
       "APEU / Animal Politics EU"
     ],
     "website": "https://elainoikeuspuolue.fi",
@@ -30395,7 +30384,8 @@
       "https://en.wikipedia.org/wiki/Animal_Justice_Party_of_Finland"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "The Left"
   },
   {
     "id": "epm-fi-kp",
@@ -30536,7 +30526,6 @@
       "Information privacy"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "PPEU / European Pirate Party"
     ],
     "website": "https://piraattipuolue.fi",
@@ -30583,7 +30572,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-fi-sml",
@@ -31240,7 +31230,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/The_Centrists"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "epm-fr-cj",
@@ -31552,9 +31543,7 @@
     "ideologies": [
       "Socialism"
     ],
-    "europeanAffiliations": [
-      "Renew / Renew Europe"
-    ],
+    "europeanAffiliations": [],
     "website": "https://democrates-progressistes.fr",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -31588,7 +31577,8 @@
       "#4B55A1"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-fr-ecopos",
@@ -31854,9 +31844,7 @@
       "Pro-Europeanism",
       "Christian democracy"
     ],
-    "europeanAffiliations": [
-      "Renew / Renew Europe"
-    ],
+    "europeanAffiliations": [],
     "website": "http://www.forceeuropeennedemocrate.fr/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -31900,7 +31888,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Democratic_European_Force"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-fr-femu",
@@ -32104,9 +32093,7 @@
       "Liberal conservatism",
       "Pro-Europeanism"
     ],
-    "europeanAffiliations": [
-      "Renew / Renew Europe"
-    ],
+    "europeanAffiliations": [],
     "website": "https://horizonsleparti.fr",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -32153,7 +32140,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Horizons_(political_party)"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-fr-ideal",
@@ -32408,7 +32396,7 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "position": "Centre to Centre-right",
+    "position": "centre-right",
     "parliamentaryRepresentation": [
       {
         "chamber": "Mayors",
@@ -32762,7 +32750,6 @@
       "Progressivism"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "EDP / European Democratic Party"
     ],
     "website": "https://mouvementdemocrate.fr",
@@ -32983,9 +32970,7 @@
       "Keynesianism",
       "Social democracy"
     ],
-    "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats"
-    ],
+    "europeanAffiliations": [],
     "website": "https://nouvelle-donne.fr",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -33015,7 +33000,8 @@
       "https://en.wikipedia.org/wiki/New_Deal_(France)"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "S&D"
   },
   {
     "id": "epm-fr-ne",
@@ -33064,7 +33050,7 @@
         "sourceId": "FR:ne"
       }
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/New_Energy_(France)"
     ],
@@ -33118,9 +33104,7 @@
     "founded": null,
     "color": "#C0081F",
     "ideologies": [],
-    "europeanAffiliations": [
-      "The Left / The Left in the European Parliament"
-    ],
+    "europeanAffiliations": [],
     "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -33142,7 +33126,8 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "The Left"
   },
   {
     "id": "epm-fr-olf",
@@ -33342,9 +33327,7 @@
       "Eco-socialism",
       "Marxism"
     ],
-    "europeanAffiliations": [
-      "The Left / The Left in the European Parliament"
-    ],
+    "europeanAffiliations": [],
     "website": "https://www.lepartidegauche.fr/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -33409,7 +33392,6 @@
       "Civil libertarianism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "PPEU / European Pirate Party"
     ],
     "website": "https://partipirate.org",
@@ -33443,7 +33425,8 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Pirate_Party_(France)"
     ],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-fr-pl",
@@ -33673,7 +33656,6 @@
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats",
       "PES / Party of European Socialists"
     ],
     "website": "https://place-publique.eu",
@@ -33942,7 +33924,6 @@
       "Social liberalism"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "website": "https://parti-radical.fr/",
@@ -33974,7 +33955,8 @@
       "https://en.wikipedia.org/wiki/Radical_Party_(France)"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-fr-rdg",
@@ -34056,9 +34038,7 @@
       "Liberalism",
       "Liberal centrism"
     ],
-    "europeanAffiliations": [
-      "Renew / Renew Europe"
-    ],
+    "europeanAffiliations": [],
     "website": "https://parti-renaissance.fr",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -34625,7 +34605,8 @@
       "https://en.wikipedia.org/wiki/Union_of_the_Right_for_the_Republic"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "PfE"
   },
   {
     "id": "epm-fr-unser",
@@ -34645,7 +34626,6 @@
       "Autonomism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EFA / European Free Alliance"
     ],
     "website": "http://www.unserland.org",
@@ -34677,7 +34657,8 @@
       "https://en.wikipedia.org/wiki/Unser_Land"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-fr-utiles",
@@ -34771,7 +34752,8 @@
       "https://en.wikipedia.org/wiki/VIA%2C_the_Way_of_the_People"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "ECR"
   },
   {
     "id": "epm-fr-volt",
@@ -35301,7 +35283,7 @@
         "sourceId": "GB-WLS:coop"
       }
     ],
-    "position": "centre-left to left",
+    "position": "left",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Co-operative_Party"
     ],
@@ -35623,7 +35605,7 @@
         "sourceId": "GB-SCT:igv"
       }
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Independent_Green_Voice"
     ],
@@ -36723,12 +36705,6 @@
         "url": "https://en.wikipedia.org/wiki/Scottish_Labour"
       },
       {
-        "chamber": "Councils led in Scotland }}",
-        "seats": 10,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Scottish_Labour"
-      },
-      {
         "chamber": "Councils led in Scotland",
         "seats": 10,
         "checkedAt": "2026-12-02",
@@ -36800,7 +36776,7 @@
         "url": "https://en.wikipedia.org/wiki/Scottish_Liberal_Democrats"
       },
       {
-        "chamber": "Councils led in Scotland }}",
+        "chamber": "Councils led in Scotland",
         "seats": 1,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Scottish_Liberal_Democrats"
@@ -36808,12 +36784,6 @@
       {
         "chamber": "House of Commons (Scottish seats)",
         "seats": 6,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Scottish_Liberal_Democrats"
-      },
-      {
-        "chamber": "Councils led in Scotland",
-        "seats": 1,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Scottish_Liberal_Democrats"
       }
@@ -36976,7 +36946,7 @@
         "sourceId": "GB-SCT:sov"
       }
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Sovereignty_(Scotland)"
     ],
@@ -38007,7 +37977,7 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
-        "chamber": "Seats In Parliament",
+        "chamber": "Parliament of Georgia",
         "seats": 3,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/European_Socialists_(Georgia)"
@@ -38049,7 +38019,7 @@
         "sourceId": "GE-AB:fnua"
       }
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Forum_for_the_National_Unity_of_Abkhazia"
     ],
@@ -39100,7 +39070,8 @@
       "Blue"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "ESN"
   },
   {
     "id": "epm-gr-deb",
@@ -39118,7 +39089,6 @@
       "Regionalism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EFA / European Free Alliance"
     ],
     "website": "https://debpartisi.org",
@@ -39151,7 +39121,8 @@
       "https://en.wikipedia.org/wiki/Party_of_Friendship%2C_Equality_and_Peace"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-gr-dem",
@@ -39173,7 +39144,6 @@
       "Social liberalism"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "EDP / European Democratic Party"
     ],
     "website": "https://democrats-pc.gr/",
@@ -39217,7 +39187,8 @@
       "Κίνημα Δημοκρατίας",
       "Δημοκράτες"
     ],
-    "internationalAffiliations": []
+    "internationalAffiliations": [],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-gr-dimiourgia",
@@ -39287,9 +39258,7 @@
     "founded": null,
     "color": "#FF6600",
     "ideologies": [],
-    "europeanAffiliations": [
-      "Renew / Renew Europe"
-    ],
+    "europeanAffiliations": [],
     "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -39311,7 +39280,8 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-gr-dnra",
@@ -39502,7 +39472,7 @@
         "sourceId": "GR:elpida"
       }
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Hope_for_Democracy"
     ],
@@ -40469,7 +40439,6 @@
       "Secularism"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "website": "https://glas.com.hr/",
@@ -40501,7 +40470,8 @@
       "https://en.wikipedia.org/wiki/Civic_Liberal_Alliance"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-hr-hl",
@@ -40570,7 +40540,6 @@
       "Conservative liberalism"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "website": "http://www.hsls.hr",
@@ -40616,7 +40585,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Croatian_Social_Liberal_Party"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-hr-nl",
@@ -40682,7 +40652,6 @@
       "Liberalism"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "EDP / European Democratic Party"
     ],
     "website": "https://reformisti.hr/",
@@ -40714,7 +40683,8 @@
       "https://en.wikipedia.org/wiki/People's_Party_%E2%80%93_Reformists"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-hr-orah",
@@ -40733,7 +40703,6 @@
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EGP / European Green Party"
     ],
     "website": "http://www.orah.hr",
@@ -40773,7 +40742,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Green_Alternative_%E2%80%93_Sustainable_Development_of_Croatia"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-hr-pernar",
@@ -40820,7 +40790,7 @@
         "sourceId": "HR:pernar"
       }
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Party_of_Ivan_Pernar"
     ],
@@ -41062,7 +41032,8 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Christian_Democratic_People's_Party_(Hungary)"
     ],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "PfE"
   },
   {
     "id": "epm-hu-lmp",
@@ -41204,7 +41175,6 @@
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "EDP / European Democratic Party"
     ],
     "website": "https://www.mmnp.hu/",
@@ -41236,7 +41206,8 @@
       "https://en.wikipedia.org/wiki/Everybody's_Hungary_Movement"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-hu-mr",
@@ -41313,7 +41284,6 @@
       "Green liberalism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EGP / European Green Party"
     ],
     "website": "https://parbeszedmagyarorszagert.hu",
@@ -41348,18 +41318,13 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
-        "chamber": "General Assembly of Budapest }}",
-        "seats": 3,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Dialogue_%E2%80%93_The_Greens'_Party"
-      },
-      {
         "chamber": "General Assembly of Budapest",
         "seats": 3,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Dialogue_%E2%80%93_The_Greens'_Party"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-hu-szikra",
@@ -42056,7 +42021,7 @@
         "sourceId": "IM:imfirst"
       }
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Isle_of_Man_First"
     ],
@@ -42419,7 +42384,7 @@
         "sourceId": "IT:alternativa"
       }
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Alternativa_(Italian_political_party)"
     ],
@@ -42742,7 +42707,6 @@
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EGP / European Green Party"
     ],
     "website": "https://europaverde.it",
@@ -42980,7 +42944,6 @@
       "Social democracy"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EGP / European Green Party"
     ],
     "website": "http://www.verdi.bz.it",
@@ -43022,7 +42985,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Greens_(South_Tyrol)"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-it-jwa",
@@ -43132,7 +43096,8 @@
       "https://en.wikipedia.org/wiki/Lega_Alto_Adige_S%C3%BCdtirol"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "PfE"
   },
   {
     "id": "epm-it-ora",
@@ -43294,7 +43259,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Trentino_Tyrolean_Autonomist_Party"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "epm-it-plauto",
@@ -43539,7 +43505,6 @@
       "European values"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "EDP / European Democratic Party"
     ],
     "website": "https://www.spaziopubblico.eu",
@@ -43579,7 +43544,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Public_Space_(Italian_political_party)"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-it-stf",
@@ -43658,7 +43624,6 @@
       "Direct democracy"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "website": "https://www.team-k.eu/",
@@ -43690,7 +43655,8 @@
       "https://en.wikipedia.org/wiki/Team_K"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-it-tempinuovi",
@@ -43706,9 +43672,7 @@
     "ideologies": [
       "Christian democracy"
     ],
-    "europeanAffiliations": [
-      "Renew / Renew Europe"
-    ],
+    "europeanAffiliations": [],
     "website": "https://piattaformapopolare.net",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -43738,7 +43702,8 @@
       "https://en.wikipedia.org/wiki/New_Times_%E2%80%93_United_Populars"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-it-unpop",
@@ -44096,12 +44061,6 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
-        "chamber": "States Assembly }}",
-        "seats": 2,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Advance_Jersey"
-      },
-      {
         "chamber": "States Assembly",
         "seats": 2,
         "checkedAt": "2026-12-02",
@@ -44434,7 +44393,8 @@
       "https://en.wikipedia.org/wiki/Lithuanian_Christian_Democratic_Party"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "ECR"
   },
   {
     "id": "epm-lu-mdv",
@@ -47266,7 +47226,7 @@
         "sourceId": "MT:ahwa"
       }
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/A%C4%A7wa_Maltin"
     ],
@@ -47368,7 +47328,7 @@
         "sourceId": "MT:gharb"
       }
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/G%C4%A7arb_First"
     ],
@@ -47516,7 +47476,6 @@
       "Social democracy"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EFA / European Free Alliance"
     ],
     "website": "http://www.fnp.nl/",
@@ -47577,7 +47536,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Frisian_National_Party"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-nl-lp",
@@ -47753,7 +47713,8 @@
         "checkedAt": "2023-11-22",
         "url": "https://en.wikipedia.org/wiki/2023_Dutch_general_election"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "epm-nl-splinter",
@@ -47930,12 +47891,6 @@
       {
         "chamber": "County Councils",
         "seats": 30,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Industry_and_Business_Party"
-      },
-      {
-        "chamber": "Municipal Councils }}",
-        "seats": 241,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Industry_and_Business_Party"
       },
@@ -48407,7 +48362,7 @@
         "sourceId": "PL:bs"
       }
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Nonpartisan_Local_Government_Activists"
     ],
@@ -48849,7 +48804,8 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "EPP"
   },
   {
     "id": "epm-pl-ndt",
@@ -48949,7 +48905,7 @@
         "sourceId": "PL:nf"
       }
     ],
-    "position": "centre-left to left",
+    "position": "left",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/New_Wave_(Polish_political_party)"
     ],
@@ -49230,7 +49186,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Renewal_of_the_Republic_of_Poland"
       }
-    ]
+    ],
+    "epGroup": "ECR"
   },
   {
     "id": "epm-pl-polexit",
@@ -49489,7 +49446,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election"
       }
-    ]
+    ],
+    "epGroup": "PfE"
   },
   {
     "id": "epm-pl-sld",
@@ -49628,9 +49586,7 @@
       "Neoliberalism",
       "Pro-Europeanism"
     ],
-    "europeanAffiliations": [
-      "Renew / Renew Europe"
-    ],
+    "europeanAffiliations": [],
     "website": "https://centrumpolska.eu/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -49676,7 +49632,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Centre_Union_(Poland)"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-pl-ued",
@@ -49741,7 +49698,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "epm-pl-wid",
@@ -49899,7 +49857,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Free_Republicans_(party)"
       }
-    ]
+    ],
+    "epGroup": "ECR"
   },
   {
     "id": "epm-pl-zieloni",
@@ -49918,7 +49877,6 @@
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EGP / European Green Party"
     ],
     "website": "https://partiazieloni.pl",
@@ -49978,7 +49936,8 @@
         "seats": 3,
         "source": "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-pl-zmiana",
@@ -50164,7 +50123,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Earth_Party"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "epm-ro-ad",
@@ -50307,7 +50267,6 @@
       "Conservatism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EFA / European Free Alliance"
     ],
     "website": "https://emsz.org/",
@@ -50359,7 +50318,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Hungarian_Alliance_of_Transylvania"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-ro-gpmn",
@@ -50455,7 +50415,8 @@
     ],
     "position": "centre-right",
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "ECR"
   },
   {
     "id": "epm-ro-pace",
@@ -50665,7 +50626,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_Romanian_parliamentary_election"
       }
-    ]
+    ],
+    "epGroup": "ECR"
   },
   {
     "id": "epm-ro-pnrr",
@@ -50685,9 +50647,7 @@
       "Pro-Europeanism",
       "Atlanticism"
     ],
-    "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats"
-    ],
+    "europeanAffiliations": [],
     "website": "https://pnrrpiedone.ro/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -50717,7 +50677,8 @@
       "https://en.wikipedia.org/wiki/Romania's_Reformation_Nationalist_Party"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "S&D"
   },
   {
     "id": "epm-ro-pntcd",
@@ -50906,9 +50867,7 @@
       "Progressivism",
       "Economic liberalism"
     ],
-    "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats"
-    ],
+    "europeanAffiliations": [],
     "website": "https://www.proromania.ro/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -50956,7 +50915,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/PRO_Romania"
       }
-    ]
+    ],
+    "epGroup": "S&D"
   },
   {
     "id": "epm-ro-psdu",
@@ -51028,7 +50988,6 @@
       "Liberalism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EGP / European Green Party"
     ],
     "website": "http://www.partidulverde.ro",
@@ -51085,7 +51044,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_Romanian_parliamentary_election"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-ro-ria",
@@ -52555,7 +52515,7 @@
         "sourceId": "RS:studlist"
       }
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Student_List"
     ],
@@ -52982,7 +52942,7 @@
     ],
     "englishAbbreviation": "RVC",
     "transliteration": "Russkii dobrovol'cheskii korpus",
-    "position": "right to far-right",
+    "position": "far-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Russian_Volunteer_Corps"
     ],
@@ -53264,9 +53224,7 @@
       "Feminism",
       "Equity feminism"
     ],
-    "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats"
-    ],
+    "europeanAffiliations": [],
     "website": "https://feministerna.se/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -53315,7 +53273,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2022_Swedish_general_election"
       }
-    ]
+    ],
+    "epGroup": "S&D"
   },
   {
     "id": "epm-se-li",
@@ -53433,12 +53392,6 @@
     "internationalAffiliations": [],
     "formerNames": [],
     "parliamentaryRepresentation": [
-      {
-        "chamber": "Municipal councils }}",
-        "seats": 11,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Citizens'_Coalition"
-      },
       {
         "chamber": "Municipal councils",
         "seats": 11,
@@ -53597,7 +53550,6 @@
       "Green liberalism"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "PPEU / European Pirate Party"
     ],
     "website": "https://piratpartiet.se",
@@ -53640,7 +53592,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2022_Swedish_general_election"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-si-desus",
@@ -53658,9 +53611,7 @@
       "Single-issue politics",
       "Pro-Europeanism"
     ],
-    "europeanAffiliations": [
-      "Renew / Renew Europe"
-    ],
+    "europeanAffiliations": [],
     "website": "https://desus.si/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -53699,7 +53650,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2022_Slovenian_parliamentary_election"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-si-not",
@@ -53853,9 +53805,7 @@
     "ideologies": [
       "Pensioners' interests"
     ],
-    "europeanAffiliations": [
-      "Renew / Renew Europe"
-    ],
+    "europeanAffiliations": [],
     "website": "https://www.zaupanje.eu/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -53885,7 +53835,8 @@
       "https://en.wikipedia.org/wiki/Karl_Erjavec_-_Trust_Party"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "epm-si-zzd",
@@ -54160,7 +54111,6 @@
       "Pirate Party"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "PPEU / European Pirate Party"
     ],
     "website": "https://www.slovenskipirati.sk/",
@@ -54203,7 +54153,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2023_Slovak_parliamentary_election"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "epm-sk-smerodina",
@@ -54751,12 +54702,6 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
-        "chamber": "Municipal Assemblies }}",
-        "seats": 6,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Motherland_Party_(Turkey%2C_2011)"
-      },
-      {
         "chamber": "Municipal Assemblies",
         "seats": 6,
         "checkedAt": "2026-12-02",
@@ -55284,7 +55229,7 @@
       }
     ],
     "transliteration": "Dovira",
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Dovira"
     ],
@@ -55683,7 +55628,7 @@
       }
     ],
     "transliteration": "Propozitsiia",
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Proposition_(political_party)"
     ],
@@ -56544,7 +56489,7 @@
       }
     ],
     "transliteration": "Za maibutnie",
-    "position": "big tent",
+    "position": "syncretic",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/For_the_Future_(political_party)"
     ],
@@ -58078,7 +58023,7 @@
     "formerNames": [],
     "founded": "2021-03-13",
     "status": "active",
-    "position": "Left-wing",
+    "position": "left",
     "ideologies": [],
     "epGroup": null,
     "europeanAffiliations": [
@@ -58693,7 +58638,6 @@
       "epm-es-pacma"
     ],
     "europeanAffiliations": [
-      "The Left / The Left in the European Parliament",
       "APEU / Animal Politics EU"
     ],
     "qid": "Q82558",
@@ -58711,7 +58655,8 @@
       "https://en.wikipedia.org/wiki/PACMA"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "The Left"
   },
   {
     "id": "es-par",
@@ -58930,7 +58875,16 @@
     "founded": "2010-10-04",
     "status": "active",
     "position": null,
-    "ideologies": [],
+    "ideologies": [
+      "{{Nowrap",
+      "Pirate politics",
+      "Freedom of Information",
+      "Protection of privacy",
+      "Intellectual property reform",
+      "Transparency of government",
+      "Direct democracy",
+      "Catalan right of self-determination"
+    ],
     "epGroup": null,
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
@@ -59568,7 +59522,7 @@
       "Euroscepticism",
       "Techno-populism"
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "website": "https://www.seacabolafiesta.com/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Se_Acab%C3%B3_La_Fiesta"
@@ -60283,7 +60237,7 @@
       "en": "https://en.wikipedia.org/wiki/Christian_Democrats_(Finland)",
       "fi": "https://fi.wikipedia.org/wiki/Suomen_Kristillisdemokraatit"
     },
-    "position": "Centre-right",
+    "position": "centre-right",
     "parliamentaryRepresentation": [
       {
         "chamberId": "FI-LC01",
@@ -60298,7 +60252,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Christian_Democrats_(Finland)"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "fi-kesk",
@@ -60375,7 +60330,7 @@
       "en": "https://en.wikipedia.org/wiki/Centre_Party_(Finland)",
       "fi": "https://fi.wikipedia.org/wiki/Suomen_Keskusta"
     },
-    "position": "Centre",
+    "position": "centre",
     "parliamentaryRepresentation": [
       {
         "chamberId": "FI-LC01",
@@ -60471,7 +60426,7 @@
       "en": "https://en.wikipedia.org/wiki/National_Coalition_Party",
       "fi": "https://fi.wikipedia.org/wiki/Kansallinen_Kokoomus"
     },
-    "position": "Centre-right",
+    "position": "centre-right",
     "parliamentaryRepresentation": [
       {
         "chamberId": "FI-LC01",
@@ -60768,7 +60723,7 @@
       "en": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Finland",
       "fi": "https://fi.wikipedia.org/wiki/Suomen_Sosialidemokraattinen_Puolue"
     },
-    "position": "Centre-left",
+    "position": "centre-left",
     "parliamentaryRepresentation": [
       {
         "chamberId": "FI-LC01",
@@ -60856,7 +60811,7 @@
       "en": "https://en.wikipedia.org/wiki/Swedish_People's_Party_of_Finland",
       "fi": "https://fi.wikipedia.org/wiki/Suomen_ruotsalainen_kansanpuolue"
     },
-    "position": "Centre",
+    "position": "centre",
     "parliamentaryRepresentation": [
       {
         "chamberId": "FI-LC01",
@@ -60886,7 +60841,7 @@
     "formerNames": [],
     "founded": "2002",
     "status": "active",
-    "position": "Far-left",
+    "position": "far-left",
     "ideologies": [
       "Trotskyism",
       "Marxism",
@@ -61072,7 +61027,7 @@
       "en": "https://en.wikipedia.org/wiki/Green_League",
       "fi": "https://fi.wikipedia.org/wiki/Vihre%C3%A4_liitto"
     },
-    "position": "Centre to Centre-left",
+    "position": "centre-left",
     "parliamentaryRepresentation": [
       {
         "chamberId": "FI-LC01",
@@ -61863,7 +61818,6 @@
       "epm-fr-pa"
     ],
     "europeanAffiliations": [
-      "The Left / The Left in the European Parliament",
       "APEU / Animal Politics EU"
     ],
     "sourceRecords": [
@@ -61877,13 +61831,14 @@
       "Animal welfare",
       "Animal rights"
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "website": "https://parti-animaliste.fr",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Animalist_Party"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "The Left"
   },
   {
     "id": "fr-pcf",
@@ -65520,7 +65475,7 @@
       "Euroscepticism",
       "Right-wing populism"
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "website": "http://patriots.ge/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Alliance_of_Patriots_of_Georgia"
@@ -65820,7 +65775,7 @@
     },
     "parliamentaryRepresentation": [
       {
-        "chamber": "Seats In Parliament",
+        "chamber": "Parliament of Georgia",
         "seats": 12,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/For_Georgia"
@@ -65919,7 +65874,7 @@
     "founded": "2012-04-21",
     "parliamentaryRepresentation": [
       {
-        "chamber": "Seats In Parliament",
+        "chamber": "Parliament of Georgia",
         "seats": 78,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Georgian_Dream"
@@ -66320,7 +66275,7 @@
     "ideologies": [
       "Centrist coalition"
     ],
-    "position": "centre to centre-left",
+    "position": "centre-left",
     "website": "https://dzlieri9.ge/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Strong_Georgia"
@@ -66850,7 +66805,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
       }
-    ]
+    ],
+    "epGroup": "PfE"
   },
   {
     "id": "gr-ka",
@@ -68026,7 +67982,7 @@
     "ideologies": [
       "Bosniak minority interests"
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "website": "https://bosnjaci-zajedno.hr",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Bo%C5%A1njaci_zajedno!"
@@ -68106,7 +68062,6 @@
       "epm-hr-centar"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "qid": "Q30324660",
@@ -68133,7 +68088,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Centre_(Croatian_political_party)"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "hr-do-i-sip",
@@ -68501,7 +68457,6 @@
       "epm-hr-fokus"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "qid": "Q107121702",
@@ -68531,7 +68486,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Focus_(Croatia)"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "hr-fokus-republika",
@@ -68610,7 +68566,8 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "founded": "2009"
+    "founded": "2009",
+    "epGroup": "EPP"
   },
   {
     "id": "hr-hdssb",
@@ -68811,7 +68768,6 @@
       "epm-hr-hns"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "sourceRecords": [
@@ -68830,7 +68786,8 @@
       "https://en.wikipedia.org/wiki/Croatian_People's_Party_%E2%80%93_Liberal_Democrats"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "hr-hs",
@@ -69455,7 +69412,7 @@
       "Green politics",
       "Democratic socialism"
     ],
-    "position": "centre-left to left",
+    "position": "left",
     "epGroup": "Greens/EFA",
     "europeanAffiliations": [
       "EGP / European Green Party"
@@ -71262,7 +71219,7 @@
       "Centrism",
       "Republicanism"
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "epGroup": "Renew",
     "europeanAffiliations": [
       "ALDE / Alliance of Liberals and Democrats for Europe"
@@ -72617,7 +72574,7 @@
     "ideologies": [
       "Agrarian centrism"
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "internationalAffiliations": [
       "LI / Liberal International"
     ],
@@ -72698,7 +72655,7 @@
     "ideologies": [
       "Liberalism"
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "europeanAffiliations": [
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
@@ -73318,8 +73275,7 @@
     ],
     "position": "centre-left",
     "europeanAffiliations": [
-      "ALDE / Alliance of Liberals and Democrats for Europe",
-      "Renew / Renew Europe"
+      "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "website": "https://azione.it",
     "wikipedia": [
@@ -73360,7 +73316,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Action_(Italian_political_party)"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "it-anti-capitalist-left",
@@ -73833,7 +73790,6 @@
       "Liberalism"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "sourceRecords": [
@@ -73860,7 +73816,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/More_Europe"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "it-fdi",
@@ -74267,7 +74224,7 @@
     "ideologies": [
       "Euroscepticism"
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "website": "https://italexit.it",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Italexit_(political_party)"
@@ -74354,7 +74311,7 @@
     "formerNames": [],
     "founded": "2001-07-14",
     "status": "active",
-    "position": "Centre",
+    "position": "centre",
     "ideologies": [],
     "epGroup": null,
     "europeanAffiliations": [
@@ -74878,7 +74835,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Us_Moderates"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "it-pc",
@@ -75207,7 +75165,6 @@
       "epm-it-pld"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "sourceRecords": [
@@ -75234,7 +75191,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_(Italy%2C_2025)"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "it-pli",
@@ -75325,9 +75283,9 @@
     "formerNames": [],
     "founded": "2017-03-18",
     "status": "active",
-    "position": "Centre",
+    "position": "centre",
     "ideologies": [],
-    "epGroup": null,
+    "epGroup": "EPP",
     "europeanAffiliations": [
       "EPP / European People's Party"
     ],
@@ -75354,11 +75312,14 @@
     "abbreviation": null,
     "aliases": [],
     "formerNames": [],
-    "founded": null,
+    "founded": "2023-07-19",
     "status": "active",
     "position": null,
-    "ideologies": [],
-    "epGroup": null,
+    "ideologies": [
+      "Christian democracy",
+      "Popolarismo"
+    ],
+    "epGroup": "EPP",
     "europeanAffiliations": [
       "EPP / European People's Party"
     ],
@@ -75570,7 +75531,6 @@
       "Social democracy"
     ],
     "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats",
       "PES / Party of European Socialists"
     ],
     "sources": [
@@ -75584,7 +75544,7 @@
       }
     ],
     "aliases": [],
-    "founded": null,
+    "founded": "2007",
     "website": "https://partitosocialista.it/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -75605,7 +75565,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Italian_Socialist_Party_(2007)"
       }
-    ]
+    ],
+    "epGroup": "S&D"
   },
   {
     "id": "it-radicals",
@@ -75917,7 +75878,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/South_Tyrolean_People's_Party"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "it-ual",
@@ -76051,7 +76013,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Union_of_the_Centre_(2002)"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "it-usei",
@@ -76255,7 +76218,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/%C3%84dilet_(political_party)"
       }
-    ]
+    ],
+    "founded": "2026-05-07"
   },
   {
     "id": "kz-alga",
@@ -76361,7 +76325,8 @@
         "checkedAt": "2023-03-19",
         "url": "https://www.gov.kz/org/mfa-ashgabat/press/news/details/526645?lang=en"
       }
-    ]
+    ],
+    "founded": "1999"
   },
   {
     "id": "kz-auyl-people-s-democratic-patriotic-party",
@@ -76436,7 +76401,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Auyl_People%27s_Democratic_Patriotic_Party"
       }
-    ]
+    ],
+    "founded": "2000-01-30"
   },
   {
     "id": "kz-baytaq-green-party",
@@ -76560,7 +76526,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Nationwide_Social_Democratic_Party"
       }
-    ]
+    ],
+    "founded": "2006-09-10"
   },
   {
     "id": "kz-oyan",
@@ -76643,7 +76610,7 @@
         "label": "Government of Kazakhstan, final Majilis results"
       }
     ],
-    "founded": null,
+    "founded": "2002-01-29",
     "website": "https://akzhol.kz",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -76774,7 +76741,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/People's_Party_of_Kazakhstan"
       }
-    ]
+    ],
+    "founded": "2004-04-13"
   },
   {
     "id": "kz-qsq",
@@ -76897,7 +76865,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Respublica_(Kazakh_political_party)"
       }
-    ]
+    ],
+    "founded": "2022-12-03"
   },
   {
     "id": "kz-social-democrats",
@@ -76909,16 +76878,20 @@
     "abbreviation": null,
     "aliases": [],
     "formerNames": [],
-    "founded": null,
+    "founded": "2019-12-23",
     "status": "active",
     "position": null,
-    "ideologies": [],
+    "ideologies": [
+      "Social democracy",
+      "Direct democracy",
+      "Pro-Westernism"
+    ],
     "epGroup": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [
       "SI / Socialist International"
     ],
-    "website": null,
+    "website": "https://sdk.kg/",
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Social_Democrats_(Kyrgyzstan)",
       "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%86%D0%B8%D0%B0%D0%BB-%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D1%8B_(%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD)"
@@ -77539,7 +77512,7 @@
       "Populism",
       "Left conservatism"
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "website": "http://www.liaudiespartija.lt/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Lithuanian_People's_Party"
@@ -77984,7 +77957,7 @@
       "Agrarianism",
       "Social conservatism"
     ],
-    "position": "centre-left to left",
+    "position": "left",
     "epGroup": "ECR",
     "europeanAffiliations": [
       "ECR / European Conservatives and Reformists"
@@ -79025,7 +78998,7 @@
     "ideologies": [
       "Liberalism"
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "epGroup": "Renew",
     "europeanAffiliations": [
       "ALDE / Alliance of Liberals and Democrats for Europe"
@@ -79756,7 +79729,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/For_Latvia_and_Ventspils"
       }
-    ]
+    ],
+    "founded": "1994-03-10"
   },
   {
     "id": "lv-harmony-centre",
@@ -79916,7 +79890,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "lv-kp",
@@ -79954,7 +79929,6 @@
       "epm-lv-kpar"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "sourceRecords": [
@@ -79977,7 +79951,8 @@
       "Black"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "lv-la",
@@ -80028,7 +80003,6 @@
       "epm-lv-la"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
     "sourceRecords": [
@@ -80053,7 +80027,8 @@
       "Pink and yellow"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "lv-league-of-communists-of-latvia",
@@ -80131,7 +80106,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Liep%C4%81ja_Party"
       }
-    ]
+    ],
+    "founded": "2004-12-14"
   },
   {
     "id": "lv-lpv",
@@ -80184,7 +80160,7 @@
       "Conservatism",
       "National conservatism"
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "europeanAffiliations": [
       "PfE / Patriots for Europe",
       "ECPM / European Christian Political Movement"
@@ -80206,7 +80182,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/"
       }
-    ]
+    ],
+    "epGroup": "PfE"
   },
   {
     "id": "lv-lra",
@@ -80305,7 +80282,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Latvian_Green_Party"
       }
-    ]
+    ],
+    "founded": "1990-01-13"
   },
   {
     "id": "lv-lzs",
@@ -80356,7 +80334,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Latvian_Farmers'_Union"
       }
-    ]
+    ],
+    "founded": "1917-12-12"
   },
   {
     "id": "lv-na",
@@ -80548,7 +80527,6 @@
       "epm-lv-saskana"
     ],
     "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats",
       "PES / Party of European Socialists"
     ],
     "sourceRecords": [
@@ -80772,7 +80750,8 @@
     "color": "#85B821",
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "EPP"
   },
   {
     "id": "lv-zzs",
@@ -82031,7 +82010,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Revival_Party_(Moldova)"
       }
-    ]
+    ],
+    "founded": "2011-10-29"
   },
   {
     "id": "md-together",
@@ -82256,7 +82236,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Albanian_Forum"
       }
-    ]
+    ],
+    "founded": "2026"
   },
   {
     "id": "me-aleksa-i-dritan-hrabro-se-broji",
@@ -82476,7 +82457,7 @@
       "Centrism",
       "Pro-Europeanism"
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "europeanAffiliations": [
       "PES / Party of European Socialists"
     ],
@@ -82606,7 +82587,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/New_Democratic_Power_%E2%80%93_FORCA"
       }
-    ]
+    ],
+    "founded": "2005"
   },
   {
     "id": "me-jkp-cg",
@@ -82762,7 +82744,7 @@
     "ideologies": [
       "Centrism"
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "website": "https://evropasad.com",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Europe_Now!"
@@ -82920,7 +82902,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Social_Democrats_of_Montenegro"
       }
-    ]
+    ],
+    "founded": "2015-07-31"
   },
   {
     "id": "me-snp",
@@ -83488,7 +83471,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/European_Front"
       }
-    ]
+    ],
+    "founded": "2024"
   },
   {
     "id": "mk-kpm",
@@ -84309,7 +84293,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Your_Macedonia"
       }
-    ]
+    ],
+    "founded": "1998"
   },
   {
     "id": "mk-znam",
@@ -84966,7 +84951,6 @@
       "epm-nl-50plus"
     ],
     "europeanAffiliations": [
-      "Renew / Renew Europe",
       "EDP / European Democratic Party"
     ],
     "sourceRecords": [
@@ -85010,7 +84994,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/50PLUS"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "nl-bbb",
@@ -85166,7 +85151,7 @@
       "Progressivism",
       "Anti-imperialism"
     ],
-    "position": "left to far-left",
+    "position": "far-left",
     "website": "https://bij1.org/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Bij1"
@@ -85549,7 +85534,7 @@
       "Social liberalism",
       "Progressivism"
     ],
-    "position": "centre to centre-left",
+    "position": "centre-left",
     "epGroup": "Renew",
     "europeanAffiliations": [
       "ALDE / Alliance of Liberals and Democrats for Europe"
@@ -86196,7 +86181,13 @@
     "founded": "2010",
     "status": "active",
     "position": null,
-    "ideologies": [],
+    "ideologies": [
+      "Pirate politics",
+      "Privacy",
+      "Open government",
+      "Direct democracy",
+      "Freedom of information"
+    ],
     "epGroup": null,
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
@@ -86292,7 +86283,6 @@
     ],
     "qid": "Q110853869",
     "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats",
       "PES / Party of European Socialists"
     ],
     "sourceRecords": [
@@ -87543,7 +87533,7 @@
     "formerNames": [],
     "founded": "2020",
     "status": "active",
-    "position": "Far-left",
+    "position": "far-left",
     "ideologies": [
       "Trotskyism",
       "Marxism",
@@ -88416,7 +88406,7 @@
       "Social liberalism",
       "Green liberalism"
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "europeanAffiliations": [
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
@@ -88708,7 +88698,7 @@
     "ideologies": [
       "Liberal electoral alliance"
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "website": "https://koalicjaobywatelska.pl/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)"
@@ -88746,7 +88736,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "pl-konfederacja",
@@ -88942,7 +88933,6 @@
     ],
     "qid": "Q107418166",
     "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats",
       "PES / Party of European Socialists"
     ],
     "ideologies": [
@@ -89238,7 +89228,7 @@
       "Anti-abortion",
       "Hard Euroscepticism"
     ],
-    "position": "right to far-right",
+    "position": "far-right",
     "website": "https://pjj.org.pl/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/There_is_One_Poland"
@@ -89376,9 +89366,7 @@
       "Pro-Europeanism",
       "Environmentalism"
     ],
-    "europeanAffiliations": [
-      "Renew / Renew Europe"
-    ],
+    "europeanAffiliations": [],
     "sourceRecords": [
       {
         "source": "europe-party-map",
@@ -89432,7 +89420,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Poland_2050"
       }
-    ]
+    ],
+    "epGroup": "Renew"
   },
   {
     "id": "pl-pr",
@@ -89720,7 +89709,6 @@
       "epm-pl-razem"
     ],
     "europeanAffiliations": [
-      "The Left / The Left in the European Parliament",
       "ELA / European Left Alliance for the People and the Planet"
     ],
     "qid": "Q21006495",
@@ -89741,7 +89729,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://api.sejm.gov.pl/sejm/term10/clubs"
       }
-    ]
+    ],
+    "epGroup": "The Left"
   },
   {
     "id": "pl-real-politics-union",
@@ -89755,7 +89744,7 @@
     "formerNames": [],
     "founded": "1987-11-14",
     "status": "active",
-    "position": "Right-wing",
+    "position": "right",
     "ideologies": [],
     "epGroup": null,
     "europeanAffiliations": [
@@ -89851,7 +89840,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Repair_Poland_Movement"
       }
-    ]
+    ],
+    "founded": "2023-02-06"
   },
   {
     "id": "pl-socialist-alternative",
@@ -89951,7 +89941,6 @@
       "Social democracy"
     ],
     "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats",
       "PES / Party of European Socialists"
     ],
     "sources": [
@@ -91306,7 +91295,6 @@
       "epm-pt-pan"
     ],
     "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance",
       "EFA / European Free Alliance",
       "APEU / Animal Politics EU",
       "EGP / European Green Party"
@@ -91785,7 +91773,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/People's_Monarchist_Party_(Portugal)"
       }
-    ]
+    ],
+    "epGroup": "ECR"
   },
   {
     "id": "pt-ps",
@@ -92457,7 +92446,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Force_of_the_Right"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "ro-fdgr",
@@ -92538,7 +92528,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Democratic_Forum_of_Germans_in_Romania"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "ro-gas",
@@ -93184,9 +93175,7 @@
     "aliasIds": [
       "epm-ro-pusl"
     ],
-    "europeanAffiliations": [
-      "S&D / Progressive Alliance of Socialists and Democrats"
-    ],
+    "europeanAffiliations": [],
     "sourceRecords": [
       {
         "source": "europe-party-map",
@@ -93225,7 +93214,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Social_Liberal_Humanist_Party"
       }
-    ]
+    ],
+    "epGroup": "S&D"
   },
   {
     "id": "ro-reper",
@@ -93342,9 +93332,7 @@
       "epm-ro-sens"
     ],
     "qid": "Q131167279",
-    "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance"
-    ],
+    "europeanAffiliations": [],
     "sourceRecords": [
       {
         "source": "europe-party-map",
@@ -93364,7 +93352,8 @@
       "https://en.wikipedia.org/wiki/Health_Education_Nature_Sustainability_Party"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "ro-sos",
@@ -94317,7 +94306,8 @@
         "checkedAt": "2023-12-17",
         "url": "https://en.wikipedia.org/wiki/2023_Serbian_parliamentary_election"
       }
-    ]
+    ],
+    "founded": "2023-09-01"
   },
   {
     "id": "rs-mi-sn",
@@ -94514,7 +94504,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/New_Face_of_Serbia"
       }
-    ]
+    ],
+    "founded": "2022"
   },
   {
     "id": "rs-nps",
@@ -95066,7 +95057,7 @@
       "Statism",
       "Neoliberalism"
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "europeanAffiliations": [
       "EPP / European People's Party"
     ],
@@ -95163,7 +95154,7 @@
     "ideologies": [
       "Opposition alliance"
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "website": "https://web.archive.org/web/20240223135805/https://www.srbija-protiv-nasilja.rs/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Serbia_Against_Violence"
@@ -96993,7 +96984,7 @@
       "Social conservatism",
       "Statism"
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "website": "https://er.ru",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/United_Russia"
@@ -98480,7 +98471,11 @@
     "founded": "2021-12-04",
     "status": "active",
     "position": null,
-    "ideologies": [],
+    "ideologies": [
+      "Liberalism",
+      "Conservative liberalism",
+      "Pro-Europeanism"
+    ],
     "epGroup": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [
@@ -99174,9 +99169,7 @@
     "aliasIds": [
       "epm-si-prerod"
     ],
-    "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance"
-    ],
+    "europeanAffiliations": [],
     "sourceRecords": [
       {
         "source": "europe-party-map",
@@ -99184,7 +99177,8 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "si-res",
@@ -99527,7 +99521,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Slovenian_People's_Party"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "si-sms-zeleni",
@@ -99754,9 +99749,7 @@
       "Green politics",
       "Green conservatism"
     ],
-    "europeanAffiliations": [
-      "Greens/EFA / Greens–European Free Alliance"
-    ],
+    "europeanAffiliations": [],
     "sourceRecords": [
       {
         "source": "europe-party-map",
@@ -99776,7 +99769,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Greens_of_Slovenia"
       }
-    ]
+    ],
+    "epGroup": "Greens/EFA"
   },
   {
     "id": "si-zeleni-slovenije-in-stranka-generacij",
@@ -99912,7 +99906,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Democrats_(Slovakia)"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "sk-green-party",
@@ -100162,7 +100157,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Movement"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "sk-ku",
@@ -100233,7 +100229,8 @@
       "Red"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "ECR"
   },
   {
     "id": "sk-lsns",
@@ -100419,7 +100416,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "sk-modri-most-hid",
@@ -100964,7 +100962,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Slovakia_Movement"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "sk-smer",
@@ -101267,7 +101266,7 @@
       "Pro-Europeanism",
       "Environmentalism"
     ],
-    "position": "centre to centre-right",
+    "position": "centre-right",
     "website": "https://zaludi.sk",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/For_the_People_(Slovakia)"
@@ -101299,7 +101298,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/For_the_People_(Slovakia)"
       }
-    ]
+    ],
+    "epGroup": "EPP"
   },
   {
     "id": "sm-ar",
@@ -104480,7 +104480,7 @@
       "chamber": "Verkhovna Rada"
     },
     "founded": "2008-01-14",
-    "website": null,
+    "website": "https://www.facebook.com/bcrazom/",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -104797,13 +104797,18 @@
     "founded": "2005-02-17",
     "status": "active",
     "position": null,
-    "ideologies": [],
+    "ideologies": [
+      "{{nowrap",
+      "Hungarian minority interests",
+      "Regionalism",
+      "Conservatism}}"
+    ],
     "epGroup": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [
       "CDI / Centrist Democrat International"
     ],
-    "website": null,
+    "website": "https://kmksz.com.ua/",
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Party_of_Hungarians_of_Ukraine_(KMKSZ)",
       "uk": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D1%83%D0%B3%D0%BE%D1%80%D1%86%D1%96%D0%B2_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8"
@@ -105057,7 +105062,7 @@
     "formerNames": [],
     "founded": "1990-05-27",
     "status": "active",
-    "position": "Centre-left",
+    "position": "centre-left",
     "ideologies": [],
     "epGroup": null,
     "europeanAffiliations": [],
@@ -106352,7 +106357,7 @@
       "Liberal conservatism",
       "Civic nationalism"
     ],
-    "position": "big tent",
+    "position": "syncretic",
     "website": "http://www.pdk.info/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Democratic_Party_of_Kosovo"

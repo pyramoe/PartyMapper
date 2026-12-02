@@ -490,3 +490,13 @@
 - Backfilled **+107** additional active parties' national lower-house `parliamentaryRepresentation` from their verified latest parliamentary election `results`, reaching **100% coverage across all 57 inhabited European countries & separate territories** (**704** national-parliamentary party records).
 - Upgraded `partySeats()` in `web/app.js` to prioritize national lower-house / unicameral parliaments (`Riksdag`, `Bundestag`, `House of Commons`, `Nationalrat`, `Seimas`, `Riigikogu`, `Congress of Deputies`, `Sejm`, `National Assembly`, etc.) over municipal/local/regional council counts so Auto-fill (**Largest party (#1)**, **Runner-up (#2)**, **Random parliamentary**) and tie-breakers rank accurately.
 - Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Polished & normalized metadata for all 922 parliamentary parties
+
+- Added `scripts/polish-parliament-metadata.mjs` and audited all 922 active parties with parliamentary seats across `data/parties.json`, `data/curated-left.json`, and `data/territory-parties.json`:
+  - Cleaned **16** dirty chamber names (removed trailing `}}` wikitext, mapped `"Seats In Parliament"` → `"Parliament of Georgia"`, deduplicated chambers — **0** dirty chambers remaining).
+  - Normalized **88** non-canonical political position strings into the 8 canonical spectrum values (`far-left`, `left`, `centre-left`, `centre`, `centre-right`, `right`, `far-right`, `syncretic` — **0** non-canonical positions remaining).
+  - Promoted **128** EU parliamentary parties' EP groups from `europeanAffiliations` into `epGroup` and stripped EP-group-only duplicates from `europeanAffiliations`.
+  - Filled **+29** missing founding dates, **+7** ideology lists, and **+3** official websites from English Wikipedia infoboxes.
+- Post-polish parliamentary coverage (922 parties): **100%** verified colors (`922/922`), **99.0%** ideologies (`913/922`), **98.5%** founding dates (`908/922`), **96.1%** canonical political positions (`886/922`, 0 non-canonical), **95.4%** official websites (`880/922`), and **0** dirty chamber names.
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
