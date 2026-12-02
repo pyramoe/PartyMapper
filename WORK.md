@@ -364,3 +364,17 @@
 
 - Replaced `de-dkp` (*Deutsche Kommunistische Partei*) scraped `dkp.de` JPEG with the official Public Domain Wikimedia Commons SVG (`File:Deutsche_Kommunistische_Partei_Logo.svg`, sanitized) in `data/logo-index.json`.
 - Validation: `npm run build:pages`, `npm test` (54/54), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Completed 25-party Swedish catalog & fixed Framtidens Vänster founding year
+
+- Fixed **Framtidens Vänster** (`se-framtidens-vanster`) founding year to `2025` in `data/curated-left.json`.
+- Added 8 missing Swedish (`SE`) parties with full metadata and local logos in `data/curated-left.json` and `data/logo-index.json`:
+  - **Direktdemokraterna** (`se-direktdemokraterna`, QID `Q4701882`, official SVG logo from `direktdemokraterna.se`)
+  - **Enad Röst** (`se-enad-rost`, official PNG logo from `enadrost.se`)
+  - **Enighetspartiet** (`se-enighetspartiet`, CC0 vector `EP` emblem — `enighetspartiet.se` unreachable)
+  - **Klassiskt liberala partiet** (`se-klp`, QID `Q3366490`, official transparent PNG logo from `klassisktliberalapartiet.se`)
+  - **Knapptryckarna** (`se-knapptryckarna`, QID `Q115795888`, official PNG logo from `knapptryckarna.se`)
+  - **Partiet Vändpunkt** (`se-partiet-vandpunkt`, QID `Q61791721`, official PNG logo from `partietvandpunkt.se`)
+  - **Volt Sverige** (`se-volt`, linked to official Volt Europa SVG)
+  - **Landsbygdspartiet Oberoende** (`se-lpo`, QID `Q11983079`, official PNG logo from `landsbygdspartiet.org`)
+- Validation: `npm run build:pages` (3,078 referenced logos), `npm test` (54/54), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
