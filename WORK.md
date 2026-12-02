@@ -424,3 +424,8 @@
 - Added a **right-click context menu (`#map-context-menu`)** on map territories with quick actions: Select in panel, Zoom to territory, Customize color & label, Toggle subdivisions, and Clear selection.
 - Added a **Copy summary** button inside the **Map breakdown (`Stats`)** modal to copy a formatted text breakdown of the map to the clipboard.
 - Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Updated Socialistisk Politik (SE) logo and party color
+
+- Extracted the exact star color (`#F60808`) from the user-supplied Socialistisk Politik emblem, updated `se-sp` party color in `data/parties.json`, and saved the white-on-transparent anti-aliased PNG (`377×388`) to `data/logos/c7329b3718b143c32f20b9f5dd74a53eb5431d86be069fed311a4cb16ae260a3.png` in `data/logo-index.json`.
+- Validation: `npm run build:pages`, `npm test` (56/56), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
