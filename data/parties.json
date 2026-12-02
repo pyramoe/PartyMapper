@@ -3386,8 +3386,8 @@
     "quality": "source-checked",
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Socialist_Left_Party_(Austria)",
-        "label": "Wikipedia"
+        "url": "https://de.wikipedia.org/wiki/Sozialistische_Linkspartei",
+        "label": "Wikipedia (DE)"
       },
       {
         "url": "https://slp.at",
@@ -3402,9 +3402,9 @@
     ],
     "position": "far-left",
     "website": "https://slp.at",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Socialist_Left_Party_(Austria)"
-    ],
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Sozialistische_Linkspartei"
+    },
     "color": "#CC0033",
     "aliases": [
       "ISA"
@@ -3425,8 +3425,8 @@
     "quality": "source-checked",
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Socialist_Alternative",
-        "label": "Wikipedia"
+        "url": "https://de.wikipedia.org/wiki/Sozialistische_Alternative_(SOAL)",
+        "label": "Wikipedia (DE)"
       }
     ],
     "qid": "Q239456",
@@ -3440,9 +3440,9 @@
     "internationalAffiliations": [
       "FI / Fourth International"
     ],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Socialist_Alternative"
-    ],
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Sozialistische_Alternative_(SOAL)"
+    },
     "color": "#1A237E",
     "europeanAffiliations": [],
     "aliases": [],
@@ -16320,7 +16320,7 @@
     "sources": [
       {
         "url": "https://de.wikipedia.org/wiki/Gruppe_ArbeiterInnenmacht",
-        "label": "Wikipedia"
+        "label": "Wikipedia (DE)"
       },
       {
         "url": "https://arbeiterinnenmacht.de",
@@ -16338,10 +16338,9 @@
       "ISL / International Socialist League"
     ],
     "website": "https://arbeiterinnenmacht.de",
-    "wikipedia": [
-      "https://de.wikipedia.org/wiki/Gruppe_ArbeiterInnenmacht",
-      "https://en.wikipedia.org/wiki/Workers'_Power_(Germany)"
-    ],
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Gruppe_ArbeiterInnenmacht"
+    },
     "color": "#E13024",
     "europeanAffiliations": [],
     "aliases": [],
@@ -17072,8 +17071,8 @@
     "quality": "source-checked",
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Socialist_Alternative_(Germany)",
-        "label": "Wikipedia"
+        "url": "https://de.wikipedia.org/wiki/Sozialistische_Alternative",
+        "label": "Wikipedia (DE)"
       },
       {
         "url": "https://sozialismus.info",
@@ -17094,9 +17093,9 @@
       "ISA / International Socialist Alternative"
     ],
     "website": "https://www.sozialismus.info/",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Socialist_Alternative_(Germany)"
-    ],
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Sozialistische_Alternative"
+    },
     "aliases": [
       "ISA"
     ],
@@ -36695,10 +36694,6 @@
         "label": "EuropePartyMap party listing"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Freedom_Party_of_Albania",
-        "label": "Wikipedia"
-      },
-      {
         "url": "http://www.lsi.al/",
         "label": "Official website"
       }
@@ -36710,7 +36705,6 @@
       }
     ],
     "position": "centre-left",
-    "wikipedia": {},
     "internationalAffiliations": [],
     "formerNames": []
   },
@@ -36740,10 +36734,6 @@
         "label": "EuropePartyMap party listing"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Libertarian_Party_(Netherlands)",
-        "label": "Wikipedia"
-      },
-      {
         "url": "https://stemLP.nl",
         "label": "Official website"
       }
@@ -36757,7 +36747,6 @@
     "internationalAffiliations": [
       "IDU / International Democracy Union"
     ],
-    "wikipedia": {},
     "formerNames": []
   },
   {
@@ -40225,12 +40214,12 @@
         "label": "EuropePartyMap party listing"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Solidarity_(Ireland)",
-        "label": "Wikipedia reference linked by EuropePartyMap"
+        "url": "https://en.wikipedia.org/wiki/Solidarity_(Scotland)",
+        "label": "Wikipedia (EN)"
       },
       {
         "url": "https://en.wikipedia.org/wiki/Solidarity_(Scotland)",
-        "label": "Wikipedia"
+        "label": "Wikipedia (EN)"
       },
       {
         "url": "http://www.solidarityscotland.org/",
@@ -40244,9 +40233,9 @@
       }
     ],
     "position": "left",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Solidarity_(Scotland)"
-    ],
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Solidarity_(Scotland)"
+    },
     "internationalAffiliations": [],
     "formerNames": []
   },
@@ -69511,10 +69500,6 @@
     "quality": "source-checked",
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Socialist_Alternative",
-        "label": "Wikipedia"
-      },
-      {
         "url": "https://socialistalternative.info",
         "label": "Official website"
       },
@@ -69533,9 +69518,6 @@
       "ISA / International Socialist Alternative"
     ],
     "website": "https://socialistalternative.info/",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Socialist_Alternative"
-    ],
     "color": "#D71920",
     "europeanAffiliations": [],
     "aliases": [],
@@ -75312,17 +75294,12 @@
         "label": "IPU Parline 2024 Sabor election results"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Independents_(political_party)",
-        "label": "Wikipedia"
-      },
-      {
         "url": "https://www.nezavisli.cz/",
         "label": "Official website"
       }
     ],
     "qid": null,
     "position": "centre",
-    "wikipedia": {},
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
@@ -89998,10 +89975,6 @@
     "quality": "source-checked",
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Democratic_Movement_(France)",
-        "label": "Wikipedia"
-      },
-      {
         "url": "http://www.mouvementdemocrate.fr/",
         "label": "Official website"
       }
@@ -90018,7 +89991,6 @@
       "EDP / European Democratic Party"
     ],
     "website": "http://www.mouvementdemocrate.fr/",
-    "wikipedia": {},
     "color": "#EF5327",
     "aliases": [
       "Democratic Movement (France)",
@@ -94010,8 +93982,8 @@
     "quality": "source-checked",
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Socialist_Alternative_(Netherlands)",
-        "label": "Wikipedia"
+        "url": "https://nl.wikipedia.org/wiki/Socialistisch_Alternatief",
+        "label": "Wikipedia (NL)"
       },
       {
         "url": "https://socialistischalternatief.nl/",
@@ -94029,9 +94001,9 @@
     ],
     "position": "far-left",
     "website": "https://socialistischalternatief.nl/",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Socialist_Alternative_(Netherlands)"
-    ],
+    "wikipedia": {
+      "nl": "https://nl.wikipedia.org/wiki/Socialistisch_Alternatief"
+    },
     "aliases": [
       "ISA"
     ],
@@ -97406,7 +97378,7 @@
     "sources": [
       {
         "url": "https://pl.wikipedia.org/wiki/Alternatywa_Socjalistyczna",
-        "label": "Wikipedia"
+        "label": "Wikipedia (PL)"
       },
       {
         "url": "https://alternatywasocjalistyczna.pl",
@@ -97424,10 +97396,9 @@
     ],
     "position": "far-left",
     "website": "https://alternatywasocjalistyczna.pl/",
-    "wikipedia": [
-      "https://pl.wikipedia.org/wiki/Alternatywa_Socjalistyczna",
-      "https://en.wikipedia.org/wiki/Socialist_Alternative"
-    ],
+    "wikipedia": {
+      "pl": "https://pl.wikipedia.org/wiki/Alternatywa_Socjalistyczna"
+    },
     "color": "#A6181C",
     "europeanAffiliations": [],
     "internationalAffiliations": [
@@ -104714,8 +104685,8 @@
     "quality": "source-checked",
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Socialist_Alternative_(Russia)",
-        "label": "Wikipedia"
+        "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%B0",
+        "label": "Wikipedia (RU)"
       },
       {
         "url": "https://internationalsocialist.net/",
@@ -104734,9 +104705,9 @@
     ],
     "position": "far-left",
     "website": "https://internationalsocialist.net/russia/",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Socialist_Alternative_(Russia)"
-    ],
+    "wikipedia": {
+      "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%B0"
+    },
     "aliases": [
       "ISA"
     ],
@@ -106098,7 +106069,7 @@
     "sources": [
       {
         "url": "https://sv.wikipedia.org/wiki/Socialistiskt_Alternativ",
-        "label": "Wikipedia"
+        "label": "Wikipedia (SV)"
       },
       {
         "url": "https://www.socialisterna.org/",
@@ -106119,10 +106090,9 @@
       "ISA / International Socialist Alternative"
     ],
     "website": "https://www.socialisterna.org/",
-    "wikipedia": [
-      "https://sv.wikipedia.org/wiki/Socialistiskt_Alternativ",
-      "https://en.wikipedia.org/wiki/Socialist_Alternative_(Sweden)"
-    ],
+    "wikipedia": {
+      "sv": "https://sv.wikipedia.org/wiki/Socialistiskt_Alternativ"
+    },
     "color": "#990000",
     "aliases": [
       "Arbetarförbundet Offensiv"
@@ -106445,7 +106415,7 @@
     "sources": [
       {
         "url": "https://sv.wikipedia.org/wiki/Arbetarmakt",
-        "label": "Wikipedia"
+        "label": "Wikipedia (SV)"
       },
       {
         "url": "https://www.arbetarmakt.com/",
@@ -106463,10 +106433,9 @@
       "ISL / International Socialist League"
     ],
     "website": "https://www.arbetarmakt.com/",
-    "wikipedia": [
-      "https://sv.wikipedia.org/wiki/Arbetarmakt",
-      "https://en.wikipedia.org/wiki/Workers'_Power_(Sweden)"
-    ],
+    "wikipedia": {
+      "sv": "https://sv.wikipedia.org/wiki/Arbetarmakt"
+    },
     "color": "#CD0000",
     "europeanAffiliations": [],
     "aliases": [
@@ -109941,10 +109910,6 @@
     "quality": "source-checked",
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/DEMOS_(Montenegro)",
-        "label": "Wikipedia"
-      },
-      {
         "url": "http://www.demos.org.me",
         "label": "Official website"
       }
@@ -109957,9 +109922,6 @@
     ],
     "position": "centre-right",
     "website": "http://www.demos.org.me",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/DEMOS_(Montenegro)"
-    ],
     "color": "#89CFF0",
     "aliases": [
       "Democratic Alliance"
@@ -112168,12 +112130,7 @@
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
-    "sources": [
-      {
-        "url": "https://en.wikipedia.org/wiki/Socialist_Alternative",
-        "label": "Wikipedia"
-      }
-    ],
+    "sources": [],
     "qid": "Q239456",
     "ideologies": [
       "Communism",
@@ -112183,9 +112140,6 @@
     "position": "left",
     "internationalAffiliations": [
       "ISp / Internationalist Standpoint"
-    ],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Socialist_Alternative"
     ],
     "color": "#0D47A1",
     "europeanAffiliations": [],
