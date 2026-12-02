@@ -452,3 +452,14 @@
 
 - Replaced the PTB-only EuropePartyMap logo on `be-pvda-ptb` and `be-ptb-pvda` in `data/logo-index.json` with the Public Domain bilingual Wikimedia Commons SVG (`File:PTB-PVDA_logo_(2018–2021).svg`, sanitized, `data/logos/82b61dce43fdf8a8fc18a698a4e82ba43e945b868a59cfcf2d34e131b136219b.svg`).
 - Validation: `npm run build:pages`, `npm test` (56/56), and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed; committed and pushed to `origin/main`.
+
+## 2 December 2026 — Completed full regional scope audit across BE, DE, ES, FR, GB, IT
+
+- Scoped 9 additional regional/non-nationwide parties in `data/parties.json`:
+  - **Belgium (`BE`)**: `be-agora` (*Agora*, `BE-BRU`).
+  - **Germany (`DE`)**: `de-cdu` (*CDU*, all 15 non-Bavarian states, leaving `DE-BY` for CSU).
+  - **Spain (`ES`)**: `es-bultza-herri-ekimena` (`ES-PV`, `ES-NC`), `es-communist-call` (*Crida Comunista*, `ES-CT`), `es-green-left` (*Esquerra Verda*, `ES-CT`), `es-mes` (*Més–Compromís*, `ES-VC`).
+  - **France (`FR`)**: `epm-fr-unser` (*Unser Land*, `FR-GES`), `epm-fr-ldm` (*Ligue du Midi*, `FR-OCC`), `epm-fr-t44` (*Territoires44*, `FR-PDL`).
+- Cleared 2 leftover foreign-country website URLs on `epm-fr-pl` and `epm-fr-plib`.
+- Confirmed `gb-socialists-for-the-independence-of-scotland`, `gb-ecosocialist-scot`, and `gb-srp` are all scoped to `["GB-SCT"]`.
+- Validation: `npm test` (56/56), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` passed; committed and pushed to `origin/main`.

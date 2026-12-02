@@ -5374,7 +5374,9 @@
   {
     "id": "be-agora",
     "country": "BE",
-    "regions": [],
+    "regions": [
+      "BE-BRU"
+    ],
     "nativeName": "Agora",
     "englishName": "Agora",
     "abbreviation": "Agora",
@@ -13237,7 +13239,23 @@
   {
     "id": "de-cdu",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-BW",
+      "DE-BE",
+      "DE-BB",
+      "DE-HB",
+      "DE-HH",
+      "DE-HE",
+      "DE-MV",
+      "DE-NI",
+      "DE-NW",
+      "DE-RP",
+      "DE-SL",
+      "DE-SN",
+      "DE-ST",
+      "DE-SH",
+      "DE-TH"
+    ],
     "nativeName": "Christlich Demokratische Union Deutschlands",
     "englishName": "Christian Democratic Union",
     "abbreviation": "CDU",
@@ -31164,7 +31182,9 @@
   {
     "id": "epm-fr-ldm",
     "country": "FR",
-    "regions": [],
+    "regions": [
+      "FR-OCC"
+    ],
     "nativeName": "Ligue du Midi",
     "englishName": "League of the South",
     "abbreviation": "LdM",
@@ -32310,7 +32330,7 @@
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [],
-    "website": "http://www.lsi.al/",
+    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -32355,7 +32375,7 @@
       "Euroscepticism"
     ],
     "europeanAffiliations": [],
-    "website": "https://stemLP.nl",
+    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -33215,7 +33235,9 @@
   {
     "id": "epm-fr-t44",
     "country": "FR",
-    "regions": [],
+    "regions": [
+      "FR-PDL"
+    ],
     "nativeName": "Territoires44",
     "englishName": "Territories44",
     "abbreviation": "T44",
@@ -33467,7 +33489,9 @@
   {
     "id": "epm-fr-unser",
     "country": "FR",
-    "regions": [],
+    "regions": [
+      "FR-GES"
+    ],
     "nativeName": "Unser Land",
     "englishName": "Our Land",
     "abbreviation": "UL",
@@ -55731,7 +55755,10 @@
   {
     "id": "es-bultza-herri-ekimena",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-PV",
+      "ES-NC"
+    ],
     "nativeName": "Bultza Herri Ekimena",
     "englishName": null,
     "abbreviation": null,
@@ -55915,7 +55942,9 @@
   {
     "id": "es-communist-call",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-CT"
+    ],
     "nativeName": "Crida Comunista",
     "englishName": "Communist Call",
     "abbreviation": null,
@@ -56706,7 +56735,9 @@
     "id": "es-green-left",
     "qid": "Q105946706",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-CT"
+    ],
     "nativeName": "Esquerra Verda",
     "englishName": "Green Left",
     "abbreviation": null,
@@ -57058,7 +57089,9 @@
   {
     "id": "es-mes",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-VC"
+    ],
     "nativeName": "Més–Compromís",
     "englishName": "More–Compromís",
     "abbreviation": "Més",
