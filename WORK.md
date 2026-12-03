@@ -829,3 +829,6 @@
 - **Removed `Socialism` / `Social democracy` from Portugal's PPD/PSD & nominal/right-wing false positives** (`data/parties.json`, `scripts/normalize-ideologies.mjs`):
   - Removed `Social democracy` and `Socialism` from `pt-ppd-psd` (Portugal's centre-right EPP party) as well as nominal/right-wing false positives (`ba-snsd`, `epm-ge-eus`, `epm-ro-prm`, `epm-me-dnp`, `it-psd-az`), and removed `Nominal social democracy` from implying `Social democracy` / `Socialism`. Confirmed `us-dem` has no `Socialism` tag (`Modern liberalism`, `Social liberalism`, `Progressivism`, `Centrism`, `Liberalism`) and `pt-ps` (58 seats) is the largest socialist party in Portugal.
   - Verified `npm test` (58/58), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
+- **Added `Democratic socialism` & `Socialism` to Sinn Féin (`ie-sf`)** (`data/parties.json`):
+  - Aligned `ie-sf` (39 Dáil Éireann seats) with `gb-sf` by adding `Democratic socialism`, `Socialism`, and `Irish republicanism` so Sinn Féin ranks as Ireland's largest socialist party (39 seats vs Social Democrats 12, Labour 11). Also audited all `The Left` / `PES` / `S&D` European parties to confirm no other socialist party was missing `Socialism`.
+  - Verified `npm test` (58/58), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
