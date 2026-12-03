@@ -265,6 +265,25 @@ const FLAGS = {
     g.append(el('rect', { x: 10.2, y: 5.5, width: 2.0, height: 1.0, fill: '#15803D' }));
   }],
   BQ: H('#AE1C28', '#FFFFFF', '#21468B'),
+  'BQ-BO': ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
+    g.append(el('polygon', { points: '0,0 7.5,0 0,6.5', fill: '#F9D616' }));
+    g.append(el('polygon', { points: '15,10 5,10 15,2.5', fill: '#002F6C' }));
+    g.append(el('circle', { cx: 6.2, cy: 4.8, r: 1.5, fill: 'none', stroke: '#111111', 'stroke-width': 0.5 }));
+    g.append(el('circle', { cx: 6.2, cy: 4.8, r: 0.7, fill: '#DC2626' }));
+  }],
+  'BQ-SE': ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#002F6C', stroke: '#DC2626', 'stroke-width': 1.5 }));
+    g.append(el('path', { d: 'M7.5 0V10M0 5H15', stroke: '#DC2626', 'stroke-width': 1.2 }));
+    g.append(el('polygon', { points: '7.5,2.2 10.6,5 7.5,7.8 4.4,5', fill: '#FFFFFF', stroke: '#DC2626', 'stroke-width': 0.5 }));
+    g.append(el('polygon', { points: '5.5,5.8 7.5,3.8 9.5,5.8', fill: '#15803D' }));
+  }],
+  'BQ-SA': ['custom', g => {
+    g.append(el('rect', { width: 15, height: 5, fill: '#DC2626' }));
+    g.append(el('rect', { y: 5, width: 15, height: 5, fill: '#002F6C' }));
+    g.append(el('polygon', { points: '7.5,0 15,5 7.5,10 0,5', fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 1.4, fill: '#F9D616' }));
+  }],
   CW: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#002B7F' }));
     g.append(el('rect', { y: 6.3, width: 15, height: 1.4, fill: '#F9E814' }));

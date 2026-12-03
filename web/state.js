@@ -80,7 +80,7 @@ export function normalizeMap(raw, fallbackName = 'Imported map') {
   return result;
 }
 
-export const SEPARATE_TERRITORIES = new Set(['DK-FO', 'DK-GL', 'FI-AX', 'CY-NC', 'MD-PMR']);
+export const SEPARATE_TERRITORIES = new Set(['DK-FO', 'DK-GL', 'FI-AX', 'CY-NC', 'MD-PMR', 'BQ-BO', 'BQ-SE', 'BQ-SA']);
 
 export function isSeparateTerritory(regionOrId) {
   if (!regionOrId) return false;

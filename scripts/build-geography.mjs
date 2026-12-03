@@ -372,9 +372,8 @@ function buildGeography(raw) {
     ['AW', 'Aruba', true],
     ['CW', 'Curaçao', true],
     ['SX', 'Sint Maarten', true],
-    ['BQ', 'Caribbean Netherlands', true],
   ];
-  const naTerritoryCodes = new Set(['US', 'CA', ...naTerritories.map(([id]) => id)]);
+  const naTerritoryCodes = new Set(['US', 'CA', 'BQ', ...naTerritories.map(([id]) => id)]);
   for (const [id, name, isPoint] of naTerritories) {
     const shape = byCode(raw.subunits, 'ISO_A2_EH', id)
       ?? byCode(raw.countries, 'ISO_A2_EH', id)
@@ -393,6 +392,25 @@ function buildGeography(raw) {
       regions: [],
     });
   }
+
+  // Caribbean Netherlands (BQ): split into 3 separate-ballot ISO 3166-2 islands (Bonaire, Sint Eustatius, Saba)
+  const bqShape = byCode(raw.subunits, 'ISO_A2_EH', 'BQ') ?? byCode(raw.tiny, 'ISO_A2_EH', 'BQ');
+  const bqAllPaths = packRings(featureRings(bqShape), northAmericaWindow, 0.002);
+  const bqBonairePaths = bqAllPaths.filter(ring => ring[0] < -65);
+  const bqStatiaPaths = bqAllPaths.filter(ring => ring[0] >= -65 && ring[0] > -63.1);
+  const bqSabaPaths = bqAllPaths.filter(ring => ring[0] >= -65 && ring[0] <= -63.1);
+  countries.push({
+    id: 'BQ',
+    name: 'Caribbean Netherlands',
+    continent: 'NA',
+    paths: bqAllPaths,
+    label: [-68.26, 12.18],
+    regions: [
+      { id: 'BQ-BO', name: 'Bonaire', paths: bqBonairePaths, label: [-68.26, 12.18], point: true, partyCountries: ['BQ'] },
+      { id: 'BQ-SE', name: 'Sint Eustatius', paths: bqStatiaPaths, label: [-62.98, 17.49], point: true, partyCountries: ['BQ'] },
+      { id: 'BQ-SA', name: 'Saba', paths: bqSabaPaths, label: [-63.23, 17.63], point: true, partyCountries: ['BQ'] },
+    ],
+  });
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')

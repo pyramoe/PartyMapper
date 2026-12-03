@@ -5664,6 +5664,83 @@
     "quality": "curated"
   },
   {
+    "id": "gp-lr",
+    "country": "GP",
+    "regions": [],
+    "nativeName": "Les Républicains (Guadeloupe)",
+    "englishName": "Les Républicains (Guadeloupe)",
+    "abbreviation": "LR",
+    "color": "#0066CC",
+    "position": "centre-right",
+    "ideologies": [
+      "Conservatism",
+      "Gaullism"
+    ],
+    "internationalAffiliations": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Republicans_(France)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "gp-eelv",
+    "country": "GP",
+    "regions": [],
+    "nativeName": "Les Écologistes (Guadeloupe)",
+    "englishName": "Les Écologistes (Guadeloupe)",
+    "abbreviation": "EELV",
+    "color": "#00A86B",
+    "position": "centre-left",
+    "ideologies": [
+      "Green politics"
+    ],
+    "internationalAffiliations": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Ecologists_(France)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Ecologists_(France)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "gp-co",
+    "country": "GP",
+    "regions": [],
+    "nativeName": "Combat ouvrier (Guadeloupe)",
+    "englishName": "Combat ouvrier (Guadeloupe)",
+    "abbreviation": "CO",
+    "color": "#B91C1C",
+    "founded": "1971",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "UCI / Internationalist Communist Union"
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Combat_Ouvrier",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Combat_Ouvrier"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
     "id": "mq-ppm",
     "country": "MQ",
     "regions": [],
@@ -5860,6 +5937,125 @@
     "quality": "curated"
   },
   {
+    "id": "mq-lme",
+    "country": "MQ",
+    "regions": [],
+    "nativeName": "La Martinique Ensemble",
+    "englishName": "La Martinique Ensemble",
+    "abbreviation": "LME",
+    "color": "#0066CC",
+    "founded": "2021",
+    "position": "centre-right",
+    "ideologies": [
+      "Conservatism",
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Assembly of Martinique",
+        "seats": 11,
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "results": [
+      {
+        "election": "2021 Martinique territorial election",
+        "date": "2021-06-27",
+        "voteShare": 27.01,
+        "seats": 11
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/2021_Martinique_territorial_election",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2021_Martinique_territorial_election"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "mq-fsm",
+    "country": "MQ",
+    "regions": [],
+    "nativeName": "Fédération socialiste de la Martinique",
+    "englishName": "Socialist Federation of Martinique",
+    "abbreviation": "FSM",
+    "color": "#E11D48",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy"
+    ],
+    "internationalAffiliations": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Federation_of_Martinique",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Federation_of_Martinique"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "mq-co",
+    "country": "MQ",
+    "regions": [],
+    "nativeName": "Combat ouvrier (Martinique)",
+    "englishName": "Combat ouvrier (Martinique)",
+    "abbreviation": "CO",
+    "color": "#B91C1C",
+    "founded": "1971",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "UCI / Internationalist Communist Union"
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Combat_Ouvrier",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Combat_Ouvrier"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "mq-rn",
+    "country": "MQ",
+    "regions": [],
+    "nativeName": "Rassemblement National (Martinique)",
+    "englishName": "Rassemblement National (Martinique)",
+    "abbreviation": "RN",
+    "color": "#0D378A",
+    "position": "far-right",
+    "ideologies": [
+      "Right-wing populism",
+      "National conservatism"
+    ],
+    "internationalAffiliations": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/National_Rally",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/National_Rally"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
     "id": "bl-unis",
     "country": "BL",
     "regions": [],
@@ -5937,6 +6133,40 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Saint-Barth_First!"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "bl-sbae",
+    "country": "BL",
+    "regions": [],
+    "nativeName": "Saint-Barth Action Équilibre",
+    "englishName": "Saint-Barth Action Équilibre",
+    "abbreviation": "SBAE",
+    "color": "#0F766E",
+    "founded": "2022",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2022 Saint Barthélemy territorial election",
+        "date": "2022-03-20",
+        "voteShare": 18.14,
+        "seats": 0
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/2022_Saint_Barth%C3%A9lemy_territorial_election",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2022_Saint_Barth%C3%A9lemy_territorial_election"
       }
     ],
     "status": "active",
@@ -6062,6 +6292,61 @@
     "quality": "curated"
   },
   {
+    "id": "mf-alt",
+    "country": "MF",
+    "regions": [],
+    "nativeName": "Alternative (Saint Martin)",
+    "englishName": "Alternative (Saint Martin)",
+    "abbreviation": "ALT",
+    "color": "#7C3AED",
+    "founded": "2022",
+    "position": "centre",
+    "ideologies": [
+      "Regionalism",
+      "Reformism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2022 Saint Martin territorial election",
+        "date": "2022-03-20",
+        "voteShare": 11.15,
+        "seats": 0
+      }
+    ],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "mf-asm",
+    "country": "MF",
+    "regions": [],
+    "nativeName": "Avenir Saint-Martin",
+    "englishName": "Avenir Saint-Martin",
+    "abbreviation": "ASM",
+    "color": "#0284C7",
+    "founded": "2022",
+    "position": "centre",
+    "ideologies": [
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2022 Saint Martin territorial election",
+        "date": "2022-03-20",
+        "voteShare": 6.97,
+        "seats": 0
+      }
+    ],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
     "id": "bm-plp",
     "country": "BM",
     "regions": [],
@@ -6178,6 +6463,33 @@
         "url": "https://en.wikipedia.org/wiki/Free_Democratic_Movement_(Bermuda)"
       }
     ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "bm-emp",
+    "country": "BM",
+    "regions": [],
+    "nativeName": "Emperial Group",
+    "englishName": "Emperial Group",
+    "abbreviation": "EG",
+    "color": "#7C3AED",
+    "founded": "2024",
+    "position": "centre",
+    "ideologies": [
+      "Populism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2025 Bermudian general election",
+        "date": "2025-02-18",
+        "voteShare": 0.43,
+        "seats": 0
+      }
+    ],
+    "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -6410,6 +6722,31 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Democratic_Movement_(Turks_and_Caicos_Islands)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "tc-pda",
+    "country": "TC",
+    "regions": [],
+    "nativeName": "Progressive Democratic Alliance",
+    "englishName": "Progressive Democratic Alliance",
+    "abbreviation": "PDA",
+    "color": "#0F766E",
+    "founded": "2016",
+    "position": "centre",
+    "ideologies": [
+      "Centrism"
+    ],
+    "internationalAffiliations": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Progressive_Democratic_Alliance_(Turks_and_Caicos_Islands)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Progressive_Democratic_Alliance_(Turks_and_Caicos_Islands)"
       }
     ],
     "status": "active",
@@ -6666,6 +7003,31 @@
     "quality": "curated"
   },
   {
+    "id": "ai-app",
+    "country": "AI",
+    "regions": [],
+    "nativeName": "Anguilla Progressive Party",
+    "englishName": "Anguilla Progressive Party",
+    "abbreviation": "APP",
+    "color": "#0D9488",
+    "founded": "2008",
+    "position": "centre",
+    "ideologies": [
+      "Social liberalism"
+    ],
+    "internationalAffiliations": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Anguilla_Progressive_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anguilla_Progressive_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
     "id": "ms-ua",
     "country": "MS",
     "regions": [],
@@ -6785,6 +7147,33 @@
         "url": "https://en.wikipedia.org/wiki/Movement_for_Change_and_Prosperity"
       }
     ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "ms-plm",
+    "country": "MS",
+    "regions": [],
+    "nativeName": "Positive Leadership Movement",
+    "englishName": "Positive Leadership Movement",
+    "abbreviation": "PLM",
+    "color": "#EA580C",
+    "founded": "2024",
+    "position": "centre",
+    "ideologies": [
+      "Reformism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2024 Montserratian general election",
+        "date": "2024-10-24",
+        "voteShare": 2.81,
+        "seats": 0
+      }
+    ],
+    "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -7026,6 +7415,122 @@
     "quality": "curated"
   },
   {
+    "id": "aw-mas",
+    "country": "AW",
+    "regions": [],
+    "nativeName": "Movimiento Arubano Soberano",
+    "englishName": "Aruban Sovereignty Movement",
+    "abbreviation": "MAS",
+    "color": "#0F766E",
+    "founded": "2017",
+    "position": "centre",
+    "ideologies": [
+      "Social liberalism",
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2024 Aruban general election",
+        "date": "2024-12-06",
+        "voteShare": 3.1,
+        "seats": 0
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Aruban_Sovereignty_Movement",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aruban_Sovereignty_Movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "aw-lpr",
+    "country": "AW",
+    "regions": [],
+    "nativeName": "Lucha pa Reforma",
+    "englishName": "Lucha pa Reforma",
+    "abbreviation": "LPR",
+    "color": "#2563EB",
+    "founded": "2024",
+    "position": "centre",
+    "ideologies": [
+      "Reformism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2024 Aruban general election",
+        "date": "2024-12-06",
+        "voteShare": 2.42,
+        "seats": 0
+      }
+    ],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "aw-htc",
+    "country": "AW",
+    "regions": [],
+    "nativeName": "Hubentud Treciendo Cambio",
+    "englishName": "Hubentud Treciendo Cambio",
+    "abbreviation": "HTC",
+    "color": "#F59E0B",
+    "founded": "2021",
+    "position": "centre",
+    "ideologies": [
+      "Centrism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2024 Aruban general election",
+        "date": "2024-12-06",
+        "voteShare": 0.91,
+        "seats": 0
+      }
+    ],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "aw-curpa",
+    "country": "AW",
+    "regions": [],
+    "nativeName": "Cristiannan Uni Reforsando Potencial di Aruba",
+    "englishName": "Cristiannan Uni Reforsando Potencial di Aruba",
+    "abbreviation": "CURPA",
+    "color": "#6B21A8",
+    "founded": "2008",
+    "position": "right",
+    "ideologies": [
+      "Christian right",
+      "Social conservatism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2024 Aruban general election",
+        "date": "2024-12-06",
+        "voteShare": 0.76,
+        "seats": 0
+      }
+    ],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
     "id": "cw-mfk",
     "country": "CW",
     "regions": [],
@@ -7216,6 +7721,97 @@
         "url": "https://en.wikipedia.org/wiki/Work_for_Cura%C3%A7ao"
       }
     ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "cw-kem",
+    "country": "CW",
+    "regions": [],
+    "nativeName": "Kòrsou Esun Miho",
+    "englishName": "Kòrsou Esun Miho",
+    "abbreviation": "KEM",
+    "color": "#0D9488",
+    "founded": "2019",
+    "position": "centre-left",
+    "ideologies": [
+      "Populism",
+      "Social democracy"
+    ],
+    "internationalAffiliations": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/K%C3%B2rsou_Esun_Miho",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/K%C3%B2rsou_Esun_Miho"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "cw-pin",
+    "country": "CW",
+    "regions": [],
+    "nativeName": "Partido Inovashon Nashonal",
+    "englishName": "National Innovation Party",
+    "abbreviation": "PIN",
+    "color": "#7C3AED",
+    "founded": "2017",
+    "position": "centre",
+    "ideologies": [
+      "Christian democracy",
+      "Social liberalism"
+    ],
+    "internationalAffiliations": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/National_Innovation_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/National_Innovation_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "cw-mkp",
+    "country": "CW",
+    "regions": [],
+    "nativeName": "Movementu Kousa Promé",
+    "englishName": "Movementu Kousa Promé",
+    "abbreviation": "MKP",
+    "color": "#B91C1C",
+    "founded": "2015",
+    "position": "left",
+    "ideologies": [
+      "Socialism",
+      "Anti-colonialism"
+    ],
+    "internationalAffiliations": [],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "cw-ukp",
+    "country": "CW",
+    "regions": [],
+    "nativeName": "Un Kambio pa Kòrsou",
+    "englishName": "Un Kambio pa Kòrsou",
+    "abbreviation": "UKP",
+    "color": "#0284C7",
+    "founded": "2020",
+    "position": "centre",
+    "ideologies": [
+      "Reformism"
+    ],
+    "internationalAffiliations": [],
+    "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -7500,9 +8096,90 @@
     "quality": "curated"
   },
   {
+    "id": "sx-usp",
+    "country": "SX",
+    "regions": [],
+    "nativeName": "United St. Maarten Party",
+    "englishName": "United St. Maarten Party",
+    "abbreviation": "USP",
+    "color": "#1E3A8A",
+    "founded": "2013",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy"
+    ],
+    "internationalAffiliations": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/United_St._Maarten_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_St._Maarten_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "sx-ece",
+    "country": "SX",
+    "regions": [],
+    "nativeName": "Empire Culture Empowerment",
+    "englishName": "Empire Culture Empowerment",
+    "abbreviation": "ECE",
+    "color": "#B45309",
+    "founded": "2023",
+    "position": "centre",
+    "ideologies": [
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2024 Sint Maarten general election (August)",
+        "date": "2024-08-19",
+        "voteShare": 0.55,
+        "seats": 0
+      }
+    ],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "sx-omc",
+    "country": "SX",
+    "regions": [],
+    "nativeName": "Oualichi Movement for Change",
+    "englishName": "Oualichi Movement for Change",
+    "abbreviation": "OMC",
+    "color": "#0F766E",
+    "founded": "2023",
+    "position": "centre",
+    "ideologies": [
+      "Reformism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2024 Sint Maarten general election (August)",
+        "date": "2024-08-19",
+        "voteShare": 0.52,
+        "seats": 0
+      }
+    ],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
     "id": "bq-mpb",
     "country": "BQ",
-    "regions": [],
+    "regions": [
+      "BQ-BO"
+    ],
     "nativeName": "Movementu di Pueblo Boneriano",
     "englishName": "Bonaire People’s Movement",
     "abbreviation": "MPB",
@@ -7544,7 +8221,9 @@
   {
     "id": "bq-pdb",
     "country": "BQ",
-    "regions": [],
+    "regions": [
+      "BQ-BO"
+    ],
     "nativeName": "Partido Demokrátiko Boneriano",
     "englishName": "Bonaire Democratic Party",
     "abbreviation": "PDB",
@@ -7585,7 +8264,9 @@
   {
     "id": "bq-upb",
     "country": "BQ",
-    "regions": [],
+    "regions": [
+      "BQ-BO"
+    ],
     "nativeName": "Union Patriótiko Boneriano",
     "englishName": "Bonaire Patriotic Union",
     "abbreviation": "UPB",
@@ -7624,9 +8305,142 @@
     "quality": "curated"
   },
   {
+    "id": "bq-bo-m21",
+    "country": "BQ",
+    "regions": [
+      "BQ-BO"
+    ],
+    "nativeName": "Movementu 21",
+    "englishName": "Movementu 21",
+    "abbreviation": "M21",
+    "color": "#0284C7",
+    "founded": "2020",
+    "position": "centre",
+    "ideologies": [
+      "Reformism",
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Island Council of Bonaire",
+        "seats": 1,
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 Bonaire general election",
+        "date": "2023-03-15",
+        "voteShare": 8.94,
+        "seats": 1
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/2023_Bonaire_general_election",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2023_Bonaire_general_election"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "bq-bo-fsp",
+    "country": "BQ",
+    "regions": [
+      "BQ-BO"
+    ],
+    "nativeName": "Frente Sosial Progresivo",
+    "englishName": "Frente Sosial Progresivo",
+    "abbreviation": "FSP",
+    "color": "#EA580C",
+    "founded": "2018",
+    "position": "centre-left",
+    "ideologies": [
+      "Progressivism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2023 Bonaire general election",
+        "date": "2023-03-15",
+        "voteShare": 3.88,
+        "seats": 0
+      }
+    ],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "bq-bo-1upp",
+    "country": "BQ",
+    "regions": [
+      "BQ-BO"
+    ],
+    "nativeName": "1 Union pa Pueblo",
+    "englishName": "1 Union pa Pueblo",
+    "abbreviation": "1UPP",
+    "color": "#7C3AED",
+    "founded": "2022",
+    "position": "centre",
+    "ideologies": [
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2023 Bonaire general election",
+        "date": "2023-03-15",
+        "voteShare": 3.55,
+        "seats": 0
+      }
+    ],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "bq-bo-ba",
+    "country": "BQ",
+    "regions": [
+      "BQ-BO"
+    ],
+    "nativeName": "Boneiru Awor",
+    "englishName": "Boneiru Awor",
+    "abbreviation": "BA",
+    "color": "#0F766E",
+    "founded": "2022",
+    "position": "centre",
+    "ideologies": [
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2023 Bonaire general election",
+        "date": "2023-03-15",
+        "voteShare": 2.75,
+        "seats": 0
+      }
+    ],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
     "id": "bq-plp",
     "country": "BQ",
-    "regions": [],
+    "regions": [
+      "BQ-SE"
+    ],
     "nativeName": "Progressive Labour Party (Sint Eustatius)",
     "englishName": "Progressive Labour Party (Sint Eustatius)",
     "abbreviation": "PLP-SE",
@@ -7638,6 +8452,7 @@
       "Regionalism"
     ],
     "internationalAffiliations": [],
+    "governmentRole": "main-government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Island Council of Sint Eustatius",
@@ -7667,7 +8482,9 @@
   {
     "id": "bq-dp",
     "country": "BQ",
-    "regions": [],
+    "regions": [
+      "BQ-SE"
+    ],
     "nativeName": "Democratic Party (Sint Eustatius)",
     "englishName": "Democratic Party (Sint Eustatius)",
     "abbreviation": "DP-SE",
@@ -7678,6 +8495,7 @@
       "Liberalism"
     ],
     "internationalAffiliations": [],
+    "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [
       {
         "chamber": "Island Council of Sint Eustatius",
@@ -7705,9 +8523,32 @@
     "quality": "curated"
   },
   {
+    "id": "bq-se-upc",
+    "country": "BQ",
+    "regions": [
+      "BQ-SE"
+    ],
+    "nativeName": "United People's Coalition (Sint Eustatius)",
+    "englishName": "United People's Coalition (Sint Eustatius)",
+    "abbreviation": "UPC-SE",
+    "color": "#2563EB",
+    "founded": "2010",
+    "position": "centre",
+    "ideologies": [
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
     "id": "bq-wipm",
     "country": "BQ",
-    "regions": [],
+    "regions": [
+      "BQ-SA"
+    ],
     "nativeName": "Windward Islands People's Movement (Saba)",
     "englishName": "Windward Islands People's Movement (Saba)",
     "abbreviation": "WIPM",
@@ -7719,6 +8560,7 @@
       "Regionalism"
     ],
     "internationalAffiliations": [],
+    "governmentRole": "main-government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Island Council of Saba",
@@ -7739,6 +8581,77 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Windward_Islands_People%27s_Movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "bq-sa-pep",
+    "country": "BQ",
+    "regions": [
+      "BQ-SA"
+    ],
+    "nativeName": "Party for Equality and Progress",
+    "englishName": "Party for Equality and Progress",
+    "abbreviation": "PEP",
+    "color": "#0284C7",
+    "founded": "2023",
+    "position": "centre-left",
+    "ideologies": [
+      "Progressivism",
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "main-opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Island Council of Saba",
+        "seats": 2,
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 Saba general election",
+        "date": "2023-03-15",
+        "voteShare": 39.18,
+        "seats": 2
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/2023_Saba_general_election",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2023_Saba_general_election"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "bq-sa-slp",
+    "country": "BQ",
+    "regions": [
+      "BQ-SA"
+    ],
+    "nativeName": "Saba Labour Party",
+    "englishName": "Saba Labour Party",
+    "abbreviation": "SLP",
+    "color": "#DC2626",
+    "founded": "1991",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy"
+    ],
+    "internationalAffiliations": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Saba_Labour_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saba_Labour_Party"
       }
     ],
     "status": "active",

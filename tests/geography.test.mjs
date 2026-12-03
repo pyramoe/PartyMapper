@@ -209,9 +209,15 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
   assert.equal(us.regions.find(r => r.id === 'US-DC')?.point, true);
   assert.ok(geography.contextAll?.length > 20);
   assert.ok(geography.contextNA?.length > 10);
-  for (const code of ['VI', 'PM', 'GP', 'MQ', 'BL', 'MF', 'BM', 'KY', 'TC', 'VG', 'AI', 'MS', 'AW', 'CW', 'SX', 'BQ']) {
+  for (const code of ['VI', 'PM', 'GP', 'MQ', 'BL', 'MF', 'BM', 'KY', 'TC', 'VG', 'AI', 'MS', 'AW', 'CW', 'SX']) {
     const terr = geography.countries.find(c => c.id === code);
     assert.ok(terr && terr.continent === 'NA' && terr.point === true, code);
+  }
+  const bq = geography.countries.find(c => c.id === 'BQ');
+  assert.ok(bq && bq.continent === 'NA' && bq.regions.length === 3);
+  for (const id of ['BQ-BO', 'BQ-SE', 'BQ-SA']) {
+    const isl = bq.regions.find(r => r.id === id);
+    assert.ok(isl && isl.point === true && isl.paths.length > 0 && isl.partyCountries?.includes('BQ'), id);
   }
   assert.ok(ca.regions.find(r => r.id === 'CA-QC')?.paths.length);
   assert.ok(ca.regions.find(r => r.id === 'CA-NU')?.paths.length);

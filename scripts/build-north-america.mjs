@@ -928,6 +928,22 @@ const NA_TERRITORY_PARTIES = [
     color: '#CC2443', position: 'left', ideologies: ['Democratic socialism', 'Left-wing populism'],
     wikipedia: 'https://en.wikipedia.org/wiki/La_France_Insoumise',
   },
+  {
+    id: 'gp-lr', country: 'GP', nativeName: 'Les Républicains (Guadeloupe)', abbreviation: 'LR',
+    color: '#0066CC', position: 'centre-right', ideologies: ['Conservatism', 'Gaullism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/The_Republicans_(France)',
+  },
+  {
+    id: 'gp-eelv', country: 'GP', nativeName: 'Les Écologistes (Guadeloupe)', abbreviation: 'EELV',
+    color: '#00A86B', position: 'centre-left', ideologies: ['Green politics'],
+    wikipedia: 'https://en.wikipedia.org/wiki/The_Ecologists_(France)',
+  },
+  {
+    id: 'gp-co', country: 'GP', nativeName: 'Combat ouvrier (Guadeloupe)', abbreviation: 'CO',
+    color: '#B91C1C', founded: '1971', position: 'far-left', ideologies: ['Trotskyism', 'Communism'],
+    internationalAffiliations: ['UCI / Internationalist Communist Union'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Combat_Ouvrier',
+  },
 
   // --- MARTINIQUE (MQ) ---
   {
@@ -967,6 +983,30 @@ const NA_TERRITORY_PARTIES = [
     color: '#991B1B', founded: '1957', position: 'far-left', ideologies: ['Communism', 'Autonomism'],
     wikipedia: 'https://en.wikipedia.org/wiki/Martinican_Communist_Party',
   },
+  {
+    id: 'mq-lme', country: 'MQ', nativeName: 'La Martinique Ensemble', abbreviation: 'LME',
+    color: '#0066CC', founded: '2021', position: 'centre-right', ideologies: ['Conservatism', 'Regionalism'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [{ chamber: 'Assembly of Martinique', seats: 11, checkedAt: VERIFIED }],
+    results: [{ election: '2021 Martinique territorial election', date: '2021-06-27', voteShare: 27.01, seats: 11 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/2021_Martinique_territorial_election',
+  },
+  {
+    id: 'mq-fsm', country: 'MQ', nativeName: 'Fédération socialiste de la Martinique', englishName: 'Socialist Federation of Martinique', abbreviation: 'FSM',
+    color: '#E11D48', position: 'centre-left', ideologies: ['Social democracy'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Federation_of_Martinique',
+  },
+  {
+    id: 'mq-co', country: 'MQ', nativeName: 'Combat ouvrier (Martinique)', abbreviation: 'CO',
+    color: '#B91C1C', founded: '1971', position: 'far-left', ideologies: ['Trotskyism', 'Communism'],
+    internationalAffiliations: ['UCI / Internationalist Communist Union'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Combat_Ouvrier',
+  },
+  {
+    id: 'mq-rn', country: 'MQ', nativeName: 'Rassemblement National (Martinique)', abbreviation: 'RN',
+    color: '#0D378A', position: 'far-right', ideologies: ['Right-wing populism', 'National conservatism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/National_Rally',
+  },
 
   // --- SAINT BARTHÉLEMY (BL) ---
   {
@@ -984,6 +1024,12 @@ const NA_TERRITORY_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'Territorial Council of Saint Barthélemy', seats: 6, checkedAt: VERIFIED }],
     results: [{ election: '2022 Saint Barthélemy territorial election', date: '2022-03-27', voteShare: 49.16, seats: 6 }],
     wikipedia: 'https://en.wikipedia.org/wiki/Saint-Barth_First!',
+  },
+  {
+    id: 'bl-sbae', country: 'BL', nativeName: 'Saint-Barth Action Équilibre', abbreviation: 'SBAE',
+    color: '#0F766E', founded: '2022', position: 'centre', ideologies: ['Centrism', 'Regionalism'],
+    results: [{ election: '2022 Saint Barthélemy territorial election', date: '2022-03-20', voteShare: 18.14, seats: 0 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/2022_Saint_Barth%C3%A9lemy_territorial_election',
   },
 
   // --- SAINT MARTIN (MF) ---
@@ -1009,6 +1055,16 @@ const NA_TERRITORY_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'Territorial Council of Saint Martin', seats: 2, checkedAt: VERIFIED }],
     results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-27', voteShare: 17.47, seats: 2 }],
   },
+  {
+    id: 'mf-alt', country: 'MF', nativeName: 'Alternative (Saint Martin)', abbreviation: 'ALT',
+    color: '#7C3AED', founded: '2022', position: 'centre', ideologies: ['Regionalism', 'Reformism'],
+    results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-20', voteShare: 11.15, seats: 0 }],
+  },
+  {
+    id: 'mf-asm', country: 'MF', nativeName: 'Avenir Saint-Martin', abbreviation: 'ASM',
+    color: '#0284C7', founded: '2022', position: 'centre', ideologies: ['Regionalism'],
+    results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-20', voteShare: 6.97, seats: 0 }],
+  },
 
   // --- BERMUDA (BM) ---
   {
@@ -1032,6 +1088,11 @@ const NA_TERRITORY_PARTIES = [
     color: '#0284C7', founded: '2020', position: 'centre-right', ideologies: ['Economic liberalism', 'Populism'],
     results: [{ election: '2025 Bermudian general election', date: '2025-02-18', voteShare: 3.83, seats: 0 }],
     wikipedia: 'https://en.wikipedia.org/wiki/Free_Democratic_Movement_(Bermuda)',
+  },
+  {
+    id: 'bm-emp', country: 'BM', nativeName: 'Emperial Group', abbreviation: 'EG',
+    color: '#7C3AED', founded: '2024', position: 'centre', ideologies: ['Populism'],
+    results: [{ election: '2025 Bermudian general election', date: '2025-02-18', voteShare: 0.43, seats: 0 }],
   },
 
   // --- CAYMAN ISLANDS (KY) ---
@@ -1081,6 +1142,11 @@ const NA_TERRITORY_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Assembly of the Turks and Caicos Islands', seats: 2, checkedAt: VERIFIED }],
     results: [{ election: '2025 Turks and Caicos Islands general election', date: '2025-02-07', voteShare: 38.76, seats: 2 }],
     wikipedia: "https://en.wikipedia.org/wiki/People%27s_Democratic_Movement_(Turks_and_Caicos_Islands)",
+  },
+  {
+    id: 'tc-pda', country: 'TC', nativeName: 'Progressive Democratic Alliance', abbreviation: 'PDA',
+    color: '#0F766E', founded: '2016', position: 'centre', ideologies: ['Centrism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Progressive_Democratic_Alliance_(Turks_and_Caicos_Islands)',
   },
 
   // --- BRITISH VIRGIN ISLANDS (VG) ---
@@ -1133,6 +1199,11 @@ const NA_TERRITORY_PARTIES = [
     results: [{ election: '2025 Anguillian general election', date: '2025-02-26', voteShare: 44.30, seats: 3 }],
     wikipedia: 'https://en.wikipedia.org/wiki/Anguilla_Progressive_Movement',
   },
+  {
+    id: 'ai-app', country: 'AI', nativeName: 'Anguilla Progressive Party', abbreviation: 'APP',
+    color: '#0D9488', founded: '2008', position: 'centre', ideologies: ['Social liberalism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Anguilla_Progressive_Party',
+  },
 
   // --- MONTSERRAT (MS) ---
   {
@@ -1158,6 +1229,11 @@ const NA_TERRITORY_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'Legislative Assembly of Montserrat', seats: 1, checkedAt: VERIFIED }],
     results: [{ election: '2024 Montserratian general election', date: '2024-10-24', voteShare: 27.60, seats: 1 }],
     wikipedia: 'https://en.wikipedia.org/wiki/Movement_for_Change_and_Prosperity',
+  },
+  {
+    id: 'ms-plm', country: 'MS', nativeName: 'Positive Leadership Movement', abbreviation: 'PLM',
+    color: '#EA580C', founded: '2024', position: 'centre', ideologies: ['Reformism'],
+    results: [{ election: '2024 Montserratian general election', date: '2024-10-24', voteShare: 2.81, seats: 0 }],
   },
 
   // --- ARUBA (AW) ---
@@ -1206,6 +1282,27 @@ const NA_TERRITORY_PARTIES = [
     results: [{ election: '2024 Aruban general election', date: '2024-12-06', voteShare: 4.00, seats: 0 }],
     wikipedia: 'https://en.wikipedia.org/wiki/Accion_21',
   },
+  {
+    id: 'aw-mas', country: 'AW', nativeName: 'Movimiento Arubano Soberano', englishName: 'Aruban Sovereignty Movement', abbreviation: 'MAS',
+    color: '#0F766E', founded: '2017', position: 'centre', ideologies: ['Social liberalism', 'Regionalism'],
+    results: [{ election: '2024 Aruban general election', date: '2024-12-06', voteShare: 3.10, seats: 0 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Aruban_Sovereignty_Movement',
+  },
+  {
+    id: 'aw-lpr', country: 'AW', nativeName: 'Lucha pa Reforma', abbreviation: 'LPR',
+    color: '#2563EB', founded: '2024', position: 'centre', ideologies: ['Reformism'],
+    results: [{ election: '2024 Aruban general election', date: '2024-12-06', voteShare: 2.42, seats: 0 }],
+  },
+  {
+    id: 'aw-htc', country: 'AW', nativeName: 'Hubentud Treciendo Cambio', abbreviation: 'HTC',
+    color: '#F59E0B', founded: '2021', position: 'centre', ideologies: ['Centrism'],
+    results: [{ election: '2024 Aruban general election', date: '2024-12-06', voteShare: 0.91, seats: 0 }],
+  },
+  {
+    id: 'aw-curpa', country: 'AW', nativeName: 'Cristiannan Uni Reforsando Potencial di Aruba', abbreviation: 'CURPA',
+    color: '#6B21A8', founded: '2008', position: 'right', ideologies: ['Christian right', 'Social conservatism'],
+    results: [{ election: '2024 Aruban general election', date: '2024-12-06', voteShare: 0.76, seats: 0 }],
+  },
 
   // --- CURAÇAO (CW) ---
   {
@@ -1246,6 +1343,24 @@ const NA_TERRITORY_PARTIES = [
     id: 'cw-tpk', country: 'CW', nativeName: 'Trabou pa Kòrsou', englishName: 'Work for Curaçao', abbreviation: 'TPK',
     color: '#EA580C', founded: '2020', position: 'centre', ideologies: ['Populism'],
     wikipedia: 'https://en.wikipedia.org/wiki/Work_for_Cura%C3%A7ao',
+  },
+  {
+    id: 'cw-kem', country: 'CW', nativeName: 'Kòrsou Esun Miho', abbreviation: 'KEM',
+    color: '#0D9488', founded: '2019', position: 'centre-left', ideologies: ['Populism', 'Social democracy'],
+    wikipedia: 'https://en.wikipedia.org/wiki/K%C3%B2rsou_Esun_Miho',
+  },
+  {
+    id: 'cw-pin', country: 'CW', nativeName: 'Partido Inovashon Nashonal', englishName: 'National Innovation Party', abbreviation: 'PIN',
+    color: '#7C3AED', founded: '2017', position: 'centre', ideologies: ['Christian democracy', 'Social liberalism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/National_Innovation_Party',
+  },
+  {
+    id: 'cw-mkp', country: 'CW', nativeName: 'Movementu Kousa Promé', abbreviation: 'MKP',
+    color: '#B91C1C', founded: '2015', position: 'left', ideologies: ['Socialism', 'Anti-colonialism'],
+  },
+  {
+    id: 'cw-ukp', country: 'CW', nativeName: 'Un Kambio pa Kòrsou', abbreviation: 'UKP',
+    color: '#0284C7', founded: '2020', position: 'centre', ideologies: ['Reformism'],
   },
 
   // --- SINT MAARTEN (SX) ---
@@ -1303,10 +1418,25 @@ const NA_TERRITORY_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'Parliament of Sint Maarten', seats: 1, checkedAt: VERIFIED }],
     results: [{ election: '2024 Sint Maarten general election (August)', date: '2024-08-19', voteShare: 9.07, seats: 1 }],
   },
-
-  // --- CARIBBEAN NETHERLANDS — BONAIRE, SINT EUSTATIUS & SABA (BQ) ---
   {
-    id: 'bq-mpb', country: 'BQ', nativeName: 'Movementu di Pueblo Boneriano', englishName: 'Bonaire People’s Movement', abbreviation: 'MPB',
+    id: 'sx-usp', country: 'SX', nativeName: 'United St. Maarten Party', abbreviation: 'USP',
+    color: '#1E3A8A', founded: '2013', position: 'centre-left', ideologies: ['Social democracy'],
+    wikipedia: 'https://en.wikipedia.org/wiki/United_St._Maarten_Party',
+  },
+  {
+    id: 'sx-ece', country: 'SX', nativeName: 'Empire Culture Empowerment', abbreviation: 'ECE',
+    color: '#B45309', founded: '2023', position: 'centre', ideologies: ['Regionalism'],
+    results: [{ election: '2024 Sint Maarten general election (August)', date: '2024-08-19', voteShare: 0.55, seats: 0 }],
+  },
+  {
+    id: 'sx-omc', country: 'SX', nativeName: 'Oualichi Movement for Change', abbreviation: 'OMC',
+    color: '#0F766E', founded: '2023', position: 'centre', ideologies: ['Reformism'],
+    results: [{ election: '2024 Sint Maarten general election (August)', date: '2024-08-19', voteShare: 0.52, seats: 0 }],
+  },
+
+  // --- CARIBBEAN NETHERLANDS — BONAIRE (BQ-BO), SINT EUSTATIUS (BQ-SE) & SABA (BQ-SA) ---
+  {
+    id: 'bq-mpb', country: 'BQ', regions: ['BQ-BO'], nativeName: 'Movementu di Pueblo Boneriano', englishName: 'Bonaire People’s Movement', abbreviation: 'MPB',
     color: '#16A34A', founded: '2013', position: 'centre-right', ideologies: ['Christian democracy', 'Regionalism'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'Island Council of Bonaire', seats: 3, checkedAt: VERIFIED }],
@@ -1314,7 +1444,7 @@ const NA_TERRITORY_PARTIES = [
     wikipedia: 'https://en.wikipedia.org/wiki/Bonaire_People%27s_Movement',
   },
   {
-    id: 'bq-pdb', country: 'BQ', nativeName: 'Partido Demokrátiko Boneriano', englishName: 'Bonaire Democratic Party', abbreviation: 'PDB',
+    id: 'bq-pdb', country: 'BQ', regions: ['BQ-BO'], nativeName: 'Partido Demokrátiko Boneriano', englishName: 'Bonaire Democratic Party', abbreviation: 'PDB',
     color: '#DC2626', founded: '1954', position: 'centre-left', ideologies: ['Social democracy'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'Island Council of Bonaire', seats: 3, checkedAt: VERIFIED }],
@@ -1322,7 +1452,7 @@ const NA_TERRITORY_PARTIES = [
     wikipedia: 'https://en.wikipedia.org/wiki/Bonaire_Democratic_Party',
   },
   {
-    id: 'bq-upb', country: 'BQ', nativeName: 'Union Patriótiko Boneriano', englishName: 'Bonaire Patriotic Union', abbreviation: 'UPB',
+    id: 'bq-upb', country: 'BQ', regions: ['BQ-BO'], nativeName: 'Union Patriótiko Boneriano', englishName: 'Bonaire Patriotic Union', abbreviation: 'UPB',
     color: '#1D4ED8', founded: '1969', position: 'centre-right', ideologies: ['Christian democracy'],
     governmentRole: 'opposition',
     parliamentaryRepresentation: [{ chamber: 'Island Council of Bonaire', seats: 2, checkedAt: VERIFIED }],
@@ -1330,25 +1460,68 @@ const NA_TERRITORY_PARTIES = [
     wikipedia: 'https://en.wikipedia.org/wiki/Bonaire_Patriotic_Union',
   },
   {
-    id: 'bq-plp', country: 'BQ', nativeName: 'Progressive Labour Party (Sint Eustatius)', abbreviation: 'PLP-SE',
+    id: 'bq-bo-m21', country: 'BQ', regions: ['BQ-BO'], nativeName: 'Movementu 21', abbreviation: 'M21',
+    color: '#0284C7', founded: '2020', position: 'centre', ideologies: ['Reformism', 'Regionalism'],
+    governmentRole: 'government',
+    parliamentaryRepresentation: [{ chamber: 'Island Council of Bonaire', seats: 1, checkedAt: VERIFIED }],
+    results: [{ election: '2023 Bonaire general election', date: '2023-03-15', voteShare: 8.94, seats: 1 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/2023_Bonaire_general_election',
+  },
+  {
+    id: 'bq-bo-fsp', country: 'BQ', regions: ['BQ-BO'], nativeName: 'Frente Sosial Progresivo', abbreviation: 'FSP',
+    color: '#EA580C', founded: '2018', position: 'centre-left', ideologies: ['Progressivism'],
+    results: [{ election: '2023 Bonaire general election', date: '2023-03-15', voteShare: 3.88, seats: 0 }],
+  },
+  {
+    id: 'bq-bo-1upp', country: 'BQ', regions: ['BQ-BO'], nativeName: '1 Union pa Pueblo', abbreviation: '1UPP',
+    color: '#7C3AED', founded: '2022', position: 'centre', ideologies: ['Regionalism'],
+    results: [{ election: '2023 Bonaire general election', date: '2023-03-15', voteShare: 3.55, seats: 0 }],
+  },
+  {
+    id: 'bq-bo-ba', country: 'BQ', regions: ['BQ-BO'], nativeName: 'Boneiru Awor', abbreviation: 'BA',
+    color: '#0F766E', founded: '2022', position: 'centre', ideologies: ['Regionalism'],
+    results: [{ election: '2023 Bonaire general election', date: '2023-03-15', voteShare: 2.75, seats: 0 }],
+  },
+  {
+    id: 'bq-plp', country: 'BQ', regions: ['BQ-SE'], nativeName: 'Progressive Labour Party (Sint Eustatius)', abbreviation: 'PLP-SE',
     color: '#15803D', founded: '2001', position: 'centre-left', ideologies: ['Social democracy', 'Regionalism'],
+    governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'Island Council of Sint Eustatius', seats: 3, checkedAt: VERIFIED }],
     results: [{ election: '2023 Sint Eustatius general election', date: '2023-03-15', voteShare: 57.53, seats: 3 }],
     wikipedia: 'https://en.wikipedia.org/wiki/Progressive_Labour_Party_(Sint_Eustatius)',
   },
   {
-    id: 'bq-dp', country: 'BQ', nativeName: 'Democratic Party (Sint Eustatius)', abbreviation: 'DP-SE',
+    id: 'bq-dp', country: 'BQ', regions: ['BQ-SE'], nativeName: 'Democratic Party (Sint Eustatius)', abbreviation: 'DP-SE',
     color: '#DC2626', founded: '1948', position: 'centre', ideologies: ['Liberalism'],
+    governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'Island Council of Sint Eustatius', seats: 2, checkedAt: VERIFIED }],
     results: [{ election: '2023 Sint Eustatius general election', date: '2023-03-15', voteShare: 42.47, seats: 2 }],
     wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Party_(Sint_Eustatius)',
   },
   {
-    id: 'bq-wipm', country: 'BQ', nativeName: "Windward Islands People's Movement (Saba)", abbreviation: 'WIPM',
+    id: 'bq-se-upc', country: 'BQ', regions: ['BQ-SE'], nativeName: "United People's Coalition (Sint Eustatius)", abbreviation: 'UPC-SE',
+    color: '#2563EB', founded: '2010', position: 'centre', ideologies: ['Regionalism'],
+  },
+  {
+    id: 'bq-wipm', country: 'BQ', regions: ['BQ-SA'], nativeName: "Windward Islands People's Movement (Saba)", abbreviation: 'WIPM',
     color: '#EA580C', founded: '1970', position: 'centre', ideologies: ['Christian democracy', 'Regionalism'],
+    governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'Island Council of Saba', seats: 3, checkedAt: VERIFIED }],
     results: [{ election: '2023 Saba general election', date: '2023-03-15', voteShare: 60.82, seats: 3 }],
     wikipedia: "https://en.wikipedia.org/wiki/Windward_Islands_People%27s_Movement",
+  },
+  {
+    id: 'bq-sa-pep', country: 'BQ', regions: ['BQ-SA'], nativeName: 'Party for Equality and Progress', abbreviation: 'PEP',
+    color: '#0284C7', founded: '2023', position: 'centre-left', ideologies: ['Progressivism', 'Regionalism'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [{ chamber: 'Island Council of Saba', seats: 2, checkedAt: VERIFIED }],
+    results: [{ election: '2023 Saba general election', date: '2023-03-15', voteShare: 39.18, seats: 2 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/2023_Saba_general_election',
+  },
+  {
+    id: 'bq-sa-slp', country: 'BQ', regions: ['BQ-SA'], nativeName: 'Saba Labour Party', abbreviation: 'SLP',
+    color: '#DC2626', founded: '1991', position: 'centre-left', ideologies: ['Social democracy'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Saba_Labour_Party',
   },
 ];
 
