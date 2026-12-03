@@ -45,6 +45,11 @@ const FLAGS = {
     g.append(el('rect', { y: 6.7, width: 15, height: 3.3, fill: '#4AA657' }));
     g.append(el('rect', { width: 2.2, height: 10, fill: '#FFFFFF' }));
   }],
+  BS: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#00778B' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#FFC72C' }));
+    g.append(el('polygon', { points: '0,0 7.2,5 0,10', fill: '#000000' }));
+  }],
   CA: ['custom', g => {
     g.append(el('rect', { width: 3.75, height: 10, fill: '#D80621' }));
     g.append(el('rect', { x: 3.75, width: 7.5, height: 10, fill: '#FFFFFF' }));

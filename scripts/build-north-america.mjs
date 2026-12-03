@@ -2367,6 +2367,94 @@ const CU_PARTIES = [
   },
 ];
 
+// =============================================================================
+// THE BAHAMAS (BS) — Current & previous House of Assembly + extra-parliamentary
+// =============================================================================
+const BS_PARTIES = [
+  {
+    id: 'bs-plp', country: 'BS', nativeName: 'Progressive Liberal Party', abbreviation: 'PLP',
+    color: '#FFC72C', founded: '1953', position: 'centre-left',
+    ideologies: ['Social liberalism', 'Progressivism', 'Populism'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [
+      { chamber: 'House of Assembly', seats: 33, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2026_Bahamian_general_election' },
+    ],
+    results: [
+      { election: '2026 Bahamian general election', date: '2026-05-12', voteShare: 51.21, seats: 33, source: 'https://en.wikipedia.org/wiki/2026_Bahamian_general_election' },
+      { election: '2021 Bahamian general election', date: '2021-09-16', voteShare: 52.59, seats: 32, source: 'https://en.wikipedia.org/wiki/2021_Bahamian_general_election' },
+    ],
+    website: 'https://www.myplp.org/', wikipedia: 'https://en.wikipedia.org/wiki/Progressive_Liberal_Party',
+  },
+  {
+    id: 'bs-fnm', country: 'BS', nativeName: 'Free National Movement', abbreviation: 'FNM',
+    color: '#D32F2F', founded: '1971', position: 'centre-right',
+    ideologies: ['Conservatism', 'Liberal conservatism', 'Economic liberalism'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'House of Assembly', seats: 8, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2026_Bahamian_general_election' },
+    ],
+    results: [
+      { election: '2026 Bahamian general election', date: '2026-05-12', voteShare: 35.28, seats: 8, source: 'https://en.wikipedia.org/wiki/2026_Bahamian_general_election' },
+      { election: '2021 Bahamian general election', date: '2021-09-16', voteShare: 36.45, seats: 7, source: 'https://en.wikipedia.org/wiki/2021_Bahamian_general_election' },
+    ],
+    website: 'https://fnmbahamas.org/', wikipedia: 'https://en.wikipedia.org/wiki/Free_National_Movement',
+  },
+  {
+    id: 'bs-coi', country: 'BS', nativeName: 'Coalition of Independents', abbreviation: 'COI',
+    color: '#00778B', founded: '2020', position: 'centre',
+    ideologies: ['Populism', 'Anti-establishment', 'Economic nationalism'],
+    results: [
+      { election: '2026 Bahamian general election', date: '2026-05-12', voteShare: 12.21, seats: 0, source: 'https://en.wikipedia.org/wiki/2026_Bahamian_general_election' },
+      { election: '2021 Bahamian general election', date: '2021-09-16', voteShare: 6.64, seats: 0, source: 'https://en.wikipedia.org/wiki/2021_Bahamian_general_election' },
+    ],
+    website: 'https://coibahamas.com/', wikipedia: 'https://en.wikipedia.org/wiki/Coalition_of_Independents',
+  },
+  {
+    id: 'bs-dna', country: 'BS', nativeName: 'Democratic National Alliance', abbreviation: 'DNA',
+    color: '#16A34A', founded: '2011', position: 'centre',
+    ideologies: ['Liberalism', 'Progressivism', 'Reformism'],
+    results: [
+      { election: '2021 Bahamian general election', date: '2021-09-16', voteShare: 1.19, seats: 0, source: 'https://en.wikipedia.org/wiki/2021_Bahamian_general_election' },
+      { election: '2017 Bahamian general election', date: '2017-05-10', voteShare: 4.72, seats: 0, source: 'https://en.wikipedia.org/wiki/2017_Bahamian_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Democratic_National_Alliance',
+  },
+  {
+    id: 'bs-ucp', country: 'BS', nativeName: 'United Coalition Party', abbreviation: 'UCP',
+    aliases: ['United Coalition Movement'],
+    color: '#1D4ED8', founded: '2021', position: 'centre',
+    ideologies: ['Big tent', 'Reformism'],
+    results: [
+      { election: '2021 Bahamian general election', date: '2021-09-16', voteShare: 0.47, seats: 0, source: 'https://en.wikipedia.org/wiki/2021_Bahamian_general_election' },
+    ],
+  },
+  {
+    id: 'bs-kgm', country: 'BS', nativeName: 'Kingdom Government Movement', abbreviation: 'KGM',
+    color: '#7C3AED', founded: '2018', position: 'right',
+    ideologies: ['Christian democracy', 'Republicanism', 'Social conservatism'],
+    results: [
+      { election: '2021 Bahamian general election', date: '2021-09-16', voteShare: 0.42, seats: 0, source: 'https://en.wikipedia.org/wiki/2021_Bahamian_general_election' },
+    ],
+  },
+  {
+    id: 'bs-bcp', country: 'BS', nativeName: 'Bahamas Constitution Party', abbreviation: 'BCP',
+    color: '#0F766E', founded: '1999', position: 'centre-right',
+    ideologies: ['Conservatism', 'Christian democracy'],
+    website: 'https://bcpparty.org/', wikipedia: 'https://en.wikipedia.org/wiki/Bahamas_Constitution_Party',
+  },
+  {
+    id: 'bs-rgm', country: 'BS', nativeName: 'Righteous Government Movement', abbreviation: 'RGM',
+    color: '#6D28D9', founded: '2019', position: 'centre-right',
+    ideologies: ['Christian democracy', 'Anti-corruption'],
+    website: 'https://righteousgovernmentmovement.org/',
+  },
+  {
+    id: 'bs-gcp', country: 'BS', nativeName: 'Grand Commonwealth Party', abbreviation: 'GCP',
+    color: '#2563EB', founded: '2021', position: 'centre',
+    ideologies: ['Centrism', 'Reformism'],
+  },
+];
+
 const all = [
   ...US_NATIONAL,
   ...CA_NATIONAL,
@@ -2377,6 +2465,7 @@ const all = [
   ...MX_PARTIES,
   ...LESSER_ANTILLES_PARTIES,
   ...CU_PARTIES,
+  ...BS_PARTIES,
 ].map(makeParty);
 
 // Validate uniqueness
