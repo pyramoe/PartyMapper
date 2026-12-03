@@ -303,6 +303,12 @@ const FLAGS = {
     g.append(el('rect', { y: 5, width: 15, height: 5, fill: '#111111' }));
     g.append(el('polygon', { points: '0,0 7.2,5 0,10', fill: '#EF1923' }));
   }],
+  MX: ['custom', g => {
+    g.append(el('rect', { width: 5, height: 10, fill: '#006847' }));
+    g.append(el('rect', { x: 5, width: 5, height: 10, fill: '#FFFFFF' }));
+    g.append(el('rect', { x: 10, width: 5, height: 10, fill: '#CE1126' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 1.35, fill: '#8B5A2B' }));
+  }],
   MS: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#012169' }));
     g.append(el('rect', { width: 7, height: 5, fill: '#C8102E' }));

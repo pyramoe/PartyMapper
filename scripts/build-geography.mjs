@@ -354,6 +354,17 @@ function buildGeography(raw) {
     regions: usRegions,
   });
 
+  // Mexico
+  const mxShape = byCode(raw.countries, 'ISO_A2_EH', 'MX');
+  countries.push({
+    id: 'MX',
+    name: 'Mexico',
+    continent: 'NA',
+    paths: packRings(featureRings(mxShape), northAmericaWindow, 0.02),
+    label: [-102.5, 23.6],
+    regions: [],
+  });
+
   // Puerto Rico + all 16 US & European territories in North America / Caribbean / North Atlantic
   const naTerritories = [
     ['PR', 'Puerto Rico', false],
@@ -373,7 +384,7 @@ function buildGeography(raw) {
     ['CW', 'Curaçao', true],
     ['SX', 'Sint Maarten', true],
   ];
-  const naTerritoryCodes = new Set(['US', 'CA', 'BQ', ...naTerritories.map(([id]) => id)]);
+  const naTerritoryCodes = new Set(['US', 'CA', 'MX', 'BQ', ...naTerritories.map(([id]) => id)]);
   for (const [id, name, isPoint] of naTerritories) {
     const shape = byCode(raw.subunits, 'ISO_A2_EH', id)
       ?? byCode(raw.countries, 'ISO_A2_EH', id)

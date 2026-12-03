@@ -1525,6 +1525,327 @@ const NA_TERRITORY_PARTIES = [
   },
 ];
 
+// ============================================================================
+// 7. MEXICO — CURRENT & PREVIOUS PARLIAMENT, EXTRA-PARLIAMENTARY,
+//    SOCIALIST, COMMUNIST & INTERNATIONAL AFFILIATES
+// ============================================================================
+const MX_PARTIES = [
+  // --- CURRENT & PREVIOUS PARLIAMENT (LXVI & LXV Legislatures) ---
+  {
+    id: 'mx-morena', country: 'MX', nativeName: 'Morena', englishName: 'National Regeneration Movement',
+    aliases: ['Movimiento Regeneración Nacional'], abbreviation: 'MORENA',
+    color: '#B5261E', founded: '2011', position: 'left',
+    ideologies: ['Left-wing populism', 'Social democracy', 'Left-wing nationalism', 'Anti-neoliberalism'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies of Mexico', seats: 257, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/LXVI_Legislature_of_the_Mexican_Congress' },
+      { chamber: 'Senate of the Republic of Mexico', seats: 67, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/LXVI_Legislature_of_the_Mexican_Congress' },
+    ],
+    results: [
+      { election: '2024 Mexican legislative election', date: '2024-06-02', voteShare: 42.49, seats: 257, source: 'https://en.wikipedia.org/wiki/2024_Mexican_general_election' },
+      { election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 34.10, seats: 198, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' },
+    ],
+    website: 'https://morena.org/', wikipedia: 'https://en.wikipedia.org/wiki/Morena_(political_party)', qid: 'Q16609299',
+  },
+  {
+    id: 'mx-pan', country: 'MX', nativeName: 'Partido Acción Nacional', englishName: 'National Action Party',
+    abbreviation: 'PAN', color: '#00569C', founded: '1939', position: 'centre-right',
+    ideologies: ['Christian democracy', 'Conservatism', 'Liberal conservatism', 'Economic liberalism'],
+    internationalAffiliations: ['CDI / Centrist Democrat International'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies of Mexico', seats: 71, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/LXVI_Legislature_of_the_Mexican_Congress' },
+      { chamber: 'Senate of the Republic of Mexico', seats: 21, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/LXVI_Legislature_of_the_Mexican_Congress' },
+    ],
+    results: [
+      { election: '2024 Mexican legislative election', date: '2024-06-02', voteShare: 17.56, seats: 71, source: 'https://en.wikipedia.org/wiki/2024_Mexican_general_election' },
+      { election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 18.24, seats: 114, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' },
+    ],
+    website: 'https://www.pan.org.mx/', wikipedia: 'https://en.wikipedia.org/wiki/National_Action_Party_(Mexico)', qid: 'Q851087',
+  },
+  {
+    id: 'mx-pvem', country: 'MX', nativeName: 'Partido Verde Ecologista de México', englishName: 'Ecologist Green Party of Mexico',
+    abbreviation: 'PVEM', color: '#50B747', founded: '1986', position: 'centre',
+    ideologies: ['Green politics', 'Environmentalism', 'Centrism'],
+    internationalAffiliations: ['GG / Global Greens'],
+    governmentRole: 'government',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies of Mexico', seats: 60, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/LXVI_Legislature_of_the_Mexican_Congress' },
+      { chamber: 'Senate of the Republic of Mexico', seats: 14, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/LXVI_Legislature_of_the_Mexican_Congress' },
+    ],
+    results: [
+      { election: '2024 Mexican legislative election', date: '2024-06-02', voteShare: 8.72, seats: 60, source: 'https://en.wikipedia.org/wiki/2024_Mexican_general_election' },
+      { election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 5.43, seats: 43, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' },
+    ],
+    website: 'https://www.partidoverde.org.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Ecologist_Green_Party_of_Mexico', qid: 'Q1570921',
+  },
+  {
+    id: 'mx-pt', country: 'MX', nativeName: 'Partido del Trabajo', englishName: 'Labor Party',
+    abbreviation: 'PT', color: '#DA251D', founded: '1990', position: 'left',
+    ideologies: ['Democratic socialism', 'Left-wing populism', 'Labourism', 'Socialism'],
+    governmentRole: 'government',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies of Mexico', seats: 47, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/LXVI_Legislature_of_the_Mexican_Congress' },
+      { chamber: 'Senate of the Republic of Mexico', seats: 6, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/LXVI_Legislature_of_the_Mexican_Congress' },
+    ],
+    results: [
+      { election: '2024 Mexican legislative election', date: '2024-06-02', voteShare: 5.69, seats: 47, source: 'https://en.wikipedia.org/wiki/2024_Mexican_general_election' },
+      { election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 3.25, seats: 37, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' },
+    ],
+    website: 'https://partidodeltrabajo.org.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Labor_Party_(Mexico)', qid: 'Q1548224',
+  },
+  {
+    id: 'mx-pri', country: 'MX', nativeName: 'Partido Revolucionario Institucional', englishName: 'Institutional Revolutionary Party',
+    abbreviation: 'PRI', color: '#00923F', founded: '1929', position: 'centre',
+    ideologies: ['Centrism', 'Social democracy', 'Corporatism', 'Neoliberalism'],
+    internationalAffiliations: ['SI / Socialist International'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies of Mexico', seats: 36, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/LXVI_Legislature_of_the_Mexican_Congress' },
+      { chamber: 'Senate of the Republic of Mexico', seats: 14, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/LXVI_Legislature_of_the_Mexican_Congress' },
+    ],
+    results: [
+      { election: '2024 Mexican legislative election', date: '2024-06-02', voteShare: 11.57, seats: 36, source: 'https://en.wikipedia.org/wiki/2024_Mexican_general_election' },
+      { election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 17.73, seats: 70, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' },
+    ],
+    website: 'https://pri.org.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Institutional_Revolutionary_Party', qid: 'Q682520',
+  },
+  {
+    id: 'mx-mc', country: 'MX', nativeName: 'Movimiento Ciudadano', englishName: "Citizens' Movement",
+    abbreviation: 'MC', color: '#FF8300', founded: '1999', position: 'centre-left',
+    ideologies: ['Social democracy', 'Social liberalism', 'Progressivism'],
+    internationalAffiliations: ['PA / Progressive Alliance'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies of Mexico', seats: 27, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/LXVI_Legislature_of_the_Mexican_Congress' },
+      { chamber: 'Senate of the Republic of Mexico', seats: 5, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/LXVI_Legislature_of_the_Mexican_Congress' },
+    ],
+    results: [
+      { election: '2024 Mexican legislative election', date: '2024-06-02', voteShare: 11.35, seats: 27, source: 'https://en.wikipedia.org/wiki/2024_Mexican_general_election' },
+      { election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 7.02, seats: 23, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' },
+    ],
+    website: 'https://movimientociudadano.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Citizens%27_Movement_(Mexico)', qid: 'Q2161433',
+  },
+  {
+    id: 'mx-prd', country: 'MX', nativeName: 'Partido de la Revolución Democrática', englishName: 'Party of the Democratic Revolution',
+    abbreviation: 'PRD', color: '#FFCB05', founded: '1989', position: 'centre-left',
+    ideologies: ['Social democracy', 'Progressivism', 'Social liberalism'],
+    internationalAffiliations: ['SI / Socialist International', 'PA / Progressive Alliance'],
+    results: [
+      { election: '2024 Mexican legislative election', date: '2024-06-02', voteShare: 2.53, seats: 1, source: 'https://en.wikipedia.org/wiki/2024_Mexican_general_election' },
+      { election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 3.65, seats: 15, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' },
+    ],
+    website: 'https://www.prd.org.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Party_of_the_Democratic_Revolution', qid: 'Q829892',
+  },
+
+  // --- EXTRA-PARLIAMENTARY & REGIONAL PARTIES (12) ---
+  {
+    id: 'mx-pes', country: 'MX', nativeName: 'Partido Encuentro Solidario', englishName: 'Solidarity Encounter Party',
+    abbreviation: 'PES', color: '#6E267B', founded: '2020', position: 'right',
+    ideologies: ['Social conservatism', 'Christian right', 'Conservatism'],
+    results: [{ election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 2.75, seats: 0, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Solidarity_Encounter_Party',
+  },
+  {
+    id: 'mx-fxm', country: 'MX', nativeName: 'Fuerza por México', englishName: 'Force for Mexico',
+    abbreviation: 'FxM', color: '#EC4899', founded: '2020', position: 'centre-left',
+    ideologies: ['Social democracy', 'Progressivism', 'Centrism'],
+    results: [{ election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 2.47, seats: 0, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Force_for_Mexico',
+  },
+  {
+    id: 'mx-rsp', country: 'MX', nativeName: 'Redes Sociales Progresistas', englishName: 'Progressive Social Networks',
+    abbreviation: 'RSP', color: '#E11D48', founded: '2020', position: 'centre',
+    ideologies: ['Centrism', 'Progressivism', 'Liberalism'],
+    results: [{ election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 1.77, seats: 0, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Progressive_Social_Networks',
+  },
+  {
+    id: 'mx-panal', country: 'MX', nativeName: 'Nueva Alianza', englishName: 'New Alliance Party',
+    abbreviation: 'PANAL', color: '#00A8B5', founded: '2005', position: 'centre',
+    ideologies: ['Liberalism', 'Centrism', 'Social liberalism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/New_Alliance_Party_(Mexico)', qid: 'Q1465836',
+  },
+  {
+    id: 'mx-somos', country: 'MX', nativeName: 'Somos México', aliases: ['Somos MX', 'Frente Cívico Nacional'], abbreviation: 'SMX',
+    color: '#EC4899', founded: '2025', position: 'centre',
+    ideologies: ['Liberalism', 'Social democracy', 'Centrism'],
+    website: 'https://somosmx.org.mx/',
+  },
+  {
+    id: 'mx-mv', country: 'MX', nativeName: 'Movimiento Viva México', abbreviation: 'MVM',
+    color: '#1E3A8A', founded: '2024', position: 'far-right',
+    ideologies: ['National conservatism', 'Social conservatism', 'Christian right', 'Right-wing populism'],
+    website: 'https://movimientovivamexico.org/',
+  },
+  {
+    id: 'mx-mlm', country: 'MX', nativeName: 'Movimiento Libertario de México', englishName: 'Libertarian Movement of Mexico', abbreviation: 'MLM',
+    color: '#F5C400', founded: '2016', position: 'right',
+    ideologies: ['Libertarianism', 'Classical liberalism', 'Right-libertarianism'],
+  },
+  {
+    id: 'mx-pirate', country: 'MX', nativeName: 'Partido Pirata Mexicano', englishName: 'Mexican Pirate Party', abbreviation: 'PPM',
+    color: '#111827', founded: '2009', position: 'syncretic',
+    ideologies: ['Pirate politics', 'Civil libertarianism', 'Direct democracy'],
+    internationalAffiliations: ['PPI / Pirate Parties International'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Mexican_Pirate_Party',
+  },
+  {
+    id: 'mx-hagamos', country: 'MX', nativeName: 'Hagamos', abbreviation: 'HAG',
+    color: '#7C3AED', founded: '2020', position: 'centre-left',
+    ideologies: ['Social democracy', 'Progressivism', 'Regionalism'],
+    website: 'https://hagamosjalisco.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Hagamos_(political_party)',
+  },
+  {
+    id: 'mx-futuro', country: 'MX', nativeName: 'Futuro', abbreviation: 'FUT',
+    color: '#2563EB', founded: '2020', position: 'centre-left',
+    ideologies: ['Progressivism', 'Social democracy', 'Feminism', 'Environmentalism'],
+    website: 'https://futurojalisco.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Futuro_(political_party)',
+  },
+  {
+    id: 'mx-pas', country: 'MX', nativeName: 'Partido Sinaloense', englishName: 'Sinaloan Party', abbreviation: 'PAS',
+    color: '#7E22CE', founded: '2012', position: 'centre',
+    ideologies: ['Regionalism', 'Social liberalism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Sinaloan_Party',
+  },
+  {
+    id: 'mx-uns', country: 'MX', nativeName: 'Unión Nacional Sinarquista', englishName: 'National Synarchist Union', abbreviation: 'UNS',
+    color: '#991B1B', founded: '1937', position: 'far-right',
+    ideologies: ['Christian right', 'National conservatism', 'Social conservatism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/National_Synarchist_Union', qid: 'Q1967780',
+  },
+
+  // --- SOCIALIST, COMMUNIST & INTERNATIONAL AFFILIATE PARTIES (20) ---
+  {
+    id: 'mx-pcm', country: 'MX', nativeName: 'Partido Comunista de México', englishName: 'Communist Party of Mexico',
+    abbreviation: 'PCM', color: '#CC0000', founded: '1994', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Anti-imperialism'],
+    internationalAffiliations: ["IMCWP / International Meeting of Communist and Workers' Parties"],
+    website: 'https://comunistas-mexicanos.org/', wikipedia: 'https://en.wikipedia.org/wiki/Communist_Party_of_Mexico_(2011)',
+  },
+  {
+    id: 'mx-pcmlm', country: 'MX', nativeName: 'Partido Comunista de México (Marxista-Leninista)', englishName: 'Communist Party of Mexico (Marxist–Leninist)',
+    abbreviation: 'PCM-ML', color: '#A50021', founded: '1978', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Hoxhaism'],
+    internationalAffiliations: ['CIPOML / International Conference of Marxist–Leninist Parties and Organizations'],
+    website: 'https://vanguardiaproletaria.org/', wikipedia: 'https://en.wikipedia.org/wiki/Communist_Party_of_Mexico_(Marxist%E2%80%93Leninist)',
+  },
+  {
+    id: 'mx-ppsm', country: 'MX', nativeName: 'Partido Popular Socialista de México', englishName: "Popular Socialist Party of Mexico",
+    abbreviation: 'PPSM', color: '#B91C1C', founded: '1997', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Socialism', 'Anti-imperialism'],
+    internationalAffiliations: ["IMCWP / International Meeting of Communist and Workers' Parties"],
+    website: 'https://ppsmexico.org/', wikipedia: 'https://en.wikipedia.org/wiki/Popular_Socialist_Party_of_Mexico',
+  },
+  {
+    id: 'mx-pps', country: 'MX', nativeName: 'Partido Popular Socialista', englishName: 'Popular Socialist Party',
+    abbreviation: 'PPS', color: '#D91E2A', founded: '1948', position: 'left',
+    ideologies: ['Socialism', 'Marxism', 'Left-wing nationalism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Popular_Socialist_Party_(Mexico)', qid: 'Q1465845',
+  },
+  {
+    id: 'mx-ocr', country: 'MX', nativeName: 'Organización Comunista Revolucionaria', englishName: 'Revolutionary Communist Organization',
+    formerNames: ['La Izquierda Socialista'], abbreviation: 'OCR', color: '#DA251D', founded: '2024', position: 'far-left',
+    ideologies: ['Communism', 'Trotskyism', 'Marxism'],
+    internationalAffiliations: ['RCI / Revolutionary Communist International'],
+    website: 'https://marxismo.mx/',
+  },
+  {
+    id: 'mx-mts', country: 'MX', nativeName: 'Movimiento de los Trabajadores Socialistas', englishName: 'Socialist Workers Movement',
+    abbreviation: 'MTS', color: '#DC2626', founded: '2004', position: 'far-left',
+    ideologies: ['Trotskyism', 'Communism', 'Marxism', 'Revolutionary socialism'],
+    internationalAffiliations: ['FT-CI / Trotskyist Fraction – Fourth International'],
+    website: 'https://www.laizquierdadiario.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Workers_Movement_(Mexico)',
+  },
+  {
+    id: 'mx-prt', country: 'MX', nativeName: 'Partido Revolucionario de los Trabajadores', englishName: "Revolutionary Workers' Party",
+    abbreviation: 'PRT', color: '#C8102E', founded: '1976', position: 'far-left',
+    ideologies: ['Trotskyism', 'Communism', 'Marxism', 'Eco-socialism'],
+    internationalAffiliations: ['FI / Fourth International'],
+    website: 'https://prt.org.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Revolutionary_Workers%27_Party_(Mexico)', qid: 'Q2146972',
+  },
+  {
+    id: 'mx-pos', country: 'MX', nativeName: 'Movimiento al Socialismo', formerNames: ['Partido Obrero Socialista'],
+    abbreviation: 'MAS-MX', color: '#B91C1C', founded: '1980', position: 'far-left',
+    ideologies: ['Trotskyism', 'Communism', 'Marxism', 'Socialism'],
+    internationalAffiliations: ['ISL / International Socialist League'],
+    website: 'https://masmexico.org/',
+  },
+  {
+    id: 'mx-as', country: 'MX', nativeName: 'Alternativa Socialista', englishName: 'Socialist Alternative (Mexico)',
+    abbreviation: 'AS-MX', color: '#D91E2A', founded: '2019', position: 'far-left',
+    ideologies: ['Trotskyism', 'Communism', 'Marxism', 'Socialism'],
+    internationalAffiliations: ['ISA / International Socialist Alternative'],
+    website: 'https://alternativasocialista.org.mx/',
+  },
+  {
+    id: 'mx-lct', country: 'MX', nativeName: 'Liga Comunista de los Trabajadores', englishName: "Workers' Communist League",
+    abbreviation: 'LCT', color: '#991B1B', founded: '2016', position: 'far-left',
+    ideologies: ['Trotskyism', 'Communism', 'Marxism'],
+    internationalAffiliations: ['IWL-FI / International Workers League – Fourth International'],
+  },
+  {
+    id: 'mx-sep', country: 'MX', nativeName: 'Grupo Socialista por la Igualdad', englishName: 'Socialist Equality Group (Mexico)',
+    abbreviation: 'GSI', color: '#B91C1C', founded: '2018', position: 'far-left',
+    ideologies: ['Trotskyism', 'Communism', 'Orthodox Marxism'],
+    internationalAffiliations: ['ICFI / International Committee of the Fourth International'],
+    website: 'https://www.wsws.org/es',
+  },
+  {
+    id: 'mx-nci', country: 'MX', nativeName: 'Núcleo Comunista Internacionalista', englishName: 'Internationalist Communist Nucleus',
+    abbreviation: 'NCI', color: '#991B1B', founded: '2020', position: 'far-left',
+    ideologies: ['Left communism', 'Communism', 'Marxism'],
+    internationalAffiliations: ['ICT / Internationalist Communist Tendency'],
+  },
+  {
+    id: 'mx-ls', country: 'MX', nativeName: 'Liga Socialista', englishName: 'Socialist League (Mexico)',
+    abbreviation: 'LS-MX', color: '#C81E1E', founded: '2015', position: 'far-left',
+    ideologies: ['Trotskyism', 'Communism', 'Marxism'],
+    internationalAffiliations: ['CRFI / Coordinating Committee for the Refoundation of the Fourth International'],
+  },
+  {
+    id: 'mx-fpr', country: 'MX', nativeName: 'Frente Popular Revolucionario', englishName: 'Revolutionary Popular Front',
+    abbreviation: 'FPR', color: '#CC0000', founded: '2002', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Anti-imperialism'],
+    website: 'https://fprmexico.org/', wikipedia: 'https://en.wikipedia.org/wiki/Popular_Revolutionary_Front',
+  },
+  {
+    id: 'mx-mcm', country: 'MX', nativeName: 'Movimiento Comunista Mexicano', englishName: 'Mexican Communist Movement',
+    abbreviation: 'MCM', color: '#B22222', founded: '2008', position: 'far-left',
+    ideologies: ['Communism', 'Marxism', 'Socialism'],
+    website: 'https://movimientocomunistamexicano.org/',
+  },
+  {
+    id: 'mx-lus', country: 'MX', nativeName: 'Liga de Unidad Socialista', englishName: 'Socialist Unity League',
+    abbreviation: 'LUS', color: '#DC2626', founded: '1996', position: 'far-left',
+    ideologies: ['Trotskyism', 'Socialism', 'Marxism'],
+    website: 'https://unidadsocialista.org/',
+  },
+  {
+    id: 'mx-opt', country: 'MX', nativeName: 'Organización Política del Pueblo y los Trabajadores', englishName: "Political Organization of the People and Workers",
+    abbreviation: 'OPT', color: '#E11D48', founded: '2011', position: 'left',
+    ideologies: ['Democratic socialism', 'Socialism', 'Labourism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Political_Organization_of_the_People_and_Workers',
+  },
+  {
+    id: 'mx-cni', country: 'MX', nativeName: 'Congreso Nacional Indígena', englishName: 'National Indigenous Congress',
+    aliases: ['Concejo Indígena de Gobierno', 'EZLN'], abbreviation: 'CNI',
+    color: '#111827', founded: '1996', position: 'far-left',
+    ideologies: ['Libertarian socialism', 'Socialism', 'Anti-capitalism', 'Indigenous rights'],
+    website: 'https://www.congresonacionalindigena.org/', wikipedia: 'https://en.wikipedia.org/wiki/National_Indigenous_Congress',
+  },
+  {
+    id: 'mx-pcr', country: 'MX', nativeName: 'Partido Comunista Revolucionario (México)', englishName: 'Revolutionary Communist Party (Mexico)',
+    abbreviation: 'PCR-MX', color: '#991B1B', founded: '1995', position: 'far-left',
+    ideologies: ['Communism', 'Maoism', 'Marxism–Leninism'],
+  },
+  {
+    id: 'mx-mspp', country: 'MX', nativeName: 'Movimiento Socialista del Poder Popular', englishName: 'Socialist Movement of Popular Power',
+    abbreviation: 'MSPP', color: '#DC2626', founded: '2015', position: 'far-left',
+    ideologies: ['Socialism', 'Marxism', 'Anti-imperialism'],
+  },
+];
+
 const all = [
   ...US_NATIONAL,
   ...CA_NATIONAL,
@@ -1532,6 +1853,7 @@ const all = [
   ...CA_PROVINCIAL,
   ...US_STATE_PARTIES,
   ...NA_TERRITORY_PARTIES,
+  ...MX_PARTIES,
 ].map(makeParty);
 
 // Validate uniqueness
@@ -1545,4 +1867,4 @@ await fs.writeFile(
   new URL('../data/north-america-parties.json', import.meta.url),
   JSON.stringify(all, null, 2) + '\n',
 );
-console.log(`Wrote ${all.length} North American parties (US national: ${US_NATIONAL.length}, CA national: ${CA_NATIONAL.length}, PR: ${PR_PARTIES.length}, CA provincial/territorial: ${CA_PROVINCIAL.length}, US state-specific: ${US_STATE_PARTIES.length}, US/EU territories in NA: ${NA_TERRITORY_PARTIES.length}).`);
+console.log(`Wrote ${all.length} North American parties (US national: ${US_NATIONAL.length}, CA national: ${CA_NATIONAL.length}, MX: ${MX_PARTIES.length}, PR: ${PR_PARTIES.length}, CA provincial/territorial: ${CA_PROVINCIAL.length}, US state-specific: ${US_STATE_PARTIES.length}, US/EU territories in NA: ${NA_TERRITORY_PARTIES.length}).`);

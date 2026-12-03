@@ -200,9 +200,11 @@ test('separate-ballot territories stay independent and never inherit parent nati
 test('North America geography covers US (50 states + DC), Canada (13 provinces/territories), Puerto Rico, and region filtering', () => {
   const us = geography.countries.find(c => c.id === 'US');
   const ca = geography.countries.find(c => c.id === 'CA');
+  const mx = geography.countries.find(c => c.id === 'MX');
   const pr = geography.countries.find(c => c.id === 'PR');
   assert.ok(us && us.continent === 'NA' && us.regions.length === 51);
   assert.ok(ca && ca.continent === 'NA' && ca.regions.length === 13);
+  assert.ok(mx && mx.continent === 'NA' && mx.paths.length > 0);
   assert.ok(pr && pr.continent === 'NA' && !pr.inset && pr.paths.length > 0);
   assert.ok(!us.regions.find(r => r.id === 'US-AK')?.inset && us.regions.find(r => r.id === 'US-AK')?.paths.length > 0);
   assert.ok(!us.regions.find(r => r.id === 'US-HI')?.inset && us.regions.find(r => r.id === 'US-HI')?.paths.length > 0);
