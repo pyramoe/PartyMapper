@@ -73,25 +73,35 @@ export function mapSvgArtwork(source,background,mode='auto') {
       node.remove();
     }
   }
+  const paintedTags = new Set(['path','rect','circle','ellipse','line','polyline','polygon','text','tspan','stop']);
+  const effectiveFill = node => {
+    for (let cur = node; cur && cur.nodeType === 1; cur = cur.parentNode) {
+      const val = cur.getAttribute?.('fill');
+      if (val != null && val !== '') return val.toLowerCase() === 'none' ? null : paintRGB(val);
+    }
+    return node.localName === 'line' || node.localName === 'stop' ? null : [0,0,0];
+  };
   const inkRgb = rgb(ink);
   const distinctColors = new Set();
   let hasContrastingColor = false;
+  let hasInkForeground = false;
   for (const node of all) {
-    if (node.closest('clipPath,mask')) continue;
-    for (const attr of ['fill','stroke','stop-color','color']) {
-      const color = paintRGB(node.getAttribute(attr));
-      if (!color) continue;
+    if (node.closest('clipPath,mask') || !paintedTags.has(node.localName)) continue;
+    const paints = [
+      node.localName !== 'stop' ? effectiveFill(node) : null,
+      paintRGB(node.getAttribute('stroke')),
+      paintRGB(node.getAttribute('stop-color')),
+    ].filter(Boolean);
+    for (const color of paints) {
       if (removedWhite && near(color,[255,255,255],20)) continue;
       distinctColors.add(color.join(','));
       if (ratio(color, key) >= 2.2) hasContrastingColor = true;
+      if (!removedWhite && near(color, inkRgb, 25)) hasInkForeground = true;
     }
   }
-  const hasInkForeground = !removedWhite && all.some(node => !node.closest('clipPath,mask')
-    && ['fill','stroke','stop-color','color'].some(attr => {
-      const color = paintRGB(node.getAttribute(attr));
-      return color && near(color, inkRgb, 25);
-    }));
-  const preserveMulticolor = !removedWhite && (hasInkForeground || (distinctColors.size >= 2 && hasContrastingColor));
+  const singleColor = distinctColors.size <= 1;
+  const preserveMulticolor = !removedWhite && !singleColor && (hasInkForeground || (distinctColors.size >= 2 && hasContrastingColor));
+  if (singleColor && !hasInkForeground && !root.hasAttribute('fill')) root.setAttribute('fill', ink);
   for (const node of all) {
     if (node.closest('clipPath,mask')) continue;
     for (const attr of ['fill','stroke','stop-color','color']) {
@@ -99,6 +109,7 @@ export function mapSvgArtwork(source,background,mode='auto') {
       if (!color) continue;
       if (removedWhite && near(color,[255,255,255],20)) node.setAttribute(attr,'none');
       else if (mode==='white'||mode==='black') node.setAttribute(attr,ink);
+      else if (singleColor && !hasInkForeground) node.setAttribute(attr,ink);
       else if (!preserveMulticolor && (near(color,key)||((palette.size===1||Math.max(...color)-Math.min(...color)<12)&&ratio(color,key)<3))) node.setAttribute(attr,ink);
     }
   }
@@ -207,11 +218,11 @@ export function mapLogoPresentation(source,background,mode='auto') {
   return mapArt.get(cacheKey);
 }
 
-/** Only automatically recolor transparent, nearly monochrome, low-contrast artwork. */
+/** Automatically recolor transparent single-color artwork to contrasting white or black. */
 export function logoPixelTone(pixels, background) {
   if (!/^#[\da-f]{6}$/i.test(background ?? '')) return 'original';
-  const color = rgb(background), sum = [0,0,0], square = [0,0,0];
-  let weight = 0, poor = 0, solid = 0;
+  const sum = [0,0,0], square = [0,0,0];
+  let weight = 0, solid = 0;
   for (let i=0;i<pixels.length;i+=4) {
     const alpha = pixels[i+3]/255;
     if (alpha >= 0.98) solid++;
@@ -221,12 +232,13 @@ export function logoPixelTone(pixels, background) {
       sum[channel] += pixels[i+channel]*alpha;
       square[channel] += pixels[i+channel]**2*alpha;
     }
-    const composited = color.map((value,channel) => value*(1-alpha)+pixels[i+channel]*alpha);
-    if (ratio(composited,color) < 3) poor += alpha;
   }
-  if (!weight || solid/(pixels.length/4) > 0.97 || poor/weight < 0.65) return 'original';
-  if (sum.some((value,channel) => square[channel]/weight-(value/weight)**2 > 40**2)) return 'original';
-  return contrastingInk(background) === '#ffffff' ? 'white' : 'black';
+  if (!weight || solid/(pixels.length/4) > 0.97) return 'original';
+  if (sum.some((value,channel) => square[channel]/weight-(value/weight)**2 > 34**2)) return 'original';
+  const mean = sum.map(value => value / weight);
+  const ink = contrastingInk(background);
+  if (near(mean, rgb(ink), 25)) return 'original';
+  return ink === '#ffffff' ? 'white' : 'black';
 }
 
 const treatments = new Map();

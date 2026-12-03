@@ -26,7 +26,10 @@ test('automatic contrast changes same-color transparent artwork without flatteni
   const pixels = (first,second=first) => new Uint8ClampedArray([...first,255,...second,255,0,0,0,0,0,0,0,0]);
   assert.equal(logoPixelTone(pixels([198,40,40]),'#c62828'),'white');
   assert.equal(logoPixelTone(pixels([255,222,0]),'#ffde00'),'black');
+  assert.equal(logoPixelTone(pixels([170,0,0]),'#00569c'),'white');
+  assert.equal(logoPixelTone(pixels([170,0,0]),'#ffde00'),'black');
   assert.equal(logoPixelTone(pixels([255,255,255]),'#c62828'),'original');
+  assert.equal(logoPixelTone(pixels([0,0,0]),'#ffde00'),'original');
   assert.equal(logoPixelTone(pixels([198,40,40],[0,0,255]),'#c62828'),'original');
   assert.equal(logoPixelTone(new Uint8ClampedArray([198,40,40,255]),'#c62828'),'original');
 });
