@@ -1259,6 +1259,179 @@
     "quality": "curated"
   },
   {
+    "id": "us-frso",
+    "country": "US",
+    "regions": [],
+    "nativeName": "Freedom Road Socialist Organization",
+    "englishName": "Freedom Road Socialist Organization",
+    "abbreviation": "FRSO",
+    "aliases": [
+      "OSCL"
+    ],
+    "color": "#B91C1C",
+    "founded": "1985",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Anti-imperialism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://frso.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Freedom_Road_Socialist_Organization",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Freedom_Road_Socialist_Organization"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "us-plp",
+    "country": "US",
+    "regions": [],
+    "nativeName": "Progressive Labor Party",
+    "englishName": "Progressive Labor Party",
+    "abbreviation": "PLP",
+    "color": "#CC0000",
+    "founded": "1961",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Anti-revisionism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://www.plp.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Progressive_Labor_Party_(United_States)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Progressive_Labor_Party_(United_States)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "us-socact",
+    "country": "US",
+    "regions": [],
+    "nativeName": "Socialist Action",
+    "englishName": "Socialist Action",
+    "abbreviation": "SA-US",
+    "color": "#DC2626",
+    "founded": "1983",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Socialism",
+      "Eco-socialism"
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "website": "https://socialistaction.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Action_(United_States)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Action_(United_States)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "us-sdusa",
+    "country": "US",
+    "regions": [],
+    "nativeName": "Social Democrats, USA",
+    "englishName": "Social Democrats, USA",
+    "abbreviation": "SDUSA",
+    "color": "#E11D48",
+    "founded": "1972",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Democratic socialism",
+      "Labourism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://socialistcurrents.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Social_Democrats,_USA",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Social_Democrats,_USA"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "us-ccds",
+    "country": "US",
+    "regions": [],
+    "nativeName": "Committees of Correspondence for Democracy and Socialism",
+    "englishName": "Committees of Correspondence for Democracy and Socialism",
+    "abbreviation": "CCDS",
+    "color": "#C81E1E",
+    "founded": "1991",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://www.cc-ds.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Committees_of_Correspondence_for_Democracy_and_Socialism",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Committees_of_Correspondence_for_Democracy_and_Socialism"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "us-wsb",
+    "country": "US",
+    "regions": [],
+    "nativeName": "Workers Strike Back",
+    "englishName": "Workers Strike Back",
+    "abbreviation": "WSB",
+    "color": "#D91E2A",
+    "founded": "2023",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Labourism",
+      "Anti-capitalism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://www.workersstrikeback.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Workers_Strike_Back",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Workers_Strike_Back"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
     "id": "ca-lpc",
     "country": "CA",
     "regions": [],
@@ -1674,10 +1847,12 @@
     "regions": [],
     "nativeName": "Marxist–Leninist Party of Canada",
     "englishName": "Marxist–Leninist Party of Canada",
-    "abbreviation": "MLPC",
+    "abbreviation": "CPC-ML",
     "aliases": [
+      "Communist Party of Canada (Marxist-Leninist)",
       "Parti marxiste-léniniste du Canada",
-      "CPC(M-L)"
+      "CPC(M-L)",
+      "MLPC"
     ],
     "color": "#A50021",
     "founded": "1970",
@@ -2161,6 +2336,157 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Council_of_Canadians"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "ca-ssn",
+    "country": "CA",
+    "regions": [],
+    "nativeName": "Spring Socialist Network",
+    "englishName": "Spring Socialist Network",
+    "abbreviation": "SSN",
+    "aliases": [
+      "Spring Magazine"
+    ],
+    "color": "#DC2626",
+    "founded": "2018",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Eco-socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://springmag.ca/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spring_Socialist_Network",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spring_Socialist_Network"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "ca-sp",
+    "country": "CA",
+    "regions": [],
+    "nativeName": "Socialist Project",
+    "englishName": "Socialist Project",
+    "abbreviation": "SP",
+    "aliases": [
+      "The Bullet"
+    ],
+    "color": "#B91C1C",
+    "founded": "2004",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Anti-capitalism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://socialistproject.ca/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Project",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Project"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "ca-cl",
+    "country": "CA",
+    "regions": [],
+    "nativeName": "Communist League",
+    "englishName": "Communist League",
+    "abbreviation": "CL",
+    "aliases": [
+      "Ligue communiste"
+    ],
+    "color": "#AA0000",
+    "founded": "1977",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Castroism",
+      "Trotskyism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://themilitant.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Communist_League_(Canada)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Communist_League_(Canada)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "ca-ycl",
+    "country": "CA",
+    "regions": [],
+    "nativeName": "Young Communist League of Canada",
+    "englishName": "Young Communist League of Canada",
+    "abbreviation": "YCL-LJC",
+    "aliases": [
+      "Ligue de la jeunesse communiste du Canada"
+    ],
+    "color": "#CC0000",
+    "founded": "1923",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://ycl-ljc.ca/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Young_Communist_League_of_Canada",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Young_Communist_League_of_Canada"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "ca-ndpsc",
+    "country": "CA",
+    "regions": [],
+    "nativeName": "New Democratic Party Socialist Caucus",
+    "englishName": "New Democratic Party Socialist Caucus",
+    "abbreviation": "NDPSC",
+    "color": "#EA580C",
+    "founded": "1998",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Eco-socialism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://ndpsocialists.ca/",
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Democratic_Party_Socialist_Caucus",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_Democratic_Party_Socialist_Caucus"
       }
     ],
     "status": "active",
@@ -2832,6 +3158,90 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Freedom_Party_of_British_Columbia"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "ca-bc-cope",
+    "country": "CA",
+    "regions": [
+      "CA-BC"
+    ],
+    "nativeName": "Coalition of Progressive Electors",
+    "englishName": "Coalition of Progressive Electors",
+    "abbreviation": "COPE",
+    "color": "#DC2626",
+    "founded": "1968",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Progressivism",
+      "Municipalism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://www.copevancouver.ca/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Coalition_of_Progressive_Electors",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coalition_of_Progressive_Electors"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "ca-bc-dsov",
+    "country": "CA",
+    "regions": [
+      "CA-BC"
+    ],
+    "nativeName": "Democratic Socialists of Vancouver",
+    "englishName": "Democratic Socialists of Vancouver",
+    "abbreviation": "DSOV",
+    "color": "#E11D48",
+    "founded": "2020",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Socialism",
+      "Eco-socialism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://dsov.ca/",
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
+  },
+  {
+    "id": "ca-bc-onecity",
+    "country": "CA",
+    "regions": [
+      "CA-BC"
+    ],
+    "nativeName": "OneCity Vancouver",
+    "englishName": "OneCity Vancouver",
+    "abbreviation": "OneCity",
+    "color": "#14B8A6",
+    "founded": "2014",
+    "position": "centre-left",
+    "ideologies": [
+      "Progressivism",
+      "Social democracy",
+      "Urbanism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://www.onecityvancouver.ca/",
+    "wikipedia": "https://en.wikipedia.org/wiki/OneCity_Vancouver",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/OneCity_Vancouver"
       }
     ],
     "status": "active",

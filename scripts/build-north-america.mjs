@@ -317,6 +317,43 @@ const US_NATIONAL = [
     internationalAffiliations: ['UCI / Internationalist Communist Union'],
     website: 'https://the-spark.net/', wikipedia: 'https://en.wikipedia.org/wiki/Spark_(organization)', qid: 'Q7573634',
   },
+  {
+    id: 'us-frso', country: 'US', nativeName: 'Freedom Road Socialist Organization', abbreviation: 'FRSO',
+    aliases: ['OSCL'], color: '#B91C1C', founded: '1985', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Anti-imperialism'],
+    website: 'https://frso.org/', wikipedia: 'https://en.wikipedia.org/wiki/Freedom_Road_Socialist_Organization',
+  },
+  {
+    id: 'us-plp', country: 'US', nativeName: 'Progressive Labor Party', abbreviation: 'PLP',
+    color: '#CC0000', founded: '1961', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Anti-revisionism'],
+    website: 'https://www.plp.org/', wikipedia: 'https://en.wikipedia.org/wiki/Progressive_Labor_Party_(United_States)',
+  },
+  {
+    id: 'us-socact', country: 'US', nativeName: 'Socialist Action', abbreviation: 'SA-US',
+    color: '#DC2626', founded: '1983', position: 'far-left',
+    ideologies: ['Trotskyism', 'Socialism', 'Eco-socialism'],
+    internationalAffiliations: ['FI / Fourth International'],
+    website: 'https://socialistaction.org/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Action_(United_States)',
+  },
+  {
+    id: 'us-sdusa', country: 'US', nativeName: 'Social Democrats, USA', abbreviation: 'SDUSA',
+    color: '#E11D48', founded: '1972', position: 'centre-left',
+    ideologies: ['Social democracy', 'Democratic socialism', 'Labourism'],
+    website: 'https://socialistcurrents.org/', wikipedia: 'https://en.wikipedia.org/wiki/Social_Democrats,_USA',
+  },
+  {
+    id: 'us-ccds', country: 'US', nativeName: 'Committees of Correspondence for Democracy and Socialism', abbreviation: 'CCDS',
+    color: '#C81E1E', founded: '1991', position: 'left',
+    ideologies: ['Democratic socialism', 'Marxism', 'Socialism'],
+    website: 'https://www.cc-ds.org/', wikipedia: 'https://en.wikipedia.org/wiki/Committees_of_Correspondence_for_Democracy_and_Socialism',
+  },
+  {
+    id: 'us-wsb', country: 'US', nativeName: 'Workers Strike Back', abbreviation: 'WSB',
+    color: '#D91E2A', founded: '2023', position: 'far-left',
+    ideologies: ['Socialism', 'Labourism', 'Anti-capitalism'],
+    website: 'https://www.workersstrikeback.org/', wikipedia: 'https://en.wikipedia.org/wiki/Workers_Strike_Back',
+  },
 ];
 
 // ============================================================================
@@ -421,8 +458,8 @@ const CA_NATIONAL = [
     website: 'https://communist-party.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Communist_Party_of_Canada', qid: 'Q1120545',
   },
   {
-    id: 'ca-mlpc', country: 'CA', nativeName: 'Marxist–Leninist Party of Canada', abbreviation: 'MLPC',
-    aliases: ['Parti marxiste-léniniste du Canada', 'CPC(M-L)'], color: '#A50021', founded: '1970',
+    id: 'ca-mlpc', country: 'CA', nativeName: 'Marxist–Leninist Party of Canada', abbreviation: 'CPC-ML',
+    aliases: ['Communist Party of Canada (Marxist-Leninist)', 'Parti marxiste-léniniste du Canada', 'CPC(M-L)', 'MLPC'], color: '#A50021', founded: '1970',
     position: 'far-left', ideologies: ['Communism', 'Marxism–Leninism', 'Anti-revisionism'],
     website: 'https://cpcml.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Marxist%E2%80%93Leninist_Party_of_Canada', qid: 'Q1780515',
   },
@@ -523,6 +560,36 @@ const CA_NATIONAL = [
     position: 'left', ideologies: ['Progressivism', 'Social justice', 'Environmentalism'],
     internationalAffiliations: ['PI / Progressive International'],
     website: 'https://canadians.org/', wikipedia: 'https://en.wikipedia.org/wiki/Council_of_Canadians', qid: 'Q370804',
+  },
+  {
+    id: 'ca-ssn', country: 'CA', nativeName: 'Spring Socialist Network', abbreviation: 'SSN',
+    aliases: ['Spring Magazine'], color: '#DC2626', founded: '2018',
+    position: 'far-left', ideologies: ['Socialism', 'Eco-socialism', 'Marxism'],
+    website: 'https://springmag.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Spring_Socialist_Network',
+  },
+  {
+    id: 'ca-sp', country: 'CA', nativeName: 'Socialist Project', abbreviation: 'SP',
+    aliases: ['The Bullet'], color: '#B91C1C', founded: '2004',
+    position: 'far-left', ideologies: ['Socialism', 'Anti-capitalism', 'Marxism'],
+    website: 'https://socialistproject.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Project',
+  },
+  {
+    id: 'ca-cl', country: 'CA', nativeName: 'Communist League', abbreviation: 'CL',
+    aliases: ['Ligue communiste'], color: '#AA0000', founded: '1977',
+    position: 'far-left', ideologies: ['Communism', 'Castroism', 'Trotskyism'],
+    website: 'https://themilitant.com/', wikipedia: 'https://en.wikipedia.org/wiki/Communist_League_(Canada)',
+  },
+  {
+    id: 'ca-ycl', country: 'CA', nativeName: 'Young Communist League of Canada', abbreviation: 'YCL-LJC',
+    aliases: ['Ligue de la jeunesse communiste du Canada'], color: '#CC0000', founded: '1923',
+    position: 'far-left', ideologies: ['Communism', 'Marxism–Leninism'],
+    website: 'https://ycl-ljc.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Young_Communist_League_of_Canada',
+  },
+  {
+    id: 'ca-ndpsc', country: 'CA', nativeName: 'New Democratic Party Socialist Caucus', abbreviation: 'NDPSC',
+    color: '#EA580C', founded: '1998',
+    position: 'left', ideologies: ['Democratic socialism', 'Eco-socialism', 'Socialism'],
+    website: 'https://ndpsocialists.ca/', wikipedia: 'https://en.wikipedia.org/wiki/New_Democratic_Party_Socialist_Caucus',
   },
 ];
 
@@ -639,6 +706,9 @@ const CA_PROVINCIAL = [
   // --- BRITISH COLUMBIA (CA-BC) ---
   { id: 'ca-bc-united', country: 'CA', regions: ['CA-BC'], nativeName: 'BC United', abbreviation: 'BCU', formerNames: ['British Columbia Liberal Party'], color: '#0284C7', founded: '1903', position: 'centre-right', ideologies: ['Liberalism', 'Fiscal conservatism'], wikipedia: 'https://en.wikipedia.org/wiki/BC_United' },
   { id: 'ca-bc-freedom', country: 'CA', regions: ['CA-BC'], nativeName: 'Freedom Party of British Columbia', abbreviation: 'FPBC', color: '#4B5563', founded: '2001', position: 'right', ideologies: ['Right-libertarianism'], wikipedia: 'https://en.wikipedia.org/wiki/Freedom_Party_of_British_Columbia' },
+  { id: 'ca-bc-cope', country: 'CA', regions: ['CA-BC'], nativeName: 'Coalition of Progressive Electors', abbreviation: 'COPE', color: '#DC2626', founded: '1968', position: 'left', ideologies: ['Democratic socialism', 'Progressivism', 'Municipalism'], website: 'https://www.copevancouver.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Coalition_of_Progressive_Electors' },
+  { id: 'ca-bc-dsov', country: 'CA', regions: ['CA-BC'], nativeName: 'Democratic Socialists of Vancouver', abbreviation: 'DSOV', color: '#E11D48', founded: '2020', position: 'left', ideologies: ['Democratic socialism', 'Socialism', 'Eco-socialism'], website: 'https://dsov.ca/' },
+  { id: 'ca-bc-onecity', country: 'CA', regions: ['CA-BC'], nativeName: 'OneCity Vancouver', abbreviation: 'OneCity', color: '#14B8A6', founded: '2014', position: 'centre-left', ideologies: ['Progressivism', 'Social democracy', 'Urbanism'], website: 'https://www.onecityvancouver.ca/', wikipedia: 'https://en.wikipedia.org/wiki/OneCity_Vancouver' },
 
   // --- MANITOBA (CA-MB) ---
   { id: 'ca-mb-keystone', country: 'CA', regions: ['CA-MB'], nativeName: 'Keystone Party of Manitoba', abbreviation: 'KP', color: '#047857', founded: '2022', position: 'right', ideologies: ['Conservatism', 'Right-libertarianism'], results: [{ election: '2023 Manitoba general election', date: '2023-10-03', voteShare: 0.76, seats: 0 }], wikipedia: 'https://en.wikipedia.org/wiki/Keystone_Party' },
