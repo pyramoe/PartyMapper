@@ -65,7 +65,11 @@ const defunctStatuses = ["defunct", "dissolved", "merged"];
 const uncertainStatuses = ["uncertain", "pending", "unverified"];
 const isArchived = (party) => ["archived", "deleted"].includes(party.status) || party.archived === true || party.deleted === true;
 const titleCase = (label) => String(label ?? "").replace(/^./u, (character) => character.toUpperCase()).replace(/[-_]/g, " ");
-const latestResult = (party) => [...array(party.results)].filter(Boolean).sort(byNewest)[0];
+const isEpElection = (entry) => /european parliament/i.test(String(entry?.election ?? ""));
+const latestResult = (party) => {
+  const all = [...array(party.results)].filter(Boolean).sort(byNewest);
+  return all.find((entry) => !isEpElection(entry)) ?? all[0];
+};
 const valueAsJSON = (value) => value == null || (Array.isArray(value) && !value.length) ? "" : JSON.stringify(value, null, 2);
 
 function webAddress(value) {

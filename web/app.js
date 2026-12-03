@@ -484,8 +484,10 @@ const REGIONAL_EP_FALLBACK = {
 
 function partyVoteShare(party) {
   const results = Array.isArray(party?.results) ? party.results : [];
-  const sorted = [...results].filter(r => r && Number.isFinite(Number(r.voteShare))).sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
-  return sorted.length ? Number(sorted[0].voteShare) : 0;
+  const valid = [...results].filter(r => r && Number.isFinite(Number(r.voteShare))).sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+  const nat = valid.find(r => !/european parliament/i.test(String(r.election || '')));
+  const pick = nat ?? valid[0];
+  return pick ? Number(pick.voteShare) : 0;
 }
 
 function partyAnySeats(party) {
