@@ -10961,10 +10961,17 @@
         "seats": 0
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moral_Restoration_Movement"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "wikipedia": "https://en.wikipedia.org/wiki/Moral_Restoration_Movement",
+    "qid": "Q138011438"
   },
   {
     "id": "dm-dlp",
@@ -11079,13 +11086,7 @@
         "seats": 0
       }
     ],
-    "wikipedia": "https://en.wikipedia.org/wiki/Team_Unity_Dominica",
-    "sources": [
-      {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Team_Unity_Dominica"
-      }
-    ],
+    "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -11272,13 +11273,7 @@
         "seats": 0
       }
     ],
-    "wikipedia": "https://en.wikipedia.org/wiki/National_Green_Party_(Saint_Lucia)",
-    "sources": [
-      {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/National_Green_Party_(Saint_Lucia)"
-      }
-    ],
+    "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -11299,13 +11294,7 @@
       "Liberalism"
     ],
     "internationalAffiliations": [],
-    "wikipedia": "https://en.wikipedia.org/wiki/Lucian_People%27s_Movement",
-    "sources": [
-      {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Lucian_People%27s_Movement"
-      }
-    ],
+    "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -13120,19 +13109,19 @@
         "source": "https://en.wikipedia.org/wiki/2017_Bahamian_general_election"
       }
     ],
-    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_National_Alliance",
     "regions": [],
     "englishName": "Democratic National Alliance",
     "sources": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Democratic_National_Alliance"
+        "url": "https://en.wikipedia.org/wiki/Democratic_National_Alliance_(Bahamas)"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q5255657"
+    "qid": "Q5255657",
+    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_National_Alliance_(Bahamas)"
   },
   {
     "id": "bs-ucp",
@@ -14006,14 +13995,8 @@
         "source": "https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election"
       }
     ],
-    "wikipedia": "https://en.wikipedia.org/wiki/Liberal_Reformist_Party",
     "regions": [],
-    "sources": [
-      {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Liberal_Reformist_Party"
-      }
-    ],
+    "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
@@ -14062,8 +14045,7 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q25406051",
-    "website": "http://www.pqdc.org/"
+    "qid": "Q25406051"
   },
   {
     "id": "do-psc",
@@ -14145,7 +14127,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q6971514"
+    "qid": "Q6971514",
+    "website": "https://pnvc.org/"
   },
   {
     "id": "do-apd",
@@ -15141,10 +15124,17 @@
       }
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Renmen_Ayiti"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "wikipedia": "https://en.wikipedia.org/wiki/Renmen_Ayiti",
+    "qid": "Q137538064"
   },
   {
     "id": "ht-consortium",
@@ -15388,10 +15378,17 @@
       "Socialism"
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Movement_for_the_Organization_of_the_Country"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "wikipedia": "https://en.wikipedia.org/wiki/Movement_for_the_Organization_of_the_Country",
+    "qid": "Q97760438"
   },
   {
     "id": "ht-npch-ml",
