@@ -38,13 +38,19 @@ function refreshTerritories() {
   for (const country of geography.countries) {
     const separateRegions = (country.regions ?? []).filter(isSeparateTerritory);
     const regularRegions = (country.regions ?? []).filter(region => !isSeparateTerritory(region));
+    const regularSelectable = regularRegions.filter(region => !region.selectionId || region.selectionId === region.id);
     const children = subdivided(current, country.id)
-      ? regularRegions.filter(region => !region.selectionId || region.selectionId === region.id)
+      ? regularSelectable
       : (current.nationalScopes?.[country.id] ?? [])
-        .map(id => regularRegions.find(region => region.id === id && (!region.selectionId || region.selectionId === region.id)))
+        .map(id => regularSelectable.find(region => region.id === id))
         .filter(Boolean);
-    const matches = item => (!query || (item.name + ' ' + item.id).toLowerCase().includes(query))
-      && (!unpickedOnly || !effectiveParty(current, item.id, country.id));
+    const childParties = children.map(r => activeParty(effectiveParty(current, r.id, country.id))).filter(Boolean);
+    const countryFullyPicked = Boolean(
+      activeParty(effectiveParty(current, country.id, country.id))
+      || (regularSelectable.length > 0 && regularSelectable.every(r => activeParty(effectiveParty(current, r.id, country.id))))
+    );
+    const matches = (item, isCountryRow = false) => (!query || (item.name + ' ' + item.id).toLowerCase().includes(query))
+      && (!unpickedOnly || (isCountryRow ? !countryFullyPicked : !activeParty(effectiveParty(current, item.id, country.id))));
     const addRow = (item, isRegion) => {
       const row = document.createElement('button');
       row.type = 'button';
@@ -54,25 +60,42 @@ function refreshTerritories() {
       const swatch = document.createElement('span');
       swatch.className = 'swatch';
       const party = activeParty(effectiveParty(current, item.id, country.id));
-      swatch.style.backgroundColor = current.styles[item.id]?.color || (party ? displayColor(party) : current.settings.neutral);
-      const name = document.createElement('span');
-      name.textContent = item.name;
-      row.append(swatch, name);
-      if (party) {
+      const regionalSummary = !isRegion && !party && childParties.length ? childParties : null;
+      if (regionalSummary) {
+        const counts = new Map();
+        for (const p of regionalSummary) counts.set(p.id, { party: p, n: (counts.get(p.id)?.n ?? 0) + 1 });
+        const ranked = [...counts.values()].sort((a, b) => b.n - a.n);
+        const c1 = displayColor(ranked[0].party);
+        const c2 = ranked[1] ? displayColor(ranked[1].party) : null;
+        if (c2) swatch.style.background = `linear-gradient(135deg, ${c1} 50%, ${c2} 50%)`;
+        else swatch.style.backgroundColor = c1;
+        const name = document.createElement('span');
+        name.textContent = item.name;
         const abbreviation = document.createElement('small');
-        abbreviation.textContent = party.abbreviation || '✓';
-        row.append(abbreviation);
+        const primary = ranked[0].party.abbreviation || '✓';
+        abbreviation.textContent = ranked.length > 1 ? `${primary} +${ranked.length - 1}` : primary;
+        row.append(swatch, name, abbreviation);
+      } else {
+        swatch.style.backgroundColor = current.styles[item.id]?.color || (party ? displayColor(party) : current.settings.neutral);
+        const name = document.createElement('span');
+        name.textContent = item.name;
+        row.append(swatch, name);
+        if (party) {
+          const abbreviation = document.createElement('small');
+          abbreviation.textContent = party.abbreviation || '✓';
+          row.append(abbreviation);
+        }
       }
       fragment.append(row);
     };
-    if (matches(country) || children.some(matches)) {
+    if (matches(country, true) || children.some(child => matches(child, false))) {
       addRow(country, false);
       if (query || activeTerritory === country.id || (territories.get(activeTerritory)?.country === country.id && !isSeparateTerritory(activeTerritory))) {
-        for (const child of children.filter(item => !query || matches(country) || matches(item))) addRow(child, true);
+        for (const child of children.filter(item => !query || matches(country, true) || matches(item, false))) addRow(child, true);
       }
     }
     for (const separate of separateRegions) {
-      if (matches(separate)) addRow(separate, false);
+      if (matches(separate, false)) addRow(separate, false);
     }
   }
   const scroll = list.scrollTop;
@@ -401,6 +424,13 @@ function buildStatsSummaryText() {
   const pct = visible.length ? Math.round((picked.length / visible.length) * 100) : 0;
   const epCounts = new Map();
   const posCounts = new Map();
+  const govCounts = new Map();
+  const govLabels = {
+    'main-government': 'Main government',
+    government: 'In government',
+    'main-opposition': 'Main opposition',
+    opposition: 'In opposition',
+  };
   for (const unit of picked) {
     const party = activeParty(unit.partyId);
     const groups = partyEpGroups(party);
@@ -410,6 +440,8 @@ function buildStatsSummaryText() {
     const posRaw = String(party.position || '').toLowerCase().trim();
     const posEntry = POSITION_ORDER.find(([k]) => k === posRaw) ?? POSITION_ORDER.at(-1);
     posCounts.set(posEntry[1], (posCounts.get(posEntry[1]) ?? 0) + 1);
+    const govLabel = govLabels[party.governmentRole] ?? 'Extra-parliamentary';
+    govCounts.set(govLabel, (govCounts.get(govLabel) ?? 0) + 1);
   }
   const lines = [
     `${current.name} — PartyMapper (${picked.length}/${visible.length} territories, ${pct}%)`,
@@ -419,6 +451,9 @@ function buildStatsSummaryText() {
     '',
     'Political Spectrum:',
     ...[...posCounts.entries()].sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v}`),
+    '',
+    'Government vs. Opposition:',
+    ...[...govCounts.entries()].sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v}`),
   ];
   return lines.join('\n');
 }
