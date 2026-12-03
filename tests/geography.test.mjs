@@ -216,8 +216,9 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
   assert.ok(!euOnly.some(u => u.country.id === 'US' || u.country.id === 'CA' || u.country.id === 'PR'));
   assert.ok(euOnly.some(u => u.country.id === 'DE'));
 
-  const naOnly = visibleTerritories(geography, normalizeMap({ mode: 'regional', selections: { US: 'us-gop', 'US-VT': 'us-vt-vpp', CA: 'ca-lpc', 'CA-QC': 'ca-qc-caq', PR: 'pr-pnp' }, settings: { region: 'north-america' } }));
+  const naOnly = visibleTerritories(geography, normalizeMap({ mode: 'regional', selections: { US: 'us-gop', 'US-VT': 'us-vt-vpp', CA: 'ca-lpc', 'CA-QC': 'ca-qc-caq', PR: 'pr-pnp', 'DK-GL': 'gl-ia' }, settings: { region: 'north-america' } }));
   assert.ok(!naOnly.some(u => u.country.id === 'DE'));
+  assert.equal(naOnly.find(u => u.id === 'DK-GL')?.partyId, 'gl-ia');
   assert.equal(naOnly.find(u => u.id === 'US-VT')?.partyId, 'us-vt-vpp');
   assert.equal(naOnly.find(u => u.id === 'US-TX')?.partyId, 'us-gop');
   assert.equal(naOnly.find(u => u.id === 'CA-QC')?.partyId, 'ca-qc-caq');

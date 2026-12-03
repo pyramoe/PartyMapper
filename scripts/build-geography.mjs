@@ -61,7 +61,7 @@ const sources = {
 const microstates = new Set(['AD','LI','LU','MC','SM','VA','GI','JE','GG','IM','MT']);
 const mainlandWindow = [-32, 25, 68, 81.5];
 const greenlandWindow = [-76, 59, -10, 84];
-const northAmericaWindow = [-179.9, 7, -45, 84];
+const northAmericaWindow = [-179.9, 7, -10, 84];
 const transatlanticWindow = [-179.9, 7, 68, 84];
 const usContiguousWindow = [-126, 24, -66, 50];
 const alaskaWindow = [-179.9, 51, -129, 72];
@@ -370,7 +370,7 @@ function buildGeography(raw) {
     .map(feature=>packRings(featureRings(feature))).filter(paths=>paths.length)
     .map(paths=>({paths}));
   const contextNA = raw.countries.features.filter(({properties:p})=>
-    !['US','CA','PR'].includes(p.ISO_A2_EH))
+    !['US','CA','PR','GL'].includes(p.ISO_A2_EH))
     .map(feature=>packRings(featureRings(feature), northAmericaWindow, 0.025)).filter(paths=>paths.length)
     .map(paths=>({paths}));
   const contextAll = raw.countries.features.filter(({properties:p})=>

@@ -31,12 +31,17 @@ function rebuildCatalog() {
 
 function regionCountries(current) {
   const regionView = current?.settings?.region ?? 'transatlantic';
-  return geography.countries.filter(country => {
+  const base = geography.countries.filter(country => {
     const cont = country.continent ?? 'EU';
     if (regionView === 'europe') return cont === 'EU';
     if (regionView === 'north-america') return cont === 'NA';
     return true;
   });
+  if (regionView === 'north-america') {
+    const gl = geography.countries.find(c => c.id === 'DK')?.regions?.find(r => r.id === 'DK-GL');
+    if (gl) return [...base, { ...gl, regions: [] }].sort((a, b) => sortNames.compare(a.name, b.name));
+  }
+  return base;
 }
 
 function refreshTerritories() {

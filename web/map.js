@@ -70,7 +70,7 @@ export function visibleTerritories(geography, config) {
     if (regionView === 'north-america') return cont === 'NA';
     return true;
   });
-  return countries.flatMap(country => {
+  const result = countries.flatMap(country => {
     const national = assignment(country, country, config);
     const regional = country.regions.map(region => ({
       ...region, ...assignment(region, country, config), country, regional: true,
@@ -97,6 +97,12 @@ export function visibleTerritories(geography, config) {
       })),
     ];
   });
+  if (regionView === 'north-america') {
+    const dk = geography.countries.find(c => c.id === 'DK');
+    const gl = dk?.regions?.find(r => r.id === 'DK-GL');
+    if (gl) result.push({ ...gl, ...assignment(gl, dk, config), country: dk, regional: false });
+  }
+  return result;
 }
 
 function svgNode(name, attrs = {}, contents) {
@@ -461,8 +467,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const mapProject = isEurope
       ? fitProjection(isEqui ? equirectangular : lambert, mapFrame, [-24, 32, 63, 73])
       : isNA
-        ? fitProjection(isEqui ? equirectangularNA : lambertNA, mapFrame, [-168, 16, -52, 74])
-        : fitProjection(isEqui ? equirectangularAll : kavrayskiyAll, mapFrame, [-168, 15, 62, 76]);
+        ? fitProjection(isEqui ? equirectangularNA : lambertNA, mapFrame, [-168, 15, -16, 81])
+        : fitProjection(isEqui ? equirectangularAll : kavrayskiyAll, mapFrame, [-168, 15, 62, 81]);
 
     // Only Greenland uses an inset box, and only in Europe-only view (in All view it sits in its true position).
     const euInsetSize = Math.min(frame.w * 0.133, frame.h * 0.19);
@@ -603,8 +609,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         group.append(svgNode('path',{
           class:'territory-shape',d:pathData(territory.paths,project),fill,
           'fill-rule':'evenodd','shape-rendering':'geometricPrecision',
-          stroke:regional&&!isInset?'none':regional?regionBorder:border,
-          'stroke-width':clamp(numberOr(regional?settings.regionBorderWidth:settings.borderWidth,regional?0.65:1),0,8),
+          stroke:regional&&!isInset&&!territory.inset?'none':regional&&!territory.inset?regionBorder:border,
+          'stroke-width':clamp(numberOr(regional&&!territory.inset?settings.regionBorderWidth:settings.borderWidth,regional&&!territory.inset?0.65:1),0,8),
           'stroke-dasharray':territory.disputed?'3 2':undefined,
           'stroke-linejoin':'round','vector-effect':'non-scaling-stroke',
         }));
