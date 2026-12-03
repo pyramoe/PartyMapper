@@ -3064,6 +3064,223 @@ const HT_PARTIES = [
   },
 ];
 
+// =============================================================================
+// COSTA RICA (CR) — 2026 & 2022 Legislative Assembly + extra-parliamentary + left + internationals
+// =============================================================================
+const CR_PARTIES = [
+  {
+    id: 'cr-ppso', country: 'CR', nativeName: 'Partido Pueblo Soberano', englishName: "Sovereign People's Party",
+    abbreviation: 'PPSO', color: '#008B8B', founded: '2022', position: 'right',
+    ideologies: ['Right-wing populism', 'Economic liberalism', 'Conservatism'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [
+      { chamber: 'Legislative Assembly', seats: 31, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+    ],
+    results: [
+      { election: '2026 Costa Rican general election', date: '2026-02-01', voteShare: 45.20, seats: 31, source: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+    ],
+    wikipedia: 'https://es.wikipedia.org/wiki/Partido_Pueblo_Soberano',
+  },
+  {
+    id: 'cr-pln', country: 'CR', nativeName: 'Partido Liberación Nacional', englishName: 'National Liberation Party',
+    abbreviation: 'PLN', color: '#007A3D', founded: '1951', position: 'centre-left',
+    ideologies: ['Social democracy', 'Social liberalism'],
+    internationalAffiliations: ['SI / Socialist International'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Legislative Assembly', seats: 17, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+    ],
+    results: [
+      { election: '2026 Costa Rican general election', date: '2026-02-01', voteShare: 23.25, seats: 17, source: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+      { election: '2022 Costa Rican general election', date: '2022-02-06', voteShare: 24.82, seats: 19, source: 'https://en.wikipedia.org/wiki/2022_Costa_Rican_general_election' },
+    ],
+    website: 'https://www.plncr.org/', wikipedia: 'https://en.wikipedia.org/wiki/National_Liberation_Party_(Costa_Rica)',
+  },
+  {
+    id: 'cr-fa', country: 'CR', nativeName: 'Frente Amplio', englishName: 'Broad Front',
+    abbreviation: 'FA', color: '#FACC15', founded: '2004', position: 'left',
+    ideologies: ['Democratic socialism', 'Progressivism', 'Eco-socialism'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Legislative Assembly', seats: 7, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+    ],
+    results: [
+      { election: '2026 Costa Rican general election', date: '2026-02-01', voteShare: 12.33, seats: 7, source: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+      { election: '2022 Costa Rican general election', date: '2022-02-06', voteShare: 8.33, seats: 6, source: 'https://en.wikipedia.org/wiki/2022_Costa_Rican_general_election' },
+    ],
+    website: 'https://www.frenteamplio.org/', wikipedia: 'https://en.wikipedia.org/wiki/Broad_Front_(Costa_Rica)',
+  },
+  {
+    id: 'cr-pusc', country: 'CR', nativeName: 'Partido Unidad Social Cristiana', englishName: 'Social Christian Unity Party',
+    abbreviation: 'PUSC', color: '#004B93', founded: '1983', position: 'centre-right',
+    ideologies: ['Christian democracy', 'Liberal conservatism'],
+    internationalAffiliations: ['CDI / Centrist Democrat International'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Legislative Assembly', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+    ],
+    results: [
+      { election: '2026 Costa Rican general election', date: '2026-02-01', voteShare: 4.52, seats: 1, source: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+      { election: '2022 Costa Rican general election', date: '2022-02-06', voteShare: 11.41, seats: 9, source: 'https://en.wikipedia.org/wiki/2022_Costa_Rican_general_election' },
+    ],
+    website: 'https://www.pusc.cr/', wikipedia: 'https://en.wikipedia.org/wiki/Social_Christian_Unity_Party',
+  },
+  {
+    id: 'cr-cac', country: 'CR', nativeName: 'Coalición Agenda Ciudadana', englishName: 'Citizen Agenda Coalition',
+    abbreviation: 'CAC', color: '#EAB308', founded: '2025', position: 'centre-left',
+    ideologies: ['Progressivism', 'Social democracy'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Legislative Assembly', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+    ],
+    results: [
+      { election: '2026 Costa Rican general election', date: '2026-02-01', voteShare: 4.85, seats: 1, source: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+    ],
+    wikipedia: 'https://es.wikipedia.org/wiki/Coalici%C3%B3n_Agenda_Ciudadana',
+  },
+  {
+    id: 'cr-ppsd', country: 'CR', nativeName: 'Partido Progreso Social Democrático', englishName: 'Social Democratic Progress Party',
+    abbreviation: 'PPSD', color: '#16A34A', founded: '2018', position: 'centre-right',
+    ideologies: ['Conservatism', 'Economic liberalism', 'Populism'],
+    results: [
+      { election: '2026 Costa Rican general election', date: '2026-02-01', voteShare: 0.35, seats: 0, source: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+      { election: '2022 Costa Rican general election', date: '2022-02-06', voteShare: 15.04, seats: 10, source: 'https://en.wikipedia.org/wiki/2022_Costa_Rican_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Social_Democratic_Progress_Party',
+  },
+  {
+    id: 'cr-pnr', country: 'CR', nativeName: 'Partido Nueva República', englishName: 'New Republic Party',
+    abbreviation: 'PNR', color: '#38BDF8', founded: '2019', position: 'right',
+    ideologies: ['Christian right', 'Social conservatism', 'Right-wing populism'],
+    results: [
+      { election: '2026 Costa Rican general election', date: '2026-02-01', seats: 0, source: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+      { election: '2022 Costa Rican general election', date: '2022-02-06', voteShare: 10.07, seats: 7, source: 'https://en.wikipedia.org/wiki/2022_Costa_Rican_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/New_Republic_Party_(Costa_Rica)',
+  },
+  {
+    id: 'cr-plp', country: 'CR', nativeName: 'Partido Liberal Progresista', englishName: 'Progressive Liberal Party',
+    abbreviation: 'PLP', color: '#F97316', founded: '2016', position: 'centre-right',
+    ideologies: ['Classical liberalism', 'Economic liberalism', 'Social liberalism'],
+    results: [
+      { election: '2026 Costa Rican general election', date: '2026-02-01', seats: 0, source: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+      { election: '2022 Costa Rican general election', date: '2022-02-06', voteShare: 9.06, seats: 6, source: 'https://en.wikipedia.org/wiki/2022_Costa_Rican_general_election' },
+    ],
+    website: 'https://liberal.cr/', wikipedia: 'https://en.wikipedia.org/wiki/Progressive_Liberal_Party_(Costa_Rica)',
+  },
+  // Top 10 Extra-Parliamentary Parties
+  {
+    id: 'cr-pac', country: 'CR', nativeName: 'Partido Acción Ciudadana', englishName: "Citizens' Action Party",
+    abbreviation: 'PAC', color: '#F59E0B', founded: '2000', position: 'centre-left',
+    ideologies: ['Social democracy', 'Progressivism'],
+    internationalAffiliations: ['PA / Progressive Alliance'],
+    website: 'https://pac.cr/', wikipedia: 'https://en.wikipedia.org/wiki/Citizens%27_Action_Party_(Costa_Rica)',
+  },
+  {
+    id: 'cr-avanza', country: 'CR', nativeName: 'Partido Avanza', englishName: 'Advance Party',
+    abbreviation: 'Avanza', color: '#2563EB', founded: '2023', position: 'centre-right',
+    ideologies: ['Liberalism', 'Reformism'],
+    results: [
+      { election: '2026 Costa Rican general election', date: '2026-02-01', voteShare: 1.78, seats: 0, source: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+    ],
+  },
+  {
+    id: 'cr-up', country: 'CR', nativeName: 'Partido Unidos Podemos', englishName: 'United We Can Party',
+    abbreviation: 'UP', color: '#6D28D9', founded: '2018', position: 'centre-right',
+    ideologies: ['Classical liberalism', 'Economic liberalism'],
+    results: [
+      { election: '2026 Costa Rican general election', date: '2026-02-01', voteShare: 0.86, seats: 0, source: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+    ],
+    wikipedia: 'https://es.wikipedia.org/wiki/Partido_Unidos_Podemos',
+  },
+  {
+    id: 'cr-png', country: 'CR', nativeName: 'Partido Nueva Generación', englishName: 'New Generation Party',
+    abbreviation: 'PNG', color: '#0284C7', founded: '2012', position: 'centre-right',
+    ideologies: ['Conservatism', 'Christian democracy'],
+    results: [
+      { election: '2026 Costa Rican general election', date: '2026-02-01', voteShare: 0.24, seats: 0, source: 'https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/New_Generation_Party_(Costa_Rica)',
+  },
+  {
+    id: 'cr-prn', country: 'CR', nativeName: 'Partido Restauración Nacional', englishName: 'National Restoration Party',
+    abbreviation: 'PRN', color: '#1E3A8A', founded: '2005', position: 'right',
+    ideologies: ['Christian right', 'Social conservatism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/National_Restoration_Party_(Costa_Rica)',
+  },
+  {
+    id: 'cr-prsc', country: 'CR', nativeName: 'Partido Republicano Social Cristiano', englishName: 'Social Christian Republican Party',
+    abbreviation: 'PRSC', color: '#DC2626', founded: '2014', position: 'centre-right',
+    ideologies: ['Christian democracy', 'Social conservatism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Social_Christian_Republican_Party',
+  },
+  {
+    id: 'cr-pin', country: 'CR', nativeName: 'Partido Integración Nacional', englishName: 'National Integration Party',
+    abbreviation: 'PIN', color: '#1D4ED8', founded: '1995', position: 'centre',
+    ideologies: ['Centrism', 'Populism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/National_Integration_Party_(Costa_Rica)',
+  },
+  {
+    id: 'cr-ml', country: 'CR', nativeName: 'Movimiento Libertario', englishName: 'Libertarian Movement',
+    abbreviation: 'ML', color: '#B91C1C', founded: '1994', position: 'right',
+    ideologies: ['Libertarianism', 'Classical liberalism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Libertarian_Movement_(Costa_Rica)',
+  },
+  {
+    id: 'cr-pase', country: 'CR', nativeName: 'Partido Accesibilidad sin Exclusión', englishName: 'Accessibility without Exclusion',
+    abbreviation: 'PASE', color: '#0D9488', founded: '2004', position: 'centre',
+    ideologies: ['Social liberalism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Accessibility_without_Exclusion',
+  },
+  {
+    id: 'cr-pve', country: 'CR', nativeName: 'Partido Verde Ecologista', englishName: 'Ecologist Green Party',
+    abbreviation: 'PVE', color: '#15803D', founded: '2004', position: 'centre-left',
+    ideologies: ['Green politics', 'Environmentalism'],
+    wikipedia: 'https://es.wikipedia.org/wiki/Partido_Verde_Ecologista_(Costa_Rica)',
+  },
+  // Socialist, Communist & International Affiliates
+  {
+    id: 'cr-pvp', country: 'CR', nativeName: 'Partido Vanguardia Popular', englishName: "People's Vanguard Party",
+    abbreviation: 'PVP', color: '#CC0000', founded: '1931', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism'],
+    internationalAffiliations: ["IMCWP / International Meeting of Communist and Workers' Parties"],
+    wikipedia: 'https://en.wikipedia.org/wiki/People%27s_Vanguard_Party_(Costa_Rica)',
+  },
+  {
+    id: 'cr-ppc', country: 'CR', nativeName: 'Partido del Pueblo Costarricense', englishName: "Costa Rican People's Party",
+    abbreviation: 'PPC', color: '#991B1B', founded: '1984', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism'],
+    wikipedia: 'https://es.wikipedia.org/wiki/Partido_del_Pueblo_Costarricense',
+  },
+  {
+    id: 'cr-pt', country: 'CR', nativeName: 'Partido de los Trabajadores', englishName: "Workers' Party",
+    abbreviation: 'PT', aliases: ['Partido de la Clase Trabajadora', 'PCT'],
+    color: '#B91C1C', founded: '2012', position: 'far-left',
+    ideologies: ['Trotskyism', 'Communism', 'Marxism'],
+    internationalAffiliations: ['IWL-FI / International Workers League – Fourth International'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Workers%27_Party_(Costa_Rica)',
+  },
+  {
+    id: 'cr-nps', country: 'CR', nativeName: 'Nuevo Partido Socialista', englishName: 'New Socialist Party',
+    abbreviation: 'NPS', color: '#DC2626', founded: '2011', position: 'far-left',
+    ideologies: ['Trotskyism', 'Communism', 'Marxism'],
+    internationalAffiliations: ['ISL / International Socialist League'],
+    wikipedia: 'https://es.wikipedia.org/wiki/Nuevo_Partido_Socialista',
+  },
+  {
+    id: 'cr-osr', country: 'CR', nativeName: 'Organización Socialista Revolucionaria', englishName: 'Revolutionary Socialist Organization',
+    abbreviation: 'OSR', color: '#7F1D1D', founded: '2015', position: 'far-left',
+    ideologies: ['Trotskyism', 'Communism', 'Marxism'],
+    internationalAffiliations: ['FT-CI / Trotskyist Fraction – Fourth International'],
+  },
+  {
+    id: 'cr-ppu', country: 'CR', nativeName: 'Partido Pueblo Unido', englishName: 'United People Party',
+    abbreviation: 'PPU', color: '#B91C1C', founded: '1978', position: 'far-left',
+    ideologies: ['Socialism', 'Communism', 'Marxism'],
+    wikipedia: 'https://es.wikipedia.org/wiki/Pueblo_Unido_(Costa_Rica)',
+  },
+];
+
 const all = [
   ...US_NATIONAL,
   ...CA_NATIONAL,
@@ -3078,6 +3295,7 @@ const all = [
   ...JM_PARTIES,
   ...DO_PARTIES,
   ...HT_PARTIES,
+  ...CR_PARTIES,
 ].map(makeParty);
 
 // Validate uniqueness
