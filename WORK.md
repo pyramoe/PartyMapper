@@ -834,3 +834,9 @@
   - Verified `npm test` (58/58), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
 - **Made DSA (`us-dsa`) SVG logo background transparent** (`data/logos/51c895ec4953c6d4ebc21f8efb94d3e9f58ad832786d5173e91fff22adf034bb.svg`):
   - Removed the full-canvas `<path d="m0 0h250v240h-250z" fill="#e61e26"/>` backdrop so the white-and-black rose-and-handshake emblem renders transparently on top of its party color. Verified `npm test` (58/58), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
+- **Added Cuba (`CU`) to map, flags, and party catalog** (`scripts/build-geography.mjs`, `scripts/build-north-america.mjs`, `web/flags.js`, `data/geography.json`, `data/north-america-parties.json`, `data/logo-index.json`, `data/logos/`, `tests/geography.test.mjs`):
+  - Added selectable **Cuba (`CU`)** (`84` total territories) and offline SVG mini-flag.
+  - Added **17** Cuban political parties with full metadata, Wikidata QIDs, websites, normalized ideology tags, international affiliations (`IMCWP`, `CDI`, `LI`), and **8** official Wikimedia/Wikipedia logos (`3,395` referenced logos in `dist/`):
+    - **Official ruling party (1)**: Communist Party of Cuba (`cu-pcc`, `main-government`, 470 seats in the National Assembly of People's Power, 2023 & 2018 election results, `IMCWP`).
+    - **Unofficial internal & exiled opposition parties (16)**: UNPACU, PDC (`CDI`), MCL (`CDI`), ULC (`LI`), PSD (`LI`), PSRDC, CSDC, Coordinadora Social Demócrata de Cuba, Partido Arco Progresista, Partido Libertario Cubano – José Martí, CID, Partido Democrático 30 de Noviembre, PLNC, Partido Renovación Ortodoxa, Partido Republicano de Cuba, and Comunistas (Cuba).
+  - Verified `npm test` (58/58), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.

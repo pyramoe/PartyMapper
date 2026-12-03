@@ -56,6 +56,13 @@ const FLAGS = {
     g.append(el('rect', { x: 6.4, y: 2, width: 2.2, height: 6, fill: '#FFFFFF' }));
     g.append(el('rect', { x: 4.5, y: 3.9, width: 6, height: 2.2, fill: '#FFFFFF' }));
   }],
+  CU: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#002A8F' }));
+    g.append(el('rect', { y: 2, width: 15, height: 2, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6, width: 15, height: 2, fill: '#FFFFFF' }));
+    g.append(el('polygon', { points: '0,0 7.5,5 0,10', fill: '#CF142B' }));
+    g.append(el('polygon', { points: '2.5,3.2 2.95,4.5 4.3,4.5 3.2,5.3 3.6,6.6 2.5,5.8 1.4,6.6 1.8,5.3 0.7,4.5 2.05,4.5', fill: '#FFFFFF' }));
+  }],
   CY: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
     g.append(el('ellipse', { cx: 7.5, cy: 4.6, rx: 3.4, ry: 2, fill: '#D57800' }));

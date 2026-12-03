@@ -2246,6 +2246,127 @@ const LESSER_ANTILLES_PARTIES = [
   },
 ];
 
+// =============================================================================
+// CUBA (CU) — Official ruling party + unofficial internal & exiled parties
+// =============================================================================
+const CU_PARTIES = [
+  {
+    id: 'cu-pcc', country: 'CU', nativeName: 'Partido Comunista de Cuba', englishName: 'Communist Party of Cuba',
+    abbreviation: 'PCC', color: '#CE1126', founded: '1965', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Castroism', 'Left-wing nationalism', 'Anti-imperialism'],
+    internationalAffiliations: ["IMCWP / International Meeting of Communist and Workers' Parties"],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [
+      { chamber: "National Assembly of People's Power", seats: 470, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2023_Cuban_parliamentary_election' },
+    ],
+    results: [
+      { election: '2023 Cuban parliamentary election', date: '2023-03-26', voteShare: 72.10, seats: 470, source: 'https://en.wikipedia.org/wiki/2023_Cuban_parliamentary_election' },
+      { election: '2018 Cuban parliamentary election', date: '2018-03-11', voteShare: 80.44, seats: 605, source: 'https://en.wikipedia.org/wiki/2018_Cuban_parliamentary_election' },
+    ],
+    website: 'https://www.pcc.cu/', wikipedia: 'https://en.wikipedia.org/wiki/Communist_Party_of_Cuba', qid: 'Q262697',
+  },
+  {
+    id: 'cu-unpacu', country: 'CU', nativeName: 'Unión Patriótica de Cuba', englishName: 'Patriotic Union of Cuba',
+    abbreviation: 'UNPACU', color: '#0052B4', founded: '2011', position: 'centre-right',
+    ideologies: ['Christian democracy', 'Anti-communism', 'Liberal democracy'],
+    website: 'https://www.unpacu.org/', wikipedia: 'https://en.wikipedia.org/wiki/Patriotic_Union_of_Cuba',
+  },
+  {
+    id: 'cu-pdc', country: 'CU', nativeName: 'Partido Demócrata Cristiano de Cuba', englishName: 'Christian Democratic Party of Cuba',
+    abbreviation: 'PDC', color: '#1E88E5', founded: '1959', position: 'centre',
+    ideologies: ['Christian democracy', 'Christian humanism', 'Anti-communism'],
+    internationalAffiliations: ['CDI / Centrist Democrat International'],
+    website: 'https://www.pdc-cuba.org/', wikipedia: 'https://en.wikipedia.org/wiki/Christian_Democratic_Party_of_Cuba',
+  },
+  {
+    id: 'cu-mcl', country: 'CU', nativeName: 'Movimiento Cristiano Liberación', englishName: 'Christian Liberation Movement',
+    abbreviation: 'MCL', color: '#0284C7', founded: '1988', position: 'centre',
+    ideologies: ['Christian democracy', 'Anti-communism'],
+    internationalAffiliations: ['CDI / Centrist Democrat International'],
+    website: 'https://www.oswaldopaya.org/', wikipedia: 'https://en.wikipedia.org/wiki/Christian_Liberation_Movement',
+  },
+  {
+    id: 'cu-ulc', country: 'CU', nativeName: 'Unión Liberal Cubana', englishName: 'Cuban Liberal Union',
+    abbreviation: 'ULC', color: '#F59E0B', founded: '1990', position: 'centre',
+    ideologies: ['Liberalism', 'Classical liberalism', 'Anti-communism'],
+    internationalAffiliations: ['LI / Liberal International'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Cuban_Liberal_Union',
+  },
+  {
+    id: 'cu-psd', country: 'CU', nativeName: 'Partido Solidaridad Democrática', englishName: 'Democratic Solidarity Party',
+    abbreviation: 'PSD', color: '#EAB308', founded: '1992', position: 'centre',
+    ideologies: ['Liberalism', 'Social liberalism', 'Anti-communism'],
+    internationalAffiliations: ['LI / Liberal International'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Solidarity_Party',
+  },
+  {
+    id: 'cu-psrdc', country: 'CU', nativeName: 'Partido Social-Revolucionario Democrático de Cuba', englishName: 'Democratic Social-Revolutionary Party of Cuba',
+    abbreviation: 'PSRDC', color: '#E11D48', founded: '1992', position: 'centre-left',
+    ideologies: ['Democratic socialism', 'Social democracy', 'Anti-communism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Social-Revolutionary_Party_of_Cuba',
+  },
+  {
+    id: 'cu-csdc', country: 'CU', nativeName: 'Corriente Socialista Democrática Cubana', englishName: 'Cuban Democratic Socialist Current',
+    abbreviation: 'CSDC', color: '#DC2626', founded: '1992', position: 'centre-left',
+    ideologies: ['Democratic socialism', 'Social democracy'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Cuban_Democratic_Socialist_Current',
+  },
+  {
+    id: 'cu-csdc-coord', country: 'CU', nativeName: 'Coordinadora Social Demócrata de Cuba', englishName: 'Social Democratic Co-ordination of Cuba',
+    abbreviation: 'CSDC', color: '#EF4444', founded: '1991', position: 'centre-left',
+    ideologies: ['Social democracy'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Social_Democratic_Co-ordination_of_Cuba',
+  },
+  {
+    id: 'cu-arco', country: 'CU', nativeName: 'Partido Arco Progresista', englishName: 'Progressive Arc Party',
+    abbreviation: 'PARCO', color: '#F97316', founded: '2008', position: 'centre-left',
+    ideologies: ['Social democracy', 'Progressivism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Arco_Progresista',
+  },
+  {
+    id: 'cu-plc', country: 'CU', nativeName: 'Partido Libertario Cubano – José Martí', englishName: 'Cuban Libertarian Party – José Martí',
+    abbreviation: 'PLC-JM', color: '#FACC15', founded: '2017', position: 'right',
+    ideologies: ['Libertarianism', 'Classical liberalism', 'Anti-communism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Cuban_Libertarian_Party',
+  },
+  {
+    id: 'cu-cid', country: 'CU', nativeName: 'Partido Cuba Independiente y Democrática', englishName: 'Independent and Democratic Cuba',
+    abbreviation: 'CID', color: '#1D4ED8', founded: '1980', position: 'centre',
+    ideologies: ['Social democracy', 'Anti-communism', 'Liberal democracy'],
+    website: 'https://cubacid.org/', wikipedia: 'https://en.wikipedia.org/wiki/Independent_and_Democratic_Cuba',
+  },
+  {
+    id: 'cu-pd30n', country: 'CU', nativeName: 'Partido Democrático 30 de Noviembre "Frank País"', englishName: '30 November Democratic Party',
+    abbreviation: 'PD30N', color: '#2563EB', founded: '1992', position: 'centre',
+    ideologies: ['Social democracy', 'Christian democracy', 'Anti-communism'],
+    wikipedia: 'https://es.wikipedia.org/wiki/Partido_Democr%C3%A1tico_30_de_Noviembre',
+  },
+  {
+    id: 'cu-plnc', country: 'CU', nativeName: 'Partido Liberal Nacional de Cuba', englishName: 'National Liberal Party of Cuba',
+    abbreviation: 'PLNC', color: '#D97706', founded: '2004', position: 'centre',
+    ideologies: ['Liberalism', 'Classical liberalism', 'Anti-communism'],
+    wikipedia: 'https://es.wikipedia.org/wiki/Partido_Liberal_Nacional_de_Cuba',
+  },
+  {
+    id: 'cu-pro', country: 'CU', nativeName: 'Partido Renovación Ortodoxa', englishName: 'Orthodox Renovation Party',
+    abbreviation: 'PRO', color: '#16A34A', founded: '2004', position: 'centre-left',
+    ideologies: ['Social democracy', 'Anti-communism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Orthodox_Renovation_Party',
+  },
+  {
+    id: 'cu-prc', country: 'CU', nativeName: 'Partido Republicano de Cuba', englishName: 'Republican Party of Cuba',
+    abbreviation: 'PRC', color: '#B91C1C', founded: '2003', position: 'centre-right',
+    ideologies: ['Conservatism', 'Liberal conservatism', 'Anti-communism'],
+    wikipedia: 'https://es.wikipedia.org/wiki/Partido_Republicano_de_Cuba',
+  },
+  {
+    id: 'cu-comunistas', country: 'CU', nativeName: 'Comunistas (Cuba)', englishName: 'Communists (Cuba)',
+    abbreviation: 'Comunistas', color: '#991B1B', founded: '2020', position: 'far-left',
+    ideologies: ['Communism', 'Trotskyism', 'Anti-Stalinist left'],
+    website: 'https://comunistascuba.org/',
+  },
+];
+
 const all = [
   ...US_NATIONAL,
   ...CA_NATIONAL,
@@ -2255,6 +2376,7 @@ const all = [
   ...NA_TERRITORY_PARTIES,
   ...MX_PARTIES,
   ...LESSER_ANTILLES_PARTIES,
+  ...CU_PARTIES,
 ].map(makeParty);
 
 // Validate uniqueness

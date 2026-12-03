@@ -365,6 +365,17 @@ function buildGeography(raw) {
     regions: [],
   });
 
+  // Cuba
+  const cuShape = byCode(raw.countries, 'ISO_A2_EH', 'CU');
+  countries.push({
+    id: 'CU',
+    name: 'Cuba',
+    continent: 'NA',
+    paths: packRings(featureRings(cuShape), northAmericaWindow, 0.01),
+    label: [-79.5, 21.6],
+    regions: [],
+  });
+
   // Puerto Rico + all 16 US & European territories in North America / Caribbean / North Atlantic
   const naTerritories = [
     ['PR', 'Puerto Rico', false],
@@ -393,7 +404,7 @@ function buildGeography(raw) {
     ['GD', 'Grenada', true],
     ['TT', 'Trinidad and Tobago', true],
   ];
-  const naTerritoryCodes = new Set(['US', 'CA', 'MX', 'BQ', ...naTerritories.map(([id]) => id)]);
+  const naTerritoryCodes = new Set(['US', 'CA', 'MX', 'CU', 'BQ', ...naTerritories.map(([id]) => id)]);
   for (const [id, name, isPoint] of naTerritories) {
     const shape = byCode(raw.subunits, 'ISO_A2_EH', id)
       ?? byCode(raw.countries, 'ISO_A2_EH', id)
