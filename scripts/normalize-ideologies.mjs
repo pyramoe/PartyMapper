@@ -94,7 +94,6 @@ const IMPLICATIONS = new Map([
   ['Communism', ['Socialism']],
   // Socialist & Social Democratic currents
   ['Social democracy', ['Socialism']],
-  ['Nominal social democracy', ['Social democracy', 'Socialism']],
   ['Labourism', ['Socialism']],
   ['Democratic socialism', ['Socialism']],
   ['Left-wing socialism', ['Socialism']],
