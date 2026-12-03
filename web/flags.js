@@ -136,6 +136,12 @@ const FLAGS = {
     g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#171796' }));
     g.append(el('rect', { x: 6.1, y: 3.2, width: 2.8, height: 3.6, rx: 0.4, fill: '#FF0000' }));
   }],
+  HT: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 5, fill: '#00209F' }));
+    g.append(el('rect', { y: 5, width: 15, height: 5, fill: '#D21034' }));
+    g.append(el('rect', { x: 5.5, y: 3.3, width: 4, height: 3.4, fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 0.9, fill: '#016A16' }));
+  }],
   HU: H('#CD2A3E', '#FFFFFF', '#436F4D'),
   IE: V('#169B62', '#FFFFFF', '#FF883E'),
   IM: ['custom', g => {

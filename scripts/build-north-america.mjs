@@ -2845,6 +2845,225 @@ const DO_PARTIES = [
   },
 ];
 
+// =============================================================================
+// HAITI (HT) — Last elected 50th Legislature (2015–16) + extra-parliamentary + left + internationals
+// =============================================================================
+const HT_PARTIES = [
+  {
+    id: 'ht-phtk', country: 'HT', nativeName: 'Parti Haïtien Tèt Kale', englishName: 'Haitian Tèt Kale Party',
+    abbreviation: 'PHTK', color: '#E91E63', founded: '2012', position: 'centre-right',
+    ideologies: ['Liberalism', 'Economic liberalism', 'Populism'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 31, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 31, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Haitian_T%C3%A8t_Kale_Party',
+  },
+  {
+    id: 'ht-verite', country: 'HT', nativeName: 'Vérité', englishName: 'Truth',
+    abbreviation: 'VERITE', color: '#15803D', founded: '2015', position: 'centre-left',
+    ideologies: ['Social democracy', 'Progressivism'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 18, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 18, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/V%C3%A9rit%C3%A9_(political_party)',
+  },
+  {
+    id: 'ht-kid', country: 'HT', nativeName: 'Konvansyon Inite Demokratik', englishName: 'Convention for Democratic Unity',
+    abbreviation: 'KID', color: '#1D4ED8', founded: '1986', position: 'centre',
+    ideologies: ['Centrism', 'Social democracy'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 10, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 10, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Convention_for_Democratic_Unity',
+  },
+  {
+    id: 'ht-opl', country: 'HT', nativeName: 'Organisation du Peuple en Lutte', englishName: "Struggling People's Organization",
+    abbreviation: 'OPL', color: '#0284C7', founded: '1991', position: 'centre-left',
+    ideologies: ['Social democracy', 'Democratic socialism'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 9, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 9, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Struggling_People%27s_Organization',
+  },
+  {
+    id: 'ht-fl', country: 'HT', nativeName: 'Fanmi Lavalas', englishName: 'Lavalas Family',
+    abbreviation: 'FL', color: '#DC2626', founded: '1996', position: 'left',
+    ideologies: ['Democratic socialism', 'Left-wing populism', 'Social democracy'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 7, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 7, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Fanmi_Lavalas',
+  },
+  {
+    id: 'ht-aaa', country: 'HT', nativeName: 'Ayiti An Aksyon', englishName: 'Haiti in Action',
+    abbreviation: 'AAA', color: '#0F766E', founded: '2006', position: 'centre',
+    ideologies: ['Centrism', 'Liberalism'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 6, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 6, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Haiti_in_Action',
+  },
+  {
+    id: 'ht-inite', country: 'HT', nativeName: 'Inite Patriyotik', englishName: 'Patriotic Unity',
+    abbreviation: 'INITE', color: '#2563EB', founded: '2009', position: 'centre-left',
+    ideologies: ['Social democracy'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 5, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 5, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Inite',
+  },
+  {
+    id: 'ht-lapeh', country: 'HT', nativeName: "Ligue Alternative pour le Progrès et l'Émancipation Haïtienne", englishName: 'Alternative League for Haitian Progress and Empowerment',
+    abbreviation: 'LAPEH', color: '#16A34A', founded: '2015', position: 'centre',
+    ideologies: ['Centrism', 'Reformism'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 4, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 4, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Alternative_League_for_Haitian_Progress_and_Empowerment',
+  },
+  {
+    id: 'ht-fusion', country: 'HT', nativeName: 'Fusion des Sociaux-Démocrates Haïtiens', englishName: 'Fusion of Haitian Social Democrats',
+    abbreviation: 'FUSION', color: '#E11D48', founded: '2005', position: 'centre-left',
+    ideologies: ['Social democracy'],
+    internationalAffiliations: ['SI / Socialist International'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 4, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 4, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Fusion_of_Haitian_Social_Democrats',
+  },
+  {
+    id: 'ht-bouclier', country: 'HT', nativeName: 'Réseau du Bouclier National', englishName: 'National Shield Network',
+    abbreviation: 'Bouclier', color: '#1E3A8A', founded: '2015', position: 'centre-right',
+    ideologies: ['Conservatism'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 4, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 4, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+  },
+  {
+    id: 'ht-renmen-ayiti', country: 'HT', nativeName: 'Renmen Ayiti', englishName: 'Love Haiti',
+    abbreviation: 'RA', color: '#0369A1', founded: '2014', position: 'centre',
+    ideologies: ['Centrism'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 3, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 3, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+  },
+  {
+    id: 'ht-consortium', country: 'HT', nativeName: 'Consortium National des Partis Politiques Haïtiens', englishName: 'Consortium of Political Parties',
+    abbreviation: 'Consortium', color: '#4F46E5', founded: '2015', position: 'centre-right',
+    ideologies: ['Big tent'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 3, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 3, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+  },
+  {
+    id: 'ht-pitit-dessalines', country: 'HT', nativeName: 'Platfòm Pitit Desalin', englishName: 'Pitit Dessalines',
+    abbreviation: 'PPD', color: '#B91C1C', founded: '2015', position: 'left',
+    ideologies: ['Left-wing populism', 'Left-wing nationalism', 'Democratic socialism'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 2, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 2, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Pitit_Dessalines',
+  },
+  {
+    id: 'ht-pont', country: 'HT', nativeName: 'Plateforme Politique PONT', englishName: 'PONT Political Platform',
+    abbreviation: 'PONT', color: '#0D9488', founded: '2005', position: 'centre',
+    ideologies: ['Centrism'],
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+    results: [
+      { election: '2015–16 Haitian parliamentary election', date: '2016-11-20', seats: 1, source: 'https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election' },
+    ],
+  },
+  // Extra-parliamentary, Transitional, Socialist & Communist Parties
+  {
+    id: 'ht-rdnp', country: 'HT', nativeName: 'Rassemblement des Démocrates Nationaux Progressistes', englishName: 'Rally of Progressive National Democrats',
+    abbreviation: 'RDNP', color: '#1E40AF', founded: '1979', position: 'centre-right',
+    ideologies: ['Christian democracy', 'Conservatism'],
+    internationalAffiliations: ['CDI / Centrist Democrat International'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Rally_of_Progressive_National_Democrats',
+  },
+  {
+    id: 'ht-ede', country: 'HT', nativeName: 'Les Engagés pour le Développement', englishName: 'Committed to Development',
+    abbreviation: 'EDE', color: '#2563EB', founded: '2021', position: 'centre-right',
+    ideologies: ['Conservatism', 'Liberal conservatism'],
+    wikipedia: 'https://fr.wikipedia.org/wiki/Les_Engag%C3%A9s_pour_le_d%C3%A9veloppement',
+  },
+  {
+    id: 'ht-unir', country: 'HT', nativeName: "Union Nationale pour l'Intégrité et la Réconciliation", englishName: 'National Union for Integrity and Reconciliation',
+    abbreviation: 'UNIR', color: '#059669', founded: '2018', position: 'centre',
+    ideologies: ['Centrism', 'Anti-corruption'],
+  },
+  {
+    id: 'ht-mtv', country: 'HT', nativeName: "Mouvement pour la Transformation et la Valorisation d'Haïti", englishName: 'Movement for the Transformation and Valorization of Haiti',
+    abbreviation: 'MTVAyiti', color: '#0284C7', founded: '2018', position: 'centre',
+    ideologies: ['Reformism', 'Liberalism'],
+  },
+  {
+    id: 'ht-plh', country: 'HT', nativeName: 'Parti Libéral Haïtien', englishName: 'Haitian Liberal Party',
+    abbreviation: 'PLH', color: '#F59E0B', founded: '2000', position: 'centre',
+    ideologies: ['Liberalism'],
+  },
+  {
+    id: 'ht-mop', country: 'HT', nativeName: 'Mouvement Ouvrier Paysan', englishName: 'Worker Peasant Movement',
+    abbreviation: 'MOP', color: '#EA580C', founded: '1946', position: 'centre-left',
+    ideologies: ['Social democracy', 'Agrarianism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Worker_Peasant_Movement',
+  },
+  {
+    id: 'ht-npch-ml', country: 'HT', nativeName: 'Nouveau Parti Communiste Haïtien (Marxiste-Léniniste)', englishName: 'New Communist Party of Haiti (Marxist–Leninist)',
+    abbreviation: 'NPCH(ML)', color: '#CC0000', founded: '2000', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Anti-revisionism'],
+    internationalAffiliations: ['ICOR / International Coordination of Revolutionary Parties and Organizations'],
+    wikipedia: 'https://en.wikipedia.org/wiki/New_Haitian_Communist_Party_(Marxist%E2%80%93Leninist)',
+  },
+  {
+    id: 'ht-batay-ouvriye', country: 'HT', nativeName: 'Batay Ouvriye', englishName: "Workers' Struggle",
+    abbreviation: 'BO', color: '#991B1B', founded: '1995', position: 'far-left',
+    ideologies: ['Socialism', 'Marxism', 'Anti-capitalism', 'Syndicalism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Batay_Ouvriye',
+  },
+];
+
 const all = [
   ...US_NATIONAL,
   ...CA_NATIONAL,
@@ -2858,6 +3077,7 @@ const all = [
   ...BS_PARTIES,
   ...JM_PARTIES,
   ...DO_PARTIES,
+  ...HT_PARTIES,
 ].map(makeParty);
 
 // Validate uniqueness
