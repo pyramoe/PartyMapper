@@ -2455,6 +2455,73 @@ const BS_PARTIES = [
   },
 ];
 
+// =============================================================================
+// JAMAICA (JM) — Current & previous House of Representatives + extra-parliamentary
+// =============================================================================
+const JM_PARTIES = [
+  {
+    id: 'jm-jlp', country: 'JM', nativeName: 'Jamaica Labour Party', abbreviation: 'JLP',
+    color: '#009B3A', founded: '1943', position: 'centre-right',
+    ideologies: ['Conservatism', 'Liberal conservatism', 'Nationalism'],
+    internationalAffiliations: ['IDU / International Democracy Union'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [
+      { chamber: 'House of Representatives', seats: 35, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2025_Jamaican_general_election' },
+    ],
+    results: [
+      { election: '2025 Jamaican general election', date: '2025-09-03', voteShare: 50.54, seats: 35, source: 'https://en.wikipedia.org/wiki/2025_Jamaican_general_election' },
+      { election: '2020 Jamaican general election', date: '2020-09-03', voteShare: 57.07, seats: 49, source: 'https://en.wikipedia.org/wiki/2020_Jamaican_general_election' },
+    ],
+    website: 'https://www.jamaicalabourparty.com/', wikipedia: 'https://en.wikipedia.org/wiki/Jamaica_Labour_Party',
+  },
+  {
+    id: 'jm-pnp', country: 'JM', nativeName: "People's National Party", abbreviation: 'PNP',
+    color: '#F97316', founded: '1938', position: 'centre-left',
+    ideologies: ['Social democracy', 'Democratic socialism', 'Republicanism'],
+    internationalAffiliations: ['SI / Socialist International'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'House of Representatives', seats: 28, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2025_Jamaican_general_election' },
+    ],
+    results: [
+      { election: '2025 Jamaican general election', date: '2025-09-03', voteShare: 49.16, seats: 28, source: 'https://en.wikipedia.org/wiki/2025_Jamaican_general_election' },
+      { election: '2020 Jamaican general election', date: '2020-09-03', voteShare: 42.76, seats: 14, source: 'https://en.wikipedia.org/wiki/2020_Jamaican_general_election' },
+    ],
+    website: 'https://www.pnp.org.jm/', wikipedia: 'https://en.wikipedia.org/wiki/People%27s_National_Party_(Jamaica)',
+  },
+  {
+    id: 'jm-jpp', country: 'JM', nativeName: 'Jamaica Progressive Party', abbreviation: 'JPP',
+    color: '#1D4ED8', founded: '2020', position: 'centre-left',
+    ideologies: ['Social democracy', 'Left-wing populism', 'Christian democracy'],
+    results: [
+      { election: '2025 Jamaican general election', date: '2025-09-03', voteShare: 0.25, seats: 0, source: 'https://en.wikipedia.org/wiki/2025_Jamaican_general_election' },
+    ],
+    website: 'https://www.jppja.com/', wikipedia: 'https://en.wikipedia.org/wiki/Jamaica_Progressive_Party',
+  },
+  {
+    id: 'jm-uic', country: 'JM', nativeName: "United Independents' Congress of Jamaica", abbreviation: 'UIC',
+    color: '#EAB308', founded: '2019', position: 'centre-right',
+    ideologies: ['Libertarianism', 'Classical liberalism', 'Republicanism'],
+    results: [
+      { election: '2025 Jamaican general election', date: '2025-09-03', voteShare: 0.02, seats: 0, source: 'https://en.wikipedia.org/wiki/2025_Jamaican_general_election' },
+    ],
+    website: 'https://www.uicjamaica.com/', wikipedia: 'https://en.wikipedia.org/wiki/United_Independents%27_Congress',
+  },
+  {
+    id: 'jm-ndm', country: 'JM', nativeName: 'National Democratic Movement', abbreviation: 'NDM',
+    color: '#2563EB', founded: '1995', position: 'centre',
+    ideologies: ['Liberalism', 'Reformism', 'Anti-corruption'],
+    wikipedia: 'https://en.wikipedia.org/wiki/National_Democratic_Movement_(Jamaica)',
+  },
+  {
+    id: 'jm-mgppp', country: 'JM', nativeName: "Marcus Garvey People's Political Party", abbreviation: 'MGPPP',
+    aliases: ["Marcus Garvey People's Progressive Party"],
+    color: '#B91C1C', founded: '2007', position: 'left',
+    ideologies: ['Pan-Africanism', 'Socialism', 'Left-wing nationalism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Marcus_Garvey_People%27s_Progressive_Party',
+  },
+];
+
 const all = [
   ...US_NATIONAL,
   ...CA_NATIONAL,
@@ -2466,6 +2533,7 @@ const all = [
   ...LESSER_ANTILLES_PARTIES,
   ...CU_PARTIES,
   ...BS_PARTIES,
+  ...JM_PARTIES,
 ].map(makeParty);
 
 // Validate uniqueness

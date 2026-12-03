@@ -140,6 +140,12 @@ const FLAGS = {
     g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
     g.append(el('path', { d: 'M0 0L15 10M15 0L0 10', stroke: '#DA121A', 'stroke-width': 1.8 }));
   }],
+  JM: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#009B3A' }));
+    g.append(el('polygon', { points: '0,0 7.5,5 0,10', fill: '#000000' }));
+    g.append(el('polygon', { points: '15,0 7.5,5 15,10', fill: '#000000' }));
+    g.append(el('path', { d: 'M0 0L15 10M15 0L0 10', stroke: '#FED100', 'stroke-width': 2 }));
+  }],
   KZ: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#00AFCA' }));
     g.append(el('circle', { cx: 7.8, cy: 5, r: 2, fill: '#FEC50C' }));

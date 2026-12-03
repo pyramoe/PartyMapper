@@ -387,6 +387,17 @@ function buildGeography(raw) {
     regions: [],
   });
 
+  // Jamaica
+  const jmShape = byCode(raw.countries, 'ISO_A2_EH', 'JM');
+  countries.push({
+    id: 'JM',
+    name: 'Jamaica',
+    continent: 'NA',
+    paths: packRings(featureRings(jmShape), northAmericaWindow, 0.008),
+    label: [-77.3, 18.15],
+    regions: [],
+  });
+
   // Puerto Rico + all 16 US & European territories in North America / Caribbean / North Atlantic
   const naTerritories = [
     ['PR', 'Puerto Rico', false],
@@ -415,7 +426,7 @@ function buildGeography(raw) {
     ['GD', 'Grenada', true],
     ['TT', 'Trinidad and Tobago', true],
   ];
-  const naTerritoryCodes = new Set(['US', 'CA', 'MX', 'CU', 'BS', 'BQ', ...naTerritories.map(([id]) => id)]);
+  const naTerritoryCodes = new Set(['US', 'CA', 'MX', 'CU', 'BS', 'JM', 'BQ', ...naTerritories.map(([id]) => id)]);
   for (const [id, name, isPoint] of naTerritories) {
     const shape = byCode(raw.subunits, 'ISO_A2_EH', id)
       ?? byCode(raw.countries, 'ISO_A2_EH', id)
