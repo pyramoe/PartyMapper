@@ -98,6 +98,9 @@ const US_NATIONAL = [
     color: '#EC1F27', founded: '1982', position: 'left',
     ideologies: ['Democratic socialism', 'Socialism', 'Anti-capitalism', 'Eco-socialism'],
     internationalAffiliations: ['PI / Progressive International'],
+    parliamentaryRepresentation: [
+      { chamber: 'United States House of Representatives', seats: 8, checkedAt: '2026-12-03', url: 'https://en.wikipedia.org/wiki/Democratic_Socialists_of_America' },
+    ],
     website: 'https://www.dsausa.org/', wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Socialists_of_America', qid: 'Q3488635',
   },
   {
