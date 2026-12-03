@@ -832,3 +832,5 @@
 - **Added `Democratic socialism` & `Socialism` to Sinn Féin (`ie-sf`)** (`data/parties.json`):
   - Aligned `ie-sf` (39 Dáil Éireann seats) with `gb-sf` by adding `Democratic socialism`, `Socialism`, and `Irish republicanism` so Sinn Féin ranks as Ireland's largest socialist party (39 seats vs Social Democrats 12, Labour 11). Also audited all `The Left` / `PES` / `S&D` European parties to confirm no other socialist party was missing `Socialism`.
   - Verified `npm test` (58/58), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
+- **Made DSA (`us-dsa`) SVG logo background transparent** (`data/logos/51c895ec4953c6d4ebc21f8efb94d3e9f58ad832786d5173e91fff22adf034bb.svg`):
+  - Removed the full-canvas `<path d="m0 0h250v240h-250z" fill="#e61e26"/>` backdrop so the white-and-black rose-and-handshake emblem renders transparently on top of its party color. Verified `npm test` (58/58), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
