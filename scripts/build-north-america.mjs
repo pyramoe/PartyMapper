@@ -3281,6 +3281,182 @@ const CR_PARTIES = [
   },
 ];
 
+// =============================================================================
+// PANAMA (PA) — 2024 & 2019 National Assembly + extra-parliamentary + left + internationals
+// =============================================================================
+const PA_PARTIES = [
+  {
+    id: 'pa-rm', country: 'PA', nativeName: 'Realizando Metas', englishName: 'Realizing Goals',
+    abbreviation: 'RM', color: '#0EA5E9', founded: '2021', position: 'centre-right',
+    ideologies: ['Right-wing populism', 'Economic liberalism', 'Conservatism'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [
+      { chamber: 'National Assembly', seats: 14, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    results: [
+      { election: '2024 Panamanian general election', date: '2024-05-05', voteShare: 17.17, seats: 14, source: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Realizing_Goals',
+  },
+  {
+    id: 'pa-vamos', country: 'PA', nativeName: 'Coalición Vamos', englishName: "Let's Go Coalition",
+    abbreviation: 'Vamos', color: '#0284C7', founded: '2022', position: 'centre',
+    ideologies: ['Anti-corruption', 'Reformism', 'Progressivism'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'National Assembly', seats: 20, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    results: [
+      { election: '2024 Panamanian general election', date: '2024-05-05', voteShare: 24.06, seats: 20, source: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    website: 'https://vamosporpanama.com/', wikipedia: 'https://es.wikipedia.org/wiki/Coalici%C3%B3n_Vamos',
+  },
+  {
+    id: 'pa-prd', country: 'PA', nativeName: 'Partido Revolucionario Democrático', englishName: 'Democratic Revolutionary Party',
+    abbreviation: 'PRD', color: '#0052A5', founded: '1979', position: 'centre-left',
+    ideologies: ['Social democracy', 'Populism'],
+    internationalAffiliations: ['SI / Socialist International'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'National Assembly', seats: 13, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    results: [
+      { election: '2024 Panamanian general election', date: '2024-05-05', voteShare: 16.25, seats: 13, source: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+      { election: '2019 Panamanian general election', date: '2019-05-05', seats: 35, source: 'https://en.wikipedia.org/wiki/2019_Panamanian_general_election' },
+    ],
+    website: 'https://prd.com.pa/', wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Revolutionary_Party',
+  },
+  {
+    id: 'pa-cd', country: 'PA', nativeName: 'Cambio Democrático', englishName: 'Democratic Change',
+    abbreviation: 'CD', color: '#06B6D4', founded: '1998', position: 'centre-right',
+    ideologies: ['Liberal conservatism', 'Economic liberalism', 'Populism'],
+    internationalAffiliations: ['IDU / International Democracy Union'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'National Assembly', seats: 8, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    results: [
+      { election: '2024 Panamanian general election', date: '2024-05-05', voteShare: 11.19, seats: 8, source: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+      { election: '2019 Panamanian general election', date: '2019-05-05', seats: 18, source: 'https://en.wikipedia.org/wiki/2019_Panamanian_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Change_(Panama)',
+  },
+  {
+    id: 'pa-panamenista', country: 'PA', nativeName: 'Partido Panameñista', englishName: 'Panameñista Party',
+    abbreviation: 'PAN', color: '#6B21A8', founded: '1931', position: 'centre-right',
+    ideologies: ['Conservatism', 'National conservatism', 'Populism'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'National Assembly', seats: 8, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    results: [
+      { election: '2024 Panamanian general election', date: '2024-05-05', voteShare: 10.64, seats: 8, source: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+      { election: '2019 Panamanian general election', date: '2019-05-05', seats: 8, source: 'https://en.wikipedia.org/wiki/2019_Panamanian_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Paname%C3%B1ista_Party',
+  },
+  {
+    id: 'pa-moca', country: 'PA', nativeName: 'Movimiento Otro Camino', englishName: 'Another Way Movement',
+    abbreviation: 'MOCA', color: '#F97316', founded: '2022', position: 'centre',
+    ideologies: ['Centrism', 'Anti-corruption', 'Liberalism'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'National Assembly', seats: 3, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    results: [
+      { election: '2024 Panamanian general election', date: '2024-05-05', voteShare: 6.99, seats: 3, source: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Another_Way_Movement',
+  },
+  {
+    id: 'pa-pp', country: 'PA', nativeName: 'Partido Popular', englishName: "People's Party",
+    abbreviation: 'PP', color: '#16A34A', founded: '1960', position: 'centre',
+    ideologies: ['Christian democracy', 'Social conservatism'],
+    internationalAffiliations: ['CDI / Centrist Democrat International'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'National Assembly', seats: 2, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    results: [
+      { election: '2024 Panamanian general election', date: '2024-05-05', voteShare: 6.01, seats: 2, source: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/People%27s_Party_(Panama)',
+  },
+  {
+    id: 'pa-alianza', country: 'PA', nativeName: 'Partido Alianza', englishName: 'Alliance Party',
+    abbreviation: 'Alianza', color: '#1D4ED8', founded: '2018', position: 'centre-right',
+    ideologies: ['Conservatism', 'Economic liberalism'],
+    governmentRole: 'government',
+    parliamentaryRepresentation: [
+      { chamber: 'National Assembly', seats: 2, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    results: [
+      { election: '2024 Panamanian general election', date: '2024-05-05', voteShare: 2.91, seats: 2, source: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Alliance_Party_(Panama)',
+  },
+  {
+    id: 'pa-molirena', country: 'PA', nativeName: 'Movimiento Liberal Republicano Nacionalista', englishName: 'Nationalist Republican Liberal Movement',
+    abbreviation: 'MOLIRENA', color: '#EAB308', founded: '1982', position: 'centre-right',
+    ideologies: ['Liberal conservatism', 'Nationalism'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'National Assembly', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+    ],
+    results: [
+      { election: '2024 Panamanian general election', date: '2024-05-05', voteShare: 3.17, seats: 1, source: 'https://en.wikipedia.org/wiki/2024_Panamanian_general_election' },
+      { election: '2019 Panamanian general election', date: '2019-05-05', seats: 5, source: 'https://en.wikipedia.org/wiki/2019_Panamanian_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Nationalist_Republican_Liberal_Movement',
+  },
+  // Extra-parliamentary, Socialist, Communist & International Affiliates
+  {
+    id: 'pa-pais', country: 'PA', nativeName: 'Partido Alternativa Independiente Social', englishName: 'Social Independent Alternative Party',
+    abbreviation: 'PAIS', color: '#1E3A8A', founded: '2021', position: 'right',
+    ideologies: ['Christian right', 'Social conservatism', 'National conservatism'],
+    wikipedia: 'https://es.wikipedia.org/wiki/Partido_Alternativa_Independiente_Social',
+  },
+  {
+    id: 'pa-fad', country: 'PA', nativeName: 'Frente Amplio por la Democracia', englishName: 'Broad Front for Democracy',
+    abbreviation: 'FAD', color: '#DC2626', founded: '2013', position: 'left',
+    ideologies: ['Democratic socialism', 'Anti-imperialism', 'Left-wing populism'],
+    results: [
+      { election: '2019 Panamanian general election (Presidential)', date: '2019-05-05', voteShare: 0.69, seats: 0, source: 'https://en.wikipedia.org/wiki/2019_Panamanian_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Broad_Front_for_Democracy',
+  },
+  {
+    id: 'pa-ppp', country: 'PA', nativeName: 'Partido del Pueblo de Panamá', englishName: "People's Party of Panama",
+    abbreviation: 'PPP', color: '#CC0000', founded: '1930', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism'],
+    internationalAffiliations: ["IMCWP / International Meeting of Communist and Workers' Parties"],
+    wikipedia: 'https://en.wikipedia.org/wiki/People%27s_Party_of_Panama',
+  },
+  {
+    id: 'pa-pcml', country: 'PA', nativeName: 'Partido Comunista (Marxista-Leninista) de Panamá', englishName: 'Communist Party (Marxist–Leninist) of Panama',
+    abbreviation: 'PC(M-L)P', color: '#991B1B', founded: '1980', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Anti-revisionism'],
+    internationalAffiliations: ['ICOR / International Coordination of Revolutionary Parties and Organizations'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Communist_Party_(Marxist%E2%80%93Leninist)_of_Panama',
+  },
+  {
+    id: 'pa-pst', country: 'PA', nativeName: 'Partido Socialista de los Trabajadores', englishName: "Socialist Workers' Party",
+    abbreviation: 'PST', color: '#B91C1C', founded: '1978', position: 'far-left',
+    ideologies: ['Trotskyism', 'Communism', 'Marxism'],
+    internationalAffiliations: ['IWL-FI / International Workers League – Fourth International'],
+  },
+  {
+    id: 'pa-polo', country: 'PA', nativeName: 'Polo Ciudadano', englishName: 'Citizen Pole',
+    abbreviation: 'Polo', color: '#E11D48', founded: '2009', position: 'left',
+    ideologies: ['Democratic socialism', 'Anti-neoliberalism'],
+  },
+  {
+    id: 'pa-mln29', country: 'PA', nativeName: 'Movimiento de Liberación Nacional 29 de Noviembre', englishName: '29 November National Liberation Movement',
+    abbreviation: 'MLN-29', color: '#7F1D1D', founded: '1970', position: 'far-left',
+    ideologies: ['Socialism', 'Marxism', 'Left-wing nationalism', 'Anti-imperialism'],
+  },
+];
+
 const all = [
   ...US_NATIONAL,
   ...CA_NATIONAL,
@@ -3296,6 +3472,7 @@ const all = [
   ...DO_PARTIES,
   ...HT_PARTIES,
   ...CR_PARTIES,
+  ...PA_PARTIES,
 ].map(makeParty);
 
 // Validate uniqueness

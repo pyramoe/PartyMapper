@@ -213,6 +213,13 @@ const FLAGS = {
   }],
   NL: H('#AE1C28', '#FFFFFF', '#21468B'),
   NO: CROSS('#BA0C2F', '#00205B', '#FFFFFF'),
+  PA: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
+    g.append(el('rect', { x: 7.5, width: 7.5, height: 5, fill: '#DA121A' }));
+    g.append(el('rect', { y: 5, width: 7.5, height: 5, fill: '#072357' }));
+    g.append(el('circle', { cx: 3.75, cy: 2.5, r: 1.1, fill: '#072357' }));
+    g.append(el('circle', { cx: 11.25, cy: 7.5, r: 1.1, fill: '#DA121A' }));
+  }],
   PL: H('#FFFFFF', '#DC143C'),
   PMR: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#DE0000' }));
