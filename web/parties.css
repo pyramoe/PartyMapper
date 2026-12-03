@@ -386,6 +386,17 @@
   overflow-wrap: anywhere;
 }
 .pm-party-details dd > * + * { margin-inline-start: .35em; }
+.pm-result-list {
+  display: flex;
+  flex-direction: column;
+  gap: .22rem;
+}
+.pm-result-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 .35em;
+  margin-inline-start: 0 !important;
+}
 .pm-party-editor,
 .pm-editor-group {
   display: grid;

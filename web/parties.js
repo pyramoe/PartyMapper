@@ -351,7 +351,6 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   const wiki = typeof party.wikipedia === "object" && !Array.isArray(party.wikipedia)
     ? Object.entries(party.wikipedia ?? {}).map(([language, url]) => sourceLink(url, language))
     : array(party.wikipedia).map((item) => sourceLink(item?.url ?? item, item?.label ?? "Wikipedia"));
-  const result = latestResult(party);
   if (!wiki.length) {
     const fallbackWiki = primaryWikipedia(party);
     if (fallbackWiki) wiki.push(sourceLink(fallbackWiki, "Wikipedia"));
@@ -382,7 +381,18 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     entry.chamber + " · " + entry.seats + (entry.seats === 1 ? " seat" : " seats") + " · " + entry.checkedAt,
     " ", sourceLink(entry.url, "Source")));
   add("Parliament", chamberSeats.length ? chamberSeats : hasRecordedRepresentation(party) ? "Representation recorded" : null);
-  add("Latest result", result ? [result.election, result.date, voteLabel(result), result.seats != null ? `${result.seats} ${result.seats === 1 ? "seat" : "seats"}` : null, sourceLink(result.source, "Source")].filter(Boolean).map((entry) => el("span", {}, entry)) : null);
+  const seenResults = new Set();
+  const allResults = [...array(party.results)].filter(Boolean).sort(byNewest).filter((entry) => {
+    const key = `${entry.date ?? ""}|${isEpElection(entry) ? "ep" : "nat"}|${entry.voteShare ?? ""}|${entry.seats ?? ""}`;
+    if (seenResults.has(key)) return false;
+    seenResults.add(key);
+    return true;
+  }).slice(0, 6);
+  const resultRows = allResults.map((entry) => el("div", { className: "pm-result-row" },
+    [entry.election, entry.date, voteLabel(entry), entry.seats != null ? `${entry.seats} ${entry.seats === 1 ? "seat" : "seats"}` : null].filter(Boolean).join(" · "),
+    sourceLink(entry.source, "Source"),
+  ));
+  add(allResults.length > 1 ? "Election results" : "Latest result", resultRows.length ? el("div", { className: "pm-result-list" }, resultRows) : null);
   add("Last checked", party.verifiedAt);
   add("Quality", party.quality ? titleCase(party.quality) : null);
   add("Last documented contact", contact ? [contact.date + " · " + contact.type, sourceLink(contact.url, "Source")] : null);
@@ -698,7 +708,7 @@ export function createPartyPanel(root, actions) {
   root.classList.add("pm-party-panel");
 
   function emptyFilters() {
-    return { query: "", ideology: "", legal: "", affiliation: "", left: false, favorites: false, scope: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
+    return { query: "", ideology: "", legal: "", affiliation: "", left: false, favorites: false, scope: "", role: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
   }
 
   function displayEditor(id) {
@@ -737,6 +747,8 @@ export function createPartyPanel(root, actions) {
     if (filters.favorites && !state.favorites.includes(party.id)) return false;
     if (filters.scope === "national" && array(party.regions).length > 0) return false;
     if (filters.scope === "regional" && array(party.regions).length === 0) return false;
+    if (filters.role === "gov" && party.governmentRole !== "main-government" && party.governmentRole !== "government") return false;
+    if (filters.role === "opp" && party.governmentRole !== "main-opposition" && party.governmentRole !== "opposition") return false;
     if (filters.ideology && !array(party.ideologies).includes(filters.ideology)) return false;
     if (filters.legal && party.legalStatus !== filters.legal) return false;
     if (filters.affiliation && !formatAffiliation(party).includes(filters.affiliation)) return false;
@@ -792,7 +804,7 @@ export function createPartyPanel(root, actions) {
     });
     count.textContent = ranked.length === 1 ? "1 party" : ranked.length + " parties";
     if (!ranked.length) {
-      list.replaceChildren(el("p", { className: "pm-party-empty" }, filters.query || filters.left || filters.favorites || filters.affiliation || filters.legal || filters.ideology || filters.active
+      list.replaceChildren(el("p", { className: "pm-party-empty" }, filters.query || filters.left || filters.favorites || filters.scope || filters.role || filters.affiliation || filters.legal || filters.ideology || filters.active
         ? "No parties match your filters."
         : databaseOpen ? "There are no party records for this country." : "No verified active parties are available for this territory."));
       return;
@@ -925,7 +937,24 @@ export function createPartyPanel(root, actions) {
       makeScope("national", "National");
       makeScope("regional", "Regional");
     }
-    return el("div", { className: "pm-party-chips" }, ...scopeButtons, chip("favorites", "Favorites"));
+    const hasGov = eligible.some((party) => party.governmentRole === "main-government" || party.governmentRole === "government");
+    const hasOpp = eligible.some((party) => party.governmentRole === "main-opposition" || party.governmentRole === "opposition");
+    const roleButtons = [];
+    if (hasGov || hasOpp) {
+      const makeRole = (value, label) => {
+        const toggle = button(label, () => {
+          filters.role = filters.role === value ? "" : value;
+          visibleLimit = 90;
+          for (const btn of roleButtons) btn.setAttribute("aria-pressed", String(btn.dataset.roleFilter === filters.role));
+          refreshList();
+        }, { className: "pm-party-chip", "aria-pressed": String(filters.role === value), data: { roleFilter: value } });
+        roleButtons.push(toggle);
+        return toggle;
+      };
+      if (hasGov) makeRole("gov", "Gov");
+      if (hasOpp) makeRole("opp", "Opp");
+    }
+    return el("div", { className: "pm-party-chips" }, ...scopeButtons, ...roleButtons, chip("favorites", "Favorites"));
   }
 
   function render(next) {

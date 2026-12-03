@@ -588,8 +588,8 @@ function populateAutofillAffiliations() {
   }
 }
 
-function runAutofill(label, pickBest) {
-  const emptyOnly = $('autofill-empty-only')?.checked ?? true;
+function runAutofill(label, pickBest, options = {}) {
+  const emptyOnly = options.emptyOnly ?? ($('autofill-empty-only')?.checked ?? true);
   const current = config();
   const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
   const allActive = [...new Set(catalog.parties.values())].filter(p => p.status === 'active' && !p.mergedInto && !p.archived);
@@ -884,6 +884,23 @@ function openContextMenu(event, id) {
     });
   }
   if (party) {
+    const ep = partyEpGroups(party)[0];
+    if (ep) {
+      addAction(`Fill Europe with ${ep} parties`, () => runAutofill(
+        ep,
+        list => [...list].filter(p => partyEpGroups(p).includes(ep)).sort(comparePartySize)[0] ?? null,
+        { emptyOnly: false },
+      ));
+    }
+    const pos = String(party.position || '').trim();
+    if (pos) {
+      const posLabel = pos.replace(/^./u, c => c.toUpperCase());
+      addAction(`Fill Europe with ${posLabel} parties`, () => runAutofill(
+        posLabel,
+        list => [...list].filter(p => String(p.position || '').trim().toLowerCase() === pos.toLowerCase()).sort(comparePartySize)[0] ?? null,
+        { emptyOnly: false },
+      ));
+    }
     addAction('Clear selection', () => {
       updateMap(mapState => { delete mapState.selections[item.id]; });
       showToast(`Cleared ${item.name}`);
