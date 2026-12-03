@@ -2522,6 +2522,329 @@ const JM_PARTIES = [
   },
 ];
 
+// =============================================================================
+// DOMINICAN REPUBLIC (DO) — 2024 & 2020 Congress + extra-parliamentary + left + internationals
+// =============================================================================
+const DO_PARTIES = [
+  {
+    id: 'do-prm', country: 'DO', nativeName: 'Partido Revolucionario Moderno', englishName: 'Modern Revolutionary Party',
+    abbreviation: 'PRM', color: '#004B93', founded: '2014', position: 'centre-left',
+    ideologies: ['Social democracy', 'Social liberalism', 'Reformism'],
+    internationalAffiliations: ['PA / Progressive Alliance'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 134, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 48.39, seats: 134, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', voteShare: 40.84, seats: 90, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    website: 'https://prm.org.do/', wikipedia: 'https://en.wikipedia.org/wiki/Modern_Revolutionary_Party',
+  },
+  {
+    id: 'do-fp', country: 'DO', nativeName: 'Fuerza del Pueblo', englishName: "People's Force",
+    abbreviation: 'FP', color: '#009B3A', founded: '2019', position: 'centre-left',
+    ideologies: ['Progressivism', 'Social democracy', 'Populism'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 27, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 17.13, seats: 27, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', voteShare: 4.28, seats: 4, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    website: 'https://fuerzadelpueblo.do/', wikipedia: 'https://en.wikipedia.org/wiki/People%27s_Force_(Dominican_Republic)',
+  },
+  {
+    id: 'do-pld', country: 'DO', nativeName: 'Partido de la Liberación Dominicana', englishName: 'Dominican Liberation Party',
+    abbreviation: 'PLD', color: '#6A1B9A', founded: '1973', position: 'centre-left',
+    ideologies: ['Social democracy', 'Progressivism'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 12, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 15.03, seats: 12, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', voteShare: 31.52, seats: 75, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    website: 'https://pld.org.do/', wikipedia: 'https://en.wikipedia.org/wiki/Dominican_Liberation_Party',
+  },
+  {
+    id: 'do-prsc', country: 'DO', nativeName: 'Partido Reformista Social Cristiano', englishName: 'Social Christian Reformist Party',
+    abbreviation: 'PRSC', color: '#CE1126', founded: '1963', position: 'centre-right',
+    ideologies: ['Christian democracy', 'Conservatism', 'Social conservatism'],
+    internationalAffiliations: ['CDI / Centrist Democrat International'],
+    governmentRole: 'government',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 4, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 1.86, seats: 4, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', voteShare: 4.16, seats: 6, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    website: 'https://prsc.org.do/', wikipedia: 'https://en.wikipedia.org/wiki/Social_Christian_Reformist_Party',
+  },
+  {
+    id: 'do-prsd', country: 'DO', nativeName: 'Partido Revolucionario Social Demócrata', englishName: 'Social Democratic Revolutionary Party',
+    abbreviation: 'PRSD', color: '#B91C1C', founded: '2005', position: 'centre-left',
+    ideologies: ['Social democracy'],
+    governmentRole: 'government',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 3, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 0.82, seats: 3, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', seats: 1, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Social_Democratic_Revolutionary_Party',
+  },
+  {
+    id: 'do-dxc', country: 'DO', nativeName: 'Dominicanos por el Cambio', englishName: 'Dominicans for Change',
+    abbreviation: 'DxC', color: '#0284C7', founded: '2010', position: 'centre',
+    ideologies: ['Centrism', 'Reformism'],
+    governmentRole: 'government',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 2, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 1.29, seats: 2, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Dominicans_for_Change',
+  },
+  {
+    id: 'do-prd', country: 'DO', nativeName: 'Partido Revolucionario Dominicano', englishName: 'Dominican Revolutionary Party',
+    abbreviation: 'PRD', color: '#1D4ED8', founded: '1939', position: 'centre-left',
+    ideologies: ['Social democracy'],
+    internationalAffiliations: ['SI / Socialist International'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 2.12, seats: 1, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', seats: 3, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    website: 'https://prd.org.do/', wikipedia: 'https://en.wikipedia.org/wiki/Dominican_Revolutionary_Party',
+  },
+  {
+    id: 'do-alpais', country: 'DO', nativeName: 'Alianza País', englishName: 'Country Alliance',
+    abbreviation: 'ALPAIS', color: '#16A34A', founded: '2011', position: 'centre-left',
+    ideologies: ['Progressivism', 'Democratic socialism', 'Anti-corruption'],
+    governmentRole: 'government',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 0.69, seats: 1, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', seats: 1, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    website: 'https://alianzapais.com.do/', wikipedia: 'https://en.wikipedia.org/wiki/Country_Alliance_(Dominican_Republic)',
+  },
+  {
+    id: 'do-pcr', country: 'DO', nativeName: 'Partido Cívico Renovador', englishName: 'Civic Renovation Party',
+    abbreviation: 'PCR', color: '#0D9488', founded: '2006', position: 'centre-left',
+    ideologies: ['Social democracy'],
+    governmentRole: 'government',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 0.79, seats: 1, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', seats: 1, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    wikipedia: 'https://es.wikipedia.org/wiki/Partido_C%C3%ADvico_Renovador',
+  },
+  {
+    id: 'do-plr', country: 'DO', nativeName: 'Partido Liberal Reformista', englishName: 'Liberal Reformist Party',
+    abbreviation: 'PLR', color: '#E11D48', founded: '1986', position: 'centre-right',
+    ideologies: ['Liberal conservatism'],
+    governmentRole: 'government',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 0.54, seats: 1, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', seats: 1, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Liberal_Reformist_Party',
+  },
+  {
+    id: 'do-pqdc', country: 'DO', nativeName: 'Partido Quisqueyano Demócrata Cristiano', englishName: 'Quisqueyano Christian Democratic Party',
+    abbreviation: 'PQDC', color: '#1E3A8A', founded: '1967', position: 'right',
+    ideologies: ['Christian democracy', 'Social conservatism'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 0.39, seats: 1, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Quisqueyano_Christian_Democratic_Party',
+  },
+  {
+    id: 'do-psc', country: 'DO', nativeName: 'Partido Socialista Cristiano', englishName: 'Christian Socialist Party',
+    abbreviation: 'PSC', color: '#DC2626', founded: '2019', position: 'centre',
+    ideologies: ['Christian democracy', 'Christian socialism'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 0.24, seats: 1, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+  },
+  {
+    id: 'do-pnvc', country: 'DO', nativeName: 'Partido Nacional Voluntad Ciudadana', englishName: 'National Citizen Will Party',
+    abbreviation: 'PNVC', color: '#2563EB', founded: '1973', position: 'centre-right',
+    ideologies: ['Conservatism', 'Christian democracy'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [
+      { chamber: 'Chamber of Deputies', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 0.11, seats: 1, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/National_Citizen_Will_Party',
+  },
+  {
+    id: 'do-apd', country: 'DO', nativeName: 'Alianza por la Democracia', englishName: 'Alliance for Democracy',
+    abbreviation: 'APD', color: '#059669', founded: '1992', position: 'centre-left',
+    ideologies: ['Progressivism', 'Social democracy'],
+    governmentRole: 'government',
+    parliamentaryRepresentation: [
+      { chamber: 'Senate', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    results: [
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', seats: 2, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Alliance_for_Democracy_(Dominican_Republic)',
+  },
+  {
+    id: 'do-fa', country: 'DO', nativeName: 'Frente Amplio', englishName: 'Broad Front',
+    abbreviation: 'FA', color: '#FACC15', founded: '1992', position: 'left',
+    ideologies: ['Democratic socialism', 'Socialism', 'Left-wing populism'],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', seats: 0, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', seats: 2, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Broad_Front_(Dominican_Republic)',
+  },
+  {
+    id: 'do-phd', country: 'DO', nativeName: 'Partido Humanista Dominicano', englishName: 'Dominican Humanist Party',
+    abbreviation: 'PHD', color: '#0369A1', founded: '2004', position: 'centre',
+    ideologies: ['Christian democracy', 'Christian humanism'],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 0.72, seats: 0, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', seats: 2, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Dominican_Humanist_Party',
+  },
+  {
+    id: 'do-bis', country: 'DO', nativeName: 'Bloque Institucional Social Demócrata', englishName: 'Institutional Social Democratic Bloc',
+    abbreviation: 'BIS', color: '#B91C1C', founded: '1989', position: 'centre-right',
+    ideologies: ['Conservatism', 'Social democracy'],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 0.60, seats: 0, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', seats: 1, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Institutional_Social_Democratic_Bloc',
+  },
+  {
+    id: 'do-ppc', country: 'DO', nativeName: 'Partido Popular Cristiano', englishName: "Christian People's Party",
+    abbreviation: 'PPC', color: '#2563EB', founded: '1981', position: 'centre-right',
+    ideologies: ['Christian democracy'],
+    results: [
+      { election: '2020 Dominican Republic general election', date: '2020-07-05', seats: 1, source: 'https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election' },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Christian_People%27s_Party_(Dominican_Republic)',
+  },
+  // Extra-parliamentary, Green, Socialist, Communist & International Affiliates
+  {
+    id: 'do-od', country: 'DO', nativeName: 'Opción Democrática', englishName: 'Democratic Option',
+    abbreviation: 'OD', color: '#1E40AF', founded: '2014', position: 'centre-left',
+    ideologies: ['Progressivism', 'Democratic socialism', 'Feminism'],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 0.74, seats: 0, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    website: 'https://opciondemocratica.com.do/', wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Option_(Dominican_Republic)',
+  },
+  {
+    id: 'do-gens', country: 'DO', nativeName: 'Partido Generación de Servidores', englishName: 'Generation of Servants Party',
+    abbreviation: 'GenS', color: '#1E3A8A', founded: '2018', position: 'right',
+    ideologies: ['Christian right', 'Social conservatism', 'Right-wing populism'],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', voteShare: 0.55, seats: 0, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+    wikipedia: 'https://es.wikipedia.org/wiki/Partido_Generaci%C3%B3n_de_Servidores',
+  },
+  {
+    id: 'do-ped', country: 'DO', nativeName: 'Partido Esperanza Democrática', englishName: 'Democratic Hope Party',
+    abbreviation: 'PED', color: '#047857', founded: '2023', position: 'right',
+    ideologies: ['Nationalism', 'Conservatism', 'Right-wing populism'],
+    results: [
+      { election: '2024 Dominican Republic general election', date: '2024-05-19', seats: 0, source: 'https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election' },
+    ],
+  },
+  {
+    id: 'do-moda', country: 'DO', nativeName: 'Movimiento Democrático Alternativo', englishName: 'Alternative Democratic Movement',
+    abbreviation: 'MODA', color: '#15803D', founded: '2007', position: 'centre-left',
+    ideologies: ['Social democracy', 'Populism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Alternative_Democratic_Movement',
+  },
+  {
+    id: 'do-pvd', country: 'DO', nativeName: 'Partido Verde Dominicano', englishName: 'Dominican Green Party',
+    abbreviation: 'PVD', aliases: ['PASOVE', 'Partido Socialista Verde'],
+    color: '#16A34A', founded: '2009', position: 'centre-left',
+    ideologies: ['Green politics', 'Eco-socialism'],
+    internationalAffiliations: ['GG / Global Greens'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Green_Socialist_Party_(Dominican_Republic)',
+  },
+  {
+    id: 'do-pdi', country: 'DO', nativeName: 'Partido Demócrata Institucional', englishName: 'Institutional Democratic Party',
+    abbreviation: 'PDI', color: '#1D4ED8', founded: '1986', position: 'centre-right',
+    ideologies: ['Conservatism', 'Nationalism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Institutional_Democratic_Party_(Dominican_Republic)',
+  },
+  {
+    id: 'do-udc', country: 'DO', nativeName: 'Unión Demócrata Cristiana', englishName: 'Christian Democratic Union',
+    abbreviation: 'UDC', color: '#0284C7', founded: '1998', position: 'centre-right',
+    ideologies: ['Christian democracy'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Christian_Democratic_Union_(Dominican_Republic)',
+  },
+  {
+    id: 'do-pct', country: 'DO', nativeName: 'Partido Comunista del Trabajo', englishName: 'Communist Party of Labour',
+    abbreviation: 'PCT', color: '#CC0000', founded: '1980', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Hoxhaism', 'Anti-revisionism'],
+    internationalAffiliations: ['CIPOML / International Conference of Marxist–Leninist Parties and Organizations'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Communist_Party_of_Labour',
+  },
+  {
+    id: 'do-fr', country: 'DO', nativeName: 'Fuerza de la Revolución', englishName: 'Force of the Revolution',
+    abbreviation: 'FR', color: '#B91C1C', founded: '1996', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Anti-imperialism'],
+    internationalAffiliations: ["IMCWP / International Meeting of Communist and Workers' Parties"],
+    wikipedia: 'https://en.wikipedia.org/wiki/Force_of_the_Revolution',
+  },
+  {
+    id: 'do-mpd', country: 'DO', nativeName: 'Movimiento Popular Dominicano', englishName: 'Dominican Popular Movement',
+    abbreviation: 'MPD', color: '#991B1B', founded: '1956', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Maoism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Dominican_Popular_Movement',
+  },
+  {
+    id: 'do-ppt', country: 'DO', nativeName: 'Partido Patria para Todos', englishName: 'Homeland for All Party',
+    abbreviation: 'PPT', color: '#DC2626', founded: '2012', position: 'left',
+    ideologies: ['Democratic socialism', 'Anti-imperialism', 'Left-wing populism'],
+    wikipedia: 'https://es.wikipedia.org/wiki/Patria_para_Todos_(Rep%C3%BAblica_Dominicana)',
+  },
+  {
+    id: 'do-pacoredo', country: 'DO', nativeName: 'Partido Comunista de la República Dominicana', englishName: 'Communist Party of the Dominican Republic',
+    abbreviation: 'PACOREDO', color: '#7F1D1D', founded: '1966', position: 'far-left',
+    ideologies: ['Communism', 'Marxism–Leninism', 'Maoism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Communist_Party_of_the_Dominican_Republic',
+  },
+];
+
 const all = [
   ...US_NATIONAL,
   ...CA_NATIONAL,
@@ -2534,6 +2857,7 @@ const all = [
   ...CU_PARTIES,
   ...BS_PARTIES,
   ...JM_PARTIES,
+  ...DO_PARTIES,
 ].map(makeParty);
 
 // Validate uniqueness

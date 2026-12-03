@@ -80,6 +80,14 @@ const FLAGS = {
   }],
   DE: H('#111111', '#DD0000', '#FFCE00'),
   DK: CROSS('#C60C30', '#FFFFFF'),
+  DO: ['custom', g => {
+    g.append(el('rect', { width: 7.5, height: 5, fill: '#002D62' }));
+    g.append(el('rect', { x: 7.5, width: 7.5, height: 5, fill: '#CE1126' }));
+    g.append(el('rect', { y: 5, width: 7.5, height: 5, fill: '#CE1126' }));
+    g.append(el('rect', { x: 7.5, y: 5, width: 7.5, height: 5, fill: '#002D62' }));
+    g.append(el('path', { d: 'M7.5 0V10M0 5H15', stroke: '#FFFFFF', 'stroke-width': 2 }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 0.9, fill: '#002D62' }));
+  }],
   EE: H('#0072CE', '#111111', '#FFFFFF'),
   ES: ['hb', '#AA151B', '#F1BF00', '#AA151B'],
   FI: CROSS('#FFFFFF', '#003580'),
