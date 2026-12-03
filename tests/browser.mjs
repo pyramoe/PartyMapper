@@ -126,7 +126,7 @@ try {
     try {
       const geography=await(await fetch('/data/geography.json')).json();
       const map=createMap(container,{geography});
-      map.render({config:{mode:'national',selections:{DE:party.id},settings:{...defaults,legend:false}},parties:new Map([[party.id,party]])});
+      map.render({config:{mode:'national',selections:{DE:party.id},settings:{...defaults,legend:false,region:'europe'}},parties:new Map([[party.id,party]])});
       await settleLogoTreatments(map.svg);
       const marker=map.svg.querySelector('[data-map-label="DE"]');
       const image=marker.querySelector('image');

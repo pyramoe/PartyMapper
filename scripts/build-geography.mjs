@@ -61,7 +61,8 @@ const sources = {
 const microstates = new Set(['AD','LI','LU','MC','SM','VA','GI','JE','GG','IM','MT']);
 const mainlandWindow = [-32, 25, 68, 81.5];
 const greenlandWindow = [-76, 59, -10, 84];
-const northAmericaWindow = [-142, 23, -51, 84];
+const northAmericaWindow = [-179.9, 7, -45, 84];
+const transatlanticWindow = [-179.9, 7, 68, 84];
 const usContiguousWindow = [-126, 24, -66, 50];
 const alaskaWindow = [-179.9, 51, -129, 72];
 const hawaiiWindow = [-161, 18.5, -154.5, 22.5];
@@ -314,7 +315,7 @@ function buildGeography(raw) {
     regions: caRegions,
   });
 
-  // United States: 50 states + DC (Alaska & Hawaii as insets)
+  // United States: 50 states + DC, all in their true geographic positions
   const usShape = byCode(raw.countries, 'ISO_A2_EH', 'US');
   const usRegions = admin1Features
     .filter(f => f.properties.iso_a2 === 'US')
@@ -324,11 +325,11 @@ function buildGeography(raw) {
       const name = f.properties.name;
       if (id === 'US-AK') {
         const paths = packRings(featureRings(f), alaskaWindow, 0.03);
-        return { id, name, paths, label: [-152.5, 64.5], inset: 'alaska' };
+        return { id, name, paths, label: [-152.5, 64.5] };
       }
       if (id === 'US-HI') {
         const paths = packRings(featureRings(f), hawaiiWindow, 0.01);
-        return { id, name, paths, label: [-156.5, 20.4], inset: 'hawaii' };
+        return { id, name, paths, label: [-156.5, 20.4] };
       }
       if (id === 'US-DC') {
         const paths = packRings(featureRings(f), usContiguousWindow, 0.001);
@@ -342,19 +343,18 @@ function buildGeography(raw) {
       };
       return { id, name, paths, label: customLabels[id] ?? centroid(paths) };
     });
-  const alaskaInset = usRegions.find(r => r.id === 'US-AK');
-  const hawaiiInset = usRegions.find(r => r.id === 'US-HI');
+  const alaskaPaths = usRegions.find(r => r.id === 'US-AK')?.paths ?? [];
+  const hawaiiPaths = usRegions.find(r => r.id === 'US-HI')?.paths ?? [];
   countries.push({
     id: 'US',
     name: 'United States',
     continent: 'NA',
-    paths: packRings(featureRings(usShape), usContiguousWindow, 0.018),
+    paths: [...packRings(featureRings(usShape), usContiguousWindow, 0.018), ...alaskaPaths, ...hawaiiPaths],
     label: [-98.5, 39.5],
     regions: usRegions,
-    insets: [alaskaInset, hawaiiInset].filter(Boolean),
   });
 
-  // Puerto Rico: separate-ballot US territory in its own inset
+  // Puerto Rico: separate-ballot US territory at its true geographic position
   const prShape = byCode(raw.countries, 'ISO_A2_EH', 'PR');
   countries.push({
     id: 'PR',
@@ -362,7 +362,6 @@ function buildGeography(raw) {
     continent: 'NA',
     paths: packRings(featureRings(prShape), puertoRicoWindow, 0.005),
     label: [-66.48, 18.23],
-    inset: 'puerto-rico',
     regions: [],
   });
 
@@ -372,9 +371,13 @@ function buildGeography(raw) {
     .map(paths=>({paths}));
   const contextNA = raw.countries.features.filter(({properties:p})=>
     !['US','CA','PR'].includes(p.ISO_A2_EH))
-    .map(feature=>packRings(featureRings(feature), northAmericaWindow, 0.03)).filter(paths=>paths.length)
+    .map(feature=>packRings(featureRings(feature), northAmericaWindow, 0.025)).filter(paths=>paths.length)
     .map(paths=>({paths}));
-  return {version:1,sources,bounds:mainlandWindow,countries,context,contextNA};
+  const contextAll = raw.countries.features.filter(({properties:p})=>
+    !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL','US','CA','PR'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
+    .map(feature=>packRings(featureRings(feature), transatlanticWindow, 0.025)).filter(paths=>paths.length)
+    .map(paths=>({paths}));
+  return {version:1,sources,bounds:mainlandWindow,countries,context,contextNA,contextAll};
 }
 
 const cachedPath = process.argv[2];

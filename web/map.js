@@ -122,14 +122,24 @@ function makeLambert(lon0, lat1, lat2, lat0) {
 }
 
 const lambert = makeLambert(15, 36, 66, 54);
-const lambertNA = makeLambert(-96, 33, 57, 46);
+const lambertNA = makeLambert(-100, 28, 62, 46);
 
-function equirectangular(lon,lat) {
+function kavrayskiyAll(lon, lat) {
+  const phi = lat * RAD;
+  const lam = (lon + 50) * RAD;
+  return [1.5 * lam * Math.sqrt(Math.max(0.01, 1 / 3 - (phi / Math.PI) ** 2)), -phi];
+}
+
+function equirectangular(lon, lat) {
   return [(lon - 15) * Math.cos(53 * RAD) * RAD, (53 - lat) * RAD];
 }
 
-function equirectangularNA(lon,lat) {
-  return [(lon + 96) * Math.cos(46 * RAD) * RAD, (46 - lat) * RAD];
+function equirectangularNA(lon, lat) {
+  return [(lon + 100) * Math.cos(45 * RAD) * RAD, (45 - lat) * RAD];
+}
+
+function equirectangularAll(lon, lat) {
+  return [(lon + 50) * Math.cos(45 * RAD) * RAD, (45 - lat) * RAD];
 }
 
 function fitProjection(project, frame, window) {
@@ -440,108 +450,43 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     if (settings.subtitle) svg.append(textNode(18,header-8,settings.subtitle,{font,size:13,fill:ink,weight:500}));
 
     const regionView = settings.region ?? 'transatlantic';
-    const isTransatlantic = regionView === 'transatlantic';
-    const showEU = regionView !== 'north-america';
-    const showNA = regionView !== 'europe';
-    const projectedEU = settings.projection === 'equirectangular' ? equirectangular : lambert;
-    const projectedNA = settings.projection === 'equirectangular' ? equirectangularNA : lambertNA;
+    const isEurope = regionView === 'europe';
+    const isNA = regionView === 'north-america';
+    const isEqui = settings.projection === 'equirectangular';
     const margin = Math.min(frame.w, frame.h) * 0.022;
-    const splitX = frame.x + frame.w * 0.485;
-    const naBox = isTransatlantic
-      ? { x: frame.x, y: frame.y, w: splitX - frame.x, h: frame.h }
-      : frame;
-    const euBox = isTransatlantic
-      ? { x: splitX, y: frame.y, w: frame.x + frame.w - splitX, h: frame.h }
-      : frame;
-    const euProject = fitProjection(projectedEU, {
-      x: euBox.x + margin, y: euBox.y + margin,
-      w: Math.max(1, euBox.w - margin * 2), h: Math.max(1, euBox.h - margin * 2),
-    }, [-24, 32, 63, 73]);
-    const naInsetBand = isTransatlantic ? Math.min(naBox.h * 0.17, 92) : Math.min(naBox.h * 0.18, 114);
-    const naProject = fitProjection(projectedNA, {
-      x: naBox.x + margin, y: naBox.y + margin,
-      w: Math.max(1, naBox.w - margin * 2), h: Math.max(1, naBox.h - margin * 2 - naInsetBand * 0.55),
-    }, [-132, 24, -56, 70]);
+    const mapFrame = {
+      x: frame.x + margin, y: frame.y + margin,
+      w: Math.max(1, frame.w - margin * 2), h: Math.max(1, frame.h - margin * 2),
+    };
+    const mapProject = isEurope
+      ? fitProjection(isEqui ? equirectangular : lambert, mapFrame, [-24, 32, 63, 73])
+      : isNA
+        ? fitProjection(isEqui ? equirectangularNA : lambertNA, mapFrame, [-168, 16, -52, 74])
+        : fitProjection(isEqui ? equirectangularAll : kavrayskiyAll, mapFrame, [-168, 15, 62, 76]);
 
-    const euInsetSize = Math.min(euBox.w * (isTransatlantic ? 0.17 : 0.133), euBox.h * 0.19);
-    const glFrame = { x: euBox.x + 12, y: euBox.y + 12, w: euInsetSize * 0.94, h: euInsetSize };
+    // Only Greenland uses an inset box, and only in Europe-only view (in All view it sits in its true position).
+    const euInsetSize = Math.min(frame.w * 0.133, frame.h * 0.19);
+    const glFrame = { x: frame.x + 14, y: frame.y + 12, w: euInsetSize * 0.94, h: euInsetSize };
     const glProject = fitProjection((lon, lat) => [lon * 0.32, -lat], {
       x: glFrame.x + 6, y: glFrame.y + 4, w: glFrame.w - 12, h: glFrame.h - 17,
     }, [-75, 59, -10, 84]);
-
-    const akH = naInsetBand;
-    const akW = akH * 1.25;
-    const hiW = akH * 0.88;
-    const prW = akH * 0.85;
-    const insetGap = 8;
-    const insetY = naBox.y + naBox.h - akH - 10;
-    const akFrame = { x: naBox.x + 10, y: insetY, w: akW, h: akH };
-    const hiFrame = { x: akFrame.x + akFrame.w + insetGap, y: insetY + akH * 0.22, w: hiW, h: akH * 0.78 };
-    const prFrame = { x: hiFrame.x + hiFrame.w + insetGap, y: insetY + akH * 0.28, w: prW, h: akH * 0.72 };
-    const akProject = fitProjection((lon, lat) => [(lon + 154) * Math.cos(64 * RAD), -lat], {
-      x: akFrame.x + 5, y: akFrame.y + 4, w: akFrame.w - 10, h: akFrame.h - 16,
-    }, [-174, 52, -130, 71.5]);
-    const hiProject = fitProjection((lon, lat) => [(lon + 157.5) * Math.cos(20.5 * RAD), -lat], {
-      x: hiFrame.x + 5, y: hiFrame.y + 4, w: hiFrame.w - 10, h: hiFrame.h - 16,
-    }, [-160.5, 18.8, -154.7, 22.3]);
-    const prProject = fitProjection((lon, lat) => [(lon + 66.5) * Math.cos(18.2 * RAD), -lat], {
-      x: prFrame.x + 6, y: prFrame.y + 4, w: prFrame.w - 12, h: prFrame.h - 16,
-    }, [-67.35, 17.85, -65.5, 18.58]);
-
-    const insets = {
-      greenland: { frame: glFrame, project: glProject, label: 'Greenland' },
-      alaska: { frame: akFrame, project: akProject, label: 'Alaska' },
-      hawaii: { frame: hiFrame, project: hiProject, label: 'Hawaii' },
-      'puerto-rico': { frame: prFrame, project: prProject, label: 'Puerto Rico' },
-    };
-    const projectFor = unit => {
-      if (unit?.inset && insets[unit.inset]) return insets[unit.inset].project;
-      const cont = unit?.country?.continent ?? unit?.continent ?? 'EU';
-      return cont === 'NA' ? naProject : euProject;
-    };
+    const insetSpecFor = unit => (isEurope && unit?.inset === 'greenland'
+      ? { frame: glFrame, project: glProject, label: 'Greenland' }
+      : null);
+    const projectFor = unit => insetSpecFor(unit)?.project ?? mapProject;
 
     const clipped = svgNode('g', { 'clip-path': 'url(#' + clipId + ')' });
     cameraLayer = svgNode('g');
     const contextLayer = svgNode('g', { 'aria-hidden': 'true', 'pointer-events': 'none' });
-    if (showNA && geography.contextNA?.length) {
-      let naContextHost = contextLayer;
-      if (isTransatlantic) {
-        const naClipId = token + '-na-clip';
-        const naClip = svgNode('clipPath', { id: naClipId });
-        naClip.append(svgNode('rect', { x: naBox.x, y: naBox.y, width: naBox.w, height: naBox.h }));
-        defs.append(naClip);
-        naContextHost = svgNode('g', { 'clip-path': 'url(#' + naClipId + ')' });
-        contextLayer.append(naContextHost);
-      }
-      for (const shape of geography.contextNA) {
-        naContextHost.append(svgNode('path', {
-          d: pathData(shape.paths, naProject), fill: neutral, opacity: 0.46, 'fill-rule': 'evenodd',
-          stroke: border, 'stroke-width': 0.55, 'vector-effect': 'non-scaling-stroke',
-        }));
-      }
-    }
-    if (showEU && geography.context?.length) {
-      let euContextHost = contextLayer;
-      if (isTransatlantic) {
-        const euClipId = token + '-eu-clip';
-        const euClip = svgNode('clipPath', { id: euClipId });
-        euClip.append(svgNode('rect', { x: euBox.x, y: euBox.y, width: euBox.w, height: euBox.h }));
-        defs.append(euClip);
-        euContextHost = svgNode('g', { 'clip-path': 'url(#' + euClipId + ')' });
-        contextLayer.append(euContextHost);
-      }
-      for (const shape of geography.context) {
-        euContextHost.append(svgNode('path', {
-          d: pathData(shape.paths, euProject), fill: neutral, opacity: 0.46, 'fill-rule': 'evenodd',
-          stroke: border, 'stroke-width': 0.55, 'vector-effect': 'non-scaling-stroke',
-        }));
-      }
-    }
-    if (isTransatlantic) {
-      contextLayer.append(svgNode('line', {
-        x1: splitX, y1: frame.y, x2: splitX, y2: frame.y + frame.h,
-        stroke: border, 'stroke-opacity': 0.55, 'stroke-width': 1, 'stroke-dasharray': '4 4',
-        'vector-effect': 'non-scaling-stroke',
+    const contextShapes = isEurope
+      ? (geography.context ?? [])
+      : isNA
+        ? (geography.contextNA ?? [])
+        : (geography.contextAll ?? geography.context ?? []);
+    for (const shape of contextShapes) {
+      contextLayer.append(svgNode('path', {
+        d: pathData(shape.paths, mapProject), fill: neutral, opacity: 0.46, 'fill-rule': 'evenodd',
+        stroke: border, 'stroke-width': 0.55, 'vector-effect': 'non-scaling-stroke',
       }));
     }
     const land = svgNode('g');
@@ -557,7 +502,6 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const hiddenRegionalMarkers = new Set();
     const regionalMarkerGroups = new Map();
     for (const country of regionalCountries) {
-      const countryProj = country.continent === 'NA' ? naProject : euProject;
       const regional = selected.filter(unit => unit.country === country && unit.regional);
       const { boundaries, joins, hideMarkers, markerGroups } = regionBoundaries(country, regional, {
         combineNeutral: Boolean(config.nationalScopes?.[country.id] && !subdivisionEnabled(config,country)),
@@ -568,7 +512,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const shared = new Map();
       for (const { from, to, unit } of joins) {
         const fill = fillForUnit(unit);
-        const [ax, ay] = countryProj(...from), [bx, by] = countryProj(...to);
+        const [ax, ay] = mapProject(...from), [bx, by] = mapProject(...to);
         if (!shared.has(fill)) shared.set(fill, []);
         shared.get(fill).push('M'+coordinates(ax)+' '+coordinates(ay)+'L'+coordinates(bx)+' '+coordinates(by));
       }
@@ -579,8 +523,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const paths = [[], []];
       for (const { from, to, disputed, owners } of boundaries) {
         const owner = country.regions.find(region => owners.has(region.id));
-        if (owner?.inset) continue;
-        const [ax, ay] = countryProj(...from), [bx, by] = countryProj(...to);
+        if (insetSpecFor(owner)) continue;
+        const [ax, ay] = mapProject(...from), [bx, by] = mapProject(...to);
         paths[Number(disputed)].push('M'+coordinates(ax)+' '+coordinates(ay)+'L'+coordinates(bx)+' '+coordinates(by));
       }
       for (const [disputed, segments] of paths.entries()) if (segments.length) {
@@ -591,7 +535,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         }));
       }
       countryLines.append(svgNode('path',{
-        d:pathData(country.paths,countryProj),stroke:border,fill:'none',
+        d:pathData(country.paths,mapProject),stroke:border,fill:'none',
         'stroke-width':clamp(numberOr(settings.borderWidth,1),0,8),
         'stroke-linejoin':'round','vector-effect':'non-scaling-stroke',
       }));
@@ -609,8 +553,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const borderJoinWidth = Math.max(2.4, clamp(numberOr(settings.borderWidth,1),0,8) + 1.4);
       const sharedCross = new Map();
       for (const { from, to, fill } of crossBorder.joins) {
-        const joinProj = from[0] < -40 ? naProject : euProject;
-        const [ax, ay] = joinProj(...from), [bx, by] = joinProj(...to);
+        const [ax, ay] = mapProject(...from), [bx, by] = mapProject(...to);
         if (!sharedCross.has(fill)) sharedCross.set(fill, []);
         sharedCross.get(fill).push('M'+coordinates(ax)+' '+coordinates(ay)+'L'+coordinates(bx)+' '+coordinates(by));
       }
@@ -629,7 +572,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     let logoCounter = 0;
     for (const territory of selected) {
       const party = parties.get(territory.partyId);
-      const insetSpec = territory.inset ? insets[territory.inset] : null;
+      const insetSpec = insetSpecFor(territory);
+      const isInset = Boolean(insetSpec);
       const project = projectFor(territory);
       const fill = colorOr(territory.color,party ? partyFill(party, settings) : neutral);
       const [x,y] = project(...territory.label);
@@ -659,7 +603,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         group.append(svgNode('path',{
           class:'territory-shape',d:pathData(territory.paths,project),fill,
           'fill-rule':'evenodd','shape-rendering':'geometricPrecision',
-          stroke:regional&&!territory.inset?'none':regional?regionBorder:border,
+          stroke:regional&&!isInset?'none':regional?regionBorder:border,
           'stroke-width':clamp(numberOr(regional?settings.regionBorderWidth:settings.borderWidth,regional?0.65:1),0,8),
           'stroke-dasharray':territory.disputed?'3 2':undefined,
           'stroke-linejoin':'round','vector-effect':'non-scaling-stroke',
@@ -670,18 +614,18 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         marker.append(svgNode('title',{},tooltip),svgNode('circle',{r:7,fill:'transparent'}),svgNode('circle',{
           class:'territory-dot',r:3.7,fill,stroke:border,'stroke-width':1.4,
         }));
-        (territory.inset ? fixed : pointLayer).append(marker);
-        if (!territory.inset) labels.push({x,y,node:marker});
+        (isInset ? fixed : pointLayer).append(marker);
+        if (!isInset) labels.push({x,y,node:marker});
       }
       if (insetSpec) {
         group.append(textNode(insetSpec.frame.x+6,insetSpec.frame.y+insetSpec.frame.h-4.5,insetSpec.label,{
           font,size:Math.min(10.5,insetSpec.frame.h/6.8),fill:ink,weight:650,
         }));
       }
-      (territory.inset ? fixed : land).append(group);
+      (isInset ? fixed : land).append(group);
 
       if (territory.hideMarker || hiddenRegionalMarkers.has(territory.id)) continue;
-      const markerGroup = !territory.inset ? regionalMarkerGroups.get(territory.id) : null;
+      const markerGroup = !isInset ? regionalMarkerGroups.get(territory.id) : null;
       const hasPaths = Boolean(territory.paths?.length);
       const adaptive=Boolean(party&&settings.logos&&settings.fitLogos!==false&&hasPaths&&localLogo(preferredLogo(party)));
       let mx=x,my=y,logoSize=settings.logoSize;
@@ -739,10 +683,10 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
           clippedMarker.append(marker);
           host = clippedMarker;
         }
-        (territory.inset ? fixed : markers).append(host);
+        (isInset ? fixed : markers).append(host);
         const explicit = regional && config.selections?.[territory.selectionId] != null;
         const alwaysVisible = Boolean(adaptive && logo && !abbreviation && !showTitle);
-        const labelEntry = {x:mx,y:my,node:marker,key:alwaysVisible?null:territory.id,alwaysVisible,angle:0,fixed:Boolean(territory.inset),scalable:adaptive,
+        const labelEntry = {x:mx,y:my,node:marker,key:alwaysVisible?null:territory.id,alwaysVisible,angle:0,fixed:isInset,scalable:adaptive,
           priority:activeId===territory.selectionId?1000:selectionLabel?800:explicit?600:party?(regional?300:500):100,
           minZoom:regional&&revealWhenZoomed&&!territory.inset?2.8:1,
           bounds:null};
