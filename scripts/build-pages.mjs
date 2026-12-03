@@ -18,6 +18,7 @@ const runtimeFiles = [
   'parties.json',
   'curated-left.json',
   'territory-parties.json',
+  'north-america-parties.json',
   'logo-index.json',
   'review.json',
 ];

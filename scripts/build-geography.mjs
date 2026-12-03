@@ -52,6 +52,7 @@ const sources = {
   subunits:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_map_subunits.geojson',
   tiny:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_tiny_countries.geojson',
   disputed:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_breakaway_disputed_areas.geojson',
+  admin1:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_1_states_provinces.geojson',
   nuts1:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2024/4326/20M/1.json',
   nuts2:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2024/4326/20M/2.json',
   nuts3:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2024/4326/20M/3.json',
@@ -60,6 +61,11 @@ const sources = {
 const microstates = new Set(['AD','LI','LU','MC','SM','VA','GI','JE','GG','IM','MT']);
 const mainlandWindow = [-32, 25, 68, 81.5];
 const greenlandWindow = [-76, 59, -10, 84];
+const northAmericaWindow = [-142, 23, -51, 84];
+const usContiguousWindow = [-126, 24, -66, 50];
+const alaskaWindow = [-179.9, 51, -129, 72];
+const hawaiiWindow = [-161, 18.5, -154.5, 22.5];
+const puertoRicoWindow = [-68, 17.5, -65, 19];
 const rounded = n => +n.toFixed(3);
 const samePoint = (a,b) => a[0] === b[0] && a[1] === b[1];
 
@@ -279,13 +285,96 @@ function buildGeography(raw) {
         else if (code!=='PMR') country.paths=[...country.paths,...area.paths];
       }
     }
+    country.continent = 'EU';
     countries.push(country);
   }
+  const admin1Features = raw.admin1.features;
+  // Canada: 10 provinces + 3 territories
+  const caShape = byCode(raw.countries, 'ISO_A2_EH', 'CA');
+  const caRegions = admin1Features
+    .filter(f => f.properties.iso_a2 === 'CA')
+    .sort((a, b) => a.properties.iso_3166_2.localeCompare(b.properties.iso_3166_2))
+    .map(f => {
+      const id = f.properties.iso_3166_2;
+      const name = id === 'CA-QC' ? 'Quebec' : f.properties.name;
+      const paths = packRings(featureRings(f), northAmericaWindow, 0.025);
+      const customLabels = {
+        'CA-ON': [-85.5, 50.0], 'CA-QC': [-71.5, 52.0], 'CA-NU': [-95.0, 65.5],
+        'CA-NT': [-119.0, 64.5], 'CA-BC': [-125.0, 54.5], 'CA-NL': [-60.5, 53.0],
+        'CA-NS': [-63.5, 45.0], 'CA-PE': [-63.2, 46.3], 'CA-NB': [-66.3, 46.5],
+      };
+      return { id, name, paths, label: customLabels[id] ?? centroid(paths) };
+    });
+  countries.push({
+    id: 'CA',
+    name: 'Canada',
+    continent: 'NA',
+    paths: packRings(featureRings(caShape), northAmericaWindow, 0.025),
+    label: [-96.5, 56.5],
+    regions: caRegions,
+  });
+
+  // United States: 50 states + DC (Alaska & Hawaii as insets)
+  const usShape = byCode(raw.countries, 'ISO_A2_EH', 'US');
+  const usRegions = admin1Features
+    .filter(f => f.properties.iso_a2 === 'US')
+    .sort((a, b) => a.properties.iso_3166_2.localeCompare(b.properties.iso_3166_2))
+    .map(f => {
+      const id = f.properties.iso_3166_2;
+      const name = f.properties.name;
+      if (id === 'US-AK') {
+        const paths = packRings(featureRings(f), alaskaWindow, 0.03);
+        return { id, name, paths, label: [-152.5, 64.5], inset: 'alaska' };
+      }
+      if (id === 'US-HI') {
+        const paths = packRings(featureRings(f), hawaiiWindow, 0.01);
+        return { id, name, paths, label: [-156.5, 20.4], inset: 'hawaii' };
+      }
+      if (id === 'US-DC') {
+        const paths = packRings(featureRings(f), usContiguousWindow, 0.001);
+        return { id, name, paths, label: [-77.03, 38.9], point: true };
+      }
+      const paths = packRings(featureRings(f), usContiguousWindow, 0.015);
+      const customLabels = {
+        'US-MI': [-84.6, 44.3], 'US-FL': [-81.6, 28.4], 'US-LA': [-92.0, 31.0],
+        'US-MD': [-76.7, 39.0], 'US-DE': [-75.5, 39.0], 'US-RI': [-71.5, 41.7],
+        'US-NJ': [-74.5, 40.1], 'US-CT': [-72.7, 41.6], 'US-MA': [-71.8, 42.3],
+      };
+      return { id, name, paths, label: customLabels[id] ?? centroid(paths) };
+    });
+  const alaskaInset = usRegions.find(r => r.id === 'US-AK');
+  const hawaiiInset = usRegions.find(r => r.id === 'US-HI');
+  countries.push({
+    id: 'US',
+    name: 'United States',
+    continent: 'NA',
+    paths: packRings(featureRings(usShape), usContiguousWindow, 0.018),
+    label: [-98.5, 39.5],
+    regions: usRegions,
+    insets: [alaskaInset, hawaiiInset].filter(Boolean),
+  });
+
+  // Puerto Rico: separate-ballot US territory in its own inset
+  const prShape = byCode(raw.countries, 'ISO_A2_EH', 'PR');
+  countries.push({
+    id: 'PR',
+    name: 'Puerto Rico',
+    continent: 'NA',
+    paths: packRings(featureRings(prShape), puertoRicoWindow, 0.005),
+    label: [-66.48, 18.23],
+    inset: 'puerto-rico',
+    regions: [],
+  });
+
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
     .map(feature=>packRings(featureRings(feature))).filter(paths=>paths.length)
     .map(paths=>({paths}));
-  return {version:1,sources,bounds:mainlandWindow,countries,context};
+  const contextNA = raw.countries.features.filter(({properties:p})=>
+    !['US','CA','PR'].includes(p.ISO_A2_EH))
+    .map(feature=>packRings(featureRings(feature), northAmericaWindow, 0.03)).filter(paths=>paths.length)
+    .map(paths=>({paths}));
+  return {version:1,sources,bounds:mainlandWindow,countries,context,contextNA};
 }
 
 const cachedPath = process.argv[2];

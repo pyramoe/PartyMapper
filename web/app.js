@@ -29,13 +29,23 @@ function rebuildCatalog() {
   catalog = merged;
 }
 
+function regionCountries(current) {
+  const regionView = current?.settings?.region ?? 'transatlantic';
+  return geography.countries.filter(country => {
+    const cont = country.continent ?? 'EU';
+    if (regionView === 'europe') return cont === 'EU';
+    if (regionView === 'north-america') return cont === 'NA';
+    return true;
+  });
+}
+
 function refreshTerritories() {
   const query = $('territory-search').value.trim().toLowerCase();
   const unpickedOnly = $('unpicked-only')?.getAttribute('aria-pressed') === 'true';
   const current = config();
   const list = $('territory-list');
   const fragment = document.createDocumentFragment();
-  for (const country of geography.countries) {
+  for (const country of regionCountries(current)) {
     const separateRegions = (country.regions ?? []).filter(isSeparateTerritory);
     const regularRegions = (country.regions ?? []).filter(region => !isSeparateTerritory(region));
     const regularSelectable = regularRegions.filter(region => !region.selectionId || region.selectionId === region.id);
@@ -886,7 +896,7 @@ function openContextMenu(event, id) {
   if (party) {
     const ep = partyEpGroups(party)[0];
     if (ep) {
-      addAction(`Fill Europe with ${ep} parties`, () => runAutofill(
+      addAction(`Fill map with ${ep} parties`, () => runAutofill(
         ep,
         list => [...list].filter(p => partyEpGroups(p).includes(ep)).sort(comparePartySize)[0] ?? null,
         { emptyOnly: false },
@@ -895,7 +905,7 @@ function openContextMenu(event, id) {
     const pos = String(party.position || '').trim();
     if (pos) {
       const posLabel = pos.replace(/^./u, c => c.toUpperCase());
-      addAction(`Fill Europe with ${posLabel} parties`, () => runAutofill(
+      addAction(`Fill map with ${posLabel} parties`, () => runAutofill(
         posLabel,
         list => [...list].filter(p => String(p.position || '').trim().toLowerCase() === pos.toLowerCase()).sort(comparePartySize)[0] ?? null,
         { emptyOnly: false },
@@ -924,6 +934,10 @@ function render(redrawPanel = true) {
   for (const btn of document.querySelectorAll('[data-mode-choice]')) {
     btn.setAttribute('aria-pressed', String(btn.dataset.modeChoice === current.mode));
   }
+  const regionView = current.settings.region ?? 'transatlantic';
+  for (const btn of document.querySelectorAll('[data-region-choice]')) {
+    btn.setAttribute('aria-pressed', String(btn.dataset.regionChoice === regionView));
+  }
   const colourMode = current.settings.colourMode ?? 'party';
   for (const btn of document.querySelectorAll('[data-colour-choice]')) {
     btn.setAttribute('aria-pressed', String(btn.dataset.colourChoice === colourMode));
@@ -933,8 +947,9 @@ function render(redrawPanel = true) {
   $('undo').disabled = !history().undo.length;
   $('redo').disabled = !history().redo.length;
   $('reset').disabled = !Object.keys(current.selections).length && !Object.keys(current.styles).length;
-  const separateCount = geography.countries.reduce((n, c) => n + (c.regions ?? []).filter(isSeparateTerritory).length, 0);
-  $('territory-count').textContent = geography.countries.length + separateCount;
+  const activeCountries = regionCountries(current);
+  const separateCount = activeCountries.reduce((n, c) => n + (c.regions ?? []).filter(isSeparateTerritory).length, 0);
+  $('territory-count').textContent = activeCountries.length + separateCount;
   const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
   const pickedCount = visible.filter(unit => unit.partyId).length;
   const pct = visible.length ? Math.round((pickedCount / visible.length) * 100) : 0;
@@ -1150,6 +1165,12 @@ function bindEvents() {
       const next = $('unpicked-only').getAttribute('aria-pressed') !== 'true';
       $('unpicked-only').setAttribute('aria-pressed', String(next));
       refreshTerritories();
+    };
+  }
+  for (const btn of document.querySelectorAll('[data-region-choice]')) {
+    btn.onclick = () => {
+      updateMap(item => { item.settings.region = btn.dataset.regionChoice; }, false);
+      map.resetView();
     };
   }
   for (const btn of document.querySelectorAll('[data-mode-choice]')) {
@@ -1530,14 +1551,19 @@ async function start() {
   const values = await Promise.all([
     loadGeography(), openWorkspace(), localData('/data/parties.json', []),
     localData('/data/curated-left.json', []), localData('/data/logo-index.json', {}),
-    localData('/data/review.json', []), localData('/data/territory-parties.json', [])
+    localData('/data/review.json', []), localData('/data/territory-parties.json', []),
+    localData('/data/north-america-parties.json', []),
   ]);
-  const [geo, database, seed, left, localLogos, candidates, localTerritories] = values;
+  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica] = values;
   geography = { ...geo, countries: [...geo.countries].sort((a, b) => sortNames.compare(a.name, b.name)) };
   store = database;
   state = store.state;
   imported = Array.isArray(seed) ? seed : seed.parties ?? [];
-  curated = [...localTerritories, ...(Array.isArray(left) ? left : left.parties ?? [])];
+  curated = [
+    ...localTerritories,
+    ...(Array.isArray(northAmerica) ? northAmerica : northAmerica.parties ?? []),
+    ...(Array.isArray(left) ? left : left.parties ?? []),
+  ];
   logos = localLogos.logos ?? localLogos;
   review = Array.isArray(candidates) ? candidates : candidates.parties ?? [];
   for (const country of geography.countries) {

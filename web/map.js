@@ -63,7 +63,14 @@ function assignment(territory, country, config) {
 }
 
 export function visibleTerritories(geography, config) {
-  return geography.countries.flatMap(country => {
+  const regionView = config?.settings?.region ?? 'transatlantic';
+  const countries = geography.countries.filter(country => {
+    const cont = country.continent ?? 'EU';
+    if (regionView === 'europe') return cont === 'EU';
+    if (regionView === 'north-america') return cont === 'NA';
+    return true;
+  });
+  return countries.flatMap(country => {
     const national = assignment(country, country, config);
     const regional = country.regions.map(region => ({
       ...region, ...assignment(region, country, config), country, regional: true,
@@ -101,21 +108,28 @@ function svgNode(name, attrs = {}, contents) {
   return node;
 }
 
-const lambert = (() => {
-  const first = 36 * RAD, second = 66 * RAD;
+function makeLambert(lon0, lat1, lat2, lat0) {
+  const first = lat1 * RAD, second = lat2 * RAD;
   const tan = angle => Math.tan(Math.PI / 4 + angle / 2);
   const n = Math.log(Math.cos(first) / Math.cos(second)) / Math.log(tan(second) / tan(first));
   const factor = Math.cos(first) * tan(first) ** n / n;
-  const center = factor / tan(54 * RAD) ** n;
+  const center = factor / tan(lat0 * RAD) ** n;
   return (lon, lat) => {
     const rho = factor / tan(lat * RAD) ** n;
-    const theta = n * (lon - 15) * RAD;
+    const theta = n * (lon - lon0) * RAD;
     return [rho * Math.sin(theta), rho * Math.cos(theta) - center];
   };
-})();
+}
+
+const lambert = makeLambert(15, 36, 66, 54);
+const lambertNA = makeLambert(-96, 33, 57, 46);
 
 function equirectangular(lon,lat) {
   return [(lon - 15) * Math.cos(53 * RAD) * RAD, (53 - lat) * RAD];
+}
+
+function equirectangularNA(lon,lat) {
+  return [(lon + 96) * Math.cos(46 * RAD) * RAD, (46 - lat) * RAD];
 }
 
 function fitProjection(project, frame, window) {
@@ -425,23 +439,109 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     if (settings.title) svg.append(textNode(18,30,settings.title,{font,size:25,fill:ink,weight:750}));
     if (settings.subtitle) svg.append(textNode(18,header-8,settings.subtitle,{font,size:13,fill:ink,weight:500}));
 
-    const projected = settings.projection==='equirectangular' ? equirectangular : lambert;
-    const margin = Math.min(frame.w,frame.h)*0.024;
-    const mapProject = fitProjection(projected,{
-      x:frame.x+margin,y:frame.y+margin,w:Math.max(1,frame.w-margin*2),h:Math.max(1,frame.h-margin*2),
-    },[-24,32,63,73]);
-    const insetSize = Math.min(frame.w*0.133,frame.h*0.19);
-    const insetFrame = {x:frame.x+14,y:frame.y+12,w:insetSize*0.94,h:insetSize};
-    const insetProject = fitProjection((lon,lat)=>[lon*0.32,-lat],{
-      x:insetFrame.x+6,y:insetFrame.y+4,w:insetFrame.w-12,h:insetFrame.h-17,
-    },[-75,59,-10,84]);
-    const clipped = svgNode('g',{'clip-path':'url(#'+clipId+')'});
+    const regionView = settings.region ?? 'transatlantic';
+    const isTransatlantic = regionView === 'transatlantic';
+    const showEU = regionView !== 'north-america';
+    const showNA = regionView !== 'europe';
+    const projectedEU = settings.projection === 'equirectangular' ? equirectangular : lambert;
+    const projectedNA = settings.projection === 'equirectangular' ? equirectangularNA : lambertNA;
+    const margin = Math.min(frame.w, frame.h) * 0.022;
+    const splitX = frame.x + frame.w * 0.485;
+    const naBox = isTransatlantic
+      ? { x: frame.x, y: frame.y, w: splitX - frame.x, h: frame.h }
+      : frame;
+    const euBox = isTransatlantic
+      ? { x: splitX, y: frame.y, w: frame.x + frame.w - splitX, h: frame.h }
+      : frame;
+    const euProject = fitProjection(projectedEU, {
+      x: euBox.x + margin, y: euBox.y + margin,
+      w: Math.max(1, euBox.w - margin * 2), h: Math.max(1, euBox.h - margin * 2),
+    }, [-24, 32, 63, 73]);
+    const naInsetBand = isTransatlantic ? Math.min(naBox.h * 0.17, 92) : Math.min(naBox.h * 0.18, 114);
+    const naProject = fitProjection(projectedNA, {
+      x: naBox.x + margin, y: naBox.y + margin,
+      w: Math.max(1, naBox.w - margin * 2), h: Math.max(1, naBox.h - margin * 2 - naInsetBand * 0.55),
+    }, [-132, 24, -56, 70]);
+
+    const euInsetSize = Math.min(euBox.w * (isTransatlantic ? 0.17 : 0.133), euBox.h * 0.19);
+    const glFrame = { x: euBox.x + 12, y: euBox.y + 12, w: euInsetSize * 0.94, h: euInsetSize };
+    const glProject = fitProjection((lon, lat) => [lon * 0.32, -lat], {
+      x: glFrame.x + 6, y: glFrame.y + 4, w: glFrame.w - 12, h: glFrame.h - 17,
+    }, [-75, 59, -10, 84]);
+
+    const akH = naInsetBand;
+    const akW = akH * 1.25;
+    const hiW = akH * 0.88;
+    const prW = akH * 0.85;
+    const insetGap = 8;
+    const insetY = naBox.y + naBox.h - akH - 10;
+    const akFrame = { x: naBox.x + 10, y: insetY, w: akW, h: akH };
+    const hiFrame = { x: akFrame.x + akFrame.w + insetGap, y: insetY + akH * 0.22, w: hiW, h: akH * 0.78 };
+    const prFrame = { x: hiFrame.x + hiFrame.w + insetGap, y: insetY + akH * 0.28, w: prW, h: akH * 0.72 };
+    const akProject = fitProjection((lon, lat) => [(lon + 154) * Math.cos(64 * RAD), -lat], {
+      x: akFrame.x + 5, y: akFrame.y + 4, w: akFrame.w - 10, h: akFrame.h - 16,
+    }, [-174, 52, -130, 71.5]);
+    const hiProject = fitProjection((lon, lat) => [(lon + 157.5) * Math.cos(20.5 * RAD), -lat], {
+      x: hiFrame.x + 5, y: hiFrame.y + 4, w: hiFrame.w - 10, h: hiFrame.h - 16,
+    }, [-160.5, 18.8, -154.7, 22.3]);
+    const prProject = fitProjection((lon, lat) => [(lon + 66.5) * Math.cos(18.2 * RAD), -lat], {
+      x: prFrame.x + 6, y: prFrame.y + 4, w: prFrame.w - 12, h: prFrame.h - 16,
+    }, [-67.35, 17.85, -65.5, 18.58]);
+
+    const insets = {
+      greenland: { frame: glFrame, project: glProject, label: 'Greenland' },
+      alaska: { frame: akFrame, project: akProject, label: 'Alaska' },
+      hawaii: { frame: hiFrame, project: hiProject, label: 'Hawaii' },
+      'puerto-rico': { frame: prFrame, project: prProject, label: 'Puerto Rico' },
+    };
+    const projectFor = unit => {
+      if (unit?.inset && insets[unit.inset]) return insets[unit.inset].project;
+      const cont = unit?.country?.continent ?? unit?.continent ?? 'EU';
+      return cont === 'NA' ? naProject : euProject;
+    };
+
+    const clipped = svgNode('g', { 'clip-path': 'url(#' + clipId + ')' });
     cameraLayer = svgNode('g');
-    const contextLayer = svgNode('g',{'aria-hidden':'true','pointer-events':'none'});
-    for (const shape of geography.context) {
-      contextLayer.append(svgNode('path',{
-        d:pathData(shape.paths,mapProject),fill:neutral,opacity:0.46,'fill-rule':'evenodd',
-        stroke:border,'stroke-width':0.55,'vector-effect':'non-scaling-stroke',
+    const contextLayer = svgNode('g', { 'aria-hidden': 'true', 'pointer-events': 'none' });
+    if (showNA && geography.contextNA?.length) {
+      let naContextHost = contextLayer;
+      if (isTransatlantic) {
+        const naClipId = token + '-na-clip';
+        const naClip = svgNode('clipPath', { id: naClipId });
+        naClip.append(svgNode('rect', { x: naBox.x, y: naBox.y, width: naBox.w, height: naBox.h }));
+        defs.append(naClip);
+        naContextHost = svgNode('g', { 'clip-path': 'url(#' + naClipId + ')' });
+        contextLayer.append(naContextHost);
+      }
+      for (const shape of geography.contextNA) {
+        naContextHost.append(svgNode('path', {
+          d: pathData(shape.paths, naProject), fill: neutral, opacity: 0.46, 'fill-rule': 'evenodd',
+          stroke: border, 'stroke-width': 0.55, 'vector-effect': 'non-scaling-stroke',
+        }));
+      }
+    }
+    if (showEU && geography.context?.length) {
+      let euContextHost = contextLayer;
+      if (isTransatlantic) {
+        const euClipId = token + '-eu-clip';
+        const euClip = svgNode('clipPath', { id: euClipId });
+        euClip.append(svgNode('rect', { x: euBox.x, y: euBox.y, width: euBox.w, height: euBox.h }));
+        defs.append(euClip);
+        euContextHost = svgNode('g', { 'clip-path': 'url(#' + euClipId + ')' });
+        contextLayer.append(euContextHost);
+      }
+      for (const shape of geography.context) {
+        euContextHost.append(svgNode('path', {
+          d: pathData(shape.paths, euProject), fill: neutral, opacity: 0.46, 'fill-rule': 'evenodd',
+          stroke: border, 'stroke-width': 0.55, 'vector-effect': 'non-scaling-stroke',
+        }));
+      }
+    }
+    if (isTransatlantic) {
+      contextLayer.append(svgNode('line', {
+        x1: splitX, y1: frame.y, x2: splitX, y2: frame.y + frame.h,
+        stroke: border, 'stroke-opacity': 0.55, 'stroke-width': 1, 'stroke-dasharray': '4 4',
+        'vector-effect': 'non-scaling-stroke',
       }));
     }
     const land = svgNode('g');
@@ -457,6 +557,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const hiddenRegionalMarkers = new Set();
     const regionalMarkerGroups = new Map();
     for (const country of regionalCountries) {
+      const countryProj = country.continent === 'NA' ? naProject : euProject;
       const regional = selected.filter(unit => unit.country === country && unit.regional);
       const { boundaries, joins, hideMarkers, markerGroups } = regionBoundaries(country, regional, {
         combineNeutral: Boolean(config.nationalScopes?.[country.id] && !subdivisionEnabled(config,country)),
@@ -467,7 +568,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const shared = new Map();
       for (const { from, to, unit } of joins) {
         const fill = fillForUnit(unit);
-        const [ax, ay] = mapProject(...from), [bx, by] = mapProject(...to);
+        const [ax, ay] = countryProj(...from), [bx, by] = countryProj(...to);
         if (!shared.has(fill)) shared.set(fill, []);
         shared.get(fill).push('M'+coordinates(ax)+' '+coordinates(ay)+'L'+coordinates(bx)+' '+coordinates(by));
       }
@@ -479,7 +580,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       for (const { from, to, disputed, owners } of boundaries) {
         const owner = country.regions.find(region => owners.has(region.id));
         if (owner?.inset) continue;
-        const [ax, ay] = mapProject(...from), [bx, by] = mapProject(...to);
+        const [ax, ay] = countryProj(...from), [bx, by] = countryProj(...to);
         paths[Number(disputed)].push('M'+coordinates(ax)+' '+coordinates(ay)+'L'+coordinates(bx)+' '+coordinates(by));
       }
       for (const [disputed, segments] of paths.entries()) if (segments.length) {
@@ -490,7 +591,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         }));
       }
       countryLines.append(svgNode('path',{
-        d:pathData(country.paths,mapProject),stroke:border,fill:'none',
+        d:pathData(country.paths,countryProj),stroke:border,fill:'none',
         'stroke-width':clamp(numberOr(settings.borderWidth,1),0,8),
         'stroke-linejoin':'round','vector-effect':'non-scaling-stroke',
       }));
@@ -508,7 +609,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const borderJoinWidth = Math.max(2.4, clamp(numberOr(settings.borderWidth,1),0,8) + 1.4);
       const sharedCross = new Map();
       for (const { from, to, fill } of crossBorder.joins) {
-        const [ax, ay] = mapProject(...from), [bx, by] = mapProject(...to);
+        const joinProj = from[0] < -40 ? naProject : euProject;
+        const [ax, ay] = joinProj(...from), [bx, by] = joinProj(...to);
         if (!sharedCross.has(fill)) sharedCross.set(fill, []);
         sharedCross.get(fill).push('M'+coordinates(ax)+' '+coordinates(ay)+'L'+coordinates(bx)+' '+coordinates(by));
       }
@@ -527,7 +629,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     let logoCounter = 0;
     for (const territory of selected) {
       const party = parties.get(territory.partyId);
-      const project = territory.inset ? insetProject : mapProject;
+      const insetSpec = territory.inset ? insets[territory.inset] : null;
+      const project = projectFor(territory);
       const fill = colorOr(territory.color,party ? partyFill(party, settings) : neutral);
       const [x,y] = project(...territory.label);
       const selectionLabel = territory.customLabel || undefined;
@@ -543,9 +646,9 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         'data-territory':territory.selectionId,'data-geometry-id':territory.id,
         'data-party':territory.partyId,'aria-hidden':'true',
       } : interactive);
-      if (territory.inset) {
+      if (insetSpec) {
         group.append(svgNode('rect',{
-          x:insetFrame.x,y:insetFrame.y,width:insetFrame.w,height:insetFrame.h,rx:5,
+          x:insetSpec.frame.x,y:insetSpec.frame.y,width:insetSpec.frame.w,height:insetSpec.frame.h,rx:5,
           fill:sea,stroke:border,'stroke-opacity':0.7,
           'stroke-width':0.8,...exportBackground,
         }));
@@ -570,9 +673,9 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         (territory.inset ? fixed : pointLayer).append(marker);
         if (!territory.inset) labels.push({x,y,node:marker});
       }
-      if (territory.inset) {
-        group.append(textNode(insetFrame.x+7,insetFrame.y+insetFrame.h-5,'Greenland',{
-          font,size:Math.min(11,insetSize/8),fill:ink,weight:650,
+      if (insetSpec) {
+        group.append(textNode(insetSpec.frame.x+6,insetSpec.frame.y+insetSpec.frame.h-4.5,insetSpec.label,{
+          font,size:Math.min(10.5,insetSpec.frame.h/6.8),fill:ink,weight:650,
         }));
       }
       (territory.inset ? fixed : land).append(group);
@@ -589,7 +692,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       };
       if (markerGroup && hasPaths) {
         const ids = markerGroup.members.map(member => member.id).sort().join(',');
-        const key = ['group', ids, settings.projection, frame.x, frame.y, frame.w, frame.h].join('|');
+        const key = ['group', ids, regionView, settings.projection, frame.x, frame.y, frame.w, frame.h].join('|');
         if (!logoPlacements.has(key)) {
           const memberRings = markerGroup.members.map(member =>
             (member.paths ?? []).map(ring => Array.from({length:ring.length/2},(_,index)=>project(ring[index*2],ring[index*2+1]))));
@@ -600,7 +703,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         mx = placement.x; my = placement.y;
         if (adaptive) logoSize = fitSize(placement.radius);
       } else if(adaptive) {
-        const key=[territory.id,settings.projection,frame.x,frame.y,frame.w,frame.h].join('|');
+        const key=[territory.id,regionView,settings.projection,frame.x,frame.y,frame.w,frame.h].join('|');
         if(!logoPlacements.has(key)) {
           const rings=(territory.paths??[]).map(ring=>Array.from({length:ring.length/2},(_,index)=>project(ring[index*2],ring[index*2+1])));
           logoPlacements.set(key,interiorLogoPlacement(rings,[x,y]));

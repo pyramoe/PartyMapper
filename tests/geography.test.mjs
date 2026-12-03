@@ -196,3 +196,29 @@ test('separate-ballot territories stay independent and never inherit parent nati
   assert.equal(regById.get('CY-NC')?.partyId, null);
   assert.equal(regById.get('MD-PMR')?.partyId, null);
 });
+
+test('North America geography covers US (50 states + DC), Canada (13 provinces/territories), Puerto Rico, and region filtering', () => {
+  const us = geography.countries.find(c => c.id === 'US');
+  const ca = geography.countries.find(c => c.id === 'CA');
+  const pr = geography.countries.find(c => c.id === 'PR');
+  assert.ok(us && us.continent === 'NA' && us.regions.length === 51);
+  assert.ok(ca && ca.continent === 'NA' && ca.regions.length === 13);
+  assert.ok(pr && pr.continent === 'NA' && pr.inset === 'puerto-rico');
+  assert.equal(us.regions.find(r => r.id === 'US-AK')?.inset, 'alaska');
+  assert.equal(us.regions.find(r => r.id === 'US-HI')?.inset, 'hawaii');
+  assert.equal(us.regions.find(r => r.id === 'US-DC')?.point, true);
+  assert.ok(ca.regions.find(r => r.id === 'CA-QC')?.paths.length);
+  assert.ok(ca.regions.find(r => r.id === 'CA-NU')?.paths.length);
+
+  const euOnly = visibleTerritories(geography, normalizeMap({ mode: 'national', selections: {}, settings: { region: 'europe' } }));
+  assert.ok(!euOnly.some(u => u.country.id === 'US' || u.country.id === 'CA' || u.country.id === 'PR'));
+  assert.ok(euOnly.some(u => u.country.id === 'DE'));
+
+  const naOnly = visibleTerritories(geography, normalizeMap({ mode: 'regional', selections: { US: 'us-gop', 'US-VT': 'us-vt-vpp', CA: 'ca-lpc', 'CA-QC': 'ca-qc-caq', PR: 'pr-pnp' }, settings: { region: 'north-america' } }));
+  assert.ok(!naOnly.some(u => u.country.id === 'DE'));
+  assert.equal(naOnly.find(u => u.id === 'US-VT')?.partyId, 'us-vt-vpp');
+  assert.equal(naOnly.find(u => u.id === 'US-TX')?.partyId, 'us-gop');
+  assert.equal(naOnly.find(u => u.id === 'CA-QC')?.partyId, 'ca-qc-caq');
+  assert.equal(naOnly.find(u => u.id === 'CA-ON')?.partyId, 'ca-lpc');
+  assert.equal(naOnly.find(u => u.id === 'PR')?.partyId, 'pr-pnp');
+});

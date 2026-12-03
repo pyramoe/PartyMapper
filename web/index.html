@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Moaaz Saadsson">
   <meta name="copyright" content="Copyright © 2026 Moaaz Saadsson">
-  <meta name="description" content="Interactive European political party map editor with 1,850+ parties, regional subdivisions, border-fitted logos, and high-resolution SVG/PNG/PDF export.">
-  <meta property="og:title" content="PartyMapper — European Political Map Editor">
-  <meta property="og:description" content="Create, customize, and export European political party maps with 1,850+ parties, regional subdivisions, and border-fitted logos.">
+  <meta name="description" content="Interactive European, US, and Canadian political party map editor with regional subdivisions, border-fitted logos, and high-resolution SVG/PNG/PDF export.">
+  <meta property="og:title" content="PartyMapper — Political Map Editor">
+  <meta property="og:description" content="Create, customize, and export European, US, and Canadian political party maps with regional subdivisions and border-fitted logos.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://partymapper.pyramoe.com/">
   <meta name="twitter:card" content="summary">
-  <title>PartyMapper — European Political Map Editor</title>
+  <title>PartyMapper — Political Map Editor</title>
   <link rel="icon" href="/web/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/web/style.css">
   <link rel="stylesheet" href="/web/parties.css">
@@ -19,7 +19,7 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="/" aria-label="PartyMapper home"><img src="/web/mark.svg" alt=""><span>PartyMapper</span><span class="brand-badge">Europe</span></a>
+    <a class="brand" href="/" aria-label="PartyMapper home"><img src="/web/mark.svg" alt=""><span>PartyMapper</span><span class="brand-badge">Europe · NA</span></a>
     <div class="top-actions">
       <button id="open-quiz" class="button" title="Play the European Party Logo Quiz">Logo quiz</button>
       <button id="theme" class="button icon-button" title="Toggle color theme" aria-label="Toggle color theme">◐</button>
@@ -40,6 +40,12 @@
         </div>
       </div>
       <div class="nav-geography">
+        <label class="field-label">Map region</label>
+        <div class="segmented" role="group" aria-label="Map region" id="region-segmented">
+          <button type="button" data-region-choice="transatlantic" aria-pressed="true">All</button>
+          <button type="button" data-region-choice="europe" aria-pressed="false">Europe</button>
+          <button type="button" data-region-choice="north-america" aria-pressed="false">US &amp; CA</button>
+        </div>
         <label for="mode" class="field-label">Geographic mode</label>
         <div class="segmented" role="group" aria-label="Geographic mode" id="mode-segmented">
           <button type="button" data-mode-choice="national" aria-pressed="true">National</button>
