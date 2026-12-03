@@ -1846,6 +1846,403 @@ const MX_PARTIES = [
   },
 ];
 
+// ============================================================================
+// 8. LESSER ANTILLES SOVEREIGN COUNTRIES (AG, KN, DM, LC, VC, BB, GD, TT)
+//    All current & previous parliamentary parties, extra-parliamentary parties,
+//    socialist/communist parties & international affiliates.
+// ============================================================================
+const LESSER_ANTILLES_PARTIES = [
+  // --- ANTIGUA AND BARBUDA (AG) ---
+  {
+    id: 'ag-ablp', country: 'AG', nativeName: 'Antigua and Barbuda Labour Party', abbreviation: 'ABLP',
+    color: '#DC2626', founded: '1946', position: 'centre-left', ideologies: ['Social democracy', 'Labourism'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [{ chamber: 'House of Representatives of Antigua and Barbuda', seats: 9, checkedAt: VERIFIED }],
+    results: [
+      { election: '2023 Antiguan general election', date: '2023-01-18', voteShare: 47.06, seats: 9, source: 'https://en.wikipedia.org/wiki/2023_Antiguan_general_election' },
+      { election: '2018 Antiguan general election', date: '2018-03-21', voteShare: 59.24, seats: 15 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Antigua_and_Barbuda_Labour_Party',
+  },
+  {
+    id: 'ag-upp', country: 'AG', nativeName: 'United Progressive Party', abbreviation: 'UPP',
+    color: '#1D4ED8', founded: '1992', position: 'centre-left', ideologies: ['Social democracy', 'Progressivism'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [{ chamber: 'House of Representatives of Antigua and Barbuda', seats: 6, checkedAt: VERIFIED }],
+    results: [
+      { election: '2023 Antiguan general election', date: '2023-01-18', voteShare: 45.22, seats: 6, source: 'https://en.wikipedia.org/wiki/2023_Antiguan_general_election' },
+      { election: '2018 Antiguan general election', date: '2018-03-21', voteShare: 37.09, seats: 1 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/United_Progressive_Party_(Antigua_and_Barbuda)',
+  },
+  {
+    id: 'ag-bpm', country: 'AG', nativeName: "Barbuda People's Movement", abbreviation: 'BPM',
+    color: '#15803D', founded: '1979', position: 'centre', ideologies: ['Regionalism', 'Autonomism'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [{ chamber: 'House of Representatives of Antigua and Barbuda', seats: 1, checkedAt: VERIFIED }],
+    results: [{ election: '2023 Antiguan general election', date: '2023-01-18', voteShare: 1.46, seats: 1, source: 'https://en.wikipedia.org/wiki/2023_Antiguan_general_election' }],
+    wikipedia: "https://en.wikipedia.org/wiki/Barbuda_People%27s_Movement",
+  },
+  {
+    id: 'ag-dna', country: 'AG', nativeName: 'Democratic National Alliance', abbreviation: 'DNA',
+    color: '#0D9488', founded: '2017', position: 'centre', ideologies: ['Centrism', 'Social liberalism'],
+    results: [{ election: '2023 Antiguan general election', date: '2023-01-18', voteShare: 1.09, seats: 0 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Democratic_National_Alliance_(Antigua_and_Barbuda)',
+  },
+  {
+    id: 'ag-aclm', country: 'AG', nativeName: 'Antigua Caribbean Liberation Movement', abbreviation: 'ACLM',
+    color: '#B91C1C', founded: '1968', position: 'left', ideologies: ['Socialism', 'Democratic socialism', 'Pan-Africanism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Antigua_Caribbean_Liberation_Movement',
+  },
+
+  // --- SAINT KITTS AND NEVIS (KN) ---
+  {
+    id: 'kn-sknlp', country: 'KN', nativeName: 'Saint Kitts and Nevis Labour Party', abbreviation: 'SKNLP',
+    color: '#DC2626', founded: '1932', position: 'centre-left', ideologies: ['Social democracy', 'Labourism'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [{ chamber: 'National Assembly of Saint Kitts and Nevis', seats: 6, checkedAt: VERIFIED }],
+    results: [
+      { election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 45.75, seats: 6, source: 'https://en.wikipedia.org/wiki/2022_Saint_Kitts_and_Nevis_general_election' },
+      { election: '2020 Saint Kitts and Nevis general election', date: '2020-06-05', voteShare: 37.11, seats: 2 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis_Labour_Party',
+  },
+  {
+    id: 'kn-ccm', country: 'KN', nativeName: "Concerned Citizens' Movement", abbreviation: 'CCM',
+    color: '#1D4ED8', founded: '1987', position: 'centre', ideologies: ['Regionalism', 'Nevisian autonomism'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [{ chamber: 'National Assembly of Saint Kitts and Nevis', seats: 3, checkedAt: VERIFIED }],
+    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 11.82, seats: 3 }],
+    wikipedia: "https://en.wikipedia.org/wiki/Concerned_Citizens%27_Movement",
+  },
+  {
+    id: 'kn-plp', country: 'KN', nativeName: "People's Labour Party", abbreviation: 'PLP',
+    color: '#EA580C', founded: '2013', position: 'centre', ideologies: ['Social liberalism', 'Populism'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [{ chamber: 'National Assembly of Saint Kitts and Nevis', seats: 1, checkedAt: VERIFIED }],
+    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 17.14, seats: 1 }],
+    wikipedia: "https://en.wikipedia.org/wiki/People%27s_Labour_Party_(Saint_Kitts_and_Nevis)",
+  },
+  {
+    id: 'kn-pam', country: 'KN', nativeName: "People's Action Movement", abbreviation: 'PAM',
+    color: '#EAB308', founded: '1965', position: 'centre-right', ideologies: ['Conservatism', 'Liberal conservatism'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [{ chamber: 'National Assembly of Saint Kitts and Nevis', seats: 1, checkedAt: VERIFIED }],
+    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 16.38, seats: 1 }],
+    wikipedia: "https://en.wikipedia.org/wiki/People%27s_Action_Movement",
+  },
+  {
+    id: 'kn-nrp', country: 'KN', nativeName: 'Nevis Reformation Party', abbreviation: 'NRP',
+    color: '#15803D', founded: '1970', position: 'centre', ideologies: ['Regionalism', 'Social liberalism'],
+    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 8.38, seats: 0 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Nevis_Reformation_Party',
+  },
+  {
+    id: 'kn-mrm', country: 'KN', nativeName: 'Moral Restoration Movement', abbreviation: 'MRM',
+    color: '#7C3AED', founded: '2022', position: 'centre-right', ideologies: ['Social conservatism'],
+    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 0.23, seats: 0 }],
+  },
+
+  // --- DOMINICA (DM) ---
+  {
+    id: 'dm-dlp', country: 'DM', nativeName: 'Dominica Labour Party', abbreviation: 'DLP',
+    color: '#DC2626', founded: '1955', position: 'centre-left', ideologies: ['Social democracy', 'Democratic socialism'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [{ chamber: 'House of Assembly of Dominica', seats: 19, checkedAt: VERIFIED }],
+    results: [
+      { election: '2022 Dominican general election', date: '2022-12-06', voteShare: 82.38, seats: 19, source: 'https://en.wikipedia.org/wiki/2022_Dominican_general_election' },
+      { election: '2019 Dominican general election', date: '2019-12-06', voteShare: 59.01, seats: 18 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Dominica_Labour_Party',
+  },
+  {
+    id: 'dm-uwp', country: 'DM', nativeName: "United Workers' Party", abbreviation: 'UWP',
+    color: '#1D4ED8', founded: '1988', position: 'centre-right', ideologies: ['Liberal conservatism', 'Centrism'],
+    governmentRole: 'main-opposition',
+    results: [{ election: '2019 Dominican general election', date: '2019-12-06', voteShare: 40.99, seats: 3 }],
+    wikipedia: "https://en.wikipedia.org/wiki/United_Workers%27_Party_(Dominica)",
+  },
+  {
+    id: 'dm-tud', country: 'DM', nativeName: 'Team Unity Dominica', abbreviation: 'TUD',
+    color: '#0D9488', founded: '2022', position: 'centre', ideologies: ['Centrism', 'Reformism'],
+    results: [{ election: '2022 Dominican general election', date: '2022-12-06', voteShare: 15.27, seats: 0 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Team_Unity_Dominica',
+  },
+  {
+    id: 'dm-dfp', country: 'DM', nativeName: 'Dominica Freedom Party', abbreviation: 'DFP',
+    color: '#15803D', founded: '1968', position: 'centre-right', ideologies: ['Conservatism', 'Economic liberalism'],
+    internationalAffiliations: ['IDU / International Democracy Union'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Dominica_Freedom_Party',
+  },
+  {
+    id: 'dm-app', country: 'DM', nativeName: 'Alternative Peoples Party', abbreviation: 'APP',
+    color: '#7C3AED', founded: '2020', position: 'centre', ideologies: ['Progressivism', 'Centrism'],
+  },
+
+  // --- SAINT LUCIA (LC) ---
+  {
+    id: 'lc-slp', country: 'LC', nativeName: 'Saint Lucia Labour Party', abbreviation: 'SLP',
+    color: '#DC2626', founded: '1950', position: 'centre-left', ideologies: ['Social democracy', 'Labourism'],
+    internationalAffiliations: ['PA / Progressive Alliance'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [{ chamber: 'House of Assembly of Saint Lucia', seats: 14, checkedAt: VERIFIED }],
+    results: [
+      { election: '2025 Saint Lucian general election', date: '2025-12-01', voteShare: 55.77, seats: 14, source: 'https://en.wikipedia.org/wiki/2025_Saint_Lucian_general_election' },
+      { election: '2021 Saint Lucian general election', date: '2021-07-26', voteShare: 50.14, seats: 13 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Saint_Lucia_Labour_Party',
+  },
+  {
+    id: 'lc-uwp', country: 'LC', nativeName: 'United Workers Party', abbreviation: 'UWP',
+    color: '#EAB308', founded: '1964', position: 'centre-right', ideologies: ['Conservatism', 'Economic liberalism'],
+    internationalAffiliations: ['IDU / International Democracy Union'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [{ chamber: 'House of Assembly of Saint Lucia', seats: 1, checkedAt: VERIFIED }],
+    results: [
+      { election: '2025 Saint Lucian general election', date: '2025-12-01', voteShare: 37.21, seats: 1, source: 'https://en.wikipedia.org/wiki/2025_Saint_Lucian_general_election' },
+      { election: '2021 Saint Lucian general election', date: '2021-07-26', voteShare: 42.91, seats: 2 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/United_Workers_Party_(Saint_Lucia)',
+  },
+  {
+    id: 'lc-ngp', country: 'LC', nativeName: 'National Green Party', abbreviation: 'NGP',
+    color: '#15803D', founded: '2021', position: 'centre-left', ideologies: ['Green politics', 'Environmentalism'],
+    results: [{ election: '2021 Saint Lucian general election', date: '2021-07-26', voteShare: 0.31, seats: 0 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/National_Green_Party_(Saint_Lucia)',
+  },
+  {
+    id: 'lc-lpm', country: 'LC', nativeName: "Lucian People's Movement", abbreviation: 'LPM',
+    color: '#0284C7', founded: '2010', position: 'centre', ideologies: ['Social liberalism', 'Reformism'],
+    wikipedia: "https://en.wikipedia.org/wiki/Lucian_People%27s_Movement",
+  },
+  {
+    id: 'lc-plp', country: 'LC', nativeName: 'Progressive Labour Party (Saint Lucia)', abbreviation: 'PLP-LC',
+    color: '#B91C1C', founded: '1981', position: 'left', ideologies: ['Socialism', 'Democratic socialism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Progressive_Labour_Party_(Saint_Lucia)',
+  },
+
+  // --- SAINT VINCENT AND THE GRENADINES (VC) ---
+  {
+    id: 'vc-ndp', country: 'VC', nativeName: 'New Democratic Party', abbreviation: 'NDP',
+    color: '#EAB308', founded: '1975', position: 'centre-right', ideologies: ['Conservatism', 'Liberal conservatism'],
+    internationalAffiliations: ['IDU / International Democracy Union'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [{ chamber: 'House of Assembly of Saint Vincent and the Grenadines', seats: 14, checkedAt: VERIFIED }],
+    results: [
+      { election: '2025 Vincentian general election', date: '2025-11-27', voteShare: 57.74, seats: 14, source: 'https://en.wikipedia.org/wiki/2025_Vincentian_general_election' },
+      { election: '2020 Vincentian general election', date: '2020-11-05', voteShare: 50.33, seats: 6 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/New_Democratic_Party_(Saint_Vincent_and_the_Grenadines)',
+  },
+  {
+    id: 'vc-ulp', country: 'VC', nativeName: 'Unity Labour Party', abbreviation: 'ULP',
+    color: '#DC2626', founded: '1994', position: 'left', ideologies: ['Democratic socialism', 'Socialism', 'Anti-imperialism'],
+    internationalAffiliations: ['SI / Socialist International'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [{ chamber: 'House of Assembly of Saint Vincent and the Grenadines', seats: 1, checkedAt: VERIFIED }],
+    results: [
+      { election: '2025 Vincentian general election', date: '2025-11-27', voteShare: 42.14, seats: 1, source: 'https://en.wikipedia.org/wiki/2025_Vincentian_general_election' },
+      { election: '2020 Vincentian general election', date: '2020-11-05', voteShare: 49.59, seats: 9 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Unity_Labour_Party',
+  },
+  {
+    id: 'vc-gp', country: 'VC', nativeName: 'Saint Vincent and the Grenadines Green Party', abbreviation: 'SVGGP',
+    color: '#15803D', founded: '2005', position: 'centre-left', ideologies: ['Green politics', 'Environmentalism'],
+    internationalAffiliations: ['GG / Global Greens'],
+    results: [{ election: '2020 Vincentian general election', date: '2020-11-05', voteShare: 0.05, seats: 0 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines_Green_Party',
+  },
+  {
+    id: 'vc-drp', country: 'VC', nativeName: 'Democratic Republican Party', abbreviation: 'DRP',
+    color: '#0284C7', founded: '2012', position: 'centre', ideologies: ['Republicanism', 'Social conservatism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Republican_Party_(Saint_Vincent_and_the_Grenadines)',
+  },
+
+  // --- BARBADOS (BB) ---
+  {
+    id: 'bb-blp', country: 'BB', nativeName: 'Barbados Labour Party', abbreviation: 'BLP',
+    color: '#DC2626', founded: '1938', position: 'centre-left', ideologies: ['Social democracy', 'Republicanism'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [{ chamber: 'House of Assembly of Barbados', seats: 30, checkedAt: VERIFIED }],
+    results: [
+      { election: '2026 Barbadian general election', date: '2026-02-11', voteShare: 69.83, seats: 30, source: 'https://en.wikipedia.org/wiki/2026_Barbadian_general_election' },
+      { election: '2022 Barbadian general election', date: '2022-01-19', voteShare: 69.26, seats: 30 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Barbados_Labour_Party',
+  },
+  {
+    id: 'bb-dlp', country: 'BB', nativeName: 'Democratic Labour Party', abbreviation: 'DLP',
+    color: '#EAB308', founded: '1955', position: 'centre-left', ideologies: ['Social democracy', 'Democratic socialism'],
+    internationalAffiliations: ['PA / Progressive Alliance'],
+    governmentRole: 'main-opposition',
+    results: [
+      { election: '2026 Barbadian general election', date: '2026-02-11', voteShare: 27.31, seats: 0, source: 'https://en.wikipedia.org/wiki/2026_Barbadian_general_election' },
+      { election: '2022 Barbadian general election', date: '2022-01-19', voteShare: 26.41, seats: 0 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Labour_Party_(Barbados)',
+  },
+  {
+    id: 'bb-app', country: 'BB', nativeName: 'Alliance Party for Progress', abbreviation: 'APP',
+    color: '#7C3AED', founded: '2022', position: 'centre', ideologies: ['Centrism', 'Social liberalism'],
+    results: [{ election: '2022 Barbadian general election', date: '2022-01-19', voteShare: 2.81, seats: 0 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Alliance_Party_for_Progress',
+  },
+  {
+    id: 'bb-sb', country: 'BB', nativeName: 'Solutions Barbados', abbreviation: 'SB',
+    color: '#0284C7', founded: '2015', position: 'centre', ideologies: ['Centrism', 'Populism'],
+    results: [{ election: '2022 Barbadian general election', date: '2022-01-19', voteShare: 0.61, seats: 0 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Solutions_Barbados',
+  },
+  {
+    id: 'bb-bfp', country: 'BB', nativeName: 'Bajan Free Party', abbreviation: 'BFP',
+    color: '#15803D', founded: '2012', position: 'right', ideologies: ['Libertarianism', 'Populism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Bajan_Free_Party',
+  },
+  {
+    id: 'bb-bs', country: 'BB', nativeName: 'Barbados Sovereignty Party', abbreviation: 'BSP',
+    color: '#0F766E', founded: '2021', position: 'centre', ideologies: ['Populism', 'Nationalism'],
+  },
+  {
+    id: 'bb-ncp', country: 'BB', nativeName: 'New Barbados Kingdom Alliance', abbreviation: 'NBKA',
+    color: '#6B21A8', founded: '2021', position: 'right', ideologies: ['Christian right', 'Social conservatism'],
+  },
+  {
+    id: 'bb-wpb', country: 'BB', nativeName: "Workers' Party of Barbados", abbreviation: 'WPB',
+    color: '#B91C1C', founded: '1985', position: 'far-left', ideologies: ['Communism', 'Marxism–Leninism'],
+    wikipedia: "https://en.wikipedia.org/wiki/Workers%27_Party_of_Barbados",
+  },
+
+  // --- GRENADA (GD) ---
+  {
+    id: 'gd-ndc', country: 'GD', nativeName: 'National Democratic Congress', abbreviation: 'NDC',
+    color: '#EAB308', founded: '1987', position: 'centre-left', ideologies: ['Social democracy', 'Social liberalism'],
+    internationalAffiliations: ['PA / Progressive Alliance'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [{ chamber: 'House of Representatives of Grenada', seats: 9, checkedAt: VERIFIED }],
+    results: [
+      { election: '2022 Grenadian general election', date: '2022-06-23', voteShare: 51.84, seats: 9, source: 'https://en.wikipedia.org/wiki/2022_Grenadian_general_election' },
+      { election: '2018 Grenadian general election', date: '2018-03-13', voteShare: 40.53, seats: 0 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/National_Democratic_Congress_(Grenada)',
+  },
+  {
+    id: 'gd-nnp', country: 'GD', nativeName: 'New National Party', abbreviation: 'NNP',
+    color: '#15803D', founded: '1984', position: 'centre-right', ideologies: ['Conservatism', 'Economic liberalism'],
+    internationalAffiliations: ['IDU / International Democracy Union'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [{ chamber: 'House of Representatives of Grenada', seats: 6, checkedAt: VERIFIED }],
+    results: [
+      { election: '2022 Grenadian general election', date: '2022-06-23', voteShare: 47.76, seats: 6, source: 'https://en.wikipedia.org/wiki/2022_Grenadian_general_election' },
+      { election: '2018 Grenadian general election', date: '2018-03-13', voteShare: 58.91, seats: 15 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/New_National_Party_(Grenada)',
+  },
+  {
+    id: 'gd-gup', country: 'GD', nativeName: 'Grenada United Labour Party', abbreviation: 'GULP',
+    color: '#DC2626', founded: '1950', position: 'centre-left', ideologies: ['Populism', 'Labourism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Grenada_United_Labour_Party',
+  },
+  {
+    id: 'gd-gnp', country: 'GD', nativeName: 'Grenada National Party', abbreviation: 'GNP',
+    color: '#1D4ED8', founded: '1955', position: 'centre-right', ideologies: ['Conservatism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Grenada_National_Party',
+  },
+  {
+    id: 'gd-tpm', country: 'GD', nativeName: 'The Grenada Movement', abbreviation: 'TGM',
+    color: '#0D9488', founded: '2020', position: 'centre', ideologies: ['Centrism', 'Reformism'],
+  },
+  {
+    id: 'gd-grm', country: 'GD', nativeName: 'Grenada Renaissance Party', abbreviation: 'GRP',
+    color: '#7C3AED', founded: '2003', position: 'centre', ideologies: ['Social liberalism'],
+    results: [{ election: '2022 Grenadian general election', date: '2022-06-23', voteShare: 0.05, seats: 0 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Grenada_Renaissance_Party',
+  },
+  {
+    id: 'gd-mbpm', country: 'GD', nativeName: 'Maurice Bishop Patriotic Movement', abbreviation: 'MBPM',
+    color: '#B91C1C', founded: '1984', position: 'far-left', ideologies: ['Socialism', 'Marxism–Leninism', 'Anti-imperialism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Maurice_Bishop_Patriotic_Movement',
+  },
+
+  // --- TRINIDAD AND TOBAGO (TT) ---
+  {
+    id: 'tt-unc', country: 'TT', nativeName: 'United National Congress', abbreviation: 'UNC',
+    color: '#EAB308', founded: '1989', position: 'centre-left', ideologies: ['Social democracy', 'Populism'],
+    governmentRole: 'main-government',
+    parliamentaryRepresentation: [{ chamber: 'House of Representatives of Trinidad and Tobago', seats: 26, checkedAt: VERIFIED }],
+    results: [
+      { election: '2025 Trinidad and Tobago general election', date: '2025-04-28', voteShare: 54.04, seats: 26, source: 'https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election' },
+      { election: '2020 Trinidad and Tobago general election', date: '2020-08-10', voteShare: 47.09, seats: 19 },
+    ],
+    wikipedia: 'https://en.wikipedia.org/wiki/United_National_Congress',
+  },
+  {
+    id: 'tt-pnm', country: 'TT', nativeName: "People's National Movement", abbreviation: 'PNM',
+    color: '#DC2626', founded: '1956', position: 'centre', ideologies: ['Social liberalism', 'Centrism', 'Nationalism'],
+    governmentRole: 'main-opposition',
+    parliamentaryRepresentation: [{ chamber: 'House of Representatives of Trinidad and Tobago', seats: 13, checkedAt: VERIFIED }],
+    results: [
+      { election: '2025 Trinidad and Tobago general election', date: '2025-04-28', voteShare: 36.18, seats: 13, source: 'https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election' },
+      { election: '2020 Trinidad and Tobago general election', date: '2020-08-10', voteShare: 49.08, seats: 22 },
+    ],
+    wikipedia: "https://en.wikipedia.org/wiki/People%27s_National_Movement",
+  },
+  {
+    id: 'tt-tpp', country: 'TT', nativeName: "Tobago People's Party", abbreviation: 'TPP',
+    color: '#0284C7', founded: '2023', position: 'centre', ideologies: ['Regionalism', 'Tobagonian autonomism'],
+    governmentRole: 'opposition',
+    parliamentaryRepresentation: [{ chamber: 'House of Representatives of Trinidad and Tobago', seats: 2, checkedAt: VERIFIED }],
+    results: [{ election: '2025 Trinidad and Tobago general election', date: '2025-04-28', voteShare: 2.23, seats: 2, source: 'https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election' }],
+    wikipedia: "https://en.wikipedia.org/wiki/Tobago_People%27s_Party",
+  },
+  {
+    id: 'tt-pf', country: 'TT', nativeName: 'Patriotic Front', abbreviation: 'PF',
+    color: '#7C3AED', founded: '2019', position: 'centre', ideologies: ['Populism', 'Centrism'],
+    results: [{ election: '2025 Trinidad and Tobago general election', date: '2025-04-28', voteShare: 3.45, seats: 0 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Patriotic_Front_(Trinidad_and_Tobago)',
+  },
+  {
+    id: 'tt-nta', country: 'TT', nativeName: 'National Transformation Alliance', abbreviation: 'NTA',
+    color: '#0D9488', founded: '2022', position: 'centre-right', ideologies: ['Conservatism', 'Law and order'],
+    wikipedia: 'https://en.wikipedia.org/wiki/National_Transformation_Alliance',
+  },
+  {
+    id: 'tt-pep', country: 'TT', nativeName: 'Progressive Empowerment Party', abbreviation: 'PEP',
+    color: '#EA580C', founded: '2017', position: 'centre', ideologies: ['Populism', 'Anti-corruption'],
+    results: [{ election: '2020 Trinidad and Tobago general election', date: '2020-08-10', voteShare: 0.90, seats: 0 }],
+    wikipedia: 'https://en.wikipedia.org/wiki/Progressive_Empowerment_Party',
+  },
+  {
+    id: 'tt-cop', country: 'TT', nativeName: 'Congress of the People', abbreviation: 'COP',
+    color: '#111827', founded: '2006', position: 'centre', ideologies: ['Social liberalism', 'Anti-corruption'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Congress_of_the_People_(Trinidad_and_Tobago)',
+  },
+  {
+    id: 'tt-pdp', country: 'TT', nativeName: 'Progressive Democratic Patriots', abbreviation: 'PDP',
+    color: '#15803D', founded: '2016', position: 'centre', ideologies: ['Regionalism', 'Tobagonian autonomism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Progressive_Democratic_Patriots',
+  },
+  {
+    id: 'tt-msj', country: 'TT', nativeName: 'Movement for Social Justice', abbreviation: 'MSJ',
+    color: '#B91C1C', founded: '2010', position: 'left', ideologies: ['Democratic socialism', 'Socialism', 'Labourism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Movement_for_Social_Justice',
+  },
+  {
+    id: 'tt-ilp', country: 'TT', nativeName: 'Independent Liberal Party', abbreviation: 'ILP',
+    color: '#16A34A', founded: '2013', position: 'centre', ideologies: ['Liberalism', 'Populism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Independent_Liberal_Party_(Trinidad_and_Tobago)',
+  },
+  {
+    id: 'tt-mnd', country: 'TT', nativeName: 'Movement for National Development', abbreviation: 'MND',
+    color: '#1D4ED8', founded: '2019', position: 'centre', ideologies: ['Centrism'],
+  },
+  {
+    id: 'tt-cptt', country: 'TT', nativeName: 'Communist Party of Trinidad and Tobago',
+    abbreviation: 'CPTT', color: '#CC0000', founded: '1979', position: 'far-left', ideologies: ['Communism', 'Marxism–Leninism'],
+    wikipedia: 'https://en.wikipedia.org/wiki/Communist_Party_of_Trinidad_and_Tobago',
+  },
+];
+
 const all = [
   ...US_NATIONAL,
   ...CA_NATIONAL,
@@ -1854,6 +2251,7 @@ const all = [
   ...US_STATE_PARTIES,
   ...NA_TERRITORY_PARTIES,
   ...MX_PARTIES,
+  ...LESSER_ANTILLES_PARTIES,
 ].map(makeParty);
 
 // Validate uniqueness
@@ -1867,4 +2265,4 @@ await fs.writeFile(
   new URL('../data/north-america-parties.json', import.meta.url),
   JSON.stringify(all, null, 2) + '\n',
 );
-console.log(`Wrote ${all.length} North American parties (US national: ${US_NATIONAL.length}, CA national: ${CA_NATIONAL.length}, MX: ${MX_PARTIES.length}, PR: ${PR_PARTIES.length}, CA provincial/territorial: ${CA_PROVINCIAL.length}, US state-specific: ${US_STATE_PARTIES.length}, US/EU territories in NA: ${NA_TERRITORY_PARTIES.length}).`);
+console.log(`Wrote ${all.length} North American parties (US national: ${US_NATIONAL.length}, CA national: ${CA_NATIONAL.length}, MX: ${MX_PARTIES.length}, Lesser Antilles: ${LESSER_ANTILLES_PARTIES.length}, PR: ${PR_PARTIES.length}, CA provincial/territorial: ${CA_PROVINCIAL.length}, US state-specific: ${US_STATE_PARTIES.length}, US/EU territories in NA: ${NA_TERRITORY_PARTIES.length}).`);

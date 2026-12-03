@@ -345,6 +345,62 @@ const FLAGS = {
     g.append(el('circle', { cx: 7.5, cy: 5, r: 2.3, fill: '#F9D616' }));
     g.append(el('rect', { x: 6.7, y: 4.1, width: 1.6, height: 2.0, fill: '#0052A5' }));
   }],
+  // Sovereign countries of the Lesser Antilles
+  AG: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#CE1126' }));
+    g.append(el('polygon', { points: '0,0 15,0 7.5,10', fill: '#111111' }));
+    g.append(el('polygon', { points: '3,4 12,4 7.5,10', fill: '#0072C6' }));
+    g.append(el('polygon', { points: '4.8,6.4 10.2,6.4 7.5,10', fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 7.5, cy: 4, r: 1.5, fill: '#FCD116' }));
+  }],
+  BB: ['custom', g => {
+    g.append(el('rect', { width: 5, height: 10, fill: '#00267F' }));
+    g.append(el('rect', { x: 5, width: 5, height: 10, fill: '#FFC726' }));
+    g.append(el('rect', { x: 10, width: 5, height: 10, fill: '#00267F' }));
+    g.append(el('path', { d: 'M7.5 3V7.4M6.1 4.2V6H8.9V4.2', stroke: '#111111', 'stroke-width': 0.85, fill: 'none' }));
+  }],
+  DM: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#006B3F' }));
+    g.append(el('path', { d: 'M7.5 0V10M0 5H15', stroke: '#FCD116', 'stroke-width': 2.2 }));
+    g.append(el('path', { d: 'M7.5 0V10M0 5H15', stroke: '#111111', 'stroke-width': 1.2 }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 2.2, fill: '#D41C30' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 1.0, fill: '#7C3AED' }));
+  }],
+  GD: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#CE1126' }));
+    g.append(el('rect', { x: 1.3, y: 1.1, width: 12.4, height: 7.8, fill: '#007A5E' }));
+    g.append(el('polygon', { points: '1.3,1.1 13.7,1.1 7.5,5', fill: '#FCD116' }));
+    g.append(el('polygon', { points: '1.3,8.9 13.7,8.9 7.5,5', fill: '#FCD116' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 1.4, fill: '#CE1126' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 0.65, fill: '#FCD116' }));
+  }],
+  KN: ['custom', g => {
+    g.append(el('polygon', { points: '0,0 15,0 0,10', fill: '#009E49' }));
+    g.append(el('polygon', { points: '15,0 15,10 0,10', fill: '#CE1126' }));
+    g.append(el('path', { d: 'M0 10L15 0', stroke: '#FCD116', 'stroke-width': 3.6 }));
+    g.append(el('path', { d: 'M0 10L15 0', stroke: '#111111', 'stroke-width': 2.4 }));
+    g.append(el('circle', { cx: 4.8, cy: 6.8, r: 0.85, fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 10.2, cy: 3.2, r: 0.85, fill: '#FFFFFF' }));
+  }],
+  LC: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#66CCFF' }));
+    g.append(el('polygon', { points: '7.5,1.2 11.2,8.8 3.8,8.8', fill: '#FFFFFF' }));
+    g.append(el('polygon', { points: '7.5,2.4 10.4,8.8 4.6,8.8', fill: '#111111' }));
+    g.append(el('polygon', { points: '7.5,5.2 11.2,8.8 3.8,8.8', fill: '#FCD116' }));
+  }],
+  TT: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#DA1A35' }));
+    g.append(el('path', { d: 'M0 0L15 10', stroke: '#FFFFFF', 'stroke-width': 3.4 }));
+    g.append(el('path', { d: 'M0 0L15 10', stroke: '#111111', 'stroke-width': 2.2 }));
+  }],
+  VC: ['custom', g => {
+    g.append(el('rect', { width: 4, height: 10, fill: '#0072C6' }));
+    g.append(el('rect', { x: 4, width: 7, height: 10, fill: '#FCD116' }));
+    g.append(el('rect', { x: 11, width: 4, height: 10, fill: '#009E60' }));
+    g.append(el('polygon', { points: '6.3,4.2 7.1,5.4 6.3,6.6 5.5,5.4', fill: '#009E60' }));
+    g.append(el('polygon', { points: '8.7,4.2 9.5,5.4 8.7,6.6 7.9,5.4', fill: '#009E60' }));
+    g.append(el('polygon', { points: '7.5,5.6 8.3,6.8 7.5,8.0 6.7,6.8', fill: '#009E60' }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {

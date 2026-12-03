@@ -383,6 +383,15 @@ function buildGeography(raw) {
     ['AW', 'Aruba', true],
     ['CW', 'Curaçao', true],
     ['SX', 'Sint Maarten', true],
+    // Sovereign countries of the Lesser Antilles
+    ['AG', 'Antigua and Barbuda', true],
+    ['KN', 'Saint Kitts and Nevis', true],
+    ['DM', 'Dominica', true],
+    ['LC', 'Saint Lucia', true],
+    ['VC', 'Saint Vincent and the Grenadines', true],
+    ['BB', 'Barbados', true],
+    ['GD', 'Grenada', true],
+    ['TT', 'Trinidad and Tobago', true],
   ];
   const naTerritoryCodes = new Set(['US', 'CA', 'MX', 'BQ', ...naTerritories.map(([id]) => id)]);
   for (const [id, name, isPoint] of naTerritories) {
