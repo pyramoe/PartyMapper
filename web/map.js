@@ -467,8 +467,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const mapProject = isEurope
       ? fitProjection(isEqui ? equirectangular : lambert, mapFrame, [-24, 32, 63, 73])
       : isNA
-        ? fitProjection(isEqui ? equirectangularNA : lambertNA, mapFrame, [-168, 15, -16, 81])
-        : fitProjection(isEqui ? equirectangularAll : kavrayskiyAll, mapFrame, [-168, 15, 62, 81]);
+        ? fitProjection(isEqui ? equirectangularNA : lambertNA, mapFrame, [-168, 11, -16, 81])
+        : fitProjection(isEqui ? equirectangularAll : kavrayskiyAll, mapFrame, [-168, 11, 62, 81]);
 
     // Only Greenland uses an inset box, and only in Europe-only view (in All view it sits in its true position).
     const euInsetSize = Math.min(frame.w * 0.133, frame.h * 0.19);

@@ -694,3 +694,14 @@
   - Removed insets for Alaska, Hawaii, and Puerto Rico so all three render at their true geographic positions (and Greenland renders in its true geographic position in both `North America` and `All` views, keeping its inset only in `Europe`-only view; renamed the `US & CA` region button to `North America` and included Greenland in the `North America` sidebar territory list).
   - Expanded background context (`contextNA`, `contextAll`) down to `7°N` so all countries of North America, Central America, and the Caribbean (Mexico, Guatemala, Belize, Honduras, El Salvador, Nicaragua, Costa Rica, Panama, Cuba, Bahamas, Jamaica, Haiti, Dominican Republic, Lesser Antilles, plus northern South America and North Africa) render as neutral landmass context.
 - Validation: `npm test` (58/58 including new North America & region-filter geography test), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` (`7` data files, `3,230` referenced logos) all passed; committed and pushed to `origin/main`.
+
+## 3 December 2026 — Added all US & European territories in North America (Caribbean & North Atlantic)
+
+- Added **16** US & European overseas territories in North America to `scripts/build-geography.mjs`, `data/geography.json` (74 territories total), and `web/flags.js` (offline SVG mini-flags), extending the `North America` and `All` map bounds down to `11°N`:
+  - **US**: U.S. Virgin Islands (`VI`) (in addition to Puerto Rico `PR`).
+  - **France**: Saint Pierre and Miquelon (`PM`), Guadeloupe (`GP`), Martinique (`MQ`), Saint Barthélemy (`BL`), Saint Martin (`MF`).
+  - **United Kingdom**: Bermuda (`BM`), Cayman Islands (`KY`), Turks and Caicos Islands (`TC`), British Virgin Islands (`VG`), Anguilla (`AI`), Montserrat (`MS`).
+  - **Netherlands**: Aruba (`AW`), Curaçao (`CW`), Sint Maarten (`SX`), Caribbean Netherlands (`BQ` — Bonaire, Sint Eustatius & Saba).
+  - **Canada** (`CA-NT`, `CA-NU`, `CA-YT`) and **Denmark** (`DK-GL` Greenland) were already present and selectable in `North America` and `All` views.
+- Added **66** curated parties with legislative seats, latest election results, government roles, and international affiliations (`IDU`, `CDI`, `SI`) to `scripts/build-north-america.mjs` → `data/north-america-parties.json` (268 NA parties total) and downloaded **38** official Wikipedia logos into `data/logos/` & `data/logo-index.json` (193/268 NA parties with logos).
+- Validation: `npm test` (58/58), `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline), and `npm run build:pages` (`7` data files, `3,268` referenced logos) all passed; committed and pushed to `origin/main`.

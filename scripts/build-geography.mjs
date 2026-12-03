@@ -354,27 +354,56 @@ function buildGeography(raw) {
     regions: usRegions,
   });
 
-  // Puerto Rico: separate-ballot US territory at its true geographic position
-  const prShape = byCode(raw.countries, 'ISO_A2_EH', 'PR');
-  countries.push({
-    id: 'PR',
-    name: 'Puerto Rico',
-    continent: 'NA',
-    paths: packRings(featureRings(prShape), puertoRicoWindow, 0.005),
-    label: [-66.48, 18.23],
-    regions: [],
-  });
+  // Puerto Rico + all 16 US & European territories in North America / Caribbean / North Atlantic
+  const naTerritories = [
+    ['PR', 'Puerto Rico', false],
+    ['VI', 'U.S. Virgin Islands', true],
+    ['PM', 'Saint Pierre and Miquelon', true],
+    ['GP', 'Guadeloupe', true],
+    ['MQ', 'Martinique', true],
+    ['BL', 'Saint Barthélemy', true],
+    ['MF', 'Saint Martin', true],
+    ['BM', 'Bermuda', true],
+    ['KY', 'Cayman Islands', true],
+    ['TC', 'Turks and Caicos Islands', true],
+    ['VG', 'British Virgin Islands', true],
+    ['AI', 'Anguilla', true],
+    ['MS', 'Montserrat', true],
+    ['AW', 'Aruba', true],
+    ['CW', 'Curaçao', true],
+    ['SX', 'Sint Maarten', true],
+    ['BQ', 'Caribbean Netherlands', true],
+  ];
+  const naTerritoryCodes = new Set(['US', 'CA', ...naTerritories.map(([id]) => id)]);
+  for (const [id, name, isPoint] of naTerritories) {
+    const shape = byCode(raw.subunits, 'ISO_A2_EH', id)
+      ?? byCode(raw.countries, 'ISO_A2_EH', id)
+      ?? byCode(raw.tiny, 'ISO_A2_EH', id);
+    if (!shape) throw new Error('Missing NA territory shape: ' + id);
+    const paths = packRings(featureRings(shape), northAmericaWindow, isPoint ? 0.002 : 0.005);
+    const props = shape.properties;
+    const label = [rounded(props.LABEL_X), rounded(props.LABEL_Y)];
+    countries.push({
+      id,
+      name,
+      continent: 'NA',
+      paths,
+      label,
+      ...(isPoint ? { point: true } : {}),
+      regions: [],
+    });
+  }
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
     .map(feature=>packRings(featureRings(feature))).filter(paths=>paths.length)
     .map(paths=>({paths}));
   const contextNA = raw.countries.features.filter(({properties:p})=>
-    !['US','CA','PR','GL'].includes(p.ISO_A2_EH))
+    !naTerritoryCodes.has(p.ISO_A2_EH)&&p.ISO_A2_EH!=='GL')
     .map(feature=>packRings(featureRings(feature), northAmericaWindow, 0.025)).filter(paths=>paths.length)
     .map(paths=>({paths}));
   const contextAll = raw.countries.features.filter(({properties:p})=>
-    !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL','US','CA','PR'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
+    !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&!naTerritoryCodes.has(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
     .map(feature=>packRings(featureRings(feature), transatlanticWindow, 0.025)).filter(paths=>paths.length)
     .map(paths=>({paths}));
   return {version:1,sources,bounds:mainlandWindow,countries,context,contextNA,contextAll};
