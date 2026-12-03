@@ -14691,14 +14691,32 @@
         "seats": 31,
         "checkedAt": "2026-12-03",
         "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "chamber": "Senate",
+        "seats": 7,
+        "checkedAt": "2026-12-03",
+        "url": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Haitian_Senate_election"
       }
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "November 2016 Haitian presidential election",
+        "date": "2016-11-20",
+        "voteShare": 55.6,
+        "source": "https://en.wikipedia.org/wiki/November_2016_Haitian_presidential_election"
+      },
+      {
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 31,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "election": "2016–17 Haitian Senate election (one-third renewal)",
+        "date": "2017-01-29",
+        "seats": 5,
+        "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Haitian_Senate_election"
       }
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/Haitian_T%C3%A8t_Kale_Party",
@@ -14713,7 +14731,8 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q21207600",
-    "website": "http://phtk.ht/"
+    "website": "http://phtk.ht/",
+    "governmentRole": "main-government"
   },
   {
     "id": "ht-verite",
@@ -14735,13 +14754,25 @@
         "seats": 18,
         "checkedAt": "2026-12-03",
         "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "chamber": "Senate",
+        "seats": 3,
+        "checkedAt": "2026-12-03",
+        "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
       }
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 18,
+        "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "election": "2015–16 Haitian parliamentary election (Senate)",
+        "date": "2016-11-20",
+        "seats": 3,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
       }
     ],
@@ -14756,7 +14787,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q123925112"
+    "qid": "Q123925112",
+    "governmentRole": "opposition"
   },
   {
     "id": "ht-kid",
@@ -14778,13 +14810,25 @@
         "seats": 10,
         "checkedAt": "2026-12-03",
         "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "chamber": "Senate",
+        "seats": 3,
+        "checkedAt": "2026-12-03",
+        "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
       }
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 10,
+        "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "election": "2015–16 Haitian parliamentary election (Senate)",
+        "date": "2016-11-20",
+        "seats": 3,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
       }
     ],
@@ -14799,7 +14843,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q108120253"
+    "qid": "Q108120253",
+    "governmentRole": "opposition"
   },
   {
     "id": "ht-opl",
@@ -14821,13 +14866,25 @@
         "seats": 9,
         "checkedAt": "2026-12-03",
         "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "chamber": "Senate",
+        "seats": 1,
+        "checkedAt": "2026-12-03",
+        "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
       }
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 9,
+        "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "election": "2015–16 Haitian parliamentary election (Senate)",
+        "date": "2016-11-20",
+        "seats": 1,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
       }
     ],
@@ -14843,7 +14900,8 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q3356033",
-    "website": "http://www.oplhaiti.org/"
+    "website": "http://www.oplhaiti.org/",
+    "governmentRole": "opposition"
   },
   {
     "id": "ht-fl",
@@ -14867,13 +14925,31 @@
         "seats": 7,
         "checkedAt": "2026-12-03",
         "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "chamber": "Senate",
+        "seats": 1,
+        "checkedAt": "2026-12-03",
+        "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
       }
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "November 2016 Haitian presidential election",
+        "date": "2016-11-20",
+        "voteShare": 9.01,
+        "source": "https://en.wikipedia.org/wiki/November_2016_Haitian_presidential_election"
+      },
+      {
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 7,
+        "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "election": "2015–16 Haitian parliamentary election (Senate)",
+        "date": "2016-11-20",
+        "seats": 1,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
       }
     ],
@@ -14888,7 +14964,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q1395689"
+    "qid": "Q1395689",
+    "governmentRole": "government"
   },
   {
     "id": "ht-aaa",
@@ -14909,14 +14986,26 @@
         "seats": 6,
         "checkedAt": "2026-12-03",
         "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "chamber": "Senate",
+        "seats": 2,
+        "checkedAt": "2026-12-03",
+        "url": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Haitian_Senate_election"
       }
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 6,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "election": "2016–17 Haitian Senate election (one-third renewal)",
+        "date": "2017-01-29",
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Haitian_Senate_election"
       }
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/Haiti_in_Action",
@@ -14930,7 +15019,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q5639708"
+    "qid": "Q5639708",
+    "governmentRole": "opposition"
   },
   {
     "id": "ht-inite",
@@ -14951,13 +15041,25 @@
         "seats": 5,
         "checkedAt": "2026-12-03",
         "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "chamber": "Senate",
+        "seats": 1,
+        "checkedAt": "2026-12-03",
+        "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
       }
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 5,
+        "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "election": "2015–16 Haitian parliamentary election (Senate)",
+        "date": "2016-11-20",
+        "seats": 1,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
       }
     ],
@@ -14972,7 +15074,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q22032417"
+    "qid": "Q22032417",
+    "governmentRole": "opposition"
   },
   {
     "id": "ht-lapeh",
@@ -14997,7 +15100,13 @@
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "November 2016 Haitian presidential election",
+        "date": "2016-11-20",
+        "voteShare": 19.52,
+        "source": "https://en.wikipedia.org/wiki/November_2016_Haitian_presidential_election"
+      },
+      {
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 4,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
@@ -15014,7 +15123,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q21763166"
+    "qid": "Q21763166",
+    "governmentRole": "opposition"
   },
   {
     "id": "ht-fusion",
@@ -15042,7 +15152,13 @@
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "November 2016 Haitian presidential election",
+        "date": "2016-11-20",
+        "voteShare": 0.64,
+        "source": "https://en.wikipedia.org/wiki/November_2016_Haitian_presidential_election"
+      },
+      {
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 4,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
@@ -15059,7 +15175,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q3366461"
+    "qid": "Q3366461",
+    "governmentRole": "opposition"
   },
   {
     "id": "ht-bouclier",
@@ -15079,21 +15196,34 @@
         "seats": 4,
         "checkedAt": "2026-12-03",
         "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "chamber": "Senate",
+        "seats": 2,
+        "checkedAt": "2026-12-03",
+        "url": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Haitian_Senate_election"
       }
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 4,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "election": "2016–17 Haitian Senate election (one-third renewal)",
+        "date": "2017-01-29",
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Haitian_Senate_election"
       }
     ],
     "regions": [],
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "governmentRole": "opposition"
   },
   {
     "id": "ht-renmen-ayiti",
@@ -15117,7 +15247,13 @@
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "November 2016 Haitian presidential election",
+        "date": "2016-11-20",
+        "voteShare": 0.75,
+        "source": "https://en.wikipedia.org/wiki/November_2016_Haitian_presidential_election"
+      },
+      {
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 3,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
@@ -15134,7 +15270,8 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "wikipedia": "https://en.wikipedia.org/wiki/Renmen_Ayiti",
-    "qid": "Q137538064"
+    "qid": "Q137538064",
+    "governmentRole": "government"
   },
   {
     "id": "ht-consortium",
@@ -15158,7 +15295,7 @@
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 3,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
@@ -15168,7 +15305,8 @@
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "governmentRole": "opposition"
   },
   {
     "id": "ht-pitit-dessalines",
@@ -15193,13 +15331,31 @@
         "seats": 2,
         "checkedAt": "2026-12-03",
         "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "chamber": "Senate",
+        "seats": 1,
+        "checkedAt": "2026-12-03",
+        "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
       }
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "November 2016 Haitian presidential election",
+        "date": "2016-11-20",
+        "voteShare": 11.04,
+        "source": "https://en.wikipedia.org/wiki/November_2016_Haitian_presidential_election"
+      },
+      {
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "election": "2015–16 Haitian parliamentary election (Senate)",
+        "date": "2016-11-20",
+        "seats": 1,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
       }
     ],
@@ -15215,7 +15371,8 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q24204904",
-    "website": "http://platfompititdessalines.com/"
+    "website": "http://platfompititdessalines.com/",
+    "governmentRole": "main-opposition"
   },
   {
     "id": "ht-pont",
@@ -15235,21 +15392,34 @@
         "seats": 1,
         "checkedAt": "2026-12-03",
         "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "chamber": "Senate",
+        "seats": 1,
+        "checkedAt": "2026-12-03",
+        "url": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Haitian_Senate_election"
       }
     ],
     "results": [
       {
-        "election": "2015–16 Haitian parliamentary election",
+        "election": "2015–16 Haitian parliamentary election (Chamber of Deputies)",
         "date": "2016-11-20",
         "seats": 1,
         "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "election": "2016–17 Haitian Senate election (one-third renewal)",
+        "date": "2017-01-29",
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Haitian_Senate_election"
       }
     ],
     "regions": [],
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "governmentRole": "opposition"
   },
   {
     "id": "ht-rdnp",
@@ -15279,7 +15449,8 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q3419888",
-    "website": "https://rdnp.net"
+    "website": "https://rdnp.net",
+    "governmentRole": "opposition"
   },
   {
     "id": "ht-ede",
@@ -15305,7 +15476,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q117455731"
+    "qid": "Q117455731",
+    "governmentRole": "government"
   },
   {
     "id": "ht-unir",
@@ -16310,5 +16482,32 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q5488980"
+  },
+  {
+    "id": "ht-en-avant",
+    "country": "HT",
+    "regions": [],
+    "nativeName": "En Avant",
+    "englishName": "Forward",
+    "abbreviation": "EA",
+    "color": "#0EA5E9",
+    "founded": "2020",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Reformism",
+      "Liberalism"
+    ],
+    "governmentRole": "government",
+    "website": "https://enavanthaiti.org/",
+    "sources": [
+      {
+        "label": "National Pact for Stability (Feb 2026)",
+        "url": "https://www.haitilibre.com/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-03",
+    "quality": "curated"
   }
 ]
