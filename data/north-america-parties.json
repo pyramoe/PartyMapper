@@ -17170,10 +17170,13 @@
     ],
     "color": "#003F87",
     "founded": "1950-09-29",
+    "position": "centre-left",
     "ideologies": [
       "Christian democracy",
+      "Social democracy",
       "Economic democracy",
-      "Social justice"
+      "Social justice",
+      "Nationalism"
     ],
     "internationalAffiliations": [
       "COPPPAL"
@@ -17238,6 +17241,10 @@
       {
         "label": "COPPPAL member directory",
         "url": "https://www.copppal.org/partidos-miembros/"
+      },
+      {
+        "label": "Wikipedia national party list and ideological classification",
+        "url": "https://en.wikipedia.org/w/index.php?title=List_of_political_parties_in_Belize&oldid=1388338802"
       }
     ],
     "status": "active",
@@ -17502,10 +17509,14 @@
     "englishName": "Belize Progressive Party",
     "abbreviation": "BPP",
     "color": "#00994B",
-    "founded": "2015",
+    "founded": "2015-10-01",
+    "position": "centre-left",
     "ideologies": [
+      "Social democracy",
       "Progressivism",
-      "Electoral reform"
+      "Reformism",
+      "Electoral reform",
+      "Republicanism"
     ],
     "internationalAffiliations": [],
     "results": [
@@ -17526,6 +17537,7 @@
         "source": "https://elections.gov.bz/wp-content/uploads/2023/12/2015-General-Election-Results.pdf"
       }
     ],
+    "website": "https://patrogersbz.wixsite.com/bppbelize",
     "wikipedia": "https://en.wikipedia.org/wiki/Belize_Progressive_Party",
     "qid": "Q21996806",
     "sources": [
@@ -17534,16 +17546,155 @@
         "url": "https://elections.gov.bz/wp-content/uploads/2024/03/PUNTA-GORDA-TOWN-2024.pdf"
       },
       {
-        "label": "Contemporary account of the BPP green campaign colour",
-        "url": "https://amandala.com.bz/news/red-blue-green-flex-friday/"
+        "label": "Official 2024 party colour allocation",
+        "url": "https://elections.gov.bz/wp-content/uploads/2024/02/Notice-of-Allocation-of-Colours.pdf"
+      },
+      {
+        "label": "Founding launch and party leader’s platform",
+        "url": "https://www.7newsbelize.com/sstory.php?nid=33874"
       },
       {
         "label": "Party origins and electoral-reform platform",
         "url": "https://amandala.com.bz/news/bbp-poised-to-tip-the-scales/"
+      },
+      {
+        "label": "Party support for a Belizean republic",
+        "url": "https://www.breakingbelizenews.com/2021/07/05/abandoning-the-realm-republic-of-belize/"
+      },
+      {
+        "label": "Wikipedia national party list and ideological classification",
+        "url": "https://en.wikipedia.org/w/index.php?title=List_of_political_parties_in_Belize&oldid=1388338802"
+      },
+      {
+        "label": "Party flag file and non-free reuse notice",
+        "url": "https://en.wikipedia.org/wiki/File:Belize_Progressive_Party_flag.png"
       }
     ],
     "status": "active",
     "verifiedAt": "2024-03-06",
+    "quality": "curated"
+  },
+  {
+    "id": "bz-bpf",
+    "country": "BZ",
+    "regions": [],
+    "nativeName": "Belize People's Front",
+    "englishName": "Belize People's Front",
+    "abbreviation": "BPF",
+    "aliases": [
+      "Frente Popular de Belice"
+    ],
+    "color": "#D74B9A",
+    "founded": "2013",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Progressivism"
+    ],
+    "internationalAffiliations": [
+      "São Paulo Forum"
+    ],
+    "results": [
+      {
+        "election": "2020 Belize general election (House of Representatives)",
+        "date": "2020-11-11",
+        "votes": 820,
+        "voteShare": 0.56,
+        "seats": 0,
+        "source": "https://elections.gov.bz/wp-content/uploads/2023/12/2020-General-Election-Results-1.pdf"
+      }
+    ],
+    "website": "https://web.archive.org/web/20201029071442/https://belizepeoplesfront.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Belize_People%27s_Front",
+    "qid": "Q102040971",
+    "sources": [
+      {
+        "label": "February 2026 party statement",
+        "url": "https://lovefm.com/belize-peoples-front-joins-criticism-of-u-s-sanctions-against-cuba/"
+      },
+      {
+        "label": "2025 Georgeville village council election and party statement",
+        "url": "https://www.thereporter.bz/post/bpf-breaks-through-third-party-members-elected-in-georgeville"
+      },
+      {
+        "label": "Reported party flag and self-description",
+        "url": "https://crwflags.com/Fotw/FLAGS/bz-polit.html#bpf"
+      },
+      {
+        "label": "Wikipedia national party list and ideological classification",
+        "url": "https://en.wikipedia.org/w/index.php?title=List_of_political_parties_in_Belize&oldid=1388338802"
+      },
+      {
+        "label": "São Paulo Forum membership listing (2024)",
+        "url": "https://dialogopolitico.org/wp-content/uploads/2024/04/la-galaxia-rosa-version-para-digital.pdf#page=133"
+      },
+      {
+        "label": "São Paulo Forum participant record (2019)",
+        "url": "https://cronologia.github.io/fsp/archive/primary/declaracion-xxv-2019.html"
+      },
+      {
+        "label": "Party flag file and non-free reuse notice",
+        "url": "https://en.wikipedia.org/wiki/File:Belize_People%27s_Front_flag.png"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-02-02",
+    "quality": "curated"
+  },
+  {
+    "id": "bz-vip",
+    "country": "BZ",
+    "regions": [],
+    "nativeName": "Vision Inspired by the People",
+    "englishName": "Vision Inspired by the People",
+    "abbreviation": "VIP",
+    "color": "#F2D21C",
+    "founded": "2005",
+    "ideologies": [
+      "Big tent",
+      "Anti-corruption",
+      "Electoral reform"
+    ],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "election": "2012 Belize general election (House of Representatives)",
+        "date": "2012-03-07",
+        "votes": 382,
+        "voteShare": 0.3,
+        "seats": 0,
+        "source": "https://elections.gov.bz/wp-content/uploads/2023/12/2012-General-Elections-Results.pdf"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Vision_Inspired_by_the_People",
+    "sources": [
+      {
+        "label": "2025 World Factbook party directory (archived edition)",
+        "url": "https://www.worldfactbook.co/edition.php?country=belize&year=2025"
+      },
+      {
+        "label": "Founding, yellow flag, and later BPP split",
+        "url": "https://crwflags.com/Fotw/FLAGS/bz-polit.html#vip"
+      },
+      {
+        "label": "Party chair confirms separate party organization",
+        "url": "https://www.7newsbelize.com/sstory.php?nid=33874"
+      },
+      {
+        "label": "VIP statement on anti-corruption policy",
+        "url": "https://archive.channel5belize.com/archives/43705"
+      },
+      {
+        "label": "VIP challenge to constituency boundaries",
+        "url": "https://www.7newsbelize.com/sstory.php?nid=34023"
+      },
+      {
+        "label": "Wikipedia national party list and ideological classification",
+        "url": "https://en.wikipedia.org/w/index.php?title=List_of_political_parties_in_Belize&oldid=1388338802"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-04",
     "quality": "curated"
   }
 ]

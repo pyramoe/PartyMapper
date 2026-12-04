@@ -148,6 +148,13 @@ try {
   assert.ok(logoRendering.noDuplicateAbbreviation&&logoRendering.sourcePreserved&&logoRendering.vectorLogo);
 
   await click('#map-canvas [data-territory="BZ"]');
+  await click('[data-party-detail="bz-bpf"]');
+  assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /São Paulo Forum/);
+  assert.ok(await query('[data-party-website="bz-bpf"][href^="https://web.archive.org/"]'));
+  assert.ok(await query('[data-party-website="bz-bpp"][href^="https://patrogersbz.wixsite.com/"]'));
+  await click('[data-party-detail="bz-vip"]');
+  assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /2012-03-07 · 0[.,]3%/);
+  assert.ok(await query('[data-party-wikipedia="bz-vip"]'));
   await click('[data-party-detail="bz-pup"]');
   assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /House of Representatives · 26 seats/);
   assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /COPPPAL/);

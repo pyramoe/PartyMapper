@@ -24,7 +24,7 @@ ${report.catalogActive} active catalog entries in the main rebuild after dedupli
 
 The generator preserves existing IDs and status decisions. Source IDs and country-scoped QIDs preserve identity across source renames; conflicting QIDs remain separate for review. A unique full-name/country/region match can add citations. Acronyms alone never merge organizations. Differently named duplicates can remain in review; resolution needs an explicit identity decision. Previously imported parties remain when absent from a snapshot. Browser edits, custom parties, logos, and saved maps are separate and untouched.
 
-Party Picker live retrieval, party activity verification, minor-party research, and wider logo coverage remain open. PartyMapper currently maps Europe and parts of North America, the Caribbean, and Central America. Coverage across the rest of the world, more regional boundaries, and source reconciliation for the supplemental Americas catalog remain open. See [geographic conventions](docs/geography.md) and [Belize coverage and sources](docs/belize.md).
+Party Picker live retrieval, party activity verification, minor-party research, and wider logo coverage remain open. PartyMapper currently maps Europe and parts of North America, the Caribbean, and Central America. Coverage across the rest of the world, more regional boundaries, and source reconciliation for the supplemental Americas catalog remain open. See [geographic conventions](docs/geography.md) and [Belize's national party coverage, website evidence, and artwork gaps](docs/belize.md).
 
 ${rosters.length ? `## National parliamentary representation
 

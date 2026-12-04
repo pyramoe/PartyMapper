@@ -3461,11 +3461,14 @@ const BELIZE_RETURNS = {
   '2025-03-12': { validVotes: 125299, url: 'https://elections.gov.bz/wp-content/uploads/2025/03/Official-Results-Final.pdf' },
   '2020-11-11': { validVotes: 147706, url: 'https://elections.gov.bz/wp-content/uploads/2023/12/2020-General-Election-Results-1.pdf' },
   '2015-11-04': { validVotes: 141431, url: 'https://elections.gov.bz/wp-content/uploads/2023/12/2015-General-Election-Results.pdf' },
+  '2012-03-07': { validVotes: 128840, url: 'https://elections.gov.bz/wp-content/uploads/2023/12/2012-General-Elections-Results.pdf' },
 };
 const BELIZE_HOUSE = 'https://belizeparliament.bz/wp-content/uploads/2026/08/House-of-Representatives-Members-of-Parliament-2025-2030_compressed.pdf';
 const BELIZE_SENATE = 'https://www.sanpedrosun.com/government/2025/03/29/the-belize-senate-finalized-for-2025-2030-term/';
 const BELIZE_BALLOT = 'https://elections.gov.bz/wp-content/uploads/2025/03/NOTICE-THAT-A-POLL-WILL-BE-TAKEN.pdf';
 const BELIZE_CHECKED = '2026-12-04';
+const BELIZE_WIKI_LIST = 'https://en.wikipedia.org/w/index.php?title=List_of_political_parties_in_Belize&oldid=1388338802';
+const BELIZE_FACTBOOK = 'https://www.worldfactbook.co/edition.php?country=belize&year=2025';
 
 function belizeResult(date, votes, seats) {
   const { validVotes, url } = BELIZE_RETURNS[date];
@@ -3486,7 +3489,7 @@ const BZ_PARTIES = [
   {
     id: 'bz-pup', country: 'BZ', nativeName: "People's United Party", abbreviation: 'PUP',
     aliases: ['Partido Unido del Pueblo'], color: '#003F87', founded: '1950-09-29',
-    ideologies: ['Christian democracy', 'Economic democracy', 'Social justice'],
+    position: 'centre-left', ideologies: ['Christian democracy', 'Social democracy', 'Economic democracy', 'Social justice', 'Nationalism'],
     governmentRole: 'main-government', internationalAffiliations: ['COPPPAL'],
     parliamentaryRepresentation: belizeChambers(26, 6), verifiedAt: BELIZE_CHECKED,
     results: [belizeResult('2025-03-12', 85096, 26), belizeResult('2020-11-11', 88040, 26), belizeResult('2015-11-04', 67566, 12)],
@@ -3496,6 +3499,7 @@ const BZ_PARTIES = [
       { label: 'Party constitution', url: 'https://www.pup.bz/wp-content/uploads/2023/03/PUP-CONSTITUTION.pdf' },
       { label: 'Christian-democratic origins and political economy', url: 'https://doi.org/10.1080/20780389.2022.2057294' },
       { label: 'COPPPAL member directory', url: 'https://www.copppal.org/partidos-miembros/' },
+      { label: 'Wikipedia national party list and ideological classification', url: BELIZE_WIKI_LIST },
     ],
   },
   {
@@ -3557,13 +3561,51 @@ const BZ_PARTIES = [
   },
   {
     id: 'bz-bpp', country: 'BZ', nativeName: 'Belize Progressive Party', abbreviation: 'BPP',
-    color: '#00994B', founded: '2015', ideologies: ['Progressivism', 'Electoral reform'],
+    color: '#00994B', founded: '2015-10-01', position: 'centre-left',
+    ideologies: ['Social democracy', 'Progressivism', 'Reformism', 'Electoral reform', 'Republicanism'],
     verifiedAt: '2024-03-06', results: [belizeResult('2020-11-11', 548, 0), belizeResult('2015-11-04', 2336, 0)],
+    website: 'https://patrogersbz.wixsite.com/bppbelize',
     wikipedia: 'https://en.wikipedia.org/wiki/Belize_Progressive_Party', qid: 'Q21996806',
     sources: [
       { label: '2024 Punta Gorda municipal results', url: 'https://elections.gov.bz/wp-content/uploads/2024/03/PUNTA-GORDA-TOWN-2024.pdf' },
-      { label: 'Contemporary account of the BPP green campaign colour', url: 'https://amandala.com.bz/news/red-blue-green-flex-friday/' },
+      { label: 'Official 2024 party colour allocation', url: 'https://elections.gov.bz/wp-content/uploads/2024/02/Notice-of-Allocation-of-Colours.pdf' },
+      { label: 'Founding launch and party leader’s platform', url: 'https://www.7newsbelize.com/sstory.php?nid=33874' },
       { label: 'Party origins and electoral-reform platform', url: 'https://amandala.com.bz/news/bbp-poised-to-tip-the-scales/' },
+      { label: 'Party support for a Belizean republic', url: 'https://www.breakingbelizenews.com/2021/07/05/abandoning-the-realm-republic-of-belize/' },
+      { label: 'Wikipedia national party list and ideological classification', url: BELIZE_WIKI_LIST },
+      { label: 'Party flag file and non-free reuse notice', url: 'https://en.wikipedia.org/wiki/File:Belize_Progressive_Party_flag.png' },
+    ],
+  },
+  {
+    id: 'bz-bpf', country: 'BZ', nativeName: "Belize People's Front", abbreviation: 'BPF',
+    aliases: ['Frente Popular de Belice'], color: '#D74B9A', founded: '2013',
+    position: 'centre-left', ideologies: ['Social democracy', 'Progressivism'],
+    internationalAffiliations: ['São Paulo Forum'],
+    verifiedAt: '2026-02-02', results: [belizeResult('2020-11-11', 820, 0)],
+    website: 'https://web.archive.org/web/20201029071442/https://belizepeoplesfront.com/',
+    wikipedia: 'https://en.wikipedia.org/wiki/Belize_People%27s_Front', qid: 'Q102040971',
+    sources: [
+      { label: 'February 2026 party statement', url: 'https://lovefm.com/belize-peoples-front-joins-criticism-of-u-s-sanctions-against-cuba/' },
+      { label: '2025 Georgeville village council election and party statement', url: 'https://www.thereporter.bz/post/bpf-breaks-through-third-party-members-elected-in-georgeville' },
+      { label: 'Reported party flag and self-description', url: 'https://crwflags.com/Fotw/FLAGS/bz-polit.html#bpf' },
+      { label: 'Wikipedia national party list and ideological classification', url: BELIZE_WIKI_LIST },
+      { label: 'São Paulo Forum membership listing (2024)', url: 'https://dialogopolitico.org/wp-content/uploads/2024/04/la-galaxia-rosa-version-para-digital.pdf#page=133' },
+      { label: 'São Paulo Forum participant record (2019)', url: 'https://cronologia.github.io/fsp/archive/primary/declaracion-xxv-2019.html' },
+      { label: 'Party flag file and non-free reuse notice', url: 'https://en.wikipedia.org/wiki/File:Belize_People%27s_Front_flag.png' },
+    ],
+  },
+  {
+    id: 'bz-vip', country: 'BZ', nativeName: 'Vision Inspired by the People', abbreviation: 'VIP',
+    color: '#F2D21C', founded: '2005', ideologies: ['Big tent', 'Anti-corruption', 'Electoral reform'],
+    verifiedAt: BELIZE_CHECKED, results: [belizeResult('2012-03-07', 382, 0)],
+    wikipedia: 'https://en.wikipedia.org/wiki/Vision_Inspired_by_the_People',
+    sources: [
+      { label: '2025 World Factbook party directory (archived edition)', url: BELIZE_FACTBOOK },
+      { label: 'Founding, yellow flag, and later BPP split', url: 'https://crwflags.com/Fotw/FLAGS/bz-polit.html#vip' },
+      { label: 'Party chair confirms separate party organization', url: 'https://www.7newsbelize.com/sstory.php?nid=33874' },
+      { label: 'VIP statement on anti-corruption policy', url: 'https://archive.channel5belize.com/archives/43705' },
+      { label: 'VIP challenge to constituency boundaries', url: 'https://www.7newsbelize.com/sstory.php?nid=34023' },
+      { label: 'Wikipedia national party list and ideological classification', url: BELIZE_WIKI_LIST },
     ],
   },
 ];

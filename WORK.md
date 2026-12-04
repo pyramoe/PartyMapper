@@ -35,6 +35,13 @@
 - Updated Belize by party ID so the existing Americas snapshot retained its manual enrichments and other party records.
 - All 58 unit tests, the offline browser workflow, and the Pages build passed. The browser test checks Belize party selection, parliamentary and affiliation details, and flag embedding in SVG exports.
 
+## 4 December 2026 — Belize national party list
+
+- Added the Belize People's Front and Vision Inspired by the People, completing all five non-defunct national entries in the requested Wikipedia revision. Kept the four independently sourced 2025 ballot parties already in the catalog.
+- Added sourced ideology tags, election results and party links, the BPP website, the archived BPF website, and the BPF's documented São Paulo Forum affiliation. The BPF's activity has direct 2026 reporting, while VIP is supported by the 2025 World Factbook listing and older electoral evidence.
+- The available BPF and BPP flag files are marked non-free, and no reusable VIP artwork was verified. The editor uses abbreviation fallbacks. [Coverage and sources](docs/belize.md)
+- All 58 unit tests, the offline browser workflow, and the Pages build passed. The browser check covers the new party details, results, and links.
+
 ## 2 December 2026 — snapshot maintenance and coverage
 
 - Implemented the missing `scripts/import.mjs`, restoring `npm run update:parties` and the Windows update launcher. This is explicitly an offline snapshot rebuild; live acquisition remains unfinished.
