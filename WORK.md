@@ -3,7 +3,7 @@
 ## Implemented
 
 - Loopback-only Node.js server, standalone Windows launch scripts, and a frontend that serves the map and party records from local files.
-- 90 country-level entries and 152 region shapes in the transatlantic snapshot, with overlays and insets for relevant dependencies and disputed areas. [Geography](docs/geography.md)
+- 91 country-level entries and 152 region shapes in the transatlantic snapshot, with overlays and insets for relevant dependencies and disputed areas. [Geography](docs/geography.md)
 - National, regional, and per-country custom modes. The map stores national selections and regional overrides independently.
 - Search, filters, editable party records, favorites, local logo handling, named maps, undo and redo, and IndexedDB persistence.
 - Vector SVG and raster PNG, JPEG, WebP, and PDF exports, plus map JSON and selected-party CSV and JSON.
@@ -27,6 +27,13 @@
 - Documented the transatlantic territory inventory, separate-ballot behavior, and offline boundary regeneration inputs. Added a data maintenance guide covering catalog inputs, source evidence, and territory additions.
 - Clarified the main rebuild's coverage report and template to account for the separately maintained Americas catalog. Current runtime and geographic coverage can change independently of that report.
 - Verified the documentation links, territory counts, and coverage template wording. All 58 unit tests passed, the Chromium workflow passed with remote requests blocked, and the Cloudflare Pages build succeeded.
+
+## 4 December 2026 — Belize
+
+- Added Belize to the North America and All views, with the official digital flag in the legend. The catalog adds seven selectable parties. Two cover the current and preceding Parliament and five have recent extra-parliamentary participation. The reviewed sources supported two current international affiliations and yielded no verified active explicitly socialist or communist parties. [Belize coverage and sources](docs/belize.md)
+- Recorded House results and party Senate appointments, stable identifiers, available metadata, and reusable PUP and UDP flags. Smaller-party artwork and some founding, ideology, site, and identifier fields remain open.
+- Updated Belize by party ID so the existing Americas snapshot retained its manual enrichments and other party records.
+- All 58 unit tests, the offline browser workflow, and the Pages build passed. The browser test checks Belize party selection, parliamentary and affiliation details, and flag embedding in SVG exports.
 
 ## 2 December 2026 — snapshot maintenance and coverage
 

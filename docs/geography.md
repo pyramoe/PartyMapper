@@ -4,14 +4,14 @@ The bundled map is transatlantic. Worldwide coverage is the long-term goal. Each
 
 ## Current inventory
 
-The 3 December 2026 geography snapshot has **90 country-level entries** and **152 nested region shapes**. The first count includes dependencies, and the second includes separate-ballot territories and mainland carrier shapes used to connect regional rendering with national selections.
+The 4 December 2026 geography snapshot has **91 country-level entries** and **152 nested region shapes**. The first count includes dependencies, and the second includes separate-ballot territories and mainland carrier shapes used to connect regional rendering with national selections.
 
 | Dataset group | Country-level entries | Nested shapes | Regional detail |
 | --- | ---: | ---: | --- |
 | Europe | 55 | 85 | Belgium, Cyprus, Denmark, Finland, France, Germany, Italy, Moldova, Spain, and the United Kingdom |
-| North America | 35 | 67 | Canada's 13 provinces and territories, the 50 US states plus Washington, DC, and the three islands of the Caribbean Netherlands |
+| North America | 36 | 67 | Canada's 13 provinces and territories, the 50 US states plus Washington, DC, and the three islands of the Caribbean Netherlands |
 
-The North America view includes Canada, the US, Mexico, the 13 sovereign Caribbean countries, Caribbean and North Atlantic dependencies, Costa Rica, and Panama. It also shows Greenland, which is stored under Denmark and counted in the Europe group above. The **All** view combines the current map areas. The definitive list of bundled entries is in [the geography snapshot](../data/geography.json).
+The North America view includes Canada, the US, Mexico, the 13 sovereign Caribbean countries, Caribbean and North Atlantic dependencies, Belize, Costa Rica, and Panama. It also shows Greenland, which is stored under Denmark and counted in the Europe group above. The **All** view combines the current map areas. The definitive list of bundled entries is in [the geography snapshot](../data/geography.json).
 
 ## Geographic modes and territorial conventions
 

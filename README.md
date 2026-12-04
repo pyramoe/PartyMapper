@@ -1,13 +1,13 @@
 # PartyMapper
 
-PartyMapper is an offline-first editor for creating, comparing, and exporting political party maps. It started with Europe and now includes much of North America, the Caribbean, Costa Rica, and Panama. The long-term goal is worldwide coverage.
+PartyMapper is an offline-first editor for creating, comparing, and exporting political party maps. It started with Europe and now includes much of North America, the Caribbean, Belize, Costa Rica, and Panama. The long-term goal is worldwide coverage.
 
 [Open PartyMapper](https://partymapper.pyramoe.com) · [Geographic coverage](docs/geography.md) · [Party data coverage](COVERAGE.md) · [Work log](WORK.md)
 
 ## What you can map today
 
 - **Europe** includes countries, microstates, dependencies, and selected subdivisions such as German states and Spanish autonomous communities.
-- **North America** includes Canada and its provinces and territories, the United States and its states and Washington, DC, Mexico, Caribbean countries and dependencies, Costa Rica, and Panama. Greenland also appears in this view.
+- **North America** includes Canada and its provinces and territories, the United States and its states and Washington, DC, Mexico, Caribbean countries and dependencies, Belize, Costa Rica, and Panama. Greenland also appears in this view.
 - **All** shows the currently supported areas together. Some neighbouring land appears as map context. [See the territory inventory and coverage boundaries](docs/geography.md).
 
 Party records can include native and English names, other spellings and aliases, party colors and logos, ideological tags, affiliations, election results, legislative seats, and government or opposition roles. Availability and source dates vary by territory and field. [See how records are sourced and reviewed](docs/data-maintenance.md).

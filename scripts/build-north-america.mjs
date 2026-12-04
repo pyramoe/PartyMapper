@@ -25,7 +25,7 @@ function makeParty(p) {
     ...(p.qid ? { qid: p.qid } : {}),
     sources: p.sources ?? (p.wikipedia ? [{ label: 'Wikipedia', url: p.wikipedia }] : []),
     status: 'active',
-    verifiedAt: VERIFIED,
+    verifiedAt: p.verifiedAt ?? VERIFIED,
     quality: 'curated',
   };
 }
@@ -3457,7 +3457,118 @@ const PA_PARTIES = [
   },
 ];
 
-const all = [
+const BELIZE_RETURNS = {
+  '2025-03-12': { validVotes: 125299, url: 'https://elections.gov.bz/wp-content/uploads/2025/03/Official-Results-Final.pdf' },
+  '2020-11-11': { validVotes: 147706, url: 'https://elections.gov.bz/wp-content/uploads/2023/12/2020-General-Election-Results-1.pdf' },
+  '2015-11-04': { validVotes: 141431, url: 'https://elections.gov.bz/wp-content/uploads/2023/12/2015-General-Election-Results.pdf' },
+};
+const BELIZE_HOUSE = 'https://belizeparliament.bz/wp-content/uploads/2026/08/House-of-Representatives-Members-of-Parliament-2025-2030_compressed.pdf';
+const BELIZE_SENATE = 'https://www.sanpedrosun.com/government/2025/03/29/the-belize-senate-finalized-for-2025-2030-term/';
+const BELIZE_BALLOT = 'https://elections.gov.bz/wp-content/uploads/2025/03/NOTICE-THAT-A-POLL-WILL-BE-TAKEN.pdf';
+const BELIZE_CHECKED = '2026-12-04';
+
+function belizeResult(date, votes, seats) {
+  const { validVotes, url } = BELIZE_RETURNS[date];
+  return {
+    election: `${date.slice(0, 4)} Belize general election (House of Representatives)`,
+    date, votes, voteShare: Math.round(votes * 10000 / validVotes) / 100, seats, source: url,
+  };
+}
+
+function belizeChambers(houseSeats, senateSeats) {
+  return [
+    { chamber: 'House of Representatives', seats: houseSeats, checkedAt: BELIZE_CHECKED, url: BELIZE_HOUSE },
+    { chamber: 'Senate (2025 party appointments)', seats: senateSeats, checkedAt: '2025-03-29', url: BELIZE_SENATE },
+  ];
+}
+
+const BZ_PARTIES = [
+  {
+    id: 'bz-pup', country: 'BZ', nativeName: "People's United Party", abbreviation: 'PUP',
+    aliases: ['Partido Unido del Pueblo'], color: '#003F87', founded: '1950-09-29',
+    ideologies: ['Christian democracy', 'Economic democracy', 'Social justice'],
+    governmentRole: 'main-government', internationalAffiliations: ['COPPPAL'],
+    parliamentaryRepresentation: belizeChambers(26, 6), verifiedAt: BELIZE_CHECKED,
+    results: [belizeResult('2025-03-12', 85096, 26), belizeResult('2020-11-11', 88040, 26), belizeResult('2015-11-04', 67566, 12)],
+    website: 'https://www.pup.bz/', wikipedia: 'https://en.wikipedia.org/wiki/People%27s_United_Party', qid: 'Q1759613',
+    sources: [
+      { label: 'Party history and political aims', url: 'https://www.pup.bz/about-pup/' },
+      { label: 'Party constitution', url: 'https://www.pup.bz/wp-content/uploads/2023/03/PUP-CONSTITUTION.pdf' },
+      { label: 'Christian-democratic origins and political economy', url: 'https://doi.org/10.1080/20780389.2022.2057294' },
+      { label: 'COPPPAL member directory', url: 'https://www.copppal.org/partidos-miembros/' },
+    ],
+  },
+  {
+    id: 'bz-udp', country: 'BZ', nativeName: 'United Democratic Party', abbreviation: 'UDP',
+    aliases: ['Partido Democrático Unido'], color: '#CE1126', founded: '1973-09-27',
+    position: 'centre-right', ideologies: ['Conservatism'],
+    governmentRole: 'main-opposition', internationalAffiliations: ['Caribbean Democrat Union'],
+    parliamentaryRepresentation: belizeChambers(5, 3), verifiedAt: BELIZE_CHECKED,
+    // Both rival UDP slates and the separately reported UDP (Boots) candidate share this party ID.
+    results: [belizeResult('2025-03-12', 23739 + 13237 + 352, 5), belizeResult('2020-11-11', 57374, 5), belizeResult('2015-11-04', 71452, 19)],
+    wikipedia: 'https://en.wikipedia.org/wiki/United_Democratic_Party_(Belize)', qid: 'Q1809323',
+    sources: [
+      { label: 'UDP fiftieth anniversary', url: 'https://archive.channel5belize.com/archives/258960' },
+      { label: 'UDP political history and orientation', url: 'https://www.airuniversity.af.edu/Portals/10/AFCLC/04.%20Ready%20Airman/Field%20Guides/SOUTHCOM/ECFG%20Belize%202025r.pdf?timestamp=1749153898488&ver=B4MZLzrRe9OgsPz5VwPp_A%3D%3D' },
+      { label: 'UDP 2025 national convention', url: 'https://www.7newsbelize.com/sstory.php?nid=76444' },
+      { label: 'Caribbean Democrat Union joint training with UDP, January 2026', url: 'https://www.breakingbelizenews.com/2026/01/20/caribbean-democrat-union-hosts-training-hub-with-udp-in-belize/' },
+      { label: 'IDU announcement of the Caribbean Democrat Union board', url: 'https://idu.org/meet-the-new-caribbean-democratic-union-board/' },
+    ],
+  },
+  {
+    id: 'bz-bjm', country: 'BZ', nativeName: 'Belizeans Justice Movement', abbreviation: 'BJM',
+    aliases: ['Belizean Justice Movement', 'Belize Justice Movement'], color: '#E88E7C', founded: '2023',
+    ideologies: ['Social justice'], verifiedAt: '2025-03-12',
+    results: [belizeResult('2025-03-12', 445, 0)],
+    sources: [
+      { label: 'Official ballot notice and party colour', url: BELIZE_BALLOT },
+      { label: 'Party launch and platform', url: 'https://www.greaterbelize.com/introducing-belizeans-justice-movement/' },
+    ],
+  },
+  {
+    id: 'bz-pnp', country: 'BZ', nativeName: "People's National Party", abbreviation: 'PNP',
+    color: '#228B22', ideologies: ['Anti-corruption', 'Electoral reform'], verifiedAt: '2026-09-14',
+    results: [belizeResult('2025-03-12', 440, 0)],
+    wikipedia: 'https://en.wikipedia.org/wiki/People%27s_National_Party_(Belize)', qid: 'Q7165637',
+    sources: [
+      { label: 'Official ballot notice and party colour', url: BELIZE_BALLOT },
+      { label: 'Party statement, September 2026', url: 'https://www.breakingbelizenews.com/2026/09/14/peoples-national-party-calls-on-government-to-retain-cuban-doctors/' },
+      { label: 'Party statement on electoral redistricting', url: 'https://lovefm.com/peoples-national-party-urges-government-to-conduct-redistricting/' },
+    ],
+  },
+  {
+    id: 'bz-pdm', country: 'BZ', nativeName: "People's Democratic Movement", abbreviation: 'PDM',
+    aliases: ["People's Development Movement"], color: '#FFDF00', verifiedAt: '2025-03-12',
+    results: [belizeResult('2025-03-12', 115, 0)],
+    sources: [
+      { label: 'Official ballot notice and party colour', url: BELIZE_BALLOT },
+      { label: 'Municipal election participation', url: 'https://elections.gov.bz/municipal-election-results/' },
+      { label: 'Municipal platform launch', url: 'https://www.greaterbelize.com/peoples-democratic-movement-launches-manifesto/' },
+    ],
+  },
+  {
+    id: 'bz-godp', country: 'BZ', nativeName: 'General Opportunity Development Party', abbreviation: 'GODP',
+    aliases: ['Good Opportunity Development Party'], color: '#FFFFFF', verifiedAt: '2025-03-12',
+    results: [belizeResult('2025-03-12', 26, 0)],
+    sources: [
+      { label: 'Official ballot notice and party colour', url: BELIZE_BALLOT },
+      { label: 'OAS election observation mission and nominations', url: 'https://www.oas.org/fpdb/press/2025_MOE_BLZ_Generales_Preliminar_ENG.pdf' },
+    ],
+  },
+  {
+    id: 'bz-bpp', country: 'BZ', nativeName: 'Belize Progressive Party', abbreviation: 'BPP',
+    color: '#00994B', founded: '2015', ideologies: ['Progressivism', 'Electoral reform'],
+    verifiedAt: '2024-03-06', results: [belizeResult('2020-11-11', 548, 0), belizeResult('2015-11-04', 2336, 0)],
+    wikipedia: 'https://en.wikipedia.org/wiki/Belize_Progressive_Party', qid: 'Q21996806',
+    sources: [
+      { label: '2024 Punta Gorda municipal results', url: 'https://elections.gov.bz/wp-content/uploads/2024/03/PUNTA-GORDA-TOWN-2024.pdf' },
+      { label: 'Contemporary account of the BPP green campaign colour', url: 'https://amandala.com.bz/news/red-blue-green-flex-friday/' },
+      { label: 'Party origins and electoral-reform platform', url: 'https://amandala.com.bz/news/bbp-poised-to-tip-the-scales/' },
+    ],
+  },
+];
+
+const generated = [
   ...US_NATIONAL,
   ...CA_NATIONAL,
   ...PR_PARTIES,
@@ -3473,7 +3584,23 @@ const all = [
   ...HT_PARTIES,
   ...CR_PARTIES,
   ...PA_PARTIES,
+  ...BZ_PARTIES,
 ].map(makeParty);
+
+const catalogUrl = new URL('../data/north-america-parties.json', import.meta.url);
+const args = process.argv.slice(2);
+const country = args[0]?.match(/^--country=([A-Z]{2})$/)?.[1];
+if (args.length && (!country || args.length !== 1)) {
+  throw new Error('Usage: node scripts/build-north-america.mjs [--country=XX]');
+}
+let all = generated;
+if (country) {
+  const updated = generated.filter(party => party.country === country);
+  if (!updated.length) throw new Error(`No generated parties for ${country}.`);
+  const existing = JSON.parse(await fs.readFile(catalogUrl, 'utf8'));
+  const replacedIds = new Set(updated.map(party => party.id));
+  all = [...existing.filter(party => !replacedIds.has(party.id)), ...updated];
+}
 
 // Validate uniqueness
 const seen = new Set();
@@ -3482,8 +3609,5 @@ for (const p of all) {
   seen.add(p.id);
 }
 
-await fs.writeFile(
-  new URL('../data/north-america-parties.json', import.meta.url),
-  JSON.stringify(all, null, 2) + '\n',
-);
-console.log(`Wrote ${all.length} North American parties (US national: ${US_NATIONAL.length}, CA national: ${CA_NATIONAL.length}, MX: ${MX_PARTIES.length}, Lesser Antilles: ${LESSER_ANTILLES_PARTIES.length}, PR: ${PR_PARTIES.length}, CA provincial/territorial: ${CA_PROVINCIAL.length}, US state-specific: ${US_STATE_PARTIES.length}, US/EU territories in NA: ${NA_TERRITORY_PARTIES.length}).`);
+await fs.writeFile(catalogUrl, JSON.stringify(all, null, 2) + '\n');
+console.log(`Wrote ${all.length} North American parties${country ? ` after updating ${country}` : ''}.`);

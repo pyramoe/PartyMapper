@@ -147,6 +147,21 @@ try {
   assert.ok(logoRendering.width>24,'National logos should fit the territory rather than use a tiny badge.');
   assert.ok(logoRendering.noDuplicateAbbreviation&&logoRendering.sourcePreserved&&logoRendering.vectorLogo);
 
+  await click('#map-canvas [data-territory="BZ"]');
+  await click('[data-party-detail="bz-pup"]');
+  assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /House of Representatives · 26 seats/);
+  assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /COPPPAL/);
+  await click('[data-party-choice="bz-pup"]');
+  assert.ok(await query('#map-canvas [data-territory="BZ"][data-party="bz-pup"]'));
+  assert.ok(await run(async () => {
+    const { buildMapExport } = await import('/web/export.js');
+    const svg = document.querySelector('#map-canvas svg');
+    if (!svg.querySelector('image[href="/web/flags/bz.jpg"]')) return false;
+    const file = await buildMapExport(svg, { format: 'svg', width: 1200, height: 800 });
+    return (await file.text()).includes('data:image/jpeg;base64,');
+  }), 'The Belize flag should be embedded in the SVG export.');
+  await click('#undo');
+
   await click('#map-canvas [data-territory="ES"]');
   assert.ok(await query('[data-scope-filter="national"]'));
   assert.ok(await query('[data-scope-filter="regional"]'));

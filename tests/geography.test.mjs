@@ -208,6 +208,7 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
   const ht = geography.countries.find(c => c.id === 'HT');
   const cr = geography.countries.find(c => c.id === 'CR');
   const pa = geography.countries.find(c => c.id === 'PA');
+  const bz = geography.countries.find(c => c.id === 'BZ');
   const pr = geography.countries.find(c => c.id === 'PR');
   assert.ok(us && us.continent === 'NA' && us.regions.length === 51);
   assert.ok(ca && ca.continent === 'NA' && ca.regions.length === 13);
@@ -219,6 +220,7 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
   assert.ok(ht && ht.continent === 'NA' && ht.paths.length > 0);
   assert.ok(cr && cr.continent === 'NA' && cr.paths.length > 0);
   assert.ok(pa && pa.continent === 'NA' && pa.paths.length > 0);
+  assert.ok(bz && bz.continent === 'NA' && bz.paths.length > 0);
   assert.ok(pr && pr.continent === 'NA' && !pr.inset && pr.paths.length > 0);
   assert.ok(!us.regions.find(r => r.id === 'US-AK')?.inset && us.regions.find(r => r.id === 'US-AK')?.paths.length > 0);
   assert.ok(!us.regions.find(r => r.id === 'US-HI')?.inset && us.regions.find(r => r.id === 'US-HI')?.paths.length > 0);
@@ -241,6 +243,7 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
   const euOnly = visibleTerritories(geography, normalizeMap({ mode: 'national', selections: {}, settings: { region: 'europe' } }));
   assert.ok(!euOnly.some(u => u.country.id === 'US' || u.country.id === 'CA' || u.country.id === 'PR'));
   assert.ok(euOnly.some(u => u.country.id === 'DE'));
+  assert.ok(!euOnly.some(u => u.id === 'BZ'));
 
   const naOnly = visibleTerritories(geography, normalizeMap({ mode: 'regional', selections: { US: 'us-gop', 'US-VT': 'us-vt-vpp', CA: 'ca-lpc', 'CA-QC': 'ca-qc-caq', PR: 'pr-pnp', 'DK-GL': 'gl-ia' }, settings: { region: 'north-america' } }));
   assert.ok(!naOnly.some(u => u.country.id === 'DE'));
@@ -250,4 +253,5 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
   assert.equal(naOnly.find(u => u.id === 'CA-QC')?.partyId, 'ca-qc-caq');
   assert.equal(naOnly.find(u => u.id === 'CA-ON')?.partyId, 'ca-lpc');
   assert.equal(naOnly.find(u => u.id === 'PR')?.partyId, 'pr-pnp');
+  assert.ok(naOnly.some(u => u.id === 'BZ'));
 });

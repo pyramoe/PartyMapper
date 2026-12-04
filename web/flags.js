@@ -50,6 +50,9 @@ const FLAGS = {
     g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#FFC72C' }));
     g.append(el('polygon', { points: '0,0 7.2,5 0,10', fill: '#000000' }));
   }],
+  BZ: ['custom', g => {
+    g.append(el('image', { href: '/web/flags/bz.jpg', width: 15, height: 10, preserveAspectRatio: 'xMidYMid meet' }));
+  }],
   CA: ['custom', g => {
     g.append(el('rect', { width: 3.75, height: 10, fill: '#D80621' }));
     g.append(el('rect', { x: 3.75, width: 7.5, height: 10, fill: '#FFFFFF' }));
