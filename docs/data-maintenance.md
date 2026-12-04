@@ -1,0 +1,35 @@
+# Maintaining party and map data
+
+The editor reads versioned data from the repository. Network acquisition is an explicit maintenance step. Opening the editor locally, editing a map, and rebuilding the main party snapshot work offline.
+
+## Files the editor uses
+
+| Input | Purpose |
+| --- | --- |
+| [`data/geography.json`](../data/geography.json) | Selectable territory and subdivision IDs, geometry, and map context |
+| [`data/parties.json`](../data/parties.json) | Main imported party catalog generated from local snapshots and existing decisions |
+| [`data/curated-left.json`](../data/curated-left.json) and [`data/territory-parties.json`](../data/territory-parties.json) | Curated records merged into the catalog at startup |
+| [`data/north-america-parties.json`](../data/north-america-parties.json) | Supplemental catalog for North America, the Caribbean, and supported Central American territories |
+| [`data/review.json`](../data/review.json) | Pending candidates available for database review |
+| [`data/logo-index.json`](../data/logo-index.json) and `data/logos/` | Local artwork, variants, and source and license information |
+
+The browser merges these inputs with local custom parties and overrides. Geographic assignments refer to stable territory and party IDs. IndexedDB stores the user's workspace independently from the bundled data.
+
+## Rebuild or refresh
+
+1. For an offline rebuild, run `npm run update:parties`. It reconciles the main imported catalog and writes the review and exclusion datasets, [the import report](../data/import-report.json), [coverage](../COVERAGE.md), and [source reconciliation](../data/SOURCE-RECONCILIATION.md).
+2. To update the supplemental Americas catalog, edit [its builder](../scripts/build-north-america.mjs) and run `node scripts/build-north-america.mjs`. Its output is loaded by the editor and packaged by the Pages build. The main importer does not read or regenerate this catalog.
+3. Use optional online commands when a source needs refreshing. [Wikidata](wikidata.md) and [reference acquisition](references.md) explain snapshot and cache handling. The [logo guide](logos.md) covers artwork acquisition and derivatives. Inspect source reports and review proposed changes before committing.
+
+Keep stable IDs, aliases, previous source observations, and documented manual corrections. When resolving identities, check the jurisdiction and full names alongside source identifiers. Treat a missing dissolution date or an entry in a source list as insufficient evidence of current activity. Record the date and source for an activity decision, and preserve uncertainty in review where needed.
+
+Election results, chamber membership, and government roles can come from different dates and should retain their own evidence. Unknown seat counts and reported zero seats carry different meanings. [See the parliamentary guide](parliament.md).
+
+## Adding a territory or region
+
+1. Choose stable ISO alpha-2 and ISO 3166-2 identifiers where available. Document any local convention and whether a separately elected territory can inherit a parent assignment. Update the [geography builder](../scripts/build-geography.mjs) and review the generated boundaries in the relevant views.
+2. Add party records with their jurisdiction and regional eligibility. Preserve native names, useful aliases, and party identities. Record sources and dates for activity, results, membership, and roles as applicable.
+3. Add a local flag and verify the rendering at ordinary zoom. Where logo artwork is available, retain the source, attribution, and license evidence in the index. The editor uses an abbreviation fallback for missing artwork.
+4. Check territory selection and the party picker in the relevant modes, including regional overrides, and run `npm test`, `npm run test:browser`, and `npm run build:pages`. Record additions and open gaps in [coverage](../COVERAGE.md) and the [work log](../WORK.md).
+
+Worldwide coverage requires selectability, sourced parties, and maintenance over time. Track missing geography, party activity, metadata, and artwork at the level where the gap occurs.

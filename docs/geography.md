@@ -1,17 +1,32 @@
 # Geographic coverage
 
-PartyMapper uses local, vector boundaries for 55 country-level selectable territories and 85 region shapes across ten countries. The regional total includes four mainland shapes that inherit directly from Denmark, Finland, Cyprus and Moldova. The data intentionally combines a Europe-centered map with a Greenland inset. Geographic IDs use ISO 3166 codes wherever practical. `XK`, `CY-NC` and `MD-PMR` are internal codes for Kosovo, Northern Cyprus and Transnistria.
+The bundled map is transatlantic. Worldwide coverage is the long-term goal. Each release can expand the selectable map and party catalog independently, so the presence of a boundary alone says little about available party data. Neighbouring land can also appear as unselectable map context.
 
-- National outlines, UK constituent countries, the Greenland inset and microstate point locations come from the public-domain Natural Earth 1:50 million release 5.1.2. [Natural Earth terms](https://www.naturalearthdata.com/about/terms-of-use/)
-- German states, metropolitan French regions, Italian regions, Spanish autonomous communities and Belgian regional shapes use Eurostat/GISCO NUTS 2024 at 1:20 million. The Spanish Canary Islands and UK regions use Natural Earth instead. Matching NUTS polygons are dissolved into national outlines so their boundaries line up when switching map modes. © EuroGeographics for the administrative boundaries. [GISCO terms](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units)
-- Belgian Wallonia and the German-speaking Community divide the same regional area for selection purposes. This is a mutually exclusive display convention for a community within Wallonia.
+## Current inventory
 
-## Territorial convention
+The 3 December 2026 geography snapshot has **90 country-level entries** and **152 nested region shapes**. The first count includes dependencies, and the second includes separate-ballot territories and mainland carrier shapes used to connect regional rendering with national selections.
 
-The map follows Natural Earth’s default outlines where GISCO regional data does not supply the outline. Kosovo is a country-level selection. Northern Cyprus and Transnistria can be selected in regional mode for Cyprus and Moldova. National mode groups the Danish, Greenlandic and Faroese territories together and includes Åland with Finland. Transnistria appears over the Moldovan national geometry when subdivisions are enabled. Disputed regions are outlined with dashes in regional mode. These choices do not represent diplomatic recognition. The downloaded sources generalize borders and do not provide a current map of military control.
+| Dataset group | Country-level entries | Nested shapes | Regional detail |
+| --- | ---: | ---: | --- |
+| Europe | 55 | 85 | Belgium, Cyprus, Denmark, Finland, France, Germany, Italy, Moldova, Spain, and the United Kingdom |
+| North America | 35 | 67 | Canada's 13 provinces and territories, the 50 US states plus Washington, DC, and the three islands of the Caribbean Netherlands |
 
-Outside-European portions of national polygons are clipped to the Europe-centered map window. Russia and Kazakhstan continue beyond that extent. Greenland uses an inset. Microstate markers supplement boundaries that would be difficult to click at default zoom. Political parties can be selected from the territory list as well as on the map.
+The North America view includes Canada, the US, Mexico, the 13 sovereign Caribbean countries, Caribbean and North Atlantic dependencies, Costa Rica, and Panama. It also shows Greenland, which is stored under Denmark and counted in the Europe group above. The **All** view combines the current map areas. The definitive list of bundled entries is in [the geography snapshot](../data/geography.json).
 
-## Regenerating the snapshot
+## Geographic modes and territorial conventions
 
-Run `node scripts/build-geography.mjs` to retrieve the pinned source versions and generate `data/geography.json`. To regenerate from existing downloads offline, pass the path to one JSON object that contains the seven source documents under `countries`, `subunits`, `tiny`, `disputed`, `nuts1`, `nuts2` and `nuts3`. The output contains each pinned source URL. Ordinary use reads only the resulting local snapshot.
+**National** uses country-level assignments. **Regional** shows supported subdivisions, and **Custom** lets you choose which countries to subdivide. Regional overrides remain saved when a map returns to National mode. Most subdivisions can inherit their parent country's selection until given a regional assignment.
+
+- Greenland (`DK-GL`), the Faroe Islands (`DK-FO`), Åland (`FI-AX`), Northern Cyprus (`CY-NC`), Transnistria (`MD-PMR`), Bonaire (`BQ-BO`), Sint Eustatius (`BQ-SE`), and Saba (`BQ-SA`) have separate selections and do not inherit mainland party choices. Their nested geometry keeps them connected to the appropriate map view and preserves their own ballot eligibility.
+- The map uses ISO alpha-2 territory IDs and ISO 3166-2 region IDs where available. `XK`, `CY-NC`, and `MD-PMR` are project conventions. Kosovo is a country-level selection.
+- Wallonia and the German-speaking Community divide the same regional area for selection purposes. This is a mutually exclusive display convention for a community within Wallonia.
+- Map windows clip parts of some countries. Russia and Kazakhstan extend beyond the Europe view, and microstate markers supplement boundaries that are difficult to click at default zoom. The territory list gives another way to select them.
+
+Boundaries are generalized and reflect the source datasets and editor conventions. They carry no position on diplomatic recognition and do not describe current military control.
+
+## Sources and regeneration
+
+- Natural Earth 1:50 million release 5.1.2 supplies national outlines, subunits, disputed-area inputs, microstate locations, and North American administrative boundaries used in the map. [Natural Earth terms](https://www.naturalearthdata.com/about/terms-of-use/)
+- Eurostat/GISCO NUTS 2024 at 1:20 million supplies German states, metropolitan French regions, Italian regions, Spanish autonomous communities, and Belgian regional shapes. The Canary Islands and UK regions use Natural Earth. Selected NUTS polygons are dissolved into national outlines so the edges line up across geographic modes. © EuroGeographics for the administrative boundaries. [GISCO terms](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units)
+
+Run `node scripts/build-geography.mjs` to retrieve the pinned source versions and write `data/geography.json`. To regenerate offline, pass the path to one JSON object with the downloaded source documents under `countries`, `subunits`, `tiny`, `disputed`, `admin1`, `nuts1`, `nuts2`, and `nuts3`. The output records the source URLs. The editor uses the resulting local snapshot in ordinary use. See [data maintenance](data-maintenance.md) for the party data and verification steps that accompany new map coverage.

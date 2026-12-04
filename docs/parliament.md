@@ -1,4 +1,8 @@
-# National parliamentary representation
+# Parliamentary representation and election data
+
+The editor can show chamber membership, election results, and government or opposition roles where the catalog contains them. Use the chamber name, election date, and source when interpreting a figure. Election-day seat totals and later parliamentary membership may differ, and a government role covers a specific political context.
+
+## Chamber snapshots and supplemental records
 
 The [local roster snapshot](../data/parliament-rosters.json) records the source’s seat or parliamentary-group count, the date checked, and the catalog party ID. Both houses are tracked where a reliable breakdown was available. Unaffiliated members, presiding officers and mixed groups may be recorded for reconciliation without creating a selectable party. Notes identify group counts and party-identity decisions. Great Britain’s Your Party keeps its existing catalog and logo ID, with territorial eligibility corrected from the party’s own branch information.
 
@@ -9,3 +13,5 @@ The [IPU Parline election baseline](../data/reference-inspection/ipu-parliament-
 Chamber names, party affiliations and seat counts are attributed in the snapshot. It also retains published reuse terms where identified, including the [Open Parliament Licence](https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/), [Storting open data terms](https://data.stortinget.no/om-datatjenesten/bruksvilkar/) and the [Oireachtas Open Data PSI Licence](https://www.oireachtas.ie/en/open-data/license/). The latter covers Houses of the Oireachtas data © Houses of the Oireachtas, subject to the source’s published disclaimers. The remaining roster entries use aggregate facts with direct citations.
 
 To update representation, replace a chamber snapshot only after checking the relevant membership date and mapping its rows to stable catalog IDs. Add a new party record only when the organization is identified and no existing ID applies. Run `npm run update:parties` locally. The generator updates only imported chamber evidence and keeps previous activity sources and legacy seat records as separate evidence. [Coverage](../COVERAGE.md) lists checked chambers and gaps. Normal app use needs no network access.
+
+Records in the [supplemental Americas catalog](../data/north-america-parties.json) can carry their own parliamentary representation, dated election results, and government or opposition roles. Update those records through [the Americas builder](../scripts/build-north-america.mjs). Preserve chamber or election labels, dates, vote-share and seat context, and source information. The main coverage report's checked-chamber table describes the roster snapshot above. [See data maintenance](data-maintenance.md).

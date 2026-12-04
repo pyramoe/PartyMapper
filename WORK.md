@@ -3,7 +3,7 @@
 ## Implemented
 
 - Loopback-only Node.js server, standalone Windows launch scripts, and a frontend that serves the map and party records from local files.
-- 55 country-level units and 85 region units, with overlays and insets for relevant dependencies and disputed areas.
+- 90 country-level entries and 152 region shapes in the transatlantic snapshot, with overlays and insets for relevant dependencies and disputed areas. [Geography](docs/geography.md)
 - National, regional, and per-country custom modes. The map stores national selections and regional overrides independently.
 - Search, filters, editable party records, favorites, local logo handling, named maps, undo and redo, and IndexedDB persistence.
 - Vector SVG and raster PNG, JPEG, WebP, and PDF exports, plus map JSON and selected-party CSV and JSON.
@@ -17,9 +17,16 @@
 
 ## Open checks
 
-- Complete browser workflow passed on 2 December 2026 with the curated left records in place (details below).
-- Reconcile source totals, evidence quality, inactive parties, logo inventory, and geography conventions in the final data reports.
+- Worldwide coverage remains a goal. Expand map and party support from the current Europe and Americas footprint and document gaps in each added area.
+- Reconcile the supplemental Americas catalog with the main coverage and source audit. Activity verification, metadata, licensing, and artwork gaps remain in [coverage](COVERAGE.md).
 - Direct network retrieval from this Windows execution environment is restricted. Refresh runs that encounter unavailable sources should preserve the last local snapshot and report failures.
+
+## 4 December 2026 — documentation and worldwide scope
+
+- Updated the README with current geographic coverage, editing and export workflows, local setup, and GitHub-to-Cloudflare Pages deployment. Worldwide coverage is the long-term goal.
+- Documented the transatlantic territory inventory, separate-ballot behavior, and offline boundary regeneration inputs. Added a data maintenance guide covering catalog inputs, source evidence, and territory additions.
+- Clarified the main rebuild's coverage report and template to account for the separately maintained Americas catalog. Current runtime and geographic coverage can change independently of that report.
+- Verified the documentation links, territory counts, and coverage template wording. All 58 unit tests passed, the Chromium workflow passed with remote requests blocked, and the Cloudflare Pages build succeeded.
 
 ## 2 December 2026 — snapshot maintenance and coverage
 

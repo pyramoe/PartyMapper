@@ -11,6 +11,7 @@ PartyMapper implements that presentation independently: map artwork has no defau
 ## Originals and variants
 
 - `data/logo-index.json` records local assets, attribution, author/license metadata, retrieval time and hashes. Previous raster assets remain available as variants when upgraded.
+- The hosted build packages artwork referenced by the local index. Missing artwork uses the party abbreviation on the map. Source rights and attribution are recorded per asset as available. [Logo index](../data/logo-index.json)
 - SVG source bytes are preserved under `data/logo-originals/<hash>.bin`, which the local server does not serve as an image. The rendering asset is a sanitized SVG with its own hash. External DTD declarations without internal subsets are removed without fetching them; entity declarations remain rejected.
 - Imported and uploaded SVGs share an allowlist sanitizer. Scripts, event handlers, external references and unsupported elements cannot enter the rendering asset. Simple static class/ID styles are flattened into attributes so their colors survive sanitization.
 - SVG is preferred among default variants. An explicitly chosen manual variant takes precedence, including a raster choice. Genuine raster logos remain supported.

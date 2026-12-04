@@ -1,73 +1,61 @@
 # PartyMapper
 
-**An interactive European political party map editor — create, customize, and export high-resolution political maps across Europe.**
+PartyMapper is an offline-first editor for creating, comparing, and exporting political party maps. It started with Europe and now includes much of North America, the Caribbean, Costa Rica, and Panama. The long-term goal is worldwide coverage.
 
-🌐 **Live app:** [partymapper.pyramoe.com](https://partymapper.pyramoe.com) · 📄 **License:** [GNU AGPL-3.0](LICENSE) · 👤 **Author:** Moaaz Saadsson
+[Open PartyMapper](https://partymapper.pyramoe.com) · [Geographic coverage](docs/geography.md) · [Party data coverage](COVERAGE.md) · [Work log](WORK.md)
 
----
+## What you can map today
 
-## Features
+- **Europe** includes countries, microstates, dependencies, and selected subdivisions such as German states and Spanish autonomous communities.
+- **North America** includes Canada and its provinces and territories, the United States and its states and Washington, DC, Mexico, Caribbean countries and dependencies, Costa Rica, and Panama. Greenland also appears in this view.
+- **All** shows the currently supported areas together. Some neighbouring land appears as map context. [See the territory inventory and coverage boundaries](docs/geography.md).
 
-- **Complete European coverage**: All European countries, microstates, dependencies, and major regional subdivisions (`BE`, `DE`, `ES`, `FR`, `GB`, `IT`), with separate-ballot autonomous and disputed territories (**Greenland**, **Faroe Islands**, **Åland**, **Northern Cyprus**, **Transnistria**) kept independent so parent national parties never bleed into them.
-- **Comprehensive party catalog**: 1,850+ active European political parties with native and English names, abbreviations, aliases, ideologies, founding dates, parliamentary representation, European & international affiliations, verified party colors, and **100% local logos**.
-- **Smart border-fitted logos**: Logos automatically scale to fill their territory cleanly within exact polygon borders, stay zoom-invariant, auto-adjust contrast against party colors, and rotate elongated wordmarks to fit tall or angled territories.
-- **Cross-border & regional merging**: Contiguous regions sharing the same party (and transnational parties like Volt, Sinn Féin, or UK national branches across borders) merge into a single seamless area with one centered logo, while islands and exclaves avoid duplicate logos when matching the mainland.
-- **Flexible map modes**:
-  - **National**, **Regional**, and **Custom** (per-country subdivision) modes.
-  - **Party color** and **European Parliament group** coloring.
-  - **Consolidate matching regions**, custom territory colors/labels, undo/redo, keyboard shortcuts (`/` to search, `N` for next unpicked), and light/dark themes.
-- **Offline-first & portable**: Maps, custom parties, and overrides are saved locally in IndexedDB. Export crisp vector **SVG** or raster **PNG / JPEG / WebP / PDF** (up to 8K, with optional transparent background), plus portable **JSON** maps and **CSV / JSON** party tables.
+Party records can include native and English names, other spellings and aliases, party colors and logos, ideological tags, affiliations, election results, legislative seats, and government or opposition roles. Availability and source dates vary by territory and field. [See how records are sourced and reviewed](docs/data-maintenance.md).
 
----
+## Make a map
 
-## Use Online
+1. Pick **All**, **Europe**, or **North America**. Choose **National** for country-level selection, **Regional** for supported subdivisions, or **Custom** to split individual countries.
+2. Click the map or search the territory list. Use the party panel to search by name, abbreviation, or alias, apply filters, and assign a party. You can also add a custom party or edit your local copy of a party record.
+3. Use **Auto-fill** to fill selections by party size, government role, ideology, affiliation, or other criteria where the catalog has the relevant data. **Stats** summarizes the current map. European Parliament groups are available as a coloring and filtering option.
+4. Adjust labels, colors, the legend, and logo display in **Map settings**. Matching areas can share a label or logo, and regional overrides are retained when you switch modes.
+5. Use **Export map** for SVG, PNG, JPEG, WebP, or PDF. The dialog offers presets through 8K. Export map JSON to back up or move an editable map, or export the selected parties as CSV or JSON.
 
-Open **[partymapper.pyramoe.com](https://partymapper.pyramoe.com)** directly in any modern browser — no account or server-side storage required. All maps stay in your browser's local storage.
+Named maps, custom parties, and party overrides are saved in IndexedDB for the browser profile and site address you use. The hosted version requires no account. **Copy map link** shares the map configuration on the current site address. Use map JSON to transfer maps with custom party records or between the hosted site and your local copy.
 
----
+## Run locally
 
-## Run Locally (Offline)
+Install Node.js 22 or later. On Windows, run `setup.bat` once and then `start.bat`. On other platforms, or from a terminal on Windows:
 
-PartyMapper runs completely offline on loopback (`127.0.0.1:4173`) with Node.js 22+.
-
-### Windows
-1. Install [Node.js 22+](https://nodejs.org/).
-2. Run `setup.bat` once.
-3. Run `start.bat` and open [http://127.0.0.1:4173](http://127.0.0.1:4173).
-
-### macOS / Linux / Cross-platform
-```bash
+```sh
 npm ci --ignore-scripts
 npm start
 ```
-Then open [http://127.0.0.1:4173](http://127.0.0.1:4173).
 
----
+Open [127.0.0.1:4173](http://127.0.0.1:4173). The server binds to loopback and serves the editor, geography, catalog, and logo files from disk. After setup, ordinary use works offline.
 
-## Static Build (Cloudflare Pages)
+## Build and verify
 
-To build the self-contained static bundle (HTML, JS, CSS, runtime data, referenced logos, and `_headers`) into `dist/`:
-
-```bash
+```sh
+npm test
+npm run test:browser
 npm run build:pages
 ```
 
----
+The browser suite uses Chromium and checks the editor workflow with remote requests blocked. Set `PARTYMAPPER_BROWSER` if Chromium is installed at a custom path. In restricted environments, set the test-only `PARTYMAPPER_TEST_NO_SANDBOX=1` if Chromium stalls during startup.
 
-## Maintaining Data & Running Tests
+Cloudflare Pages builds with `npm run build:pages` and serves `dist/`. The bundle includes the frontend, runtime data, referenced logos, and static response headers. Verified repository changes go to GitHub's `main` branch for deployment.
 
-- `npm test` — Run all Node.js unit tests.
-- `npm run test:browser` — Run the integrated offline Chromium workflow test (set `PARTYMAPPER_BROWSER` for a custom browser path, or `PARTYMAPPER_TEST_NO_SANDBOX=1` in restricted sandboxes).
-- `npm run update:parties` — Rebuild local catalog snapshots and regenerate [COVERAGE.md](COVERAGE.md), `data/import-report.json`, and [data/SOURCE-RECONCILIATION.md](data/SOURCE-RECONCILIATION.md).
-- `npm run fetch:wikidata` / `npm run fetch:references` / `npm run update:logos` — Optional online data & logo refresh scripts (see [docs/wikidata.md](docs/wikidata.md), [docs/references.md](docs/references.md), [docs/logos.md](docs/logos.md), and [docs/geography.md](docs/geography.md)).
-- See [WORK.md](WORK.md) for the full changelog and validation log.
+## Data documentation
 
----
+| Document | What it covers |
+| --- | --- |
+| [Data maintenance](docs/data-maintenance.md) | Runtime inputs, rebuilds, source evidence, and adding coverage |
+| [Geography](docs/geography.md) | Supported areas, separate-ballot territories, boundaries, and source terms |
+| [Coverage report](COVERAGE.md) | Snapshot counts, review and licensing gaps, and reconciliation |
+| [Wikidata](docs/wikidata.md) and [reference sources](docs/references.md) | Optional online acquisition and local caches |
+| [Parliamentary representation](docs/parliament.md) | Chamber counts, election results, and government roles |
+| [Logos](docs/logos.md) | Attribution, local files, map treatments, and fallbacks |
 
-## Copyright & License
+## License
 
-Copyright © 2026 **Moaaz Saadsson**.
-
-The PartyMapper source code is free software licensed under the **GNU Affero General Public License v3.0 or later (`AGPL-3.0-or-later`)** — see [LICENSE](LICENSE) for details. If you modify and host PartyMapper as a network service, you must make the corresponding source code available under the same license.
-
-Third-party political party logos, geographic boundary datasets (Natural Earth, Eurostat/EuroGeographics NUTS), and reference metadata (Wikidata CC0, Wikipedia, PPDB, EuropePartyMap) remain subject to their respective licenses and attributions documented in `data/logo-index.json` and `docs/`.
+PartyMapper is developed by Moaaz Saadsson and licensed under [GNU AGPL-3.0-or-later](LICENSE). Third-party boundary data, party artwork, and reference datasets have their own terms. See the [geography sources](docs/geography.md), [coverage report](COVERAGE.md), and [logo attribution index](data/logo-index.json) for details.
