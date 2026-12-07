@@ -11933,5 +11933,1379 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated"
+  },
+  {
+    "id": "br-pt",
+    "nativeName": "Partido dos Trabalhadores",
+    "englishName": "Workers' Party",
+    "abbreviation": "PT",
+    "color": "#CC0000",
+    "founded": "1980",
+    "position": "centre-left",
+    "ideologies": [
+      "Democratic socialism",
+      "Social democracy",
+      "Left-wing populism",
+      "Socialism",
+      "Populism"
+    ],
+    "internationalAffiliations": [
+      "PA / Progressive Alliance",
+      "São Paulo Forum",
+      "COPPPAL"
+    ],
+    "governmentRole": "main-government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 88,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian presidential runoff",
+        "date": "2026-10-25",
+        "voteShare": 51.79,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      },
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 88,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://pt.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Workers%27_Party_(Brazil)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Workers%27_Party_(Brazil)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q657089"
+  },
+  {
+    "id": "br-pl",
+    "nativeName": "Partido Liberal",
+    "englishName": "Liberal Party",
+    "abbreviation": "PL",
+    "color": "#002776",
+    "founded": "2006",
+    "position": "far-right",
+    "ideologies": [
+      "National conservatism",
+      "Right-wing populism",
+      "Economic liberalism",
+      "Social conservatism",
+      "Conservatism",
+      "Populism",
+      "Liberalism"
+    ],
+    "governmentRole": "main-opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 121,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      },
+      {
+        "chamber": "Federal Senate of Brazil",
+        "seats": 29,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian presidential runoff",
+        "date": "2026-10-25",
+        "voteShare": 48.21,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      },
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 121,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://partidoliberal.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Liberal_Party_(Brazil,_2006)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Liberal_Party_(Brazil,_2006)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2731720"
+  },
+  {
+    "id": "br-uniao",
+    "nativeName": "União Brasil",
+    "englishName": "Brazil Union",
+    "abbreviation": "UNIÃO",
+    "color": "#2563EB",
+    "founded": "2022",
+    "position": "centre-right",
+    "ideologies": [
+      "Liberal conservatism",
+      "Economic liberalism",
+      "Big tent",
+      "Conservatism",
+      "Christian democracy",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "IDU / International Democracy Union",
+      "CDI / Centrist Democrat International"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 87,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 87,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://uniaobrasil.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Brazil_Union",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brazil_Union"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q108837483"
+  },
+  {
+    "id": "br-pp",
+    "nativeName": "Progressistas",
+    "englishName": "Progressives",
+    "abbreviation": "PP",
+    "color": "#0284C7",
+    "founded": "1995",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "Economic liberalism",
+      "Social conservatism",
+      "Liberalism"
+    ],
+    "results": [
+      {
+        "election": "2022 Brazilian general election",
+        "date": "2022-10-02",
+        "seats": 47,
+        "source": "https://en.wikipedia.org/wiki/2022_Brazilian_general_election"
+      }
+    ],
+    "website": "https://progressistas.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Progressistas",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Progressistas"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q732852"
+  },
+  {
+    "id": "br-psd",
+    "nativeName": "Partido Social Democrático",
+    "englishName": "Social Democratic Party",
+    "abbreviation": "PSD",
+    "color": "#F59E0B",
+    "founded": "2011",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Economic liberalism",
+      "Big tent",
+      "Christian democracy",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "CDI / Centrist Democrat International"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 43,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 43,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://psd.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(Brazil,_2011)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(Brazil,_2011)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2054750"
+  },
+  {
+    "id": "br-rep",
+    "nativeName": "Republicanos",
+    "englishName": "Republicans",
+    "abbreviation": "REP",
+    "color": "#1D4ED8",
+    "founded": "2005",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "Christian right",
+      "Economic liberalism",
+      "Liberalism"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 41,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 41,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://republicanos10.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Republicans_(Brazil)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Republicans_(Brazil)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q926973"
+  },
+  {
+    "id": "br-mdb",
+    "nativeName": "Movimento Democrático Brasileiro",
+    "englishName": "Brazilian Democratic Movement",
+    "abbreviation": "MDB",
+    "color": "#16A34A",
+    "founded": "1980",
+    "position": "centre",
+    "ideologies": [
+      "Big tent",
+      "Centrism",
+      "Social liberalism",
+      "Liberalism"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 36,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 36,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://www.mdb.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Brazilian_Democratic_Movement",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brazilian_Democratic_Movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1322751"
+  },
+  {
+    "id": "br-pode",
+    "nativeName": "Podemos",
+    "englishName": "We Can",
+    "abbreviation": "PODE",
+    "color": "#0EA5E9",
+    "founded": "1995",
+    "position": "centre-right",
+    "ideologies": [
+      "Liberal conservatism",
+      "Populism",
+      "Anti-corruption",
+      "Conservatism"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 27,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 27,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://podemos.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Podemos_(Brazil)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Podemos_(Brazil)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q3181274"
+  },
+  {
+    "id": "br-psol",
+    "nativeName": "Partido Socialismo e Liberdade",
+    "englishName": "Socialism and Liberty Party",
+    "abbreviation": "PSOL",
+    "color": "#EAB308",
+    "founded": "2004",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Eco-socialism",
+      "Anti-capitalism",
+      "Progressivism",
+      "Socialism",
+      "Environmentalism"
+    ],
+    "internationalAffiliations": [
+      "São Paulo Forum"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 15,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 15,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://psol50.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Socialism_and_Liberty_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Socialism_and_Liberty_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1754827"
+  },
+  {
+    "id": "br-rede",
+    "nativeName": "Rede Sustentabilidade",
+    "englishName": "Sustainability Network",
+    "abbreviation": "REDE",
+    "color": "#10B981",
+    "founded": "2013",
+    "position": "centre-left",
+    "ideologies": [
+      "Green politics",
+      "Environmentalism",
+      "Progressivism"
+    ],
+    "website": "https://redesustentabilidade.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Sustainability_Network",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sustainability_Network"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q10358279"
+  },
+  {
+    "id": "br-psb",
+    "nativeName": "Partido Socialista Brasileiro",
+    "englishName": "Brazilian Socialist Party",
+    "abbreviation": "PSB",
+    "color": "#EF4444",
+    "founded": "1947",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Democratic socialism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "São Paulo Forum"
+    ],
+    "governmentRole": "government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 15,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 15,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://psb40.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Brazilian_Socialist_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brazilian_Socialist_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2054789"
+  },
+  {
+    "id": "br-psdb",
+    "nativeName": "Partido da Social Democracia Brasileira",
+    "englishName": "Brazilian Social Democracy Party",
+    "abbreviation": "PSDB",
+    "color": "#1D4ED8",
+    "founded": "1988",
+    "position": "centre",
+    "ideologies": [
+      "Social liberalism",
+      "Third Way",
+      "Centrism",
+      "Christian democracy",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "CDI / Centrist Democrat International"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 11,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 11,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://www.psdb.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Brazilian_Social_Democracy_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brazilian_Social_Democracy_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1322897"
+  },
+  {
+    "id": "br-cid",
+    "nativeName": "Cidadania",
+    "englishName": "Citizenship",
+    "abbreviation": "CID",
+    "color": "#EC4899",
+    "founded": "1992",
+    "position": "centre",
+    "ideologies": [
+      "Social liberalism",
+      "Third Way",
+      "Social democracy",
+      "Liberalism",
+      "Socialism"
+    ],
+    "website": "https://cidadania23.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Cidadania",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cidadania"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2598527"
+  },
+  {
+    "id": "br-novo",
+    "nativeName": "Partido Novo",
+    "englishName": "New Party",
+    "abbreviation": "NOVO",
+    "color": "#F97316",
+    "founded": "2011",
+    "position": "right",
+    "ideologies": [
+      "Classical liberalism",
+      "Economic liberalism",
+      "Right-libertarianism",
+      "Liberalism",
+      "Libertarianism"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 10,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 10,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://novo.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Party_(Brazil)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_Party_(Brazil)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q18552710"
+  },
+  {
+    "id": "br-sd",
+    "nativeName": "Solidariedade",
+    "englishName": "Solidarity",
+    "abbreviation": "SD",
+    "color": "#EA580C",
+    "founded": "2013",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Social democracy",
+      "Big tent",
+      "Socialism"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 7,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 7,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://solidariedade.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Solidariedade",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Solidariedade"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q20061311"
+  },
+  {
+    "id": "br-prd",
+    "nativeName": "Partido Renovação Democrática",
+    "englishName": "Democratic Renewal Party",
+    "abbreviation": "PRD",
+    "color": "#0369A1",
+    "founded": "2023",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "Economic liberalism",
+      "National conservatism",
+      "Liberalism"
+    ],
+    "website": "https://prd25.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Renewal_Party_(Brazil)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Renewal_Party_(Brazil)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q115156140"
+  },
+  {
+    "id": "br-pdt",
+    "nativeName": "Partido Democrático Trabalhista",
+    "englishName": "Democratic Labour Party",
+    "abbreviation": "PDT",
+    "color": "#B91C1C",
+    "founded": "1979",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Laborism",
+      "Left-wing nationalism",
+      "Socialism",
+      "Nationalism"
+    ],
+    "internationalAffiliations": [
+      "SI / Socialist International",
+      "São Paulo Forum",
+      "COPPPAL"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 6,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 6,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://www.pdt.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Labour_Party_(Brazil)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Labour_Party_(Brazil)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1414708"
+  },
+  {
+    "id": "br-avante",
+    "nativeName": "Avante",
+    "englishName": "Forward",
+    "abbreviation": "AVANTE",
+    "color": "#F97316",
+    "founded": "1989",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Big tent"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 5,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 5,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://avante70.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Avante_(political_party)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Avante_(political_party)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q3366792"
+  },
+  {
+    "id": "br-pcdob",
+    "nativeName": "Partido Comunista do Brasil",
+    "englishName": "Communist Party of Brazil",
+    "abbreviation": "PCdoB",
+    "color": "#DC2626",
+    "founded": "1962",
+    "position": "left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [
+      "IMCWP / International Meeting of Communist and Workers' Parties",
+      "São Paulo Forum"
+    ],
+    "governmentRole": "government",
+    "website": "https://pcdob.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Communist_Party_of_Brazil",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Brazil"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q504000"
+  },
+  {
+    "id": "br-pv",
+    "nativeName": "Partido Verde",
+    "englishName": "Green Party",
+    "abbreviation": "PV",
+    "color": "#16A34A",
+    "founded": "1986",
+    "position": "centre-left",
+    "ideologies": [
+      "Green politics",
+      "Environmentalism",
+      "Social liberalism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "GG / Global Greens"
+    ],
+    "governmentRole": "government",
+    "website": "https://pv.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Green_Party_(Brazil)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Green_Party_(Brazil)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1234489"
+  },
+  {
+    "id": "br-missao",
+    "nativeName": "Missão",
+    "englishName": "Mission Party",
+    "abbreviation": "MISSÃO",
+    "color": "#FACC15",
+    "founded": "2025",
+    "position": "right",
+    "ideologies": [
+      "Liberal conservatism",
+      "Economic liberalism",
+      "Conservatism",
+      "Liberalism"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Brazil",
+        "seats": 1,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Brazilian general election",
+        "date": "2026-10-04",
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+      }
+    ],
+    "website": "https://partidomissao.com/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://pt.wikipedia.org/wiki/Miss%C3%A3o_(partido_pol%C3%ADtico)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Miss%C3%A3o_(partido_pol%C3%ADtico)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q134984491"
+  },
+  {
+    "id": "br-prtb",
+    "nativeName": "Partido Renovador Trabalhista Brasileiro",
+    "englishName": "Brazilian Labour Renewal Party",
+    "abbreviation": "PRTB",
+    "color": "#15803D",
+    "founded": "1994",
+    "position": "far-right",
+    "ideologies": [
+      "National conservatism",
+      "Social conservatism",
+      "Right-wing populism",
+      "Conservatism",
+      "Populism"
+    ],
+    "website": "https://prtb.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Brazilian_Labour_Renewal_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brazilian_Labour_Renewal_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2453861"
+  },
+  {
+    "id": "br-dc",
+    "nativeName": "Democracia Cristã",
+    "englishName": "Christian Democracy",
+    "abbreviation": "DC",
+    "color": "#1E40AF",
+    "founded": "1995",
+    "position": "centre-right",
+    "ideologies": [
+      "Christian democracy",
+      "Social conservatism",
+      "Conservatism"
+    ],
+    "website": "https://democraciacrista.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Christian_Democracy_(Brazil)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christian_Democracy_(Brazil)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2653287"
+  },
+  {
+    "id": "br-mobiliza",
+    "nativeName": "Mobilização Nacional",
+    "englishName": "National Mobilization",
+    "abbreviation": "MOBILIZA",
+    "color": "#DC2626",
+    "founded": "1984",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Social liberalism",
+      "Liberalism"
+    ],
+    "website": "https://mobiliza33.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Party_of_National_Mobilization",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Party_of_National_Mobilization"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q429972"
+  },
+  {
+    "id": "br-agir",
+    "nativeName": "Agir",
+    "englishName": "Act",
+    "abbreviation": "AGIR",
+    "color": "#0284C7",
+    "founded": "1985",
+    "position": "centre-right",
+    "ideologies": [
+      "Christian democracy",
+      "Centrism",
+      "Big tent"
+    ],
+    "website": "https://agir36.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Agir_(Brazil)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Agir_(Brazil)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2534868"
+  },
+  {
+    "id": "br-pmb",
+    "nativeName": "Partido da Mulher Brasileira",
+    "englishName": "Party of the Brazilian Woman",
+    "abbreviation": "PMB",
+    "color": "#9333EA",
+    "founded": "2008",
+    "position": "right",
+    "ideologies": [
+      "Social conservatism",
+      "Conservatism"
+    ],
+    "website": "https://pmb.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Party_of_the_Brazilian_Woman",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Party_of_the_Brazilian_Woman"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q24478299"
+  },
+  {
+    "id": "br-up",
+    "nativeName": "Unidade Popular",
+    "englishName": "Popular Unity",
+    "abbreviation": "UP",
+    "color": "#111827",
+    "founded": "2016",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism–Leninism",
+      "Anti-capitalism",
+      "Communism",
+      "Marxism"
+    ],
+    "website": "https://unidadepopular.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Popular_Unity_(Brazil)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Popular_Unity_(Brazil)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q86534531"
+  },
+  {
+    "id": "br-pcb",
+    "nativeName": "Partido Comunista Brasileiro",
+    "englishName": "Brazilian Communist Party",
+    "abbreviation": "PCB",
+    "color": "#B91C1C",
+    "founded": "1922",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "IMCWP / International Meeting of Communist and Workers' Parties",
+      "São Paulo Forum"
+    ],
+    "website": "https://pcb.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Brazilian_Communist_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brazilian_Communist_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2597196"
+  },
+  {
+    "id": "br-pstu",
+    "nativeName": "Partido Socialista dos Trabalhadores Unificado",
+    "englishName": "United Socialist Workers' Party",
+    "abbreviation": "PSTU",
+    "color": "#DC2626",
+    "founded": "1994",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ],
+    "website": "https://www.pstu.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/United_Socialist_Workers%27_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_Socialist_Workers%27_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2453869"
+  },
+  {
+    "id": "br-pco",
+    "nativeName": "Partido da Causa Operária",
+    "englishName": "Workers' Cause Party",
+    "abbreviation": "PCO",
+    "color": "#991B1B",
+    "founded": "1995",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "website": "https://www.pco.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Workers%27_Cause_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Workers%27_Cause_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2453216"
+  },
+  {
+    "id": "br-pcr",
+    "nativeName": "Partido Comunista Revolucionário",
+    "englishName": "Revolutionary Communist Party",
+    "abbreviation": "PCR",
+    "color": "#7F1D1D",
+    "founded": "1966",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Hoxhaism",
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [
+      "ICMLPO / International Conference of Marxist-Leninist Parties and Organizations"
+    ],
+    "website": "https://pcrbrasil.org/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_Party_(Brazil)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_Party_(Brazil)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q5558709"
+  },
+  {
+    "id": "br-mrt",
+    "nativeName": "Movimento Revolucionário de Trabalhadores",
+    "englishName": "Revolutionary Workers' Movement",
+    "abbreviation": "MRT",
+    "color": "#991B1B",
+    "founded": "2015",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "FT-CI / Trotskyist Fraction – Fourth International"
+    ],
+    "website": "https://www.esquerdadiario.com.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://pt.wikipedia.org/wiki/Movimento_Revolucion%C3%A1rio_de_Trabalhadores",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Movimento_Revolucion%C3%A1rio_de_Trabalhadores"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "br-oci",
+    "nativeName": "Organização Comunista Internacionalista",
+    "englishName": "Internationalist Communist Organization",
+    "abbreviation": "OCI",
+    "color": "#B91C1C",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "website": "https://marxismo.org.br/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "br-lsr",
+    "nativeName": "Liberdade, Socialismo e Revolução",
+    "englishName": "Freedom, Socialism and Revolution",
+    "abbreviation": "LSR",
+    "color": "#DC2626",
+    "founded": "2009",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "ISA / International Socialist Alternative"
+    ],
+    "website": "https://lsr-cit.org/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://pt.wikipedia.org/wiki/Liberdade,_Socialismo_e_Revolu%C3%A7%C3%A3o",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Liberdade,_Socialismo_e_Revolu%C3%A7%C3%A3o"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "br-cst",
+    "nativeName": "Corrente Socialista dos Trabalhadores",
+    "englishName": "Socialist Workers' Current",
+    "abbreviation": "CST",
+    "color": "#991B1B",
+    "founded": "1992",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "UIT-CI / International Workers' Unity – Fourth International"
+    ],
+    "website": "https://cstpsol.com/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://pt.wikipedia.org/wiki/Corrente_Socialista_dos_Trabalhadores",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Corrente_Socialista_dos_Trabalhadores"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q30933102"
+  },
+  {
+    "id": "br-pirata",
+    "nativeName": "Partido Pirata do Brasil",
+    "englishName": "Pirate Party of Brazil",
+    "abbreviation": "PIRATAS",
+    "color": "#6B21A8",
+    "founded": "2012",
+    "position": "centre",
+    "ideologies": [
+      "Pirate politics",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "website": "https://partidopirata.org/",
+    "country": "BR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Pirate_Party_of_Brazil",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pirate_Party_of_Brazil"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q375498"
   }
 ]
