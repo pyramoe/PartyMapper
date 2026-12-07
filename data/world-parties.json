@@ -3757,66 +3757,6 @@
     "qid": "Q1164105"
   },
   {
-    "id": "jp-jrcl",
-    "nativeName": "日本革命的共産主義者同盟（JRCL）",
-    "englishName": "Japan Revolutionary Communist League (JRCL)",
-    "abbreviation": "JRCL",
-    "color": "#B91C1C",
-    "founded": "1957",
-    "position": "far-left",
-    "ideologies": [
-      "Communism",
-      "Trotskyism",
-      "Eco-socialism",
-      "Marxism",
-      "Socialism",
-      "Environmentalism"
-    ],
-    "internationalAffiliations": [
-      "FI / Fourth International"
-    ],
-    "website": "https://www.jrcl.net/",
-    "country": "JP",
-    "regions": [],
-    "sources": [
-      {
-        "label": "Official website",
-        "url": "https://www.jrcl.net/"
-      }
-    ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
-    "quality": "curated"
-  },
-  {
-    "id": "jp-chukaku",
-    "nativeName": "革命的共産主義者同盟全国委員会（中核派）",
-    "englishName": "Japan Revolutionary Communist League, National Committee (Chūkaku-ha)",
-    "abbreviation": "Chūkaku",
-    "color": "#991B1B",
-    "founded": "1963",
-    "position": "far-left",
-    "ideologies": [
-      "Communism",
-      "Anti-Stalinist left",
-      "Trotskyism",
-      "Socialism",
-      "Marxism"
-    ],
-    "website": "https://zenshin.org/",
-    "country": "JP",
-    "regions": [],
-    "sources": [
-      {
-        "label": "Official website",
-        "url": "https://zenshin.org/"
-      }
-    ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
-    "quality": "curated"
-  },
-  {
     "id": "jp-kakumaru",
     "nativeName": "日本革命的共産主義者同盟革命的マルクス主義派（革マル派）",
     "englishName": "Japan Revolutionary Communist League (Revolutionary Marxist Faction)",
@@ -20511,6 +20451,1312 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "au-uap",
+    "country": "AU",
+    "nativeName": "United Australia Party",
+    "englishName": "United Australia Party",
+    "abbreviation": "UAP",
+    "color": "#FACC15",
+    "founded": "2013",
+    "position": "right",
+    "ideologies": [
+      "Right-wing populism",
+      "National conservatism",
+      "Populism",
+      "Conservatism"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Australian Senate",
+        "seats": 1,
+        "checkedAt": "2026-12-08",
+        "url": "https://en.wikipedia.org/wiki/United_Australia_Party_(2013)"
+      }
+    ],
+    "website": "https://www.unitedaustraliaparty.org.au/",
+    "wikipedia": "https://en.wikipedia.org/wiki/United_Australia_Party_(2013)",
+    "qid": "Q15130081",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_Australia_Party_(2013)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "au-btp",
+    "country": "AU",
+    "nativeName": "Better Together Party",
+    "englishName": "Better Together Party",
+    "abbreviation": "BTP",
+    "color": "#0D9488",
+    "founded": "2024",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Reformism"
+    ],
+    "website": "https://www.bettertogetherparty.com.au/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Better_Together_Party",
+    "qid": "Q133799829",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Better_Together_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-fpp",
+    "country": "NZ",
+    "nativeName": "Free Palestine Party",
+    "englishName": "Free Palestine Party",
+    "abbreviation": "FPP",
+    "color": "#15803D",
+    "founded": "2025",
+    "position": "left",
+    "ideologies": [
+      "Anti-imperialism",
+      "Human rights",
+      "Social justice"
+    ],
+    "website": "https://palfree.nz/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Free_Palestine_Party_(New_Zealand)",
+    "qid": "Q141273438",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Free_Palestine_Party_(New_Zealand)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-tttp",
+    "country": "NZ",
+    "nativeName": "Te Tai Tokerau Party",
+    "englishName": "Te Tai Tokerau Party",
+    "abbreviation": "TTTP",
+    "color": "#B91C1C",
+    "founded": "2025",
+    "position": "centre-left",
+    "ideologies": [
+      "Indigenism",
+      "Māori rights",
+      "Regionalism"
+    ],
+    "website": "https://tetaitokerauparty.org.nz/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Te_Tai_Tokerau_Party",
+    "qid": "Q141532004",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Te_Tai_Tokerau_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-mfp",
+    "country": "NZ",
+    "nativeName": "Money Free Party",
+    "englishName": "Money Free Party",
+    "abbreviation": "MFP",
+    "color": "#059669",
+    "founded": "2014",
+    "position": "left",
+    "ideologies": [
+      "Resource-based economy",
+      "Post-capitalism"
+    ],
+    "website": "http://moneyfreeparty.org.nz/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Money_Free_movement",
+    "qid": "Q18167326",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Money_Free_movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-ppanz",
+    "country": "NZ",
+    "nativeName": "Progressive Party of Aotearoa New Zealand",
+    "englishName": "Progressive Party of Aotearoa New Zealand",
+    "abbreviation": "PPANZ",
+    "color": "#2563EB",
+    "founded": "2020",
+    "position": "centre-left",
+    "ideologies": [
+      "Distributism",
+      "Economic democracy",
+      "Progressivism"
+    ],
+    "website": "https://www.progressiveparty.co.nz/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Progressive_Party_of_Aotearoa_New_Zealand",
+    "qid": "Q98336218",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Progressive_Party_of_Aotearoa_New_Zealand"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "jp-dainiin",
+    "country": "JP",
+    "nativeName": "第二院クラブ",
+    "englishName": "Dainiin Club",
+    "abbreviation": "Dainiin",
+    "color": "#0284C7",
+    "founded": "1983",
+    "position": "centre",
+    "ideologies": [
+      "Pacifism",
+      "Independentism"
+    ],
+    "website": "http://www.niinkurabu.gr.jp/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dainiin_Club",
+    "qid": "Q1157630",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dainiin_Club"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "jp-okinawa-rev",
+    "country": "JP",
+    "nativeName": "政治グループ沖縄革命",
+    "englishName": "Political Group of Okinawa Revolution",
+    "abbreviation": "PGOR",
+    "color": "#0D9488",
+    "founded": "2007",
+    "position": "centre",
+    "ideologies": [
+      "Regionalism",
+      "Autonomism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Political_Group_of_Okinawa_Revolution",
+    "wikipedia": "https://en.wikipedia.org/wiki/Political_Group_of_Okinawa_Revolution",
+    "qid": "Q2382820",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Political_Group_of_Okinawa_Revolution"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "jp-jnp",
+    "country": "JP",
+    "nativeName": "日本国民党",
+    "englishName": "Japan Nation Party",
+    "abbreviation": "JNP",
+    "color": "#1E3A8A",
+    "founded": "2017",
+    "position": "far-right",
+    "ideologies": [
+      "Ultranationalism",
+      "Conservatism",
+      "Nationalism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Japan_Nation_Party",
+    "wikipedia": "https://en.wikipedia.org/wiki/Japan_Nation_Party",
+    "qid": "Q15980775",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Japan_Nation_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "jp-shimpu",
+    "country": "JP",
+    "nativeName": "維新政党・新風",
+    "englishName": "Ishin Seitō Shimpū",
+    "abbreviation": "Shimpū",
+    "color": "#1E40AF",
+    "founded": "1995",
+    "position": "far-right",
+    "ideologies": [
+      "Ultranationalism",
+      "National conservatism",
+      "Nationalism",
+      "Conservatism"
+    ],
+    "website": "http://www.shimpu.jpn.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ishin_Seito_Shimpu",
+    "qid": "Q6080363",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ishin_Seito_Shimpu"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "jp-ainu",
+    "country": "JP",
+    "nativeName": "アイヌ民族党",
+    "englishName": "Ainu Party",
+    "abbreviation": "Ainu",
+    "color": "#0369A1",
+    "founded": "2012",
+    "position": "centre-left",
+    "ideologies": [
+      "Indigenism",
+      "Minority rights"
+    ],
+    "website": "https://fmpipausi.sakura.ne.jp/aynu_party/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ainu_Party",
+    "qid": "Q125121355",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ainu_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "jp-gjpp",
+    "country": "JP",
+    "nativeName": "大日本愛国党",
+    "englishName": "Greater Japan Patriotic Party",
+    "abbreviation": "GJPP",
+    "color": "#991B1B",
+    "founded": "1951",
+    "position": "far-right",
+    "ideologies": [
+      "Ultranationalism",
+      "Anti-communism",
+      "Nationalism"
+    ],
+    "website": "http://aikokutou.net/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Greater_Japan_Patriotic_Party",
+    "qid": "Q902066",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greater_Japan_Patriotic_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "jp-kariyushi",
+    "country": "JP",
+    "nativeName": "かりゆしクラブ",
+    "englishName": "Kariyushi Club",
+    "abbreviation": "KC",
+    "color": "#0EA5E9",
+    "founded": "1970",
+    "position": "centre",
+    "ideologies": [
+      "Regionalism",
+      "Separatism"
+    ],
+    "website": "http://www.ntt-i.net/kariyushi/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kariyushi_Club",
+    "qid": "Q859008",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kariyushi_Club"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "jp-chukaku",
+    "country": "JP",
+    "nativeName": "革命的共産主義者同盟全国委員会",
+    "englishName": "Revolutionary Communist League, National Committee",
+    "abbreviation": "Chūkaku-ha",
+    "color": "#DC2626",
+    "founded": "1963",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Trotskyism",
+      "Anti-Stalinism",
+      "Socialism",
+      "Marxism"
+    ],
+    "website": "http://www.zenshin.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_League,_National_Committee",
+    "qid": "Q2972178",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_League,_National_Committee"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "jp-jrcl",
+    "country": "JP",
+    "nativeName": "日本革命的共産主義者同盟",
+    "englishName": "Japan Revolutionary Communist League",
+    "abbreviation": "JRCL",
+    "color": "#B91C1C",
+    "founded": "1957",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Trotskyism",
+      "Marxism",
+      "Socialism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Japan_Revolutionary_Communist_League",
+    "wikipedia": "https://en.wikipedia.org/wiki/Japan_Revolutionary_Communist_League",
+    "qid": "Q11663822",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Japan_Revolutionary_Communist_League"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "jp-ai",
+    "country": "JP",
+    "nativeName": "AIメイヤー党",
+    "englishName": "AI Party",
+    "abbreviation": "AI",
+    "color": "#6366F1",
+    "founded": "2024",
+    "position": "centre",
+    "ideologies": [
+      "E-democracy",
+      "Technocracy"
+    ],
+    "website": "https://www.ai-mayor.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/AI_Party_(Japan)",
+    "qid": "Q127162775",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/AI_Party_(Japan)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "jp-horiemon",
+    "country": "JP",
+    "nativeName": "ホリエモン新党",
+    "englishName": "Horiemon New Party",
+    "abbreviation": "HNP",
+    "color": "#F59E0B",
+    "founded": "2020",
+    "position": "centre-right",
+    "ideologies": [
+      "Libertarianism",
+      "Populism"
+    ],
+    "website": "https://www.horiemonparty.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Horiemon_New_Party",
+    "qid": "Q95536218",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Horiemon_New_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-nnpp",
+    "country": "KR",
+    "nativeName": "국민참여신당",
+    "englishName": "New National Participation Party",
+    "abbreviation": "NNPP",
+    "color": "#DC2626",
+    "founded": "2015",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "National conservatism"
+    ],
+    "website": "http://www.patriots.kr/",
+    "wikipedia": "https://en.wikipedia.org/wiki/New_National_Participation_Party",
+    "qid": "Q21709985",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_National_Participation_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-kp",
+    "country": "KR",
+    "nativeName": "코리아당",
+    "englishName": "Korea Party",
+    "abbreviation": "KP",
+    "color": "#1D4ED8",
+    "founded": "2016",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "Economic liberalism",
+      "Liberalism"
+    ],
+    "website": "http://www.gokr.kr/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Korea_Party",
+    "qid": "Q30922539",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Korea_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-pu",
+    "country": "KR",
+    "nativeName": "국민연합",
+    "englishName": "People Union",
+    "abbreviation": "PU",
+    "color": "#E11D48",
+    "founded": "2019",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "Anti-communism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/People_Union_(South_Korea)",
+    "wikipedia": "https://en.wikipedia.org/wiki/People_Union_(South_Korea)",
+    "qid": "Q65237546",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/People_Union_(South_Korea)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-fi",
+    "country": "KR",
+    "nativeName": "자유와혁신",
+    "englishName": "Freedom & Innovation Party",
+    "abbreviation": "FIP",
+    "color": "#DC2626",
+    "founded": "2025",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "Economic liberalism",
+      "Liberalism"
+    ],
+    "website": "https://www.forthefreedom.kr/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Freedom_%26_Innovation_Party",
+    "qid": "Q135849779",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Freedom_%26_Innovation_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-hongik",
+    "country": "KR",
+    "nativeName": "홍익당",
+    "englishName": "Hongik Party",
+    "abbreviation": "HP",
+    "color": "#2563EB",
+    "founded": "2017",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Humanism"
+    ],
+    "website": "http://www.hongikdang.kr/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hongik_Party",
+    "qid": "Q31180469",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hongik_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-odp22",
+    "country": "KR",
+    "nativeName": "열린민주당",
+    "englishName": "Open Democratic Party",
+    "abbreviation": "ODP",
+    "color": "#1D4ED8",
+    "founded": "2022",
+    "position": "centre-left",
+    "ideologies": [
+      "Liberalism",
+      "Social liberalism",
+      "Reformism"
+    ],
+    "website": "https://openminju.co.kr/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Open_Democratic_Party_(2022)",
+    "qid": "Q141453127",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Open_Democratic_Party_(2022)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-kffp",
+    "country": "KR",
+    "nativeName": "한국농어민당",
+    "englishName": "Korea's Farmer and Fisherman's Party",
+    "abbreviation": "KFFP",
+    "color": "#16A34A",
+    "founded": "2024",
+    "position": "centre",
+    "ideologies": [
+      "Agrarianism",
+      "Liberalism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Korea%27s_Farmer_and_Fisherman%27s_Party",
+    "wikipedia": "https://en.wikipedia.org/wiki/Korea%27s_Farmer_and_Fisherman%27s_Party",
+    "qid": "Q141311140",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Korea%27s_Farmer_and_Fisherman%27s_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-ourfuture",
+    "country": "KR",
+    "nativeName": "미래당",
+    "englishName": "Mirae Party",
+    "abbreviation": "MP",
+    "color": "#0EA5E9",
+    "founded": "2017",
+    "position": "centre-left",
+    "ideologies": [
+      "Progressivism",
+      "Youth politics",
+      "Social liberalism",
+      "Liberalism"
+    ],
+    "website": "https://makeourfuture.kr/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mirae_Party",
+    "qid": "Q47981298",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mirae_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-kbp",
+    "country": "KR",
+    "nativeName": "한국기업당",
+    "englishName": "Korea Business Party",
+    "abbreviation": "KBP",
+    "color": "#0369A1",
+    "founded": "2024",
+    "position": "centre-right",
+    "ideologies": [
+      "Economic liberalism",
+      "Business advocacy",
+      "Liberalism"
+    ],
+    "website": "https://www.kbizparty.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Korea_Business_Party",
+    "qid": "Q141327552",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Korea_Business_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-ukp",
+    "country": "KR",
+    "nativeName": "통일한국당",
+    "englishName": "Unification Korea Party",
+    "abbreviation": "UKP",
+    "color": "#1E40AF",
+    "founded": "2021",
+    "position": "centre-right",
+    "ideologies": [
+      "Korean reunification",
+      "National conservatism",
+      "Conservatism"
+    ],
+    "website": "http://unikoreaparty.kr/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Unification_Korea_Party",
+    "qid": "Q114963097",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Unification_Korea_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-gagahoho",
+    "country": "KR",
+    "nativeName": "가가호호공명선거대한당",
+    "englishName": "Every House Public Election Grand Party",
+    "abbreviation": "GGHH",
+    "color": "#B91C1C",
+    "founded": "2018",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "Right-wing populism",
+      "Populism"
+    ],
+    "website": "http://greatkoreaparty.org/",
+    "wikipedia": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%8B%B9",
+    "qid": "Q55734662",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%8B%B9"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-elders",
+    "country": "KR",
+    "nativeName": "노인복지당",
+    "englishName": "Elders' Welfare Party",
+    "abbreviation": "EWP",
+    "color": "#0D9488",
+    "founded": "2018",
+    "position": "centre",
+    "ideologies": [
+      "Welfarism",
+      "Centrism"
+    ],
+    "website": "https://swparty.kr/",
+    "wikipedia": "https://ko.wikipedia.org/wiki/%EB%AF%B8%EB%9E%98%EC%97%B0%EB%8C%80",
+    "qid": "Q55735775",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://ko.wikipedia.org/wiki/%EB%AF%B8%EB%9E%98%EC%97%B0%EB%8C%80"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-ppp2",
+    "country": "KR",
+    "nativeName": "국민정책당",
+    "englishName": "People's Policy Party",
+    "abbreviation": "PPPK",
+    "color": "#2563EB",
+    "founded": "2024",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Reformism"
+    ],
+    "website": "https://www.kparty.co.kr/",
+    "wikipedia": "https://ko.wikipedia.org/wiki/%EC%A4%91%EB%8F%84%ED%98%81%EC%8B%A0%EB%8B%B9",
+    "qid": "Q141525826",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://ko.wikipedia.org/wiki/%EC%A4%91%EB%8F%84%ED%98%81%EC%8B%A0%EB%8B%B9"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-rokp",
+    "country": "KR",
+    "nativeName": "대한민국당",
+    "englishName": "Republic of Korea Party",
+    "abbreviation": "ROKP",
+    "color": "#1D4ED8",
+    "founded": "2012",
+    "position": "centre",
+    "ideologies": [
+      "Liberalism",
+      "Civic nationalism",
+      "Nationalism"
+    ],
+    "website": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EB%8B%B9",
+    "wikipedia": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EB%8B%B9",
+    "qid": "Q55729087",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EB%8B%B9"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-tomorrow",
+    "country": "KR",
+    "nativeName": "내일로미래로",
+    "englishName": "Towards Tomorrow, Towards the Future",
+    "abbreviation": "TTTF",
+    "color": "#4F46E5",
+    "founded": "2020",
+    "position": "centre-right",
+    "ideologies": [
+      "Conservatism",
+      "Centrism"
+    ],
+    "website": "http://www.chungcheongfuture.kr/",
+    "wikipedia": "https://ko.wikipedia.org/wiki/%EC%B9%9C%EB%AF%B8%EC%97%B0%ED%95%A9",
+    "qid": "Q97238613",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://ko.wikipedia.org/wiki/%EC%B9%9C%EB%AF%B8%EC%97%B0%ED%95%A9"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "tw-covup",
+    "country": "TW",
+    "nativeName": "中國老兵統一黨",
+    "englishName": "China Old Veterans Unification Party",
+    "abbreviation": "COVUP",
+    "color": "#1E3A8A",
+    "founded": "1988",
+    "position": "right",
+    "ideologies": [
+      "Chinese nationalism",
+      "Chinese unification",
+      "Nationalism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/China_Old_Veterans_Unification_Party",
+    "wikipedia": "https://en.wikipedia.org/wiki/China_Old_Veterans_Unification_Party",
+    "qid": "Q5099832",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/China_Old_Veterans_Unification_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "tw-fpgp",
+    "country": "TW",
+    "nativeName": "為公黨",
+    "englishName": "For Public Good Party",
+    "abbreviation": "FPGP",
+    "color": "#0284C7",
+    "founded": "2016",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Social liberalism",
+      "Liberalism"
+    ],
+    "website": "https://fpgparty.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/For_Public_Good_Party",
+    "qid": "Q30944099",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/For_Public_Good_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "tw-milinguall",
+    "country": "TW",
+    "nativeName": "雙語無法黨",
+    "englishName": "MiLinguall Party",
+    "abbreviation": "MLP",
+    "color": "#7C3AED",
+    "founded": "2023",
+    "position": "centre",
+    "ideologies": [
+      "Multilingualism",
+      "Reformism"
+    ],
+    "website": "https://www.miparty.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/FoRmosan_SoR_Party",
+    "qid": "Q124285492",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/FoRmosan_SoR_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "tw-paa",
+    "country": "TW",
+    "nativeName": "中華愛國同心黨",
+    "englishName": "Patriot Alliance Association",
+    "abbreviation": "PAA",
+    "color": "#DC2626",
+    "founded": "1993",
+    "position": "far-right",
+    "ideologies": [
+      "Chinese nationalism",
+      "Chinese unification",
+      "Nationalism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Patriot_Alliance_Association",
+    "wikipedia": "https://en.wikipedia.org/wiki/Patriot_Alliance_Association",
+    "qid": "Q28456974",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Patriot_Alliance_Association"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "tw-peasant",
+    "country": "TW",
+    "nativeName": "農民黨",
+    "englishName": "Peasant Party",
+    "abbreviation": "PP",
+    "color": "#16A34A",
+    "founded": "1989",
+    "position": "centre-left",
+    "ideologies": [
+      "Agrarianism",
+      "Taiwanese nationalism",
+      "Nationalism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Peasant_Party_(Taiwan)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Peasant_Party_(Taiwan)",
+    "qid": "Q700756",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peasant_Party_(Taiwan)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "tw-farmers",
+    "country": "TW",
+    "nativeName": "台灣農民黨",
+    "englishName": "Taiwan Farmers' Party",
+    "abbreviation": "TFP",
+    "color": "#15803D",
+    "founded": "2007",
+    "position": "centre",
+    "ideologies": [
+      "Agrarianism"
+    ],
+    "website": "http://www.tfp.org.tw/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Taiwan_Farmers%27_Party",
+    "qid": "Q7676535",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taiwan_Farmers%27_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "tw-firstnations",
+    "country": "TW",
+    "nativeName": "台灣第一民族黨",
+    "englishName": "Taiwan First Nations Party",
+    "abbreviation": "TFNP",
+    "color": "#EA580C",
+    "founded": "2012",
+    "position": "centre",
+    "ideologies": [
+      "Indigenism",
+      "Minority rights"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Taiwan_First_Nations_Party",
+    "wikipedia": "https://en.wikipedia.org/wiki/Taiwan_First_Nations_Party",
+    "qid": "Q18652018",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taiwan_First_Nations_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "tw-motorists",
+    "country": "TW",
+    "nativeName": "中華民國機車黨",
+    "englishName": "The Motorists' Party of ROC",
+    "abbreviation": "MPROC",
+    "color": "#0369A1",
+    "founded": "2014",
+    "position": "centre",
+    "ideologies": [
+      "Single-issue politics",
+      "Transport advocacy"
+    ],
+    "website": "https://en.wikipedia.org/wiki/The_Motorists%27_Party_of_ROC",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Motorists%27_Party_of_ROC",
+    "qid": "Q17500282",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Motorists%27_Party_of_ROC"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
+    "quality": "curated"
+  },
+  {
+    "id": "tw-ycp",
+    "country": "TW",
+    "nativeName": "中國青年黨",
+    "englishName": "Young China Party",
+    "abbreviation": "YCP",
+    "color": "#1E40AF",
+    "founded": "1923",
+    "position": "centre-right",
+    "ideologies": [
+      "Chinese nationalism",
+      "Conservatism",
+      "Anti-communism",
+      "Nationalism"
+    ],
+    "website": "http://www.cct-tw.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Young_China_Party",
+    "qid": "Q5100694",
+    "internationalAffiliations": [],
+    "governmentRole": null,
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Young_China_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-08",
     "quality": "curated"
   }
 ]
