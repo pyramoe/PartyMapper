@@ -660,7 +660,18 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR']);
+  // Taiwan (TW)
+  const twShape = byCode(raw.countries, 'ISO_A2_EH', 'TW');
+  countries.push({
+    id: 'TW',
+    name: 'Taiwan',
+    continent: 'AS',
+    paths: packRings(featureRings(twShape), worldWindow, 0.012),
+    label: [120.95, 23.7],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')

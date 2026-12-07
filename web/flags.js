@@ -571,6 +571,19 @@ const FLAGS = {
       g.append(el('line', { x1, y1, x2, y2, stroke: '#111111', 'stroke-width': 1.1 }));
     }
   }],
+  TW: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FE0000' }));
+    g.append(el('rect', { width: 7.5, height: 5, fill: '#000095' }));
+    const pts = [];
+    for (let i = 0; i < 24; i++) {
+      const a = (i * Math.PI) / 12;
+      const r = i % 2 === 0 ? 1.85 : 0.95;
+      pts.push((3.75 + r * Math.cos(a)).toFixed(2) + ',' + (2.5 + r * Math.sin(a)).toFixed(2));
+    }
+    g.append(el('polygon', { points: pts.join(' '), fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 3.75, cy: 2.5, r: 0.92, fill: '#000095' }));
+    g.append(el('circle', { cx: 3.75, cy: 2.5, r: 0.72, fill: '#FFFFFF' }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
