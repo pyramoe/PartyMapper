@@ -17748,5 +17748,593 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q21015628"
+  },
+  {
+    "id": "sv-ni",
+    "country": "SV",
+    "nativeName": "Nuevas Ideas",
+    "englishName": "New Ideas",
+    "abbreviation": "NI",
+    "color": "#00B4D8",
+    "founded": "2017",
+    "position": "centre-right",
+    "ideologies": [
+      "Populism",
+      "Big tent",
+      "Conservatism"
+    ],
+    "governmentRole": "main-government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Legislative Assembly",
+        "seats": 54,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Salvadoran legislative election",
+        "date": "2024-02-04",
+        "voteShare": 70.56,
+        "seats": 54,
+        "source": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      },
+      {
+        "election": "2021 Salvadoran legislative election",
+        "date": "2021-02-28",
+        "voteShare": 66.46,
+        "seats": 56,
+        "source": "https://en.wikipedia.org/wiki/2021_Salvadoran_legislative_election"
+      }
+    ],
+    "website": "https://nuevasideas.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nuevas_Ideas",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nuevas_Ideas"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q57986086"
+  },
+  {
+    "id": "sv-arena",
+    "country": "SV",
+    "nativeName": "Alianza Republicana Nacionalista",
+    "englishName": "Nationalist Republican Alliance",
+    "abbreviation": "ARENA",
+    "color": "#0038A8",
+    "founded": "1981",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "Economic liberalism",
+      "National conservatism",
+      "Anti-communism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "IDU / International Democracy Union"
+    ],
+    "governmentRole": "main-opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Legislative Assembly",
+        "seats": 2,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Salvadoran legislative election",
+        "date": "2024-02-04",
+        "voteShare": 7.29,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      },
+      {
+        "election": "2021 Salvadoran legislative election",
+        "date": "2021-02-28",
+        "voteShare": 12.18,
+        "seats": 14,
+        "source": "https://en.wikipedia.org/wiki/2021_Salvadoran_legislative_election"
+      }
+    ],
+    "website": "https://arena.org.sv/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nationalist_Republican_Alliance",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nationalist_Republican_Alliance"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1146480"
+  },
+  {
+    "id": "sv-pcn",
+    "country": "SV",
+    "nativeName": "Partido de Concertación Nacional",
+    "englishName": "National Coalition Party",
+    "abbreviation": "PCN",
+    "color": "#0052A5",
+    "founded": "1961",
+    "position": "centre-right",
+    "ideologies": [
+      "Conservatism",
+      "Economic liberalism",
+      "Liberalism"
+    ],
+    "governmentRole": "government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Legislative Assembly",
+        "seats": 2,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Salvadoran legislative election",
+        "date": "2024-02-04",
+        "voteShare": 3.26,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      },
+      {
+        "election": "2021 Salvadoran legislative election",
+        "date": "2021-02-28",
+        "voteShare": 4.08,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2021_Salvadoran_legislative_election"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/National_Coalition_Party_(El_Salvador)",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/National_Coalition_Party_(El_Salvador)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1123900",
+    "website": "https://www.pcnoficial.com/"
+  },
+  {
+    "id": "sv-pdc",
+    "country": "SV",
+    "nativeName": "Partido Demócrata Cristiano",
+    "englishName": "Christian Democratic Party",
+    "abbreviation": "PDC",
+    "color": "#009B3A",
+    "founded": "1960",
+    "position": "centre-right",
+    "ideologies": [
+      "Christian democracy",
+      "Social conservatism",
+      "Conservatism"
+    ],
+    "internationalAffiliations": [
+      "CDI / Centrist Democrat International"
+    ],
+    "governmentRole": "government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Legislative Assembly",
+        "seats": 1,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Salvadoran legislative election",
+        "date": "2024-02-04",
+        "voteShare": 2.99,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      },
+      {
+        "election": "2021 Salvadoran legislative election",
+        "date": "2021-02-28",
+        "voteShare": 1.7,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2021_Salvadoran_legislative_election"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_(El_Salvador)",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_(El_Salvador)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1953774",
+    "website": "http://pdcelsalvador.org/"
+  },
+  {
+    "id": "sv-vamos",
+    "country": "SV",
+    "nativeName": "Vamos",
+    "englishName": "Let's Go",
+    "abbreviation": "V",
+    "color": "#0EA5E9",
+    "founded": "2017",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Christian democracy",
+      "Anti-corruption"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Legislative Assembly",
+        "seats": 1,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Salvadoran legislative election",
+        "date": "2024-02-04",
+        "voteShare": 2.94,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      },
+      {
+        "election": "2021 Salvadoran legislative election",
+        "date": "2021-02-28",
+        "voteShare": 1.01,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2021_Salvadoran_legislative_election"
+      }
+    ],
+    "website": "https://vamos.org.sv/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Vamos_(El_Salvador)",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vamos_(El_Salvador)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q55092488"
+  },
+  {
+    "id": "sv-fmln",
+    "country": "SV",
+    "nativeName": "Frente Farabundo Martí para la Liberación Nacional",
+    "englishName": "Farabundo Martí National Liberation Front",
+    "abbreviation": "FMLN",
+    "color": "#CE1126",
+    "founded": "1980",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Socialism",
+      "Left-wing populism",
+      "Anti-imperialism",
+      "Populism"
+    ],
+    "results": [
+      {
+        "election": "2024 Salvadoran legislative election",
+        "date": "2024-02-04",
+        "voteShare": 6.28,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      },
+      {
+        "election": "2021 Salvadoran legislative election",
+        "date": "2021-02-28",
+        "voteShare": 6.91,
+        "seats": 4,
+        "source": "https://en.wikipedia.org/wiki/2021_Salvadoran_legislative_election"
+      }
+    ],
+    "website": "https://fmln.org.sv/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Farabundo_Mart%C3%AD_National_Liberation_Front",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Farabundo_Mart%C3%AD_National_Liberation_Front"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q648924"
+  },
+  {
+    "id": "sv-gana",
+    "country": "SV",
+    "nativeName": "Gran Alianza por la Unidad Nacional",
+    "englishName": "Grand Alliance for National Unity",
+    "abbreviation": "GANA",
+    "color": "#06B6D4",
+    "founded": "2010",
+    "position": "centre-right",
+    "ideologies": [
+      "Conservatism",
+      "Right-wing populism",
+      "Economic liberalism",
+      "Populism",
+      "Liberalism"
+    ],
+    "results": [
+      {
+        "election": "2024 Salvadoran legislative election",
+        "date": "2024-02-04",
+        "voteShare": 3.19,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      },
+      {
+        "election": "2021 Salvadoran legislative election",
+        "date": "2021-02-28",
+        "voteShare": 5.29,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/wiki/2021_Salvadoran_legislative_election"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Grand_Alliance_for_National_Unity",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grand_Alliance_for_National_Unity"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q5594236",
+    "website": "http://www.gana.org.sv/"
+  },
+  {
+    "id": "sv-nt",
+    "country": "SV",
+    "nativeName": "Nuestro Tiempo",
+    "englishName": "Our Time",
+    "abbreviation": "NT",
+    "color": "#16A34A",
+    "founded": "2019",
+    "position": "centre-left",
+    "ideologies": [
+      "Progressivism",
+      "Social liberalism",
+      "Liberalism"
+    ],
+    "results": [
+      {
+        "election": "2024 Salvadoran legislative election",
+        "date": "2024-02-04",
+        "voteShare": 1.32,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      },
+      {
+        "election": "2021 Salvadoran legislative election",
+        "date": "2021-02-28",
+        "voteShare": 1.7,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2021_Salvadoran_legislative_election"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Nuestro_Tiempo_(El_Salvador)",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nuestro_Tiempo_(El_Salvador)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q105819841"
+  },
+  {
+    "id": "sv-fs",
+    "country": "SV",
+    "nativeName": "Fuerza Solidaria",
+    "englishName": "Solidary Force",
+    "abbreviation": "FS",
+    "color": "#1D4ED8",
+    "founded": "2022",
+    "position": "centre-right",
+    "ideologies": [
+      "Conservatism",
+      "Populism"
+    ],
+    "results": [
+      {
+        "election": "2024 Salvadoran legislative election",
+        "date": "2024-02-04",
+        "voteShare": 1.64,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Solidary_Force",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Solidary_Force"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q122707713"
+  },
+  {
+    "id": "sv-cd",
+    "country": "SV",
+    "nativeName": "Cambio Democrático",
+    "englishName": "Democratic Change",
+    "abbreviation": "CD",
+    "color": "#FACC15",
+    "founded": "2005",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Progressivism",
+      "Socialism"
+    ],
+    "results": [
+      {
+        "election": "2024 Salvadoran legislative election",
+        "date": "2024-02-04",
+        "voteShare": 0.39,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Salvadoran_general_election"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Change_(El_Salvador)",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Change_(El_Salvador)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2728438",
+    "website": "https://cd.org.sv/"
+  },
+  {
+    "id": "sv-fps",
+    "country": "SV",
+    "nativeName": "Fraternidad Patriota Salvadoreña",
+    "englishName": "Salvadoran Patriotic Fraternity",
+    "abbreviation": "FPS",
+    "color": "#1E3A8A",
+    "founded": "1985",
+    "position": "right",
+    "ideologies": [
+      "Nationalism",
+      "Conservatism"
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Salvadoran_Patriotic_Fraternity",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salvadoran_Patriotic_Fraternity"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q20015143"
+  },
+  {
+    "id": "sv-pais",
+    "country": "SV",
+    "nativeName": "Partido Independiente Salvadoreño",
+    "englishName": "Salvadoran Independent Party",
+    "abbreviation": "PAIS",
+    "color": "#0284C7",
+    "founded": "2021",
+    "position": "centre-right",
+    "ideologies": [
+      "Conservatism",
+      "Populism"
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Salvadoran_Independent_Party",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salvadoran_Independent_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q122840064"
+  },
+  {
+    "id": "sv-pcs",
+    "country": "SV",
+    "nativeName": "Partido Comunista de El Salvador",
+    "englishName": "Communist Party of El Salvador",
+    "abbreviation": "PCS",
+    "color": "#CC0000",
+    "founded": "1930",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "IMCWP / International Meeting of Communist and Workers' Parties"
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Communist_Party_of_El_Salvador",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_El_Salvador"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1970578",
+    "website": "http://partidocomunistadeelsalvador.blogspot.com/"
+  },
+  {
+    "id": "sv-psoca",
+    "country": "SV",
+    "nativeName": "Partido Socialista Centroamericano (El Salvador)",
+    "englishName": "Central American Socialist Party",
+    "abbreviation": "PSOCA",
+    "color": "#991B1B",
+    "founded": "2007",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ],
+    "regions": [],
+    "sources": [],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
   }
 ]
