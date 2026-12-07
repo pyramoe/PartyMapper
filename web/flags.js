@@ -294,6 +294,18 @@ const FLAGS = {
     g.append(el('rect', { x: 3.4, y: 2.6, width: 2.4, height: 3.8, rx: 0.5, fill: '#EE1C25', stroke: '#FFFFFF', 'stroke-width': 0.35 }));
   }],
   SM: H('#FFFFFF', '#5EB6E4'),
+  SR: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#377E3F' }));
+    g.append(el('rect', { y: 2, width: 15, height: 6, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 3, width: 15, height: 4, fill: '#B40A2D' }));
+    const pts = [];
+    for (let i = 0; i < 10; i++) {
+      const r = i % 2 === 0 ? 1.65 : 0.65;
+      const a = (i * Math.PI) / 5 - Math.PI / 2;
+      pts.push(`${(7.5 + r * Math.cos(a)).toFixed(2)},${(5 + r * Math.sin(a)).toFixed(2)}`);
+    }
+    g.append(el('polygon', { points: pts.join(' '), fill: '#ECC81D' }));
+  }],
   TR: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#E30A17' }));
     g.append(el('circle', { cx: 6.2, cy: 5, r: 2.3, fill: '#FFFFFF' }));

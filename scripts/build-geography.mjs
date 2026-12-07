@@ -839,7 +839,18 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY']);
+  // Suriname (SR)
+  const srShape = byCode(raw.countries, 'ISO_A2_EH', 'SR');
+  countries.push({
+    id: 'SR',
+    name: 'Suriname',
+    continent: 'SA',
+    paths: packRings(featureRings(srShape), worldWindow, 0.015),
+    label: [-56.0, 4.0],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
