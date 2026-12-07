@@ -39,7 +39,7 @@ export function contrastingInk(background) {
 
 const near = (first,second,tolerance=65) => first.every((value,index)=>Math.abs(value-second[index])<=tolerance);
 const isNeutral = color => Math.max(...color) - Math.min(...color) < 24;
-const isAntiInkNeutral = (color, inkRgb) => isNeutral(color) && (inkRgb[0] ? luminance(color) < 0.25 : luminance(color) > 0.7);
+const isAntiInkNeutral = (color, inkRgb) => Boolean(inkRgb[0]) && isNeutral(color) && luminance(color) < 0.2;
 function paintRGB(paint) {
   if (/^#[\da-f]{6}$/i.test(paint??'')) return rgb(paint);
   if (/^#[\da-f]{3}$/i.test(paint??'')) return rgb('#'+[...paint.slice(1)].map(value=>value+value).join(''));
@@ -66,12 +66,17 @@ export function mapSvgArtwork(source,background,mode='auto') {
     if (node.closest('clipPath,mask')) continue;
     if (node.localName!=='rect' || node.getAttribute('transform')) continue;
     const color = paintRGB(node.getAttribute('fill'));
-    const covers = Math.abs(Number.parseFloat(node.getAttribute('width'))-width)<Math.max(1,width*0.002)
-      && Math.abs(Number.parseFloat(node.getAttribute('height'))-height)<Math.max(1,height*0.002)
+    const rectW = Number.parseFloat(node.getAttribute('width'));
+    const rectH = Number.parseFloat(node.getAttribute('height'));
+    const covers = Math.abs(rectW-width)<Math.max(1,width*0.002)
+      && Math.abs(rectH-height)<Math.max(1,height*0.002)
       && Number(node.getAttribute('x')??0)===(view[0]??0) && Number(node.getAttribute('y')??0)===(view[1]??0);
     if (covers && color && (near(color,[255,255,255],20)||near(color,key))) {
       removedWhite ||= near(color,[255,255,255],20);
       node.remove();
+    } else if (!covers && color && near(color, key) && width > 0 && height > 0 && rectW >= width * 0.75 && rectH >= height * 0.75) {
+      // Badge background frame matching the territory color: make fill transparent so auto-recolor never turns it into a solid block
+      node.setAttribute('fill', 'none');
     }
   }
   const paintedTags = new Set(['path','rect','circle','ellipse','line','polyline','polygon','text','tspan','stop']);

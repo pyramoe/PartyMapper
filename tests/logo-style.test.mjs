@@ -78,13 +78,13 @@ test('auto contrast recolors background-clashing logos paired with anti-ink neut
   assert.deepEqual([...result.slice(4,8)], white);
   assert.deepEqual([...result.slice(16,20)], white);
 
-  // Light background (black ink) with same-color orange + white text turns black
-  const orange=[243,103,23,255];
-  const lightPixels=new Uint8ClampedArray([...clear,...orange,...clear,...orange,...white,...orange,...clear,...white,...clear]);
-  assert.equal(logoPixelTone(lightPixels,'#FF6400'),'black');
-  const lightResult=mapRasterArtwork(lightPixels,3,3,'#FF6400');
-  assert.deepEqual([...lightResult.slice(4,8)], black);
-  assert.deepEqual([...lightResult.slice(16,20)], black);
+  // White-on-orange badge (e.g. Solidariedade #EA580C) must NOT turn into a solid black box
+  const orange=[234,88,12,255];
+  const badgePixels=new Uint8ClampedArray([...clear,...orange,...clear,...orange,...white,...orange,...clear,...orange,...clear]);
+  assert.equal(logoPixelTone(badgePixels,'#EA580C'),'original');
+  const badgeResult=mapRasterArtwork(badgePixels,3,3,'#EA580C');
+  assert.deepEqual([...badgeResult.slice(4,8)], orange);
+  assert.deepEqual([...badgeResult.slice(16,20)], white);
 });
 
 test('territory logo anchors favor the principal landmass and avoid holes', () => {
