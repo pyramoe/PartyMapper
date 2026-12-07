@@ -5,6 +5,7 @@ const FILES = [
   'data/curated-left.json',
   'data/territory-parties.json',
   'data/north-america-parties.json',
+  'data/world-parties.json',
 ];
 
 // Canonical tag replacements (synonyms, typos, foreign-language duplicates, broken Wikipedia scrapes)

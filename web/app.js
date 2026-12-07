@@ -1558,9 +1558,9 @@ async function start() {
     loadGeography(), openWorkspace(), localData('/data/parties.json', []),
     localData('/data/curated-left.json', []), localData('/data/logo-index.json', {}),
     localData('/data/review.json', []), localData('/data/territory-parties.json', []),
-    localData('/data/north-america-parties.json', []),
+    localData('/data/north-america-parties.json', []), localData('/data/world-parties.json', []),
   ]);
-  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica] = values;
+  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties] = values;
   geography = { ...geo, countries: [...geo.countries].sort((a, b) => sortNames.compare(a.name, b.name)) };
   store = database;
   state = store.state;
@@ -1568,6 +1568,7 @@ async function start() {
   curated = [
     ...localTerritories,
     ...(Array.isArray(northAmerica) ? northAmerica : northAmerica.parties ?? []),
+    ...(Array.isArray(worldParties) ? worldParties : worldParties.parties ?? []),
     ...(Array.isArray(left) ? left : left.parties ?? []),
   ];
   logos = localLogos.logos ?? localLogos;

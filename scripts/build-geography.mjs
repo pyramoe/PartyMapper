@@ -605,6 +605,30 @@ function buildGeography(raw) {
     });
   }
 
+  // Australia (AU) with 8 ISO 3166-2 states and territories
+  const auShape = byCode(raw.countries, 'ISO_A2_EH', 'AU');
+  const auRegionIds = new Set(['AU-NSW', 'AU-VIC', 'AU-QLD', 'AU-WA', 'AU-SA', 'AU-TAS', 'AU-ACT', 'AU-NT']);
+  const auRegions = raw.admin1.features
+    .filter(f => f.properties.iso_a2 === 'AU' && auRegionIds.has(f.properties.iso_3166_2))
+    .map(f => ({
+      id: f.properties.iso_3166_2,
+      name: f.properties.name,
+      paths: packRings(featureRings(f), worldWindow, 0.015),
+      label: [rounded(f.properties.longitude), rounded(f.properties.latitude)],
+      ...(f.properties.iso_3166_2 === 'AU-ACT' ? { point: true } : {}),
+    }))
+    .sort((a, b) => a.name.localeCompare(b.name));
+  countries.push({
+    id: 'AU',
+    name: 'Australia',
+    continent: 'OC',
+    paths: packRings(featureRings(auShape), worldWindow, 0.018),
+    label: [134.5, -25.5],
+    regions: auRegions,
+  });
+
+  const worldCountryCodes = new Set(['AU']);
+
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
     .map(feature=>packRings(featureRings(feature))).filter(paths=>paths.length)
@@ -614,7 +638,7 @@ function buildGeography(raw) {
     .map(feature=>packRings(featureRings(feature), northAmericaWindow, 0.025)).filter(paths=>paths.length)
     .map(paths=>({paths}));
   const contextAll = raw.countries.features.filter(({properties:p})=>
-    !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL','AQ'].includes(p.ISO_A2_EH)&&!naTerritoryCodes.has(p.ISO_A2_EH)&&!overseasNeCodes.has(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
+    !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL','AQ'].includes(p.ISO_A2_EH)&&!naTerritoryCodes.has(p.ISO_A2_EH)&&!overseasNeCodes.has(p.ISO_A2_EH)&&!worldCountryCodes.has(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
     .map(feature=>packRings(featureRings(feature), worldWindow, 0.035)).filter(paths=>paths.length)
     .map(paths=>({paths}));
   return {version:1,sources,bounds:mainlandWindow,countries,context,contextNA,contextAll};

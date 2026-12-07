@@ -540,6 +540,16 @@ const FLAGS = {
     g.append(el('polygon', { points: '15,0 0,5 15,10', fill: '#FFFFFF', stroke: '#BF0A30', 'stroke-width': 1 }));
     g.append(el('circle', { cx: 11.5, cy: 5, r: 1.1, fill: '#8B4513' }));
   }],
+  AU: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#00008B' }));
+    g.append(el('path', { d: 'M0 0L7.5 5M7.5 0L0 5', stroke: '#FFFFFF', 'stroke-width': 1.1 }));
+    g.append(el('path', { d: 'M3.75 0V5M0 2.5H7.5', stroke: '#FFFFFF', 'stroke-width': 1.6 }));
+    g.append(el('path', { d: 'M3.75 0V5M0 2.5H7.5', stroke: '#FF0000', 'stroke-width': 0.85 }));
+    g.append(el('circle', { cx: 3.75, cy: 7.5, r: 1.1, fill: '#FFFFFF' }));
+    for (const [cx, cy, r] of [[11.2, 2.2, 0.6], [13.0, 4.0, 0.6], [9.8, 4.4, 0.6], [11.4, 7.6, 0.65], [12.3, 5.7, 0.4]]) {
+      g.append(el('circle', { cx, cy, r, fill: '#FFFFFF' }));
+    }
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
