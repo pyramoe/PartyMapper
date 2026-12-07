@@ -38,6 +38,8 @@ export function contrastingInk(background) {
 }
 
 const near = (first,second,tolerance=65) => first.every((value,index)=>Math.abs(value-second[index])<=tolerance);
+const isNeutral = color => Math.max(...color) - Math.min(...color) < 24;
+const isAntiInkNeutral = (color, inkRgb) => isNeutral(color) && (inkRgb[0] ? luminance(color) < 0.25 : luminance(color) > 0.7);
 function paintRGB(paint) {
   if (/^#[\da-f]{6}$/i.test(paint??'')) return rgb(paint);
   if (/^#[\da-f]{3}$/i.test(paint??'')) return rgb('#'+[...paint.slice(1)].map(value=>value+value).join(''));
@@ -56,7 +58,6 @@ export function mapSvgArtwork(source,background,mode='auto') {
   const palette=new Set(all.filter(node=>!node.closest('clipPath,mask')).flatMap(node=>['fill','stroke','stop-color'].map(attr=>paintRGB(node.getAttribute(attr))))
     .filter(color=>color&&!near(color,[255,255,255],20)).map(color=>color.join(',')));
   const key = rgb(background), ink = mode==='white'?'#ffffff':mode==='black'?'#000000':contrastingInk(background);
-  if (!root.hasAttribute('fill') && (mode==='white'||mode==='black'||ratio([0,0,0],key)<3)) root.setAttribute('fill',ink);
   const view = (root.getAttribute('viewBox')??'').trim().split(/[ ,]+/).map(Number);
   const width = view.length===4?view[2]:Number.parseFloat(root.getAttribute('width'));
   const height = view.length===4?view[3]:Number.parseFloat(root.getAttribute('height'));
@@ -86,7 +87,7 @@ export function mapSvgArtwork(source,background,mode='auto') {
   let hasContrastingColor = false;
   let hasInkForeground = false;
   for (const node of all) {
-    if (node.closest('clipPath,mask') || !paintedTags.has(node.localName)) continue;
+    if (!node.isConnected || node.closest('clipPath,mask') || !paintedTags.has(node.localName)) continue;
     const paints = [
       node.localName !== 'stop' ? effectiveFill(node) : null,
       paintRGB(node.getAttribute('stroke')),
@@ -95,22 +96,24 @@ export function mapSvgArtwork(source,background,mode='auto') {
     for (const color of paints) {
       if (removedWhite && near(color,[255,255,255],20)) continue;
       distinctColors.add(color.join(','));
-      if (ratio(color, key) >= 2.2) hasContrastingColor = true;
-      if (!removedWhite && near(color, inkRgb, 25)) hasInkForeground = true;
+      if (!isAntiInkNeutral(color, inkRgb) && ratio(color, key) >= 2.2) hasContrastingColor = true;
+      if (!removedWhite && near(color, inkRgb, 40)) hasInkForeground = true;
     }
   }
   const singleColor = distinctColors.size <= 1;
   const preserveMulticolor = !removedWhite && !singleColor && (hasInkForeground || (distinctColors.size >= 2 && hasContrastingColor));
-  if (singleColor && !hasInkForeground && !root.hasAttribute('fill')) root.setAttribute('fill', ink);
+  if (!root.hasAttribute('fill') && (mode==='white'||mode==='black'||(singleColor&&!hasInkForeground)||(!preserveMulticolor&&(ratio([0,0,0],key)<3||isAntiInkNeutral([0,0,0],inkRgb))))) {
+    root.setAttribute('fill', ink);
+  }
   for (const node of all) {
-    if (node.closest('clipPath,mask')) continue;
+    if (!node.isConnected || node.closest('clipPath,mask')) continue;
     for (const attr of ['fill','stroke','stop-color','color']) {
       const color = paintRGB(node.getAttribute(attr));
       if (!color) continue;
       if (removedWhite && near(color,[255,255,255],20)) node.setAttribute(attr,'none');
       else if (mode==='white'||mode==='black') node.setAttribute(attr,ink);
       else if (singleColor && !hasInkForeground) node.setAttribute(attr,ink);
-      else if (!preserveMulticolor && (near(color,key)||((palette.size===1||Math.max(...color)-Math.min(...color)<12)&&ratio(color,key)<3))) node.setAttribute(attr,ink);
+      else if (!preserveMulticolor && (near(color,key)||isAntiInkNeutral(color,inkRgb)||((palette.size===1||isNeutral(color))&&ratio(color,key)<3))) node.setAttribute(attr,ink);
     }
   }
   return new XMLSerializer().serializeToString(root);
@@ -145,7 +148,7 @@ export function mapRasterArtwork(pixels,width,height,background,mode='auto') {
       if (output[i + 3] < 24) continue;
       opaqueCount++;
       const pixel = [output[i], output[i + 1], output[i + 2]];
-      if (near(pixel, ink, 25) || (tone === 'original' && ratio(pixel, key) >= 2.2)) contrastingCount++;
+      if (near(pixel, ink, 40) || (tone === 'original' && !isAntiInkNeutral(pixel, ink) && ratio(pixel, key) >= 2.2)) contrastingCount++;
     }
   }
   const preserveMulticolor = opaqueCount > 0 && (contrastingCount / opaqueCount) >= 0.03;
@@ -153,7 +156,7 @@ export function mapRasterArtwork(pixels,width,height,background,mode='auto') {
     if(!output[i+3])continue;
     const color=[...output.slice(i,i+3)];
     if(whiteBackground&&near(color,[255,255,255],20))output[i+3]=0;
-    else if(mode==='white'||mode==='black'||(!preserveMulticolor&&(tone!=='original'||near(color,key))))output.set(ink,i);
+    else if(mode==='white'||mode==='black'||(!preserveMulticolor&&(tone!=='original'||near(color,key)||isAntiInkNeutral(color,ink))))output.set(ink,i);
   }
   return output;
 }
@@ -218,26 +221,37 @@ export function mapLogoPresentation(source,background,mode='auto') {
   return mapArt.get(cacheKey);
 }
 
-/** Automatically recolor transparent single-color artwork to contrasting white or black. */
+/** Automatically recolor transparent single-color or background-clashing neutral-text artwork to contrasting white or black. */
 export function logoPixelTone(pixels, background) {
   if (!/^#[\da-f]{6}$/i.test(background ?? '')) return 'original';
+  const key = rgb(background);
+  const ink = contrastingInk(background);
+  const inkRgb = rgb(ink);
   const sum = [0,0,0], square = [0,0,0];
-  let weight = 0, solid = 0;
+  let weight = 0, solid = 0, nearKeyWeight = 0, antiInkWeight = 0, otherWeight = 0;
   for (let i=0;i<pixels.length;i+=4) {
     const alpha = pixels[i+3]/255;
     if (alpha >= 0.98) solid++;
     if (alpha < 0.12) continue;
     weight += alpha;
+    const pixel = [pixels[i], pixels[i+1], pixels[i+2]];
+    if (near(pixel, key)) nearKeyWeight += alpha;
+    else if (isAntiInkNeutral(pixel, inkRgb)) antiInkWeight += alpha;
+    else otherWeight += alpha;
     for (let channel=0;channel<3;channel++) {
-      sum[channel] += pixels[i+channel]*alpha;
-      square[channel] += pixels[i+channel]**2*alpha;
+      sum[channel] += pixel[channel]*alpha;
+      square[channel] += pixel[channel]**2*alpha;
     }
   }
   if (!weight || solid/(pixels.length/4) > 0.97) return 'original';
-  if (sum.some((value,channel) => square[channel]/weight-(value/weight)**2 > 34**2)) return 'original';
+  if (sum.some((value,channel) => square[channel]/weight-(value/weight)**2 > 34**2)) {
+    if (nearKeyWeight > 0 && antiInkWeight > 0 && otherWeight / weight < 0.08) {
+      return ink === '#ffffff' ? 'white' : 'black';
+    }
+    return 'original';
+  }
   const mean = sum.map(value => value / weight);
-  const ink = contrastingInk(background);
-  if (near(mean, rgb(ink), 25)) return 'original';
+  if (near(mean, inkRgb, 25)) return 'original';
   return ink === '#ffffff' ? 'white' : 'black';
 }
 

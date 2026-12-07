@@ -134,7 +134,9 @@ try {
       const exported=await buildMapExport(map.svg,{format:'svg',width:3840,height:2160});
       const vector=await exported.text();
       const orange=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg"><path fill="#ed4c24" d="M0 0H10V10Z"/></svg>','#c90018'),'image/svg+xml');
+      const jcp=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg"><g><path d="M0 0H10V10Z"/></g><path fill="#e6232a" d="M10 0H20V10Z"/></svg>','#db001c'),'image/svg+xml');
       return {backgrounds:marker.querySelectorAll('[data-logo-background]').length,whiteFrames:art.querySelectorAll('rect').length,nearColorInk:orange.querySelector('path').getAttribute('fill'),
+        jcpRootFill:jcp.documentElement.getAttribute('fill'),jcpEmblemFill:jcp.querySelectorAll('path')[1].getAttribute('fill'),
         colors:[...art.querySelectorAll('path')].map(path=>path.getAttribute('fill')),
         width:Number(image.getAttribute('width')),noDuplicateAbbreviation:!marker.querySelector('text'),
         sourcePreserved:source.includes('fill="#c62828"'),vectorLogo:vector.includes('data:image/svg+xml')};
@@ -144,6 +146,8 @@ try {
   assert.equal(logoRendering.whiteFrames,0);
   assert.deepEqual(logoRendering.colors,['#ffffff','#00aa3c']);
   assert.equal(logoRendering.nearColorInk,'#ffffff');
+  assert.equal(logoRendering.jcpRootFill,'#ffffff');
+  assert.equal(logoRendering.jcpEmblemFill,'#ffffff');
   assert.ok(logoRendering.width>24,'National logos should fit the territory rather than use a tiny badge.');
   assert.ok(logoRendering.noDuplicateAbbreviation&&logoRendering.sourcePreserved&&logoRendering.vectorLogo);
 

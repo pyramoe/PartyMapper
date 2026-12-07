@@ -70,6 +70,23 @@ test('auto contrast preserves party-colored badge backgrounds when contrasting i
   assert.deepEqual([...multiResult.slice(16,20)], yellow);
 });
 
+test('auto contrast recolors background-clashing logos paired with anti-ink neutral text (e.g. JCP)', () => {
+  const clear=[0,0,0,0], jcpRed=[230,35,42,255], black=[0,0,0,255], white=[255,255,255,255];
+  const pixels=new Uint8ClampedArray([...clear,...jcpRed,...clear,...jcpRed,...black,...jcpRed,...clear,...black,...clear]);
+  assert.equal(logoPixelTone(pixels,'#DB001C'),'white');
+  const result=mapRasterArtwork(pixels,3,3,'#DB001C');
+  assert.deepEqual([...result.slice(4,8)], white);
+  assert.deepEqual([...result.slice(16,20)], white);
+
+  // Light background (black ink) with same-color orange + white text turns black
+  const orange=[243,103,23,255];
+  const lightPixels=new Uint8ClampedArray([...clear,...orange,...clear,...orange,...white,...orange,...clear,...white,...clear]);
+  assert.equal(logoPixelTone(lightPixels,'#FF6400'),'black');
+  const lightResult=mapRasterArtwork(lightPixels,3,3,'#FF6400');
+  assert.deepEqual([...lightResult.slice(4,8)], black);
+  assert.deepEqual([...lightResult.slice(16,20)], black);
+});
+
 test('territory logo anchors favor the principal landmass and avoid holes', () => {
   const square=[[0,0],[100,0],[100,100],[0,100]];
   const placement=interiorLogoPlacement([square],[-50,-50]);
