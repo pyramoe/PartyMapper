@@ -828,7 +828,18 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO']);
+  // Guyana (GY)
+  const gyShape = byCode(raw.countries, 'ISO_A2_EH', 'GY');
+  countries.push({
+    id: 'GY',
+    name: 'Guyana',
+    continent: 'SA',
+    paths: packRings(featureRings(gyShape), worldWindow, 0.015),
+    label: [-58.9, 4.9],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')

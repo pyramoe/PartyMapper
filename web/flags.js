@@ -144,6 +144,13 @@ const FLAGS = {
     g.append(el('rect', { width: 5.6, height: 5.6, fill: '#0D5EAF' }));
     g.append(el('path', { d: 'M2.8 0V5.6M0 2.8H5.6', stroke: '#FFFFFF', 'stroke-width': 1.1 }));
   }],
+  GY: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#009E49' }));
+    g.append(el('polygon', { points: '0,0 15,5 0,10', fill: '#FFFFFF' }));
+    g.append(el('polygon', { points: '0,0.6 13.6,5 0,9.4', fill: '#FCD116' }));
+    g.append(el('polygon', { points: '0,0 7.5,5 0,10', fill: '#000000' }));
+    g.append(el('polygon', { points: '0,0.7 6.5,5 0,9.3', fill: '#CE1126' }));
+  }],
   HR: ['custom', g => {
     g.append(el('rect', { width: 15, height: 3.34, fill: '#FF0000' }));
     g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#FFFFFF' }));
