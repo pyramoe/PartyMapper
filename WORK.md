@@ -1042,3 +1042,7 @@
 - **Fixed Pacific / Bering Strait seam in horizontally wrapping World view** (`web/map.js`):
   - Replaced the pseudocylindrical `kavrayskiyAll` projection in World view with cylindrical **Miller Cylindrical** (`millerAll`) over `[-180, -56, 180, 80]` so `+180°` and `-180°` have identical horizontal period at every latitude and stitch pixel-for-pixel across the antimeridian (eliminating the high-latitude wedge gap that split Chukotka and made the Bering Strait appear doubled when centered on the Pacific).
   - Verified `npm test` (59/59), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
+- **Removed blank side margins on the map canvas and made the legend off by default** (`web/map.js`, `web/state.js`, `tests/browser.mjs`):
+  - Matched the SVG `viewBox` aspect ratio dynamically to the live `.map-stage` container (with a `ResizeObserver` re-render on aspect changes) and removed inner frame padding in World view so the map fills the stage edge-to-edge without white pillarbox/letterbox bars.
+  - Set `defaults.legend` to `false` in `web/state.js` so the map legend is optional and off by default (still toggleable via the Legend checkbox in Map Style); updated `tests/browser.mjs` to assert legend is off by default and verify Belize flag export when toggled on.
+  - Verified `npm test` (59/59), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.

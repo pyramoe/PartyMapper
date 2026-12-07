@@ -5,7 +5,7 @@ export const defaults = Object.freeze({
   declutter: true,
   fitLogos: true, logoAbbreviations: false,
   colourMode: 'party',
-  legend: true, legendPlacement: 'right', legendGroup: 'country', legendCountryStyle: 'flag-code',
+  legend: false, legendPlacement: 'right', legendGroup: 'country', legendCountryStyle: 'flag-code',
   font: 'system-ui', fontSize: 13, title: '', subtitle: '', width: 1920, height: 1440,
   transparent: false, projection: 'lambert', region: 'world'
 });

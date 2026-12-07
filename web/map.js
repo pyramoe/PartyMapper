@@ -417,12 +417,19 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     onViewChange?.({...view});
   }
 
-  function render({config,parties,activeId}) {
+  let lastRenderArgs = null, lastAspect = 0, resizeFrame = 0;
+
+  function render(args) {
+    lastRenderArgs = args;
+    const {config,parties,activeId} = args;
     const settings = config.settings ?? {};
     avoidLabelOverlap = settings.declutter !== false;
     const width = clamp(numberOr(settings.width,1600),100,16384);
     const height = clamp(numberOr(settings.height,1000),100,16384);
-    const viewHeight = VIEW_WIDTH*height/width;
+    const boxW = container.clientWidth, boxH = container.clientHeight;
+    const aspect = (boxW > 20 && boxH > 20) ? boxH / boxW : height / width;
+    lastAspect = aspect;
+    const viewHeight = VIEW_WIDTH * aspect;
     const font = settings.font || 'system-ui, sans-serif';
     const fontSize = clamp(numberOr(settings.fontSize,11),7,40);
     const background = colorOr(settings.background,'#edf0f7');
@@ -467,7 +474,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const isEurope = regionView === 'europe';
     const isNA = regionView === 'north-america';
     const isEqui = settings.projection === 'equirectangular';
-    const margin = Math.min(frame.w, frame.h) * 0.022;
+    const margin = (!isEurope && !isNA) ? 0 : Math.min(frame.w, frame.h) * 0.022;
     const mapFrame = {
       x: frame.x + margin, y: frame.y + margin,
       w: Math.max(1, frame.w - margin * 2), h: Math.max(1, frame.h - margin * 2),
@@ -848,6 +855,19 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     adjustView({ zoom, x, y });
     onViewChange?.({ ...view });
     return true;
+  }
+
+  if (typeof ResizeObserver === 'function') {
+    new ResizeObserver(() => {
+      if (!lastRenderArgs || resizeFrame) return;
+      const boxW = container.clientWidth, boxH = container.clientHeight;
+      if (boxW <= 20 || boxH <= 20) return;
+      if (Math.abs(boxH / boxW - lastAspect) < 0.01) return;
+      resizeFrame = requestAnimationFrame(() => {
+        resizeFrame = 0;
+        if (lastRenderArgs) render(lastRenderArgs);
+      });
+    }).observe(container);
   }
 
   return {

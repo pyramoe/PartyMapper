@@ -164,13 +164,20 @@ try {
   assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /COPPPAL/);
   await click('[data-party-choice="bz-pup"]');
   assert.ok(await query('#map-canvas [data-territory="BZ"][data-party="bz-pup"]'));
+  assert.ok(await run(() => !document.querySelector('#map-canvas svg [aria-label="Map legend"]')), 'Legend should be off by default.');
+  await click('#open-settings');
+  await click('#setting-legend');
+  await click('#settings-dialog [data-close]');
   assert.ok(await run(async () => {
     const { buildMapExport } = await import('/web/export.js');
     const svg = document.querySelector('#map-canvas svg');
     if (!svg.querySelector('image[href="/web/flags/bz.jpg"]')) return false;
     const file = await buildMapExport(svg, { format: 'svg', width: 1200, height: 800 });
     return (await file.text()).includes('data:image/jpeg;base64,');
-  }), 'The Belize flag should be embedded in the SVG export.');
+  }), 'The Belize flag should be embedded in the SVG export when legend is enabled.');
+  await click('#open-settings');
+  await click('#setting-legend');
+  await click('#settings-dialog [data-close]');
   await click('#undo');
 
   await click('#map-canvas [data-territory="ES"]');
