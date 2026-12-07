@@ -1533,5 +1533,1231 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated"
+  },
+  {
+    "id": "nz-nat",
+    "nativeName": "New Zealand National Party",
+    "englishName": "New Zealand National Party",
+    "abbreviation": "NAT",
+    "color": "#00529F",
+    "founded": "1936",
+    "position": "centre-right",
+    "ideologies": [
+      "Conservatism",
+      "Liberal conservatism",
+      "Economic liberalism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "IDU / International Democracy Union"
+    ],
+    "governmentRole": "main-government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "New Zealand House of Representatives",
+        "seats": 49,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 38.08,
+        "seats": 49,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      },
+      {
+        "election": "2020 New Zealand general election",
+        "date": "2020-10-17",
+        "voteShare": 25.58,
+        "seats": 33,
+        "source": "https://en.wikipedia.org/wiki/2020_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://www.national.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Zealand_National_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_Zealand_National_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q204716"
+  },
+  {
+    "id": "nz-lab",
+    "nativeName": "New Zealand Labour Party",
+    "englishName": "New Zealand Labour Party",
+    "abbreviation": "LAB",
+    "color": "#D82A20",
+    "founded": "1916",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Labourism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "PA / Progressive Alliance"
+    ],
+    "governmentRole": "main-opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "New Zealand House of Representatives",
+        "seats": 34,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 26.91,
+        "seats": 34,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      },
+      {
+        "election": "2020 New Zealand general election",
+        "date": "2020-10-17",
+        "voteShare": 50.01,
+        "seats": 65,
+        "source": "https://en.wikipedia.org/wiki/2020_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://www.labour.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Zealand_Labour_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_Zealand_Labour_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1048192"
+  },
+  {
+    "id": "nz-green",
+    "nativeName": "Green Party of Aotearoa New Zealand",
+    "englishName": "Green Party of Aotearoa New Zealand",
+    "abbreviation": "GRN",
+    "color": "#098137",
+    "founded": "1990",
+    "position": "left",
+    "ideologies": [
+      "Green politics",
+      "Environmentalism",
+      "Progressivism",
+      "Eco-socialism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "GG / Global Greens"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "New Zealand House of Representatives",
+        "seats": 15,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 11.6,
+        "seats": 15,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      },
+      {
+        "election": "2020 New Zealand general election",
+        "date": "2020-10-17",
+        "voteShare": 7.86,
+        "seats": 10,
+        "source": "https://en.wikipedia.org/wiki/2020_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://www.greens.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Green_Party_of_Aotearoa_New_Zealand",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Green_Party_of_Aotearoa_New_Zealand"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1327761"
+  },
+  {
+    "id": "nz-act",
+    "nativeName": "ACT New Zealand",
+    "englishName": "ACT New Zealand",
+    "abbreviation": "ACT",
+    "color": "#FDE401",
+    "founded": "1994",
+    "position": "right",
+    "ideologies": [
+      "Classical liberalism",
+      "Libertarianism",
+      "Right-wing populism",
+      "Liberalism",
+      "Populism"
+    ],
+    "governmentRole": "government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "New Zealand House of Representatives",
+        "seats": 11,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 8.64,
+        "seats": 11,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      },
+      {
+        "election": "2020 New Zealand general election",
+        "date": "2020-10-17",
+        "voteShare": 7.59,
+        "seats": 10,
+        "source": "https://en.wikipedia.org/wiki/2020_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://www.act.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/ACT_New_Zealand",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ACT_New_Zealand"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q288838"
+  },
+  {
+    "id": "nz-nzf",
+    "nativeName": "New Zealand First",
+    "englishName": "New Zealand First",
+    "abbreviation": "NZF",
+    "color": "#000000",
+    "founded": "1993",
+    "position": "right",
+    "ideologies": [
+      "Nationalism",
+      "Populism",
+      "Social conservatism",
+      "Conservatism"
+    ],
+    "governmentRole": "government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "New Zealand House of Representatives",
+        "seats": 8,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 6.08,
+        "seats": 8,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      },
+      {
+        "election": "2020 New Zealand general election",
+        "date": "2020-10-17",
+        "voteShare": 2.6,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2020_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://www.nzfirst.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Zealand_First",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_Zealand_First"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q180059"
+  },
+  {
+    "id": "nz-tpm",
+    "nativeName": "Te Pāti Māori",
+    "englishName": "Māori Party",
+    "abbreviation": "TPM",
+    "color": "#B2001A",
+    "founded": "2004",
+    "position": "left",
+    "ideologies": [
+      "Māori nationalism",
+      "Indigenous rights",
+      "Left-wing populism",
+      "Nationalism",
+      "Populism"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "New Zealand House of Representatives",
+        "seats": 6,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 3.08,
+        "seats": 6,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      },
+      {
+        "election": "2020 New Zealand general election",
+        "date": "2020-10-17",
+        "voteShare": 1.17,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2020_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://www.maoriparty.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Te_P%C4%81ti_M%C4%81ori",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Te_P%C4%81ti_M%C4%81ori"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1375170"
+  },
+  {
+    "id": "nz-top",
+    "nativeName": "The Opportunities Party",
+    "englishName": "The Opportunities Party",
+    "abbreviation": "TOP",
+    "color": "#32DAC3",
+    "founded": "2016",
+    "position": "centre",
+    "ideologies": [
+      "Radical centrism",
+      "Georgism",
+      "Environmentalism",
+      "Centrism"
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 2.22,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      },
+      {
+        "election": "2020 New Zealand general election",
+        "date": "2020-10-17",
+        "voteShare": 1.51,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2020_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://www.top.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Opportunity_Party_(New_Zealand)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Opportunity_Party_(New_Zealand)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q28181034"
+  },
+  {
+    "id": "nz-loyal",
+    "nativeName": "New Zealand Loyal",
+    "englishName": "New Zealand Loyal",
+    "abbreviation": "NZL",
+    "color": "#F59E0B",
+    "founded": "2023",
+    "position": "far-right",
+    "ideologies": [
+      "Right-wing populism",
+      "Nationalism",
+      "Populism"
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 1.2,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://nzloyal.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Zealand_Loyal",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_Zealand_Loyal"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q122626040"
+  },
+  {
+    "id": "nz-newzeal",
+    "nativeName": "NewZeal",
+    "englishName": "NewZeal",
+    "abbreviation": "NZP",
+    "color": "#1E3A8A",
+    "founded": "2019",
+    "position": "right",
+    "ideologies": [
+      "Christian right",
+      "Social conservatism",
+      "Conservatism"
+    ],
+    "formerNames": [
+      "ONE Party"
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 0.56,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://www.newzeal.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/NewZeal",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/NewZeal"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q96397015"
+  },
+  {
+    "id": "nz-alcp",
+    "nativeName": "Aotearoa Legalise Cannabis Party",
+    "englishName": "Aotearoa Legalise Cannabis Party",
+    "abbreviation": "ALCP",
+    "color": "#33CC33",
+    "founded": "1996",
+    "position": "centre-left",
+    "ideologies": [
+      "Cannabis legalization",
+      "Civil libertarianism",
+      "Libertarianism"
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 0.46,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://www.alcp.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Aotearoa_Legalise_Cannabis_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aotearoa_Legalise_Cannabis_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q4778800"
+  },
+  {
+    "id": "nz-freedoms",
+    "nativeName": "Freedoms New Zealand",
+    "englishName": "Freedoms New Zealand",
+    "abbreviation": "FNZ",
+    "color": "#0D9488",
+    "founded": "2022",
+    "position": "right",
+    "ideologies": [
+      "Right-wing populism",
+      "Social conservatism",
+      "Populism",
+      "Conservatism"
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 0.33,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://www.freedomsnz.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Freedoms_New_Zealand",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Freedoms_New_Zealand"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q113827561"
+  },
+  {
+    "id": "nz-democracynz",
+    "nativeName": "DemocracyNZ",
+    "englishName": "DemocracyNZ",
+    "abbreviation": "DNZ",
+    "color": "#2563EB",
+    "founded": "2022",
+    "position": "centre-right",
+    "ideologies": [
+      "Conservatism",
+      "Agrarianism",
+      "Populism"
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 0.24,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://democracynz.org/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/DemocracyNZ",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/DemocracyNZ"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q115518988"
+  },
+  {
+    "id": "nz-ajp",
+    "nativeName": "Animal Justice Party Aotearoa New Zealand",
+    "englishName": "Animal Justice Party Aotearoa New Zealand",
+    "abbreviation": "AJP",
+    "color": "#A855F7",
+    "founded": "2022",
+    "position": "centre-left",
+    "ideologies": [
+      "Animal rights",
+      "Environmentalism"
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 0.17,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://animaljustice.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Animal_Justice_Party_Aotearoa_New_Zealand",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Animal_Justice_Party_Aotearoa_New_Zealand"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q121640595"
+  },
+  {
+    "id": "nz-nc",
+    "nativeName": "New Conservatives",
+    "englishName": "New Conservatives",
+    "abbreviation": "NC",
+    "color": "#00AEEF",
+    "founded": "2011",
+    "position": "right",
+    "ideologies": [
+      "Social conservatism",
+      "Christian right",
+      "Conservatism"
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 0.16,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      },
+      {
+        "election": "2020 New Zealand general election",
+        "date": "2020-10-17",
+        "voteShare": 1.48,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2020_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://www.newconservative.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.newconservative.org.nz/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-wrp",
+    "nativeName": "Women's Rights Party",
+    "englishName": "Women's Rights Party",
+    "abbreviation": "WRP",
+    "color": "#7C3AED",
+    "founded": "2023",
+    "position": "centre",
+    "ideologies": [
+      "Women's rights"
+    ],
+    "results": [
+      {
+        "election": "2023 New Zealand general election",
+        "date": "2023-10-14",
+        "voteShare": 0.08,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+      }
+    ],
+    "website": "https://www.womensrightsparty.nz/",
+    "country": "NZ",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.womensrightsparty.nz/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-vision",
+    "nativeName": "Vision New Zealand",
+    "englishName": "Vision New Zealand",
+    "abbreviation": "VNZ",
+    "color": "#0EA5E9",
+    "founded": "2019",
+    "position": "right",
+    "ideologies": [
+      "Christian right",
+      "Social conservatism",
+      "Conservatism"
+    ],
+    "website": "https://www.vision.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Vision_NZ",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vision_NZ"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q65072881"
+  },
+  {
+    "id": "nz-outdoors",
+    "nativeName": "New Zealand Outdoors & Freedom Party",
+    "englishName": "New Zealand Outdoors & Freedom Party",
+    "abbreviation": "NZOFP",
+    "color": "#15803D",
+    "founded": "2015",
+    "position": "syncretic",
+    "ideologies": [
+      "Environmentalism",
+      "Populism"
+    ],
+    "website": "https://www.outdoorsparty.co.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/NZ_Outdoors_%26_Freedom_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/NZ_Outdoors_%26_Freedom_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q22079712"
+  },
+  {
+    "id": "nz-sc",
+    "nativeName": "Social Credit Party",
+    "englishName": "New Zealand Democratic Party for Social Credit",
+    "abbreviation": "SC",
+    "color": "#CBE800",
+    "founded": "1953",
+    "position": "centre",
+    "ideologies": [
+      "Social credit",
+      "Economic nationalism",
+      "Nationalism"
+    ],
+    "website": "https://www.socialcredit.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Social_Credit_Party_(New_Zealand)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Social_Credit_Party_(New_Zealand)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q7550492"
+  },
+  {
+    "id": "nz-heartland",
+    "nativeName": "Heartland New Zealand",
+    "englishName": "Heartland New Zealand Party",
+    "abbreviation": "HNZ",
+    "color": "#166534",
+    "founded": "2020",
+    "position": "centre-right",
+    "ideologies": [
+      "Agrarianism",
+      "Conservatism"
+    ],
+    "website": "https://www.heartlandnz.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Heartland_New_Zealand_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heartland_New_Zealand_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q97472889"
+  },
+  {
+    "id": "nz-pirate",
+    "nativeName": "Pirate Party of New Zealand",
+    "englishName": "Pirate Party of New Zealand",
+    "abbreviation": "PPNZ",
+    "color": "#6B21A8",
+    "founded": "2009",
+    "position": "centre",
+    "ideologies": [
+      "Pirate politics",
+      "Digital rights"
+    ],
+    "internationalAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "website": "https://pirateparty.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Pirate_Party_of_New_Zealand",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pirate_Party_of_New_Zealand"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q7197813"
+  },
+  {
+    "id": "nz-sa",
+    "nativeName": "Socialist Aotearoa",
+    "englishName": "Socialist Aotearoa",
+    "abbreviation": "SA",
+    "color": "#DC2626",
+    "founded": "2008",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Eco-socialism",
+      "Anti-capitalism",
+      "Environmentalism"
+    ],
+    "website": "https://socialistaotearoa.org/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Aotearoa",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Aotearoa"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q7551521"
+  },
+  {
+    "id": "nz-iso",
+    "nativeName": "International Socialist Organisation",
+    "englishName": "International Socialist Organisation (New Zealand)",
+    "abbreviation": "ISO",
+    "color": "#B91C1C",
+    "founded": "1994",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Marxism",
+      "Revolutionary socialism",
+      "Communism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "IST / International Socialist Tendency"
+    ],
+    "website": "https://iso.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Socialist_Organisation_(New_Zealand)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Socialist_Organisation_(New_Zealand)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q6053278"
+  },
+  {
+    "id": "nz-seg",
+    "nativeName": "Socialist Equality Group",
+    "englishName": "Socialist Equality Group (New Zealand)",
+    "abbreviation": "SEG",
+    "color": "#991B1B",
+    "founded": "2016",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "ICFI / International Committee of the Fourth International"
+    ],
+    "website": "https://www.wsws.org/en/topics/country/au-nz",
+    "country": "NZ",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.wsws.org/en/topics/country/au-nz"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-cl",
+    "nativeName": "Communist League",
+    "englishName": "Communist League (New Zealand)",
+    "abbreviation": "CL",
+    "color": "#DC2626",
+    "founded": "1969",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Trotskyism",
+      "Socialism",
+      "Marxism"
+    ],
+    "website": "https://themilitant.com/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Communist_League_(New_Zealand)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Communist_League_(New_Zealand)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q5154298"
+  },
+  {
+    "id": "nz-cwg",
+    "nativeName": "Communist Workers Group",
+    "englishName": "Communist Workers Group (New Zealand)",
+    "abbreviation": "CWG",
+    "color": "#991B1B",
+    "founded": "1995",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Trotskyism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CRFI / Coordinating Committee for the Refoundation of the Fourth International"
+    ],
+    "website": "https://redrave.blogspot.com/",
+    "country": "NZ",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://redrave.blogspot.com/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-fightback",
+    "nativeName": "Fightback",
+    "englishName": "Fightback (New Zealand)",
+    "abbreviation": "FB",
+    "color": "#E11D48",
+    "founded": "2013",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Anti-capitalism"
+    ],
+    "website": "https://fightback.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://fightback.org.nz/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-wspnz",
+    "nativeName": "World Socialist Party (New Zealand)",
+    "englishName": "World Socialist Party (New Zealand)",
+    "abbreviation": "WSPNZ",
+    "color": "#DC2626",
+    "founded": "1930",
+    "position": "far-left",
+    "ideologies": [
+      "Impossibilism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "WSM / World Socialist Movement"
+    ],
+    "website": "https://www.worldsocialism.org/nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/World_Socialist_Party_(New_Zealand)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_Socialist_Party_(New_Zealand)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q8036229"
+  },
+  {
+    "id": "nz-rci",
+    "nativeName": "Revolutionary Communist International (New Zealand)",
+    "englishName": "Socialist Appeal / RCI New Zealand",
+    "abbreviation": "RCI",
+    "color": "#B91C1C",
+    "founded": "2016",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Trotskyism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "website": "https://marxist.com/",
+    "country": "NZ",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://marxist.com/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-sv",
+    "nativeName": "Socialist Voice",
+    "englishName": "Socialist Voice (New Zealand)",
+    "abbreviation": "SV",
+    "color": "#DC2626",
+    "founded": "2015",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Socialism",
+      "Communism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [
+      "ISA / International Socialist Alternative"
+    ],
+    "website": "https://internationalsocialist.net/",
+    "country": "NZ",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://internationalsocialist.net/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-awsm",
+    "nativeName": "Aotearoa Workers Solidarity Movement",
+    "englishName": "Aotearoa Workers Solidarity Movement",
+    "abbreviation": "AWSM",
+    "color": "#991B1B",
+    "founded": "2008",
+    "position": "far-left",
+    "ideologies": [
+      "Anarcho-communism",
+      "Libertarian socialism",
+      "Anarchism",
+      "Communism",
+      "Socialism"
+    ],
+    "website": "https://awsm.nz/",
+    "country": "NZ",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://awsm.nz/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-oa",
+    "nativeName": "Organise Aotearoa",
+    "englishName": "Organise Aotearoa",
+    "abbreviation": "OA",
+    "color": "#B91C1C",
+    "founded": "2018",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "website": "https://organiseaotearoa.nz/",
+    "country": "NZ",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://organiseaotearoa.nz/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-cpa",
+    "nativeName": "Communist Party of Aotearoa",
+    "englishName": "Communist Party of Aotearoa",
+    "abbreviation": "CPA",
+    "color": "#991B1B",
+    "founded": "1993",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism–Maoism",
+      "Socialism"
+    ],
+    "website": "https://cpa.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://cpa.org.nz/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "nz-alliance",
+    "nativeName": "Alliance",
+    "englishName": "Alliance (New Zealand)",
+    "abbreviation": "ALL",
+    "color": "#33CC66",
+    "founded": "1991",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Social democracy",
+      "Socialism"
+    ],
+    "website": "https://alliance.org.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Alliance_(New_Zealand_political_party)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alliance_(New_Zealand_political_party)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q4732275"
+  },
+  {
+    "id": "nz-mana",
+    "nativeName": "Mana Movement",
+    "englishName": "Mana Movement",
+    "abbreviation": "MANA",
+    "color": "#770808",
+    "founded": "2011",
+    "position": "left",
+    "ideologies": [
+      "Māori nationalism",
+      "Democratic socialism",
+      "Nationalism",
+      "Socialism"
+    ],
+    "website": "https://mana.net.nz/",
+    "country": "NZ",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Mana_Movement",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mana_Movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1888545"
   }
 ]

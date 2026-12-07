@@ -550,6 +550,15 @@ const FLAGS = {
       g.append(el('circle', { cx, cy, r, fill: '#FFFFFF' }));
     }
   }],
+  NZ: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#00247D' }));
+    g.append(el('path', { d: 'M0 0L7.5 5M7.5 0L0 5', stroke: '#FFFFFF', 'stroke-width': 1.1 }));
+    g.append(el('path', { d: 'M3.75 0V5M0 2.5H7.5', stroke: '#FFFFFF', 'stroke-width': 1.6 }));
+    g.append(el('path', { d: 'M3.75 0V5M0 2.5H7.5', stroke: '#CC142B', 'stroke-width': 0.85 }));
+    for (const [cx, cy] of [[11.2, 2.2], [13.0, 4.2], [9.8, 4.5], [11.4, 7.8]]) {
+      g.append(el('circle', { cx, cy, r: 0.75, fill: '#CC142B', stroke: '#FFFFFF', 'stroke-width': 0.35 }));
+    }
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {

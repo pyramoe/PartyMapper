@@ -627,7 +627,18 @@ function buildGeography(raw) {
     regions: auRegions,
   });
 
-  const worldCountryCodes = new Set(['AU']);
+  // New Zealand (NZ)
+  const nzShape = byCode(raw.countries, 'ISO_A2_EH', 'NZ');
+  countries.push({
+    id: 'NZ',
+    name: 'New Zealand',
+    continent: 'OC',
+    paths: packRings(featureRings(nzShape), worldWindow, 0.015),
+    label: [172.5, -42.5],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
