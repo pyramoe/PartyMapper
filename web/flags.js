@@ -214,6 +214,12 @@ const FLAGS = {
     g.append(el('circle', { cx: 7.2, cy: 5, r: 1.6, fill: '#E30A17' }));
     g.append(el('circle', { cx: 7.7, cy: 5, r: 1.25, fill: '#FFFFFF' }));
   }],
+  NI: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#0067C6' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#0067C6' }));
+    g.append(el('polygon', { points: '7.5,3.8 8.7,5.9 6.3,5.9', fill: '#D4AF37' }));
+  }],
   NL: H('#AE1C28', '#FFFFFF', '#21468B'),
   NO: CROSS('#BA0C2F', '#00205B', '#FFFFFF'),
   PA: ['custom', g => {
