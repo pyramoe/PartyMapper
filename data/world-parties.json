@@ -8514,5 +8514,1223 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated"
+  },
+  {
+    "id": "ar-lla",
+    "nativeName": "La Libertad Avanza",
+    "englishName": "Liberty Advances",
+    "abbreviation": "LLA",
+    "color": "#6D28D9",
+    "founded": "2021",
+    "position": "far-right",
+    "ideologies": [
+      "Right-libertarianism",
+      "Right-wing populism",
+      "Conservatism",
+      "Economic liberalism",
+      "Libertarianism",
+      "Populism",
+      "Liberalism"
+    ],
+    "governmentRole": "main-government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Argentina",
+        "seats": 95,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Argentine legislative election",
+        "date": "2025-10-26",
+        "seats": 64,
+        "source": "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election"
+      },
+      {
+        "election": "2023 Argentine general election",
+        "date": "2023-11-19",
+        "voteShare": 55.65,
+        "source": "https://en.wikipedia.org/wiki/2023_Argentine_general_election"
+      }
+    ],
+    "website": "https://lalibertadavanza.com.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/La_Libertad_Avanza",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/La_Libertad_Avanza"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q108454548"
+  },
+  {
+    "id": "ar-pj",
+    "nativeName": "Partido Justicialista",
+    "englishName": "Justicialist Party",
+    "abbreviation": "PJ",
+    "aliases": [
+      "Peronism",
+      "Fuerza Patria",
+      "Unión por la Patria"
+    ],
+    "color": "#0EA5E9",
+    "founded": "1946",
+    "position": "centre-left",
+    "ideologies": [
+      "Peronism",
+      "Left-wing populism",
+      "Social democracy",
+      "Christian democracy",
+      "Populism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CDI / Centrist Democrat International",
+      "São Paulo Forum",
+      "COPPPAL"
+    ],
+    "governmentRole": "main-opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Argentina",
+        "seats": 93,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Argentine legislative election",
+        "date": "2025-10-26",
+        "seats": 47,
+        "source": "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election"
+      },
+      {
+        "election": "2023 Argentine general election",
+        "date": "2023-11-19",
+        "voteShare": 44.35,
+        "source": "https://en.wikipedia.org/wiki/2023_Argentine_general_election"
+      }
+    ],
+    "website": "https://pj.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Justicialist_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Justicialist_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1053668"
+  },
+  {
+    "id": "ar-pro",
+    "nativeName": "Propuesta Republicana",
+    "englishName": "Republican Proposal",
+    "abbreviation": "PRO",
+    "color": "#FACC15",
+    "founded": "2005",
+    "position": "centre-right",
+    "ideologies": [
+      "Liberal conservatism",
+      "Economic liberalism",
+      "Conservatism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "IDU / International Democracy Union"
+    ],
+    "website": "https://pro.com.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Republican_Proposal",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Republican_Proposal"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1507720"
+  },
+  {
+    "id": "ar-ucr",
+    "nativeName": "Unión Cívica Radical",
+    "englishName": "Radical Civic Union",
+    "abbreviation": "UCR",
+    "color": "#DC2626",
+    "founded": "1891",
+    "position": "centre",
+    "ideologies": [
+      "Social liberalism",
+      "Social democracy",
+      "Radicalism",
+      "Socialism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "SI / Socialist International"
+    ],
+    "website": "https://ucr.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Radical_Civic_Union",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Radical_Civic_Union"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q123585"
+  },
+  {
+    "id": "ar-fr",
+    "nativeName": "Frente Renovador",
+    "englishName": "Renewal Front",
+    "abbreviation": "FR",
+    "color": "#0284C7",
+    "founded": "2013",
+    "position": "centre",
+    "ideologies": [
+      "Peronism",
+      "Centrism",
+      "Social liberalism",
+      "Liberalism"
+    ],
+    "website": "https://frenterenovador.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Renewal_Front",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Renewal_Front"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q15120034"
+  },
+  {
+    "id": "ar-cc",
+    "nativeName": "Coalición Cívica ARI",
+    "englishName": "Civic Coalition ARI",
+    "abbreviation": "CC-ARI",
+    "color": "#15803D",
+    "founded": "2002",
+    "position": "centre",
+    "ideologies": [
+      "Social liberalism",
+      "Anti-corruption",
+      "Centrism",
+      "Liberalism"
+    ],
+    "website": "https://www.coalicioncivicaari.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Civic_Coalition_ARI",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Civic_Coalition_ARI"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1104292"
+  },
+  {
+    "id": "ar-ps",
+    "nativeName": "Partido Socialista",
+    "englishName": "Socialist Party",
+    "abbreviation": "PS",
+    "color": "#E11D48",
+    "founded": "1896",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Democratic socialism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "SI / Socialist International",
+      "PA / Progressive Alliance"
+    ],
+    "website": "https://www.partidosocialista.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Party_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Party_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1813766"
+  },
+  {
+    "id": "ar-gen",
+    "nativeName": "Generación para un Encuentro Nacional",
+    "englishName": "GEN Party",
+    "abbreviation": "GEN",
+    "color": "#16A34A",
+    "founded": "2007",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Progressivism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "PA / Progressive Alliance"
+    ],
+    "website": "https://www.partidogen.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/GEN_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GEN_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "ar-fpg",
+    "nativeName": "Frente Patria Grande",
+    "englishName": "Patria Grande Front",
+    "abbreviation": "FPG",
+    "color": "#0284C7",
+    "founded": "2018",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Left-wing populism",
+      "Feminism",
+      "Socialism",
+      "Populism"
+    ],
+    "internationalAffiliations": [
+      "São Paulo Forum"
+    ],
+    "website": "https://patriagrande.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Patria_Grande_Front",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Patria_Grande_Front"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q72964138"
+  },
+  {
+    "id": "ar-kolina",
+    "nativeName": "Kolina",
+    "englishName": "Kolina",
+    "abbreviation": "KOL",
+    "color": "#2563EB",
+    "founded": "2010",
+    "position": "centre-left",
+    "ideologies": [
+      "Peronism",
+      "Progressivism"
+    ],
+    "website": "https://es.wikipedia.org/wiki/Kolina",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Kolina",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kolina"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q5957490"
+  },
+  {
+    "id": "ar-ne",
+    "nativeName": "Nuevo Encuentro",
+    "englishName": "New Encounter",
+    "abbreviation": "NE",
+    "color": "#0EA5E9",
+    "founded": "2004",
+    "position": "centre-left",
+    "ideologies": [
+      "Progressivism",
+      "Social democracy",
+      "Peronism",
+      "Socialism"
+    ],
+    "website": "https://nuevoencuentro.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Encounter",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_Encounter"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q6046888"
+  },
+  {
+    "id": "ar-mpn",
+    "nativeName": "Movimiento Popular Neuquino",
+    "englishName": "Neuquén People's Movement",
+    "abbreviation": "MPN",
+    "color": "#1D4ED8",
+    "founded": "1961",
+    "position": "centre",
+    "ideologies": [
+      "Regionalism",
+      "Federalism",
+      "Peronism"
+    ],
+    "website": "https://www.mpn.com.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Neuqu%C3%A9n_People%27s_Movement",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Neuqu%C3%A9n_People%27s_Movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q7002024"
+  },
+  {
+    "id": "ar-jsrn",
+    "nativeName": "Juntos Somos Río Negro",
+    "englishName": "Together We Are Río Negro",
+    "abbreviation": "JSRN",
+    "color": "#16A34A",
+    "founded": "2015",
+    "position": "centre",
+    "ideologies": [
+      "Regionalism",
+      "Centrism"
+    ],
+    "website": "https://juntossomosrionegro.com.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Together_We_Are_R%C3%ADo_Negro",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Together_We_Are_R%C3%ADo_Negro"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q25405448"
+  },
+  {
+    "id": "ar-frc",
+    "nativeName": "Frente Renovador de la Concordia",
+    "englishName": "Front for the Renewal of Concord",
+    "abbreviation": "FRC",
+    "color": "#0369A1",
+    "founded": "2003",
+    "position": "centre",
+    "ideologies": [
+      "Regionalism",
+      "Peronism",
+      "Big tent"
+    ],
+    "website": "https://es.wikipedia.org/wiki/Frente_Renovador_de_la_Concordia_Social",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Front_for_the_Renewal_of_Concord",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Front_for_the_Renewal_of_Concord"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q5505872"
+  },
+  {
+    "id": "ar-mid",
+    "nativeName": "Movimiento de Integración y Desarrollo",
+    "englishName": "Integration and Development Movement",
+    "abbreviation": "MID",
+    "color": "#1E3A8A",
+    "founded": "1963",
+    "position": "centre-right",
+    "ideologies": [
+      "Developmentalism",
+      "Centrism"
+    ],
+    "website": "https://mid.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Integration_and_Development_Movement",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Integration_and_Development_Movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q6043223"
+  },
+  {
+    "id": "ar-pl",
+    "nativeName": "Partido Libertario",
+    "englishName": "Libertarian Party",
+    "abbreviation": "PL",
+    "color": "#7C3AED",
+    "founded": "2018",
+    "position": "right",
+    "ideologies": [
+      "Right-libertarianism",
+      "Economic liberalism",
+      "Libertarianism",
+      "Liberalism"
+    ],
+    "governmentRole": "government",
+    "website": "https://partidolibertario.com.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Libertarian_Party_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Libertarian_Party_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q113554426"
+  },
+  {
+    "id": "ar-pts",
+    "nativeName": "Partido de los Trabajadores Socialistas",
+    "englishName": "Socialist Workers' Party",
+    "abbreviation": "PTS",
+    "color": "#DC2626",
+    "founded": "1988",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Trotskyism",
+      "Socialist feminism",
+      "Socialism",
+      "Feminism"
+    ],
+    "internationalAffiliations": [
+      "FT-CI / Trotskyist Fraction – Fourth International"
+    ],
+    "results": [
+      {
+        "election": "2025 Argentine legislative election",
+        "date": "2025-10-26",
+        "seats": 3,
+        "source": "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election"
+      }
+    ],
+    "website": "https://www.pts.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Workers%27_Party_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Workers%27_Party_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q7551801"
+  },
+  {
+    "id": "ar-po",
+    "nativeName": "Partido Obrero",
+    "englishName": "Workers' Party",
+    "abbreviation": "PO",
+    "color": "#B91C1C",
+    "founded": "1964",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CRFI / Coordinating Committee for the Refoundation of the Fourth International"
+    ],
+    "website": "https://po.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Workers%27_Party_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Workers%27_Party_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q8034724"
+  },
+  {
+    "id": "ar-is",
+    "nativeName": "Izquierda Socialista",
+    "englishName": "Socialist Left",
+    "abbreviation": "IS",
+    "color": "#EF4444",
+    "founded": "2006",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "UIT-CI / International Workers' Unity – Fourth International"
+    ],
+    "website": "https://izquierdasocialista.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Left_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Left_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q11684178"
+  },
+  {
+    "id": "ar-mst",
+    "nativeName": "Movimiento Socialista de los Trabajadores",
+    "englishName": "Workers' Socialist Movement",
+    "abbreviation": "MST",
+    "color": "#991B1B",
+    "founded": "1992",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Trotskyism",
+      "Eco-socialism",
+      "Socialist feminism",
+      "Marxism",
+      "Socialism",
+      "Environmentalism",
+      "Feminism"
+    ],
+    "internationalAffiliations": [
+      "ISL / International Socialist League"
+    ],
+    "website": "https://mst.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Workers%27_Socialist_Movement_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Workers%27_Socialist_Movement_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q8034747"
+  },
+  {
+    "id": "ar-pv",
+    "nativeName": "Partido Verde",
+    "englishName": "Green Party",
+    "abbreviation": "PV",
+    "color": "#22C55E",
+    "founded": "2006",
+    "position": "centre-left",
+    "ideologies": [
+      "Green politics",
+      "Environmentalism"
+    ],
+    "internationalAffiliations": [
+      "GG / Global Greens"
+    ],
+    "website": "https://partidoverde.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Green_Party_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Green_Party_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "ar-ucede",
+    "nativeName": "Unión del Centro Democrático",
+    "englishName": "Union of the Democratic Centre",
+    "abbreviation": "UCeDé",
+    "color": "#1D4ED8",
+    "founded": "1982",
+    "position": "right",
+    "ideologies": [
+      "Classical liberalism",
+      "Conservative liberalism",
+      "Liberalism",
+      "Conservatism"
+    ],
+    "website": "https://ucede.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Union_of_the_Democratic_Centre_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Union_of_the_Democratic_Centre_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1795235"
+  },
+  {
+    "id": "ar-pdc",
+    "nativeName": "Partido Demócrata Cristiano",
+    "englishName": "Christian Democratic Party",
+    "abbreviation": "PDC",
+    "color": "#0284C7",
+    "founded": "1954",
+    "position": "centre",
+    "ideologies": [
+      "Christian democracy",
+      "Social conservatism",
+      "Conservatism"
+    ],
+    "internationalAffiliations": [
+      "CDI / Centrist Democrat International"
+    ],
+    "website": "https://www.democraciacristiana.com.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2723953"
+  },
+  {
+    "id": "ar-pd",
+    "nativeName": "Partido Demócrata",
+    "englishName": "Democratic Party",
+    "abbreviation": "PD",
+    "color": "#1E40AF",
+    "founded": "1931",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "Economic liberalism",
+      "Liberalism"
+    ],
+    "website": "https://partidodemocrata.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Party_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Party_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q832976"
+  },
+  {
+    "id": "ar-ru",
+    "nativeName": "Republicanos Unidos",
+    "englishName": "United Republicans",
+    "abbreviation": "RU",
+    "color": "#2563EB",
+    "founded": "2020",
+    "position": "right",
+    "ideologies": [
+      "Classical liberalism",
+      "Liberal conservatism",
+      "Liberalism",
+      "Conservatism"
+    ],
+    "website": "https://republicanosunidos.com.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/United_Republicans",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_Republicans"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q99853023"
+  },
+  {
+    "id": "ar-lds",
+    "nativeName": "Movimiento Libres del Sur",
+    "englishName": "Freemen of the South Movement",
+    "abbreviation": "LdS",
+    "color": "#0284C7",
+    "founded": "2006",
+    "position": "left",
+    "ideologies": [
+      "Left-wing nationalism",
+      "Democratic socialism",
+      "Feminism",
+      "Nationalism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "São Paulo Forum"
+    ],
+    "website": "https://libresdelsur.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Freemen_of_the_South_Movement",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Freemen_of_the_South_Movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q5501084"
+  },
+  {
+    "id": "ar-ph",
+    "nativeName": "Partido Humanista",
+    "englishName": "Humanist Party",
+    "abbreviation": "PH",
+    "color": "#F97316",
+    "founded": "1984",
+    "position": "left",
+    "ideologies": [
+      "Progressivism",
+      "Libertarian socialism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "São Paulo Forum"
+    ],
+    "website": "https://www.partidohumanista.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Humanist_Party_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Humanist_Party_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q5939363"
+  },
+  {
+    "id": "ar-pirata",
+    "nativeName": "Partido Pirata de Argentina",
+    "englishName": "Pirate Party of Argentina",
+    "abbreviation": "PPA",
+    "color": "#6B21A8",
+    "founded": "2009",
+    "position": "centre",
+    "ideologies": [
+      "Pirate politics",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "website": "https://partidopirata.com.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://es.wikipedia.org/wiki/Partido_Pirata_de_Argentina",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Partido_Pirata_de_Argentina"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "ar-nmas",
+    "nativeName": "Nuevo Movimiento al Socialismo",
+    "englishName": "New Movement for Socialism",
+    "abbreviation": "Nuevo MAS",
+    "color": "#DC2626",
+    "founded": "2003",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Trotskyism",
+      "Feminism",
+      "Communism",
+      "Marxism"
+    ],
+    "website": "https://izquierdaweb.com/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Movement_for_Socialism",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_Movement_for_Socialism"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1951193"
+  },
+  {
+    "id": "ar-polob",
+    "nativeName": "Política Obrera",
+    "englishName": "Workers' Politics",
+    "abbreviation": "POb",
+    "color": "#991B1B",
+    "founded": "2019",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "website": "https://politicaobrera.com/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://es.wikipedia.org/wiki/Pol%C3%ADtica_Obrera_(partido_pol%C3%ADtico)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Pol%C3%ADtica_Obrera_(partido_pol%C3%ADtico)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "ar-pca",
+    "nativeName": "Partido Comunista de la Argentina",
+    "englishName": "Communist Party of Argentina",
+    "abbreviation": "PCA",
+    "color": "#B91C1C",
+    "founded": "1918",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "IMCWP / International Meeting of Communist and Workers' Parties",
+      "São Paulo Forum"
+    ],
+    "website": "https://www.pca.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Communist_Party_of_Argentina",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Argentina"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2358124"
+  },
+  {
+    "id": "ar-pcr",
+    "nativeName": "Partido Comunista Revolucionario",
+    "englishName": "Revolutionary Communist Party",
+    "abbreviation": "PCR",
+    "aliases": [
+      "Partido del Trabajo y del Pueblo",
+      "PTP"
+    ],
+    "color": "#991B1B",
+    "founded": "1968",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism-Leninism-Maoism",
+      "Anti-revisionism",
+      "Socialism",
+      "Marxism"
+    ],
+    "website": "https://pcr.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_Party_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_Party_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2983913"
+  },
+  {
+    "id": "ar-pcce",
+    "nativeName": "Partido Comunista (Congreso Extraordinario)",
+    "englishName": "Communist Party (Extraordinary Congress)",
+    "abbreviation": "PCCE",
+    "color": "#DC2626",
+    "founded": "1996",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [
+      "São Paulo Forum"
+    ],
+    "website": "https://pcce.com.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Communist_Party_(Extraordinary_Congress)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_(Extraordinary_Congress)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "ar-pstu",
+    "nativeName": "Partido Socialista de los Trabajadores Unificado",
+    "englishName": "Unified Socialist Workers' Party",
+    "abbreviation": "PSTU",
+    "color": "#B91C1C",
+    "founded": "2011",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ],
+    "website": "https://www.pstu.com.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://es.wikipedia.org/wiki/Partido_Socialista_de_los_Trabajadores_Unificado_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Partido_Socialista_de_los_Trabajadores_Unificado_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "ar-ayl",
+    "nativeName": "Autodeterminación y Libertad",
+    "englishName": "Self-Determination and Freedom",
+    "abbreviation": "AyL",
+    "color": "#BE123C",
+    "founded": "2001",
+    "position": "far-left",
+    "ideologies": [
+      "Libertarian socialism",
+      "Anti-capitalism",
+      "Socialism"
+    ],
+    "website": "https://ayl.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Self-Determination_and_Freedom",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Self-Determination_and_Freedom"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "ar-prt",
+    "nativeName": "Partido Revolucionario de los Trabajadores",
+    "englishName": "Workers' Revolutionary Party",
+    "abbreviation": "PRT",
+    "color": "#7F1D1D",
+    "founded": "1965",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "website": "https://prtarg.com.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Workers%27_Revolutionary_Party_(Argentina)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Workers%27_Revolutionary_Party_(Argentina)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q4887424"
+  },
+  {
+    "id": "ar-somos",
+    "nativeName": "Somos Barrios de Pie",
+    "englishName": "Somos Barrios de Pie",
+    "abbreviation": "SOMOS",
+    "color": "#E11D48",
+    "founded": "2018",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Feminism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "São Paulo Forum"
+    ],
+    "website": "https://somosbarriosdepie.org.ar/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Somos_(political_party)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Somos_(political_party)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q17995954"
+  },
+  {
+    "id": "ar-rcia",
+    "nativeName": "Revolución – Organización Comunista Revolucionaria",
+    "englishName": "Revolution – RCI Argentina",
+    "abbreviation": "OCR",
+    "color": "#991B1B",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "website": "https://argentinamilitante.org/",
+    "country": "AR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
   }
 ]
