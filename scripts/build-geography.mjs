@@ -769,7 +769,18 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE']);
+  // Uruguay (UY)
+  const uyShape = byCode(raw.countries, 'ISO_A2_EH', 'UY');
+  countries.push({
+    id: 'UY',
+    name: 'Uruguay',
+    continent: 'SA',
+    paths: packRings(featureRings(uyShape), worldWindow, 0.015),
+    label: [-55.8, -32.8],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')

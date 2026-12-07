@@ -10974,5 +10974,964 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated"
+  },
+  {
+    "id": "uy-fa",
+    "nativeName": "Frente Amplio",
+    "englishName": "Broad Front",
+    "abbreviation": "FA",
+    "color": "#1D4ED8",
+    "founded": "1971",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Democratic socialism",
+      "Progressivism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "São Paulo Forum",
+      "COPPPAL"
+    ],
+    "governmentRole": "main-government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Representatives of Uruguay",
+        "seats": 48,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      },
+      {
+        "chamber": "Senate of Uruguay",
+        "seats": 16,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Uruguayan presidential runoff",
+        "date": "2024-11-24",
+        "voteShare": 52.08,
+        "source": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      },
+      {
+        "election": "2024 Uruguayan general election",
+        "date": "2024-10-27",
+        "voteShare": 43.94,
+        "seats": 48,
+        "source": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "website": "https://www.frenteamplio.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Broad_Front_(Uruguay)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Broad_Front_(Uruguay)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1066799"
+  },
+  {
+    "id": "uy-pn",
+    "nativeName": "Partido Nacional",
+    "englishName": "National Party",
+    "abbreviation": "PN",
+    "aliases": [
+      "Partido Blanco"
+    ],
+    "color": "#0EA5E9",
+    "founded": "1836",
+    "position": "centre-right",
+    "ideologies": [
+      "Conservatism",
+      "Liberal conservatism",
+      "Christian democracy"
+    ],
+    "internationalAffiliations": [
+      "IDU / International Democracy Union",
+      "CDI / Centrist Democrat International"
+    ],
+    "governmentRole": "main-opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Representatives of Uruguay",
+        "seats": 29,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      },
+      {
+        "chamber": "Senate of Uruguay",
+        "seats": 9,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Uruguayan presidential runoff",
+        "date": "2024-11-24",
+        "voteShare": 47.92,
+        "source": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      },
+      {
+        "election": "2024 Uruguayan general election",
+        "date": "2024-10-27",
+        "voteShare": 26.77,
+        "seats": 29,
+        "source": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "website": "https://www.partidonacional.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/National_Party_(Uruguay)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/National_Party_(Uruguay)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1549793"
+  },
+  {
+    "id": "uy-pc",
+    "nativeName": "Partido Colorado",
+    "englishName": "Colorado Party",
+    "abbreviation": "PC",
+    "color": "#DC2626",
+    "founded": "1836",
+    "position": "centre-right",
+    "ideologies": [
+      "Liberalism",
+      "Batllism",
+      "Social liberalism"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Representatives of Uruguay",
+        "seats": 17,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      },
+      {
+        "chamber": "Senate of Uruguay",
+        "seats": 5,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Uruguayan general election",
+        "date": "2024-10-27",
+        "voteShare": 16.85,
+        "seats": 17,
+        "source": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "website": "https://partidocolorado.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Colorado_Party_(Uruguay)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Colorado_Party_(Uruguay)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1430823"
+  },
+  {
+    "id": "uy-is",
+    "nativeName": "Identidad Soberana",
+    "englishName": "Sovereign Identity",
+    "abbreviation": "IS",
+    "color": "#1E3A8A",
+    "founded": "2022",
+    "position": "right",
+    "ideologies": [
+      "Populism",
+      "Nationalism"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Representatives of Uruguay",
+        "seats": 2,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Uruguayan general election",
+        "date": "2024-10-27",
+        "voteShare": 2.83,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "website": "https://identidadsoberana.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Sovereign_Identity",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sovereign_Identity"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q127347656"
+  },
+  {
+    "id": "uy-ca",
+    "nativeName": "Cabildo Abierto",
+    "englishName": "Open Cabildo",
+    "abbreviation": "CA",
+    "color": "#D97706",
+    "founded": "2019",
+    "position": "right",
+    "ideologies": [
+      "National conservatism",
+      "Right-wing populism",
+      "Social conservatism",
+      "Conservatism",
+      "Populism"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Representatives of Uruguay",
+        "seats": 2,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Uruguayan general election",
+        "date": "2024-10-27",
+        "voteShare": 2.58,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "website": "https://cabildoabierto.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Cabildo_Abierto_(political_party)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cabildo_Abierto_(political_party)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "uy-pi",
+    "nativeName": "Partido Independiente",
+    "englishName": "Independent Party",
+    "abbreviation": "PI",
+    "color": "#7C3AED",
+    "founded": "2002",
+    "position": "centre",
+    "ideologies": [
+      "Social democracy",
+      "Christian democracy",
+      "Centrism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CDI / Centrist Democrat International"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Representatives of Uruguay",
+        "seats": 1,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Uruguayan general election",
+        "date": "2024-10-27",
+        "voteShare": 1.8,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "website": "https://partidoindependiente.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Independent_Party_(Uruguay)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Independent_Party_(Uruguay)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1624802"
+  },
+  {
+    "id": "uy-peri",
+    "nativeName": "Partido Ecologista Radical Intransigente",
+    "englishName": "Intransigent Radical Ecologist Party",
+    "abbreviation": "PERI",
+    "color": "#16A34A",
+    "founded": "2013",
+    "position": "centre",
+    "ideologies": [
+      "Green politics",
+      "Environmentalism"
+    ],
+    "results": [
+      {
+        "election": "2024 Uruguayan general election",
+        "date": "2024-10-27",
+        "voteShare": 0.59,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      },
+      {
+        "election": "2019 Uruguayan general election",
+        "date": "2019-10-27",
+        "voteShare": 1.38,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2019_Uruguayan_general_election"
+      }
+    ],
+    "website": "https://peri.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Intransigent_Radical_Ecologist_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Intransigent_Radical_Ecologist_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q17166476"
+  },
+  {
+    "id": "uy-pca",
+    "nativeName": "Partido Constitucional Ambientalista",
+    "englishName": "Constitutional Environmentalist Party",
+    "abbreviation": "PCA",
+    "color": "#22C55E",
+    "founded": "2023",
+    "position": "centre-right",
+    "ideologies": [
+      "Green conservatism",
+      "Environmentalism",
+      "Constitutionalism",
+      "Conservatism"
+    ],
+    "results": [
+      {
+        "election": "2024 Uruguayan general election",
+        "date": "2024-10-27",
+        "voteShare": 0.49,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "website": "https://es.wikipedia.org/wiki/Partido_Constitucional_Ambientalista",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://es.wikipedia.org/wiki/Partido_Constitucional_Ambientalista",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Partido_Constitucional_Ambientalista"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q130536248"
+  },
+  {
+    "id": "uy-up",
+    "nativeName": "Unidad Popular – Frente de Trabajadores",
+    "englishName": "Popular Unity – Workers' Front",
+    "abbreviation": "UP-FT",
+    "aliases": [
+      "Asamblea Popular"
+    ],
+    "color": "#B91C1C",
+    "founded": "2006",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Anti-capitalism",
+      "Anti-imperialism"
+    ],
+    "results": [
+      {
+        "election": "2024 Uruguayan general election",
+        "date": "2024-10-27",
+        "voteShare": 0.41,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "website": "https://unidadpopular.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Popular_Unity_(Uruguay)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Popular_Unity_(Uruguay)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q18417007"
+  },
+  {
+    "id": "uy-pva",
+    "nativeName": "Partido Verde Animalista",
+    "englishName": "Green Animalist Party",
+    "abbreviation": "PVA",
+    "color": "#15803D",
+    "founded": "2018",
+    "position": "centre-left",
+    "ideologies": [
+      "Green politics",
+      "Environmentalism"
+    ],
+    "website": "https://es.wikipedia.org/wiki/Partido_Verde_Animalista",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://es.wikipedia.org/wiki/Partido_Verde_Animalista",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Partido_Verde_Animalista"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q65027995"
+  },
+  {
+    "id": "uy-pd",
+    "nativeName": "Partido Digital",
+    "englishName": "Digital Party",
+    "abbreviation": "PD",
+    "color": "#0284C7",
+    "founded": "2018",
+    "position": "centre",
+    "ideologies": [
+      "E-democracy",
+      "Centrism"
+    ],
+    "website": "https://partidodigital.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Digital_Party_(Uruguay)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Digital_Party_(Uruguay)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "uy-pcn",
+    "nativeName": "Partido por los Cambios Necesarios",
+    "englishName": "Party for Necessary Changes",
+    "abbreviation": "PCN",
+    "color": "#0369A1",
+    "founded": "2023",
+    "position": "centre-right",
+    "ideologies": [
+      "Reformism",
+      "Liberal conservatism",
+      "Conservatism"
+    ],
+    "results": [
+      {
+        "election": "2024 Uruguayan general election",
+        "date": "2024-10-27",
+        "voteShare": 0.13,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+      }
+    ],
+    "website": "https://es.wikipedia.org/wiki/Partido_por_los_Cambios_Necesarios",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://es.wikipedia.org/wiki/Partido_por_los_Cambios_Necesarios",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Partido_por_los_Cambios_Necesarios"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "uy-par",
+    "nativeName": "Partido Avanzar Republicano",
+    "englishName": "Republican Advance Party",
+    "abbreviation": "PAR",
+    "color": "#1E40AF",
+    "founded": "2023",
+    "position": "centre-right",
+    "ideologies": [
+      "Liberalism",
+      "Republicanism"
+    ],
+    "website": "https://es.wikipedia.org/wiki/Partido_Avanzar_Republicano",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://es.wikipedia.org/wiki/Partido_Avanzar_Republicano",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Partido_Avanzar_Republicano"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "uy-ps",
+    "nativeName": "Partido Socialista del Uruguay",
+    "englishName": "Socialist Party of Uruguay",
+    "abbreviation": "PSU",
+    "color": "#DC2626",
+    "founded": "1910",
+    "position": "centre-left",
+    "ideologies": [
+      "Democratic socialism",
+      "Social democracy",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "PA / Progressive Alliance",
+      "São Paulo Forum"
+    ],
+    "website": "https://ps.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Party_of_Uruguay",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Party_of_Uruguay"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1282824"
+  },
+  {
+    "id": "uy-pcu",
+    "nativeName": "Partido Comunista del Uruguay",
+    "englishName": "Communist Party of Uruguay",
+    "abbreviation": "PCU",
+    "color": "#B91C1C",
+    "founded": "1920",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "IMCWP / International Meeting of Communist and Workers' Parties",
+      "São Paulo Forum"
+    ],
+    "website": "https://pcu.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Communist_Party_of_Uruguay",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Uruguay"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1535996"
+  },
+  {
+    "id": "uy-mpp",
+    "nativeName": "Movimiento de Participación Popular",
+    "englishName": "Movement of Popular Participation",
+    "abbreviation": "MPP",
+    "color": "#15803D",
+    "founded": "1989",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Left-wing populism",
+      "Socialism",
+      "Populism"
+    ],
+    "internationalAffiliations": [
+      "São Paulo Forum"
+    ],
+    "website": "https://mpp.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Movement_of_Popular_Participation",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Movement_of_Popular_Participation"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1570461"
+  },
+  {
+    "id": "uy-pvp",
+    "nativeName": "Partido por la Victoria del Pueblo",
+    "englishName": "People's Victory Party",
+    "abbreviation": "PVP",
+    "color": "#BE123C",
+    "founded": "1975",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Libertarian socialism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "São Paulo Forum"
+    ],
+    "website": "https://pvp.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/People%27s_Victory_Party_(Uruguay)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/People%27s_Victory_Party_(Uruguay)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "uy-va",
+    "nativeName": "Vertiente Artiguista",
+    "englishName": "Artiguist Stream",
+    "abbreviation": "VA",
+    "color": "#0284C7",
+    "founded": "1989",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Progressivism",
+      "Socialism"
+    ],
+    "website": "https://vertiente.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Artiguist_Stream",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Artiguist_Stream"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q3037090"
+  },
+  {
+    "id": "uy-au",
+    "nativeName": "Asamblea Uruguay",
+    "englishName": "Uruguay Assembly",
+    "abbreviation": "AU",
+    "color": "#2563EB",
+    "founded": "1994",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Third Way",
+      "Socialism"
+    ],
+    "website": "https://asambleauruguay.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Uruguay_Assembly",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Uruguay_Assembly"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2867024"
+  },
+  {
+    "id": "uy-ne",
+    "nativeName": "Nuevo Espacio",
+    "englishName": "New Space",
+    "abbreviation": "NE",
+    "color": "#E11D48",
+    "founded": "1989",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Social liberalism",
+      "Socialism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "SI / Socialist International"
+    ],
+    "website": "https://nuevoespacio.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Space_(Uruguay)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_Space_(Uruguay)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1851370"
+  },
+  {
+    "id": "uy-pdc",
+    "nativeName": "Partido Demócrata Cristiano del Uruguay",
+    "englishName": "Christian Democratic Party of Uruguay",
+    "abbreviation": "PDC",
+    "color": "#1D4ED8",
+    "founded": "1962",
+    "position": "centre-left",
+    "ideologies": [
+      "Christian democracy",
+      "Christian left"
+    ],
+    "internationalAffiliations": [
+      "CDI / Centrist Democrat International"
+    ],
+    "website": "https://pdcuruguay.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_of_Uruguay",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_of_Uruguay"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q3140829"
+  },
+  {
+    "id": "uy-m26",
+    "nativeName": "Movimiento 26 de Marzo",
+    "englishName": "March 26 Movement",
+    "abbreviation": "M26",
+    "color": "#991B1B",
+    "founded": "1971",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [
+      "São Paulo Forum"
+    ],
+    "website": "https://www.26demarzo.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/March_26_Movement",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/March_26_Movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q3123247"
+  },
+  {
+    "id": "uy-pcr",
+    "nativeName": "Partido Comunista Revolucionario del Uruguay",
+    "englishName": "Revolutionary Communist Party of Uruguay",
+    "abbreviation": "PCR",
+    "color": "#7F1D1D",
+    "founded": "1972",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism-Leninism-Maoism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ],
+    "website": "https://pcr.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_Party_of_Uruguay",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_Party_of_Uruguay"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q11698026"
+  },
+  {
+    "id": "uy-pt",
+    "nativeName": "Partido de los Trabajadores",
+    "englishName": "Workers' Party",
+    "abbreviation": "PT",
+    "color": "#DC2626",
+    "founded": "1984",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CRFI / Coordinating Committee for the Refoundation of the Fourth International"
+    ],
+    "website": "https://pt.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Workers%27_Party_(Uruguay)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Workers%27_Party_(Uruguay)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q3135956"
+  },
+  {
+    "id": "uy-ist",
+    "nativeName": "Izquierda Socialista de los Trabajadores",
+    "englishName": "Socialist Workers' Left",
+    "abbreviation": "IST",
+    "color": "#991B1B",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ],
+    "website": "https://ist.org.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Workers_League_%E2%80%93_Fourth_International",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Workers_League_%E2%80%93_Fourth_International"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "uy-cts",
+    "nativeName": "Corriente de Trabajadores por el Socialismo",
+    "englishName": "Workers' Current for Socialism",
+    "abbreviation": "CTS",
+    "color": "#B91C1C",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "FT-CI / Trotskyist Fraction – Fourth International"
+    ],
+    "website": "https://www.laizquierdadiario.com.uy/",
+    "country": "UY",
+    "regions": [],
+    "wikipedia": "https://es.wikipedia.org/wiki/Fracci%C3%B3n_Trotskista_-_Cuarta_Internacional",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Fracci%C3%B3n_Trotskista_-_Cuarta_Internacional"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
   }
 ]

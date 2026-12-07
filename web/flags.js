@@ -608,6 +608,14 @@ const FLAGS = {
     g.append(el('circle', { cx: 7.5, cy: 5, r: 1.05, fill: '#FCBF49', stroke: '#85340A', 'stroke-width': 0.18 }));
   }],
   PE: V('#D91023', '#FFFFFF', '#D91023'),
+  UY: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
+    for (let i = 1; i < 9; i += 2) {
+      g.append(el('rect', { y: ((i * 10) / 9).toFixed(2), width: 15, height: (10 / 9).toFixed(2), fill: '#001489' }));
+    }
+    g.append(el('rect', { x: 0, y: 0, width: 5.5, height: 5.56, fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 2.75, cy: 2.78, r: 1.45, fill: '#FCD116', stroke: '#7B3F00', 'stroke-width': 0.2 }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
