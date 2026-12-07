@@ -212,6 +212,7 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
   const sv = geography.countries.find(c => c.id === 'SV');
   const ni = geography.countries.find(c => c.id === 'NI');
   const hn = geography.countries.find(c => c.id === 'HN');
+  const gt = geography.countries.find(c => c.id === 'GT');
   const pr = geography.countries.find(c => c.id === 'PR');
   assert.ok(us && us.continent === 'NA' && us.regions.length === 51);
   assert.ok(ca && ca.continent === 'NA' && ca.regions.length === 13);
@@ -227,6 +228,7 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
   assert.ok(sv && sv.continent === 'NA' && sv.paths.length > 0);
   assert.ok(ni && ni.continent === 'NA' && ni.paths.length > 0);
   assert.ok(hn && hn.continent === 'NA' && hn.paths.length > 0);
+  assert.ok(gt && gt.continent === 'NA' && gt.paths.length > 0);
   assert.ok(pr && pr.continent === 'NA' && !pr.inset && pr.paths.length > 0);
   assert.ok(!us.regions.find(r => r.id === 'US-AK')?.inset && us.regions.find(r => r.id === 'US-AK')?.paths.length > 0);
   assert.ok(!us.regions.find(r => r.id === 'US-HI')?.inset && us.regions.find(r => r.id === 'US-HI')?.paths.length > 0);
