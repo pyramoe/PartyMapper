@@ -63,6 +63,8 @@ const mainlandWindow = [-32, 25, 68, 81.5];
 const greenlandWindow = [-76, 59, -10, 84];
 const northAmericaWindow = [-179.9, 7, -10, 84];
 const transatlanticWindow = [-179.9, 7, 68, 84];
+const worldWindow = [-179.9, -58, 179.9, 84];
+const eastOfEuropeWindow = [68, 25, 179.9, 84];
 const usContiguousWindow = [-126, 24, -66, 50];
 const alaskaWindow = [-179.9, 51, -129, 72];
 const hawaiiWindow = [-161, 18.5, -154.5, 22.5];
@@ -572,9 +574,16 @@ function buildGeography(raw) {
     .map(feature=>packRings(featureRings(feature), northAmericaWindow, 0.025)).filter(paths=>paths.length)
     .map(paths=>({paths}));
   const contextAll = raw.countries.features.filter(({properties:p})=>
-    !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&!naTerritoryCodes.has(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
-    .map(feature=>packRings(featureRings(feature), transatlanticWindow, 0.025)).filter(paths=>paths.length)
+    !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL','AQ'].includes(p.ISO_A2_EH)&&!naTerritoryCodes.has(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
+    .map(feature=>packRings(featureRings(feature), worldWindow, 0.035)).filter(paths=>paths.length)
     .map(paths=>({paths}));
+  for (const eastCode of ['RU', 'KZ']) {
+    const eastFeature = byCode(raw.countries, 'ISO_A2_EH', eastCode);
+    if (eastFeature) {
+      const eastPaths = packRings(featureRings(eastFeature), eastOfEuropeWindow, 0.035);
+      if (eastPaths.length) contextAll.push({ paths: eastPaths });
+    }
+  }
   return {version:1,sources,bounds:mainlandWindow,countries,context,contextNA,contextAll};
 }
 

@@ -30,7 +30,7 @@ function rebuildCatalog() {
 }
 
 function regionCountries(current) {
-  const regionView = current?.settings?.region ?? 'transatlantic';
+  const regionView = current?.settings?.region ?? 'world';
   const base = geography.countries.filter(country => {
     const cont = country.continent ?? 'EU';
     if (regionView === 'europe') return cont === 'EU';
@@ -939,7 +939,8 @@ function render(redrawPanel = true) {
   for (const btn of document.querySelectorAll('[data-mode-choice]')) {
     btn.setAttribute('aria-pressed', String(btn.dataset.modeChoice === current.mode));
   }
-  const regionView = current.settings.region ?? 'transatlantic';
+  const rawRegion = current.settings.region ?? 'world';
+  const regionView = rawRegion === 'transatlantic' ? 'world' : rawRegion;
   for (const btn of document.querySelectorAll('[data-region-choice]')) {
     btn.setAttribute('aria-pressed', String(btn.dataset.regionChoice === regionView));
   }

@@ -63,7 +63,7 @@ function assignment(territory, country, config) {
 }
 
 export function visibleTerritories(geography, config) {
-  const regionView = config?.settings?.region ?? 'transatlantic';
+  const regionView = config?.settings?.region ?? 'world';
   const countries = geography.countries.filter(country => {
     const cont = country.continent ?? 'EU';
     if (regionView === 'europe') return cont === 'EU';
@@ -132,7 +132,7 @@ const lambertNA = makeLambert(-100, 28, 62, 46);
 
 function kavrayskiyAll(lon, lat) {
   const phi = lat * RAD;
-  const lam = (lon + 50) * RAD;
+  const lam = lon * RAD;
   return [1.5 * lam * Math.sqrt(Math.max(0.01, 1 / 3 - (phi / Math.PI) ** 2)), -phi];
 }
 
@@ -145,7 +145,7 @@ function equirectangularNA(lon, lat) {
 }
 
 function equirectangularAll(lon, lat) {
-  return [(lon + 50) * Math.cos(45 * RAD) * RAD, (45 - lat) * RAD];
+  return [lon * RAD, -lat * RAD];
 }
 
 function fitProjection(project, frame, window) {
@@ -357,7 +357,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   if (!geography) throw new Error('The geographic data must be loaded before initializing a map.');
   const token = 'party-map-'+(++mapCount);
   const svg = svgNode('svg', {
-    class:'political-map', role:'group', tabindex:0, 'aria-label':'Interactive political map of Europe',
+    class:'political-map', role:'group', tabindex:0, 'aria-label':'Interactive political map of the world',
     style:'width:100%;height:100%;display:block;touch-action:none;user-select:none',
   });
   const appearance = svgNode('style',{},[
@@ -386,7 +386,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   }
 
   function adjustView(next) {
-    const zoom = clamp(numberOr(next.zoom,1),1,14);
+    const zoom = clamp(numberOr(next.zoom,1),1,24);
     const padX = frame.w*0.2, padY = frame.h*0.2;
     const x = clamp(numberOr(next.x,0), (1-zoom)*(frame.x+frame.w)-padX,(1-zoom)*frame.x+padX);
     const y = clamp(numberOr(next.y,0), (1-zoom)*(frame.y+frame.h)-padY,(1-zoom)*frame.y+padY);
@@ -402,7 +402,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   }
 
   function zoomBy(factor, point = [frame.x+frame.w/2,frame.y+frame.h/2]) {
-    const zoom = clamp(view.zoom*numberOr(factor,1),1,14);
+    const zoom = clamp(view.zoom*numberOr(factor,1),1,24);
     const ratio = zoom/view.zoom;
     const [x,y] = point;
     adjustView({zoom,x:x-(x-view.x)*ratio,y:y-(y-view.y)*ratio});
@@ -455,7 +455,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     if (settings.title) svg.append(textNode(18,30,settings.title,{font,size:25,fill:ink,weight:750}));
     if (settings.subtitle) svg.append(textNode(18,header-8,settings.subtitle,{font,size:13,fill:ink,weight:500}));
 
-    const regionView = settings.region ?? 'transatlantic';
+    const regionView = settings.region ?? 'world';
     const isEurope = regionView === 'europe';
     const isNA = regionView === 'north-america';
     const isEqui = settings.projection === 'equirectangular';
@@ -468,7 +468,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       ? fitProjection(isEqui ? equirectangular : lambert, mapFrame, [-24, 32, 63, 73])
       : isNA
         ? fitProjection(isEqui ? equirectangularNA : lambertNA, mapFrame, [-168, 7.2, -16, 81])
-        : fitProjection(isEqui ? equirectangularAll : kavrayskiyAll, mapFrame, [-168, 7.2, 62, 81]);
+        : fitProjection(isEqui ? equirectangularAll : kavrayskiyAll, mapFrame, [-175, -56, 175, 80]);
 
     // Only Greenland uses an inset box, and only in Europe-only view (in All view it sits in its true position).
     const euInsetSize = Math.min(frame.w * 0.133, frame.h * 0.19);

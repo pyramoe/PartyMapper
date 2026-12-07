@@ -7,7 +7,7 @@ export const defaults = Object.freeze({
   colourMode: 'party',
   legend: true, legendPlacement: 'right', legendGroup: 'country', legendCountryStyle: 'flag-code',
   font: 'system-ui', fontSize: 13, title: '', subtitle: '', width: 1920, height: 1440,
-  transparent: false, projection: 'lambert', region: 'transatlantic'
+  transparent: false, projection: 'lambert', region: 'world'
 });
 
 export function newMap(name = 'Untitled map') {
@@ -57,7 +57,7 @@ export function normalizeMap(raw, fallbackName = 'Imported map') {
     legendCountryStyle: ['flag-code', 'flag-name', 'code', 'name', 'flag'],
     font: ['system-ui', 'Georgia', 'Arial', 'Verdana'],
     projection: ['lambert', 'equirectangular'],
-    region: ['transatlantic', 'europe', 'north-america'],
+    region: ['world', 'transatlantic', 'europe', 'north-america'],
     colourMode: ['party', 'ep', 'spectrum'],
   };
   const bounds = { width: [120, 8192], height: [120, 8192], borderWidth: [0, 6], regionBorderWidth: [0, 6], logoSize: [6, 90], fontSize: [8, 40] };
