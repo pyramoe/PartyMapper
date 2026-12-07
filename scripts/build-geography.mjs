@@ -148,10 +148,11 @@ function featureRings(feature) {
 function naturalShape(feature, id, name, options={}) {
   if (!feature) throw new Error('Missing geographic feature ' + id);
   const props = feature.properties;
+  const win = options.window ?? (options.inset ? greenlandWindow : mainlandWindow);
+  const tol = options.tolerance ?? (options.point ? 0.001 : 0.015);
   return {
     id,name,
-    paths:packRings(featureRings(feature), options.inset ? greenlandWindow : mainlandWindow,
-      options.point ? 0.001 : 0.015),
+    paths:packRings(featureRings(feature), win, tol),
     label:options.label ?? [rounded(props.LABEL_X),rounded(props.LABEL_Y)],
     ...(options.point ? {point:true} : {}),
     ...(options.inset ? {inset:options.inset} : {}),
@@ -247,8 +248,12 @@ function buildGeography(raw) {
   const countries = [];
   for (const [id,name] of Object.entries(countryNames)) {
     const shape = byCode(raw.countries,'ISO_A2_EH',id) ?? byCode(raw.tiny,'ISO_A2_EH',id);
-    const country = naturalShape(shape,id,name,{point:microstates.has(id),
-      label:id==='KZ'?[56.5,49.5]:undefined});
+    const isTranscontinental = id === 'RU' || id === 'KZ';
+    const country = naturalShape(shape,id,name,{
+      point:microstates.has(id),
+      window:isTranscontinental ? worldWindow : undefined,
+      tolerance:isTranscontinental ? 0.025 : undefined,
+    });
     country.regions = [];
     if (nuts[id]) {
       country.paths = packRings(nuts[id]([id]), mainlandWindow,0);
@@ -577,13 +582,6 @@ function buildGeography(raw) {
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL','AQ'].includes(p.ISO_A2_EH)&&!naTerritoryCodes.has(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
     .map(feature=>packRings(featureRings(feature), worldWindow, 0.035)).filter(paths=>paths.length)
     .map(paths=>({paths}));
-  for (const eastCode of ['RU', 'KZ']) {
-    const eastFeature = byCode(raw.countries, 'ISO_A2_EH', eastCode);
-    if (eastFeature) {
-      const eastPaths = packRings(featureRings(eastFeature), eastOfEuropeWindow, 0.035);
-      if (eastPaths.length) contextAll.push({ paths: eastPaths });
-    }
-  }
   return {version:1,sources,bounds:mainlandWindow,countries,context,contextNA,contextAll};
 }
 
