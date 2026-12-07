@@ -326,6 +326,17 @@ const FLAGS = {
     g.append(el('rect', { x: 7.5, width: 7.5, height: 10, fill: '#FFFFFF' }));
     g.append(el('circle', { cx: 11.2, cy: 5, r: 1.4, fill: '#D4AF37' }));
   }],
+  VE: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#FFCC00' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#00247D' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#CF142B' }));
+    for (let i = 0; i < 8; i++) {
+      const a = Math.PI + ((i + 0.5) / 8) * Math.PI;
+      const cx = (7.5 + 3.1 * Math.cos(a)).toFixed(2);
+      const cy = (6.3 + 2.1 * Math.sin(a)).toFixed(2);
+      g.append(el('circle', { cx, cy, r: 0.34, fill: '#FFFFFF' }));
+    }
+  }],
   XK: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#244AA5' }));
     g.append(el('polygon', { points: '7.5,3 10.2,5.6 7.5,8.2 4.8,5.6', fill: '#D0A650' }));

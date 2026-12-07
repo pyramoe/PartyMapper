@@ -850,7 +850,18 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR']);
+  // Venezuela (VE)
+  const veShape = byCode(raw.countries, 'ISO_A2_EH', 'VE');
+  countries.push({
+    id: 'VE',
+    name: 'Venezuela',
+    continent: 'SA',
+    paths: packRings(featureRings(veShape), worldWindow, 0.018),
+    label: [-66.6, 7.1],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
