@@ -90,10 +90,13 @@ export function visibleTerritories(geography, config) {
     const appearance = subdivisionEnabled(config,country) && consolidate && !matchesNational
       ? { ...national, partyId: regional[0].partyId, color: regional[0].color }
       : national;
+    const viewCountry = (regionView === 'europe' && country.europePaths)
+      ? { ...country, paths: country.europePaths, label: country.europeLabel ?? country.label }
+      : country;
     return [
-      { ...country, ...appearance, country, regional: false },
+      { ...viewCountry, ...appearance, country: viewCountry, regional: false },
       ...(country.insets ?? []).map(inset => ({
-        ...inset, ...appearance, country, regional: false, hideMarker: true,
+        ...inset, ...appearance, country: viewCountry, regional: false, hideMarker: true,
       })),
     ];
   });
@@ -499,11 +502,9 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const clipped = svgNode('g', { 'clip-path': 'url(#' + clipId + ')' });
     cameraLayer = svgNode('g');
     const contextLayer = svgNode('g', { 'aria-hidden': 'true', 'pointer-events': 'none' });
-    const contextShapes = isEurope
-      ? (geography.context ?? [])
-      : isNA
-        ? (geography.contextNA ?? [])
-        : (geography.contextAll ?? geography.context ?? []);
+    const contextShapes = (isEurope || isNA)
+      ? []
+      : (geography.contextAll ?? geography.context ?? []);
     for (const shape of contextShapes) {
       contextLayer.append(svgNode('path', {
         d: pathData(shape.paths, mapProject), fill: neutral, opacity: 0.46, 'fill-rule': 'evenodd',

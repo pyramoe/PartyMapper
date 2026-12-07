@@ -308,6 +308,10 @@ function buildGeography(raw) {
       window:isTranscontinental ? worldWindow : undefined,
       tolerance:isTranscontinental ? 0.025 : undefined,
     });
+    if (isTranscontinental) {
+      country.europePaths = packRings(featureRings(shape), mainlandWindow, 0.015);
+      country.europeLabel = centroid(country.europePaths);
+    }
     country.regions = [];
     if (nuts[id]) {
       country.paths = packRings(nuts[id]([id]), mainlandWindow,0);
