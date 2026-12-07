@@ -682,7 +682,18 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO']);
+  // Chile (CL)
+  const clShape = byCode(raw.countries, 'ISO_A2_EH', 'CL');
+  countries.push({
+    id: 'CL',
+    name: 'Chile',
+    continent: 'SA',
+    paths: packRings(featureRings(clShape), worldWindow, 0.018),
+    label: [-70.65, -33.45],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
