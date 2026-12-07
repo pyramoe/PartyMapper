@@ -262,4 +262,13 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
   assert.equal(naOnly.find(u => u.id === 'CA-ON')?.partyId, 'ca-lpc');
   assert.equal(naOnly.find(u => u.id === 'PR')?.partyId, 'pr-pnp');
   assert.ok(naOnly.some(u => u.id === 'BZ'));
+
+  const latAmOnly = visibleTerritories(geography, normalizeMap({ mode: 'national', selections: {}, settings: { region: 'latin-america' } }));
+  const latAmIds = new Set(latAmOnly.map(u => u.country.id));
+  for (const id of ['MX', 'BZ', 'GT', 'CR', 'PA', 'CU', 'DO', 'JM', 'PR', 'AR', 'BO', 'BR', 'CL', 'CO', 'EC', 'FK', 'GF', 'GY', 'PE', 'PY', 'SR', 'UY', 'VE']) {
+    assert.ok(latAmIds.has(id), 'Latin America view should include ' + id);
+  }
+  for (const id of ['US', 'CA', 'DK', 'DE', 'FR', 'AU', 'JP']) {
+    assert.ok(!latAmIds.has(id), 'Latin America view should exclude ' + id);
+  }
 });

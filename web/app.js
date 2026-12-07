@@ -1,4 +1,4 @@
-import { displayColor, newMap, normalizeMap, subdivided, inheritedParty, effectiveParty, scopedSplit, isSeparateTerritory, mergeCatalog, openWorkspace } from './state.js';
+import { displayColor, newMap, normalizeMap, subdivided, inheritedParty, effectiveParty, scopedSplit, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, visibleTerritories } from './map.js';
 import { createPartyPanel, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties } from './export.js';
@@ -35,6 +35,7 @@ function regionCountries(current) {
     const cont = country.continent ?? 'EU';
     if (regionView === 'europe') return cont === 'EU';
     if (regionView === 'north-america') return cont === 'NA';
+    if (regionView === 'latin-america') return isLatinAmericaCountry(country);
     return true;
   });
   if (regionView === 'north-america') {

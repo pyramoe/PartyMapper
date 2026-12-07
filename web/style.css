@@ -167,6 +167,12 @@ h1, h2, p { margin: 0; }
   color: var(--text);
   box-shadow: var(--shadow-sm);
 }
+#region-segmented {
+  display: grid;
+  grid-auto-flow: row;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+}
 
 /* Workspace layout */
 .workspace {

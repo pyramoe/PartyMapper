@@ -31,6 +31,20 @@ const validPartyId = id => typeof id === 'string' && partyId.test(id) && !blocke
 const entries = value => value && typeof value === 'object' && !Array.isArray(value) ? Object.entries(value) : [];
 const limited = (value, limit) => typeof value === 'string' ? value.trim().slice(0, limit) : '';
 
+export const LATIN_AMERICA_CODES = new Set([
+  // South America (12 sovereign + 2 territories)
+  'AR', 'BO', 'BR', 'CL', 'CO', 'EC', 'FK', 'GF', 'GY', 'PE', 'PY', 'SR', 'UY', 'VE',
+  // Mexico & Central America (8)
+  'MX', 'BZ', 'GT', 'SV', 'HN', 'NI', 'CR', 'PA',
+  // Caribbean (28)
+  'CU', 'BS', 'JM', 'DO', 'HT', 'PR', 'VI', 'GP', 'MQ', 'BL', 'MF', 'KY', 'TC', 'VG',
+  'AI', 'MS', 'AW', 'CW', 'SX', 'AG', 'KN', 'DM', 'LC', 'VC', 'BB', 'GD', 'TT', 'BQ',
+]);
+
+export function isLatinAmericaCountry(country) {
+  return Boolean(country && LATIN_AMERICA_CODES.has(country.id));
+}
+
 export function normalizeMap(raw, fallbackName = 'Imported map') {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) throw new Error('This file does not contain a map.');
   const result = newMap(limited(raw.name, 90) || fallbackName);
@@ -57,7 +71,7 @@ export function normalizeMap(raw, fallbackName = 'Imported map') {
     legendCountryStyle: ['flag-code', 'flag-name', 'code', 'name', 'flag'],
     font: ['system-ui', 'Georgia', 'Arial', 'Verdana'],
     projection: ['lambert', 'equirectangular'],
-    region: ['world', 'transatlantic', 'europe', 'north-america'],
+    region: ['world', 'transatlantic', 'europe', 'north-america', 'latin-america'],
     colourMode: ['party', 'ep', 'spectrum'],
   };
   const bounds = { width: [120, 8192], height: [120, 8192], borderWidth: [0, 6], regionBorderWidth: [0, 6], logoSize: [6, 90], fontSize: [8, 40] };

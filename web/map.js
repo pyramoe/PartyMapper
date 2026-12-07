@@ -1,4 +1,4 @@
-import { displayColor, inheritedParty, isSeparateTerritory } from './state.js';
+import { displayColor, inheritedParty, isSeparateTerritory, isLatinAmericaCountry } from './state.js';
 import { regionBoundaries, crossBorderBoundaries } from './region-boundaries.js';
 import { transnationalPartyKey } from './transnational.js';
 import { placeLabels } from './label-layout.js';
@@ -68,6 +68,7 @@ export function visibleTerritories(geography, config) {
     const cont = country.continent ?? 'EU';
     if (regionView === 'europe') return cont === 'EU';
     if (regionView === 'north-america') return cont === 'NA';
+    if (regionView === 'latin-america') return isLatinAmericaCountry(country);
     return true;
   });
   const result = countries.flatMap(country => {
@@ -144,6 +145,10 @@ function equirectangular(lon, lat) {
 
 function equirectangularNA(lon, lat) {
   return [(lon + 100) * Math.cos(45 * RAD) * RAD, (45 - lat) * RAD];
+}
+
+function equirectangularLatAm(lon, lat) {
+  return [(lon + 76) * Math.cos(12 * RAD) * RAD, (-12 - lat) * RAD];
 }
 
 function equirectangularAll(lon, lat) {
@@ -476,8 +481,9 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const regionView = settings.region ?? 'world';
     const isEurope = regionView === 'europe';
     const isNA = regionView === 'north-america';
+    const isLatAm = regionView === 'latin-america';
     const isEqui = settings.projection === 'equirectangular';
-    const margin = (!isEurope && !isNA) ? 0 : Math.min(frame.w, frame.h) * 0.022;
+    const margin = (!isEurope && !isNA && !isLatAm) ? 0 : Math.min(frame.w, frame.h) * 0.022;
     const mapFrame = {
       x: frame.x + margin, y: frame.y + margin,
       w: Math.max(1, frame.w - margin * 2), h: Math.max(1, frame.h - margin * 2),
@@ -486,7 +492,9 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       ? fitProjection(isEqui ? equirectangular : lambert, mapFrame, [-24, 32, 63, 73])
       : isNA
         ? fitProjection(isEqui ? equirectangularNA : lambertNA, mapFrame, [-168, 7.2, -16, 84])
-        : fitProjection(isEqui ? equirectangularAll : millerAll, mapFrame, [-180, -56, 180, 84]);
+        : isLatAm
+          ? fitProjection(isEqui ? equirectangularLatAm : millerAll, mapFrame, [-118, -56, -34, 33])
+          : fitProjection(isEqui ? equirectangularAll : millerAll, mapFrame, [-180, -56, 180, 84]);
 
     // Only Greenland uses an inset box, and only in Europe-only view (in All view it sits in its true position).
     const euInsetSize = Math.min(frame.w * 0.133, frame.h * 0.19);
@@ -502,7 +510,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const clipped = svgNode('g', { 'clip-path': 'url(#' + clipId + ')' });
     cameraLayer = svgNode('g');
     const contextLayer = svgNode('g', { 'aria-hidden': 'true', 'pointer-events': 'none' });
-    const contextShapes = (isEurope || isNA)
+    const contextShapes = (isEurope || isNA || isLatAm)
       ? []
       : (geography.contextAll ?? geography.context ?? []);
     for (const shape of contextShapes) {

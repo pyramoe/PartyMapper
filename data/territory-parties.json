@@ -2973,7 +2973,8 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q100989633"
+    "qid": "Q100989633",
+    "website": "https://en.wikipedia.org/wiki/P%C3%A9yi_Guyane"
   },
   {
     "id": "gf-mdes",
@@ -3113,7 +3114,8 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q106899676"
+    "qid": "Q106899676",
+    "website": "https://fr.wikipedia.org/wiki/Guyane_rassemblement"
   },
   {
     "id": "gf-nfg",
@@ -3129,11 +3131,20 @@
       "Regionalism",
       "Socialism"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://fr.wikipedia.org/wiki/Nouvelle_Force_de_Guyane"
+      }
+    ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Nouvelle_Force_de_Guyane"
+    ],
+    "website": "https://fr.wikipedia.org/wiki/Nouvelle_Force_de_Guyane"
   },
   {
     "id": "gf-lfi",
