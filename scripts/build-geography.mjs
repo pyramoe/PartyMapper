@@ -570,6 +570,41 @@ function buildGeography(raw) {
     ],
   });
 
+  // Worldwide European & North American overseas territories and dependencies
+  const overseasTerritories = [
+    ['GF', 'GF', 'French Guiana', false],
+    ['RE', 'RE', 'Réunion', true],
+    ['YT', 'YT', 'Mayotte', true],
+    ['NCL', 'NC', 'New Caledonia', false],
+    ['PF', 'PF', 'French Polynesia', true],
+    ['WF', 'WF', 'Wallis and Futuna', true],
+    ['FK', 'FK', 'Falkland Islands', false],
+    ['SH', 'SH', 'Saint Helena, Ascension and Tristan da Cunha', true],
+    ['PN', 'PN', 'Pitcairn Islands', true],
+    ['GU', 'GU', 'Guam', true],
+    ['MP', 'MP', 'Northern Mariana Islands', true],
+    ['AS', 'AS', 'American Samoa', true],
+  ];
+  const overseasNeCodes = new Set(overseasTerritories.map(([, neCode]) => neCode));
+  for (const [id, neCode, name, isPoint] of overseasTerritories) {
+    const shape = byCode(raw.subunits, 'ISO_A2_EH', neCode)
+      ?? byCode(raw.countries, 'ISO_A2_EH', neCode)
+      ?? byCode(raw.tiny, 'ISO_A2_EH', neCode);
+    if (!shape) throw new Error('Missing overseas territory shape: ' + id);
+    const paths = packRings(featureRings(shape), worldWindow, isPoint ? 0.004 : 0.012);
+    const props = shape.properties;
+    const label = [rounded(props.LABEL_X), rounded(props.LABEL_Y)];
+    countries.push({
+      id,
+      name,
+      continent: 'OVERSEAS',
+      paths,
+      label,
+      ...(isPoint ? { point: true } : {}),
+      regions: [],
+    });
+  }
+
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
     .map(feature=>packRings(featureRings(feature))).filter(paths=>paths.length)
@@ -579,7 +614,7 @@ function buildGeography(raw) {
     .map(feature=>packRings(featureRings(feature), northAmericaWindow, 0.025)).filter(paths=>paths.length)
     .map(paths=>({paths}));
   const contextAll = raw.countries.features.filter(({properties:p})=>
-    !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL','AQ'].includes(p.ISO_A2_EH)&&!naTerritoryCodes.has(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
+    !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL','AQ'].includes(p.ISO_A2_EH)&&!naTerritoryCodes.has(p.ISO_A2_EH)&&!overseasNeCodes.has(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
     .map(feature=>packRings(featureRings(feature), worldWindow, 0.035)).filter(paths=>paths.length)
     .map(paths=>({paths}));
   return {version:1,sources,bounds:mainlandWindow,countries,context,contextNA,contextAll};

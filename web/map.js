@@ -372,6 +372,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   let frame = {x:0,y:0,w:VIEW_WIDTH,h:630};
   let view = {zoom:1,x:0,y:0};
   let cameraLayer;
+  let wrapWorldWidth = 0;
   let labels = [];
   let avoidLabelOverlap = true;
   const logoPlacements = new Map();
@@ -388,7 +389,15 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   function adjustView(next) {
     const zoom = clamp(numberOr(next.zoom,1),1,24);
     const padX = frame.w*0.2, padY = frame.h*0.2;
-    const x = clamp(numberOr(next.x,0), (1-zoom)*(frame.x+frame.w)-padX,(1-zoom)*frame.x+padX);
+    let x;
+    if (wrapWorldWidth > 0) {
+      const period = wrapWorldWidth * zoom;
+      const center = (1 - zoom) * (frame.x + frame.w / 2);
+      const rawX = numberOr(next.x, 0);
+      x = center + ((((rawX - center + period / 2) % period) + period) % period) - period / 2;
+    } else {
+      x = clamp(numberOr(next.x,0), (1-zoom)*(frame.x+frame.w)-padX,(1-zoom)*frame.x+padX);
+    }
     const y = clamp(numberOr(next.y,0), (1-zoom)*(frame.y+frame.h)-padY,(1-zoom)*frame.y+padY);
     view = {zoom,x,y};
     cameraLayer?.setAttribute('transform','translate('+x+' '+y+') scale('+zoom+')');
@@ -572,7 +581,20 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const markers = svgNode('g',{'pointer-events':'none','aria-hidden':'true'});
     const fixed = svgNode('g');
     labels = [];
-    cameraLayer.append(contextLayer,land,regionJoins,countryLines,crossBorderJoins,pointLayer,markers);
+    if (!isEurope && !isNA) {
+      wrapWorldWidth = Math.abs(mapProject(180, 0)[0] - mapProject(-180, 0)[0]);
+      const worldTileId = token + '-world-tile';
+      const worldTile = svgNode('g', { id: worldTileId });
+      worldTile.append(contextLayer, land, regionJoins, countryLines, crossBorderJoins, pointLayer, markers);
+      cameraLayer.append(
+        svgNode('use', { href: '#' + worldTileId, x: coordinates(-wrapWorldWidth), 'pointer-events': 'none', 'aria-hidden': 'true' }),
+        svgNode('use', { href: '#' + worldTileId, x: coordinates(wrapWorldWidth), 'pointer-events': 'none', 'aria-hidden': 'true' }),
+        worldTile,
+      );
+    } else {
+      wrapWorldWidth = 0;
+      cameraLayer.append(contextLayer,land,regionJoins,countryLines,crossBorderJoins,pointLayer,markers);
+    }
     clipped.append(cameraLayer,fixed);
     svg.append(clipped);
     let logoCounter = 0;
