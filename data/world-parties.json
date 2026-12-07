@@ -4089,5 +4089,956 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated"
+  },
+  {
+    "id": "kr-dpk",
+    "nativeName": "더불어민주당",
+    "englishName": "Democratic Party of Korea",
+    "abbreviation": "DPK",
+    "color": "#004EA2",
+    "founded": "2014",
+    "position": "centre-left",
+    "ideologies": [
+      "Liberalism",
+      "Social liberalism",
+      "Reformism"
+    ],
+    "governmentRole": "main-government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly of South Korea",
+        "seats": 170,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 South Korean presidential election",
+        "date": "2025-06-03",
+        "voteShare": 49.42,
+        "source": "https://en.wikipedia.org/wiki/2025_South_Korean_presidential_election"
+      },
+      {
+        "election": "2024 South Korean legislative election",
+        "date": "2024-04-10",
+        "voteShare": 50.5,
+        "seats": 175,
+        "source": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "website": "https://theminjoo.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Party_of_Korea",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Party_of_Korea"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q15978686"
+  },
+  {
+    "id": "kr-ppp",
+    "nativeName": "국민의힘",
+    "englishName": "People Power Party",
+    "abbreviation": "PPP",
+    "color": "#E61E2B",
+    "founded": "2020",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "National conservatism",
+      "Economic liberalism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "IDU / International Democracy Union"
+    ],
+    "governmentRole": "main-opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly of South Korea",
+        "seats": 108,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 South Korean presidential election",
+        "date": "2025-06-03",
+        "voteShare": 41.15,
+        "source": "https://en.wikipedia.org/wiki/2025_South_Korean_presidential_election"
+      },
+      {
+        "election": "2024 South Korean legislative election",
+        "date": "2024-04-10",
+        "voteShare": 36.67,
+        "seats": 108,
+        "source": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "website": "https://www.peoplepowerparty.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/People_Power_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/People_Power_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q85412437"
+  },
+  {
+    "id": "kr-rkp",
+    "nativeName": "조국혁신당",
+    "englishName": "Rebuilding Korea Party",
+    "abbreviation": "RKP",
+    "color": "#0073CF",
+    "founded": "2024",
+    "position": "centre-left",
+    "ideologies": [
+      "Progressivism",
+      "Social liberalism",
+      "Reformism",
+      "Liberalism"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly of South Korea",
+        "seats": 12,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 South Korean legislative election",
+        "date": "2024-04-10",
+        "voteShare": 24.25,
+        "seats": 12,
+        "source": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "website": "https://rebuildingkoreaparty.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Rebuilding_Korea_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rebuilding_Korea_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q124657368"
+  },
+  {
+    "id": "kr-rp",
+    "nativeName": "개혁신당",
+    "englishName": "Reform Party",
+    "abbreviation": "RP",
+    "color": "#FF7210",
+    "founded": "2024",
+    "position": "centre-right",
+    "ideologies": [
+      "Conservative liberalism",
+      "Reformism",
+      "Economic liberalism",
+      "Liberalism",
+      "Conservatism"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly of South Korea",
+        "seats": 3,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 South Korean presidential election",
+        "date": "2025-06-03",
+        "voteShare": 8.34,
+        "source": "https://en.wikipedia.org/wiki/2025_South_Korean_presidential_election"
+      },
+      {
+        "election": "2024 South Korean legislative election",
+        "date": "2024-04-10",
+        "voteShare": 3.62,
+        "seats": 3,
+        "source": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "website": "https://www.reformparty.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Reform_Party_(South_Korea)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Reform_Party_(South_Korea)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q124335482"
+  },
+  {
+    "id": "kr-pp",
+    "nativeName": "진보당",
+    "englishName": "Progressive Party",
+    "abbreviation": "PP",
+    "color": "#D6001C",
+    "founded": "2017",
+    "position": "left",
+    "ideologies": [
+      "Progressivism",
+      "Left-wing nationalism",
+      "Democratic socialism",
+      "Nationalism",
+      "Socialism"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly of South Korea",
+        "seats": 3,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 South Korean legislative election",
+        "date": "2024-04-10",
+        "seats": 3,
+        "source": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "website": "https://jinboparty.com/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Progressive_Party_(South_Korea%2C_2017)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Progressive_Party_(South_Korea%2C_2017)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q42109033"
+  },
+  {
+    "id": "kr-bip",
+    "nativeName": "기본소득당",
+    "englishName": "Basic Income Party",
+    "abbreviation": "BIP",
+    "color": "#00D2C3",
+    "founded": "2020",
+    "position": "centre-left",
+    "ideologies": [
+      "Universal basic income",
+      "Progressivism",
+      "Social liberalism",
+      "Liberalism"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly of South Korea",
+        "seats": 1,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "website": "https://www.basicincomeparty.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Basic_Income_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Basic_Income_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q85974516"
+  },
+  {
+    "id": "kr-sdp",
+    "nativeName": "사회민주당",
+    "englishName": "Social Democratic Party",
+    "abbreviation": "SDP",
+    "color": "#F58400",
+    "founded": "2024",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Progressivism",
+      "Socialism"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly of South Korea",
+        "seats": 1,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "website": "https://www.samindang.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(South_Korea)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(South_Korea)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q126318506"
+  },
+  {
+    "id": "kr-nfdp",
+    "nativeName": "새미래민주당",
+    "englishName": "New Future Democratic Party",
+    "abbreviation": "NFDP",
+    "color": "#45BABD",
+    "founded": "2024",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Social liberalism",
+      "Reformism",
+      "Liberalism"
+    ],
+    "formerNames": [
+      "New Future Party"
+    ],
+    "results": [
+      {
+        "election": "2024 South Korean legislative election",
+        "date": "2024-04-10",
+        "voteShare": 1.7,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "website": "https://newfutureparty.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Future_Democratic_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_Future_Democratic_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q124427745"
+  },
+  {
+    "id": "kr-jp",
+    "nativeName": "정의당",
+    "englishName": "Justice Party",
+    "abbreviation": "JP",
+    "color": "#FFCC00",
+    "founded": "2012",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Progressivism",
+      "Green politics",
+      "Socialism",
+      "Environmentalism"
+    ],
+    "internationalAffiliations": [
+      "PA / Progressive Alliance"
+    ],
+    "results": [
+      {
+        "election": "2024 South Korean legislative election",
+        "date": "2024-04-10",
+        "voteShare": 2.14,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      },
+      {
+        "election": "2020 South Korean legislative election",
+        "date": "2020-04-15",
+        "voteShare": 9.67,
+        "seats": 6,
+        "source": "https://en.wikipedia.org/wiki/2020_South_Korean_legislative_election"
+      }
+    ],
+    "website": "https://www.justice21.org/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Justice_Party_(South_Korea)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Justice_Party_(South_Korea)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q487520"
+  },
+  {
+    "id": "kr-lup",
+    "nativeName": "자유통일당",
+    "englishName": "Liberty Unification Party",
+    "abbreviation": "LUP",
+    "color": "#0958A7",
+    "founded": "2016",
+    "position": "far-right",
+    "ideologies": [
+      "Christian right",
+      "Ultraconservatism",
+      "Anti-communism",
+      "Conservatism"
+    ],
+    "results": [
+      {
+        "election": "2024 South Korean legislative election",
+        "date": "2024-04-10",
+        "voteShare": 2.26,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "website": "https://www.jayutongil.com/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Liberty_Unification_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Liberty_Unification_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q85984520"
+  },
+  {
+    "id": "kr-gpk",
+    "nativeName": "녹색당",
+    "englishName": "Green Party Korea",
+    "abbreviation": "GPK",
+    "color": "#5FB22B",
+    "founded": "2012",
+    "position": "centre-left",
+    "ideologies": [
+      "Green politics",
+      "Environmentalism",
+      "Grassroots democracy"
+    ],
+    "internationalAffiliations": [
+      "GG / Global Greens"
+    ],
+    "website": "https://www.kgreens.org/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Green_Party_Korea",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Green_Party_Korea"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q487475"
+  },
+  {
+    "id": "kr-minsaeng",
+    "nativeName": "기후민생당",
+    "englishName": "Minsaeng Party",
+    "abbreviation": "MP",
+    "color": "#0BA95F",
+    "founded": "2020",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Liberalism",
+      "Environmentalism"
+    ],
+    "website": "https://minsaengparty.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Party_for_Democracy_and_Peace_(2025)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Party_for_Democracy_and_Peace_(2025)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q86221543"
+  },
+  {
+    "id": "kr-orp",
+    "nativeName": "우리공화당",
+    "englishName": "Our Republican Party",
+    "abbreviation": "ORP",
+    "color": "#009944",
+    "founded": "2017",
+    "position": "far-right",
+    "ideologies": [
+      "Right-wing populism",
+      "National conservatism",
+      "Anti-communism",
+      "Populism",
+      "Conservatism"
+    ],
+    "website": "https://ourrp.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Our_Republican_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Our_Republican_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q97230855"
+  },
+  {
+    "id": "kr-nrp",
+    "nativeName": "국가혁명당",
+    "englishName": "National Revolutionary Party",
+    "abbreviation": "NRP",
+    "color": "#E7141A",
+    "founded": "2019",
+    "position": "syncretic",
+    "ideologies": [
+      "Populism",
+      "Conservatism"
+    ],
+    "website": "https://www.nrparty.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/National_Revolutionary_Party_(South_Korea%2C_2020)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/National_Revolutionary_Party_(South_Korea%2C_2020)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q83791499"
+  },
+  {
+    "id": "kr-ptp",
+    "nativeName": "소나무당",
+    "englishName": "Pine Tree Party",
+    "abbreviation": "PTP",
+    "color": "#004A26",
+    "founded": "2024",
+    "position": "centre-left",
+    "ideologies": [
+      "Reformism",
+      "Liberalism"
+    ],
+    "results": [
+      {
+        "election": "2024 South Korean legislative election",
+        "date": "2024-04-10",
+        "voteShare": 0.44,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+      }
+    ],
+    "website": "https://sonamuparty.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Pine_Tree_Party_(South_Korea)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pine_Tree_Party_(South_Korea)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q125476988"
+  },
+  {
+    "id": "kr-wp",
+    "nativeName": "여성의당",
+    "englishName": "Women's Party",
+    "abbreviation": "WP",
+    "color": "#8222C3",
+    "founded": "2020",
+    "position": "centre-left",
+    "ideologies": [
+      "Feminism",
+      "Women's rights"
+    ],
+    "website": "https://womensparty.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Women's_Party_(South_Korea)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Women's_Party_(South_Korea)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q85982563"
+  },
+  {
+    "id": "kr-dlp",
+    "nativeName": "자유의새벽당",
+    "englishName": "Dawn of Liberty Party",
+    "abbreviation": "DLP",
+    "color": "#1E293B",
+    "founded": "2019",
+    "position": "right",
+    "ideologies": [
+      "Right-libertarianism",
+      "Conservatism",
+      "Libertarianism"
+    ],
+    "website": "https://www.dawnofliberty.org/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Dawn_of_Liberty_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dawn_of_Liberty_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q61096321"
+  },
+  {
+    "id": "kr-mirae",
+    "nativeName": "미래당",
+    "englishName": "Our Future Party",
+    "abbreviation": "OFP",
+    "color": "#00A9E0",
+    "founded": "2017",
+    "position": "centre-left",
+    "ideologies": [
+      "Progressivism",
+      "Youth politics"
+    ],
+    "website": "https://ourfuture.kr/",
+    "country": "KR",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://ourfuture.kr/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-saenuri",
+    "nativeName": "새누리당",
+    "englishName": "Saenuri Party (2017)",
+    "abbreviation": "SP",
+    "color": "#C9151E",
+    "founded": "2017",
+    "position": "far-right",
+    "ideologies": [
+      "Conservatism",
+      "Right-wing populism",
+      "Populism"
+    ],
+    "website": "https://saenuriparty.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Saenuri_Party_(2017)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saenuri_Party_(2017)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q29168122"
+  },
+  {
+    "id": "kr-lp",
+    "nativeName": "노동당",
+    "englishName": "Labor Party",
+    "abbreviation": "LP",
+    "color": "#FF0000",
+    "founded": "2008",
+    "position": "far-left",
+    "ideologies": [
+      "Democratic socialism",
+      "Eco-socialism",
+      "Socialism",
+      "Environmentalism"
+    ],
+    "website": "https://www.laborparty.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Labor_Party_(South_Korea)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Labor_Party_(South_Korea)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q15863879"
+  },
+  {
+    "id": "kr-pdp",
+    "nativeName": "민중민주당",
+    "englishName": "People's Democracy Party",
+    "abbreviation": "PDP",
+    "color": "#7A1C1C",
+    "founded": "2016",
+    "position": "far-left",
+    "ideologies": [
+      "Left-wing nationalism",
+      "Anti-imperialism",
+      "Socialism",
+      "Nationalism"
+    ],
+    "website": "https://pdp21.kr/",
+    "country": "KR",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/People's_Democracy_Party_(South_Korea)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/People's_Democracy_Party_(South_Korea)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q39079242"
+  },
+  {
+    "id": "kr-ws",
+    "nativeName": "노동자연대",
+    "englishName": "Workers' Solidarity",
+    "abbreviation": "WS",
+    "color": "#DC2626",
+    "founded": "1990",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Marxism",
+      "Revolutionary socialism",
+      "Communism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "IST / International Socialist Tendency"
+    ],
+    "website": "https://wspaper.org/",
+    "country": "KR",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://wspaper.org/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-bg",
+    "nativeName": "볼셰비키그룹",
+    "englishName": "Bolshevik Group",
+    "abbreviation": "BG",
+    "color": "#991B1B",
+    "founded": "2006",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Trotskyism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CRFI / Coordinating Committee for the Refoundation of the Fourth International"
+    ],
+    "website": "https://bolshevikgroup.org/",
+    "country": "KR",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://bolshevikgroup.org/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-platformc",
+    "nativeName": "플랫폼C",
+    "englishName": "Platform C",
+    "abbreviation": "PC",
+    "color": "#BE123C",
+    "founded": "2019",
+    "position": "far-left",
+    "ideologies": [
+      "Eco-socialism",
+      "Marxism",
+      "Socialism",
+      "Trotskyism",
+      "Communism",
+      "Environmentalism"
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "website": "https://platformc.kr/",
+    "country": "KR",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://platformc.kr/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-rci",
+    "nativeName": "혁명적 공산주의 인터내셔널 한국",
+    "englishName": "Revolutionary Communist International (South Korea)",
+    "abbreviation": "RCI",
+    "color": "#B91C1C",
+    "founded": "2024",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Trotskyism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "website": "https://marxist.com/",
+    "country": "KR",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://marxist.com/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-srwp",
+    "nativeName": "사회변혁노동자당",
+    "englishName": "Socialist Revolutionary Workers' Party",
+    "abbreviation": "SRWP",
+    "color": "#DC2626",
+    "founded": "2016",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Anti-capitalism"
+    ],
+    "website": "https://www.bhdang.com/",
+    "country": "KR",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.bhdang.com/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "kr-mts",
+    "nativeName": "사회주의를 향한 전진",
+    "englishName": "March to Socialism",
+    "abbreviation": "MTS",
+    "color": "#B91C1C",
+    "founded": "2018",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism"
+    ],
+    "website": "https://junjin.org/",
+    "country": "KR",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://junjin.org/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
   }
 ]

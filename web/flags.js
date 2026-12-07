@@ -563,6 +563,14 @@ const FLAGS = {
     g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
     g.append(el('circle', { cx: 7.5, cy: 5, r: 3, fill: '#BC002D' }));
   }],
+  KR: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 2.3, fill: '#CD2E3A' }));
+    g.append(el('path', { d: 'M5.2 5a2.3 2.3 0 0 0 4.6 0a1.15 1.15 0 0 1-2.3 0a1.15 1.15 0 0 0-2.3 0z', fill: '#0047A0' }));
+    for (const [x1, y1, x2, y2] of [[2.2, 2.8, 3.8, 1.4], [11.2, 1.4, 12.8, 2.8], [2.2, 7.2, 3.8, 8.6], [11.2, 8.6, 12.8, 7.2]]) {
+      g.append(el('line', { x1, y1, x2, y2, stroke: '#111111', 'stroke-width': 1.1 }));
+    }
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {

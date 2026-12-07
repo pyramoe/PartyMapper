@@ -649,7 +649,18 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP']);
+  // South Korea (KR)
+  const krShape = byCode(raw.countries, 'ISO_A2_EH', 'KR');
+  countries.push({
+    id: 'KR',
+    name: 'South Korea',
+    continent: 'AS',
+    paths: packRings(featureRings(krShape), worldWindow, 0.015),
+    label: [127.8, 36.4],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
