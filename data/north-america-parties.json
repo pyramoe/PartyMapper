@@ -17176,9 +17176,11 @@
       "Social democracy",
       "Economic democracy",
       "Social justice",
-      "Nationalism"
+      "Nationalism",
+      "Socialism"
     ],
     "internationalAffiliations": [
+      "SI / Socialist International",
       "COPPPAL"
     ],
     "governmentRole": "main-government",
@@ -17265,9 +17267,13 @@
     "founded": "1973-09-27",
     "position": "centre-right",
     "ideologies": [
-      "Conservatism"
+      "Conservatism",
+      "Liberal conservatism",
+      "Economic liberalism",
+      "Liberalism"
     ],
     "internationalAffiliations": [
+      "IDU / International Democracy Union",
       "Caribbean Democrat Union"
     ],
     "governmentRole": "main-opposition",
@@ -17337,7 +17343,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-04",
-    "quality": "curated"
+    "quality": "curated",
+    "website": "https://www.udp.org.bz/"
   },
   {
     "id": "bz-bjm",
@@ -17353,7 +17360,9 @@
     "color": "#E88E7C",
     "founded": "2023",
     "ideologies": [
-      "Social justice"
+      "Social justice",
+      "Progressivism",
+      "Reformism"
     ],
     "internationalAffiliations": [],
     "results": [
@@ -17378,7 +17387,8 @@
     ],
     "status": "active",
     "verifiedAt": "2025-03-12",
-    "quality": "curated"
+    "quality": "curated",
+    "position": "centre-left"
   },
   {
     "id": "bz-pnp",
@@ -17390,7 +17400,8 @@
     "color": "#228B22",
     "ideologies": [
       "Anti-corruption",
-      "Electoral reform"
+      "Electoral reform",
+      "Nationalism"
     ],
     "internationalAffiliations": [],
     "results": [
@@ -17421,7 +17432,9 @@
     ],
     "status": "active",
     "verifiedAt": "2026-09-14",
-    "quality": "curated"
+    "quality": "curated",
+    "position": "centre",
+    "website": "http://www.pnpbelize.org"
   },
   {
     "id": "bz-pdm",
@@ -17434,7 +17447,10 @@
       "People's Development Movement"
     ],
     "color": "#FFDF00",
-    "ideologies": [],
+    "ideologies": [
+      "Centrism",
+      "Reformism"
+    ],
     "internationalAffiliations": [],
     "results": [
       {
@@ -17462,7 +17478,8 @@
     ],
     "status": "active",
     "verifiedAt": "2025-03-12",
-    "quality": "curated"
+    "quality": "curated",
+    "position": "centre"
   },
   {
     "id": "bz-godp",
@@ -17475,7 +17492,11 @@
       "Good Opportunity Development Party"
     ],
     "color": "#FFFFFF",
-    "ideologies": [],
+    "ideologies": [
+      "Centrism",
+      "Social liberalism",
+      "Liberalism"
+    ],
     "internationalAffiliations": [],
     "results": [
       {
@@ -17499,7 +17520,8 @@
     ],
     "status": "active",
     "verifiedAt": "2025-03-12",
-    "quality": "curated"
+    "quality": "curated",
+    "position": "centre"
   },
   {
     "id": "bz-bpp",
@@ -17516,7 +17538,8 @@
       "Progressivism",
       "Reformism",
       "Electoral reform",
-      "Republicanism"
+      "Republicanism",
+      "Socialism"
     ],
     "internationalAffiliations": [],
     "results": [
@@ -17589,7 +17612,8 @@
     "position": "centre-left",
     "ideologies": [
       "Social democracy",
-      "Progressivism"
+      "Progressivism",
+      "Socialism"
     ],
     "internationalAffiliations": [
       "São Paulo Forum"
@@ -17695,6 +17719,34 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-04",
-    "quality": "curated"
+    "quality": "curated",
+    "position": "centre",
+    "qid": "Q7936159"
+  },
+  {
+    "id": "bz-bgip",
+    "country": "BZ",
+    "regions": [],
+    "nativeName": "Belize Green Independent Party",
+    "englishName": "Belize Green Independent Party",
+    "abbreviation": "BGIP",
+    "color": "#15803D",
+    "founded": "2012",
+    "position": "centre-left",
+    "ideologies": [
+      "Green politics",
+      "Environmentalism"
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Belize_Green_Independent_Party",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Belize_Green_Independent_Party"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q21015628"
   }
 ]
