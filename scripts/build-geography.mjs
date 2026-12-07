@@ -638,7 +638,18 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ']);
+  // Japan (JP)
+  const jpShape = byCode(raw.countries, 'ISO_A2_EH', 'JP');
+  countries.push({
+    id: 'JP',
+    name: 'Japan',
+    continent: 'AS',
+    paths: packRings(featureRings(jpShape), worldWindow, 0.015),
+    label: [138.25, 36.2],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
