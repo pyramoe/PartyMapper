@@ -1046,3 +1046,6 @@
   - Matched the SVG `viewBox` aspect ratio dynamically to the live `.map-stage` container (with a `ResizeObserver` re-render on aspect changes) and removed inner frame padding in World view so the map fills the stage edge-to-edge without white pillarbox/letterbox bars.
   - Set `defaults.legend` to `false` in `web/state.js` so the map legend is optional and off by default (still toggleable via the Legend checkbox in Map Style); updated `tests/browser.mjs` to assert legend is off by default and verify Belize flag export when toggled on.
   - Verified `npm test` (59/59), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
+- **Stitched antimeridian-crossing polygons (Russia Chukotka & Wrangel Island)** (`scripts/build-geography.mjs`, `data/geography.json`):
+  - Added `stitchAntimeridianRings` in `scripts/build-geography.mjs` and widened `worldWindow` to `[-180, -58, 200, 84]` so Natural Earth's `±180°`-split polygons for Russia (Chukotka peninsula `27.35°E..190.27°E` and Wrangel Island `178.63°E..182.50°E`) merge into single unbroken polygons with no vertical seam near the Bering Strait.
+  - Verified `npm test` (59/59), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.

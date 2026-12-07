@@ -63,7 +63,7 @@ const mainlandWindow = [-32, 25, 68, 81.5];
 const greenlandWindow = [-76, 59, -10, 84];
 const northAmericaWindow = [-179.9, 7, -10, 84];
 const transatlanticWindow = [-179.9, 7, 68, 84];
-const worldWindow = [-179.9, -58, 179.9, 84];
+const worldWindow = [-180, -58, 200, 84];
 const eastOfEuropeWindow = [68, 25, 179.9, 84];
 const usContiguousWindow = [-126, 24, -66, 50];
 const alaskaWindow = [-179.9, 51, -129, 72];
@@ -139,9 +139,63 @@ function packRings(rings, bounds = mainlandWindow, tolerance = 0.012) {
   return packed;
 }
 
+function stitchAntimeridianRings(rings) {
+  const open = rings.map(r => (r.length > 1 && samePoint(r[0], r.at(-1)) ? r.slice(0, -1) : r.slice()));
+  const findRun = (pts, sign) => {
+    const onSeam = p => (sign > 0 ? p[0] >= 179.95 : p[0] <= -179.95);
+    const n = pts.length;
+    if (n < 3) return null;
+    for (let i = 0; i < n; i++) {
+      if (onSeam(pts[i]) && !onSeam(pts[(i - 1 + n) % n])) {
+        let len = 1;
+        while (len < n && onSeam(pts[(i + len) % n])) len++;
+        if (len >= 2) return { start: i, end: (i + len - 1) % n, len };
+      }
+    }
+    return null;
+  };
+  const used = new Set();
+  const out = [];
+  for (let i = 0; i < open.length; i++) {
+    if (used.has(i)) continue;
+    const W = open[i];
+    const wr = findRun(W, 1);
+    if (!wr) continue;
+    const a = W[wr.start], b = W[wr.end];
+    let match = -1, er = null;
+    for (let j = 0; j < open.length; j++) {
+      if (j === i || used.has(j)) continue;
+      const r = findRun(open[j], -1);
+      if (!r) continue;
+      const c = open[j][r.start], d = open[j][r.end];
+      if (Math.abs(a[1] - d[1]) < 0.25 && Math.abs(b[1] - c[1]) < 0.25) {
+        match = j; er = r; break;
+      }
+    }
+    if (match !== -1) {
+      used.add(i); used.add(match);
+      const E = open[match];
+      const merged = [];
+      const wKeep = W.length - wr.len + 2;
+      for (let k = 0; k < wKeep; k++) merged.push(W[(wr.end + k) % W.length]);
+      const eKeep = E.length - er.len + 2;
+      for (let k = 1; k < eKeep - 1; k++) {
+        const p = E[(er.end + k) % E.length];
+        merged.push([p[0] + 360, p[1]]);
+      }
+      merged.push(merged[0]);
+      out.push(merged);
+    }
+  }
+  for (let i = 0; i < open.length; i++) {
+    if (!used.has(i)) out.push([...open[i], open[i][0]]);
+  }
+  return out;
+}
+
 function featureRings(feature) {
-  if (feature?.geometry?.type === 'Polygon') return feature.geometry.coordinates;
-  if (feature?.geometry?.type === 'MultiPolygon') return feature.geometry.coordinates.flat();
+  if (feature?.geometry?.type === 'Polygon') return stitchAntimeridianRings(feature.geometry.coordinates);
+  if (feature?.geometry?.type === 'MultiPolygon') return stitchAntimeridianRings(feature.geometry.coordinates.flat());
   return [];
 }
 
