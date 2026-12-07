@@ -635,6 +635,7 @@ const FLAGS = {
     g.append(el('circle', { cx: 7.5, cy: 5, r: 1.05, fill: '#FFFFFF', stroke: '#15803D', 'stroke-width': 0.35 }));
     g.append(el('circle', { cx: 7.5, cy: 5, r: 0.45, fill: '#FACC15' }));
   }],
+  BO: H('#D52B1E', '#F9E300', '#007934'),
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {

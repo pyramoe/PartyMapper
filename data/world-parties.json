@@ -14982,5 +14982,903 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated"
+  },
+  {
+    "id": "bo-pdc",
+    "nativeName": "Partido Demócrata Cristiano",
+    "englishName": "Christian Democratic Party",
+    "abbreviation": "PDC",
+    "color": "#15803D",
+    "founded": "1954",
+    "position": "centre-right",
+    "ideologies": [
+      "Christian democracy",
+      "Conservatism",
+      "Social market economy"
+    ],
+    "internationalAffiliations": [
+      "CDI / Centrist Democrat International"
+    ],
+    "governmentRole": "main-government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Senators of Bolivia",
+        "seats": 16,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      },
+      {
+        "chamber": "Chamber of Deputies of Bolivia",
+        "seats": 49,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Bolivian presidential runoff",
+        "date": "2025-10-19",
+        "voteShare": 54.96,
+        "source": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      },
+      {
+        "election": "2025 Bolivian general election",
+        "date": "2025-08-17",
+        "voteShare": 32.15,
+        "seats": 16,
+        "source": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      }
+    ],
+    "website": "https://pdc.bo/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_(Bolivia)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_(Bolivia)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2605787"
+  },
+  {
+    "id": "bo-libre",
+    "nativeName": "Libre – Libertad y Democracia",
+    "englishName": "Libre – Liberty and Democracy",
+    "abbreviation": "LIBRE",
+    "color": "#DC2626",
+    "founded": "2025",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "Economic liberalism",
+      "Liberal conservatism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "IDU / International Democracy Union"
+    ],
+    "governmentRole": "main-opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Senators of Bolivia",
+        "seats": 12,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      },
+      {
+        "chamber": "Chamber of Deputies of Bolivia",
+        "seats": 39,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Bolivian presidential runoff",
+        "date": "2025-10-19",
+        "voteShare": 45.04,
+        "source": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      },
+      {
+        "election": "2025 Bolivian general election",
+        "date": "2025-08-17",
+        "voteShare": 26.68,
+        "seats": 12,
+        "source": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      }
+    ],
+    "website": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Libre_(Bolivia)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Libre_(Bolivia)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q134398739"
+  },
+  {
+    "id": "bo-un",
+    "nativeName": "Frente de Unidad Nacional",
+    "englishName": "National Unity Front",
+    "abbreviation": "UN",
+    "aliases": [
+      "Bloque de Unidad",
+      "Unidad"
+    ],
+    "color": "#FACC15",
+    "founded": "2003",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Social liberalism",
+      "Third Way",
+      "Social democracy",
+      "Socialism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "SI / Socialist International"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Senators of Bolivia",
+        "seats": 7,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      },
+      {
+        "chamber": "Chamber of Deputies of Bolivia",
+        "seats": 26,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Bolivian general election",
+        "date": "2025-08-17",
+        "voteShare": 19.85,
+        "seats": 7,
+        "source": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      }
+    ],
+    "website": "https://unidadnacional.bo/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/National_Unity_Front",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/National_Unity_Front"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q202609"
+  },
+  {
+    "id": "bo-ap",
+    "nativeName": "Alianza Popular",
+    "englishName": "Popular Alliance",
+    "abbreviation": "AP",
+    "color": "#0EA5E9",
+    "founded": "2025",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Indigenism",
+      "Left-wing populism",
+      "Socialism",
+      "Populism"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Bolivia",
+        "seats": 8,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Bolivian general election",
+        "date": "2025-08-17",
+        "seats": 8,
+        "source": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      }
+    ],
+    "website": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Popular_Alliance_(Bolivia)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Popular_Alliance_(Bolivia)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q135559560"
+  },
+  {
+    "id": "bo-apb",
+    "nativeName": "Autonomía Para Bolivia – Súmate",
+    "englishName": "Autonomy for Bolivia – Súmate",
+    "abbreviation": "APB",
+    "color": "#7C3AED",
+    "founded": "2024",
+    "position": "centre-right",
+    "ideologies": [
+      "Regionalism",
+      "Conservatism",
+      "Economic liberalism",
+      "Liberalism"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Senators of Bolivia",
+        "seats": 1,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      },
+      {
+        "chamber": "Chamber of Deputies of Bolivia",
+        "seats": 5,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Bolivian general election",
+        "date": "2025-08-17",
+        "voteShare": 6.64,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      }
+    ],
+    "website": "https://apbsumate.bo/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/APB_S%C3%BAmate",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/APB_S%C3%BAmate"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q131629757"
+  },
+  {
+    "id": "bo-mas",
+    "nativeName": "Movimiento al Socialismo – Instrumento Político por la Soberanía de los Pueblos",
+    "englishName": "Movement for Socialism",
+    "abbreviation": "MAS-IPSP",
+    "color": "#1D4ED8",
+    "founded": "1998",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Socialism of the 21st century",
+      "Indigenism",
+      "Left-wing populism",
+      "Socialism",
+      "Populism"
+    ],
+    "internationalAffiliations": [
+      "PA / Progressive Alliance",
+      "São Paulo Forum",
+      "COPPPAL"
+    ],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Bolivia",
+        "seats": 2,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Bolivian general election",
+        "date": "2025-08-17",
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+      },
+      {
+        "election": "2020 Bolivian general election",
+        "date": "2020-10-18",
+        "voteShare": 55.11,
+        "seats": 75,
+        "source": "https://en.wikipedia.org/wiki/2020_Bolivian_general_election"
+      }
+    ],
+    "website": "https://mas-ipsp.bo/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Movement_for_Socialism_(Bolivia)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Movement_for_Socialism_(Bolivia)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1142239"
+  },
+  {
+    "id": "bo-cc",
+    "nativeName": "Comunidad Ciudadana",
+    "englishName": "Civic Community",
+    "abbreviation": "CC",
+    "color": "#F97316",
+    "founded": "2018",
+    "position": "centre",
+    "ideologies": [
+      "Centrism",
+      "Social liberalism",
+      "Reformism",
+      "Liberalism"
+    ],
+    "results": [
+      {
+        "election": "2020 Bolivian general election",
+        "date": "2020-10-18",
+        "voteShare": 28.83,
+        "seats": 39,
+        "source": "https://en.wikipedia.org/wiki/2020_Bolivian_general_election"
+      }
+    ],
+    "website": "https://comunidadciudadana.org.bo/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Civic_Community",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Civic_Community"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q71529396"
+  },
+  {
+    "id": "bo-creemos",
+    "nativeName": "Creemos",
+    "englishName": "We Believe",
+    "abbreviation": "CREEMOS",
+    "color": "#E11D48",
+    "founded": "2020",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "Right-wing populism",
+      "Regionalism",
+      "Populism"
+    ],
+    "results": [
+      {
+        "election": "2020 Bolivian general election",
+        "date": "2020-10-18",
+        "voteShare": 14,
+        "seats": 16,
+        "source": "https://en.wikipedia.org/wiki/2020_Bolivian_general_election"
+      }
+    ],
+    "website": "https://creemos.bo/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Creemos",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Creemos"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q100740699"
+  },
+  {
+    "id": "bo-fri",
+    "nativeName": "Frente Revolucionario de Izquierda",
+    "englishName": "Revolutionary Left Front",
+    "abbreviation": "FRI",
+    "color": "#0284C7",
+    "founded": "1978",
+    "position": "centre",
+    "ideologies": [
+      "Social democracy",
+      "Social liberalism",
+      "Socialism",
+      "Liberalism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Revolutionary_Left_Front",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Left_Front",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Left_Front"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q27790182"
+  },
+  {
+    "id": "bo-mnr",
+    "nativeName": "Movimiento Nacionalista Revolucionario",
+    "englishName": "Revolutionary Nationalist Movement",
+    "abbreviation": "MNR",
+    "color": "#EC4899",
+    "founded": "1941",
+    "position": "centre-right",
+    "ideologies": [
+      "Nationalism",
+      "Liberalism",
+      "Conservatism"
+    ],
+    "internationalAffiliations": [
+      "COPPPAL"
+    ],
+    "website": "https://mnr.bo/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Nationalist_Movement",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Nationalist_Movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1536051"
+  },
+  {
+    "id": "bo-ucs",
+    "nativeName": "Unidad Cívica Solidaridad",
+    "englishName": "Solidarity Civic Unity",
+    "abbreviation": "UCS",
+    "color": "#0EA5E9",
+    "founded": "1989",
+    "position": "centre-right",
+    "ideologies": [
+      "Populism",
+      "Economic liberalism",
+      "Liberalism"
+    ],
+    "website": "https://ucs.bo/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Solidarity_Civic_Unity",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Solidarity_Civic_Unity"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q5124336"
+  },
+  {
+    "id": "bo-mds",
+    "nativeName": "Movimiento Demócrata Social",
+    "englishName": "Social Democratic Movement",
+    "abbreviation": "MDS",
+    "aliases": [
+      "Demócratas"
+    ],
+    "color": "#16A34A",
+    "founded": "2013",
+    "position": "centre-right",
+    "ideologies": [
+      "Liberal conservatism",
+      "Regionalism",
+      "Economic liberalism",
+      "Conservatism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "IDU / International Democracy Union"
+    ],
+    "website": "https://democratas.bo/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Social_Democratic_Movement",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q3021809"
+  },
+  {
+    "id": "bo-mts",
+    "nativeName": "Movimiento Tercer Sistema",
+    "englishName": "Third System Movement",
+    "abbreviation": "MTS",
+    "color": "#15803D",
+    "founded": "2018",
+    "position": "centre-left",
+    "ideologies": [
+      "Indigenism",
+      "Progressivism"
+    ],
+    "website": "https://mts.bo/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Third_System_Movement",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_System_Movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q120019158"
+  },
+  {
+    "id": "bo-fpv",
+    "nativeName": "Frente Para la Victoria",
+    "englishName": "Front for Victory",
+    "abbreviation": "FPV",
+    "color": "#059669",
+    "founded": "2009",
+    "position": "centre-left",
+    "ideologies": [
+      "Agrarianism",
+      "Populism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Front_for_Victory_(Bolivia)",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Front_for_Victory_(Bolivia)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Front_for_Victory_(Bolivia)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "bo-panbol",
+    "nativeName": "Partido de Acción Nacional Boliviano",
+    "englishName": "National Action Party of Bolivia",
+    "abbreviation": "PAN-BOL",
+    "color": "#DC2626",
+    "founded": "2018",
+    "position": "centre",
+    "ideologies": [
+      "Populism",
+      "Centrism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/National_Action_Party_of_Bolivia",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/National_Action_Party_of_Bolivia",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/National_Action_Party_of_Bolivia"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "bo-adn",
+    "nativeName": "Acción Democrática Nacionalista",
+    "englishName": "Nationalist Democratic Action",
+    "abbreviation": "ADN",
+    "color": "#111827",
+    "founded": "1979",
+    "position": "right",
+    "ideologies": [
+      "Conservatism",
+      "Economic liberalism",
+      "National conservatism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [
+      "IDU / International Democracy Union"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Nationalist_Democratic_Action",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Nationalist_Democratic_Action",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nationalist_Democratic_Action"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q2823680"
+  },
+  {
+    "id": "bo-pcb",
+    "nativeName": "Partido Comunista de Bolivia",
+    "englishName": "Communist Party of Bolivia",
+    "abbreviation": "PCB",
+    "color": "#B91C1C",
+    "founded": "1950",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "IMCWP / International Meeting of Communist and Workers' Parties",
+      "São Paulo Forum"
+    ],
+    "website": "https://pcbolivia.org/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Communist_Party_of_Bolivia",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Bolivia"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1670332"
+  },
+  {
+    "id": "bo-por",
+    "nativeName": "Partido Obrero Revolucionario",
+    "englishName": "Revolutionary Workers' Party",
+    "abbreviation": "POR",
+    "color": "#991B1B",
+    "founded": "1935",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "website": "https://porbolivia.org/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Workers%27_Party_(Bolivia)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Workers%27_Party_(Bolivia)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q4391779"
+  },
+  {
+    "id": "bo-pcml",
+    "nativeName": "Partido Comunista de Bolivia (Marxista-Leninista)",
+    "englishName": "Communist Party of Bolivia (Marxist–Leninist)",
+    "abbreviation": "PCB-ML",
+    "color": "#7F1D1D",
+    "founded": "1964",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Maoism",
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [
+      "ICMLPO / International Conference of Marxist-Leninist Parties and Organizations"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Communist_Party_of_Bolivia_(Marxist%E2%80%93Leninist)",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Communist_Party_of_Bolivia_(Marxist%E2%80%93Leninist)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Bolivia_(Marxist%E2%80%93Leninist)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q5154339"
+  },
+  {
+    "id": "bo-lorci",
+    "nativeName": "Liga Obrera Revolucionaria por la Cuarta Internacional",
+    "englishName": "Revolutionary Workers' League for the Fourth International",
+    "abbreviation": "LOR-CI",
+    "color": "#DC2626",
+    "founded": "1999",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "FT-CI / Trotskyist Fraction – Fourth International"
+    ],
+    "website": "https://www.laizquierdadiario.com.bo/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Workers_League_(Bolivia)",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Workers_League_(Bolivia)"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "bo-ps1",
+    "nativeName": "Partido Socialista-1",
+    "englishName": "Socialist Party-1",
+    "abbreviation": "PS-1",
+    "color": "#E11D48",
+    "founded": "1978",
+    "position": "left",
+    "ideologies": [
+      "Democratic socialism",
+      "Marxism",
+      "Socialism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Socialist_Party-1",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Party-1",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Party-1"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q7551626"
+  },
+  {
+    "id": "bo-mst",
+    "nativeName": "Movimiento Socialista de los Trabajadores",
+    "englishName": "Socialist Workers' Movement",
+    "abbreviation": "MST",
+    "color": "#B91C1C",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "UIT-CI / International Workers' Unity – Fourth International"
+    ],
+    "website": "https://uit-ci.org/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Workers%27_Unity_%E2%80%93_Fourth_International",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Workers%27_Unity_%E2%80%93_Fourth_International"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "bo-ls",
+    "nativeName": "Lucha Socialista",
+    "englishName": "Socialist Struggle",
+    "abbreviation": "LS",
+    "color": "#991B1B",
+    "position": "far-left",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ],
+    "website": "https://litci.org/",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Workers_League_%E2%80%93_Fourth_International",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Workers_League_%E2%80%93_Fourth_International"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated"
+  },
+  {
+    "id": "bo-msm",
+    "nativeName": "Movimiento Sin Miedo",
+    "englishName": "Fearless Movement",
+    "abbreviation": "MSM",
+    "color": "#16A34A",
+    "founded": "1999",
+    "position": "centre-left",
+    "ideologies": [
+      "Social democracy",
+      "Progressivism",
+      "Socialism"
+    ],
+    "website": "https://en.wikipedia.org/wiki/Fearless_Movement",
+    "country": "BO",
+    "regions": [],
+    "wikipedia": "https://en.wikipedia.org/wiki/Fearless_Movement",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fearless_Movement"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-07",
+    "quality": "curated",
+    "qid": "Q1296335"
   }
 ]
