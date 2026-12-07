@@ -628,6 +628,13 @@ const FLAGS = {
     g.append(el('rect', { y: 7.5, width: 15, height: 2.5, fill: '#EF3340' }));
     g.append(el('ellipse', { cx: 7.5, cy: 5.1, rx: 1.15, ry: 1.45, fill: '#87CEEB', stroke: '#8B4513', 'stroke-width': 0.35 }));
   }],
+  PY: ['custom', g => {
+    g.append(el('rect', { y: 0, width: 15, height: 3.35, fill: '#D52B1E' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.35, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#0038A8' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 1.05, fill: '#FFFFFF', stroke: '#15803D', 'stroke-width': 0.35 }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 0.45, fill: '#FACC15' }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
