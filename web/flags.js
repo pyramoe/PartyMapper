@@ -144,6 +144,14 @@ const FLAGS = {
     g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#171796' }));
     g.append(el('rect', { x: 6.1, y: 3.2, width: 2.8, height: 3.6, rx: 0.4, fill: '#FF0000' }));
   }],
+  HN: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#00BCE4' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#00BCE4' }));
+    for (const [cx, cy] of [[7.5, 5], [5.8, 4.3], [5.8, 5.7], [9.2, 4.3], [9.2, 5.7]]) {
+      g.append(el('circle', { cx, cy, r: 0.45, fill: '#00BCE4' }));
+    }
+  }],
   HT: ['custom', g => {
     g.append(el('rect', { width: 15, height: 5, fill: '#00209F' }));
     g.append(el('rect', { y: 5, width: 15, height: 5, fill: '#D21034' }));
