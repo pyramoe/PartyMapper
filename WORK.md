@@ -1126,3 +1126,16 @@
   - Updated `#region-segmented` to a clean 2×2 grid (`World`, `Europe`, `North America`, `Latin America`).
   - Audited all 14 South American territories (`AR, BO, BR, CL, CO, EC, FK, GF, GY, PE, PY, SR, UY, VE` — 363 parties total) and filled the 3 remaining missing website/Wikipedia links on French Guiana (`gf-peyi-guyane`, `gf-gr`, `gf-nfg`) so South America has 100% geography, flags, local logos, websites, and Wikipedia coverage.
   - Added unit test assertions in `tests/geography.test.mjs`; verified `npm test`, `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
+- **Completed full South America Wikipedia party-list audit (`List_of_political_parties_in_*` for all 12 sovereign countries)** (`data/world-parties.json`, `data/logo-index.json`, `data/logos/`):
+  - Audited all 12 English Wikipedia `List of political parties in <Country>` articles against `data/world-parties.json`, excluding defunct/dissolved parties and purely local/provincial parties.
+  - Confirmed **Brazil (`BR`)**, **Chile (`CL`)**, **Ecuador (`EC`)**, **Guyana (`GY`)**, and **Paraguay (`PY`)** already had zero missing active national parties.
+  - Added **54** missing active national parties (**54/54** verified Wikidata QIDs, **54/54** Wikipedia URLs, **54/54** websites, normalized ideologies, **44** official Wikimedia Commons/Wikipedia logos + **10** sanitized `CC0-1.0` fallback emblems):
+    - **Argentina (`AR`, +19 -> 57)**: `ar-pi`, `ar-pf`, `ar-upf`, `ar-unir`, `ar-fg`, `ar-pv`, `ar-mav`, `ar-ucyb`, `ar-psol`, `ar-gen`, `ar-forja`, `ar-cet`, `ar-fe`, `ar-p3p`, `ar-cf`, `ar-psur`, `ar-parte`, `ar-erf`, `ar-fpf`.
+    - **Bolivia (`BO`, +1 -> 25)**: `bo-evo` (`EVO Pueblo`; skipped dissolved `NGP`).
+    - **Colombia (`CO`, +9 -> 45)**: `co-cjl`, `co-em`, `co-lf`, `co-oxigeno`, `co-tsc`, `co-sps`, `co-nfd`, `co-creemos`, `co-asi` (skipped dissolved `PTC`).
+    - **Peru (`PE`, +12 -> 46)**: `pe-obras`, `pe-fe21`, `pe-npbv`, `pe-lp`, `pe-pm`, `pe-pp1`, `pe-plg`, `pe-pte`, `pe-prog`, `pe-uyp`, `pe-pa`, `pe-vdp`.
+    - **Suriname (`SR`, +2 -> 25)**: `sr-pvf`, `sr-seeka`.
+    - **Uruguay (`UY`, +7 -> 33)**: `uy-pca`, `uy-cofa`, `uy-pcom`, `uy-va`, `uy-ap`, `uy-uc`, `uy-mro`.
+    - **Venezuela (`VE`, +4 -> 41)**: `ve-nuvipa`, `ve-ge`, `ve-cc`, `ve-vbr`.
+  - South America now has **417** active parties across all 14 territories (12 sovereign countries + `GF` + `FK`).
+  - Verified `npm test`, `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
