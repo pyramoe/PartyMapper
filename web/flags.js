@@ -622,6 +622,12 @@ const FLAGS = {
     g.append(el('circle', { cx: 7.5, cy: 5, r: 2.35, fill: '#002776' }));
     g.append(el('path', { d: 'M5.25 4.7Q7.5 3.9 9.75 5.45', fill: 'none', stroke: '#FFFFFF', 'stroke-width': 0.45 }));
   }],
+  EC: ['custom', g => {
+    g.append(el('rect', { y: 0, width: 15, height: 5.05, fill: '#FFD100' }));
+    g.append(el('rect', { y: 5, width: 15, height: 2.55, fill: '#0072CE' }));
+    g.append(el('rect', { y: 7.5, width: 15, height: 2.5, fill: '#EF3340' }));
+    g.append(el('ellipse', { cx: 7.5, cy: 5.1, rx: 1.15, ry: 1.45, fill: '#87CEEB', stroke: '#8B4513', 'stroke-width': 0.35 }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
