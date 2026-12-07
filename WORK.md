@@ -1049,3 +1049,6 @@
 - **Stitched antimeridian-crossing polygons (Russia Chukotka & Wrangel Island)** (`scripts/build-geography.mjs`, `data/geography.json`):
   - Added `stitchAntimeridianRings` in `scripts/build-geography.mjs` and widened `worldWindow` to `[-180, -58, 200, 84]` so Natural Earth's `±180°`-split polygons for Russia (Chukotka peninsula `27.35°E..190.27°E` and Wrangel Island `178.63°E..182.50°E`) merge into single unbroken polygons with no vertical seam near the Bering Strait.
   - Verified `npm test` (59/59), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
+- **Extended northern latitude framing to 84°N for Greenland and northern Canada** (`web/map.js`):
+  - Raised `millerAll` latitude clamp to `±85°` and extended World and North America framing windows to `84°N` so the northernmost tips of Greenland (~83.6°N) and Ellesmere Island, Canada (~83.1°N) are no longer clipped at the top edge.
+  - Verified `npm test` (59/59), `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
