@@ -810,6 +810,38 @@ const FLAGS = {
     g.append(el('circle', { cx: 7.5, cy: 5, r: 0.45, fill: '#FACC15' }));
   }],
   BO: H('#D52B1E', '#F9E300', '#007934'),
+  SA: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#006C35' }));
+    g.append(el('rect', { x: 2.6, y: 3.1, width: 9.8, height: 1.5, rx: 0.4, fill: '#FFFFFF' }));
+    g.append(el('rect', { x: 3.0, y: 6.3, width: 9.0, height: 0.65, rx: 0.25, fill: '#FFFFFF' }));
+  }],
+  AE: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#00732F' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#000000' }));
+    g.append(el('rect', { width: 3.75, height: 10, fill: '#FF0000' }));
+  }],
+  OM: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#DB161B' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#008000' }));
+    g.append(el('rect', { width: 4.2, height: 10, fill: '#DB161B' }));
+    g.append(el('circle', { cx: 2.1, cy: 2.2, r: 0.85, fill: '#FFFFFF' }));
+  }],
+  KW: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#007A3D' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#CE1126' }));
+    g.append(el('polygon', { points: '0,0 3.75,3.33 3.75,6.67 0,10', fill: '#000000' }));
+  }],
+  QA: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#8D1B3D' }));
+    g.append(el('polygon', { points: '0,0 4.2,0 5.4,0.83 4.2,1.67 5.4,2.5 4.2,3.33 5.4,4.17 4.2,5 5.4,5.83 4.2,6.67 5.4,7.5 4.2,8.33 5.4,9.17 4.2,10 0,10', fill: '#FFFFFF' }));
+  }],
+  BH: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#CE1126' }));
+    g.append(el('polygon', { points: '0,0 3.8,0 5.8,1 3.8,2 5.8,3 3.8,4 5.8,5 3.8,6 5.8,7 3.8,8 5.8,9 3.8,10 0,10', fill: '#FFFFFF' }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {

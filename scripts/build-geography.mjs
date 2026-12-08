@@ -1042,7 +1042,29 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL']);
+  // GCC Countries (SA, AE, OM, KW, QA, BH)
+  const gccSpecs = [
+    ['SA', 'Saudi Arabia', [45.08, 23.89], 0.015, false],
+    ['AE', 'United Arab Emirates', [53.85, 23.42], 0.012, false],
+    ['OM', 'Oman', [55.98, 21.47], 0.012, false],
+    ['KW', 'Kuwait', [47.48, 29.31], 0.01, false],
+    ['QA', 'Qatar', [51.18, 25.35], 0.008, false],
+    ['BH', 'Bahrain', [50.55, 26.07], 0.005, true],
+  ];
+  for (const [id, name, label, tol, point] of gccSpecs) {
+    const shape = byCode(raw.countries, 'ISO_A2_EH', id) ?? byCode(raw.tiny, 'ISO_A2_EH', id);
+    countries.push({
+      id,
+      name,
+      continent: 'AS',
+      paths: shape ? packRings(featureRings(shape), worldWindow, tol) : [],
+      label,
+      ...(point ? { point: true } : {}),
+      regions: [],
+    });
+  }
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
