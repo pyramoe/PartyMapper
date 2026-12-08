@@ -888,6 +888,14 @@ const FLAGS = {
     g.append(el('polygon', { points: '0,10 15,3.33 15,6.67', fill: '#FFFFFF' }));
     g.append(el('polygon', { points: '0,10 15,6.67 15,10', fill: '#007A3D' }));
   }],
+  MY: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
+    for (let i = 0; i < 7; i++) g.append(el('rect', { y: i * (10 / 14) * 2, width: 15, height: 10 / 14, fill: '#CC0001' }));
+    g.append(el('rect', { width: 7.5, height: 5.72, fill: '#010066' }));
+    g.append(el('circle', { cx: 3.1, cy: 2.86, r: 1.7, fill: '#FFCC00' }));
+    g.append(el('circle', { cx: 3.7, cy: 2.86, r: 1.45, fill: '#010066' }));
+    g.append(el('circle', { cx: 5.3, cy: 2.86, r: 0.95, fill: '#FFCC00' }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
