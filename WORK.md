@@ -1415,3 +1415,10 @@
   - **2006–2024 People's Assembly (pre-revolution & Ba'athist era)**: `sy-baath`, `sy-ssnp`, `sy-scp-bakdash` (IMCWP), `sy-scp-unified` (IMCWP), `sy-sup`, `sy-asu`, `sy-ncp`, `sy-adup`, `sy-dsup`, `sy-asm`, `sy-pwp`.
   - **Civil war era, DAANES / Northeast Syria (11 parties regionized to `SY-NE`), socialist, communist & international-affiliated parties**: `sy-pyd` (SI & PA), `sy-fsp`, `sy-sup-syriac`, `sy-adp`, `sy-knc`, `sy-kdpp`, `sy-klps`, `sy-mb` (Muslim Brotherhood), `sy-sdpp` (PA), `sy-clp`, `sy-rlc` (Fourth International), `sy-dasu`, `sy-sdlp`, `sy-mla`, `sy-ncc`, `sy-snc`, `sy-bssc`, `sy-niacs`, `sy-snyp`, `sy-solidarity`, `sy-ansar`, `sy-ht` (Hizb ut-Tahrir).
 - Acquired **16 official Wikimedia Commons logos** (SVG/PNG/JPG) and generated **23 color-coded SVG monogram badges** indexed in `data/logo-index.json`.
+
+- Added **9 Syrian political-military factions functioning as parties** (`data/world-parties.json`, now 48 Syrian entries total) and split **As-Suwayda (`SY-SU`)** as Syria's 3rd minimal region in `scripts/build-geography.mjs` (rebuilt `data/geography.json`):
+  - **Ruling / transitional government**: Hay'at Tahrir al-Sham (`sy-hts`, `main-government`).
+  - **Northeast Syria (`SY-NE`)**: Syrian Democratic Council (`sy-sdc`), Movement for a Democratic Society / TEV-DEM (`sy-tevdem`).
+  - **As-Suwayda (`SY-SU`)**: Men of Dignity / Rijal al-Karama (`sy-men-of-dignity`).
+  - **National political-military factions & movements**: Ahrar al-Sham (`sy-ahrar`), Jaysh al-Islam (`sy-jaysh-al-islam`), Sham Legion / Faylaq al-Sham (`sy-faylaq-al-sham`), Levant Front (`sy-levant-front`), Syria's Tomorrow Movement (`sy-alghad`).
+  - Acquired **6 official Wikimedia Commons logos/flags** and generated **3 SVG monogram badges** indexed in `data/logo-index.json`.

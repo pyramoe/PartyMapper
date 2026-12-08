@@ -57436,6 +57436,55 @@
     ]
   },
   {
+    "id": "sy-hts",
+    "country": "SY",
+    "nativeName": "هيئة تحرير الشام",
+    "englishName": "Hay'at Tahrir al-Sham",
+    "abbreviation": "HTS",
+    "aliases": [
+      "Organization for the Liberation of the Levant",
+      "Syrian Salvation Government",
+      "Tahrir al-Sham"
+    ],
+    "formerNames": [
+      "Al-Nusra Front",
+      "Jabhat Fateh al-Sham"
+    ],
+    "founded": "2017",
+    "status": "active",
+    "position": "Right-wing to far-right",
+    "ideologies": [
+      "Sunni Islamism",
+      "Syrian nationalism",
+      "Religious conservatism",
+      "Salafism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#1E6B3A",
+    "secondaryColors": [
+      "#111111",
+      "#FFFFFF"
+    ],
+    "regions": [],
+    "qid": "Q28540613",
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Hay%27at_Tahrir_al-Sham",
+    "governmentRole": "main-government",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hay%27at_Tahrir_al-Sham"
+      },
+      {
+        "label": "Wikipedia (Syrian transitional government)",
+        "url": "https://en.wikipedia.org/wiki/Syrian_transitional_government"
+      }
+    ]
+  },
+  {
     "id": "sy-kdps",
     "country": "SY",
     "nativeName": "الحزب الديمقراطي الكردستاني في سوريا",
@@ -59106,6 +59155,360 @@
       {
         "label": "Official website",
         "url": "http://hizb-ut-tahrir.info/"
+      }
+    ]
+  },
+  {
+    "id": "sy-sdc",
+    "country": "SY",
+    "nativeName": "مجلس سوريا الديمقراطية",
+    "englishName": "Syrian Democratic Council",
+    "abbreviation": "SDC",
+    "aliases": [
+      "MSD",
+      "Meclîsa Sûriya Demokratîk",
+      "Syrian Democratic Forces (political wing)"
+    ],
+    "formerNames": [],
+    "founded": "2015",
+    "status": "active",
+    "position": "Centre-left to left-wing",
+    "ideologies": [
+      "Democratic confederalism",
+      "Secularism",
+      "Decentralization",
+      "Pluralism",
+      "Civic nationalism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#D4A017",
+    "secondaryColors": [
+      "#2E7D32",
+      "#C62828"
+    ],
+    "regions": [
+      "SY-NE"
+    ],
+    "qid": "Q23701409",
+    "website": "https://m-syria-d.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Syrian_Democratic_Council",
+    "governmentRole": "extraparliamentary",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Syrian_Democratic_Council"
+      },
+      {
+        "label": "Official website",
+        "url": "https://m-syria-d.com/"
+      }
+    ]
+  },
+  {
+    "id": "sy-tevdem",
+    "country": "SY",
+    "nativeName": "حركة المجتمع الديمقراطي",
+    "englishName": "Movement for a Democratic Society",
+    "abbreviation": "TEV-DEM",
+    "aliases": [
+      "Tevgera Civaka Demokratîk"
+    ],
+    "formerNames": [],
+    "founded": "2011",
+    "status": "active",
+    "position": "Left-wing",
+    "ideologies": [
+      "Democratic confederalism",
+      "Libertarian socialism",
+      "Secularism",
+      "Feminism",
+      "Eco-socialism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#FBC02D",
+    "secondaryColors": [
+      "#C62828",
+      "#2E7D32"
+    ],
+    "regions": [
+      "SY-NE"
+    ],
+    "qid": "Q18391362",
+    "website": "https://tev-dem.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Movement_for_a_Democratic_Society",
+    "governmentRole": "extraparliamentary",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Movement_for_a_Democratic_Society"
+      },
+      {
+        "label": "Official website",
+        "url": "https://tev-dem.com/"
+      }
+    ]
+  },
+  {
+    "id": "sy-ahrar",
+    "country": "SY",
+    "nativeName": "حركة أحرار الشام الإسلامية",
+    "englishName": "Ahrar al-Sham",
+    "abbreviation": "Ahrar",
+    "aliases": [
+      "Harakat Ahrar al-Sham al-Islamiyya",
+      "Islamic Movement of the Free Men of the Levant"
+    ],
+    "formerNames": [
+      "Kataib Ahrar al-Sham"
+    ],
+    "founded": "2011",
+    "status": "active",
+    "position": "Right-wing to far-right",
+    "ideologies": [
+      "Sunni Islamism",
+      "Salafism",
+      "Syrian nationalism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#2E7D32",
+    "secondaryColors": [
+      "#111111",
+      "#FFFFFF"
+    ],
+    "regions": [],
+    "qid": "Q860943",
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Ahrar_al-Sham",
+    "governmentRole": "support",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahrar_al-Sham"
+      }
+    ]
+  },
+  {
+    "id": "sy-jaysh-al-islam",
+    "country": "SY",
+    "nativeName": "جيش الإسلام",
+    "englishName": "Jaysh al-Islam",
+    "abbreviation": "JAI",
+    "aliases": [
+      "Army of Islam"
+    ],
+    "formerNames": [
+      "Liwa al-Islam"
+    ],
+    "founded": "2013",
+    "status": "active",
+    "position": "Far-right",
+    "ideologies": [
+      "Sunni Islamism",
+      "Salafism",
+      "Syrian nationalism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#37474F",
+    "secondaryColors": [
+      "#FFFFFF",
+      "#1B5E20"
+    ],
+    "regions": [],
+    "qid": "Q14809607",
+    "website": "https://www.jaishalislam.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jaysh_al-Islam",
+    "governmentRole": "support",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaysh_al-Islam"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.jaishalislam.com/"
+      }
+    ]
+  },
+  {
+    "id": "sy-faylaq-al-sham",
+    "country": "SY",
+    "nativeName": "فيلق الشام",
+    "englishName": "Sham Legion",
+    "abbreviation": "Faylaq",
+    "aliases": [
+      "Faylaq al-Sham",
+      "Al-Sham Legion",
+      "Homs Legion"
+    ],
+    "formerNames": [],
+    "founded": "2014",
+    "status": "active",
+    "position": "Right-wing",
+    "ideologies": [
+      "Sunni Islamism",
+      "Syrian nationalism",
+      "Conservatism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#00695C",
+    "secondaryColors": [
+      "#FFFFFF",
+      "#C62828"
+    ],
+    "regions": [],
+    "qid": "Q17018915",
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Sham_Legion",
+    "governmentRole": "support",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sham_Legion"
+      }
+    ]
+  },
+  {
+    "id": "sy-levant-front",
+    "country": "SY",
+    "nativeName": "الجبهة الشامية",
+    "englishName": "Levant Front",
+    "abbreviation": "LF",
+    "aliases": [
+      "Al-Jabha al-Shamiya",
+      "Jabhat al-Shamiyah"
+    ],
+    "formerNames": [],
+    "founded": "2014",
+    "status": "active",
+    "position": "Right-wing",
+    "ideologies": [
+      "Sunni Islamism",
+      "Syrian nationalism",
+      "Conservatism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#1565C0",
+    "secondaryColors": [
+      "#2E7D32",
+      "#FFFFFF"
+    ],
+    "regions": [],
+    "qid": "Q18702322",
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Levant_Front",
+    "governmentRole": "support",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Levant_Front"
+      }
+    ]
+  },
+  {
+    "id": "sy-men-of-dignity",
+    "country": "SY",
+    "nativeName": "حركة رجال الكرامة",
+    "englishName": "Men of Dignity",
+    "abbreviation": "Rijal",
+    "aliases": [
+      "Rijal al-Karama",
+      "Sheikhs of Dignity"
+    ],
+    "formerNames": [],
+    "founded": "2014",
+    "status": "active",
+    "position": "Big tent",
+    "ideologies": [
+      "Druze regionalism",
+      "Local autonomy",
+      "Syrian nationalism",
+      "Communal self-defense"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#2E7D32",
+    "secondaryColors": [
+      "#C62828",
+      "#FBC02D",
+      "#1565C0",
+      "#FFFFFF"
+    ],
+    "regions": [
+      "SY-SU"
+    ],
+    "qid": "Q109258237",
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Men_of_Dignity",
+    "governmentRole": "extraparliamentary",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Men_of_Dignity"
+      }
+    ]
+  },
+  {
+    "id": "sy-alghad",
+    "country": "SY",
+    "nativeName": "تيار الغد السوري",
+    "englishName": "Syria's Tomorrow Movement",
+    "abbreviation": "Al-Ghad",
+    "aliases": [
+      "Syrian Tomorrow Movement",
+      "Al-Ghad al-Souri"
+    ],
+    "formerNames": [],
+    "founded": "2016",
+    "status": "active",
+    "position": "Centre",
+    "ideologies": [
+      "Pluralism",
+      "Secularism",
+      "Decentralization",
+      "Syrian nationalism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#0277BD",
+    "secondaryColors": [
+      "#FFFFFF",
+      "#2E7D32"
+    ],
+    "regions": [],
+    "qid": "Q28129660",
+    "website": "http://www.alghadalsoury.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Syria%27s_Tomorrow_Movement",
+    "governmentRole": "extraparliamentary",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Syria%27s_Tomorrow_Movement"
+      },
+      {
+        "label": "Official website",
+        "url": "http://www.alghadalsoury.com/"
       }
     ]
   }

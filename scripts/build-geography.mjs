@@ -1484,13 +1484,14 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  // Syria (SY) — 2 minimal regions: Rest of Syria (SY-0) and Northeast Syria (SY-NE)
+  // Syria (SY) — 3 minimal regions: Rest of Syria (SY-0), Northeast Syria (SY-NE), As-Suwayda (SY-SU)
   const syShape = byCode(raw.countries, 'ISO_A2_EH', 'SY');
   const syNeGovs = new Set(['SY-HA', 'SY-RA', 'SY-DY']);
   const syFeats = admin10Features.filter(f => f.properties.iso_a2 === 'SY' && f.properties.iso_3166_2 && !f.properties.iso_3166_2.includes('~'));
   const syRegions = buildGroupedRegions(syFeats, [
     { id: 'SY-0', name: 'Rest of Syria', rest: true },
     { id: 'SY-NE', name: 'Northeast Syria', match: f => syNeGovs.has(f.properties.iso_3166_2) },
+    { id: 'SY-SU', name: 'As-Suwayda', match: f => f.properties.iso_3166_2 === 'SY-SU' },
   ], { window: worldWindow, tolerance: 0.015 });
   countries.push({
     id: 'SY',
