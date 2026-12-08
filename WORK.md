@@ -1175,3 +1175,6 @@
   - Added `touch-action: none` and `user-select: none` on `.map-stage`/`.map-canvas`/`.map-canvas svg` so touch gestures control the map cleanly without triggering browser page scroll or viewport zoom.
   - Polished mobile layout (`<= 620px`) with a `52dvh` map stage, single-row horizontally scrollable topbar and toolbar controls, 40–42px touch targets, `16px` inputs (preventing iOS auto-zoom), bottom-sheet modals with safe-area padding, hidden hover pills on touch devices, and touch gesture hints.
   - Verified `npm test`, `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
+- **Updated ISA section logos from `socialisterna.org/internationella-lankar/`** (`data/logo-index.json`, `data/logos/`, `data/world-parties.json`):
+  - Downloaded official ISA section PNG logos directly from `https://www.socialisterna.org/internationella-lankar/` for **LSR Brazil (`br-lsr`)**, **Socialist Alternative US (`us-sa`)**, **Socialist Alternative Canada (`ca-salt`)**, **Socialist Alternative UK (`gb-socialist-alternative`)**, **Socialist Action Taiwan / Chinaworker (`tw-sat`)**, and added **Alternativa Socialista Chile (`cl-as`, `https://alternativasocialista.net/`)** with its official logo.
+  - Verified `npm test`, `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
