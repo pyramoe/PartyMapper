@@ -1401,7 +1401,38 @@ function buildGeography(raw) {
     regions: psRegions,
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS']);
+  // Iraq (IQ) — 18 ISO 3166-2 governorates (including Kurdistan Region: IQ-AR, IQ-DA, IQ-SU)
+  const iqShape = byCode(raw.countries, 'ISO_A2_EH', 'IQ');
+  const iqRegions = buildAdmin1Regions(admin10Features, f => f.properties.iso_a2 === 'IQ' && f.properties.iso_3166_2, {
+    window: worldWindow,
+    tolerance: 0.015,
+    idMap: { 'IQ-TS': 'IQ-KI' },
+    nameMap: {
+      'IQ-AN': 'Al Anbar',
+      'IQ-AR': 'Erbil',
+      'IQ-BA': 'Basra',
+      'IQ-DA': 'Dohuk',
+      'IQ-DQ': 'Dhi Qar',
+      'IQ-KA': 'Karbala',
+      'IQ-KI': 'Kirkuk',
+      'IQ-MU': 'Al Muthanna',
+      'IQ-NA': 'Najaf',
+      'IQ-NI': 'Nineveh',
+      'IQ-QA': 'Al-Qadisiyyah',
+      'IQ-SD': 'Saladin',
+      'IQ-SU': 'Sulaymaniyah',
+    },
+  });
+  countries.push({
+    id: 'IQ',
+    name: 'Iraq',
+    continent: 'AS',
+    paths: packRings(featureRings(iqShape), worldWindow, 0.015),
+    label: [43.68, 33.22],
+    regions: iqRegions,
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
