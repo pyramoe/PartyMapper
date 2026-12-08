@@ -250,6 +250,14 @@ const FLAGS = {
     g.append(el('circle', { cx: 3.75, cy: 2.5, r: 1.1, fill: '#072357' }));
     g.append(el('circle', { cx: 11.25, cy: 7.5, r: 1.1, fill: '#DA121A' }));
   }],
+  PG: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#CE1126' }));
+    g.append(el('polygon', { points: '0,0 15,10 0,10', fill: '#000000' }));
+    for (const [cx, cy, r] of [[3.5, 4.4, 0.45], [2.2, 6.2, 0.45], [4.9, 6.0, 0.45], [3.5, 8.2, 0.5], [4.4, 7.1, 0.3]]) {
+      g.append(el('circle', { cx, cy, r, fill: '#FFFFFF' }));
+    }
+    g.append(el('path', { d: 'M8.8,3.6 C9.8,2.1 11.8,1.9 13.0,3.1 C12.0,3.0 11.3,3.7 11.6,4.7 C10.6,4.1 9.7,4.2 8.8,3.6 Z', fill: '#FCD116' }));
+  }],
   PL: H('#FFFFFF', '#DC143C'),
   PMR: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#DE0000' }));

@@ -861,7 +861,18 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE']);
+  // Papua New Guinea (PG)
+  const pgShape = byCode(raw.countries, 'ISO_A2_EH', 'PG');
+  countries.push({
+    id: 'PG',
+    name: 'Papua New Guinea',
+    continent: 'OC',
+    paths: packRings(featureRings(pgShape), worldWindow, 0.018),
+    label: [144.5, -6.2],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
