@@ -121,6 +121,12 @@ const FLAGS = {
     g.append(el('rect', { x: 9.85, y: 2.65, width: 3.3, height: 1.1, fill: '#C8102E' }));
     g.append(el('path', { d: 'M11.5 3.75V7.7M9.85 5.4H13.15', stroke: '#C8102E', 'stroke-width': 0.55 }));
   }],
+  FM: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#75B2DD' }));
+    for (const [cx, cy] of [[7.5, 2.2], [7.5, 7.8], [4.4, 5.0], [10.6, 5.0]]) {
+      g.append(el('circle', { cx, cy, r: 0.78, fill: '#FFFFFF' }));
+    }
+  }],
   FO: CROSS('#FFFFFF', '#ED2939', '#0065BD'),
   FR: V('#002395', '#FFFFFF', '#ED2939'),
   GB: ['custom', g => {
@@ -285,6 +291,22 @@ const FLAGS = {
     g.append(el('rect', { y: 4.4, width: 15, height: 1.2, fill: '#FFC61E' }));
     g.append(el('circle', { cx: 3.5, cy: 7.4, r: 1.15, fill: '#FFFFFF' }));
   }],
+  NF: ['custom', g => {
+    g.append(el('rect', { width: 4.5, height: 10, fill: '#007A3D' }));
+    g.append(el('rect', { x: 4.5, width: 6, height: 10, fill: '#FFFFFF' }));
+    g.append(el('rect', { x: 10.5, width: 4.5, height: 10, fill: '#007A3D' }));
+    g.append(el('polygon', { points: '7.5,1.6 5.6,7.4 7.0,7.4 7.0,8.5 8.0,8.5 8.0,7.4 9.4,7.4', fill: '#007A3D' }));
+  }],
+  NU: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FEDD00' }));
+    g.append(el('rect', { width: 7.5, height: 5, fill: '#012169' }));
+    g.append(el('path', { d: 'M0 0L7.5 5M7.5 0L0 5', stroke: '#FFFFFF', 'stroke-width': 1.1 }));
+    g.append(el('path', { d: 'M0 0L7.5 5M7.5 0L0 5', stroke: '#C8102E', 'stroke-width': 0.5 }));
+    g.append(el('path', { d: 'M3.75 0V5M0 2.5H7.5', stroke: '#FFFFFF', 'stroke-width': 1.6 }));
+    g.append(el('path', { d: 'M3.75 0V5M0 2.5H7.5', stroke: '#C8102E', 'stroke-width': 0.9 }));
+    g.append(el('circle', { cx: 3.75, cy: 2.5, r: 0.75, fill: '#012169' }));
+    g.append(el('circle', { cx: 3.75, cy: 2.5, r: 0.45, fill: '#FEDD00' }));
+  }],
   PA: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
     g.append(el('rect', { x: 7.5, width: 7.5, height: 5, fill: '#DA121A' }));
@@ -309,6 +331,10 @@ const FLAGS = {
     g.append(el('rect', { width: 6, height: 10, fill: '#006600' }));
     g.append(el('rect', { x: 6, width: 9, height: 10, fill: '#FF0000' }));
     g.append(el('circle', { cx: 6, cy: 5, r: 1.9, fill: '#FFCC00' }));
+  }],
+  PW: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#0085CA' }));
+    g.append(el('circle', { cx: 6.4, cy: 5, r: 2.7, fill: '#FFD100' }));
   }],
   PR: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
@@ -370,11 +396,29 @@ const FLAGS = {
     g.append(el('rect', { x: 2.75, y: 1.0, width: 1.0, height: 3.0, fill: '#C10000' }));
     g.append(el('rect', { x: 1.75, y: 2.0, width: 3.0, height: 1.0, fill: '#C10000' }));
   }],
+  TK: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#00247D' }));
+    g.append(el('polygon', { points: '2.5,7.8 13.5,7.8 12.2,2.2', fill: '#FED100' }));
+    for (const [cx, cy] of [[2.8, 2.0], [1.8, 3.6], [3.8, 3.5], [2.8, 5.2]]) {
+      g.append(el('circle', { cx, cy, r: 0.42, fill: '#FFFFFF' }));
+    }
+  }],
   TR: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#E30A17' }));
     g.append(el('circle', { cx: 6.2, cy: 5, r: 2.3, fill: '#FFFFFF' }));
     g.append(el('circle', { cx: 6.9, cy: 5, r: 1.85, fill: '#E30A17' }));
     g.append(el('circle', { cx: 9.6, cy: 5, r: 0.8, fill: '#FFFFFF' }));
+  }],
+  TV: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#009CDE' }));
+    g.append(el('rect', { width: 7.5, height: 5, fill: '#012169' }));
+    g.append(el('path', { d: 'M0 0L7.5 5M7.5 0L0 5', stroke: '#FFFFFF', 'stroke-width': 1.1 }));
+    g.append(el('path', { d: 'M0 0L7.5 5M7.5 0L0 5', stroke: '#C8102E', 'stroke-width': 0.5 }));
+    g.append(el('path', { d: 'M3.75 0V5M0 2.5H7.5', stroke: '#FFFFFF', 'stroke-width': 1.6 }));
+    g.append(el('path', { d: 'M3.75 0V5M0 2.5H7.5', stroke: '#C8102E', 'stroke-width': 0.9 }));
+    for (const [cx, cy] of [[8.8, 7.8], [10.0, 6.8], [11.0, 7.9], [11.6, 5.6], [12.5, 6.4], [13.2, 4.4], [13.8, 2.2]]) {
+      g.append(el('circle', { cx, cy, r: 0.42, fill: '#FEDD00' }));
+    }
   }],
   UA: H('#0057B7', '#FFD700'),
   US: ['custom', g => {

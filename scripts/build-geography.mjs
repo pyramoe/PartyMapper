@@ -633,7 +633,7 @@ function buildGeography(raw) {
     ['GF', 'GF', 'French Guiana', false],
     ['RE', 'RE', 'Réunion', true],
     ['YT', 'YT', 'Mayotte', true],
-    ['NCL', 'NC', 'New Caledonia', false],
+    ['NCL', 'NC', 'New Caledonia', true],
     ['PF', 'PF', 'French Polynesia', true],
     ['WF', 'WF', 'Wallis and Futuna', true],
     ['FK', 'FK', 'Falkland Islands', false],
@@ -891,6 +891,7 @@ function buildGeography(raw) {
     continent: 'OC',
     paths: packRings(featureRings(fjShape), worldWindow, 0.012),
     label: [178.0, -17.8],
+    point: true,
     regions: [],
   });
 
@@ -902,6 +903,7 @@ function buildGeography(raw) {
     continent: 'OC',
     paths: packRings(featureRings(sbShape), worldWindow, 0.012),
     label: [160.2, -9.4],
+    point: true,
     regions: [],
   });
 
@@ -913,6 +915,7 @@ function buildGeography(raw) {
     continent: 'OC',
     paths: packRings(featureRings(vuShape), worldWindow, 0.012),
     label: [167.0, -15.4],
+    point: true,
     regions: [],
   });
 
@@ -924,6 +927,7 @@ function buildGeography(raw) {
     continent: 'OC',
     paths: packRings(featureRings(wsShape), worldWindow, 0.01),
     label: [-172.1, -13.8],
+    point: true,
     regions: [],
   });
 
@@ -935,6 +939,7 @@ function buildGeography(raw) {
     continent: 'OC',
     paths: packRings(featureRings(kiShape), worldWindow, 0.008),
     label: [173.0, 1.4],
+    point: true,
     regions: [],
   });
 
@@ -946,6 +951,7 @@ function buildGeography(raw) {
     continent: 'OC',
     paths: packRings(featureRings(toShape), worldWindow, 0.008),
     label: [-175.2, -21.2],
+    point: true,
     regions: [],
   });
 
@@ -957,6 +963,7 @@ function buildGeography(raw) {
     continent: 'OC',
     paths: packRings(featureRings(ckShape), worldWindow, 0.008),
     label: [-159.8, -21.2],
+    point: true,
     regions: [],
   });
 
@@ -968,6 +975,7 @@ function buildGeography(raw) {
     continent: 'OC',
     paths: packRings(featureRings(mhShape), worldWindow, 0.008),
     label: [171.2, 7.1],
+    point: true,
     regions: [],
   });
 
@@ -979,10 +987,39 @@ function buildGeography(raw) {
     continent: 'OC',
     paths: packRings(featureRings(nrShape), worldWindow, 0.005),
     label: [166.93, -0.53],
+    point: true,
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR']);
+  // Non-partisan Oceania countries & territories (point circles)
+  const nonPartisanOceania = [
+    ['FM', 'Federated States of Micronesia', [158.2, 6.9]],
+    ['PW', 'Palau', [134.5, 7.5]],
+    ['TV', 'Tuvalu', [179.2, -8.5]],
+    ['NU', 'Niue', [-169.87, -19.05]],
+    ['TK', 'Tokelau', [-171.85, -9.2]],
+    ['NF', 'Norfolk Island', [167.95, -29.04]],
+  ];
+  for (const [id, name, fallbackLabel] of nonPartisanOceania) {
+    const shape = byCode(raw.countries, 'ISO_A2_EH', id)
+      ?? byCode(raw.subunits, 'ISO_A2_EH', id)
+      ?? byCode(raw.tiny, 'ISO_A2_EH', id);
+    const paths = shape ? packRings(featureRings(shape), worldWindow, 0.004) : [];
+    const label = shape && Number.isFinite(shape.properties?.LABEL_X) && Number.isFinite(shape.properties?.LABEL_Y)
+      ? [rounded(shape.properties.LABEL_X), rounded(shape.properties.LABEL_Y)]
+      : fallbackLabel;
+    countries.push({
+      id,
+      name,
+      continent: 'OC',
+      paths,
+      label,
+      point: true,
+      regions: [],
+    });
+  }
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
