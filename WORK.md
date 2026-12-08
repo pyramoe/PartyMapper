@@ -1374,3 +1374,10 @@
 - Added **Jordan (`JO`)** to `scripts/build-geography.mjs` (rebuilt `data/geography.json`: 163 territories) and Jordan's national flag in `web/flags.js`. Verified under Jordan's 2022 Political Parties Law that no strictly regional parties exist (`regions: []`).
 - Added **41 verified active Jordanian political parties** to `data/world-parties.json` with full native Arabic & English names, abbreviations, founding years, ideologies, political positions, international affiliations (`Socialist International`, `Progressive Alliance`, `IMCWP`, `Muslim Brotherhood`, `Arab Socialist Ba'ath Party`, `Hizb ut-Tahrir`), Wikidata QIDs, official websites, Wikipedia links, and **10 September 2024 House of Representatives** results (all 12 parliamentary parties + national-list vote shares and extraparliamentary parties).
 - Acquired **7 official Wikimedia Commons logos** (SVG/PNG/JPG) and generated **34 color-coded SVG monogram badges** indexed in `data/logo-index.json`.
+
+## 8 December 2026 — Palestine
+
+- Added **Palestine (`PS`)** to `scripts/build-geography.mjs` (rebuilt `data/geography.json`: 164 territories, 41 subdivided countries) with **2 subdivisions** (`PS-WBK` West Bank and `PS-GZZ` Gaza Strip), plus Palestine's national flag in `web/flags.js`.
+- Added **25 verified active Palestinian political parties** to `data/world-parties.json` with full native Arabic & English names, abbreviations, founding years, ideologies, political positions, international affiliations (`Socialist International`, `Progressive Alliance`, `IMCWP`, `Muslim Brotherhood`, `Arab Socialist Ba'ath Party`, `Hizb ut-Tahrir`), Wikidata QIDs, official websites, Wikipedia links, and **2006 & 1996 Palestinian Legislative Council** results.
+- Regionized the 2 Gaza-based parties (`ps-pfm`, `ps-pmm`) to `PS-GZZ`.
+- Acquired **11 official Wikimedia Commons logos** (SVG/PNG) and generated **14 color-coded SVG monogram badges** indexed in `data/logo-index.json`.
