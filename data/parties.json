@@ -32037,7 +32037,13 @@
   {
     "id": "epm-es-ar",
     "country": "ES",
-    "regions": [],
+    "regions": [
+      "ES-CT",
+      "ES-PV",
+      "ES-GA",
+      "ES-IB",
+      "ES-NC"
+    ],
     "nativeName": "Ahora Repúblicas",
     "englishName": "Ahora Repúblicas",
     "abbreviation": "AR",
@@ -64909,7 +64915,7 @@
     "id": "fi-for-aland",
     "country": "FI",
     "regions": [
-      "FI-01"
+      "FI-AX"
     ],
     "nativeName": "För Åland",
     "englishName": "Åland Coalition",
@@ -120320,7 +120326,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/For_Brittany!"
     ],
-    "regions": [],
+    "regions": [
+      "FR-BRE"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -120905,7 +120913,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Brandenburg_United_Civic_Movements%2FFree_Voters"
     ],
-    "regions": [],
+    "regions": [
+      "DE-BB"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -121132,7 +121142,10 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Lusatian_Alliance"
     ],
-    "regions": [],
+    "regions": [
+      "DE-BB",
+      "DE-SN"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -121161,7 +121174,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Party_for_Franconia"
     ],
-    "regions": [],
+    "regions": [
+      "DE-BY"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -122147,7 +122162,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Cantiere_Popolare"
     ],
-    "regions": [],
+    "regions": [
+      "IT-82"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -122322,7 +122339,16 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/August_24th_Movement"
     ],
-    "regions": [],
+    "regions": [
+      "IT-65",
+      "IT-67",
+      "IT-72",
+      "IT-75",
+      "IT-77",
+      "IT-78",
+      "IT-82",
+      "IT-88"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -127670,7 +127696,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Asturian_Left"
     ],
-    "regions": [],
+    "regions": [
+      "ES-AS"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -127752,7 +127780,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Proposta_per_les_Illes"
     ],
-    "regions": [],
+    "regions": [
+      "ES-IB"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -127810,7 +127840,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Regionalist_Unity_of_Castile_and_Le%C3%B3n"
     ],
-    "regions": [],
+    "regions": [
+      "ES-CL"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -127867,7 +127899,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Catalan_Solidarity_for_Independence"
     ],
-    "regions": [],
+    "regions": [
+      "ES-CT"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -127962,7 +127996,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Democratic_League_(Catalonia)"
     ],
-    "regions": [],
+    "regions": [
+      "ES-CT"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -127994,7 +128030,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Nationalist_Party_of_Catalonia"
     ],
-    "regions": [],
+    "regions": [
+      "ES-CT"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -128024,7 +128062,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Extremaduran_Coalition"
     ],
-    "regions": [],
+    "regions": [
+      "ES-EX"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -128105,7 +128145,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Pirate_Party_of_Galicia"
     ],
-    "regions": [],
+    "regions": [
+      "ES-GA"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -129171,7 +129213,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Abolish_the_Welsh_Assembly_Party"
     ],
-    "regions": [],
+    "regions": [
+      "GB-WLS"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -129559,7 +129603,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/North_East_Party"
     ],
-    "regions": [],
+    "regions": [
+      "GB-ENG"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -129753,7 +129799,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Scottish_Libertarian_Party"
     ],
-    "regions": [],
+    "regions": [
+      "GB-SCT"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -130665,7 +130713,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Living_Unified_Socialist_Party_of_Catalonia"
     ],
-    "regions": [],
+    "regions": [
+      "ES-CT"
+    ],
     "sources": [
       {
         "label": "Wikipedia",

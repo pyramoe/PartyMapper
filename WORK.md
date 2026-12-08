@@ -1341,3 +1341,14 @@
   - Confirmed **0** missing active national parties in `JP`, `ID`, `SG`, `TL`, `SA`, `AE`, `OM`, `KW`, `QA`, `BH`, `MU`, `MV`, `CV`, and `BN`.
   - Added **84** missing active national / national-election parties across **10** countries with **84 / 84** verified Wikidata QIDs & live English Wikipedia pages and **62** official Wikimedia logos + **22** sanitized `CC0-1.0` monograms: **South Africa (`ZA`, +34 → 70)**, **Malaysia (`MY`, +24 → 62)**, **Philippines (`PH`, +15 → 52)**, **Israel (`IL`, +4 → 33)**, **Comoros (`KM`, +2 → 13)**, **South Korea (`KR`, +1 → 43)**, **Taiwan (`TW`, +1 → 38)**, **São Tomé and Príncipe (`ST`, +1 → 10)**, **Seychelles (`SC`, +1 → 10)**, and **Thailand (`TH`, +1 → 34)**.
   - Normalized ideologies via `scripts/normalize-ideologies.mjs`, verified `npm test`, `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
+- **Audited and regionized all unregionized regional parties across all 14 subdivision-bearing countries** (`data/parties.json`, `data/world-parties.json`):
+  - Audited every active party across `AU`, `BE`, `BQ`, `CA`, `CY`, `DE`, `DK`, `ES`, `FI`, `FR`, `GB`, `IT`, `MD`, and `US` against `data/geography.json` ISO 3166-2 region IDs.
+  - Updated **23** regional parties with verified ISO 3166-2 region scopes (**20** in `data/parties.json`, **3** in `data/world-parties.json`):
+    - **Australia (`AU`, 3)**: `au-ca` (Centre Alliance → `AU-SA`), `au-jln` (Jacqui Lambie Network → `AU-TAS`), `au-vs` (Victorian Socialists → `AU-VIC`).
+    - **Finland (`FI`, 1)**: fixed `fi-for-aland` (Åland Coalition) from invalid `FI-01` → `FI-AX`.
+    - **Germany (`DE`, 3)**: `de-brandenburg-united-civic-movements-free-` → `DE-BB`, `de-lusatian-alliance` → `DE-BB`, `DE-SN`, `de-party-for-franconia` → `DE-BY`.
+    - **Spain (`ES`, 10)**: `es-asturian-left` → `ES-AS`, `es-proposta-per-les-illes` → `ES-IB`, `es-union-regionalista-de-castilla-y-leon` → `ES-CL`, `es-catalan-solidarity-for-independence` / `es-democratic-league` / `es-partit-nacionalista-de-catalunya` / `es-psuc-viu` → `ES-CT`, `es-extremaduran-coalition` → `ES-EX`, `es-pirates-of-galicia` → `ES-GA`, `epm-es-ar` (Ahora Repúblicas) → `ES-CT`, `ES-PV`, `ES-GA`, `ES-IB`, `ES-NC`.
+    - **France (`FR`, 1)**: `fr-brittany-movement-and-progress` → `FR-BRE`.
+    - **United Kingdom (`GB`, 3)**: `gb-abolish-the-welsh-assembly-party` → `GB-WLS`, `gb-north-east-party` → `GB-ENG`, `gb-scottish-libertarian-party` → `GB-SCT`.
+    - **Italy (`IT`, 2)**: `it-popular-construction` → `IT-82`, `it-august-24th-movement` → Southern Italy (`IT-65`, `IT-67`, `IT-72`, `IT-75`, `IT-77`, `IT-78`, `IT-82`, `IT-88`).
+  - Verified `npm test`, `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
