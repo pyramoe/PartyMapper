@@ -1954,6 +1954,15 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Isle_of_Man_Green_Party"
       }
+    ],
+    "results": [
+      {
+        "election": "2021 Manx general election",
+        "date": "2021-09-23",
+        "voteShare": 3.33,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2021_Manx_general_election"
+      }
     ]
   },
   {
@@ -2019,7 +2028,16 @@
         "url": "https://en.wikipedia.org/wiki/Manx_Labour_Party"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "results": [
+      {
+        "election": "2021 Manx general election",
+        "date": "2021-09-23",
+        "voteShare": 5.1,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/2021_Manx_general_election"
+      }
+    ]
   },
   {
     "id": "im-liberal-vannin",
@@ -2062,7 +2080,25 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
-    "founded": "2006-08"
+    "founded": "2006-08",
+    "governmentRole": "main-opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "House of Keys",
+        "seats": 1,
+        "checkedAt": "2026-12-08",
+        "url": "https://en.wikipedia.org/wiki/2021_Manx_general_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2021 Manx general election",
+        "date": "2021-09-23",
+        "voteShare": 5.33,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2021_Manx_general_election"
+      }
+    ]
   },
   {
     "id": "im-transform",
@@ -3505,7 +3541,16 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q20012759"
+    "qid": "Q20012759",
+    "results": [
+      {
+        "election": "2021 Mayotte departmental election",
+        "date": "2021-06-20",
+        "voteShare": 18.48,
+        "seats": 14,
+        "source": "https://fr.wikipedia.org/wiki/%C3%89lections_d%C3%A9partementales_de_2021_%C3%A0_Mayotte"
+      }
+    ]
   },
   {
     "id": "yt-mdm",
@@ -3534,7 +3579,15 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3326671"
+    "qid": "Q3326671",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Departmental Council of Mayotte",
+        "seats": 3,
+        "checkedAt": "2026-12-08",
+        "url": "https://en.wikipedia.org/wiki/Departmental_Council_of_Mayotte"
+      }
+    ]
   },
   {
     "id": "yt-nema",
@@ -4199,7 +4252,16 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2867129"
+    "qid": "Q2867129",
+    "results": [
+      {
+        "election": "2022 Wallis and Futuna Territorial Assembly election",
+        "date": "2022-03-20",
+        "voteShare": 100,
+        "seats": 20,
+        "source": "https://en.wikipedia.org/wiki/2022_Wallis_and_Futuna_Territorial_Assembly_election"
+      }
+    ]
   },
   {
     "id": "wf-re",
@@ -4321,7 +4383,16 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2074460"
+    "qid": "Q2074460",
+    "results": [
+      {
+        "election": "2025 Falkland Islands general election",
+        "date": "2025-12-11",
+        "voteShare": 100,
+        "seats": 8,
+        "source": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_the_Falkland_Islands"
+      }
+    ]
   },
   {
     "id": "sh-nonpartisan",
@@ -4357,7 +4428,16 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q7225330"
+    "qid": "Q7225330",
+    "results": [
+      {
+        "election": "2025 Saint Helena general election",
+        "date": "2025-09-03",
+        "voteShare": 100,
+        "seats": 12,
+        "source": "https://en.wikipedia.org/wiki/Legislative_Council_of_Saint_Helena"
+      }
+    ]
   },
   {
     "id": "pn-nonpartisan",
@@ -4393,7 +4473,16 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3394582"
+    "qid": "Q3394582",
+    "results": [
+      {
+        "election": "2023 Pitcairn Islands general election",
+        "date": "2023-11-08",
+        "voteShare": 100,
+        "seats": 7,
+        "source": "https://en.wikipedia.org/wiki/Island_Council_(Pitcairn)"
+      }
+    ]
   },
   {
     "id": "gu-gop",
@@ -4420,10 +4509,11 @@
     ],
     "results": [
       {
-        "election": "2024 Guamanian general election",
+        "election": "2024 Guamanian legislative election",
         "date": "2024-11-05",
+        "voteShare": 53.67,
         "seats": 9,
-        "source": "https://en.wikipedia.org/wiki/2024_Guamanian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Guamanian_legislative_election"
       }
     ],
     "website": "https://www.gopguam.org",
@@ -4467,10 +4557,11 @@
     ],
     "results": [
       {
-        "election": "2024 Guamanian general election",
+        "election": "2024 Guamanian legislative election",
         "date": "2024-11-05",
+        "voteShare": 46.02,
         "seats": 6,
-        "source": "https://en.wikipedia.org/wiki/2024_Guamanian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Guamanian_legislative_election"
       }
     ],
     "wikipedia": [
@@ -4529,7 +4620,16 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1565625"
+    "qid": "Q1565625",
+    "results": [
+      {
+        "election": "2024 Northern Mariana Islands general election",
+        "date": "2024-11-05",
+        "voteShare": 26.4,
+        "seats": 12,
+        "source": "https://en.wikipedia.org/wiki/2024_Northern_Mariana_Islands_general_election"
+      }
+    ]
   },
   {
     "id": "mp-gop",
@@ -4571,7 +4671,16 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q7314628"
+    "qid": "Q7314628",
+    "results": [
+      {
+        "election": "2024 Northern Mariana Islands general election",
+        "date": "2024-11-05",
+        "voteShare": 40.34,
+        "seats": 4,
+        "source": "https://en.wikipedia.org/wiki/2024_Northern_Mariana_Islands_general_election"
+      }
+    ]
   },
   {
     "id": "mp-dem",
@@ -4614,7 +4723,16 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q5255688"
+    "qid": "Q5255688",
+    "results": [
+      {
+        "election": "2024 Northern Mariana Islands general election",
+        "date": "2024-11-05",
+        "voteShare": 33.27,
+        "seats": 4,
+        "source": "https://en.wikipedia.org/wiki/2024_Northern_Mariana_Islands_general_election"
+      }
+    ]
   },
   {
     "id": "as-nonpartisan",
@@ -4656,7 +4774,16 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1267503"
+    "qid": "Q1267503",
+    "results": [
+      {
+        "election": "2024 American Samoan general election",
+        "date": "2024-11-05",
+        "voteShare": 100,
+        "seats": 20,
+        "source": "https://en.wikipedia.org/wiki/2024_American_Samoan_general_election"
+      }
+    ]
   },
   {
     "id": "as-gop",
@@ -5129,7 +5256,16 @@
     "status": "active",
     "verifiedAt": "2026-12-08",
     "quality": "curated",
-    "qid": null
+    "qid": null,
+    "results": [
+      {
+        "election": "2025 Micronesian parliamentary election",
+        "date": "2025-03-04",
+        "voteShare": 100,
+        "seats": 14,
+        "source": "https://en.wikipedia.org/wiki/Congress_of_the_Federated_States_of_Micronesia"
+      }
+    ]
   },
   {
     "id": "pw-nonpartisan",
@@ -5166,7 +5302,16 @@
     "status": "active",
     "verifiedAt": "2026-12-08",
     "quality": "curated",
-    "qid": null
+    "qid": null,
+    "results": [
+      {
+        "election": "2024 Palauan general election",
+        "date": "2024-11-05",
+        "voteShare": 100,
+        "seats": 16,
+        "source": "https://en.wikipedia.org/wiki/2024_Palauan_general_election"
+      }
+    ]
   },
   {
     "id": "tv-nonpartisan",
@@ -5203,7 +5348,16 @@
     "status": "active",
     "verifiedAt": "2026-12-08",
     "quality": "curated",
-    "qid": null
+    "qid": null,
+    "results": [
+      {
+        "election": "2024 Tuvaluan general election",
+        "date": "2024-01-26",
+        "voteShare": 100,
+        "seats": 16,
+        "source": "https://en.wikipedia.org/wiki/2024_Tuvaluan_general_election"
+      }
+    ]
   },
   {
     "id": "nu-nonpartisan",
@@ -5240,7 +5394,16 @@
     "status": "active",
     "verifiedAt": "2026-12-08",
     "quality": "curated",
-    "qid": null
+    "qid": null,
+    "results": [
+      {
+        "election": "2023 Niuean general election",
+        "date": "2023-04-29",
+        "voteShare": 100,
+        "seats": 20,
+        "source": "https://en.wikipedia.org/wiki/2023_Niuean_general_election"
+      }
+    ]
   },
   {
     "id": "tk-nonpartisan",
@@ -5277,7 +5440,16 @@
     "status": "active",
     "verifiedAt": "2026-12-08",
     "quality": "curated",
-    "qid": null
+    "qid": null,
+    "results": [
+      {
+        "election": "2023 Tokelauan general election",
+        "date": "2023-01-26",
+        "voteShare": 100,
+        "seats": 20,
+        "source": "https://en.wikipedia.org/wiki/2023_Tokelauan_general_election"
+      }
+    ]
   },
   {
     "id": "nf-nonpartisan",
@@ -5314,6 +5486,15 @@
     "status": "active",
     "verifiedAt": "2026-12-08",
     "quality": "curated",
-    "qid": null
+    "qid": null,
+    "results": [
+      {
+        "election": "Norfolk Island governance",
+        "date": "2024-01-01",
+        "voteShare": 100,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/wiki/Norfolk_Island"
+      }
+    ]
   }
 ]
