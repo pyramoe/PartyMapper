@@ -1368,3 +1368,9 @@
 - Added **38 verified active Yemeni political parties** to `data/world-parties.json` with full native Arabic & English names, abbreviations, founding years, ideologies, political positions, international affiliations (`Socialist International`, `Progressive Alliance`, `Muslim Brotherhood`, `Arab Socialist Ba'ath Party`, `Hizb ut-Tahrir`), Wikidata QIDs, official websites, Wikipedia links, 2003 & 1997 House of Representatives results, and `parliamentaryRepresentation` / `governmentRole`.
 - Regionized all 4 strictly regional South Yemeni parties (`ye-stc`, `ye-hirak`, `ye-snc`, `ye-sal`) to the 7 former South Yemen governorates (`YE-AB`, `YE-AD`, `YE-DA`, `YE-HD`, `YE-LA`, `YE-MR`, `YE-SH`).
 - Acquired **13 official Wikimedia Commons SVG logos** and generated **25 color-coded SVG monogram badges** indexed in `data/logo-index.json`.
+
+## 8 December 2026 — Jordan
+
+- Added **Jordan (`JO`)** to `scripts/build-geography.mjs` (rebuilt `data/geography.json`: 163 territories) and Jordan's national flag in `web/flags.js`. Verified under Jordan's 2022 Political Parties Law that no strictly regional parties exist (`regions: []`).
+- Added **41 verified active Jordanian political parties** to `data/world-parties.json` with full native Arabic & English names, abbreviations, founding years, ideologies, political positions, international affiliations (`Socialist International`, `Progressive Alliance`, `IMCWP`, `Muslim Brotherhood`, `Arab Socialist Ba'ath Party`, `Hizb ut-Tahrir`), Wikidata QIDs, official websites, Wikipedia links, and **10 September 2024 House of Representatives** results (all 12 parliamentary parties + national-list vote shares and extraparliamentary parties).
+- Acquired **7 official Wikimedia Commons logos** (SVG/PNG/JPG) and generated **34 color-coded SVG monogram badges** indexed in `data/logo-index.json`.
