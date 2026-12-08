@@ -64,6 +64,17 @@ const FLAGS = {
     g.append(el('rect', { x: 6.4, y: 2, width: 2.2, height: 6, fill: '#FFFFFF' }));
     g.append(el('rect', { x: 4.5, y: 3.9, width: 6, height: 2.2, fill: '#FFFFFF' }));
   }],
+  CK: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#012169' }));
+    g.append(el('path', { d: 'M0 0L7.5 5M7.5 0L0 5', stroke: '#FFFFFF', 'stroke-width': 1.1 }));
+    g.append(el('path', { d: 'M0 0L7.5 5M7.5 0L0 5', stroke: '#C8102E', 'stroke-width': 0.5 }));
+    g.append(el('path', { d: 'M3.75 0V5M0 2.5H7.5', stroke: '#FFFFFF', 'stroke-width': 1.6 }));
+    g.append(el('path', { d: 'M3.75 0V5M0 2.5H7.5', stroke: '#C8102E', 'stroke-width': 0.9 }));
+    for (let i = 0; i < 12; i++) {
+      const a = (i * 2 * Math.PI) / 12;
+      g.append(el('circle', { cx: (11.2 + 2.3 * Math.cos(a)).toFixed(2), cy: (5.2 + 2.3 * Math.sin(a)).toFixed(2), r: 0.34, fill: '#FFFFFF' }));
+    }
+  }],
   CR: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#002B7F' }));
     g.append(el('rect', { y: 1.67, width: 15, height: 6.66, fill: '#FFFFFF' }));
@@ -238,6 +249,12 @@ const FLAGS = {
     g.append(el('rect', { x: 0.8, y: 0.8, width: 13.4, height: 8.4, fill: '#C40308' }));
     g.append(el('circle', { cx: 7.5, cy: 5, r: 1.8, fill: '#D4AF37' }));
   }],
+  MH: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#003893' }));
+    g.append(el('polygon', { points: '0,10 15,0.6 15,3.2 0,10', fill: '#DD7500' }));
+    g.append(el('polygon', { points: '0,10 15,3.2 15,5.6 0,10', fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 3.0, cy: 3.2, r: 1.25, fill: '#FFFFFF' }));
+  }],
   MK: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#D20000' }));
     g.append(el('path', { d: 'M0 0L15 10M15 0L0 10M7.5 0V10M0 5H15', stroke: '#FFE600', 'stroke-width': 1.4 }));
@@ -263,6 +280,11 @@ const FLAGS = {
   }],
   NL: H('#AE1C28', '#FFFFFF', '#21468B'),
   NO: CROSS('#BA0C2F', '#00205B', '#FFFFFF'),
+  NR: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#002B7F' }));
+    g.append(el('rect', { y: 4.4, width: 15, height: 1.2, fill: '#FFC61E' }));
+    g.append(el('circle', { cx: 3.5, cy: 7.4, r: 1.15, fill: '#FFFFFF' }));
+  }],
   PA: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
     g.append(el('rect', { x: 7.5, width: 7.5, height: 5, fill: '#DA121A' }));

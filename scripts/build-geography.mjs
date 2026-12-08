@@ -949,7 +949,40 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO']);
+  // Cook Islands (CK)
+  const ckShape = byCode(raw.countries, 'ISO_A2_EH', 'CK');
+  countries.push({
+    id: 'CK',
+    name: 'Cook Islands',
+    continent: 'OC',
+    paths: packRings(featureRings(ckShape), worldWindow, 0.008),
+    label: [-159.8, -21.2],
+    regions: [],
+  });
+
+  // Marshall Islands (MH)
+  const mhShape = byCode(raw.countries, 'ISO_A2_EH', 'MH');
+  countries.push({
+    id: 'MH',
+    name: 'Marshall Islands',
+    continent: 'OC',
+    paths: packRings(featureRings(mhShape), worldWindow, 0.008),
+    label: [171.2, 7.1],
+    regions: [],
+  });
+
+  // Nauru (NR)
+  const nrShape = byCode(raw.countries, 'ISO_A2_EH', 'NR');
+  countries.push({
+    id: 'NR',
+    name: 'Nauru',
+    continent: 'OC',
+    paths: packRings(featureRings(nrShape), worldWindow, 0.005),
+    label: [166.93, -0.53],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
