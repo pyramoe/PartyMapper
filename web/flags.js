@@ -365,6 +365,14 @@ const FLAGS = {
       g.append(el('circle', { cx, cy, r: 0.34, fill: '#FFFFFF' }));
     }
   }],
+  VU: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 5, fill: '#D21034' }));
+    g.append(el('rect', { y: 5, width: 15, height: 5, fill: '#009543' }));
+    g.append(el('path', { d: 'M0 0L6.8 5L0 10Z', fill: '#111111' }));
+    g.append(el('path', { d: 'M0 0L6.8 5L0 10M6.8 5H15', fill: 'none', stroke: '#111111', 'stroke-width': 1.8 }));
+    g.append(el('path', { d: 'M0 0L6.8 5L0 10M6.8 5H15', fill: 'none', stroke: '#FDCE12', 'stroke-width': 0.8 }));
+    g.append(el('circle', { cx: 2.3, cy: 5, r: 1.15, fill: 'none', stroke: '#FDCE12', 'stroke-width': 0.55 }));
+  }],
   XK: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#244AA5' }));
     g.append(el('polygon', { points: '7.5,3 10.2,5.6 7.5,8.2 4.8,5.6', fill: '#D0A650' }));
