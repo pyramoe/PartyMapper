@@ -954,6 +954,12 @@ const FLAGS = {
     g.append(el('polygon', { points: '7.5,3.0 9.1,6.5 5.9,6.5', fill: '#00A651' }));
     g.append(el('rect', { x: 7.2, y: 6.3, width: 0.6, height: 0.8, fill: '#00A651' }));
   }],
+  SY: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.35, fill: '#007A3D' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.35, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.35, fill: '#000000' }));
+    for (const cx of [4.2, 7.5, 10.8]) g.append(el('circle', { cx, cy: 5, r: 0.72, fill: '#CE1126' }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {

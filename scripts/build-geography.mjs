@@ -1484,7 +1484,24 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB']);
+  // Syria (SY) — 2 minimal regions: Rest of Syria (SY-0) and Northeast Syria (SY-NE)
+  const syShape = byCode(raw.countries, 'ISO_A2_EH', 'SY');
+  const syNeGovs = new Set(['SY-HA', 'SY-RA', 'SY-DY']);
+  const syFeats = admin10Features.filter(f => f.properties.iso_a2 === 'SY' && f.properties.iso_3166_2 && !f.properties.iso_3166_2.includes('~'));
+  const syRegions = buildGroupedRegions(syFeats, [
+    { id: 'SY-0', name: 'Rest of Syria', rest: true },
+    { id: 'SY-NE', name: 'Northeast Syria', match: f => syNeGovs.has(f.properties.iso_3166_2) },
+  ], { window: worldWindow, tolerance: 0.015 });
+  countries.push({
+    id: 'SY',
+    name: 'Syria',
+    continent: 'AS',
+    paths: packRings(featureRings(syShape), worldWindow, 0.015),
+    label: [38.99, 34.80],
+    regions: syRegions,
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
