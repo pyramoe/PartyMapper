@@ -916,7 +916,18 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU']);
+  // Samoa (WS)
+  const wsShape = byCode(raw.countries, 'ISO_A2_EH', 'WS');
+  countries.push({
+    id: 'WS',
+    name: 'Samoa',
+    continent: 'OC',
+    paths: packRings(featureRings(wsShape), worldWindow, 0.01),
+    label: [-172.1, -13.8],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')

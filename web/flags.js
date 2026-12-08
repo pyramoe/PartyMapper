@@ -373,6 +373,13 @@ const FLAGS = {
     g.append(el('path', { d: 'M0 0L6.8 5L0 10M6.8 5H15', fill: 'none', stroke: '#FDCE12', 'stroke-width': 0.8 }));
     g.append(el('circle', { cx: 2.3, cy: 5, r: 1.15, fill: 'none', stroke: '#FDCE12', 'stroke-width': 0.55 }));
   }],
+  WS: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#CE1126' }));
+    g.append(el('rect', { width: 7.5, height: 5, fill: '#002B7F' }));
+    for (const [cx, cy, r] of [[3.75, 1.0, 0.45], [2.4, 2.2, 0.42], [5.1, 2.1, 0.4], [4.45, 3.05, 0.28], [3.75, 4.05, 0.52]]) {
+      g.append(el('circle', { cx, cy, r, fill: '#FFFFFF' }));
+    }
+  }],
   XK: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#244AA5' }));
     g.append(el('polygon', { points: '7.5,3 10.2,5.6 7.5,8.2 4.8,5.6', fill: '#D0A650' }));
