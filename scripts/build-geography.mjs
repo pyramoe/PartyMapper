@@ -1120,7 +1120,18 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH']);
+  // South Africa (ZA)
+  const zaShape = byCode(raw.countries, 'ISO_A2_EH', 'ZA');
+  countries.push({
+    id: 'ZA',
+    name: 'South Africa',
+    continent: 'AF',
+    paths: packRings(featureRings(zaShape), worldWindow, 0.015),
+    label: [24.5, -29.0],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
