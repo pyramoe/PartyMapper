@@ -342,6 +342,12 @@ const FLAGS = {
     }
     g.append(el('polygon', { points: pts.join(' '), fill: '#ECC81D' }));
   }],
+  TO: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#C10000' }));
+    g.append(el('rect', { width: 6.5, height: 5, fill: '#FFFFFF' }));
+    g.append(el('rect', { x: 2.75, y: 1.0, width: 1.0, height: 3.0, fill: '#C10000' }));
+    g.append(el('rect', { x: 1.75, y: 2.0, width: 3.0, height: 1.0, fill: '#C10000' }));
+  }],
   TR: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#E30A17' }));
     g.append(el('circle', { cx: 6.2, cy: 5, r: 2.3, fill: '#FFFFFF' }));
