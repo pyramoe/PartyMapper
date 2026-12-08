@@ -99,6 +99,17 @@ const FLAGS = {
   EE: H('#0072CE', '#111111', '#FFFFFF'),
   ES: ['hb', '#AA151B', '#F1BF00', '#AA151B'],
   FI: CROSS('#FFFFFF', '#003580'),
+  FJ: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#68BFE5' }));
+    g.append(el('rect', { width: 7.5, height: 5, fill: '#012169' }));
+    g.append(el('path', { d: 'M0 0L7.5 5M7.5 0L0 5', stroke: '#FFFFFF', 'stroke-width': 1.1 }));
+    g.append(el('path', { d: 'M0 0L7.5 5M7.5 0L0 5', stroke: '#C8102E', 'stroke-width': 0.5 }));
+    g.append(el('path', { d: 'M3.75 0V5M0 2.5H7.5', stroke: '#FFFFFF', 'stroke-width': 1.6 }));
+    g.append(el('path', { d: 'M3.75 0V5M0 2.5H7.5', stroke: '#C8102E', 'stroke-width': 0.9 }));
+    g.append(el('path', { d: 'M9.7 2.5H13.3V5.4C13.3 6.9 11.5 7.9 11.5 7.9C11.5 7.9 9.7 6.9 9.7 5.4Z', fill: '#FFFFFF', stroke: '#C8102E', 'stroke-width': 0.3 }));
+    g.append(el('rect', { x: 9.85, y: 2.65, width: 3.3, height: 1.1, fill: '#C8102E' }));
+    g.append(el('path', { d: 'M11.5 3.75V7.7M9.85 5.4H13.15', stroke: '#C8102E', 'stroke-width': 0.55 }));
+  }],
   FO: CROSS('#FFFFFF', '#ED2939', '#0065BD'),
   FR: V('#002395', '#FFFFFF', '#ED2939'),
   GB: ['custom', g => {
