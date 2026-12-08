@@ -819,39 +819,140 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const delta = event.deltaMode===1 ? event.deltaY*16 : event.deltaY;
     zoomBy(Math.exp(clamp(-delta*0.0014,-0.5,0.5)),point);
   },{passive:false});
-  svg.addEventListener('pointerdown',event=>{
-    if (event.button!==0) return;
-    skipClick = false;
+  const activePointers = new Map();
+  let pinch = null;
+  let lastTap = null;
+
+  function beginSingleDrag(pointerId, point) {
     drag = {
-      pointer:event.pointerId,start:svgPoint(event.clientX,event.clientY),
-      x:view.x,y:view.y,moved:false,
+      pointer: pointerId,
+      start: point,
+      x: view.x,
+      y: view.y,
+      moved: false,
     };
+  }
+
+  function beginPinch() {
+    const pts = [...activePointers.values()];
+    if (pts.length < 2) return;
+    const [a, b] = pts;
+    const mid = [(a.x + b.x) / 2, (a.y + b.y) / 2];
+    const dist = Math.hypot(b.x - a.x, b.y - a.y);
+    if (dist < 4) return;
+    drag = null;
+    lastTap = null;
+    pinch = {
+      startDist: dist,
+      startMid: mid,
+      startZoom: view.zoom,
+      worldMid: [(mid[0] - view.x) / view.zoom, (mid[1] - view.y) / view.zoom],
+    };
+    svg.setAttribute('data-dragging', 'true');
+  }
+
+  svg.addEventListener('pointerdown', event => {
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    const pt = svgPoint(event.clientX, event.clientY);
+    activePointers.set(event.pointerId, { x: pt[0], y: pt[1], clientX: event.clientX, clientY: event.clientY, type: event.pointerType });
+    if (activePointers.size === 1) {
+      skipClick = false;
+      pinch = null;
+      beginSingleDrag(event.pointerId, pt);
+    } else if (activePointers.size === 2) {
+      skipClick = true;
+      for (const pid of activePointers.keys()) {
+        try { svg.setPointerCapture(pid); } catch {}
+      }
+      beginPinch();
+    }
   });
-  svg.addEventListener('pointermove',event=>{
-    if (!drag || drag.pointer!==event.pointerId) return;
-    const [x,y] = svgPoint(event.clientX,event.clientY);
-    const dx = x-drag.start[0], dy = y-drag.start[1];
-    if (!drag.moved && Math.hypot(dx,dy)<4) return;
+
+  svg.addEventListener('pointermove', event => {
+    const tracked = activePointers.get(event.pointerId);
+    if (!tracked) return;
+    const [x, y] = svgPoint(event.clientX, event.clientY);
+    tracked.x = x;
+    tracked.y = y;
+    tracked.clientX = event.clientX;
+    tracked.clientY = event.clientY;
+
+    if (activePointers.size >= 2) {
+      if (!pinch) beginPinch();
+      if (!pinch) return;
+      const [a, b] = [...activePointers.values()];
+      const dist = Math.hypot(b.x - a.x, b.y - a.y);
+      if (dist < 4) return;
+      const mid = [(a.x + b.x) / 2, (a.y + b.y) / 2];
+      const nextZoom = clamp(pinch.startZoom * (dist / pinch.startDist), 1, 20);
+      const nextX = mid[0] - pinch.worldMid[0] * nextZoom;
+      const nextY = mid[1] - pinch.worldMid[1] * nextZoom;
+      adjustView({ zoom: nextZoom, x: nextX, y: nextY });
+      return;
+    }
+
+    if (!drag || drag.pointer !== event.pointerId) return;
+    const dx = x - drag.start[0], dy = y - drag.start[1];
+    const deadzone = event.pointerType === 'touch' ? 6 : 4;
+    if (!drag.moved && Math.hypot(dx, dy) < deadzone) return;
     if (!drag.moved) {
       drag.moved = true;
-      svg.setAttribute('data-dragging','true');
-      svg.setPointerCapture(event.pointerId);
+      lastTap = null;
+      svg.setAttribute('data-dragging', 'true');
+      try { svg.setPointerCapture(event.pointerId); } catch {}
     }
-    adjustView({zoom:view.zoom,x:drag.x+dx,y:drag.y+dy});
+    adjustView({ zoom: view.zoom, x: drag.x + dx, y: drag.y + dy });
   });
-  function finishDrag(event) {
-    if (!drag || drag.pointer!==event.pointerId) return;
-    if (drag.moved) {
-      skipClick = true;
-      onViewChange?.({...view});
+
+  function finishPointer(event) {
+    const wasTracked = activePointers.delete(event.pointerId);
+    if (!wasTracked && (!drag || drag.pointer !== event.pointerId)) return;
+
+    if (pinch) {
+      if (activePointers.size < 2) {
+        pinch = null;
+        skipClick = true;
+        onViewChange?.({ ...view });
+        if (activePointers.size === 1) {
+          const [[remainingId, rem]] = activePointers.entries();
+          beginSingleDrag(remainingId, [rem.x, rem.y]);
+          drag.moved = true;
+        } else {
+          drag = null;
+          svg.removeAttribute('data-dragging');
+        }
+      }
+      return;
     }
+
+    if (!drag || drag.pointer !== event.pointerId) return;
+    const wasMoved = drag.moved;
     drag = null;
     svg.removeAttribute('data-dragging');
+
+    if (wasMoved) {
+      skipClick = true;
+      onViewChange?.({ ...view });
+      return;
+    }
+
+    // Double-tap on touch devices zooms into the tapped map location
+    if (event.type === 'pointerup' && event.pointerType === 'touch') {
+      const now = Date.now();
+      if (lastTap && now - lastTap.time < 320 && Math.hypot(event.clientX - lastTap.x, event.clientY - lastTap.y) < 32) {
+        lastTap = null;
+        skipClick = true;
+        const point = svgPoint(event.clientX, event.clientY);
+        zoomBy(view.zoom >= 10 ? 0.5 : 1.85, point);
+      } else {
+        lastTap = { time: now, x: event.clientX, y: event.clientY };
+      }
+    }
   }
-  svg.addEventListener('pointerup',finishDrag);
-  svg.addEventListener('pointercancel',finishDrag);
-  svg.addEventListener('pointerleave',event=>{
-    if (drag && !drag.moved) finishDrag(event);
+  svg.addEventListener('pointerup', finishPointer);
+  svg.addEventListener('pointercancel', finishPointer);
+  svg.addEventListener('pointerleave', event => {
+    if (event.pointerType === 'mouse' && drag && !drag.moved) finishPointer(event);
   });
 
   function focusTerritory(id) {
