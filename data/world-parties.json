@@ -2140,8 +2140,8 @@
   },
   {
     "id": "nz-nc",
-    "nativeName": "New Conservatives",
-    "englishName": "New Conservatives",
+    "nativeName": "Conservative Party NZ",
+    "englishName": "Conservative Party NZ",
     "abbreviation": "NC",
     "color": "#00AEEF",
     "founded": "2011",
@@ -2177,7 +2177,11 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "formerNames": [
+      "New Conservatives"
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Conservative_Party_NZ"
   },
   {
     "id": "nz-wrp",
@@ -29345,5 +29349,368 @@
     "parliamentaryRepresentation": null,
     "latestElection": null,
     "sources": []
+  },
+  {
+    "id": "sb-rdpsi",
+    "country": "SB",
+    "nativeName": "Reform Democratic Party of Solomon Islands",
+    "englishName": "Reform Democratic Party of Solomon Islands",
+    "abbreviation": "RDP-SI",
+    "aliases": [],
+    "formerNames": [],
+    "founded": "2010",
+    "status": "active",
+    "position": "centre",
+    "ideologies": [
+      "Reformism",
+      "Big tent"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#0369A1",
+    "secondaryColors": [],
+    "regions": [],
+    "qid": "Q7307392",
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Reform_Democratic_Party",
+    "parliamentaryRepresentation": null,
+    "latestElection": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Reform_Democratic_Party",
+        "label": "Wikipedia"
+      }
+    ]
+  },
+  {
+    "id": "sb-tp4",
+    "country": "SB",
+    "nativeName": "Twelve Pillars to Peace and Prosperity Party",
+    "englishName": "Twelve Pillars to Peace and Prosperity Party",
+    "abbreviation": "TP4",
+    "aliases": [],
+    "formerNames": [],
+    "founded": "2010",
+    "status": "active",
+    "position": "centre",
+    "ideologies": [
+      "Christian democracy",
+      "Reformism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#7C3AED",
+    "secondaryColors": [],
+    "regions": [],
+    "qid": "Q7857640",
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Twelve_Pillars_to_Peace_and_Prosperity_Party",
+    "parliamentaryRepresentation": null,
+    "latestElection": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Twelve_Pillars_to_Peace_and_Prosperity_Party",
+        "label": "Wikipedia"
+      }
+    ]
+  },
+  {
+    "id": "sb-ppap",
+    "country": "SB",
+    "nativeName": "People's Power Action Party",
+    "englishName": "People's Power Action Party",
+    "abbreviation": "PPAP",
+    "aliases": [],
+    "formerNames": [],
+    "founded": "2010",
+    "status": "active",
+    "position": "centre",
+    "ideologies": [
+      "Populism",
+      "Big tent"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#DC2626",
+    "secondaryColors": [],
+    "regions": [],
+    "qid": "Q7165708",
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/People%27s_Power_Action_Party",
+    "parliamentaryRepresentation": null,
+    "latestElection": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/People%27s_Power_Action_Party",
+        "label": "Wikipedia"
+      }
+    ]
+  },
+  {
+    "id": "sb-rupp",
+    "country": "SB",
+    "nativeName": "Rural and Urban Political Party",
+    "englishName": "Rural and Urban Political Party",
+    "abbreviation": "RUPP",
+    "aliases": [],
+    "formerNames": [],
+    "founded": "2010",
+    "status": "active",
+    "position": "centre",
+    "ideologies": [
+      "Agrarianism",
+      "Big tent"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#15803D",
+    "secondaryColors": [],
+    "regions": [],
+    "qid": "Q7380568",
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Rural_and_Urban_Political_Party",
+    "parliamentaryRepresentation": null,
+    "latestElection": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rural_and_Urban_Political_Party",
+        "label": "Wikipedia"
+      }
+    ]
+  },
+  {
+    "id": "sb-ddp",
+    "country": "SB",
+    "nativeName": "Direct Development Party",
+    "englishName": "Direct Development Party",
+    "abbreviation": "DDP",
+    "aliases": [],
+    "formerNames": [],
+    "founded": "2010",
+    "status": "active",
+    "position": "centre",
+    "ideologies": [
+      "Developmentalism",
+      "Big tent"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#0E7490",
+    "secondaryColors": [],
+    "regions": [],
+    "qid": null,
+    "website": null,
+    "wikipedia": null,
+    "parliamentaryRepresentation": null,
+    "latestElection": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Solomon_Islands",
+        "label": "Wikipedia"
+      }
+    ]
+  },
+  {
+    "id": "sb-nnsip",
+    "country": "SB",
+    "nativeName": "New Nations Solomon Islands Party",
+    "englishName": "New Nations Solomon Islands Party",
+    "abbreviation": "NNSIP",
+    "aliases": [],
+    "formerNames": [],
+    "founded": "2010",
+    "status": "active",
+    "position": "centre",
+    "ideologies": [
+      "Nationalism",
+      "Big tent"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#1D4ED8",
+    "secondaryColors": [],
+    "regions": [],
+    "qid": null,
+    "website": null,
+    "wikipedia": null,
+    "parliamentaryRepresentation": null,
+    "latestElection": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Solomon_Islands",
+        "label": "Wikipedia"
+      }
+    ]
+  },
+  {
+    "id": "sb-sipcp",
+    "country": "SB",
+    "nativeName": "Solomon Islands People's Congress Party",
+    "englishName": "Solomon Islands People's Congress Party",
+    "abbreviation": "SIPCP",
+    "aliases": [],
+    "formerNames": [],
+    "founded": "2010",
+    "status": "active",
+    "position": "centre",
+    "ideologies": [
+      "Big tent",
+      "Populism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#B45309",
+    "secondaryColors": [],
+    "regions": [],
+    "qid": null,
+    "website": null,
+    "wikipedia": null,
+    "parliamentaryRepresentation": null,
+    "latestElection": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Solomon_Islands",
+        "label": "Wikipedia"
+      }
+    ]
+  },
+  {
+    "id": "sb-rcpp",
+    "country": "SB",
+    "nativeName": "Rural Congress People's Party",
+    "englishName": "Rural Congress People's Party",
+    "abbreviation": "RCPP",
+    "aliases": [],
+    "formerNames": [],
+    "founded": "2010",
+    "status": "active",
+    "position": "centre",
+    "ideologies": [
+      "Agrarianism",
+      "Ruralism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#166534",
+    "secondaryColors": [],
+    "regions": [],
+    "qid": null,
+    "website": null,
+    "wikipedia": null,
+    "parliamentaryRepresentation": null,
+    "latestElection": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Solomon_Islands",
+        "label": "Wikipedia"
+      }
+    ]
+  },
+  {
+    "id": "sb-pfedp",
+    "country": "SB",
+    "nativeName": "People's Federation Party",
+    "englishName": "People's Federation Party",
+    "abbreviation": "PFedP",
+    "aliases": [],
+    "formerNames": [],
+    "founded": "2010",
+    "status": "active",
+    "position": "centre",
+    "ideologies": [
+      "Federalism",
+      "Decentralization"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#4338CA",
+    "secondaryColors": [],
+    "regions": [],
+    "qid": null,
+    "website": null,
+    "wikipedia": null,
+    "parliamentaryRepresentation": null,
+    "latestElection": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Solomon_Islands",
+        "label": "Wikipedia"
+      }
+    ]
+  },
+  {
+    "id": "sb-asip",
+    "country": "SB",
+    "nativeName": "Autonomous Solomon Islanders Party",
+    "englishName": "Autonomous Solomon Islanders Party",
+    "abbreviation": "ASIP",
+    "aliases": [],
+    "formerNames": [],
+    "founded": "2010",
+    "status": "active",
+    "position": "centre",
+    "ideologies": [
+      "Decentralization",
+      "Regionalism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#0F766E",
+    "secondaryColors": [],
+    "regions": [],
+    "qid": null,
+    "website": null,
+    "wikipedia": null,
+    "parliamentaryRepresentation": null,
+    "latestElection": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Solomon_Islands",
+        "label": "Wikipedia"
+      }
+    ]
+  },
+  {
+    "id": "sb-cpp",
+    "country": "SB",
+    "nativeName": "Christian Progressive Party",
+    "englishName": "Christian Progressive Party",
+    "abbreviation": "CPP",
+    "aliases": [],
+    "formerNames": [],
+    "founded": "2010",
+    "status": "active",
+    "position": "centre-right",
+    "ideologies": [
+      "Christian democracy",
+      "Progressivism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#6D28D9",
+    "secondaryColors": [],
+    "regions": [],
+    "qid": null,
+    "website": null,
+    "wikipedia": null,
+    "parliamentaryRepresentation": null,
+    "latestElection": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Solomon_Islands",
+        "label": "Wikipedia"
+      }
+    ]
   }
 ]
