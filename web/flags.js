@@ -201,6 +201,14 @@ const FLAGS = {
     g.append(el('polygon', { points: '15,0 7.5,5 15,10', fill: '#000000' }));
     g.append(el('path', { d: 'M0 0L15 10M15 0L0 10', stroke: '#FED100', 'stroke-width': 2 }));
   }],
+  KI: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 5.5, fill: '#CE1126' }));
+    g.append(el('path', { d: 'M4.5 5.5A3 3 0 0 1 10.5 5.5Z', fill: '#FCD116' }));
+    g.append(el('path', { d: 'M5.2 2.2Q7.5 1.1 9.8 2.2Q7.5 2.1 5.2 2.2Z', fill: '#FCD116' }));
+    g.append(el('rect', { y: 5.5, width: 15, height: 4.5, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6.3, width: 15, height: 0.9, fill: '#003F87' }));
+    g.append(el('rect', { y: 8.1, width: 15, height: 0.9, fill: '#003F87' }));
+  }],
   KZ: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#00AFCA' }));
     g.append(el('circle', { cx: 7.8, cy: 5, r: 2, fill: '#FEC50C' }));

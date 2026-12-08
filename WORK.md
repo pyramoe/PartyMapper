@@ -1225,3 +1225,9 @@
     - **Current 18th Parliament (2025–2030, 3 parties, 52 seats)**: **FAST (`ws-fast`, `main-government`, 34 seats / 40.86%)**, **HRPP (`ws-hrpp`, `main-opposition`, 13 seats / 36.78%)**, and **Samoa Uniting Party (`ws-sup`, `opposition`, 3 seats / 8.62%)**.
     - **Extraparliamentary & Labour Parties (4)**: **Samoa Labour Party (`ws-slp`, 1.16%, social democratic / labourist)**, **Tumua ma Pule Reform Republican Party (`ws-tprrp`, 0.05%)**, **Constitution Democracy Republic Party (`ws-cdrp`, 0.03%)**, and **Samoa National Democratic Party (`ws-sndp`)**.
   - Normalized ideologies via `scripts/normalize-ideologies.mjs`, verified `npm test`, `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
+- **Added Kiribati (`KI`) to map, flags, and `data/world-parties.json`** (`scripts/build-geography.mjs`, `data/geography.json`, `web/flags.js`, `data/world-parties.json`, `data/logo-index.json`, `data/logos/`):
+  - Added selectable **Kiribati (`KI`, `OC`)** (`131` total territories) and offline SVG mini-flag.
+  - Added both active Kiribati political parties (13th House of Assembly, 2024–2028) with **2 / 2 (100%) official Wikimedia logos**, verified Wikidata QIDs & live English Wikipedia links, and 2024 parliamentary election seats:
+    - **Tobwaan Kiribati Party (`ki-tkp`, `TKP`, `Q23058731`)** — `main-government` (President Taneti Maamau), **33 / 45 seats**.
+    - **Boutokaan Kiribati Moa Party (`ki-bkm`, `BKM`, `Q96373866`)** — `main-opposition` (Tessie Eria Lambourne), **8 / 45 seats**.
+  - Normalized ideologies via `scripts/normalize-ideologies.mjs`, verified `npm test`, `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
