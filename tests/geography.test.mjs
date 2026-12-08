@@ -18,7 +18,7 @@ test('offline geography covers the complete project country list and local subdi
     assert.ok(territory.paths.length || territory.point,id);
   }
   for (const [id,parent] of [['DK-GL','DK'],['DK-FO','DK'],['FI-AX','FI'],['GB-NIR','GB'],
-    ['BE-DE','BE'],['FR-COR','FR'],['IT-88','IT'],['ES-CT','ES'],['ES-CN','ES'],['DE-BE','DE'],
+    ['BE-DE','BE'],['FR-COR','FR'],['IT-88','IT'],['ES-CT','ES'],['ES-CN','ES'],['DE-BY','DE'],
     ['CY-NC','CY'],['MD-PMR','MD']]) {
     const country = countryForTerritory(geography,id);
     assert.equal(country.id,parent);
@@ -214,7 +214,7 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
   const hn = geography.countries.find(c => c.id === 'HN');
   const gt = geography.countries.find(c => c.id === 'GT');
   const pr = geography.countries.find(c => c.id === 'PR');
-  assert.ok(us && us.continent === 'NA' && us.regions.length === 51);
+  assert.ok(us && us.continent === 'NA' && us.regions.length === 29);
   assert.ok(ca && ca.continent === 'NA' && ca.regions.length === 13);
   assert.ok(mx && mx.continent === 'NA' && mx.paths.length > 0);
   assert.ok(cu && cu.continent === 'NA' && cu.paths.length > 0);

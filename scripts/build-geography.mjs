@@ -15,31 +15,27 @@ const countryNames = {
 
 const regions = {
   ES: {
+    'ES23,ES42,ES62,ES63,ES64':'0|Castilla–La Mancha, Murcia, La Rioja, Ceuta & Melilla',
     ES11:'GA|Galicia', ES12:'AS|Asturias', ES13:'CB|Cantabria', ES21:'PV|Basque Country',
-    ES22:'NC|Navarre', ES23:'RI|La Rioja', ES24:'AR|Aragon', ES30:'MD|Madrid',
-    ES41:'CL|Castile and León', ES42:'CM|Castilla–La Mancha', ES43:'EX|Extremadura',
+    ES22:'NC|Navarre', ES24:'AR|Aragon', ES30:'MD|Madrid',
+    ES41:'CL|Castile and León', ES43:'EX|Extremadura',
     ES51:'CT|Catalonia', ES52:'VC|Valencian Community', ES53:'IB|Balearic Islands',
-    ES61:'AN|Andalusia', ES62:'MC|Murcia', ES63:'CE|Ceuta', ES64:'ML|Melilla',
+    ES61:'AN|Andalusia',
   },
   DE: {
-    DE1:'BW|Baden-Württemberg', DE2:'BY|Bavaria', DE3:'BE|Berlin', DE4:'BB|Brandenburg',
-    DE5:'HB|Bremen', DE6:'HH|Hamburg', DE7:'HE|Hesse', DE8:'MV|Mecklenburg-Vorpommern',
-    DE9:'NI|Lower Saxony', DEA:'NW|North Rhine-Westphalia', DEB:'RP|Rhineland-Palatinate',
-    DEC:'SL|Saarland', DED:'SN|Saxony', DEE:'ST|Saxony-Anhalt', DEF:'SH|Schleswig-Holstein',
-    DEG:'TH|Thuringia',
+    'DE1,DE3,DE5,DE6,DE7,DE8,DE9,DEA,DEB,DEC,DEE':'0|Rest of Germany',
+    DE2:'BY|Bavaria', DE4:'BB|Brandenburg', DED:'SN|Saxony', DEF:'SH|Schleswig-Holstein', DEG:'TH|Thuringia',
   },
   FR: {
-    FR1:'IDF|Île-de-France', FRB:'CVL|Centre-Val de Loire', FRC:'BFC|Bourgogne-Franche-Comté',
-    FRD:'NOR|Normandy', FRE:'HDF|Hauts-de-France', FRF:'GES|Grand Est', FRG:'PDL|Pays de la Loire',
-    FRH:'BRE|Brittany', FRI:'NAQ|Nouvelle-Aquitaine', FRJ:'OCC|Occitanie',
-    FRK:'ARA|Auvergne-Rhône-Alpes', FRL:'PAC|Provence-Alpes-Côte d’Azur', FRM:'COR|Corsica',
+    'FR1,FRB,FRC,FRD,FRE':'0|Northern & Central France',
+    FRF:'GES|Grand Est', FRG:'PDL|Pays de la Loire', FRH:'BRE|Brittany',
+    FRI:'NAQ|Nouvelle-Aquitaine', FRJ:'OCC|Occitanie',
+    'FRK,FRL':'SE|Southeastern France', FRM:'COR|Corsica',
   },
   IT: {
-    ITC1:'21|Piedmont', ITC2:'23|Aosta Valley', ITC3:'42|Liguria', ITC4:'25|Lombardy',
-    'ITH1,ITH2':'32|Trentino-Alto Adige/Südtirol', ITH3:'34|Veneto',
-    ITH4:'36|Friuli Venezia Giulia', ITH5:'45|Emilia-Romagna', ITI1:'52|Tuscany',
-    ITI2:'55|Umbria', ITI3:'57|Marche', ITI4:'62|Lazio', ITF1:'65|Abruzzo', ITF2:'67|Molise',
-    ITF3:'72|Campania', ITF4:'75|Apulia', ITF5:'77|Basilicata', ITF6:'78|Calabria',
+    'ITC1,ITC3,ITC4,ITH3,ITH4,ITH5,ITI1,ITI2,ITI3,ITI4':'0|Northern & Central Italy',
+    ITC2:'23|Aosta Valley', 'ITH1,ITH2':'32|Trentino-Alto Adige/Südtirol',
+    'ITF1,ITF2,ITF3,ITF4,ITF5,ITF6':'S|Southern Italy',
     ITG1:'82|Sicily', ITG2:'88|Sardinia',
   },
   BE: {
@@ -519,34 +515,34 @@ function buildGeography(raw) {
     regions: caRegions,
   });
 
-  // United States: 50 states + DC, all in their true geographic positions
+  // United States: minimal regions (27 distinct states + DC + Iowa & Nebraska + Other U.S. States)
   const usShape = byCode(raw.countries, 'ISO_A2_EH', 'US');
-  const usRegions = admin1Features
-    .filter(f => f.properties.iso_a2 === 'US')
-    .sort((a, b) => a.properties.iso_3166_2.localeCompare(b.properties.iso_3166_2))
-    .map(f => {
-      const id = f.properties.iso_3166_2;
-      const name = f.properties.name;
-      if (id === 'US-AK') {
-        const paths = packRings(featureRings(f), alaskaWindow, 0.03);
-        return { id, name, paths, label: [-152.5, 64.5] };
-      }
-      if (id === 'US-HI') {
-        const paths = packRings(featureRings(f), hawaiiWindow, 0.01);
-        return { id, name, paths, label: [-156.5, 20.4] };
-      }
-      if (id === 'US-DC') {
-        const paths = packRings(featureRings(f), usContiguousWindow, 0.001);
-        return { id, name, paths, label: [-77.03, 38.9], point: true };
-      }
-      const paths = packRings(featureRings(f), usContiguousWindow, 0.015);
-      const customLabels = {
-        'US-MI': [-84.6, 44.3], 'US-FL': [-81.6, 28.4], 'US-LA': [-92.0, 31.0],
-        'US-MD': [-76.7, 39.0], 'US-DE': [-75.5, 39.0], 'US-RI': [-71.5, 41.7],
-        'US-NJ': [-74.5, 40.1], 'US-CT': [-72.7, 41.6], 'US-MA': [-71.8, 42.3],
-      };
-      return { id, name, paths, label: customLabels[id] ?? centroid(paths) };
-    });
+  const usAllFeats = admin1Features.filter(f => f.properties.iso_a2 === 'US');
+  const usRestIds = new Set(['US-AL','US-AR','US-AZ','US-GA','US-ID','US-IL','US-IN','US-KS','US-KY','US-MO','US-MS','US-MT','US-NC','US-NM','US-OH','US-OK','US-SD','US-TN','US-VA','US-WA','US-WI','US-WY']);
+  const usIaNeIds = new Set(['US-IA','US-NE']);
+  const usCustomLabels = {
+    'US-MI': [-84.6, 44.3], 'US-FL': [-81.6, 28.4], 'US-LA': [-92.0, 31.0],
+    'US-MD': [-76.7, 39.0], 'US-DE': [-75.5, 39.0], 'US-RI': [-71.5, 41.7],
+    'US-NJ': [-74.5, 40.1], 'US-CT': [-72.7, 41.6], 'US-MA': [-71.8, 42.3],
+  };
+  const usRestPaths = dissolveAdmin1Group(usAllFeats.filter(f => usRestIds.has(f.properties.iso_3166_2)), { window: usContiguousWindow, tolerance: 0.015 });
+  const usIaNePaths = dissolveAdmin1Group(usAllFeats.filter(f => usIaNeIds.has(f.properties.iso_3166_2)), { window: usContiguousWindow, tolerance: 0.015 });
+  const usRegions = [
+    { id: 'US-0', name: 'Other U.S. States', paths: usRestPaths, label: centroid(usRestPaths) },
+    { id: 'US-IANE', name: 'Iowa & Nebraska', paths: usIaNePaths, label: centroid(usIaNePaths) },
+    ...usAllFeats
+      .filter(f => !usRestIds.has(f.properties.iso_3166_2) && !usIaNeIds.has(f.properties.iso_3166_2))
+      .sort((a, b) => a.properties.iso_3166_2.localeCompare(b.properties.iso_3166_2))
+      .map(f => {
+        const id = f.properties.iso_3166_2;
+        const name = f.properties.name;
+        if (id === 'US-AK') return { id, name, paths: packRings(featureRings(f), alaskaWindow, 0.03), label: [-152.5, 64.5] };
+        if (id === 'US-HI') return { id, name, paths: packRings(featureRings(f), hawaiiWindow, 0.01), label: [-156.5, 20.4] };
+        if (id === 'US-DC') return { id, name, paths: packRings(featureRings(f), usContiguousWindow, 0.001), label: [-77.03, 38.9], point: true };
+        const paths = packRings(featureRings(f), usContiguousWindow, 0.015);
+        return { id, name, paths, label: usCustomLabels[id] ?? centroid(paths) };
+      }),
+  ];
   const alaskaPaths = usRegions.find(r => r.id === 'US-AK')?.paths ?? [];
   const hawaiiPaths = usRegions.find(r => r.id === 'US-HI')?.paths ?? [];
   countries.push({
@@ -839,19 +835,18 @@ function buildGeography(raw) {
     });
   }
 
-  // Australia (AU) with 8 ISO 3166-2 states and territories
+  // Australia (AU) — 6 minimal regions (NSW, WA & ACT merged as AU-0 + 5 states/territories with regional parties)
   const auShape = byCode(raw.countries, 'ISO_A2_EH', 'AU');
   const auRegionIds = new Set(['AU-NSW', 'AU-VIC', 'AU-QLD', 'AU-WA', 'AU-SA', 'AU-TAS', 'AU-ACT', 'AU-NT']);
-  const auRegions = raw.admin1.features
-    .filter(f => f.properties.iso_a2 === 'AU' && auRegionIds.has(f.properties.iso_3166_2))
-    .map(f => ({
-      id: f.properties.iso_3166_2,
-      name: f.properties.name,
-      paths: packRings(featureRings(f), worldWindow, 0.015),
-      label: [rounded(f.properties.longitude), rounded(f.properties.latitude)],
-      ...(f.properties.iso_3166_2 === 'AU-ACT' ? { point: true } : {}),
-    }))
-    .sort((a, b) => a.name.localeCompare(b.name));
+  const auFeats = raw.admin1.features.filter(f => f.properties.iso_a2 === 'AU' && auRegionIds.has(f.properties.iso_3166_2));
+  const auRegions = buildGroupedRegions(auFeats, [
+    { id: 'AU-0', name: 'New South Wales, Western Australia & ACT', rest: true },
+    { id: 'AU-NT', name: 'Northern Territory', match: f => f.properties.iso_3166_2 === 'AU-NT' },
+    { id: 'AU-QLD', name: 'Queensland', match: f => f.properties.iso_3166_2 === 'AU-QLD' },
+    { id: 'AU-SA', name: 'South Australia', match: f => f.properties.iso_3166_2 === 'AU-SA' },
+    { id: 'AU-TAS', name: 'Tasmania', match: f => f.properties.iso_3166_2 === 'AU-TAS' },
+    { id: 'AU-VIC', name: 'Victoria', match: f => f.properties.iso_3166_2 === 'AU-VIC' },
+  ], { window: worldWindow, tolerance: 0.015 });
   countries.push({
     id: 'AU',
     name: 'Australia',

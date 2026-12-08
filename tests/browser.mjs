@@ -253,7 +253,7 @@ try {
   assert.deepEqual((await markerLayout()).visible, overviewLabels.visible);
   await run(() => {
     const svg = document.querySelector('#map-canvas svg');
-    const shape = svg.querySelector('[data-territory="ES-CM"] .territory-shape').getBoundingClientRect();
+    const shape = svg.querySelector('[data-territory="ES-0"] .territory-shape').getBoundingClientRect();
     for (let i = 0; i < 2; i++) svg.dispatchEvent(new WheelEvent('wheel', {
       clientX: shape.x + shape.width / 2, clientY: shape.y + shape.height / 2,
       deltaY: -350, bubbles: true, cancelable: true,
