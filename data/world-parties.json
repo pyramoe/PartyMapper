@@ -23993,10 +23993,17 @@
     "results": [],
     "country": "ID",
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.arahjuang.com/",
+        "label": "Official website (Arah Juang)"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-08",
-    "quality": "curated"
+    "quality": "curated",
+    "website": "https://www.arahjuang.com/"
   },
   {
     "id": "id-militan",
