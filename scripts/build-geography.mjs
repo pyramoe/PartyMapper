@@ -45,6 +45,71 @@ const regions = {
   BE: {
     BE1:'BRU|Brussels', BE2:'VLG|Flanders', BE3:'WAL|Wallonia', BE336:'DE|German-speaking Community',
   },
+  AT: {
+    AT11:'1|Burgenland', AT21:'2|Carinthia', AT12:'3|Lower Austria', AT31:'4|Upper Austria',
+    AT32:'5|Salzburg', AT22:'6|Styria', AT33:'7|Tyrol', AT34:'8|Vorarlberg', AT13:'9|Vienna',
+  },
+  BA: {
+    BA01:'BIH|Federation of Bosnia and Herzegovina', BA02:'SRP|Republika Srpska', BA03:'BRC|Brčko District',
+  },
+  NL: {
+    NL13:'DR|Drenthe', NL23:'FL|Flevoland', NL12:'FR|Friesland', NL22:'GE|Gelderland',
+    NL11:'GR|Groningen', NL42:'LI|Limburg', NL41:'NB|North Brabant', NL32:'NH|North Holland',
+    NL21:'OV|Overijssel', NL35:'UT|Utrecht', NL34:'ZE|Zeeland', NL36:'ZH|South Holland',
+  },
+  PL: {
+    PL51:'02|Lower Silesia', PL61:'04|Kuyavia-Pomerania', PL81:'06|Lublin', PL43:'08|Lubusz',
+    PL71:'10|Łódź', PL21:'12|Lesser Poland', 'PL91,PL92':'14|Masovia', PL52:'16|Opole',
+    PL82:'18|Subcarpathia', PL84:'20|Podlaskie', PL63:'22|Pomerania', PL22:'24|Silesia',
+    PL72:'26|Świętokrzyskie', PL62:'28|Warmia-Masuria', PL41:'30|Greater Poland', PL42:'32|West Pomerania',
+  },
+  PT: {
+    'PT11,PT15,PT19,PT1A,PT1B,PT1C,PT1D':'0|Mainland Portugal',
+    PT20:'20|Azores', PT30:'30|Madeira',
+  },
+  RO: {
+    RO11:'NW|North-West', RO12:'C|Centre', RO21:'NE|North-East', RO22:'SE|South-East',
+    RO31:'SM|South-Muntenia', RO32:'BI|Bucharest-Ilfov', RO41:'SW|South-West Oltenia', RO42:'W|West',
+  },
+  RS: {
+    RS11:'00|Belgrade', RS12:'VO|Vojvodina', RS21:'W|Šumadija and Western Serbia', RS22:'E|Southern and Eastern Serbia',
+  },
+  CH: {
+    CH033:'AG|Aargau', CH054:'AI|Appenzell Innerrhoden', CH053:'AR|Appenzell Ausserrhoden',
+    CH021:'BE|Bern', CH032:'BL|Basel-Landschaft', CH031:'BS|Basel-Stadt', CH022:'FR|Fribourg',
+    CH013:'GE|Geneva', CH051:'GL|Glarus', CH056:'GR|Graubünden', CH025:'JU|Jura',
+    CH061:'LU|Lucerne', CH024:'NE|Neuchâtel', CH065:'NW|Nidwalden', CH064:'OW|Obwalden',
+    CH055:'SG|St. Gallen', CH052:'SH|Schaffhausen', CH023:'SO|Solothurn', CH063:'SZ|Schwyz',
+    CH057:'TG|Thurgau', CH070:'TI|Ticino', CH062:'UR|Uri', CH011:'VD|Vaud',
+    CH012:'VS|Valais', CH066:'ZG|Zug', CH040:'ZH|Zurich',
+  },
+  CZ: {
+    CZ010:'10|Prague', CZ020:'20|Central Bohemia', CZ031:'31|South Bohemia', CZ032:'32|Plzeň',
+    CZ041:'41|Karlovy Vary', CZ042:'42|Ústí nad Labem', CZ051:'51|Liberec', CZ052:'52|Hradec Králové',
+    CZ053:'53|Pardubice', CZ063:'63|Vysočina', CZ064:'64|South Moravia', CZ071:'71|Olomouc',
+    CZ072:'72|Zlín', CZ080:'80|Moravian-Silesian',
+  },
+  HR: {
+    HR065:'01|Zagreb County', HR064:'02|Krapina-Zagorje', HR028:'03|Sisak-Moslavina',
+    HR027:'04|Karlovac', HR062:'05|Varaždin', HR063:'06|Koprivnica-Križevci',
+    HR021:'07|Bjelovar-Bilogora', HR031:'08|Primorje-Gorski Kotar', HR032:'09|Lika-Senj',
+    HR022:'10|Virovitica-Podravina', HR023:'11|Požega-Slavonia', HR024:'12|Brod-Posavina',
+    HR033:'13|Zadar', HR025:'14|Osijek-Baranja', HR034:'15|Šibenik-Knin',
+    HR026:'16|Vukovar-Srijem', HR035:'17|Split-Dalmatia', HR036:'18|Istria',
+    HR037:'19|Dubrovnik-Neretva', HR061:'20|Međimurje', HR050:'21|City of Zagreb',
+  },
+  LV: {
+    LV00B:'KUR|Kurzeme', LV005:'LAT|Latgale', LV00A:'RIG|Rīga', LV00C:'VID|Vidzeme', LV009:'ZEM|Zemgale',
+  },
+  MT: {
+    MT001:'0|Malta', MT002:'GOZ|Gozo',
+  },
+  NO: {
+    NO081:'03|Oslo', NO0A1:'11|Rogaland', NO0A3:'15|Møre og Romsdal', NO071:'18|Nordland',
+    NO0B2:'21|Svalbard', NO083:'31|Østfold', NO084:'32|Akershus', NO085:'33|Buskerud',
+    NO020:'34|Innlandet', NO093:'39|Vestfold', NO094:'40|Telemark', NO092:'42|Agder',
+    NO0A2:'46|Vestland', NO060:'50|Trøndelag', NO072:'55|Troms', NO073:'56|Finnmark',
+  },
 };
 
 const sources = {
@@ -53,6 +118,7 @@ const sources = {
   tiny:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_tiny_countries.geojson',
   disputed:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_breakaway_disputed_areas.geojson',
   admin1:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_1_states_provinces.geojson',
+  admin1_10m:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces.geojson',
   nuts1:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2024/4326/20M/1.json',
   nuts2:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2024/4326/20M/2.json',
   nuts3:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2024/4326/20M/3.json',
@@ -296,9 +362,30 @@ function centroid(paths) {
 function buildGeography(raw) {
   const byCode = (collection, property, code)=>collection.features.find(f=>f.properties[property]===code);
   const nuts1Reader = topologyReader(raw.nuts1);
-  const nuts = {BE:topologyReader(raw.nuts3),DE:nuts1Reader,
-    ES:topologyReader(raw.nuts2),FR:nuts1Reader,IT:topologyReader(raw.nuts2)};
-  const nutsCountryOnly = new Set(['NL', 'LU']);
+  const nuts2Reader = topologyReader(raw.nuts2);
+  const nuts3Reader = topologyReader(raw.nuts3);
+  const nuts = {
+    BE:nuts3Reader, DE:nuts1Reader, ES:nuts2Reader, FR:nuts1Reader, IT:nuts2Reader,
+    AT:nuts2Reader, BA:nuts2Reader, NL:nuts2Reader, PL:nuts2Reader, PT:nuts2Reader,
+    RO:nuts2Reader, RS:nuts2Reader, CH:nuts3Reader, CZ:nuts3Reader, HR:nuts3Reader,
+    LV:nuts3Reader, MT:nuts3Reader, NO:nuts3Reader,
+  };
+  const nutsCountryOnly = new Set(['LU']);
+  const admin1Features = raw.admin1.features;
+  const admin10Features = raw.admin1_10m.features;
+  const buildAdmin1Regions = (features, filterFn, { window: win = worldWindow, tolerance = 0.015, idMap = {}, nameMap = {}, pointIds = new Set() } = {}) =>
+    features
+      .filter(filterFn)
+      .map(f => {
+        const rawId = f.properties.iso_3166_2;
+        const id = idMap[rawId] ?? rawId;
+        const name = nameMap[id] ?? f.properties.name;
+        const paths = packRings(featureRings(f), win, pointIds.has(id) ? 0.002 : tolerance);
+        const label = paths.length ? centroid(paths) : [rounded(f.properties.longitude), rounded(f.properties.latitude)];
+        return { id, name, paths, label, ...(pointIds.has(id) ? { point: true } : {}) };
+      })
+      .filter(r => r.paths.length || r.point)
+      .sort((a, b) => a.id.localeCompare(b.id));
   const countries = [];
   for (const [id,name] of Object.entries(countryNames)) {
     const shape = byCode(raw.countries,'ISO_A2_EH',id) ?? byCode(raw.tiny,'ISO_A2_EH',id);
@@ -334,6 +421,21 @@ function buildGeography(raw) {
       country.regions = [['ENG','England'],['SCT','Scotland'],['WLS','Wales'],['NIR','Northern Ireland']]
         .map(([code,title])=>naturalShape(byCode(raw.subunits,'SU_A3',code),'GB-'+code,title));
     }
+    if (id==='UA') {
+      country.regions = buildAdmin1Regions(admin10Features, f => f.properties.iso_3166_2?.startsWith('UA-'), {
+        window: mainlandWindow,
+        tolerance: 0.018,
+        nameMap: {
+          'UA-05':'Vinnytsia', 'UA-09':'Luhansk', 'UA-12':'Dnipropetrovsk', 'UA-14':'Donetsk',
+          'UA-21':'Zakarpattia', 'UA-23':'Zaporizhzhia', 'UA-26':'Ivano-Frankivsk', 'UA-30':'Kyiv City',
+          'UA-32':'Kyiv Oblast', 'UA-46':'Lviv', 'UA-51':'Odesa', 'UA-61':'Ternopil', 'UA-68':'Khmelnytskyi',
+        },
+        pointIds: new Set(['UA-30', 'UA-40']),
+      });
+    }
+    if (id==='MT') {
+      for (const r of country.regions) r.point = true;
+    }
     const autonomous = {DK:[['FO','Faroe Islands'],['GL','Greenland']],FI:[['AX','Åland']],
       CY:[['CYN','Northern Cyprus','CY-NC',['NC','TRNC']]],MD:[['PMR','Transnistria','MD-PMR',['PMR']]]};
     if (autonomous[id]) {
@@ -354,7 +456,6 @@ function buildGeography(raw) {
     country.continent = 'EU';
     countries.push(country);
   }
-  const admin1Features = raw.admin1.features;
   // Canada: 10 provinces + 3 territories
   const caShape = byCode(raw.countries, 'ISO_A2_EH', 'CA');
   const caRegions = admin1Features
@@ -419,15 +520,22 @@ function buildGeography(raw) {
     regions: usRegions,
   });
 
-  // Mexico
+  // Mexico (32 federal entities)
   const mxShape = byCode(raw.countries, 'ISO_A2_EH', 'MX');
+  const mxRegions = buildAdmin1Regions(admin10Features, f => f.properties.iso_a2 === 'MX' && f.properties.iso_3166_2 && !f.properties.iso_3166_2.includes('~'), {
+    window: northAmericaWindow,
+    tolerance: 0.02,
+    idMap: { 'MX-DIF': 'MX-CMX' },
+    nameMap: { 'MX-CMX': 'Mexico City' },
+    pointIds: new Set(['MX-CMX']),
+  });
   countries.push({
     id: 'MX',
     name: 'Mexico',
     continent: 'NA',
     paths: packRings(featureRings(mxShape), northAmericaWindow, 0.02),
     label: [-102.5, 23.6],
-    regions: [],
+    regions: mxRegions,
   });
 
   // Cuba
@@ -528,15 +636,23 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  // Nicaragua
+  // Nicaragua (15 departments + 2 autonomous regions)
   const niShape = byCode(raw.countries, 'ISO_A2_EH', 'NI');
+  const niRegions = buildAdmin1Regions(admin10Features, f => f.properties.iso_a2 === 'NI' && f.properties.iso_3166_2, {
+    window: northAmericaWindow,
+    tolerance: 0.01,
+    nameMap: {
+      'NI-AN': 'North Caribbean Coast',
+      'NI-AS': 'South Caribbean Coast',
+    },
+  });
   countries.push({
     id: 'NI',
     name: 'Nicaragua',
     continent: 'NA',
     paths: packRings(featureRings(niShape), northAmericaWindow, 0.008),
     label: [-85.2, 12.85],
-    regions: [],
+    regions: niRegions,
   });
 
   // Honduras
@@ -598,6 +714,32 @@ function buildGeography(raw) {
     const paths = packRings(featureRings(shape), northAmericaWindow, isPoint ? 0.002 : 0.005);
     const props = shape.properties;
     const label = [rounded(props.LABEL_X), rounded(props.LABEL_Y)];
+    let territoryRegions = [];
+    if (id === 'TT') {
+      const ttFull = packRings(featureRings(byCode(raw.countries, 'ISO_A2_EH', 'TT')), northAmericaWindow, 0.002);
+      const trinidadPaths = ttFull.filter(ring => ring[1] <= 11.0);
+      const tobagoPaths = ttFull.filter(ring => ring[1] > 11.0);
+      territoryRegions = [
+        { id: 'TT-0', name: 'Trinidad', paths: trinidadPaths, label: centroid(trinidadPaths), point: true },
+        { id: 'TT-TOB', name: 'Tobago', paths: tobagoPaths, label: [-60.68, 11.24], point: true },
+      ];
+    } else if (id === 'KN') {
+      const knFull = packRings(featureRings(byCode(raw.countries, 'ISO_A2_EH', 'KN')), northAmericaWindow, 0.002);
+      const stKittsPaths = knFull.filter(ring => ring[1] >= 17.20);
+      const nevisPaths = knFull.filter(ring => ring[1] < 17.20);
+      territoryRegions = [
+        { id: 'KN-K', name: 'Saint Kitts', paths: stKittsPaths, label: [-62.75, 17.33], point: true },
+        { id: 'KN-N', name: 'Nevis', paths: nevisPaths, label: [-62.58, 17.15], point: true },
+      ];
+    } else if (id === 'AG') {
+      const agFull = packRings(featureRings(byCode(raw.countries, 'ISO_A2_EH', 'AG')), northAmericaWindow, 0.002);
+      const antiguaPaths = agFull.filter(ring => ring[1] <= 17.30);
+      const barbudaPaths = agFull.filter(ring => ring[1] > 17.30);
+      territoryRegions = [
+        { id: 'AG-0', name: 'Antigua', paths: antiguaPaths, label: [-61.80, 17.08], point: true },
+        { id: 'AG-10', name: 'Barbuda', paths: barbudaPaths, label: [-61.82, 17.63], point: true },
+      ];
+    }
     countries.push({
       id,
       name,
@@ -605,7 +747,7 @@ function buildGeography(raw) {
       paths,
       label,
       ...(isPoint ? { point: true } : {}),
-      regions: [],
+      regions: territoryRegions,
     });
   }
 
@@ -696,15 +838,20 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  // Japan (JP)
+  // Japan (JP) — 47 prefectures
   const jpShape = byCode(raw.countries, 'ISO_A2_EH', 'JP');
+  const jpRegions = buildAdmin1Regions(admin10Features, f => f.properties.iso_a2 === 'JP' && f.properties.iso_3166_2, {
+    window: worldWindow,
+    tolerance: 0.015,
+    nameMap: { 'JP-01': 'Hokkaido', 'JP-13': 'Tokyo', 'JP-26': 'Kyoto', 'JP-27': 'Osaka', 'JP-28': 'Hyogo', 'JP-39': 'Kochi', 'JP-44': 'Oita' },
+  });
   countries.push({
     id: 'JP',
     name: 'Japan',
     continent: 'AS',
     paths: packRings(featureRings(jpShape), worldWindow, 0.015),
     label: [138.25, 36.2],
-    regions: [],
+    regions: jpRegions,
   });
 
   // South Korea (KR)
@@ -751,15 +898,21 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  // Argentina (AR)
+  // Argentina (AR) — 23 provinces + Autonomous City of Buenos Aires
   const arShape = byCode(raw.countries, 'ISO_A2_EH', 'AR');
+  const arRegions = buildAdmin1Regions(admin10Features, f => f.properties.iso_a2 === 'AR' && f.properties.iso_3166_2, {
+    window: worldWindow,
+    tolerance: 0.022,
+    nameMap: { 'AR-C': 'Buenos Aires City' },
+    pointIds: new Set(['AR-C']),
+  });
   countries.push({
     id: 'AR',
     name: 'Argentina',
     continent: 'SA',
     paths: packRings(featureRings(arShape), worldWindow, 0.022),
     label: [-64.5, -35.5],
-    regions: [],
+    regions: arRegions,
   });
 
   // Peru (PE)
@@ -1076,37 +1229,85 @@ function buildGeography(raw) {
   ];
   for (const [id, name, continent, label, tol, point] of islandSpecs) {
     const shape = byCode(raw.countries, 'ISO_A2_EH', id) ?? byCode(raw.tiny, 'ISO_A2_EH', id);
+    const paths = shape ? packRings(featureRings(shape), worldWindow, tol) : [];
+    let islandRegions = [];
+    if (id === 'MU') {
+      const roFeature = admin10Features.find(f => f.properties.iso_3166_2 === 'MU-RO');
+      const roPaths = roFeature ? packRings(featureRings(roFeature), worldWindow, 0.004) : [];
+      islandRegions = [
+        { id: 'MU-0', name: 'Mauritius', paths: [...paths], label: [57.55, -20.25], point: true },
+        { id: 'MU-RO', name: 'Rodrigues', paths: roPaths, label: [63.42, -19.72], point: true },
+      ];
+      paths.push(...roPaths);
+    }
     countries.push({
       id,
       name,
       continent,
-      paths: shape ? packRings(featureRings(shape), worldWindow, tol) : [],
+      paths,
       label,
       ...(point ? { point: true } : {}),
-      regions: [],
+      regions: islandRegions,
     });
   }
 
-  // Malaysia (MY)
+  // Malaysia (MY) — 13 states + 3 federal territories
   const myShape = byCode(raw.countries, 'ISO_A2_EH', 'MY');
+  const myRegions = buildAdmin1Regions(admin10Features, f => f.properties.iso_a2 === 'MY' && f.properties.iso_3166_2, {
+    window: worldWindow,
+    tolerance: 0.015,
+    nameMap: { 'MY-04': 'Malacca', 'MY-07': 'Penang' },
+    pointIds: new Set(['MY-14', 'MY-15', 'MY-16']),
+  });
   countries.push({
     id: 'MY',
     name: 'Malaysia',
     continent: 'AS',
     paths: packRings(featureRings(myShape), worldWindow, 0.012),
     label: [101.98, 4.21],
-    regions: [],
+    regions: myRegions,
   });
 
-  // Philippines (PH)
+  // Philippines (PH) — 17 ISO 3166-2 regions
   const phShape = byCode(raw.countries, 'ISO_A2_EH', 'PH');
+  const phRegionMeta = {
+    'National Capital Region': ['PH-00', 'Metro Manila'],
+    'Ilocos (Region I)': ['PH-01', 'Ilocos Region'],
+    'Cagayan Valley (Region II)': ['PH-02', 'Cagayan Valley'],
+    'Central Luzon (Region III)': ['PH-03', 'Central Luzon'],
+    'Bicol (Region V)': ['PH-05', 'Bicol Region'],
+    'Western Visayas (Region VI)': ['PH-06', 'Western Visayas'],
+    'Central Visayas (Region VII)': ['PH-07', 'Central Visayas'],
+    'Eastern Visayas (Region VIII)': ['PH-08', 'Eastern Visayas'],
+    'Zamboanga Peninsula (Region IX)': ['PH-09', 'Zamboanga Peninsula'],
+    'Northern Mindanao (Region X)': ['PH-10', 'Northern Mindanao'],
+    'Davao (Region XI)': ['PH-11', 'Davao Region'],
+    'SOCCSKSARGEN (Region XII)': ['PH-12', 'SOCCSKSARGEN'],
+    'Dinagat Islands (Region XIII)': ['PH-13', 'Caraga'],
+    'Autonomous Region in Muslim Mindanao (ARMM)': ['PH-14', 'Bangsamoro'],
+    'Cordillera Administrative Region (CAR)': ['PH-15', 'Cordillera'],
+    'CALABARZON (Region IV-A)': ['PH-40', 'CALABARZON'],
+    'MIMAROPA (Region IV-B)': ['PH-41', 'MIMAROPA'],
+  };
+  const phByRegion = new Map();
+  for (const f of admin10Features) {
+    if (f.properties.iso_a2 !== 'PH') continue;
+    const meta = phRegionMeta[f.properties.region];
+    if (!meta) continue;
+    const [rid, rname] = meta;
+    if (!phByRegion.has(rid)) phByRegion.set(rid, { id: rid, name: rname, paths: [] });
+    phByRegion.get(rid).paths.push(...packRings(featureRings(f), worldWindow, rid === 'PH-00' ? 0.004 : 0.016));
+  }
+  const phRegions = [...phByRegion.values()]
+    .map(r => ({ ...r, label: centroid(r.paths), ...(r.id === 'PH-00' ? { point: true } : {}) }))
+    .sort((a, b) => a.id.localeCompare(b.id));
   countries.push({
     id: 'PH',
     name: 'Philippines',
     continent: 'AS',
     paths: packRings(featureRings(phShape), worldWindow, 0.014),
     label: [121.77, 12.88],
-    regions: [],
+    regions: phRegions,
   });
 
   // Thailand (TH)
@@ -1120,15 +1321,19 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  // South Africa (ZA)
+  // South Africa (ZA) — 9 provinces
   const zaShape = byCode(raw.countries, 'ISO_A2_EH', 'ZA');
+  const zaRegions = buildAdmin1Regions(admin1Features, f => f.properties.iso_a2 === 'ZA' && f.properties.iso_3166_2, {
+    window: worldWindow,
+    tolerance: 0.015,
+  });
   countries.push({
     id: 'ZA',
     name: 'South Africa',
     continent: 'AF',
     paths: packRings(featureRings(zaShape), worldWindow, 0.015),
     label: [24.5, -29.0],
-    regions: [],
+    regions: zaRegions,
   });
 
   // Israel (IL)

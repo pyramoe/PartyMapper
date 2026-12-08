@@ -9837,7 +9837,9 @@
   {
     "id": "mx-hagamos",
     "country": "MX",
-    "regions": [],
+    "regions": [
+      "MX-JAL"
+    ],
     "nativeName": "Hagamos",
     "englishName": "Hagamos",
     "abbreviation": "HAG",
@@ -9896,7 +9898,9 @@
   {
     "id": "mx-pas",
     "country": "MX",
-    "regions": [],
+    "regions": [
+      "MX-SIN"
+    ],
     "nativeName": "Partido Sinaloense",
     "englishName": "Sinaloan Party",
     "abbreviation": "PAS",
@@ -10613,7 +10617,9 @@
   {
     "id": "ag-bpm",
     "country": "AG",
-    "regions": [],
+    "regions": [
+      "AG-10"
+    ],
     "nativeName": "Barbuda People's Movement",
     "englishName": "Barbuda People's Movement",
     "abbreviation": "BPM",
@@ -10775,7 +10781,9 @@
   {
     "id": "kn-ccm",
     "country": "KN",
-    "regions": [],
+    "regions": [
+      "KN-N"
+    ],
     "nativeName": "Concerned Citizens' Movement",
     "englishName": "Concerned Citizens' Movement",
     "abbreviation": "CCM",
@@ -10908,7 +10916,9 @@
   {
     "id": "kn-nrp",
     "country": "KN",
-    "regions": [],
+    "regions": [
+      "KN-N"
+    ],
     "nativeName": "Nevis Reformation Party",
     "englishName": "Nevis Reformation Party",
     "abbreviation": "NRP",
@@ -12134,7 +12144,9 @@
   {
     "id": "tt-tpp",
     "country": "TT",
-    "regions": [],
+    "regions": [
+      "TT-TOB"
+    ],
     "nativeName": "Tobago People's Party",
     "englishName": "Tobago People's Party",
     "abbreviation": "TPP",
@@ -12307,7 +12319,9 @@
   {
     "id": "tt-pdp",
     "country": "TT",
-    "regions": [],
+    "regions": [
+      "TT-TOB"
+    ],
     "nativeName": "Progressive Democratic Patriots",
     "englishName": "Progressive Democratic Patriots",
     "abbreviation": "PDP",
@@ -18685,7 +18699,10 @@
       }
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/YATAMA",
-    "regions": [],
+    "regions": [
+      "NI-AN",
+      "NI-AS"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
