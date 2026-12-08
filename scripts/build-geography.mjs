@@ -115,7 +115,7 @@ const regions = {
 const sources = {
   countries:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson',
   subunits:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_map_subunits.geojson',
-  subunits_10m:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_map_subunits.geojson',
+  osm_iq_krg:'https://nominatim.openstreetmap.org/lookup?osm_ids=R5392650,R3829510,R11069936,R3829511,R11063403,R304934&format=jsonv2&polygon_geojson=1&polygon_threshold=0',
   tiny:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_tiny_countries.geojson',
   disputed:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_breakaway_disputed_areas.geojson',
   admin1:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_1_states_provinces.geojson',
@@ -1402,17 +1402,65 @@ function buildGeography(raw) {
     regions: psRegions,
   });
 
-  // Iraq (IQ) — 2 regions using Natural Earth 10m map subunits: Iraq (IRR -> IQ-0) and Kurdistan Region (IRK -> IQ-KR)
-  const iqShape = byCode(raw.countries, 'ISO_A2_EH', 'IQ');
-  const iqFedSubunit = byCode(raw.subunits_10m, 'SU_A3', 'IRR');
-  const iqKrgSubunit = byCode(raw.subunits_10m, 'SU_A3', 'IRK');
-  const iqFedPaths = packRings(featureRings(iqFedSubunit), worldWindow, 0.015);
-  const krgPaths = packRings(featureRings(iqKrgSubunit), worldWindow, 0.015);
+  // Iraq (IQ) — 2 regions from OpenStreetMap: Kurdistan Region (R5392650 + Akre/Bardarash/Shekhan/Kifri, excl. Makhmur) and Iraq (R304934 \ IQ-KR)
+  const osmById = Object.fromEntries(raw.osm_iq_krg.map(x => ['R' + x.osm_id, x.geojson]));
+  const osmToRings = g => g.type === 'Polygon' ? g.coordinates : g.type === 'MultiPolygon' ? g.coordinates.flat() : [];
+  const ringSignedArea = ring => {
+    let a = 0;
+    for (let i = 0; i < ring.length - 1; i++) a += ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1];
+    return a / 2;
+  };
+  const orientCCW = ring => ringSignedArea(ring) < 0 ? [...ring].reverse() : ring;
+  const dissolveOsmRings = rings => {
+    const key = p => `${p[0].toFixed(5)},${p[1].toFixed(5)}`;
+    const edgeMap = new Map();
+    const ptMap = new Map();
+    for (const ring of rings) {
+      for (let i = 0; i < ring.length - 1; i++) {
+        const a = key(ring[i]), b = key(ring[i + 1]);
+        if (a === b) continue;
+        ptMap.set(a, ring[i]);
+        ptMap.set(b, ring[i + 1]);
+        const rev = `${b}|${a}`;
+        if (edgeMap.has(rev)) edgeMap.delete(rev);
+        else edgeMap.set(`${a}|${b}`, [a, b]);
+      }
+    }
+    const adj = new Map();
+    for (const [a, b] of edgeMap.values()) {
+      if (!adj.has(a)) adj.set(a, []);
+      adj.get(a).push(b);
+    }
+    const out = [];
+    const used = new Set();
+    for (const [eKey, [start, next]] of edgeMap.entries()) {
+      if (used.has(eKey)) continue;
+      const ring = [ptMap.get(start)];
+      used.add(eKey);
+      let cur = next;
+      while (cur !== start) {
+        ring.push(ptMap.get(cur));
+        const nxt = (adj.get(cur) || []).find(n => !used.has(`${cur}|${n}`));
+        if (!nxt) break;
+        used.add(`${cur}|${nxt}`);
+        cur = nxt;
+      }
+      ring.push(ring[0]);
+      out.push(ring);
+    }
+    return out.sort((a, b) => Math.abs(ringSignedArea(b)) - Math.abs(ringSignedArea(a)));
+  };
+  const krgDissolved = dissolveOsmRings(['R5392650', 'R3829510', 'R11069936', 'R3829511', 'R11063403'].flatMap(id => osmToRings(osmById[id]).map(orientCCW)))[0];
+  const iqOuterRings = osmToRings(osmById['R304934']).map(orientCCW);
+  const iqFedDissolved = dissolveOsmRings([...iqOuterRings, [...krgDissolved].reverse()])[0];
+  const krgPaths = packRings([krgDissolved], worldWindow, 0.012);
+  const iqFedPaths = packRings([iqFedDissolved], worldWindow, 0.012);
+  const iqOuterPaths = packRings(iqOuterRings, worldWindow, 0.015);
   countries.push({
     id: 'IQ',
     name: 'Iraq',
     continent: 'AS',
-    paths: packRings(featureRings(iqShape), worldWindow, 0.015),
+    paths: iqOuterPaths,
     label: [43.68, 33.22],
     regions: [
       { id: 'IQ-0', name: 'Iraq', paths: iqFedPaths, label: centroid(iqFedPaths) },
@@ -1440,7 +1488,7 @@ function buildGeography(raw) {
 const cachedPath = process.argv[2];
 const raw = cachedPath ? JSON.parse(await readFile(cachedPath,'utf8')) : Object.fromEntries(
   await Promise.all(Object.entries(sources).map(async ([name,url])=>{
-    const response = await fetch(url,{signal:AbortSignal.timeout(60000)});
+    const response = await fetch(url,{headers:{'User-Agent':'PartyMapper/1.0 (https://github.com/pyramoe/PartyMapper)'},signal:AbortSignal.timeout(60000)});
     if (!response.ok) throw new Error(name+' download failed ('+response.status+')');
     return [name,await response.json()];
   })),
