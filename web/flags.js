@@ -920,6 +920,13 @@ const FLAGS = {
     g.append(el('path', { d: 'M0 1.2L5.1 5L0 8.8', fill: 'none', stroke: '#FFB612', 'stroke-width': 0.9 }));
     g.append(el('path', { d: 'M0 0L6.8 5L0 10M6.8 5H15', fill: 'none', stroke: '#007A4D', 'stroke-width': 1.5 }));
   }],
+  IL: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 1.0, width: 15, height: 1.4, fill: '#0038B8' }));
+    g.append(el('rect', { y: 7.6, width: 15, height: 1.4, fill: '#0038B8' }));
+    g.append(el('polygon', { points: '7.5,3.0 9.2,6.1 5.8,6.1', fill: 'none', stroke: '#0038B8', 'stroke-width': 0.45 }));
+    g.append(el('polygon', { points: '7.5,7.0 9.2,3.9 5.8,3.9', fill: 'none', stroke: '#0038B8', 'stroke-width': 0.45 }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
