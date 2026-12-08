@@ -172,6 +172,7 @@ const FLAGS = {
     g.append(el('circle', { cx: 7.5, cy: 5, r: 0.9, fill: '#016A16' }));
   }],
   HU: H('#CD2A3E', '#FFFFFF', '#436F4D'),
+  ID: H('#CE1126', '#FFFFFF'),
   IE: V('#169B62', '#FFFFFF', '#FF883E'),
   IM: ['custom', g => {
     g.append(el('rect', { width: 15, height: 10, fill: '#CF142B' }));
