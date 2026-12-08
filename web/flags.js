@@ -905,6 +905,13 @@ const FLAGS = {
       g.append(el('circle', { cx, cy, r: 0.42, fill: '#FCD116' }));
     }
   }],
+  TH: ['custom', g => {
+    g.append(el('rect', { y: 0, width: 15, height: 1.7, fill: '#A51931' }));
+    g.append(el('rect', { y: 1.67, width: 15, height: 1.7, fill: '#F4F5F8' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#2D2A4A' }));
+    g.append(el('rect', { y: 6.67, width: 15, height: 1.7, fill: '#F4F5F8' }));
+    g.append(el('rect', { y: 8.33, width: 15, height: 1.7, fill: '#A51931' }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
