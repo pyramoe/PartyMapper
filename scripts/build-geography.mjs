@@ -1064,7 +1064,30 @@ function buildGeography(raw) {
     });
   }
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH']);
+  // Indian Ocean, Atlantic & Borneo Island States (MU, KM, MV, CV, BN, ST, SC)
+  const islandSpecs = [
+    ['MU', 'Mauritius', 'AF', [57.55, -20.25], 0.006, true],
+    ['KM', 'Comoros', 'AF', [43.33, -11.65], 0.006, true],
+    ['MV', 'Maldives', 'AS', [73.22, 3.20], 0.005, true],
+    ['CV', 'Cabo Verde', 'AF', [-23.60, 15.12], 0.006, true],
+    ['BN', 'Brunei', 'AS', [114.73, 4.54], 0.008, true],
+    ['ST', 'São Tomé and Príncipe', 'AF', [6.61, 0.19], 0.005, true],
+    ['SC', 'Seychelles', 'AF', [55.49, -4.68], 0.005, true],
+  ];
+  for (const [id, name, continent, label, tol, point] of islandSpecs) {
+    const shape = byCode(raw.countries, 'ISO_A2_EH', id) ?? byCode(raw.tiny, 'ISO_A2_EH', id);
+    countries.push({
+      id,
+      name,
+      continent,
+      paths: shape ? packRings(featureRings(shape), worldWindow, tol) : [],
+      label,
+      ...(point ? { point: true } : {}),
+      regions: [],
+    });
+  }
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
