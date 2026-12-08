@@ -927,6 +927,7 @@ const FLAGS = {
     g.append(el('polygon', { points: '7.5,3.0 9.2,6.1 5.8,6.1', fill: 'none', stroke: '#0038B8', 'stroke-width': 0.45 }));
     g.append(el('polygon', { points: '7.5,7.0 9.2,3.9 5.8,3.9', fill: 'none', stroke: '#0038B8', 'stroke-width': 0.45 }));
   }],
+  YE: ['h', '#CE1126', '#FFFFFF', '#000000'],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {

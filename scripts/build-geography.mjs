@@ -1347,7 +1347,33 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL']);
+  // Yemen (YE) — 21 governorates (ISO 3166-2)
+  const yeShape = byCode(raw.countries, 'ISO_A2_EH', 'YE');
+  const yeRegions = buildAdmin1Regions(admin10Features, f => f.properties.iso_a2 === 'YE' && f.properties.iso_3166_2, {
+    window: worldWindow,
+    tolerance: 0.015,
+    nameMap: {
+      'YE-AD': 'Aden',
+      'YE-BA': 'Al Bayda',
+      'YE-DA': 'Ad Dali',
+      'YE-HD': 'Hadhramaut',
+      'YE-SA': 'Sanaa City',
+      'YE-SD': 'Saada',
+      'YE-SN': 'Sanaa Governorate',
+      'YE-TA': 'Taiz',
+    },
+    pointIds: new Set(['YE-AD', 'YE-SA']),
+  });
+  countries.push({
+    id: 'YE',
+    name: 'Yemen',
+    continent: 'AS',
+    paths: packRings(featureRings(yeShape), worldWindow, 0.015),
+    label: [48.52, 15.55],
+    regions: yeRegions,
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
