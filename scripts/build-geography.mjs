@@ -1401,35 +1401,66 @@ function buildGeography(raw) {
     regions: psRegions,
   });
 
-  // Iraq (IQ) — 18 ISO 3166-2 governorates (including Kurdistan Region: IQ-AR, IQ-DA, IQ-SU)
-  const iqShape = byCode(raw.countries, 'ISO_A2_EH', 'IQ');
-  const iqRegions = buildAdmin1Regions(admin10Features, f => f.properties.iso_a2 === 'IQ' && f.properties.iso_3166_2, {
-    window: worldWindow,
-    tolerance: 0.015,
-    idMap: { 'IQ-TS': 'IQ-KI' },
-    nameMap: {
-      'IQ-AN': 'Al Anbar',
-      'IQ-AR': 'Erbil',
-      'IQ-BA': 'Basra',
-      'IQ-DA': 'Dohuk',
-      'IQ-DQ': 'Dhi Qar',
-      'IQ-KA': 'Karbala',
-      'IQ-KI': 'Kirkuk',
-      'IQ-MU': 'Al Muthanna',
-      'IQ-NA': 'Najaf',
-      'IQ-NI': 'Nineveh',
-      'IQ-QA': 'Al-Qadisiyyah',
-      'IQ-SD': 'Saladin',
-      'IQ-SU': 'Sulaymaniyah',
-    },
-  });
+  // Iraq (IQ) — 2 regions: Federal Iraq (IQ-0) and Kurdistan Region (IQ-KR)
+  const dissolveFeatures = features => {
+    const key = p => `${p[0].toFixed(4)},${p[1].toFixed(4)}`;
+    const edgeMap = new Map();
+    const ptMap = new Map();
+    for (const f of features) {
+      const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
+      for (const poly of polys) {
+        for (const ring of poly) {
+          for (let i = 0; i < ring.length - 1; i++) {
+            const a = key(ring[i]), b = key(ring[i + 1]);
+            if (a === b) continue;
+            ptMap.set(a, ring[i]);
+            ptMap.set(b, ring[i + 1]);
+            const rev = `${b}|${a}`;
+            if (edgeMap.has(rev)) edgeMap.delete(rev);
+            else edgeMap.set(`${a}|${b}`, [a, b]);
+          }
+        }
+      }
+    }
+    const adj = new Map();
+    for (const [a, b] of edgeMap.values()) {
+      if (!adj.has(a)) adj.set(a, []);
+      adj.get(a).push(b);
+    }
+    const rings = [];
+    const used = new Set();
+    for (const [eKey, [start, next]] of edgeMap.entries()) {
+      if (used.has(eKey)) continue;
+      const ring = [ptMap.get(start)];
+      used.add(eKey);
+      let cur = next;
+      while (cur !== start) {
+        ring.push(ptMap.get(cur));
+        const nxt = (adj.get(cur) || []).find(n => !used.has(`${cur}|${n}`));
+        if (!nxt) break;
+        used.add(`${cur}|${nxt}`);
+        cur = nxt;
+      }
+      ring.push(ring[0]);
+      rings.push(ring);
+    }
+    return rings;
+  };
+  const iqAllAdmin1 = admin10Features.filter(f => f.properties.iso_a2 === 'IQ' && f.properties.iso_3166_2);
+  const krgGovs = new Set(['IQ-AR', 'IQ-DA', 'IQ-SU']);
+  const krgPaths = packRings(dissolveFeatures(iqAllAdmin1.filter(f => krgGovs.has(f.properties.iso_3166_2))), worldWindow, 0.015);
+  const iqFedPaths = packRings(dissolveFeatures(iqAllAdmin1.filter(f => !krgGovs.has(f.properties.iso_3166_2))), worldWindow, 0.015);
+  const iqOuterPaths = packRings(dissolveFeatures(iqAllAdmin1), worldWindow, 0.015);
   countries.push({
     id: 'IQ',
     name: 'Iraq',
     continent: 'AS',
-    paths: packRings(featureRings(iqShape), worldWindow, 0.015),
+    paths: iqOuterPaths,
     label: [43.68, 33.22],
-    regions: iqRegions,
+    regions: [
+      { id: 'IQ-0', name: 'Iraq', paths: iqFedPaths, label: centroid(iqFedPaths) },
+      { id: 'IQ-KR', name: 'Kurdistan Region', paths: krgPaths, label: centroid(krgPaths) },
+    ],
   });
 
   const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ']);
