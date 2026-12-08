@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 
 const root = process.cwd();
 const dist = path.join(root, 'dist');
@@ -8,11 +9,10 @@ fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(path.join(dist, 'web'), { recursive: true });
 fs.mkdirSync(path.join(dist, 'data', 'logos'), { recursive: true });
 
-// 1. Copy web/ -> dist/web/ and web/index.html -> dist/index.html
+// 1. Copy web/ -> dist/web/
 fs.cpSync(path.join(root, 'web'), path.join(dist, 'web'), { recursive: true });
-fs.copyFileSync(path.join(root, 'web', 'index.html'), path.join(dist, 'index.html'));
 
-// 2. Copy runtime data JSON files
+// 2. Copy runtime data JSON files and compute a deterministic build version hash for cache busting
 const runtimeFiles = [
   'geography.json',
   'parties.json',
@@ -23,10 +23,31 @@ const runtimeFiles = [
   'logo-index.json',
   'review.json',
 ];
+const versionHash = crypto.createHash('sha256');
 for (const file of runtimeFiles) {
   const src = path.join(root, 'data', file);
-  if (fs.existsSync(src)) fs.copyFileSync(src, path.join(dist, 'data', file));
+  if (fs.existsSync(src)) {
+    const bytes = fs.readFileSync(src);
+    fs.writeFileSync(path.join(dist, 'data', file), bytes);
+    versionHash.update(file).update(bytes);
+  }
 }
+for (const file of fs.readdirSync(path.join(root, 'web')).sort()) {
+  const src = path.join(root, 'web', file);
+  if (fs.statSync(src).isFile()) {
+    versionHash.update(file).update(fs.readFileSync(src));
+  }
+}
+const buildVersion = versionHash.digest('hex').slice(0, 10);
+
+// Stamp build version into dist/index.html (and dist/web/index.html) so browsers never serve stale JS/CSS/JSON after a deploy
+const rawHtml = fs.readFileSync(path.join(root, 'web', 'index.html'), 'utf8');
+const stampedHtml = rawHtml
+  .replace('<meta name="viewport"', `<meta name="app-build" content="${buildVersion}">\n  <meta name="viewport"`)
+  .replace(/href="\/web\/(style\.css|parties\.css)"/g, `href="/web/$1?v=${buildVersion}"`)
+  .replace(/src="\/web\/(app\.js)"/g, `src="/web/$1?v=${buildVersion}"`);
+fs.writeFileSync(path.join(dist, 'index.html'), stampedHtml, 'utf8');
+fs.writeFileSync(path.join(dist, 'web', 'index.html'), stampedHtml, 'utf8');
 
 // 3. Copy only logo files actually referenced by logo-index.json (keeps deploy lean and fast)
 const logoIndex = JSON.parse(fs.readFileSync(path.join(root, 'data', 'logo-index.json'), 'utf8'));
@@ -56,15 +77,16 @@ for (const name of referenced) {
   }
 }
 
-// 4. Write Cloudflare Pages _headers matching server.mjs security headers
+// 4. Write Cloudflare Pages _headers matching server.mjs security & revalidation headers
 const headers = `/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
   Content-Security-Policy: default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'
+  Cache-Control: no-cache, must-revalidate
 
 /data/logos/*
   Cache-Control: public, max-age=31536000, immutable
 `;
 fs.writeFileSync(path.join(dist, '_headers'), headers, 'utf8');
 
-console.log(`Built static Cloudflare Pages bundle in dist/: ${runtimeFiles.length} data files, ${copiedLogos} referenced logos.`);
+console.log(`Built static Cloudflare Pages bundle in dist/ (v=${buildVersion}): ${runtimeFiles.length} data files, ${copiedLogos} referenced logos.`);

@@ -17,7 +17,9 @@ const colorOr = (value, fallback) => typeof value === 'string' && /^#[\da-f]{3,8
 const sameId = (id, country) => typeof id === 'string' && (id === country.id || id.startsWith(country.id + '-'));
 
 export async function loadGeography() {
-  const response = await fetch('/data/geography.json');
+  const buildVersion = typeof document !== 'undefined' ? (document.querySelector('meta[name="app-build"]')?.content || '') : '';
+  const url = buildVersion ? `/data/geography.json?v=${encodeURIComponent(buildVersion)}` : '/data/geography.json';
+  const response = await fetch(url, { cache: 'no-cache' });
   if (!response.ok) throw new Error('Could not read the local geographic data.');
   return response.json();
 }

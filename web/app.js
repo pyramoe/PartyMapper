@@ -15,8 +15,11 @@ const config = () => state.maps.find(item => item.id === state.activeId);
 const countryFor = item => territories.get(item.country);
 const activeParty = id => catalog.lookup(id);
 
+const buildVersion = document.querySelector('meta[name="app-build"]')?.content || '';
+const versionedUrl = path => (buildVersion ? `${path}${path.includes('?') ? '&' : '?'}v=${encodeURIComponent(buildVersion)}` : path);
+
 async function localData(path, fallback) {
-  const response = await fetch(path);
+  const response = await fetch(versionedUrl(path), { cache: 'no-cache' });
   if (response.status === 404 && fallback !== undefined) return fallback;
   if (!response.ok) throw new Error('Could not load ' + path + ' (' + response.status + ').');
   return response.json();

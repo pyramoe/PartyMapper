@@ -1162,3 +1162,7 @@
   - Validated all 604 `wikipedia` URLs against live MediaWiki APIs: fixed **18** broken links to their real verified Wikipedia articles (with verified Wikidata QIDs) and removed **21** fake/non-existent or mismatched Wikipedia URLs (`0` broken Wikipedia URLs remaining).
   - Validated all 604 `website` URLs with live HTTP checks: updated **15** moved domains to their live official URLs, removed **8** hijacked/spam redirect domains (`tw-lp`, `co-ph`, `cl-fa`, `ar-pstu`, `ec-mc25`, `ve-br`, `bo-evo`, `pe-pte`), removed **121** dead (`ENOTFOUND`/404/402) URLs, and removed **95** Wikipedia URLs that had been placed in `website`.
   - Verified `npm test`, `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
+- **Fixed stale browser cache after Cloudflare Pages deployments** (`scripts/build-pages.mjs`, `web/app.js`, `web/map.js`):
+  - Added `Cache-Control: no-cache, must-revalidate` to `/*` in Cloudflare Pages `dist/_headers` (while keeping content-addressed `/data/logos/*` at `public, max-age=31536000, immutable`).
+  - Added deterministic build-hash (`<meta name="app-build">` + `?v=<hash>`) cache busting on `style.css`, `parties.css`, `app.js`, and all `/data/*.json` fetches, plus `{ cache: 'no-cache' }` on `fetch()` in `web/app.js` and `web/map.js`.
+  - Verified `npm test`, `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
