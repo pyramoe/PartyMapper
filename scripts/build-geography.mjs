@@ -1019,7 +1019,19 @@ function buildGeography(raw) {
     });
   }
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF']);
+  // Singapore (SG)
+  const sgShape = byCode(raw.countries, 'ISO_A2_EH', 'SG') ?? byCode(raw.tiny, 'ISO_A2_EH', 'SG');
+  countries.push({
+    id: 'SG',
+    name: 'Singapore',
+    continent: 'AS',
+    paths: sgShape ? packRings(featureRings(sgShape), worldWindow, 0.005) : [],
+    label: [103.82, 1.35],
+    point: true,
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')

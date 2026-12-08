@@ -359,6 +359,15 @@ const FLAGS = {
     }
   }],
   SE: CROSS('#006AA7', '#FECC00'),
+  SG: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 5, fill: '#ED2939' }));
+    g.append(el('rect', { y: 5, width: 15, height: 5, fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 3.1, cy: 2.5, r: 1.7, fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 3.7, cy: 2.5, r: 1.55, fill: '#ED2939' }));
+    for (const [cx, cy] of [[4.7, 1.55], [3.85, 2.25], [5.55, 2.25], [4.15, 3.25], [5.25, 3.25]]) {
+      g.append(el('circle', { cx, cy, r: 0.3, fill: '#FFFFFF' }));
+    }
+  }],
   SV: ['custom', g => {
     g.append(el('rect', { width: 15, height: 3.34, fill: '#0F47AF' }));
     g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#FFFFFF' }));
