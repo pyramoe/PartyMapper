@@ -1166,3 +1166,7 @@
   - Added `Cache-Control: no-cache, must-revalidate` to `/*` in Cloudflare Pages `dist/_headers` (while keeping content-addressed `/data/logos/*` at `public, max-age=31536000, immutable`).
   - Added deterministic build-hash (`<meta name="app-build">` + `?v=<hash>`) cache busting on `style.css`, `parties.css`, `app.js`, and all `/data/*.json` fetches, plus `{ cache: 'no-cache' }` on `fetch()` in `web/app.js` and `web/map.js`.
   - Verified `npm test`, `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.
+- **Corrected Kazakhstan (`KZ`) party data in `data/parties.json`** (`data/parties.json`):
+  - Removed **Amanat (`kz-amanat`)** (officially dissolved and merged into **Ädilet** on June 14, 2026), **Communist Party of Kazakhstan (`kz-communist-party-of-kazakhstan`)** (banned/dissolved by court order in September 2015), and **Social Democrats (`kz-social-democrats`)** (a Kyrgyzstan party mistakenly assigned to `KZ`).
+  - Updated **Ädilet (`kz-adilet`)** (`110/145` Kurultai seats, `main-government`), corrected **Aq Jol Democratic Party (`kz-qdp`)** naming/abbreviation/Wikipedia URL (`8` Kurultai seats), removed stale 2023 Mazhilis seats and `opposition` role from extraparliamentary **People's Party of Kazakhstan (`kz-qhp`)**, and fixed garbled wikitext in **El Tiregi (`kz-el-t-reg`)**.
+  - Verified `npm test`, `npm run test:browser`, and `npm run build:pages`; committed and pushed to `origin/main`.

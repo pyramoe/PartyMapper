@@ -82583,10 +82583,10 @@
     "country": "KZ",
     "regions": [],
     "nativeName": "Әділет",
-    "englishName": "Justice",
+    "englishName": "Ädilet (Justice)",
     "abbreviation": "Ädilet",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-08",
     "quality": "source-checked",
     "sources": [
       {
@@ -82615,7 +82615,10 @@
     ],
     "color": "#502197",
     "aliases": [
-      "Ädilet"
+      "Ädilet",
+      "Adilet",
+      "Justice",
+      "Amanat (merged 2026)"
     ],
     "aliasIds": [
       "epm-kz-adilet"
@@ -82680,90 +82683,6 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": []
-  },
-  {
-    "id": "kz-amanat",
-    "country": "KZ",
-    "regions": [],
-    "nativeName": "«Аманат» партиясы",
-    "englishName": "Amanat",
-    "abbreviation": "AMANAT",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "source-checked",
-    "sources": [
-      {
-        "url": "https://www.gov.kz/org/mfa-ashgabat/press/news/details/526645?lang=en",
-        "label": "Government of Kazakhstan, final Majilis results"
-      },
-      {
-        "url": "https://politicalpartypicker.com/country/kz/",
-        "label": "Political Party Picker featured parties"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Amanat_(political_party)",
-        "label": "Wikipedia"
-      },
-      {
-        "url": "https://amanatpartiasy.kz",
-        "label": "Official website"
-      }
-    ],
-    "representation": {
-      "seats": 62
-    },
-    "results": [
-      {
-        "date": "2023-03-19",
-        "election": "Parliamentary election",
-        "voteShare": 53.9,
-        "seats": 62,
-        "source": "https://www.gov.kz/org/mfa-ashgabat/press/news/details/526645?lang=en"
-      },
-      {
-        "date": "2023-03-19",
-        "election": "2023 Kazakh legislative election",
-        "voteShare": 56.09,
-        "seats": 40,
-        "source": "https://en.wikipedia.org/wiki/2023_Kazakh_legislative_election"
-      }
-    ],
-    "sourceRecords": [
-      {
-        "source": "political-party-picker",
-        "sourceId": "KZ::amanat"
-      }
-    ],
-    "transliteration": "Amanat",
-    "qid": "Q111077075",
-    "ideologies": [
-      "Big tent",
-      "Authoritarian centrism",
-      "Centrism"
-    ],
-    "position": "right",
-    "website": "https://amanatpartiasy.kz",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Amanat_(political_party)"
-    ],
-    "color": "#3AB4AD",
-    "secondaryColors": [
-      "White"
-    ],
-    "aliases": [],
-    "europeanAffiliations": [],
-    "internationalAffiliations": [],
-    "formerNames": [],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "Mazhilis",
-        "seats": 62,
-        "checkedAt": "2023-03-19",
-        "url": "https://www.gov.kz/org/mfa-ashgabat/press/news/details/526645?lang=en"
-      }
-    ],
-    "founded": "1999",
-    "governmentRole": "opposition"
   },
   {
     "id": "kz-auyl-people-s-democratic-patriotic-party",
@@ -83041,16 +82960,19 @@
     "id": "kz-qdp",
     "country": "KZ",
     "regions": [],
-    "nativeName": "Қазақстанның демократиялық партиясы",
-    "englishName": "Democratic Party of Kazakhstan",
-    "abbreviation": "QDP",
+    "nativeName": "«Ақ жол» Қазақстанның демократиялық партиясы",
+    "englishName": "Aq Jol Democratic Party",
+    "abbreviation": "Aq Jol",
     "aliases": [
       "Демократическая партия Казахстана",
       "DPK",
       "Ak Zhol Democratic Party",
       "Ақ жол Қазақстанның демократиялық партиясы",
       "Ақ жол Қазақстан демократиялық партиясы",
-      "Aq Jol Democratic Party of Kazakhstan"
+      "Aq Jol Democratic Party of Kazakhstan",
+      "Ak Zhol",
+      "Aq Jol",
+      "Democratic Party of Kazakhstan"
     ],
     "color": "#043381",
     "ideologies": [
@@ -83082,13 +83004,13 @@
     "founded": "2002-01-29",
     "website": "https://akzhol.kz",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-08",
     "quality": "source-checked",
     "transliteration": "Kˌazakˌstannyn demokratialykˌ partiasy",
     "qid": "Q1186246",
     "position": "centre-right",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Ak_Zhol_Democratic_Party"
+      "https://en.wikipedia.org/wiki/Aq_Jol"
     ],
     "results": [
       {
@@ -83151,7 +83073,7 @@
     "englishName": "People's Party of Kazakhstan",
     "abbreviation": "QHP",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-08",
     "quality": "source-checked",
     "sources": [
       {
@@ -83167,9 +83089,6 @@
         "label": "Official website"
       }
     ],
-    "representation": {
-      "seats": 5
-    },
     "results": [
       {
         "date": "2023-03-19",
@@ -83209,12 +83128,6 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
-        "chamber": "Mazhilis",
-        "seats": 5,
-        "checkedAt": "2023-03-19",
-        "url": "https://www.gov.kz/org/mfa-ashgabat/press/news/details/526645?lang=en"
-      },
-      {
         "chamber": "Regional mäslihats",
         "seats": 7,
         "checkedAt": "2026-12-02",
@@ -83227,8 +83140,7 @@
         "url": "https://en.wikipedia.org/wiki/People's_Party_of_Kazakhstan"
       }
     ],
-    "founded": "2004-04-13",
-    "governmentRole": "opposition"
+    "founded": "2004-04-13"
   },
   {
     "id": "kz-qsq",
@@ -83368,92 +83280,6 @@
     ],
     "founded": "2022-12-03",
     "governmentRole": "opposition"
-  },
-  {
-    "id": "kz-social-democrats",
-    "qid": "Q110010503",
-    "country": "KZ",
-    "regions": [],
-    "nativeName": "Социал-демократы (Киргизия)",
-    "englishName": "Social Democrats",
-    "abbreviation": "SDK",
-    "aliases": [],
-    "formerNames": [],
-    "founded": "2019-12-23",
-    "status": "active",
-    "position": null,
-    "ideologies": [
-      "Social democracy",
-      "Direct democracy",
-      "Pro-Westernism",
-      "Socialism"
-    ],
-    "epGroup": null,
-    "europeanAffiliations": [],
-    "internationalAffiliations": [
-      "SI / Socialist International"
-    ],
-    "website": "https://sdk.kg/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Social_Democrats_(Kyrgyzstan)",
-      "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%86%D0%B8%D0%B0%D0%BB-%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D1%8B_(%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD)"
-    },
-    "color": "#01509F",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q110010503"
-    ],
-    "verifiedAt": "2026-12-02",
-    "quality": "wikidata",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "Bishkek City Council",
-        "seats": 5,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Social_Democrats_(Kyrgyzstan)"
-      },
-      {
-        "chamber": "Kara-Balta City Council",
-        "seats": 5,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Social_Democrats_(Kyrgyzstan)"
-      },
-      {
-        "chamber": "Shopokov City Council",
-        "seats": 6,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Social_Democrats_(Kyrgyzstan)"
-      },
-      {
-        "chamber": "Cholpon-Ata City Council",
-        "seats": 6,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Social_Democrats_(Kyrgyzstan)"
-      },
-      {
-        "chamber": "Orlovka City Council",
-        "seats": 4,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Social_Democrats_(Kyrgyzstan)"
-      },
-      {
-        "chamber": "Kemin City Council",
-        "seats": 4,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Social_Democrats_(Kyrgyzstan)"
-      },
-      {
-        "chamber": "Kant City Council",
-        "seats": 2,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Social_Democrats_(Kyrgyzstan)"
-      },
-      {
-        "chamber": "Local councils",
-        "seats": 780,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Social_Democrats_(Kyrgyzstan)"
-      }
-    ]
   },
   {
     "id": "li-dpl",
@@ -123179,9 +123005,9 @@
   {
     "id": "kz-el-t-reg",
     "country": "KZ",
-    "nativeName": "El TıregıЕл тірегі",
-    "englishName": "El Tıregı",
-    "abbreviation": "El Tıregı {{small",
+    "nativeName": "Ел тірегі",
+    "englishName": "El Tiregi",
+    "abbreviation": "ET",
     "color": "#64748B",
     "founded": "2019",
     "ideologies": [
@@ -123200,7 +123026,7 @@
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-07",
+    "verifiedAt": "2026-12-08",
     "quality": "curated",
     "qid": "Q107504464"
   },
@@ -130757,37 +130583,6 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q13643059"
-  },
-  {
-    "id": "kz-communist-party-of-kazakhstan",
-    "country": "KZ",
-    "nativeName": "Қазақстан Коммунистік партиясы",
-    "englishName": "Communist Party of Kazakhstan",
-    "color": "#E31E24",
-    "founded": "1991",
-    "position": "far-left",
-    "ideologies": [
-      "Communism",
-      "Marxism–Leninism",
-      "Soviet patriotism",
-      "Socialism",
-      "Marxism"
-    ],
-    "website": "https://comparty.kz/",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Kazakhstan"
-    ],
-    "regions": [],
-    "sources": [
-      {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Kazakhstan"
-      }
-    ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
-    "quality": "curated",
-    "qid": "Q81216525"
   },
   {
     "id": "ru-labour-russia",
