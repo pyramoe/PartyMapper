@@ -66,9 +66,17 @@ const uncertainStatuses = ["uncertain", "pending", "unverified"];
 const isArchived = (party) => ["archived", "deleted"].includes(party.status) || party.archived === true || party.deleted === true;
 const titleCase = (label) => String(label ?? "").replace(/^./u, (character) => character.toUpperCase()).replace(/[-_]/g, " ");
 const isEpElection = (entry) => /european parliament/i.test(String(entry?.election ?? ""));
-const latestResult = (party) => {
+const REGIONAL_PARLIAMENT_RULES = {
+  "IQ-KR": { election: /kurdistan region/i, chamber: /kurdistan region parliament/i },
+};
+const isRegionalParliamentElection = (entry) => Object.values(REGIONAL_PARLIAMENT_RULES).some((rule) => rule.election.test(String(entry?.election ?? "")));
+const latestResult = (party, territory = null) => {
   const all = [...array(party.results)].filter(Boolean).sort(byNewest);
-  return all.find((entry) => !isEpElection(entry)) ?? all[0];
+  const rule = territory ? REGIONAL_PARLIAMENT_RULES[String(territory.id || "").toUpperCase()] : null;
+  if (rule) return all.find((entry) => rule.election.test(String(entry?.election ?? ""))) ?? null;
+  return all.find((entry) => !isEpElection(entry) && !isRegionalParliamentElection(entry))
+    ?? all.find((entry) => !isEpElection(entry))
+    ?? all[0];
 };
 const valueAsJSON = (value) => value == null || (Array.isArray(value) && !value.length) ? "" : JSON.stringify(value, null, 2);
 
@@ -786,12 +794,17 @@ export function createPartyPanel(root, actions) {
 
   function refreshList() {
     const ranked = allEligible().filter(searchMatches);
+    const activeTerritory = databaseOpen ? null : state.territory;
+    const regionRule = activeTerritory ? REGIONAL_PARLIAMENT_RULES[String(activeTerritory.id || "").toUpperCase()] : null;
     const strength = (party) => {
-      const share = latestResult(party)?.voteShare;
+      const share = latestResult(party, activeTerritory)?.voteShare;
       return share == null || !Number.isFinite(Number(share)) ? -1 : Number(share);
     };
     const seatStrength = (party) => {
-      const reps = array(party.parliamentaryRepresentation).filter((entry) => Number.isFinite(Number(entry?.seats)) && Number(entry.seats) > 0);
+      const reps = array(party.parliamentaryRepresentation).filter((entry) => {
+        if (!Number.isFinite(Number(entry?.seats)) || Number(entry.seats) <= 0) return false;
+        return regionRule ? regionRule.chamber.test(String(entry?.chamber ?? "")) : true;
+      });
       return reps.length ? Math.max(...reps.map((entry) => Number(entry.seats))) : 0;
     };
     const quality = (party) => (state.usage?.[party.id] ?? 0) + (recentUsage.get(party.id) ?? 0);
@@ -812,7 +825,7 @@ export function createPartyPanel(root, actions) {
     const selected = !databaseOpen && (state.selectedId || state.inheritedId);
     const rows = ranked.slice(0, visibleLimit).map((party) => {
       const favorite = state.favorites.includes(party.id);
-      const result = latestResult(party);
+      const result = latestResult(party, activeTerritory);
       const selectedHere = party.id === selected;
       const description = distinct([
         party.abbreviation,
@@ -840,8 +853,9 @@ export function createPartyPanel(root, actions) {
         }, GOVERNMENT_ROLE_TAG[party.governmentRole]));
       }
       tags.push(...array(party.ideologies).slice(0, 3).map((value) => el("span", { className: "pm-party-tag" }, value)));
-      if (party.parliamentaryRepresentation?.length) tags.push(el("span", { className: "pm-party-tag" }, "Parliament"));
-      else if (hasRecordedRepresentation(party)) tags.push(el("span", { className: "pm-party-tag" }, "Seats recorded"));
+      const hasParl = regionRule ? seatStrength(party) > 0 : Boolean(party.parliamentaryRepresentation?.length);
+      if (hasParl) tags.push(el("span", { className: "pm-party-tag" }, "Parliament"));
+      else if (!regionRule && hasRecordedRepresentation(party)) tags.push(el("span", { className: "pm-party-tag" }, "Seats recorded"));
       const vote = voteLabel(result);
       if (vote) tags.push(el("span", { className: "pm-party-tag", title: [result.election, result.date].filter(Boolean).join(" · ") }, vote));
       if (contacts?.get(party.id)) tags.push(el("span", { className: "pm-party-tag" }, contacts.get(party.id)));

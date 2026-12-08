@@ -539,6 +539,20 @@ function pickRankedForTerritory(list, territory, rankIndex) {
     const hit = list.find(p => p.id === fallbackIds[rankIndex]);
     if (hit) return hit;
   }
+  if (territory?.id === 'IQ-KR') {
+    const krgSeats = p => {
+      const reps = Array.isArray(p?.parliamentaryRepresentation) ? p.parliamentaryRepresentation : [];
+      const hit = reps.find(r => /kurdistan region parliament/i.test(String(r?.chamber || '')) && Number.isFinite(r?.seats) && r.seats > 0);
+      return hit ? hit.seats : 0;
+    };
+    const krgShare = p => {
+      const results = Array.isArray(p?.results) ? p.results : [];
+      const hit = results.find(r => /kurdistan region/i.test(String(r?.election || '')) && Number.isFinite(Number(r?.voteShare)));
+      return hit ? Number(hit.voteShare) : 0;
+    };
+    const rankedKrg = list.filter(p => krgSeats(p) > 0).sort((a, b) => krgSeats(b) - krgSeats(a) || krgShare(b) - krgShare(a));
+    return rankedKrg[rankIndex] ?? null;
+  }
   const ranked = list.filter(p => partySeats(p) > 0).sort(comparePartySize);
   return ranked[rankIndex] ?? null;
 }
