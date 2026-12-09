@@ -1534,3 +1534,12 @@
   - **Mauritania (21)**: 2023 National Assembly (176 seats) — `mr-insaf` (107, 35.25%), `mr-tewassoul` (11, 10.24%, Muslim Brotherhood), `mr-udp` (10), `mr-and` (6), `mr-islah` (6), `mr-karama` (5), `mr-nida` (5), `mr-rag` (4), `mr-ajdmr` (4), `mr-frud` (4), `mr-hatem` (3), `mr-hiwar` (3), `mr-vadila` (3), `mr-sawab` (1), `mr-rdp` (1), `mr-mcc` (1), `mr-pmf` (1); plus `mr-ufp` (PA), `mr-rfd` (SI), `mr-app`, `mr-prdr`.
 - Acquired **107 verified official party logos** from EN/FR/AR Wikipedia and Wikimedia Commons and generated **39 SVG monogram badges**, indexed in `data/logo-index.json`.
 - Audited all North African Wikipedia `List_of_political_parties_in_*` articles (`Morocco`, `Algeria`, `Tunisia`, `Libya`, `Sudan`, `Mauritania`; Egypt already audited earlier) and added all **117 remaining non-defunct parties** to `data/world-parties.json` (`MA +8`, `DZ +7`, `TN +33`, `LY +49`, `SD +9`, `MR +11`, bringing North Africa to **367 parties** total including Egypt), acquiring **20 additional official logos** and **97 SVG monogram badges**.
+
+## 9 December 2026 — Full 21-country Arab world audit
+
+- Audited all **741 parties** across all **21 Arab countries** in PartyMapper (`SA`, `AE`, `OM`, `KW`, `QA`, `BH`, `YE`, `JO`, `PS`, `IQ`, `LB`, `SY`, `EG`, `MA`, `EH`, `DZ`, `TN`, `LY`, `SD`, `MR`, `KM`):
+  - Verified **0** missing logo entries, **0** missing logo files on disk, **0** duplicate party names, **0** dissolved parties with active government/opposition roles, and **0** seated parliamentary parties marked extraparliamentary.
+  - Unwrapped all **4 remaining raster-wrapped SVGs** (`sa-hh`, `bh-nlfb`, `ps-dflp`, `dz-pln`) into clean PNG/JPG files so `svg-sanitize.js` never strips their embedded images (now **0** raster-wrapped SVGs across all 21 Arab countries).
+  - Batch-enriched via Wikidata (`wbgetentities`): added **48 missing official party websites** (`P856`), **2 missing founding years** (`P571`), and **5 additional official party logos** (`dz-rcd`, `dz-pads`, `tn-nidaa`, `sd-ncp`, `mr-tewassoul`, bringing Arab world official logos to **402 / 741**).
+  - Propagated all **14 remaining missing parent ideology tags** (now **0** missing parent tags across all 741 Arab parties).
+  - Added North African Ba'ath Party branches (`dz-baath`, `tn-baath`, `ly-baath`, `sd-baath`, `sd-baath-iq`, `sd-baath-sy`, `mr-sawab`) to `web/transnational.js` so cross-border Ba'ath branches merge across adjacent Arab borders.
