@@ -1513,7 +1513,7 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  // Iran (IR) — 3 minimal regions: Rest of Iran (IR-0), Iranian Kurdistan (IR-KR), Iranian Azerbaijan (IR-AZ)
+  // Iran (IR) — 6 minimal regions: Rest of Iran (IR-0), Iranian Kurdistan (IR-KR), Iranian Azerbaijan (IR-AZ), Lorestan (IR-LO), Golestan / Turkmensahra (IR-GO), Fars (IR-FA)
   const irShape = byCode(raw.countries, 'ISO_A2_EH', 'IR');
   const irFeats = admin10Features.filter(f => f.properties.iso_a2 === 'IR' && f.properties.iso_3166_2 && !f.properties.iso_3166_2.includes('~'));
   const irKrRe = /kordest|kurdist|kermansh|west az[ae]r|ilam/i;
@@ -1522,6 +1522,9 @@ function buildGeography(raw) {
     { id: 'IR-0', name: 'Rest of Iran', rest: true },
     { id: 'IR-KR', name: 'Iranian Kurdistan', match: f => irKrRe.test(f.properties.name || '') },
     { id: 'IR-AZ', name: 'Iranian Azerbaijan', match: f => irAzRe.test(f.properties.name || '') },
+    { id: 'IR-LO', name: 'Lorestan', match: f => /lorest/i.test(f.properties.name || '') },
+    { id: 'IR-GO', name: 'Golestan (Turkmensahra)', match: f => /golest/i.test(f.properties.name || '') },
+    { id: 'IR-FA', name: 'Fars', match: f => /^fars$/i.test((f.properties.name || '').trim()) },
   ], { window: worldWindow, tolerance: 0.02 });
   countries.push({
     id: 'IR',
