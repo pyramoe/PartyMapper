@@ -120,3 +120,13 @@ test('wide logos rotate inside tall territories and stay upright inside wide ter
   assert.ok(inWide.width > 100, `Expected upright wide logo width > 100, got ${inWide.width}`);
   assert.ok(inWide.height <= 40, `Expected upright wide logo height <= 40, got ${inWide.height}`);
 });
+
+test('auto contrast recolors multi-shade low-contrast logos against same-family backgrounds (e.g. ECP)', () => {
+  const darkRed = [116, 0, 0, 255];   // #740000
+  const brightRed = [255, 0, 0, 255]; // #ff0000
+  const clear = [0, 0, 0, 0];
+  const pixels = new Uint8ClampedArray([...clear, ...darkRed, ...brightRed, ...clear]);
+  const out = mapRasterArtwork(pixels, 2, 2, '#B71C1C');
+  assert.deepEqual([...out.slice(4, 8)], [255, 255, 255, 255]);
+  assert.deepEqual([...out.slice(8, 12)], [255, 255, 255, 255]);
+});

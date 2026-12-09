@@ -40,6 +40,18 @@ export function contrastingInk(background) {
 const near = (first,second,tolerance=65) => first.every((value,index)=>Math.abs(value-second[index])<=tolerance);
 const isNeutral = color => Math.max(...color) - Math.min(...color) < 24;
 const isAntiInkNeutral = (color, inkRgb) => Boolean(inkRgb[0]) && isNeutral(color) && luminance(color) < 0.2;
+function hueDegrees([r, g, b]) {
+  const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min;
+  if (d < 16) return null;
+  let h = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  return (h * 60 + 360) % 360;
+}
+function sameHue(first, second, maxDeg = 42) {
+  const a = hueDegrees(first), b = hueDegrees(second);
+  if (a == null || b == null) return false;
+  const diff = Math.abs(a - b);
+  return Math.min(diff, 360 - diff) <= maxDeg;
+}
 function paintRGB(paint) {
   if (/^#[\da-f]{6}$/i.test(paint??'')) return rgb(paint);
   if (/^#[\da-f]{3}$/i.test(paint??'')) return rgb('#'+[...paint.slice(1)].map(value=>value+value).join(''));
@@ -118,7 +130,7 @@ export function mapSvgArtwork(source,background,mode='auto') {
       if (removedWhite && near(color,[255,255,255],20)) node.setAttribute(attr,'none');
       else if (mode==='white'||mode==='black') node.setAttribute(attr,ink);
       else if (singleColor && !hasInkForeground) node.setAttribute(attr,ink);
-      else if (!preserveMulticolor && (near(color,key)||isAntiInkNeutral(color,inkRgb)||((palette.size===1||isNeutral(color))&&ratio(color,key)<3))) node.setAttribute(attr,ink);
+      else if (!preserveMulticolor && (near(color,key)||isAntiInkNeutral(color,inkRgb)||((palette.size===1||isNeutral(color)||sameHue(color,key))&&ratio(color,key)<3))) node.setAttribute(attr,ink);
     }
   }
   return new XMLSerializer().serializeToString(root);
@@ -161,7 +173,7 @@ export function mapRasterArtwork(pixels,width,height,background,mode='auto') {
     if(!output[i+3])continue;
     const color=[...output.slice(i,i+3)];
     if(whiteBackground&&near(color,[255,255,255],20))output[i+3]=0;
-    else if(mode==='white'||mode==='black'||(!preserveMulticolor&&(tone!=='original'||near(color,key)||isAntiInkNeutral(color,ink))))output.set(ink,i);
+    else if(mode==='white'||mode==='black'||(!preserveMulticolor&&(tone!=='original'||near(color,key)||isAntiInkNeutral(color,ink)||((isNeutral(color)||sameHue(color,key))&&ratio(color,key)<2.6))))output.set(ink,i);
   }
   return output;
 }
