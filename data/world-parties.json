@@ -43437,20 +43437,20 @@
     "qid": "Q187009",
     "website": "https://www.likud.org.il/",
     "wikipedia": "https://en.wikipedia.org/wiki/Likud",
-    "governmentRole": "main-government",
+    "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
         "seats": 27,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
     "results": [
       {
         "election": "2026 Israeli legislative election",
         "date": "2026-10-27",
-        "voteShare": 20.5,
+        "voteShare": 20.51,
         "seats": 27,
         "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
@@ -43496,13 +43496,13 @@
     "qid": "Q46559",
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Otzma_Yehudit",
-    "governmentRole": "government",
+    "governmentRole": "opposition",
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
         "seats": 7,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
     "results": [
@@ -43539,7 +43539,9 @@
     "ideologies": [
       "Religious conservatism",
       "Social conservatism",
-      "Conservatism"
+      "Conservatism",
+      "Non-Zionism",
+      "Haredi Judaism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -43554,8 +43556,8 @@
       {
         "chamber": "Knesset",
         "seats": 7,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
     "results": [
@@ -43592,7 +43594,9 @@
     "ideologies": [
       "Religious conservatism",
       "Social conservatism",
-      "Conservatism"
+      "Conservatism",
+      "Non-Zionism",
+      "Haredi Judaism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -43607,11 +43611,19 @@
       {
         "chamber": "Knesset",
         "seats": 4,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2026 Israeli legislative election (United Torah Judaism)",
+        "date": "2026-10-27",
+        "voteShare": null,
+        "seats": 4,
+        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -43637,7 +43649,9 @@
     "ideologies": [
       "Religious conservatism",
       "Social conservatism",
-      "Conservatism"
+      "Conservatism",
+      "Non-Zionism",
+      "Haredi Judaism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -43651,12 +43665,20 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "seats": 3,
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2026 Israeli legislative election (United Torah Judaism)",
+        "date": "2026-10-27",
+        "voteShare": null,
+        "seats": 3,
+        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -43693,13 +43715,13 @@
     "qid": "Q904635",
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Shas",
-    "governmentRole": "government",
+    "governmentRole": "opposition",
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
         "seats": 6,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
     "results": [
@@ -43747,18 +43769,18 @@
     "qid": "Q2665610",
     "website": "https://zionutdatit.org.il/",
     "wikipedia": "https://en.wikipedia.org/wiki/Religious_Zionist_Party",
-    "governmentRole": "government",
+    "governmentRole": "opposition",
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
         "seats": 6,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
     "results": [
       {
-        "election": "2026 Israeli legislative election",
+        "election": "2026 Israeli legislative election (RZP–Zehut)",
         "date": "2026-10-27",
         "voteShare": 5.1,
         "seats": 6,
@@ -43804,9 +43826,17 @@
     "qid": "Q23304767",
     "website": "https://zehut.org.il/",
     "wikipedia": "https://en.wikipedia.org/wiki/Zehut",
-    "governmentRole": "government",
+    "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2026 Israeli legislative election (RZP–Zehut)",
+        "date": "2026-10-27",
+        "voteShare": null,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -43845,20 +43875,20 @@
     "qid": "Q136306684",
     "website": "https://yasharwitheisenkot.com/",
     "wikipedia": "https://en.wikipedia.org/wiki/Yashar_(political_party)",
-    "governmentRole": "main-opposition",
+    "governmentRole": "main-government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
-        "seats": 21,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "seats": 27,
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
     "results": [
       {
         "election": "2026 Israeli legislative election",
         "date": "2026-10-27",
-        "voteShare": 16.04,
+        "voteShare": 16.05,
         "seats": 21,
         "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
@@ -43907,16 +43937,16 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
-        "seats": 7,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "seats": 1,
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
     "results": [
       {
-        "election": "2026 Israeli legislative election",
+        "election": "2026 Israeli legislative election (Together list)",
         "date": "2026-10-27",
-        "voteShare": 9.34,
+        "voteShare": null,
         "seats": 7,
         "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
@@ -43956,16 +43986,24 @@
     "qid": "Q622716",
     "website": "https://yeshatid.org.il/",
     "wikipedia": "https://en.wikipedia.org/wiki/Yesh_Atid",
-    "governmentRole": "opposition",
+    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
         "seats": 5,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2026 Israeli legislative election (Together list)",
+        "date": "2026-10-27",
+        "voteShare": null,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -44013,20 +44051,20 @@
     "qid": "Q126948059",
     "website": "https://democrats.org.il/",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Democrats_(Israel)",
-    "governmentRole": "opposition",
+    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
         "seats": 8,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
     "results": [
       {
         "election": "2026 Israeli legislative election",
         "date": "2026-10-27",
-        "voteShare": 6.43,
+        "voteShare": 6.44,
         "seats": 8,
         "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
@@ -44060,7 +44098,9 @@
     "ideologies": [
       "Islamism",
       "Social conservatism",
-      "Conservatism"
+      "Conservatism",
+      "Anti-Zionism",
+      "Arab minority interests"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -44070,13 +44110,13 @@
     "qid": "Q249078",
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Ra%27am",
-    "governmentRole": "opposition",
+    "governmentRole": "support",
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
         "seats": 8,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
     "results": [
@@ -44114,7 +44154,8 @@
       "Secularism",
       "Nationalism",
       "Economic liberalism",
-      "Liberalism"
+      "Liberalism",
+      "Zionism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -44124,20 +44165,20 @@
     "qid": "Q514442",
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Yisrael_Beiteinu",
-    "governmentRole": "opposition",
+    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
         "seats": 7,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
     "results": [
       {
         "election": "2026 Israeli legislative election",
         "date": "2026-10-27",
-        "voteShare": 5.92,
+        "voteShare": 5.93,
         "seats": 7,
         "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
@@ -44146,6 +44187,69 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Yisrael_Beiteinu"
+      },
+      {
+        "label": "2026 Israeli legislative election",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+    ]
+  },
+  {
+    "id": "il-jointlist",
+    "country": "IL",
+    "nativeName": "הרשימה המשותפת / القائمة المشتركة",
+    "englishName": "Joint List",
+    "abbreviation": "JL",
+    "aliases": [
+      "HaReshima HaMeshutefet",
+      "Al-Qa'ima Al-Mushtaraka",
+      "Hadash–Ta'al–Balad"
+    ],
+    "formerNames": [],
+    "founded": "2015",
+    "status": "active",
+    "position": "Left-wing to big tent",
+    "ideologies": [
+      "Anti-Zionism",
+      "Arab minority interests",
+      "Secularism",
+      "Progressivism",
+      "Big tent"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#007A3D",
+    "secondaryColors": [
+      "#D32F2F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "regions": [],
+    "qid": "Q18913555",
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Joint_List",
+    "governmentRole": "support",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Knesset",
+        "seats": 11,
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Israeli legislative election",
+        "date": "2026-10-27",
+        "voteShare": 8.8,
+        "seats": 11,
+        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joint_List"
       },
       {
         "label": "2026 Israeli legislative election",
@@ -44168,7 +44272,8 @@
       "Communism",
       "Socialism",
       "Anti-Zionism",
-      "Secularism"
+      "Secularism",
+      "Arab minority interests"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -44178,20 +44283,20 @@
     "qid": "Q339706",
     "website": "https://hadash.org.il/",
     "wikipedia": "https://en.wikipedia.org/wiki/Hadash",
-    "governmentRole": "opposition",
+    "governmentRole": "support",
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
         "seats": 5,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
     "results": [
       {
-        "election": "2026 Israeli legislative election",
+        "election": "2026 Israeli legislative election (Joint List)",
         "date": "2026-10-27",
-        "voteShare": 8.79,
+        "voteShare": null,
         "seats": 5,
         "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
@@ -44226,7 +44331,8 @@
       "Arab nationalism",
       "Secularism",
       "Anti-Zionism",
-      "Nationalism"
+      "Nationalism",
+      "Arab minority interests"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -44241,11 +44347,19 @@
       {
         "chamber": "Knesset",
         "seats": 3,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2026 Israeli legislative election (Joint List)",
+        "date": "2026-10-27",
+        "voteShare": null,
+        "seats": 3,
+        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -44271,7 +44385,9 @@
     "ideologies": [
       "Secularism",
       "Arab nationalism",
-      "Nationalism"
+      "Nationalism",
+      "Anti-Zionism",
+      "Arab minority interests"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -44281,16 +44397,24 @@
     "qid": "Q2099890",
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Ta%27al",
-    "governmentRole": "opposition",
+    "governmentRole": "support",
     "parliamentaryRepresentation": [
       {
         "chamber": "Knesset",
         "seats": 3,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/Knesset"
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2026 Israeli legislative election (Joint List)",
+        "date": "2026-10-27",
+        "voteShare": null,
+        "seats": 3,
+        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -44317,7 +44441,8 @@
       "Communism",
       "Marxism–Leninism",
       "Marxism",
-      "Socialism"
+      "Socialism",
+      "Anti-Zionism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [
@@ -44344,7 +44469,8 @@
         "label": "2026 Israeli legislative election",
         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-bw",
@@ -44391,7 +44517,8 @@
         "label": "2026 Israeli legislative election",
         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-reservists",
@@ -44419,9 +44546,9 @@
     "parliamentaryRepresentation": [],
     "results": [
       {
-        "election": "2026 Israeli legislative election",
+        "election": "2026 Israeli legislative election (Reservists–NEP)",
         "date": "2026-10-27",
-        "voteShare": 2.72,
+        "voteShare": 2.73,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
@@ -44439,7 +44566,8 @@
         "label": "2026 Israeli legislative election",
         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-nep",
@@ -44466,7 +44594,15 @@
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/New_Economic_Party",
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2026 Israeli legislative election (Reservists–NEP)",
+        "date": "2026-10-27",
+        "voteShare": null,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -44476,7 +44612,8 @@
         "label": "2026 Israeli legislative election",
         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-amcha",
@@ -44491,7 +44628,8 @@
     "position": "Right-wing",
     "ideologies": [
       "Conservatism",
-      "Nationalism"
+      "Nationalism",
+      "Zionism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -44524,7 +44662,8 @@
         "label": "2026 Israeli legislative election",
         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-noam",
@@ -44569,7 +44708,8 @@
         "label": "2026 Israeli legislative election",
         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-tzomet",
@@ -44585,7 +44725,8 @@
     "ideologies": [
       "Secularism",
       "Nationalism",
-      "Agrarianism"
+      "Agrarianism",
+      "Zionism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -44614,7 +44755,8 @@
         "label": "2026 Israeli legislative election",
         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-pirate",
@@ -44664,7 +44806,8 @@
         "label": "2026 Israeli legislative election",
         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-aleyarok",
@@ -44692,9 +44835,9 @@
     "parliamentaryRepresentation": [],
     "results": [
       {
-        "election": "2026 Israeli legislative election",
+        "election": "2026 Israeli legislative election (Israel First–Ale Yarok)",
         "date": "2026-10-27",
-        "voteShare": 0.02,
+        "voteShare": null,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
@@ -44708,7 +44851,8 @@
         "label": "2026 Israeli legislative election",
         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-daam",
@@ -44724,7 +44868,8 @@
     "ideologies": [
       "Socialism",
       "Communism",
-      "Secularism"
+      "Secularism",
+      "Anti-Zionism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -44745,7 +44890,8 @@
         "label": "2026 Israeli legislative election",
         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-green",
@@ -44785,7 +44931,8 @@
         "label": "2026 Israeli legislative election",
         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-jewishhome",
@@ -44829,7 +44976,8 @@
         "label": "2026 Israeli legislative election",
         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "kr-kwup",
@@ -47431,7 +47579,8 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Dor_(political_party)"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-haredipublic",
@@ -47446,7 +47595,9 @@
     "position": "Right-wing",
     "ideologies": [
       "Religious conservatism",
-      "Conservatism"
+      "Conservatism",
+      "Non-Zionism",
+      "Haredi Judaism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -47457,13 +47608,22 @@
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Haredi_Public",
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2026 Israeli legislative election",
+        "date": "2026-10-27",
+        "voteShare": 0.19,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Haredi_Public"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-israelfirst",
@@ -47489,13 +47649,22 @@
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Israel_First_(political_party)",
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2026 Israeli legislative election (Israel First–Ale Yarok)",
+        "date": "2026-10-27",
+        "voteShare": 0.02,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Israel_First_(political_party)"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "il-meimad",
@@ -47528,7 +47697,8 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Meimad"
       }
-    ]
+    ],
+    "governmentRole": "extraparliamentary"
   },
   {
     "id": "ye-gpc",
@@ -59559,7 +59729,8 @@
     "ideologies": [
       "Libertarianism",
       "Liberalism",
-      "Secularism"
+      "Secularism",
+      "Zionism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
