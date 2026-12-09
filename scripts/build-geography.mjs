@@ -1714,7 +1714,36 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO']);
+  // Mainland Southeast Asia: Vietnam (VN), Laos (LA), Cambodia (KH)
+  const vnShape = byCode(raw.countries, 'ISO_A2_EH', 'VN');
+  countries.push({
+    id: 'VN',
+    name: 'Vietnam',
+    continent: 'AS',
+    paths: packRings(featureRings(vnShape), worldWindow, 0.02),
+    label: [108.28, 14.06],
+    regions: [],
+  });
+  const laShape = byCode(raw.countries, 'ISO_A2_EH', 'LA');
+  countries.push({
+    id: 'LA',
+    name: 'Laos',
+    continent: 'AS',
+    paths: packRings(featureRings(laShape), worldWindow, 0.015),
+    label: [102.50, 19.86],
+    regions: [],
+  });
+  const khShape = byCode(raw.countries, 'ISO_A2_EH', 'KH');
+  countries.push({
+    id: 'KH',
+    name: 'Cambodia',
+    continent: 'AS',
+    paths: packRings(featureRings(khShape), worldWindow, 0.015),
+    label: [104.99, 12.57],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')

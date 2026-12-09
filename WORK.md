@@ -1563,3 +1563,12 @@
 - Acquired **50 verified official party logos** (reverted 1 portrait to monogram and added `hk-lsd` logo) and generated **17 SVG monogram badges**, indexed in `data/logo-index.json`.
 - Audited `List_of_political_parties_in_Hong_Kong` and `List_of_political_parties_in_Macau` and added all **49 remaining non-defunct parties/groups** (`HK +44`, `MO +5`, bringing Hong Kong to **88 parties** and Macau to **28 parties**), acquiring **12 additional official logos** and **37 SVG monogram badges**.
 - Enriched Hong Kong/Macau logo coverage across EN/ZH/YUE Wikipedias and Commons, adding **8 additional verified official logos** (`hk-lsd`, `hk-dem-groundwork`, `hk-land-justice`, `hk-cysrc`, `hk-synergy-k`, `hk-hkro`, `hk-twdp`, `hk-rtpl`; bringing HK+MO to **69 official logos** and **47 SVG monograms** across 116 parties, 0 missing).
+
+## 9 December 2026 — Vietnam, Laos, and Cambodia
+
+- Added **Vietnam (`VN`)**, **Laos (`LA`)**, and **Cambodia (`KH`)** to `scripts/build-geography.mjs` (rebuilt `data/geography.json`: **188 territories**) and added all 3 national flags to `web/flags.js`. All 3 countries have national-only party systems and remain unsplit.
+- Added **43 verified parties** to `data/world-parties.json`:
+  - **Vietnam (7)**: 2026 National Assembly (500 seats) — `vn-cpv` (Communist Party of Vietnam, 482 seats, `main-government`, IMCWP); plus all 6 banned/exiled opposition parties (`vn-viettan`, `vn-vnqdd`, `vn-dvqdd`, `vn-bloc8406`, `vn-pap`, `vn-vpp`).
+  - **Laos (3)**: 2026 National Assembly (175 seats) — `la-lprp` (Lao People's Revolutionary Party, 169 seats, `main-government`, IMCWP); plus exiled opposition (`la-lsp`, `la-rlge`).
+  - **Cambodia (33)**: 2023 National Assembly (125 seats) & 2024 Senate (62 seats) — `kh-cpp` (120 seats, 82.30%, `main-government`, CDI), `kh-funcinpec` (5, 9.22%, `opposition`), `kh-kwp` (3 Senate seats, `opposition`); banned/dissolved `kh-cnrp` (LI) and `kh-candlelight` (LI); plus all 28 active minor/extraparliamentary parties from Wikipedia (`kh-knup`, `kh-cyp`, `kh-dharmacracy`, `kh-cipdp`, `kh-kapp`, `kh-kup`, `kh-gdp`, `kh-kedp`, `kh-eckp`, `kh-cnp`, `kh-wfw`, `kh-kcp`, `kh-bsdp`, `kh-cnlp`, `kh-dpp`, `kh-clp`, `kh-crp`, `kh-drp`, `kh-knp`, `kh-kpp`, `kh-krp`, `kh-ksp`, `kh-ldp`, `kh-rkp`, `kh-sjp`, `kh-upc`, `kh-ngp`, `kh-npp`).
+- Acquired **24 verified official party logos** (7/7 in Vietnam, 1 in Laos, 16 in Cambodia) and generated **19 SVG monogram badges**, indexed in `data/logo-index.json`.
