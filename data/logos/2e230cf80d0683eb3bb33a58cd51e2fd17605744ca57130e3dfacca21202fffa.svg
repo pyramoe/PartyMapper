@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 3000 2000">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        fill: none;
+      }
+
+      .cls-1, .cls-3, .cls-4, .cls-5 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-4, .cls-5 {
+        stroke: #231f20;
+      }
+
+      .cls-1, .cls-5 {
+        stroke-width: 125px;
+      }
+
+      .cls-6 {
+        fill: #fff;
+      }
+
+      .cls-7 {
+        fill: #005d9c;
+      }
+
+      .cls-8 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-3 {
+        stroke: #f15a29;
+        stroke-width: 100px;
+      }
+
+      .cls-9 {
+        clip-path: url(#clippath-3);
+      }
+
+      .cls-10 {
+        fill: #f26622;
+      }
+
+      .cls-11 {
+        clip-path: url(#clippath-2);
+      }
+
+      .cls-4 {
+        stroke-width: 75px;
+      }
+
+      .cls-12 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-5 {
+        display: none;
+      }
+    </style>
+    <clipPath id="clippath">
+      <circle class="cls-2" cx="1500" cy="1000" r="750"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <ellipse class="cls-2" cx="1500" cy="231.27" rx="723.41" ry="740.53"/>
+    </clipPath>
+    <clipPath id="clippath-2">
+      <ellipse class="cls-2" cx="1500" cy="228.65" rx="723.41" ry="740.53"/>
+    </clipPath>
+    <clipPath id="clippath-3">
+      <ellipse class="cls-2" cx="1500" cy="228.65" rx="723.41" ry="740.53"/>
+    </clipPath>
+  </defs>
+  <!-- Generator: Adobe Illustrator 28.6.0, SVG Export Plug-In . SVG Version: 1.2.0 Build 709)  -->
+  <g>
+    <g id="Layer_1">
+      <rect class="cls-6" y="0" width="3000" height="1000"/>
+      <rect class="cls-7" y="1000" width="3000" height="1000"/>
+      <circle class="cls-10" cx="1500" cy="1000" r="750"/>
+    </g>
+    <g id="Layer_3">
+      <g class="cls-12">
+        <g>
+          <ellipse class="cls-5" cx="1500" cy="885.12" rx="359.76" ry="327.1"/>
+          <g class="cls-8">
+            <ellipse class="cls-1" cx="1500" cy="887.74" rx="359.76" ry="327.1"/>
+          </g>
+          <ellipse class="cls-1" cx="1500" cy="228.65" rx="723.41" ry="740.53"/>
+          <ellipse class="cls-1" cx="1500" cy="1818.6" rx="350.87" ry="359.17"/>
+          <line class="cls-1" x1="1500" y1="1459.43" x2="1500" y2="969.19"/>
+        </g>
+        <g>
+          <g class="cls-11">
+            <ellipse class="cls-3" cx="1500" cy="885.12" rx="359.76" ry="327.1"/>
+          </g>
+          <ellipse class="cls-3" cx="1500" cy="228.65" rx="723.41" ry="740.53"/>
+          <ellipse class="cls-3" cx="1500" cy="1818.6" rx="350.87" ry="359.17"/>
+          <line class="cls-3" x1="1500" y1="1459.43" x2="1500" y2="969.19"/>
+        </g>
+        <g>
+          <g class="cls-9">
+            <ellipse class="cls-4" cx="1500" cy="885.12" rx="359.76" ry="327.1"/>
+          </g>
+          <ellipse class="cls-4" cx="1500" cy="228.65" rx="723.41" ry="740.53"/>
+          <ellipse class="cls-4" cx="1500" cy="1818.6" rx="350.87" ry="359.17"/>
+          <line class="cls-4" x1="1500" y1="1459.43" x2="1500" y2="969.19"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
