@@ -1513,7 +1513,26 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG']);
+  // Iran (IR) — 3 minimal regions: Rest of Iran (IR-0), Iranian Kurdistan (IR-KR), Iranian Azerbaijan (IR-AZ)
+  const irShape = byCode(raw.countries, 'ISO_A2_EH', 'IR');
+  const irFeats = admin10Features.filter(f => f.properties.iso_a2 === 'IR' && f.properties.iso_3166_2 && !f.properties.iso_3166_2.includes('~'));
+  const irKrRe = /kordest|kurdist|kermansh|west az[ae]r|ilam/i;
+  const irAzRe = /east az[ae]r|ardabil|zanjan/i;
+  const irRegions = buildGroupedRegions(irFeats, [
+    { id: 'IR-0', name: 'Rest of Iran', rest: true },
+    { id: 'IR-KR', name: 'Iranian Kurdistan', match: f => irKrRe.test(f.properties.name || '') },
+    { id: 'IR-AZ', name: 'Iranian Azerbaijan', match: f => irAzRe.test(f.properties.name || '') },
+  ], { window: worldWindow, tolerance: 0.02 });
+  countries.push({
+    id: 'IR',
+    name: 'Iran',
+    continent: 'AS',
+    paths: packRings(featureRings(irShape), worldWindow, 0.02),
+    label: [53.69, 32.43],
+    regions: irRegions,
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
