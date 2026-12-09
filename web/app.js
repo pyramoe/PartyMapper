@@ -504,8 +504,9 @@ const REGIONAL_EP_FALLBACK = {
 function partyVoteShare(party) {
   const results = Array.isArray(party?.results) ? party.results : [];
   const valid = [...results].filter(r => r && Number.isFinite(Number(r.voteShare))).sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+  const natParl = valid.find(r => !/european parliament|\bpresidential\b/i.test(String(r.election || '')));
   const nat = valid.find(r => !/european parliament/i.test(String(r.election || '')));
-  const pick = nat ?? valid[0];
+  const pick = natParl ?? nat ?? valid[0];
   return pick ? Number(pick.voteShare) : 0;
 }
 

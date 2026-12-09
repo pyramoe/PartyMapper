@@ -1478,3 +1478,9 @@
 ## 9 December 2026 — Parent ideology tag propagation across all catalogs
 
 - Propagated missing parent ideology tags from sub-ideologies across all 5 party catalogs (`data/parties.json`, `data/world-parties.json`, `data/north-america-parties.json`, `data/territory-parties.json`, `data/curated-left.json`), updating **604 parties** with **744 parent tags** (`Nationalism +373`, `Socialism +119`, `Islamism +90`, `Fascism +27`, `Green politics +26`, `Marxism +24`, `Liberalism +19`, `Conservatism +17`, `Regionalism +12`, `Separatism +8`, `Zionism +7`, `Secularism +6`, `Anarchism +4`, `Monarchism +4`, `Environmentalism +3`, `Communism +3`, `Populism +1`, `Agrarianism +1`).
+
+## 9 December 2026 — Latest national election cycle sorting & badges
+
+- Updated `web/parties.js` and `web/app.js` so party list sorting (`Election result`) and party row badges always reflect the country's **latest national parliamentary election cycle** (within 366 days of the territory's newest national parliamentary election date, ignoring stale older-cycle or presidential percentages):
+  - Current-cycle parties (whether ranked by latest `voteShare` or latest parliamentary `seats`, such as Egypt's 2025–2026 House of Representatives) always rank above historical-only parties; dissolved/historical parties (e.g. Egypt's 2012 FJP/EPM) no longer outrank current parliament parties or display stale 2012 percentages on the list card (full historical results remain in the party detail drawer).
+  - When a current-cycle parliamentary party has seats without a published party-level vote share (e.g. Egypt 2025–2026), its row badge displays its current seat count (`231 seats`, `91 seats`, `70 seats`, etc.).

@@ -66,15 +66,53 @@ const uncertainStatuses = ["uncertain", "pending", "unverified"];
 const isArchived = (party) => ["archived", "deleted"].includes(party.status) || party.archived === true || party.deleted === true;
 const titleCase = (label) => String(label ?? "").replace(/^./u, (character) => character.toUpperCase()).replace(/[-_]/g, " ");
 const isEpElection = (entry) => /european parliament/i.test(String(entry?.election ?? ""));
+const isPresidentialElection = (entry) => /\bpresidential\b/i.test(String(entry?.election ?? ""));
 const REGIONAL_PARLIAMENT_RULES = {
   "IQ-KR": { election: /kurdistan region/i, chamber: /kurdistan region parliament/i },
 };
 const isRegionalParliamentElection = (entry) => Object.values(REGIONAL_PARLIAMENT_RULES).some((rule) => rule.election.test(String(entry?.election ?? "")));
-const latestResult = (party, territory = null) => {
+const parseDateMs = (dateStr) => {
+  const s = String(dateStr ?? "").trim();
+  if (!s) return NaN;
+  const iso = /^\d{4}$/.test(s) ? `${s}-06-15` : /^\d{4}-\d{2}$/.test(s) ? `${s}-15` : s;
+  return Date.parse(iso);
+};
+const withinLatestCycle = (entry, latestCycleMs) => {
+  if (!Number.isFinite(latestCycleMs)) return true;
+  const ms = parseDateMs(entry?.date);
+  return Number.isFinite(ms) && (latestCycleMs - ms) <= 366 * 86400000;
+};
+const latestTerritoryCycleMs = (parties, territory = null) => {
+  if (!territory) return NaN;
+  const rule = REGIONAL_PARLIAMENT_RULES[String(territory.id || "").toUpperCase()] ?? null;
+  let maxMs = NaN;
+  for (const party of parties) {
+    for (const entry of array(party.results)) {
+      if (!entry) continue;
+      if (rule) {
+        if (!rule.election.test(String(entry.election ?? ""))) continue;
+      } else {
+        if (isEpElection(entry) || isRegionalParliamentElection(entry) || isPresidentialElection(entry)) continue;
+      }
+      const ms = parseDateMs(entry.date);
+      if (Number.isFinite(ms) && (!Number.isFinite(maxMs) || ms > maxMs)) maxMs = ms;
+    }
+  }
+  return maxMs;
+};
+const latestResult = (party, territory = null, latestCycleMs = NaN) => {
   const all = [...array(party.results)].filter(Boolean).sort(byNewest);
   const rule = territory ? REGIONAL_PARLIAMENT_RULES[String(territory.id || "").toUpperCase()] : null;
-  if (rule) return all.find((entry) => rule.election.test(String(entry?.election ?? ""))) ?? null;
-  return all.find((entry) => !isEpElection(entry) && !isRegionalParliamentElection(entry))
+  if (rule) {
+    const hit = all.find((entry) => rule.election.test(String(entry?.election ?? "")));
+    return hit && withinLatestCycle(hit, latestCycleMs) ? hit : null;
+  }
+  const natParl = all.find((entry) => !isEpElection(entry) && !isRegionalParliamentElection(entry) && !isPresidentialElection(entry));
+  if (Number.isFinite(latestCycleMs)) {
+    return natParl && withinLatestCycle(natParl, latestCycleMs) ? natParl : null;
+  }
+  return natParl
+    ?? all.find((entry) => !isEpElection(entry) && !isRegionalParliamentElection(entry))
     ?? all.find((entry) => !isEpElection(entry))
     ?? all[0];
 };
@@ -793,13 +831,11 @@ export function createPartyPanel(root, actions) {
   }
 
   function refreshList() {
-    const ranked = allEligible().filter(searchMatches);
+    const eligible = allEligible();
+    const ranked = eligible.filter(searchMatches);
     const activeTerritory = databaseOpen ? null : state.territory;
     const regionRule = activeTerritory ? REGIONAL_PARLIAMENT_RULES[String(activeTerritory.id || "").toUpperCase()] : null;
-    const strength = (party) => {
-      const share = latestResult(party, activeTerritory)?.voteShare;
-      return share == null || !Number.isFinite(Number(share)) ? -1 : Number(share);
-    };
+    const latestCycleMs = activeTerritory ? latestTerritoryCycleMs(eligible, activeTerritory) : NaN;
     const seatStrength = (party) => {
       const reps = array(party.parliamentaryRepresentation).filter((entry) => {
         if (!Number.isFinite(Number(entry?.seats)) || Number(entry.seats) <= 0) return false;
@@ -807,10 +843,30 @@ export function createPartyPanel(root, actions) {
       });
       return reps.length ? Math.max(...reps.map((entry) => Number(entry.seats))) : 0;
     };
+    const latestShare = (party) => {
+      const share = latestResult(party, activeTerritory, latestCycleMs)?.voteShare;
+      return share == null || !Number.isFinite(Number(share)) ? -1 : Number(share);
+    };
+    const latestSeats = (party) => {
+      const current = seatStrength(party);
+      if (current > 0) return current;
+      const resSeats = latestResult(party, activeTerritory, latestCycleMs)?.seats;
+      return resSeats != null && Number.isFinite(Number(resSeats)) && Number(resSeats) > 0 ? Number(resSeats) : 0;
+    };
+    const inLatestCycle = (party) => (latestShare(party) >= 0 || latestSeats(party) > 0 || Boolean(latestResult(party, activeTerritory, latestCycleMs))) ? 1 : 0;
     const quality = (party) => (state.usage?.[party.id] ?? 0) + (recentUsage.get(party.id) ?? 0);
     const contacts = filters.sort === "contact" ? new Map(ranked.map((party) => [party.id, latestContact(party, state.parties, state.relatedTo)?.date ?? ""])) : null;
     ranked.sort((a, b) => {
-      if (filters.sort === "strength") return strength(b) - strength(a) || seatStrength(b) - seatStrength(a) || partyOrder(a, b);
+      if (filters.sort === "strength") {
+        const cycleDiff = inLatestCycle(b) - inLatestCycle(a);
+        if (cycleDiff) return cycleDiff;
+        const sa = latestShare(a), sb = latestShare(b);
+        if (sa >= 0 && sb >= 0 && sb !== sa) return sb - sa;
+        const seatDiff = latestSeats(b) - latestSeats(a);
+        if (seatDiff) return seatDiff;
+        if (sb !== sa) return sb - sa;
+        return partyOrder(a, b);
+      }
       if (filters.sort === "frequent") return quality(b) - quality(a) || partyOrder(a, b);
       if (contacts) return contacts.get(b.id).localeCompare(contacts.get(a.id)) || partyOrder(a, b);
       return partyOrder(a, b);
@@ -825,7 +881,7 @@ export function createPartyPanel(root, actions) {
     const selected = !databaseOpen && (state.selectedId || state.inheritedId);
     const rows = ranked.slice(0, visibleLimit).map((party) => {
       const favorite = state.favorites.includes(party.id);
-      const result = latestResult(party, activeTerritory);
+      const result = latestResult(party, activeTerritory, latestCycleMs);
       const selectedHere = party.id === selected;
       const description = distinct([
         party.abbreviation,
@@ -857,7 +913,9 @@ export function createPartyPanel(root, actions) {
       if (hasParl) tags.push(el("span", { className: "pm-party-tag" }, "Parliament"));
       else if (!regionRule && hasRecordedRepresentation(party)) tags.push(el("span", { className: "pm-party-tag" }, "Seats recorded"));
       const vote = voteLabel(result);
+      const curSeats = latestSeats(party);
       if (vote) tags.push(el("span", { className: "pm-party-tag", title: [result.election, result.date].filter(Boolean).join(" · ") }, vote));
+      else if (curSeats > 0) tags.push(el("span", { className: "pm-party-tag", title: [result?.election, result?.date].filter(Boolean).join(" · ") || "Current parliament" }, `${curSeats} ${curSeats === 1 ? "seat" : "seats"}`));
       if (contacts?.get(party.id)) tags.push(el("span", { className: "pm-party-tag" }, contacts.get(party.id)));
       const nationalView = !databaseOpen && state.territory && state.territory.id === state.territory.country;
       const choose = el("button", {
