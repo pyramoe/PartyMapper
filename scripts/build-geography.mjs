@@ -1658,7 +1658,43 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR']);
+  // East Asia additions: China (CN), North Korea (KP), Mongolia (MN)
+  const cnShape = byCode(raw.countries, 'ISO_A2_EH', 'CN');
+  const cnFeats = admin10Features.filter(f => f.properties.iso_a2 === 'CN' && f.properties.iso_3166_2 && !f.properties.iso_3166_2.includes('~'));
+  const cnRegions = buildGroupedRegions(cnFeats, [
+    { id: 'CN-0', name: 'Rest of China', rest: true },
+    { id: 'CN-XZ', name: 'Tibet', match: f => f.properties.iso_3166_2 === 'CN-XZ' || /xizang|tibet/i.test(f.properties.name || '') },
+    { id: 'CN-XJ', name: 'Xinjiang', match: f => f.properties.iso_3166_2 === 'CN-XJ' || /xinjiang/i.test(f.properties.name || '') },
+    { id: 'CN-SH', name: 'Shanghai', match: f => f.properties.iso_3166_2 === 'CN-SH' || /shanghai/i.test(f.properties.name || '') },
+  ], { window: worldWindow, tolerance: 0.03 });
+  countries.push({
+    id: 'CN',
+    name: 'China',
+    continent: 'AS',
+    paths: packRings(featureRings(cnShape), worldWindow, 0.03),
+    label: [104.20, 35.86],
+    regions: cnRegions,
+  });
+  const kpShape = byCode(raw.countries, 'ISO_A2_EH', 'KP');
+  countries.push({
+    id: 'KP',
+    name: 'North Korea',
+    continent: 'AS',
+    paths: packRings(featureRings(kpShape), worldWindow, 0.015),
+    label: [127.51, 40.34],
+    regions: [],
+  });
+  const mnShape = byCode(raw.countries, 'ISO_A2_EH', 'MN');
+  countries.push({
+    id: 'MN',
+    name: 'Mongolia',
+    continent: 'AS',
+    paths: packRings(featureRings(mnShape), worldWindow, 0.025),
+    label: [103.85, 46.86],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
