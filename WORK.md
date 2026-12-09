@@ -1474,3 +1474,7 @@
 - Extracted embedded PNG rasters out of all 3 raster-wrapped SVGs in `data/logos/` (`eg-esdp`, `eg-ndp`, `il-reservists`) and updated `data/logo-index.json` so `web/svg-sanitize.js` no longer strips their `<image>` content into blank SVGs.
 - Fixed `mapSvgArtwork` and `mapRasterArtwork` in `web/logo-style.js` so that when a logo has no contrasting foreground colors (`!preserveMulticolor`), ALL low-contrast colors (`ratio(color, key) < 3` for SVG, `< 2.6` for raster) are recolored to contrasting ink (`#ffffff` / `#000000`) — fixing multi-shade same-family logos worldwide (such as Egyptian Communist Party `#740000` + `#ff0000` on `#B71C1C`) while still preserving genuine multicolor logos with contrasting elements.
 - Added a regression test in `tests/logo-style.test.mjs`.
+
+## 9 December 2026 — Parent ideology tag propagation across all catalogs
+
+- Propagated missing parent ideology tags from sub-ideologies across all 5 party catalogs (`data/parties.json`, `data/world-parties.json`, `data/north-america-parties.json`, `data/territory-parties.json`, `data/curated-left.json`), updating **604 parties** with **744 parent tags** (`Nationalism +373`, `Socialism +119`, `Islamism +90`, `Fascism +27`, `Green politics +26`, `Marxism +24`, `Liberalism +19`, `Conservatism +17`, `Regionalism +12`, `Separatism +8`, `Zionism +7`, `Secularism +6`, `Anarchism +4`, `Monarchism +4`, `Environmentalism +3`, `Communism +3`, `Populism +1`, `Agrarianism +1`).
