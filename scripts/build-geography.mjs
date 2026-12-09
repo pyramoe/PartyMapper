@@ -1502,7 +1502,18 @@ function buildGeography(raw) {
     regions: syRegions,
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY']);
+  // Egypt (EG) — national parties only (regional/sectarian parties are prohibited by Egyptian law)
+  const egShape = byCode(raw.countries, 'ISO_A2_EH', 'EG');
+  countries.push({
+    id: 'EG',
+    name: 'Egypt',
+    continent: 'AF',
+    paths: packRings(featureRings(egShape), worldWindow, 0.02),
+    label: [30.80, 26.82],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
