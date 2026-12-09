@@ -1693,8 +1693,28 @@ function buildGeography(raw) {
     label: [103.85, 46.86],
     regions: [],
   });
+  const hkShape = byCode(raw.countries, 'ISO_A2_EH', 'HK') ?? byCode(raw.countries, 'ADM0_A3', 'HKG');
+  countries.push({
+    id: 'HK',
+    name: 'Hong Kong',
+    continent: 'AS',
+    paths: hkShape ? packRings(featureRings(hkShape), worldWindow, 0.003) : packRings([[[113.83, 22.15], [114.41, 22.15], [114.41, 22.56], [113.83, 22.56], [113.83, 22.15]]], worldWindow, 0.003),
+    label: [114.17, 22.32],
+    point: true,
+    regions: [],
+  });
+  const moShape = byCode(raw.countries, 'ISO_A2_EH', 'MO') ?? byCode(raw.countries, 'ADM0_A3', 'MAC');
+  countries.push({
+    id: 'MO',
+    name: 'Macau',
+    continent: 'AS',
+    paths: moShape ? packRings(featureRings(moShape), worldWindow, 0.002) : packRings([[[113.52, 22.11], [113.60, 22.11], [113.60, 22.22], [113.52, 22.22], [113.52, 22.11]]], worldWindow, 0.002),
+    label: [113.54, 22.20],
+    point: true,
+    regions: [],
+  });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN']);
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')

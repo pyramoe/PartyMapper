@@ -1070,6 +1070,23 @@ const FLAGS = {
     g.append(el('rect', { x: 1.7, y: 2.2, width: 1.6, height: 5.6, rx: 0.4, fill: '#FFD900' }));
     g.append(el('circle', { cx: 2.5, cy: 3.3, r: 0.75, fill: '#FFD900' }));
   }],
+  HK: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#DE2910' }));
+    for (let i = 0; i < 5; i++) {
+      const a = (i * 2 * Math.PI) / 5 - Math.PI / 2;
+      g.append(el('circle', { cx: (7.5 + 1.55 * Math.cos(a)).toFixed(2), cy: (5.0 + 1.55 * Math.sin(a)).toFixed(2), r: 1.05, fill: '#FFFFFF' }));
+    }
+    g.append(el('circle', { cx: 7.5, cy: 5.0, r: 0.55, fill: '#DE2910' }));
+  }],
+  MO: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#00785E' }));
+    g.append(el('circle', { cx: 7.5, cy: 5.3, r: 1.8, fill: '#FFFFFF' }));
+    g.append(el('rect', { x: 4.5, y: 6.4, width: 6.0, height: 1.3, fill: '#00785E' }));
+    g.append(el('rect', { x: 4.8, y: 6.9, width: 5.4, height: 0.5, fill: '#FFFFFF' }));
+    for (const [cx, cy] of [[5.6, 2.9], [6.5, 2.3], [7.5, 1.9], [8.5, 2.3], [9.4, 2.9]]) {
+      g.append(el('circle', { cx, cy, r: 0.34, fill: '#FFD700' }));
+    }
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
