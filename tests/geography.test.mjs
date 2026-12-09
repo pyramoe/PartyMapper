@@ -99,6 +99,8 @@ test('transnational parties merge across national borders into one contiguous ar
   const voltCy = { id: 'cy-volt', nativeName: 'Volt Kypros', color: '#502379' };
   const labGb = { id: 'gb-lab', nativeName: 'Labour Party', color: '#E41C3E' };
   const labIe = { id: 'ie-lab', nativeName: 'Labour Party', color: '#CC0000' };
+  const ssnpSy = { id: 'sy-ssnp', englishName: 'Syrian Social Nationalist Party', color: '#B71C1C' };
+  const ssnpLb = { id: 'lb-ssnp', englishName: 'Syrian Social Nationalist Party', color: '#B71C1C' };
 
   assert.equal(transnationalPartyKey(sfGb), 'transnational:sinn-fein');
   assert.equal(transnationalPartyKey(sfIe), 'transnational:sinn-fein');
@@ -107,8 +109,10 @@ test('transnational parties merge across national borders into one contiguous ar
   assert.equal(transnationalPartyKey(voltNl), 'transnational:volt');
   assert.equal(transnationalPartyKey(voltCy), 'transnational:volt');
   assert.notEqual(transnationalPartyKey(labGb), transnationalPartyKey(labIe));
+  assert.equal(transnationalPartyKey(ssnpSy), 'transnational:ssnp');
+  assert.equal(transnationalPartyKey(ssnpLb), 'transnational:ssnp');
 
-  const partyMap = new Map([sfGb, sfIe, voltDe, voltNl, voltBe, voltLu, voltFr, voltCy].map(p => [p.id, p]));
+  const partyMap = new Map([sfGb, sfIe, voltDe, voltNl, voltBe, voltLu, voltFr, voltCy, ssnpSy, ssnpLb].map(p => [p.id, p]));
   const config = normalizeMap({
     mode: 'national',
     selections: {
@@ -120,6 +124,8 @@ test('transnational parties merge across national borders into one contiguous ar
       LU: 'lu-volt',
       FR: 'epm-fr-volt',
       CY: 'cy-volt',
+      SY: 'sy-ssnp',
+      LB: 'lb-ssnp',
     },
     nationalScopes: { GB: ['GB-NIR'] },
   });
@@ -134,6 +140,12 @@ test('transnational parties merge across national borders into one contiguous ar
   assert.equal(['GB-NIR', 'IE'].filter(id => hideMarkers.has(id)).length, 1);
   const sfLeader = ['GB-NIR', 'IE'].find(id => !hideMarkers.has(id));
   assert.deepEqual(markerGroups.get(sfLeader)?.members.map(m => m.id).sort(), ['GB-NIR', 'IE']);
+
+  // SSNP merges SY + LB across their shared border into one contiguous area with one marker.
+  assert.ok(joins.some(j => j.fill === '#B71C1C'));
+  assert.equal(['SY', 'LB'].filter(id => hideMarkers.has(id)).length, 1);
+  const ssnpLeader = ['SY', 'LB'].find(id => !hideMarkers.has(id));
+  assert.deepEqual(markerGroups.get(ssnpLeader)?.members.map(m => m.id).sort(), ['LB', 'SY']);
 
   // Volt merges mainland DE+NL+BE+LU+FR into one contiguous area, while keeping island CY separate.
   assert.ok(joins.some(j => j.fill === '#502379'));

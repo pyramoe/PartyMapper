@@ -1453,3 +1453,11 @@
 - Acquired **46 verified official party logos** from Wikipedia/Wikimedia Commons and generated **18 SVG monogram badges**, indexed in `data/logo-index.json`.
 
 - Audited `List_of_political_parties_in_Egypt` (`List of currently active parties` — both represented and non-represented tables) and added the remaining **40 non-defunct Egyptian parties** (`data/world-parties.json`, bringing Egypt to **104 parties** total; skipping 4 verified defunct/dissolved entries: Democratic Jihad Party, Egypt Revival Party, Egyptian Umma Party, Liberal Egyptian Party), with **3 official Wikimedia logos** (`eg-spp`, `eg-virtue`, `eg-aup`) and **37 SVG monogram badges** indexed in `data/logo-index.json`.
+
+## 9 December 2026 — Cross-border transnational party merging
+
+- Expanded `web/transnational.js` so all genuine multi-country single parties/movements merge seamlessly across shared national borders into one contiguous area with a single centered marker:
+  - **Middle East**: Syrian Social Nationalist Party (`SY` + `LB`), Arab Socialist Ba'ath Party (`SY` + `LB` + `JO` + `YE` + `PS`), Hizb ut-Tahrir (`SY` + `LB` + `JO` + `PS` + `IQ` + `KW` + `SA` + `YE` + `EG`), Muslim Brotherhood (`EG` + `SY`), Syriac Union Party (`SY` + `LB`), Kurdistan Democratic Party (`IQ` + `SY` + `LB`), Islamic Dawa Party (`IQ` + `BH`), Armenian Revolutionary Federation / Tashnag (`AM` + `AZ` + `LB`), Social Democrat Hunchakian Party (`AM` + `LB`), and Ramgavar (`AM` + `LB`).
+  - **Ireland / UK**: Republican Sinn Féin, Irish Republican Socialist Party, Communist Party of Ireland, Éirígí, Fianna Fáil, Irish Freedom Party, RISE, Republican Network for Unity, Socialist Democracy, Socialist Workers Network, and National Party.
+- Harmonized party colors across transnational Middle East branches in `data/world-parties.json` (`Ba'ath` `#007A3D`, `KDP` `#FFD600`, `Syriac Union` `#F57F17`, `Islamic Dawa` `#2E7D32`) so merged cross-border territories render as a uniform color.
+- Added cross-border SSNP (`SY` + `LB`) test coverage to `tests/geography.test.mjs`.
