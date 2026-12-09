@@ -1518,3 +1518,4 @@
   - **Tajikistan (+4)**: `tj-ht` (Hizb ut-Tahrir, cross-border transnational), `tj-freethinkers`, `tj-reforms-dev`, `tj-acam`.
   - **Turkmenistan (+0)** & **Uzbekistan (+0)**: all non-defunct parties were already present.
   - Acquired **5 additional official logos** (`kz-koshe`, `kg-afghans`, `kg-kyrk-choro`, `kg-my-homeland`, `tj-ht`) and generated **21 SVG monogram badges**.
+- Enriched Central Asian logo coverage across EN/RU/KK/KY/UZ/TG/TK Wikipedias, Wikidata, and Wikimedia Commons, adding **7 additional official logos** (`kz-alga`, `kz-qsq`, `kz-el-t-reg`, `kz-alash`, `uz-cpu`, `kg-azattyk`, `kg-akshumkar`; bringing Central Asia to **61 official logos** and **33 SVG monogram badges** across 94 parties, 0 missing).
