@@ -1579,7 +1579,86 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM']);
+  // North Africa & Maghreb: Morocco (MA), Western Sahara (EH), Algeria (DZ), Tunisia (TN), Libya (LY), Sudan (SD), Mauritania (MR)
+  // (Egypt EG is already included above)
+  const maShape = byCode(raw.countries, 'ISO_A2_EH', 'MA');
+  countries.push({
+    id: 'MA',
+    name: 'Morocco',
+    continent: 'AF',
+    paths: packRings(featureRings(maShape), worldWindow, 0.02),
+    label: [-7.09, 31.79],
+    regions: [],
+  });
+  const ehShape = byCode(raw.countries, 'ISO_A2_EH', 'EH') ?? byCode(raw.countries, 'ADM0_A3', 'SAH');
+  countries.push({
+    id: 'EH',
+    name: 'Western Sahara',
+    continent: 'AF',
+    paths: packRings(featureRings(ehShape), worldWindow, 0.02),
+    label: [-12.89, 24.22],
+    regions: [],
+  });
+  const dzShape = byCode(raw.countries, 'ISO_A2_EH', 'DZ');
+  const dzFeats = admin10Features.filter(f => f.properties.iso_a2 === 'DZ' && f.properties.iso_3166_2 && !f.properties.iso_3166_2.includes('~'));
+  const dzKbRe = /tizi|b[eé]ja|bou[iï]ra|boumerd/i;
+  const dzRegions = buildGroupedRegions(dzFeats, [
+    { id: 'DZ-0', name: 'Rest of Algeria', rest: true },
+    { id: 'DZ-KB', name: 'Kabylia', match: f => dzKbRe.test(f.properties.name || '') },
+  ], { window: worldWindow, tolerance: 0.02 });
+  countries.push({
+    id: 'DZ',
+    name: 'Algeria',
+    continent: 'AF',
+    paths: packRings(featureRings(dzShape), worldWindow, 0.025),
+    label: [1.66, 28.03],
+    regions: dzRegions,
+  });
+  const tnShape = byCode(raw.countries, 'ISO_A2_EH', 'TN');
+  countries.push({
+    id: 'TN',
+    name: 'Tunisia',
+    continent: 'AF',
+    paths: packRings(featureRings(tnShape), worldWindow, 0.015),
+    label: [9.54, 33.89],
+    regions: [],
+  });
+  const lyShape = byCode(raw.countries, 'ISO_A2_EH', 'LY');
+  countries.push({
+    id: 'LY',
+    name: 'Libya',
+    continent: 'AF',
+    paths: packRings(featureRings(lyShape), worldWindow, 0.025),
+    label: [17.23, 26.34],
+    regions: [],
+  });
+  const sdShape = byCode(raw.countries, 'ISO_A2_EH', 'SD');
+  const sdFeats = admin10Features.filter(f => f.properties.iso_a2 === 'SD' && f.properties.iso_3166_2 && !f.properties.iso_3166_2.includes('~'));
+  const sdEsRe = /red sea|kassala|qadarif|gedaref/i;
+  const sdRegions = buildGroupedRegions(sdFeats, [
+    { id: 'SD-0', name: 'Rest of Sudan', rest: true },
+    { id: 'SD-NO', name: 'Northern State (Nubia)', match: f => f.properties.iso_3166_2 === 'SD-NO' || /^northern$/i.test((f.properties.name || '').trim()) },
+    { id: 'SD-ES', name: 'Eastern Sudan', match: f => sdEsRe.test(f.properties.name || '') },
+  ], { window: worldWindow, tolerance: 0.025 });
+  countries.push({
+    id: 'SD',
+    name: 'Sudan',
+    continent: 'AF',
+    paths: packRings(featureRings(sdShape), worldWindow, 0.025),
+    label: [30.22, 15.86],
+    regions: sdRegions,
+  });
+  const mrShape = byCode(raw.countries, 'ISO_A2_EH', 'MR');
+  countries.push({
+    id: 'MR',
+    name: 'Mauritania',
+    continent: 'AF',
+    paths: packRings(featureRings(mrShape), worldWindow, 0.025),
+    label: [-10.94, 21.01],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
