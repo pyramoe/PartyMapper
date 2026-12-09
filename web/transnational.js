@@ -84,6 +84,7 @@ const NAME_GROUPS = [
   [/^arab\s+socialist\s+ba['’]?ath\s+party(?:\s|[–—-]|$)/i, 'transnational:baath'],
   [/^muslim\s+brotherhood(?:\s|$)/i, 'transnational:muslim-brotherhood'],
   [/^syriac\s+union\s+party$/i, 'transnational:syriac-union'],
+  [/^workers['’]?\s+party\s+of\s+korea$/i, 'transnational:wpk'],
 ];
 
 export function transnationalPartyKey(party) {

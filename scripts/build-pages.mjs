@@ -40,7 +40,19 @@ for (const file of fs.readdirSync(path.join(root, 'web')).sort()) {
 }
 const buildVersion = versionHash.digest('hex').slice(0, 10);
 
-// Stamp build version into dist/index.html (and dist/web/index.html) so browsers never serve stale JS/CSS/JSON after a deploy
+// Stamp build version into dist/index.html, dist/web/index.html, and relative ES module imports in dist/web/*.js
+// so browsers never mix fresh data/app.js with stale cached ES modules (e.g. transnational.js, map.js) after a deploy.
+for (const file of fs.readdirSync(path.join(dist, 'web'))) {
+  if (!file.endsWith('.js')) continue;
+  const full = path.join(dist, 'web', file);
+  if (!fs.statSync(full).isFile()) continue;
+  const code = fs.readFileSync(full, 'utf8');
+  const stampedCode = code.replace(
+    /((?:from\s+|import\s*\(\s*)(['"]))(\.\/[^'"?]+\.js)(\2)/g,
+    `$1$3?v=${buildVersion}$4`,
+  );
+  if (stampedCode !== code) fs.writeFileSync(full, stampedCode, 'utf8');
+}
 const rawHtml = fs.readFileSync(path.join(root, 'web', 'index.html'), 'utf8');
 const stampedHtml = rawHtml
   .replace('<meta name="viewport"', `<meta name="app-build" content="${buildVersion}">\n  <meta name="viewport"`)

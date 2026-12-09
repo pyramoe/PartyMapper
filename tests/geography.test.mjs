@@ -101,6 +101,8 @@ test('transnational parties merge across national borders into one contiguous ar
   const labIe = { id: 'ie-lab', nativeName: 'Labour Party', color: '#CC0000' };
   const ssnpSy = { id: 'sy-ssnp', englishName: 'Syrian Social Nationalist Party', color: '#B71C1C' };
   const ssnpLb = { id: 'lb-ssnp', englishName: 'Syrian Social Nationalist Party', color: '#B71C1C' };
+  const wpkKp = { id: 'kp-wpk', englishName: "Workers' Party of Korea", color: '#CE1126' };
+  const wpkKr = { id: 'kr-wpk', englishName: "Workers' Party of Korea", color: '#CE1126' };
 
   assert.equal(transnationalPartyKey(sfGb), 'transnational:sinn-fein');
   assert.equal(transnationalPartyKey(sfIe), 'transnational:sinn-fein');
@@ -111,8 +113,10 @@ test('transnational parties merge across national borders into one contiguous ar
   assert.notEqual(transnationalPartyKey(labGb), transnationalPartyKey(labIe));
   assert.equal(transnationalPartyKey(ssnpSy), 'transnational:ssnp');
   assert.equal(transnationalPartyKey(ssnpLb), 'transnational:ssnp');
+  assert.equal(transnationalPartyKey(wpkKp), 'transnational:wpk');
+  assert.equal(transnationalPartyKey(wpkKr), 'transnational:wpk');
 
-  const partyMap = new Map([sfGb, sfIe, voltDe, voltNl, voltBe, voltLu, voltFr, voltCy, ssnpSy, ssnpLb].map(p => [p.id, p]));
+  const partyMap = new Map([sfGb, sfIe, voltDe, voltNl, voltBe, voltLu, voltFr, voltCy, ssnpSy, ssnpLb, wpkKp, wpkKr].map(p => [p.id, p]));
   const config = normalizeMap({
     mode: 'national',
     selections: {
@@ -126,6 +130,8 @@ test('transnational parties merge across national borders into one contiguous ar
       CY: 'cy-volt',
       SY: 'sy-ssnp',
       LB: 'lb-ssnp',
+      KP: 'kp-wpk',
+      KR: 'kr-wpk',
     },
     nationalScopes: { GB: ['GB-NIR'] },
   });
@@ -146,6 +152,12 @@ test('transnational parties merge across national borders into one contiguous ar
   assert.equal(['SY', 'LB'].filter(id => hideMarkers.has(id)).length, 1);
   const ssnpLeader = ['SY', 'LB'].find(id => !hideMarkers.has(id));
   assert.deepEqual(markerGroups.get(ssnpLeader)?.members.map(m => m.id).sort(), ['LB', 'SY']);
+
+  // WPK merges KP + KR across the DMZ into one contiguous Korean Peninsula with one marker.
+  assert.ok(joins.some(j => j.fill === '#CE1126'));
+  assert.equal(['KP', 'KR'].filter(id => hideMarkers.has(id)).length, 1);
+  const wpkLeader = ['KP', 'KR'].find(id => !hideMarkers.has(id));
+  assert.deepEqual(markerGroups.get(wpkLeader)?.members.map(m => m.id).sort(), ['KP', 'KR']);
 
   // Volt merges mainland DE+NL+BE+LU+FR into one contiguous area, while keeping island CY separate.
   assert.ok(joins.some(j => j.fill === '#502379'));
