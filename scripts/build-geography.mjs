@@ -1535,7 +1535,51 @@ function buildGeography(raw) {
     regions: irRegions,
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR']);
+  // Central Asia: Uzbekistan (UZ), Kyrgyzstan (KG), Tajikistan (TJ), Turkmenistan (TM)
+  // (Kazakhstan KZ is already included in transcontinental Europe/Asia)
+  const uzShape = byCode(raw.countries, 'ISO_A2_EH', 'UZ');
+  countries.push({
+    id: 'UZ',
+    name: 'Uzbekistan',
+    continent: 'AS',
+    paths: packRings(featureRings(uzShape), worldWindow, 0.02),
+    label: [64.58, 41.38],
+    regions: [],
+  });
+  const kgShape = byCode(raw.countries, 'ISO_A2_EH', 'KG');
+  countries.push({
+    id: 'KG',
+    name: 'Kyrgyzstan',
+    continent: 'AS',
+    paths: packRings(featureRings(kgShape), worldWindow, 0.015),
+    label: [74.77, 41.20],
+    regions: [],
+  });
+  const tjShape = byCode(raw.countries, 'ISO_A2_EH', 'TJ');
+  const tjFeats = admin10Features.filter(f => f.properties.iso_a2 === 'TJ' && f.properties.iso_3166_2 && !f.properties.iso_3166_2.includes('~'));
+  const tjRegions = buildGroupedRegions(tjFeats, [
+    { id: 'TJ-0', name: 'Rest of Tajikistan', rest: true },
+    { id: 'TJ-GB', name: 'Gorno-Badakhshan', match: f => f.properties.iso_3166_2 === 'TJ-GB' || /badakhshan/i.test(f.properties.name || '') },
+  ], { window: worldWindow, tolerance: 0.015 });
+  countries.push({
+    id: 'TJ',
+    name: 'Tajikistan',
+    continent: 'AS',
+    paths: packRings(featureRings(tjShape), worldWindow, 0.015),
+    label: [71.28, 38.86],
+    regions: tjRegions,
+  });
+  const tmShape = byCode(raw.countries, 'ISO_A2_EH', 'TM');
+  countries.push({
+    id: 'TM',
+    name: 'Turkmenistan',
+    continent: 'AS',
+    paths: packRings(featureRings(tmShape), worldWindow, 0.02),
+    label: [59.56, 38.97],
+    regions: [],
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
