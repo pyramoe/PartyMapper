@@ -132472,15 +132472,15 @@
     "logoVariants": []
   },
   "kh-dpp": {
-    "logo": "/data/logos/8e2294f77cc997f81da73f0c4311e505d48239bc20147901dac78806f018a83c.svg",
-    "logoSource": "",
-    "sha256": "8e2294f77cc997f81da73f0c4311e505d48239bc20147901dac78806f018a83c",
-    "acquiredAt": "2026-12-09T12:59:02.173Z",
-    "evidence": "Generated monogram emblem (no official logo file on Wikimedia/party site)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "",
-    "author": "PartyMapper",
+    "logo": "/data/logos/02a57ca61565fe24ae75664a61bd2f39a11e22d6bc6ba73aa7b12cd67c2a0973.jpg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/2/2e/DP_logo_2025.jpg",
+    "sha256": "02a57ca61565fe24ae75664a61bd2f39a11e22d6bc6ba73aa7b12cd67c2a0973",
+    "acquiredAt": "2026-12-09T13:07:24.244Z",
+    "evidence": "Wikipedia/Commons official party logo (km.wikipedia.org)",
+    "format": "jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "",
     "logoVariants": []
   },
   "kh-clp": {
@@ -132637,6 +132637,30 @@
     "license": "Public domain",
     "licenseUrl": "",
     "author": "Unknown authorUnknown author",
+    "logoVariants": []
+  },
+  "cn-kmt": {
+    "logo": "/data/logos/45b373dcfc4b4e8050d74a07e01aa6ccf39c5913905585e96d227da293c90f9a.svg",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Kuomintang.svg",
+    "sha256": "45b373dcfc4b4e8050d74a07e01aa6ccf39c5913905585e96d227da293c90f9a",
+    "acquiredAt": "2026-12-07T18:09:43.357Z",
+    "evidence": "Wikimedia Commons (File:Emblem of the Kuomintang.svg)",
+    "format": "svg",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "author": "see above",
+    "logoVariants": []
+  },
+  "tw-ccp": {
+    "logo": "/data/logos/ec385cd3a0fea530c990177f39b2f272fa6c79b1e5c669677970386d99a664cf.svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/69/Danghui.svg",
+    "sha256": "ec385cd3a0fea530c990177f39b2f272fa6c79b1e5c669677970386d99a664cf",
+    "acquiredAt": "2026-12-09T12:25:10.417Z",
+    "evidence": "Wikipedia/Commons official party logo (en.wikipedia.org)",
+    "format": "svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "author": "Converted from File:Flag of the Chinese Communist Party.svg by User:PhiLiP with Inkscape.Optimized version by Mike Rohso",
     "logoVariants": []
   }
 }

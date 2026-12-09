@@ -53,6 +53,11 @@ const UK_BRANCH_GROUPS = new Map([
   ['lb-ramgavar', 'transnational:ramgavar'],
   ['epm-am-sdhp', 'transnational:hunchak'],
   ['lb-hunchak', 'transnational:hunchak'],
+  // Cross-strait China / Taiwan parties
+  ['tw-kmt', 'transnational:kmt'],
+  ['cn-kmt', 'transnational:kmt'],
+  ['cn-ccp', 'transnational:ccp'],
+  ['tw-ccp', 'transnational:ccp'],
 ]);
 
 const NAME_GROUPS = [
