@@ -58,6 +58,9 @@ const UK_BRANCH_GROUPS = new Map([
   ['cn-kmt', 'transnational:kmt'],
   ['cn-ccp', 'transnational:ccp'],
   ['tw-ccp', 'transnational:ccp'],
+  // Korean Peninsula cross-border party
+  ['kp-wpk', 'transnational:wpk'],
+  ['kr-wpk', 'transnational:wpk'],
 ]);
 
 const NAME_GROUPS = [
