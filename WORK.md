@@ -1650,3 +1650,16 @@
   - **Metadata enrichment** (Wikidata + Wikipedia infoboxes): added **+1** QID, **+20** founding years, **+29** official websites, **+44** native script names, **+36** political positions (0 missing positions across all 513 South Asian parties), and **+23** parent ideology tags for consistent filtering.
   - **Logo > Election Symbol > Clean Flag hierarchy enforcement**: upgraded **42 parties** (`6` symbol → official logo, `25` flag → official logo, `1` flag → election symbol, `4` monogram → official logo, `2` monogram → election symbol, `4` monogram → clean flag), including `in-bjp`, `in-dmk`, `in-tvk`, `in-tdp`, `in-brs`, `in-rjd`, `in-jknc`, `pk-pti`, `pk-pmlq`, `pk-bnpm`, `pk-jwp`, `pk-qwp`, `np-nc`, `np-rpp`, `lk-slmc`, `lk-epdp`, `lk-fsp`, `bd-iab`, `bd-bsp`, `bd-bangladesh-muslim-league`, `af-hut`, `pk-hut`, `bd-hut`, `bt-cpb-mlm`, and `in-ojm`.
   - **South Asia logo breakdown**: **223** official logos (Tier 1), **147** election symbols (Tier 2), **58** clean party flags (Tier 3), **85** SVG monograms (Tier 4), 0 missing.
+
+## 14 December 2026 — Asia-wide Wikipedia list & fallback logo audit
+
+- Audited all 11 remaining un-audited Asian `List_of_political_parties_in_*` Wikipedia articles (`JP`, `KR`, `TW`, `ID`, `PH`, `TH`, `MY`, `SG`, `TL`, `BN`, `MV`) excluding local/municipal parties and automatically filtering out defunct/dissolved organizations.
+- Added **21 verified non-defunct national/regional parties** across **7 countries** (**21/21** Wikidata QIDs, **11** official logos):
+  - **Japan (`+3`)**: `jp-drp-2026` (Democratic Reform Party, 2026), `jp-tsubasa`, `jp-nsjwp`.
+  - **South Korea (`+3`)**: `kr-ldp` (Liberal Democratic Party), `kr-cip` (Centre Innovation Party), `kr-nsp` (National Sovereignty Party).
+  - **Taiwan (`+2`)**: `tw-cpp` (Chinese People's Party), `tw-nsa`.
+  - **Thailand (`+2`)**: `th-pp` (People's Party / Phak Prachachon, `main-opposition`, SVG logo), `th-trp` (Thai Ruam Palang).
+  - **Malaysia (`+4`)**: `my-mcc`, `my-aspirasi`, `my-pfp`, `my-anak-negeri`.
+  - **Philippines (`+6`)**: `ph-akay`, `ph-abc`, `ph-dpp`, `ph-lkkk`, `ph-polphil`, `ph-reform-ph`.
+  - **Timor-Leste (`+1`)**: `tl-udc` (Christian Democratic Union of Timor).
+- Ran an Asia-wide fallback/monogram logo upgrade pass across Wikidata (`P154`/`P94`/`P41`), EN + native-language Wikipedias (`ja`, `ko`, `zh`, `th`, `ms`, `my`, `bn`, `ru`, `fa`), and official party websites, upgrading **29 additional Asian fallback emblems** to real logos/election symbols/flags across **16 countries** (`TH +5`, `MY +4`, `TW +3`, `IR +3`, `PH +2`, `MM +2`, `KR +1`, `IL +1`, `IQ +1`, `LB +1`, `TJ +1`, `TM +1`, `CN +1`, `KP +1`, `KH +1`, `IN +1`).
