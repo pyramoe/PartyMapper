@@ -1616,3 +1616,4 @@
   - **10 largest socialist parties**: `pk-awp`, `pk-hkp`, `pk-pppsb`, `pk-at`, `pk-sup`, `pk-stpp`, `pk-bpp`, `pk-hdp`, `pk-psp`, `pk-bnpa`.
   - **11 communist / Marxist parties**: `pk-cpp` (IMCWP), `pk-pmkp` (ICOR), `pk-cmkp`, `pk-mkp`, `pk-lpp` (Fourth International), `pk-struggle` (RCI), `pk-smp` (ISA), `pk-cpp-thaheem`, `pk-nwp`, `pk-wpp`, `pk-ldf`.
 - Acquired **48 verified official party logos** from Wikipedia/Wikimedia Commons and generated **5 SVG monogram badges**, indexed in `data/logo-index.json`.
+- Audited `List_of_political_parties_in_Pakistan` and added all **26 remaining non-defunct parties** (bringing Pakistan to **79 total parties**, **79/79** Wikidata QIDs & dedicated Wikipedia pages, **10** additional websites, **11** founding years, **71 official logos**, and **8 SVG monogram badges**).
