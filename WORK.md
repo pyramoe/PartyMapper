@@ -1580,3 +1580,14 @@
 
 - Removed the `UA` oblast subdivision block (`UA-0`, `UA-21`, `UA-32`, `UA-63`) from `scripts/build-geography.mjs` and rebuilt `data/geography.json` so Ukraine (`UA`) is a single unsplit national territory.
 - Removed local-only `epm-ua-kernes` (Kernes Bloc — Successful Kharkiv) from `data/parties.json` and cleared `regions: []` on `ua-bila-tserkva-razom` and `ua-party-of-hungarians-of-ukraine-kmksz` (both national parties).
+
+## 14 December 2026 — Afghanistan
+
+- Added **Afghanistan (`AF`)** to `scripts/build-geography.mjs` (rebuilt `data/geography.json`: **189 territories**, unsplit national territory) and added the Afghanistan flag to `web/flags.js`.
+- Added **47 verified parties/movements** to `data/world-parties.json`:
+  - **Ruling movement**: `af-taliban` (Taliban / Islamic Emirate of Afghanistan, `main-government`).
+  - **Active anti-Taliban resistance fronts**: `af-nrf` (National Resistance Front of Afghanistan), `af-aff` (Afghanistan Freedom Front).
+  - **Major & minor Islamic Republic / 2010 & 2018 Wolesi Jirga parties (banned Aug 2023 / exiled)**: `af-jamiat`, `af-hig`, `af-hik`, `af-wahdat`, `af-piupa`, `af-niupa`, `af-junbish`, `af-dawah`, `af-harakat`, `af-nifa`, `af-mellat`, `af-basej`, `af-ncpa`, `af-haq`, `af-rpa`, `af-nspa`, `af-nap`, `af-nsma`, `af-nma`, `af-inrma`, `af-nca`, `af-nfa`, `af-hezbollah`, `af-anlf`, `af-unit`, plus transnational banned `af-hut` (Hizb ut-Tahrir, linked via `transnational:hizb-ut-tahrir`).
+  - **Socialist parties (10)**: `af-watan`, `af-nupa`, `af-spa`, `af-psdp`, `af-pdpa-prog`, `af-rawa`, `af-appfa`, `af-toa`, `af-otfa`, `af-fedaian`.
+  - **Communist / Maoist / Marxist–Leninist parties (8)**: `af-cmpa` (ICL), `af-alo`, `af-mloa` (ICOR), `af-sama`, `af-rtsa`, `af-settam`, `af-pdpa`, `af-shola`.
+- Acquired **26 verified official logos** (unwrapping 3 raster-wrapped SVGs for `af-nrf`, `af-rpa`, `af-nspa`) and generated **21 SVG monogram badges**, indexed in `data/logo-index.json`.
