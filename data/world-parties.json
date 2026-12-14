@@ -104953,34 +104953,36 @@
   },
   {
     "id": "pk-struggle",
-    "nativeName": "انقلابی کمیونسٹ پارٹی",
-    "englishName": "Revolutionary Communist Party",
-    "abbreviation": "RCP",
-    "color": "#CC0000",
-    "founded": 2024,
+    "nativeName": "طبقاتی جدوجہد",
+    "englishName": "The Struggle Pakistan",
+    "abbreviation": "The Struggle",
+    "color": "#991B1B",
+    "founded": 1980,
     "position": "Far-left",
     "ideologies": [
+      "Trotskyism",
       "Communism",
       "Marxism",
-      "Marxism–Leninism",
-      "Trotskyism",
       "Socialism"
     ],
-    "internationalAffiliations": [
-      "RCI"
-    ],
+    "internationalAffiliations": [],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
     "results": [],
-    "website": "https://communist.pk/",
+    "website": "https://www.struggle.pk/",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Struggle_Pakistan",
     "country": "PK",
     "regions": [],
     "sources": [
       {
+        "label": "Official website",
+        "url": "https://www.struggle.pk/",
+        "checkedAt": "2026-12-14T17:26:21.095Z"
+      },
+      {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/The_Struggle_Pakistan",
-        "checkedAt": "2026-12-14T16:51:12.160Z"
+        "checkedAt": "2026-12-14T17:26:21.095Z"
       }
     ],
     "status": "active",
@@ -108395,5 +108397,46 @@
     "verifiedAt": "2026-12-14T17:14:07.782Z",
     "quality": "verified",
     "qid": "Q118434109"
+  },
+  {
+    "id": "pk-rcp",
+    "nativeName": "انقلابی کمیونسٹ پارٹی",
+    "englishName": "Revolutionary Communist Party",
+    "abbreviation": "RCP",
+    "color": "#CC0000",
+    "founded": 2024,
+    "position": "Far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Marxism–Leninism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "RCI"
+    ],
+    "governmentRole": "extraparliamentary",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": "https://communist.pk/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "country": "PK",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://communist.pk/",
+        "checkedAt": "2026-12-14T17:26:21.095Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+        "checkedAt": "2026-12-14T17:26:21.095Z"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-14T16:51:12.160Z",
+    "quality": "verified"
   }
 ]
