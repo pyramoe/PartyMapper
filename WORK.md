@@ -1629,3 +1629,4 @@
   - **Socialist parties (10, incl. GSA)**: `bd-jasad`, `bd-jsd-rab`, `bd-bjasad`, `bd-spb`, `bd-spbm`, `bd-nap-m`, `bd-nap-b`, `bd-gp`, `bd-sksd`.
   - **Communist parties (10)**: `bd-cpb` (IMCWP), `bd-wpb` (IMCWP), `bd-rwpb`, `bd-rclb`, `bd-cpbml-barua`, `bd-cpbml-umar`, `bd-cpbml-dutta` (ICOR), `bd-pbsp`, `bd-pbcp`, `bd-cpbm`.
 - Acquired **34 verified official party logos** from Wikipedia/Wikimedia Commons and generated **14 SVG monogram badges**, indexed in `data/logo-index.json`.
+- Audited `List_of_political_parties_in_Bangladesh` and added all **21 remaining non-defunct parties** (18 national + 3 CHT regional `BD-B`: `PCJSS-MN Larma`, `UPDF-Democratic`, `Kuki-Chin National Front`), bringing Bangladesh to **69 total parties**, **67** Wikidata QIDs, **53 official logos**, and **16 SVG monogram badges**.
