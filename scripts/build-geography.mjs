@@ -1782,14 +1782,24 @@ function buildGeography(raw) {
     label: [80.77, 7.87],
     regions: [],
   });
+  // Pakistan (PK) — 6 minimal regions: Punjab & Islamabad (PK-PB), Sindh (PK-SD), Khyber Pakhtunkhwa (PK-KP, incl. former FATA), Balochistan (PK-BA), Azad Jammu and Kashmir (PK-JK), Gilgit-Baltistan (PK-GB)
   const pkShape = byCode(raw.countries, 'ISO_A2_EH', 'PK');
+  const pkFeats = admin10Features.filter(f => f.properties.iso_a2 === 'PK' && f.properties.iso_3166_2);
+  const pkRegions = buildGroupedRegions(pkFeats, [
+    { id: 'PK-PB', name: 'Punjab & Islamabad', match: f => f.properties.iso_3166_2 === 'PK-PB' || f.properties.iso_3166_2 === 'PK-IS' },
+    { id: 'PK-SD', name: 'Sindh', match: f => f.properties.iso_3166_2 === 'PK-SD' },
+    { id: 'PK-KP', name: 'Khyber Pakhtunkhwa', match: f => f.properties.iso_3166_2 === 'PK-KP' || f.properties.iso_3166_2 === 'PK-TA' },
+    { id: 'PK-BA', name: 'Balochistan', match: f => f.properties.iso_3166_2 === 'PK-BA' },
+    { id: 'PK-JK', name: 'Azad Jammu and Kashmir', match: f => f.properties.iso_3166_2 === 'PK-JK' },
+    { id: 'PK-GB', name: 'Gilgit-Baltistan', match: f => f.properties.iso_3166_2 === 'PK-GB' },
+  ], { window: worldWindow, tolerance: 0.02 });
   countries.push({
     id: 'PK',
     name: 'Pakistan',
     continent: 'AS',
     paths: packRings(featureRings(pkShape), worldWindow, 0.02),
     label: [69.35, 30.38],
-    regions: [],
+    regions: pkRegions,
   });
 
   const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK']);
