@@ -31933,7 +31933,7 @@
     "qid": null,
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/2024_Kuwaiti_general_election",
-    "governmentRole": "main-government",
+    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "National Assembly",
@@ -32608,7 +32608,7 @@
     "qid": null,
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Council_of_Representatives_(Bahrain)",
-    "governmentRole": "main-government",
+    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Council of Representatives",
@@ -33159,7 +33159,7 @@
     "qid": null,
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Politics_of_Saudi_Arabia",
-    "governmentRole": "main-government",
+    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Consultative Assembly of Saudi Arabia",
@@ -33307,7 +33307,7 @@
     "qid": null,
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Politics_of_the_United_Arab_Emirates",
-    "governmentRole": "main-government",
+    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Federal National Council",
@@ -33355,7 +33355,7 @@
     "qid": null,
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Politics_of_Qatar",
-    "governmentRole": "main-government",
+    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Consultative Assembly of Qatar",
@@ -33403,7 +33403,7 @@
     "qid": null,
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Politics_of_Oman",
-    "governmentRole": "main-government",
+    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Consultative Assembly of Oman",
@@ -35426,7 +35426,7 @@
     "qid": null,
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Politics_of_Brunei",
-    "governmentRole": "main-government",
+    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Legislative Council of Brunei",
@@ -94617,6 +94617,318 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-14T16:06:24.457Z",
+    "quality": "verified"
+  },
+  {
+    "id": "sa-house-of-saud",
+    "country": "SA",
+    "nativeName": "آل سعود",
+    "englishName": "House of Saud",
+    "abbreviation": "Al Saud",
+    "color": "#006C35",
+    "founded": 1744,
+    "position": "Far-right",
+    "ideologies": [
+      "Absolute monarchy",
+      "Monarchism",
+      "Islamism",
+      "Wahhabism",
+      "Conservatism",
+      "Social conservatism"
+    ],
+    "governmentRole": "main-government",
+    "website": "https://www.my.gov.sa/",
+    "wikipedia": "https://en.wikipedia.org/wiki/House_of_Saud",
+    "qid": "Q31711",
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Saud",
+        "checkedAt": "2026-12-14T16:17:51.537Z"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-14T16:17:51.537Z",
+    "quality": "verified"
+  },
+  {
+    "id": "ae-house-of-nahyan",
+    "country": "AE",
+    "nativeName": "آل نهيان",
+    "englishName": "House of Nahyan",
+    "abbreviation": "Al Nahyan",
+    "color": "#00732F",
+    "founded": 1761,
+    "position": "Right-wing",
+    "ideologies": [
+      "Absolute monarchy",
+      "Monarchism",
+      "Conservatism",
+      "Economic liberalism",
+      "Liberalism"
+    ],
+    "governmentRole": "main-government",
+    "website": "https://u.ae/",
+    "wikipedia": "https://en.wikipedia.org/wiki/House_of_Nahyan",
+    "qid": "Q2615540",
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Nahyan",
+        "checkedAt": "2026-12-14T16:17:51.537Z"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-14T16:17:51.537Z",
+    "quality": "verified"
+  },
+  {
+    "id": "ae-house-of-maktoum",
+    "country": "AE",
+    "nativeName": "آل مكتوم",
+    "englishName": "House of Maktoum",
+    "abbreviation": "Al Maktoum",
+    "color": "#C8102E",
+    "founded": 1833,
+    "position": "Right-wing",
+    "ideologies": [
+      "Absolute monarchy",
+      "Monarchism",
+      "Conservatism",
+      "Economic liberalism",
+      "Liberalism"
+    ],
+    "governmentRole": "government",
+    "website": "https://www.sheikhmohammed.ae/",
+    "wikipedia": "https://en.wikipedia.org/wiki/House_of_Maktoum",
+    "qid": "Q2422081",
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Maktoum",
+        "checkedAt": "2026-12-14T16:17:51.537Z"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-14T16:17:51.537Z",
+    "quality": "verified"
+  },
+  {
+    "id": "qa-house-of-thani",
+    "country": "QA",
+    "nativeName": "آل ثاني",
+    "englishName": "House of Thani",
+    "abbreviation": "Al Thani",
+    "color": "#8D1B3D",
+    "founded": 1847,
+    "position": "Right-wing",
+    "ideologies": [
+      "Absolute monarchy",
+      "Monarchism",
+      "Conservatism",
+      "Islamism"
+    ],
+    "governmentRole": "main-government",
+    "website": "https://www.diwan.gov.qa/",
+    "wikipedia": "https://en.wikipedia.org/wiki/House_of_Thani",
+    "qid": "Q2502270",
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Thani",
+        "checkedAt": "2026-12-14T16:17:51.537Z"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-14T16:17:51.537Z",
+    "quality": "verified"
+  },
+  {
+    "id": "om-house-of-busaid",
+    "country": "OM",
+    "nativeName": "آل بو سعيد",
+    "englishName": "House of Busaid",
+    "abbreviation": "Al Busaid",
+    "color": "#DB161B",
+    "founded": 1744,
+    "position": "Right-wing",
+    "ideologies": [
+      "Absolute monarchy",
+      "Monarchism",
+      "Conservatism",
+      "Ibadi Islam"
+    ],
+    "governmentRole": "main-government",
+    "website": "https://www.oman.om/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Al_Bu_Said_dynasty",
+    "qid": "Q879855",
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Al_Bu_Said_dynasty",
+        "checkedAt": "2026-12-14T16:17:51.537Z"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-14T16:17:51.537Z",
+    "quality": "verified"
+  },
+  {
+    "id": "bn-house-of-bolkiah",
+    "country": "BN",
+    "nativeName": "Wangsa Bolkiah",
+    "englishName": "House of Bolkiah",
+    "abbreviation": "Bolkiah",
+    "color": "#F7E017",
+    "founded": 1368,
+    "position": "Right-wing",
+    "ideologies": [
+      "Absolute monarchy",
+      "Monarchism",
+      "Malay Islamic Monarchy",
+      "Islamism",
+      "Conservatism"
+    ],
+    "governmentRole": "main-government",
+    "website": "https://www.pmo.gov.bn/",
+    "wikipedia": "https://en.wikipedia.org/wiki/House_of_Bolkiah",
+    "qid": "Q11812682",
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bolkiah",
+        "checkedAt": "2026-12-14T16:17:51.537Z"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-14T16:17:51.537Z",
+    "quality": "verified"
+  },
+  {
+    "id": "kw-house-of-sabah",
+    "country": "KW",
+    "nativeName": "آل صباح",
+    "englishName": "House of Sabah",
+    "abbreviation": "Al Sabah",
+    "color": "#007A3D",
+    "founded": 1752,
+    "position": "Right-wing",
+    "ideologies": [
+      "Monarchism",
+      "Conservatism",
+      "Arab nationalism",
+      "Nationalism"
+    ],
+    "governmentRole": "main-government",
+    "website": "https://www.da.gov.kw/",
+    "wikipedia": "https://en.wikipedia.org/wiki/House_of_Sabah",
+    "qid": "Q291639",
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Sabah",
+        "checkedAt": "2026-12-14T16:17:51.537Z"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-14T16:17:51.537Z",
+    "quality": "verified"
+  },
+  {
+    "id": "bh-house-of-khalifa",
+    "country": "BH",
+    "nativeName": "آل خليفة",
+    "englishName": "House of Khalifa",
+    "abbreviation": "Al Khalifa",
+    "color": "#CE1126",
+    "founded": 1783,
+    "position": "Right-wing",
+    "ideologies": [
+      "Monarchism",
+      "Conservatism",
+      "Economic liberalism",
+      "Liberalism"
+    ],
+    "governmentRole": "main-government",
+    "website": "https://www.bahrain.bh/",
+    "wikipedia": "https://en.wikipedia.org/wiki/House_of_Khalifa",
+    "qid": "Q1158126",
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Khalifa",
+        "checkedAt": "2026-12-14T16:17:51.537Z"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-14T16:17:51.537Z",
+    "quality": "verified"
+  },
+  {
+    "id": "va-holy-see",
+    "country": "VA",
+    "nativeName": "Sancta Sedes",
+    "englishName": "Holy See",
+    "abbreviation": "Holy See",
+    "color": "#FFE000",
+    "founded": 1929,
+    "position": "Right-wing",
+    "ideologies": [
+      "Absolute monarchy",
+      "Monarchism",
+      "Theocracy",
+      "Catholic social teaching",
+      "Conservatism"
+    ],
+    "governmentRole": "main-government",
+    "website": "https://www.vatican.va/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Holy_See",
+    "qid": "Q159583",
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Holy_See",
+        "checkedAt": "2026-12-14T16:17:51.537Z"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-14T16:17:51.537Z",
     "quality": "verified"
   }
 ]
