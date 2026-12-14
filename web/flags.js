@@ -1148,6 +1148,13 @@ const FLAGS = {
     g.append(el('rect', { width: 15, height: 10, fill: '#006A4E' }));
     g.append(el('circle', { cx: 6.75, cy: 5.0, r: 2.9, fill: '#F42A41' }));
   }],
+  IN: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#FF9933' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#138808' }));
+    g.append(el('circle', { cx: 7.5, cy: 5.0, r: 1.3, fill: 'none', stroke: '#000080', 'stroke-width': 0.45 }));
+    g.append(el('circle', { cx: 7.5, cy: 5.0, r: 0.35, fill: '#000080' }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {

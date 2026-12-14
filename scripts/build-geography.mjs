@@ -1818,7 +1818,23 @@ function buildGeography(raw) {
     regions: bdRegions,
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD']);
+  // India (IN) — 36 ISO 3166-2 States & Union Territories
+  const inShape = byCode(raw.countries, 'ISO_A2_EH', 'IN');
+  const inFeats = admin10Features.filter(f => f.properties.iso_a2 === 'IN' && f.properties.iso_3166_2 && !f.properties.iso_3166_2.includes('~'));
+  const inSpecs = [...new Map(inFeats.map(f => [f.properties.iso_3166_2, f.properties.name || f.properties.iso_3166_2])).entries()]
+    .sort((a, b) => a[1].localeCompare(b[1]))
+    .map(([code, name]) => ({ id: code, name, match: f => f.properties.iso_3166_2 === code }));
+  const inRegions = buildGroupedRegions(inFeats, inSpecs, { window: worldWindow, tolerance: 0.02 });
+  countries.push({
+    id: 'IN',
+    name: 'India',
+    continent: 'AS',
+    paths: packRings(featureRings(inShape), worldWindow, 0.025),
+    label: [78.96, 20.59],
+    regions: inRegions,
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD', 'IN']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
