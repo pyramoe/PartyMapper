@@ -1575,3 +1575,8 @@
 - Added **Kuomintang (`cn-kmt`)** as selectable in China (`CN`) and **Chinese Communist Party (`tw-ccp`)** as selectable in Taiwan (`TW`), reusing their official SVG logos and linking both cross-strait pairs in `web/transnational.js`.
 - Added **Workers' Party of Korea (`kr-wpk`)** as selectable in South Korea (`KR`), reusing its official SVG emblem (`WPK_symbol.svg`) and linking `kp-wpk`/`kr-wpk` in `web/transnational.js` so selecting WPK in both Koreas merges the peninsula into one contiguous area.
 - Fixed ES module cache-busting in `scripts/build-pages.mjs` (stamping `?v=<buildVersion>` on all relative `.js` imports inside `dist/web/*.js`) so Cloudflare Pages deploys never mix freshly loaded `world-parties.json` with a stale cached `transnational.js`; also stamped explicit `transnationalId` on `kp-wpk`/`kr-wpk`, `tw-kmt`/`cn-kmt`, and `cn-ccp`/`tw-ccp`, added a `NAME_GROUPS` fallback for WPK, and added a `KP`+`KR` cross-border merge assertion to `tests/geography.test.mjs`.
+
+## 14 December 2026 — Ukraine unsplit (no regionality)
+
+- Removed the `UA` oblast subdivision block (`UA-0`, `UA-21`, `UA-32`, `UA-63`) from `scripts/build-geography.mjs` and rebuilt `data/geography.json` so Ukraine (`UA`) is a single unsplit national territory.
+- Removed local-only `epm-ua-kernes` (Kernes Bloc — Successful Kharkiv) from `data/parties.json` and cleared `regions: []` on `ua-bila-tserkva-razom` and `ua-party-of-hungarians-of-ukraine-kmksz` (both national parties).

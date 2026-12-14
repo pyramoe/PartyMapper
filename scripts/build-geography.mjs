@@ -458,15 +458,6 @@ function buildGeography(raw) {
       country.regions = [['ENG','England'],['SCT','Scotland'],['WLS','Wales'],['NIR','Northern Ireland']]
         .map(([code,title])=>naturalShape(byCode(raw.subunits,'SU_A3',code),'GB-'+code,title));
     }
-    if (id==='UA') {
-      const uaFeats = admin10Features.filter(f => f.properties.iso_3166_2?.startsWith('UA-'));
-      country.regions = buildGroupedRegions(uaFeats, [
-        { id: 'UA-0', name: 'Rest of Ukraine', rest: true },
-        { id: 'UA-21', name: 'Zakarpattia', match: f => f.properties.iso_3166_2 === 'UA-21' },
-        { id: 'UA-32', name: 'Kyiv Oblast', match: f => f.properties.iso_3166_2 === 'UA-32' || f.properties.iso_3166_2 === 'UA-30' },
-        { id: 'UA-63', name: 'Kharkiv', match: f => f.properties.iso_3166_2 === 'UA-63' },
-      ], { window: mainlandWindow, tolerance: 0.018 });
-    }
     if (id==='MT') {
       for (const r of country.regions) r.point = true;
     }
