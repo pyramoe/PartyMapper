@@ -1802,7 +1802,23 @@ function buildGeography(raw) {
     regions: pkRegions,
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK']);
+  // Bangladesh (BD) — 2 minimal regions: Rest of Bangladesh (BD-0) and Chittagong Division (BD-B, for CHT regional parties PCJSS/UPDF)
+  const bdShape = byCode(raw.countries, 'ISO_A2_EH', 'BD');
+  const bdFeats = admin10Features.filter(f => f.properties.iso_a2 === 'BD' && f.properties.iso_3166_2);
+  const bdRegions = buildGroupedRegions(bdFeats, [
+    { id: 'BD-0', name: 'Rest of Bangladesh', rest: true },
+    { id: 'BD-B', name: 'Chittagong Division', match: f => f.properties.iso_3166_2 === 'BD-B' },
+  ], { window: worldWindow, tolerance: 0.015 });
+  countries.push({
+    id: 'BD',
+    name: 'Bangladesh',
+    continent: 'AS',
+    paths: packRings(featureRings(bdShape), worldWindow, 0.015),
+    label: [90.35, 23.68],
+    regions: bdRegions,
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')

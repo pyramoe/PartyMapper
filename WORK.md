@@ -1618,3 +1618,14 @@
 - Acquired **48 verified official party logos** from Wikipedia/Wikimedia Commons and generated **5 SVG monogram badges**, indexed in `data/logo-index.json`.
 - Audited `List_of_political_parties_in_Pakistan` and added all **26 remaining non-defunct parties** (bringing Pakistan to **79 total parties**, **79/79** Wikidata QIDs & dedicated Wikipedia pages, **10** additional websites, **11** founding years, **71 official logos**, and **8 SVG monogram badges**).
 - Added **6 minimal regions** for Pakistan (`PK`) in `scripts/build-geography.mjs` (rebuilt `data/geography.json`): `PK-PB` (Punjab & Islamabad), `PK-SD` (Sindh), `PK-KP` (Khyber Pakhtunkhwa, incl. former FATA), `PK-BA` (Balochistan), `PK-JK` (Azad Jammu and Kashmir), and `PK-GB` (Gilgit-Baltistan), and assigned exact ISO 3166-2 `regions` codes to all **25 strictly regional/provincial Pakistani parties** in `data/world-parties.json`.
+
+## 14 December 2026 — Bangladesh
+
+- Added **Bangladesh (`BD`)** to `scripts/build-geography.mjs` (rebuilt `data/geography.json`: **195 territories**, with **2 minimal regions**: `BD-0` Rest of Bangladesh and `BD-B` Chittagong Division for strictly regional Chittagong Hill Tracts parties `bd-pcjss` and `bd-updf`) and added the Bangladesh flag to `web/flags.js`.
+- Added **48 verified parties** to `data/world-parties.json` (**47** Wikidata QIDs, **16** additional websites):
+  - **13th Jatiya Sangsad (Feb 2026, 300 elected seats)**: `bd-bnp` (209 seats, 49.97%, `main-government`, IDU), `bd-jamaat` (68, 31.76%, `main-opposition`), `bd-ncp` (6, 3.05%), `bd-bkm` (2), `bd-gop` (1), `bd-gsa` (1), `bd-bjp` (1), `bd-iab` (1), `bd-km` (1).
+  - **Previous parliaments (2024/2018) & largest extraparliamentary parties**: `bd-al` (Awami League, banned/suspended), `bd-jpe`, `bd-bkp`, `bd-bdb`, `bd-gf`, `bd-btf`, `bd-jpm`, `bd-abp`, `bd-ldp`, `bd-no`, `bd-juib`, `bd-ioj`, `bd-bka`, `bd-bif`, `bd-bsp`, `bd-tbnp`, `bd-ksjl`, plus banned transnational `bd-hut` (`transnational:hizb-ut-tahrir`).
+  - **Strictly regional CHT parties (`BD-B`)**: `bd-pcjss` (PCJSS), `bd-updf` (UPDF).
+  - **Socialist parties (10, incl. GSA)**: `bd-jasad`, `bd-jsd-rab`, `bd-bjasad`, `bd-spb`, `bd-spbm`, `bd-nap-m`, `bd-nap-b`, `bd-gp`, `bd-sksd`.
+  - **Communist parties (10)**: `bd-cpb` (IMCWP), `bd-wpb` (IMCWP), `bd-rwpb`, `bd-rclb`, `bd-cpbml-barua`, `bd-cpbml-umar`, `bd-cpbml-dutta` (ICOR), `bd-pbsp`, `bd-pbcp`, `bd-cpbm`.
+- Acquired **34 verified official party logos** from Wikipedia/Wikimedia Commons and generated **14 SVG monogram badges**, indexed in `data/logo-index.json`.
