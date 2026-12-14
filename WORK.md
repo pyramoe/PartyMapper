@@ -1591,3 +1591,4 @@
   - **Socialist parties (10)**: `af-watan`, `af-nupa`, `af-spa`, `af-psdp`, `af-pdpa-prog`, `af-rawa`, `af-appfa`, `af-toa`, `af-otfa`, `af-fedaian`.
   - **Communist / Maoist / Marxist–Leninist parties (8)**: `af-cmpa` (ICL), `af-alo`, `af-mloa` (ICOR), `af-sama`, `af-rtsa`, `af-settam`, `af-pdpa`, `af-shola`.
 - Acquired **26 verified official logos** (unwrapping 3 raster-wrapped SVGs for `af-nrf`, `af-rpa`, `af-nspa`) and generated **21 SVG monogram badges**, indexed in `data/logo-index.json`.
+- Updated `Election result` sorting in `web/parties.js` so that in countries without a multi-party parliament or under autocratic/monarchical rule where the ruling group holds `governmentRole: "main-government"` without parliamentary election results (e.g., Taliban in Afghanistan, HTS in Syria, Polisario in Western Sahara, or Gulf monarchies without parliamentary seats), the ruling party/group is pinned at the top of the list.

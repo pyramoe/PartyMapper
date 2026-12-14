@@ -854,10 +854,17 @@ export function createPartyPanel(root, actions) {
       return resSeats != null && Number.isFinite(Number(resSeats)) && Number(resSeats) > 0 ? Number(resSeats) : 0;
     };
     const inLatestCycle = (party) => (latestShare(party) >= 0 || latestSeats(party) > 0 || Boolean(latestResult(party, activeTerritory, latestCycleMs))) ? 1 : 0;
+    const rulingWithoutBallot = (party) => (!databaseOpen && party.governmentRole === "main-government" && !inLatestCycle(party)) ? 1 : 0;
+    const govPriority = (party) => party.governmentRole === "main-government" ? 2 : party.governmentRole === "government" ? 1 : 0;
     const quality = (party) => (state.usage?.[party.id] ?? 0) + (recentUsage.get(party.id) ?? 0);
     const contacts = filters.sort === "contact" ? new Map(ranked.map((party) => [party.id, latestContact(party, state.parties, state.relatedTo)?.date ?? ""])) : null;
     ranked.sort((a, b) => {
       if (filters.sort === "strength") {
+        // In autocracies, absolute monarchies, or non-parliamentary regimes where the ruling movement/family
+        // holds power without parliamentary election results (e.g. Taliban in AF, HTS in SY, Polisario in EH),
+        // always pin the ruling group at the top when sorted by election results.
+        const rulingDiff = rulingWithoutBallot(b) - rulingWithoutBallot(a);
+        if (rulingDiff) return rulingDiff;
         const cycleDiff = inLatestCycle(b) - inLatestCycle(a);
         if (cycleDiff) return cycleDiff;
         const sa = latestShare(a), sb = latestShare(b);
@@ -865,6 +872,10 @@ export function createPartyPanel(root, actions) {
         const seatDiff = latestSeats(b) - latestSeats(a);
         if (seatDiff) return seatDiff;
         if (sb !== sa) return sb - sa;
+        if (!inLatestCycle(a) && !inLatestCycle(b)) {
+          const govDiff = govPriority(b) - govPriority(a);
+          if (govDiff) return govDiff;
+        }
         return partyOrder(a, b);
       }
       if (filters.sort === "frequent") return quality(b) - quality(a) || partyOrder(a, b);
