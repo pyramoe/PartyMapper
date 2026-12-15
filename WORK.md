@@ -1729,3 +1729,11 @@
   - **10th National Assembly (Feb 2023 House of Representatives, 360 seats)**: `ng-apc` (176, `main-government`, SI consultative), `ng-pdp` (119, `main-opposition`), `ng-lp` (35), `ng-nnpp` (19), `ng-apga` (5), `ng-sdp` (2), `ng-adc` (2), `ng-ypp` (2).
   - **9th National Assembly (2019 previous parliament) & remaining INEC-registered parties**: `ng-prp`, `ng-aa`, `ng-adp`, `ng-apm`, `ng-accord`, `ng-aac`, `ng-app`, `ng-bp`, `ng-nrm`, `ng-zlp` (all 18 INEC-registered national parties).
   - **Socialist, communist & international affiliates**: `ng-spn` (CWI), `ng-dsm` (CWI), `ng-msa` (ISA), `ng-swl` (IST), `ng-sl` (IST), `ng-rsm` (Internationalist Standpoint), `ng-wa` (RCI), `ng-cpn`, `ng-ncp`, `ng-gpn` (Global Greens).
+
+## 15 December 2026 — Ghana, Togo & Benin
+
+- Added **Ghana (`GH`)**, **Togo (`TG`)**, and **Benin (`BJ`)** to `scripts/build-geography.mjs` as unsplit national territories, rebuilt `data/geography.json` (**222 territories**), and added all 3 national flags to `web/flags.js`.
+- Added **41 verified parties** across the 3 countries to `data/world-parties.json` (**32** Wikidata QIDs, **18** verified official Wikipedia logos, **23** SVG monograms, 0 missing):
+  - **Ghana (`GH`, 14)**: Dec 2024 Parliament (276 seats) — `gh-ndc` (184, `main-government`, SI/PA), `gh-npp` (88, `main-opposition`, IDU), plus `gh-cpp`, `gh-pnc`, `gh-ppp` (LI), `gh-apc`, `gh-lpg`, `gh-gum`, `gh-gfp`, `gh-gcpp`, `gh-ndp`, `gh-ufp`, `gh-pag`, and `gh-smg`.
+  - **Togo (`TG`, 14)**: Apr 2024 National Assembly (113 seats) — `tg-unir` (108, `main-government`), `tg-addi` (2, `main-opposition`), `tg-anc` (1, PA), `tg-dmp` (1), `tg-fdr` (1), plus 2018 previous-parliament & extraparliamentary/left parties `tg-ufc`, `tg-net`, `tg-mpdd`, `tg-pdp`, `tg-mrc`, `tg-car`, `tg-cdpa` (SI), `tg-psr`, `tg-pct` (ICMLPO).
+  - **Benin (`BJ`, 13)**: Jan 2026 National Assembly (109 seats) — `bj-upr` (60, `main-government`), `bj-br` (49, `junior-government`), plus 2023 previous-parliament opposition `bj-ld` (Les Démocrates, 16% vote in 2026, `main-opposition`, PA) and `bj-fcbe`, `bj-moele`, `bj-mpl`, `bj-udbn`, `bj-nfn`, `bj-psd` (SI), `bj-pcb` (ICMLPO), `bj-prd`, `bj-rb`, `bj-verts` (Global Greens).
