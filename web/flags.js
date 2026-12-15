@@ -1477,11 +1477,26 @@ const FLAGS = {
     }
     g.append(el('polygon', { points: pts.join(' '), fill: '#000000' }));
   }],
+  AB: ['custom', g => {
+    for (let i = 0; i < 7; i++) {
+      g.append(el('rect', { y: (i * 10) / 7, width: 15, height: 10 / 7 + 0.05, fill: i % 2 === 0 ? '#00993E' : '#FFFFFF' }));
+    }
+    g.append(el('rect', { width: 6.2, height: (3 * 10) / 7, fill: '#C8312A' }));
+    g.append(el('circle', { cx: 3.1, cy: 2.3, r: 1.0, fill: '#FFFFFF' }));
+  }],
+  OS: ['h', '#FFFFFF', '#FF0000', '#FFDF00'],
+  NSB: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#0038A8' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 3.1, fill: '#FFFFFF' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 2.4, fill: '#111827' }));
+    g.append(el('circle', { cx: 7.5, cy: 5, r: 1.7, fill: '#CE1126' }));
+    g.append(el('polygon', { points: '7.5,3.4 8.5,6.3 6.5,6.3', fill: '#FCD116' }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
   const upper = String(code || '').toUpperCase();
-  const key = upper.replace(/^(?:DK|FI|CY|MD)-/, '');
+  const key = upper.replace(/^(?:DK|FI|CY|MD|GE|PG)-/, '');
   const spec = FLAGS[key] ?? FLAGS[upper.split('-')[0]];
   if (!spec) return null;
   const outer = el('svg', { x, y, width, height, viewBox: '0 0 15 10', preserveAspectRatio: 'none', 'aria-hidden': 'true' });

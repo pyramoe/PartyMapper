@@ -94,7 +94,7 @@ export function normalizeMap(raw, fallbackName = 'Imported map') {
   return result;
 }
 
-export const SEPARATE_TERRITORIES = new Set(['DK-FO', 'DK-GL', 'FI-AX', 'CY-NC', 'MD-PMR', 'BQ-BO', 'BQ-SE', 'BQ-SA']);
+export const SEPARATE_TERRITORIES = new Set(['DK-FO', 'DK-GL', 'FI-AX', 'CY-NC', 'MD-PMR', 'GE-AB', 'GE-OS', 'PG-NSB', 'BQ-BO', 'BQ-SE', 'BQ-SA']);
 
 export function isSeparateTerritory(regionOrId) {
   if (!regionOrId) return false;
@@ -147,7 +147,7 @@ export function visibleAssignments(config, geography) {
   return selected;
 }
 
-const SEPARATE_REGION_COUNTRY = { 'DK-FO': 'FO', 'DK-GL': 'GL', 'FI-AX': 'AX', 'CY-NC': 'NC', 'MD-PMR': 'PMR' };
+const SEPARATE_REGION_COUNTRY = { 'DK-FO': 'FO', 'DK-GL': 'GL', 'FI-AX': 'AX', 'CY-NC': 'NC', 'MD-PMR': 'PMR', 'GE-AB': 'AB', 'GE-OS': 'OS', 'PG-NSB': 'NSB' };
 
 function catalogScope(party) {
   if (Array.isArray(party?.regions) && party.regions.length === 1 && SEPARATE_REGION_COUNTRY[party.regions[0]]) {

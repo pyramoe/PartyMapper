@@ -462,20 +462,21 @@ function buildGeography(raw) {
       for (const r of country.regions) r.point = true;
     }
     const autonomous = {DK:[['FO','Faroe Islands'],['GL','Greenland']],FI:[['AX','Åland']],
-      CY:[['CYN','Northern Cyprus','CY-NC',['NC','TRNC']]],MD:[['PMR','Transnistria','MD-PMR',['PMR']]]};
+      CY:[['CYN','Northern Cyprus','CY-NC',['NC','TRNC']]],MD:[['PMR','Transnistria','MD-PMR',['PMR']]],
+      GE:[['AB','Abkhazia','GE-AB',['AB']],['OS','South Ossetia','GE-OS',['OS']]]};
     if (autonomous[id]) {
       country.regions.push({...country,id:id+'-0',selectionId:id,regions:undefined});
       for (const [code,title,customId,partyCountries] of autonomous[id]) {
-        const feature=code==='PMR'?byCode(raw.disputed,'BRK_NAME',title)
+        const feature=(code==='PMR'||code==='AB'||code==='OS')?byCode(raw.disputed,'BRK_NAME',title)
           : code==='CYN'?byCode(raw.countries,'ADM0_A3',code):byCode(raw.countries,'ISO_A2_EH',code);
         const area=naturalShape(feature,customId??id+'-'+code,title,{
           inset:code==='GL'?'greenland':undefined,partyCountries:partyCountries??[code],
-          point:code==='AX'||code==='FO',disputed:code==='CYN'||code==='PMR',
-          label:code==='GL'?[-43,72]:undefined,
+          point:code==='AX'||code==='FO',disputed:code==='CYN'||code==='PMR'||code==='AB'||code==='OS',
+          label:code==='GL'?[-43,72]:code==='AB'?[41.0,43.1]:code==='OS'?[44.0,42.3]:undefined,
         });
         country.regions.push(area);
         if (code==='GL') country.insets=[area];
-        else if (code!=='PMR') country.paths=[...country.paths,...area.paths];
+        else if (code!=='PMR'&&code!=='AB'&&code!=='OS') country.paths=[...country.paths,...area.paths];
       }
     }
     country.continent = 'EU';
@@ -1038,15 +1039,21 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  // Papua New Guinea (PG)
+  // Papua New Guinea (PG) with Bougainville (PG-NSB) as a separate-ballot autonomous region
   const pgShape = byCode(raw.countries, 'ISO_A2_EH', 'PG');
+  const pgMainPaths = packRings(featureRings(pgShape), worldWindow, 0.018);
+  const pgBougainvilleFeature = raw.admin1_10m.features.find(f => f.properties.iso_3166_2 === 'PG-NSB');
+  const pgBougainvillePaths = pgBougainvilleFeature ? packRings(featureRings(pgBougainvilleFeature), worldWindow, 0.01) : [];
   countries.push({
     id: 'PG',
     name: 'Papua New Guinea',
     continent: 'OC',
-    paths: packRings(featureRings(pgShape), worldWindow, 0.018),
+    paths: pgMainPaths,
     label: [144.5, -6.2],
-    regions: [],
+    regions: [
+      { id: 'PG-0', name: 'Papua New Guinea', selectionId: 'PG', paths: pgMainPaths, label: [144.5, -6.2] },
+      { id: 'PG-NSB', name: 'Bougainville', paths: pgBougainvillePaths, label: [155.4, -6.2], partyCountries: ['NSB'] },
+    ],
   });
 
   // Indonesia (ID)
