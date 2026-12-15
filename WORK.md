@@ -1792,3 +1792,23 @@
   - **Abkhazia (`GE-AB`, 10, 8 official logos)**: Mar 2022 People's Assembly (35 seats) — `ge-ab-amtsakhara` (4, `main-government`), `ge-ab-aitaira` (1, `junior-government`), `ge-ab-ua` (`junior-government`), `ge-ab-fnua` (`main-opposition`), `ge-ab-peda`, `ge-ab-ainar`, `ge-ab-cpa` (UCP-CPSU), `ge-ab-ppa`, `ge-ab-apsny`, and `ge-ab-sdpa`.
   - **South Ossetia (`GE-OS`, 12, 9 official logos)**: Jun 2024 Parliament (34 seats) — `ge-os-nykhas` (10, `main-government`), `ge-os-uo` (7, `main-opposition`), `ge-os-ppso` (5, `junior-government`), `ge-os-cpso` (3, UCP-CPSU), plus `ge-os-up`, `ge-os-uop`, `ge-os-fsp`, `ge-os-iron`, `ge-os-dp`, `ge-os-fj`, `ge-os-if`, and `ge-os-pa`.
   - **Bougainville (`PG-NSB`, 6, 1 official logo)**: Sep 2025 general election — `pg-nsb-bpap` (64.93% presidential vote, `main-government`), `pg-nsb-nbp` (12.38%, `main-opposition`), plus `pg-nsb-bpc`, `pg-nsb-bim`, `pg-nsb-blp`, and `pg-nsb-biup`.
+
+## 15 December 2026 — Ongoing Civil War Belligerents
+
+- Audited all major ongoing civil wars worldwide against existing catalog entries (preserving already-present belligerents such as `mm-nug`, `mm-kio`, `mm-knu`, `mm-knpp`, `mm-rcss`, `mm-sspp`, `mm-uwsp`, `ye-houthis`, `ye-stc`, `so-al-shabaab`, `cd-m23`, `cd-afc`, `sy-hts`, `sy-pyd`, `ss-splm-io`, `ss-nas`, `af-taliban`, `af-nrf`, `af-aff`) and added **46 missing armed political belligerents** across **16 countries** to `data/world-parties.json` (**42** Wikidata QIDs, **37** verified official Wikipedia/Commons emblems & flags, **9** SVG monograms, 0 missing):
+  - **Sudan (`SD`, 6)**: `sd-saf` (SAF), `sd-rsf` (RSF), `sd-slm-nur`, `sd-slm-minnawi`, `sd-jem`, `sd-splmn-hilu`.
+  - **Myanmar (`MM`, 6)**: `mm-sac` (SAC/Tatmadaw), `mm-ula-aa` (ULA/Arakan Army), `mm-mndaa`, `mm-tnla` (PSLF/TNLA), `mm-cnf`, `mm-nmsp`.
+  - **Yemen (`YE`, 3)**: `ye-plc` (Presidential Leadership Council), `ye-nrc` (National Resistance), `ye-aqap`.
+  - **Libya (`LY`, 2)**: `ly-gnu` (Government of National Unity), `ly-lna` (Libyan National Army).
+  - **Ethiopia (`ET`, 2)**: `et-fano` (`ET-AM` regional), `et-ola` (`ET-OR` regional).
+  - **Syria (`SY`, 2)**: `sy-sdf` (SDF), `sy-sna` (SNA).
+  - **DR Congo (`CD`, 3)**: `cd-wazalendo`, `cd-adf`, `cd-codeco`.
+  - **Sahel (`ML`, `BF`, `NE`, 6)**: `ml-fla` (Azawad Liberation Front), transnational `JNIM` (`ml-jnim`, `bf-jnim`, `ne-jnim`, shared `Q28877411`), and transnational `ISSP` (`ml-issp`, `ne-issp`, shared `Q36504631`).
+  - **Central African Republic (`CF`, 3)**: `cf-cpc`, `cf-upc`, `cf-3r`.
+  - **Cameroon (`CM`, 2)**: `cm-ambazonia` (Interim Government of Ambazonia), `cm-agovc`.
+  - **Colombia (`CO`, 4)**: `co-eln`, `co-emc`, `co-sm`, `co-cdg` (AGC).
+  - **Nigeria (`NG`, 3)**: `ng-bokoharam`, `ng-iswap`, `ng-ipob`.
+  - **Haiti (`HT`, 1)**: `ht-viv-ansanm`.
+  - **Afghanistan (`AF`, 1)**: `af-isisk`.
+  - **Mozambique (`MZ`, 1)**: `mz-ismp`.
+  - **Somalia (`SO`, 1)**: `so-iss`.
