@@ -1881,7 +1881,8 @@ function buildGeography(raw) {
   const etShape = byCode(raw.countries, 'ISO_A2_EH', 'ET');
   const etFeats = admin10Features.filter(f => f.properties.iso_a2 === 'ET' && f.properties.iso_3166_2);
   const etRegions = buildGroupedRegions(etFeats, [
-    { id: 'ET-0', name: 'Addis Ababa, Dire Dawa & Harari', match: f => ['ET-AA', 'ET-DD', 'ET-HA'].includes(f.properties.iso_3166_2) },
+    { id: 'ET-0', name: 'Addis Ababa & Dire Dawa', match: f => ['ET-AA', 'ET-DD'].includes(f.properties.iso_3166_2) },
+    { id: 'ET-HA', name: 'Harari', match: f => f.properties.iso_3166_2 === 'ET-HA' },
     { id: 'ET-TI', name: 'Tigray', match: f => f.properties.iso_3166_2 === 'ET-TI' },
     { id: 'ET-AM', name: 'Amhara', match: f => f.properties.iso_3166_2 === 'ET-AM' },
     { id: 'ET-OR', name: 'Oromia', match: f => f.properties.iso_3166_2 === 'ET-OR' },
