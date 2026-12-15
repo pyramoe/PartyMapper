@@ -2119,3 +2119,10 @@
 - Audited all **42** member and regional-federation parties of the **African Greens Federation (`AGF / African Greens Federation`)** across `data/world-parties.json`:
   - Verified **16** existing AGF parties already tagged and tagged **21** additional existing African Green parties with `"AGF / African Greens Federation"` (plus `"GG / Global Greens"` where absent).
   - Added **5 missing AGF member parties** to `data/world-parties.json`: `cm-pec` (Parti écologique du Cameroun, admitted May 2024 Kinshasa Congress), `gh-ggm` (Ghana Green Movement), `gn-pvg` (Parti vert de Guinée), `ng-ngm` (Nigeria Green Movement), and `za-sasga` (South African Social Green Alliance) with SVG monograms registered in `data/logo-index.json`.
+
+## 16 December 2026 — European Pirate Party (PPEU) Full Membership Audit
+
+- Audited all **25** current, observer, and former member organizations of the **European Pirate Party (`PPEU / European Pirate Party`)** across `data/parties.json` and `data/world-parties.json` (kept distinct from PPI and Greens/EFA):
+  - Verified **22** existing PPEU parties already tagged (including both Italian Pirate organizations `Partito Pirata` and `Pirati`, `es-pirata-cat` in `ES-CT`, `hu-mkkp`, `sk-pss`, and `si-pirati`).
+  - Tagged `jp-pirate` (Pirate Party Japan, observer since 2015) and `ro-romanian-pirate-party` (readmitted at 19th Council Meeting in 2025) with `"PPEU / European Pirate Party"` in `europeanAffiliations`.
+  - Added **Minderheitenliste Österreichs – Donauföderation** (`at-mlo`, admitted as observer at the 21st Council Meeting in 2026) to `data/world-parties.json` with SVG monogram in `data/logo-index.json`.
