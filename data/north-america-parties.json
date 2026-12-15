@@ -935,7 +935,10 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q127933329"
+    "qid": "Q127933329",
+    "aliases": [
+      "Socialist Revolution"
+    ]
   },
   {
     "id": "us-solidarity",
@@ -10163,7 +10166,11 @@
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Partido Comunista Revolucionario",
+      "La Izquierda Socialista"
+    ]
   },
   {
     "id": "mx-mts",
@@ -21813,5 +21820,81 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q3366231"
+  },
+  {
+    "id": "sv-rc",
+    "country": "SV",
+    "nativeName": "Revolución Comunista",
+    "englishName": "Communist Revolution",
+    "abbreviation": "RC",
+    "aliases": [
+      "Bloque Popular Juvenil",
+      "RCI El Salvador"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#C8102E",
+    "website": "https://marxist.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "wikidataId": "Q1666770",
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Salvadoran section of the Revolutionary Communist International (RCI, formerly IMT).",
+    "source": "RCI official sections directory (marxist.com)"
+  },
+  {
+    "id": "pr-ra",
+    "country": "PR",
+    "nativeName": "Rumbo Alterno",
+    "englishName": "Alternative Path",
+    "abbreviation": "RA",
+    "aliases": [
+      "RCI Puerto Rico"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#C8102E",
+    "website": "https://marxist.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "wikidataId": "Q1666770",
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Puerto Rican group affiliated with the Revolutionary Communist International (RCI).",
+    "source": "RCI official sections directory (marxist.com)"
+  },
+  {
+    "id": "mx-ir",
+    "country": "MX",
+    "nativeName": "Izquierda Revolucionaria",
+    "englishName": "Revolutionary Left",
+    "abbreviation": "IR",
+    "aliases": [
+      "Izquierda Revolucionaria México"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "position": "Far-left",
+    "color": "#B91C1C",
+    "website": "https://izquierdarevolucionaria.mx/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Left_(Spain)",
+    "internationalAffiliations": [],
+    "status": "extra-parliamentary",
+    "notes": "Former IMT tendency originating from the 2009–2010 split; Mexican section of Izquierda Revolucionaria.",
+    "source": "Izquierda Revolucionaria Mexico; historical IMT split records"
   }
 ]

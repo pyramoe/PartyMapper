@@ -5970,7 +5970,11 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "火花",
+      "台灣革命共產黨"
+    ]
   },
   {
     "id": "tw-ru",
@@ -8368,7 +8372,10 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Comunistas Revolucionarios"
+    ]
   },
   {
     "id": "cl-il",
@@ -9596,7 +9603,10 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Organización Comunista Militante"
+    ]
   },
   {
     "id": "pe-fp",
@@ -12897,9 +12907,7 @@
       "Trotskyism",
       "Socialism"
     ],
-    "internationalAffiliations": [
-      "RCI / Revolutionary Communist International"
-    ],
+    "internationalAffiliations": [],
     "website": "https://marxismo.org.br/",
     "country": "BR",
     "regions": [],
@@ -12912,7 +12920,11 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "formerNames": [
+      "Esquerda Marxista"
+    ],
+    "notes": "Former Brazilian section of the IMT / RCI (formerly Esquerda Marxista); split from the Revolutionary Communist International in November 2025."
   },
   {
     "id": "br-lsr",
@@ -24380,7 +24392,10 @@
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-08",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Perhimpunan Sosialis Revolusioner"
+    ]
   },
   {
     "id": "id-pkdi",
@@ -105726,7 +105741,11 @@
     "status": "active",
     "verifiedAt": "2026-12-14T16:51:12.160Z",
     "quality": "verified",
-    "qid": "Q2975708"
+    "qid": "Q2975708",
+    "aliases": [
+      "Lal Salam"
+    ],
+    "notes": "Former Pakistani section of the International Marxist Tendency (IMT) until the 2015–2016 split; distinct from the current RCI Pakistani section (Revolutionary Communist Party, communist.pk)."
   },
   {
     "id": "pk-cpp-thaheem",
@@ -133508,7 +133527,10 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T14:04:26.687Z",
-    "quality": "verified"
+    "quality": "verified",
+    "aliases": [
+      "Marxist Alternative"
+    ]
   },
   {
     "id": "ng-cpn",
@@ -164480,5 +164502,338 @@
     "status": "extra-parliamentary",
     "notes": "Former member of the ELDR / ALDE Party (2000s–2010s); extra-parliamentary centrist anti-corruption party in Italy.",
     "source": "ALDE Party / ELDR historical membership records; Wikipedia"
+  },
+  {
+    "id": "bo-ldc",
+    "country": "BO",
+    "nativeName": "Lucha de Clases",
+    "englishName": "Class Struggle",
+    "abbreviation": "LdC",
+    "aliases": [
+      "Lucha de Clases Bolivia",
+      "RCI Bolivia"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#C8102E",
+    "website": "https://luchadeclases.org.bo/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "wikidataId": "Q1666770",
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Bolivian section of the Revolutionary Communist International (RCI, formerly IMT).",
+    "source": "RCI official sections directory (marxist.com)"
+  },
+  {
+    "id": "br-icr",
+    "country": "BR",
+    "nativeName": "Internacional Comunista Revolucionária – Brasil",
+    "englishName": "Revolutionary Communist International – Brazil",
+    "abbreviation": "ICR",
+    "aliases": [
+      "Brasil Comunista",
+      "RCI Brazil"
+    ],
+    "founded": "2025-11",
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#C8102E",
+    "website": "https://brasilcomunista.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "wikidataId": "Q1666770",
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Refounded Brazilian section of the Revolutionary Communist International (RCI) established in November 2025 following the split with Organização Comunista Internacionalista (OCI).",
+    "source": "RCI official sections directory (marxist.com); Brasil Comunista"
+  },
+  {
+    "id": "in-rci",
+    "country": "IN",
+    "nativeName": "Revolutionary Communists of India",
+    "englishName": "Revolutionary Communists of India",
+    "abbreviation": "RCI-IN",
+    "aliases": [
+      "Marxist Tendency India",
+      "RCI India"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#C8102E",
+    "website": "https://marxist.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "wikidataId": "Q1666770",
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Indian section of the Revolutionary Communist International (RCI).",
+    "source": "RCI official sections directory (marxist.com)"
+  },
+  {
+    "id": "jp-rci",
+    "country": "JP",
+    "nativeName": "革命的共産主義インターナショナル日本支部",
+    "englishName": "Revolutionary Communist International Japan",
+    "abbreviation": "RCI-JP",
+    "aliases": [
+      "Kakumeiteki Kyōsanshugi Intānashonaru Nihon Shibu"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#C8102E",
+    "website": "https://marxist.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "wikidataId": "Q1666770",
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Japanese section of the Revolutionary Communist International (RCI).",
+    "source": "RCI official sections directory (marxist.com)"
+  },
+  {
+    "id": "my-or",
+    "country": "MY",
+    "nativeName": "Ombak Revolusi",
+    "englishName": "Wave of Revolution",
+    "abbreviation": "OR",
+    "aliases": [
+      "RCI Malaysia"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#C8102E",
+    "website": "https://ombakrevolusi.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "wikidataId": "Q1666770",
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Malaysian section of the Revolutionary Communist International (RCI).",
+    "source": "RCI official sections directory (marxist.com)"
+  },
+  {
+    "id": "pe-fis",
+    "country": "PE",
+    "nativeName": "Fuerza de Izquierda Socialista – Perú Militante",
+    "englishName": "Socialist Left Force – Militant Peru",
+    "abbreviation": "FIS",
+    "aliases": [
+      "Perú Militante",
+      "RCI Peru"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#C8102E",
+    "website": "https://marxist.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "wikidataId": "Q1666770",
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Peruvian Marxist group affiliated with the IMT / RCI.",
+    "source": "RCI / IMT directory records"
+  },
+  {
+    "id": "ru-oki",
+    "country": "RU",
+    "nativeName": "Организация коммунистов-интернационалистов",
+    "englishName": "Organization of Communist Internationalists",
+    "abbreviation": "OKI",
+    "aliases": [
+      "Organizatsiya kommunistov-internatsionalistov",
+      "RCI Russia"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#C8102E",
+    "website": "https://www.1917.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "wikidataId": "Q1666770",
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Russian section of the Revolutionary Communist International (RCI, formerly Russian Marxist Tendency).",
+    "source": "RCI official sections directory (marxist.com)"
+  },
+  {
+    "id": "za-rcsa",
+    "country": "ZA",
+    "nativeName": "Revolutionary Communists of South Africa",
+    "englishName": "Revolutionary Communists of South Africa",
+    "abbreviation": "RCSA",
+    "aliases": [
+      "Revolution",
+      "RCI South Africa"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#C8102E",
+    "website": "https://marxist.co.za/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "wikidataId": "Q1666770",
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "South African section of the Revolutionary Communist International (RCI, formerly Revolution).",
+    "source": "RCI official sections directory (marxist.com)"
+  },
+  {
+    "id": "tl-mr",
+    "country": "TL",
+    "nativeName": "Marxista Revolusionariu",
+    "englishName": "Revolutionary Marxists",
+    "abbreviation": "MR",
+    "aliases": [
+      "RCI Timor-Leste"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#C8102E",
+    "website": "https://marxist.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "wikidataId": "Q1666770",
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Timor-Leste group affiliated with the Revolutionary Communist International (RCI).",
+    "source": "RCI official sections directory (marxist.com)"
+  },
+  {
+    "id": "ve-ldc",
+    "country": "VE",
+    "nativeName": "Lucha de Clases",
+    "englishName": "Class Struggle",
+    "abbreviation": "LdC",
+    "aliases": [
+      "Lucha de Clases Venezuela",
+      "RCI Venezuela"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#C8102E",
+    "website": "https://luchadeclases.org.ve/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International",
+    "wikidataId": "Q1666770",
+    "internationalAffiliations": [
+      "RCI / Revolutionary Communist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Venezuelan section of the Revolutionary Communist International (RCI, formerly IMT).",
+    "source": "RCI official sections directory (marxist.com)"
+  },
+  {
+    "id": "fr-lariposte",
+    "country": "FR",
+    "nativeName": "La Riposte",
+    "englishName": "La Riposte",
+    "abbreviation": "La Riposte",
+    "aliases": [
+      "La Riposte France"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://lariposte.com/",
+    "internationalAffiliations": [],
+    "status": "extra-parliamentary",
+    "notes": "Former French section of the International Marxist Tendency (IMT) until the 2014 split; active Marxist current oriented toward the French Communist Party (PCF).",
+    "source": "La Riposte (lariposte.com); historical IMT records"
+  },
+  {
+    "id": "ve-cmr",
+    "country": "VE",
+    "nativeName": "Corriente Marxista Revolucionaria",
+    "englishName": "Revolutionary Marxist Current",
+    "abbreviation": "CMR",
+    "aliases": [
+      "Izquierda Revolucionaria Venezuela"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "position": "Far-left",
+    "color": "#B91C1C",
+    "website": "https://izquierdarevolucionaria.net/",
+    "internationalAffiliations": [],
+    "status": "extra-parliamentary",
+    "notes": "Former Venezuelan section of the International Marxist Tendency (IMT) until the 2009–2010 split; affiliated with Izquierda Revolucionaria.",
+    "source": "Izquierda Revolucionaria; historical IMT split records"
+  },
+  {
+    "id": "co-cs",
+    "country": "CO",
+    "nativeName": "Colombia Socialista",
+    "englishName": "Socialist Colombia",
+    "abbreviation": "CS",
+    "aliases": [
+      "Colombia Socialista"
+    ],
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "position": "Far-left",
+    "color": "#B91C1C",
+    "internationalAffiliations": [],
+    "status": "extra-parliamentary",
+    "notes": "Former Colombian affiliate of the International Marxist Tendency (IMT) originating from the 2009–2010 split.",
+    "source": "Historical IMT split records"
   }
 ]
