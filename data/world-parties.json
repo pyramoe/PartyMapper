@@ -154222,7 +154222,10 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T19:35:55.721Z",
-    "quality": "verified"
+    "quality": "verified",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ]
   },
   {
     "id": "ci-lider",
@@ -158987,6 +158990,9 @@
     "logoUrl": "/data/logos/09adb4d362b674511eb45b7595cfb29c9a79aac49d4dcd2d5f478c72f21237e5.svg",
     "sources": [
       "SOVINTERN"
+    ],
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
     ]
   },
   {
@@ -162363,6 +162369,9 @@
     "sources": [
       "IMCWP",
       "Wikipedia"
+    ],
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
     ]
   },
   {
@@ -162617,6 +162626,9 @@
     "sources": [
       "IMCWP",
       "Wikipedia"
+    ],
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
     ]
   },
   {
@@ -168693,5 +168705,291 @@
     "status": "extra-parliamentary",
     "notes": "Syrian revolutionary socialist organization historically sympathizing with / affiliated with the IST.",
     "source": "International Socialist Tendency official directory (internationalsocialists.org)"
+  },
+  {
+    "id": "bg-bl",
+    "country": "BG",
+    "nativeName": "Българската левица",
+    "englishName": "Bulgarian Left",
+    "abbreviation": "BL",
+    "founded": "2009",
+    "ideology": [
+      "Democratic socialism",
+      "Left-wing populism"
+    ],
+    "position": "Left-wing",
+    "color": "#DC2626",
+    "website": "http://www.levicata.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bulgarian_Left",
+    "wikidataId": "Q804929",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Full member of the Party of the European Left (PEL) in Bulgaria.",
+    "source": "PEL official statutes (April 2026); Wikipedia"
+  },
+  {
+    "id": "cz-levice",
+    "country": "CZ",
+    "nativeName": "Levice",
+    "englishName": "The Left",
+    "abbreviation": "Levice",
+    "founded": "2020",
+    "ideology": [
+      "Democratic socialism",
+      "Eco-socialism"
+    ],
+    "position": "Left-wing",
+    "color": "#B91C1C",
+    "website": "https://jsmelevice.cz/",
+    "wikidataId": "Q97160110",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Czech democratic socialist party (successor to SDS); observer/member of the Party of the European Left (PEL).",
+    "source": "PEL official directory"
+  },
+  {
+    "id": "cy-ykp",
+    "country": "CY",
+    "nativeName": "Yeni Kıbrıs Partisi",
+    "englishName": "New Cyprus Party",
+    "abbreviation": "YKP",
+    "founded": "1989",
+    "ideology": [
+      "Democratic socialism",
+      "Cypriot reunification",
+      "Eco-socialism"
+    ],
+    "position": "Left-wing",
+    "color": "#DC2626",
+    "website": "https://ykp.org.cy/",
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Cyprus_Party",
+    "wikidataId": "Q2600060",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Turkish Cypriot left-wing party; observer of the Party of the European Left (PEL).",
+    "source": "PEL directory; Wikipedia"
+  },
+  {
+    "id": "cy-bkp",
+    "country": "CY",
+    "nativeName": "Birleşik Kıbrıs Partisi",
+    "englishName": "United Cyprus Party",
+    "abbreviation": "BKP",
+    "founded": "2003",
+    "ideology": [
+      "Socialism",
+      "Cypriot reunification"
+    ],
+    "position": "Left-wing",
+    "color": "#B91C1C",
+    "wikipedia": "https://en.wikipedia.org/wiki/United_Cyprus_Party",
+    "wikidataId": "Q1129457",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Turkish Cypriot socialist party; observer of the Party of the European Left (PEL).",
+    "source": "PEL directory; Wikipedia"
+  },
+  {
+    "id": "es-sortu",
+    "country": "ES",
+    "regions": [
+      "ES-PV",
+      "ES-NC"
+    ],
+    "nativeName": "Sortu",
+    "englishName": "Sortu",
+    "abbreviation": "Sortu",
+    "founded": "2011-02-09",
+    "ideology": [
+      "Basque nationalism",
+      "Socialism",
+      "Left-wing nationalism"
+    ],
+    "position": "Left-wing to far-left",
+    "color": "#DC2626",
+    "website": "http://www.sortu.eus/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sortu",
+    "wikidataId": "Q2740895",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "status": "parliamentary",
+    "notes": "Basque left-wing nationalist party (component of EH Bildu); partner/observer of the Party of the European Left (PEL).",
+    "source": "PEL directory; Wikipedia"
+  },
+  {
+    "id": "gb-lu",
+    "country": "GB",
+    "nativeName": "Left Unity",
+    "englishName": "Left Unity",
+    "abbreviation": "LU",
+    "founded": "2013-11-30",
+    "ideology": [
+      "Democratic socialism",
+      "Eco-socialism",
+      "Anti-capitalism"
+    ],
+    "position": "Left-wing",
+    "color": "#DC2626",
+    "website": "http://leftunity.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Left_Unity_(UK)",
+    "wikidataId": "Q15715532",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Associated member of the Party of the European Left (PEL); affiliated with Your Party in 2026 while retaining its independent organizational identity.",
+    "source": "PEL April 2026 statutes; Wikipedia"
+  },
+  {
+    "id": "gb-dls",
+    "country": "GB",
+    "regions": [
+      "GB-SCT"
+    ],
+    "nativeName": "Democratic Left Scotland",
+    "englishName": "Democratic Left Scotland",
+    "abbreviation": "DLS",
+    "founded": "1991",
+    "ideology": [
+      "Democratic socialism",
+      "Scottish home rule"
+    ],
+    "position": "Left-wing",
+    "color": "#B91C1C",
+    "website": "https://democraticleft.scot/",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Scottish democratic socialist organization; partner/observer of the Party of the European Left (PEL).",
+    "source": "PEL official directory"
+  },
+  {
+    "id": "fr-grs",
+    "country": "FR",
+    "nativeName": "Gauche républicaine et socialiste",
+    "englishName": "Republican and Socialist Left",
+    "abbreviation": "GRS",
+    "founded": "2019-02-03",
+    "ideology": [
+      "Democratic socialism",
+      "Left-wing republicanism",
+      "Eco-socialism"
+    ],
+    "position": "Left-wing",
+    "color": "#E11D48",
+    "website": "https://www.ap-res.fr",
+    "wikipedia": "https://en.wikipedia.org/wiki/Republican_and_Socialist_Left",
+    "wikidataId": "Q58329311",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "status": "parliamentary",
+    "notes": "French left-wing party admitted as a full member of the Party of the European Left (PEL) in the April 2026 statutes.",
+    "source": "PEL April 2026 statutes; Wikipedia"
+  },
+  {
+    "id": "se-fv",
+    "country": "SE",
+    "nativeName": "Framtidens Vänster",
+    "englishName": "Future Left",
+    "abbreviation": "FV",
+    "ideology": [
+      "Democratic socialism",
+      "Eco-socialism"
+    ],
+    "position": "Left-wing",
+    "color": "#DC2626",
+    "website": "https://www.european-left.org/",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Swedish left-wing party admitted as a full member of the Party of the European Left (PEL) in the April 2026 statutes.",
+    "source": "PEL April 2026 statutes"
+  },
+  {
+    "id": "tr-sol",
+    "country": "TR",
+    "nativeName": "SOL Parti",
+    "englishName": "Left Party",
+    "abbreviation": "SOL",
+    "formerNames": [
+      "Özgürlük ve Dayanışma Partisi",
+      "ÖDP"
+    ],
+    "founded": "1996-01-22",
+    "ideology": [
+      "Democratic socialism",
+      "Libertarian socialism",
+      "Secularism"
+    ],
+    "position": "Left-wing",
+    "color": "#DC2626",
+    "website": "https://solparti.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Left_Party_(Turkey)",
+    "wikidataId": "Q307890",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Turkish socialist party (formerly ÖDP); full member of the Party of the European Left (PEL).",
+    "source": "PEL official directory; Wikipedia"
+  },
+  {
+    "id": "hu-eb",
+    "country": "HU",
+    "nativeName": "Magyarországi Munkáspárt 2006 – Európai Baloldal",
+    "englishName": "Workers' Party of Hungary 2006 – European Left",
+    "abbreviation": "Európai Baloldal",
+    "founded": "2005",
+    "ideology": [
+      "Communism",
+      "Democratic socialism",
+      "Eco-socialism"
+    ],
+    "position": "Far-left",
+    "color": "#B91C1C",
+    "website": "https://europaibaloldal.hu/",
+    "wikidataId": "Q1161874",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Hungarian full member of the Party of the European Left (PEL).",
+    "source": "PEL official directory"
+  },
+  {
+    "id": "be-cwb",
+    "country": "BE",
+    "regions": [
+      "BE-WAL",
+      "BE-BRU"
+    ],
+    "nativeName": "Communistes de Wallonie-Bruxelles",
+    "englishName": "Communists of Wallonia-Brussels",
+    "abbreviation": "PC",
+    "ideology": [
+      "Communism",
+      "Marxism"
+    ],
+    "position": "Far-left",
+    "color": "#B91C1C",
+    "website": "https://www.particommuniste.be/",
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Francophone Belgian communist organization affiliated with the Party of the European Left (PEL).",
+    "source": "PEL official directory"
   }
 ]

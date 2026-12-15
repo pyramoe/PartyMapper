@@ -55586,35 +55586,9 @@
     "mapLogoBase": "/data/logos/cacd48a18fec835f96a222971ec99159c0cae25243a42ed56164cc4266baac52.webp"
   },
   "fr-grs": {
-    "logo": "/data/logos/b7432ce8bed622e84f095723f7664f61aa5eccebf60f2c51a3c4e0f92bd45bac.webp",
-    "logoSource": "https://europepartymap.app/img/45b011b3a369.webp",
-    "sha256": "b7432ce8bed622e84f095723f7664f61aa5eccebf60f2c51a3c4e0f92bd45bac",
-    "acquiredAt": "2026-12-02T12:32:38.109Z",
-    "evidence": "EuropePartyMap published artwork",
-    "format": "webp",
-    "license": null,
-    "licenseUrl": null,
-    "author": null,
-    "logoVariants": [],
-    "europePartyMapLogo": {
-      "key": "fr/grs",
-      "side": {
-        "filename": "b7432ce8bed622e84f095723f7664f61aa5eccebf60f2c51a3c4e0f92bd45bac.webp",
-        "sha256": "b7432ce8bed622e84f095723f7664f61aa5eccebf60f2c51a3c4e0f92bd45bac",
-        "sourceUrl": "https://europepartymap.app/img/45b011b3a369.webp",
-        "acquiredAt": "2026-12-02T12:32:38.109Z"
-      },
-      "map": {
-        "filename": "18495a4052d7d1a8235951118f2a5e7c290b86789a8dbb043122528326bca5d9.webp",
-        "sha256": "18495a4052d7d1a8235951118f2a5e7c290b86789a8dbb043122528326bca5d9",
-        "sourceUrl": "https://europepartymap.app/img/a7b1e0478e1c.webp",
-        "acquiredAt": "2026-12-02T12:32:38.312Z"
-      }
-    },
-    "referenceEpGroup": "Left",
-    "mapLogo": "/data/logos/18495a4052d7d1a8235951118f2a5e7c290b86789a8dbb043122528326bca5d9.webp",
-    "mapLogoSource": "https://europepartymap.app/img/a7b1e0478e1c.webp",
-    "mapLogoBase": "/data/logos/b7432ce8bed622e84f095723f7664f61aa5eccebf60f2c51a3c4e0f92bd45bac.webp"
+    "file": "logos/fr-grs.svg",
+    "source": "PartyMapper monogram",
+    "verified": false
   },
   "candidate-aacb5e6befd13d1c6ed6b36f": {
     "logo": "/data/logos/b7432ce8bed622e84f095723f7664f61aa5eccebf60f2c51a3c4e0f92bd45bac.webp",
@@ -73315,35 +73289,9 @@
     "mapLogoBase": "/data/logos/5f46d09f0d13c846782f7fb0f122427c089fc8af42c5bd30e677d212a64f20b0.webp"
   },
   "cz-levice": {
-    "logo": "/data/logos/b6d62f9481c20b60030c9dcbec143efae11723837388a35a87987426103383ab.webp",
-    "logoSource": "https://europepartymap.app/img/66e7d9c906cb.webp",
-    "sha256": "b6d62f9481c20b60030c9dcbec143efae11723837388a35a87987426103383ab",
-    "acquiredAt": "2026-12-02T12:32:55.474Z",
-    "evidence": "EuropePartyMap published artwork",
-    "format": "webp",
-    "license": null,
-    "licenseUrl": null,
-    "author": null,
-    "logoVariants": [],
-    "europePartyMapLogo": {
-      "key": "cz/levice",
-      "side": {
-        "filename": "b6d62f9481c20b60030c9dcbec143efae11723837388a35a87987426103383ab.webp",
-        "sha256": "b6d62f9481c20b60030c9dcbec143efae11723837388a35a87987426103383ab",
-        "sourceUrl": "https://europepartymap.app/img/66e7d9c906cb.webp",
-        "acquiredAt": "2026-12-02T12:32:55.474Z"
-      },
-      "map": {
-        "filename": "6bdb146d7a1d636b33990dc828c2163cff29d42ae1fdeac85affce70d68e93f6.webp",
-        "sha256": "6bdb146d7a1d636b33990dc828c2163cff29d42ae1fdeac85affce70d68e93f6",
-        "sourceUrl": "https://europepartymap.app/img/01dc2865a30a.webp",
-        "acquiredAt": "2026-12-02T12:32:55.482Z"
-      }
-    },
-    "referenceEpGroup": "Left",
-    "mapLogo": "/data/logos/6bdb146d7a1d636b33990dc828c2163cff29d42ae1fdeac85affce70d68e93f6.webp",
-    "mapLogoSource": "https://europepartymap.app/img/01dc2865a30a.webp",
-    "mapLogoBase": "/data/logos/b6d62f9481c20b60030c9dcbec143efae11723837388a35a87987426103383ab.webp"
+    "file": "logos/cz-levice.svg",
+    "source": "PartyMapper monogram",
+    "verified": false
   },
   "candidate-eb72d3d7aa96764c0821ac44": {
     "logo": "/data/logos/b6d62f9481c20b60030c9dcbec143efae11723837388a35a87987426103383ab.webp",
@@ -90166,16 +90114,9 @@
     "logoVariants": []
   },
   "es-sortu": {
-    "logo": "/data/logos/758aba74592cc6a265129594f63312dfa03d40be7f56a24661fa411aab9ee9a2.png",
-    "logoSource": "https://sortu.eus/",
-    "sha256": "758aba74592cc6a265129594f63312dfa03d40be7f56a24661fa411aab9ee9a2",
-    "acquiredAt": "2026-12-02T18:15:03.337Z",
-    "evidence": "Official website logo (sortu.eus)",
-    "format": "png",
-    "license": "Official party logo",
-    "licenseUrl": null,
-    "author": null,
-    "logoVariants": []
+    "file": "logos/es-sortu.svg",
+    "source": "PartyMapper monogram",
+    "verified": false
   },
   "cy-birlesik-kibris-partisi": {
     "logo": "/data/logos/ffb57a1f41dfddbd5ee32bf624338415864f0f3c78ca8c636a840dc63758ff65.webp",
@@ -156620,6 +156561,52 @@
   },
   "sy-rlcs": {
     "file": "logos/sy-rlcs.svg",
+    "source": "PartyMapper monogram",
+    "verified": false
+  },
+  "bg-bl": {
+    "file": "logos/bg-bl.svg",
+    "source": "PartyMapper monogram",
+    "verified": false
+  },
+  "cy-ykp": {
+    "file": "logos/cy-ykp.svg",
+    "source": "PartyMapper monogram",
+    "verified": false
+  },
+  "cy-bkp": {
+    "file": "logos/cy-bkp.svg",
+    "source": "PartyMapper monogram",
+    "verified": false
+  },
+  "gb-lu": {
+    "file": "logos/gb-lu.svg",
+    "source": "PartyMapper monogram",
+    "verified": false
+  },
+  "gb-dls": {
+    "file": "logos/gb-dls.svg",
+    "source": "PartyMapper monogram",
+    "verified": false
+  },
+  "se-fv": {
+    "file": "logos/se-fv.svg",
+    "source": "PartyMapper monogram",
+    "verified": false
+  },
+  "tr-sol": {
+    "file": "logos/tr-sol.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sol_Parti.svg",
+    "verified": true
+  },
+  "hu-eb": {
+    "file": "logos/hu-eb.svg",
+    "source": "PartyMapper monogram",
+    "verified": false
+  },
+  "be-cwb": {
+    "file": "logos/be-cwb.svg",
     "source": "PartyMapper monogram",
     "verified": false
   }
