@@ -1853,6 +1853,9 @@ function buildGeography(raw) {
     ['MW', 'Malawi', [34.30, -13.25], 0.015],
     ['MZ', 'Mozambique', [35.53, -18.67], 0.025],
     ['MG', 'Madagascar', [46.87, -18.77], 0.025],
+    ['ER', 'Eritrea', [39.78, 15.18], 0.015],
+    ['DJ', 'Djibouti', [42.59, 11.83], 0.008],
+    ['SO', 'Somalia', [46.20, 5.15], 0.025],
   ]) {
     const shp = byCode(raw.countries, 'ISO_A2_EH', id);
     countries.push({
@@ -1864,8 +1867,17 @@ function buildGeography(raw) {
       regions: [],
     });
   }
+  const xsShape = byCode(raw.countries, 'ADM0_A3', 'SOL');
+  countries.push({
+    id: 'XS',
+    name: 'Somaliland',
+    continent: 'AF',
+    paths: packRings(featureRings(xsShape), worldWindow, 0.015),
+    label: [45.00, 9.60],
+    regions: [],
+  });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD', 'IN', 'GM', 'SN', 'ML', 'BF', 'NE', 'TD', 'SS', 'BW', 'LS', 'NA', 'SZ', 'ZW', 'ZM', 'AO', 'MW', 'MZ', 'MG']);
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD', 'IN', 'GM', 'SN', 'ML', 'BF', 'NE', 'TD', 'SS', 'BW', 'LS', 'NA', 'SZ', 'ZW', 'ZM', 'AO', 'MW', 'MZ', 'MG', 'ER', 'DJ', 'SO']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
@@ -1876,7 +1888,7 @@ function buildGeography(raw) {
     .map(feature=>packRings(featureRings(feature), northAmericaWindow, 0.025)).filter(paths=>paths.length)
     .map(paths=>({paths}));
   const contextAll = raw.countries.features.filter(({properties:p})=>
-    !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL','AQ'].includes(p.ISO_A2_EH)&&!naTerritoryCodes.has(p.ISO_A2_EH)&&!overseasNeCodes.has(p.ISO_A2_EH)&&!worldCountryCodes.has(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
+    !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL','AQ'].includes(p.ISO_A2_EH)&&!naTerritoryCodes.has(p.ISO_A2_EH)&&!overseasNeCodes.has(p.ISO_A2_EH)&&!worldCountryCodes.has(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN'&&p.ADM0_A3!=='SOL')
     .map(feature=>packRings(featureRings(feature), worldWindow, 0.035)).filter(paths=>paths.length)
     .map(paths=>({paths}));
   return {version:1,sources,bounds:mainlandWindow,countries,context,contextNA,contextAll};
