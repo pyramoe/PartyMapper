@@ -6361,7 +6361,8 @@
     ],
     "internationalAffiliations": [
       "CDI / Centrist Democrat International",
-      "IDU / International Democracy Union"
+      "IDU / International Democracy Union",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "government",
     "parliamentaryRepresentation": [
@@ -7802,7 +7803,8 @@
       "Centrism"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "opposition",
     "website": "https://www.pdc.cl/",
@@ -7818,7 +7820,8 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1395049"
+    "qid": "Q1395049",
+    "notes": "Suspended from ODCA on 9 August 2025."
   },
   {
     "id": "cl-pl",
@@ -8535,7 +8538,8 @@
       "FSP / São Paulo Forum",
       "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean",
       "IDU / International Democracy Union",
-      "SOVINTERN / International Socialist Network"
+      "SOVINTERN / International Socialist Network",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [
@@ -9150,7 +9154,8 @@
       "Conservatism"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "website": "https://www.democraciacristiana.com.ar/",
     "country": "AR",
@@ -10205,7 +10210,8 @@
     ],
     "internationalAffiliations": [
       "CDI / Centrist Democrat International",
-      "IDU / International Democracy Union"
+      "IDU / International Democracy Union",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "website": "https://ppc.pe/",
     "country": "PE",
@@ -10846,7 +10852,8 @@
     ],
     "internationalAffiliations": [
       "IDU / International Democracy Union",
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [
@@ -11479,7 +11486,8 @@
       "Christian left"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "country": "UY",
     "regions": [],
@@ -11819,7 +11827,11 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q108837483"
+    "qid": "Q108837483",
+    "formerNames": [
+      "Democratas"
+    ],
+    "notes": "Formed in February 2022 by the merger of Democratas (former ODCA member) and PSL; formal transfer of ODCA membership to União Brasil has not been independently confirmed."
   },
   {
     "id": "br-pp",
@@ -12190,7 +12202,8 @@
       "Liberalism"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "parliamentaryRepresentation": [
       {
@@ -12646,7 +12659,13 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2653287"
+    "qid": "Q2653287",
+    "internationalAffiliations": [
+      "ODCA / Christian Democrat Organization of America"
+    ],
+    "formerNames": [
+      "Partido Social Democrata Cristão"
+    ]
   },
   {
     "id": "br-mobiliza",
@@ -14378,7 +14397,8 @@
       "Christian humanism"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "country": "PY",
     "regions": [],
@@ -14717,7 +14737,8 @@
       "Social market economy"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "main-government",
     "parliamentaryRepresentation": [
@@ -15224,7 +15245,8 @@
       "Liberalism"
     ],
     "internationalAffiliations": [
-      "IDU / International Democracy Union"
+      "IDU / International Democracy Union",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "country": "BO",
     "regions": [],
@@ -17713,7 +17735,8 @@
       "Social market economy"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": null,
     "parliamentaryRepresentation": [],
@@ -17739,7 +17762,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "notes": "ODCA recognizes the opposition COPEI legítimo / COPEI ODCA leadership rather than the judicially appointed board."
   },
   {
     "id": "ve-elcambio",
@@ -20403,7 +20427,9 @@
     "website": "http://www.unioncivica.org.uy/",
     "wikipedia": "https://en.wikipedia.org/wiki/Civic_Union_(Uruguay)",
     "qid": "Q1581223",
-    "internationalAffiliations": [],
+    "internationalAffiliations": [
+      "ODCA / Christian Democrat Organization of America"
+    ],
     "governmentRole": null,
     "parliamentaryRepresentation": [],
     "results": [],
@@ -168117,5 +168143,31 @@
     "status": "extra-parliamentary",
     "notes": "Colombian left-wing party affiliated with the São Paulo Forum (FSP).",
     "source": "São Paulo Forum (FSP) directory"
+  },
+  {
+    "id": "ec-udc",
+    "country": "EC",
+    "nativeName": "Unión Demócrata Cristiana",
+    "englishName": "Christian Democratic Union",
+    "abbreviation": "UDC",
+    "formerNames": [
+      "Democracia Popular – Unión Demócrata Cristiana"
+    ],
+    "founded": "1964",
+    "ideology": [
+      "Christian democracy",
+      "Centrism"
+    ],
+    "position": "Centre",
+    "color": "#16A34A",
+    "wikipedia": "https://en.wikipedia.org/wiki/Christian_Democratic_Union_(Ecuador)",
+    "wikidataId": "Q5255586",
+    "internationalAffiliations": [
+      "ODCA / Christian Democrat Organization of America",
+      "CDI / Centrist Democrat International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Ecuadorian Christian democratic party (formerly Democracia Popular – UDC) historically affiliated with ODCA.",
+    "source": "ODCA directory; Wikipedia"
   }
 ]

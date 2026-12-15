@@ -7670,7 +7670,8 @@
       "Conservatism"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "main-government",
     "parliamentaryRepresentation": [
@@ -8084,7 +8085,8 @@
       "Christian democracy"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [
@@ -9292,7 +9294,8 @@
     ],
     "internationalAffiliations": [
       "CDI / Centrist Democrat International",
-      "WLFD / World League for Freedom and Democracy"
+      "WLFD / World League for Freedom and Democracy",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [
@@ -12659,7 +12662,8 @@
     "internationalAffiliations": [
       "CDI / Centrist Democrat International",
       "IDU / International Democracy Union",
-      "UPLA / Union of Latin American Parties"
+      "UPLA / Union of Latin American Parties",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "website": "https://www.pdc-cuba.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_of_Cuba",
@@ -12689,7 +12693,8 @@
       "Anti-communism"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "website": "https://www.oswaldopaya.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/Christian_Liberation_Movement",
@@ -13798,7 +13803,8 @@
       "CDI / Centrist Democrat International",
       "IDU / International Democracy Union",
       "UPLA / Union of Latin American Parties",
-      "PN / Patriots Network"
+      "PN / Patriots Network",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "government",
     "parliamentaryRepresentation": [
@@ -14278,7 +14284,10 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q6971514",
-    "website": "https://pnvc.org/"
+    "website": "https://pnvc.org/",
+    "internationalAffiliations": [
+      "ODCA / Christian Democrat Organization of America"
+    ]
   },
   {
     "id": "do-apd",
@@ -15608,7 +15617,8 @@
       "Conservatism"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/Rally_of_Progressive_National_Democrats",
     "regions": [],
@@ -15972,7 +15982,8 @@
     "internationalAffiliations": [
       "CDI / Centrist Democrat International",
       "IDU / International Democracy Union",
-      "UPLA / Union of Latin American Parties"
+      "UPLA / Union of Latin American Parties",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "opposition",
     "parliamentaryRepresentation": [
@@ -17033,7 +17044,8 @@
       "Conservatism"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "opposition",
     "parliamentaryRepresentation": [
@@ -17065,7 +17077,10 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q2732443",
-    "website": "http://partidopopular.com.pa/"
+    "website": "http://partidopopular.com.pa/",
+    "formerNames": [
+      "Partido Demócrata Cristiano"
+    ]
   },
   {
     "id": "pa-alianza",
@@ -18149,7 +18164,8 @@
       "Conservatism"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "government",
     "parliamentaryRepresentation": [
@@ -19483,7 +19499,8 @@
       "Conservatism"
     ],
     "internationalAffiliations": [
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "ODCA / Christian Democrat Organization of America"
     ],
     "governmentRole": "opposition",
     "parliamentaryRepresentation": [
@@ -22314,5 +22331,28 @@
     "status": "extra-parliamentary",
     "notes": "Historic Puerto Rican independence party affiliated with the São Paulo Forum (FSP).",
     "source": "São Paulo Forum (FSP) directory; Wikipedia"
+  },
+  {
+    "id": "ni-udc",
+    "country": "NI",
+    "nativeName": "Unión Demócrata Cristiana",
+    "englishName": "Christian Democratic Union",
+    "abbreviation": "UDC",
+    "founded": "1992",
+    "ideology": [
+      "Christian democracy",
+      "Social conservatism"
+    ],
+    "position": "Centre-right",
+    "color": "#15803D",
+    "wikipedia": "https://en.wikipedia.org/wiki/Christian_Democratic_Union_(Nicaragua)",
+    "wikidataId": "Q5109525",
+    "internationalAffiliations": [
+      "ODCA / Christian Democrat Organization of America",
+      "CDI / Centrist Democrat International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Nicaraguan Christian democratic party affiliated with ODCA.",
+    "source": "ODCA official membership directory; Wikipedia"
   }
 ]
