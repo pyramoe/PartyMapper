@@ -1834,7 +1834,28 @@ function buildGeography(raw) {
     regions: inRegions,
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD', 'IN']);
+  // Sahel & West/Central/East Africa: GM, SN, ML, BF, NE, TD, SS
+  for (const [id, name, label, tol] of [
+    ['GM', 'The Gambia', [-15.31, 13.44], 0.008],
+    ['SN', 'Senegal', [-14.45, 14.50], 0.015],
+    ['ML', 'Mali', [-3.99, 17.57], 0.025],
+    ['BF', 'Burkina Faso', [-1.56, 12.24], 0.015],
+    ['NE', 'Niger', [8.08, 17.61], 0.025],
+    ['TD', 'Chad', [18.73, 15.45], 0.025],
+    ['SS', 'South Sudan', [30.22, 6.88], 0.02],
+  ]) {
+    const shp = byCode(raw.countries, 'ISO_A2_EH', id);
+    countries.push({
+      id,
+      name,
+      continent: 'AF',
+      paths: packRings(featureRings(shp), worldWindow, tol),
+      label,
+      regions: [],
+    });
+  }
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD', 'IN', 'GM', 'SN', 'ML', 'BF', 'NE', 'TD', 'SS']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
