@@ -2075,3 +2075,10 @@
   - Verified **11** existing ODCA parties already tagged (including `pa-alianza` admitted 12 January 2026) and tagged **26** additional existing parties (`ar-pdc`, `ar-pj`, `aw-avp`, `bo-pdc`, `bo-mds`, `br-dc`, `br-psdb`, `cl-pdc`, `co-pcc-con`, `cr-pusc`, `cu-pdc`, `cu-mcl`, `cw-pnp`, `do-prsc`, `do-pnvc`, `sv-pdc`, `ht-rdnp`, `hn-dc`, `mx-pan`, `pa-pp`, `py-pdc`, `pe-ppc`, `uy-pdc`, `uy-pn`, `uy-uc`, `ve-copei`).
   - Preserved organizational succession and status notes: `cl-pdc` suspended 9 August 2025, `br-uniao` kept untagged with `Democratas` preserved in `formerNames` and notes, `br-dc` (`PSDC`) and `pa-pp` (`PDC`) predecessor names preserved, and `ve-copei` noting ODCA recognition of opposition COPEI legítimo.
   - Added **2 missing ODCA parties**: `ni-udc` (Unión Demócrata Cristiana, Nicaragua, `Q5109525`) and `ec-udc` (Unión Demócrata Cristiana, Ecuador, `Q5255586`) with SVG monograms in `data/logo-index.json`.
+
+## 16 December 2026 — Democracy in Europe Movement 2025 (DiEM25 / MERA25) Full Audit
+
+- Audited all **5** MERA25 national political parties and current/former **European Spring / DiEM25** affiliates across `data/parties.json` and `data/world-parties.json` (keeping electoral coalition/endorsement partners such as NFP, LFI, PCF, LAE, PRC, and Possibile separate from DiEM25 membership):
+  - Verified existing `epm-de-mera` (MERA25 Germany, preserving `Demokratie in Europa – DiEM25` alias without duplication), `it-mera25`, and `se-mera25`; tagged `gr-m25` (ΜέΡΑ25 Greece) with `"DiEM25 / Democracy in Europe Movement 2025"`.
+  - Added **MERA25 Netherlands** (`nl-mera25`, registered July 2025, launched September 2025, `https://mera25.nl/`) to `data/world-parties.json` with the verified official MERA25 logo in `data/logo-index.json`.
+  - Tagged current/former European Spring affiliates (`epm-at-wandel` adding `Keine von denen` alias, `candidate-471520f49035a8446b4b3e38` Alternativet terminated 2023, `fr-g-s` Génération.s, `pl-razem` departed 2022, `pt-l` LIVRE departed 2019) with historical status notes.
