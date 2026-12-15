@@ -2054,3 +2054,10 @@
   - Tagged **12** additional existing PES associates/observers/former members (`am-arf`, `by-bsdp-h`, `by-bsdp-nh`, `eg-esdp`, `ge-gd` former observer removed June 2023, `hu-mszdp`, `il-democrats`, `lv-lsdsp`, `ma-usfp`, `ps-fatah`, `epm-ro-proro`, `tn-ettakatol`).
   - Added **Party of Bulgarian Social Democrats** (`bg-pbs`, `Партия Български социалдемократи`, `Q127790`) to `data/world-parties.json` with SVG monogram in `data/logo-index.json`.
   - Recorded 2023–2026 suspension/expulsion statuses (`sk-smer` expelled Oct 2025, `sk-hlas` suspended, `tr-chp` suspended 2026, `ge-gd` observer removed June 2023) and preserved predecessor `formerNames` (`sp.a`, `ČSSD`, `Israeli Labor Party`, `Meretz`, `Democratici di Sinistra`, `Partidul Democrat din Moldova`, `SLD`, `Wiosna`) without duplicating dissolved organizations.
+
+## 16 December 2026 — CIPOML / ICMLPO (Unity & Struggle) Full Membership Audit
+
+- Audited all **35** current and former member organizations of the **International Conference of Marxist–Leninist Parties and Organizations (`ICMLPO / International Conference of Marxist–Leninist Parties and Organizations`, CIPOML / Unity & Struggle)** across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json` (kept distinct from Maoist ICMLPO, ICOR, and ICL):
+  - Verified **20** existing CIPOML parties already tagged (including `us-apl` admitted Nov 2024, `bj-pcb`, `no-revolution`, and `ir-toufan` whose Dec 25, 2025 termination was documented in `notes`).
+  - Tagged **4** additional existing organizations (`bd-cpbml-barua`, `cl-pcap` excluded 2024, `ma-annahj`, `ve-br` excluded 2024).
+  - Added **10 missing CIPOML current/former organizations** to `data/world-parties.json` (`dk-apk` Arbejderpartiet Kommunisterne, `gr-anasyntaxi` `Q3866643`, `in-rdo`, `pk-pmm`, `rs-rsrs`, `uy-rc` Reconstrucción Comunista, `bo-pcr`, `de-kpd-rm`, `no-kpml`, `uy-pcmlu`) with SVG monograms in `data/logo-index.json`.
