@@ -1963,3 +1963,9 @@
 - Audited documented founding, Executive Committee, Standing Committee, and General Assembly member parties of the **Council of African Political Parties (CAPP / CPPA)** across `data/world-parties.json` (distinguishing CAPP from APPI and regional internationals):
   - Added `"CAPP / Council of African Political Parties"` (canonical `ABBR / Name` format) to `internationalAffiliations` on **29 existing African parties** (`dz-fln`, `bi-cnddfdd`, `cd-pprd`, `dj-rpp`, `eg-wafd`, `gq-pdge`, `er-pfdj`, `et-pp`, `gh-ndc`, `gh-npp`, `mr-insaf`, `mr-tewassoul`, `ma-pjd`, `ma-istiqlal`, `mz-frelimo`, `ne-pnds`, `ng-apc`, `ng-pdp`, `rw-rpf`, `sn-apr`, `za-anc`, `ss-splm`, `sd-ncp`, `tz-ccm`, `td-mps`, `tn-ennahda`, `tn-nidaa`, `ug-nrm`, `zm-pf`).
   - Added **Federal Umma Party** (`sd-fup`, Sudan, `حزب الأمة الفيدرالي`, SVG monogram) to `data/world-parties.json`.
+
+## 16 December 2026 — European People's Party (EPP) Full Membership Audit
+
+- Audited all **99** European People's Party (EPP) ordinary, associate, observer, partner, suspended, and former member parties across `data/parties.json` and `data/world-parties.json`:
+  - All **99/99** parties were already present with full metadata, Wikidata QIDs, and official logos (92 already tagged with `"EPP / European People's Party"` in `europeanAffiliations`); added `"EPP / European People's Party"` to the remaining **7** current/former EPP partners and members (`epm-hu-fidesz`, `es-pnv`, `tr-ak-parti`, `lb-lf`, `lb-kataeb`, `ma-istiqlal`, `ma-rni`).
+  - Recorded `"EPP"` parliamentary group affiliation separately in `epGroups` (without conflating with organizational membership) for `de-familie` (Familien-Partei Deutschlands), `hu-tisza` (TISZA), `nl-bbb` (BoerBurgerBeweging), and `epm-nl-nsc` (Nieuw Sociaal Contract).
