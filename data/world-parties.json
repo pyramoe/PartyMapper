@@ -44562,7 +44562,9 @@
     "aliases": [],
     "formerNames": [
       "Israeli Labor Party",
-      "Meretz"
+      "Meretz",
+      "מפלגת העבודה הישראלית",
+      "מרצ"
     ],
     "founded": "2024",
     "status": "active",
@@ -44576,7 +44578,9 @@
       "Liberalism",
       "Zionism"
     ],
-    "europeanAffiliations": [],
+    "europeanAffiliations": [
+      "PES / Party of European Socialists"
+    ],
     "internationalAffiliations": [
       "PA / Progressive Alliance",
       "SI / Socialist International"
@@ -51600,7 +51604,9 @@
       "Nationalism",
       "Socialism"
     ],
-    "europeanAffiliations": [],
+    "europeanAffiliations": [
+      "PES / Party of European Socialists"
+    ],
     "internationalAffiliations": [
       "SI / Socialist International",
       "PA / Progressive Alliance",
@@ -63242,7 +63248,9 @@
       "Socialism",
       "Liberalism"
     ],
-    "europeanAffiliations": [],
+    "europeanAffiliations": [
+      "PES / Party of European Socialists"
+    ],
     "internationalAffiliations": [
       "SI / Socialist International",
       "PA / Progressive Alliance"
@@ -75005,7 +75013,10 @@
     "status": "active",
     "verifiedAt": "2026-12-09T11:58:53.572Z",
     "quality": "verified",
-    "qid": "Q2297130"
+    "qid": "Q2297130",
+    "europeanAffiliations": [
+      "PES / Party of European Socialists"
+    ]
   },
   {
     "id": "ma-pps",
@@ -78211,7 +78222,10 @@
     "status": "active",
     "verifiedAt": "2026-12-09T11:58:53.572Z",
     "quality": "verified",
-    "qid": "Q1371752"
+    "qid": "Q1371752",
+    "europeanAffiliations": [
+      "PES / Party of European Socialists"
+    ]
   },
   {
     "id": "tn-cpr",
@@ -153846,7 +153860,10 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T19:32:45.695Z",
-    "quality": "verified"
+    "quality": "verified",
+    "europeanAffiliations": [
+      "PES / Party of European Socialists"
+    ]
   },
   {
     "id": "ge-sdd",
@@ -153906,7 +153923,10 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T19:32:45.695Z",
-    "quality": "verified"
+    "quality": "verified",
+    "europeanAffiliations": [
+      "PES / Party of European Socialists"
+    ]
   },
   {
     "id": "lv-lsdsp",
@@ -153935,7 +153955,10 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T19:32:45.695Z",
-    "quality": "verified"
+    "quality": "verified",
+    "europeanAffiliations": [
+      "PES / Party of European Socialists"
+    ]
   },
   {
     "id": "eh-msp",
@@ -154056,7 +154079,10 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T19:35:55.721Z",
-    "quality": "verified"
+    "quality": "verified",
+    "europeanAffiliations": [
+      "PES / Party of European Socialists"
+    ]
   },
   {
     "id": "by-just-world",
@@ -167711,5 +167737,35 @@
     "status": "extra-parliamentary",
     "notes": "Member party of the Africa Liberal Network (ALN).",
     "source": "Africa Liberal Network (ALN) membership directory and annual reports"
+  },
+  {
+    "id": "bg-pbs",
+    "country": "BG",
+    "nativeName": "Партия Български социалдемократи",
+    "englishName": "Party of Bulgarian Social Democrats",
+    "abbreviation": "PBS",
+    "aliases": [
+      "Partiya Balgarski Sotsialdemokrati",
+      "Bulgarian Social Democrats"
+    ],
+    "founded": "1990",
+    "ideology": [
+      "Social democracy",
+      "Pro-Europeanism"
+    ],
+    "position": "Centre-left",
+    "color": "#DC2626",
+    "website": "http://www.pbs-d.bg/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Party_of_Bulgarian_Social_Democrats",
+    "wikidataId": "Q127790",
+    "europeanAffiliations": [
+      "PES / Party of European Socialists"
+    ],
+    "internationalAffiliations": [
+      "SI / Socialist International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Full member of the Party of European Socialists (PES) in Bulgaria.",
+    "source": "Party of European Socialists (PES) official membership directory; Wikipedia"
   }
 ]

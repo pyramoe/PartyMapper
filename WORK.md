@@ -2046,3 +2046,11 @@
   - Verified **18** existing ALN parties already tagged with `"ALN / Africa Liberal Network"`, and tagged **35** additional existing African parties (`ao-pld`, `bw-bmd`, `bf-adf-rda`, `bf-upc`, `ci-rhdp`, `cd-anader`, `cd-arc`, `cd-ensemble`, `et-ezema`, `gh-ppp`, `gn-ufdg`, `ke-odm`, `mg-mfm`, `mw-udf`, `ml-pdes`, `mr-tammam`, `ma-mp`, `ma-uc`, `ma-rni`, `mz-pdd`, `cg-mcddi`, `sn-pds`, `sn-apr`, `sn-rewmi`, `sl-pmdc`, `xs-kulmiye`, `ss-south-sudan-liberal-party`, `sd-liberal`, `sd-sfp`, `tz-cuf`, `tz-udp`, `tn-psl`, `ug-ldtp`, `zm-pac`, `zm-upnd`).
   - Preserved `Rassemblement des républicains` in `formerNames` on `ci-rhdp` and noted the November 2010 disaffiliations of `ao-pld`, `gq-udena`, and `tz-udp`.
   - Added **11 missing ALN member/former-member parties** (`cd-pnr`, `cd-psn`, `cd-umr`, `gq-udena`, `gn-puls`, `mw-fdd`, `ne-mrn-niya`, `sn-plc`, `so-cahdi`, `sd-ftp`, `tg-pt`) with SVG monograms in `data/logo-index.json`.
+
+## 16 December 2026 — Party of European Socialists (PES) Full Membership Audit
+
+- Audited all **67** Party of European Socialists (**PES**, formerly **CSP**) full, associate, observer, suspended, and former member parties across `data/parties.json` and `data/world-parties.json`:
+  - Verified **54** existing PES parties already carried `"PES / Party of European Socialists"` in `europeanAffiliations` (including `nl-pro` Progressief Nederland admitted Sept 2026, `fr-pp` Place publique, `rs-ssp` SSP, `xk-vv` Vetëvendosje, and `tr-yeni` YENİ Parti).
+  - Tagged **12** additional existing PES associates/observers/former members (`am-arf`, `by-bsdp-h`, `by-bsdp-nh`, `eg-esdp`, `ge-gd` former observer removed June 2023, `hu-mszdp`, `il-democrats`, `lv-lsdsp`, `ma-usfp`, `ps-fatah`, `epm-ro-proro`, `tn-ettakatol`).
+  - Added **Party of Bulgarian Social Democrats** (`bg-pbs`, `Партия Български социалдемократи`, `Q127790`) to `data/world-parties.json` with SVG monogram in `data/logo-index.json`.
+  - Recorded 2023–2026 suspension/expulsion statuses (`sk-smer` expelled Oct 2025, `sk-hlas` suspended, `tr-chp` suspended 2026, `ge-gd` observer removed June 2023) and preserved predecessor `formerNames` (`sp.a`, `ČSSD`, `Israeli Labor Party`, `Meretz`, `Democratici di Sinistra`, `Partidul Democrat din Moldova`, `SLD`, `Wiosna`) without duplicating dissolved organizations.
