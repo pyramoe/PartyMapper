@@ -2082,3 +2082,9 @@
   - Verified existing `epm-de-mera` (MERA25 Germany, preserving `Demokratie in Europa – DiEM25` alias without duplication), `it-mera25`, and `se-mera25`; tagged `gr-m25` (ΜέΡΑ25 Greece) with `"DiEM25 / Democracy in Europe Movement 2025"`.
   - Added **MERA25 Netherlands** (`nl-mera25`, registered July 2025, launched September 2025, `https://mera25.nl/`) to `data/world-parties.json` with the verified official MERA25 logo in `data/logo-index.json`.
   - Tagged current/former European Spring affiliates (`epm-at-wandel` adding `Keine von denen` alias, `candidate-471520f49035a8446b4b3e38` Alternativet terminated 2023, `fr-g-s` Génération.s, `pl-razem` departed 2022, `pt-l` LIVRE departed 2019) with historical status notes.
+
+## 16 December 2026 — ALBA Movimientos Full Audit
+
+- Audited political parties and party-like movements affiliated with **ALBA Movimientos (`ALBA / ALBA Movimientos`)** across `data/north-america-parties.json` and `data/world-parties.json` (kept distinct from intergovernmental ALBA-TCP, FSP, and IPA):
+  - Verified **20** existing organizations already tagged with `"ALBA / ALBA Movimientos"` and tagged **8** additional primary directory-listed organizations (`cl-mir`, `cu-pcc`, `ec-rc`, `mx-morena`, `us-psl`, `uy-fa`, `ve-pvv`, `ve-uc`).
+  - Added **2 missing primary ALBA Movimientos organizations**: **Left Alliance for National Democracy and Socialism (LANDS)** (`jm-lands`, Jamaica) and **Movimiento Patriótico Revolucionario Quebracho** (`ar-quebracho`, Argentina, `Q6025204`) with SVG monograms in `data/logo-index.json`.

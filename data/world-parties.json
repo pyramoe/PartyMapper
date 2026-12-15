@@ -8296,7 +8296,8 @@
     "quality": "curated",
     "qid": "Q1701173",
     "internationalAffiliations": [
-      "FSP / São Paulo Forum"
+      "FSP / São Paulo Forum",
+      "ALBA / ALBA Movimientos"
     ]
   },
   {
@@ -10787,7 +10788,8 @@
     ],
     "internationalAffiliations": [
       "FSP / São Paulo Forum",
-      "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean"
+      "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean",
+      "ALBA / ALBA Movimientos"
     ],
     "governmentRole": "main-government",
     "parliamentaryRepresentation": [
@@ -13135,7 +13137,8 @@
       "FSP / São Paulo Forum",
       "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean",
       "SOVINTERN / International Socialist Network",
-      "IPA / International Peoples' Assembly"
+      "IPA / International Peoples' Assembly",
+      "ALBA / ALBA Movimientos"
     ],
     "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [
@@ -160232,7 +160235,8 @@
     "status": "active",
     "governmentRole": "extra-parliamentary",
     "internationalAffiliations": [
-      "IPA / International Peoples' Assembly"
+      "IPA / International Peoples' Assembly",
+      "ALBA / ALBA Movimientos"
     ],
     "logoUrl": "/data/logos/f22203003e4e82c5278d9a31d7a44cf9cbe6346f81f20cb2f24e802818773219.svg",
     "sources": [
@@ -161366,7 +161370,8 @@
     "status": "active",
     "governmentRole": "extra-parliamentary",
     "internationalAffiliations": [
-      "WAP / World Anti-Imperialist Platform"
+      "WAP / World Anti-Imperialist Platform",
+      "ALBA / ALBA Movimientos"
     ],
     "logoUrl": "/data/logos/fae67ec3ce97b1312e240620b56973e6c0688f0a2c5df3e63f9fe2ed0849693e.svg",
     "sources": [
@@ -168203,5 +168208,31 @@
     "status": "extra-parliamentary",
     "notes": "Dutch national electoral wing of DiEM25; officially registered in July 2025 and publicly launched in September 2025.",
     "source": "MERA25 Netherlands (mera25.nl); DiEM25"
+  },
+  {
+    "id": "ar-quebracho",
+    "country": "AR",
+    "nativeName": "Movimiento Patriótico Revolucionario Quebracho",
+    "englishName": "Quebracho Revolutionary Patriotic Movement",
+    "abbreviation": "Quebracho",
+    "aliases": [
+      "MPR Quebracho"
+    ],
+    "founded": "1996",
+    "ideology": [
+      "Left-wing nationalism",
+      "Anti-imperialism",
+      "Revolutionary Peronism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "wikipedia": "https://es.wikipedia.org/wiki/Movimiento_Patri%C3%B3tico_Revolucionario_Quebracho",
+    "wikidataId": "Q6025204",
+    "internationalAffiliations": [
+      "ALBA / ALBA Movimientos"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Argentine revolutionary anti-imperialist political movement affiliated with ALBA Movimientos; historically linked to Corriente Nuestra Patria.",
+    "source": "ALBA Movimientos official organizational directory; Wikipedia"
   }
 ]
