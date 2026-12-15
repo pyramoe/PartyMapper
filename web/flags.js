@@ -1438,6 +1438,45 @@ const FLAGS = {
     }
     g.append(el('polygon', { points: pts.join(' '), fill: '#FFFFFF' }));
   }],
+  CF: ['custom', g => {
+    g.append(el('rect', { y: 0, width: 15, height: 2.55, fill: '#003082' }));
+    g.append(el('rect', { y: 2.5, width: 15, height: 2.55, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 5, width: 15, height: 2.55, fill: '#289728' }));
+    g.append(el('rect', { y: 7.5, width: 15, height: 2.55, fill: '#FFCE00' }));
+    g.append(el('rect', { x: 6.25, y: 0, width: 2.5, height: 10, fill: '#D21034' }));
+    const pts = [];
+    for (let i = 0; i < 10; i++) {
+      const r = i % 2 === 0 ? 1.0 : 0.4;
+      const a = (i * Math.PI) / 5 - Math.PI / 2;
+      pts.push(`${(2.4 + r * Math.cos(a)).toFixed(2)},${(1.25 + r * Math.sin(a)).toFixed(2)}`);
+    }
+    g.append(el('polygon', { points: pts.join(' '), fill: '#FFCE00' }));
+  }],
+  CG: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 10, fill: '#FBDE4A' }));
+    g.append(el('polygon', { points: '0,0 10,0 0,10', fill: '#009543' }));
+    g.append(el('polygon', { points: '15,0 15,10 5,10', fill: '#DC241F' }));
+  }],
+  GQ: ['custom', g => {
+    g.append(el('rect', { y: 0, width: 15, height: 3.38, fill: '#3E9A00' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.38, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.38, fill: '#E32118' }));
+    g.append(el('polygon', { points: '0,0 4.2,5 0,10', fill: '#0073CE' }));
+    g.append(el('circle', { cx: 8.5, cy: 5, r: 1.0, fill: '#8B6F47' }));
+  }],
+  GA: ['h', '#009E60', '#FCD116', '#3A75C4'],
+  GW: ['custom', g => {
+    g.append(el('rect', { x: 5, y: 0, width: 10, height: 5.05, fill: '#FCD116' }));
+    g.append(el('rect', { x: 5, y: 5, width: 10, height: 5.05, fill: '#009E49' }));
+    g.append(el('rect', { x: 0, y: 0, width: 5.05, height: 10, fill: '#CE1126' }));
+    const pts = [];
+    for (let i = 0; i < 10; i++) {
+      const r = i % 2 === 0 ? 1.6 : 0.62;
+      const a = (i * Math.PI) / 5 - Math.PI / 2;
+      pts.push(`${(2.5 + r * Math.cos(a)).toFixed(2)},${(5 + r * Math.sin(a)).toFixed(2)}`);
+    }
+    g.append(el('polygon', { points: pts.join(' '), fill: '#000000' }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
