@@ -1939,3 +1939,9 @@
 - Audited all **72** ICOR founding, full, inactive, observer, and former member parties across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
   - Added `"ICOR"` to `internationalAffiliations` on **15 existing parties** that were missing the tag (31 were already tagged, 0 duplicates).
   - Added **26 missing active/underground ICOR organizations** to `data/world-parties.json` — including **Party of Labour (Serbia)** (`rs-pr`, `Q2054928`, official PNG logo), **CPI (ML) Mass Line** (`in-cpiml-mass-line`, `Q135440883`, official PNG logo), **Revolutionary Socialist Party (Peru)** (`pe-psr`, `Q17086663`), **UPC–MANIDEM** (`cm-upc-manidem`), **Communist Party of South Africa (Marxist-Leninist)** (`za-cpsa-ml`), and 21 additional ICOR revolutionary organizations with crimson SVG monograms.
+
+## 15 December 2026 — International affiliation naming normalization
+
+- Merged duplicate international affiliation labels across all four catalogs (108 → 61 distinct `internationalAffiliations` values; 21 → 20 `europeanAffiliations`) and rewrote every label as `ABBREVIATION / Full name` (e.g. `Socialist International`, `SI` → `SI / Socialist International`; `Centrist Democrat International`, `IDC-CDI`, `IDC / …` → `CDI / Centrist Democrat International`; `CIPOML` and `ICMLPO` → `ICMLPO / International Conference of Marxist–Leninist Parties and Organizations`). 1,192 party records updated.
+- European party federations previously recorded under `internationalAffiliations` (`ALDE`, `European People's Party`, `European Conservatives and Reformists Party`, `European Green Party`, `European Pirate Party`) now live only in `europeanAffiliations` using the existing canonical labels.
+- Updated `scripts/enrich-wikidata-metadata.mjs` so future Wikidata enrichment writes the same canonical labels.

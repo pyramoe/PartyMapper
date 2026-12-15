@@ -45,21 +45,21 @@ const EU_AFFILIATIONS = new Map([
 ]);
 
 const INTL_AFFILIATIONS = new Map([
-  ['Q159454', 'Socialist International'],
-  ['Q13361001', 'Progressive Alliance'],
-  ['Q159841', 'Liberal International'],
-  ['Q841190', 'International Democracy Union'],
-  ['Q242006', 'Centrist Democrat International'],
-  ['Q1191944', 'Global Greens'],
-  ['Q1848883', 'International Meeting of Communist and Workers\' Parties'],
-  ['Q463506', 'Fourth International'],
-  ['Q219428', 'Fourth International'],
-  ['Q126114328', 'Revolutionary Communist International'],
-  ['Q1518229', 'International Socialist Tendency'],
-  ['Q957054', 'International Socialist Alternative'],
-  ['Q1144139', 'Committee for a Workers\' International'],
-  ['Q742560', 'Pirate Parties International'],
-  ['Q48797023', 'Progressive International'],
+  ['Q159454', 'SI / Socialist International'],
+  ['Q13361001', 'PA / Progressive Alliance'],
+  ['Q159841', 'LI / Liberal International'],
+  ['Q841190', 'IDU / International Democracy Union'],
+  ['Q242006', 'CDI / Centrist Democrat International'],
+  ['Q1191944', 'GG / Global Greens'],
+  ['Q1848883', 'IMCWP / International Meeting of Communist and Workers\' Parties'],
+  ['Q463506', 'FI / Fourth International'],
+  ['Q219428', 'FI / Fourth International'],
+  ['Q126114328', 'RCI / Revolutionary Communist International'],
+  ['Q1518229', 'IST / International Socialist Tendency'],
+  ['Q957054', 'ISA / International Socialist Alternative'],
+  ['Q1144139', 'CWI / Committee for a Workers\' International'],
+  ['Q742560', 'PPI / Pirate Parties International'],
+  ['Q48797023', 'PI / Progressive International'],
 ]);
 
 const POSITION_MAP = new Map([
