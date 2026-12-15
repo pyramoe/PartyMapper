@@ -1927,3 +1927,9 @@
 - Audited the **African Socialist International (ASI)** transnational sections and affiliated mass organization:
   - Updated existing `us-african-people-s-socialist-party` in `data/north-america-parties.json` with `"African Socialist International"` and the official Wikipedia APSP logo (`File:African People's Socialist Party logo.png`).
   - Added 5 transnational APSP national sections (`bs-apsp`, `na-apsp`, `sl-apsp`, `za-apsp`, `gb-apsp`, sharing `Q4689879` and the official APSP logo so bordering sections like Namibia and South Africa merge cleanly) plus **International People's Democratic Uhuru Movement** (`us-inpdum`, `https://inpdum.org/`, SVG monogram) to `data/world-parties.json`.
+
+## 15 December 2026 — International Meeting of Communist and Workers' Parties (IMCWP / SolidNet) Full Membership Audit
+
+- Audited all **121** International Meeting of Communist and Workers' Parties (IMCWP / SolidNet) member, working-group, and participating communist/workers' parties across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
+  - Added `"IMCWP"` to `internationalAffiliations` on **21 existing parties** that were missing the tag (81 were already tagged, 0 duplicates; excluded defunct 1921–1940 `ch-kps`).
+  - Added **18 missing active/banned IMCWP communist parties** to `data/world-parties.json` (`at-pda`, `az-akp`, `ba-rkp`, `dk-kp`, `dk-dkp`, `fi-skp`, `fi-ktp`, `de-dkp`, `lv-lsp`, `nl-ncpn`, `mk-skm`, `pl-kpp`, `ru-cpsu-2001`, `sk-kss`, `es-pcte`, `se-skp`, `tr-tkp`, `ua-sku`) — all 18 with verified Wikidata QIDs, Wikipedia URLs, **10 official Wikipedia logos** (`az-akp`, `dk-kp`, `dk-dkp`, `de-dkp`, `lv-lsp`, `nl-ncpn`, `es-pcte`, `se-skp`, `tr-tkp`, `ua-sku`), and crimson `#C8102E` SVG monograms for the remaining 8.
