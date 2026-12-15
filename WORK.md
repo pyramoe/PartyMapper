@@ -2101,3 +2101,9 @@
 - Audited the **International Eurasian Movement (`IEM / International Eurasian Movement`, `Международное общественное движение «Евразийское движение»`, founded 20 November 2003)** across `data/parties.json` and `data/world-parties.json`:
   - Added `ru-iem` (`Q18159431`, official Wikimedia Commons SVG logo `logos/ru-iem.svg`), `ua-bratstvo` (Brotherhood, `Q9178584`, official Wikimedia Commons PNG logo `logos/ua-bratstvo.png`, noting mid-2000s Supreme Council connection), and `ua-pspu` (Progressive Socialist Party of Ukraine, `Q947126`, banned June 2022, noting historical Supreme Council connection).
   - Tagged `epm-tr-vatan` (`Vatan Partisi`, preserving `İşçi Partisi` in `formerNames`) with `"IEM / International Eurasian Movement"`, while keeping historical-contact parties (`FPÖ`, `RN`, `SYRIZA`, `Jobbik`, `Lega`, `LDPR`, `Rodina`, `United Russia`, etc.) separate from formal IEM membership.
+
+## 16 December 2026 — International Socialist Tendency (IST) Full Audit
+
+- Audited all **33** official directory and documented sympathizing organizations of the **International Socialist Tendency (`IST / International Socialist Tendency`)** across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json` (kept distinct from ISA, ISp, ISL, and broader electoral parties such as Enhedslisten, NPA, Die Linke, ANTARSYA, PBP, Rødt, AAC, and DSA):
+  - Verified **19** existing IST organizations already tagged and tagged `nz-sa` (Socialist Aotearoa, New Zealand).
+  - Added **13 missing IST organizations** to `data/world-parties.json` (`bw-isbo`, `fi-sl`, `fr-quefaire`, `gh-iso`, `pk-rso`, `za-kl`, `se-is`, `th-swt`, `tr-marx21`, `br-revolutas`, `de-marx21` preserving `Linksruck` in `formerNames` and noting 2023 fragmentation, `de-rl`, and `sy-rlcs`) with SVG monograms registered in `data/logo-index.json`.
