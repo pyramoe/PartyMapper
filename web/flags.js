@@ -1329,6 +1329,7 @@ const FLAGS = {
     }
     g.append(el('polygon', { points: pts.join(' '), fill: 'none', stroke: '#FCDD09', 'stroke-width': 0.4 }));
   }],
+  NG: ['v', '#008751', '#FFFFFF', '#008751'],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
