@@ -539,6 +539,11 @@ function isNonPartisanPlaceholder(party) {
     || /^(?:non-?partisan|independents?)$/i.test(String(party?.englishName || party?.nativeName || '').trim());
 }
 
+function isNonPartyRuler(party) {
+  if (party?.governmentRole !== 'main-government') return false;
+  return /(?:^|-)(?:house-of-[a-z-]+|holy-see|taliban|transition|mpsr|cnsp|sac|hts|pfdj|polisario|saf|gnu)$/i.test(String(party?.id || ''));
+}
+
 function govRoleRank(party) {
   if (party?.governmentRole === 'main-government') return 4;
   if (party?.governmentRole === 'government') return 3;
@@ -571,9 +576,10 @@ function pickRankedForTerritory(list, territory, rankIndex) {
   const seated = list.filter(p => partySeats(p) > 0);
   const hasRealMultiPartySeats = seated.some(p => !isNonPartisanPlaceholder(p));
   const mainGov = list.filter(p => p.governmentRole === 'main-government').sort(comparePartySize);
-  // In absolute monarchies / non-party regimes (e.g., Saudi Arabia, UAE, Qatar, Oman, Bahrain, Brunei, Eswatini, Vatican, Afghanistan, Eritrea),
-  // place the ruling royal house / governing body ahead of non-partisan council placeholders.
-  if (!hasRealMultiPartySeats && mainGov.length) {
+  const topBySize = [...list].sort((a, b) => comparePartySize(a, b) || govRoleRank(b) - govRoleRank(a))[0];
+  // In absolute monarchies, non-party regimes, and military/transitional authorities (e.g., Saudi Arabia, Kuwait, UAE, Qatar, Oman, Bahrain, Brunei, Eswatini, Vatican, Afghanistan, Eritrea, Mali, Burkina Faso, Niger, Syria, Myanmar),
+  // place the ruling royal house or governing authority at #1 ahead of non-partisan council placeholders or dissolved-parliament parties.
+  if (mainGov.length && (!hasRealMultiPartySeats || isNonPartisanPlaceholder(topBySize) || isNonPartyRuler(mainGov[0]))) {
     const rest = list.filter(p => p.id !== mainGov[0].id).sort((a, b) => comparePartySize(a, b) || govRoleRank(b) - govRoleRank(a));
     const ordered = [mainGov[0], ...rest];
     return ordered[rankIndex] ?? ordered[0] ?? null;
