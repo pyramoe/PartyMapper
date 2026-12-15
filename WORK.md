@@ -1886,3 +1886,9 @@
 - Audited all **28** Patriots Network (PN) parties and participating organizations across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json` (distinguishing `"Patriots Network"` from `"Patriots.eu"` / `"Patriots for Europe"`):
   - Added `"Patriots Network"` to `internationalAffiliations` on **27 existing parties** (`be-vb`, `bg-vaz`, `co-cd`, `hr-domino`, `do-fp`, `do-pqdc`, `do-prsc`, `sv-ni`, `fr-rn`, `epm-ge-ppg`, `de-afd`, `hn-pnh`, `in-bjp`, `it-lega`, `jp-sanseito`, `md-ppda`, `nl-fvd`, `py-anr`, `pe-rp`, `pl-pis`, `pt-ch`, `ro-aur`, `sk-republika`, `si-sds`, `es-vox`, `es-salf`, `us-gop`).
   - Added **Republicans for National Renewal** (`us-rnr`, `Q111947549`, `https://rnrenewal.org/`, SVG monogram) to `data/world-parties.json`.
+
+## 15 December 2026 — Progressive International (PI) Full Membership Audit
+
+- Audited all **36** Progressive International (PI) founding, full, associate, and indirectly affiliated (**DiEM25**, **Coalition for Revolution (CORE)**) parties and political movements across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
+  - Added `"Progressive International"` (plus `"DiEM25"` / `"Coalition for Revolution"` where applicable) to `internationalAffiliations` on **17 existing parties** (`af-spa`, `al-lb`, `cl-fa`, `co-ph`, `co-tsc`, `cr-fa`, `sz-pudemo`, `epm-de-mera`, `gt-semilla`, `hn-libre`, `ke-cpmk`, `na-lpm`, `ng-aac`, `ng-swl`, `pk-hkp`, `pl-razem`, `tz-act`; 7 were already tagged).
+  - Added **12 missing active/unregistered PI organizations** to `data/world-parties.json` (`cl-ukamau`, `co-cdp`, `hn-luchemos`, `it-mera25`, `it-officine`, `ng-core`, `ng-tib`, `pl-as`, `za-abm` `Q644673`, `se-mera25`, `ch-fa` `Q65127119`, `gb-momentum` `Q22079985`) with **5 official Wikipedia logos** (`it-mera25`, `se-mera25`, `za-abm`, `ch-fa`, `gb-momentum`) and SVG monograms for the remaining 7.
