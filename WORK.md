@@ -1969,3 +1969,9 @@
 - Audited all **99** European People's Party (EPP) ordinary, associate, observer, partner, suspended, and former member parties across `data/parties.json` and `data/world-parties.json`:
   - All **99/99** parties were already present with full metadata, Wikidata QIDs, and official logos (92 already tagged with `"EPP / European People's Party"` in `europeanAffiliations`); added `"EPP / European People's Party"` to the remaining **7** current/former EPP partners and members (`epm-hu-fidesz`, `es-pnv`, `tr-ak-parti`, `lb-lf`, `lb-kataeb`, `ma-istiqlal`, `ma-rni`).
   - Recorded `"EPP"` parliamentary group affiliation separately in `epGroups` (without conflating with organizational membership) for `de-familie` (Familien-Partei Deutschlands), `hu-tisza` (TISZA), `nl-bbb` (BoerBurgerBeweging), and `epm-nl-nsc` (Nieuw Sociaal Contract).
+
+## 16 December 2026 — Hizb ut-Tahrir (HT) Transnational Sections Audit
+
+- Audited all documented national and regional sections of **Hizb ut-Tahrir** (`HT / Hizb ut-Tahrir`, `Q493302`) across 38 requested countries (+ Algeria, Kuwait, Sudan already present = 41 total sections):
+  - Ensured all 20 existing `Q493302` records carry `"HT / Hizb ut-Tahrir"` cleanly (updated 3 missing the tag).
+  - Added **21 missing documented national/regional sections** (`au-ht`, `az-ht`, `be-ht`, `ca-ht`, `cn-ht`, `dk-ht`, `fr-ht`, `de-ht`, `in-ht`, `id-ht`, `my-ht`, `nl-ht`, `ru-ht`, `za-ht`, `se-ht`, `tz-ht`, `tr-ht`, `tm-ht`, `ua-ht`, `gb-ht`, `us-ht`) to `data/world-parties.json`, recording country-specific bans/proscriptions (including UK Jan 2024, India Oct 2024, Indonesia 2017, Germany 2003, Russia 2003) and linking all sections to `Q493302` and the official Wikimedia Commons SVG flag (`File:Flag_of_Hizb_ut-Tahrir.svg`) so bordering sections merge cleanly on the map.
