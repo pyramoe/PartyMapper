@@ -534,7 +534,21 @@ function pickEpForTerritory(list, territory) {
   return ranked[0] ?? null;
 }
 
+function isNonPartisanPlaceholder(party) {
+  return /-(?:nonpartisan|ind)$/i.test(String(party?.id || ''))
+    || /^(?:non-?partisan|independents?)$/i.test(String(party?.englishName || party?.nativeName || '').trim());
+}
+
+function govRoleRank(party) {
+  if (party?.governmentRole === 'main-government') return 4;
+  if (party?.governmentRole === 'government') return 3;
+  if (party?.governmentRole === 'junior-government') return 2;
+  if (party?.governmentRole === 'support') return 1;
+  return 0;
+}
+
 function pickRankedForTerritory(list, territory, rankIndex) {
+  if (!list.length) return null;
   const fallbackIds = REGIONAL_FALLBACK_LEADERS[territory?.id];
   if (fallbackIds?.[rankIndex]) {
     const hit = list.find(p => p.id === fallbackIds[rankIndex]);
@@ -551,11 +565,21 @@ function pickRankedForTerritory(list, territory, rankIndex) {
       const hit = results.find(r => /kurdistan region/i.test(String(r?.election || '')) && Number.isFinite(Number(r?.voteShare)));
       return hit ? Number(hit.voteShare) : 0;
     };
-    const rankedKrg = list.filter(p => krgSeats(p) > 0).sort((a, b) => krgSeats(b) - krgSeats(a) || krgShare(b) - krgShare(a));
-    return rankedKrg[rankIndex] ?? null;
+    const rankedKrg = [...list].sort((a, b) => krgSeats(b) - krgSeats(a) || krgShare(b) - krgShare(a) || comparePartySize(a, b));
+    return rankedKrg[rankIndex] ?? rankedKrg[0] ?? null;
   }
-  const ranked = list.filter(p => partySeats(p) > 0).sort(comparePartySize);
-  return ranked[rankIndex] ?? null;
+  const seated = list.filter(p => partySeats(p) > 0);
+  const hasRealMultiPartySeats = seated.some(p => !isNonPartisanPlaceholder(p));
+  const mainGov = list.filter(p => p.governmentRole === 'main-government').sort(comparePartySize);
+  // In absolute monarchies / non-party regimes (e.g., Saudi Arabia, UAE, Qatar, Oman, Bahrain, Brunei, Eswatini, Vatican, Afghanistan, Eritrea),
+  // place the ruling royal house / governing body ahead of non-partisan council placeholders.
+  if (!hasRealMultiPartySeats && mainGov.length) {
+    const rest = list.filter(p => p.id !== mainGov[0].id).sort((a, b) => comparePartySize(a, b) || govRoleRank(b) - govRoleRank(a));
+    const ordered = [mainGov[0], ...rest];
+    return ordered[rankIndex] ?? ordered[0] ?? null;
+  }
+  const ordered = [...list].sort((a, b) => comparePartySize(a, b) || govRoleRank(b) - govRoleRank(a));
+  return ordered[rankIndex] ?? ordered[0] ?? null;
 }
 
 function partyEpSeats(party) {
@@ -1372,6 +1396,7 @@ function bindEvents() {
   };
   if ($('autofill-main-gov')) {
     $('autofill-main-gov').onclick = () => runAutofill('Main government party', (list, territory) => {
+      if (!list.length) return null;
       const main = list.filter(p => p.governmentRole === 'main-government').sort(comparePartySize);
       if (main.length) return main[0];
       const fallbackId = REGIONAL_GOV_FALLBACK[territory?.id];
@@ -1379,38 +1404,51 @@ function bindEvents() {
         const hit = list.find(p => p.id === fallbackId);
         if (hit) return hit;
       }
-      const gov = list.filter(p => p.governmentRole === 'government').sort(comparePartySize);
-      return gov[0] ?? null;
+      const gov = list.filter(p => p.governmentRole === 'government' || p.governmentRole === 'junior-government').sort(comparePartySize);
+      if (gov.length) return gov[0];
+      const support = list.filter(p => p.governmentRole === 'support').sort(comparePartySize);
+      if (support.length) return support[0];
+      return pickRankedForTerritory(list, territory, 0);
     });
   }
   if ($('autofill-main-opp')) {
-    $('autofill-main-opp').onclick = () => runAutofill('Main opposition party', list => {
+    $('autofill-main-opp').onclick = () => runAutofill('Main opposition party', (list, territory) => {
+      if (!list.length) return null;
       const main = list.filter(p => p.governmentRole === 'main-opposition').sort(comparePartySize);
       if (main.length) return main[0];
       const opp = list.filter(p => p.governmentRole === 'opposition').sort(comparePartySize);
-      return opp[0] ?? null;
+      if (opp.length) return opp[0];
+      const nonGov = list.filter(p => !/government|support/i.test(String(p.governmentRole || ''))).sort(comparePartySize);
+      if (nonGov.length) return nonGov[0];
+      return pickRankedForTerritory(list, territory, 1) ?? pickRankedForTerritory(list, territory, 0);
     });
   }
   if ($('autofill-oldest')) {
     $('autofill-oldest').onclick = () => runAutofill('Oldest party', list => {
+      if (!list.length) return null;
       const dated = list.filter(p => foundedYear(p) !== null);
-      if (!dated.length) return null;
+      if (!dated.length) return chooseFromMatches(list);
       const minYear = Math.min(...dated.map(foundedYear));
       return chooseFromMatches(dated.filter(p => foundedYear(p) === minYear));
     });
   }
   if ($('autofill-newest')) {
     $('autofill-newest').onclick = () => runAutofill('Newest party', list => {
+      if (!list.length) return null;
       const dated = list.filter(p => foundedYear(p) !== null);
-      if (!dated.length) return null;
+      if (!dated.length) return chooseFromMatches(list);
       const maxYear = Math.max(...dated.map(foundedYear));
       return chooseFromMatches(dated.filter(p => foundedYear(p) === maxYear));
     });
   }
   if ($('autofill-random-parl')) {
-    $('autofill-random-parl').onclick = () => runAutofill('Random parliamentary', list => {
+    $('autofill-random-parl').onclick = () => runAutofill('Random parliamentary', (list, territory) => {
+      if (!list.length) return null;
       const parl = list.filter(p => partySeats(p) > 0);
-      return parl.length ? parl[Math.floor(Math.random() * parl.length)] : null;
+      if (parl.length) return parl[Math.floor(Math.random() * parl.length)];
+      const any = list.filter(p => partyAnySeats(p) > 0);
+      if (any.length) return any[Math.floor(Math.random() * any.length)];
+      return pickRankedForTerritory(list, territory, 0);
     });
   }
   if ($('autofill-random')) {
