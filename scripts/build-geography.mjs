@@ -1843,6 +1843,12 @@ function buildGeography(raw) {
     ['NE', 'Niger', [8.08, 17.61], 0.025],
     ['TD', 'Chad', [18.73, 15.45], 0.025],
     ['SS', 'South Sudan', [30.22, 6.88], 0.02],
+    ['BW', 'Botswana', [24.68, -22.33], 0.02],
+    ['LS', 'Lesotho', [28.23, -29.61], 0.01],
+    ['NA', 'Namibia', [18.49, -22.96], 0.025],
+    ['SZ', 'Eswatini', [31.47, -26.52], 0.008],
+    ['ZW', 'Zimbabwe', [29.15, -19.02], 0.02],
+    ['ZM', 'Zambia', [27.85, -13.13], 0.025],
   ]) {
     const shp = byCode(raw.countries, 'ISO_A2_EH', id);
     countries.push({
@@ -1855,7 +1861,7 @@ function buildGeography(raw) {
     });
   }
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD', 'IN', 'GM', 'SN', 'ML', 'BF', 'NE', 'TD', 'SS']);
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD', 'IN', 'GM', 'SN', 'ML', 'BF', 'NE', 'TD', 'SS', 'BW', 'LS', 'NA', 'SZ', 'ZW', 'ZM']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
