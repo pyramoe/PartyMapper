@@ -3264,7 +3264,10 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q113009668"
+    "qid": "Q113009668",
+    "internationalAffiliations": [
+      "Patriots Network"
+    ]
   },
   {
     "id": "jp-cpj",
@@ -6121,7 +6124,8 @@
     "internationalAffiliations": [
       "IDU / International Democracy Union",
       "Centrist Democrat International",
-      "ODCA"
+      "ODCA",
+      "Patriots Network"
     ],
     "governmentRole": "government",
     "parliamentaryRepresentation": [
@@ -9714,7 +9718,10 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q101116021"
+    "qid": "Q101116021",
+    "internationalAffiliations": [
+      "Patriots Network"
+    ]
   },
   {
     "id": "pe-pbg",
@@ -13776,7 +13783,8 @@
       "Nationalism"
     ],
     "internationalAffiliations": [
-      "IDU / International Democracy Union"
+      "IDU / International Democracy Union",
+      "Patriots Network"
     ],
     "governmentRole": "main-government",
     "parliamentaryRepresentation": [
@@ -108711,7 +108719,8 @@
       "Populism"
     ],
     "internationalAffiliations": [
-      "IDU"
+      "IDU",
+      "Patriots Network"
     ],
     "governmentRole": "main-government",
     "parliamentaryRepresentation": [
@@ -158204,6 +158213,40 @@
     "logoUrl": "/data/logos/740c836c6bc3983fa34d94509a3b96d95950d3c5ed0c85817381ba3a968f10cf.svg",
     "sources": [
       "SOVINTERN"
+    ]
+  },
+  {
+    "id": "us-rnr",
+    "country": "US",
+    "name": "Republicans for National Renewal",
+    "englishName": "Republicans for National Renewal",
+    "fullName": "Republicans for National Renewal",
+    "abbreviation": "RNR",
+    "ideology": [
+      "National populism",
+      "National conservatism",
+      "Right-wing populism"
+    ],
+    "politicalPosition": "Far-right",
+    "founded": "2019",
+    "color": "#1B2A4A",
+    "colors": [
+      "#1B2A4A",
+      "#B22234",
+      "#FFFFFF"
+    ],
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "internationalAffiliations": [
+      "Patriots Network"
+    ],
+    "wikidataId": "Q111947549",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Republicans_for_National_Renewal",
+    "website": "https://rnrenewal.org/",
+    "logoUrl": "/data/logos/55315d4e80445fcd07282258e0dd6bfa5907ebbf2d0dcc31be72d7976e8e1f36.svg",
+    "sources": [
+      "Patriots Network",
+      "Wikipedia"
     ]
   }
 ]

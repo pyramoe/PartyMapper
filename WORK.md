@@ -1880,3 +1880,9 @@
 - Audited all **92** International Socialist Network (**SOVINTERN – For Socialism in the 21st Century**) founding, member, signatory, and affiliated parties/movements across `data/parties.json`, `data/north-america-parties.json`, `data/territory-parties.json`, and `data/world-parties.json`:
   - Added `"SOVINTERN"` to `internationalAffiliations` on **57 existing parties** across all four catalogs without creating duplicates.
   - Added **35 missing active/unregistered SOVINTERN parties and movements** to `data/world-parties.json` — including **Authentic Socialist Party** (`ar-psa`, `Q4825877`, official PNG logo), **New Communist Party of Yugoslavia** (`rs-nkpj`, `Q1559430`, official SVG logo), **Communist Party (Switzerland)** (`ch-pc`, `Q16587364`, official logo), **United People for Social Renovation** (`cm-purs`, `Q48809388`), **Romanian Socialist Party** (`ro-psr`), and 30 additional regional/national SOVINTERN movements with crimson `#C8102E` SVG monograms.
+
+## 15 December 2026 — Patriots Network (PN) Full Membership Audit
+
+- Audited all **28** Patriots Network (PN) parties and participating organizations across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json` (distinguishing `"Patriots Network"` from `"Patriots.eu"` / `"Patriots for Europe"`):
+  - Added `"Patriots Network"` to `internationalAffiliations` on **27 existing parties** (`be-vb`, `bg-vaz`, `co-cd`, `hr-domino`, `do-fp`, `do-pqdc`, `do-prsc`, `sv-ni`, `fr-rn`, `epm-ge-ppg`, `de-afd`, `hn-pnh`, `in-bjp`, `it-lega`, `jp-sanseito`, `md-ppda`, `nl-fvd`, `py-anr`, `pe-rp`, `pl-pis`, `pt-ch`, `ro-aur`, `sk-republika`, `si-sds`, `es-vox`, `es-salf`, `us-gop`).
+  - Added **Republicans for National Renewal** (`us-rnr`, `Q111947549`, `https://rnrenewal.org/`, SVG monogram) to `data/world-parties.json`.
