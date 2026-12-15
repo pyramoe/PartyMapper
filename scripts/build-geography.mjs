@@ -1877,7 +1877,30 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD', 'IN', 'GM', 'SN', 'ML', 'BF', 'NE', 'TD', 'SS', 'BW', 'LS', 'NA', 'SZ', 'ZW', 'ZM', 'AO', 'MW', 'MZ', 'MG', 'ER', 'DJ', 'SO']);
+  // Ethiopia (ET) — 9 minimal regions matching strictly regional party availability
+  const etShape = byCode(raw.countries, 'ISO_A2_EH', 'ET');
+  const etFeats = admin10Features.filter(f => f.properties.iso_a2 === 'ET' && f.properties.iso_3166_2);
+  const etRegions = buildGroupedRegions(etFeats, [
+    { id: 'ET-0', name: 'Addis Ababa, Dire Dawa & Harari', match: f => ['ET-AA', 'ET-DD', 'ET-HA'].includes(f.properties.iso_3166_2) },
+    { id: 'ET-TI', name: 'Tigray', match: f => f.properties.iso_3166_2 === 'ET-TI' },
+    { id: 'ET-AM', name: 'Amhara', match: f => f.properties.iso_3166_2 === 'ET-AM' },
+    { id: 'ET-OR', name: 'Oromia', match: f => f.properties.iso_3166_2 === 'ET-OR' },
+    { id: 'ET-SO', name: 'Somali', match: f => f.properties.iso_3166_2 === 'ET-SO' },
+    { id: 'ET-AF', name: 'Afar', match: f => f.properties.iso_3166_2 === 'ET-AF' },
+    { id: 'ET-SN', name: 'Southern Ethiopia', match: f => f.properties.iso_3166_2 === 'ET-SN' },
+    { id: 'ET-BE', name: 'Benishangul-Gumuz', match: f => f.properties.iso_3166_2 === 'ET-BE' },
+    { id: 'ET-GA', name: 'Gambela', match: f => f.properties.iso_3166_2 === 'ET-GA' },
+  ], { window: worldWindow, tolerance: 0.02 });
+  countries.push({
+    id: 'ET',
+    name: 'Ethiopia',
+    continent: 'AF',
+    paths: packRings(featureRings(etShape), worldWindow, 0.025),
+    label: [40.49, 9.15],
+    regions: etRegions,
+  });
+
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD', 'IN', 'GM', 'SN', 'ML', 'BF', 'NE', 'TD', 'SS', 'BW', 'LS', 'NA', 'SZ', 'ZW', 'ZM', 'AO', 'MW', 'MZ', 'MG', 'ER', 'DJ', 'SO', 'ET']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
