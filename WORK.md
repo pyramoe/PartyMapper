@@ -2088,3 +2088,10 @@
 - Audited political parties and party-like movements affiliated with **ALBA Movimientos (`ALBA / ALBA Movimientos`)** across `data/north-america-parties.json` and `data/world-parties.json` (kept distinct from intergovernmental ALBA-TCP, FSP, and IPA):
   - Verified **20** existing organizations already tagged with `"ALBA / ALBA Movimientos"` and tagged **8** additional primary directory-listed organizations (`cl-mir`, `cu-pcc`, `ec-rc`, `mx-morena`, `us-psl`, `uy-fa`, `ve-pvv`, `ve-uc`).
   - Added **2 missing primary ALBA Movimientos organizations**: **Left Alliance for National Democracy and Socialism (LANDS)** (`jm-lands`, Jamaica) and **Movimiento Patriótico Revolucionario Quebracho** (`ar-quebracho`, Argentina, `Q6025204`) with SVG monograms in `data/logo-index.json`.
+
+## 16 December 2026 — Permanent Conference of Political Parties of Latin America and the Caribbean (COPPPAL) Full Membership Audit
+
+- Audited **75** current, observer, cooperation, and former member parties of **COPPPAL (`COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean`)** across `data/north-america-parties.json` and `data/world-parties.json`:
+  - Verified **19** existing COPPPAL parties already tagged and tagged **51** additional existing parties across Latin America, the Caribbean, North America, Morocco (`ma-usfp`), and Comoros (`km-orange`).
+  - Documented 2021–2026 plenary decisions in `notes` (`ni-fsln` withdrew Aug 2021, `ve-psuv` expelled 2025–2026, `gt-cabal` & `ma-usfp` admitted full members at 43rd Plenary 2026, `km-orange` cooperation memorandum 2026, `br-mdb` preserving `PMDB` in `formerNames`).
+  - Added **5 missing COPPPAL parties**: `cw-fol` (`Q2541368`), `cw-plkp` (`Q3366475`), `do-pal` (observer May 2024), `do-pp` (Partido País Posible), and `us-sda` (Social Democrats of America, observer 2026) with SVG monograms in `data/logo-index.json`.
