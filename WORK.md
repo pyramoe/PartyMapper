@@ -2061,3 +2061,10 @@
   - Verified **20** existing CIPOML parties already tagged (including `us-apl` admitted Nov 2024, `bj-pcb`, `no-revolution`, and `ir-toufan` whose Dec 25, 2025 termination was documented in `notes`).
   - Tagged **4** additional existing organizations (`bd-cpbml-barua`, `cl-pcap` excluded 2024, `ma-annahj`, `ve-br` excluded 2024).
   - Added **10 missing CIPOML current/former organizations** to `data/world-parties.json` (`dk-apk` Arbejderpartiet Kommunisterne, `gr-anasyntaxi` `Q3866643`, `in-rdo`, `pk-pmm`, `rs-rsrs`, `uy-rc` Reconstrucción Comunista, `bo-pcr`, `de-kpd-rm`, `no-kpml`, `uy-pcmlu`) with SVG monograms in `data/logo-index.json`.
+
+## 16 December 2026 — São Paulo Forum (FSP / Foro de São Paulo) Full Membership Audit
+
+- Audited **118** Latin American, Caribbean, and North American member, associate, and former member parties of the **São Paulo Forum (`FSP / São Paulo Forum`)** across `data/north-america-parties.json` and `data/world-parties.json` (keeping extra-regional international guest delegations separate from formal FSP membership):
+  - Verified **49** existing FSP parties already tagged with `"FSP / São Paulo Forum"` and tagged **60** additional existing parties across Central/South America, the Caribbean, and North America (including `cu-pcc`, `sv-fmln`, `mx-morena`, `mx-pt`, `ni-fsln`, `lc-slp` admitted 2019, `us-dsa` associate member admitted 2023, `us-gpus` historical associate member, and `us-psl`).
+  - Documented historical withdrawals/disputes in `notes` (`br-cid` withdrew 2004, `br-psb` withdrew 2019, `br-pdt` denied continuing membership in 2023).
+  - Added **7 missing active FSP parties/organizations**: `bb-pep` (People's Empowerment Party), `cw-ps` (Pueblo Soberano, `Q2224802`), `do-miu` (Movimiento Izquierda Unida), `pr-pnpr` (Partido Nacionalista de Puerto Rico, `Q1114836`, official Commons SVG), `uy-mlnt` (Tupamaros, `Q826406`, official Commons SVG), `ar-lacampora` (La Cámpora, `Q6462157`, official Commons PNG), and `co-ptc` (Partido del Trabajo de Colombia).
