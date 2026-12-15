@@ -1250,6 +1250,32 @@ const FLAGS = {
     g.append(el('rect', { x: 13.2, y: 4.0, width: 1.8, height: 6.0, fill: '#EF7D00' }));
     g.append(el('ellipse', { cx: 12.3, cy: 2.3, rx: 1.7, ry: 0.65, fill: '#EF7D00' }));
   }],
+  AO: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 5.05, fill: '#CC092F' }));
+    g.append(el('rect', { y: 5, width: 15, height: 5, fill: '#000000' }));
+    g.append(el('circle', { cx: 7.5, cy: 5.0, r: 2.0, fill: 'none', stroke: '#FFCB00', 'stroke-width': 0.7 }));
+    g.append(el('circle', { cx: 7.5, cy: 4.5, r: 0.65, fill: '#FFCB00' }));
+  }],
+  MW: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.34, fill: '#000000' }));
+    g.append(el('rect', { y: 3.33, width: 15, height: 3.34, fill: '#CE1126' }));
+    g.append(el('rect', { y: 6.66, width: 15, height: 3.34, fill: '#339E35' }));
+    g.append(el('path', { d: 'M5.2,3.34 A2.3,2.3 0 0,1 9.8,3.34 Z', fill: '#CE1126' }));
+  }],
+  MZ: ['custom', g => {
+    g.append(el('rect', { width: 15, height: 3.0, fill: '#007168' }));
+    g.append(el('rect', { y: 3.0, width: 15, height: 0.5, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 3.5, width: 15, height: 3.0, fill: '#000000' }));
+    g.append(el('rect', { y: 6.5, width: 15, height: 0.5, fill: '#FFFFFF' }));
+    g.append(el('rect', { y: 7.0, width: 15, height: 3.0, fill: '#FCE100' }));
+    g.append(el('polygon', { points: '0,0 6.5,5 0,10', fill: '#D21034' }));
+    g.append(el('circle', { cx: 2.3, cy: 5.0, r: 1.25, fill: '#FCE100' }));
+  }],
+  MG: ['custom', g => {
+    g.append(el('rect', { width: 5.05, height: 10, fill: '#FFFFFF' }));
+    g.append(el('rect', { x: 5, width: 10, height: 5.05, fill: '#FC3D32' }));
+    g.append(el('rect', { x: 5, y: 5, width: 10, height: 5, fill: '#007E3A' }));
+  }],
 };
 
 export function flagIcon(code, x, y, width = 13.5, height = 9) {
