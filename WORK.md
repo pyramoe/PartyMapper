@@ -1933,3 +1933,9 @@
 - Audited all **121** International Meeting of Communist and Workers' Parties (IMCWP / SolidNet) member, working-group, and participating communist/workers' parties across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
   - Added `"IMCWP"` to `internationalAffiliations` on **21 existing parties** that were missing the tag (81 were already tagged, 0 duplicates; excluded defunct 1921–1940 `ch-kps`).
   - Added **18 missing active/banned IMCWP communist parties** to `data/world-parties.json` (`at-pda`, `az-akp`, `ba-rkp`, `dk-kp`, `dk-dkp`, `fi-skp`, `fi-ktp`, `de-dkp`, `lv-lsp`, `nl-ncpn`, `mk-skm`, `pl-kpp`, `ru-cpsu-2001`, `sk-kss`, `es-pcte`, `se-skp`, `tr-tkp`, `ua-sku`) — all 18 with verified Wikidata QIDs, Wikipedia URLs, **10 official Wikipedia logos** (`az-akp`, `dk-kp`, `dk-dkp`, `de-dkp`, `lv-lsp`, `nl-ncpn`, `es-pcte`, `se-skp`, `tr-tkp`, `ua-sku`), and crimson `#C8102E` SVG monograms for the remaining 8.
+
+## 15 December 2026 — International Coordination of Revolutionary Parties and Organizations (ICOR) Full Membership Audit
+
+- Audited all **72** ICOR founding, full, inactive, observer, and former member parties across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
+  - Added `"ICOR"` to `internationalAffiliations` on **15 existing parties** that were missing the tag (31 were already tagged, 0 duplicates).
+  - Added **26 missing active/underground ICOR organizations** to `data/world-parties.json` — including **Party of Labour (Serbia)** (`rs-pr`, `Q2054928`, official PNG logo), **CPI (ML) Mass Line** (`in-cpiml-mass-line`, `Q135440883`, official PNG logo), **Revolutionary Socialist Party (Peru)** (`pe-psr`, `Q17086663`), **UPC–MANIDEM** (`cm-upc-manidem`), **Communist Party of South Africa (Marxist-Leninist)** (`za-cpsa-ml`), and 21 additional ICOR revolutionary organizations with crimson SVG monograms.
