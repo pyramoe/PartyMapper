@@ -1812,3 +1812,8 @@
   - **Afghanistan (`AF`, 1)**: `af-isisk`.
   - **Mozambique (`MZ`, 1)**: `mz-ismp`.
   - **Somalia (`SO`, 1)**: `so-iss`.
+
+## 15 December 2026 — National vs. Local/Regional Seat Filtering Fix
+
+- Audited all 4 party catalogs (`parties.json`, `north-america-parties.json`, `territory-parties.json`, `world-parties.json`) and identified why parties like `ZM` (*For the Future*) in Ukraine displayed `4073 seats` (and `PP` in Spain `23412`, `Labour` in the UK `4595`, `Belaya Rus` `3234`, `STAN` in Czechia `3073`): `seatStrength` in `web/parties.js` took `Math.max()` over all `parliamentaryRepresentation` rows without excluding combined regional/local/municipal/councillor/upper-house chambers.
+- Updated `web/parties.js` (`seatStrength` and `hasParl`) and `web/app.js` (`NON_NATIONAL_CHAMBER`) to prefer national lower-chamber seats and exclude local, municipal, councillor, combined-regions, upper-house, and European Parliament totals from national seat badges and sorting (`epm-ua-zm` now shows its 17 Verkhovna Rada seats rather than 4,073 combined regional seats).

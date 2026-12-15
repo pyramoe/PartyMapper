@@ -77,6 +77,9 @@ const parseDateMs = (dateStr) => {
   const iso = /^\d{4}$/.test(s) ? `${s}-06-15` : /^\d{4}-\d{2}$/.test(s) ? `${s}-15` : s;
   return Date.parse(iso);
 };
+const NON_NATIONAL_CHAMBER = /municipal|local|councillor|councilor|council led|councils led|city council|city assembl|town council|council seats|county|district council|borough council|parish|regional|\bregions\b|provinc|canton|prefect|parlament.*catal|scottish|senedd|northern ireland|london assembly|european parliament|senate|senat\b|bundesrat|house of lords|upper house|ständerat|eerste kamer|federation council|council of the republic|house of councillors|conseil de|asamblea|cortes de|parlamento de|consiglio regionale|conseil régional|assemblea|mayor|alcalde|burgomaster|kommun|regionfullmäktige|fylkesting|amtsråd|byråd|gemeinderat|stadtrat|bezirk|voivodeship|sejmik|oblast|krai|okrug|governor|juntas generales|zagreb|budapest|prague|sofia|ward|commune|dept|département|departamental|metropolitan|assembly of vojvod|general assembly of|flemish parliament|walloon parliament|brussels parliament|parliament of the french community|parliament of the german-speaking community|state parliament|landtage|landtag seats|landtag of (?!liechtenstein)|corsican|canarian|cabildo|island councils|water board|states-provincial|benelux|pccs and pfccs/i;
+const NATIONAL_LOWER_CHAMBER = /^(?:parliament|national assembly|chamber of deputies|chamber of representatives|congress of deputies|house of commons|house of representatives|national council|general council|grand and general council|supreme council|assembly|sabor|sejm|seimas|saeima|riigikogu|riksdag|folketing|storting|eduskunta|bundestag|tweede kamer|nationalrat|dáil éireann|alþingi|verkhovna rada|state duma|mazhilis|hellenic parliament|assembly of the republic|assembleia da república|camera deputaților|parlamentul|conseil national|lagtinget|løgting|inatsisartut|states assembly|states of guernsey|house of keys|türkiye büyük millet|grand national assembly|landtag|lok sabha|national people's congress|supreme people's assembly|knesset|jatiya sangsad|shura council)|(?:riksdag|folketing|storting|eduskunta|bundestag|house of commons|national assembly|chamber of deputies|chamber of representatives|congress of deputies|sejm|tweede kamer|house of representatives|nationalrat|national council|dáil éireann|alþingi|seimas|saeima|riigikogu|sabor|verkhovna rada|state duma|mazhilis|hellenic parliament|assembly of the republic|assembleia da república|camera deputaților|parlamentul|grand and general council|landtag of liechtenstein|conseil national|general council|lagtinget|løgting|inatsisartut|states assembly|states of guernsey|house of keys|supreme council|parliament of |assembly of kosovo|türkiye büyük millet|grand national assembly|national parliament|seats in parliament)/i;
+
 const withinLatestCycle = (entry, latestCycleMs) => {
   if (!Number.isFinite(latestCycleMs)) return true;
   const ms = parseDateMs(entry?.date);
@@ -837,11 +840,16 @@ export function createPartyPanel(root, actions) {
     const regionRule = activeTerritory ? REGIONAL_PARLIAMENT_RULES[String(activeTerritory.id || "").toUpperCase()] : null;
     const latestCycleMs = activeTerritory ? latestTerritoryCycleMs(eligible, activeTerritory) : NaN;
     const seatStrength = (party) => {
-      const reps = array(party.parliamentaryRepresentation).filter((entry) => {
-        if (!Number.isFinite(Number(entry?.seats)) || Number(entry.seats) <= 0) return false;
-        return regionRule ? regionRule.chamber.test(String(entry?.chamber ?? "")) : true;
-      });
-      return reps.length ? Math.max(...reps.map((entry) => Number(entry.seats))) : 0;
+      const valid = array(party.parliamentaryRepresentation).filter((entry) => Number.isFinite(Number(entry?.seats)) && Number(entry.seats) > 0);
+      if (!valid.length) return 0;
+      if (regionRule) {
+        const matched = valid.filter((entry) => regionRule.chamber.test(String(entry?.chamber ?? "")));
+        return matched.length ? Math.max(...matched.map((entry) => Number(entry.seats))) : 0;
+      }
+      const exact = valid.filter((entry) => NATIONAL_LOWER_CHAMBER.test(String(entry?.chamber ?? "")) && !NON_NATIONAL_CHAMBER.test(String(entry?.chamber ?? "")));
+      if (exact.length) return Math.max(...exact.map((entry) => Number(entry.seats)));
+      const nonLocal = valid.filter((entry) => !NON_NATIONAL_CHAMBER.test(String(entry?.chamber ?? "")));
+      return nonLocal.length ? Math.max(...nonLocal.map((entry) => Number(entry.seats))) : 0;
     };
     const latestShare = (party) => {
       const share = latestResult(party, activeTerritory, latestCycleMs)?.voteShare;
@@ -920,7 +928,7 @@ export function createPartyPanel(root, actions) {
         }, GOVERNMENT_ROLE_TAG[party.governmentRole]));
       }
       tags.push(...array(party.ideologies).slice(0, 3).map((value) => el("span", { className: "pm-party-tag" }, value)));
-      const hasParl = regionRule ? seatStrength(party) > 0 : Boolean(party.parliamentaryRepresentation?.length);
+      const hasParl = seatStrength(party) > 0;
       if (hasParl) tags.push(el("span", { className: "pm-party-tag" }, "Parliament"));
       else if (!regionRule && hasRecordedRepresentation(party)) tags.push(el("span", { className: "pm-party-tag" }, "Seats recorded"));
       const vote = voteLabel(result);
