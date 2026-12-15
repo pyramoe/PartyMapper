@@ -1913,6 +1913,11 @@ function buildGeography(raw) {
     ['RW', 'Rwanda', [29.87, -1.94], 0.01],
     ['BI', 'Burundi', [29.92, -3.37], 0.01],
     ['CD', 'DR Congo', [21.76, -4.04], 0.03],
+    ['CI', "Côte d'Ivoire", [-5.55, 7.54], 0.02],
+    ['CM', 'Cameroon', [12.35, 7.37], 0.02],
+    ['GN', 'Guinea', [-9.70, 9.95], 0.02],
+    ['SL', 'Sierra Leone', [-11.78, 8.46], 0.015],
+    ['LR', 'Liberia', [-9.43, 6.43], 0.015],
   ]) {
     const shp = byCode(raw.countries, 'ISO_A2_EH', id);
     countries.push({
@@ -1925,7 +1930,7 @@ function buildGeography(raw) {
     });
   }
 
-  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD', 'IN', 'GM', 'SN', 'ML', 'BF', 'NE', 'TD', 'SS', 'BW', 'LS', 'NA', 'SZ', 'ZW', 'ZM', 'AO', 'MW', 'MZ', 'MG', 'ER', 'DJ', 'SO', 'ET', 'NG', 'GH', 'TG', 'BJ', 'KE', 'TZ', 'UG', 'RW', 'BI', 'CD']);
+  const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD', 'IN', 'GM', 'SN', 'ML', 'BF', 'NE', 'TD', 'SS', 'BW', 'LS', 'NA', 'SZ', 'ZW', 'ZM', 'AO', 'MW', 'MZ', 'MG', 'ER', 'DJ', 'SO', 'ET', 'NG', 'GH', 'TG', 'BJ', 'KE', 'TZ', 'UG', 'RW', 'BI', 'CD', 'CI', 'CM', 'GN', 'SL', 'LR']);
 
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
