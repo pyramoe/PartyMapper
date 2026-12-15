@@ -2095,3 +2095,9 @@
   - Verified **19** existing COPPPAL parties already tagged and tagged **51** additional existing parties across Latin America, the Caribbean, North America, Morocco (`ma-usfp`), and Comoros (`km-orange`).
   - Documented 2021–2026 plenary decisions in `notes` (`ni-fsln` withdrew Aug 2021, `ve-psuv` expelled 2025–2026, `gt-cabal` & `ma-usfp` admitted full members at 43rd Plenary 2026, `km-orange` cooperation memorandum 2026, `br-mdb` preserving `PMDB` in `formerNames`).
   - Added **5 missing COPPPAL parties**: `cw-fol` (`Q2541368`), `cw-plkp` (`Q3366475`), `do-pal` (observer May 2024), `do-pp` (Partido País Posible), and `us-sda` (Social Democrats of America, observer 2026) with SVG monograms in `data/logo-index.json`.
+
+## 16 December 2026 — International Eurasian Movement (IEM / МЕД) Audit
+
+- Audited the **International Eurasian Movement (`IEM / International Eurasian Movement`, `Международное общественное движение «Евразийское движение»`, founded 20 November 2003)** across `data/parties.json` and `data/world-parties.json`:
+  - Added `ru-iem` (`Q18159431`, official Wikimedia Commons SVG logo `logos/ru-iem.svg`), `ua-bratstvo` (Brotherhood, `Q9178584`, official Wikimedia Commons PNG logo `logos/ua-bratstvo.png`, noting mid-2000s Supreme Council connection), and `ua-pspu` (Progressive Socialist Party of Ukraine, `Q947126`, banned June 2022, noting historical Supreme Council connection).
+  - Tagged `epm-tr-vatan` (`Vatan Partisi`, preserving `İşçi Partisi` in `formerNames`) with `"IEM / International Eurasian Movement"`, while keeping historical-contact parties (`FPÖ`, `RN`, `SYRIZA`, `Jobbik`, `Lega`, `LDPR`, `Rodina`, `United Russia`, etc.) separate from formal IEM membership.
