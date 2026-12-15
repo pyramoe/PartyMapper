@@ -2015,3 +2015,9 @@
   - Added **Belarusian Green Party** (`by-bpz`, `Беларуская партыя «Зялёныя»`, `Q1938537`, active in exile) and **Green Left Party** (`tr-ysp`, `Yeşil Sol Parti`, admitted as associate member on 13 December 2026, distinct from `tr-dem` DEM Parti) to `data/world-parties.json`.
   - Accounted for the July 2026 **GroenLinks–PvdA → Progressief Nederland** merger (`nl-pro`): removed current EGP membership after its 25 September 2026 vote to join PES, preserving GroenLinks' historical affiliation and predecessor names (`Agalev`, `Federazione dei Verdi`, `Alternattiva Demokratika` also preserved on `be-groen`, `it-ev`, `mt-adpd`).
   - Recorded `"Greens/EFA"` separately in `epGroups` (without conflating with organizational EGP membership) on `cz-pirati`, `de-volt`, and `nl-volt`.
+
+## 16 December 2026 — African Political Parties Initiative (APPI) Full Audit
+
+- Audited documented Bureau, Charter (6 November 2026), and African Political Parties Summit (APPS 2025 & Addis Ababa 5–7 November 2026) member parties of the **African Political Parties Initiative (`APPI / African Political Parties Initiative`)** across `data/world-parties.json` (kept distinct from CAPP, SI Africa, and ALN):
+  - All **21** documented African member/Bureau parties were already present with full metadata and official logos; added `"APPI / African Political Parties Initiative"` to `internationalAffiliations` on all 21 (`dz-fln`, `dz-fm`, `dz-msp`, `dz-elbina`, `cm-sdf`, `ci-fpi`, `cd-udps`, `cd-afdc`, `et-pp`, `gh-ndc`, `ls-rfp`, `lr-up`, `mr-ufp`, `na-swapo`, `ng-apc`, `sl-apc`, `sl-slpp`, `tz-ccm`, `ug-nrm`, `eh-polisario`, `zw-zanupf`).
+  - Verified governmental/institutional/international summit delegations (`st-adi`, `za-anc`, `mx-pri`, `pk-pmln`, `kr-dpk`) are already present in the catalogs and kept separate from formal APPI membership.
