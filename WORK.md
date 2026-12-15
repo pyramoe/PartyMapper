@@ -1921,3 +1921,9 @@
 
 - Audited all **30** *For the Freedom of Nations!* (*За свободу наций!*) founding, Standing Committee, and General Assembly member parties across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
   - All **30/30** parties were already present with full metadata, Wikidata QIDs, and official logos (`dz-fln`, `az-yap`, `by-br`, `br-pt`, `bg-abv`, `kh-cpp`, `cf-mcu`, `cn-ccp`, `cu-pcc`, `et-pp`, `gh-ndc`, `id-golkar`, `ir-icp-motalefeh`, `la-lprp`, `lb-fpm`, `mz-frelimo`, `mm-usdp`, `na-swapo`, `np-ncp`, `ni-fsln`, `ng-adp`, `kp-wpk`, `pk-pmln`, `ru-ur`, `epm-rs-snp`, `za-anc`, `tj-pdpt`, `epm-tr-vatan`, `ve-psuv`, `zw-zanupf`); added `"For the Freedom of Nations!"` to `internationalAffiliations` on all 30 records without creating duplicates.
+
+## 15 December 2026 — African Socialist International (ASI) Full Membership Audit
+
+- Audited the **African Socialist International (ASI)** transnational sections and affiliated mass organization:
+  - Updated existing `us-african-people-s-socialist-party` in `data/north-america-parties.json` with `"African Socialist International"` and the official Wikipedia APSP logo (`File:African People's Socialist Party logo.png`).
+  - Added 5 transnational APSP national sections (`bs-apsp`, `na-apsp`, `sl-apsp`, `za-apsp`, `gb-apsp`, sharing `Q4689879` and the official APSP logo so bordering sections like Namibia and South Africa merge cleanly) plus **International People's Democratic Uhuru Movement** (`us-inpdum`, `https://inpdum.org/`, SVG monogram) to `data/world-parties.json`.
