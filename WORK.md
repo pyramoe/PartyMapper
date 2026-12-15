@@ -2126,3 +2126,9 @@
   - Verified **22** existing PPEU parties already tagged (including both Italian Pirate organizations `Partito Pirata` and `Pirati`, `es-pirata-cat` in `ES-CT`, `hu-mkkp`, `sk-pss`, and `si-pirati`).
   - Tagged `jp-pirate` (Pirate Party Japan, observer since 2015) and `ro-romanian-pirate-party` (readmitted at 19th Council Meeting in 2025) with `"PPEU / European Pirate Party"` in `europeanAffiliations`.
   - Added **Minderheitenliste Österreichs – Donauföderation** (`at-mlo`, admitted as observer at the 21st Council Meeting in 2026) to `data/world-parties.json` with SVG monogram in `data/logo-index.json`.
+
+## 16 December 2026 — European Christian Political Party (ECPP / formerly ECPM) Full Membership Audit
+
+- Audited all **33** current, suspended, and historical member parties of the **European Christian Political Party (`ECPP / European Christian Political Party`, renamed from ECPM on 11 April 2025)** across `data/parties.json` and `data/world-parties.json`:
+  - Renamed `"ECPM / European Christian Political Movement"` → `"ECPP / European Christian Political Party"` on **20** existing records, and tagged **11** additional existing ECPP members (`at-christian-party-of-austria` suspended 2019, `epm-by-bcd`, `hr-hs` preserving `Hrast` in `formerNames`, `lv-kds` suspended 2019, `lv-sv`, `lt-christian-union-lithuania-for-all`, `md-christian-democratic-people-s-party`, `epm-ro-pac`, `ro-bulgarian-union-of-banat-romania`, `ua-christian-democratic-union`, `gb-christian-peoples-alliance`).
+  - Added **5 missing ECPP parties** to `data/world-parties.json`: `am-cdua` (Christian Democratic Union of Armenia), `mt-abba` (ABBA, admitted June 2023), `mt-ab` (Alleanza Bidla), `es-contigo` (Contigo Más), and `es-valores` (Valores, admitted June 2023) with SVG monograms in `data/logo-index.json`.
