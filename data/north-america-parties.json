@@ -1436,9 +1436,7 @@
       "Green politics",
       "Environmentalism"
     ],
-    "internationalAffiliations": [
-      "FI / Fourth International"
-    ],
+    "internationalAffiliations": [],
     "website": "https://socialistaction.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Action_(United_States)",
     "sources": [
@@ -1450,7 +1448,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q7551506"
+    "qid": "Q7551506",
+    "notes": "Former fraternal organization of the Fourth International (USFI); fraternal relations were terminated at the 18th World Congress in February 2025."
   },
   {
     "id": "us-sdusa",
@@ -10567,7 +10566,9 @@
       "Marxism",
       "Anti-imperialism"
     ],
-    "internationalAffiliations": [],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
@@ -22031,5 +22032,131 @@
     "status": "extra-parliamentary",
     "notes": "Indigenous civil rights and sovereignty movement founded in Minneapolis in 1968; historical allied political organization of the All-African People's Revolutionary Party (A-APRP).",
     "source": "Wikipedia; A-APRP ideological training guidelines"
+  },
+  {
+    "id": "us-rr",
+    "country": "US",
+    "nativeName": "Reform & Revolution",
+    "englishName": "Reform & Revolution",
+    "abbreviation": "R&R",
+    "ideology": [
+      "Marxism",
+      "Trotskyism",
+      "Democratic socialism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://reformandrevolution.org/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Marxist caucus active within DSA; recognized as an affiliated organization of the Fourth International (USFI) at the 18th World Congress (February 2025).",
+    "source": "Fourth International 18th World Congress (2025); reformandrevolution.org"
+  },
+  {
+    "id": "us-tempest",
+    "country": "US",
+    "nativeName": "Tempest Collective",
+    "englishName": "Tempest Collective",
+    "abbreviation": "Tempest",
+    "ideology": [
+      "Revolutionary socialism",
+      "Marxism",
+      "Anti-capitalism"
+    ],
+    "position": "Far-left",
+    "color": "#B91C1C",
+    "website": "https://www.tempestmag.org/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Revolutionary socialist organization in the United States affiliated with / permanent observer to the Fourth International (USFI).",
+    "source": "Fourth International directory; tempestmag.org"
+  },
+  {
+    "id": "mx-csr",
+    "country": "MX",
+    "nativeName": "Coordinadora Socialista Revolucionaria",
+    "englishName": "Revolutionary Socialist Coordinator",
+    "abbreviation": "CSR",
+    "ideology": [
+      "Ecosocialism",
+      "Trotskyism",
+      "Anti-capitalism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://fourth.international/en/organisations",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Mexican revolutionary socialist organization affiliated with the Fourth International (USFI).",
+    "source": "Fourth International official directory"
+  },
+  {
+    "id": "pa-mas",
+    "country": "PA",
+    "nativeName": "Movimiento Alternativa Socialista",
+    "englishName": "Socialist Alternative Movement",
+    "abbreviation": "MAS",
+    "ideology": [
+      "Ecosocialism",
+      "Trotskyism",
+      "Anti-capitalism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://fourth.international/en/organisations",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Panamanian section of the Fourth International (USFI).",
+    "source": "Fourth International official directory"
+  },
+  {
+    "id": "pr-ds",
+    "country": "PR",
+    "nativeName": "Democracia Socialista",
+    "englishName": "Socialist Democracy",
+    "abbreviation": "DS",
+    "ideology": [
+      "Ecosocialism",
+      "Trotskyism",
+      "Puerto Rican independence"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://democraciasocialista.org/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Puerto Rican section of the Fourth International (USFI).",
+    "source": "Fourth International official directory"
+  },
+  {
+    "id": "mq-grs",
+    "country": "MQ",
+    "nativeName": "Groupe révolution socialiste",
+    "englishName": "Socialist Revolution Group",
+    "abbreviation": "GRS",
+    "ideology": [
+      "Trotskyism",
+      "Anti-colonialism",
+      "Ecosocialism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://www.grs-antilles.org/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "French Antilles (Martinique and Guadeloupe) section of the Fourth International (USFI).",
+    "source": "Fourth International official directory"
   }
 ]

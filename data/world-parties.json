@@ -1045,7 +1045,10 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q916989"
+    "qid": "Q916989",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ]
   },
   {
     "id": "au-salt",
@@ -1063,7 +1066,8 @@
       "Socialism"
     ],
     "internationalAffiliations": [
-      "IST / International Socialist Tendency"
+      "IST / International Socialist Tendency",
+      "FI / Fourth International"
     ],
     "website": "https://www.socialistalternative.org/",
     "country": "AU",
@@ -12046,7 +12050,8 @@
     "internationalAffiliations": [
       "FSP / São Paulo Forum",
       "IPA / International Peoples' Assembly",
-      "ALBA / ALBA Movimientos"
+      "ALBA / ALBA Movimientos",
+      "FI / Fourth International"
     ],
     "parliamentaryRepresentation": [
       {
@@ -14631,7 +14636,8 @@
       "Anti-imperialism"
     ],
     "internationalAffiliations": [
-      "FSP / São Paulo Forum"
+      "FSP / São Paulo Forum",
+      "FI / Fourth International"
     ],
     "country": "PY",
     "regions": [],
@@ -18736,7 +18742,9 @@
       "Environmentalism",
       "Green politics"
     ],
-    "internationalAffiliations": [],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
     "governmentRole": null,
     "parliamentaryRepresentation": [],
     "results": [],
@@ -20995,7 +21003,9 @@
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/Japan_Revolutionary_Communist_League",
     "qid": "Q11663822",
-    "internationalAffiliations": [],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
     "governmentRole": null,
     "parliamentaryRepresentation": [],
     "results": [],
@@ -34496,7 +34506,9 @@
       "Marxism"
     ],
     "europeanAffiliations": [],
-    "internationalAffiliations": [],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
     "color": "#B71C1C",
     "secondaryColors": [],
     "regions": [],
@@ -43705,7 +43717,9 @@
       "Nationalism"
     ],
     "europeanAffiliations": [],
-    "internationalAffiliations": [],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
     "color": "#B71C1C",
     "secondaryColors": [],
     "regions": [],
@@ -105289,7 +105303,8 @@
       "Federalism"
     ],
     "internationalAffiliations": [
-      "PA / Progressive Alliance"
+      "PA / Progressive Alliance",
+      "FI / Fourth International"
     ],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
@@ -159361,7 +159376,8 @@
     "governmentRole": "extra-parliamentary",
     "internationalAffiliations": [
       "IPA / International Peoples' Assembly",
-      "ALBA / ALBA Movimientos"
+      "ALBA / ALBA Movimientos",
+      "FI / Fourth International"
     ],
     "logoUrl": "/data/logos/a2ef341c572e384e34f205f1060a12aa14caaa56d303cb2551902768037803e0.svg",
     "sources": [
@@ -165292,5 +165308,446 @@
     "status": "extra-parliamentary",
     "notes": "Admitted as an associate member of the European Green Party at the 41st EGP Congress in Warsaw on 13 December 2026; distinct from DEM Parti (Halkların Eşitlik ve Demokrasi Partisi) and Yeşiller Partisi.",
     "source": "European Green Party 41st Congress decisions (13 December 2026)"
+  },
+  {
+    "id": "fr-ensemble-left",
+    "country": "FR",
+    "nativeName": "Ensemble!",
+    "englishName": "Ensemble! (Mouvement pour une alternative de gauche, écologiste et solidaire)",
+    "abbreviation": "Ensemble!",
+    "ideology": [
+      "Eco-socialism",
+      "Anti-capitalism",
+      "Democratic socialism"
+    ],
+    "position": "Left-wing to far-left",
+    "color": "#BE123C",
+    "website": "https://www.ensemble-fdg.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ensemble!_(France)",
+    "wikidataId": "Q16632325",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "French ecosocialist movement affiliated with the Fourth International (USFI); distinct from Emmanuel Macron's centrist Ensemble coalition.",
+    "source": "Fourth International directory; Wikipedia"
+  },
+  {
+    "id": "fr-npa-r",
+    "country": "FR",
+    "nativeName": "Nouveau Parti anticapitaliste – Révolutionnaires",
+    "englishName": "New Anticapitalist Party – Revolutionaries",
+    "abbreviation": "NPA-R",
+    "ideology": [
+      "Trotskyism",
+      "Anti-capitalism",
+      "Revolutionary socialism"
+    ],
+    "position": "Far-left",
+    "color": "#B91C1C",
+    "website": "https://npa-revolutionnaires.org/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Revolutionary wing of the Nouveau Parti anticapitaliste following the 2022 split; maintains historical/organizational ties to the Fourth International.",
+    "source": "Fourth International directory; npa-revolutionnaires.org"
+  },
+  {
+    "id": "gb-ecosoc-scot",
+    "country": "GB",
+    "regions": [
+      "GB-SCT"
+    ],
+    "nativeName": "Ecosocialist Scotland",
+    "englishName": "Ecosocialist Scotland",
+    "abbreviation": "ES",
+    "aliases": [
+      "ecosocialist.scot"
+    ],
+    "ideology": [
+      "Eco-socialism",
+      "Anti-capitalism",
+      "Scottish independence"
+    ],
+    "position": "Far-left",
+    "color": "#15803D",
+    "website": "https://ecosocialist.scot/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Scottish ecosocialist organization affiliated with the Fourth International (USFI).",
+    "source": "Fourth International directory; ecosocialist.scot"
+  },
+  {
+    "id": "ua-sr",
+    "country": "UA",
+    "nativeName": "Соціальний рух",
+    "englishName": "Social Movement",
+    "abbreviation": "SR",
+    "aliases": [
+      "Sotsialnyi Rukh"
+    ],
+    "founded": "2015",
+    "ideology": [
+      "Democratic socialism",
+      "Anti-capitalism",
+      "Labourism"
+    ],
+    "position": "Left-wing",
+    "color": "#DC2626",
+    "website": "https://rev.org.ua",
+    "wikipedia": "https://en.wikipedia.org/wiki/Social_Movement_(Ukraine)",
+    "wikidataId": "Q113482141",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Ukrainian democratic socialist organization; permanent observer / partner of the Fourth International (USFI).",
+    "source": "Fourth International directory; Wikipedia"
+  },
+  {
+    "id": "hk-pioneer",
+    "country": "HK",
+    "nativeName": "先驅社",
+    "englishName": "Pioneer Group",
+    "abbreviation": "Pioneer",
+    "aliases": [
+      "Xianqu She"
+    ],
+    "ideology": [
+      "Trotskyism",
+      "Democratic socialism",
+      "Anti-authoritarianism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://fourth.international/en/organisations",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Hong Kong section of the Fourth International (USFI).",
+    "source": "Fourth International official directory"
+  },
+  {
+    "id": "in-rs",
+    "country": "IN",
+    "nativeName": "Radical Socialist",
+    "englishName": "Radical Socialist",
+    "abbreviation": "RS",
+    "ideology": [
+      "Eco-socialism",
+      "Trotskyism",
+      "Anti-caste socialism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://www.radicalsocialist.in/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Indian section of the Fourth International (USFI), recognized/expanded at the 18th World Congress (2025).",
+    "source": "Fourth International directory; radicalsocialist.in"
+  },
+  {
+    "id": "id-pr",
+    "country": "ID",
+    "nativeName": "Politik Rakyat",
+    "englishName": "People's Politics",
+    "abbreviation": "PR",
+    "ideology": [
+      "Eco-socialism",
+      "Marxism",
+      "Anti-capitalism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://fourth.international/en/organisations",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Indonesian organization affiliated with the Fourth International (USFI).",
+    "source": "Fourth International directory"
+  },
+  {
+    "id": "id-pm",
+    "country": "ID",
+    "nativeName": "Perempuan Mahardhika",
+    "englishName": "Perempuan Mahardhika",
+    "abbreviation": "PM",
+    "ideology": [
+      "Socialist feminism",
+      "Anti-capitalism"
+    ],
+    "position": "Left-wing to far-left",
+    "color": "#BE185D",
+    "website": "https://mahardhika.org/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Indonesian socialist feminist organization affiliated with the Fourth International (USFI).",
+    "source": "Fourth International directory"
+  },
+  {
+    "id": "jp-nciw",
+    "country": "JP",
+    "nativeName": "National Council of Internationalist Workers",
+    "englishName": "National Council of Internationalist Workers",
+    "abbreviation": "NCIW",
+    "ideology": [
+      "Trotskyism",
+      "Eco-socialism",
+      "Internationalism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://fourth.international/en/organisations",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Japanese section of the Fourth International (USFI).",
+    "source": "Fourth International directory"
+  },
+  {
+    "id": "lb-sf",
+    "country": "LB",
+    "nativeName": "المنتدى الاشتراكي",
+    "englishName": "Socialist Forum",
+    "abbreviation": "SF",
+    "aliases": [
+      "Al-Muntada al-Ishtiraki"
+    ],
+    "ideology": [
+      "Revolutionary socialism",
+      "Secularism",
+      "Anti-sectarianism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://al-manshour.org/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Lebanese revolutionary socialist organization affiliated with the Fourth International (USFI).",
+    "source": "Fourth International directory"
+  },
+  {
+    "id": "ma-almounadila",
+    "country": "MA",
+    "nativeName": "المناضل-ة",
+    "englishName": "Al-Mounadil-a",
+    "abbreviation": "Al-Mounadil-a",
+    "ideology": [
+      "Revolutionary socialism",
+      "Trotskyism",
+      "Anti-capitalism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://www.almounadila.info/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Moroccan revolutionary socialist current affiliated with the Fourth International (USFI).",
+    "source": "Fourth International directory; almounadila.info"
+  },
+  {
+    "id": "pe-sumate",
+    "country": "PE",
+    "nativeName": "Corriente Súmate",
+    "englishName": "Corriente Súmate",
+    "abbreviation": "Súmate",
+    "ideology": [
+      "Eco-socialism",
+      "Anti-capitalism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://fourth.international/en/organisations",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Peruvian ecosocialist organization affiliated with the Fourth International (USFI).",
+    "source": "Fourth International directory"
+  },
+  {
+    "id": "ph-rpm-m",
+    "country": "PH",
+    "nativeName": "Rebolusyonaryong Partido ng Manggagawa – Mindanao",
+    "englishName": "Revolutionary Workers' Party – Mindanao",
+    "abbreviation": "RPM-M",
+    "founded": "2001",
+    "ideology": [
+      "Marxism",
+      "Socialism",
+      "Mindanao self-determination"
+    ],
+    "position": "Far-left",
+    "color": "#B91C1C",
+    "website": "https://fourth.international/en/organisations",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Workers%27_Party_%E2%80%93_Mindanao",
+    "wikidataId": "Q7318964",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Philippine section of the Fourth International (USFI) based in Mindanao.",
+    "source": "Fourth International directory; Wikipedia"
+  },
+  {
+    "id": "lk-spf",
+    "country": "LK",
+    "nativeName": "Socialist People Forum",
+    "englishName": "Socialist People Forum",
+    "abbreviation": "SPF",
+    "ideology": [
+      "Trotskyism",
+      "Eco-socialism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://fourth.international/en/organisations",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Sri Lankan section of the Fourth International (USFI).",
+    "source": "Fourth International directory"
+  },
+  {
+    "id": "ec-rfe",
+    "country": "EC",
+    "nativeName": "Red Feminista Ecosocialista",
+    "englishName": "Ecosocialist Feminist Network",
+    "abbreviation": "RFE",
+    "ideology": [
+      "Eco-socialism",
+      "Socialist feminism"
+    ],
+    "position": "Far-left",
+    "color": "#BE185D",
+    "website": "https://fourth.international/en/organisations",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Ecuadorian ecosocialist feminist organization affiliated with the Fourth International (USFI).",
+    "source": "Fourth International directory"
+  },
+  {
+    "id": "ar-ds",
+    "country": "AR",
+    "nativeName": "Democracia Socialista",
+    "englishName": "Socialist Democracy",
+    "abbreviation": "DS",
+    "ideology": [
+      "Eco-socialism",
+      "Trotskyism",
+      "Anti-capitalism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://fourth.international/en/organisations",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Argentine section of the Fourth International (USFI), recognized/expanded at the 18th World Congress (2025).",
+    "source": "Fourth International directory"
+  },
+  {
+    "id": "br-insurgencia",
+    "country": "BR",
+    "nativeName": "Insurgência",
+    "englishName": "Insurgence",
+    "abbreviation": "Insurgência",
+    "aliases": [
+      "Insurgência – Reconstrução Democrática"
+    ],
+    "ideology": [
+      "Eco-socialism",
+      "Trotskyism",
+      "Anti-capitalism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://insurgencia.org/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Brazilian Fourth International (USFI) current operating within PSOL.",
+    "source": "Fourth International directory; insurgencia.org"
+  },
+  {
+    "id": "br-subverta",
+    "country": "BR",
+    "nativeName": "Subverta",
+    "englishName": "Subverta",
+    "abbreviation": "Subverta",
+    "ideology": [
+      "Eco-socialism",
+      "Feminism",
+      "Anti-capitalism"
+    ],
+    "position": "Far-left",
+    "color": "#9333EA",
+    "website": "https://subverta.org/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Brazilian ecosocialist Fourth International (USFI) current operating within PSOL.",
+    "source": "Fourth International directory; subverta.org"
+  },
+  {
+    "id": "br-mes",
+    "country": "BR",
+    "nativeName": "Movimento Esquerda Socialista",
+    "englishName": "Socialist Left Movement",
+    "abbreviation": "MES",
+    "ideology": [
+      "Trotskyism",
+      "Eco-socialism",
+      "Anti-capitalism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://movimentorevista.com.br/",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Brazilian ecosocialist current within PSOL affiliated with the Fourth International (USFI).",
+    "source": "Fourth International directory"
+  },
+  {
+    "id": "ve-luchas",
+    "country": "VE",
+    "nativeName": "Luchas",
+    "englishName": "Luchas",
+    "abbreviation": "Luchas",
+    "ideology": [
+      "Eco-socialism",
+      "Revolutionary socialism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://fourth.international/en/organisations",
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Venezuelan organization affiliated with the Fourth International (USFI).",
+    "source": "Fourth International directory"
   }
 ]
