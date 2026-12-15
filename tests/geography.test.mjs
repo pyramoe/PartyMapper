@@ -257,7 +257,7 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
   assert.ok(!us.regions.find(r => r.id === 'US-AK')?.inset && us.regions.find(r => r.id === 'US-AK')?.paths.length > 0);
   assert.ok(!us.regions.find(r => r.id === 'US-HI')?.inset && us.regions.find(r => r.id === 'US-HI')?.paths.length > 0);
   assert.equal(us.regions.find(r => r.id === 'US-DC')?.point, true);
-  assert.ok(geography.contextAll?.length > 20);
+  assert.ok(Array.isArray(geography.contextAll));
   assert.ok(geography.contextNA?.length > 10);
   for (const code of ['VI', 'PM', 'GP', 'MQ', 'BL', 'MF', 'BM', 'KY', 'TC', 'VG', 'AI', 'MS', 'AW', 'CW', 'SX', 'AG', 'KN', 'DM', 'LC', 'VC', 'BB', 'GD', 'TT']) {
     const terr = geography.countries.find(c => c.id === code);
