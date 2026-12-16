@@ -2275,3 +2275,8 @@
 ## 16 December 2026 — Shoraha & Radencommunisten Correction
 
 - Corrected `int-shoraha` in `data/world-parties.json` to its own website (`https://shoraha.org/`, removing the misattributed `councilist.org` URL/alias) and added `int-radencommunisten` (**Radencommunisten / Council Communist Collective**, `https://councilist.org/`, `worldwide: true`) as its own separate worldwide-selectable council communist organization.
+
+
+## 16 December 2026 — Remove Shoraha, Retain Enriched Radencommunisten
+
+- Removed `int-shoraha` from `data/world-parties.json` and `data/logo-index.json`, retaining only `int-radencommunisten` (**Radencommunisten**, `https://councilist.org/`, `worldwide: true`) with full metadata and its official PNG logo fetched from `councilist.org`.
