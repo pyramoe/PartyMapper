@@ -55498,7 +55498,11 @@
     "nativeName": "الحزب الشيوعي العراقي",
     "englishName": "Iraqi Communist Party",
     "abbreviation": "ICP",
-    "aliases": [],
+    "aliases": [
+      "اتحاد الشعب",
+      "Ittihad al-Shaab",
+      "People's Union"
+    ],
     "formerNames": [],
     "founded": "1934",
     "status": "active",
@@ -55532,7 +55536,8 @@
         "label": "Official website",
         "url": "https://www.iraqicp.com/"
       }
-    ]
+    ],
+    "notes": "Publishes Ittihad al-Shaab (اتحاد الشعب) and contested Iraqi elections under the People's Union / Ittihad al-Shaab list; documented international contacts with Kommunistiska Partiet (K)."
   },
   {
     "id": "iq-wcpi",
@@ -97525,7 +97530,12 @@
     "status": "active",
     "verifiedAt": "2026-12-14T16:30:42.083Z",
     "quality": "verified",
-    "qid": "Q506537"
+    "qid": "Q506537",
+    "formerNames": [
+      "Communist Party of Nepal (Maoist Centre)",
+      "नेपाल कम्युनिस्ट पार्टी (माओवादी केन्द्र)"
+    ],
+    "notes": "Formed on 5 November 2025 via the merger of the Communist Party of Nepal (Maoist Centre) and allied Nepalese left parties."
   },
   {
     "id": "np-ssp",
@@ -160809,7 +160819,9 @@
     "sources": [
       "International League of Peoples' Struggle",
       "Wikipedia"
-    ]
+    ],
+    "nativeName": "National Democratic Front of the Philippines",
+    "verifiedAt": "2026-12-16"
   },
   {
     "id": "ph-suara",
@@ -172823,6 +172835,46 @@
         "label": "Official website",
         "url": "https://criticadesapiedada.com.br/",
         "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "ve-csb",
+    "country": "VE",
+    "regions": [],
+    "nativeName": "Coordinadora Simón Bolívar",
+    "englishName": "Simón Bolívar Coordinator",
+    "abbreviation": "CSB",
+    "aliases": [
+      "Coordinadora Cultural Simón Bolívar"
+    ],
+    "formerNames": [],
+    "founded": "1993-12-17",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bolivarianism",
+      "Chavismo",
+      "Communism",
+      "Anti-imperialism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "website": null,
+    "wikipedia": "https://es.wikipedia.org/wiki/Coordinadora_Sim%C3%B3n_Bol%C3%ADvar",
+    "qid": "Q5786365",
+    "color": "#B91C1C",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Grassroots Bolivarian communist and anti-imperialist revolutionary movement founded 17 December 1993 in Caracas (23 de Enero); documented bilateral contacts and solidarity ties with Kommunistiska Partiet (K) and RKU in Sweden.",
+    "sources": [
+      {
+        "label": "Spanish Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Coordinadora_Sim%C3%B3n_Bol%C3%ADvar",
+        "retrievedAt": "2026-12-16T01:36:00.000Z"
       }
     ]
   }
