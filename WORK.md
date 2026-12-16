@@ -2166,6 +2166,12 @@
   - All **25/25** parties were already present with full metadata and official logos (**18** already tagged with `"DUA / Democracy Union of Africa"`).
   - Tagged the remaining **7** parties with `"DUA / Democracy Union of Africa"` and preserved `Democratic Turnhalle Alliance` in `formerNames` on `na-pdm`.
 
+## 16 December 2026 — Liberal Network for Latin America (RELIAL) Full Audit
+
+- Audited all **14** current and active historical political party affiliates of the **Liberal Network for Latin America (`RELIAL / Liberal Network for Latin America`)** across `data/north-america-parties.json` and `data/world-parties.json` (excluding non-party think tanks and foundations, and keeping RELIAL distinct from LI, UPLA, and Atlas Network):
+  - All **14/14** political parties/movements were already present with full metadata and logos (**8** already tagged).
+  - Tagged the remaining **6** parties (`ar-ru`, `br-novo`, `br-livres`, `cl-evopoli`, `cr-plp`, `cr-ml`, `cu-plnc`, `hn-plh`, `mx-panal`, `ni-cxl`, `ni-rdc`, `py-plra`, `pe-lp`, `ve-vente` now all carrying `"RELIAL / Liberal Network for Latin America"`).
+
 ## 16 December 2026 — Union of Latin American Parties (UPLA) Full Membership Audit
 
 - Audited all **38** current, associate/permanent guest, observer, and former member parties of the **Union of Latin American Parties (`UPLA / Union of Latin American Parties`)** across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
