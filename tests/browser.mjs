@@ -292,6 +292,23 @@ try {
   assert.equal(epp.selections.GB, undefined);
   await click('#undo');
 
+  await click('#open-autofill');
+  await change('#autofill-affiliation', 'Ba’ath Party (Iraqi-dominated faction) · listed footprint');
+  await click('#autofill-affiliation-apply');
+  const iraqiBaath = current(await persisted(saved => current(saved).selections.EH === 'eh-iraqi-baath'));
+  assert.equal(iraqiBaath.selections.IQ, 'iq-iraqi-baath');
+  assert.equal(iraqiBaath.selections.EG, 'eg-iraqi-baath');
+  assert.equal(iraqiBaath.selections.JO, 'jo-jasbp');
+  await click('#undo');
+  await click('#open-autofill');
+  await change('#autofill-affiliation', 'Ba’ath Party (Syrian-dominated faction) · listed footprint');
+  await click('#autofill-affiliation-apply');
+  const syrianBaath = current(await persisted(saved => current(saved).selections.EH === 'eh-syrian-baath'));
+  assert.equal(syrianBaath.selections.SY, 'sy-syrian-baath');
+  assert.equal(syrianBaath.selections.JO, 'jo-abpp');
+  assert.equal(syrianBaath.selections.EG, undefined);
+  await click('#undo');
+
   await click('#map-canvas [data-territory="ES"]');
   assert.ok(await query('[data-scope-filter="national"]'));
   assert.ok(await query('[data-scope-filter="regional"]'));

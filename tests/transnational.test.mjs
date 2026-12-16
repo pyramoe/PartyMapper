@@ -16,6 +16,8 @@ const records = transnationalRecords(groups, [...imported, ...curated.flat()]);
 const catalog = (overrides = {}) => mergeCatalog(imported, [...curated.flat(), ...records], overrides, {}, logos);
 const { parties, lookup } = catalog();
 const countries = new Map(geography.countries.map(country => [country.id, { ...country, country: country.id }]));
+const territories = new Map([...countries, ...geography.countries.flatMap(country =>
+  country.regions.map(region => [region.id, { ...region, country: country.id }]))]);
 
 test('bundled transnational entries resolve to the intended selectable ballot and shared branding', () => {
   for (const group of groups) {
@@ -25,7 +27,7 @@ test('bundled transnational entries resolve to the intended selectable ballot an
     for (const member of group.members) {
       const id = typeof member === 'string' ? member : member.id;
       const party = lookup(id);
-      assert.ok(!['defunct', 'inactive'].includes(party.status), id);
+      assert.notEqual(party.status, 'defunct', id);
       assert.equal(transnationalPartyKey(party), key, id);
       assert.equal(party.color, group.color, id);
       if (group.logoId) assert.equal(party.logo, logos[group.logoId].logo, id);
@@ -44,9 +46,66 @@ test('bundled transnational entries resolve to the intended selectable ballot an
   assert.equal(lookup('sy-baath').status, 'defunct');
   assert.ok(!partyIsAvailable(lookup('sy-baath'), countries.get('SY')));
   assert.ok(!partyIsAvailable(lookup('hn-prtc'), countries.get('HN')));
-  for (const id of ['az-adalat-1917', 'md-aur', 'pmr-ldpr', 'mc-pcf-1944', 'cv-paigc']) assert.equal(lookup(id), undefined, id);
+  for (const id of ['az-adalat-1917', 'mc-pcf-1944', 'cv-paigc']) assert.equal(lookup(id), undefined, id);
+  for (const id of ['md-aur', 'pmr-ldpr', 'me-sda', 'hr-serbian-radical-party', 'ba-serbian-radical-party', 'mk-serbian-radical-party']) {
+    assert.equal(lookup(id).status, 'inactive', id);
+    assert.ok(!lookup(id).autofillMapCoverage, id);
+  }
   assert.ok(!partyIsAvailable(lookup('fr-pnv'), { id: 'FR-NAQ', country: 'FR' }));
   assert.ok(!partyIsAvailable(lookup('epm-gb-aontu'), { id: 'GB-ENG', country: 'GB' }));
+});
+
+test('the Wikipedia country and area list is selectable for each covered organization', () => {
+  // Current section of oldid 1381656283. Related independent parties have their own IDs.
+  const rows = [
+    ['aur aur-moldova', 'RO MD'],
+    ['american-communist-party', 'US CA'],
+    ['arf', 'AM LB IR'],
+    ['baath-iraqi', 'DZ BH EG IQ JO KW LB LY MR PS EH SD SY TN YE'],
+    ['baath-syrian', 'BH IQ JO LB PS EH SD SY TN YE'],
+    ['pnv', 'ES-PV FR-64'],
+    ['hdz', 'HR BA-BIH'],
+    ['eff namibia-eff eswatini-eff lesotho-eff', 'ZA NA SZ LS'],
+    ['endavant', 'ES-CT FR-66'],
+    ['mera25', 'GR DE IT SE NL'],
+    ['eusko-alkartasuna', 'ES-PV FR-64'],
+    ['forum-for-democracy', 'NL BE-VLG'],
+    ['fpo die-freiheitlichen', 'AT IT-32'],
+    ['jamaat-pakistan jamaat-india jamaat-bangladesh', 'PK IN BD'],
+    ['ldpr ldpb', 'RU BY MD-PMR'],
+    ['sda', 'BA RS-W XK MK ME'],
+    ['ramgavar', 'AM LB'],
+    ['erc', 'ES-CT FR-66'],
+    ['serbian-progressive', 'RS MK BA-SRP'],
+    ['serbian-radical', 'RS ME HR BA-SRP MK'],
+    ['hunchak', 'AM LB'],
+    ['sortu', 'ES-PV FR-64'],
+    ['ssnp', 'SY LB'],
+    ['vetevendosje', 'XK MK'],
+    ['volt', 'AL AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE CH UA GB'],
+    ...'aontu cpi irsp irish-militant-left people-before-profit rnu saoradh sinn-fein irish-swn workers-party-ireland'
+      .split(' ').map(id => [id, 'IE GB-NIR']),
+  ];
+  const getBranches = ids => records.filter(party => ids.split(' ').some(id => party.transnationalId === `transnational:${id}`)).map(party => lookup(party.id));
+  for (const [ids, areas] of rows) {
+    const branches = getBranches(ids);
+    for (const area of areas.split(' ')) {
+      assert.ok(territories.has(area), area);
+      assert.ok(branches.some(party => partyIsAvailable(party, territories.get(area))), `${ids} in ${area}`);
+    }
+    if (ids.startsWith('baath-')) {
+      assert.ok(branches.every(party => party.autofillMapCoverage));
+      assert.deepEqual(branches.map(party => party.country).sort(), areas.split(' ').sort(), ids);
+    }
+  }
+  for (const id of ['hizb-ut-tahrir', 'progressive-labor-party']) {
+    const branches = getBranches(id);
+    for (const [area, territory] of territories) {
+      assert.ok(branches.some(party => partyIsAvailable(party, territory)), `${id} in ${area}`);
+    }
+  }
+  assert.notEqual(lookup('eh-iraqi-baath').logo, lookup('eh-syrian-baath').logo);
+  assert.notEqual(lookup('eh-iraqi-baath').color, lookup('eh-syrian-baath').color);
 });
 
 test('adjacent real catalog branches share a map area and branding overrides', () => {

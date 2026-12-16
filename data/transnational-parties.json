@@ -29,6 +29,44 @@
     ]
   },
   {
+    "id": "aur-moldova",
+    "name": "Alliance for the Union of Romanians (Moldova)",
+    "abbreviation": "AUR Moldova",
+    "color": "#FCB21F",
+    "wikipedia": "https://en.wikipedia.org/wiki/2021_Moldovan_parliamentary_election",
+    "website": "https://partidulaur.md/",
+    "status": "inactive",
+    "quality": "curated",
+    "sources": [
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "coverageNote": "The former AUR Moldova name is available for maps. The independent Moldovan organization rebranded as the European National Conservative Party (PNCE) in 2026.",
+    "members": [
+      {
+        "id": "md-aur",
+        "country": "MD",
+        "nativeName": "Alianța pentru Unirea Românilor",
+        "status": "inactive",
+        "mapSelectable": true,
+        "wikipedia": "https://en.wikipedia.org/wiki/2021_Moldovan_parliamentary_election",
+        "sources": [
+          {
+            "label": "Moldovan public broadcaster on rebranding",
+            "url": "https://www.moldova1.md/p/79047/aur-rebrands-as-european-national-conservative-party-keeping-its-ideals"
+          },
+          {
+            "label": "2025 candidate list",
+            "url": "https://alegeri.md/w/Lista_candida%C8%9Bilor_Alian%C8%9Bei_pentru_Unirea_Rom%C3%A2nilor_la_alegerile_parlamentare_din_2025"
+          }
+        ],
+        "website": "https://partidulaur.md/"
+      }
+    ]
+  },
+  {
     "id": "american-communist-party",
     "name": "American Communist Party",
     "abbreviation": "ACP",
@@ -151,7 +189,7 @@
   },
   {
     "id": "baath-iraqi",
-    "name": "Ba’ath Party (Iraqi-led faction)",
+    "name": "Ba’ath Party (Iraqi-dominated faction)",
     "abbreviation": "Ba’ath",
     "color": "#007A3D",
     "wikipedia": "https://en.wikipedia.org/wiki/Ba'ath_Party_(Iraqi-dominated_faction)",
@@ -223,12 +261,58 @@
         "id": "mr-sawab",
         "status": "uncertain",
         "mapSelectable": true
+      },
+      {
+        "id": "bh-iraqi-baath",
+        "country": "BH",
+        "mapSelectable": true,
+        "coverageNote": "Wikipedia lists this faction in the territory. Current local organization and electoral activity remain unverified."
+      },
+      {
+        "id": "eg-iraqi-baath",
+        "country": "EG",
+        "mapSelectable": true,
+        "coverageNote": "Wikipedia lists this faction in the territory. Current local organization and electoral activity remain unverified."
+      },
+      {
+        "id": "eh-iraqi-baath",
+        "country": "EH",
+        "mapSelectable": true,
+        "coverageNote": "Wikipedia lists the Sahrawi Republic. No local branch has been independently verified. The map uses the existing Western Sahara territory.",
+        "sources": [
+          {
+            "label": "Western Sahara political rights context",
+            "url": "https://freedomhouse.org/country/western-sahara/freedom-world/2024"
+          }
+        ]
+      },
+      {
+        "id": "iq-iraqi-baath",
+        "country": "IQ",
+        "mapSelectable": true,
+        "coverageNote": "Former governing party in Iraq. The Iraqi Constitution prohibits the Saddamist Ba’ath under Article 7.",
+        "status": "banned",
+        "legalStatus": "Banned"
+      },
+      {
+        "id": "kw-iraqi-baath",
+        "country": "KW",
+        "mapSelectable": true,
+        "coverageNote": "Wikipedia lists this faction in the territory. Current local organization and electoral activity remain unverified."
+      },
+      {
+        "id": "sy-iraqi-baath",
+        "country": "SY",
+        "mapSelectable": true,
+        "coverageNote": "Wikipedia lists this faction in the territory. Current local organization and electoral activity remain unverified."
       }
-    ]
+    ],
+    "coverageNote": "Map coverage follows the listed transnational footprint. Current local activity requires independent verification.",
+    "autofillMapCoverage": true
   },
   {
     "id": "baath-syrian",
-    "name": "Ba’ath Party (Syrian-led faction)",
+    "name": "Ba’ath Party (Syrian-dominated faction)",
     "abbreviation": "Ba’ath",
     "color": "#166B52",
     "wikipedia": "https://en.wikipedia.org/wiki/Ba'ath_Party_(Syrian-dominated_faction)",
@@ -280,8 +364,46 @@
         "id": "sd-baath-sy",
         "status": "uncertain",
         "mapSelectable": true
+      },
+      {
+        "id": "bh-syrian-baath",
+        "country": "BH",
+        "mapSelectable": true,
+        "coverageNote": "Wikipedia lists this faction in the territory. Current local organization and electoral activity remain unverified."
+      },
+      {
+        "id": "eh-syrian-baath",
+        "country": "EH",
+        "mapSelectable": true,
+        "coverageNote": "Wikipedia lists the Sahrawi Republic. No local branch has been independently verified. The map uses the existing Western Sahara territory.",
+        "sources": [
+          {
+            "label": "Western Sahara political rights context",
+            "url": "https://freedomhouse.org/country/western-sahara/freedom-world/2024"
+          }
+        ]
+      },
+      {
+        "id": "iq-syrian-baath",
+        "country": "IQ",
+        "mapSelectable": true,
+        "coverageNote": "Wikipedia lists this faction in the territory. Current local organization and electoral activity remain unverified."
+      },
+      {
+        "id": "sy-syrian-baath",
+        "country": "SY",
+        "mapSelectable": true,
+        "coverageNote": "Wikipedia lists this faction in Syria. The former ruling party in Syria was dissolved in January 2025. This record represents the listed faction footprint."
+      },
+      {
+        "id": "tn-syrian-baath",
+        "country": "TN",
+        "mapSelectable": true,
+        "coverageNote": "Wikipedia lists this faction in the territory. Current local organization and electoral activity remain unverified."
       }
-    ]
+    ],
+    "coverageNote": "Map coverage follows the listed transnational footprint. Current local activity requires independent verification.",
+    "autofillMapCoverage": true
   },
   {
     "id": "pnv",
@@ -1167,7 +1289,14 @@
       }
     ],
     "members": [
-      "ru-ldpr"
+      "ru-ldpr",
+      {
+        "id": "pmr-ldpr",
+        "country": "PMR",
+        "status": "inactive",
+        "mapSelectable": true,
+        "coverageNote": "Former footprint listed by Wikipedia. Available as a historical map choice."
+      }
     ],
     "founded": "1992",
     "ideologies": [
@@ -1286,6 +1415,14 @@
         "status": "uncertain",
         "mapSelectable": true,
         "wikipedia": "https://en.wikipedia.org/wiki/Party_of_Democratic_Action_of_Macedonia"
+      },
+      {
+        "id": "me-sda",
+        "country": "ME",
+        "status": "inactive",
+        "mapSelectable": true,
+        "nativeName": "Stranka demokratske akcije Crne Gore",
+        "coverageNote": "Former footprint listed by Wikipedia. Available as a historical map choice."
       }
     ]
   },
@@ -1666,6 +1803,30 @@
         "country": "ME",
         "status": "uncertain",
         "mapSelectable": true
+      },
+      {
+        "id": "hr-serbian-radical-party",
+        "country": "HR",
+        "status": "inactive",
+        "mapSelectable": true,
+        "coverageNote": "Former footprint listed by Wikipedia. Available as a historical map choice."
+      },
+      {
+        "id": "ba-serbian-radical-party",
+        "country": "BA",
+        "regions": [
+          "BA-SRP"
+        ],
+        "status": "inactive",
+        "mapSelectable": true,
+        "coverageNote": "Former footprint listed by Wikipedia. Available as a historical map choice."
+      },
+      {
+        "id": "mk-serbian-radical-party",
+        "country": "MK",
+        "status": "inactive",
+        "mapSelectable": true,
+        "coverageNote": "Former footprint listed by Wikipedia. Available as a historical map choice."
       }
     ]
   },

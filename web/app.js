@@ -695,20 +695,22 @@ function populateAutofillAffiliations() {
   const affCounts = new Map();
   const ideoCounts = new Map();
   const organizations = new Map();
-  const active = [...new Set(catalog.parties.values())].filter(party =>
-    party.status === 'active' && !party.mergedInto && partyCanBeSelected(party));
+  const selectable = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto && partyCanBeSelected(party));
   // Sharing a map identity across branches does not make a party an affiliation.
-  const worldwide = new Set(active.filter(party => party.country === 'INT' || party.worldwide).map(transnationalPartyKey));
-  for (const party of active) {
+  const worldwide = new Set(selectable.filter(party => party.status === 'active' &&
+    (party.country === 'INT' || party.worldwide)).map(transnationalPartyKey));
+  for (const party of selectable) {
+    const active = party.status === 'active';
     const key = transnationalPartyKey(party);
     const affiliation = organizationAffiliation(key);
-    if (affiliation || worldwide.has(key)) {
+    if ((active && (affiliation || worldwide.has(key))) || (affiliation && party.autofillMapCoverage === true)) {
       const value = affiliation ?? 'organization:' + key;
       const group = organizations.get(value) ?? { name: party.englishName || party.nativeName, parties: [] };
       group.name = affiliation || party.transnationalName || group.name;
       group.parties.push(party);
       organizations.set(value, group);
     }
+    if (!active) continue;
     for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
       affCounts.set(aff, (affCounts.get(aff) ?? 0) + 1);
     }

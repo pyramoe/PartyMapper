@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 16 December 2026 — listed multinational footprints
+
+- Checked the article’s country and area list against the territory picker, including Northern Ireland and the cross-border regional parties. Restored map choices for the listed former branches of existing organizations and the former AUR Moldova name. These choices retain inactive status.
+- Completed the listed territories for the Iraqi- and Syrian-dominated Ba’ath factions and added separate affiliation autofill choices. Each faction has its own identity, artwork, and color. The picker preserves the difference between a listed footprint and a verified active branch. [Reviewed Wikipedia revision](https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283)
+
 ## 16 December 2026 — affiliation autofill eligibility
 
 - Removed standalone affiliation autofill options for ordinary parties that share a map identity across branches. This covers all-Ireland parties, French overseas branches, UK regional branches, and other national or regional parties. Volt Europa, MERA25, Europarties, and worldwide organizations remain eligible.
