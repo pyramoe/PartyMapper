@@ -2245,3 +2245,13 @@
   - Added unified contiguous keys via `AFFILIATION_GROUPS` and `NAME_GROUPS` for **Volt Europa** (`transnational:volt`), **Hizb ut-Tahrir** (`transnational:hizb-ut-tahrir`), **A-APRP** (`transnational:aaprp`), **ICC** (`transnational:icc`), **EDE** (`transnational:ede`), **International Paneuropean Union** (`transnational:paneuropa`), **JNIM** (`transnational:jnim`), and **ISSP** (`transnational:issp`).
   - Added cross-border branch mappings for `ye-nasbp` (`transnational:baath`), `ie-sp` / `gb-nir-sp` (`transnational:irish-sp`), and French national parties across Metropolitan & Overseas France (`Renaissance`, `Les Écologistes`, `LFI`, `LR`, `PS`, `RN`).
   - Added unit test coverage in `tests/state.test.mjs`.
+
+
+## 16 December 2026 — Unified Highest-Quality Logos & Colors for Multinational Parties
+
+- Unified the exact canonical `color` and highest-quality representative `logo` (preferring official Wikimedia Commons SVGs and high-resolution official emblems, clearing stale `mapLogo` overrides) across all **30** single-identity multinational transnational party groups spanning `data/parties.json`, `data/curated-left.json`, `data/territory-parties.json`, `data/north-america-parties.json`, `data/world-parties.json`, and `data/logo-index.json`:
+  - **Volt Europa (`transnational:volt`, 34 chapters)**: unified `#502379` + official Volt Europa SVG (fixing `gr-volt-greece`, `pl-volt-poland`, `si-volt-slovenia`, `ua-volt-ukraine`, `gb-volt-uk`).
+  - **MERA25 / DiEM25 (`transnational:mera25`, 5 chapters)**: unified `#E65100` + official MERA25 SVG.
+  - **Hizb ut-Tahrir (`transnational:hizb-ut-tahrir`, 41 branches)**: unified `#111111` + official Wikimedia Commons SVG (fixing `af-hut`, `pk-hut`, `bd-hut`).
+  - **A-APRP (`#C8102E`), ICC (`#991B1B`), EDE (`#009900`), International Paneuropean Union (`#003399`)**: unified colors and official emblems (`e2ced817...png`, `icc-emblem.svg`, `ede-logo.png`, `paneuropa-union.svg`), and normalized **504** entries in `data/logo-index.json` that previously stored `.url`/`.file` without `.logo`.
+  - **French, UK, All-Ireland, and Middle East/Asia/Sahel cross-border parties**: upgraded `fr-ecologistes`, `fr-ps`, `fr-rn`, `fr-lr`, `fr-renaissance`, `uk-conservative`, `uk-labour`, `uk-libdem`, `uk-green-ew`, `ie-cpi`, `ie-green`, `irish-sp`, `baath`, `arf`, `syriac-union`, `islamic-dawa`, and `kdp` to their crispest official SVGs, and `fr-lfi`, `ramgavar`, and `ie-workers-party` to their highest-resolution official PNGs.
