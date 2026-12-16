@@ -91167,16 +91167,17 @@
     "logoVariants": []
   },
   "hr-workers-struggle": {
-    "logo": "/data/logos/80f5d6c0a9af7ccb7e3c98e20734ee5eeeb5f472d9a155def434c2d4e3bf9280.svg",
-    "logoSource": null,
-    "sha256": "80f5d6c0a9af7ccb7e3c98e20734ee5eeeb5f472d9a155def434c2d4e3bf9280",
-    "acquiredAt": "2026-12-02T18:15:03.337Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "logo": "/data/logos/e9fd1f7d252952c04183519080a59e876c1c1f7d23e7bae12180ce663c9421f4.png",
+    "logoSource": "https://hr.wikipedia.org/wiki/Radni%C4%8Dka_borba",
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "author": null,
+    "acquiredAt": "2026-12-16T11:28:00.000Z",
+    "evidence": "Wikipedia (hr.wikipedia.org) File:Radnicka borba.png",
+    "sha256": "e9fd1f7d252952c04183519080a59e876c1c1f7d23e7bae12180ce663c9421f4",
+    "logoVariants": [],
+    "format": "png",
+    "sanitized": false
   },
   "hu-fidesz-kdnp": {
     "logo": "/data/logos/efe6e0c6fc6835e7c2236fe437c3601c3b03986edf0f2a8029b92892070fe50b.png",
@@ -92726,16 +92727,17 @@
     "logoVariants": []
   },
   "tr-sykp": {
-    "logo": "/data/logos/5730039a13f4128f325fbc8fc1876801ac1fd55fbada5091f327b4b3cfbe5f2f.svg",
-    "logoSource": null,
-    "sha256": "5730039a13f4128f325fbc8fc1876801ac1fd55fbada5091f327b4b3cfbe5f2f",
-    "acquiredAt": "2026-12-02T18:15:03.337Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "logo": "/data/logos/4cfddf866029bcbb4f8835c618e91e6662e339430ae49688e68c228b6c0aec0f.jpg",
+    "logoSource": "https://sykp.org.tr/",
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "author": null,
+    "acquiredAt": "2026-12-16T11:28:00.000Z",
+    "evidence": "Official website logo (sykp.org.tr)",
+    "sha256": "4cfddf866029bcbb4f8835c618e91e6662e339430ae49688e68c228b6c0aec0f",
+    "logoVariants": [],
+    "format": "jpg",
+    "sanitized": false
   },
   "tr-tkep-l": {
     "logo": "/data/logos/2ec1257130783a7e081ba0a1d6b9472d5930936f43f6d604d37a7af454635492.png",
@@ -99602,16 +99604,35 @@
     "logoVariants": []
   },
   "ro-partidul-social-democrat-unit": {
-    "logo": "/data/logos/e08ac8eda9634ceb658a28e53ba37d75fe45841a52892d2781092ede41f0f747.svg",
-    "logoSource": null,
-    "sha256": "e08ac8eda9634ceb658a28e53ba37d75fe45841a52892d2781092ede41f0f747",
-    "acquiredAt": "2026-12-07T16:08:40.412Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "logo": "/data/logos/57f422611a22970dfe8e74ef15888791879bf6a1f79877d82cee7b8c4f771872.webp",
+    "logoSource": "https://europepartymap.app/img/e5641309bd23.webp",
+    "sha256": "57f422611a22970dfe8e74ef15888791879bf6a1f79877d82cee7b8c4f771872",
+    "acquiredAt": "2026-12-02T11:47:56.298Z",
+    "evidence": "EuropePartyMap published artwork",
+    "format": "webp",
+    "license": null,
+    "licenseUrl": null,
+    "author": null,
+    "logoVariants": [],
+    "europePartyMapLogo": {
+      "key": "ro/psdu",
+      "side": {
+        "filename": "57f422611a22970dfe8e74ef15888791879bf6a1f79877d82cee7b8c4f771872.webp",
+        "sha256": "57f422611a22970dfe8e74ef15888791879bf6a1f79877d82cee7b8c4f771872",
+        "sourceUrl": "https://europepartymap.app/img/e5641309bd23.webp",
+        "acquiredAt": "2026-12-02T11:47:56.298Z"
+      },
+      "map": {
+        "filename": "3295702a651af2419e2f4de33ebaf6c5efcf0841afa74596c216d696b9adb826.webp",
+        "sha256": "3295702a651af2419e2f4de33ebaf6c5efcf0841afa74596c216d696b9adb826",
+        "sourceUrl": "https://europepartymap.app/img/1bee5d3f6a14.webp",
+        "acquiredAt": "2026-12-02T11:47:56.447Z"
+      }
+    },
+    "referenceEpGroup": null,
+    "mapLogo": "/data/logos/3295702a651af2419e2f4de33ebaf6c5efcf0841afa74596c216d696b9adb826.webp",
+    "mapLogoSource": "https://europepartymap.app/img/1bee5d3f6a14.webp",
+    "mapLogoBase": "/data/logos/57f422611a22970dfe8e74ef15888791879bf6a1f79877d82cee7b8c4f771872.webp"
   },
   "al-national-unity-party": {
     "logo": "/data/logos/86825b3741034b2d575c19650f3b64274a88de85a64aca8c48496b141e2531a3.svg",
@@ -155771,11 +155792,9 @@
     "format": "svg"
   },
   "by-bpz": {
-    "file": "logos/by-bpz.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/by-bpz.svg",
-    "format": "svg"
+    "logo": "/data/logos/b6866f81531f16bd35d36add98dfa7492bccac02cb2b3a50d75c8100a62c1e85.png",
+    "source": "https://en.wikipedia.org/wiki/File:Logo_of_the_Belarusian_Green_Party.png",
+    "license": "Wikipedia / Wikimedia Commons"
   },
   "tr-ysp": {
     "file": "logos/tr-ysp.svg",
@@ -155834,11 +155853,9 @@
     "format": "svg"
   },
   "fr-npa-r": {
-    "file": "logos/fr-npa-r.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/fr-npa-r.svg",
-    "format": "svg"
+    "logo": "/data/logos/5983def311c7ab9c35af5ed703265b2634bce41f7b86e9df0a87606a2d14e44d.jpg",
+    "source": "https://en.wikipedia.org/wiki/File:Logo_du_NPA_-_l'Anticapitaliste.jpg",
+    "license": "Wikipedia / Wikimedia Commons"
   },
   "gb-ecosoc-scot": {
     "file": "logos/gb-ecosoc-scot.svg",
@@ -156755,11 +156772,18 @@
     "format": "svg"
   },
   "de-rl": {
-    "file": "logos/de-rl.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/de-rl.svg",
-    "format": "svg"
+    "logo": "/data/logos/08eba2fa9b5a031778fb87f2b0b38201343db0425ef6f7c2e1a2e84d01cebf31.png",
+    "mapLogo": "/data/logos/08eba2fa9b5a031778fb87f2b0b38201343db0425ef6f7c2e1a2e84d01cebf31.png",
+    "mapLogoBase": "/data/logos/08eba2fa9b5a031778fb87f2b0b38201343db0425ef6f7c2e1a2e84d01cebf31.png",
+    "logoSource": "https://www.revolinks.de/images/revoli-logo.png",
+    "sha256": "08eba2fa9b5a031778fb87f2b0b38201343db0425ef6f7c2e1a2e84d01cebf31",
+    "format": "png",
+    "acquiredAt": "2026-12-02T23:31:41.654Z",
+    "evidence": "Official website logo (www.revolinks.de)",
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "author": null,
+    "logoVariants": []
   },
   "sy-rlcs": {
     "file": "logos/sy-rlcs.svg",
@@ -156769,32 +156793,90 @@
     "format": "svg"
   },
   "bg-bl": {
-    "file": "logos/bg-bl.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/bg-bl.svg",
-    "format": "svg"
+    "logo": "/data/logos/ffc08c8b82eb1bbe2f0bc442e46f019d6bc1166b1843f0c23f7a3b2a88066bcd.webp",
+    "logoSource": "https://europepartymap.app/img/d590253807f2.webp",
+    "sha256": "ffc08c8b82eb1bbe2f0bc442e46f019d6bc1166b1843f0c23f7a3b2a88066bcd",
+    "acquiredAt": "2026-12-02T12:32:55.482Z",
+    "evidence": "EuropePartyMap published artwork",
+    "format": "webp",
+    "license": null,
+    "licenseUrl": null,
+    "author": null,
+    "logoVariants": [],
+    "europePartyMapLogo": {
+      "key": "bg/levica",
+      "side": {
+        "filename": "ffc08c8b82eb1bbe2f0bc442e46f019d6bc1166b1843f0c23f7a3b2a88066bcd.webp",
+        "sha256": "ffc08c8b82eb1bbe2f0bc442e46f019d6bc1166b1843f0c23f7a3b2a88066bcd",
+        "sourceUrl": "https://europepartymap.app/img/d590253807f2.webp",
+        "acquiredAt": "2026-12-02T12:32:55.482Z"
+      },
+      "map": {
+        "filename": "d477e625a528d99f2afeeb405d07e60b0e3caacfab2d35de32c444500ae9e33e.webp",
+        "sha256": "d477e625a528d99f2afeeb405d07e60b0e3caacfab2d35de32c444500ae9e33e",
+        "sourceUrl": "https://europepartymap.app/img/d38bfeba9e21.webp",
+        "acquiredAt": "2026-12-02T12:32:55.486Z"
+      }
+    },
+    "referenceEpGroup": "Left",
+    "mapLogo": "/data/logos/d477e625a528d99f2afeeb405d07e60b0e3caacfab2d35de32c444500ae9e33e.webp",
+    "mapLogoSource": "https://europepartymap.app/img/d38bfeba9e21.webp",
+    "mapLogoBase": "/data/logos/ffc08c8b82eb1bbe2f0bc442e46f019d6bc1166b1843f0c23f7a3b2a88066bcd.webp"
   },
   "cy-ykp": {
-    "file": "logos/cy-ykp.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/cy-ykp.svg",
-    "format": "svg"
+    "logo": "/data/logos/0520384b9bc4c0c9227f484dfd3017a9ef2a43bf5bd95e6620be05b8275ea7ff.webp",
+    "logoSource": "https://europepartymap.app/img/8562bf46c1e7.webp",
+    "sha256": "0520384b9bc4c0c9227f484dfd3017a9ef2a43bf5bd95e6620be05b8275ea7ff",
+    "acquiredAt": "2026-12-02T12:32:24.752Z",
+    "evidence": "EuropePartyMap published artwork",
+    "format": "webp",
+    "license": null,
+    "licenseUrl": null,
+    "author": null,
+    "logoVariants": [],
+    "europePartyMapLogo": {
+      "key": "cy/ykp",
+      "side": {
+        "filename": "0520384b9bc4c0c9227f484dfd3017a9ef2a43bf5bd95e6620be05b8275ea7ff.webp",
+        "sha256": "0520384b9bc4c0c9227f484dfd3017a9ef2a43bf5bd95e6620be05b8275ea7ff",
+        "sourceUrl": "https://europepartymap.app/img/8562bf46c1e7.webp",
+        "acquiredAt": "2026-12-02T12:32:24.752Z"
+      },
+      "map": {
+        "filename": "72cb4bc85f84f4463e8b5dc776e1b2080d38fb7ae7736615c367e0de0eb00e18.webp",
+        "sha256": "72cb4bc85f84f4463e8b5dc776e1b2080d38fb7ae7736615c367e0de0eb00e18",
+        "sourceUrl": "https://europepartymap.app/img/7c085c940617.webp",
+        "acquiredAt": "2026-12-02T12:32:24.754Z"
+      }
+    },
+    "referenceEpGroup": "Left",
+    "mapLogo": "/data/logos/72cb4bc85f84f4463e8b5dc776e1b2080d38fb7ae7736615c367e0de0eb00e18.webp",
+    "mapLogoSource": "https://europepartymap.app/img/7c085c940617.webp",
+    "mapLogoBase": "/data/logos/0520384b9bc4c0c9227f484dfd3017a9ef2a43bf5bd95e6620be05b8275ea7ff.webp"
   },
   "cy-bkp": {
-    "file": "logos/cy-bkp.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/cy-bkp.svg",
-    "format": "svg"
+    "logo": "/data/logos/ffb57a1f41dfddbd5ee32bf624338415864f0f3c78ca8c636a840dc63758ff65.webp",
+    "logoSource": "https://bananalotto.co.uk/",
+    "sha256": "ffb57a1f41dfddbd5ee32bf624338415864f0f3c78ca8c636a840dc63758ff65",
+    "acquiredAt": "2026-12-02T18:15:03.337Z",
+    "evidence": "Official website logo (bananalotto.co.uk)",
+    "format": "webp",
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "author": null,
+    "logoVariants": []
   },
   "gb-lu": {
-    "file": "logos/gb-lu.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/gb-lu.svg",
-    "format": "svg"
+    "logo": "/data/logos/f504491c360c6d39be7b5e776b53f785058b67b8de3e3937dd1833bb15550abc.jpg",
+    "logoSource": "https://leftunity.org/",
+    "sha256": "f504491c360c6d39be7b5e776b53f785058b67b8de3e3937dd1833bb15550abc",
+    "acquiredAt": "2026-12-02T16:09:18.923Z",
+    "evidence": "Official Left Unity website logo",
+    "format": "jpg",
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "author": null,
+    "logoVariants": []
   },
   "gb-dls": {
     "file": "logos/gb-dls.svg",
@@ -156804,11 +156886,35 @@
     "format": "svg"
   },
   "se-fv": {
-    "file": "logos/se-fv.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/se-fv.svg",
-    "format": "svg"
+    "logo": "/data/logos/303494775ce83d00803a1c1e12bd6f0249dbe47a99617736978beda413f04bc6.webp",
+    "logoSource": "https://europepartymap.app/img/2f89a42dda68.webp",
+    "sha256": "303494775ce83d00803a1c1e12bd6f0249dbe47a99617736978beda413f04bc6",
+    "acquiredAt": "2026-12-02T12:32:32.580Z",
+    "evidence": "EuropePartyMap published artwork",
+    "format": "webp",
+    "license": null,
+    "licenseUrl": null,
+    "author": null,
+    "logoVariants": [],
+    "europePartyMapLogo": {
+      "key": "se/fv",
+      "side": {
+        "filename": "303494775ce83d00803a1c1e12bd6f0249dbe47a99617736978beda413f04bc6.webp",
+        "sha256": "303494775ce83d00803a1c1e12bd6f0249dbe47a99617736978beda413f04bc6",
+        "sourceUrl": "https://europepartymap.app/img/2f89a42dda68.webp",
+        "acquiredAt": "2026-12-02T12:32:32.580Z"
+      },
+      "map": {
+        "filename": "aca09e1718fd02318974f1ef9d7741143218f05f7e8ff957b2c1ab1d749cf41d.webp",
+        "sha256": "aca09e1718fd02318974f1ef9d7741143218f05f7e8ff957b2c1ab1d749cf41d",
+        "sourceUrl": "https://europepartymap.app/img/cc945db016a8.webp",
+        "acquiredAt": "2026-12-02T12:32:32.604Z"
+      }
+    },
+    "referenceEpGroup": "Left",
+    "mapLogo": "/data/logos/aca09e1718fd02318974f1ef9d7741143218f05f7e8ff957b2c1ab1d749cf41d.webp",
+    "mapLogoSource": "https://europepartymap.app/img/cc945db016a8.webp",
+    "mapLogoBase": "/data/logos/303494775ce83d00803a1c1e12bd6f0249dbe47a99617736978beda413f04bc6.webp"
   },
   "tr-sol": {
     "file": "logos/tr-sol.svg",
@@ -156819,11 +156925,16 @@
     "format": "svg"
   },
   "hu-eb": {
-    "file": "logos/hu-eb.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/hu-eb.svg",
-    "format": "svg"
+    "logo": "/data/logos/702146331a2a90b14b3908b3df4931b342f3da398937753a09563f5bdb985e9c.jpg",
+    "logoSource": "https://www.amiidonk.hu/",
+    "sha256": "702146331a2a90b14b3908b3df4931b342f3da398937753a09563f5bdb985e9c",
+    "acquiredAt": "2026-12-02T18:15:03.337Z",
+    "evidence": "Official website logo (www.amiidonk.hu)",
+    "format": "jpg",
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "author": null,
+    "logoVariants": []
   },
   "be-cwb": {
     "file": "logos/be-cwb.svg",
@@ -158061,17 +158172,17 @@
     "sanitized": true
   },
   "it-istituto-onorato-damen": {
-    "logo": "/data/logos/32812efcfae3281f7ecbcf3acece786fffa2fbd39aba023d91639c414e6cdbd0.svg",
+    "logo": "/data/logos/c3a5bc269151c9da3388b45d63396a14d6907cfd0bbd0feafe2356b579c9b8e8.png",
     "logoSource": "https://www.istitutoonoratodamen.it/",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper generated emblem",
-    "acquiredAt": "2026-12-16T01:30:00.000Z",
-    "evidence": "Generated vector monogram emblem for Onorato Damen Institute",
-    "sha256": "32812efcfae3281f7ecbcf3acece786fffa2fbd39aba023d91639c414e6cdbd0",
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "author": null,
+    "acquiredAt": "2026-12-16T11:28:00.000Z",
+    "evidence": "Official website logo (www.istitutoonoratodamen.it)",
+    "sha256": "c3a5bc269151c9da3388b45d63396a14d6907cfd0bbd0feafe2356b579c9b8e8",
     "logoVariants": [],
-    "format": "svg",
-    "sanitized": true
+    "format": "png",
+    "sanitized": false
   },
   "it-prospettiva-marxista": {
     "logo": "/data/logos/edac7dce5e9d77ade7c95428eead6ed1560ec6b70fafd5e846e5bfa921c92fcb.jpg",
@@ -158295,17 +158406,17 @@
     "sanitized": true
   },
   "rs-komunisti-srbije": {
-    "logo": "/data/logos/d4ef51a6f519c800cbc9df0e4a21807e06518158e228f0ccda5669ee73f4799e.svg",
-    "logoSource": "https://komunistisrbije.rs/",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper generated emblem",
-    "acquiredAt": "2026-12-16T01:36:00.000Z",
-    "evidence": "Generated vector monogram emblem for Party of Communists of Serbia",
-    "sha256": "d4ef51a6f519c800cbc9df0e4a21807e06518158e228f0ccda5669ee73f4799e",
+    "logo": "/data/logos/2c264c3650d3b6608e43ed16ddc22b0663148527561981b8787fb99beb502338.jpg",
+    "logoSource": "https://www.komunistisrbije.rs/",
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "author": null,
+    "acquiredAt": "2026-12-16T11:28:00.000Z",
+    "evidence": "Official website logo (www.komunistisrbije.rs)",
+    "sha256": "2c264c3650d3b6608e43ed16ddc22b0663148527561981b8787fb99beb502338",
     "logoVariants": [],
-    "format": "svg",
-    "sanitized": true
+    "format": "jpg",
+    "sanitized": false
   },
   "ve-csb": {
     "logo": "/data/logos/6c47124e1edee865c734bf29c0c040bc7462c9ed4f20997dcd955b168fd8b263.svg",

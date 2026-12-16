@@ -2264,3 +2264,9 @@
     - **Wikipedia / Wikidata (12)**: `al-pksh` (SVG), `at-pda` (PNG), `be-pcb` (SVG), `cz-ksc` (SVG), `dk-apk` (SVG), `fi-skp` (PNG), `hu-munkaspart` (SVG), `it-pci` (SVG), `no-nkp` (SVG), `pl-kpp` (PNG), `pl-national-radical-camp` (SVG), `sk-kss` (SVG).
     - **Official party websites (18)**: `es-barbaria`, `es-crt` (SVG), `es-fmlp`, `fi-ktp`, `fr-igcl`, `gb-ecosocialist-scot`, `gb-endnotes`, `gb-wrp` (SVG), `gr-aras`, `it-coalizione-operaia`, `it-prospettiva-marxista`, `it-quinterna-n1`, `it-rivoluzione-comunista`, `it-sinistra-comunista-internazionale`, `ro-psr`, `tr-antikapitalist`, `tr-kkp`, `ua-usl` (SVG).
   - Resolved the single completely logo-less European communist record (`gb-communist-league`) so **420/420** active European communist parties now have registered local logos.
+
+
+## 16 December 2026 — European Communist & Left Duplicate Logo Resolution (Pass 3)
+
+- Fixed `data/logo-index.json` where `world-parties.json` IDs had placeholder monograms shadowing real official logos on matching sibling catalog records, copying the verified official logos onto **10** records: `de-rl` (**Revolutionäre Linke** ← `de-revolinks`), `fr-npa-r`, `bg-bl`, `cy-ykp`, `cy-bkp`, `gb-lu`, `se-fv`, `hu-eb`, `by-bpz`, and `ro-partidul-social-democrat-unit`.
+- Fetched and registered **4** additional verified official logos: `hr-workers-struggle` (*Radnička borba*, `hr.wikipedia.org` `File:Radnicka borba.png`), `it-istituto-onorato-damen` (`www.istitutoonoratodamen.it`), `rs-komunisti-srbije` (`www.komunistisrbije.rs`), and `tr-sykp` (`sykp.org.tr`).
