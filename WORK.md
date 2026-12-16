@@ -2236,3 +2236,12 @@
 - Audited all subdivided countries in `data/geography.json` and assigned exact ISO 3166-2 `regions` codes to **28** strictly regional parties that previously had `regions: []` across `data/parties.json` (**12**) and `data/world-parties.json` (**16**):
   - **Spain (`ES`, 15 parties)**: `es-ea-aragon` (`ES-AR`), `es-mxme` & `es-psm` (`ES-IB`), `es-embat`, `es-convergents`, `es-the-greens-green-alternative`, `es-som-alternativa` (`ES-CT`), `es-crv` (`ES-VC`, also repaired missing `nativeName`), `es-andalusian-left` (`ES-AN`), `es-asturian-renewal-union` & `es-bloc-for-asturias` (`ES-AS`), `es-regionalist-party-of-the-leonese-country` (`ES-CL`), `es-galician-people-s-front` & `es-land-party` (`ES-GA`), and `es-batzarre` (`ES-NC`).
   - **Other countries (13 parties)**: `fr-crpcc` (`FR-COR`, repaired `nativeName`), `fr-uc` (`FR-OCC`), `it-sl` & `it-fas` (`IT-82`), `it-oratoscana`, `it-ppa`, `it-rumagna` (`IT-0`), `gb-mk` (`GB-ENG`), `be-ucl` (`BE-WAL`, `BE-BRU`), `pl-silesian-autonomy-movement` (`PL-24`, `PL-16`), `pl-jurassic-silesian-association-european-h` (`PL-24`, repaired corrupted `{{langx` `nativeName`), `iq-knk` (`IQ-KR`, repaired `nativeName`), and `iq-kaf` (`IQ-KR`).
+
+
+## 16 December 2026 — Contiguous Multinational Party Grouping
+
+- Expanded `web/transnational.js` (`transnationalPartyKey`) so all single-identity multinational parties and centralized transnational organizations render contiguously across borders with merged edges and a single shared marker:
+  - Fixed `MERA25 / DiEM25` matching (`(?:\s|$)`) so `nl-mera25` (*MERA25 Nederland*) merges with `DE`, `GR`, `IT`, and `SE` (`transnational:mera25`).
+  - Added unified contiguous keys via `AFFILIATION_GROUPS` and `NAME_GROUPS` for **Volt Europa** (`transnational:volt`), **Hizb ut-Tahrir** (`transnational:hizb-ut-tahrir`), **A-APRP** (`transnational:aaprp`), **ICC** (`transnational:icc`), **EDE** (`transnational:ede`), **International Paneuropean Union** (`transnational:paneuropa`), **JNIM** (`transnational:jnim`), and **ISSP** (`transnational:issp`).
+  - Added cross-border branch mappings for `ye-nasbp` (`transnational:baath`), `ie-sp` / `gb-nir-sp` (`transnational:irish-sp`), and French national parties across Metropolitan & Overseas France (`Renaissance`, `Les Écologistes`, `LFI`, `LR`, `PS`, `RN`).
+  - Added unit test coverage in `tests/state.test.mjs`.

@@ -22,12 +22,41 @@ const UK_BRANCH_GROUPS = new Map([
   ['gb-nir-rise', 'transnational:irish-rise'],
   ['ie-socialist-democracy', 'transnational:irish-socialist-democracy'],
   ['gb-nir-socialist-democracy', 'transnational:irish-socialist-democracy'],
+  ['ie-sp', 'transnational:irish-sp'],
+  ['gb-nir-sp', 'transnational:irish-sp'],
+  // French national parties across Metropolitan & Overseas France
+  ['epm-fr-ren', 'transnational:fr-renaissance'],
+  ['yt-re', 'transnational:fr-renaissance'],
+  ['wf-re', 'transnational:fr-renaissance'],
+  ['fr-le', 'transnational:fr-ecologistes'],
+  ['re-eelv', 'transnational:fr-ecologistes'],
+  ['gp-eelv', 'transnational:fr-ecologistes'],
+  ['fr-lfi', 'transnational:fr-lfi'],
+  ['gf-lfi', 'transnational:fr-lfi'],
+  ['re-lfi', 'transnational:fr-lfi'],
+  ['gp-lfi', 'transnational:fr-lfi'],
+  ['fr-lr', 'transnational:fr-lr'],
+  ['yt-lr', 'transnational:fr-lr'],
+  ['wf-lr', 'transnational:fr-lr'],
+  ['gp-lr', 'transnational:fr-lr'],
+  ['fr-ps', 'transnational:fr-ps'],
+  ['re-ps', 'transnational:fr-ps'],
+  ['yt-ps', 'transnational:fr-ps'],
+  ['wf-ps', 'transnational:fr-ps'],
+  ['gp-ps', 'transnational:fr-ps'],
+  ['fr-rn', 'transnational:fr-rn'],
+  ['gf-rn', 'transnational:fr-rn'],
+  ['re-rn', 'transnational:fr-rn'],
+  ['yt-rn', 'transnational:fr-rn'],
+  ['ncl-national-rally', 'transnational:fr-rn'],
+  ['gp-rn', 'transnational:fr-rn'],
   // Middle East cross-border parties (single transnational organizations / branches)
   ['sy-ssnp', 'transnational:ssnp'],
   ['lb-ssnp', 'transnational:ssnp'],
   ['sy-baath', 'transnational:baath'],
   ['lb-baath', 'transnational:baath'],
   ['ye-asbp', 'transnational:baath'],
+  ['ye-nasbp', 'transnational:baath'],
   ['jo-jasbp', 'transnational:baath'],
   ['jo-abpp', 'transnational:baath'],
   ['lb-vanguard', 'transnational:baath'],
@@ -75,21 +104,42 @@ const NAME_GROUPS = [
   [/^fianna\s+f[aá]il$/i, 'transnational:fianna-fail'],
   [/^irish\s+freedom\s+party$/i, 'transnational:irish-freedom-party'],
   [/^republican\s+network\s+for\s+unity$/i, 'transnational:rnu'],
-  [/^(?:m[eé]ra25|μέρα25|diem25)$/i, 'transnational:mera25'],
+  [/^(?:m[eé]ra25|μέρα25|diem25)(?:\s|$)/i, 'transnational:mera25'],
   [/^armenian\s+revolutionary\s+federation(?:\s|$)/i, 'transnational:arf'],
   [/^social\s+democrat\s+hunchakian\s+party$/i, 'transnational:hunchak'],
   [/^syrian\s+social\s+nationalist\s+party$/i, 'transnational:ssnp'],
-  [/^hizb\s+ut[- ]tahrir$/i, 'transnational:hizb-ut-tahrir'],
+  [/^hizb\s+ut[- ]tahrir(?:\s|$)/i, 'transnational:hizb-ut-tahrir'],
+  [/^all[- ]african\s+people['’]?s\s+revolutionary\s+party(?:\s|$)/i, 'transnational:aaprp'],
+  [/^international\s+communist\s+current(?:\s|$)/i, 'transnational:icc'],
+  [/^europe[–—-]democracy[–—-]esperanto(?:\s|$)/i, 'transnational:ede'],
   [/^arab\s+socialist\s+ba['’]?ath\s+party(?:\s|[–—-]|$)/i, 'transnational:baath'],
   [/^muslim\s+brotherhood(?:\s|$)/i, 'transnational:muslim-brotherhood'],
   [/^syriac\s+union\s+party$/i, 'transnational:syriac-union'],
   [/^workers['’]?\s+party\s+of\s+korea$/i, 'transnational:wpk'],
+  [/^jama['’]?at\s+nusrat\s+al[- ]islam\s+wal[- ]muslimin(?:\s|$)/i, 'transnational:jnim'],
+  [/^islamic\s+state\s*[–—-]\s*sahel\s+province(?:\s|$)/i, 'transnational:issp'],
 ];
+
+const AFFILIATION_GROUPS = new Map([
+  ['Volt / Volt Europa', 'transnational:volt'],
+  ['HT / Hizb ut-Tahrir', 'transnational:hizb-ut-tahrir'],
+  ['A-APRP / All-African People\'s Revolutionary Party', 'transnational:aaprp'],
+  ['ICC / International Communist Current', 'transnational:icc'],
+  ['EDE / Europe–Democracy–Esperanto', 'transnational:ede'],
+  ['IPU / International Paneuropean Union', 'transnational:paneuropa'],
+]);
 
 export function transnationalPartyKey(party) {
   if (!party) return null;
   if (party.transnationalId) return party.transnationalId;
   if (UK_BRANCH_GROUPS.has(party.id)) return UK_BRANCH_GROUPS.get(party.id);
+  const affiliations = [
+    ...(Array.isArray(party.europeanAffiliations) ? party.europeanAffiliations : []),
+    ...(Array.isArray(party.internationalAffiliations) ? party.internationalAffiliations : []),
+  ];
+  for (const aff of affiliations) {
+    if (AFFILIATION_GROUPS.has(aff)) return AFFILIATION_GROUPS.get(aff);
+  }
   const names = [party.nativeName, party.englishName, party.name]
     .filter(Boolean)
     .map(value => String(value).trim());

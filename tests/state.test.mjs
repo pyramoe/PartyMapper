@@ -133,3 +133,26 @@ test('distinctOrganization keeps independent parties with shared names or Wikida
     transnationalPartyKey(merged.lookup('fr-icp-le-proletaire')),
   );
 });
+
+test('single-identity multinational parties resolve to contiguous transnational keys', () => {
+  assert.equal(
+    transnationalPartyKey({ id: 'de-volt', nativeName: 'Volt Deutschland' }),
+    transnationalPartyKey({ id: 'nl-volt', nativeName: 'Volt Nederland' }),
+  );
+  assert.equal(
+    transnationalPartyKey({ id: 'gr-m25', nativeName: 'ΜέΡΑ25' }),
+    transnationalPartyKey({ id: 'nl-mera25', nativeName: 'MERA25 Nederland' }),
+  );
+  assert.equal(
+    transnationalPartyKey({ id: 'fr-icc', englishName: 'International Communist Current (France)', internationalAffiliations: ['ICC / International Communist Current'] }),
+    transnationalPartyKey({ id: 'int-icc', transnationalId: 'transnational:icc' }),
+  );
+  assert.equal(
+    transnationalPartyKey({ id: 'fr-ede', englishName: 'Europe–Democracy–Esperanto (France)', europeanAffiliations: ['EDE / Europe–Democracy–Esperanto'] }),
+    transnationalPartyKey({ id: 'de-ede', englishName: 'Europe–Democracy–Esperanto (Germany)', europeanAffiliations: ['EDE / Europe–Democracy–Esperanto'] }),
+  );
+  assert.equal(
+    transnationalPartyKey({ id: 'us-aaprp', englishName: "All-African People's Revolutionary Party", internationalAffiliations: ["A-APRP / All-African People's Revolutionary Party"] }),
+    transnationalPartyKey({ id: 'gh-aaprp', englishName: "All-African People's Revolutionary Party (Ghana)", internationalAffiliations: ["A-APRP / All-African People's Revolutionary Party"] }),
+  );
+});
