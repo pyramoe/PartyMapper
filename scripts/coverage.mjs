@@ -11,6 +11,8 @@ ${report.catalogActive} active catalog entries in the main rebuild after dedupli
 
 ## Sources and licensing gaps
 
+- All five MERA25 chapters use the official Latin-letter SVG. Wikimedia Commons records it as public domain under PD-textlogo. The Greek artwork remains available as an alternate for the Greek chapter. [Artwork source and license](https://commons.wikimedia.org/wiki/File:MERA25_2024_logo_%28Latin_alphabet%29.svg)
+
 - The local artwork audit resolved six broken references. Five catalog entries gained sourced artwork, including two that previously pointed to missing files. Som Alternativa, the British and New Zealand Communist Leagues and Japan's Socialist Association use initials. Generic monograms elsewhere still need artwork research. Source and license evidence appears in the [logo index](data/logo-index.json).
 
 - ATLAS: preserved base-seed records and citations; reuse license and country completeness still need review.

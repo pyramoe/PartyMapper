@@ -2324,3 +2324,8 @@
 ## 16 December 2026 — README, Docs, and Website Metadata Refresh
 
 - Updated `web/index.html` (`<title>`, `<meta name="description">`, `keywords`, `theme-color`, `canonical`, Open Graph & Twitter metadata, and header/autofill/quiz titles), `package.json` (`description`), `README.md`, `docs/geography.md`, and `docs/data-maintenance.md` to reflect worldwide coverage (**238 countries and territories**, **262 regional subdivisions**, **7,500+ active political parties**, **14 worldwide-selectable international organizations**, **8,695+ locally bundled logos**), contiguous multinational party rendering, and `distinctOrganization` / `worldwide` catalog conventions.
+
+## 16 December 2026 — MERA25 Latin-letter logo
+
+- Pinned the official Latin-letter MERA25 SVG for the German, Greek, Italian, Swedish and Dutch chapters. Catalog thumbnails and merged map regions use the same local asset. Recorded the source and license in the logo index and kept the Greek SVG as an alternate for the Greek chapter.
+- Filled the required native-name field from the existing names on the Italian and Swedish chapter records so they load in the editor.
