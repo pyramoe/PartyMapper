@@ -2280,3 +2280,9 @@
 ## 16 December 2026 — Remove Shoraha, Retain Enriched Radencommunisten
 
 - Removed `int-shoraha` from `data/world-parties.json` and `data/logo-index.json`, retaining only `int-radencommunisten` (**Radencommunisten**, `https://councilist.org/`, `worldwide: true`) with full metadata and its official PNG logo fetched from `councilist.org`.
+
+
+## 16 December 2026 — Nordic Resistance Movement (NMR) & Global Ultranationalist/Third-Positionist Niche Audit
+
+- Added the **4** currently active Nordic branches of the **Nordic Resistance Movement (`NMR`, `Q10602460`, founded 1997)** in `data/world-parties.json` (`se-nmr`, `no-nmr`, `dk-nmr`, `is-nmr`), unified contiguously via `transnational:nmr` in `web/transnational.js` with `#005A32` and the Wikimedia Commons SVG `File:Logo of the Nordic Resistance Movement.svg` (documenting the September 2020 Finnish Supreme Court ban on the Finnish branch and the June 2024 US SDGT terrorist designation).
+- Added **12** verified active organizations worldwide occupying a similar far-right / neo-fascist / third-positionist / ultranationalist niche across `data/world-parties.json` (`it-casapound`, `pl-nop`, `gb-patriotic-alternative`, `bg-bnu-nd`, `es-dn`, `rs-srbska-akcija`, `ru-rim` [noting 2020 US SDGT designation], `nz-action-zealandia`, `mn-tsagaan-khass`, `cl-msp`) and `data/north-america-parties.json` (`us-patriot-front`, `us-afp`), registering official Wikipedia logos in `data/logo-index.json` and excluding confirmed dissolved/banned groups (*Die Rechte* dissolved March 2025, *DSSS* dissolved Oct 2024, *NSN/White Australia* dissolved Jan 2026 & banned May 2026, *Homeland Party* defunct Sept 2026).

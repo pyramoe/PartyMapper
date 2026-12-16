@@ -118,6 +118,7 @@ const NAME_GROUPS = [
   [/^workers['’]?\s+party\s+of\s+korea$/i, 'transnational:wpk'],
   [/^jama['’]?at\s+nusrat\s+al[- ]islam\s+wal[- ]muslimin(?:\s|$)/i, 'transnational:jnim'],
   [/^islamic\s+state\s*[–—-]\s*sahel\s+province(?:\s|$)/i, 'transnational:issp'],
+  [/^(?:nordic\s+resistance\s+movement|nordiska\s+motst[aå]ndsr[öo]relsen|den\s+nordiske\s+mo[td]standsbevegelsen|den\s+nordiske\s+modstandsbev[æa]gelse|norr[æa]na\s+m[óo]tst[öo][ðd]uhreyfingin)(?:\s|$)/i, 'transnational:nmr'],
 ];
 
 const AFFILIATION_GROUPS = new Map([
@@ -127,6 +128,7 @@ const AFFILIATION_GROUPS = new Map([
   ['ICC / International Communist Current', 'transnational:icc'],
   ['EDE / Europe–Democracy–Esperanto', 'transnational:ede'],
   ['IPU / International Paneuropean Union', 'transnational:paneuropa'],
+  ['NMR / Nordic Resistance Movement', 'transnational:nmr'],
 ]);
 
 export function transnationalPartyKey(party) {
