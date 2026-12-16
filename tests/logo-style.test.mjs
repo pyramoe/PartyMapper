@@ -1,12 +1,26 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { existsSync, readFileSync } from 'node:fs';
 import { preferredLogo, logoBackground, logoPixelTone, contrastingInk, mapRasterArtwork } from '../web/logo-style.js';
 import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement } from '../web/logo-placement.js';
 import { sanitizedSvgBytes, chooseCommonsImage } from '../scripts/logos.mjs';
 
+test('all indexed local logo files can be bundled for offline use', () => {
+  const index = JSON.parse(readFileSync(new URL('../data/logo-index.json', import.meta.url), 'utf8'));
+  const missing = new Set();
+  for (const entry of Object.values(index)) {
+    const variants = (entry.logoVariants ?? []).map(variant => typeof variant === 'string' ? variant : variant.src);
+    for (const path of [entry.logo, entry.mapLogo, entry.mapLogoBase, ...variants]) {
+      if (path?.startsWith('/data/logos/') && !existsSync(new URL('..' + path, import.meta.url))) missing.add(path);
+    }
+  }
+  assert.deepEqual([...missing], []);
+});
+
 test('SVG variants are preferred while explicit logo choices remain authoritative', () => {
   const party = { logo:'/data/logos/logo.png', logoSettings:{variants:[{src:'/data/logos/vector.svg'}]} };
   assert.equal(preferredLogo(party),'/data/logos/vector.svg');
+  assert.equal(preferredLogo({...party,pinned:true}),party.logo);
   assert.equal(preferredLogo({...party,logoSettings:{...party.logoSettings,variant:party.logo}}),party.logo);
   assert.equal(chooseCommonsImage({mime:'image/svg+xml',size:500,width:2000,height:2000,
     url:'https://upload.wikimedia.org/logo.svg',thumburl:'https://upload.wikimedia.org/logo.png'}).url.href,'https://upload.wikimedia.org/logo.svg');
@@ -53,6 +67,24 @@ test('raster map derivatives remove white background and retain other logo color
   assert.deepEqual([...result.slice(16,20)],[255,255,255,255]);
   assert.deepEqual([...result.slice(20,24)],green);
   assert.deepEqual([...pixels.slice(0,4)],white);
+});
+
+test('background removal leaves enclosed white artwork intact', () => {
+  const white = [255, 255, 255, 255], blue = [0, 0, 200, 255];
+  const pixels = Array.from({ length: 25 }, (_, index) =>
+    [6, 7, 8, 11, 13, 16, 17, 18].includes(index) ? blue : white).flat();
+  const result = mapRasterArtwork(new Uint8ClampedArray(pixels), 5, 5, '#ab1234');
+  assert.equal(result[3], 0);
+  assert.deepEqual([...result.slice(48, 52)], white);
+});
+
+test('transparent corners do not hide a flat raster tile background', () => {
+  const clear = [0, 0, 0, 0], white = [255, 255, 255, 255], blue = [0, 0, 200, 255];
+  const pixels = Array.from({ length: 49 }, (_, index) =>
+    [0, 6, 42, 48].includes(index) ? clear : index === 24 ? blue : white).flat();
+  const result = mapRasterArtwork(new Uint8ClampedArray(pixels), 7, 7, '#abcdef');
+  assert.equal(result[7], 0);
+  assert.equal(result[24 * 4 + 3], 255);
 });
 
 test('auto contrast preserves party-colored badge backgrounds when contrasting internal elements exist', () => {

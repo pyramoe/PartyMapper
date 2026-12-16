@@ -5,6 +5,7 @@ import { setTimeout as sleep } from 'node:timers/promises';
 import { fileURLToPath } from 'node:url';
 import { DOMParser, XMLSerializer } from '@xmldom/xmldom';
 import { sanitizeLogoSVG } from '../web/svg-sanitize.js';
+import { mergeCatalog } from '../web/state.js';
 import { referenceArticles, uniqueLogoMatch } from './logo-discovery.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -230,12 +231,17 @@ async function existingLogo(record) {
   }
 }
 
+function placeholderLogo(record) {
+  return /^(?:generated\b|partymapper monogram\b)/i.test(record?.evidence ?? record?.logoSource ?? record?.source ?? '');
+}
+
 async function updateLogos(args) {
-  const seedParties = await readJson(data('parties.json'));
-  const leftFile = await readJson(data('curated-left.json'), []);
-  const territoryFile = await readJson(data('territory-parties.json'), []);
-  const curated = Array.isArray(leftFile) ? leftFile : (leftFile.parties || []);
-  const territorial = Array.isArray(territoryFile) ? territoryFile : (territoryFile.parties || []);
+  const [seedParties, ...supplements] = await Promise.all([
+    readJson(data('parties.json')),
+    ...['territory-parties.json', 'north-america-parties.json', 'world-parties.json', 'curated-left.json']
+      .map(name => readJson(data(name), [])),
+  ]);
+  const curated = supplements.flatMap(file => Array.isArray(file) ? file : (file.parties || []));
   const manifest = await readJson(data('logo-sources.json'));
   const index = await readJson(data('logo-index.json'), {});
   const readOptional = async name => readFile(data(name), 'utf8').catch(error => {
@@ -246,8 +252,8 @@ async function updateLogos(args) {
   const discovered = Object.values(await readJson(data('wikidata-logo-candidates.json'), {})).flatMap(batch => batch.records);
   const articles = referenceArticles(await readOptional('reference-inspection/parties.txt'));
   const review = args.includes('--include-review') ? await readJson(data('review.json'), []) : [];
-  const parties = [...new Map([...seedParties, ...curated, ...territorial].map((party) => [party.id, party])).values()]
-    .filter((party) => party.status === 'active');
+  const catalog = mergeCatalog(seedParties, curated, {}, {}, index);
+  const parties = [...catalog.parties.values()].filter(party => party.status === 'active');
   const planned = [...parties, ...review].map(party => {
     const match = uniqueLogoMatch(party, [...discovered, ...snapshot], 'qid');
     return { party, manual: manifestMatch(party, manifest), match,
@@ -280,11 +286,12 @@ async function updateLogos(args) {
   const pending = [];
   for (const candidate of planned) {
     const current = index[candidate.party.id];
+    const placeholder = !candidate.party.distinctOrganization && placeholderLogo(current);
     const upgradeSvg = !/\.svg$/i.test(current?.logo??'')
       && [candidate.manual?.commonsFile,current?.logoSource,current?.licenseSource].some(value=>/\.svg$/i.test(value??''));
-    if ((current?.pinned || (!doRefresh && !upgradeSvg)) && await existingLogo(current)) {
+    if ((current?.pinned || (!doRefresh && !upgradeSvg && !placeholder)) && await existingLogo(current)) {
       report.cached.push(candidate.party.id);
-    } else {
+    } else if (doRefresh || candidate.manual || !candidate.party.logo || current) {
       pending.push(candidate);
     }
   }
@@ -361,9 +368,13 @@ async function updateLogos(args) {
       await writeAtomic(data(join('logos', filename)), bytes);
       const prior = index[party.id];
       const logo = '/data/logos/' + filename;
-      const logoVariants = [...new Map([...(prior?.logoVariants??[]), ...(prior?.logo&&prior.logo!==logo?[{src:prior.logo,source:prior.logoSource,sha256:prior.sha256,
-        license:prior.license,licenseUrl:prior.licenseUrl??prior.licenseSource,author:prior.author}]:[])]
-        .filter(row=>row.src!==logo).map(row=>[row.src,row])).values()];
+      const keepPrior = prior?.logo !== logo && !placeholderLogo(prior) && await existingLogo(prior);
+      const previousVariant = keepPrior ? [{
+        src: prior.logo, source: prior.logoSource, sha256: prior.sha256,
+        license: prior.license, licenseUrl: prior.licenseUrl ?? prior.licenseSource, author: prior.author,
+      }] : [];
+      const logoVariants = [...new Map([...(prior?.logoVariants ?? []), ...previousVariant]
+        .map(row => [typeof row === 'string' ? row : row.src, row]).filter(([src]) => src !== logo)).values()];
       index[party.id] = {
         ...prior,
         logo,

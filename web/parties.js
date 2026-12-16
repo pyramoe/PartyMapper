@@ -1,5 +1,5 @@
 import { sanitizeLogoSVG } from './svg-sanitize.js';
-import { preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoTreatment } from './logo-style.js';
+import { preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoLabel, logoPresentation } from './logo-style.js';
 export { sanitizeLogoSVG } from './svg-sanitize.js';
 import { displayColor } from "./state.js";
 
@@ -252,9 +252,9 @@ function globeIcon() {
 
 function partyMark(party) {
   const source = logoFor(party);
-  const abbreviation = party.abbreviation || party.englishAbbreviation || partyName(party).slice(0, 3);
+  const abbreviation = logoLabel(party);
   const settings = party.logoSettings ?? {};
-  const fallback = el("span", { className: "pm-party-monogram" }, abbreviation.toLocaleUpperCase());
+  const fallback = el("span", { className: "pm-party-monogram" }, abbreviation);
   const mark = el("span", { className: "pm-party-mark", "aria-hidden": "true" }, fallback);
   const background = logoBackground(party);
   mark.style.setProperty("--party-color", background ?? displayColor(party));
@@ -262,19 +262,24 @@ function partyMark(party) {
   if (usableLogo(source)) {
     fallback.hidden = true;
     if (!background) mark.classList.add("is-transparent");
-    const image = el("img", { alt: "", loading: "lazy", src: source });
+    const image = el("img", { alt: "", loading: "lazy" });
     image.style.objectFit = settings.crop ? "cover" : "contain";
     image.style.transform = "translate(" + (Number(settings.x) || 0) + "px, " + (Number(settings.y) || 0) + "px) scale(" + (Number(settings.scale) || 1) + ")";
     image.style.padding = Math.max(0, Number(settings.padding ?? 3) || 0) + "px";
-    logoTreatment(source,background,settings.contrast).then(tone => {
-      image.dataset.logoTone = tone;
-      image.style.filter = tone === 'white' ? 'brightness(0) invert(1)' : tone === 'black' ? 'brightness(0)' : '';
-    });
+    image.addEventListener("load", async () => {
+      if (settings.contrast === 'original' || (!background && !['white', 'black'].includes(settings.contrast))) return;
+      const artwork = await logoPresentation(source, background, settings.contrast);
+      if (artwork) {
+        image.dataset.logoTone = artwork.tone;
+        image.src = artwork.source;
+      }
+    }, { once: true });
     image.addEventListener("error", () => {
       image.remove();
       fallback.hidden = false;
       mark.classList.remove("is-transparent");
     });
+    image.src = source;
     mark.append(image);
   }
   return mark;

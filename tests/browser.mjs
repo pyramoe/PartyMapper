@@ -136,12 +136,17 @@ try {
       const orange=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg"><path fill="#ed4c24" d="M0 0H10V10Z"/></svg>','#c90018'),'image/svg+xml');
       const jcp=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg"><g><path d="M0 0H10V10Z"/></g><path fill="#e6232a" d="M10 0H20V10Z"/></svg>','#db001c'),'image/svg+xml');
       const sdBadge=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect x="6" y="6" width="108" height="108" rx="22" fill="#EA580C" stroke="#ffffff" stroke-width="4"/><text x="60" y="60" fill="#ffffff">SD</text></svg>','#EA580C'),'image/svg+xml');
+      const missing = { ...party, abbreviation: 'Fixture', logo: '/data/logos/missing-fixture.svg' };
+      map.render({config:{mode:'national',selections:{DE:party.id},settings:{...defaults,region:'europe'}},parties:new Map([[party.id,missing]])});
+      await settleLogoTreatments(map.svg);
+      const fallbackMarker = map.svg.querySelector('[data-map-label="DE"]');
       return {backgrounds:marker.querySelectorAll('[data-logo-background]').length,whiteFrames:art.querySelectorAll('rect').length,nearColorInk:orange.querySelector('path').getAttribute('fill'),
         jcpRootFill:jcp.documentElement.getAttribute('fill'),jcpEmblemFill:jcp.querySelectorAll('path')[1].getAttribute('fill'),
         sdRectFill:sdBadge.querySelector('rect').getAttribute('fill'),sdTextFill:sdBadge.querySelector('text').getAttribute('fill'),
         colors:[...art.querySelectorAll('path')].map(path=>path.getAttribute('fill')),
         width:Number(image.getAttribute('width')),noDuplicateAbbreviation:!marker.querySelector('text'),
-        sourcePreserved:source.includes('fill="#c62828"'),vectorLogo:vector.includes('data:image/svg+xml')};
+        sourcePreserved:source.includes('fill="#c62828"'),vectorLogo:vector.includes('data:image/svg+xml'),
+        missingFallback: !fallbackMarker.querySelector('image') && fallbackMarker.querySelector('text')?.textContent};
     } finally {container.remove();}
   });
   assert.equal(logoRendering.backgrounds,0);
@@ -154,9 +159,18 @@ try {
   assert.equal(logoRendering.sdTextFill,'#000000');
   assert.ok(logoRendering.width>24,'National logos should fit the territory rather than use a tiny badge.');
   assert.ok(logoRendering.noDuplicateAbbreviation&&logoRendering.sourcePreserved&&logoRendering.vectorLogo);
+  assert.equal(logoRendering.missingFallback, 'Fixture');
 
   await click('#map-canvas [data-territory="GB"]');
   assert.ok(await query('[data-party-choice="gb-lab"]'));
+  await run(() => document.querySelector('[data-party-choice="gb-lab"]').scrollIntoView({ block: 'nearest' }));
+  await eventually(async () => {
+    const selector = '[data-party-choice="gb-lab"] .pm-party-mark img[data-logo-tone="adapted"]';
+    return run(selector => {
+      const thumbnail = document.querySelector(selector);
+      return thumbnail?.src.startsWith('data:image/svg+xml') && thumbnail.complete && thumbnail.naturalWidth > 0;
+    }, selector);
+  }, 'adapted Labour thumbnail');
   for (const id of ['epm-gb-slab', 'epm-gb-wlab', 'epm-gb-lpni', 'gb-labour-co-operative']) {
     assert.ok(!await query(`[data-party-choice="${id}"]`));
   }

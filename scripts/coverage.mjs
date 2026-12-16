@@ -11,6 +11,8 @@ ${report.catalogActive} active catalog entries in the main rebuild after dedupli
 
 ## Sources and licensing gaps
 
+- The local artwork audit resolved six broken references. Five catalog entries gained sourced artwork, including two that previously pointed to missing files. Som Alternativa, the British and New Zealand Communist Leagues and Japan's Socialist Association use initials. Generic monograms elsewhere still need artwork research. Source and license evidence appears in the [logo index](data/logo-index.json).
+
 - ATLAS: preserved base-seed records and citations; reuse license and country completeness still need review.
 - EuropeVote: ${reference.filter(row => row.source === 'europe-vote').length} local reference rows. The opt-in reference adapter downloads the table from a pinned repository revision and parses it as text without executing third-party JavaScript. No application code or logos are incorporated into PartyMapper. Root license inspection and acquisition evidence are in [the reference report](data/references-report.json); reuse rights remain unresolved.
 - PPDB: ${reference.filter(row => row.source === 'ppdb').length} local workbook rows, including historical organizations and records worldwide. The full workbook adapter replaces the old 100-row page sample when a successful snapshot exists. Original country labels are preserved; unrecognized geography is explicitly accounted for in the audit. Source status claims do not verify activity. Reuse rights remain unresolved after root-directory license inspection. See [reference acquisition](docs/references.md).

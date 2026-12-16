@@ -6,9 +6,19 @@ export const isSvgLogo = source => typeof source === 'string'
 
 export function preferredLogo(party) {
   if (party.logoSettings?.variant) return party.logoSettings.variant;
+  if (party.pinned && party.logo) return party.logo;
   const sources = [party.logo, ...(party.logoVariants ?? []).map(row => typeof row === 'string' ? row : row.src),
     ...(party.logoSettings?.variants ?? []).map(row => row.src)].filter(Boolean);
   return sources.find(isSvgLogo) ?? sources[0] ?? null;
+}
+
+export function logoLabel(party) {
+  const abbreviation = party.abbreviation || party.englishAbbreviation;
+  if (abbreviation) return abbreviation;
+  const name = party.nativeName || party.englishName || party.name || party.id || '';
+  const words = name.match(/[\p{L}\p{M}\p{N}]+/gu) ?? [];
+  if (words.length > 1) return words.slice(0, 6).map(word => [...word][0]).join('').toLocaleUpperCase();
+  return [...name].length > 12 ? [...name].slice(0, 10).join('') + '…' : name;
 }
 
 export function logoBackgroundMode(settings = {}) {
@@ -76,10 +86,10 @@ export function mapSvgArtwork(source,background,mode='auto') {
   let removedWhite = false;
   for (const node of all) {
     if (node.closest('clipPath,mask')) continue;
-    if (node.localName!=='rect' || node.getAttribute('transform')) continue;
+    if (node.localName !== 'rect' || node.closest('[transform]')) continue;
     const color = paintRGB(node.getAttribute('fill'));
-    const rectW = Number.parseFloat(node.getAttribute('width'));
-    const rectH = Number.parseFloat(node.getAttribute('height'));
+    const rectW = node.getAttribute('width') === '100%' ? width : Number.parseFloat(node.getAttribute('width'));
+    const rectH = node.getAttribute('height') === '100%' ? height : Number.parseFloat(node.getAttribute('height'));
     const covers = Math.abs(rectW-width)<Math.max(1,width*0.002)
       && Math.abs(rectH-height)<Math.max(1,height*0.002)
       && Number(node.getAttribute('x')??0)===(view[0]??0) && Number(node.getAttribute('y')??0)===(view[1]??0);
@@ -127,8 +137,8 @@ export function mapSvgArtwork(source,background,mode='auto') {
     for (const attr of ['fill','stroke','stop-color','color']) {
       const color = paintRGB(node.getAttribute(attr));
       if (!color) continue;
-      if (removedWhite && near(color,[255,255,255],20)) node.setAttribute(attr,'none');
-      else if (mode==='white'||mode==='black') node.setAttribute(attr,ink);
+      if (mode === 'auto' && removedWhite && near(color, [255,255,255], 20)) continue;
+      if (mode==='white'||mode==='black') node.setAttribute(attr,ink);
       else if (singleColor && !hasInkForeground) node.setAttribute(attr,ink);
       else if (!preserveMulticolor && (near(color,key)||isAntiInkNeutral(color,inkRgb)||((palette.size===1||isNeutral(color)||sameHue(color,key))&&ratio(color,key)<3))) node.setAttribute(attr,ink);
     }
@@ -141,17 +151,27 @@ export function mapRasterArtwork(pixels,width,height,background,mode='auto') {
   if(mode==='original')return output;
   const corners = [0,width-1,(height-1)*width,width*height-1];
   const colorAt = index => [...output.slice(index*4,index*4+3)];
-  const edge = colorAt(0);
-  const removeBackground = corners.every(index=>output[index*4+3]>245&&near(colorAt(index),edge,30))
-    && (near(edge,[255,255,255],25)||near(edge,key));
+  const border = [];
+  for (let x = 0; x < width; x++) border.push(x, (height - 1) * width + x);
+  for (let y = 1; y < height - 1; y++) border.push(y * width, (y + 1) * width - 1);
+  const matches = (index, color) => output[index * 4 + 3] > 245 && near(colorAt(index), color, 30);
+  const centerX = Math.floor(width / 2);
+  const centerY = Math.floor(height / 2) * width;
+  const midpoints = [centerX, (height - 1) * width + centerX, centerY, centerY + width - 1];
+  const cornerColor = colorAt(corners[0]);
+  const midpointColor = colorAt(midpoints[0]);
+  const edge = corners.every(index => matches(index, cornerColor)) ? cornerColor : midpointColor;
+  const flatBorder = corners.every(index => matches(index, edge))
+    || (midpoints.every(index => matches(index, edge)) && border.filter(index => matches(index, edge)).length >= border.length * 0.75);
+  const removeBackground = flatBorder && (near(edge,[255,255,255],25)||near(edge,key));
   const whiteBackground = removeBackground&&near(edge,[255,255,255],25);
   if (removeBackground) {
     const visited = new Uint8Array(width*height), queue = [];
     const enqueue=index=>{if(!visited[index]){visited[index]=1;queue.push(index);}};
-    corners.forEach(enqueue);
+    border.forEach(index => { if (matches(index, edge)) enqueue(index); });
     for (let cursor=0;cursor<queue.length;cursor++) {
       const index = queue[cursor];
-      if (!near(colorAt(index),edge,40)) continue;
+      if (!output[index*4+3] || !near(colorAt(index),edge,40)) continue;
       output[index*4+3]=0;
       const x=index%width,y=Math.floor(index/width);
       if(x)enqueue(index-1);if(x+1<width)enqueue(index+1);if(y)enqueue(index-width);if(y+1<height)enqueue(index+width);
@@ -172,24 +192,33 @@ export function mapRasterArtwork(pixels,width,height,background,mode='auto') {
   for(let i=0;i<output.length;i+=4) {
     if(!output[i+3])continue;
     const color=[...output.slice(i,i+3)];
-    if(whiteBackground&&near(color,[255,255,255],20))output[i+3]=0;
-    else if(mode==='white'||mode==='black'||(!preserveMulticolor&&(tone!=='original'||near(color,key)||isAntiInkNeutral(color,ink)||((isNeutral(color)||sameHue(color,key))&&ratio(color,key)<2.6))))output.set(ink,i);
+    if (mode === 'auto' && whiteBackground && near(color, [255,255,255], 20)) continue;
+    if(mode==='white'||mode==='black'||(!preserveMulticolor&&(tone!=='original'||near(color,key)||isAntiInkNeutral(color,ink)||((isNeutral(color)||sameHue(color,key))&&ratio(color,key)<2.6))))output.set(ink,i);
   }
   return output;
 }
 
 const aspectCache = new Map();
+async function logoSvgText(source) {
+  if (source.startsWith('data:')) {
+    const comma = source.indexOf(',');
+    const payload = source.slice(comma + 1);
+    return source.slice(0, comma).endsWith(';base64')
+      ? new TextDecoder().decode(Uint8Array.from(atob(payload), char => char.charCodeAt(0)))
+      : decodeURIComponent(payload);
+  }
+  const response = await fetch(source);
+  if (!response.ok) throw new Error('Logo could not be loaded');
+  return response.text();
+}
+
 export function logoAspectRatio(source) {
   if (!source) return Promise.resolve(1);
   if (aspectCache.has(source)) return aspectCache.get(source);
   const promise = (async () => {
     try {
       if (isSvgLogo(source)) {
-        const text = source.startsWith('data:')
-          ? (source.includes(';base64,')
-            ? new TextDecoder().decode(Uint8Array.from(atob(source.split(',')[1]), char => char.charCodeAt(0)))
-            : decodeURIComponent(source.slice(source.indexOf(',') + 1)))
-          : await (await fetch(source)).text();
+        const text = await logoSvgText(source);
         const doc = new DOMParser().parseFromString(text, 'image/svg+xml');
         const root = doc.documentElement;
         const vb = (root.getAttribute('viewBox') ?? '').trim().split(/[ ,]+/).map(Number);
@@ -214,18 +243,36 @@ export function logoAspectRatio(source) {
   return promise;
 }
 
-const mapArt = new Map();
-export function mapLogoPresentation(source,background,mode='auto') {
-  if(mode==='original')return Promise.resolve({source,tone:'original'});
+const artworkCache = new Map();
+function loadLogo(source) {
+  return new Promise((resolve, reject) => {
+    const image = new Image();
+    image.onload = () => resolve(image);
+    image.onerror = reject;
+    image.src = source;
+  });
+}
+
+export function logoPresentation(source, background, mode = 'auto') {
+  if (!background && mode === 'auto') mode = 'original';
+  background ??= '#ffffff';
   const cacheKey=source+'|'+background+'|'+mode;
-  if(!mapArt.has(cacheKey))mapArt.set(cacheKey,(async()=>{
+  if (artworkCache.has(cacheKey)) return artworkCache.get(cacheKey);
+  if (artworkCache.size >= 256) artworkCache.delete(artworkCache.keys().next().value);
+  const result = (async () => {
     try {
-      if(isSvgLogo(source)) {
-        const text=source.startsWith('data:') ? source.includes(';base64,') ? new TextDecoder().decode(Uint8Array.from(atob(source.split(',')[1]),char=>char.charCodeAt(0))) : decodeURIComponent(source.slice(source.indexOf(',')+1))
-          : await (await fetch(source)).text();
-        return {source:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(mapSvgArtwork(text,background,mode)),tone:'adapted'};
+      if (mode !== 'original' && isSvgLogo(source)) {
+        try {
+          const artwork = mapSvgArtwork(await logoSvgText(source), background, mode);
+          if (/<(?:path|rect|circle|ellipse|line|polyline|polygon|text|use)\b/.test(artwork)) {
+            return { source: 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(artwork), tone: 'adapted' };
+          }
+        } catch {
+          // A legacy SVG may render as an image even when it cannot be normalized as vector artwork.
+        }
       }
-      const image=await new Promise((resolve,reject)=>{const image=new Image();image.onload=()=>resolve(image);image.onerror=reject;image.src=source;});
+      const image = await loadLogo(source);
+      if (mode === 'original') return { source, tone: 'original' };
       const canvas=document.createElement('canvas');
       const scale=Math.min(1,1024/Math.max(image.naturalWidth,image.naturalHeight));
       canvas.width=Math.max(1,Math.round(image.naturalWidth*scale));canvas.height=Math.max(1,Math.round(image.naturalHeight*scale));
@@ -233,9 +280,12 @@ export function mapLogoPresentation(source,background,mode='auto') {
       const data=context.getImageData(0,0,canvas.width,canvas.height);
       data.data.set(mapRasterArtwork(data.data,canvas.width,canvas.height,background,mode));context.putImageData(data,0,0);
       return {source:canvas.toDataURL('image/png'),tone:'adapted'};
-    }catch{return {source,tone:'original'};}
-  })());
-  return mapArt.get(cacheKey);
+    } catch {
+      return null;
+    }
+  })();
+  artworkCache.set(cacheKey, result);
+  return result;
 }
 
 /** Automatically recolor transparent single-color or background-clashing neutral-text artwork to contrasting white or black. */
@@ -270,30 +320,6 @@ export function logoPixelTone(pixels, background) {
   const mean = sum.map(value => value / weight);
   if (near(mean, inkRgb, 25)) return 'original';
   return ink === '#ffffff' ? 'white' : 'black';
-}
-
-const treatments = new Map();
-export function logoTreatment(source, background, mode = 'auto') {
-  if (['white','black','original'].includes(mode)) return Promise.resolve(mode);
-  if (!background) return Promise.resolve('original');
-  const key = source + '|' + background;
-  if (!treatments.has(key)) {
-    treatments.set(key,new Promise(resolve => {
-      const image = new Image();
-      image.onload = () => {
-        try {
-          const canvas = document.createElement('canvas');
-          canvas.width = canvas.height = 48;
-          const context = canvas.getContext('2d',{willReadFrequently:true});
-          context.drawImage(image,0,0,48,48);
-          resolve(logoPixelTone(context.getImageData(0,0,48,48).data,background));
-        } catch { resolve('original'); }
-      };
-      image.onerror = () => resolve('original');
-      image.src = source;
-    }));
-  }
-  return treatments.get(key);
 }
 
 const pending = new WeakMap();

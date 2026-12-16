@@ -100552,16 +100552,20 @@
     "logoVariants": []
   },
   "es-som-alternativa": {
-    "logo": "/data/logos/54ec7a1a7811ce6728549da8c69dbdca6a3a606343d636fa5f0a9ed55ae18f75.svg",
-    "logoSource": null,
-    "sha256": "54ec7a1a7811ce6728549da8c69dbdca6a3a606343d636fa5f0a9ed55ae18f75",
-    "acquiredAt": "2026-12-07T16:08:40.412Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "logo": null,
+    "evidence": "Initials fallback. A verified party logo is not available in the catalog.",
+    "previousLogo": {
+      "logo": "/data/logos/54ec7a1a7811ce6728549da8c69dbdca6a3a606343d636fa5f0a9ed55ae18f75.svg",
+      "logoSource": null,
+      "sha256": "54ec7a1a7811ce6728549da8c69dbdca6a3a606343d636fa5f0a9ed55ae18f75",
+      "acquiredAt": "2026-12-07T16:08:40.412Z",
+      "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper (generated fallback emblem)",
+      "logoVariants": []
+    }
   },
   "ch-libertarian-party-switzerland": {
     "logo": "/data/logos/9038ceba0e11fd021048e8fde5a2901ad6f0ef552f0f8d9da6d411bb56a6eb0b.svg",
@@ -101128,28 +101132,56 @@
     "logoVariants": []
   },
   "ky-cinp": {
-    "logo": "/data/logos/1ea9a27123033ab33a5810fa82bbed020a52ca198edcf2714896ba1c3bc2345d.svg",
-    "logoSource": null,
-    "sha256": "1ea9a27123033ab33a5810fa82bbed020a52ca198edcf2714896ba1c3bc2345d",
-    "acquiredAt": "2026-12-07T16:08:40.412Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "logo": "/data/logos/a84bf7b9403462b51eafb7484cdc28dcc9b1b470770a37162c0e4e6b99ac6618.png",
+    "logoSource": "https://nationalparty.ky/wp-content/uploads/2024/11/CINP_Brandmark_Vertical-1-300x300.png",
+    "logoIdentitySource": "https://nationalparty.ky/",
+    "evidence": "Artwork published by the party on its official website",
+    "license": "Official party logo, no open license stated at source",
+    "licenseUrl": null,
+    "author": "Cayman Islands National Party",
+    "acquiredAt": "2026-12-16T11:18:31.590Z",
+    "sha256": "a84bf7b9403462b51eafb7484cdc28dcc9b1b470770a37162c0e4e6b99ac6618",
+    "format": "png",
+    "logoVariants": [],
+    "pinned": true,
+    "previousLogo": {
+      "logo": "/data/logos/1ea9a27123033ab33a5810fa82bbed020a52ca198edcf2714896ba1c3bc2345d.svg",
+      "logoSource": null,
+      "sha256": "1ea9a27123033ab33a5810fa82bbed020a52ca198edcf2714896ba1c3bc2345d",
+      "acquiredAt": "2026-12-07T16:08:40.412Z",
+      "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper (generated fallback emblem)",
+      "logoVariants": []
+    }
   },
   "ky-tccp": {
-    "logo": "/data/logos/8b867f73cfb395220b5b5e38bd7a7dd8e3aa813b952990dc8fe909b84cc9c8ce.svg",
-    "logoSource": null,
-    "sha256": "8b867f73cfb395220b5b5e38bd7a7dd8e3aa813b952990dc8fe909b84cc9c8ce",
-    "acquiredAt": "2026-12-07T16:08:40.412Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "logo": "/data/logos/b43db7395c1664b57ed65b072e9e90080089b6602b95769a2a6a37f3dcbe0d1c.png",
+    "logoSource": "https://thecaymaniancommunityparty.ky/wp-content/uploads/2025/01/TCCP_Logo_ROUND_COL2-600x600.png",
+    "logoIdentitySource": "https://thecaymaniancommunityparty.ky/",
+    "evidence": "Artwork published by the party on its official website",
+    "license": "Official party logo, no open license stated at source",
+    "licenseUrl": null,
+    "author": "The Caymanian Community Party",
+    "acquiredAt": "2026-12-16T11:18:31.590Z",
+    "sha256": "b43db7395c1664b57ed65b072e9e90080089b6602b95769a2a6a37f3dcbe0d1c",
+    "format": "png",
+    "logoVariants": [],
+    "pinned": true,
+    "previousLogo": {
+      "logo": "/data/logos/8b867f73cfb395220b5b5e38bd7a7dd8e3aa813b952990dc8fe909b84cc9c8ce.svg",
+      "logoSource": null,
+      "sha256": "8b867f73cfb395220b5b5e38bd7a7dd8e3aa813b952990dc8fe909b84cc9c8ce",
+      "acquiredAt": "2026-12-07T16:08:40.412Z",
+      "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper (generated fallback emblem)",
+      "logoVariants": []
+    }
   },
   "tc-pda": {
     "logo": "/data/logos/de9621975d67530472371319560170f11b8685ce7f67b2f2a942e31249aea372.svg",
@@ -103266,16 +103298,20 @@
     "logoVariants": []
   },
   "gb-communist-league": {
-    "logo": "/data/logos/952b8dac19ff9d92a0297f493ae0ba8be89e955b77942a99a1e8018d81804369.svg",
-    "logoSource": null,
-    "sha256": "952b8dac19ff9d92a0297f493ae0ba8be89e955b77942a99a1e8018d81804369",
-    "acquiredAt": "2026-12-07T16:29:01.504Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "logo": null,
+    "evidence": "Initials fallback. A verified party logo is not available in the catalog.",
+    "previousLogo": {
+      "logo": "/data/logos/952b8dac19ff9d92a0297f493ae0ba8be89e955b77942a99a1e8018d81804369.svg",
+      "logoSource": null,
+      "sha256": "952b8dac19ff9d92a0297f493ae0ba8be89e955b77942a99a1e8018d81804369",
+      "acquiredAt": "2026-12-07T16:29:01.504Z",
+      "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper (generated fallback emblem)",
+      "logoVariants": []
+    }
   },
   "gb-cpb-ml": {
     "logo": "/data/logos/a67bdbaf8eb834b8e7e486806bbf949447561c4b106eb39839afbd92e336a09e.png",
@@ -104932,16 +104968,20 @@
     "logoVariants": []
   },
   "nz-cl": {
-    "logo": "/data/logos/952b8dac19ff9d92a0297f493ae0ba8be89e955b77942a99a1e8018d81804369.svg",
-    "logoSource": null,
-    "sha256": "952b8dac19ff9d92a0297f493ae0ba8be89e955b77942a99a1e8018d81804369",
-    "acquiredAt": "2026-12-07T17:42:19.974Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "logo": null,
+    "evidence": "Initials fallback. A verified party logo is not available in the catalog.",
+    "previousLogo": {
+      "logo": "/data/logos/952b8dac19ff9d92a0297f493ae0ba8be89e955b77942a99a1e8018d81804369.svg",
+      "logoSource": null,
+      "sha256": "952b8dac19ff9d92a0297f493ae0ba8be89e955b77942a99a1e8018d81804369",
+      "acquiredAt": "2026-12-07T17:42:19.974Z",
+      "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper (generated fallback emblem)",
+      "logoVariants": []
+    }
   },
   "nz-cwg": {
     "logo": "/data/logos/e18da18cd0644c425ca425b690746e1d29fc03ceb48d9061e6d5680d1dbecd50.svg",
@@ -105467,16 +105507,20 @@
     "logoVariants": []
   },
   "jp-sa": {
-    "logo": "/data/logos/54ec7a1a7811ce6728549da8c69dbdca6a3a606343d636fa5f0a9ed55ae18f75.svg",
-    "logoSource": null,
-    "sha256": "54ec7a1a7811ce6728549da8c69dbdca6a3a606343d636fa5f0a9ed55ae18f75",
-    "acquiredAt": "2026-12-07T17:46:58.238Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "logo": null,
+    "evidence": "Initials fallback. A verified party logo is not available in the catalog.",
+    "previousLogo": {
+      "logo": "/data/logos/54ec7a1a7811ce6728549da8c69dbdca6a3a606343d636fa5f0a9ed55ae18f75.svg",
+      "logoSource": null,
+      "sha256": "54ec7a1a7811ce6728549da8c69dbdca6a3a606343d636fa5f0a9ed55ae18f75",
+      "acquiredAt": "2026-12-07T17:46:58.238Z",
+      "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper (generated fallback emblem)",
+      "logoVariants": []
+    }
   },
   "kr-dpk": {
     "logo": "/data/logos/9e7aa5388e0adb299ae1530a9fe6ad55bb2c936d42fa39c2dc868c02b87fe3bc.svg",
@@ -106511,16 +106555,32 @@
     "logoVariants": []
   },
   "co-pst": {
-    "logo": "/data/logos/4a36fecbf0fff0b0e1caafb71ef302ea90da91bffdf74675b5503aac0126f32c.svg",
-    "logoSource": "PartyMapper generated emblem",
-    "sha256": "4a36fecbf0fff0b0e1caafb71ef302ea90da91bffdf74675b5503aac0126f32c",
-    "acquiredAt": "2026-12-07T18:15:52.395Z",
-    "evidence": "Sanitized CC0-1.0 emblem generated for PartyMapper",
+    "logo": "/data/logos/963d521e12bf43f722c0fc1289640009228324175e8c8c57cdf7ab6e0db86cee.svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/62/Partido_Socialista_de_los_Trabajadores_%28Colombia%29.svg",
+    "logoIdentitySource": "https://commons.wikimedia.org/wiki/File:Partido_Socialista_de_los_Trabajadores_(Colombia).svg",
+    "evidence": "Wikimedia Commons logo attributed to the Colombian PST party website",
+    "license": "Public domain (PD-textlogo)",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Partido_Socialista_de_los_Trabajadores_(Colombia).svg#Licensing",
+    "author": null,
+    "acquiredAt": "2026-12-16T11:18:31.590Z",
+    "sha256": "963d521e12bf43f722c0fc1289640009228324175e8c8c57cdf7ab6e0db86cee",
     "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper",
-    "logoVariants": []
+    "originalSha256": "7ca4833873561ab2a885b248abb1785249a1661a8ca47f78ed69963c1ac52d9b",
+    "sanitized": true,
+    "logoVariants": [],
+    "pinned": true,
+    "previousLogo": {
+      "logo": "/data/logos/4a36fecbf0fff0b0e1caafb71ef302ea90da91bffdf74675b5503aac0126f32c.svg",
+      "logoSource": "PartyMapper generated emblem",
+      "sha256": "4a36fecbf0fff0b0e1caafb71ef302ea90da91bffdf74675b5503aac0126f32c",
+      "acquiredAt": "2026-12-07T18:15:52.395Z",
+      "evidence": "Sanitized CC0-1.0 emblem generated for PartyMapper",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper",
+      "logoVariants": []
+    }
   },
   "co-moir": {
     "logo": "/data/logos/1d8bdd68d966905c3352d7b59f888b5c5c0b00fe29d5f7efc2d05ac46e9871ff.png",
@@ -109319,16 +109379,30 @@
     "logoVariants": []
   },
   "bo-pcb": {
-    "logo": "/data/logos/c0ec99a6f0d494add81a84f1611b84230b4480b963c6f3bb451ab1250be27744.svg",
-    "logoSource": "PartyMapper generated emblem",
-    "sha256": "c0ec99a6f0d494add81a84f1611b84230b4480b963c6f3bb451ab1250be27744",
-    "acquiredAt": "2026-12-07T22:12:15.610Z",
-    "evidence": "Sanitized CC0-1.0 emblem generated for PartyMapper",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper",
-    "logoVariants": []
+    "logo": "/data/logos/76501b1ef86d61a729361c327618dfd4b4f18d2e625d80fc8f0211c392799f7d.png",
+    "logoSource": "https://partidocomunistadebolivia.com.bo/wp-content/uploads/2025/08/cropped-246379010_102987932176306_3682218565131893653_n__1_-removebg-preview-150x150.png",
+    "logoIdentitySource": "https://partidocomunistadebolivia.com.bo/",
+    "evidence": "Artwork published by the party on its official website",
+    "license": "Official party logo, no open license stated at source",
+    "licenseUrl": null,
+    "author": "Partido Comunista de Bolivia",
+    "acquiredAt": "2026-12-16T11:18:31.590Z",
+    "sha256": "76501b1ef86d61a729361c327618dfd4b4f18d2e625d80fc8f0211c392799f7d",
+    "format": "png",
+    "logoVariants": [],
+    "pinned": true,
+    "previousLogo": {
+      "logo": "/data/logos/c0ec99a6f0d494add81a84f1611b84230b4480b963c6f3bb451ab1250be27744.svg",
+      "logoSource": "PartyMapper generated emblem",
+      "sha256": "c0ec99a6f0d494add81a84f1611b84230b4480b963c6f3bb451ab1250be27744",
+      "acquiredAt": "2026-12-07T22:12:15.610Z",
+      "evidence": "Sanitized CC0-1.0 emblem generated for PartyMapper",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper",
+      "logoVariants": []
+    }
   },
   "bo-por": {
     "logo": "/data/logos/b385bbd78f5132ec5b5413f5d9ad9bcf285f94dcd0fad1bf01d3e5d61281e400.svg",
@@ -157147,11 +157221,25 @@
     "format": "svg"
   },
   "gb-mk": {
-    "file": "logos/gb-mk.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/gb-mk.svg",
-    "format": "svg"
+    "logo": "/data/logos/c8f7c003a159032c32778df30d0a86d6992c2faff2929764498fb6041f385cb2.png",
+    "logoSource": "https://mebyonkernow.org/storage/mk_logo_lozenge-480x480.png",
+    "logoIdentitySource": "https://mebyonkernow.org/",
+    "evidence": "Artwork published by the party on its official website",
+    "license": "Official party logo, no open license stated at source",
+    "licenseUrl": null,
+    "author": "Mebyon Kernow",
+    "acquiredAt": "2026-12-16T11:18:31.590Z",
+    "sha256": "c8f7c003a159032c32778df30d0a86d6992c2faff2929764498fb6041f385cb2",
+    "format": "png",
+    "logoVariants": [],
+    "pinned": true,
+    "previousLogo": {
+      "file": "logos/gb-mk.svg",
+      "source": "PartyMapper monogram",
+      "verified": false,
+      "logo": "/data/logos/gb-mk.svg",
+      "format": "svg"
+    }
   },
   "us-brrn": {
     "file": "logos/us-brrn.svg",
