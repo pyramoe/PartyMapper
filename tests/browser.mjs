@@ -256,19 +256,6 @@ try {
   await change('input[aria-label="Search parties"]', 'Partido Comunista de España', 'input');
   await click('[data-party-choice="es-pce"]');
   await click('#open-autofill');
-  const missingOrganizations = await run(async () => {
-    const { organizationAffiliation, transnationalRecords } = await import('/web/transnational.js');
-    const { mergeCatalog } = await import('/web/state.js');
-    const [groups, seed, ...extras] = await Promise.all([
-      'transnational-parties', 'parties', 'territory-parties', 'north-america-parties', 'world-parties', 'curated-left',
-    ].map(async name => (await fetch('/data/' + name + '.json')).json()));
-    const records = transnationalRecords(groups, [...seed, ...extras.flat()]);
-    const { parties } = mergeCatalog(seed, [...extras.flat(), ...records], {}, {});
-    const options = new Set([...document.querySelectorAll('#autofill-affiliation option')].map(option => option.value));
-    const active = new Set([...parties.values()].filter(party => party.status === 'active' && party.transnationalName).map(party => party.transnationalId));
-    return [...active].filter(key => !options.has(organizationAffiliation(key) ?? 'organization:' + key));
-  });
-  assert.deepEqual(missingOrganizations, []);
   assert.ok(!await query('#autofill-affiliation optgroup'));
   const voltOptions = await run(() => [...document.querySelectorAll('#autofill-affiliation option')]
     .filter(option => /Volt Europa/i.test(option.textContent)).map(option => option.value));
@@ -276,38 +263,28 @@ try {
   const ictOptions = await run(() => [...document.querySelectorAll('#autofill-affiliation option')]
     .filter(option => /Internationalist Communist Tendency/i.test(option.textContent)).map(option => option.value));
   assert.deepEqual(ictOptions, ['ICT / Internationalist Communist Tendency']);
-  assert.ok(!await query('#autofill-affiliation option[value="organization:transnational:adalat"]'));
-  assert.ok(!await query('#autofill-affiliation option[value="organization:transnational:prtc"]'));
-  const socialistOptions = await run(() => [...document.querySelectorAll('#autofill-affiliation option')]
-    .filter(option => ['organization:transnational:fr-ps', 'organization:transnational:ie-sp'].includes(option.value))
-    .map(option => option.textContent));
-  assert.equal(new Set(socialistOptions).size, 2);
-  await change('#autofill-affiliation', 'organization:transnational:pnv');
-  await click('#autofill-affiliation-apply');
-  const emptyOnly = current(await persisted(saved => current(saved).selections['FR-64'] === 'fr-pnv'));
-  assert.equal(emptyOnly.selections.ES, 'es-pce');
-  assert.equal(emptyOnly.selections['ES-PV'], undefined);
-  await click('#undo');
-
-  await click('#open-autofill');
-  await click('#autofill-empty-only');
-  await click('#autofill-affiliation-apply');
-  const overwrite = current(await persisted(saved => current(saved).selections['ES-PV'] === 'es-pnv'));
-  assert.equal(overwrite.selections['FR-64'], 'fr-pnv');
-  assert.equal(overwrite.selections.ES, 'es-pce');
-  assert.equal(overwrite.selections.FR, undefined);
-  assert.equal(await run(() => document.querySelectorAll('#map-canvas [data-map-label="FR-64"], #map-canvas [data-map-label="ES-PV"]').length), 1);
-  await click('#undo');
-  await click('#undo');
-
-  await click('#open-autofill');
-  await click('#autofill-empty-only');
+  for (const id of ['sinn-fein', 'aontu', 'ie-sp', 'fr-ps', 'fr-rn', 'uk-labour', 'pnv', 'fpo', 'adalat', 'prtc']) {
+    assert.ok(!await query(`#autofill-affiliation option[value="organization:transnational:${id}"]`), id);
+  }
+  assert.ok(await query('#autofill-affiliation option[value="MERA25 / DiEM25"]'));
+  assert.ok(await query('#autofill-affiliation option[value="organization:transnational:progressive-labor-party"]'));
   await change('#autofill-affiliation', 'Volt / Volt Europa');
   await click('#autofill-affiliation-apply');
-  await persisted(saved => current(saved).selections.DE === 'de-volt' && current(saved).selections.NL === 'nl-volt');
+  const emptyOnly = current(await persisted(saved => current(saved).selections.DE === 'de-volt'));
+  assert.equal(emptyOnly.selections.ES, 'es-pce');
+  assert.equal(emptyOnly.selections.NL, 'nl-volt');
   await click('#undo');
 
   await click('#open-autofill');
+  await click('#autofill-empty-only');
+  await click('#autofill-affiliation-apply');
+  const overwrite = current(await persisted(saved => current(saved).selections.ES === 'es-volt'));
+  assert.equal(overwrite.selections.FR, 'epm-fr-volt');
+  await click('#undo');
+  await click('#undo');
+
+  await click('#open-autofill');
+  await click('#autofill-empty-only');
   await change('#autofill-affiliation', "EPP / European People's Party");
   await click('#autofill-affiliation-apply');
   const epp = current(await persisted(saved => current(saved).selections.DE === 'de-eu-epp'));

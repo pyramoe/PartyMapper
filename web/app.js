@@ -695,11 +695,14 @@ function populateAutofillAffiliations() {
   const affCounts = new Map();
   const ideoCounts = new Map();
   const organizations = new Map();
-  for (const party of new Set(catalog.parties.values())) {
-    if (party.status !== 'active' || party.mergedInto || !partyCanBeSelected(party)) continue;
+  const active = [...new Set(catalog.parties.values())].filter(party =>
+    party.status === 'active' && !party.mergedInto && partyCanBeSelected(party));
+  // Sharing a map identity across branches does not make a party an affiliation.
+  const worldwide = new Set(active.filter(party => party.country === 'INT' || party.worldwide).map(transnationalPartyKey));
+  for (const party of active) {
     const key = transnationalPartyKey(party);
-    if (party.transnationalId || key !== party.id || party.country === 'INT' || party.worldwide) {
-      const affiliation = organizationAffiliation(key);
+    const affiliation = organizationAffiliation(key);
+    if (affiliation || worldwide.has(key)) {
       const value = affiliation ?? 'organization:' + key;
       const group = organizations.get(value) ?? { name: party.englishName || party.nativeName, parties: [] };
       group.name = affiliation || party.transnationalName || group.name;

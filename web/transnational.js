@@ -113,6 +113,7 @@ const AFFILIATION_GROUPS = new Map([
 
 const ORGANIZATION_AFFILIATIONS = new Map([
   ...[...AFFILIATION_GROUPS].map(([label, key]) => [key, label]),
+  ['transnational:mera25', 'MERA25 / DiEM25'],
   ['transnational:icp-il-comunista', 'ICP-LP / International Communist Party (Il Comunista / Le Prolétaire)'],
   ['transnational:ict', 'ICT / Internationalist Communist Tendency'],
   ['transnational:igcl', 'IGCL / International Group of the Communist Left'],

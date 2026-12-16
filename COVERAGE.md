@@ -29,7 +29,7 @@ The French map uses Pyrénées-Atlantiques and Pyrénées-Orientales as administ
 
 Lesotho Economic Freedom Fighters still uses an abbreviation. Several minor branches lack a verified official website. The Saoradh and Progressive Labor Party artwork comes from their official sites, with reuse terms unconfirmed. The [logo index](data/logo-index.json) records the source and available license evidence.
 
-The **By European or international affiliation** autofill list includes eligible transnational and worldwide organizations alongside affiliations. Existing labels such as Volt Europa and the Europarties resolve to their organization records. Autofill uses active branch records and respects their country and region scope. Former branches added by the earlier supplement were removed.
+The **By European or international affiliation** autofill list includes catalogued affiliations, recognized international organizations such as Volt Europa and MERA25, and worldwide organization records. Ordinary parties with a shared map identity across regions, dependencies, or borders remain available through their territory pickers. Affiliation autofill uses active branch records within their country and region scope.
 
 ## Update conventions
 

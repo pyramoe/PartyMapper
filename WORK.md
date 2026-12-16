@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 16 December 2026 — affiliation autofill eligibility
+
+- Removed standalone affiliation autofill options for ordinary parties that share a map identity across branches. This covers all-Ireland parties, French overseas branches, UK regional branches, and other national or regional parties. Volt Europa, MERA25, Europarties, and worldwide organizations remain eligible.
+- Verified that the territory picker still applies the existing branch geography and that affiliation autofill respects the empty-only setting.
+
 ## 16 December 2026 — unified affiliation autofill
 
 - Merged transnational organizations into the existing affiliation list. Volt Europa and the Europarties use their existing affiliation entries, and autofill follows the active records for each organization and their documented geographic scope.
