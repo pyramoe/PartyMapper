@@ -2172,6 +2172,10 @@
   - All **14/14** political parties/movements were already present with full metadata and logos (**8** already tagged).
   - Tagged the remaining **6** parties (`ar-ru`, `br-novo`, `br-livres`, `cl-evopoli`, `cr-plp`, `cr-ml`, `cu-plnc`, `hn-plh`, `mx-panal`, `ni-cxl`, `ni-rdc`, `py-plra`, `pe-lp`, `ve-vente` now all carrying `"RELIAL / Liberal Network for Latin America"`).
 
+## 16 December 2026 — International Communist Current (ICC) Full Audit
+
+- Added all **18** documented territorial sections of the **International Communist Current (`ICC / International Communist Current`, `Q2404988`, founded January 1975)** across `data/north-america-parties.json` (`mx-icc`, `us-icc`) and `data/world-parties.json` (`be-icc`, `br-icc`, `ec-icc`, `fr-icc`, `de-icc`, `in-icc`, `it-icc`, `nl-icc`, `pe-icc`, `ph-icc`, `es-icc`, `se-icc`, `ch-icc`, `tr-icc`, `gb-icc`, `ve-icc`), preserving territorial publication names (`Révolution Internationale`, `Weltrevolution`, `World Revolution`, `Internationalism`, `Internacionalismo`, `Acción Proletaria`, `Rivoluzione Internazionale`, `Revolución Mundial`, `Wereldrevolutie`, `Internationell Revolution`, `Dünya Devrimi`, `Internasyonalismo`, `Communist Internationalist`), linking all sections to `Q2404988`, and keeping ICC distinct from ICT, ICG, IGCL, IP, and Bordigist ICPs.
+
 ## 16 December 2026 — Union of Latin American Parties (UPLA) Full Membership Audit
 
 - Audited all **38** current, associate/permanent guest, observer, and former member parties of the **Union of Latin American Parties (`UPLA / Union of Latin American Parties`)** across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
