@@ -2255,3 +2255,12 @@
   - **Hizb ut-Tahrir (`transnational:hizb-ut-tahrir`, 41 branches)**: unified `#111111` + official Wikimedia Commons SVG (fixing `af-hut`, `pk-hut`, `bd-hut`).
   - **A-APRP (`#C8102E`), ICC (`#991B1B`), EDE (`#009900`), International Paneuropean Union (`#003399`)**: unified colors and official emblems (`e2ced817...png`, `icc-emblem.svg`, `ede-logo.png`, `paneuropa-union.svg`), and normalized **504** entries in `data/logo-index.json` that previously stored `.url`/`.file` without `.logo`.
   - **French, UK, All-Ireland, and Middle East/Asia/Sahel cross-border parties**: upgraded `fr-ecologistes`, `fr-ps`, `fr-rn`, `fr-lr`, `fr-renaissance`, `uk-conservative`, `uk-labour`, `uk-libdem`, `uk-green-ew`, `ie-cpi`, `ie-green`, `irish-sp`, `baath`, `arf`, `syriac-union`, `islamic-dawa`, and `kdp` to their crispest official SVGs, and `fr-lfi`, `ramgavar`, and `ie-workers-party` to their highest-resolution official PNGs.
+
+
+## 16 December 2026 — European Communist Party Official Logo Upgrade
+
+- Audited all **420** active European communist parties across `data/parties.json`, `data/curated-left.json`, `data/territory-parties.json`, and `data/world-parties.json` for missing or placeholder monogram logos (preserving the custom `ICP (PC)/(LP)/(IPCI)/(IPC)/(EC)` monograms for the 5 Bordigist ICPs):
+  - Fetched and registered **30** official logos in `data/logo-index.json` (**12** from Wikipedia/Wikidata `P154`/infoboxes and **18** from official party websites):
+    - **Wikipedia / Wikidata (12)**: `al-pksh` (SVG), `at-pda` (PNG), `be-pcb` (SVG), `cz-ksc` (SVG), `dk-apk` (SVG), `fi-skp` (PNG), `hu-munkaspart` (SVG), `it-pci` (SVG), `no-nkp` (SVG), `pl-kpp` (PNG), `pl-national-radical-camp` (SVG), `sk-kss` (SVG).
+    - **Official party websites (18)**: `es-barbaria`, `es-crt` (SVG), `es-fmlp`, `fi-ktp`, `fr-igcl`, `gb-ecosocialist-scot`, `gb-endnotes`, `gb-wrp` (SVG), `gr-aras`, `it-coalizione-operaia`, `it-prospettiva-marxista`, `it-quinterna-n1`, `it-rivoluzione-comunista`, `it-sinistra-comunista-internazionale`, `ro-psr`, `tr-antikapitalist`, `tr-kkp`, `ua-usl` (SVG).
+  - Resolved the single completely logo-less European communist record (`gb-communist-league`) so **420/420** active European communist parties now have registered local logos.
