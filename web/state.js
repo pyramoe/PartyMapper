@@ -169,7 +169,8 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
     if (!validPartyId(party?.id) || !party.nativeName || !party.country) continue;
     const scope = catalogScope(party);
     const qidKey = party.qid ? `${scope}:${party.qid}` : null;
-    const existing = aliases.get(party.id) || (qidKey && byQid.get(qidKey)) || byName.get(identity(party)) || party.id;
+    const isDistinct = party.distinctOrganization === true;
+    const existing = aliases.get(party.id) || (!isDistinct && qidKey && byQid.get(qidKey)) || (!isDistinct && byName.get(identity(party))) || party.id;
     if (existing !== party.id) aliases.set(party.id, existing);
     const incoming = Object.fromEntries(entries(party).filter(([, value]) => value !== null && value !== undefined));
     const prior = parties.get(existing);
@@ -184,8 +185,10 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
       if (Array.isArray(prior?.[key]) && Array.isArray(incoming[key])) merged[key] = [...new Map([...prior[key], ...incoming[key]].map(value => [field ? value?.[field] ?? value : JSON.stringify(value), value])).values()];
     }
     parties.set(existing, merged);
-    if (qidKey) byQid.set(qidKey, existing);
-    byName.set(identity(party), existing);
+    if (!isDistinct) {
+      if (qidKey) byQid.set(qidKey, existing);
+      byName.set(identity(party), existing);
+    }
     for (const aliasId of Array.isArray(merged.aliasIds) ? merged.aliasIds : []) {
       if (validPartyId(aliasId) && aliasId !== existing) aliases.set(aliasId, existing);
     }

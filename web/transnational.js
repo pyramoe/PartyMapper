@@ -78,7 +78,6 @@ const NAME_GROUPS = [
   [/^(?:m[eé]ra25|μέρα25|diem25)$/i, 'transnational:mera25'],
   [/^armenian\s+revolutionary\s+federation(?:\s|$)/i, 'transnational:arf'],
   [/^social\s+democrat\s+hunchakian\s+party$/i, 'transnational:hunchak'],
-  [/^(?:international\s+communist\s+party|partito\s+comunista\s+internazionale)$/i, 'transnational:icp'],
   [/^syrian\s+social\s+nationalist\s+party$/i, 'transnational:ssnp'],
   [/^hizb\s+ut[- ]tahrir$/i, 'transnational:hizb-ut-tahrir'],
   [/^arab\s+socialist\s+ba['’]?ath\s+party(?:\s|[–—-]|$)/i, 'transnational:baath'],

@@ -6890,102 +6890,124 @@
   {
     "id": "it-icp",
     "country": "IT",
-    "nativeName": "Partito Comunista Internazionale",
-    "englishName": "International Communist Party",
+    "nativeName": "Partito Comunista Internazionale (Il Partito Comunista Internazionale)",
+    "englishName": "International Communist Party (Florence)",
     "abbreviation": "PCI",
     "aliases": [
-      "ICP",
-      "International Communist Party",
-      "Il Programma Comunista",
-      "Partito Comunista Internazionalista"
+      "ICP (Florence)",
+      "Il Partito Comunista Internazionale",
+      "Comunismo",
+      "Partito Comunista Internazionale"
     ],
-    "formerNames": [
-      "Partito Comunista Internazionalista"
-    ],
-    "founded": "1952",
+    "formerNames": [],
+    "founded": "1974",
     "status": "active",
     "position": "far-left",
     "ideologies": [
-      "Communism",
+      "Bordigism",
       "Left communism",
+      "Communism",
       "Marxism",
       "Leninism",
       "Proletarian internationalism",
-      "Anti-parliamentarianism",
-      "Anti-Stalinism",
-      "Socialism"
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
     ],
     "epGroup": null,
     "europeanAffiliations": [],
-    "internationalAffiliations": [],
+    "internationalAffiliations": [
+      "ICP-FI / International Communist Party (Il Partito Comunista Internazionale)"
+    ],
     "website": "https://www.international-communist-party.org/",
     "qid": "Q180435",
-    "color": "#B80000",
+    "color": "#DC2626",
     "regions": [],
     "sources": [
       {
         "label": "Official website",
         "url": "https://www.international-communist-party.org/index.htm",
-        "retrievedAt": "2026-12-02T19:58:03.649Z"
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
       },
       {
         "label": "Official Italian website",
         "url": "https://www.partito-comunista-internazionale.org/",
-        "retrievedAt": "2026-12-02T19:58:03.649Z"
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
       },
       {
-        "label": "English Wikipedia",
+        "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/International_Communist_Party",
-        "retrievedAt": "2026-12-02T19:58:03.649Z"
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
       }
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/International_Communist_Party"
-    ]
+    ],
+    "governmentRole": "extra-parliamentary",
+    "transnationalId": "transnational:icp-florence",
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "notes": "Independent Bordigist International Communist Party (international-communist-party.org / partito-comunista-internazionale.org) originating in the 1973–1974 Florence split from Il Programma Comunista. Publishes Il Partito Comunista Internazionale, The International Communist Party, Comunismo, Communism, El Partido Comunista Internacional, and Enternasyonal Komünist Partisi. Experienced a further 2024 split that formed IntCP (intcp.org). Strictly anti-parliamentary."
   },
   {
     "id": "gb-icp",
     "country": "GB",
-    "nativeName": "International Communist Party",
-    "englishName": "International Communist Party",
+    "nativeName": "International Communist Party (The International Communist Party)",
+    "englishName": "International Communist Party (Florence — UK)",
     "abbreviation": "ICP",
     "aliases": [
-      "Partito Comunista Internazionale",
-      "The Communist"
+      "ICP (Florence)",
+      "The International Communist Party",
+      "Communism"
     ],
     "formerNames": [],
-    "founded": "1952",
+    "founded": "1974",
     "status": "active",
     "position": "far-left",
     "ideologies": [
-      "Communism",
+      "Bordigism",
       "Left communism",
+      "Communism",
       "Marxism",
       "Leninism",
       "Proletarian internationalism",
-      "Anti-parliamentarianism",
-      "Anti-Stalinism",
-      "Socialism"
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
     ],
     "epGroup": null,
     "europeanAffiliations": [],
-    "internationalAffiliations": [],
+    "internationalAffiliations": [
+      "ICP-FI / International Communist Party (Il Partito Comunista Internazionale)"
+    ],
     "website": "https://www.international-communist-party.org/",
-    "qid": null,
-    "color": "#B80000",
+    "qid": "Q180435",
+    "color": "#DC2626",
     "regions": [],
     "sources": [
       {
         "label": "Official website",
         "url": "https://www.international-communist-party.org/index.htm",
-        "retrievedAt": "2026-12-02T19:58:03.649Z"
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
       },
       {
-        "label": "ICP Addresses (UK/London)",
+        "label": "ICP Addresses",
         "url": "https://www.international-communist-party.org/OurAddre.htm",
-        "retrievedAt": "2026-12-02T19:58:03.649Z"
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
       }
-    ]
+    ],
+    "governmentRole": "extra-parliamentary",
+    "transnationalId": "transnational:icp-florence",
+    "distinctOrganization": true,
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "notes": "UK section of the Florence-rooted Bordigist International Communist Party (international-communist-party.org). Distinct from IntCP (intcp.org, 2024 split). Strictly anti-parliamentary."
   },
   {
     "id": "se-solidaritet",
@@ -8026,6 +8048,998 @@
       {
         "label": "Official site",
         "url": "https://www.revolinks.de/"
+      }
+    ]
+  },
+  {
+    "founded": "1952",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "ICP-PC / International Communist Party (Il Programma Comunista)"
+    ],
+    "transnationalId": "transnational:icp-programma-comunista",
+    "distinctOrganization": true,
+    "website": "https://www.internationalcommunistparty.org/",
+    "qid": "Q180435",
+    "color": "#B91C1C",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "id": "it-icp-programma-comunista",
+    "country": "IT",
+    "nativeName": "Partito Comunista Internazionale (Il Programma Comunista)",
+    "englishName": "International Communist Party (Il Programma Comunista)",
+    "abbreviation": "PCI",
+    "aliases": [
+      "ICP (Il Programma Comunista)",
+      "Il Programma Comunista",
+      "Partito Comunista Internazionale"
+    ],
+    "formerNames": [
+      "Partito Comunista Internazionalista (1943–1952)"
+    ],
+    "notes": "Independent Bordigist International Communist Party continuing the 1952 Bordiga–Maffi tendency (lineage: 1921 PCd'I → 1928 Left Fraction in exile → 1943 PCInt → 1952 split from Damen's Battaglia Comunista). Publishes Il Programma Comunista (IT), The Internationalist (EN), Cahiers Internationalistes (FR), and Kommunistisches Programm (DE). Strictly anti-parliamentary (organic centralism); distinct from pcint.org, international-communist-party.org, intcp.org, and pcielcomunista.org.",
+    "sources": [
+      {
+        "label": "Official website (Il Programma Comunista)",
+        "url": "https://www.internationalcommunistparty.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_Party",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "founded": "1952",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "ICP-PC / International Communist Party (Il Programma Comunista)"
+    ],
+    "transnationalId": "transnational:icp-programma-comunista",
+    "distinctOrganization": true,
+    "website": "https://www.internationalcommunistparty.org/",
+    "qid": "Q180435",
+    "color": "#B91C1C",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "id": "fr-icp-programma-comunista",
+    "country": "FR",
+    "nativeName": "Parti communiste international (Cahiers Internationalistes)",
+    "englishName": "International Communist Party (Il Programma Comunista — France)",
+    "abbreviation": "PCI",
+    "aliases": [
+      "Cahiers Internationalistes",
+      "Parti communiste international"
+    ],
+    "formerNames": [],
+    "notes": "French section of the Bordigist International Communist Party (Il Programma Comunista, internationalcommunistparty.org), publishing Cahiers Internationalistes. Anti-parliamentary; distinct from Le Prolétaire (pcint.org).",
+    "sources": [
+      {
+        "label": "Official website (Il Programma Comunista)",
+        "url": "https://www.internationalcommunistparty.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "founded": "1952",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "ICP-PC / International Communist Party (Il Programma Comunista)"
+    ],
+    "transnationalId": "transnational:icp-programma-comunista",
+    "distinctOrganization": true,
+    "website": "https://www.internationalcommunistparty.org/",
+    "qid": "Q180435",
+    "color": "#B91C1C",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "id": "de-icp-programma-comunista",
+    "country": "DE",
+    "nativeName": "Internationale Kommunistische Partei (Kommunistisches Programm)",
+    "englishName": "International Communist Party (Il Programma Comunista — Germany)",
+    "abbreviation": "IKP",
+    "aliases": [
+      "Kommunistisches Programm",
+      "Internationale Kommunistische Partei"
+    ],
+    "formerNames": [],
+    "notes": "German-language section of the Bordigist International Communist Party (Il Programma Comunista, internationalcommunistparty.org), publishing Kommunistisches Programm. Strictly anti-parliamentary.",
+    "sources": [
+      {
+        "label": "Official website (Il Programma Comunista)",
+        "url": "https://www.internationalcommunistparty.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "founded": "1982",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "ICP-LP / International Communist Party (Il Comunista / Le Prolétaire)"
+    ],
+    "transnationalId": "transnational:icp-il-comunista",
+    "distinctOrganization": true,
+    "website": "https://www.pcint.org/",
+    "qid": "Q180435",
+    "color": "#991B1B",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "id": "it-icp-il-comunista",
+    "country": "IT",
+    "nativeName": "Partito Comunista Internazionale (Il Comunista)",
+    "englishName": "International Communist Party (Il Comunista)",
+    "abbreviation": "PCI",
+    "aliases": [
+      "Il Comunista",
+      "ICP (Il Comunista / Le Prolétaire)",
+      "Partito Comunista Internazionale"
+    ],
+    "formerNames": [],
+    "notes": "Independent Bordigist International Communist Party (pcint.org) that emerged from the 1982–1985 crisis of Il Programma Comunista. Publishes Il Comunista (IT, Milan center), Le Prolétaire and Programme Communiste (FR, Paris center), El Proletario (ES, Madrid center), and Proletarian (EN). Strictly anti-parliamentary; distinct from internationalcommunistparty.org, international-communist-party.org, intcp.org, and pcielcomunista.org.",
+    "sources": [
+      {
+        "label": "Official website (pcint.org)",
+        "url": "https://www.pcint.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_Party",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "founded": "1982",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "ICP-LP / International Communist Party (Il Comunista / Le Prolétaire)"
+    ],
+    "transnationalId": "transnational:icp-il-comunista",
+    "distinctOrganization": true,
+    "website": "https://www.pcint.org/",
+    "qid": "Q180435",
+    "color": "#991B1B",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "id": "fr-icp-le-proletaire",
+    "country": "FR",
+    "nativeName": "Parti communiste international (Le Prolétaire)",
+    "englishName": "International Communist Party (Le Prolétaire)",
+    "abbreviation": "PCI",
+    "aliases": [
+      "Le Prolétaire",
+      "Programme Communiste",
+      "Parti communiste international"
+    ],
+    "formerNames": [],
+    "notes": "French section of the Bordigist International Communist Party (pcint.org, Paris correspondence center also serving Switzerland), publishing Le Prolétaire and Programme Communiste. Strictly anti-parliamentary.",
+    "sources": [
+      {
+        "label": "Official website (pcint.org)",
+        "url": "https://www.pcint.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "founded": "1982",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "ICP-LP / International Communist Party (Il Comunista / Le Prolétaire)"
+    ],
+    "transnationalId": "transnational:icp-il-comunista",
+    "distinctOrganization": true,
+    "website": "https://www.pcint.org/",
+    "qid": "Q180435",
+    "color": "#991B1B",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "id": "es-icp-el-proletario",
+    "country": "ES",
+    "nativeName": "Partido Comunista Internacional (El Proletario)",
+    "englishName": "International Communist Party (El Proletario)",
+    "abbreviation": "PCI",
+    "aliases": [
+      "El Proletario",
+      "Partido Comunista Internacional"
+    ],
+    "formerNames": [],
+    "notes": "Spanish section of the Bordigist International Communist Party (pcint.org, Madrid correspondence center), publishing El Proletario. Strictly anti-parliamentary; distinct from PCI (El Comunista, pcielcomunista.org).",
+    "sources": [
+      {
+        "label": "Official website (pcint.org)",
+        "url": "https://www.pcint.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "founded": "1974",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "ICP-FI / International Communist Party (Il Partito Comunista Internazionale)"
+    ],
+    "transnationalId": "transnational:icp-florence",
+    "distinctOrganization": true,
+    "website": "https://www.international-communist-party.org/",
+    "qid": "Q180435",
+    "color": "#DC2626",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "id": "es-icp-florence",
+    "country": "ES",
+    "nativeName": "Partido Comunista Internacional (El Partido Comunista Internacional)",
+    "englishName": "International Communist Party (Florence — Spain)",
+    "abbreviation": "PCI",
+    "aliases": [
+      "El Partido Comunista Internacional"
+    ],
+    "formerNames": [],
+    "notes": "Spanish-language section of the Florence-rooted Bordigist International Communist Party (international-communist-party.org). Distinct from PCI (El Comunista, pcielcomunista.org) and El Proletario (pcint.org).",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.international-communist-party.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "founded": "1974",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "ICP-FI / International Communist Party (Il Partito Comunista Internazionale)"
+    ],
+    "transnationalId": "transnational:icp-florence",
+    "distinctOrganization": true,
+    "website": "https://www.international-communist-party.org/",
+    "qid": "Q180435",
+    "color": "#DC2626",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "id": "tr-icp-florence",
+    "country": "TR",
+    "nativeName": "Enternasyonal Komünist Partisi",
+    "englishName": "International Communist Party (Florence — Türkiye)",
+    "abbreviation": "EKP",
+    "aliases": [
+      "Enternasyonal Komünist Partisi",
+      "ICP (Florence — Türkiye)"
+    ],
+    "formerNames": [],
+    "notes": "Turkish-language section of the Florence-rooted Bordigist International Communist Party (international-communist-party.org), publishing Enternasyonal Komünist Partisi. Strictly anti-parliamentary.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.international-communist-party.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "founded": "2024",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "IntCP / International Communist Party (Il Partito Comunista)"
+    ],
+    "transnationalId": "transnational:icp-intcp",
+    "distinctOrganization": true,
+    "website": "https://intcp.org/",
+    "qid": "Q180435",
+    "color": "#7F1D1D",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "id": "it-intcp",
+    "country": "IT",
+    "nativeName": "Partito Comunista Internazionale (Il Partito Comunista)",
+    "englishName": "International Communist Party (IntCP)",
+    "abbreviation": "IntCP",
+    "aliases": [
+      "Il Partito Comunista",
+      "The International Communist",
+      "ICP (intcp.org)",
+      "Associazione La Sinistra Comunista"
+    ],
+    "formerNames": [],
+    "notes": "Independent Bordigist International Communist Party (intcp.org) formed in the 2024 split from the Florence-based International Communist Party (international-communist-party.org) over organic centralism and union tactics. Maintains branch in Florence (Borgo Allegri 21 R) and publishes Il Partito Comunista, The International Communist, and Comunismo. Strictly anti-parliamentary.",
+    "sources": [
+      {
+        "label": "Official website (intcp.org)",
+        "url": "https://intcp.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_Party",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "founded": "2024",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "IntCP / International Communist Party (Il Partito Comunista)"
+    ],
+    "transnationalId": "transnational:icp-intcp",
+    "distinctOrganization": true,
+    "website": "https://intcp.org/",
+    "qid": "Q180435",
+    "color": "#7F1D1D",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "id": "gb-intcp",
+    "country": "GB",
+    "nativeName": "International Communist Party (The International Communist)",
+    "englishName": "International Communist Party (IntCP — UK)",
+    "abbreviation": "IntCP",
+    "aliases": [
+      "The International Communist",
+      "ICP (intcp.org)"
+    ],
+    "formerNames": [],
+    "notes": "UK section of IntCP (intcp.org), formed in the 2024 split from the Florence-based International Communist Party. Publishes The International Communist. Strictly anti-parliamentary.",
+    "sources": [
+      {
+        "label": "Official website (intcp.org)",
+        "url": "https://intcp.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "founded": "1982",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "PCI-EC / International Communist Party (El Comunista)"
+    ],
+    "transnationalId": "transnational:icp-el-comunista",
+    "distinctOrganization": true,
+    "website": "https://www.pcielcomunista.org/",
+    "qid": "Q180435",
+    "color": "#9F1239",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "id": "es-pci-el-comunista",
+    "country": "ES",
+    "nativeName": "Partido Comunista Internacional (El Comunista)",
+    "englishName": "International Communist Party (El Comunista)",
+    "abbreviation": "PCI",
+    "aliases": [
+      "El Comunista",
+      "The Internationalist Proletarian",
+      "PCI (El Comunista)"
+    ],
+    "formerNames": [],
+    "notes": "Independent Bordigist International Communist Party (pcielcomunista.org) formed after the January 1982 Spanish section departure from Il Programma Comunista and May 1983 resumption of El Comunista. Also publishes The Internationalist Proletarian (EN), with documented presence in Spain, Italy, Venezuela, and Chile. Strictly anti-parliamentary.",
+    "sources": [
+      {
+        "label": "Official website (pcielcomunista.org)",
+        "url": "https://www.pcielcomunista.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_Party",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "founded": "1982",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "PCI-EC / International Communist Party (El Comunista)"
+    ],
+    "transnationalId": "transnational:icp-el-comunista",
+    "distinctOrganization": true,
+    "website": "https://www.pcielcomunista.org/",
+    "qid": "Q180435",
+    "color": "#9F1239",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "id": "it-pci-el-comunista",
+    "country": "IT",
+    "nativeName": "Partito Comunista Internazionale (El Comunista)",
+    "englishName": "International Communist Party (El Comunista — Italy)",
+    "abbreviation": "PCI",
+    "aliases": [
+      "El Comunista",
+      "PCI (El Comunista)"
+    ],
+    "formerNames": [],
+    "notes": "Italian presence of Partido Comunista Internacional (El Comunista, pcielcomunista.org, 1982–1983 split). Strictly anti-parliamentary; distinct from the other four Bordigist ICPs.",
+    "sources": [
+      {
+        "label": "Official website (pcielcomunista.org)",
+        "url": "https://www.pcielcomunista.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "it-rivoluzione-comunista",
+    "country": "IT",
+    "nativeName": "Rivoluzione Comunista",
+    "englishName": "Communist Revolution",
+    "abbreviation": "RC",
+    "aliases": [
+      "Rivoluzione Comunista"
+    ],
+    "formerNames": [],
+    "founded": "1964",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "distinctOrganization": true,
+    "website": "https://www.rivoluzionecomunista.it/",
+    "qid": null,
+    "color": "#B45309",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "notes": "Italian Bordigist organization founded in late 1964 in Milan following a split from Il Programma Comunista (led by younger militants advocating greater direct factory and proletarian intervention). Strictly anti-parliamentary.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.rivoluzionecomunista.it/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "it-sinistra-comunista-internazionale",
+    "country": "IT",
+    "nativeName": "La Sinistra Comunista Internazionale",
+    "englishName": "The International Communist Left",
+    "abbreviation": "SCI",
+    "aliases": [
+      "Sinistra Comunista Internazionale",
+      "La Freccia nel Tempo"
+    ],
+    "formerNames": [],
+    "founded": "2005",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "distinctOrganization": true,
+    "website": "https://sinistracomunistainternazionale.com/",
+    "qid": null,
+    "color": "#881337",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "notes": "Italian Bordigist organization originating in the 2005 Schio section split from the Sul filo del tempo / ICP milieu; associated theoretical review La Freccia nel Tempo launched in 2014. Strictly anti-parliamentary.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://sinistracomunistainternazionale.com/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "it-quinterna-n1",
+    "country": "IT",
+    "nativeName": "n+1 / Quinterna",
+    "englishName": "n+1 / Quinterna",
+    "abbreviation": "n+1",
+    "aliases": [
+      "Quinterna",
+      "QuinternaLab",
+      "Gruppo n+1"
+    ],
+    "formerNames": [],
+    "founded": "1981",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "distinctOrganization": true,
+    "website": "https://www.quinterna.org/",
+    "qid": null,
+    "color": "#7C2D12",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Party"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "notes": "Italian Bordigist political and theoretical current originating from the 1981 departure of the Turin and Ivrea sections from Il Programma Comunista. Publishes the review n+1 and maintains the Quinterna / QuinternaLab archive. Strictly anti-parliamentary.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.quinterna.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "gb-cwo",
+    "country": "GB",
+    "nativeName": "Communist Workers' Organisation",
+    "englishName": "Communist Workers' Organisation",
+    "abbreviation": "CWO",
+    "aliases": [
+      "Communist Workers Organisation",
+      "Revolutionary Perspectives"
+    ],
+    "formerNames": [],
+    "founded": "1975",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Damenism",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "ICT / Internationalist Communist Tendency"
+    ],
+    "website": "https://www.leftcom.org/en",
+    "qid": "Q5154532",
+    "color": "#A31621",
+    "regions": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Workers'_Organisation_(UK)"
+    ],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "notes": "British Left Communist organization formed in 1975; co-founded the International Bureau for the Revolutionary Party (now Internationalist Communist Tendency, ICT) with Italy's Battaglia Comunista in 1983. Publishes Revolutionary Perspectives and Aurora. Distinct from Bordigist ICPs.",
+    "sources": [
+      {
+        "label": "Official website (ICT)",
+        "url": "https://www.leftcom.org/en",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Communist_Workers'_Organisation_(UK)",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "de-gik-ict",
+    "country": "DE",
+    "nativeName": "Gruppe Internationalistischer KommunistInnen",
+    "englishName": "Group of Internationalist Communists (ICT)",
+    "abbreviation": "GIK",
+    "aliases": [
+      "GIK (ICT)"
+    ],
+    "formerNames": [],
+    "founded": null,
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Damenism",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "ICT / Internationalist Communist Tendency"
+    ],
+    "website": "https://www.leftcom.org/de",
+    "qid": null,
+    "color": "#A31621",
+    "regions": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "notes": "German affiliate of the Internationalist Communist Tendency (ICT), aligned with the Italian/German-Dutch Communist Left tradition (Battaglia Comunista / Damenism). Strictly anti-parliamentary.",
+    "sources": [
+      {
+        "label": "Official website (ICT)",
+        "url": "https://www.leftcom.org/de",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "fr-gri-ict",
+    "country": "FR",
+    "nativeName": "Groupe révolutionnaire internationaliste",
+    "englishName": "Internationalist Revolutionary Group (ICT)",
+    "abbreviation": "GRI",
+    "aliases": [
+      "Bilan & Perspectives"
+    ],
+    "formerNames": [
+      "Bilan & Perspectives"
+    ],
+    "founded": null,
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Damenism",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "ICT / Internationalist Communist Tendency"
+    ],
+    "website": "https://www.leftcom.org/fr",
+    "qid": null,
+    "color": "#A31621",
+    "regions": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "notes": "French affiliate of the Internationalist Communist Tendency (ICT), continuing the Damenist / Italian Communist Left tradition. Strictly anti-parliamentary.",
+    "sources": [
+      {
+        "label": "Official website (ICT)",
+        "url": "https://www.leftcom.org/fr",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "fr-igcl",
+    "country": "FR",
+    "nativeName": "Groupe International de la Gauche Communiste",
+    "englishName": "International Group of the Communist Left",
+    "abbreviation": "IGCL",
+    "aliases": [
+      "GIGC",
+      "IGCL",
+      "Fracción de la Izquierda Comunista Internacional"
+    ],
+    "formerNames": [
+      "Fraction of the International Communist Current (FICL)"
+    ],
+    "founded": "2012",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "epGroup": null,
+    "europeanAffiliations": [],
+    "internationalAffiliations": [
+      "IGCL / International Group of the Communist Left"
+    ],
+    "website": "https://igcl.org/",
+    "qid": null,
+    "color": "#6B21A8",
+    "regions": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "notes": "International Left Communist organization founded in 2012 from the unification of the Fraction of the International Communist Current (2009 split from ICC) and Klasbatalo. Publishes Revolution or War / Révolution ou Guerre / Revolución o Guerra. Distinct from Bordigism and the ICC.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://igcl.org/",
+        "retrievedAt": "2026-12-16T01:25:00.000Z"
       }
     ]
   }

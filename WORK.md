@@ -2185,3 +2185,17 @@
 - Audited all **38** current, associate/permanent guest, observer, and former member parties of the **Union of Latin American Parties (`UPLA / Union of Latin American Parties`)** across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
   - All **38/38** parties were already present with full metadata and official logos (11 already tagged, including `cu-arc` admitted observer 2021, `ve-conv` & `do-pqdc` admitted observers 2 Dec 2025).
   - Tagged the remaining **27** UPLA members and permanent guests (`ar-pro`, `ar-ucede`, `bo-adn`, `bo-mds`, `br-uniao`, `cl-rn`, `cl-udi`, `co-cd`, `co-pcc-con`, `ec-creo`, `ec-psc`, `sv-arena`, `fr-lr`, `de-csu`, `gt-unionista`, `gt-valor`, `hn-pnh`, `ni-pc`, `pa-cd`, `py-anr`, `pe-ppc`, `es-pp`, `uy-pc`, `uy-pn`, `ve-ec`, `ve-pvzla`, `ve-copei`), documenting permanent guest/associate statuses (`de-csu`, `es-pp`, `fr-lr`) and `Movimiento Dignidad Republicana` within `py-anr`.
+
+
+## 16 December 2026 — International Communist Party (ICP / PCI) Separation & Italian Communist Left Audit
+
+- Separated the previously merged **International Communist Party (`ICP / PCI`)** records (`it-icp`, `gb-icp`) and updated deduplication/transnational logic so independent competing parties sharing official names, abbreviations, or Wikidata articles (`Q180435`) are never collapsed:
+  - Removed the blanket `transnational:icp` name regex in `web/transnational.js` and added `distinctOrganization: true` support in `web/state.js` (`mergeCatalog`) with unit test coverage in `tests/state.test.mjs`.
+  - Maintained **5 distinct active Bordigist International Communist Parties** with publication-based display disambiguators, separate `transnationalId`s, distinct `internationalAffiliations`, separate websites, organizational split histories, and distinct SVG emblems:
+    1. **Il Programma Comunista** (`https://www.internationalcommunistparty.org/`, 1952 Bordiga–Maffi continuity): `it-icp-programma-comunista`, `fr-icp-programma-comunista`, `de-icp-programma-comunista`, `us-icp-programma-comunista`.
+    2. **Il Comunista / Le Prolétaire** (`https://www.pcint.org/`, 1982–1985 crisis): `it-icp-il-comunista`, `fr-icp-le-proletaire`, `es-icp-el-proletario`.
+    3. **Il Partito Comunista Internazionale — Florence** (`https://www.international-communist-party.org/`, 1973–1974 split): updated `it-icp` (removed falsely merged `"Il Programma Comunista"` alias) & `gb-icp`, added `es-icp-florence`, `tr-icp-florence`.
+    4. **Il Partito Comunista / The International Communist (`IntCP`)** (`https://intcp.org/`, 2024 split from Florence ICP): `it-intcp`, `gb-intcp`, `us-intcp`.
+    5. **El Comunista (`PCI-EC`)** (`https://www.pcielcomunista.org/`, 1982–1983 Spanish section split): `es-pci-el-comunista`, `it-pci-el-comunista`, `ve-pci-el-comunista`, `cl-pci-el-comunista`.
+  - Added **3** other active direct Bordigist Italian organizations (`it-rivoluzione-comunista` 1964, `it-quinterna-n1` 1981, `it-sinistra-comunista-internazionale` 2005 with notes on *La Freccia nel Tempo* review).
+  - Updated and expanded the **broader Italian Communist Left** while keeping it distinct from strict Bordigism: enriched `it-internationalist-communist-party-battaglia-comun` (`PCInt`, 1943, `Damenism`, `ICT`) and `it-communist-struggle` (`Lotta Comunista`, 1965), added ICT sections `gb-cwo` (`Q5154532`, with official Wikipedia logo), `de-gik-ict`, `fr-gri-ict`, plus `fr-igcl` (`IGCL / GIGC`, 2012) and `us-internationalist-perspective` (`IP`, 1985).

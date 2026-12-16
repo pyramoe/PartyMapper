@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { newMap, effectiveParty, inheritedParty, subdivided, normalizeMap, mergeCatalog } from '../web/state.js';
+import { transnationalPartyKey } from '../web/transnational.js';
 import { searchParty, partyIsAvailable, isCommunistOrSocialist } from '../web/parties.js';
 
 test('regional overrides survive disabling subdivisions globally or per country', () => {
@@ -85,4 +86,50 @@ test('same-country namesake records never shrink regional availability when merg
   ], [], {}, {});
   assert.deepEqual(merged.lookup('be-ps-de').regions, ['BE-WAL', 'BE-BRU', 'BE-DE']);
   assert.deepEqual(merged.lookup('be-x2').regions, []);
+});
+
+test('distinctOrganization keeps independent parties with shared names or Wikidata QIDs separate', () => {
+  const merged = mergeCatalog([], [
+    {
+      id: 'it-icp-programma-comunista',
+      country: 'IT',
+      nativeName: 'Partito Comunista Internazionale',
+      englishName: 'International Communist Party (Il Programma Comunista)',
+      qid: 'Q180435',
+      distinctOrganization: true,
+      transnationalId: 'transnational:icp-programma-comunista',
+      status: 'active',
+    },
+    {
+      id: 'it-icp-il-comunista',
+      country: 'IT',
+      nativeName: 'Partito Comunista Internazionale',
+      englishName: 'International Communist Party (Il Comunista)',
+      qid: 'Q180435',
+      distinctOrganization: true,
+      transnationalId: 'transnational:icp-il-comunista',
+      status: 'active',
+    },
+    {
+      id: 'fr-icp-le-proletaire',
+      country: 'FR',
+      nativeName: 'Parti communiste international (Le Prolétaire)',
+      englishName: 'International Communist Party (Le Prolétaire)',
+      qid: 'Q180435',
+      distinctOrganization: true,
+      transnationalId: 'transnational:icp-il-comunista',
+      status: 'active',
+    },
+  ], {}, {});
+  assert.equal(merged.parties.size, 3);
+  assert.equal(merged.lookup('it-icp-programma-comunista').id, 'it-icp-programma-comunista');
+  assert.equal(merged.lookup('it-icp-il-comunista').id, 'it-icp-il-comunista');
+  assert.notEqual(
+    transnationalPartyKey(merged.lookup('it-icp-programma-comunista')),
+    transnationalPartyKey(merged.lookup('it-icp-il-comunista')),
+  );
+  assert.equal(
+    transnationalPartyKey(merged.lookup('it-icp-il-comunista')),
+    transnationalPartyKey(merged.lookup('fr-icp-le-proletaire')),
+  );
 });

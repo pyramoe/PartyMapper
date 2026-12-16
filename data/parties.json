@@ -80610,9 +80610,9 @@
     "regions": [],
     "nativeName": "Lotta Comunista",
     "englishName": "Communist Struggle",
-    "abbreviation": null,
+    "abbreviation": "LC",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-16",
     "quality": "source-checked",
     "sources": [
       {
@@ -80644,7 +80644,9 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
-    "founded": "1965"
+    "founded": "1965",
+    "governmentRole": "extra-parliamentary",
+    "notes": "Italian Leninist and internationalist organization founded in 1965 by Arrigo Cervetto and Lorenzo Parodi (roots in Azione Comunista / Gruppi Leninisti della Sinistra Comunista). Distinct trajectory within the broader Italian Communist Left; not a Bordigist ICP splinter. Strictly anti-parliamentary."
   },
   {
     "id": "it-demos",
@@ -81147,9 +81149,9 @@
     "regions": [],
     "nativeName": "Partito Comunista Internazionalista",
     "englishName": "Internationalist Communist Party (Battaglia Comunista)",
-    "abbreviation": null,
+    "abbreviation": "PCInt",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-16",
     "quality": "source-checked",
     "sources": [
       {
@@ -81166,7 +81168,10 @@
       "Communism",
       "Marxism",
       "Left communism",
-      "Socialism"
+      "Socialism",
+      "Damenism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
     ],
     "position": "far-left",
     "internationalAffiliations": [
@@ -81179,7 +81184,11 @@
     "color": "#D8E5A8",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "1943",
+    "governmentRole": "extra-parliamentary",
+    "distinctOrganization": true,
+    "notes": "Damenist wing of the Italian Communist Left (Partito Comunista Internazionalista — Battaglia Comunista), founded in 1943 and separated from Amadeo Bordiga's tendency in 1952. Co-founded the International Bureau for the Revolutionary Party (IBRP, 1983), now the Internationalist Communist Tendency (ICT). Distinct from all Bordigist International Communist Parties."
   },
   {
     "id": "it-italexit",
