@@ -165,8 +165,13 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
   const byQid = new Map();
   const byName = new Map();
   const aliases = new Map();
+  const mergedRecords = new Map();
   for (const party of [...imported, ...curated]) {
     if (!validPartyId(party?.id) || !party.nativeName || !party.country) continue;
+    if (validPartyId(party.mergedInto) && party.mergedInto !== party.id) {
+      mergedRecords.set(party.id, party);
+      continue;
+    }
     const scope = catalogScope(party);
     const qidKey = party.qid ? `${scope}:${party.qid}` : null;
     const isDistinct = party.distinctOrganization === true;
@@ -193,19 +198,28 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
       if (validPartyId(aliasId) && aliasId !== existing) aliases.set(aliasId, existing);
     }
   }
+  // Keep the national record's scope, representation and artwork when retiring branch IDs.
+  for (const [id, branch] of mergedRecords) {
+    const target = parties.get(aliases.get(branch.mergedInto) ?? branch.mergedInto);
+    if (!target || target.country !== branch.country) continue;
+    aliases.set(id, target.id);
+    target.aliases = [...new Set([...(target.aliases ?? []), branch.nativeName, ...(branch.aliases ?? [])])];
+    target.sources = [...new Map([...(target.sources ?? []), ...(branch.sources ?? [])]
+      .map(source => [source?.url ?? source, source])).values()];
+  }
   const reverseAliases = new Map();
   for (const [alias, target] of aliases) {
     if (!reverseAliases.has(target)) reverseAliases.set(target, []);
     reverseAliases.get(target).push(alias);
   }
   for (const [id, party] of parties) {
-    const aliasLogo = (reverseAliases.get(id) ?? []).map(a => logos[a]).find(Boolean);
+    const aliasLogo = (reverseAliases.get(id) ?? []).filter(alias => !mergedRecords.has(alias)).map(alias => logos[alias]).find(Boolean);
     const logo = logos[id] ?? logos[party.qid] ?? aliasLogo;
     parties.set(id, { ...party, ...logo, ...(overrides[id] ?? {}) });
   }
   for (const [id, patch] of entries(overrides)) {
     const canonical = aliases.get(id);
-    if (canonical) parties.set(canonical, { ...parties.get(canonical), ...patch, id: canonical });
+    if (canonical && !mergedRecords.has(id)) parties.set(canonical, { ...parties.get(canonical), ...patch, id: canonical });
   }
   for (const [id, party] of entries(custom)) {
     if (validPartyId(id) && party?.nativeName && !parties.has(id)) parties.set(id, { ...party, id, custom: true });

@@ -1,8 +1,5 @@
 const UK_BRANCH_GROUPS = new Map([
   ['gb-lab', 'transnational:uk-labour'],
-  ['epm-gb-slab', 'transnational:uk-labour'],
-  ['epm-gb-wlab', 'transnational:uk-labour'],
-  ['epm-gb-lpni', 'transnational:uk-labour'],
   ['gb-con', 'transnational:uk-conservative'],
   ['epm-gb-scon', 'transnational:uk-conservative'],
   ['epm-gb-wcon', 'transnational:uk-conservative'],

@@ -299,6 +299,7 @@ function artwork(path) {
 const queue = [...destinations];
 for (let offset = 0; offset < queue.length; offset += 8) {
   await Promise.all(queue.slice(offset, offset + 8).map(async ([id, keys]) => {
+    if (index[id]?.pinned) return;
     let key;
     if (keys.size > 1) {
       const priorKey = index[id]?.europePartyMapLogo?.key;

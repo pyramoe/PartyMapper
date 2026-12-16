@@ -29,6 +29,7 @@ function rebuildCatalog() {
   const promoted = review.filter(party => Object.hasOwn(state.overrides, party.id));
   const merged = mergeCatalog([...imported, ...promoted], curated, state.overrides, state.custom, logos);
   for (const [alias, id] of merged.aliases) merged.parties.set(alias, merged.parties.get(id));
+  state.favorites = [...new Set(state.favorites.map(id => merged.aliases.get(id) ?? id))];
   catalog = merged;
 }
 

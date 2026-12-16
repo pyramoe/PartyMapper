@@ -282,7 +282,7 @@ async function updateLogos(args) {
     const current = index[candidate.party.id];
     const upgradeSvg = !/\.svg$/i.test(current?.logo??'')
       && [candidate.manual?.commonsFile,current?.logoSource,current?.licenseSource].some(value=>/\.svg$/i.test(value??''));
-    if (!doRefresh && !upgradeSvg && await existingLogo(current)) {
+    if ((current?.pinned || (!doRefresh && !upgradeSvg)) && await existingLogo(current)) {
       report.cached.push(candidate.party.id);
     } else {
       pending.push(candidate);

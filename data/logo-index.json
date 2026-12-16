@@ -26220,17 +26220,20 @@
     "mapLogoBase": "/data/logos/92b0c2394e77dde7594f45f3114eb5501447bb5c34ac625ac85cd82fc43e48d6.svg"
   },
   "gb-lab": {
-    "logo": "/data/logos/e2515c22e8c264e1b7ed93a65704aa299a2d89164aeecd466071be00efc1db14.svg",
-    "logoSource": "https://europepartymap.app/img/2ef330688ba6.svg",
-    "license": "Official party logo",
-    "licenseUrl": null,
-    "author": null,
-    "acquiredAt": "2026-12-02T11:47:45.838Z",
-    "evidence": "Official Labour Party SVG logo",
-    "sha256": "e2515c22e8c264e1b7ed93a65704aa299a2d89164aeecd466071be00efc1db14",
+    "logo": "/data/logos/06785ebf11f2837c218c27dad4da2d83f92b50be121bd677df1766b8d0ea0c79.svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/en/c/c1/Labour_Party_%28UK%29_logo.svg",
+    "license": "Official Labour Party logo, marked non-free at source",
+    "licenseUrl": "https://en.wikipedia.org/wiki/File:Labour_Party_(UK)_logo.svg#Licensing",
+    "author": "The Labour Party",
+    "acquiredAt": "2026-12-16T11:06:34.030Z",
+    "evidence": "National Labour rose and wordmark. See the Labour Party brand guidelines.",
+    "logoIdentitySource": "https://labour.org.uk/wp-content/uploads/2026/02/3502_25-Labour-Brand-Guidelines-3-updated.pdf#page=2",
+    "sha256": "06785ebf11f2837c218c27dad4da2d83f92b50be121bd677df1766b8d0ea0c79",
+    "originalSha256": "ab47261debf135f500f108b76abab8167ec0955265be57f5e51b0c4fc0f940ac",
     "logoVariants": [],
     "format": "svg",
-    "sanitized": true
+    "sanitized": true,
+    "pinned": true
   },
   "candidate-78519cc06f46f6968252e2f6": {
     "logo": "/data/logos/2d8b212508b69a499385fa903a167470b7e8748d06de02392bbb9cd61858c8f5.webp",

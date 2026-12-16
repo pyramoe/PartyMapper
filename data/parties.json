@@ -39942,7 +39942,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Labour_Party_in_Northern_Ireland"
       }
-    ]
+    ],
+    "mergedInto": "gb-lab"
   },
   {
     "id": "epm-gb-nicon",
@@ -40779,7 +40780,8 @@
         "url": "https://en.wikipedia.org/wiki/Scottish_Labour"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "mergedInto": "gb-lab"
   },
   {
     "id": "epm-gb-sld",
@@ -41417,7 +41419,8 @@
         "url": "https://en.wikipedia.org/wiki/Welsh_Labour"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "mergedInto": "gb-lab"
   },
   {
     "id": "epm-gb-wld",
@@ -69516,8 +69519,8 @@
     "id": "gb-lab",
     "country": "GB",
     "regions": [],
-    "nativeName": "Labour Party",
-    "englishName": "Labour Party",
+    "nativeName": "Labour",
+    "englishName": "Labour",
     "abbreviation": "Lab",
     "founded": "1900",
     "status": "active",
@@ -69590,7 +69593,7 @@
       "https://en.wikipedia.org/wiki/Labour_Party_(UK)"
     ],
     "aliases": [
-      "Labour",
+      "Labour Party",
       "British Labour Party",
       "Labor Party",
       "British Labor Party"
@@ -130317,7 +130320,8 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q6467393"
+    "qid": "Q6467393",
+    "mergedInto": "gb-lab"
   },
   {
     "id": "gb-4-freedoms-party",

@@ -50,6 +50,26 @@ test('updates preserve overrides, custom parties, and stable alias resolution', 
   assert.equal(after.lookup('custom-id').nativeName, 'Custom test');
 });
 
+test('a bundled Labour branch merge keeps saved selections and national metadata', () => {
+  const labour = { id: 'gb-lab', country: 'GB', nativeName: 'Labour', regions: [], status: 'active' };
+  const source = { url: 'https://scottishlabour.org.uk/' };
+  const branch = { ...labour, id: 'epm-gb-slab', nativeName: 'Scottish Labour', regions: ['GB-SCT'],
+    mergedInto: labour.id, sources: [source] };
+  const logo = '/data/logos/national.svg';
+  const catalog = mergeCatalog([branch, labour], [], { [branch.id]: { nativeName: 'Local branch edit' } }, {}, {
+    [labour.id]: { logo }, [branch.id]: { logo: '/data/logos/scottish.svg' },
+  });
+  const map = normalizeMap({ mode: 'regional', selections: { 'GB-SCT': branch.id } });
+  const selected = catalog.lookup(effectiveParty(map, 'GB-SCT', 'GB'));
+  assert.equal(catalog.parties.size, 1);
+  assert.equal(selected, catalog.lookup(labour.id));
+  assert.equal(selected.nativeName, 'Labour');
+  assert.equal(selected.logo, logo);
+  assert.deepEqual(selected.sources, [source]);
+  assert.ok(partyIsAvailable(selected, { id: 'GB-WLS', country: 'GB' }));
+  assert.ok(searchParty(selected, 'Scottish Labour'));
+});
+
 test('portable map validation preserves selections and clamps export dimensions', () => {
   const map = normalizeMap({ mode: 'custom', selections: { ES: 'es-pce', 'ES-CT': 'es-cup', bad: 6 }, styles: { ES: { color: 'x', label: 'Spain' } }, settings: { width: 9000, legendGroup: 'x' } });
   assert.deepEqual(map.selections, { ES: 'es-pce', 'ES-CT': 'es-cup' });

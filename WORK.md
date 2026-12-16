@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 16 December 2026 — UK Labour
+
+- The UK catalog displays one Labour entry for the national party, Scottish Labour, Welsh Labour, Labour Party in Northern Ireland, and the joint Labour Co-operative label. Saved selections and favorites resolve to `gb-lab`. The branch records retain their original source, activity and seat evidence.
+- Pinned the national rose and wordmark for the picker, map and exports. The logo index records its source, file hashes and non-free designation. [Labour brand guidelines](https://labour.org.uk/wp-content/uploads/2026/02/3502_25-Labour-Brand-Guidelines-3-updated.pdf#page=2)
+
 ## Implemented
 
 - Loopback-only Node.js server, standalone Windows launch scripts, and a frontend that serves the map and party records from local files.

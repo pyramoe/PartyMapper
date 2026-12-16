@@ -155,6 +155,13 @@ try {
   assert.ok(logoRendering.width>24,'National logos should fit the territory rather than use a tiny badge.');
   assert.ok(logoRendering.noDuplicateAbbreviation&&logoRendering.sourcePreserved&&logoRendering.vectorLogo);
 
+  await click('#map-canvas [data-territory="GB"]');
+  assert.ok(await query('[data-party-choice="gb-lab"]'));
+  for (const id of ['epm-gb-slab', 'epm-gb-wlab', 'epm-gb-lpni', 'gb-labour-co-operative']) {
+    assert.ok(!await query(`[data-party-choice="${id}"]`));
+  }
+  assert.ok(await query('[data-party-choice="epm-gb-coop"]'));
+
   await click('#map-canvas [data-territory="BZ"]');
   await click('[data-party-detail="bz-bpf"]');
   assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /São Paulo Forum/);
