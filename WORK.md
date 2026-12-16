@@ -2136,3 +2136,10 @@
 ## 16 December 2026 — Europe–Democracy–Esperanto (EDE) Full Audit
 
 - Added all **4 documented national sections** of **Europe–Democracy–Esperanto (`EDE / Europe–Democracy–Esperanto`, `Q708392`)** to `data/world-parties.json`: `fr-ede` (Europe Démocratie Espéranto, preserving `Espéranto langue commune` electoral list alias), `de-ede` (Europa – Demokratie – Esperanto), `hu-ede` (Európa–Demokrácia–Eszperantó), and `pl-ede` (Polskie Stowarzyszenie „Europa–Demokracja–Esperanto”), all linked to `Q708392` and the official Wikimedia Commons logo (`logos/ede-logo.png`, `File:Logo_EDE.png`). Kept ordinary Esperanto associations (UEA, EEU) separate from EDE political sections.
+
+## 16 December 2026 — International Socialist Alternative (ISA) Full Audit
+
+- Audited all current and former sections of **International Socialist Alternative (`ISA / International Socialist Alternative`, `Q85769610`)** across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json` (kept distinct from CWI, ISp, PRMI, ISA-R, and broader electoral parties):
+  - Verified existing current ISA sections (`br-lsr`, `ca-salt` adding `Alternative socialiste` Quebec alias, `cl-as` adding `Alternativa Socialista Internacional` alias, `de-sav`, `hk-socialist-action`, `ng-msa`, `no-isa`, `se-sav` preserving `Rättvisepartiet Socialisterna` in `formerNames`, `gb-socialist-alternative`, `us-sa`).
+  - Accounted for 2024–2025 departures: removed current ISA affiliation from `nl-socialist-alternative` (departed Dec 2024), `be-lsp-psl` (departed 2024, dissolved 2025), and `at-socialist-offensive` (departed Oct 2024, refounded as `vorwärts` Aug 2025), preserving historical affiliation and predecessor names in `notes` and `formerNames`.
+  - Added `cn-isa` (`国际社会主义道路`) and `tw-isa` (`國際社會主義道路`) for the unitary China–HK–Taiwan section, plus `us-revworkers` (`Revolutionary Workers` / `Workers Strike Back`, 2024 US split, distinct from current ISA).

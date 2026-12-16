@@ -2389,7 +2389,10 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q85769696"
+    "qid": "Q85769696",
+    "aliases": [
+      "Alternative socialiste"
+    ]
   },
   {
     "id": "ca-sep",
@@ -22534,5 +22537,28 @@
     "status": "extra-parliamentary",
     "notes": "US social democratic organization admitted as a COPPPAL observer at the 43rd Plenary Meeting (2026).",
     "source": "COPPPAL 43rd Plenary Meeting (2026)"
+  },
+  {
+    "id": "us-revworkers",
+    "country": "US",
+    "nativeName": "Revolutionary Workers",
+    "englishName": "Revolutionary Workers",
+    "abbreviation": "RW",
+    "aliases": [
+      "Workers Strike Back"
+    ],
+    "founded": "2024",
+    "ideology": [
+      "Trotskyism",
+      "Revolutionary socialism",
+      "Working-class politics"
+    ],
+    "position": "Far-left",
+    "color": "#B91C1C",
+    "website": "https://www.workersstrikeback.org/",
+    "internationalAffiliations": [],
+    "status": "extra-parliamentary",
+    "notes": "US revolutionary socialist organization founded in 2024 following the departure of Kshama Sawant and former members from Socialist Alternative (ISA).",
+    "source": "Revolutionary Workers / Workers Strike Back announcements (2024)"
   }
 ]

@@ -21963,7 +21963,10 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-08",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Alternativa Socialista Internacional"
+    ]
   },
   {
     "id": "pg-pangu",
@@ -43806,7 +43809,8 @@
         "label": "2024 South African general election",
         "url": "https://en.wikipedia.org/wiki/2024_South_African_general_election"
       }
-    ]
+    ],
+    "notes": "Historically affiliated with CWI / ISA; several members departed in 2024 to participate in PRMI."
   },
   {
     "id": "za-sopa",
@@ -169451,5 +169455,58 @@
     "status": "extra-parliamentary",
     "notes": "Polish national section of Europe–Democracy–Esperanto established in March 2011 and registered as an association in September 2011.",
     "source": "Europe–Democracy–Esperanto official federation directory (e-d-e.org); Wikipedia"
+  },
+  {
+    "id": "cn-isa",
+    "country": "CN",
+    "nativeName": "国际社会主义道路",
+    "englishName": "International Socialist Alternative (China)",
+    "abbreviation": "ISA-CN",
+    "aliases": [
+      "chinaworker.info",
+      "International Socialist Alternative China"
+    ],
+    "ideology": [
+      "Trotskyism",
+      "Revolutionary socialism",
+      "Anti-capitalism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://chinaworker.info/",
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Socialist_Alternative",
+    "wikidataId": "Q85769610",
+    "internationalAffiliations": [
+      "ISA / International Socialist Alternative"
+    ],
+    "status": "banned/exiled",
+    "notes": "Mainland China wing of the unitary China–Hong Kong–Taiwan section of International Socialist Alternative (ISA).",
+    "source": "ISA official directory (internationalsocialist.net/links)"
+  },
+  {
+    "id": "tw-isa",
+    "country": "TW",
+    "nativeName": "國際社會主義道路",
+    "englishName": "International Socialist Alternative (Taiwan)",
+    "abbreviation": "ISA-TW",
+    "aliases": [
+      "ISA Taiwan"
+    ],
+    "ideology": [
+      "Trotskyism",
+      "Revolutionary socialism",
+      "Anti-capitalism"
+    ],
+    "position": "Far-left",
+    "color": "#DC2626",
+    "website": "https://chinaworker.info/",
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Socialist_Alternative",
+    "wikidataId": "Q85769610",
+    "internationalAffiliations": [
+      "ISA / International Socialist Alternative"
+    ],
+    "status": "extra-parliamentary",
+    "notes": "Taiwanese wing of the unitary China–Hong Kong–Taiwan section of International Socialist Alternative (ISA), distinct from International Socialist Forward (departed 2021).",
+    "source": "ISA official directory (internationalsocialist.net/links)"
   }
 ]
