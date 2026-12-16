@@ -1491,7 +1491,8 @@
       "Communism",
       "Left communism",
       "Marxism",
-      "Socialism"
+      "Socialism",
+      "Damenism"
     ],
     "internationalAffiliations": [
       "ICT / Internationalist Communist Tendency"
@@ -1507,7 +1508,9 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "affiliationStatus": "Sympathizing organization",
+    "notes": "ICT sympathizing group active across Australia and New Zealand (Oceania)."
   },
   {
     "id": "au-red-ant",
@@ -171888,7 +171891,8 @@
         "url": "https://www.pcielcomunista.org/",
         "retrievedAt": "2026-12-16T01:25:00.000Z"
       }
-    ]
+    ],
+    "affiliationStatus": "Affiliation unverified"
   },
   {
     "founded": "1982",
@@ -171937,6 +171941,888 @@
         "label": "Official website (pcielcomunista.org)",
         "url": "https://www.pcielcomunista.org/",
         "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ],
+    "affiliationStatus": "Affiliation unverified"
+  },
+  {
+    "id": "int-icp-programma-comunista",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Partito Comunista Internazionale (Il Programma Comunista)",
+    "englishName": "International Communist Party (Il Programma Comunista)",
+    "abbreviation": "ICP-PC",
+    "aliases": [
+      "Il Programma Comunista",
+      "The Internationalist",
+      "Cahiers Internationalistes",
+      "Kommunistisches Programm",
+      "PCI (Il Programma Comunista)"
+    ],
+    "formerNames": [
+      "Partito Comunista Internazionalista (1943–1952)"
+    ],
+    "founded": "1952",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [
+      "ICP-PC / International Communist Party (Il Programma Comunista)"
+    ],
+    "affiliationStatus": "Full international member",
+    "transnationalId": "transnational:icp-programma-comunista",
+    "website": "https://www.internationalcommunistparty.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Party",
+    "qid": "Q180435",
+    "color": "#B91C1C",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Centralized worldwide Bordigist International Communist Party continuing the 1952 Bordiga–Maffi tendency (internationalcommunistparty.org). Selectable worldwide as a borderless international party; organizationally independent from pcint.org, international-communist-party.org, intcp.org, and pcielcomunista.org.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.internationalcommunistparty.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-icp-il-comunista",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Partito Comunista Internazionale (Il Comunista / Le Prolétaire)",
+    "englishName": "International Communist Party (Il Comunista / Le Prolétaire)",
+    "abbreviation": "ICP-LP",
+    "aliases": [
+      "Il Comunista",
+      "Le Prolétaire",
+      "Programme Communiste",
+      "El Proletario",
+      "El Programa Comunista",
+      "Proletarian"
+    ],
+    "formerNames": [],
+    "founded": "1982",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [
+      "ICP-LP / International Communist Party (Il Comunista / Le Prolétaire)"
+    ],
+    "affiliationStatus": "Full international member",
+    "transnationalId": "transnational:icp-il-comunista",
+    "website": "https://www.pcint.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Party",
+    "qid": "Q180435",
+    "color": "#991B1B",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Centralized worldwide Bordigist International Communist Party (pcint.org) emerging from the 1982–1985 crisis of Il Programma Comunista. Selectable worldwide as a borderless international party; organizationally independent from the other four Bordigist ICPs.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.pcint.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-icp-florence",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Partito Comunista Internazionale (Il Partito Comunista Internazionale)",
+    "englishName": "International Communist Party (Il Partito Comunista Internazionale)",
+    "abbreviation": "ICP-FI",
+    "aliases": [
+      "Il Partito Comunista Internazionale",
+      "The International Communist Party",
+      "Comunismo",
+      "Communism",
+      "El Partido Comunista Internacional",
+      "Enternasyonal Komünist Partisi"
+    ],
+    "formerNames": [],
+    "founded": "1974",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [
+      "ICP-FI / International Communist Party (Il Partito Comunista Internazionale)"
+    ],
+    "affiliationStatus": "Full international member",
+    "transnationalId": "transnational:icp-florence",
+    "website": "https://www.international-communist-party.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Party",
+    "qid": "Q180435",
+    "color": "#DC2626",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Centralized worldwide Bordigist International Communist Party (international-communist-party.org) originating in the 1973–1974 Florence split from Il Programma Comunista. Selectable worldwide; distinct from its 2024 split IntCP (intcp.org) and the other Bordigist ICPs.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.international-communist-party.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-icp-intcp",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Partito Comunista Internazionale (Il Partito Comunista)",
+    "englishName": "International Communist Party (Il Partito Comunista / The International Communist)",
+    "abbreviation": "IntCP",
+    "aliases": [
+      "Il Partito Comunista",
+      "The International Communist",
+      "Comunismo",
+      "ICP (intcp.org)"
+    ],
+    "formerNames": [],
+    "founded": "2024",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [
+      "IntCP / International Communist Party (Il Partito Comunista)"
+    ],
+    "affiliationStatus": "Full international member",
+    "transnationalId": "transnational:icp-intcp",
+    "website": "https://intcp.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Party",
+    "qid": "Q180435",
+    "color": "#7F1D1D",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Centralized worldwide Bordigist International Communist Party (intcp.org) formed in the 2024 split from the Florence-based International Communist Party. Selectable worldwide; organizationally independent from the other four Bordigist ICPs.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://intcp.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-icp-el-comunista",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Partido Comunista Internacional (El Comunista)",
+    "englishName": "International Communist Party (El Comunista)",
+    "abbreviation": "PCI-EC",
+    "aliases": [
+      "El Comunista",
+      "The Internationalist Proletarian",
+      "Per il Comunismo",
+      "Partit Comunista Internacional (El Comunista)"
+    ],
+    "formerNames": [],
+    "founded": "1982",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [
+      "PCI-EC / International Communist Party (El Comunista)"
+    ],
+    "affiliationStatus": "Full international member",
+    "transnationalId": "transnational:icp-el-comunista",
+    "website": "https://www.pcielcomunista.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Party",
+    "qid": "Q180435",
+    "color": "#9F1239",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Centralized worldwide Bordigist International Communist Party (pcielcomunista.org) formed after the January 1982 Spanish section departure from Il Programma Comunista and May 1983 resumption of El Comunista. Selectable worldwide; distinct from the other four Bordigist ICPs.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.pcielcomunista.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-ict",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Tendenza Comunista Internazionalista",
+    "englishName": "Internationalist Communist Tendency",
+    "abbreviation": "ICT",
+    "aliases": [
+      "TCI",
+      "International Bureau for the Revolutionary Party",
+      "IBRP",
+      "Bureau International pour le Parti Révolutionnaire",
+      "BIPR"
+    ],
+    "formerNames": [
+      "International Bureau for the Revolutionary Party (IBRP, 1983–2009)"
+    ],
+    "founded": "1983",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Damenism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [
+      "ICT / Internationalist Communist Tendency"
+    ],
+    "affiliationStatus": "Full international member",
+    "transnationalId": "transnational:ict",
+    "website": "https://www.leftcom.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Internationalist_Communist_Tendency",
+    "qid": null,
+    "color": "#A31621",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "International Damenist / Italian Communist Left tendency founded in 1983 as the International Bureau for the Revolutionary Party (IBRP) by Battaglia Comunista (Italy) and the Communist Workers' Organisation (UK); renamed ICT in 2009. Organizationally independent from all five Bordigist ICPs. Historical IBRP/ICT affiliates include GIO (Canada, dissolved 2016), Internationalist Communist Group (Greece), and Revolutionary Proletarian Nucleus (Colombia). Selectable worldwide.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.leftcom.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-icc",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "International Communist Current",
+    "englishName": "International Communist Current",
+    "abbreviation": "ICC",
+    "aliases": [
+      "Courant communiste international",
+      "CCI",
+      "Corriente Comunista Internacional",
+      "Internationale Kommunistische Strömung",
+      "IKS"
+    ],
+    "formerNames": [],
+    "founded": "1975",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "French Communist Left",
+      "Left communism",
+      "Council communism",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [
+      "ICC / International Communist Current"
+    ],
+    "affiliationStatus": "Full international member",
+    "transnationalId": "transnational:icc",
+    "website": "https://en.internationalism.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Current",
+    "qid": "Q2404988",
+    "color": "#B91C1C",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Centralized international Left Communist organization founded in January 1975 in the French Communist Left (Gauche Communiste de France) and broader Italian/Dutch–German Left traditions. Selectable worldwide; distinct from Bordigist ICPs and the Damenist ICT.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://en.internationalism.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-igcl",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Groupe International de la Gauche Communiste",
+    "englishName": "International Group of the Communist Left",
+    "abbreviation": "IGCL",
+    "aliases": [
+      "GIGC",
+      "Fracción de la Izquierda Comunista Internacional",
+      "Revolution or War"
+    ],
+    "formerNames": [
+      "Fraction of the International Communist Current (FICL)"
+    ],
+    "founded": "2012",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Other internationalist communist tendencies",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [
+      "IGCL / International Group of the Communist Left"
+    ],
+    "affiliationStatus": "Informal cooperation",
+    "transnationalId": "transnational:igcl",
+    "website": "https://igcl.org/",
+    "qid": null,
+    "color": "#6B21A8",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Centralized international Left Communist group formed in 2012 from the 2009 ICC split (FICL) and Klasbatalo. Independent organization with contemporary informal cooperation and political orientation toward the ICT; not a formal ICT member. Selectable worldwide.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://igcl.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-internationalist-perspective",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Internationalist Perspective",
+    "englishName": "Internationalist Perspective",
+    "abbreviation": "IP",
+    "aliases": [
+      "Perspective Internationaliste",
+      "External Fraction of the ICC"
+    ],
+    "formerNames": [
+      "External Fraction of the International Communist Current (EFICC)"
+    ],
+    "founded": "1985",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Other internationalist communist tendencies",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism"
+    ],
+    "internationalAffiliations": [
+      "IP / Internationalist Perspective"
+    ],
+    "affiliationStatus": "Independent organization",
+    "transnationalId": "transnational:internationalist-perspective",
+    "website": "https://internationalistperspective.org/",
+    "qid": null,
+    "color": "#4C1D95",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "International Left Communist group founded in 1985 as a split from the ICC (EFICC). Operates as a borderless international theoretical and political current across Europe and North America. Selectable worldwide.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://internationalistperspective.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-communist-prometheus",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Коммунистический Прометей",
+    "englishName": "Communist Prometheus",
+    "abbreviation": "CP",
+    "aliases": [
+      "Kommunisticheskiy Prometey",
+      "Коммунистический Прометей"
+    ],
+    "formerNames": [],
+    "founded": null,
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Other internationalist communist tendencies",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [],
+    "affiliationStatus": "Informal cooperation",
+    "transnationalId": "transnational:communist-prometheus",
+    "website": "https://comprom.org/",
+    "qid": null,
+    "color": "#C2410C",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Independent Russian-origin internationalist communist organization (comprom.org) working toward a world communist party; maintains contemporary informal cooperation with the ICT without formal ICT membership. Selectable worldwide.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://comprom.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-lic",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "League of Internationalist Communists",
+    "englishName": "League of Internationalist Communists",
+    "abbreviation": "LIC",
+    "aliases": [
+      "LIC"
+    ],
+    "formerNames": [],
+    "founded": null,
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Other internationalist communist tendencies",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [],
+    "affiliationStatus": "Independent organization",
+    "transnationalId": "transnational:lic",
+    "website": "https://internationalistcommunists.org/",
+    "qid": null,
+    "color": "#0F766E",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Independent internationalist communist organization and English-language network (internationalistcommunists.org) collaborating informally with Grupo Barbaria and Crítica Desapiedada; rejects state capitalism and class collaboration. Selectable worldwide.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://internationalistcommunists.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-gci-icg",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Groupe Communiste Internationaliste",
+    "englishName": "Internationalist Communist Group",
+    "abbreviation": "GCI",
+    "aliases": [
+      "ICG",
+      "Grupo Comunista Internacionalista",
+      "GCI/ICG",
+      "Communisme"
+    ],
+    "formerNames": [],
+    "founded": "1978",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Other internationalist communist tendencies",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [],
+    "affiliationStatus": "Independent organization",
+    "transnationalId": "transnational:gci-icg",
+    "website": null,
+    "qid": null,
+    "color": "#374151",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Independent international Left Communist organization (Belgium/international roots) formed in 1978–1979 from a split with the International Communist Current (ICC). Distinct from Bordigism, Damenism, and the ICC. Selectable worldwide.",
+    "sources": [
+      {
+        "label": "Archives Autonomies / Communist Left documentation",
+        "url": "https://archivesautonomies.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-internationalist-voice",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Internationalist Voice",
+    "englishName": "Internationalist Voice",
+    "abbreviation": "IV",
+    "aliases": [
+      "صدای انترناسیونالیستی"
+    ],
+    "formerNames": [],
+    "founded": null,
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Other internationalist communist tendencies",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [],
+    "affiliationStatus": "Independent organization",
+    "transnationalId": "transnational:internationalist-voice",
+    "website": "https://internationalistvoice.org/",
+    "qid": null,
+    "color": "#1D4ED8",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Independent Iranian-origin international Left Communist organization (internationalistvoice.org) rejecting both the Iranian state-capitalist regime and Western imperialism; distinct from the ICT and Bordigist ICPs. Selectable worldwide.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://internationalistvoice.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-shoraha",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "شوراها",
+    "englishName": "Shoraha",
+    "abbreviation": "Shoraha",
+    "aliases": [
+      "Shoraha",
+      "Councilist.org"
+    ],
+    "formerNames": [],
+    "founded": null,
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Council communism",
+      "Dutch–German Communist Left",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism"
+    ],
+    "internationalAffiliations": [],
+    "affiliationStatus": "Independent organization",
+    "transnationalId": "transnational:shoraha",
+    "website": "https://councilist.org/",
+    "qid": null,
+    "color": "#0369A1",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Independent Persian-language international council communist project (councilist.org) translating Dutch–German Communist Left theory and analyzing Iranian and international workers' struggles. Distinct from Bordigism and Damenism. Selectable worldwide.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://councilist.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-class-war-south-asia",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Class War (South Asia)",
+    "englishName": "Class War (South Asia)",
+    "abbreviation": "CW-SA",
+    "aliases": [
+      "No War but the Class War South Asia",
+      "NWBCW South Asia"
+    ],
+    "formerNames": [
+      "No War but the Class War (South Asia)"
+    ],
+    "founded": "2026-01",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Damenism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [
+      "ICT / Internationalist Communist Tendency"
+    ],
+    "affiliationStatus": "Prospective section",
+    "transnationalId": "transnational:class-war-south-asia",
+    "website": "https://www.leftcom.org/",
+    "qid": null,
+    "color": "#A31621",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "ICT sympathizing organization and prospective section in South Asia formed in January 2026 out of No War but the Class War (NWBCW) South Asia, covering India, Bangladesh, Pakistan, Nepal, and Sri Lanka as a unified regional organization (no separate national structures fabricated). Selectable worldwide.",
+    "sources": [
+      {
+        "label": "ICT / leftcom.org",
+        "url": "https://www.leftcom.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "ir-iwo-peyke",
+    "country": "IR",
+    "nativeName": "سازمان کارگران انترناسیونالیست (پیک انترناسیونالیستی)",
+    "englishName": "Internationalist Workers Organization (Peyke Anternasionalisti)",
+    "abbreviation": "IWO",
+    "aliases": [
+      "Peyke Anternasionalisti",
+      "Internationalist Workers Organization"
+    ],
+    "formerNames": [],
+    "founded": null,
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Other internationalist communist tendencies",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [],
+    "affiliationStatus": "Independent organization",
+    "website": "https://internationalistworkers.com/",
+    "qid": null,
+    "color": "#991B1B",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Independent Iranian-origin internationalist communist organization (Peyke Anternasionalisti) aligned with the Communist Left tradition; historical dialogue with the ICT / Battaglia Comunista, not a formal ICT member.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://internationalistworkers.com/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "kr-icp-perspective",
+    "country": "KR",
+    "nativeName": "국제주의 공산주의 전망",
+    "englishName": "Internationalist Communist Perspective",
+    "abbreviation": "ICP-KR",
+    "aliases": [
+      "Internationalist Communist Perspective (South Korea)"
+    ],
+    "formerNames": [],
+    "founded": null,
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Other internationalist communist tendencies",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [],
+    "affiliationStatus": "Independent organization",
+    "website": null,
+    "qid": null,
+    "color": "#0F172A",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Independent South Korean Left Communist organization rejecting both South Korean nationalism and North Korean state capitalism under an internationalist \"No War but the Class War\" platform.",
+    "sources": [
+      {
+        "label": "League of Internationalist Communists / libcom.org",
+        "url": "https://internationalistcommunists.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "br-critica-desapiedada",
+    "country": "BR",
+    "nativeName": "Crítica Desapiedada",
+    "englishName": "Crítica Desapiedada",
+    "abbreviation": "CD",
+    "aliases": [
+      "Crítica Desapiedada"
+    ],
+    "formerNames": [],
+    "founded": null,
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Council communism",
+      "Other internationalist communist tendencies",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism"
+    ],
+    "internationalAffiliations": [],
+    "affiliationStatus": "Independent organization",
+    "website": "https://criticadesapiedada.com.br/",
+    "qid": null,
+    "color": "#166534",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Independent Brazilian Left Communist and council-communist-influenced collective and theoretical platform (criticadesapiedada.com.br); collaborates informally with the League of Internationalist Communists.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://criticadesapiedada.com.br/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
       }
     ]
   }

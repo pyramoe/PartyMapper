@@ -735,6 +735,7 @@ const quizState = {
 };
 
 function territoryNameForParty(party) {
+  if (party.worldwide === true || party.country === 'INT') return 'Worldwide';
   const separateCodeMap = { FO: 'DK-FO', GL: 'DK-GL', AX: 'FI-AX', NC: 'CY-NC', PMR: 'MD-PMR', AB: 'GE-AB', OS: 'GE-OS', NSB: 'PG-NSB' };
   const tid = separateCodeMap[party.country] ?? (party.regions?.length === 1 ? party.regions[0] : party.country);
   return territories.get(tid)?.name ?? territories.get(party.country)?.name ?? party.country;

@@ -1257,7 +1257,8 @@
       "Left communism",
       "Communism",
       "Marxism",
-      "Socialism"
+      "Socialism",
+      "Damenism"
     ],
     "internationalAffiliations": [
       "ICT / Internationalist Communist Tendency"
@@ -1266,7 +1267,13 @@
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Internationalist Notes",
+      "1919"
+    ],
+    "affiliationStatus": "National section",
+    "notes": "US affiliate of the Internationalist Communist Tendency (ICT), publishing Internationalist Notes and co-publishing 1919 with Canada's Klasbatalo."
   },
   {
     "id": "us-wspus",
@@ -4006,7 +4013,8 @@
       "Left communism",
       "Communism",
       "Marxism",
-      "Socialism"
+      "Socialism",
+      "Damenism"
     ],
     "internationalAffiliations": [
       "ICT / Internationalist Communist Tendency"
@@ -4014,7 +4022,14 @@
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Mutiny",
+      "Mutinerie",
+      "1919"
+    ],
+    "affiliationStatus": "National section",
+    "notes": "Canadian affiliate of the Internationalist Communist Tendency (ICT), publishing Mutiny / Mutinerie and co-publishing 1919 with the US IWG. Historical Canadian IBRP/ICT affiliates included Groupe internationaliste ouvrier (GIO, dissolved 2016) and Internationalist Workers' Group (Canada) / Internationalist Notes."
   },
   {
     "id": "ca-qc-blocmt",
@@ -22826,7 +22841,8 @@
         "url": "https://www.internationalcommunistparty.org/",
         "retrievedAt": "2026-12-16T01:25:00.000Z"
       }
-    ]
+    ],
+    "affiliationStatus": "Affiliation unverified"
   },
   {
     "founded": "2024",
@@ -22876,7 +22892,8 @@
         "url": "https://intcp.org/",
         "retrievedAt": "2026-12-16T01:25:00.000Z"
       }
-    ]
+    ],
+    "affiliationStatus": "Affiliation unverified"
   },
   {
     "id": "us-internationalist-perspective",
@@ -22922,6 +22939,98 @@
         "label": "Official website",
         "url": "https://internationalistperspective.org/",
         "retrievedAt": "2026-12-16T01:25:00.000Z"
+      }
+    ],
+    "affiliationStatus": "Independent organization"
+  },
+  {
+    "id": "us-icp-florence",
+    "country": "US",
+    "nativeName": "International Communist Party (The International Communist Party)",
+    "englishName": "International Communist Party (Florence — US)",
+    "abbreviation": "ICP",
+    "aliases": [
+      "The International Communist Party",
+      "Communism",
+      "ICP (Florence)"
+    ],
+    "formerNames": [],
+    "founded": "1974",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Bordigism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Leninism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism",
+      "Anti-Stalinism"
+    ],
+    "internationalAffiliations": [
+      "ICP-FI / International Communist Party (Il Partito Comunista Internazionale)"
+    ],
+    "affiliationStatus": "National section",
+    "transnationalId": "transnational:icp-florence",
+    "distinctOrganization": true,
+    "website": "https://www.international-communist-party.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Party",
+    "qid": "Q180435",
+    "color": "#DC2626",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "US section of the Florence-rooted Bordigist International Communist Party (international-communist-party.org). Distinct from IntCP (intcp.org, 2024 split) and Il Programma Comunista (internationalcommunistparty.org).",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.international-communist-party.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "us-sonoran-international",
+    "country": "US",
+    "nativeName": "The Sonoran Internationalists",
+    "englishName": "The Sonoran Internationalists",
+    "abbreviation": "SI-AZ",
+    "aliases": [
+      "Sonoran International"
+    ],
+    "formerNames": [],
+    "founded": null,
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Other internationalist communist tendencies",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism"
+    ],
+    "internationalAffiliations": [],
+    "affiliationStatus": "Independent organization",
+    "website": "https://sonoraninternational.org/",
+    "qid": null,
+    "color": "#B45309",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Independent Left Communist revolutionary organization based in the Sonoran borderlands (Southern Arizona / US–Mexico border region), advocating anti-electoralism and internationalist class autonomy.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://sonoraninternational.org/",
+        "retrievedAt": "2026-12-16T01:30:00.000Z"
       }
     ]
   }

@@ -34,6 +34,9 @@ test("offers national parties and local parties only in available active territo
   assert.equal(partyIsAvailable({ country: "FO", status: "active" }, faroeIslands), true);
   assert.equal(partyIsAvailable({ country: "DK", regions: [], status: "active" }, faroeIslands), false);
   assert.equal(partyIsAvailable({ country: "DK", regions: ["DK-FO"], status: "active" }, faroeIslands), true);
+  assert.equal(partyIsAvailable({ country: "INT", worldwide: true, status: "active" }, spain), true);
+  assert.equal(partyIsAvailable({ country: "INT", worldwide: true, status: "active" }, faroeIslands), true);
+  assert.equal(partyIsAvailable({ country: "INT", worldwide: true, status: "dissolved" }, spain), false);
 });
 
 test("places Marxist and democratic socialist tags in the dedicated left filter", () => {

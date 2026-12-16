@@ -145,6 +145,7 @@ export function partyIsAvailable(party, territory) {
   const partyCountry = String(party.country || "").toUpperCase();
   const regions = array(party.regions).map((code) => String(code).toUpperCase());
   if (party.status !== "active" || isArchived(party)) return false;
+  if (party.worldwide === true || partyCountry === "INT") return Boolean(territory);
   if (separate) {
     const allowedCountries = territory.partyCountries.map((code) => String(code).toUpperCase());
     if (allowedCountries.includes(partyCountry)) return !regions.length || regions.includes(region);
@@ -883,6 +884,9 @@ export function createPartyPanel(root, actions) {
         if (!inLatestCycle(a) && !inLatestCycle(b)) {
           const govDiff = govPriority(b) - govPriority(a);
           if (govDiff) return govDiff;
+          const isGlobal = (p) => (p.worldwide === true || String(p.country || "").toUpperCase() === "INT") ? 1 : 0;
+          const globalDiff = isGlobal(a) - isGlobal(b);
+          if (globalDiff) return globalDiff;
         }
         return partyOrder(a, b);
       }
@@ -915,6 +919,11 @@ export function createPartyPanel(root, actions) {
           data: { regionalScope: regionInfo.codes.join(",") },
           title: `Applies only to ${regionInfo.full}`,
         }, `Regional · ${regionInfo.short}`));
+      } else if (party.worldwide === true || String(party.country || "").toUpperCase() === "INT") {
+        tags.push(el("span", {
+          className: "pm-party-tag is-regional",
+          title: "International organization selectable in any country or territory worldwide",
+        }, "Worldwide"));
       }
       if (party.position) tags.push(el("span", { className: "pm-party-tag is-position" }, titleCase(party.position)));
       for (const epTag of partyEpGroups(party)) {
