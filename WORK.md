@@ -2291,3 +2291,10 @@
 ## 16 December 2026 — Add Finnish NMR Branch
 
 - Added `fi-nmr` (**Pohjoismainen vastarintaliike** / *Suomen vastarintaliike*, `PVL`) in `data/world-parties.json` with unified `#005A32`, unified NMR SVG logo in `data/logo-index.json`, and `transnational:nmr` in `web/transnational.js` (preserving its September 2020 Finnish Supreme Court ban and June 2024 US SDGT designation in `notes`).
+
+
+## 16 December 2026 — Wikitext Template Artifact Cleanup
+
+- Audited all 5 active party catalogs (`data/parties.json`, `data/curated-left.json`, `data/territory-parties.json`, `data/north-america-parties.json`, `data/world-parties.json`) and repaired **50** records containing unparsed Wikipedia wikitext artifacts (`{{lang`, `{{langx`, `{{native name`, `{{nowrap`, `{{Nobold`, `{{ubl`, `{{hlist`, `{{party shortname`, `{{cite ...`, `{{efn`, `[[...`):
+  - Replaced **38** corrupted `nativeName` fields with authentic native-language labels fetched from Wikidata (`wbgetentities`).
+  - Cleaned **17** corrupted `abbreviation` fields and **19** malformed `secondaryColors` entries (`seats1_title =`, etc.), leaving **0** wikitext template artifacts across all catalogs.
