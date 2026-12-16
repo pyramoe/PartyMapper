@@ -193,6 +193,17 @@ try {
   }
   assert.ok(await query('[data-party-choice="epm-gb-coop"]'));
 
+  await click('#map-canvas [data-territory="NL"]');
+  await change('input[aria-label="Search parties"]', 'Pirate Party', 'input');
+  const pirateChoices = () => run(() => [...document.querySelectorAll('[data-party-choice]')]
+    .map(item => item.dataset.partyChoice));
+  assert.deepEqual(await pirateChoices(), ['nl-pirate-party-of-the-netherlands']);
+  await click('#open-db');
+  await change('select[name="databaseCountry"]', 'NL');
+  await change('input[aria-label="Search parties"]', 'Pirate Party', 'input');
+  assert.deepEqual(await pirateChoices(), ['nl-pirate-party-of-the-netherlands']);
+  await button('Back to map');
+
   await click('#map-canvas [data-territory="BZ"]');
   await click('[data-party-detail="bz-bpf"]');
   assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /São Paulo Forum/);

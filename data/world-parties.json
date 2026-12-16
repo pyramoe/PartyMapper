@@ -14510,7 +14510,12 @@
     ],
     "country": "PY",
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Electoral Observatory catalog based on TSJE data",
+        "url": "https://oeeparaguay.org/movimientos-y-partidos/"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated"
@@ -154969,7 +154974,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T19:39:33.705Z",
-    "quality": "verified"
+    "quality": "verified",
+    "mergedInto": "py-pvp"
   },
   {
     "id": "pe-pvp",
@@ -165794,7 +165800,8 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Revolutionary wing of the Nouveau Parti anticapitaliste following the 2022 split; maintains historical/organizational ties to the Fourth International.",
-    "source": "Fourth International directory; npa-revolutionnaires.org"
+    "source": "Fourth International directory; npa-revolutionnaires.org",
+    "mergedInto": "fr-npa-revolutionnaires"
   },
   {
     "id": "gb-ecosoc-scot",
@@ -165821,7 +165828,8 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Scottish ecosocialist organization affiliated with the Fourth International (USFI).",
-    "source": "Fourth International directory; ecosocialist.scot"
+    "source": "Fourth International directory; ecosocialist.scot",
+    "mergedInto": "gb-ecosocialist-scot"
   },
   {
     "id": "ua-sr",
@@ -168046,7 +168054,8 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Member party of the Africa Liberal Network (ALN).",
-    "source": "Africa Liberal Network (ALN) membership directory and annual reports"
+    "source": "Africa Liberal Network (ALN) membership directory and annual reports",
+    "mergedInto": "so-cahdi-party"
   },
   {
     "id": "sd-ftp",
@@ -168178,7 +168187,8 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Greek member organization of CIPOML / ICMLPO (Unity & Struggle).",
-    "source": "CIPOML official directory"
+    "source": "CIPOML official directory",
+    "mergedInto": "gr-ka-kke-1918-55"
   },
   {
     "id": "in-rdo",
@@ -169007,7 +169017,8 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Turkish Cypriot left-wing party; observer of the Party of the European Left (PEL).",
-    "source": "PEL directory; Wikipedia"
+    "source": "PEL directory; Wikipedia",
+    "mergedInto": "cy-yeni-kibris-partisi"
   },
   {
     "id": "cy-bkp",
@@ -169029,7 +169040,8 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Turkish Cypriot socialist party; observer of the Party of the European Left (PEL).",
-    "source": "PEL directory; Wikipedia"
+    "source": "PEL directory; Wikipedia",
+    "mergedInto": "cy-birlesik-kibris-partisi"
   },
   {
     "id": "es-sortu",

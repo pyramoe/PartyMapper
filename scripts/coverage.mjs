@@ -28,6 +28,8 @@ ${report.catalogActive} active catalog entries in the main rebuild after dedupli
 
 ## Update conventions
 
+The editor applies explicit ID redirects across its bundled catalogs for Piratenpartij and other verified duplicates. The Dutch Party Picker candidate now resolves to the same entry. The editor uses separate ballots for the consolidated records in Abkhazia, South Ossetia and Northern Cyprus. The tables below reflect the last main source rebuild. Shared names and coalition websites still require individual identity review. See the [duplicate reconciliation work log](WORK.md#16-december-2026--duplicate-party-records).
+
 The party panel can open any supported map subdivision directly. Regional selections and separate ballots follow the catalog's existing availability rules. Subdivision research and unresolved availability gaps are tracked in the [geography guide](docs/geography.md).
 
 UK Labour is selectable as one entry. Scottish Labour, Welsh Labour, Labour Party in Northern Ireland and the joint Labour Co-operative label resolve to the national ID in the editor. Source records retain regional activity and representation evidence. The national rose and wordmark is marked non-free at its source, with attribution recorded in the [logo index](data/logo-index.json).

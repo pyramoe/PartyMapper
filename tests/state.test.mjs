@@ -1,8 +1,31 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { newMap, effectiveParty, inheritedParty, subdivided, normalizeMap, mergeCatalog, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride } from '../web/state.js';
 import { transnationalPartyKey } from '../web/transnational.js';
 import { searchParty, partyIsAvailable, isCommunistOrSocialist } from '../web/parties.js';
+
+test('bundled duplicate IDs resolve to the correct selectable parties', () => {
+  const data = file => JSON.parse(readFileSync(new URL(`../data/${file}.json`, import.meta.url), 'utf8'));
+  const imported = [...data('parties'), ...data('review').filter(party => party.mergedInto)];
+  const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(data);
+  const catalog = mergeCatalog(imported, curated, {}, {});
+  for (const party of [...imported, ...curated].filter(party => party.mergedInto)) {
+    assert.equal(catalog.lookup(party.id)?.id, party.mergedInto, party.id);
+    assert.equal(catalog.parties.has(party.id), false, party.id);
+  }
+
+  const saved = normalizeMap({ selections: { NL: 'nl-pirate-party' } });
+  const pirate = catalog.lookup(effectiveParty(saved, 'NL', 'NL'));
+  assert.equal(pirate.id, 'nl-pirate-party-of-the-netherlands');
+  assert.equal(pirate.website, 'https://piratenpartij.nl/');
+  assert.equal(pirate.qid, 'Q1133908');
+
+  const ainar = catalog.lookup('epm-ge-ainar');
+  assert.ok(partyIsAvailable(ainar, { id: 'GE-AB', country: 'GE', partyCountries: ['AB'] }));
+  assert.equal(partyIsAvailable(ainar, { id: 'GE', country: 'GE' }), false);
+  assert.notEqual(catalog.lookup('fr-npa-a'), catalog.lookup('fr-npa-r'));
+});
 
 test('regional overrides survive disabling subdivisions globally or per country', () => {
   const map = newMap();

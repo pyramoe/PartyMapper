@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 16 December 2026 — duplicate party records
+
+- The Netherlands now lists Piratenpartij once. The older Dutch ID pointed to the international Pirate Party movement (Q3664326), and its saved selections resolve to the Dutch party (Q1133908). The Party Picker candidate resolves to the same entry. [Official Dutch party site](https://piratenpartij.nl/)
+- Retired 18 parent-country duplicates in favor of their existing Abkhazia and South Ossetia ballot records. The new Cyprus Party and United Cyprus Party use their existing Northern Cyprus records. The original source rows, ID redirects and logo licensing evidence remain in the bundled data.
+- Consolidated the two records each for ecosocialist.scot, Anasyntaxi, Partido Verde Paraguay, Somalia's CAHDI Party and Mexico's Somos. The party notice documents the rename from Somos México to Somos. [Somos notice](https://somosmx.org.mx/descargas/estrados_electronicos/federal/estrados-cn-documento-02-nov-2026.pdf#page=2)
+- The French catalog now shows both NPA organizations separately. Q1045425 identifies L'Anticapitaliste, and Révolutionnaires has its own entry. The legacy `epm-fr-npa` ID still resolves to Révolutionnaires, the label it previously displayed. [Q1045425](https://www.wikidata.org/wiki/Q1045425) [NPA split statement](https://npa-lanticapitaliste.org/index.php/communique/le-npa-fait-evoluer-son-nom-et-son-logo)
+- Further review is needed for apparent matches supported only by generic names, shared coalition sites or conflicting organization identifiers.
+
 ## 16 December 2026 — national and regional selection
 
 - The party panel opens national defaults, regional overrides and separate ballots directly. The region picker shows existing and inherited choices, and territory search finds supported regions even in National view.
