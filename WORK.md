@@ -2150,6 +2150,10 @@
   - Verified **24** existing EFA member parties already tagged, tagged **5** additional existing EFA members (`al-macedonian-alliance-for-european-integra`, `epm-az-dpa`, `at-unity-list`, `rs-league-of-social-democrats-of-vojvodina`, `rs-roma-union-of-serbia`), and removed current EFA affiliation from `Süd-Tiroler Freiheit` (withdrew October 2024).
   - Added **11 missing EFA member parties** to `data/world-parties.json`: `bg-omo` (`Q1465830`), `cz-mzh` (`Q55712994`), `fr-uc` (`Q2919002`), `it-oratoscana`, `it-ppa` (`Q55832542`), `it-rumagna`, `it-sl` (`Q48816823`, admitted May 2023), `es-ea-aragon` (candidate May 2023), `es-mxme` (`Q20101172`, admitted May 2023), `es-psm` (`Q2587093`), and `gb-mk` (`Q259150`) with SVG monograms in `data/logo-index.json`.
 
+## 16 December 2026 — Anarkismo Network & ICOA Full Audit
+
+- Added **20** contemporary platformist and especifist political organizations affiliated with the **Anarkismo Network (`Anarkismo / Anarkismo Network`)** and the **International Coordination of Organized Anarchism (`ICOA / International Coordination of Organized Anarchism`, established late 2024)** across `data/north-america-parties.json` (`us-brrn` Black Rose Anarchist Federation, consolidating NEFAC/Four Star/Miami Autonomy & Solidarity) and `data/world-parties.json` (`ar-cafa`, `au-acf`, `be-ucl`, `br-cab`, `cl-fas`, `co-glvl`, `fr-ucl` with official Commons SVG `logos/fr-ucl.svg` and preserving `Alternative Libertaire` & `CGA` in `formerNames`, `de-dieplattform`, `gr-ao`, `it-al-fdca`, `nz-awsm`, `za-zacf`, `kr-ay`, `es-embat`, `es-liza`, `ch-osl`, `ch-midada`, `ch-ucl`, `gb-acg`, `uy-fau`), excluding dissolved predecessors (such as WSM Ireland) and keeping Anarkismo/ICOA distinct from IFA, IWA-AIT, and ICL-CIT.
+
 ## 16 December 2026 — Union of Latin American Parties (UPLA) Full Membership Audit
 
 - Audited all **38** current, associate/permanent guest, observer, and former member parties of the **Union of Latin American Parties (`UPLA / Union of Latin American Parties`)** across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
