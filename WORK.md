@@ -2160,6 +2160,12 @@
   - Verified **10** existing ISL sections already tagged (`ar-mst`, `at-ast`, `de-gam`, `it-pcl`, `ni-aa`, `pt-mas`, `es-sol`, `se-am`, `ch-mas`, `ua-usl`) and tagged **4** additional existing sections (`au-salt`, `ke-rsl` adding `Permanent Revolutionary Congress` alias, `pk-struggle`, `ve-marea`).
   - Added **14 missing ISL national sections**: `cr-prt`, `pa-lis`, `us-sh` (`data/north-america-parties.json`) and `br-rs` (unified 2023 from `Alternativa Socialista` & `Luta Socialista`), `cl-ma`, `co-ust` (uniting `Impulso Socialista` & `GTS`), `ec-mrt`, `fr-lis`, `lb-pps`, `pk-rsm` (integrated from L5I Dec 2025), `py-as`, `pe-as`, `gb-wp` (`Q8034832`, integrated from L5I Dec 2025), and `uy-rs` (`data/world-parties.json`) with SVG monograms in `data/logo-index.json`.
 
+## 16 December 2026 — Democracy Union of Africa (DUA) Full Membership Audit
+
+- Audited all **25** current and historical member/participating parties of the **Democracy Union of Africa (`DUA / Democracy Union of Africa`)** across `data/world-parties.json` (cross-referencing the April 2026 Konrad Adenauer Foundation study and October 2025–2026 DUA Forums):
+  - All **25/25** parties were already present with full metadata and official logos (**18** already tagged with `"DUA / Democracy Union of Africa"`).
+  - Tagged the remaining **7** parties with `"DUA / Democracy Union of Africa"` and preserved `Democratic Turnhalle Alliance` in `formerNames` on `na-pdm`.
+
 ## 16 December 2026 — Union of Latin American Parties (UPLA) Full Membership Audit
 
 - Audited all **38** current, associate/permanent guest, observer, and former member parties of the **Union of Latin American Parties (`UPLA / Union of Latin American Parties`)** across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
