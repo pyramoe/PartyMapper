@@ -1,6 +1,6 @@
-import { displayColor, newMap, normalizeMap, subdivided, inheritedParty, effectiveParty, scopedSplit, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
+import { displayColor, newMap, normalizeMap, subdivided, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, visibleTerritories } from './map.js';
-import { createPartyPanel, partyIsAvailable, sanitizeLogo } from './parties.js';
+import { createPartyPanel, normalizeSearch, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties } from './export.js';
 
 const $ = id => document.getElementById(id);
@@ -14,6 +14,43 @@ let saveNumber = 0;
 const config = () => state.maps.find(item => item.id === state.activeId);
 const countryFor = item => territories.get(item.country);
 const activeParty = id => catalog.lookup(id);
+const isRegion = item => Boolean(item && item.id !== item.country && !isSeparateTerritory(item));
+const selectableRegions = country => (country?.regions ?? []).filter(region => !region.selectionId || region.selectionId === region.id || isSeparateTerritory(region));
+const regularRegions = country => selectableRegions(country).filter(region => !isSeparateTerritory(region));
+
+function explicitPartyId(current, item) {
+  if (isSeparateTerritory(item)) return current.selections[item.id];
+  if (isRegion(item)) return regionalOverride(current, item.id, item.country);
+  return effectiveParty(current, item.id, item.country);
+}
+
+function assignParty(territory, party) {
+  if (!territory || !party || !partyIsAvailable(party, territory)) return;
+  updateMap(item => {
+    if (isSeparateTerritory(territory)) {
+      item.selections[territory.id] = party.id;
+    } else if (isRegion(territory)) {
+      assignRegionalParty(item, territory.country, [territory.id], party.id);
+    } else if (party.regions?.length) {
+      const covered = regularRegions(territory).filter(region => party.regions.includes(region.id));
+      assignRegionalParty(item, territory.id, covered.map(region => region.id), party.id, true);
+    } else {
+      assignNationalParty(item, territory.id, party.id);
+    }
+  });
+}
+
+function clearParty(territory) {
+  if (!territory || !explicitPartyId(config(), territory)) return;
+  updateMap(item => {
+    if (isRegion(territory)) {
+      removeRegionalOverride(item, territory.id, territory.country);
+    } else {
+      delete item.selections[territory.id];
+    }
+  });
+  showToast(isRegion(territory) ? `Removed the override for ${territory.name}` : `Cleared ${territory.name}`);
+}
 
 const buildVersion = document.querySelector('meta[name="app-build"]')?.content || '';
 const versionedUrl = path => (buildVersion ? `${path}${path.includes('?') ? '&' : '?'}v=${encodeURIComponent(buildVersion)}` : path);
@@ -50,27 +87,31 @@ function regionCountries(current) {
 }
 
 function refreshTerritories() {
-  const query = $('territory-search').value.trim().toLowerCase();
+  const query = normalizeSearch($('territory-search').value);
   const unpickedOnly = $('unpicked-only')?.getAttribute('aria-pressed') === 'true';
   const current = config();
   const list = $('territory-list');
   const fragment = document.createDocumentFragment();
   for (const country of regionCountries(current)) {
-    const separateRegions = (country.regions ?? []).filter(isSeparateTerritory);
-    const regularRegions = (country.regions ?? []).filter(region => !isSeparateTerritory(region));
-    const regularSelectable = regularRegions.filter(region => !region.selectionId || region.selectionId === region.id);
-    const children = subdivided(current, country.id)
+    const separateRegions = selectableRegions(country).filter(isSeparateTerritory);
+    const regularSelectable = regularRegions(country);
+    const mapChildren = subdivided(current, country.id)
       ? regularSelectable
       : (current.nationalScopes?.[country.id] ?? [])
         .map(id => regularSelectable.find(region => region.id === id))
         .filter(Boolean);
-    const childParties = children.map(r => activeParty(effectiveParty(current, r.id, country.id))).filter(Boolean);
+    const childParties = mapChildren.map(r => activeParty(effectiveParty(current, r.id, country.id))).filter(Boolean);
     const countryFullyPicked = Boolean(
       activeParty(effectiveParty(current, country.id, country.id))
       || (regularSelectable.length > 0 && regularSelectable.every(r => activeParty(effectiveParty(current, r.id, country.id))))
     );
-    const matches = (item, isCountryRow = false) => (!query || (item.name + ' ' + item.id).toLowerCase().includes(query))
-      && (!unpickedOnly || (isCountryRow ? !countryFullyPicked : !activeParty(effectiveParty(current, item.id, country.id))));
+    const matchesName = item => !query || normalizeSearch(item.name + ' ' + item.id).includes(query);
+    const assigned = item => isSeparateTerritory(item) ? current.selections[item.id] : effectiveParty(current, item.id, country.id);
+    const eligible = item => !unpickedOnly || !activeParty(assigned(item));
+    const countryMatches = matchesName(country) && (!unpickedOnly || !countryFullyPicked);
+    const children = regularSelectable.filter(child => eligible(child) && (
+      mapChildren.includes(child) ? matchesName(child) || matchesName(country) : query && matchesName(child)
+    ));
     const addRow = (item, isRegion) => {
       const row = document.createElement('button');
       row.type = 'button';
@@ -79,7 +120,7 @@ function refreshTerritories() {
       if (item.id === activeTerritory && !databaseMode) row.setAttribute('aria-current', 'true');
       const swatch = document.createElement('span');
       swatch.className = 'swatch';
-      const party = activeParty(effectiveParty(current, item.id, country.id));
+      const party = activeParty(assigned(item));
       const regionalSummary = !isRegion && !party && childParties.length ? childParties : null;
       if (regionalSummary) {
         const counts = new Map();
@@ -108,14 +149,14 @@ function refreshTerritories() {
       }
       fragment.append(row);
     };
-    if (matches(country, true) || children.some(child => matches(child, false))) {
+    if (countryMatches || children.length) {
       addRow(country, false);
       if (query || activeTerritory === country.id || (territories.get(activeTerritory)?.country === country.id && !isSeparateTerritory(activeTerritory))) {
-        for (const child of children.filter(item => !query || matches(country, true) || matches(item, false))) addRow(child, true);
+        for (const child of children) addRow(child, true);
       }
     }
     for (const separate of separateRegions) {
-      if (matches(separate, false)) addRow(separate, false);
+      if (matchesName(separate) && eligible(separate)) addRow(separate, false);
     }
   }
   const scroll = list.scrollTop;
@@ -149,7 +190,6 @@ function updateMap(change, redrawPanel = true) {
   journal.undo.push(previous);
   journal.redo.length = 0;
   if (journal.undo.length > 100) journal.undo.shift();
-  validateActiveTerritory();
   persist();
   render(redrawPanel);
 }
@@ -160,15 +200,8 @@ function traverseHistory(direction) {
   if (!snapshot) return;
   journal[direction === 'undo' ? 'redo' : 'undo'].push(config());
   state.maps[state.maps.indexOf(config())] = snapshot;
-  validateActiveTerritory();
   persist();
   render();
-}
-
-function validateActiveTerritory() {
-  const item = territories.get(activeTerritory);
-  const current = config();
-  if (item && item.id !== item.country && !isSeparateTerritory(item) && !subdivided(current, item.country) && !current.nationalScopes?.[item.country]?.includes(item.id)) activeTerritory = item.country;
 }
 
 function openTerritory(id) {
@@ -178,20 +211,57 @@ function openTerritory(id) {
   render();
 }
 
+function renderScopeNavigation(item, parent, current) {
+  const areas = selectableRegions(parent);
+  const show = !databaseMode && item && areas.length > 0 &&
+    (!isSeparateTerritory(item) || regionCountries(current).some(country => country.id === parent.id));
+  $('selection-scope').hidden = !show;
+  $('selection-scope-hint').hidden = true;
+  if (!show) return;
+  const national = $('parent-country');
+  national.setAttribute('aria-pressed', String(item.id === parent.id));
+  national.setAttribute('aria-label', `National selection for ${parent.name}`);
+  const picker = $('region-picker');
+  picker.replaceChildren(new Option(`Choose a region (${areas.length})`, ''));
+  picker.options[0].disabled = true;
+  for (const [label, separate] of [['Regions', false], ['Separate ballots', true]]) {
+    const group = document.createElement('optgroup');
+    group.label = label;
+    for (const region of areas.filter(region => isSeparateTerritory(region) === separate).sort((a, b) => sortNames.compare(a.name, b.name))) {
+      const unit = territories.get(region.id);
+      const own = activeParty(explicitPartyId(current, unit));
+      const effective = separate ? own : activeParty(effectiveParty(current, region.id, parent.id));
+      const party = own ?? effective;
+      const visible = separate || subdivided(current, parent.id) || current.nationalScopes?.[parent.id]?.includes(region.id);
+      const status = party ? (party.abbreviation || party.nativeName) + (own ? (visible ? '' : ' · saved') : ' · inherited') : 'Unpicked';
+      group.append(new Option(`${region.name} — ${status}`, region.id));
+    }
+    if (group.children.length) picker.append(group);
+  }
+  picker.value = item.id === parent.id ? '' : item.id;
+  const hint = $('selection-scope-hint');
+  const hiddenOverride = isRegion(item) && !subdivided(current, parent.id) && !current.nationalScopes?.[parent.id]?.includes(item.id);
+  const help = item.id === parent.id && regularRegions(parent).length
+    ? 'National picks fill regions without their own pick.'
+    : hiddenOverride ? 'Pick a party to show this region individually on the map.'
+      : isSeparateTerritory(item) ? 'This territory has its own party selection.' : '';
+  hint.textContent = help;
+  hint.hidden = !help;
+}
+
 function renderPanel() {
   const item = territories.get(activeTerritory);
   const current = config();
   const parent = item && countryFor(item);
   const isSeparate = isSeparateTerritory(item);
-  const isRegion = Boolean(item && item.id !== item.country && !isSeparate);
-  const hasRegularRegions = Boolean(parent?.regions?.some(region => !isSeparateTerritory(region) && (!region.selectionId || region.selectionId === region.id)));
-  const scopedList = item && !isSeparate && !subdivided(current, item.country) ? (current.nationalScopes?.[item.country] ?? []) : [];
-  const hasScopedPicks = !isRegion && !isSeparate && scopedList.length > 0;
-  const scopedNationalRegion = isRegion && scopedList.includes(item.id);
+  const regional = isRegion(item);
+  const hasRegularRegions = regularRegions(parent).length > 0;
+  const scopedList = current.nationalScopes?.[item?.country] ?? [];
+  const expanded = item && subdivided(current, item.country);
+  const visibleRegion = regional && (expanded || scopedList.includes(item.id));
   $('territory-name').textContent = databaseMode ? 'Party database' : item?.name || 'Choose a territory';
-  $('territory-kind').textContent = databaseMode ? 'Catalog' : isSeparate ? 'Separate territory' : scopedNationalRegion ? 'Region · National mode' : isRegion ? 'Region' : hasScopedPicks ? 'Country · remaining regions' : item ? 'Country or territory' : 'Selection';
-  $('parent-country').hidden = databaseMode || !isRegion;
-  $('parent-country').textContent = isRegion ? (scopedNationalRegion ? 'Rest of ' + parent.name : 'National selection · ' + parent.name) : '';
+  $('territory-kind').textContent = databaseMode ? 'Catalog' : isSeparate ? 'Separate ballot' : regional ? 'Regional selection' : item ? 'National selection' : 'Selection';
+  renderScopeNavigation(item, parent, current);
   $('country-mode-label').hidden = databaseMode || isSeparate || !hasRegularRegions;
   $('country-mode').checked = Boolean(parent && subdivided(current, parent.id));
   $('territory-style').hidden = databaseMode || !item;
@@ -206,23 +276,18 @@ function renderPanel() {
   const relatedParty = unique.find(party => party.country === 'SE' && party.nativeName?.toLowerCase() === 'kommunistiska partiet');
   const panelTerritory = databaseMode ? null : item;
   const regionNames = Object.fromEntries(geography.countries.flatMap(country => (country.regions ?? []).map(region => [region.id, region.name])));
-  const explicitSelected = item && (isSeparate
-    ? current.selections[item.id]
-    : item.id === item.country
-      ? effectiveParty(current, item.id, item.country)
-      : (subdivided(current, item.country) || current.nationalScopes?.[item.country]?.includes(item.id))
-        ? (current.selections[item.id] ?? (current.nationalScopes?.[item.country]?.includes(item.id) && !scopedSplit(current, item.country) ? current.selections[item.country] : undefined))
-        : undefined);
-  const regionalPicks = hasScopedPicks ? scopedList.map(regionId => {
-    const pid = effectiveParty(current, regionId, item.id);
-    const party = activeParty(pid);
-    return party ? { regionId, regionName: regionNames[regionId] ?? regionId, party } : null;
-  }).filter(Boolean) : [];
+  const explicitSelected = item && explicitPartyId(current, item);
+  const regionalPicks = item && item.id === item.country
+    ? (expanded ? regularRegions(item).map(region => region.id) : scopedList).flatMap(regionId => {
+      const party = activeParty(regionalOverride(current, regionId, item.id));
+      return party ? [{ regionId, regionName: regionNames[regionId] ?? regionId, party }] : [];
+    }) : [];
   partyPanel.render({
     territory: panelTerritory, database: databaseMode, parties: unique,
     favorites: state.favorites, selectedId: activeParty(explicitSelected)?.id,
-    inheritedId: item && activeParty(inheritedParty(current, item.id, item.country))?.id,
-    relatedTo: relatedParty?.id, regionNames, regionalPicks, scopedNationalRegion,
+    inheritedId: regional ? activeParty(inheritedParty(current, item.id, item.country))?.id : undefined,
+    relatedTo: relatedParty?.id, regionNames, regionalPicks, regional, separateBallot: isSeparate,
+    savedOverride: regional && !visibleRegion && Boolean(explicitSelected),
   });
 }
 
@@ -722,10 +787,12 @@ function pickRandomPartyForActive() {
   const isNational = item.id === item.country && !isSeparateTerritory(item);
   const eligible = allActive.filter(p => partyIsAvailable(p, item) && (!isNational || !p.regions?.length));
   if (!eligible.length) { showToast('No eligible parties here'); return; }
-  const currentId = effectiveParty(config(), item.id, item.country);
+  const current = config();
+  const currentId = activeParty(explicitPartyId(current, item) ??
+    (isRegion(item) ? inheritedParty(current, item.id, item.country) : undefined))?.id;
   const pool = eligible.length > 1 ? eligible.filter(p => p.id !== currentId) : eligible;
   const chosen = pool[Math.floor(Math.random() * pool.length)];
-  updateMap(mapState => { mapState.selections[item.id] = chosen.id; });
+  assignParty(item, chosen);
   showToast(`🎲 ${item.name}: ${chosen.nativeName || chosen.englishName}`);
 }
 
@@ -889,7 +956,7 @@ function renderQuiz() {
       pickBtn.onclick = () => {
         $('quiz-dialog').close();
         openTerritory(tid);
-        updateMap(item => { item.selections[tid] = correct.id; });
+        assignParty(territories.get(tid), correct);
         map.focusTerritory(tid);
       };
       footer.append(pickBtn);
@@ -967,10 +1034,9 @@ function openContextMenu(event, id) {
         { emptyOnly: false },
       ));
     }
-    addAction('Clear selection', () => {
-      updateMap(mapState => { delete mapState.selections[item.id]; });
-      showToast(`Cleared ${item.name}`);
-    }, true);
+    if (explicitPartyId(current, item)) {
+      addAction(isRegion(item) ? 'Remove regional override' : 'Clear selection', () => clearParty(item), true);
+    }
   }
 
   menu.hidden = false;
@@ -1014,7 +1080,10 @@ function render(redrawPanel = true) {
   if ($('progress-fill')) $('progress-fill').style.width = pct + '%';
   $('next-unpicked').disabled = !nextUnpicked(current);
   refreshTerritories();
-  map.render({ config: current, parties: catalog.parties, activeId: activeTerritory });
+  const selected = territories.get(activeTerritory);
+  const mapActiveId = isRegion(selected) && !visible.some(unit => unit.selectionId === activeTerritory)
+    ? selected.country : activeTerritory;
+  map.render({ config: current, parties: catalog.parties, activeId: mapActiveId });
   if (redrawPanel) renderPanel();
 }
 
@@ -1023,7 +1092,6 @@ function switchMap(id) {
   state.activeId = id;
   if (config().view && map.setView) map.setView(config().view); 
   else map.resetView();
-  validateActiveTerritory();
   persist();
   render();
 }
@@ -1226,7 +1294,7 @@ function bindEvents() {
   }
   for (const btn of document.querySelectorAll('[data-region-choice]')) {
     btn.onclick = () => {
-      updateMap(item => { item.settings.region = btn.dataset.regionChoice; }, false);
+      updateMap(item => { item.settings.region = btn.dataset.regionChoice; });
       map.resetView();
     };
   }
@@ -1301,10 +1369,9 @@ function bindEvents() {
       map.resetView();
     } else if ((event.key === 'Delete' || event.key === 'Backspace') && activeTerritory && !databaseMode) {
       const item = territories.get(activeTerritory);
-      if (item && effectiveParty(config(), item.id, item.country)) {
+      if (item && explicitPartyId(config(), item)) {
         event.preventDefault();
-        updateMap(mapState => { delete mapState.selections[item.id]; });
-        showToast(`Cleared ${item.name}`);
+        clearParty(item);
       }
     } else if (event.key.toLowerCase() === 'r' && activeTerritory && !databaseMode) {
       event.preventDefault();
@@ -1316,6 +1383,7 @@ function bindEvents() {
     }
   });
   $('parent-country').onclick = () => openTerritory(territories.get(activeTerritory)?.country);
+  $('region-picker').onchange = event => openTerritory(event.target.value);
   $('country-mode').onchange = event => {
     const country = territories.get(activeTerritory)?.country;
     if (!country) return;
@@ -1648,100 +1716,8 @@ async function start() {
     persist();
   } });
   partyPanel = createPartyPanel($('party-panel'), {
-    select(id) {
-      const party = activeParty(id);
-      const territory = territories.get(activeTerritory);
-      if (party?.status !== 'active' || !territory) return;
-      updateMap(item => {
-        if (isSeparateTerritory(territory)) {
-          item.selections[territory.id] = party.id;
-          return;
-        }
-        item.nationalScopes ??= {};
-        const countryId = territory.country;
-        const country = territories.get(countryId);
-        const scoped = item.nationalScopes[countryId] ?? [];
-        if (territory.id === countryId) {
-          const eligible = country.regions.filter(region => !isSeparateTerritory(region) && party.regions?.includes(region.id) &&
-            (!region.selectionId || region.selectionId === region.id));
-          if (party.regions?.length && !eligible.length) return;
-          if (eligible.length) {
-            const eligibleIds = eligible.map(region => region.id);
-            if (!scoped.length && !item.selections[countryId]) {
-              item.nationalScopes[countryId] = eligibleIds;
-              for (const region of country.regions) {
-                if (!isSeparateTerritory(region)) delete item.selections[region.id];
-              }
-              item.selections[countryId] = party.id;
-            } else {
-              if (scoped.length && !scopedSplit(item, countryId)) {
-                for (const regionId of scoped) item.selections[regionId] = item.selections[countryId];
-                delete item.selections[countryId];
-              }
-              for (const regionId of eligibleIds) item.selections[regionId] = party.id;
-              item.nationalScopes[countryId] = [...new Set([...scoped, ...eligibleIds])];
-            }
-            return;
-          }
-          if (scoped.length) {
-            if (!scopedSplit(item, countryId)) {
-              for (const regionId of scoped) item.selections[regionId] = item.selections[countryId];
-            }
-            item.selections[countryId] = party.id;
-            return;
-          }
-          delete item.nationalScopes[countryId];
-          item.selections[countryId] = party.id;
-          return;
-        }
-        if (!subdivided(item, countryId)) {
-          if (scoped.includes(territory.id)) {
-            if (!scopedSplit(item, countryId)) {
-              for (const regionId of scoped) item.selections[regionId] = item.selections[countryId];
-              delete item.selections[countryId];
-            }
-            item.selections[territory.id] = party.id;
-            return;
-          }
-          item.subdivisions = Object.fromEntries(geography.countries.map(c => [c.id,
-            c.id === countryId || subdivided(item, c.id)]));
-          item.mode = 'custom';
-        }
-        item.selections[territory.id] = party.id;
-      });
-    },
-    clear() { updateMap(item => {
-      const territory = territories.get(activeTerritory);
-      if (!territory) return;
-      if (isSeparateTerritory(territory)) {
-        delete item.selections[territory.id];
-        return;
-      }
-      const countryId = territory.country;
-      const scoped = item.nationalScopes?.[countryId];
-      if (territory.id === countryId) {
-        if (scoped?.length && !scopedSplit(item, countryId)) {
-          delete item.selections[countryId];
-          delete item.nationalScopes[countryId];
-        } else {
-          delete item.selections[countryId];
-        }
-        return;
-      }
-      if (scoped?.includes(territory.id) && !subdivided(item, countryId)) {
-        if (!scopedSplit(item, countryId)) {
-          for (const regionId of scoped) item.selections[regionId] = item.selections[countryId];
-          delete item.selections[countryId];
-        }
-        delete item.selections[territory.id];
-        const remaining = scoped.filter(regionId => regionId !== territory.id);
-        if (remaining.length) item.nationalScopes[countryId] = remaining;
-        else delete item.nationalScopes[countryId];
-        return;
-      }
-      delete item.selections[activeTerritory];
-      if (item.nationalScopes) delete item.nationalScopes[activeTerritory];
-    }); },
+    select(id) { assignParty(territories.get(activeTerritory), activeParty(id)); },
+    clear() { clearParty(territories.get(activeTerritory)); },
     favorite(id) {
       state.favorites = state.favorites.includes(id) ? state.favorites.filter(item => item !== id) : [...state.favorites, id];
       persist();
@@ -1761,23 +1737,7 @@ async function start() {
       editParty({ ...previous, mergedInto: target.id, archived: true, previousStatus: previous.status, status: 'inactive' });
     },
     openRegion(regionId) { openTerritory(regionId); },
-    clearRegion(regionId) {
-      updateMap(item => {
-        const region = territories.get(regionId);
-        if (!region) return;
-        const countryId = region.country;
-        const scoped = item.nationalScopes?.[countryId];
-        if (!scoped?.includes(regionId)) return;
-        if (!scopedSplit(item, countryId)) {
-          for (const id of scoped) item.selections[id] = item.selections[countryId];
-          delete item.selections[countryId];
-        }
-        delete item.selections[regionId];
-        const remaining = scoped.filter(id => id !== regionId);
-        if (remaining.length) item.nationalScopes[countryId] = remaining;
-        else delete item.nationalScopes[countryId];
-      });
-    },
+    clearRegion(regionId) { clearParty(territories.get(regionId)); },
     openDatabase() { databaseMode = true; render(); },
     closeDatabase() { databaseMode = false; render(); }
   });

@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 16 December 2026 — national and regional selection
+
+- The party panel opens national defaults, regional overrides and separate ballots directly. The region picker shows existing and inherited choices, and territory search finds supported regions even in National view.
+- Picks made directly in a region in National view show that override without changing map detail. Removing the override restores the national default. Older region-only map files retain their assignments when edited.
+
 ## 16 December 2026 — logo rendering and coverage
 
 - Thumbnails and map markers share SVG and raster treatments for contrast and flat backgrounds. White artwork inside a logo survives background removal. If an asset fails to load, its initials can appear in the picker and on the map.

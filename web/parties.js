@@ -1039,8 +1039,8 @@ export function createPartyPanel(root, actions) {
         scopeButtons.push(toggle);
         return toggle;
       };
-      makeScope("national", "National");
-      makeScope("regional", "Regional");
+      makeScope("national", "Nationwide parties");
+      makeScope("regional", "Regional parties");
     }
     const hasGov = eligible.some((party) => party.governmentRole === "main-government" || party.governmentRole === "government");
     const hasOpp = eligible.some((party) => party.governmentRole === "main-opposition" || party.governmentRole === "opposition");
@@ -1143,11 +1143,12 @@ export function createPartyPanel(root, actions) {
     tools = el("div", {});
     refreshTools();
     const selected = state.parties.find((party) => party.id === (state.selectedId || state.inheritedId));
-    const isRegion = Boolean(territory && String(territory.id).toUpperCase() !== String(territory.country).toUpperCase());
-    const clearLabel = isRegion ? (state.scopedNationalRegion ? "Remove regional pick" : "Remove override") : "Clear selection";
+    const clearLabel = state.regional ? "Remove override" : "Clear selection";
     const selectionCaption = state.selectedId
-      ? (state.scopedNationalRegion ? "Regional selection (National mode)" : state.regionalPicks?.length ? "Selected for remaining regions" : "Selected party")
-      : "Inherited selection";
+      ? state.savedOverride ? "Saved override · hidden on map"
+        : state.regional ? "Regional override"
+          : state.separateBallot ? "Selected party" : "National default"
+      : "Inherited selection from the national pick";
     const bannerSub = selected ? distinct([selected.abbreviation, englishSubtitle(selected)]).join(" · ") : "";
     const banner = !databaseOpen && selected && el("div", { className: "pm-party-selection" },
       partyMark(selected),
@@ -1160,17 +1161,11 @@ export function createPartyPanel(root, actions) {
     );
     const regionalSummary = !databaseOpen && state.regionalPicks?.length && (() => {
       const picks = state.regionalPicks;
-      const byParty = new Map();
-      for (const { party } of picks) {
-        const label = party.abbreviation || partyName(party);
-        byParty.set(label, (byParty.get(label) ?? 0) + 1);
-      }
-      const summaryText = [...byParty.entries()].map(([name, n]) => n > 1 ? `${name} (${n})` : name).join(", ");
       const compact = picks.length > 3;
       return el("details", { className: "pm-regional-picks", open: !compact, data: { regionalPicks: territory?.id } },
         el("summary", { className: "pm-regional-picks-head" },
           el("span", { className: "pm-party-caption" },
-            `${picks.length} regional ${picks.length === 1 ? "selection" : "selections"} · ${summaryText} — choosing a party below applies to the rest of ${territory?.name || "the country"}`,
+            `${picks.length} regional ${picks.length === 1 ? "override" : "overrides"}`,
           ),
         ),
         el("div", { className: "pm-regional-picks-list" }, picks.map(({ regionId, regionName, party }) => el("div", { className: "pm-regional-pick" },

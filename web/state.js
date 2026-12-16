@@ -111,6 +111,45 @@ export function scopedSplit(config, country) {
   return Boolean(scoped?.length && scoped.some(region => config.selections?.[region] != null));
 }
 
+export function regionalOverride(config, id, country) {
+  const scoped = config.nationalScopes?.[country];
+  return config.selections[id] ?? (scoped?.includes(id) && !scopedSplit(config, country)
+    ? config.selections[country] : undefined);
+}
+
+function expandRegionalPicks(config, country) {
+  const scoped = config.nationalScopes?.[country];
+  if (!scoped?.length || scopedSplit(config, country) || !config.selections[country]) return;
+  for (const id of scoped) config.selections[id] = config.selections[country];
+  delete config.selections[country];
+}
+
+export function assignNationalParty(config, country, partyId) {
+  expandRegionalPicks(config, country);
+  config.selections[country] = partyId;
+}
+
+export function assignRegionalParty(config, country, regions, partyId, showInNational = false) {
+  if (!regions.length) return;
+  expandRegionalPicks(config, country);
+  for (const id of regions) config.selections[id] = partyId;
+  if (showInNational || !subdivided(config, country)) {
+    config.nationalScopes ??= {};
+    config.nationalScopes[country] = [...new Set([...(config.nationalScopes[country] ?? []), ...regions])];
+  }
+}
+
+export function removeRegionalOverride(config, id, country) {
+  const scoped = config.nationalScopes?.[country];
+  if (scoped?.includes(id)) {
+    expandRegionalPicks(config, country);
+    const remaining = scoped.filter(region => region !== id);
+    if (remaining.length) config.nationalScopes[country] = remaining;
+    else delete config.nationalScopes[country];
+  }
+  delete config.selections[id];
+}
+
 export function inheritedParty(config, id, country) {
   if (id === country || isSeparateTerritory(id)) return undefined;
   const scoped = config.nationalScopes?.[country];

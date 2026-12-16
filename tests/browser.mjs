@@ -205,6 +205,12 @@ try {
   await click('#settings-dialog [data-close]');
   await click('#undo');
 
+  await click('#territory-list [data-territory="DK"]');
+  assert.ok(await query('#region-picker optgroup[label="Separate ballots"] option[value="DK-FO"]'));
+  await change('#region-picker', 'DK-FO');
+  assert.equal(await run(() => document.getElementById('territory-kind').textContent), 'Separate ballot');
+  assert.equal(await run(() => document.getElementById('country-mode-label').hidden), true);
+
   await click('#map-canvas [data-territory="ES"]');
   assert.ok(await query('[data-scope-filter="national"]'));
   assert.ok(await query('[data-scope-filter="regional"]'));
@@ -235,6 +241,22 @@ try {
   await click('[data-party-choice="es-pce"]');
   await persisted(saved => current(saved).selections.ES === 'es-pce');
   assert.equal(await run(() => document.querySelector('.pm-party-selection strong').textContent), 'Partido Comunista de España');
+
+  await change('#region-picker', 'ES-CT');
+  assert.match(await run(() => document.querySelector('.pm-party-selection').textContent), /Inherited selection/);
+  await change('input[aria-label="Search parties"]', 'Candidatura', 'input');
+  await click('[data-party-choice="es-cup"]');
+  await persisted(saved => current(saved).mode === 'national'
+    && current(saved).selections.ES === 'es-pce' && current(saved).selections['ES-CT'] === 'es-cup');
+  assert.ok(await query('#map-canvas [data-territory="ES-CT"][data-party="es-cup"]'));
+  await click('#parent-country');
+  assert.ok(await query('[data-open-region-pick="ES-CT"]'));
+  await click('[data-clear-region-pick="ES-CT"]');
+  await persisted(saved => current(saved).selections.ES === 'es-pce' && !current(saved).nationalScopes?.ES);
+  await change('#territory-search', 'ES-CT', 'input');
+  await click('#territory-list [data-territory="ES-CT"]');
+  assert.equal(await run(() => document.getElementById('region-picker').value), 'ES-CT');
+  await change('#territory-search', '', 'input');
 
   await change('#mode', 'regional');
   await click('[data-territory="ES-CT"]');

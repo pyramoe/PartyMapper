@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { newMap, effectiveParty, inheritedParty, subdivided, normalizeMap, mergeCatalog } from '../web/state.js';
+import { newMap, effectiveParty, inheritedParty, subdivided, normalizeMap, mergeCatalog, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride } from '../web/state.js';
 import { transnationalPartyKey } from '../web/transnational.js';
 import { searchParty, partyIsAvailable, isCommunistOrSocialist } from '../web/parties.js';
 
@@ -20,6 +20,35 @@ test('regional overrides survive disabling subdivisions globally or per country'
   delete map.selections['ES-CT'];
   assert.equal(inheritedParty(map, 'ES-CT', 'ES'), 'es-pce');
   assert.equal(effectiveParty(map, 'ES-CT', 'ES'), 'es-pce');
+});
+
+test('a direct regional pick preserves the national default and saved overrides', () => {
+  const map = newMap();
+  map.selections = { ES: 'es-pce', 'ES-GA': 'es-bng' };
+  assignRegionalParty(map, 'ES', ['ES-CT'], 'es-cup');
+  assert.equal(map.mode, 'national');
+  assert.deepEqual(map.nationalScopes.ES, ['ES-CT']);
+  assert.equal(effectiveParty(map, 'ES-GA', 'ES'), 'es-pce');
+  assert.equal(regionalOverride(map, 'ES-GA', 'ES'), 'es-bng');
+  assert.equal(effectiveParty(map, 'ES-CT', 'ES'), 'es-cup');
+  assignNationalParty(map, 'ES', 'es-psoe');
+  assert.equal(effectiveParty(map, 'ES-CT', 'ES'), 'es-cup');
+  removeRegionalOverride(map, 'ES-CT', 'ES');
+  assert.equal(effectiveParty(map, 'ES-CT', 'ES'), 'es-psoe');
+  assert.deepEqual(map.nationalScopes, {});
+});
+
+test('editing older regional picks preserves the regions already covered', () => {
+  const map = normalizeMap({ mode: 'regional', selections: { ES: 'es-cup' },
+    nationalScopes: { ES: ['ES-CT', 'ES-VC'] } });
+  assert.equal(regionalOverride(map, 'ES-CT', 'ES'), 'es-cup');
+  assignRegionalParty(map, 'ES', ['ES-CT'], 'es-pce');
+  assert.equal(effectiveParty(map, 'ES-VC', 'ES'), 'es-cup');
+  assert.equal(effectiveParty(map, 'ES-GA', 'ES'), undefined);
+  assignNationalParty(map, 'ES', 'es-psoe');
+  removeRegionalOverride(map, 'ES-CT', 'ES');
+  assert.equal(effectiveParty(map, 'ES-CT', 'ES'), 'es-psoe');
+  assert.equal(effectiveParty(map, 'ES-VC', 'ES'), 'es-cup');
 });
 
 test('native text and party aliases are searchable across accents', () => {

@@ -339,6 +339,25 @@ input[type=checkbox] { accent-color: var(--accent); }
 }
 .catalog-button { margin: 8px 16px 14px; }
 
+.selection-scope {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 6px;
+  margin-top: 9px;
+}
+.selection-scope select { min-width: 0; text-overflow: ellipsis; }
+.selection-scope :is(button, select) { min-height: 36px; }
+.selection-scope button[aria-pressed=true] {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+.selection-scope-hint {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
 /* Map canvas area */
 .canvas {
   min-width: 0;

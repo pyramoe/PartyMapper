@@ -15,8 +15,8 @@ Party records include native and English names, aliases and former names, colors
 
 ## Make a map
 
-1. Pick **World**, **Europe**, **North America**, or **Latin America**. Choose **National** for country-level selection, **Regional** for supported subdivisions, or **Custom** to split individual countries.
-2. Click the map or search the territory list. Use the party panel to search by native name, English name, abbreviation, alias, or former name, filter by ideology, affiliation, position, or role, and assign a party. You can also add a custom party or edit your local copy of any party record.
+1. Pick **World**, **Europe**, **North America**, or **Latin America**. Use **Map detail** to show countries, all supported subdivisions, or subdivisions for individual countries.
+2. Click the map or search for a country or region. In the party panel, use **National** to set the country's default or choose a region to give it its own pick. Removing a regional override restores the national pick. Separate ballots have their own selections. Search the party list by name or abbreviation, or filter by ideology, affiliation, position, or role.
 3. Use **Auto-fill** to populate territories worldwide by largest party, runner-up, government or opposition role, EP group, international affiliation, ideology, political position, or color family. **Stats** summarizes the current map, and **Logo quiz** tests recognition of party emblems.
 4. Adjust labels, colors, the legend, and logo display in **Map settings**. Adjacent areas with matching or contiguous multinational parties can share a label and logo, and regional overrides are retained when you switch modes.
 5. Use **Export map** for SVG, PNG, JPEG, WebP, or PDF (presets through 8K). Export map JSON to back up or move an editable map, or export the selected parties as CSV or JSON.

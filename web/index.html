@@ -53,13 +53,13 @@
           <button type="button" data-region-choice="north-america" aria-pressed="false">North America</button>
           <button type="button" data-region-choice="latin-america" aria-pressed="false">Latin America</button>
         </div>
-        <label for="mode" class="field-label">Geographic mode</label>
-        <div class="segmented" role="group" aria-label="Geographic mode" id="mode-segmented">
-          <button type="button" data-mode-choice="national" aria-pressed="true">National</button>
-          <button type="button" data-mode-choice="regional" aria-pressed="false">Regional</button>
-          <button type="button" data-mode-choice="custom" aria-pressed="false">Custom</button>
+        <label for="mode" class="field-label">Map detail</label>
+        <div class="segmented" role="group" aria-label="Map detail" id="mode-segmented">
+          <button type="button" data-mode-choice="national" aria-pressed="true" title="Country boundaries and individually picked regions">National</button>
+          <button type="button" data-mode-choice="regional" aria-pressed="false" title="Regional boundaries for every country">Regional</button>
+          <button type="button" data-mode-choice="custom" aria-pressed="false" title="Choose which countries show all their regions">Custom</button>
         </div>
-        <select id="mode" class="mode-select-sr" aria-label="Geographic mode select">
+        <select id="mode" class="mode-select-sr" aria-label="Map detail">
           <option value="national">National</option><option value="regional">Regional</option><option value="custom">Custom</option>
         </select>
         <label for="consolidate" class="check compact"><input type="checkbox" id="consolidate"> Consolidate matching regions</label>
@@ -110,8 +110,12 @@
     </section>
     <aside class="inspector" aria-label="Party selector">
       <div class="inspector-header"><div class="inspector-title-row"><div><p class="field-label" id="territory-kind">Selection</p><h2 id="territory-name">Choose a territory</h2></div><button id="random-party" class="button icon-button" title="Pick a random party here (R)" aria-label="Pick a random party" hidden>🎲</button></div>
-        <button id="parent-country" class="link-button" hidden></button>
-        <label id="country-mode-label" class="check compact" hidden><input type="checkbox" id="country-mode"> Enable subdivisions here</label>
+        <div id="selection-scope" class="selection-scope" role="group" aria-label="Selection area" hidden>
+          <button type="button" id="parent-country" class="button" aria-pressed="false">National</button>
+          <select id="region-picker" aria-label="Choose a region"></select>
+        </div>
+        <p id="selection-scope-hint" class="selection-scope-hint" hidden></p>
+        <label id="country-mode-label" class="check compact" hidden><input type="checkbox" id="country-mode"> Show all regions on the map</label>
       </div>
       <div id="party-panel"><p class="empty-note">Select a territory on the map or in the list to browse its parties.</p></div>
       <button id="territory-style" class="button territory-style" hidden>Customize territory</button>
