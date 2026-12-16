@@ -2154,6 +2154,12 @@
 
 - Added **20** contemporary platformist and especifist political organizations affiliated with the **Anarkismo Network (`Anarkismo / Anarkismo Network`)** and the **International Coordination of Organized Anarchism (`ICOA / International Coordination of Organized Anarchism`, established late 2024)** across `data/north-america-parties.json` (`us-brrn` Black Rose Anarchist Federation, consolidating NEFAC/Four Star/Miami Autonomy & Solidarity) and `data/world-parties.json` (`ar-cafa`, `au-acf`, `be-ucl`, `br-cab`, `cl-fas`, `co-glvl`, `fr-ucl` with official Commons SVG `logos/fr-ucl.svg` and preserving `Alternative Libertaire` & `CGA` in `formerNames`, `de-dieplattform`, `gr-ao`, `it-al-fdca`, `nz-awsm`, `za-zacf`, `kr-ay`, `es-embat`, `es-liza`, `ch-osl`, `ch-midada`, `ch-ucl`, `gb-acg`, `uy-fau`), excluding dissolved predecessors (such as WSM Ireland) and keeping Anarkismo/ICOA distinct from IFA, IWA-AIT, and ICL-CIT.
 
+## 16 December 2026 — International Socialist League (ISL / LIS) Full Membership Audit
+
+- Audited all **28** current national sections of the **International Socialist League (`ISL / International Socialist League`, Liga Internacional Socialista)** across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json` (accounting for the May 2025 ITO and December 2025 L5I integrations and keeping ISL distinct from ISA, IST, RCI, and FI):
+  - Verified **10** existing ISL sections already tagged (`ar-mst`, `at-ast`, `de-gam`, `it-pcl`, `ni-aa`, `pt-mas`, `es-sol`, `se-am`, `ch-mas`, `ua-usl`) and tagged **4** additional existing sections (`au-salt`, `ke-rsl` adding `Permanent Revolutionary Congress` alias, `pk-struggle`, `ve-marea`).
+  - Added **14 missing ISL national sections**: `cr-prt`, `pa-lis`, `us-sh` (`data/north-america-parties.json`) and `br-rs` (unified 2023 from `Alternativa Socialista` & `Luta Socialista`), `cl-ma`, `co-ust` (uniting `Impulso Socialista` & `GTS`), `ec-mrt`, `fr-lis`, `lb-pps`, `pk-rsm` (integrated from L5I Dec 2025), `py-as`, `pe-as`, `gb-wp` (`Q8034832`, integrated from L5I Dec 2025), and `uy-rs` (`data/world-parties.json`) with SVG monograms in `data/logo-index.json`.
+
 ## 16 December 2026 — Union of Latin American Parties (UPLA) Full Membership Audit
 
 - Audited all **38** current, associate/permanent guest, observer, and former member parties of the **Union of Latin American Parties (`UPLA / Union of Latin American Parties`)** across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
