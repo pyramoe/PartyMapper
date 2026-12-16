@@ -2,7 +2,7 @@ import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided
 import { createMap, loadGeography, visibleTerritories } from './map.js';
 import { createPartyPanel, normalizeSearch, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties } from './export.js';
-import { transnationalPartyKey, transnationalRecords } from './transnational.js';
+import { organizationAffiliation, transnationalPartyKey, transnationalRecords } from './transnational.js';
 
 const $ = id => document.getElementById(id);
 const selectionsHistory = new Map();
@@ -696,17 +696,16 @@ function populateAutofillAffiliations() {
   const ideoCounts = new Map();
   const organizations = new Map();
   for (const party of new Set(catalog.parties.values())) {
-    if (!party.mergedInto && partyCanBeSelected(party)) {
-      const key = transnationalPartyKey(party);
-      if (party.transnationalId || key !== party.id || party.country === 'INT' || party.worldwide) {
-        const value = 'organization:' + key;
-        const group = organizations.get(value) ?? { name: party.englishName || party.nativeName, parties: [] };
-        group.name = party.transnationalName || group.name;
-        group.parties.push(party);
-        organizations.set(value, group);
-      }
+    if (party.status !== 'active' || party.mergedInto || !partyCanBeSelected(party)) continue;
+    const key = transnationalPartyKey(party);
+    if (party.transnationalId || key !== party.id || party.country === 'INT' || party.worldwide) {
+      const affiliation = organizationAffiliation(key);
+      const value = affiliation ?? 'organization:' + key;
+      const group = organizations.get(value) ?? { name: party.englishName || party.nativeName, parties: [] };
+      group.name = affiliation || party.transnationalName || group.name;
+      group.parties.push(party);
+      organizations.set(value, group);
     }
-    if (party.status !== 'active' || party.mergedInto || party.archived) continue;
     for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
       affCounts.set(aff, (affCounts.get(aff) ?? 0) + 1);
     }
@@ -716,27 +715,19 @@ function populateAutofillAffiliations() {
   }
   if (select) {
     const previous = select.value;
-    const affiliations = document.createElement('optgroup');
-    affiliations.label = 'European and international affiliations';
-    affiliations.append(...[...affCounts.entries()]
+    const options = new Map([...affCounts.entries()]
       .filter(([, n]) => n >= 2)
-      .sort((a, b) => b[1] - a[1] || sortNames.compare(a[0], b[0]))
-      .map(([name, n]) => new Option(`${name} (${n})`, name)));
-    const transnational = document.createElement('optgroup');
-    transnational.label = 'Transnational parties and organizations';
+      .map(([name, n]) => [name, `${name} (${n})`]));
     const nameCounts = new Map();
     for (const { name } of organizations.values()) nameCounts.set(name, (nameCounts.get(name) ?? 0) + 1);
-    transnational.append(...[...organizations.entries()]
-      .sort(([, a], [, b]) => sortNames.compare(a.name, b.name))
-      .map(([value, { name, parties }]) => {
-        const historical = parties.every(party => ['defunct', 'inactive'].includes(party.status));
-        const area = nameCounts.get(name) > 1 ? [...new Set(parties.map(party => party.country))].sort().join(', ') : '';
-        const qualifiers = [area, historical && 'historical'].filter(Boolean).join(' · ');
-        return new Option(qualifiers ? `${name} (${qualifiers})` : name, value);
-      }));
-    select.replaceChildren(transnational, affiliations);
-    if ([...select.options].some(option => option.value === previous)) select.value = previous;
-    else if (affiliations.firstChild) select.value = affiliations.firstChild.value;
+    for (const [value, { name, parties }] of organizations) {
+      const area = nameCounts.get(name) > 1 ? [...new Set(parties.map(party => party.country))].sort().join(', ') : '';
+      options.set(value, area ? `${name} (${area})` : name);
+    }
+    select.replaceChildren(...[...options.entries()]
+      .sort(([, a], [, b]) => sortNames.compare(a, b))
+      .map(([value, label]) => new Option(label, value)));
+    if (options.has(previous)) select.value = previous;
   }
   if (ideoSelect) {
     const options = [...ideoCounts.entries()]

@@ -25,7 +25,7 @@ The browser merges these inputs with local custom parties and overrides in [`web
 
 Keep stable IDs, aliases, previous source observations, and documented manual corrections. When resolving identities, check the jurisdiction and full names alongside source identifiers. Treat a missing dissolution date or an entry in a source list as insufficient evidence of current activity. Record the date and source for an activity decision, and preserve uncertainty in review where needed.
 
-The transnational supplement can refer to an existing party by ID or define a new branch with its own country, regions, and evidence. Use `logoId` to point every branch at one entry in the local logo index. A branch with documented historical, uncertain, or banned presence can use `mapSelectable` to appear with its status in the picker. Update the supplement directly and verify every changed branch against the geography and licensing evidence.
+The transnational supplement can refer to an existing party by ID or define a current branch with its own country, regions, and evidence. Use `logoId` to point every branch at one entry in the local logo index. Active branches are available in affiliation autofill. When an organization already has an affiliation label, use the existing label mapping in [the transnational module](../web/transnational.js). Update the supplement directly and verify every changed branch against the geography and licensing evidence.
 
 Election results, chamber membership, and government roles can come from different dates and should retain their own evidence. Unknown seat counts and reported zero seats carry different meanings. [See the parliamentary guide](parliament.md).
 

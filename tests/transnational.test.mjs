@@ -25,6 +25,7 @@ test('bundled transnational entries resolve to the intended selectable ballot an
     for (const member of group.members) {
       const id = typeof member === 'string' ? member : member.id;
       const party = lookup(id);
+      assert.ok(!['defunct', 'inactive'].includes(party.status), id);
       assert.equal(transnationalPartyKey(party), key, id);
       assert.equal(party.color, group.color, id);
       if (group.logoId) assert.equal(party.logo, logos[group.logoId].logo, id);
@@ -41,6 +42,9 @@ test('bundled transnational entries resolve to the intended selectable ballot an
   assert.notEqual(transnationalPartyKey(lookup('jo-jasbp')), transnationalPartyKey(lookup('jo-abpp')));
   assert.notEqual(transnationalPartyKey(lookup('at-fpo')), transnationalPartyKey(lookup('epm-it-freiheitl')));
   assert.equal(lookup('sy-baath').status, 'defunct');
+  assert.ok(!partyIsAvailable(lookup('sy-baath'), countries.get('SY')));
+  assert.ok(!partyIsAvailable(lookup('hn-prtc'), countries.get('HN')));
+  for (const id of ['az-adalat-1917', 'md-aur', 'pmr-ldpr', 'mc-pcf-1944', 'cv-paigc']) assert.equal(lookup(id), undefined, id);
   assert.ok(!partyIsAvailable(lookup('fr-pnv'), { id: 'FR-NAQ', country: 'FR' }));
   assert.ok(!partyIsAvailable(lookup('epm-gb-aontu'), { id: 'GB-ENG', country: 'GB' }));
 });

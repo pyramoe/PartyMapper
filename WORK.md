@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 16 December 2026 — unified affiliation autofill
+
+- Merged transnational organizations into the existing affiliation list. Volt Europa and the Europarties use their existing affiliation entries, and autofill follows the active records for each organization and their documented geographic scope.
+- Removed historical-only organization entries and former branches from the supplement. The pre-existing dissolved Syrian Ba’ath and Honduran PRTC IDs remain in the database with defunct status for saved maps.
+
 ## 16 December 2026 — transnational autofill
 
 - Added all 65 catalog organizations to the affiliation autofill menu, along with existing recognized cross-border and worldwide organizations. Autofill uses each branch’s existing availability, preserves regional scope in National view, and includes selectable historical records.

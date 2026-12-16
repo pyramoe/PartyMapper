@@ -111,6 +111,30 @@ const AFFILIATION_GROUPS = new Map([
   ['NMR / Nordic Resistance Movement', 'transnational:nmr'],
 ]);
 
+const ORGANIZATION_AFFILIATIONS = new Map([
+  ...[...AFFILIATION_GROUPS].map(([label, key]) => [key, label]),
+  ['transnational:icp-il-comunista', 'ICP-LP / International Communist Party (Il Comunista / Le Prolétaire)'],
+  ['transnational:ict', 'ICT / Internationalist Communist Tendency'],
+  ['transnational:igcl', 'IGCL / International Group of the Communist Left'],
+  ['transnational:internationalist-perspective', 'IP / Internationalist Perspective'],
+  ['transnational:eu-alde', 'ALDE / Alliance of Liberals and Democrats for Europe'],
+  ['transnational:eu-ecpp', 'ECPP / European Christian Political Party'],
+  ['transnational:eu-ecr', 'ECR / European Conservatives and Reformists'],
+  ['transnational:eu-edp', 'EDP / European Democratic Party'],
+  ['transnational:eu-efa', 'EFA / European Free Alliance'],
+  ['transnational:eu-egp', 'EGP / European Green Party'],
+  ['transnational:eu-ela', 'ELA / European Left Alliance for the People and the Planet'],
+  ['transnational:eu-epp', "EPP / European People's Party"],
+  ['transnational:eu-esn', 'ESN / Europe of Sovereign Nations'],
+  ['transnational:eu-patriots', 'PfE / Patriots for Europe'],
+  ['transnational:eu-pel', 'PEL / Party of the European Left'],
+  ['transnational:eu-pes', 'PES / Party of European Socialists'],
+]);
+
+export function organizationAffiliation(key) {
+  return ORGANIZATION_AFFILIATIONS.get(key);
+}
+
 export function transnationalPartyKey(party) {
   if (!party) return null;
   if (party.transnationalId) return party.transnationalId;
