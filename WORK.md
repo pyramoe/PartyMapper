@@ -2298,3 +2298,8 @@
 - Audited all 5 active party catalogs (`data/parties.json`, `data/curated-left.json`, `data/territory-parties.json`, `data/north-america-parties.json`, `data/world-parties.json`) and repaired **50** records containing unparsed Wikipedia wikitext artifacts (`{{lang`, `{{langx`, `{{native name`, `{{nowrap`, `{{Nobold`, `{{ubl`, `{{hlist`, `{{party shortname`, `{{cite ...`, `{{efn`, `[[...`):
   - Replaced **38** corrupted `nativeName` fields with authentic native-language labels fetched from Wikidata (`wbgetentities`).
   - Cleaned **17** corrupted `abbreviation` fields and **19** malformed `secondaryColors` entries (`seats1_title =`, etc.), leaving **0** wikitext template artifacts across all catalogs.
+
+
+## 16 December 2026 — Remove Class War (South Asia)
+
+- Removed `int-class-war-south-asia` from `data/world-parties.json` and `data/logo-index.json`.
