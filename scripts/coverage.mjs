@@ -26,6 +26,14 @@ ${report.catalogActive} active catalog entries in the main rebuild after dedupli
 - Curated left-wing and territory records: separately preserved with their existing citations and dates. Their current activity requires periodic human verification.
 - Local logo license evidence lives in \`data/logo-index.json\`. Parties without a local logo use an abbreviation fallback. SVG originals are preferred when available and safely supported. Map display derivatives use unframed artwork with background removal and contrast treatment, preserving original sources. See [logo handling and remaining limits](docs/logos.md).
 
+## Transnational party coverage
+
+The [offline supplement](data/transnational-parties.json) covers the Current, European political parties and Former sections of the [reviewed Wikipedia revision](https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283). The organization records carry source links and share branding across documented branches. Europarty choices use their published member-party directories. The international Hizb ut-Tahrir and Progressive Labor Party choices represent their global organizations, with country-specific records shown where available.
+
+The French map uses Pyrénées-Atlantiques and Pyrénées-Orientales as administrative approximations for Iparralde and Northern Catalonia. The existing Italian geography shows Die Freiheitlichen within Trentino-Alto Adige/Südtirol. Links between independently registered parties, including the EFF counterparts and the post-Partition Jamaat organizations, preserve separate identities. The Wikipedia list gives Western Sahara for both Ba’ath factions. Evidence for an actual party branch there remains unverified, so the catalog records no Western Sahara choice for either faction. [Western Sahara country report](https://freedomhouse.org/country/western-sahara/freedom-world/2024)
+
+Lesotho Economic Freedom Fighters, Adalat, the General Jewish Labour Bund and World Agudath Israel still use abbreviations. Several historical organizations and minor branches also lack a verified official website. The Saoradh and Progressive Labor Party artwork comes from their official sites, with reuse terms unconfirmed. The [logo index](data/logo-index.json) records the source and available license evidence.
+
 ## Update conventions
 
 The editor applies explicit ID redirects across its bundled catalogs for Piratenpartij and other verified duplicates. The Dutch Party Picker candidate now resolves to the same entry. The editor uses separate ballots for the consolidated records in Abkhazia, South Ossetia and Northern Cyprus. The tables below reflect the last main source rebuild. Shared names and coalition websites still require individual identity review. See the [duplicate reconciliation work log](WORK.md#16-december-2026--duplicate-party-records).

@@ -29,7 +29,10 @@ const regions = {
   FR: {
     'FR1,FRB,FRC,FRD,FRE':'0|Northern & Central France',
     FRF:'GES|Grand Est', FRG:'PDL|Pays de la Loire', FRH:'BRE|Brittany',
-    FRI:'NAQ|Nouvelle-Aquitaine', FRJ:'OCC|Occitanie',
+    'FRI11,FRI12,FRI13,FRI14,FRI21,FRI22,FRI23,FRI31,FRI32,FRI33,FRI34':'NAQ|Nouvelle-Aquitaine (other departments)',
+    FRI15:'64|Pyrénées-Atlantiques',
+    'FRJ11,FRJ12,FRJ13,FRJ14,FRJ21,FRJ22,FRJ23,FRJ24,FRJ25,FRJ26,FRJ27,FRJ28':'OCC|Occitanie (other departments)',
+    FRJ15:'66|Pyrénées-Orientales',
     'FRK,FRL':'SE|Southeastern France', FRM:'COR|Corsica',
   },
   IT: {
@@ -343,7 +346,7 @@ function buildGeography(raw) {
   const nuts2Reader = topologyReader(raw.nuts2);
   const nuts3Reader = topologyReader(raw.nuts3);
   const nuts = {
-    BE:nuts3Reader, DE:nuts1Reader, ES:nuts2Reader, FR:nuts1Reader, IT:nuts2Reader,
+    BE:nuts3Reader, DE:nuts1Reader, ES:nuts2Reader, FR:nuts3Reader, IT:nuts2Reader,
     AT:nuts2Reader, BA:nuts2Reader, NL:nuts2Reader, PL:nuts2Reader, PT:nuts2Reader,
     RO:nuts2Reader, RS:nuts2Reader, CH:nuts3Reader, CZ:nuts3Reader, HR:nuts3Reader,
     LV:nuts3Reader, MT:nuts3Reader, NO:nuts3Reader,
@@ -442,7 +445,8 @@ function buildGeography(raw) {
       country.regions = Object.entries(regions[id]).map(([code,descriptor])=>{
         const [suffix,regionalName] = descriptor.split('|');
         const paths = packRings(nuts[id](code.split(','),code==='BE3'?new Set(['BE336']):new Set()),mainlandWindow,0);
-        return {id:id+'-'+suffix,name:regionalName,paths,label:centroid(paths)};
+        const previousRegion = id === 'FR' && { 64: 'FR-NAQ', 66: 'FR-OCC' }[suffix];
+        return {id:id+'-'+suffix,name:regionalName,paths,label:centroid(paths),...(previousRegion && { previousRegion })};
       });
     } else if (nutsCountryOnly.has(id)) {
       country.paths = packRings(nuts1Reader([id]), mainlandWindow, 0);

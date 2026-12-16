@@ -20,6 +20,7 @@ const runtimeFiles = [
   'territory-parties.json',
   'north-america-parties.json',
   'world-parties.json',
+  'transnational-parties.json',
   'logo-index.json',
   'review.json',
 ];

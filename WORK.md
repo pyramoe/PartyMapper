@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 16 December 2026 — transnational political parties
+
+- Reviewed the current, former and European-level parties in the linked list. The offline supplement supplies 65 organization identities and 495 ballot or international map records, including existing branch IDs. It adds the French branches of the Basque Nationalist Party and Republican Left of Catalonia, the Flemish Forum for Democracy branch, the Canadian American Communist Party chapter, and other listed branches. [Source revision](https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283) [Catalog](data/transnational-parties.json)
+- Documented the Iraqi-led, Syrian-led and pre-split Ba’ath organizations as separate identities. Former parties remain selectable for historical maps, and uncertain or banned footprints carry their status in the picker. Europarties use their published membership directories and appear as European-level affiliations in national pickers.
+- Neighboring selections with a shared identity and color now join even where the shared land border consists of a single map edge. Branches share local artwork and color edits while retaining their country-specific names, election records and source links. Existing maps retain their wider French regional selections after the department split.
+- Added 22 local artwork files with source and license evidence in the logo index. Four organizations still use abbreviations. Some historical sites, branch boundaries and current activity remain unresolved. [Coverage details](COVERAGE.md#transnational-party-coverage)
+
 ## 16 December 2026 — duplicate party records
 
 - The Netherlands now lists Piratenpartij once. The older Dutch ID pointed to the international Pirate Party movement (Q3664326), and its saved selections resolve to the Dutch party (Q1133908). The Party Picker candidate resolves to the same entry. [Official Dutch party site](https://piratenpartij.nl/)

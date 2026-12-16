@@ -1,4 +1,4 @@
-const UK_BRANCH_GROUPS = new Map([
+const BRANCH_GROUPS = new Map([
   ['gb-lab', 'transnational:uk-labour'],
   ['gb-con', 'transnational:uk-conservative'],
   ['epm-gb-scon', 'transnational:uk-conservative'],
@@ -50,22 +50,6 @@ const UK_BRANCH_GROUPS = new Map([
   // Middle East cross-border parties (single transnational organizations / branches)
   ['sy-ssnp', 'transnational:ssnp'],
   ['lb-ssnp', 'transnational:ssnp'],
-  ['sy-baath', 'transnational:baath'],
-  ['lb-baath', 'transnational:baath'],
-  ['ye-asbp', 'transnational:baath'],
-  ['ye-nasbp', 'transnational:baath'],
-  ['jo-jasbp', 'transnational:baath'],
-  ['jo-abpp', 'transnational:baath'],
-  ['lb-vanguard', 'transnational:baath'],
-  ['ps-saiqa', 'transnational:baath'],
-  ['ps-alf', 'transnational:baath'],
-  ['dz-baath', 'transnational:baath'],
-  ['tn-baath', 'transnational:baath'],
-  ['ly-baath', 'transnational:baath'],
-  ['sd-baath', 'transnational:baath'],
-  ['sd-baath-iq', 'transnational:baath'],
-  ['sd-baath-sy', 'transnational:baath'],
-  ['mr-sawab', 'transnational:baath'],
   ['sy-sup-syriac', 'transnational:syriac-union'],
   ['lb-sul', 'transnational:syriac-union'],
   ['iq-kdp', 'transnational:kdp'],
@@ -109,7 +93,6 @@ const NAME_GROUPS = [
   [/^all[- ]african\s+people['’]?s\s+revolutionary\s+party(?:\s|$)/i, 'transnational:aaprp'],
   [/^international\s+communist\s+current(?:\s|$)/i, 'transnational:icc'],
   [/^europe[–—-]democracy[–—-]esperanto(?:\s|$)/i, 'transnational:ede'],
-  [/^arab\s+socialist\s+ba['’]?ath\s+party(?:\s|[–—-]|$)/i, 'transnational:baath'],
   [/^muslim\s+brotherhood(?:\s|$)/i, 'transnational:muslim-brotherhood'],
   [/^syriac\s+union\s+party$/i, 'transnational:syriac-union'],
   [/^workers['’]?\s+party\s+of\s+korea$/i, 'transnational:wpk'],
@@ -131,7 +114,7 @@ const AFFILIATION_GROUPS = new Map([
 export function transnationalPartyKey(party) {
   if (!party) return null;
   if (party.transnationalId) return party.transnationalId;
-  if (UK_BRANCH_GROUPS.has(party.id)) return UK_BRANCH_GROUPS.get(party.id);
+  if (BRANCH_GROUPS.has(party.id)) return BRANCH_GROUPS.get(party.id);
   const affiliations = [
     ...(Array.isArray(party.europeanAffiliations) ? party.europeanAffiliations : []),
     ...(Array.isArray(party.internationalAffiliations) ? party.internationalAffiliations : []),
@@ -148,4 +131,34 @@ export function transnationalPartyKey(party) {
     }
   }
   return party.id ?? null;
+}
+
+// Each ballot keeps its own ID, language, sources and representation. Shared artwork
+// points at a single logo-index record and therefore travels with offline exports.
+export function transnationalRecords(groups, bundled) {
+  const byId = new Map(bundled.map(party => [party.id, party]));
+  return groups.flatMap(({ id, name, abbreviation, logoId, members, ...metadata }) =>
+    members.map(branch => {
+      const { id: branchId, ...local } = typeof branch === 'string' ? { id: branch } : branch;
+      const prior = byId.get(branchId);
+      return {
+        nativeName: name,
+        englishName: name,
+        abbreviation,
+        regions: [],
+        ...metadata,
+        ...prior,
+        color: metadata.color,
+        ...local,
+        sources: [...(prior?.sources ?? []), ...(metadata.sources ?? []), ...(local.sources ?? [])],
+        website: local.website || prior?.website || metadata.website,
+        wikipedia: local.wikipedia || prior?.wikipedia || metadata.wikipedia,
+        ideologies: [...new Set([...(metadata.ideologies ?? []), ...(prior?.ideologies ?? []), ...(local.ideologies ?? [])])],
+        aliases: [...new Set([...(prior?.aliases ?? []), ...(local.aliases ?? []), name])],
+        transnationalId: `transnational:${id}`,
+        transnationalName: name,
+        sharedLogoId: logoId ?? null,
+        id: branchId,
+      };
+    }));
 }

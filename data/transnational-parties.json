@@ -1,0 +1,4899 @@
+[
+  {
+    "id": "aur",
+    "name": "Alliance for the Union of Romanians",
+    "abbreviation": "AUR",
+    "color": "#FCB21F",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alliance_for_the_Union_of_Romanians",
+    "logoId": "ro-aur",
+    "status": "uncertain",
+    "quality": "curated",
+    "founded": "2019",
+    "ideologies": [
+      "National conservatism",
+      "Right-wing populism",
+      "Romanian–Moldovan unionism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Alliance_for_the_Union_of_Romanians"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Moldovan electoral history",
+        "url": "https://alegeri.md/w/Alegerile_parlamentare_din_2021_%C3%AEn_Republica_Moldova"
+      }
+    ],
+    "members": [
+      "ro-aur",
+      {
+        "id": "md-aur",
+        "country": "MD",
+        "nativeName": "Alianța pentru Unirea Românilor",
+        "status": "defunct",
+        "mapSelectable": true,
+        "wikipedia": "https://en.wikipedia.org/wiki/2021_Moldovan_parliamentary_election",
+        "coverageNote": "The AUR Moldova name was used at the 2021 and 2025 elections. The Moldovan party rebranded as the European National Conservative Party in 2026.",
+        "sources": [
+          {
+            "label": "Moldovan public broadcaster on rebranding",
+            "url": "https://www.moldova1.md/p/79047/aur-rebrands-as-european-national-conservative-party-keeping-its-ideals"
+          },
+          {
+            "label": "2025 candidate list",
+            "url": "https://alegeri.md/w/Lista_candida%C8%9Bilor_Alian%C8%9Bei_pentru_Unirea_Rom%C3%A2nilor_la_alegerile_parlamentare_din_2025"
+          }
+        ],
+        "website": "https://partidulaur.md/"
+      }
+    ]
+  },
+  {
+    "id": "american-communist-party",
+    "name": "American Communist Party",
+    "abbreviation": "ACP",
+    "color": "#9E1B32",
+    "wikipedia": "https://en.wikipedia.org/wiki/American_Communist_Party_(2024)",
+    "status": "uncertain",
+    "quality": "curated",
+    "founded": "2024",
+    "website": "https://acp.us/",
+    "ideologies": [
+      "Marxism–Leninism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/American_Communist_Party_(2024)"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://pa.acp.us/more-info"
+      },
+      {
+        "label": "Wikidata identity",
+        "url": "https://www.wikidata.org/wiki/Q131566835"
+      }
+    ],
+    "members": [
+      {
+        "id": "us-acp",
+        "qid": "Q131566835",
+        "wikipedia": "https://en.wikipedia.org/wiki/American_Communist_Party_(2024)"
+      },
+      {
+        "id": "ca-american-communist-party",
+        "country": "CA",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "coverageNote": "Canadian chapters of the American Communist Party."
+      }
+    ],
+    "logoId": "transnational:american-communist-party",
+    "qid": "Q131566835"
+  },
+  {
+    "id": "aontu",
+    "name": "Aontú",
+    "abbreviation": "Aontú",
+    "color": "#44532A",
+    "wikipedia": "https://en.wikipedia.org/wiki/Aont%C3%BA",
+    "logoId": "ie-aon",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://aontu.ie/",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Aont%C3%BA"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://aontu.ie/"
+      }
+    ],
+    "members": [
+      "ie-aon",
+      {
+        "id": "epm-gb-aontu",
+        "regions": [
+          "GB-NIR"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arf",
+    "name": "Armenian Revolutionary Federation",
+    "abbreviation": "ARF",
+    "color": "#AA0000",
+    "wikipedia": "https://en.wikipedia.org/wiki/Armenian_Revolutionary_Federation",
+    "logoId": "am-arf",
+    "status": "uncertain",
+    "quality": "curated",
+    "founded": "1890",
+    "website": "https://www.arfd.am/",
+    "ideologies": [
+      "Armenian nationalism",
+      "Democratic socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Armenian_Revolutionary_Federation"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "am-arf",
+      "lb-arf",
+      "lb-tashnag",
+      {
+        "id": "ir-arf",
+        "country": "IR",
+        "nativeName": "فدراسیون انقلابی ارمنی",
+        "status": "uncertain",
+        "mapSelectable": true,
+        "coverageNote": "Iranian-Armenian organizational presence. Current ballot registration remains unverified."
+      }
+    ]
+  },
+  {
+    "id": "baath-iraqi",
+    "name": "Ba’ath Party (Iraqi-led faction)",
+    "abbreviation": "Ba’ath",
+    "color": "#007A3D",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ba'ath_Party_(Iraqi-dominated_faction)",
+    "logoId": "transnational:baath-iraqi",
+    "status": "uncertain",
+    "quality": "curated",
+    "founded": "1966",
+    "ideologies": [
+      "Ba’athism",
+      "Arab nationalism",
+      "Arab socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Ba'ath_Party_(Iraqi-dominated_faction)"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Iraqi constitutional prohibition, article 7",
+        "url": "https://www.constituteproject.org/constitution/Iraq_2005"
+      }
+    ],
+    "members": [
+      {
+        "id": "ye-asbp",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "jo-jasbp",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "lb-vanguard",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "ps-alf",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "dz-baath",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "tn-baath",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "ly-baath",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "sd-baath-iq",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "mr-sawab",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "bh-iraqi-baath",
+        "country": "BH",
+        "status": "uncertain",
+        "mapSelectable": true,
+        "coverageNote": "Listed historical faction presence. Current branch activity and ballot status need verification."
+      },
+      {
+        "id": "eg-iraqi-baath",
+        "country": "EG",
+        "status": "uncertain",
+        "mapSelectable": true,
+        "coverageNote": "Listed historical faction presence. Current branch activity and ballot status need verification."
+      },
+      {
+        "id": "kw-iraqi-baath",
+        "country": "KW",
+        "status": "uncertain",
+        "mapSelectable": true,
+        "coverageNote": "Listed historical faction presence. Current branch activity and ballot status need verification."
+      },
+      {
+        "id": "sy-iraqi-baath",
+        "country": "SY",
+        "status": "uncertain",
+        "mapSelectable": true,
+        "coverageNote": "Listed historical faction presence. Current branch activity and ballot status need verification."
+      },
+      {
+        "id": "iq-iraqi-baath",
+        "country": "IQ",
+        "status": "banned",
+        "mapSelectable": true,
+        "legalStatus": "Banned",
+        "coverageNote": "Former governing party. The organization is prohibited in Iraq under the Ba’ath Party ban.",
+        "sources": [
+          {
+            "label": "Iraqi Federal Supreme Court ruling citing the ban",
+            "url": "https://www.iraqfsc.iq/krarat/feden/269_fed_2024en.pdf#page=4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "baath-syrian",
+    "name": "Ba’ath Party (Syrian-led faction)",
+    "abbreviation": "Ba’ath",
+    "color": "#166B52",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ba'ath_Party_(Syrian-dominated_faction)",
+    "logoId": "transnational:baath-syrian",
+    "status": "uncertain",
+    "quality": "curated",
+    "founded": "1966",
+    "ideologies": [
+      "Ba’athism",
+      "Arab nationalism",
+      "Arab socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Ba'ath_Party_(Syrian-dominated_faction)"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "EUAA Syria country report",
+        "url": "https://www.ecoi.net/en/file/local/2142493/2026_07_EUAA_COI_Report_Syria_Country_Focus.pdf#page=14"
+      }
+    ],
+    "members": [
+      {
+        "id": "sy-baath",
+        "status": "defunct",
+        "mapSelectable": true,
+        "dissolved": "2025",
+        "coverageNote": "Dissolved by the Syrian transitional authorities in January 2025."
+      },
+      {
+        "id": "lb-baath",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "ye-nasbp",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "jo-abpp",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "ps-saiqa",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "sd-baath-sy",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "bh-syrian-baath",
+        "country": "BH",
+        "status": "uncertain",
+        "mapSelectable": true,
+        "coverageNote": "Listed faction presence. Current branch activity and ballot status need verification."
+      },
+      {
+        "id": "iq-syrian-baath",
+        "country": "IQ",
+        "status": "uncertain",
+        "mapSelectable": true,
+        "coverageNote": "Listed faction presence. Current branch activity and ballot status need verification."
+      },
+      {
+        "id": "tn-syrian-baath",
+        "country": "TN",
+        "status": "uncertain",
+        "mapSelectable": true,
+        "coverageNote": "Listed faction presence. Current branch activity and ballot status need verification."
+      }
+    ]
+  },
+  {
+    "id": "pnv",
+    "name": "Basque Nationalist Party",
+    "abbreviation": "EAJ-PNV",
+    "color": "#4AAE4A",
+    "wikipedia": "https://en.wikipedia.org/wiki/Basque_Nationalist_Party",
+    "logoId": "es-pnv",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://www.eaj-pnv.eus/",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Basque_Nationalist_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Iparralde party coverage",
+        "url": "https://www.eaj-pnv.eus/es/noticias/56327/oihane-agirregoitia-pregunta-a-la-comision-europea/"
+      }
+    ],
+    "members": [
+      "es-pnv",
+      {
+        "id": "fr-pnv",
+        "country": "FR",
+        "regions": [
+          "FR-64"
+        ],
+        "nativeName": "Euzko Alderdi Jeltzalea – Le Parti Basque",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://www.eaj-lpb.eus/",
+        "coverageNote": "French Basque Country (Iparralde). Map uses the Pyrénées-Atlantiques department as an approximation.",
+        "abbreviation": "EAJ-LPB",
+        "aliases": [
+          "Parti Nationaliste Basque",
+          "EAJ-PNB"
+        ],
+        "sources": [
+          {
+            "label": "Iparralde official rebranding",
+            "url": "https://www.eaj-lpb.eus/fr/archives/58173/eaj-presente-sa-nouvelle-marque-pour-ipar-euskadi-"
+          }
+        ]
+      }
+    ],
+    "founded": "1895",
+    "ideologies": [
+      "Basque nationalism",
+      "Christian democracy"
+    ]
+  },
+  {
+    "id": "cpi",
+    "name": "Communist Party of Ireland",
+    "abbreviation": "CPI",
+    "color": "#E3170D",
+    "wikipedia": "https://en.wikipedia.org/wiki/Communist_Party_of_Ireland",
+    "logoId": "ie-cpi",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://communistparty.ie/",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Ireland"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://communistparty.ie/"
+      }
+    ],
+    "members": [
+      "ie-cpi",
+      {
+        "id": "gb-communist-party-of-ireland",
+        "regions": [
+          "GB-NIR"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hdz",
+    "name": "Croatian Democratic Union",
+    "abbreviation": "HDZ",
+    "color": "#005BAA",
+    "wikipedia": "https://en.wikipedia.org/wiki/Croatian_Democratic_Union",
+    "logoId": "hr-hdz",
+    "status": "uncertain",
+    "quality": "curated",
+    "coverageNote": "The Bosnia and Herzegovina affiliate has its own organization and ballot record.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Croatian_Democratic_Union"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Bosnian affiliate",
+        "url": "https://hdzbih.org/"
+      }
+    ],
+    "members": [
+      "hr-hdz",
+      "ba-hdz-bih"
+    ]
+  },
+  {
+    "id": "eff",
+    "name": "Economic Freedom Fighters",
+    "abbreviation": "EFF",
+    "color": "#852A2A",
+    "wikipedia": "https://en.wikipedia.org/wiki/Economic_Freedom_Fighters",
+    "logoId": "za-eff",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://effonline.org/",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Economic_Freedom_Fighters"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "za-eff"
+    ]
+  },
+  {
+    "id": "lesotho-eff",
+    "name": "Lesotho Economic Freedom Fighters",
+    "abbreviation": "LEFF",
+    "color": "#A4202B",
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Lesotho",
+    "status": "uncertain",
+    "quality": "curated",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Lesotho"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Lesotho electoral commission register",
+        "url": "https://iec.org.ls/political-parties/"
+      },
+      {
+        "label": "Court reinstatement",
+        "url": "https://www.lena.gov.ls/iec-accepts-court-ruling-on-reinstatement-of-political-parties/"
+      },
+      {
+        "label": "Lesotho launch report",
+        "url": "https://www.africa-press.net/lesotho/all-news/eff-spreads-wings-to-lesotho"
+      }
+    ],
+    "members": [
+      {
+        "id": "ls-eff",
+        "country": "LS",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "coverageNote": "The Lesotho party is independently registered.",
+    "ideologies": [
+      "Economic nationalism",
+      "Pan-Africanism"
+    ],
+    "founded": "2020"
+  },
+  {
+    "id": "eswatini-eff",
+    "name": "Economic Freedom Fighters of Swaziland",
+    "abbreviation": "EFF",
+    "color": "#B91C1C",
+    "wikipedia": "https://en.wikipedia.org/wiki/Economic_Freedom_Fighters_of_Swaziland",
+    "logoId": "sz-economic-freedom-fighters-of-swaziland",
+    "status": "uncertain",
+    "quality": "curated",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Economic_Freedom_Fighters_of_Swaziland"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "sz-economic-freedom-fighters-of-swaziland"
+    ]
+  },
+  {
+    "id": "namibia-eff",
+    "name": "Namibia Economic Freedom Fighters",
+    "abbreviation": "NEFF",
+    "color": "#B91C1C",
+    "wikipedia": "https://en.wikipedia.org/wiki/Namibian_Economic_Freedom_Fighters",
+    "logoId": "na-neff",
+    "status": "uncertain",
+    "quality": "curated",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Namibia_Economic_Freedom_Fighters"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Namibian Parliament",
+        "url": "https://www.parliament.na/dt_team_category/namibia-economic-freedom-fighter-neff/"
+      }
+    ],
+    "members": [
+      "na-neff"
+    ]
+  },
+  {
+    "id": "endavant",
+    "name": "Endavant",
+    "abbreviation": "Endavant",
+    "color": "#A90020",
+    "wikipedia": "https://en.wikipedia.org/wiki/Endavant",
+    "status": "uncertain",
+    "quality": "curated",
+    "founded": "2000",
+    "website": "https://www.endavant.org/",
+    "ideologies": [
+      "Socialism",
+      "Catalan independence",
+      "Anti-capitalism",
+      "Anti-fascism"
+    ],
+    "coverageNote": "Political organization within the Catalan independence movement.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Endavant"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.endavant.org/"
+      }
+    ],
+    "members": [
+      {
+        "id": "es-endavant",
+        "country": "ES",
+        "regions": [
+          "ES-CT",
+          "ES-VC",
+          "ES-IB"
+        ],
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-endavant",
+        "country": "FR",
+        "regions": [
+          "FR-66"
+        ],
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:endavant",
+    "qid": "Q3752213"
+  },
+  {
+    "id": "mera25",
+    "name": "European Realistic Disobedience Front (MERA25)",
+    "abbreviation": "MERA25",
+    "color": "#E65100",
+    "wikipedia": "https://en.wikipedia.org/wiki/Democracy_in_Europe_Movement_2025",
+    "logoId": "gr-m25",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://diem25.org/mera25/",
+    "ideologies": [
+      "Progressivism",
+      "Eco-socialism",
+      "European federalism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Democracy_in_Europe_Movement_2025"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "DiEM25 national parties",
+        "url": "https://diem25.org/mera25/"
+      },
+      {
+        "label": "MERA25 Netherlands election announcement",
+        "url": "https://diem25.org/wp-content/uploads/2025/12/MERA25-Netherlands-takes-part-in-the-municipal-elections-1.pdf"
+      }
+    ],
+    "members": [
+      "gr-m25",
+      "epm-de-mera",
+      "it-mera25",
+      {
+        "id": "nl-mera25",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "se-mera25",
+        "status": "uncertain",
+        "mapSelectable": true
+      }
+    ]
+  },
+  {
+    "id": "eusko-alkartasuna",
+    "name": "Eusko Alkartasuna",
+    "abbreviation": "EA",
+    "color": "#77AC1C",
+    "wikipedia": "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+    "logoId": "es-ea",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://euskoalkartasuna.eus/",
+    "founded": "1986",
+    "ideologies": [
+      "Basque nationalism",
+      "Social democracy"
+    ],
+    "coverageNote": "Mapped within its cross-border Basque footprint. Electoral participation is through local coalitions where applicable.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "es-ea",
+      {
+        "id": "fr-eusko-alkartasuna",
+        "country": "FR",
+        "regions": [
+          "FR-64"
+        ],
+        "status": "uncertain",
+        "mapSelectable": true
+      }
+    ]
+  },
+  {
+    "id": "forum-for-democracy",
+    "name": "Forum for Democracy",
+    "abbreviation": "FvD",
+    "color": "#841818",
+    "wikipedia": "https://en.wikipedia.org/wiki/Forum_for_Democracy",
+    "logoId": "nl-fvd",
+    "status": "uncertain",
+    "quality": "curated",
+    "founded": "2016",
+    "website": "https://fvd.nl/",
+    "ideologies": [
+      "Right-wing populism",
+      "Euroscepticism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Forum_for_Democracy"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Flanders branch launch",
+        "url": "https://nos.nl/artikel/2505635-vlaamse-forum-voor-democratie-afdeling-gelanceerd-in-genk"
+      }
+    ],
+    "members": [
+      "nl-fvd",
+      {
+        "id": "be-fvd",
+        "country": "BE",
+        "regions": [
+          "BE-VLG"
+        ],
+        "nativeName": "Forum voor Democratie Vlaanderen",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://fvd.be/"
+      }
+    ]
+  },
+  {
+    "id": "fpo",
+    "name": "Freedom Party of Austria",
+    "abbreviation": "FPÖ",
+    "color": "#0056A2",
+    "wikipedia": "https://en.wikipedia.org/wiki/Freedom_Party_of_Austria",
+    "logoId": "at-fpo",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://fpoe.at/",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Freedom_Party_of_Austria"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "at-fpo"
+    ]
+  },
+  {
+    "id": "die-freiheitlichen",
+    "name": "Die Freiheitlichen",
+    "abbreviation": "dF",
+    "color": "#1560BD",
+    "wikipedia": "https://en.wikipedia.org/wiki/Die_Freiheitlichen",
+    "logoId": "epm-it-freiheitl",
+    "status": "uncertain",
+    "quality": "curated",
+    "coverageNote": "Independent South Tyrolean party with links to the Austrian FPÖ.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Die_Freiheitlichen"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "epm-it-freiheitl"
+    ]
+  },
+  {
+    "id": "hizb-ut-tahrir",
+    "name": "Hizb ut-Tahrir",
+    "abbreviation": "HT",
+    "color": "#111111",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hizb_ut-Tahrir",
+    "logoId": "ye-ht",
+    "status": "uncertain",
+    "quality": "curated",
+    "founded": "1953",
+    "ideologies": [
+      "Pan-Islamism",
+      "Caliphatism"
+    ],
+    "website": "https://www.hizb-ut-tahrir.info/",
+    "coverageNote": "Countries with a documented chapter. Presence and permission to participate in elections are separate questions.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Hizb_ut-Tahrir"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      {
+        "id": "ye-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "jo-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "ps-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "iq-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "lb-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "sy-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "kw-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "sa-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "eg-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "uz-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "kg-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "kz-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "tj-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "ma-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "dz-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "tn-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "sd-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "af-hut",
+        "mapSelectable": true
+      },
+      {
+        "id": "pk-hut",
+        "mapSelectable": true
+      },
+      {
+        "id": "bd-hut",
+        "mapSelectable": true
+      },
+      {
+        "id": "au-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "az-ht",
+        "mapSelectable": true,
+        "legalStatus": "Banned",
+        "coverageNote": "Mapped organizational presence. Prohibited in this jurisdiction."
+      },
+      {
+        "id": "be-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "ca-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "cn-ht",
+        "mapSelectable": true,
+        "legalStatus": "Banned",
+        "coverageNote": "Mapped organizational presence. Prohibited in this jurisdiction."
+      },
+      {
+        "id": "dk-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "fr-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "de-ht",
+        "mapSelectable": true,
+        "legalStatus": "Banned",
+        "coverageNote": "Mapped organizational presence. Prohibited in this jurisdiction."
+      },
+      {
+        "id": "in-ht",
+        "mapSelectable": true,
+        "legalStatus": "Banned",
+        "coverageNote": "Mapped organizational presence. Prohibited in this jurisdiction."
+      },
+      {
+        "id": "id-ht",
+        "mapSelectable": true,
+        "legalStatus": "Banned",
+        "coverageNote": "Mapped organizational presence. Prohibited in this jurisdiction."
+      },
+      {
+        "id": "my-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "nl-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "ru-ht",
+        "mapSelectable": true,
+        "legalStatus": "Banned",
+        "coverageNote": "Mapped organizational presence. Prohibited in this jurisdiction."
+      },
+      {
+        "id": "za-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "se-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "tz-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "tr-ht",
+        "mapSelectable": true,
+        "legalStatus": "Banned",
+        "coverageNote": "Mapped organizational presence. Prohibited in this jurisdiction."
+      },
+      {
+        "id": "tm-ht",
+        "mapSelectable": true,
+        "legalStatus": "Banned",
+        "coverageNote": "Mapped organizational presence. Prohibited in this jurisdiction."
+      },
+      {
+        "id": "ua-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "gb-ht",
+        "mapSelectable": true,
+        "legalStatus": "Banned",
+        "coverageNote": "Mapped organizational presence. Prohibited in this jurisdiction."
+      },
+      {
+        "id": "us-ht",
+        "mapSelectable": true
+      },
+      {
+        "id": "int-hizb-ut-tahrir",
+        "country": "INT",
+        "status": "active",
+        "worldwide": true,
+        "verifiedAt": "2026-12-16",
+        "coverageNote": "International organization map option. Available wherever the catalog lacks a country-specific record.",
+        "excludedCountries": [
+          "AF",
+          "AU",
+          "AZ",
+          "BD",
+          "BE",
+          "CA",
+          "CN",
+          "DE",
+          "DK",
+          "DZ",
+          "EG",
+          "FR",
+          "GB",
+          "ID",
+          "IN",
+          "IQ",
+          "JO",
+          "KG",
+          "KW",
+          "KZ",
+          "LB",
+          "MA",
+          "MY",
+          "NL",
+          "PK",
+          "PS",
+          "RU",
+          "SA",
+          "SD",
+          "SE",
+          "SY",
+          "TJ",
+          "TM",
+          "TN",
+          "TR",
+          "TZ",
+          "UA",
+          "US",
+          "UZ",
+          "YE",
+          "ZA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "irsp",
+    "name": "Irish Republican Socialist Party",
+    "abbreviation": "IRSP",
+    "color": "#004400",
+    "wikipedia": "https://en.wikipedia.org/wiki/Irish_Republican_Socialist_Party",
+    "logoId": "ie-irsp",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://irsp.ie/",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Irish_Republican_Socialist_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://irsp.ie/"
+      }
+    ],
+    "members": [
+      "ie-irsp",
+      {
+        "id": "epm-gb-irsp",
+        "regions": [
+          "GB-NIR"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jamaat-pakistan",
+    "name": "Jamaat-e-Islami Pakistan",
+    "abbreviation": "JI",
+    "color": "#0284C7",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jamaat-e-Islami_Pakistan",
+    "logoId": "pk-ji",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://jamaat.org/",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Jamaat-e-Islami_Pakistan"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "pk-ji"
+    ]
+  },
+  {
+    "id": "jamaat-india",
+    "name": "Jamaat-e-Islami Hind",
+    "abbreviation": "JIH",
+    "color": "#16764A",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jamaat-e-Islami_Hind",
+    "status": "uncertain",
+    "quality": "curated",
+    "founded": "1948",
+    "website": "https://jamaateislamihind.org/eng/",
+    "ideologies": [
+      "Islamism"
+    ],
+    "coverageNote": "Independent Indian successor organization founded after Partition.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Jamaat-e-Islami_Hind"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://jamaateislamihind.org/eng/"
+      }
+    ],
+    "members": [
+      {
+        "id": "in-jamaat-e-islami-hind",
+        "country": "IN",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:jamaat-india"
+  },
+  {
+    "id": "jamaat-bangladesh",
+    "name": "Bangladesh Jamaat-e-Islami",
+    "abbreviation": "BJI",
+    "color": "#15803D",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bangladesh_Jamaat-e-Islami",
+    "logoId": "bd-jamaat",
+    "status": "uncertain",
+    "quality": "curated",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Bangladesh_Jamaat-e-Islami"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Banglapedia history",
+        "url": "https://en.banglapedia.org/index.php?title=Jamaat-e-Islami_Bangladesh"
+      }
+    ],
+    "members": [
+      "bd-jamaat"
+    ]
+  },
+  {
+    "id": "ldpr",
+    "name": "Liberal Democratic Party of Russia",
+    "abbreviation": "LDPR",
+    "color": "#4488CC",
+    "wikipedia": "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_of_Russia",
+    "logoId": "ru-ldpr",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://ldpr.ru/",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_of_Russia"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "EU party identification",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R0695#page=98"
+      }
+    ],
+    "members": [
+      "ru-ldpr",
+      {
+        "id": "pmr-ldpr",
+        "country": "PMR",
+        "status": "defunct",
+        "mapSelectable": true,
+        "coverageNote": "Former footprint listed for Transnistria."
+      }
+    ],
+    "founded": "1992",
+    "ideologies": [
+      "Russian nationalism",
+      "Ultranationalism"
+    ]
+  },
+  {
+    "id": "ldpb",
+    "name": "Liberal Democratic Party of Belarus",
+    "abbreviation": "LDPB",
+    "color": "#3574AD",
+    "wikipedia": "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_of_Belarus",
+    "logoId": "by-ldpb",
+    "status": "uncertain",
+    "quality": "curated",
+    "coverageNote": "Belarusian party with a distinct organization and registration.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_of_Belarus"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "by-ldpb"
+    ]
+  },
+  {
+    "id": "irish-militant-left",
+    "name": "Militant Left",
+    "abbreviation": "ML",
+    "color": "#DC241F",
+    "wikipedia": "https://en.wikipedia.org/wiki/Committee_for_a_Workers%27_International",
+    "logoId": "ie-militant-left",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://militant-left.org/",
+    "founded": "2019",
+    "ideologies": [
+      "Trotskyism",
+      "Socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Committee_for_a_Workers%27_International"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://militant-left.org/"
+      }
+    ],
+    "members": [
+      "ie-militant-left",
+      {
+        "id": "gb-nir-militant-left",
+        "regions": [
+          "GB-NIR"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sda",
+    "name": "Party of Democratic Action",
+    "abbreviation": "SDA",
+    "color": "#00A859",
+    "wikipedia": "https://en.wikipedia.org/wiki/Party_of_Democratic_Action",
+    "logoId": "ba-sda",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://sda.ba/",
+    "founded": "1990",
+    "ideologies": [
+      "Bosniak nationalism",
+      "Conservatism"
+    ],
+    "coverageNote": "Includes separately registered national counterparts and historical footprints. Each retains its local ballot identity.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Party_of_Democratic_Action"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Kosovo electoral record",
+        "url": "https://electiondataarchive.org/wp-content/uploads/2026/01/clea_20251015_appendix_II_accessible.pdf#page=414"
+      }
+    ],
+    "members": [
+      "ba-sda",
+      "rs-sda-sandzaka",
+      {
+        "id": "xk-sda",
+        "country": "XK",
+        "nativeName": "Bošnjačka stranka demokratske akcije Kosova",
+        "status": "uncertain",
+        "mapSelectable": true,
+        "wikipedia": "https://en.wikipedia.org/wiki/Bosniak_Party_of_Democratic_Action_of_Kosovo"
+      },
+      {
+        "id": "mk-sda",
+        "country": "MK",
+        "nativeName": "Stranka demokratske akcije Makedonije",
+        "status": "uncertain",
+        "mapSelectable": true,
+        "wikipedia": "https://en.wikipedia.org/wiki/Party_of_Democratic_Action_of_Macedonia"
+      },
+      {
+        "id": "me-sda",
+        "country": "ME",
+        "status": "defunct",
+        "mapSelectable": true,
+        "nativeName": "Stranka demokratske akcije Crne Gore"
+      }
+    ]
+  },
+  {
+    "id": "people-before-profit",
+    "name": "People Before Profit",
+    "abbreviation": "PBP",
+    "color": "#E91D50",
+    "wikipedia": "https://en.wikipedia.org/wiki/People_Before_Profit",
+    "logoId": "epm-ie-pbp",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://www.pbp.ie/",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/People_Before_Profit"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.pbp.ie/"
+      }
+    ],
+    "members": [
+      "epm-ie-pbp",
+      {
+        "id": "epm-gb-pbp",
+        "regions": [
+          "GB-NIR"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progressive-labor-party",
+    "name": "Progressive Labor Party",
+    "abbreviation": "PLP",
+    "color": "#CC0000",
+    "wikipedia": "https://en.wikipedia.org/wiki/Progressive_Labor_Party_(United_States)",
+    "status": "uncertain",
+    "quality": "curated",
+    "founded": "1962",
+    "website": "https://www.plp.org/",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Progressive_Labor_Party_(United_States)"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.plp.org/"
+      }
+    ],
+    "members": [
+      "us-plp",
+      {
+        "id": "int-progressive-labor-party",
+        "country": "INT",
+        "status": "active",
+        "worldwide": true,
+        "verifiedAt": "2026-12-16",
+        "coverageNote": "Global collective network. This map option does not imply a verified local branch in every country.",
+        "excludedCountries": [
+          "US",
+          "MX",
+          "HT",
+          "CO",
+          "BR"
+        ]
+      },
+      {
+        "id": "mx-progressive-labor-party",
+        "country": "MX",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "coverageNote": "Local collective activity documented by the organization.",
+        "sources": [
+          {
+            "label": "Organization report on local activity",
+            "url": "https://plp.org/home/challenge-newspaper/14309-mexico-solidarity-with-healthcare-workers"
+          }
+        ]
+      },
+      {
+        "id": "ht-progressive-labor-party",
+        "country": "HT",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "coverageNote": "Local collective activity documented by the organization.",
+        "sources": [
+          {
+            "label": "Organization report on local activity",
+            "url": "https://www.plp.org/es/pagina-inicial/desafio-periodico/14277-cartas-14-de-octubre-2026"
+          }
+        ]
+      },
+      {
+        "id": "co-progressive-labor-party",
+        "country": "CO",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "coverageNote": "Local collective activity documented by the organization.",
+        "sources": [
+          {
+            "label": "Organization report on local activity",
+            "url": "https://plp.org/home/challenge-newspaper/13741-cadre-school-in-colombia-learning-to-fight-fighting-to-grow-as-communists"
+          }
+        ]
+      },
+      {
+        "id": "br-progressive-labor-party",
+        "country": "BR",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "coverageNote": "Local collective activity documented by the organization.",
+        "sources": [
+          {
+            "label": "Organization report on local activity",
+            "url": "https://www.plp.org/home/challenge-newspaper/14106-brazil-may-day-we-deserve-better-than-this-system"
+          }
+        ]
+      }
+    ],
+    "logoId": "transnational:progressive-labor-party"
+  },
+  {
+    "id": "ramgavar",
+    "name": "Ramgavar",
+    "abbreviation": "ADL",
+    "color": "#2554C7",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ramgavar",
+    "logoId": "epm-am-ramgavar",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://ramgavar.am/",
+    "founded": "1921",
+    "ideologies": [
+      "Armenian nationalism",
+      "Liberalism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Ramgavar"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "epm-am-ramgavar",
+      "lb-ramgavar"
+    ]
+  },
+  {
+    "id": "erc",
+    "name": "Republican Left of Catalonia",
+    "abbreviation": "ERC",
+    "color": "#FFB232",
+    "wikipedia": "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia",
+    "logoId": "es-erc",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://esquerra.cat/",
+    "founded": "1931",
+    "ideologies": [
+      "Catalan nationalism",
+      "Social democracy",
+      "Catalan independence"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Party statutes, Northern Catalonia federation",
+        "url": "https://static.esquerra.cat/arxius/textosbasics/estatuts_2026.pdf#page=18"
+      }
+    ],
+    "members": [
+      {
+        "id": "es-erc",
+        "regions": [
+          "ES-CT",
+          "ES-IB",
+          "ES-VC"
+        ]
+      },
+      {
+        "id": "fr-erc",
+        "country": "FR",
+        "regions": [
+          "FR-66"
+        ],
+        "nativeName": "Esquerra Republicana de Catalunya Nord",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "rnu",
+    "name": "Republican Network for Unity",
+    "abbreviation": "RNU",
+    "color": "#004400",
+    "wikipedia": "https://en.wikipedia.org/wiki/Republican_Network_for_Unity",
+    "logoId": "ie-rnu",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "http://republicannetwork.org/about/",
+    "founded": "2007",
+    "ideologies": [
+      "Irish republicanism",
+      "Socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Republican_Network_for_Unity"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "ie-rnu",
+      {
+        "id": "gb-republican-network-for-unity",
+        "regions": [
+          "GB-NIR"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "saoradh",
+    "name": "Saoradh",
+    "abbreviation": "Saoradh",
+    "color": "#A0242A",
+    "wikipedia": "https://en.wikipedia.org/wiki/Saoradh",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://saoradh.irish/",
+    "qid": "Q28224880",
+    "founded": "2016",
+    "ideologies": [
+      "Irish republicanism",
+      "Revolutionary socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Saoradh"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://saoradh.irish/"
+      },
+      {
+        "label": "All-Ireland organization statement",
+        "url": "https://saoradh.irish/about-us"
+      }
+    ],
+    "members": [
+      {
+        "id": "ie-saoradh",
+        "country": "IE",
+        "status": "active"
+      },
+      {
+        "id": "gb-nir-saoradh",
+        "country": "GB",
+        "regions": [
+          "GB-NIR"
+        ],
+        "status": "active"
+      }
+    ],
+    "logoId": "transnational:saoradh"
+  },
+  {
+    "id": "serbian-progressive",
+    "name": "Serbian Progressive Party",
+    "abbreviation": "SNS",
+    "color": "#242970",
+    "wikipedia": "https://en.wikipedia.org/wiki/Serbian_Progressive_Party",
+    "logoId": "rs-sns",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://www.sns.org.rs/",
+    "founded": "2008",
+    "ideologies": [
+      "Populism",
+      "Conservatism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Serbian_Progressive_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "2025 North Macedonia election observation",
+        "url": "https://electoralsupportprogramme.mk/wp-content/uploads/2026/02/Final-report-Monitoring-Misuse-of-Administrative-Resources-During-2025-Local-Elections-in-North-Macedonia.pdf#page=32"
+      }
+    ],
+    "members": [
+      "rs-sns",
+      "mk-serbian-progressive-party-in-macedonia",
+      {
+        "id": "ba-serbian-progressive-party",
+        "country": "BA",
+        "regions": [
+          "BA-SRP"
+        ],
+        "nativeName": "Srpska napredna stranka",
+        "status": "uncertain",
+        "mapSelectable": true,
+        "wikipedia": "https://en.wikipedia.org/wiki/Serbian_Progressive_Party_(Republika_Srpska)"
+      }
+    ]
+  },
+  {
+    "id": "serbian-radical",
+    "name": "Serbian Radical Party",
+    "abbreviation": "SRS",
+    "color": "#0000FF",
+    "wikipedia": "https://en.wikipedia.org/wiki/Serbian_Radical_Party",
+    "logoId": "epm-rs-srs",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://srpskaradikalnastranka.org.rs/",
+    "founded": "1991",
+    "ideologies": [
+      "Serbian nationalism",
+      "Serbian irredentism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Serbian_Radical_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "epm-rs-srs",
+      {
+        "id": "me-serbian-radical-party",
+        "country": "ME",
+        "status": "uncertain",
+        "mapSelectable": true
+      },
+      {
+        "id": "hr-serbian-radical-party",
+        "country": "HR",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "ba-serbian-radical-party",
+        "country": "BA",
+        "regions": [
+          "BA-SRP"
+        ],
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "mk-serbian-radical-party",
+        "country": "MK",
+        "status": "defunct",
+        "mapSelectable": true
+      }
+    ]
+  },
+  {
+    "id": "sinn-fein",
+    "name": "Sinn Féin",
+    "abbreviation": "SF",
+    "color": "#326760",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sinn_F%C3%A9in",
+    "logoId": "ie-sf",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://sinnfein.ie/",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Sinn_F%C3%A9in"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://sinnfein.ie/"
+      }
+    ],
+    "members": [
+      "ie-sf",
+      {
+        "id": "gb-sf",
+        "regions": [
+          "GB-NIR"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hunchak",
+    "name": "Social Democrat Hunchakian Party",
+    "abbreviation": "SDHP",
+    "color": "#CC0000",
+    "wikipedia": "https://en.wikipedia.org/wiki/Social_Democrat_Hunchakian_Party",
+    "logoId": "epm-am-sdhp",
+    "status": "uncertain",
+    "quality": "curated",
+    "founded": "1887",
+    "ideologies": [
+      "Armenian nationalism",
+      "Social democracy"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Social_Democrat_Hunchakian_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Armenian party profile",
+        "url": "https://www.osce.org/files/f/documents/e/3/24970.pdf#page=100"
+      }
+    ],
+    "members": [
+      "epm-am-sdhp",
+      "lb-hunchak"
+    ]
+  },
+  {
+    "id": "irish-swn",
+    "name": "Socialist Workers Network",
+    "abbreviation": "SWN",
+    "color": "#660000",
+    "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Workers_Network",
+    "logoId": "ie-swn",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://www.rebelnews.ie/",
+    "founded": "1971",
+    "ideologies": [
+      "Trotskyism",
+      "Revolutionary socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Workers_Network"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.rebelnews.ie/"
+      }
+    ],
+    "members": [
+      {
+        "id": "ie-swn",
+        "website": "https://www.rebelnews.ie/"
+      },
+      {
+        "id": "gb-nir-swn",
+        "regions": [
+          "GB-NIR"
+        ],
+        "website": "https://www.rebelnews.ie/"
+      }
+    ]
+  },
+  {
+    "id": "sortu",
+    "name": "Sortu",
+    "abbreviation": "Sortu",
+    "color": "#9C0C57",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sortu",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://sortu.eus/",
+    "founded": "2011",
+    "ideologies": [
+      "Abertzale left",
+      "Anti-capitalism",
+      "Democratic socialism"
+    ],
+    "coverageNote": "Spanish and French Basque activity includes participation in wider coalitions.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Sortu"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "es-sortu",
+      {
+        "id": "fr-sortu",
+        "country": "FR",
+        "regions": [
+          "FR-64"
+        ],
+        "status": "uncertain",
+        "mapSelectable": true
+      }
+    ],
+    "logoId": "transnational:sortu"
+  },
+  {
+    "id": "ssnp",
+    "name": "Syrian Social Nationalist Party",
+    "abbreviation": "SSNP",
+    "color": "#B71C1C",
+    "wikipedia": "https://en.wikipedia.org/wiki/Syrian_Social_Nationalist_Party",
+    "logoId": "lb-ssnp",
+    "status": "uncertain",
+    "quality": "curated",
+    "founded": "1932",
+    "ideologies": [
+      "Syrian nationalism",
+      "Social nationalism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Syrian_Social_Nationalist_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      }
+    ],
+    "members": [
+      "lb-ssnp",
+      "sy-ssnp"
+    ]
+  },
+  {
+    "id": "vetevendosje",
+    "name": "Vetëvendosje",
+    "abbreviation": "LVV",
+    "color": "#CC0033",
+    "wikipedia": "https://en.wikipedia.org/wiki/Vet%C3%ABvendosje",
+    "logoId": "xk-lvv",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://www.vetevendosje.org/",
+    "founded": "2005",
+    "ideologies": [
+      "Social democracy",
+      "Left-wing populism",
+      "Albanian nationalism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Vet%C3%ABvendosje"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "OSCE/ODIHR election report",
+        "url": "https://cdn.osce.org/sites/default/files/f/documents/4/e/595912.pdf#page=6"
+      }
+    ],
+    "members": [
+      "xk-lvv",
+      {
+        "id": "mk-vetevendosje",
+        "country": "MK",
+        "nativeName": "Lëvizja Vetëvendosje",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "coverageNote": "Campaign presence and participation in the VLEN coalition documented by ODIHR."
+      }
+    ]
+  },
+  {
+    "id": "volt",
+    "name": "Volt Europa",
+    "abbreviation": "Volt",
+    "color": "#502379",
+    "wikipedia": "https://en.wikipedia.org/wiki/Volt_Europa",
+    "logoId": "de-volt",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://volteuropa.org/",
+    "founded": "2017",
+    "ideologies": [
+      "European federalism",
+      "Social liberalism",
+      "Progressivism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Volt_Europa"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Official chapter directory",
+        "url": "https://volteuropa.org/volt-in-your-country/"
+      }
+    ],
+    "members": [
+      {
+        "id": "al-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltalbania.org/"
+      },
+      {
+        "id": "at-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltoesterreich.org/"
+      },
+      {
+        "id": "epm-be-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltbelgium.org/"
+      },
+      {
+        "id": "epm-bg-volt",
+        "status": "uncertain",
+        "website": "https://volt.bg/",
+        "mapSelectable": true,
+        "coverageNote": "Existing Bulgarian chapter record. Volt Europa lists Bulgaria as coming soon in its current directory."
+      },
+      {
+        "id": "ch-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltschweiz.org/"
+      },
+      {
+        "id": "cy-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltcyprus.org/"
+      },
+      {
+        "id": "epm-cz-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltcesko.org/"
+      },
+      {
+        "id": "de-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltdeutschland.org"
+      },
+      {
+        "id": "dk-volt-denmark",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://www.voltdanmark.org/"
+      },
+      {
+        "id": "ee-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://volteesti.org/"
+      },
+      {
+        "id": "es-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltespana.org/"
+      },
+      {
+        "id": "fi-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltsuomi.org/"
+      },
+      {
+        "id": "epm-fr-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltfrance.org/"
+      },
+      {
+        "id": "gb-volt-uk",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltuk.eu/"
+      },
+      {
+        "id": "gr-volt-greece",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltgreece.org"
+      },
+      {
+        "id": "hr-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://volthrvatska.org/"
+      },
+      {
+        "id": "hu-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltmagyarorszag.org/"
+      },
+      {
+        "id": "ie-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltireland.org/"
+      },
+      {
+        "id": "it-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltitalia.org/"
+      },
+      {
+        "id": "lt-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltlietuva.org/"
+      },
+      {
+        "id": "lu-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltluxembourg.org/"
+      },
+      {
+        "id": "lv-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltlatvija.org/"
+      },
+      {
+        "id": "epm-mt-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltmalta.org/"
+      },
+      {
+        "id": "nl-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltnederland.org"
+      },
+      {
+        "id": "no-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltnorge.org/"
+      },
+      {
+        "id": "pl-volt-poland",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://volteuropa.org/volt-in-your-country/"
+      },
+      {
+        "id": "pt-vp",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltportugal.org/"
+      },
+      {
+        "id": "ro-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltromania.org/"
+      },
+      {
+        "id": "se-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltsverige.org/"
+      },
+      {
+        "id": "si-volt-slovenia",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltslovenija.org"
+      },
+      {
+        "id": "sk-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltslovensko.org/"
+      },
+      {
+        "id": "ua-volt-ukraine",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://voltukraine.org/"
+      },
+      {
+        "id": "xk-volt",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "website": "https://volteuropa.org/volt-in-your-country/"
+      }
+    ]
+  },
+  {
+    "id": "workers-party-ireland",
+    "name": "Workers’ Party of Ireland",
+    "abbreviation": "WP",
+    "color": "#C31230",
+    "wikipedia": "https://en.wikipedia.org/wiki/Workers'_Party_(Ireland)",
+    "logoId": "ie-workers-party",
+    "status": "uncertain",
+    "quality": "curated",
+    "website": "https://workersparty.ie/",
+    "founded": "1970",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Workers'_Party_(Ireland)"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Current"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://workersparty.ie/"
+      }
+    ],
+    "members": [
+      "ie-workers-party",
+      {
+        "id": "gb-workers-party-of-ireland",
+        "regions": [
+          "GB-NIR"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adalat",
+    "name": "Adalat Party",
+    "abbreviation": "Adalat",
+    "color": "#A52323",
+    "wikipedia": "https://en.wikipedia.org/wiki/Adalat_Party_(Azerbaijan)",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1917",
+    "dissolved": "1920",
+    "ideologies": [
+      "Communism",
+      "Bolshevism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Adalat_Party_(Azerbaijan)"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      },
+      {
+        "label": "Historical source",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/adalat-party"
+      }
+    ],
+    "members": [
+      {
+        "id": "az-adalat-1917",
+        "country": "AZ",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "ir-adalat-1917",
+        "country": "IR",
+        "status": "defunct",
+        "mapSelectable": true
+      }
+    ]
+  },
+  {
+    "id": "paigc",
+    "name": "African Party for the Independence of Guinea and Cape Verde",
+    "abbreviation": "PAIGC",
+    "color": "#DC2626",
+    "wikipedia": "https://en.wikipedia.org/wiki/African_Party_for_the_Independence_of_Guinea_and_Cape_Verde",
+    "logoId": "gw-paigc",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "website": "https://paigc.gw/",
+    "founded": "1956",
+    "ideologies": [
+      "African nationalism",
+      "Democratic socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/African_Party_for_the_Independence_of_Guinea_and_Cape_Verde"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://paigc.gw/"
+      }
+    ],
+    "members": [
+      {
+        "id": "gw-paigc",
+        "website": "https://paigc.gw/",
+        "status": "active",
+        "verifiedAt": "2026-12-16",
+        "transnationalScope": "Guinea-Bissau party"
+      },
+      {
+        "id": "cv-paigc",
+        "country": "CV",
+        "status": "defunct",
+        "mapSelectable": true,
+        "dissolved": "1981"
+      }
+    ]
+  },
+  {
+    "id": "baath-original",
+    "name": "Arab Socialist Ba’ath Party (pre-1966)",
+    "abbreviation": "Ba’ath",
+    "color": "#267044",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ba'ath_Party",
+    "logoId": "ye-asbp",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1947",
+    "dissolved": "1966",
+    "ideologies": [
+      "Ba’athism",
+      "Arab nationalism",
+      "Arab socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Ba'ath_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      }
+    ],
+    "members": [
+      {
+        "id": "sy-baath-original",
+        "country": "SY",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "iq-baath-original",
+        "country": "IQ",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "jo-baath-original",
+        "country": "JO",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "lb-baath-original",
+        "country": "LB",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "ye-baath-original",
+        "country": "YE",
+        "status": "defunct",
+        "mapSelectable": true
+      }
+    ]
+  },
+  {
+    "id": "cdc",
+    "name": "Democratic Convergence of Catalonia",
+    "abbreviation": "CDC",
+    "color": "#16378C",
+    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1974",
+    "dissolved": "2016",
+    "ideologies": [
+      "Catalan nationalism",
+      "Liberalism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      }
+    ],
+    "members": [
+      {
+        "id": "es-cdc",
+        "country": "ES",
+        "regions": [
+          "ES-CT"
+        ],
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "fr-cdc-66",
+        "country": "FR",
+        "regions": [
+          "FR-66"
+        ],
+        "status": "defunct",
+        "mapSelectable": true
+      }
+    ],
+    "logoId": "transnational:cdc"
+  },
+  {
+    "id": "democratic-left-ireland",
+    "name": "Democratic Left",
+    "abbreviation": "DL",
+    "color": "#B31A39",
+    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Left_(Ireland)",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1992",
+    "dissolved": "1999",
+    "ideologies": [
+      "Democratic socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Left_(Ireland)"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      },
+      {
+        "label": "National Library of Ireland party archive",
+        "url": "https://catalogue.nli.ie/Collection/vtls000578082?recordID=vtls000630382"
+      }
+    ],
+    "members": [
+      {
+        "id": "ie-democratic-left-historical",
+        "country": "IE",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "gb-nir-democratic-left-historical",
+        "country": "GB",
+        "regions": [
+          "GB-NIR"
+        ],
+        "status": "defunct",
+        "mapSelectable": true
+      }
+    ],
+    "logoId": "transnational:democratic-left-ireland"
+  },
+  {
+    "id": "pcf",
+    "name": "French Communist Party",
+    "abbreviation": "PCF",
+    "color": "#DC2626",
+    "wikipedia": "https://en.wikipedia.org/wiki/French_Communist_Party",
+    "logoId": "fr-pcf",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "website": "https://www.pcf.fr/",
+    "founded": "1920",
+    "ideologies": [
+      "Communism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/French_Communist_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      }
+    ],
+    "members": [
+      {
+        "id": "fr-pcf",
+        "transnationalScope": "French party"
+      },
+      {
+        "id": "mc-pcf-1944",
+        "country": "MC",
+        "status": "defunct",
+        "mapSelectable": true,
+        "founded": "1944",
+        "dissolved": "1950"
+      }
+    ]
+  },
+  {
+    "id": "jewish-labour-bund",
+    "name": "General Jewish Labour Bund",
+    "abbreviation": "Bund",
+    "color": "#B71C1C",
+    "wikipedia": "https://en.wikipedia.org/wiki/General_Jewish_Labour_Bund",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1897",
+    "ideologies": [
+      "Socialism",
+      "Jewish autonomism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/General_Jewish_Labour_Bund"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      }
+    ],
+    "members": [
+      {
+        "id": "lt-jewish-labour-bund",
+        "country": "LT",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "pl-jewish-labour-bund",
+        "country": "PL",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "ru-jewish-labour-bund",
+        "country": "RU",
+        "status": "defunct",
+        "mapSelectable": true
+      }
+    ]
+  },
+  {
+    "id": "prtc",
+    "name": "Revolutionary Party of Central American Workers",
+    "abbreviation": "PRTC",
+    "color": "#991B1B",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Party_of_Central_American_Workers",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1976",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Central American unionism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Party_of_Central_American_Workers"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      },
+      {
+        "label": "University of El Salvador historical study",
+        "url": "https://repositorio.ues.edu.sv/bitstreams/d25ae134-4bdf-4abc-8b91-f4bc40af18a4/download#page=162"
+      }
+    ],
+    "members": [
+      {
+        "id": "hn-prtc",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "sv-prtc-historical",
+        "country": "SV",
+        "status": "defunct",
+        "mapSelectable": true,
+        "nativeName": "Partido Revolucionario de los Trabajadores Centroamericanos"
+      },
+      {
+        "id": "gt-prtc-historical",
+        "country": "GT",
+        "status": "defunct",
+        "mapSelectable": true,
+        "nativeName": "Partido Revolucionario de los Trabajadores Centroamericanos"
+      },
+      {
+        "id": "cr-prtc-historical",
+        "country": "CR",
+        "status": "defunct",
+        "mapSelectable": true,
+        "nativeName": "Partido Revolucionario de los Trabajadores Centroamericanos"
+      },
+      {
+        "id": "ni-prtc-historical",
+        "country": "NI",
+        "status": "defunct",
+        "mapSelectable": true,
+        "nativeName": "Partido Revolucionario de los Trabajadores Centroamericanos"
+      }
+    ],
+    "logoId": "transnational:prtc"
+  },
+  {
+    "id": "world-agudath-israel",
+    "name": "World Agudath Israel",
+    "abbreviation": "Agudah",
+    "color": "#253A72",
+    "wikipedia": "https://en.wikipedia.org/wiki/World_Agudath_Israel",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1912",
+    "ideologies": [
+      "Orthodox Judaism",
+      "Religious conservatism"
+    ],
+    "coverageNote": "Historical electoral footprint of the international organization. The Israeli successor party has its own catalog entry.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/World_Agudath_Israel"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      },
+      {
+        "label": "World organization directory",
+        "url": "https://organizations.holocaustremembrance.com/directory/agudath-israel-world-organization"
+      }
+    ],
+    "members": [
+      {
+        "id": "il-world-agudath-israel",
+        "country": "IL",
+        "status": "inactive",
+        "mapSelectable": true
+      },
+      {
+        "id": "pl-world-agudath-israel",
+        "country": "PL",
+        "status": "inactive",
+        "mapSelectable": true
+      }
+    ]
+  },
+  {
+    "id": "eu-alde",
+    "name": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "color": "#F6A700",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alliance_of_Liberals_and_Democrats_for_Europe_Party",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "European-level affiliation",
+    "website": "https://www.aldeparty.eu/",
+    "founded": "1976",
+    "ideologies": [
+      "Liberalism"
+    ],
+    "coverageNote": "European-level presence by country of the parties in the organization’s published membership directory.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Alliance_of_Liberals_and_Democrats_for_Europe_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#European_political_parties"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.aldeparty.eu/"
+      },
+      {
+        "label": "Organization membership directory",
+        "url": "https://www.aldeparty.eu/alde-member-parties"
+      }
+    ],
+    "members": [
+      {
+        "id": "ad-eu-alde",
+        "country": "AD",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "at-eu-alde",
+        "country": "AT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ba-eu-alde",
+        "country": "BA",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "be-eu-alde",
+        "country": "BE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "bg-eu-alde",
+        "country": "BG",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ch-eu-alde",
+        "country": "CH",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cy-eu-alde",
+        "country": "CY",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "de-eu-alde",
+        "country": "DE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "dk-eu-alde",
+        "country": "DK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ee-eu-alde",
+        "country": "EE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "es-eu-alde",
+        "country": "ES",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fi-eu-alde",
+        "country": "FI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-eu-alde",
+        "country": "FR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gb-eu-alde",
+        "country": "GB",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ge-eu-alde",
+        "country": "GE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gi-eu-alde",
+        "country": "GI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hr-eu-alde",
+        "country": "HR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hu-eu-alde",
+        "country": "HU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ie-eu-alde",
+        "country": "IE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "is-eu-alde",
+        "country": "IS",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "it-eu-alde",
+        "country": "IT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lt-eu-alde",
+        "country": "LT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lu-eu-alde",
+        "country": "LU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lv-eu-alde",
+        "country": "LV",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "me-eu-alde",
+        "country": "ME",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "mk-eu-alde",
+        "country": "MK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "nl-eu-alde",
+        "country": "NL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "no-eu-alde",
+        "country": "NO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pl-eu-alde",
+        "country": "PL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pt-eu-alde",
+        "country": "PT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ro-eu-alde",
+        "country": "RO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "rs-eu-alde",
+        "country": "RS",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "se-eu-alde",
+        "country": "SE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "si-eu-alde",
+        "country": "SI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "sk-eu-alde",
+        "country": "SK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ua-eu-alde",
+        "country": "UA",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "xk-eu-alde",
+        "country": "XK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:eu-alde"
+  },
+  {
+    "id": "eu-esn",
+    "name": "Europe of Sovereign Nations",
+    "abbreviation": "ESN",
+    "color": "#284E73",
+    "wikipedia": "https://en.wikipedia.org/wiki/Europe_of_Sovereign_Nations_(party)",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "European-level affiliation",
+    "website": "https://esn-party.eu/",
+    "founded": "2024",
+    "ideologies": [
+      "National conservatism",
+      "Euroscepticism"
+    ],
+    "coverageNote": "European-level presence by country of the parties in the organization’s published membership directory.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Europe_of_Sovereign_Nations_(party)"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#European_political_parties"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://esn-party.eu/"
+      },
+      {
+        "label": "Organization membership directory",
+        "url": "https://esn-party.eu/who-we-are-2/member-parties/"
+      }
+    ],
+    "members": [
+      {
+        "id": "bg-eu-esn",
+        "country": "BG",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cz-eu-esn",
+        "country": "CZ",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "de-eu-esn",
+        "country": "DE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-eu-esn",
+        "country": "FR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hu-eu-esn",
+        "country": "HU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "it-eu-esn",
+        "country": "IT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lt-eu-esn",
+        "country": "LT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pl-eu-esn",
+        "country": "PL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "si-eu-esn",
+        "country": "SI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "sk-eu-esn",
+        "country": "SK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:eu-esn"
+  },
+  {
+    "id": "eu-ecpp",
+    "name": "European Christian Political Party",
+    "abbreviation": "ECPP",
+    "color": "#1874A2",
+    "wikipedia": "https://en.wikipedia.org/wiki/European_Christian_Political_Party",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "European-level affiliation",
+    "website": "https://ecpp.eu/",
+    "founded": "2002",
+    "ideologies": [
+      "Christian democracy"
+    ],
+    "coverageNote": "European-level presence by country of the parties in the organization’s published membership directory.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/European_Christian_Political_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#European_political_parties"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://ecpp.eu/"
+      },
+      {
+        "label": "Organization membership directory",
+        "url": "https://ecpp.eu/members-and-associates/"
+      }
+    ],
+    "members": [
+      {
+        "id": "ch-eu-ecpp",
+        "country": "CH",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cz-eu-ecpp",
+        "country": "CZ",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "de-eu-ecpp",
+        "country": "DE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "es-eu-ecpp",
+        "country": "ES",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-eu-ecpp",
+        "country": "FR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hu-eu-ecpp",
+        "country": "HU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ie-eu-ecpp",
+        "country": "IE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lt-eu-ecpp",
+        "country": "LT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "nl-eu-ecpp",
+        "country": "NL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pl-eu-ecpp",
+        "country": "PL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pt-eu-ecpp",
+        "country": "PT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ro-eu-ecpp",
+        "country": "RO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "se-eu-ecpp",
+        "country": "SE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "sk-eu-ecpp",
+        "country": "SK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:eu-ecpp"
+  },
+  {
+    "id": "eu-ecr",
+    "name": "European Conservatives and Reformists Party",
+    "abbreviation": "ECR",
+    "color": "#16618B",
+    "wikipedia": "https://en.wikipedia.org/wiki/European_Conservatives_and_Reformists_Party",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "European-level affiliation",
+    "website": "https://ecrparty.eu/",
+    "founded": "2009",
+    "ideologies": [
+      "Conservatism",
+      "Euroscepticism"
+    ],
+    "coverageNote": "European-level presence by country of the parties in the organization’s published membership directory.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/European_Conservatives_and_Reformists_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#European_political_parties"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://ecrparty.eu/"
+      },
+      {
+        "label": "Organization membership directory",
+        "url": "https://ecrparty.eu/about-us/"
+      }
+    ],
+    "members": [
+      {
+        "id": "bg-eu-ecr",
+        "country": "BG",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cy-eu-ecr",
+        "country": "CY",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cz-eu-ecr",
+        "country": "CZ",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "de-eu-ecr",
+        "country": "DE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "dk-eu-ecr",
+        "country": "DK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ee-eu-ecr",
+        "country": "EE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fi-eu-ecr",
+        "country": "FI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-eu-ecr",
+        "country": "FR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hr-eu-ecr",
+        "country": "HR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "it-eu-ecr",
+        "country": "IT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lt-eu-ecr",
+        "country": "LT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lu-eu-ecr",
+        "country": "LU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lv-eu-ecr",
+        "country": "LV",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pl-eu-ecr",
+        "country": "PL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ro-eu-ecr",
+        "country": "RO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "se-eu-ecr",
+        "country": "SE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "sk-eu-ecr",
+        "country": "SK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:eu-ecr"
+  },
+  {
+    "id": "eu-edp",
+    "name": "European Democratic Party",
+    "abbreviation": "EDP",
+    "color": "#E3712B",
+    "wikipedia": "https://en.wikipedia.org/wiki/European_Democratic_Party",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "European-level affiliation",
+    "website": "https://democrats.eu/",
+    "founded": "2004",
+    "ideologies": [
+      "Centrism",
+      "European federalism"
+    ],
+    "coverageNote": "European-level presence by country of the parties in the organization’s published membership directory.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/European_Democratic_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#European_political_parties"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://democrats.eu/"
+      },
+      {
+        "label": "Organization membership directory",
+        "url": "https://democrats.eu/parties/"
+      }
+    ],
+    "members": [
+      {
+        "id": "at-eu-edp",
+        "country": "AT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "be-eu-edp",
+        "country": "BE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cy-eu-edp",
+        "country": "CY",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cz-eu-edp",
+        "country": "CZ",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "de-eu-edp",
+        "country": "DE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "es-eu-edp",
+        "country": "ES",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-eu-edp",
+        "country": "FR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gr-eu-edp",
+        "country": "GR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hr-eu-edp",
+        "country": "HR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hu-eu-edp",
+        "country": "HU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ie-eu-edp",
+        "country": "IE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "it-eu-edp",
+        "country": "IT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "mt-eu-edp",
+        "country": "MT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "nl-eu-edp",
+        "country": "NL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pl-eu-edp",
+        "country": "PL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pt-eu-edp",
+        "country": "PT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "sm-eu-edp",
+        "country": "SM",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:eu-edp"
+  },
+  {
+    "id": "eu-efa",
+    "name": "European Free Alliance",
+    "abbreviation": "EFA",
+    "color": "#704694",
+    "wikipedia": "https://en.wikipedia.org/wiki/European_Free_Alliance",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "European-level affiliation",
+    "website": "https://efaparty.eu/",
+    "founded": "1981",
+    "ideologies": [
+      "Regionalism",
+      "Self-determination"
+    ],
+    "coverageNote": "European-level presence by country of the parties in the organization’s published membership directory.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/European_Free_Alliance"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#European_political_parties"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://efaparty.eu/"
+      },
+      {
+        "label": "Organization membership directory",
+        "url": "https://efaparty.eu/who-we-are/members/"
+      }
+    ],
+    "members": [
+      {
+        "id": "al-eu-efa",
+        "country": "AL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "at-eu-efa",
+        "country": "AT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ax-eu-efa",
+        "country": "AX",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "be-eu-efa",
+        "country": "BE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "bg-eu-efa",
+        "country": "BG",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cz-eu-efa",
+        "country": "CZ",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "de-eu-efa",
+        "country": "DE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "dk-eu-efa",
+        "country": "DK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "es-eu-efa",
+        "country": "ES",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-eu-efa",
+        "country": "FR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gb-eu-efa",
+        "country": "GB",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gr-eu-efa",
+        "country": "GR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "it-eu-efa",
+        "country": "IT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "nl-eu-efa",
+        "country": "NL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ro-eu-efa",
+        "country": "RO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "rs-eu-efa",
+        "country": "RS",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:eu-efa"
+  },
+  {
+    "id": "eu-egp",
+    "name": "European Green Party",
+    "abbreviation": "EGP",
+    "color": "#278D47",
+    "wikipedia": "https://en.wikipedia.org/wiki/European_Green_Party",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "European-level affiliation",
+    "website": "https://europeangreens.eu/",
+    "founded": "2004",
+    "ideologies": [
+      "Green politics"
+    ],
+    "coverageNote": "European-level presence by country of the parties in the organization’s published membership directory.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/European_Green_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#European_political_parties"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://europeangreens.eu/"
+      },
+      {
+        "label": "Organization membership directory",
+        "url": "https://europeangreens.eu/our-member-parties/"
+      }
+    ],
+    "members": [
+      {
+        "id": "al-eu-egp",
+        "country": "AL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "at-eu-egp",
+        "country": "AT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "az-eu-egp",
+        "country": "AZ",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "be-eu-egp",
+        "country": "BE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "bg-eu-egp",
+        "country": "BG",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "by-eu-egp",
+        "country": "BY",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ch-eu-egp",
+        "country": "CH",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cy-eu-egp",
+        "country": "CY",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cz-eu-egp",
+        "country": "CZ",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "de-eu-egp",
+        "country": "DE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "dk-eu-egp",
+        "country": "DK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ee-eu-egp",
+        "country": "EE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "es-eu-egp",
+        "country": "ES",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fi-eu-egp",
+        "country": "FI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-eu-egp",
+        "country": "FR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gb-eu-egp",
+        "country": "GB",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ge-eu-egp",
+        "country": "GE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gr-eu-egp",
+        "country": "GR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hr-eu-egp",
+        "country": "HR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hu-eu-egp",
+        "country": "HU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ie-eu-egp",
+        "country": "IE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "it-eu-egp",
+        "country": "IT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lt-eu-egp",
+        "country": "LT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lu-eu-egp",
+        "country": "LU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lv-eu-egp",
+        "country": "LV",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "md-eu-egp",
+        "country": "MD",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "me-eu-egp",
+        "country": "ME",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "mk-eu-egp",
+        "country": "MK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "mt-eu-egp",
+        "country": "MT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "nl-eu-egp",
+        "country": "NL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "no-eu-egp",
+        "country": "NO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pl-eu-egp",
+        "country": "PL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pt-eu-egp",
+        "country": "PT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ro-eu-egp",
+        "country": "RO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "rs-eu-egp",
+        "country": "RS",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ru-eu-egp",
+        "country": "RU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "se-eu-egp",
+        "country": "SE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "si-eu-egp",
+        "country": "SI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ua-eu-egp",
+        "country": "UA",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:eu-egp"
+  },
+  {
+    "id": "eu-ela",
+    "name": "European Left Alliance for the People and the Planet",
+    "abbreviation": "ELA",
+    "color": "#A52E68",
+    "wikipedia": "https://en.wikipedia.org/wiki/European_Left_Alliance_for_the_People_and_the_Planet",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "European-level affiliation",
+    "website": "https://leftalliance.eu/",
+    "founded": "2024",
+    "ideologies": [
+      "Democratic socialism",
+      "Eco-socialism"
+    ],
+    "coverageNote": "European-level presence by country of the parties in the organization’s published membership directory.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/European_Left_Alliance_for_the_People_and_the_Planet"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#European_political_parties"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://leftalliance.eu/"
+      },
+      {
+        "label": "Organization membership directory",
+        "url": "https://leftalliance.eu/about-us/"
+      }
+    ],
+    "members": [
+      {
+        "id": "dk-eu-ela",
+        "country": "DK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "es-eu-ela",
+        "country": "ES",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fi-eu-ela",
+        "country": "FI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-eu-ela",
+        "country": "FR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "it-eu-ela",
+        "country": "IT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "nl-eu-ela",
+        "country": "NL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "no-eu-ela",
+        "country": "NO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pl-eu-ela",
+        "country": "PL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pt-eu-ela",
+        "country": "PT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "se-eu-ela",
+        "country": "SE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:eu-ela"
+  },
+  {
+    "id": "eu-epp",
+    "name": "European People’s Party",
+    "abbreviation": "EPP",
+    "color": "#1C4E9D",
+    "wikipedia": "https://en.wikipedia.org/wiki/European_People's_Party",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "European-level affiliation",
+    "website": "https://www.epp.eu/",
+    "founded": "1976",
+    "ideologies": [
+      "Christian democracy",
+      "Conservatism"
+    ],
+    "coverageNote": "European-level presence by country of the parties in the organization’s published membership directory.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/European_People's_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#European_political_parties"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.epp.eu/"
+      },
+      {
+        "label": "Organization membership directory",
+        "url": "https://www.epp.eu/parties-and-partners"
+      }
+    ],
+    "members": [
+      {
+        "id": "al-eu-epp",
+        "country": "AL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "am-eu-epp",
+        "country": "AM",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "at-eu-epp",
+        "country": "AT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ba-eu-epp",
+        "country": "BA",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "be-eu-epp",
+        "country": "BE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "bg-eu-epp",
+        "country": "BG",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "by-eu-epp",
+        "country": "BY",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ch-eu-epp",
+        "country": "CH",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cy-eu-epp",
+        "country": "CY",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cz-eu-epp",
+        "country": "CZ",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "de-eu-epp",
+        "country": "DE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "dk-eu-epp",
+        "country": "DK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ee-eu-epp",
+        "country": "EE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "es-eu-epp",
+        "country": "ES",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fi-eu-epp",
+        "country": "FI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-eu-epp",
+        "country": "FR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ge-eu-epp",
+        "country": "GE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gr-eu-epp",
+        "country": "GR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hr-eu-epp",
+        "country": "HR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hu-eu-epp",
+        "country": "HU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ie-eu-epp",
+        "country": "IE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "is-eu-epp",
+        "country": "IS",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "it-eu-epp",
+        "country": "IT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lb-eu-epp",
+        "country": "LB",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lt-eu-epp",
+        "country": "LT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lu-eu-epp",
+        "country": "LU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lv-eu-epp",
+        "country": "LV",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ma-eu-epp",
+        "country": "MA",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "md-eu-epp",
+        "country": "MD",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "me-eu-epp",
+        "country": "ME",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "mk-eu-epp",
+        "country": "MK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "mt-eu-epp",
+        "country": "MT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "nl-eu-epp",
+        "country": "NL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "no-eu-epp",
+        "country": "NO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pl-eu-epp",
+        "country": "PL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pt-eu-epp",
+        "country": "PT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ro-eu-epp",
+        "country": "RO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "rs-eu-epp",
+        "country": "RS",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "se-eu-epp",
+        "country": "SE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "si-eu-epp",
+        "country": "SI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "sk-eu-epp",
+        "country": "SK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "sm-eu-epp",
+        "country": "SM",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ua-eu-epp",
+        "country": "UA",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "xk-eu-epp",
+        "country": "XK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:eu-epp"
+  },
+  {
+    "id": "eu-pes",
+    "name": "Party of European Socialists",
+    "abbreviation": "PES",
+    "color": "#CE2637",
+    "wikipedia": "https://en.wikipedia.org/wiki/Party_of_European_Socialists",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "European-level affiliation",
+    "website": "https://pes.eu/",
+    "founded": "1992",
+    "ideologies": [
+      "Social democracy"
+    ],
+    "coverageNote": "European-level presence by country of the parties in the organization’s published membership directory.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Party_of_European_Socialists"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#European_political_parties"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://pes.eu/"
+      },
+      {
+        "label": "Organization membership directory",
+        "url": "https://pes.eu/members/"
+      }
+    ],
+    "members": [
+      {
+        "id": "ad-eu-pes",
+        "country": "AD",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "al-eu-pes",
+        "country": "AL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "am-eu-pes",
+        "country": "AM",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "at-eu-pes",
+        "country": "AT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ba-eu-pes",
+        "country": "BA",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "be-eu-pes",
+        "country": "BE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "bg-eu-pes",
+        "country": "BG",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "by-eu-pes",
+        "country": "BY",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ch-eu-pes",
+        "country": "CH",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cy-eu-pes",
+        "country": "CY",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cz-eu-pes",
+        "country": "CZ",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "de-eu-pes",
+        "country": "DE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "dk-eu-pes",
+        "country": "DK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ee-eu-pes",
+        "country": "EE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "eg-eu-pes",
+        "country": "EG",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "es-eu-pes",
+        "country": "ES",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fi-eu-pes",
+        "country": "FI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-eu-pes",
+        "country": "FR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gb-eu-pes",
+        "country": "GB",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gr-eu-pes",
+        "country": "GR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hr-eu-pes",
+        "country": "HR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hu-eu-pes",
+        "country": "HU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ie-eu-pes",
+        "country": "IE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "il-eu-pes",
+        "country": "IL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "is-eu-pes",
+        "country": "IS",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "it-eu-pes",
+        "country": "IT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lt-eu-pes",
+        "country": "LT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lu-eu-pes",
+        "country": "LU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lv-eu-pes",
+        "country": "LV",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ma-eu-pes",
+        "country": "MA",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "md-eu-pes",
+        "country": "MD",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "me-eu-pes",
+        "country": "ME",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "mt-eu-pes",
+        "country": "MT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "nl-eu-pes",
+        "country": "NL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "no-eu-pes",
+        "country": "NO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pl-eu-pes",
+        "country": "PL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ps-eu-pes",
+        "country": "PS",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pt-eu-pes",
+        "country": "PT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ro-eu-pes",
+        "country": "RO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "rs-eu-pes",
+        "country": "RS",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "se-eu-pes",
+        "country": "SE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "si-eu-pes",
+        "country": "SI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "sk-eu-pes",
+        "country": "SK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "sm-eu-pes",
+        "country": "SM",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "tn-eu-pes",
+        "country": "TN",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "tr-eu-pes",
+        "country": "TR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "xk-eu-pes",
+        "country": "XK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:eu-pes"
+  },
+  {
+    "id": "eu-pel",
+    "name": "Party of the European Left",
+    "abbreviation": "PEL",
+    "color": "#A62231",
+    "wikipedia": "https://en.wikipedia.org/wiki/Party_of_the_European_Left",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "European-level affiliation",
+    "website": "https://www.european-left.org/",
+    "founded": "2004",
+    "ideologies": [
+      "Democratic socialism"
+    ],
+    "coverageNote": "European-level presence by country of the parties in the organization’s published membership directory.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Party_of_the_European_Left"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#European_political_parties"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.european-left.org/"
+      },
+      {
+        "label": "Organization membership directory",
+        "url": "https://www.european-left.org/about-us/our-parties/"
+      }
+    ],
+    "members": [
+      {
+        "id": "at-eu-pel",
+        "country": "AT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "be-eu-pel",
+        "country": "BE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "bg-eu-pel",
+        "country": "BG",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "by-eu-pel",
+        "country": "BY",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ch-eu-pel",
+        "country": "CH",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cy-eu-pel",
+        "country": "CY",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cz-eu-pel",
+        "country": "CZ",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "de-eu-pel",
+        "country": "DE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "es-eu-pel",
+        "country": "ES",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fi-eu-pel",
+        "country": "FI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-eu-pel",
+        "country": "FR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gb-eu-pel",
+        "country": "GB",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gr-eu-pel",
+        "country": "GR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hr-eu-pel",
+        "country": "HR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hu-eu-pel",
+        "country": "HU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "it-eu-pel",
+        "country": "IT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "lu-eu-pel",
+        "country": "LU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "md-eu-pel",
+        "country": "MD",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ro-eu-pel",
+        "country": "RO",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "rs-eu-pel",
+        "country": "RS",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "se-eu-pel",
+        "country": "SE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "si-eu-pel",
+        "country": "SI",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "sk-eu-pel",
+        "country": "SK",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "tr-eu-pel",
+        "country": "TR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:eu-pel"
+  },
+  {
+    "id": "eu-patriots",
+    "name": "Patriots.eu",
+    "abbreviation": "PfE",
+    "color": "#21396C",
+    "wikipedia": "https://en.wikipedia.org/wiki/Patriots.eu",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "European-level affiliation",
+    "website": "https://patriots.eu/",
+    "founded": "2019",
+    "ideologies": [
+      "National conservatism",
+      "Right-wing populism"
+    ],
+    "coverageNote": "European-level presence by country of the parties in the organization’s published membership directory.",
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Patriots.eu"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#European_political_parties"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://patriots.eu/"
+      },
+      {
+        "label": "Organization membership directory",
+        "url": "https://patriots.eu/patriots-eu-welcomes-four-new-member-parties/"
+      }
+    ],
+    "members": [
+      {
+        "id": "at-eu-patriots",
+        "country": "AT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "be-eu-patriots",
+        "country": "BE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "cz-eu-patriots",
+        "country": "CZ",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "ee-eu-patriots",
+        "country": "EE",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "es-eu-patriots",
+        "country": "ES",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "fr-eu-patriots",
+        "country": "FR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "gr-eu-patriots",
+        "country": "GR",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "hu-eu-patriots",
+        "country": "HU",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "it-eu-patriots",
+        "country": "IT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "nl-eu-patriots",
+        "country": "NL",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "pt-eu-patriots",
+        "country": "PT",
+        "status": "active",
+        "verifiedAt": "2026-12-16"
+      }
+    ],
+    "logoId": "transnational:eu-patriots"
+  }
+]

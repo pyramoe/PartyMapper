@@ -1,7 +1,8 @@
-import { displayColor, newMap, normalizeMap, subdivided, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
+import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, visibleTerritories } from './map.js';
 import { createPartyPanel, normalizeSearch, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties } from './export.js';
+import { transnationalRecords } from './transnational.js';
 
 const $ = id => document.getElementById(id);
 const selectionsHistory = new Map();
@@ -32,7 +33,7 @@ function assignParty(territory, party) {
     } else if (isRegion(territory)) {
       assignRegionalParty(item, territory.country, [territory.id], party.id);
     } else if (party.regions?.length) {
-      const covered = regularRegions(territory).filter(region => party.regions.includes(region.id));
+      const covered = regularRegions(territory).filter(region => partyIsAvailable(party, { ...region, country: territory.id }));
       assignRegionalParty(item, territory.id, covered.map(region => region.id), party.id, true);
     } else {
       assignNationalParty(item, territory.id, party.id);
@@ -1129,6 +1130,15 @@ function editParty(party) {
   const id = existing?.id ?? party.id ?? 'custom-' + crypto.randomUUID();
   if (existing && !existing.custom) {
     const changed = Object.fromEntries(Object.entries(party).filter(([key, value]) => key !== 'id' && JSON.stringify(value) !== JSON.stringify(existing[key])));
+    if (existing.transnationalName) {
+      const sharedFields = ['color', 'logo', 'logoVariants', 'mapLogo', 'mapLogoBase', 'logoSource', 'logoSettings'];
+      const shared = Object.fromEntries(sharedFields.filter(key => Object.hasOwn(changed, key)).map(key => [key, changed[key]]));
+      if (Object.keys(shared).length) {
+        const groupId = existing.transnationalId;
+        state.overrides[groupId] = { ...state.overrides[groupId], ...shared };
+        for (const key of sharedFields) delete changed[key];
+      }
+    }
     state.overrides[id] = { ...state.overrides[id], ...changed };
   } else {
     state.custom[id] = { ...party, id, custom: true };
@@ -1692,11 +1702,13 @@ async function start() {
     localData('/data/curated-left.json', []), localData('/data/logo-index.json', {}),
     localData('/data/review.json', []), localData('/data/territory-parties.json', []),
     localData('/data/north-america-parties.json', []), localData('/data/world-parties.json', []),
+    localData('/data/transnational-parties.json', []),
   ]);
-  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties] = values;
+  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational] = values;
   geography = { ...geo, countries: [...geo.countries].sort((a, b) => sortNames.compare(a.name, b.name)) };
   store = database;
   state = store.state;
+  state.maps.forEach(migrateRegionSelections);
   imported = Array.isArray(seed) ? seed : seed.parties ?? [];
   curated = [
     ...localTerritories,
@@ -1704,6 +1716,7 @@ async function start() {
     ...(Array.isArray(worldParties) ? worldParties : worldParties.parties ?? []),
     ...(Array.isArray(left) ? left : left.parties ?? []),
   ];
+  curated.push(...transnationalRecords(transnational, [...imported, ...curated]));
   logos = localLogos.logos ?? localLogos;
   review = Array.isArray(candidates) ? candidates : candidates.parties ?? [];
   for (const country of geography.countries) {

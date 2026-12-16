@@ -11,7 +11,19 @@ export const defaults = Object.freeze({
 });
 
 export function newMap(name = 'Untitled map') {
-  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults } };
+  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 1 };
+}
+
+export function migrateRegionSelections(map) {
+  if (map.regionSchema === 1) return map;
+  const scope = map.nationalScopes?.FR;
+  for (const [previous, added] of [['FR-NAQ', 'FR-64'], ['FR-OCC', 'FR-66']]) {
+    if (map.selections[previous]) map.selections[added] ??= map.selections[previous];
+    if (map.styles?.[previous]) map.styles[added] ??= { ...map.styles[previous] };
+    if (scope?.includes(previous) && !scope.includes(added)) scope.push(added);
+  }
+  map.regionSchema = 1;
+  return map;
 }
 
 const territoryCode = /^[A-Z0-9]{2,3}(?:-[A-Z0-9]{1,6})?$/;
@@ -91,7 +103,8 @@ export function normalizeMap(raw, fallbackName = 'Imported map') {
       result.settings[key] = value;
     }
   }
-  return result;
+  result.regionSchema = raw.regionSchema;
+  return migrateRegionSelections(result);
 }
 
 export const SEPARATE_TERRITORIES = new Set(['DK-FO', 'DK-GL', 'FI-AX', 'CY-NC', 'MD-PMR', 'GE-AB', 'GE-OS', 'PG-NSB', 'BQ-BO', 'BQ-SE', 'BQ-SA']);
@@ -253,12 +266,17 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
   }
   for (const [id, party] of parties) {
     const aliasLogo = (reverseAliases.get(id) ?? []).filter(alias => !mergedRecords.has(alias)).map(alias => logos[alias]).find(Boolean);
-    const logo = logos[id] ?? logos[party.qid] ?? aliasLogo;
+    const ownLogo = logos[id] ?? logos[party.qid] ?? aliasLogo;
+    const logo = party.sharedLogoId ? logos[party.sharedLogoId] ?? ownLogo : ownLogo;
     parties.set(id, { ...party, ...logo, ...(overrides[id] ?? {}) });
   }
   for (const [id, patch] of entries(overrides)) {
     const canonical = aliases.get(id);
     if (canonical && !mergedRecords.has(id)) parties.set(canonical, { ...parties.get(canonical), ...patch, id: canonical });
+  }
+  for (const [id, party] of parties) {
+    const shared = party.transnationalName && overrides[party.transnationalId];
+    if (shared) parties.set(id, { ...party, ...shared });
   }
   for (const [id, party] of entries(custom)) {
     if (validPartyId(id) && party?.nativeName && !parties.has(id)) parties.set(id, { ...party, id, custom: true });

@@ -144,8 +144,11 @@ export function partyIsAvailable(party, territory) {
   const separate = Array.isArray(territory?.partyCountries) && territory.partyCountries.length > 0;
   const partyCountry = String(party.country || "").toUpperCase();
   const regions = array(party.regions).map((code) => String(code).toUpperCase());
-  if (party.status !== "active" || isArchived(party)) return false;
-  if (party.worldwide === true || partyCountry === "INT") return Boolean(territory);
+  if (isArchived(party) || (party.status !== "active" && party.mapSelectable !== true)) return false;
+  if (party.worldwide === true || partyCountry === "INT") {
+    const countries = separate ? territory.partyCountries : [territory?.country || region];
+    return Boolean(territory) && !countries.some(country => party.excludedCountries?.includes(country));
+  }
   if (separate) {
     const allowedCountries = territory.partyCountries.map((code) => String(code).toUpperCase());
     if (allowedCountries.includes(partyCountry)) return !regions.length || regions.includes(region);
@@ -153,7 +156,7 @@ export function partyIsAvailable(party, territory) {
   }
   const expectedCountries = [territory?.country || region].map((code) => String(code).toUpperCase());
   if (!expectedCountries.includes(partyCountry)) return false;
-  return !regions.length || regions.includes(region) || Boolean(region === territory.country
+  return !regions.length || regions.includes(region) || regions.includes(territory?.previousRegion) || Boolean(region === territory.country
     && territory.regions?.some(unit => !unit.partyCountries?.length && regions.includes(unit.id) && (!unit.selectionId || unit.selectionId === unit.id)));
 }
 
@@ -421,6 +424,12 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Aliases", array(party.aliases).join("; "));
   add("Former names", array(party.formerNames).join("; "));
   add("Availability", regionInfo ? `Regional · ${regionInfo.full}` : null);
+  add("Transnational organization", party.transnationalName);
+  add("Map coverage", party.transnationalScope);
+  add("Coverage evidence", party.coverageNote);
+  add("Founded", party.founded);
+  add("Dissolved", party.dissolved);
+  add("Legal status", party.legalStatus);
   add("Position", party.position ? titleCase(party.position) : null);
   add("Ideology", array(party.ideologies).join("; "));
   add("EP group", epList.length ? epList.join(", ") : null);
@@ -917,6 +926,13 @@ export function createPartyPanel(root, actions) {
         databaseOpen ? party.country : null,
       ]).join(" · ");
       const tags = [];
+      if (party.transnationalScope === "European-level affiliation") {
+        tags.push(el("span", { className: "pm-party-tag" }, party.transnationalScope));
+      }
+      if (party.mapSelectable && party.status !== "active") {
+        const status = party.status === "defunct" ? "Historical" : titleCase(party.status);
+        tags.push(el("span", { className: "pm-party-tag" }, status));
+      }
       const regionInfo = formatRegions(party, state.regionNames);
       if (regionInfo) {
         tags.push(el("span", {

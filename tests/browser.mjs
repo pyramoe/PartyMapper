@@ -239,6 +239,19 @@ try {
   assert.equal(await run(() => document.getElementById('territory-kind').textContent), 'Separate ballot');
   assert.equal(await run(() => document.getElementById('country-mode-label').hidden), true);
 
+  await click('#map-canvas [data-territory="FR"]');
+  await change('input[aria-label="Search parties"]', 'Basque Nationalist Party', 'input');
+  assert.ok(await query('[data-party-choice="fr-pnv"] [data-regional-scope="FR-64"]'));
+  await click('[data-party-choice="fr-pnv"]');
+  await click('#map-canvas [data-territory="ES"]');
+  await change('input[aria-label="Search parties"]', 'Basque Nationalist Party', 'input');
+  await click('[data-party-choice="es-pnv"]');
+  await persisted(saved => current(saved).selections['FR-64'] === 'fr-pnv' && current(saved).selections['ES-PV'] === 'es-pnv');
+  assert.ok(await query('#map-canvas [data-geometry-id="FR-64"][data-party="fr-pnv"]'));
+  assert.equal(await run(() => document.querySelectorAll('#map-canvas [data-map-label="FR-64"], #map-canvas [data-map-label="ES-PV"]').length), 1);
+  await click('#undo');
+  await click('#undo');
+
   await click('#map-canvas [data-territory="ES"]');
   assert.ok(await query('[data-scope-filter="national"]'));
   assert.ok(await query('[data-scope-filter="regional"]'));

@@ -213,8 +213,16 @@ export function crossBorderBoundaries(units, {
           geomA.bbox[3] + eps < geomB.bbox[1] || geomB.bbox[3] + eps < geomA.bbox[1]) continue;
 
         const matchA = matchedBorderIndices(geomA, geomB, eps);
-        const matchB = matchA.length >= 2 ? matchedBorderIndices(geomB, geomA, eps) : [];
-        if (matchA.length < 2 && matchB.length < 2) continue;
+        const matchB = matchedBorderIndices(geomB, geomA, eps);
+        if (matchA.length < 2 && matchB.length < 2) {
+          // Simplified geography can describe a short land border with one exact edge.
+          if (matchA.length !== 1 || matchB.length !== 1) continue;
+          const [x1, y1, x2, y2] = geomA.segments[matchA[0]];
+          const [u1, v1, u2, v2] = geomB.segments[matchB[0]];
+          const sameEdge = (x1 === u1 && y1 === v1 && x2 === u2 && y2 === v2)
+            || (x1 === u2 && y1 === v2 && x2 === u1 && y2 === v1);
+          if (!sameEdge) continue;
+        }
 
         anyCrossBorder = true;
         unite(a.id, b.id);

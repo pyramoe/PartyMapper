@@ -11,6 +11,7 @@ The editor reads versioned data from the repository. Network acquisition is an e
 | [`data/curated-left.json`](../data/curated-left.json) and [`data/territory-parties.json`](../data/territory-parties.json) | Curated left-wing and separate-territory records merged into the catalog at startup |
 | [`data/north-america-parties.json`](../data/north-america-parties.json) | Supplemental catalog for North America, the Caribbean, and Central America |
 | [`data/world-parties.json`](../data/world-parties.json) | Worldwide catalog covering Asia, Africa, South America, Oceania, Middle East, international organizations (`country: "INT"`, `worldwide: true`), and curated additions |
+| [`data/transnational-parties.json`](../data/transnational-parties.json) | Shared organization metadata, stable national branch IDs, evidence, and references to common artwork |
 | [`data/review.json`](../data/review.json) | Pending candidates available for database review |
 | [`data/logo-index.json`](../data/logo-index.json) and `data/logos/` | Local artwork, variants, and source and license information |
 
@@ -23,6 +24,8 @@ The browser merges these inputs with local custom parties and overrides in [`web
 3. Use optional online commands when a source needs refreshing. [Wikidata](wikidata.md) and [reference acquisition](references.md) explain snapshot and cache handling. The [logo guide](logos.md) covers artwork acquisition and derivatives. Inspect source reports and review proposed changes before committing.
 
 Keep stable IDs, aliases, previous source observations, and documented manual corrections. When resolving identities, check the jurisdiction and full names alongside source identifiers. Treat a missing dissolution date or an entry in a source list as insufficient evidence of current activity. Record the date and source for an activity decision, and preserve uncertainty in review where needed.
+
+The transnational supplement can refer to an existing party by ID or define a new branch with its own country, regions, and evidence. Use `logoId` to point every branch at one entry in the local logo index. A branch with documented historical, uncertain, or banned presence can use `mapSelectable` to appear with its status in the picker. Update the supplement directly and verify every changed branch against the geography and licensing evidence.
 
 Election results, chamber membership, and government roles can come from different dates and should retain their own evidence. Unknown seat counts and reported zero seats carry different meanings. [See the parliamentary guide](parliament.md).
 
