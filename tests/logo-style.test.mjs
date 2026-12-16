@@ -78,6 +78,15 @@ test('background removal leaves enclosed white artwork intact', () => {
   assert.deepEqual([...result.slice(48, 52)], white);
 });
 
+test('automatic raster treatment preserves a white field with an edge-to-edge stripe', () => {
+  const white = [255, 255, 255, 255], green = [53, 126, 119, 255], dark = [26, 26, 26, 255];
+  const pixels = new Uint8ClampedArray(Array.from({ length: 60 }, (_, index) => {
+    if (index === 27) return dark;
+    return index >= 20 && index < 40 ? green : white;
+  }).flat());
+  assert.deepEqual(mapRasterArtwork(pixels, 10, 6, '#1e6b3a'), pixels);
+});
+
 test('transparent corners do not hide a flat raster tile background', () => {
   const clear = [0, 0, 0, 0], white = [255, 255, 255, 255], blue = [0, 0, 200, 255];
   const pixels = Array.from({ length: 49 }, (_, index) =>

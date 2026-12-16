@@ -161,6 +161,23 @@ try {
   assert.ok(logoRendering.noDuplicateAbbreviation&&logoRendering.sourcePreserved&&logoRendering.vectorLogo);
   assert.equal(logoRendering.missingFallback, 'Fixture');
 
+  const flagRendering = await run(async () => {
+    const { logoPresentation } = await import('/web/logo-style.js');
+    const { sanitizeLogoSVG } = await import('/web/svg-sanitize.js');
+    const index = await (await fetch('/data/logo-index.json')).json();
+    const source = index['sy-hts'].logo;
+    const original = sanitizeLogoSVG(await (await fetch(source)).text());
+    const presentation = await logoPresentation(source, '#1E6B3A');
+    const artwork = decodeURIComponent(presentation.source.slice(presentation.source.indexOf(',') + 1));
+    const parser = new DOMParser();
+    const originalSvg = parser.parseFromString(original, 'image/svg+xml');
+    const displaySvg = parser.parseFromString(artwork, 'image/svg+xml');
+    const paint = doc => [...doc.querySelectorAll('rect,circle,path')].map(node =>
+      [node.getAttribute('fill'), node.getAttribute('stroke')]);
+    return JSON.stringify(paint(displaySvg)) === JSON.stringify(paint(originalSvg));
+  });
+  assert.ok(flagRendering, 'The Syria HTS flag should preserve its field, stripe and emblem colors.');
+
   await click('#map-canvas [data-territory="GB"]');
   assert.ok(await query('[data-party-choice="gb-lab"]'));
   await run(() => document.querySelector('[data-party-choice="gb-lab"]').scrollIntoView({ block: 'nearest' }));

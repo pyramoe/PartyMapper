@@ -7,6 +7,7 @@
 
 ## 16 December 2026 — logo rendering and coverage
 
+- Fixed automatic contrast for Syria's HTS flag by preserving fields with edge-to-edge stripes. Compared the old and new treatment across 3,991 distinct catalog SVGs. The same change preserves artwork shared by 24 catalog records across nine files, including the Liberal Party of Honduras flag. Raster artwork with matching painted bands at opposite edges is also preserved. Artwork with more complex SVG backgrounds still needs individual review.
 - Thumbnails and map markers share SVG and raster treatments for contrast and flat backgrounds. White artwork inside a logo survives background removal. If an asset fails to load, its initials can appear in the picker and on the map.
 - Resolved all six broken references in the local logo index. Added sourced artwork for Colombia's Socialist Workers' Party, the Communist Party of Bolivia, Mebyon Kernow, the Cayman Islands National Party and the Caymanian Community Party. Retained the previous artwork evidence.
 - The logo updater checks all five bundled catalogs and can upgrade generic monograms through verified Commons matches. Som Alternativa, the British and New Zealand Communist Leagues and Japan's Socialist Association use initials. Existing monograms elsewhere remain candidates for sourced artwork.

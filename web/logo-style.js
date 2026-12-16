@@ -83,20 +83,29 @@ export function mapSvgArtwork(source,background,mode='auto') {
   const view = (root.getAttribute('viewBox')??'').trim().split(/[ ,]+/).map(Number);
   const width = view.length===4?view[2]:Number.parseFloat(root.getAttribute('width'));
   const height = view.length===4?view[3]:Number.parseFloat(root.getAttribute('height'));
-  let removedWhite = false;
-  for (const node of all) {
-    if (node.closest('clipPath,mask')) continue;
-    if (node.localName !== 'rect' || node.closest('[transform]')) continue;
+  const left = view[0] ?? 0, top = view[1] ?? 0;
+  const rectangles = all.filter(node => node.localName === 'rect' && !node.closest('defs,clipPath,mask,[transform]')).map(node => {
     const color = paintRGB(node.getAttribute('fill'));
     const rectW = node.getAttribute('width') === '100%' ? width : Number.parseFloat(node.getAttribute('width'));
     const rectH = node.getAttribute('height') === '100%' ? height : Number.parseFloat(node.getAttribute('height'));
-    const covers = Math.abs(rectW-width)<Math.max(1,width*0.002)
-      && Math.abs(rectH-height)<Math.max(1,height*0.002)
-      && Number(node.getAttribute('x')??0)===(view[0]??0) && Number(node.getAttribute('y')??0)===(view[1]??0);
-    if (covers && color && (near(color,[255,255,255],20)||near(color,key))) {
+    const spansWidth = Math.abs(rectW-width)<Math.max(1,width*0.002) && Number(node.getAttribute('x')??0)===left;
+    const spansHeight = Math.abs(rectH-height)<Math.max(1,height*0.002) && Number(node.getAttribute('y')??0)===top;
+    return { node, color, rectW, rectH, spansWidth, spansHeight };
+  });
+  const isBackdrop = ({color, spansWidth, spansHeight}) =>
+    spansWidth && spansHeight && color && (near(color,[255,255,255],20)||near(color,key));
+  const backdrop = rectangles.findIndex(isBackdrop);
+  // A stripe extending across the field makes the canvas part of the design.
+  if (mode === 'auto' && backdrop >= 0 && rectangles.slice(backdrop + 1).some(({color, rectW, rectH, spansWidth, spansHeight}) =>
+    color && rectW > 0 && rectH > 0 && spansWidth !== spansHeight && !near(color, rectangles[backdrop].color, 30))) return clean;
+
+  let removedWhite = false;
+  for (const rect of rectangles) {
+    const {node, color, rectW, rectH, spansWidth, spansHeight} = rect;
+    if (isBackdrop(rect)) {
       removedWhite ||= near(color,[255,255,255],20);
       node.remove();
-    } else if (!covers && color && near(color, key) && width > 0 && height > 0 && rectW >= width * 0.75 && rectH >= height * 0.75) {
+    } else if (!(spansWidth && spansHeight) && color && near(color, key) && width > 0 && height > 0 && rectW >= width * 0.75 && rectH >= height * 0.75) {
       // Badge background frame matching the territory color: make fill transparent so auto-recolor never turns it into a solid block
       node.setAttribute('fill', 'none');
     }
@@ -165,6 +174,23 @@ export function mapRasterArtwork(pixels,width,height,background,mode='auto') {
     || (midpoints.every(index => matches(index, edge)) && border.filter(index => matches(index, edge)).length >= border.length * 0.75);
   const removeBackground = flatBorder && (near(edge,[255,255,255],25)||near(edge,key));
   const whiteBackground = removeBackground&&near(edge,[255,255,255],25);
+  if (mode === 'auto' && removeBackground) {
+    const stripe = (first, last) => {
+      const color = colorAt(first);
+      return output[first * 4 + 3] > 245 && !near(color, edge, 40) && matches(last, color);
+    };
+    const spansEdges = (length, first, last) => {
+      const minimum = Math.max(2, Math.ceil(length * 0.02));
+      let consecutive = 0;
+      for (let i = 0; i < length; i++) {
+        consecutive = stripe(first(i), last(i)) ? consecutive + 1 : 0;
+        if (consecutive >= minimum) return true;
+      }
+      return false;
+    };
+    if (spansEdges(height, y => y * width, y => (y + 1) * width - 1)
+      || spansEdges(width, x => x, x => (height - 1) * width + x)) return output;
+  }
   if (removeBackground) {
     const visited = new Uint8Array(width*height), queue = [];
     const enqueue=index=>{if(!visited[index]){visited[index]=1;queue.push(index);}};
