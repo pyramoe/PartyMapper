@@ -31,6 +31,8 @@ Lesotho Economic Freedom Fighters still uses an abbreviation. Several minor bran
 
 The **By European or international affiliation** autofill list includes catalogued affiliations, recognized international organizations such as Volt Europa and MERA25, and worldwide organization records. The Iraqi- and Syrian-dominated Ba’ath factions also appear as separate **listed footprint** choices. Their coverage includes the article’s Western Sahara entries, where a local branch remains unverified. The Iraqi record carries banned status, and the Syria record documents the dissolution of the former ruling party in January 2025. Other choices use active branch records. [Western Sahara country report](https://freedomhouse.org/country/western-sahara/freedom-world/2024) [Iraqi constitution](https://www.constituteproject.org/constitution/Iraq_2005) [EUAA Syria country report](https://www.ecoi.net/en/file/local/2142493/2026_07_EUAA_COI_Report_Syria_Country_Focus.pdf#page=14)
 
+The twelve Europarties are affiliation-only organizations. Their member-country records support affiliation autofill and saved map selections. The territory party pickers and Party Database list national and regional party records.
+
 ## Update conventions
 
 The editor applies explicit ID redirects across its bundled catalogs for Piratenpartij and other verified duplicates. The Dutch Party Picker candidate now resolves to the same entry. The editor uses separate ballots for the consolidated records in Abkhazia, South Ossetia and Northern Cyprus. The tables below reflect the last main source rebuild. Shared names and coalition websites still require individual identity review. See the [duplicate reconciliation work log](WORK.md#16-december-2026--duplicate-party-records).

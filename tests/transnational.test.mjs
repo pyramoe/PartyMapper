@@ -37,7 +37,9 @@ test('bundled transnational entries resolve to the intended selectable ballot an
           ? country.regions.find(region => party.regions.includes(region.id))
           : country;
         assert.ok(scope, id);
-        assert.ok(partyIsAvailable(party, { ...scope, country: country.id }), id);
+        const territory = { ...scope, country: country.id };
+        assert.ok(partyIsAvailable(party, territory, { includeAffiliations: true }), id);
+        assert.equal(partyIsAvailable(party, territory), !group.id.startsWith('eu-'), id);
       }
     }
   }

@@ -283,8 +283,25 @@ try {
   await click('#undo');
   await click('#undo');
 
+  await click('#map-canvas [data-territory="DE"]');
+  await change('input[aria-label="Search parties"]', 'European People', 'input');
+  assert.ok(!await query('[data-party-choice="de-eu-epp"]'));
+  await click('#open-db');
+  await change('select[name="databaseCountry"]', 'DE');
+  await change('input[aria-label="Search parties"]', 'European People', 'input');
+  assert.ok(!await query('[data-party-choice="de-eu-epp"]'));
+  await button('Back to map');
+
   await click('#open-autofill');
   await click('#autofill-empty-only');
+  const missingEuroparties = await run(async () => {
+    const { organizationAffiliation } = await import('/web/transnational.js');
+    const groups = await (await fetch('/data/transnational-parties.json')).json();
+    const available = new Set([...document.querySelector('#autofill-affiliation').options].map(option => option.value));
+    return groups.filter(group => group.id.startsWith('eu-') && !available.has(organizationAffiliation('transnational:' + group.id)))
+      .map(group => group.id);
+  });
+  assert.deepEqual(missingEuroparties, []);
   await change('#autofill-affiliation', "EPP / European People's Party");
   await click('#autofill-affiliation-apply');
   const epp = current(await persisted(saved => current(saved).selections.DE === 'de-eu-epp'));

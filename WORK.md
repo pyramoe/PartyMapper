@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 16 December 2026 — Europarties as affiliations
+
+- Made the twelve Europarties affiliation-only. They can fill their member territories through affiliation autofill. They were removed from the territory pickers, Party Database, and ordinary party selection modes.
+
 ## 16 December 2026 — listed multinational footprints
 
 - Checked the article’s country and area list against the territory picker, including Northern Ireland and the cross-border regional parties. Restored map choices for the listed former branches of existing organizations and the former AUR Moldova name. These choices retain inactive status.

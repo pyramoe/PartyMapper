@@ -695,7 +695,8 @@ function populateAutofillAffiliations() {
   const affCounts = new Map();
   const ideoCounts = new Map();
   const organizations = new Map();
-  const selectable = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto && partyCanBeSelected(party));
+  const selectable = [...new Set(catalog.parties.values())].filter(party =>
+    !party.mergedInto && partyCanBeSelected(party, { includeAffiliations: true }));
   // Sharing a map identity across branches does not make a party an affiliation.
   const worldwide = new Set(selectable.filter(party => party.status === 'active' &&
     (party.country === 'INT' || party.worldwide)).map(transnationalPartyKey));
@@ -710,7 +711,7 @@ function populateAutofillAffiliations() {
       group.parties.push(party);
       organizations.set(value, group);
     }
-    if (!active) continue;
+    if (!active || party.affiliationOnly) continue;
     for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
       affCounts.set(aff, (affCounts.get(aff) ?? 0) + 1);
     }
@@ -764,7 +765,7 @@ function autofillOrganization({ name, parties }, chooseFromMatches) {
     if (considered.has(id)) return assignments.has(id);
     considered.add(id);
     if (emptyOnly && effectiveParty(current, id, country)) return false;
-    const candidates = parties.filter(party => partyIsAvailable(party, territory) &&
+    const candidates = parties.filter(party => partyIsAvailable(party, territory, { includeAffiliations: true }) &&
       (id !== country || !party.regions?.length));
     const local = candidates.filter(party => party.country !== 'INT' && !party.worldwide);
     const chosen = chooseFromMatches(local.length ? local : candidates);
@@ -883,7 +884,7 @@ function territoryIdForParty(party) {
 function nextQuizQuestion() {
   const poolMode = $('quiz-pool')?.value || 'parliament';
   const allReal = [...new Set(catalog.parties.values())].filter(p =>
-    p.status === 'active' && !p.mergedInto && !p.archived && p.logo
+    p.status === 'active' && !p.mergedInto && partyCanBeSelected(p) && p.logo
     && !String(p.evidence || '').includes('Generated vector monogram')
   );
   let pool = allReal;
