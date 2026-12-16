@@ -2176,6 +2176,10 @@
 
 - Added all **18** documented territorial sections of the **International Communist Current (`ICC / International Communist Current`, `Q2404988`, founded January 1975)** across `data/north-america-parties.json` (`mx-icc`, `us-icc`) and `data/world-parties.json` (`be-icc`, `br-icc`, `ec-icc`, `fr-icc`, `de-icc`, `in-icc`, `it-icc`, `nl-icc`, `pe-icc`, `ph-icc`, `es-icc`, `se-icc`, `ch-icc`, `tr-icc`, `gb-icc`, `ve-icc`), preserving territorial publication names (`Révolution Internationale`, `Weltrevolution`, `World Revolution`, `Internationalism`, `Internacionalismo`, `Acción Proletaria`, `Rivoluzione Internazionale`, `Revolución Mundial`, `Wereldrevolutie`, `Internationell Revolution`, `Dünya Devrimi`, `Internasyonalismo`, `Communist Internationalist`), linking all sections to `Q2404988`, and keeping ICC distinct from ICT, ICG, IGCL, IP, and Bordigist ICPs.
 
+## 16 December 2026 — International of Anarchist Federations (IFA / IAF) Full Audit
+
+- Added all **16** current member federations and associated groups of the **International of Anarchist Federations (`IFA / International of Anarchist Federations`, founded 1968; 13th Congress Athens, April 2026)** across `data/north-america-parties.json` (`mx-fam`) and `data/world-parties.json` (`ar-fla` `Q936517`, `br-ifab`, `bg-fakb`, `si-fao`, `fr-fa` `Q3091443` with official Commons SVG `logos/fr-fa.svg`, `de-fda`, `gr-apo`, `it-fai` `Q133813`, `it-fas`, `iq-kaf`, `rs-ks` admitted 2026, `es-fai` `Q952769` with official Commons SVG `logos/es-fai.svg`, `gb-af` `Q516853`, `cz-af`, `cl-falv`), keeping IFA distinct from Anarkismo/ICOA, IWA-AIT, and ICL-CIT, and excluding dissolved Belarus federation.
+
 ## 16 December 2026 — Union of Latin American Parties (UPLA) Full Membership Audit
 
 - Audited all **38** current, associate/permanent guest, observer, and former member parties of the **Union of Latin American Parties (`UPLA / Union of Latin American Parties`)** across `data/parties.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
