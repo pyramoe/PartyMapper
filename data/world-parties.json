@@ -172794,8 +172794,7 @@
     "englishName": "Shoraha",
     "abbreviation": "Shoraha",
     "aliases": [
-      "Shoraha",
-      "Councilist.org"
+      "Shoraha"
     ],
     "formerNames": [],
     "founded": null,
@@ -172814,7 +172813,7 @@
     "internationalAffiliations": [],
     "affiliationStatus": "Independent organization",
     "transnationalId": "transnational:shoraha",
-    "website": "https://councilist.org/",
+    "website": "https://shoraha.org/",
     "qid": null,
     "color": "#0369A1",
     "regions": [],
@@ -172822,12 +172821,12 @@
     "results": [],
     "verifiedAt": "2026-12-16",
     "quality": "curated",
-    "notes": "Independent Persian-language international council communist project (councilist.org) translating Dutch–German Communist Left theory and analyzing Iranian and international workers' struggles. Distinct from Bordigism and Damenism. Selectable worldwide.",
+    "notes": "Independent Persian-language council communist project (shoraha.org) translating Dutch–German Communist Left theory and analyzing Iranian and international workers' struggles; maintains public correspondence with Radencommunisten (councilist.org). Distinct from Bordigism and Damenism. Selectable worldwide.",
     "sources": [
       {
-        "label": "Official website",
-        "url": "https://councilist.org/",
-        "retrievedAt": "2026-12-16T01:30:00.000Z"
+        "label": "Official website (Shoraha)",
+        "url": "https://shoraha.org/",
+        "retrievedAt": "2026-12-16T11:31:00.000Z"
       }
     ]
   },
@@ -173045,6 +173044,52 @@
         "label": "Spanish Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Coordinadora_Sim%C3%B3n_Bol%C3%ADvar",
         "retrievedAt": "2026-12-16T01:36:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "int-radencommunisten",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "nativeName": "Radencommunisten",
+    "englishName": "Council Communists (Radencommunisten)",
+    "abbreviation": "RC-CC",
+    "aliases": [
+      "Council Communist Collective",
+      "councilist.org"
+    ],
+    "formerNames": [],
+    "founded": null,
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Council communism",
+      "Dutch–German Communist Left",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Proletarian internationalism",
+      "Anti-parliamentarism"
+    ],
+    "internationalAffiliations": [],
+    "affiliationStatus": "Independent organization",
+    "transnationalId": "transnational:radencommunisten",
+    "website": "https://councilist.org/",
+    "qid": null,
+    "color": "#0C4A6E",
+    "regions": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "verifiedAt": "2026-12-16",
+    "quality": "curated",
+    "notes": "Independent Dutch/international council communist collective and publication platform (councilist.org) rooted in the Dutch–German Communist Left (KAPD, Pannekoek, Mattick); maintains international exchanges with Shoraha (shoraha.org). Selectable worldwide.",
+    "sources": [
+      {
+        "label": "Official website (councilist.org)",
+        "url": "https://councilist.org/",
+        "retrievedAt": "2026-12-16T11:31:00.000Z"
       }
     ]
   }

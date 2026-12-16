@@ -2270,3 +2270,8 @@
 
 - Fixed `data/logo-index.json` where `world-parties.json` IDs had placeholder monograms shadowing real official logos on matching sibling catalog records, copying the verified official logos onto **10** records: `de-rl` (**Revolutionäre Linke** ← `de-revolinks`), `fr-npa-r`, `bg-bl`, `cy-ykp`, `cy-bkp`, `gb-lu`, `se-fv`, `hu-eb`, `by-bpz`, and `ro-partidul-social-democrat-unit`.
 - Fetched and registered **4** additional verified official logos: `hr-workers-struggle` (*Radnička borba*, `hr.wikipedia.org` `File:Radnicka borba.png`), `it-istituto-onorato-damen` (`www.istitutoonoratodamen.it`), `rs-komunisti-srbije` (`www.komunistisrbije.rs`), and `tr-sykp` (`sykp.org.tr`).
+
+
+## 16 December 2026 — Shoraha & Radencommunisten Correction
+
+- Corrected `int-shoraha` in `data/world-parties.json` to its own website (`https://shoraha.org/`, removing the misattributed `councilist.org` URL/alias) and added `int-radencommunisten` (**Radencommunisten / Council Communist Collective**, `https://councilist.org/`, `worldwide: true`) as its own separate worldwide-selectable council communist organization.
