@@ -6,14 +6,15 @@ The editor reads versioned data from the repository. Network acquisition is an e
 
 | Input | Purpose |
 | --- | --- |
-| [`data/geography.json`](../data/geography.json) | Selectable territory and subdivision IDs, geometry, and map context |
-| [`data/parties.json`](../data/parties.json) | Main imported party catalog generated from local snapshots and existing decisions |
-| [`data/curated-left.json`](../data/curated-left.json) and [`data/territory-parties.json`](../data/territory-parties.json) | Curated records merged into the catalog at startup |
-| [`data/north-america-parties.json`](../data/north-america-parties.json) | Supplemental catalog for North America, the Caribbean, and supported Central American territories |
+| [`data/geography.json`](../data/geography.json) | Selectable worldwide territory and subdivision IDs, geometry, and map context |
+| [`data/parties.json`](../data/parties.json) | Main imported European party catalog generated from local snapshots and existing decisions |
+| [`data/curated-left.json`](../data/curated-left.json) and [`data/territory-parties.json`](../data/territory-parties.json) | Curated left-wing and separate-territory records merged into the catalog at startup |
+| [`data/north-america-parties.json`](../data/north-america-parties.json) | Supplemental catalog for North America, the Caribbean, and Central America |
+| [`data/world-parties.json`](../data/world-parties.json) | Worldwide catalog covering Asia, Africa, South America, Oceania, Middle East, international organizations (`country: "INT"`, `worldwide: true`), and curated additions |
 | [`data/review.json`](../data/review.json) | Pending candidates available for database review |
 | [`data/logo-index.json`](../data/logo-index.json) and `data/logos/` | Local artwork, variants, and source and license information |
 
-The browser merges these inputs with local custom parties and overrides. Geographic assignments refer to stable territory and party IDs. IndexedDB stores the user's workspace independently from the bundled data.
+The browser merges these inputs with local custom parties and overrides in [`web/state.js`](../web/state.js) (`mergeCatalog`). Records marked `distinctOrganization: true` are never collapsed by shared `nativeName` or Wikidata `qid` (used, for example, for the five organizationally independent Bordigist International Communist Parties). Borderless international organizations marked `worldwide: true` (or `country: "INT"`) are selectable in any territory worldwide. Contiguous cross-border rendering for single-identity multinational parties is controlled by `transnationalId` and [`web/transnational.js`](../web/transnational.js). IndexedDB stores the user's workspace independently from the bundled data.
 
 ## Rebuild or refresh
 

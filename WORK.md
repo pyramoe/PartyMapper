@@ -2303,3 +2303,8 @@
 ## 16 December 2026 — Remove Class War (South Asia)
 
 - Removed `int-class-war-south-asia` from `data/world-parties.json` and `data/logo-index.json`.
+
+
+## 16 December 2026 — README, Docs, and Website Metadata Refresh
+
+- Updated `web/index.html` (`<title>`, `<meta name="description">`, `keywords`, `theme-color`, `canonical`, Open Graph & Twitter metadata, and header/autofill/quiz titles), `package.json` (`description`), `README.md`, `docs/geography.md`, and `docs/data-maintenance.md` to reflect worldwide coverage (**238 countries and territories**, **262 regional subdivisions**, **7,500+ active political parties**, **14 worldwide-selectable international organizations**, **8,695+ locally bundled logos**), contiguous multinational party rendering, and `distinctOrganization` / `worldwide` catalog conventions.

@@ -5,13 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Moaaz Saadsson">
   <meta name="copyright" content="Copyright © 2026 Moaaz Saadsson">
-  <meta name="description" content="Interactive European, US, and Canadian political party map editor with regional subdivisions, border-fitted logos, and high-resolution SVG/PNG/PDF export.">
-  <meta property="og:title" content="PartyMapper — Political Map Editor">
-  <meta property="og:description" content="Create, customize, and export European, US, and Canadian political party maps with regional subdivisions and border-fitted logos.">
+  <meta name="theme-color" content="#1e293b">
+  <meta name="description" content="Offline-first worldwide political party map editor covering 238 countries and territories, 262 subdivisions, and 7,500+ active political parties with border-fitted logos, transnational grouping, and 8K SVG/PNG/PDF export.">
+  <meta name="keywords" content="political map editor, world political parties, election map, party logos, Europe, Americas, Asia, Africa, Oceania, SVG map export">
+  <link rel="canonical" href="https://partymapper.pyramoe.com/">
+  <meta property="og:site_name" content="PartyMapper">
+  <meta property="og:title" content="PartyMapper — World Political Party Map Editor">
+  <meta property="og:description" content="Create, customize, and export worldwide political party maps across 238 countries and territories with regional subdivisions, contiguous multinational parties, and border-fitted logos.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://partymapper.pyramoe.com/">
   <meta name="twitter:card" content="summary">
-  <title>PartyMapper — Political Map Editor</title>
+  <meta name="twitter:title" content="PartyMapper — World Political Party Map Editor">
+  <meta name="twitter:description" content="Offline-first worldwide political party map editor with 7,500+ active parties, 262 regional subdivisions, and 8K SVG/PNG/PDF export.">
+  <title>PartyMapper — World Political Party Map Editor</title>
   <link rel="icon" href="/web/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/web/style.css">
   <link rel="stylesheet" href="/web/parties.css">
@@ -21,7 +27,7 @@
   <header class="topbar">
     <a class="brand" href="/" aria-label="PartyMapper home"><img src="/web/mark.svg" alt=""><span>PartyMapper</span><span class="brand-badge">World</span></a>
     <div class="top-actions">
-      <button id="open-quiz" class="button" title="Play the European Party Logo Quiz">Logo quiz</button>
+      <button id="open-quiz" class="button" title="Play the World Party Logo Quiz">Logo quiz</button>
       <button id="theme" class="button icon-button" title="Toggle color theme" aria-label="Toggle color theme">◐</button>
       <button id="open-settings" class="button">Map settings</button>
       <button id="copy-map-link" class="button" title="Copy a shareable link to this map">Copy map link</button>
@@ -77,7 +83,7 @@
             <button type="button" data-colour-choice="ep" aria-pressed="false" title="Color territories by European Parliament group">EP group</button>
             <button type="button" data-colour-choice="spectrum" aria-pressed="false" title="Color territories by political spectrum (Far-left to Far-right)">Spectrum</button>
           </div>
-          <button id="open-autofill" class="button" title="Auto-fill Europe by largest party, EP group, affiliation, or position">Auto-fill</button>
+          <button id="open-autofill" class="button" title="Auto-fill territories worldwide by largest party, government role, EP group, affiliation, or position">Auto-fill</button>
           <button id="open-stats" class="button" title="View map breakdown by EP group, position, and ideology">Stats</button>
           <button id="undo" class="button icon-button" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button>
           <button id="redo" class="button icon-button" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>
@@ -155,7 +161,7 @@
   <dialog id="autofill-dialog" aria-labelledby="autofill-title">
     <div class="dialog-header"><h2 id="autofill-title">Auto-fill map</h2><button class="button icon-button" data-close aria-label="Close auto-fill">×</button></div>
     <div class="dialog-body autofill-body">
-      <p class="autofill-lead">Fill matching European territories in one click. Every action can be undone with <kbd>Ctrl+Z</kbd>.</p>
+      <p class="autofill-lead">Fill matching territories in one click. Every action can be undone with <kbd>Ctrl+Z</kbd>.</p>
       <div class="autofill-options">
         <label class="check"><input type="checkbox" id="autofill-empty-only" checked> Only fill unselected territories</label>
         <label class="check"><input type="checkbox" id="autofill-random-tie"> Pick randomly among matches</label>
@@ -240,11 +246,11 @@
   </dialog>
   <dialog id="quiz-dialog" aria-labelledby="quiz-title">
     <div class="dialog-header">
-      <h2 id="quiz-title">European Party Logo Quiz</h2>
+      <h2 id="quiz-title">World Party Logo Quiz</h2>
       <div class="dialog-header-actions">
         <select id="quiz-pool" aria-label="Quiz difficulty">
           <option value="parliament">Parliamentary parties</option>
-          <option value="all">All Europe (Hard)</option>
+          <option value="all">All World (Hard)</option>
           <option value="left">Left &amp; Socialist</option>
         </select>
         <button class="button icon-button" data-close aria-label="Close quiz">×</button>
