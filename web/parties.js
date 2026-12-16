@@ -139,12 +139,16 @@ export function searchParty(party, query) {
   return tokens.every((token) => values.some((name) => name.includes(token)) || initials.includes(token));
 }
 
+export function partyCanBeSelected(party) {
+  return !isArchived(party) && (party.status === "active" || party.mapSelectable === true);
+}
+
 export function partyIsAvailable(party, territory) {
   const region = String(territory?.id || "").toUpperCase();
   const separate = Array.isArray(territory?.partyCountries) && territory.partyCountries.length > 0;
   const partyCountry = String(party.country || "").toUpperCase();
   const regions = array(party.regions).map((code) => String(code).toUpperCase());
-  if (isArchived(party) || (party.status !== "active" && party.mapSelectable !== true)) return false;
+  if (!partyCanBeSelected(party)) return false;
   if (party.worldwide === true || partyCountry === "INT") {
     const countries = separate ? territory.partyCountries : [territory?.country || region];
     return Boolean(territory) && !countries.some(country => party.excludedCountries?.includes(country));

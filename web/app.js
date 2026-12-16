@@ -1,8 +1,8 @@
 import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, visibleTerritories } from './map.js';
-import { createPartyPanel, normalizeSearch, partyIsAvailable, sanitizeLogo } from './parties.js';
+import { createPartyPanel, normalizeSearch, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties } from './export.js';
-import { transnationalRecords } from './transnational.js';
+import { transnationalPartyKey, transnationalRecords } from './transnational.js';
 
 const $ = id => document.getElementById(id);
 const selectionsHistory = new Map();
@@ -694,7 +694,18 @@ function populateAutofillAffiliations() {
   const ideoSelect = $('autofill-ideology');
   const affCounts = new Map();
   const ideoCounts = new Map();
+  const organizations = new Map();
   for (const party of new Set(catalog.parties.values())) {
+    if (!party.mergedInto && partyCanBeSelected(party)) {
+      const key = transnationalPartyKey(party);
+      if (party.transnationalId || key !== party.id || party.country === 'INT' || party.worldwide) {
+        const value = 'organization:' + key;
+        const group = organizations.get(value) ?? { name: party.englishName || party.nativeName, parties: [] };
+        group.name = party.transnationalName || group.name;
+        group.parties.push(party);
+        organizations.set(value, group);
+      }
+    }
     if (party.status !== 'active' || party.mergedInto || party.archived) continue;
     for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
       affCounts.set(aff, (affCounts.get(aff) ?? 0) + 1);
@@ -704,11 +715,28 @@ function populateAutofillAffiliations() {
     }
   }
   if (select) {
-    const options = [...affCounts.entries()]
+    const previous = select.value;
+    const affiliations = document.createElement('optgroup');
+    affiliations.label = 'European and international affiliations';
+    affiliations.append(...[...affCounts.entries()]
       .filter(([, n]) => n >= 2)
       .sort((a, b) => b[1] - a[1] || sortNames.compare(a[0], b[0]))
-      .map(([name, n]) => new Option(`${name} (${n})`, name));
-    select.replaceChildren(...options);
+      .map(([name, n]) => new Option(`${name} (${n})`, name)));
+    const transnational = document.createElement('optgroup');
+    transnational.label = 'Transnational parties and organizations';
+    const nameCounts = new Map();
+    for (const { name } of organizations.values()) nameCounts.set(name, (nameCounts.get(name) ?? 0) + 1);
+    transnational.append(...[...organizations.entries()]
+      .sort(([, a], [, b]) => sortNames.compare(a.name, b.name))
+      .map(([value, { name, parties }]) => {
+        const historical = parties.every(party => ['defunct', 'inactive'].includes(party.status));
+        const area = nameCounts.get(name) > 1 ? [...new Set(parties.map(party => party.country))].sort().join(', ') : '';
+        const qualifiers = [area, historical && 'historical'].filter(Boolean).join(' · ');
+        return new Option(qualifiers ? `${name} (${qualifiers})` : name, value);
+      }));
+    select.replaceChildren(transnational, affiliations);
+    if ([...select.options].some(option => option.value === previous)) select.value = previous;
+    else if (affiliations.firstChild) select.value = affiliations.firstChild.value;
   }
   if (ideoSelect) {
     const options = [...ideoCounts.entries()]
@@ -717,6 +745,52 @@ function populateAutofillAffiliations() {
       .map(([name, n]) => new Option(`${name} (${n})`, name));
     ideoSelect.replaceChildren(...options);
   }
+  return organizations;
+}
+
+function completeAutofill(label, emptyOnly, count, apply) {
+  if (!count) {
+    showToast(`No matching ${emptyOnly ? 'unselected ' : ''}territories for ${label}`);
+    return;
+  }
+  updateMap(apply);
+  $('autofill-dialog')?.close();
+  showToast(`Filled ${count} ${count === 1 ? 'territory' : 'territories'} (${label}) — Ctrl+Z to undo`);
+}
+
+function autofillOrganization({ name, parties }, chooseFromMatches) {
+  const current = config();
+  const emptyOnly = $('autofill-empty-only').checked;
+  const assignments = new Map();
+  const considered = new Set();
+  const pick = territory => {
+    const { id, country } = territory;
+    if (considered.has(id)) return assignments.has(id);
+    considered.add(id);
+    if (emptyOnly && effectiveParty(current, id, country)) return false;
+    const candidates = parties.filter(party => partyIsAvailable(party, territory) &&
+      (id !== country || !party.regions?.length));
+    const local = candidates.filter(party => party.country !== 'INT' && !party.worldwide);
+    const chosen = chooseFromMatches(local.length ? local : candidates);
+    if (chosen) assignments.set(id, [territory, chosen.id]);
+    return Boolean(chosen);
+  };
+  const targets = new Set(visibleTerritories(geography, current).filter(unit => !unit.hideMarker).map(unit => unit.selectionId));
+  for (const id of targets) {
+    const territory = territories.get(id);
+    if (!territory) continue;
+    const regions = id === territory.country ? regularRegions(territory) : [];
+    if (!(regions.length && subdivided(current, id)) && pick(territory)) continue;
+    for (const region of regions) pick(territories.get(region.id));
+  }
+  completeAutofill(name, emptyOnly, assignments.size, item => {
+    for (const [territory, partyId] of assignments.values()) {
+      const { id, country } = territory;
+      if (isSeparateTerritory(territory)) item.selections[id] = partyId;
+      else if (id === country) assignNationalParty(item, country, partyId);
+      else assignRegionalParty(item, country, [id], partyId);
+    }
+  });
 }
 
 function runAutofill(label, pickBest, options = {}) {
@@ -762,12 +836,7 @@ function runAutofill(label, pickBest, options = {}) {
       assignments.push([targetId, chosen.id]);
     }
   }
-  const totalCount = assignments.length + scopedAssignments.length;
-  if (!totalCount) {
-    showToast(`No matching ${emptyOnly ? 'unselected ' : ''}territories for ${label}`);
-    return;
-  }
-  updateMap(item => {
+  completeAutofill(label, emptyOnly, assignments.length + scopedAssignments.length, item => {
     item.nationalScopes ??= {};
     for (const [tid, pid] of assignments) item.selections[tid] = pid;
     for (const { countryId, covered, partyId, extraPicks } of scopedAssignments) {
@@ -777,8 +846,6 @@ function runAutofill(label, pickBest, options = {}) {
       delete item.selections[countryId];
     }
   });
-  $('autofill-dialog')?.close();
-  showToast(`Filled ${totalCount} ${totalCount === 1 ? 'territory' : 'territories'} (${label}) — Ctrl+Z to undo`);
 }
 
 function pickRandomPartyForActive() {
@@ -1460,8 +1527,12 @@ function bindEvents() {
       }
     };
   }
+  let autofillOrganizations;
   if ($('open-autofill')) {
-    $('open-autofill').onclick = () => { populateAutofillAffiliations(); $('autofill-dialog').showModal(); };
+    $('open-autofill').onclick = () => {
+      autofillOrganizations = populateAutofillAffiliations();
+      $('autofill-dialog').showModal();
+    };
   }
   const chooseFromMatches = list => {
     if (!list.length) return null;
@@ -1550,6 +1621,11 @@ function bindEvents() {
     $('autofill-affiliation-apply').onclick = () => {
       const aff = $('autofill-affiliation').value;
       if (!aff) return;
+      const organization = autofillOrganizations?.get(aff);
+      if (organization) {
+        autofillOrganization(organization, chooseFromMatches);
+        return;
+      }
       runAutofill(aff.split(' / ')[0], list => chooseFromMatches(list.filter(p =>
         (p.europeanAffiliations ?? []).includes(aff) || (p.internationalAffiliations ?? []).includes(aff)
       )));

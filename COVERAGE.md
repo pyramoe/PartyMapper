@@ -29,6 +29,8 @@ The French map uses Pyrénées-Atlantiques and Pyrénées-Orientales as administ
 
 Lesotho Economic Freedom Fighters, Adalat, the General Jewish Labour Bund and World Agudath Israel still use abbreviations. Several historical organizations and minor branches also lack a verified official website. The Saoradh and Progressive Labor Party artwork comes from their official sites, with reuse terms unconfirmed. The [logo index](data/logo-index.json) records the source and available license evidence.
 
+The **By European or international affiliation** autofill menu includes every organization in the supplement, plus the catalog’s other recognized transnational and worldwide organizations. Organization choices use the same country and regional availability as manual selection, including historical records explicitly enabled for maps.
+
 ## Update conventions
 
 The editor applies explicit ID redirects across its bundled catalogs for Piratenpartij and other verified duplicates. The Dutch Party Picker candidate now resolves to the same entry. The editor uses separate ballots for the consolidated records in Abkhazia, South Ossetia and Northern Cyprus. The tables below reflect the last main source rebuild. Shared names and coalition websites still require individual identity review. See the [duplicate reconciliation work log](WORK.md#16-december-2026--duplicate-party-records).

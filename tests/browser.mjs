@@ -253,6 +253,55 @@ try {
   await click('#undo');
 
   await click('#map-canvas [data-territory="ES"]');
+  await change('input[aria-label="Search parties"]', 'Partido Comunista de España', 'input');
+  await click('[data-party-choice="es-pce"]');
+  await click('#open-autofill');
+  const missingOrganizations = await run(async () => {
+    const groups = await (await fetch('/data/transnational-parties.json')).json();
+    const options = new Set([...document.querySelectorAll('#autofill-affiliation optgroup[label="Transnational parties and organizations"] option')].map(option => option.value));
+    return groups.filter(group => !options.has('organization:transnational:' + group.id)).map(group => group.id);
+  });
+  assert.deepEqual(missingOrganizations, []);
+  assert.ok(await query('#autofill-affiliation optgroup[label="European and international affiliations"] option'));
+  const socialistOptions = await run(() => [...document.querySelectorAll('#autofill-affiliation option')]
+    .filter(option => ['organization:transnational:fr-ps', 'organization:transnational:ie-sp'].includes(option.value))
+    .map(option => option.textContent));
+  assert.equal(new Set(socialistOptions).size, 2);
+  await change('#autofill-affiliation', 'organization:transnational:pnv');
+  await click('#autofill-affiliation-apply');
+  const emptyOnly = current(await persisted(saved => current(saved).selections['FR-64'] === 'fr-pnv'));
+  assert.equal(emptyOnly.selections.ES, 'es-pce');
+  assert.equal(emptyOnly.selections['ES-PV'], undefined);
+  await click('#undo');
+
+  await click('#open-autofill');
+  await click('#autofill-empty-only');
+  await click('#autofill-affiliation-apply');
+  const overwrite = current(await persisted(saved => current(saved).selections['ES-PV'] === 'es-pnv'));
+  assert.equal(overwrite.selections['FR-64'], 'fr-pnv');
+  assert.equal(overwrite.selections.ES, 'es-pce');
+  assert.equal(overwrite.selections.FR, undefined);
+  assert.equal(await run(() => document.querySelectorAll('#map-canvas [data-map-label="FR-64"], #map-canvas [data-map-label="ES-PV"]').length), 1);
+  await click('#undo');
+  await click('#undo');
+
+  await click('#open-autofill');
+  await click('#autofill-empty-only');
+  await change('#autofill-affiliation', 'organization:transnational:adalat');
+  assert.match(await run(() => document.querySelector('#autofill-affiliation').selectedOptions[0].textContent), /historical/);
+  await click('#autofill-affiliation-apply');
+  await persisted(saved => current(saved).selections.AZ === 'az-adalat-1917' && current(saved).selections.IR === 'ir-adalat-1917');
+  await click('#undo');
+
+  await click('#open-autofill');
+  await change('#autofill-affiliation', 'organization:transnational:eu-epp');
+  await click('#autofill-affiliation-apply');
+  const epp = current(await persisted(saved => current(saved).selections.DE === 'de-eu-epp'));
+  assert.equal(epp.selections.FR, 'fr-eu-epp');
+  assert.equal(epp.selections.GB, undefined);
+  await click('#undo');
+
+  await click('#map-canvas [data-territory="ES"]');
   assert.ok(await query('[data-scope-filter="national"]'));
   assert.ok(await query('[data-scope-filter="regional"]'));
   await change('input[aria-label="Search parties"]', 'Candidatura', 'input');

@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 16 December 2026 — transnational autofill
+
+- Added all 65 catalog organizations to the affiliation autofill menu, along with existing recognized cross-border and worldwide organizations. Autofill uses each branch’s existing availability, preserves regional scope in National view, and includes selectable historical records.
+- Verified that choosing the Basque Nationalist Party fills its eligible French and Spanish regions, respects the empty-only setting, and preserves the national assignment outside those regions.
+
 ## 16 December 2026 — transnational political parties
 
 - Reviewed the current, former and European-level parties in the linked list. The offline supplement supplies 65 organization identities and 495 ballot or international map records, including existing branch IDs. It adds the French branches of the Basque Nationalist Party and Republican Left of Catalonia, the Flemish Forum for Democracy branch, the Canadian American Communist Party chapter, and other listed branches. [Source revision](https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283) [Catalog](data/transnational-parties.json)
