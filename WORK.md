@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 16 December 2026 — restore Europarty member autofill
+
+- Restored all twelve Europarties to the ordinary affiliation path. Autofill chooses eligible national or regional member parties from the catalog’s affiliation tags. Removed the temporary Europarty country records and their direct autofill routing.
+- Older maps and imported packages convert temporary selections to eligible members for the same territory. The Germany EPP regression test verifies CDU and CSU fills, including Bavaria’s regional scope.
+
 ## 16 December 2026 — Europarties as affiliations
 
 - Made the twelve Europarties affiliation-only. They can fill their member territories through affiliation autofill. They were removed from the territory pickers, Party Database, and ordinary party selection modes.

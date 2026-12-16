@@ -120,19 +120,27 @@ const ORGANIZATION_AFFILIATIONS = new Map([
   ['transnational:ict', 'ICT / Internationalist Communist Tendency'],
   ['transnational:igcl', 'IGCL / International Group of the Communist Left'],
   ['transnational:internationalist-perspective', 'IP / Internationalist Perspective'],
-  ['transnational:eu-alde', 'ALDE / Alliance of Liberals and Democrats for Europe'],
-  ['transnational:eu-ecpp', 'ECPP / European Christian Political Party'],
-  ['transnational:eu-ecr', 'ECR / European Conservatives and Reformists'],
-  ['transnational:eu-edp', 'EDP / European Democratic Party'],
-  ['transnational:eu-efa', 'EFA / European Free Alliance'],
-  ['transnational:eu-egp', 'EGP / European Green Party'],
-  ['transnational:eu-ela', 'ELA / European Left Alliance for the People and the Planet'],
-  ['transnational:eu-epp', "EPP / European People's Party"],
-  ['transnational:eu-esn', 'ESN / Europe of Sovereign Nations'],
-  ['transnational:eu-patriots', 'PfE / Patriots for Europe'],
-  ['transnational:eu-pel', 'PEL / Party of the European Left'],
-  ['transnational:eu-pes', 'PES / Party of European Socialists'],
 ]);
+
+const RETIRED_EUROPARTY_AFFILIATIONS = new Map([
+  ['eu-alde', 'ALDE / Alliance of Liberals and Democrats for Europe'],
+  ['eu-ecpp', 'ECPP / European Christian Political Party'],
+  ['eu-ecr', 'ECR / European Conservatives and Reformists'],
+  ['eu-edp', 'EDP / European Democratic Party'],
+  ['eu-efa', 'EFA / European Free Alliance'],
+  ['eu-egp', 'EGP / European Green Party'],
+  ['eu-ela', 'ELA / European Left Alliance for the People and the Planet'],
+  ['eu-epp', "EPP / European People's Party"],
+  ['eu-esn', 'ESN / Europe of Sovereign Nations'],
+  ['eu-patriots', 'PfE / Patriots for Europe'],
+  ['eu-pel', 'PEL / Party of the European Left'],
+  ['eu-pes', 'PES / Party of European Socialists'],
+]);
+
+export function retiredEuropartyAffiliation(partyId) {
+  const suffix = /^[a-z]{2,3}-(eu-[a-z]+)$/.exec(partyId)?.[1];
+  return RETIRED_EUROPARTY_AFFILIATIONS.get(suffix);
+}
 
 export function organizationAffiliation(key) {
   return ORGANIZATION_AFFILIATIONS.get(key);

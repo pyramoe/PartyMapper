@@ -294,19 +294,17 @@ try {
 
   await click('#open-autofill');
   await click('#autofill-empty-only');
-  const missingEuroparties = await run(async () => {
-    const { organizationAffiliation } = await import('/web/transnational.js');
-    const groups = await (await fetch('/data/transnational-parties.json')).json();
-    const available = new Set([...document.querySelector('#autofill-affiliation').options].map(option => option.value));
-    return groups.filter(group => group.id.startsWith('eu-') && !available.has(organizationAffiliation('transnational:' + group.id)))
-      .map(group => group.id);
-  });
-  assert.deepEqual(missingEuroparties, []);
+  const abbreviations = await run(() => [...document.querySelector('#autofill-affiliation').options]
+    .map(option => option.value.split(' / ')[0]));
+  for (const abbreviation of ['ALDE', 'ESN', 'ECPP', 'ECR', 'EDP', 'EFA', 'EGP', 'ELA', 'EPP', 'PES', 'PEL', 'PfE']) {
+    assert.ok(abbreviations.includes(abbreviation), abbreviation);
+  }
   await change('#autofill-affiliation', "EPP / European People's Party");
   await click('#autofill-affiliation-apply');
-  const epp = current(await persisted(saved => current(saved).selections.DE === 'de-eu-epp'));
-  assert.equal(epp.selections.FR, 'fr-eu-epp');
-  assert.equal(epp.selections.GB, undefined);
+  const epp = current(await persisted(saved => current(saved).selections['DE-0'] === 'de-cdu'));
+  assert.equal(epp.selections['DE-BY'], 'de-csu');
+  assert.equal(epp.selections.FR, 'fr-lr');
+  assert.ok(Object.values(epp.selections).every(id => !/^[a-z]{2,3}-eu-/.test(id)));
   await click('#undo');
 
   await click('#open-autofill');
@@ -505,9 +503,11 @@ try {
   await run(() => document.getElementById('open-export').click());
   await run(() => {
     const file = new File([JSON.stringify({ version: 1, map: {
-      name: 'Portable map', mode: 'custom', selections: { ES: 'es-pce', 'ES-CT': 'es-cup' },
+      name: 'Portable map', mode: 'custom',
+      selections: { ES: 'es-pce', 'ES-CT': 'es-cup', DE: 'de-eu-epp', SI: 'si-eu-esn' },
       subdivisions: { ES: true }
-    } })], 'portable.json', { type: 'application/json' });
+    }, parties: [{ id: 'de-eu-epp', nativeName: 'European People’s Party', country: 'DE', status: 'active' }] })],
+    'portable.json', { type: 'application/json' });
     const data = new DataTransfer();
     data.items.add(file);
     const input = document.getElementById('import-file');
@@ -516,6 +516,10 @@ try {
   });
   const restored = await persisted(data => current(data).name === 'Portable map');
   assert.equal(current(restored).selections['ES-CT'], 'es-cup');
+  assert.equal(current(restored).selections['DE-0'], 'de-cdu');
+  assert.equal(current(restored).selections['DE-BY'], 'de-csu');
+  assert.equal(current(restored).selections.SI, undefined);
+  assert.equal(restored.custom['de-eu-epp'], undefined);
   assert.equal(current(restored).subdivisions.ES, true);
   assert.ok(await query('#map-canvas [data-territory="ES-CT"]'));
 

@@ -139,13 +139,12 @@ export function searchParty(party, query) {
   return tokens.every((token) => values.some((name) => name.includes(token)) || initials.includes(token));
 }
 
-export function partyCanBeSelected(party, { includeAffiliations = false } = {}) {
-  return (includeAffiliations || !party.affiliationOnly) &&
-    !isArchived(party) && (party.status === "active" || party.mapSelectable === true);
+export function partyCanBeSelected(party) {
+  return !isArchived(party) && (party.status === "active" || party.mapSelectable === true);
 }
 
-export function partyIsAvailable(party, territory, options) {
-  if (!partyCanBeSelected(party, options)) return false;
+export function partyIsAvailable(party, territory) {
+  if (!partyCanBeSelected(party)) return false;
   const region = String(territory?.id || "").toUpperCase();
   const separate = Array.isArray(territory?.partyCountries) && territory.partyCountries.length > 0;
   const partyCountry = String(party.country || "").toUpperCase();
@@ -806,8 +805,7 @@ export function createPartyPanel(root, actions) {
   }
 
   function allEligible() {
-    if (databaseOpen) return state.parties.filter(party => !party.affiliationOnly &&
-      (!filters.databaseCountry || party.country === filters.databaseCountry));
+    if (databaseOpen) return filters.databaseCountry ? state.parties.filter((party) => party.country === filters.databaseCountry) : state.parties;
     return state.territory ? state.parties.filter((party) => partyIsAvailable(party, state.territory)) : [];
   }
 
@@ -932,9 +930,6 @@ export function createPartyPanel(root, actions) {
         databaseOpen ? party.country : null,
       ]).join(" · ");
       const tags = [];
-      if (party.transnationalScope === "European-level affiliation") {
-        tags.push(el("span", { className: "pm-party-tag" }, party.transnationalScope));
-      }
       if (party.mapSelectable && party.status !== "active") {
         const status = party.status === "defunct" ? "Historical" : titleCase(party.status);
         tags.push(el("span", { className: "pm-party-tag" }, status));

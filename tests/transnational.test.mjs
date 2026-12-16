@@ -20,6 +20,7 @@ const territories = new Map([...countries, ...geography.countries.flatMap(countr
   country.regions.map(region => [region.id, { ...region, country: country.id }]))]);
 
 test('bundled transnational entries resolve to the intended selectable ballot and shared branding', () => {
+  assert.ok(groups.every(group => !group.id.startsWith('eu-')));
   for (const group of groups) {
     const key = `transnational:${group.id}`;
     assert.ok(group.members.length && group.wikipedia && group.sources.length, key);
@@ -37,9 +38,7 @@ test('bundled transnational entries resolve to the intended selectable ballot an
           ? country.regions.find(region => party.regions.includes(region.id))
           : country;
         assert.ok(scope, id);
-        const territory = { ...scope, country: country.id };
-        assert.ok(partyIsAvailable(party, territory, { includeAffiliations: true }), id);
-        assert.equal(partyIsAvailable(party, territory), !group.id.startsWith('eu-'), id);
+        assert.ok(partyIsAvailable(party, { ...scope, country: country.id }), id);
       }
     }
   }

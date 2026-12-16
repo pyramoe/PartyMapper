@@ -1,8 +1,8 @@
-import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
+import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, visibleTerritories } from './map.js';
 import { createPartyPanel, normalizeSearch, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties } from './export.js';
-import { organizationAffiliation, transnationalPartyKey, transnationalRecords } from './transnational.js';
+import { organizationAffiliation, retiredEuropartyAffiliation, transnationalPartyKey, transnationalRecords } from './transnational.js';
 
 const $ = id => document.getElementById(id);
 const selectionsHistory = new Map();
@@ -65,7 +65,8 @@ async function localData(path, fallback) {
 
 function rebuildCatalog() {
   const resolvedReview = review.filter(party => party.mergedInto || Object.hasOwn(state.overrides, party.id));
-  const merged = mergeCatalog([...imported, ...resolvedReview], curated, state.overrides, state.custom, logos);
+  const custom = Object.fromEntries(Object.entries(state.custom ?? {}).filter(([id]) => !retiredEuropartyAffiliation(id)));
+  const merged = mergeCatalog([...imported, ...resolvedReview], curated, state.overrides, custom, logos);
   for (const [alias, id] of merged.aliases) merged.parties.set(alias, merged.parties.get(id));
   state.favorites = [...new Set(state.favorites.map(id => merged.aliases.get(id) ?? id))];
   catalog = merged;
@@ -591,6 +592,43 @@ function comparePartySize(a, b) {
     || (partyEpGroups(b).length ? 1 : 0) - (partyEpGroups(a).length ? 1 : 0);
 }
 
+function hasAffiliation(party, label) {
+  return (party.europeanAffiliations ?? []).includes(label) || (party.internationalAffiliations ?? []).includes(label);
+}
+
+function migrateEuropartySelections(item) {
+  let active;
+  for (const [id, partyId] of Object.entries(item.selections)) {
+    const affiliation = retiredEuropartyAffiliation(partyId);
+    if (!affiliation) continue;
+    active ??= [...new Set(catalog.parties.values())].filter(party =>
+      party.status === 'active' && !party.mergedInto && partyCanBeSelected(party)).sort(comparePartySize);
+    const members = active.filter(party => hasAffiliation(party, affiliation));
+    const territory = territories.get(id);
+    const national = id === territory?.country;
+    const replacement = territory && members.find(party =>
+      (!national || !party.regions?.length) && partyIsAvailable(party, territory));
+    if (replacement) {
+      item.selections[id] = replacement.id;
+    } else if (isRegion(territory)) {
+      removeRegionalOverride(item, id, territory.country);
+    } else {
+      const scope = item.nationalScopes?.[id];
+      const restricted = scope?.length && !scopedSplit(item, id);
+      delete item.selections[id];
+      if (national) {
+        for (const region of regularRegions(territory)) {
+          if (item.selections[region.id] || (restricted && !scope.includes(region.id))) continue;
+          const member = members.find(party => partyIsAvailable(party, territories.get(region.id)));
+          if (member) assignRegionalParty(item, id, [region.id], member.id, true);
+        }
+      }
+      if (scope && !item.nationalScopes[id].some(region => item.selections[region])) delete item.nationalScopes[id];
+    }
+  }
+  return Boolean(active);
+}
+
 function pickEpForTerritory(list, territory) {
   const fallbackId = REGIONAL_EP_FALLBACK[territory?.id];
   if (fallbackId) {
@@ -695,8 +733,7 @@ function populateAutofillAffiliations() {
   const affCounts = new Map();
   const ideoCounts = new Map();
   const organizations = new Map();
-  const selectable = [...new Set(catalog.parties.values())].filter(party =>
-    !party.mergedInto && partyCanBeSelected(party, { includeAffiliations: true }));
+  const selectable = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto && partyCanBeSelected(party));
   // Sharing a map identity across branches does not make a party an affiliation.
   const worldwide = new Set(selectable.filter(party => party.status === 'active' &&
     (party.country === 'INT' || party.worldwide)).map(transnationalPartyKey));
@@ -711,7 +748,7 @@ function populateAutofillAffiliations() {
       group.parties.push(party);
       organizations.set(value, group);
     }
-    if (!active || party.affiliationOnly) continue;
+    if (!active) continue;
     for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
       affCounts.set(aff, (affCounts.get(aff) ?? 0) + 1);
     }
@@ -765,7 +802,7 @@ function autofillOrganization({ name, parties }, chooseFromMatches) {
     if (considered.has(id)) return assignments.has(id);
     considered.add(id);
     if (emptyOnly && effectiveParty(current, id, country)) return false;
-    const candidates = parties.filter(party => partyIsAvailable(party, territory, { includeAffiliations: true }) &&
+    const candidates = parties.filter(party => partyIsAvailable(party, territory) &&
       (id !== country || !party.regions?.length));
     const local = candidates.filter(party => party.country !== 'INT' && !party.worldwide);
     const chosen = chooseFromMatches(local.length ? local : candidates);
@@ -1284,6 +1321,7 @@ function readMapLink() {
     const snapshot = JSON.parse(decodeURIComponent(fragment.slice(mapLinkPrefix.length)));
     if (snapshot.version !== 1) throw new Error('This map link version is unsupported.');
     const item = normalizeMap(snapshot.map, 'Linked map');
+    migrateEuropartySelections(item);
     state.maps.push(item);
     historyReplaceFragment();
     switchMap(item.id);
@@ -1299,6 +1337,7 @@ function historyReplaceFragment() {
 function safePortableParty(raw) {
   if (!raw || typeof raw !== 'object' || typeof raw.nativeName !== 'string' || !raw.nativeName.trim()) return null;
   if (typeof raw.id !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9_.:-]{0,159}$/.test(raw.id) || ['constructor', 'prototype', '__proto__'].includes(raw.id)) return null;
+  if (retiredEuropartyAffiliation(raw.id)) return null;
   if (typeof raw.country !== 'string' || !/^[A-Z]{2,3}$/.test(raw.country)) return null;
   const scalar = ['id', 'qid', 'country', 'nativeName', 'englishName', 'abbreviation', 'englishAbbreviation', 'website', 'color', 'founded', 'status', 'legalStatus', 'verifiedAt', 'position', 'epGroup', 'referenceEpGroup', 'governmentRole', 'quality'];
   const clone = Object.fromEntries(scalar.filter(key => typeof raw[key] === 'string').map(key => [key, raw[key]]));
@@ -1623,9 +1662,7 @@ function bindEvents() {
         autofillOrganization(organization, chooseFromMatches);
         return;
       }
-      runAutofill(aff.split(' / ')[0], list => chooseFromMatches(list.filter(p =>
-        (p.europeanAffiliations ?? []).includes(aff) || (p.internationalAffiliations ?? []).includes(aff)
-      )));
+      runAutofill(aff.split(' / ')[0], list => chooseFromMatches(list.filter(party => hasAffiliation(party, aff))));
     };
   }
   if ($('autofill-ideology-apply')) {
@@ -1762,6 +1799,7 @@ function bindEvents() {
         }
       }
       rebuildCatalog();
+      migrateEuropartySelections(item);
       state.maps.push(item);
       switchMap(item.id);
       $('export-dialog').close();
@@ -1797,6 +1835,7 @@ async function start() {
     for (const region of country.regions ?? []) territories.set(region.id, { ...region, country: country.id });
   }
   rebuildCatalog();
+  const mapsMigrated = state.maps.map(migrateEuropartySelections).some(Boolean);
   map = createMap($('map-canvas'), { geography, onSelect: openTerritory, onViewChange(view) {
     config().view = view;
     persist();
@@ -1832,6 +1871,7 @@ async function start() {
   if (config().view && map.setView) map.setView(config().view);
   document.querySelector('.workspace').setAttribute('aria-busy', 'false');
   $('save-status').textContent = 'Local workspace';
+  if (mapsMigrated) persist();
   readMapLink();
 }
 
