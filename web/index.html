@@ -233,7 +233,7 @@
   <dialog id="autofill-dialog" aria-labelledby="autofill-title">
     <div class="dialog-header"><h2 id="autofill-title">Auto-fill map</h2><button class="button icon-button" data-close aria-label="Close auto-fill">×</button></div>
     <div class="dialog-body autofill-body">
-      <p class="autofill-lead">Fill matching territories in the current map region. Undo with <kbd>Ctrl+Z</kbd>.</p>
+      <p class="autofill-lead">Largest uses parliamentary seats where meaningful. Where no clear winner exists or parties play little role, it uses the governing group. Undo with <kbd>Ctrl+Z</kbd>.</p>
       <div class="autofill-options">
         <label class="check"><input type="checkbox" id="autofill-empty-only" checked> Only fill unselected territories</label>
         <label class="check"><input type="checkbox" id="autofill-random-tie"> Pick randomly among matches</label>
@@ -243,11 +243,11 @@
       <div class="autofill-group">
         <h3>Quick presets</h3>
         <div class="autofill-grid">
-          <button type="button" id="autofill-largest" class="button primary">Largest party (#1)</button>
+          <button type="button" id="autofill-largest" class="button primary">Largest party or group</button>
           <button type="button" id="autofill-second" class="button">Runner-up (#2)</button>
           <button type="button" id="autofill-ep-largest" class="button">Largest EP party (EU-27)</button>
-          <button type="button" id="autofill-main-gov" class="button">Main government party</button>
-          <button type="button" id="autofill-main-opp" class="button">Main opposition party</button>
+          <button type="button" id="autofill-main-gov" class="button">Governing group</button>
+          <button type="button" id="autofill-main-opp" class="button">Main opposition group</button>
           <button type="button" id="autofill-oldest" class="button">Oldest party</button>
           <button type="button" id="autofill-newest" class="button">Newest party</button>
           <button type="button" id="autofill-random-parl" class="button">Random parliamentary</button>

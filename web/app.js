@@ -839,7 +839,7 @@ function runAutofill(label, pickBest, options = {}) {
   const emptyOnly = options.emptyOnly ?? ($('autofill-empty-only')?.checked ?? true);
   const current = config();
   const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
-  const allActive = [...new Set(catalog.parties.values())].filter(p => p.status === 'active' && !p.mergedInto && !p.archived);
+  const allActive = [...new Set(catalog.parties.values())].filter(p => partyCanBeSelected(p) && !p.mergedInto && (p.status === 'active' || p.mapSelectable));
   const assignments = new Map();
   const targets = new Set(visible.map(unit => unit.selectionId));
   const eligibleTarget = territory => territory && !assignments.has(territory.id) &&
@@ -1679,7 +1679,7 @@ function bindEvents() {
     return [...list].sort(comparePartySize)[0];
   };
   if ($('autofill-largest')) {
-    $('autofill-largest').onclick = () => runAutofill('Largest party (#1)', (list, territory) => pickRankedForTerritory(list, territory, 0));
+    $('autofill-largest').onclick = () => runAutofill('Largest party or ruling group', (list, territory) => pickRankedForTerritory(list, territory, 0));
   }
   if ($('autofill-second')) {
     $('autofill-second').onclick = () => runAutofill('Runner-up (#2)', (list, territory) => pickRankedForTerritory(list, territory, 1));
@@ -1688,7 +1688,7 @@ function bindEvents() {
     $('autofill-ep-largest').onclick = () => runAutofill('Largest EP party (EU-27)', (list, territory) => pickEpForTerritory(list, territory));
   }
   if ($('autofill-main-gov')) {
-    $('autofill-main-gov').onclick = () => runAutofill('Main government party', pickMainGovernment);
+    $('autofill-main-gov').onclick = () => runAutofill('Governing group', pickMainGovernment);
   }
   if ($('autofill-main-opp')) {
     $('autofill-main-opp').onclick = () => runAutofill('Main opposition party', (list, territory) => {
@@ -1697,9 +1697,7 @@ function bindEvents() {
       if (main.length) return main[0];
       const opp = list.filter(p => p.governmentRole === 'opposition').sort(comparePartySize);
       if (opp.length) return opp[0];
-      const nonGov = list.filter(p => !/government|support/i.test(String(p.governmentRole || ''))).sort(comparePartySize);
-      if (nonGov.length) return nonGov[0];
-      return pickRankedForTerritory(list, territory, 1) ?? pickRankedForTerritory(list, territory, 0);
+      return null;
     });
   }
   if ($('autofill-oldest')) {

@@ -1788,8 +1788,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Reform_Jersey"
       }
-    ],
-    "governmentRole": "main-government"
+    ]
   },
   {
     "id": "je-people-first",
@@ -1901,8 +1900,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Forward_Guernsey"
       }
-    ],
-    "governmentRole": "main-government"
+    ]
   },
   {
     "id": "im-green",
@@ -2031,7 +2029,6 @@
         "url": "https://en.wikipedia.org/wiki/Manx_Labour_Party"
       }
     ],
-    "governmentRole": "main-government",
     "results": [
       {
         "election": "2021 Manx general election",
@@ -5586,6 +5583,63 @@
         "voteShare": 100,
         "seats": 5,
         "source": "https://en.wikipedia.org/wiki/Norfolk_Island"
+      }
+    ]
+  },
+  {
+    "id": "gg-prc",
+    "country": "GG",
+    "regions": [],
+    "nativeName": "Policy & Resources Committee",
+    "englishName": "Guernsey Policy & Resources Committee",
+    "abbreviation": "P&R",
+    "color": "#297350",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "States of Guernsey",
+        "url": "https://statesvoting-records.gov.gg/Propositions/Details/2800",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "im-council",
+    "country": "IM",
+    "regions": [],
+    "nativeName": "Council of Ministers",
+    "englishName": "Isle of Man Council of Ministers",
+    "abbreviation": "CoMin",
+    "color": "#992438",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "Isle of Man Government",
+        "url": "https://www.gov.im/news/2026/oct/16/council-of-ministers-unveiled",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "je-council",
+    "country": "JE",
+    "regions": [],
+    "nativeName": "Council of Ministers",
+    "englishName": "Jersey Council of Ministers",
+    "abbreviation": "CoM",
+    "color": "#bd3544",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "Government of Jersey",
+        "url": "https://www.gov.je/News/2026/Pages/FirstCouncilMeeting.aspx",
+        "checkedAt": "2026-12-17"
       }
     ]
   }

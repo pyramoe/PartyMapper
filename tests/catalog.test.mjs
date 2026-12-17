@@ -58,7 +58,9 @@ test('profile corrections keep evidence separate from activity and historical pi
     assert.notEqual(party.qid, row.url.match(/wiki\/(Q\d+)/)[1], row.id);
   }
   assert.equal(catalog.lookup('us-gpus').qid,'Q849158');
-  for (const id of ['sy-hts','eg-fjp','gt-semilla','gt-mlp','epm-ua-usyk']) {
+  assert.equal(catalog.lookup('sy-hts').status, 'dissolved');
+  assert.ok(partyCanBeSelected(catalog.lookup('sy-hts')));
+  for (const id of ['eg-fjp','gt-semilla','gt-mlp','epm-ua-usyk']) {
     assert.equal(partyCanBeSelected(catalog.lookup(id)),false,id);
   }
   assert.ok(catalog.lookup('gt-semilla').results.length);

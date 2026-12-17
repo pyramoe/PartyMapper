@@ -51921,7 +51921,7 @@
     "qid": "Q3042087",
     "website": "https://ansarollah.com.ye/",
     "wikipedia": "https://en.wikipedia.org/wiki/Houthis",
-    "governmentRole": "opposition",
+    "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [],
     "results": [],
     "sources": [
@@ -62005,7 +62005,9 @@
     "aliases": [
       "Organization for the Liberation of the Levant",
       "Syrian Salvation Government",
-      "Tahrir al-Sham"
+      "Tahrir al-Sham",
+      "Syrian transitional government",
+      "Ahmed al-Sharaa"
     ],
     "formerNames": [
       "Al-Nusra Front",
@@ -62049,10 +62051,17 @@
         "label": "UK Home Office · dissolution of armed factions",
         "url": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes/country-policy-and-information-note-kurds-and-kurdish-areas-syria-november-2026-accessible",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "EUAA · transitional cabinet and former HTS leadership",
+        "url": "https://www.euaa.europa.eu/country-guidance-syria-2026/1-recent-developments-syria",
+        "checkedAt": "2026-12-17"
       }
     ],
     "dissolved": "2025-01-29",
-    "formerGovernmentRole": "main-government"
+    "mapSelectable": true,
+    "governmentRole": "main-government",
+    "notes": "Map representative for the Syrian transitional leadership through its former HTS leadership. HTS formally dissolved on 29 January 2025."
   },
   {
     "id": "sy-kdps",
@@ -71667,7 +71676,6 @@
     "qid": "Q85111765",
     "website": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Coalition_Council_of_Islamic_Revolution_Forces",
-    "governmentRole": "main-government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Islamic Consultative Assembly",
@@ -77612,15 +77620,6 @@
     "qid": "Q111077075",
     "website": "https://amanatpartiasy.kz/",
     "wikipedia": "https://en.wikipedia.org/wiki/Amanat_(political_party)",
-    "governmentRole": "main-government",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "Mäjilis",
-        "seats": 62,
-        "checkedAt": "2026-12-09",
-        "url": "https://en.wikipedia.org/wiki/2023_Kazakh_legislative_election"
-      }
-    ],
     "results": [
       {
         "election": "2023 Kazakh legislative election",
@@ -77638,8 +77637,22 @@
       {
         "label": "Official website",
         "url": "https://amanatpartiasy.kz/"
+      },
+      {
+        "label": "IPU · replacement of the Mäjilis by the Kurultai",
+        "url": "https://data.ipu.org/parliament/KZ/KZ-LC01/election/KZ-LC01-E20260823/",
+        "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "historicalRepresentation": [
+      {
+        "chamber": "Mäjilis",
+        "seats": 62,
+        "checkedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/2023_Kazakh_legislative_election"
+      }
+    ],
+    "formerGovernmentRole": "main-government"
   },
   {
     "id": "kz-cpk",
@@ -91927,7 +91940,6 @@
       "Nationalism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "main-government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Legislative Council",
@@ -93978,7 +93990,6 @@
       "Nationalism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "main-government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Legislative Assembly",
@@ -98353,7 +98364,7 @@
       "Islamism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "opposition",
+    "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [],
     "results": [],
     "website": "https://www.nationalresistance.org/",
@@ -102933,7 +102944,7 @@
       "Anti-junta"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "opposition",
+    "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [],
     "results": [],
     "website": "https://gov.nugmyanmar.org/",
@@ -159883,13 +159894,21 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Syrian_Democratic_Forces",
         "checkedAt": "2026-12-15T18:55:54.730Z"
+      },
+      {
+        "label": "UN · announced dissolution and integration",
+        "url": "https://dppa.un.org/en/speeches-and-statements/remarks-by-deputy-special-envoy-for-syria-to-the-security-council-as-delivered",
+        "checkedAt": "2026-12-17"
       }
     ],
-    "status": "active",
+    "status": "dissolved",
     "verifiedAt": "2026-12-15T18:55:54.730Z",
     "quality": "verified",
     "founded": 2015,
-    "qid": "Q21096224"
+    "qid": "Q21096224",
+    "mapSelectable": true,
+    "governmentRole": "opposition",
+    "notes": "Represents the former independent SDF faction during integration into state structures."
   },
   {
     "id": "sy-sna",
@@ -160500,13 +160519,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Viv_Ansanm",
         "checkedAt": "2026-12-15T18:55:54.730Z"
+      },
+      {
+        "label": "UN Security Council",
+        "url": "https://main.un.org/securitycouncil/en/content/viv-ansanm",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T18:55:54.730Z",
     "quality": "verified",
     "founded": 2023,
-    "qid": "Q21808713"
+    "qid": "Q21808713",
+    "governmentRole": "main-opposition"
   },
   {
     "id": "af-isisk",
@@ -182769,6 +182794,339 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nordic_Resistance_Movement",
         "retrievedAt": "2026-12-16T11:48:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "ht-cabinet",
+    "country": "HT",
+    "regions": [],
+    "nativeName": "Conseil des ministres",
+    "englishName": "Haitian Council of Ministers",
+    "abbreviation": "CdM",
+    "color": "#234998",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "UN · executive transition",
+        "url": "https://www.un.org/sexualviolenceinconflict/wp-content/uploads/2026/04/report/united-nations-integrated-office-in-haiti-report-of-the-secretary-general/8788fc76-904c-49e0-abe6-6bab89bcf2de.pdf#page=1",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "gt-arevalo",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Gobierno de Bernardo Arévalo",
+    "englishName": "Arévalo administration",
+    "abbreviation": "Arévalo",
+    "color": "#395995",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "Presidencia de Guatemala",
+        "url": "https://bernardoarevalo.presidencia.gob.gt/transformando-la-forma-de-hacer-gobierno-presidente-arevalo/",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "gw-command",
+    "country": "GW",
+    "regions": [],
+    "nativeName": "Alto Comando Militar",
+    "englishName": "Guinea-Bissau military command",
+    "abbreviation": "ACM",
+    "color": "#596832",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "RTÉ · military transition",
+        "url": "https://www.rte.ie/news/2026/1127/1600846-guinea-bissau/",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "to-cabinet",
+    "country": "TO",
+    "regions": [],
+    "nativeName": "Fakafanua Cabinet",
+    "englishName": "Fakafanua Cabinet",
+    "abbreviation": "Cabinet",
+    "color": "#a42336",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "Parliament of Tonga",
+        "url": "https://www.parliament.gov.to/en/media-centre/latest-news/prime-minister-lord-fakafanua-announces-ministers-of-cabinet",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "mh-cabinet",
+    "country": "MH",
+    "regions": [],
+    "nativeName": "Heine administration",
+    "englishName": "Heine administration",
+    "abbreviation": "Heine",
+    "color": "#175691",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "Marshall Islands embassy",
+        "url": "https://www.rmiembassyus.org/about-2",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "nr-cabinet",
+    "country": "NR",
+    "regions": [],
+    "nativeName": "Adeang administration",
+    "englishName": "Adeang administration",
+    "abbreviation": "Adeang",
+    "color": "#194269",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "Government of Nauru",
+        "url": "https://www.nauru.gov.nr/government.aspx",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "jo-hashemites",
+    "country": "JO",
+    "regions": [],
+    "nativeName": "الأسرة الهاشمية",
+    "englishName": "Hashemite royal family",
+    "abbreviation": "Hashemites",
+    "color": "#216644",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "Royal Hashemite Court",
+        "url": "https://kingabdullah.jo/en/news/royal-decree-approves-reshuffle-of-pm-hassans-cabinet-3",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "lb-salam",
+    "country": "LB",
+    "regions": [],
+    "nativeName": "حكومة نواف سلام",
+    "englishName": "Salam cabinet",
+    "abbreviation": "Salam",
+    "color": "#20815a",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "L’Orient Today · government statement",
+        "url": "https://today.lorientlejour.com/article/1557361/salam-says-government-will-not-reverse-decisions-on-state-sovereignty-under-threat.html",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "tn-saied",
+    "country": "TN",
+    "regions": [],
+    "nativeName": "رئاسة قيس سعيّد",
+    "englishName": "Saied administration",
+    "abbreviation": "Saied",
+    "color": "#ba2539",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "UN · heads of state",
+        "url": "https://www.un.org/dgacm/sites/www.un.org/dgacm/files/Documents_Protocol/hspmfmlist.pdf#page=46",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "sy-ngf",
+    "country": "SY",
+    "regions": [
+      "SY-SU"
+    ],
+    "nativeName": "قوات الحرس الوطني",
+    "englishName": "National Guard Forces of Sweida",
+    "abbreviation": "NGF",
+    "color": "#896339",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "opposition",
+    "sources": [
+      {
+        "label": "EUAA · Druze armed groups",
+        "url": "https://www.euaa.europa.eu/country-guidance-syria-2026/332-druze-armed-groups",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "hk-exco",
+    "country": "HK",
+    "regions": [],
+    "nativeName": "行政會議",
+    "englishName": "Hong Kong Executive Council",
+    "abbreviation": "ExCo",
+    "color": "#a92c3f",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "Executive Council membership",
+        "url": "https://www.ceo.gov.hk/exco/eng/membership.html",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "mo-executive",
+    "country": "MO",
+    "regions": [],
+    "nativeName": "澳門特別行政區政府",
+    "englishName": "Macao SAR Government",
+    "abbreviation": "MSAR",
+    "color": "#12674e",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "Macao SAR government",
+        "url": "https://www.gov.mo/en/about-government/chief-executive-principal-officials-legislature-and-judiciary/",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "ir-leadership",
+    "country": "IR",
+    "regions": [],
+    "nativeName": "دفتر مقام معظم رهبری",
+    "englishName": "Office of the Supreme Leader of Iran",
+    "abbreviation": "Leadership",
+    "color": "#236638",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "governmentRole": "main-government",
+    "sources": [
+      {
+        "label": "Reuters · Supreme Leader",
+        "url": "https://www.dawn.com/news/2050786",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "cl-unidad",
+    "country": "CL",
+    "regions": [],
+    "nativeName": "Unidad por Chile",
+    "englishName": "Unity for Chile",
+    "abbreviation": "UpCh",
+    "color": "#ae3961",
+    "status": "historical",
+    "mapSelectable": true,
+    "notes": "Electoral coalition at the 2025 election. Seats represent the list total.",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Chile",
+        "seats": 61,
+        "totalSeats": 155,
+        "checkedAt": "2026-12-17",
+        "url": "https://data.ipu.org/parliament/CL/CL-LC01/election/CL-LC01-E20251116/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IPU · Chilean electoral coalitions",
+        "url": "https://data.ipu.org/parliament/CL/CL-LC01/election/CL-LC01-E20251116/",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "cl-cambio",
+    "country": "CL",
+    "regions": [],
+    "nativeName": "Cambio por Chile",
+    "englishName": "Change for Chile",
+    "abbreviation": "CpCh",
+    "color": "#294779",
+    "status": "historical",
+    "mapSelectable": true,
+    "notes": "Electoral coalition at the 2025 election. Seats represent the list total.",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Chile",
+        "seats": 42,
+        "totalSeats": 155,
+        "checkedAt": "2026-12-17",
+        "url": "https://data.ipu.org/parliament/CL/CL-LC01/election/CL-LC01-E20251116/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IPU · Chilean electoral coalitions",
+        "url": "https://data.ipu.org/parliament/CL/CL-LC01/election/CL-LC01-E20251116/",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "cl-grande",
+    "country": "CL",
+    "regions": [],
+    "nativeName": "Chile Grande y Unido",
+    "englishName": "Great and United Chile",
+    "abbreviation": "CGU",
+    "color": "#2786b2",
+    "status": "historical",
+    "mapSelectable": true,
+    "notes": "Electoral coalition at the 2025 election. Seats represent the list total.",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of Chile",
+        "seats": 34,
+        "totalSeats": 155,
+        "checkedAt": "2026-12-17",
+        "url": "https://data.ipu.org/parliament/CL/CL-LC01/election/CL-LC01-E20251116/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IPU · Chilean electoral coalitions",
+        "url": "https://data.ipu.org/parliament/CL/CL-LC01/election/CL-LC01-E20251116/",
+        "checkedAt": "2026-12-17"
       }
     ]
   }

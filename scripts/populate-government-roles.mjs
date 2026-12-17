@@ -63,9 +63,9 @@ const GOVERNMENTS = {
   UA: { mainGov: ['ua-sn'], gov: [], mainOpp: ['ua-yes'] },
   GB: { mainGov: ['gb-lab'], gov: [], mainOpp: ['gb-con'] },
   GI: { mainGov: ['gi-gslp'], gov: ['gi-liberal'], mainOpp: ['gi-gsd'] },
-  JE: { mainGov: ['je-reform'], gov: [], mainOpp: ['epm-je-aj'] },
-  GG: { mainGov: ['gg-forward'], gov: [], mainOpp: [] },
-  IM: { mainGov: ['im-labour'], gov: [], mainOpp: [] },
+  JE: { mainGov: ['je-council'], gov: [], mainOpp: ['epm-je-aj'] },
+  GG: { mainGov: ['gg-prc'], gov: [], mainOpp: [] },
+  IM: { mainGov: ['im-council'], gov: [], mainOpp: [] },
 };
 
 const NON_NAT = /municipal|local|councillor|city council|city assembl|town council|council seats|county|district council|borough council|parish|regional|regions\b|provinc|canton|prefect|parlament.*catal|scottish|senedd|northern ireland|european parliament|senate|senat\b|bundesrat|house of lords|upper house|ständerat|eerste kamer|federation council|conseil de|asamblea|cortes de|parlamento de|consiglio regionale|conseil régional|assemblea|mayor|alcalde|burgomaster|kommun|regionfullmäktige|fylkesting|amtsråd|byråd|gemeinderat|stadtrat|bezirk|voivodeship|sejmik|oblast|krai|okrug|governor|juntas generales|zagreb|budapest|prague|sofia|ward|commune|dept|département|departamental|metropolitan|assembly of vojvod|general assembly of|flemish parliament|walloon parliament|brussels parliament|parliament of the french community|parliament of the german-speaking community|state parliament|landtage|landtag seats|landtag of (?!liechtenstein)|corsican|canarian|cabildo|island councils|water board|states-provincial|benelux/i;

@@ -1,3 +1,4 @@
+import { visibleTerritories } from '../web/map.js';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
@@ -453,7 +454,11 @@ try {
     await click('#open-autofill');
     await click('#autofill-' + mode);
     const filled = current(await persisted(saved => current(saved).selections.US));
-    assert.ok(!Object.keys(filled.selections).some(id => id === 'SY' || id.startsWith('SY-')), mode);
+    assert.equal(filled.selections.SY, 'sy-hts', mode);
+    assert.equal(filled.selections.SA, 'sa-house-of-saud', mode);
+    const geo = JSON.parse(await readFile('data/geography.json', 'utf8'));
+    const gaps = visibleTerritories(geo, filled).filter(unit => !unit.hideMarker && !unit.partyId);
+    assert.deepEqual(gaps.map(unit => unit.id), [], mode);
     await click('#undo');
   }
 

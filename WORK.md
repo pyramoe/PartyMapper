@@ -2432,3 +2432,16 @@ The [IPU Syria result](https://data.ipu.org/parliament/SY/SY-LC01/election/SY-LC
 The US executive role follows the [presidency](https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/). The [House Clerk roster](https://clerk.house.gov/Members/ViewMemberList) counted 218 Republicans and 213 Democrats excluding delegates. Refresh when the new Congress convenes. The separate November election results were not reverified.
 
 The six Syria entries supersede the earlier seat attribution in this log. Existing saved selections remain unchanged. Unit tests cover the eight affected legislatures and browser checks exercise both autofill controls.
+
+## Inclusive autofill, 17 December 2026
+
+This supersedes the earlier strict party-only rule.
+
+**Governing group** includes cabinets, royal houses, regimes, armed factions and political parties. **Largest party or group** uses a clear lower-house or unicameral seat lead, including electoral alliances where results are published by list. It uses the governing group on a tie, without usable seats, when recorded independents outnumber organized groups, or in the nonparty and divided systems listed in [the autofill rules](web/autofill.js). Runner-up still requires a distinct result. The bundled map has 248 national-view targets and 450 regional-view targets, including separately governed territories. Both primary fills cover all targets on a blank map. Archived records, user overrides and existing picks can affect coverage.
+
+HTS represents the governing network in Syria in both fills. Its formal dissolution remains recorded. The [EUAA account of the transition](https://www.euaa.europa.eu/country-guidance-syria-2026/1-recent-developments-syria) describes former HTS leadership in the cabinet. The former SDF and [Sweida National Guard](https://www.euaa.europa.eu/country-guidance-syria-2026/332-druze-armed-groups) are also selectable. Legal status and map availability are separate for banned, underground and exiled groups.
+
+Regional choices include the Houthis in North Yemen, the Presidential Leadership Council in South Yemen, Hamas in Gaza and the KDP in Iraqi Kurdistan. These represent political sides within the map’s existing boundaries. They do not delineate front lines or imply exclusive control. In Colombia the presidential movement takes precedence over its allied party. Myanmar uses the USDP with the military council and National Unity Government available separately. Opposition fill requires a recorded opposition role and may leave gaps. Further faction coverage and independent review of every role remain open. New group colors are editorial map swatches.
+
+Added 15 executive records, the Sweida National Guard and three Chilean electoral alliances. Updated the role generator and coverage report. The activity and source fields remain separate from electoral representation. Kazakhstan’s former Mäjilis seats are historical. The Kurultai now supplies the seat ranking.
+Verification passed for all 85 unit tests, the offline browser workflow and the Cloudflare Pages build.

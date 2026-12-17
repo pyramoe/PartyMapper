@@ -61,7 +61,7 @@ const englishSubtitle = (party) => {
 const validColor = (value, fallback = "#627396") => /^#[0-9a-f]{6}$/i.test(value ?? "") ? value : fallback;
 const usableLogo = (value) => typeof value === "string" && (OWN_LOGO.test(value) || /^(?:(?:\.\/|\/)?(?:(?:data|assets|public)\/)?logos\/)[a-z0-9._/-]+\.(?:png|jpe?g|webp|gif|svg)$/i.test(value)) && !value.includes("..");
 const logoFor = preferredLogo;
-const defunctStatuses = ["defunct", "dissolved", "merged", "inactive"];
+const defunctStatuses = ["defunct", "dissolved", "merged", "inactive", "historical"];
 const uncertainStatuses = ["uncertain", "pending", "unverified"];
 const isArchived = (party) => ["archived", "deleted"].includes(party.status) || party.archived === true || party.deleted === true;
 const titleCase = (label) => String(label ?? "").replace(/^./u, (character) => character.toUpperCase()).replace(/[-_]/g, " ");
@@ -139,8 +139,10 @@ export function searchParty(party, query) {
   return tokens.every((token) => values.some((name) => name.includes(token)) || initials.includes(token));
 }
 
+const selectableStatuses = new Set(['active', 'banned', 'exiled', 'banned/exiled', 'underground']);
+
 export function partyCanBeSelected(party) {
-  return !isArchived(party) && (party.status === "active" || party.mapSelectable === true);
+  return !isArchived(party) && (selectableStatuses.has(party.status) || party.mapSelectable === true);
 }
 
 export function partyIsAvailable(party, territory) {
@@ -377,9 +379,9 @@ const GOVERNMENT_ROLE_DETAIL = {
   "extra-parliamentary": "Outside parliament",
   support: "Supports the government",
   "junior-government": "Junior government partner",
-  "main-government": "Main government party",
+  "main-government": "Main governing group",
   government: "In government",
-  "main-opposition": "Main opposition party",
+  "main-opposition": "Main opposition group",
   opposition: "In opposition",
 };
 
@@ -960,7 +962,7 @@ export function createPartyPanel(root, actions) {
         databaseOpen ? party.country : null,
       ]).join(" · ");
       const tags = [];
-      if (party.mapSelectable && party.status !== "active") {
+      if (partyCanBeSelected(party) && party.status !== "active") {
         const status = party.status === "defunct" ? "Historical" : titleCase(party.status);
         tags.push(el("span", { className: "pm-party-tag" }, status));
       }
