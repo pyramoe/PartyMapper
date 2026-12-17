@@ -1,6 +1,6 @@
 import { regionalFocus } from './regional.js';
 import { sanitizeLogoSVG } from './svg-sanitize.js';
-import { preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoLabel, presentCatalogLogo } from './logo-style.js';
+import { governmentSymbol, preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoLabel, presentCatalogLogo } from './logo-style.js';
 export { sanitizeLogoSVG } from './svg-sanitize.js';
 import { displayColor } from "./state.js";
 
@@ -478,7 +478,8 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Color reference", party.colorSource);
   const artwork = preferredLogo(party);
   const uploaded = artwork?.startsWith("data:");
-  add("Artwork", !artwork ? "Initials" : uploaded ? "Local artwork" : sourceLink(party.logoSource || party.source, party.evidence || "Artwork source"));
+  const symbol = governmentSymbol(party);
+  add("Artwork", symbol ? "PartyMapper symbol · " + (symbol === "flag" ? "territory flag" : symbol) : !artwork ? "Initials" : uploaded ? "Local artwork" : sourceLink(party.logoSource || party.source, party.evidence || "Artwork source"));
   if (artwork && !uploaded) add("Artwork license", sourceLink(party.licenseUrl, party.license) || party.license);
   add("Wikipedia", wiki);
   const entity = party.qid || party.wikidataId;

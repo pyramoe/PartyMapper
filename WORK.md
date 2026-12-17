@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 17 December 2026 — Governing group artwork
+
+Added offline symbols to the picker and map for governing records missing usable artwork. Existing artwork and user choices take precedence. The quiz excludes these shared symbols. No party status, license or original logo files changed.
+
+The map clips the original HTS flag to its central round device and keeps it upright. This framing applies only to the bundled file, preserving the full flag for the catalog. Checked a rendered sample of five exported markers and added tests for government coverage, custom artwork precedence and embedded SVG markers. The outstanding gap is group-specific artwork for records using editorial symbols.
+
 ## 17 December 2026 — Regional selection and borders
 
 Added a worldwide national contest and self-rule filter, regional search and three border modes. Rebuilt France, Italy and the UK, taking the map from 265 to 271 subdivisions. [Criteria, evidence and remaining gaps](COVERAGE.md#regional-parties-and-borders-17-december-2026) distinguish movement goals from election results. Older local areas remain individually selectable. No worldwide re-verification of party status was attempted.

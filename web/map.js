@@ -5,7 +5,7 @@ import { partyCanBeSelected } from './parties.js';
 import { regionBoundaries, crossBorderBoundaries } from './region-boundaries.js';
 import { transnationalPartyKey } from './transnational.js';
 import { placeLabels } from './label-layout.js';
-import { preferredLogo, logoBackground, logoBackgroundMode, logoLabel, logoPresentation, trackLogoTreatment, logoAspectRatio, contrastingInk } from './logo-style.js';
+import { governmentSymbol, preferredLogo, logoBackground, logoBackgroundMode, logoLabel, logoPresentation, trackLogoTreatment, logoAspectRatio, contrastingInk } from './logo-style.js';
 import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement } from './logo-placement.js';
 
 import { createLegend, legendLabel } from './legend.js';
@@ -233,7 +233,16 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
       fill:background,'data-logo-background':'true',
     }));
   }
-  if(options.crop) {
+  // This flag's central device occupies a 440-unit circle on a 1024 × 500 field.
+  // Match the exact source so a replacement or custom variant keeps its own framing.
+  const emblem = party.id === 'sy-hts' && !options.variant && !options.crop &&
+    source === '/data/logos/93f552b05ec794ba6c58802f6c8b4301d23d8b6f2f74157323d8d8d9adcd34b8.svg';
+  const symbol = governmentSymbol(party);
+  if (emblem) {
+    const clip = svgNode('clipPath', {id});
+    clip.append(svgNode('circle', {cx:x+width/2, cy:y+width/2, r:width/2}));
+    artwork.append(clip);
+  } else if(options.crop) {
     const clip = svgNode('clipPath',{id});
     clip.append(svgNode('rect',{x:-size/2,y:-size/2,width:size,height:size,rx:3}));
     artwork.append(clip);
@@ -243,10 +252,14 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
     artwork.append(svgNode('rect',{x,y:y+(width-height)/2,width,height,fill:'none',
       stroke:contrastingInk(background),'stroke-width':width*0.045}));
   }
+  const imageWidth = emblem ? width * 1024 / 440 : width;
+  const imageHeight = emblem ? width * 500 / 440 : width;
   const image = svgNode('image',{
-    x,y,width,height:width,href:source,
+    x:x + (width-imageWidth)/2, y:y + (width-imageHeight)/2,
+    width:imageWidth, height:imageHeight, href:source,
+    'data-upright':emblem ? 'emblem' : symbol || undefined,
     preserveAspectRatio:options.crop?'xMidYMid slice':'xMidYMid meet',
-    'clip-path':options.crop?'url(#'+id+')':undefined,
+    'clip-path':options.crop||emblem?'url(#'+id+')':undefined,
   });
   artwork.append(image);
   group.append(artwork);
@@ -259,7 +272,7 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
     if (image.getAttribute('href') !== source) removeArtwork();
   });
   trackLogoTreatment(root, (async () => {
-    const preserve = prepared || (flagAspect && (!options.contrast || options.contrast === 'auto'));
+    const preserve = prepared || ((flagAspect || emblem || symbol) && (!options.contrast || options.contrast === 'auto'));
     let result = await logoPresentation(source, background, preserve ? 'original' : options.contrast);
     if (!result && prepared && primary && primary !== prepared) {
       result = await logoPresentation(primary, background, options.contrast);
@@ -784,7 +797,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         // so the logo can rotate (e.g. vertically along Sweden) and fill as much space as possible inside borders.
         const logoImage = alwaysVisible ? marker.querySelector('image') : null;
         const logoOpts = party?.logoSettings ?? {};
-        if (logoImage && !party.solidFlagAspect && !logoOpts.crop && !logoOpts.x && !logoOpts.y) {
+        if (logoImage && !logoImage.hasAttribute('data-upright') && !party.solidFlagAspect && !logoOpts.crop && !logoOpts.x && !logoOpts.y) {
           const rawHref = logoImage.getAttribute('href');
           const idKey = markerGroup ? markerGroup.members.map(m => m.id).sort().join(',') : territory.id;
           trackLogoTreatment(svg, logoAspectRatio(rawHref).then(aspect => {

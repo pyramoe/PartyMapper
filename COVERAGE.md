@@ -4,6 +4,12 @@ The legend lists selected parties in the current map region. Filtering or collap
 
 The editor uses the bundled flag artwork where available and shows territory codes on unpicked rows. Flag availability is independent of party coverage. The interface refresh adds no catalog records or activity evidence.
 
+## Governing group artwork, 17 December 2026
+
+All 612 catalog entries marked as lead or partner in government have a visual marker. The 97 entries without usable artwork include 30 lead groups and 67 partners. They use 27 simplified territory flags, six crowns, one shield, one leaf and 62 ballot symbols. These are shared PartyMapper illustrations. They do not establish an official group emblem or endorsement. The party details identify the symbol and the quiz excludes it. Uploaded artwork takes priority.
+
+The Syria HTS marker displays the center of the [bundled flag](data/logos/93f552b05ec794ba6c58802f6c8b4301d23d8b6f2f74157323d8d8d9adcd34b8.svg) at its original proportions. The catalog retains the full flag and the [artwork index](data/logo-index.json) retains source and license information.
+
 ## Regional parties and borders, 17 December 2026
 
 **National contests & self-rule** finds 281 selectable records across 40 countries and territories in the bundled catalog. Search by the region name or code, such as Yorkshire or IT-BZ. The broader regional filter keeps smaller lists available and puts focused records first under election sorting.

@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {catalog} from '../scripts/catalog-coverage.mjs';
 import {EP_COLORS, epGroup, partyFill, positionKey, spectrumGroup} from '../web/party-colors.js';
-import {logoSurface, preferredLogo, needsLogoOutline, mapRasterArtwork} from '../web/logo-style.js';
+import {governmentSymbol, logoSurface, preferredLogo, needsLogoOutline, mapRasterArtwork} from '../web/logo-style.js';
 
 const read = file => JSON.parse(readFileSync('data/'+file+'.json'));
 test('reference colors resolve to their intended parties and retain the prior swatch', () => {
@@ -58,4 +58,25 @@ test('surface selection ignores transparent padding and edge checks preserve int
   const single=new Uint8ClampedArray([...red,0,0,0,0]);
   assert.deepEqual(mapRasterArtwork(single,2,1,'#ffffff'),single);
   assert.deepEqual(mapRasterArtwork(single,2,1,'#ffffff','black').slice(0,4),new Uint8ClampedArray([0,0,0,255]));
+});
+
+test('governing groups have artwork and editorial symbols yield to custom logos', () => {
+  const index = read('logo-index');
+  const roles = [...catalog.parties.values()].filter(p => ['main-government','government'].includes(p.governmentRole));
+  assert.ok(roles.length > 600);
+  for (const record of roles) {
+    const party = { ...record, ...index[record.id] };
+    const source = preferredLogo(party);
+    assert.ok(source, party.id);
+    if (governmentSymbol(party)) {
+      assert.match(source, /^data:image\/svg\+xml/);
+      assert.doesNotMatch(decodeURIComponent(source), /<text|<script/);
+      const upload = { ...party, logo:'data:image/png;base64,AAAA' };
+      assert.equal(preferredLogo(upload), upload.logo);
+      assert.equal(governmentSymbol(upload), null);
+    }
+  }
+  assert.equal(governmentSymbol(catalog.lookup('jo-hashemites')), 'crown');
+  assert.equal(governmentSymbol(catalog.lookup('gw-command')), 'shield');
+  assert.equal(governmentSymbol({ ...catalog.lookup('sy-hts'), ...index['sy-hts'] }), null);
 });

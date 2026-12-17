@@ -1,3 +1,4 @@
+import { flagIcon } from './flags.js';
 import { displayColor } from './state.js';
 import { sanitizeLogoSVG } from './svg-sanitize.js';
 
@@ -9,7 +10,7 @@ export function isMonogram(party) {
   return /generated|monogram|initials fallback/i.test([party.evidence, party.author, party.source].join(' '));
 }
 
-export function preferredLogo(party) {
+function selectedArtwork(party) {
   if (party.logoSettings?.variant) return party.logoSettings.variant;
   if (isMonogram(party)) return null;
   if (party.logo?.startsWith('data:')) return party.logo;
@@ -17,6 +18,53 @@ export function preferredLogo(party) {
   const sources = [party.logo, ...(party.logoVariants ?? []).map(row => typeof row === 'string' ? row : row.src),
     ...(party.logoSettings?.variants ?? []).map(row => row.src)].filter(Boolean);
   return sources.find(isSvgLogo) ?? sources[0] ?? null;
+}
+
+// These are editorial map symbols, never evidence of a party's official branding.
+const administrations = new Set([
+  'gg-prc', 'im-council', 'je-council', 'ht-cabinet', 'gt-arevalo', 'to-cabinet',
+  'mh-cabinet', 'nr-cabinet', 'lb-salam', 'tn-saied', 'hk-exco', 'mo-executive', 'ir-leadership',
+]);
+const symbols = {
+  crown: 'M8 16l13 9 11-16 11 16 13-9-6 28H14zm7 32h34v6H15z',
+  shield: 'M32 6L53 14v16q0 17-21 28Q11 47 11 30V14zm0 10L19 21v9q0 11 13 19V16z',
+  council: 'M6 22L32 8l26 14v4H6zm6 8h8v17h-8zm16 0h8v17h-8zm16 0h8v17h-8zM7 50h50v6H7z',
+  ballot: 'M13 18l6-6 10 10L46 5l6 6-23 23zM8 31h9l5 6H14v5h36v-5h-9l6-6h9v23H8z',
+  leaf: 'M12 46C4 18 32 17 54 8c0 25-6 46-34 40l-7 9-5-4 32-32z',
+};
+const symbolCache = new Map();
+
+export function governmentSymbol(party) {
+  if (!['main-government', 'government'].includes(party.governmentRole) || selectedArtwork(party)) return null;
+  if (party.id === 'jo-hashemites' || /monarchy/i.test(party.englishName)) return 'crown';
+  if (party.id === 'gw-command') return 'shield';
+  if (administrations.has(party.id) || /-(nonpartisan|ind)$/.test(party.id)) return 'flag';
+  return party.id === 'pg-greens' ? 'leaf' : 'ballot';
+}
+
+function symbolArtwork(party, kind) {
+  const color = displayColor(party);
+  const key = [kind, party.country, color].join('|');
+  if (symbolCache.has(key)) return symbolCache.get(key);
+  const flag = kind === 'flag' && typeof document !== 'undefined' && flagIcon(party.country, 0, 0, 150, 100);
+  // Inline flags normally stretch into a legend slot. Letterbox them in square markers.
+  if (flag) flag.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+  const ink = contrastingInk(color);
+  const svg = flag ? new XMLSerializer().serializeToString(flag)
+    : '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">' +
+      '<circle cx="32" cy="32" r="30" fill="' + color + '" stroke="' + ink + '" stroke-width="3"/>' +
+      '<path transform="translate(6.4 6.4) scale(.8)" fill="' + ink + '" fill-rule="evenodd" d="' +
+      (symbols[kind] ?? symbols.council) + '"/></svg>';
+  const source = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  symbolCache.set(key, source);
+  return source;
+}
+
+export function preferredLogo(party) {
+  const artwork = selectedArtwork(party);
+  if (artwork) return artwork;
+  const kind = governmentSymbol(party);
+  return kind ? symbolArtwork(party, kind) : null;
 }
 
 export function logoLabel(party) {

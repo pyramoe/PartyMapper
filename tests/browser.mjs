@@ -459,6 +459,28 @@ try {
     const geo = JSON.parse(await readFile('data/geography.json', 'utf8'));
     const gaps = visibleTerritories(geo, filled).filter(unit => !unit.hideMarker && !unit.partyId);
     assert.deepEqual(gaps.map(unit => unit.id), [], mode);
+    if (mode === 'main-gov') {
+      const result = await run(async () => {
+        const { buildMapExport } = await import('/web/export.js');
+        const svg = document.querySelector('#map-canvas svg');
+        const blob = await buildMapExport(svg, { format:'svg', width:1920, height:1440 });
+        const doc = new DOMParser().parseFromString(await blob.text(), 'image/svg+xml');
+        const marker = doc.querySelector('[data-map-label="SY"]');
+        const image = marker.querySelector('image[data-upright="emblem"]');
+        const circle = marker.querySelector('clipPath circle');
+        const diameter = 2 * Number(circle.getAttribute('r'));
+        const flags = [...doc.querySelectorAll('image[data-upright="flag"]')];
+        return {
+          embedded: image.getAttribute('href').startsWith('data:image/svg+xml'),
+          upright: !marker.getAttribute('transform').includes('rotate('),
+          fitted: Math.abs(Number(image.getAttribute('width')) * 440 / 1024 - diameter) < 0.001,
+          flags: flags.length > 0 && flags.every(node => node.getAttribute('href').startsWith('data:image/svg+xml')),
+          crown: !!doc.querySelector('[data-map-label="JO"] image[data-upright="crown"]'),
+          shield: !!doc.querySelector('[data-map-label="GW"] image[data-upright="shield"]'),
+        };
+      });
+      assert.deepEqual(result, { embedded:true, upright:true, fitted:true, flags:true, crown:true, shield:true });
+    }
     await click('#undo');
   }
 
