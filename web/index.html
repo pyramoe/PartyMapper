@@ -27,14 +27,23 @@
   <header class="topbar">
     <a class="brand" href="/" aria-label="PartyMapper home"><img src="/web/mark.svg" alt=""><span>PartyMapper</span><span class="brand-badge">World</span></a>
     <div class="top-actions">
+      <button id="more-tools" class="button" aria-expanded="false" aria-controls="editor-tools">More ▾</button>
+      <div id="editor-tools">
+      <button id="open-help" class="button" title="How to use PartyMapper (?)">Help</button>
       <button id="open-quiz" class="button" title="Play the World Party Logo Quiz">Logo quiz</button>
       <button id="theme" class="button icon-button" title="Toggle color theme" aria-label="Toggle color theme">◐</button>
       <button id="open-settings" class="button">Map settings</button>
       <button id="copy-map-link" class="button" title="Copy a shareable link to this map">Copy map link</button>
+      </div>
       <button id="open-export" class="button primary">Export map <span aria-hidden="true">↗</span></button>
     </div>
   </header>
-  <main class="workspace" aria-busy="true">
+  <nav class="panel-nav" aria-label="Editor panels">
+    <button data-panel="map" aria-pressed="true">Map</button>
+    <button data-panel="territories" aria-pressed="false">Territories</button>
+    <button data-panel="parties" aria-pressed="false">Parties</button>
+  </nav>
+  <main class="workspace" data-panel="map" aria-busy="true">
     <aside class="navigator" aria-label="Maps and territories">
       <div class="nav-top">
         <label for="maps" class="field-label">Saved maps</label>
@@ -78,6 +87,7 @@
     <section class="canvas" aria-label="Map editor">
       <div class="canvas-header">
         <div class="canvas-heading"><p class="field-label">Map editor</p><h1 id="map-name">Untitled map</h1></div>
+        <button id="find-on-map" class="link-button">Find a territory</button>
         <div class="history">
           <div class="segmented" role="group" aria-label="Colour mode" id="colour-segmented">
             <button type="button" data-colour-choice="party" aria-pressed="true" title="Color territories by party">Party</button>
@@ -88,7 +98,7 @@
           <button id="open-stats" class="button" title="View map breakdown by EP group, position, and ideology">Stats</button>
           <button id="undo" class="button icon-button" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button>
           <button id="redo" class="button icon-button" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>
-          <button id="reset" class="button" title="Clear all territory selections and styles">Reset map</button>
+          <button id="reset" class="button" title="Clear all territory selections and styles">Clear map</button>
         </div>
       </div>
       <div class="map-stage">
@@ -119,10 +129,44 @@
         <p id="selection-scope-hint" class="selection-scope-hint" hidden></p>
         <label id="country-mode-label" class="check compact" hidden><input type="checkbox" id="country-mode"> Show all regions on the map</label>
       </div>
-      <div id="party-panel"><p class="empty-note">Select a territory on the map or in the list to browse its parties.</p></div>
+      <div id="start-guide" hidden>
+        <p>Pick a country on the map or find it by name. Then choose a party to color that area.</p>
+        <button id="start-search" class="button primary">Find a territory</button>
+        <section>
+          <h3>Fill several areas at once</h3>
+          <p>Choose a rule and review the proposed picks before applying them.</p>
+          <button id="start-fill" class="button">Preview auto-fill</button>
+        </section>
+        <section>
+          <h3>Have a saved file?</h3>
+          <p>Import a map JSON file as a new map. Your current map stays saved.</p>
+          <button id="start-import" class="button">Import a map</button>
+        </section>
+      </div>
+      <div id="party-panel"><p class="empty-note">Loading parties…</p></div>
       <button id="territory-style" class="button territory-style" hidden>Customize territory</button>
     </aside>
   </main>
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <div class="dialog-header"><h2 id="help-title">Using PartyMapper</h2><button class="button icon-button" data-close aria-label="Close help">×</button></div>
+    <div class="dialog-body">
+      <h3>Choose an area</h3>
+      <p>Tap the map or search Territories by name or code. Use Map region to focus on part of the world. Changing the view keeps your picks.</p>
+      <h3>Pick a party</h3>
+      <p>A national pick fills regions without a pick of their own. Choose a region to give it a different party. Remove its override to use the national pick again.</p>
+      <h3>Save and share</h3>
+      <p>Maps save in this browser on this device. Use Export map → Save map JSON to back up an editable copy with custom parties. A copied link only includes the map configuration.</p>
+      <h3>Keyboard shortcuts</h3>
+      <dl class="shortcuts">
+        <dt>/</dt><dd>Search parties or territories</dd>
+        <dt>N</dt><dd>Next unpicked territory</dd>
+        <dt>R</dt><dd>Pick a random party</dd>
+        <dt>+ / − / 0</dt><dd>Zoom in, zoom out or fit map</dd>
+        <dt>Ctrl / ⌘ + Z</dt><dd>Undo · add Shift to redo</dd>
+        <dt>?</dt><dd>Open this guide</dd>
+      </dl>
+    </div>
+  </dialog>
   <dialog id="settings-dialog" aria-labelledby="settings-title">
     <div class="dialog-header"><h2 id="settings-title">Map settings</h2><button class="button icon-button" data-close aria-label="Close settings">×</button></div>
     <div id="settings-fields" class="dialog-body"></div>

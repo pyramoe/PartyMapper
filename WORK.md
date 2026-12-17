@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 17 December 2026 — Guided editing and small screens
+
+- Added a starting guide, help and keyboard shortcuts, party filter reset, and confirmation before clearing the entire map.
+- At widths up to 860 pixels, switch between the map, territory finder and party picker. The map opens again after a party pick. Secondary controls are under More.
+- The browser suite checks toolbar fit at 320, 375, 390, 768, 861 and 1024 pixels and exercises a phone-sized editing session. Physical phone keyboards and mobile Safari remain untested.
+
 ## 17 December 2026 — Map recovery and territory exports
 
 - Added save retry and a browser leave warning while local writes are pending or have failed. Link feedback uses a separate notification. Browser settings can suppress leave warnings.

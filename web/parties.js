@@ -776,6 +776,9 @@ export function createPartyPanel(root, actions) {
   let search;
   let tools;
   let count;
+  let clearFilters;
+  let filterToggle;
+  let filtersOpen = false;
   let status;
   let visibleLimit = 90;
   const recentUsage = new Map();
@@ -920,9 +923,13 @@ export function createPartyPanel(root, actions) {
       return partyOrder(a, b);
     });
     count.textContent = ranked.length === 1 ? "1 party" : ranked.length + " parties";
+    const filterCount = Object.entries(filters).filter(([key, value]) => !["sort", "query"].includes(key) && value).length;
+    const filtered = Boolean(filterCount || filters.query);
+    filterToggle.textContent = filterCount ? `Filters (${filterCount})` : "Sort & filter";
+    clearFilters.hidden = !filtered;
     if (!ranked.length) {
-      list.replaceChildren(el("p", { className: "pm-party-empty" }, filters.query || filters.left || filters.favorites || filters.scope || filters.role || filters.affiliation || filters.legal || filters.ideology || filters.active
-        ? "No parties match your filters."
+      list.replaceChildren(el("p", { className: "pm-party-empty" }, filtered
+        ? "No matches. Try a shorter name or clear the filters."
         : databaseOpen ? "There are no party records for this country." : "No verified active parties are available for this territory."));
       return;
     }
@@ -1093,6 +1100,7 @@ export function createPartyPanel(root, actions) {
       if (typeof next.database === "boolean") databaseOpen = next.database;
       state = { parties: [], favorites: [], ...next };
       if (changed || databaseChanged || filters.query == null) {
+        filtersOpen = false;
         filters = emptyFilters();
         visibleLimit = 90;
         expanded = null;
@@ -1139,6 +1147,7 @@ export function createPartyPanel(root, actions) {
     search = el("input", { type: "search", placeholder: "Search parties", "aria-label": "Search parties", value: filters.query, autocomplete: "off" });
     search.addEventListener("input", () => {
       filters.query = search.value;
+      list.scrollTop = 0;
       visibleLimit = 90;
       refreshList();
     });
@@ -1164,6 +1173,18 @@ export function createPartyPanel(root, actions) {
       else choices[index + (event.key === "ArrowDown" ? 1 : -1)]?.focus();
     });
     count = el("p", { className: "pm-party-count", "aria-live": "polite" });
+    clearFilters = button("Clear filters", () => {
+      filters = { ...emptyFilters(), sort: filters.sort, databaseCountry: "" };
+      visibleLimit = 90;
+      expanded = null;
+      render();
+      search.focus();
+    }, { className: "link-button pm-clear-filters" });
+    filterToggle = button("Sort & filter", () => {
+      filtersOpen = !filtersOpen;
+      filterToggle.setAttribute("aria-expanded", String(filtersOpen));
+    }, { className: "pm-party-button pm-filter-toggle", "aria-expanded": String(filtersOpen) });
+    const resultsHeader = el("div", { className: "pm-results-header" }, count, clearFilters);
     tools = el("div", {});
     refreshTools();
     const selected = state.parties.find((party) => party.id === (state.selectedId || state.inheritedId));
@@ -1207,7 +1228,8 @@ export function createPartyPanel(root, actions) {
         ))),
       );
     })();
-    root.replaceChildren(heading, banner || document.createDocumentFragment(), regionalSummary || document.createDocumentFragment(), status, search, chips(), tools, count, list);
+    const filterGroup = el("div", { className: "pm-filter-group" }, chips(), tools);
+    root.replaceChildren(heading, banner || document.createDocumentFragment(), regionalSummary || document.createDocumentFragment(), status, search, filterToggle, filterGroup, resultsHeader, list);
     refreshList();
     if (oldSearchRange) {
       search.focus();

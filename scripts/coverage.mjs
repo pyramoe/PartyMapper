@@ -7,11 +7,17 @@ export function renderCoverage({ report, reference, picker, wikidata, pickerCove
 
 ## Worldwide catalog audit
 
+On small screens, open **Sort & filter** in Parties to check which filters are active. **Clear filters** clears the search and filters while preserving the sort order. A filtered list can omit eligible parties, and clearing filters still respects territorial eligibility in the picker.
+
 The territory CSV follows the map region, detail level and consolidation settings. It skips duplicate inset drawings. An unpicked area has no displayed selection. An unresolved ID has no matching local party record. Neither status establishes whether a party is active.
 
 The [offline coverage report](data/catalog-coverage.json) counts the five bundled catalogs after merging and adding transnational branches. It excludes the separate review queue and personal edits. Run \`node scripts/catalog-coverage.mjs\` after catalog changes. Each gap lists the affected party IDs. A source link can document a name or an election without confirming current activity.
 
-On 17 December 2026 the editor resolved 7,864 input rows into 7,729 records including transnational branches. Of 7,203 marked active, 1,126 lacked a verification date, 117 lacked an HTTP(S) link in the sources field, 349 lacked ideologies and 664 lacked a position. These gaps overlap. The database also includes 210 unverified directory entries excluded from active choices. No live activity checks were performed.
+On 17 December 2026 the editor resolved 7,875 input rows into 7,740 records including transnational branches. Of 7,199 marked active, 1,124 lacked a verification date, 102 lacked an HTTP(S) link in the sources field, 353 lacked ideologies and 668 lacked a position. These gaps overlap. The database includes 217 unverified entries excluded from active choices.
+
+The [profile review](data/profile-review.json) records 93 references to people, lists or disambiguation pages separated from party identity. Of these, 25 received replacement identifiers. Another 123 records have a dissolution statement on a linked entity that needs review. The date may refer to a predecessor or a different organization. The enrichment process leaves activity and verification dates alone. Individual records cite [CC0 Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) revisions. Website links are reported addresses and may be outdated.
+
+The [14 December Guatemala register](https://tse.org.gt/images/descargas/LPP14122026.pdf) supports 29 catalog entries, including 11 additions. Three other active entries (PGT, Movimiento Verde and Los Verdes) need separate review. Their absence from the register alone cannot establish inactivity. The new entries have no inferred ideologies, colors, founding years or electoral results.
 
 The [alias enrichment script](scripts/enrich-search-aliases.mjs) uses the local CC0 Wikidata snapshot. It requires a unique country and entity match plus a matching name. Individual source links record the revisions. Shared list, election and umbrella references can describe several organizations. Remaining shared identifiers and reported affiliations need individual review.
 

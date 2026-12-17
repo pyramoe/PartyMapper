@@ -184,6 +184,16 @@
   color: var(--accent, #8ee4c5);
   font-weight: 600;
 }
+.pm-results-header { display: flex; align-items: center; justify-content: space-between; }
+.pm-filter-toggle { display: none; }
+@media (max-width: 860px) {
+  .pm-filter-toggle { display: block; min-height: 36px; margin-bottom: 5px; }
+  .pm-filter-toggle[aria-expanded=false] + .pm-filter-group { display: none; }
+  .pm-party-panel .pm-party-icon { min-width: 31px; min-height: 36px; }
+  .pm-party-panel .pm-party-chip { min-height: 36px; }
+  .pm-party-panel .pm-party-row-actions { display: grid; grid-template-columns: repeat(2, 1fr); }
+}
+.pm-results-header .pm-clear-filters { color: var(--accent); font-size: 13px; }
 .pm-party-count,
 .pm-party-empty {
   margin: .65rem 0 .45rem;

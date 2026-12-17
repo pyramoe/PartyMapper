@@ -1,6 +1,6 @@
 # PartyMapper
 
-PartyMapper is an offline-first worldwide editor for creating, comparing, and exporting political party maps. It covers **238 countries and territories**, **262 regional subdivisions**, **7,500+ active political parties and movements** (including borderless worldwide international organizations), and **8,690+ locally bundled logos**.
+PartyMapper is an offline-first worldwide editor for creating, comparing, and exporting political party maps. It covers **238 countries and territories**, **265 regional subdivisions**, **7,700+ party records and movements** (including borderless worldwide international organizations), and **8,690+ locally bundled logos**.
 
 [Open PartyMapper](https://partymapper.pyramoe.com) · [Geographic coverage](docs/geography.md) · [Party data coverage](COVERAGE.md) · [Work log](WORK.md)
 
@@ -14,6 +14,10 @@ PartyMapper is an offline-first worldwide editor for creating, comparing, and ex
 Party records include native and English names, aliases and former names, colors and border-fitted logos, ideological tags, canonical European and international affiliations (`ABBR / Full Name`), election results, legislative seats, government or opposition roles, and documented bilateral relationships. Single-identity multinational parties (such as Volt Europa, MERA25/DiEM25, Hizb ut-Tahrir, A-APRP, ICC, EDE, the International Paneuropean Union, NMR, and cross-border UK/Irish/French/Middle Eastern branches) merge contiguously across national borders with unified logos and colors, while worldwide borderless organizations (`country: "INT"`, `worldwide: true`) can be selected in any territory worldwide. [See how records are sourced and reviewed](docs/data-maintenance.md).
 
 ## Make a map
+
+On phones and smaller tablets, use **Map**, **Territories**, and **Parties** to switch panels. Choose **Find a territory** to search, then tap a party to return to the map. **Sort & filter** opens more options, and **Clear filters** restores the list. Saved maps and map regions are under **Territories**. Open **More → Help** for a guide, or press **?** on a keyboard.
+
+On a blank map, **Preview auto-fill** turns on review before you choose a rule. **Clear map** asks for confirmation because it removes picks and territory styles in every region of the current map. Use **Undo** to reverse it.
 
 1. Pick **World**, **Europe**, **North America**, or **Latin America**. Use **Map detail** to show countries, all supported subdivisions, or subdivisions for individual countries.
 2. Click the map or search for a country or region. In the party panel, use **National** to set the country's default or choose a region to give it its own pick. Removing a regional override restores the national pick. Separate ballots have their own selections. Search the party list by name or abbreviation, or filter by ideology, affiliation, position, or role.

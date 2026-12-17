@@ -240,11 +240,22 @@ function traverseHistory(direction) {
   render();
 }
 
+const compactScreen = matchMedia('(max-width: 860px)');
+function showPanel(panel) {
+  document.querySelector('.workspace').dataset.panel = panel;
+  for (const button of document.querySelectorAll('.panel-nav button')) {
+    button.setAttribute('aria-pressed', String(button.dataset.panel === panel));
+  }
+  if (compactScreen.matches) window.scrollTo(0, 0);
+}
+
 function openTerritory(id) {
   if (!territories.has(id)) return;
   activeTerritory = id;
   databaseMode = false;
+  showPanel('parties');
   render();
+  if (compactScreen.matches) $('party-panel').scrollTop = 0;
 }
 
 function renderScopeNavigation(item, parent, current) {
@@ -302,6 +313,9 @@ function renderPanel() {
   $('country-mode').checked = Boolean(parent && subdivided(current, parent.id));
   $('territory-style').hidden = databaseMode || !item;
   if ($('random-party')) $('random-party').hidden = databaseMode || !item;
+  const starting = !databaseMode && !item;
+  $('start-guide').hidden = !starting;
+  $('party-panel').hidden = starting;
   const unique = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto || databaseMode);
   if (databaseMode) unique.push(...review.filter(party => !activeParty(party.id))
     .map(party => ({ ...party, ...(logos[party.id] ?? {}) })));
@@ -1251,6 +1265,9 @@ function render(redrawPanel = true) {
 function switchMap(id) {
   if (!state.maps.some(item => item.id === id)) return;
   state.activeId = id;
+  activeTerritory = null;
+  databaseMode = false;
+  showPanel('map');
   map.setView(config().view);
   persist();
   render();
@@ -1432,6 +1449,31 @@ function safePortableParty(raw) {
 }
 
 function bindEvents() {
+  const more = $('more-tools');
+  const closeTools = () => more.setAttribute('aria-expanded', 'false');
+  more.onclick = () => more.setAttribute('aria-expanded', String(more.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('click', event => {
+    if (!more.contains(event.target)) closeTools();
+  });
+  compactScreen.addEventListener('change', closeTools);
+  for (const button of document.querySelectorAll('.panel-nav button')) {
+    button.onclick = () => showPanel(button.dataset.panel);
+  }
+  $('open-help').onclick = () => $('help-dialog').showModal();
+  $('start-search').onclick = () => {
+    showPanel('territories');
+    $('territory-search').focus();
+    $('territory-search').select();
+  };
+  $('find-on-map').onclick = $('start-search').onclick;
+  $('start-fill').onclick = () => {
+    $('autofill-preview').checked = true;
+    $('open-autofill').click();
+  };
+  $('start-import').onclick = () => {
+    $('open-export').click();
+    $('import-map').click();
+  };
   $('retry-save').onclick = persist;
   $('copy-map-link').onclick = async () => {
     try {
@@ -1469,7 +1511,7 @@ function bindEvents() {
     event.preventDefault();
     if (event.key === 'Enter') {
       openTerritory(match.dataset.territory);
-      list.querySelector('[aria-current]')?.focus();
+      if (!compactScreen.matches) list.querySelector('[aria-current]')?.focus();
     } else match.focus();
   });
   list.addEventListener('keydown', event => {
@@ -1490,8 +1532,15 @@ function bindEvents() {
   }
   for (const btn of document.querySelectorAll('[data-region-choice]')) {
     btn.onclick = () => {
+      if (config().settings.region !== btn.dataset.regionChoice) {
+        search.value = '';
+        activeTerritory = null;
+        databaseMode = false;
+        list.scrollTop = 0;
+      }
       updateMap(item => { item.settings.region = btn.dataset.regionChoice; });
       map.resetView();
+      showPanel('map');
     };
   }
   for (const btn of document.querySelectorAll('[data-mode-choice]')) {
@@ -1548,9 +1597,18 @@ function bindEvents() {
     const tag = document.activeElement?.tagName;
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || document.querySelector('dialog[open]')) return;
     if (event.metaKey || event.ctrlKey || event.altKey) return;
-    if (event.key === '/') {
+    if (event.key === 'Escape' && more.getAttribute('aria-expanded') === 'true') {
+      closeTools();
+      more.focus();
+    } else if (event.key === '?') {
       event.preventDefault();
-      (document.querySelector('#party-panel input[type="search"]') ?? $('territory-search'))?.focus();
+      $('open-help').click();
+    } else if (event.key === '/') {
+      event.preventDefault();
+      const partySearch = document.querySelector('#party-panel input[type="search"]');
+      const useParty = partySearch && !(compactScreen.matches && document.querySelector('.workspace').dataset.panel === 'territories');
+      showPanel(useParty ? 'parties' : 'territories');
+      (useParty ? partySearch : $('territory-search')).focus();
     } else if (event.key.toLowerCase() === 'n') {
       const id = nextUnpicked(config());
       if (id) { event.preventDefault(); openTerritory(id); }
@@ -1637,7 +1695,7 @@ function bindEvents() {
     persist();
     render(false);
   };
-  $('open-db').onclick = () => { databaseMode = true; render(); };
+  $('open-db').onclick = () => { databaseMode = true; showPanel('parties'); render(); };
   if ($('random-party')) $('random-party').onclick = pickRandomPartyForActive;
   if ($('open-quiz')) {
     $('open-quiz').onclick = () => {
@@ -1797,10 +1855,13 @@ function bindEvents() {
   }
   $('undo').onclick = () => traverseHistory('undo');
   $('redo').onclick = () => traverseHistory('redo');
-  $('reset').onclick = () => {
+  $('reset').onclick = () => confirmMap({
+    title: 'Clear the entire map?', action: 'Clear map',
+    note: 'This removes all picks and territory styles from “' + config().name + '”, including areas outside this view. Map settings and other saved maps stay unchanged.'
+  }, () => {
     updateMap(item => { item.selections = {}; item.nationalScopes = {}; item.styles = {}; });
-    showToast('Map cleared — press Ctrl+Z to undo');
-  };
+    showToast('Map cleared. Use Undo to restore it.');
+  });
   $('zoom-in').onclick = () => map.zoomBy(1.25);
   $('zoom-out').onclick = () => map.zoomBy(0.8);
   $('reset-view').onclick = () => map.resetView();
@@ -1953,7 +2014,13 @@ async function start() {
     persist();
   } });
   partyPanel = createPartyPanel($('party-panel'), {
-    select(id) { assignParty(territories.get(activeTerritory), activeParty(id)); },
+    select(id) {
+      const territory = territories.get(activeTerritory);
+      const party = activeParty(id);
+      assignParty(territory, party);
+      showPanel('map');
+      if (compactScreen.matches) showToast(territory.name + ' · ' + (party.abbreviation || party.nativeName));
+    },
     clear() { clearParty(territories.get(activeTerritory)); },
     favorite(id) {
       state.favorites = state.favorites.includes(id) ? state.favorites.filter(item => item !== id) : [...state.favorites, id];
@@ -1976,7 +2043,7 @@ async function start() {
     openRegion(regionId) { openTerritory(regionId); },
     clearRegion(regionId) { clearParty(territories.get(regionId)); },
     openDatabase() { databaseMode = true; render(); },
-    closeDatabase() { databaseMode = false; render(); }
+    closeDatabase() { databaseMode = false; showPanel('map'); render(); }
   });
   bindEvents();
   render();

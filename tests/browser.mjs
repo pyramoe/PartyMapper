@@ -113,6 +113,51 @@ try {
   await call('Page.navigate', { url: origin });
   await eventually(() => query('.workspace[aria-busy=false]'), 'workspace startup');
   assert.ok(await query('#map-canvas svg path'));
+  const captureLayout = async name => {
+    if (!process.env.PARTYMAPPER_LAYOUT_DIR) return;
+    const screenshot = await call('Page.captureScreenshot', { format: 'png' });
+    await writeFile(join(process.env.PARTYMAPPER_LAYOUT_DIR, name + '.png'), Buffer.from(screenshot.data, 'base64'));
+  };
+  await captureLayout('desktop');
+  const resize = width => call('Emulation.setDeviceMetricsOverride', {
+    width, height: width < 861 ? 844 : 900, deviceScaleFactor: 1, mobile: width < 861,
+  });
+  const fits = () => run(() => document.documentElement.scrollWidth <= innerWidth &&
+    document.querySelector('#open-export').getBoundingClientRect().right <= innerWidth);
+  for (const width of [1024, 861, 768, 320, 375, 390]) {
+    await resize(width);
+    assert.ok(await fits(), 'Toolbar fits at ' + width);
+  }
+  await captureLayout('phone');
+  await click('#more-tools');
+  await click('#open-help');
+  assert.ok(await query('#help-dialog[open]'));
+  await click('#help-dialog [data-close]');
+  await click('button[data-panel="parties"]');
+  await click('#start-search');
+  assert.ok(await query('.workspace[data-panel="territories"]'));
+  await change('#territory-search', 'Spain', 'input');
+  await captureLayout('finder');
+  await click('#territory-list [data-territory="ES"]');
+  assert.ok(await query('.workspace[data-panel="parties"]'));
+  await click('.pm-filter-toggle');
+  assert.ok(await run(() => document.querySelector('.pm-party-options').offsetWidth > 0));
+  await click('.pm-filter-toggle');
+  await change('input[aria-label="Search parties"]', 'nothing-matches-xyz', 'input');
+  await click('.pm-clear-filters');
+  assert.ok(await query('.pm-party-choice'));
+  await captureLayout('picker');
+  await change('input[aria-label="Search parties"]', 'Partido Comunista de España', 'input');
+  await click('[data-party-choice="es-pce"]');
+  assert.ok(await query('.workspace[data-panel="map"]'));
+  await click('#reset');
+  await click('#text-dialog .dialog-actions [value="cancel"]');
+  await persisted(data => current(data).selections.ES === 'es-pce');
+  await click('#undo');
+  await persisted(data => !current(data).selections.ES);
+  await resize(1440);
+  await call('Page.reload', { ignoreCache: true });
+  await eventually(() => query('.workspace[aria-busy=false]'), 'desktop after mobile workflow');
   const logoRendering = await run(async () => {
     const {createMap}=await import('/web/map.js');
     const {defaults}=await import('/web/state.js');
