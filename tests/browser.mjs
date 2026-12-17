@@ -614,6 +614,33 @@ try {
   assert.match(linkCheck.wikiHref ?? '', /^https?:\/\/[a-z-]+\.wikipedia\.org\/wiki\//);
   assert.equal(linkCheck.wikiTarget, '_blank');
 
+  await run(() => {
+    const put = IDBObjectStore.prototype.put;
+    IDBObjectStore.prototype.put = function () {
+      IDBObjectStore.prototype.put = put;
+      throw new DOMException('Test quota exceeded', 'QuotaExceededError');
+    };
+    document.getElementById('theme').click();
+  });
+  await eventually(() => query('#retry-save:not([hidden])'), 'failed save recovery');
+  await click('#retry-save');
+  await persisted(data => data.theme !== linked.theme);
+  assert.ok(await query('#retry-save[hidden]'));
+  await click('#theme');
+  await click('#rename-map');
+  await change('#text-value', 'Restore test', 'input');
+  await click('#confirm-text');
+  await persisted(data => current(data).name === 'Restore test');
+  await click('#delete-map');
+  await click('#confirm-text');
+  await persisted(data => !data.maps.some(item => item.id === linked.activeId));
+  await click('#restore-map');
+  const recovered = await persisted(data => data.activeId === linked.activeId);
+  assert.deepEqual(current(recovered).selections, current(linked).selections);
+  assert.deepEqual(recovered.maps.map(item => item.id), linked.maps.map(item => item.id));
+  await click('#undo');
+  await persisted(data => current(data).name === 'Linked regional choice');
+
   if (process.env.PARTYMAPPER_LOGO_SCREENSHOT) {
     await run(() => {
       const file=new File([JSON.stringify({version:1,map:{name:'Logo styling',mode:'national',selections:{SE:'se-kommunistiska-partiet',NO:'no-rodt',ES:'es-psoe',GR:'gr-kke'}}})],'logos.json',{type:'application/json'});

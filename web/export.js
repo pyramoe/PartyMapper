@@ -230,9 +230,33 @@ function csvCell(value) {
 export function partyRecordsCsv(parties) {
   const extraFields = new Set(parties.flatMap((party) => Object.keys(party)));
   const columns = [...new Set([...PARTY_FIELDS, ...[...extraFields].sort()])];
+  return recordsCsv(columns, parties);
+}
+
+function recordsCsv(columns, records) {
   const headers = columns.map((key) => /^[\w]+$/u.test(key) ? key : csvCell(key));
-  const rows = parties.map((party) => columns.map((key) => csvCell(party[key])).join(','));
+  const rows = records.map(record => columns.map(key => csvCell(record[key])).join(','));
   return '\uFEFF' + [headers.join(','), ...rows, ''].join('\r\n');
+}
+
+export function territoriesCsv(units, lookup) {
+  const rows = units.filter(unit => !unit.hideMarker).map(unit => {
+    const party = unit.partyId && lookup(unit.partyId);
+    return {
+      territoryId: unit.id, territory: unit.name, countryId: unit.country.id,
+      selectionId: unit.selectionId, partyId: party?.id ?? unit.partyId,
+      status: !unit.partyId ? 'unpicked' : party ? 'picked' : 'unresolved',
+      abbreviation: party?.abbreviation, nativeName: party?.nativeName,
+      englishName: party?.englishName, customLabel: unit.customLabel,
+    };
+  });
+  return recordsCsv(['territoryId', 'territory', 'countryId', 'selectionId', 'partyId',
+    'status', 'abbreviation', 'nativeName', 'englishName', 'customLabel'], rows);
+}
+
+export function exportTerritories(units, lookup, filename) {
+  save(new Blob([territoriesCsv(units, lookup)], { type: 'text/csv;charset=utf-8' }),
+    filenameWithExtension(filename + '-territories', 'csv'));
 }
 
 export function exportSelectedParties(parties, format = 'csv', filename = 'selected-parties') {

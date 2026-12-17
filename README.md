@@ -27,6 +27,10 @@ In **Auto-fill**, check **Review changes before applying** to see each proposed 
 
 Named maps, custom parties, and party overrides are saved in IndexedDB for the browser profile and site address you use. The hosted version requires no account. **Copy map link** shares the map configuration on the current site address. Use map JSON to transfer maps with custom party records or between the hosted site and your local copy.
 
+If saving fails, use **Retry save** in the footer. For a backup of the current map, choose **Export map → Save map JSON** before closing the tab. After deleting a map, use **Restore** under Saved maps to recover it and its undo history. Only the most recent deletion can be restored, and only until the tab closes or reloads.
+
+Choose **Export map → Territories CSV** for a row per area in the current map region and detail level. The file includes unpicked territories and retains unknown party IDs as `unresolved`. The two selected-party downloads list unique known parties across the entire saved map.
+
 ## Run locally
 
 Install Node.js 22 or later. On Windows, run `setup.bat` once and then `start.bat`. On other platforms, or from a terminal on Windows:

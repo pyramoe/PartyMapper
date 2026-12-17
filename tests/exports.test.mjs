@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { importJson, partyRecordsCsv } from '../web/export.js';
+import { importJson, partyRecordsCsv, territoriesCsv } from '../web/export.js';
 import { isReusableLicense, selectWikidataLogo, validatedRasterExtension } from '../scripts/logos.mjs';
 
 test('CSV preserves native names, delimiters and quotes', () => {
@@ -16,6 +16,21 @@ test('CSV preserves native names, delimiters and quotes', () => {
   assert.match(output, /"""É"""/u);
   assert.match(output, /"\[""Écologie verte""\]"/u);
   assert.match(output, /"'=1\+2"/u);
+});
+
+test('territory CSV keeps regional geography, picks and unresolved IDs separate and skips insets', () => {
+  const country = { id: 'ES' };
+  const csv = territoriesCsv([
+    { country, id: 'ES-GA', name: 'Galicia', selectionId: 'ES', partyId: 'old-id', customLabel: '=1+2' },
+    { country, id: 'ES-CT', name: 'Catalonia', selectionId: 'ES-CT', partyId: 'missing' },
+    { country, id: 'ES-MD', name: 'Madrid', selectionId: 'ES' },
+    { country, hideMarker: true },
+  ], id => id === 'old-id' ? { id: 'sample', nativeName: 'É, "test"' } : undefined);
+  const lines = csv.trim().split('\r\n');
+  assert.equal(lines.length, 4);
+  assert.equal(lines[1], `"ES-GA","Galicia","ES","ES","sample","picked",,"É, ""test""",,"'=1+2"`);
+  assert.match(lines[2], /"ES-CT","missing","unresolved"/);
+  assert.match(lines[3], /"Madrid","ES","ES",,"unpicked"/);
 });
 
 test('JSON import accepts a saved map and rejects invalid data', async () => {

@@ -2,6 +2,8 @@
 
 ## Worldwide catalog audit
 
+The territory CSV follows the map region, detail level and consolidation settings. It skips duplicate inset drawings. An unpicked area has no displayed selection. An unresolved ID has no matching local party record. Neither status establishes whether a party is active.
+
 The [offline coverage report](data/catalog-coverage.json) counts the five bundled catalogs after merging and adding transnational branches. It excludes the separate review queue and personal edits. Run `node scripts/catalog-coverage.mjs` after catalog changes. Each gap lists the affected party IDs. A source link can document a name or an election without confirming current activity.
 
 On 17 December 2026 the editor resolved 7,864 input rows into 7,729 records including transnational branches. Of 7,203 marked active, 1,126 lacked a verification date, 117 lacked an HTTP(S) link in the sources field, 349 lacked ideologies and 664 lacked a position. These gaps overlap. The database also includes 210 unverified directory entries excluded from active choices. No live activity checks were performed.

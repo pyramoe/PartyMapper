@@ -44,6 +44,7 @@
           <button id="duplicate-map">Duplicate</button>
           <button id="delete-map">Delete</button>
         </div>
+        <button id="restore-map" class="link-button" hidden></button>
       </div>
       <div class="nav-geography">
         <label class="field-label">Map region</label>
@@ -106,6 +107,7 @@
         <span class="touch-hints" aria-hidden="true">Pinch to zoom · Drag to pan · Double-tap to zoom</span>
         <span class="footer-credit">© 2026 Moaaz Saadsson · <a href="https://github.com/pyramoe/PartyMapper" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://github.com/pyramoe/PartyMapper/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0</a></span>
         <span id="save-status" role="status">Loading local data…</span>
+        <button id="retry-save" class="link-button" hidden>Retry save</button>
       </footer>
     </section>
     <aside class="inspector" aria-label="Party selector">
@@ -139,7 +141,18 @@
         <button id="download-image" class="button primary">Download image</button>
         <button id="copy-image" class="button" title="Copy PNG image directly to clipboard">Copy PNG</button>
       </div>
-      <div class="export-other"><button id="download-map" class="button">Save map JSON</button><button id="import-map" class="button">Import map JSON</button><button id="download-csv" class="button">Selected parties CSV</button><button id="download-parties" class="button">Selected parties JSON</button></div>
+      <section class="export-other">
+        <h3>Editable map</h3>
+        <button id="download-map" class="button">Save map JSON</button>
+        <button id="import-map" class="button">Import map JSON</button>
+      </section>
+      <section class="export-other">
+        <h3>Data</h3>
+        <button id="download-territories" class="button">Territories CSV</button>
+        <button id="download-csv" class="button">Selected parties CSV</button>
+        <button id="download-parties" class="button">Selected parties JSON</button>
+        <p>The territory file includes unpicked areas in this view. Party files include known parties selected anywhere on this map.</p>
+      </section>
       <input id="import-file" type="file" accept=".json,application/json" hidden>
       <p id="export-status" role="status"></p>
     </div>

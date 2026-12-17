@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 17 December 2026 — Map recovery and territory exports
+
+- Added save retry and a browser leave warning while local writes are pending or have failed. Link feedback uses a separate notification. Browser settings can suppress leave warnings.
+- Restore recovers the last deleted map and its undo history in the same tab until another deletion or reload. Deleted maps are kept in memory only.
+- Added a territory CSV alongside the existing party files. Tests cover failed writes, retry, restore, undo, missing records, spreadsheet escaping and inset exclusion.
+
 ## 17 December 2026 — Worldwide catalog repair
 
 - Restored 257 missing display names from directory records and normalized 533 ideology lists. Kept 210 unmatched active claims unverified. Linked 54 overlapping supplements to primary records so they retain regional limits, status and verification evidence. Split the Cuban Liberal Party and Klasna Solidarnost from unrelated parties using the same IDs.

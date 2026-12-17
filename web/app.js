@@ -1,7 +1,8 @@
 import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, visibleTerritories } from './map.js';
 import { createPartyPanel, normalizeSearch, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
-import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties } from './export.js';
+import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties, exportTerritories } from './export.js';
+import { defaults } from './state.js';
 import { organizationAffiliation, retiredEuropartyAffiliation, transnationalPartyKey, transnationalRecords } from './transnational.js';
 
 const $ = id => document.getElementById(id);
@@ -12,6 +13,7 @@ let geography, store, state, map, partyPanel, catalog, imported, curated, review
 let activeTerritory = null;
 let databaseMode = false;
 let saveNumber = 0;
+let lastDeleted = null;
 const config = () => state.maps.find(item => item.id === state.activeId);
 const countryFor = item => territories.get(item.country);
 const activeParty = id => catalog.lookup(id);
@@ -191,14 +193,28 @@ function history() {
   return selectionsHistory.get(state.activeId);
 }
 
-function persist() {
+function warnUnsaved(event) {
+  event.preventDefault();
+  event.returnValue = true;
+}
+
+async function persist() {
   const sequence = ++saveNumber;
+  window.addEventListener('beforeunload', warnUnsaved);
+  $('retry-save').hidden = true;
+  $('save-status').removeAttribute('title');
   $('save-status').textContent = 'Saving…';
-  store.save(state).then(() => {
-    if (sequence === saveNumber) $('save-status').textContent = 'Saved locally';
-  }).catch(error => {
-    if (sequence === saveNumber) $('save-status').textContent = 'Save failed: ' + error.message;
-  });
+  try {
+    await store.save(state);
+    if (sequence !== saveNumber) return;
+    window.removeEventListener('beforeunload', warnUnsaved);
+    $('save-status').textContent = 'Saved locally';
+  } catch (error) {
+    if (sequence !== saveNumber) return;
+    $('retry-save').hidden = false;
+    $('save-status').textContent = 'Save failed. Retry or save map JSON from Export map.';
+    $('save-status').title = error?.message || 'Local storage unavailable';
+  }
 }
 
 function updateMap(change, redrawPanel = true) {
@@ -1235,8 +1251,7 @@ function render(redrawPanel = true) {
 function switchMap(id) {
   if (!state.maps.some(item => item.id === id)) return;
   state.activeId = id;
-  if (config().view && map.setView) map.setView(config().view); 
-  else map.resetView();
+  map.setView(config().view);
   persist();
   render();
 }
@@ -1369,7 +1384,7 @@ function readMapLink() {
     historyReplaceFragment();
     switchMap(item.id);
   } catch (error) {
-    $('save-status').textContent = 'Could not open map link. ' + error.message;
+    showToast('Could not open map link. ' + error.message);
   }
 }
 
@@ -1417,6 +1432,7 @@ function safePortableParty(raw) {
 }
 
 function bindEvents() {
+  $('retry-save').onclick = persist;
   $('copy-map-link').onclick = async () => {
     try {
       const map = structuredClone(config());
@@ -1424,11 +1440,11 @@ function bindEvents() {
       const fragment = mapLinkPrefix + encodeURIComponent(JSON.stringify({ version: 1, map }));
       if (fragment.length > mapLinkLimit) throw new Error('Use map JSON for a map this large.');
       await navigator.clipboard.writeText(location.origin + location.pathname + fragment);
-      $('save-status').textContent = 'Map link copied';
-      showToast('Shareable map link copied to clipboard');
+      showToast(selectedRecords().some(party => party.custom)
+        ? 'Link copied. Share map JSON to include custom parties.'
+        : 'Shareable map link copied to clipboard');
     } catch (error) {
-      $('save-status').textContent = 'Could not copy the map link. ' + error.message;
-      showToast('Could not copy map link');
+      showToast('Could not copy the map link. ' + error.message);
     }
   };
   window.addEventListener('hashchange', readMapLink);
@@ -1584,12 +1600,38 @@ function bindEvents() {
   $('new-map').onclick = () => copyOrCreate(false);
   $('duplicate-map').onclick = () => copyOrCreate(true);
   $('rename-map').onclick = () => confirmMap({ title: 'Rename map', name: config().name }, name => updateMap(item => { item.name = name; }));
-  $('delete-map').onclick = () => confirmMap({ title: 'Delete map', note: 'Delete “' + config().name + '” from this device?', action: 'Delete' }, () => {
-    state.maps = state.maps.filter(item => item.id !== state.activeId);
-    selectionsHistory.delete(state.activeId);
-    if (!state.maps.length) state.maps.push(newMap());
-    switchMap(state.maps[0].id);
-  });
+  $('delete-map').onclick = () => {
+    const item = config();
+    confirmMap({
+      title: 'Delete map', action: 'Delete',
+      note: 'Delete “' + item.name + '” from this device? You can restore it until you reload, close this tab or delete another map.'
+    }, () => {
+      const index = state.maps.indexOf(item);
+      if (index < 0) return;
+      lastDeleted = { item, index, journal: selectionsHistory.get(item.id) };
+      state.maps.splice(index, 1);
+      selectionsHistory.delete(item.id);
+      if (!state.maps.length) {
+        const blank = newMap();
+        state.maps.push(blank);
+        lastDeleted.blank = JSON.stringify(blank);
+      }
+      $('restore-map').textContent = 'Restore “' + item.name + '”';
+      $('restore-map').hidden = false;
+      switchMap(state.maps[Math.min(index, state.maps.length - 1)].id);
+    });
+  };
+  $('restore-map').onclick = () => {
+    if (!lastDeleted) return;
+    const { item, index, journal, blank } = lastDeleted;
+    if (blank && JSON.stringify(state.maps[0]) === blank) state.maps.shift();
+    state.maps.splice(index, 0, item);
+    if (journal) selectionsHistory.set(item.id, journal);
+    lastDeleted = null;
+    $('restore-map').hidden = true;
+    switchMap(item.id);
+    showToast('Map restored');
+  };
   $('theme').onclick = () => {
     state.theme = state.theme === 'dark' ? 'light' : 'dark';
     persist();
@@ -1849,6 +1891,7 @@ function bindEvents() {
     for (const [territory, id] of Object.entries(item.selections)) item.selections[territory] = activeParty(id)?.id ?? id;
     exportJson({ version: 1, map: item, parties: selectedRecords() }, item.name);
   };
+  $('download-territories').onclick = () => exportTerritories(visibleTerritories(geography, config()), activeParty, config().name);
   $('download-csv').onclick = () => exportSelectedParties(selectedRecords(), 'csv');
   $('download-parties').onclick = () => exportSelectedParties(selectedRecords(), 'json');
   $('import-map').onclick = () => $('import-file').click();

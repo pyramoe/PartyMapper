@@ -239,6 +239,15 @@ input[type=checkbox] { accent-color: var(--accent); }
   text-underline-offset: 2px;
 }
 .map-actions button:hover:not(:disabled), .link-button:hover:not(:disabled) { color: var(--accent); }
+#restore-map {
+  margin-top: 6px;
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--accent);
+}
+#retry-save { color: var(--accent); font-weight: 700; }
 .check { display: flex; align-items: center; gap: 7px; margin: 10px 0; font-size: 13px; }
 .check.compact { font-size: 12px; margin: 8px 0 0; color: var(--muted); }
 .mode-select-sr {
@@ -597,6 +606,8 @@ dialog::backdrop {
   flex-wrap: wrap;
 }
 #export-status:not(:empty) { margin-top: 10px; }
+.export-other h3, .export-other p { flex-basis: 100%; margin: 0; font-size: 13px; }
+.export-other p { color: var(--muted); font-size: 12px; }
 .export-primary-actions {
   display: flex;
   gap: 8px;
