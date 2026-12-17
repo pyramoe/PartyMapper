@@ -449,6 +449,13 @@ try {
   assert.equal(syrianBaath.selections.JO, 'jo-abpp');
   assert.equal(syrianBaath.selections.EG, undefined);
   await click('#undo');
+  for (const mode of ['main-gov', 'largest']) {
+    await click('#open-autofill');
+    await click('#autofill-' + mode);
+    const filled = current(await persisted(saved => current(saved).selections.US));
+    assert.ok(!Object.keys(filled.selections).some(id => id === 'SY' || id.startsWith('SY-')), mode);
+    await click('#undo');
+  }
 
   await click('#map-canvas [data-territory="ES"]');
   assert.ok(await query('[data-scope-filter="national"]'));

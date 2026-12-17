@@ -34545,7 +34545,7 @@
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/2024_Kuwaiti_general_election",
     "governmentRole": "government",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 38,
@@ -34600,7 +34600,7 @@
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Islamic_Salafi_Alliance",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 3,
@@ -34659,7 +34659,7 @@
     "website": "http://www.icmkw.org",
     "wikipedia": "https://en.wikipedia.org/wiki/Islamic_Constitutional_Movement",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 1,
@@ -34714,7 +34714,7 @@
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/National_Islamic_Alliance_(Taalof)",
     "governmentRole": "government",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 2,
@@ -34770,7 +34770,7 @@
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Popular_Action_Bloc",
     "governmentRole": "main-opposition",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 2,
@@ -34825,7 +34825,7 @@
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Thawabit_Al-Umma",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 2,
@@ -34875,7 +34875,7 @@
     "website": "https://alminbarkw.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/Kuwait_Democratic_Forum",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 1,
@@ -34930,7 +34930,7 @@
     "website": "",
     "wikipedia": "https://en.wikipedia.org/wiki/Justice_and_Peace_Alliance",
     "governmentRole": "government",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 1,
@@ -54884,7 +54884,7 @@
     "website": "http://hamasinfo.info",
     "wikipedia": "https://en.wikipedia.org/wiki/Hamas",
     "governmentRole": "government",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "Palestinian Legislative Council",
         "seats": 74,
@@ -54954,7 +54954,7 @@
     "website": "http://www.fatehmedia.ps/",
     "wikipedia": "https://en.wikipedia.org/wiki/Fatah",
     "governmentRole": "main-government",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "Palestinian Legislative Council",
         "seats": 45,
@@ -55035,7 +55035,7 @@
     "website": "http://pflp.ps/english/",
     "wikipedia": "https://en.wikipedia.org/wiki/Popular_Front_for_the_Liberation_of_Palestine",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "Palestinian Legislative Council",
         "seats": 3,
@@ -55097,7 +55097,7 @@
     "qid": "Q782016",
     "wikipedia": "https://en.wikipedia.org/wiki/Third_Way_(Palestine)",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "Palestinian Legislative Council",
         "seats": 2,
@@ -55158,7 +55158,7 @@
     "website": "http://www.almubadara.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/Palestinian_National_Initiative",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "Palestinian Legislative Council",
         "seats": 2,
@@ -55226,7 +55226,7 @@
     "website": "http://www.dflp-palestine.net/",
     "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Front_for_the_Liberation_of_Palestine",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "Palestinian Legislative Council",
         "seats": 1,
@@ -55298,7 +55298,7 @@
     "website": "http://www.ppp.ps/",
     "wikipedia": "https://en.wikipedia.org/wiki/Palestinian_People%27s_Party",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "Palestinian Legislative Council",
         "seats": 1,
@@ -62083,22 +62083,8 @@
     "website": "http://www.pdk-s.com/",
     "wikipedia": "https://en.wikipedia.org/wiki/Kurdistan_Democratic_Party_of_Syria",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "People's Assembly",
-        "seats": 4,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
-      }
-    ],
-    "results": [
-      {
-        "election": "2025 Syrian parliamentary election",
-        "date": "2025-10-05",
-        "seats": 4,
-        "source": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
     "sources": [
       {
         "label": "Wikipedia",
@@ -62111,6 +62097,27 @@
       {
         "label": "2025 Syrian parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
+      },
+      {
+        "label": "IPU · no party results in October 2025",
+        "url": "https://data.ipu.org/parliament/SY/SY-LC01/election/SY-LC01-E20251005/",
+        "checkedAt": "2026-12-17"
+      }
+    ],
+    "disputedRepresentation": [
+      {
+        "chamber": "People's Assembly",
+        "seats": 4,
+        "checkedAt": "2026-12-08",
+        "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
+      }
+    ],
+    "disputedResults": [
+      {
+        "election": "2025 Syrian parliamentary election",
+        "date": "2025-10-05",
+        "seats": 4,
+        "source": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
       }
     ]
   },
@@ -62140,22 +62147,8 @@
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "People's Assembly",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
-      }
-    ],
-    "results": [
-      {
-        "election": "2025 Syrian parliamentary election",
-        "date": "2025-10-05",
-        "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
     "sources": [
       {
         "label": "Wikipedia",
@@ -62164,6 +62157,27 @@
       {
         "label": "2025 Syrian parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
+      },
+      {
+        "label": "IPU · no party results in October 2025",
+        "url": "https://data.ipu.org/parliament/SY/SY-LC01/election/SY-LC01-E20251005/",
+        "checkedAt": "2026-12-17"
+      }
+    ],
+    "disputedRepresentation": [
+      {
+        "chamber": "People's Assembly",
+        "seats": 1,
+        "checkedAt": "2026-12-08",
+        "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
+      }
+    ],
+    "disputedResults": [
+      {
+        "election": "2025 Syrian parliamentary election",
+        "date": "2025-10-05",
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
       }
     ]
   },
@@ -62194,22 +62208,8 @@
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "People's Assembly",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
-      }
-    ],
-    "results": [
-      {
-        "election": "2025 Syrian parliamentary election",
-        "date": "2025-10-05",
-        "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
     "sources": [
       {
         "label": "Wikipedia",
@@ -62218,6 +62218,27 @@
       {
         "label": "2025 Syrian parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
+      },
+      {
+        "label": "IPU · no party results in October 2025",
+        "url": "https://data.ipu.org/parliament/SY/SY-LC01/election/SY-LC01-E20251005/",
+        "checkedAt": "2026-12-17"
+      }
+    ],
+    "disputedRepresentation": [
+      {
+        "chamber": "People's Assembly",
+        "seats": 1,
+        "checkedAt": "2026-12-08",
+        "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
+      }
+    ],
+    "disputedResults": [
+      {
+        "election": "2025 Syrian parliamentary election",
+        "date": "2025-10-05",
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
       }
     ]
   },
@@ -62246,22 +62267,8 @@
     "website": "http://www.suriyeturkmenmeclisi.org",
     "wikipedia": "https://en.wikipedia.org/wiki/Syrian_Turkmen_Assembly",
     "governmentRole": "support",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "People's Assembly",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
-      }
-    ],
-    "results": [
-      {
-        "election": "2025 Syrian parliamentary election",
-        "date": "2025-10-05",
-        "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
     "sources": [
       {
         "label": "Wikipedia",
@@ -62274,6 +62281,27 @@
       {
         "label": "2025 Syrian parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
+      },
+      {
+        "label": "IPU · no party results in October 2025",
+        "url": "https://data.ipu.org/parliament/SY/SY-LC01/election/SY-LC01-E20251005/",
+        "checkedAt": "2026-12-17"
+      }
+    ],
+    "disputedRepresentation": [
+      {
+        "chamber": "People's Assembly",
+        "seats": 1,
+        "checkedAt": "2026-12-08",
+        "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
+      }
+    ],
+    "disputedResults": [
+      {
+        "election": "2025 Syrian parliamentary election",
+        "date": "2025-10-05",
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
       }
     ]
   },
@@ -62306,22 +62334,8 @@
     "website": "http://ado-world.org",
     "wikipedia": "https://en.wikipedia.org/wiki/Assyrian_Democratic_Organization",
     "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "People's Assembly",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
-      }
-    ],
-    "results": [
-      {
-        "election": "2025 Syrian parliamentary election",
-        "date": "2025-10-05",
-        "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
     "sources": [
       {
         "label": "Wikipedia",
@@ -62334,6 +62348,27 @@
       {
         "label": "2025 Syrian parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
+      },
+      {
+        "label": "IPU · no party results in October 2025",
+        "url": "https://data.ipu.org/parliament/SY/SY-LC01/election/SY-LC01-E20251005/",
+        "checkedAt": "2026-12-17"
+      }
+    ],
+    "disputedRepresentation": [
+      {
+        "chamber": "People's Assembly",
+        "seats": 1,
+        "checkedAt": "2026-12-08",
+        "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
+      }
+    ],
+    "disputedResults": [
+      {
+        "election": "2025 Syrian parliamentary election",
+        "date": "2025-10-05",
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
       }
     ]
   },
@@ -62362,22 +62397,8 @@
     "website": "http://www.forsyria.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/Movement_for_Justice_and_Development_in_Syria",
     "governmentRole": "support",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "People's Assembly",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
-      }
-    ],
-    "results": [
-      {
-        "election": "2025 Syrian parliamentary election",
-        "date": "2025-10-05",
-        "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
     "sources": [
       {
         "label": "Wikipedia",
@@ -62390,6 +62411,27 @@
       {
         "label": "2025 Syrian parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
+      },
+      {
+        "label": "IPU · no party results in October 2025",
+        "url": "https://data.ipu.org/parliament/SY/SY-LC01/election/SY-LC01-E20251005/",
+        "checkedAt": "2026-12-17"
+      }
+    ],
+    "disputedRepresentation": [
+      {
+        "chamber": "People's Assembly",
+        "seats": 1,
+        "checkedAt": "2026-12-08",
+        "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
+      }
+    ],
+    "disputedResults": [
+      {
+        "election": "2025 Syrian parliamentary election",
+        "date": "2025-10-05",
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/2025_Syrian_parliamentary_election"
       }
     ]
   },
@@ -122662,7 +122704,7 @@
       "Centrism",
       "Populism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 10,
@@ -122706,7 +122748,7 @@
       "Social liberalism",
       "Liberalism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 6,
@@ -122755,7 +122797,7 @@
       "SI / Socialist International",
       "PA / Progressive Alliance"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 24,
@@ -122807,7 +122849,7 @@
       "LI / Liberal International",
       "ALN / Africa Liberal Network"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 19,
@@ -122855,7 +122897,7 @@
     "internationalAffiliations": [
       "SI / Socialist International"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 51,
@@ -122901,7 +122943,7 @@
       "Social democracy",
       "Socialism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 5,
@@ -122946,7 +122988,7 @@
       "Social democracy",
       "Socialism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 4,
@@ -122992,7 +123034,7 @@
       "Socialism",
       "Reformism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 4,
@@ -123035,7 +123077,7 @@
       "Social democracy",
       "Socialism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 4,
@@ -123081,7 +123123,7 @@
       "Marxism–Leninism",
       "Pan-Africanism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 3,
@@ -123126,7 +123168,7 @@
       "Liberalism",
       "Conservatism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 1,
@@ -123172,7 +123214,7 @@
       "Social liberalism",
       "Liberalism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 1,
@@ -123245,7 +123287,7 @@
       "Social democracy",
       "Socialism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 2,
@@ -123466,7 +123508,7 @@
       "Social democracy",
       "Socialism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 13,
@@ -123513,7 +123555,7 @@
       "Socialism",
       "Pan-Africanism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 5,
@@ -123563,7 +123605,7 @@
       "SI / Socialist International",
       "PA / Progressive Alliance"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 56,
@@ -123609,7 +123651,7 @@
       "Conservatism",
       "Social conservatism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 20,
@@ -123659,7 +123701,7 @@
       "LI / Liberal International",
       "ALN / Africa Liberal Network"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 12,
@@ -123711,7 +123753,7 @@
       "Social liberalism",
       "Liberalism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 4,
@@ -123756,7 +123798,7 @@
       "Social democracy",
       "Socialism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 2,
@@ -123801,7 +123843,7 @@
       "Conservatism",
       "Liberalism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 2,
@@ -123848,7 +123890,7 @@
       "Socialism",
       "Social democracy"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 1,
@@ -123897,7 +123939,7 @@
       "LI / Liberal International",
       "ALN / Africa Liberal Network"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 4,
@@ -124002,7 +124044,7 @@
       "Socialism",
       "Pan-Africanism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 1,
@@ -124145,7 +124187,7 @@
       "Social liberalism",
       "Liberalism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 14,
@@ -124219,7 +124261,7 @@
       "Liberalism",
       "Pan-Africanism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 19,
@@ -124279,7 +124321,7 @@
       "PA / Progressive Alliance",
       "CAPP / Council of African Political Parties"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 79,
@@ -124326,7 +124368,7 @@
       "Social liberalism",
       "Liberalism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 3,
@@ -124371,7 +124413,7 @@
       "Centrism",
       "Populism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 6,
@@ -124418,7 +124460,7 @@
       "Conservatism",
       "Liberal conservatism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 13,
@@ -124473,7 +124515,7 @@
       "Social democracy",
       "Socialism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 8,
@@ -124519,7 +124561,7 @@
       "Centrism",
       "Reformism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 7,
@@ -124565,7 +124607,7 @@
       "Conservatism",
       "Nationalism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 2,
@@ -124611,7 +124653,7 @@
       "Centrism",
       "Youth politics"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 2,
@@ -124657,7 +124699,7 @@
       "Liberalism",
       "Centrism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 0,
@@ -124703,7 +124745,7 @@
       "Social democracy",
       "Socialism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 1,
@@ -124757,7 +124799,7 @@
       "Social democracy",
       "Socialism"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 2,
@@ -156175,7 +156217,7 @@
       "WAPO / West Africa Peoples' Organisation",
       "WAP / World Anti-Imperialist Platform"
     ],
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National People's Assembly",
         "seats": 54,
@@ -156224,7 +156266,7 @@
     "quality": "verified",
     "founded": 2018,
     "qid": "Q62258541",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National People's Assembly",
         "seats": 29,
@@ -156275,7 +156317,7 @@
     "quality": "verified",
     "founded": 1992,
     "qid": "Q461351",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National People's Assembly",
         "seats": 12,
@@ -156331,7 +156373,7 @@
     "quality": "verified",
     "founded": 2021,
     "qid": "Q119638531",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National People's Assembly",
         "seats": 6,
@@ -156381,7 +156423,7 @@
     "quality": "verified",
     "founded": 2014,
     "qid": "Q65086399",
-    "parliamentaryRepresentation": [
+    "historicalRepresentation": [
       {
         "chamber": "National People's Assembly",
         "seats": 1,

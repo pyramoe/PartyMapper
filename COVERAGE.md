@@ -4,6 +4,14 @@ The legend lists selected parties in the current map region. Filtering or collap
 
 The editor uses the bundled flag artwork where available and shows territory codes on unpicked rows. Flag availability is independent of party coverage. The interface refresh adds no catalog records or activity evidence.
 
+## Party autofill review, 17 December 2026
+
+Main government requires one explicit lead party. Largest and runner-up use positive lower-house or unicameral seats and skip unresolved ties. Bavaria retains its local choices and Iraqi Kurdistan uses its regional parliament. Nonparty authorities remain available manually. Missing or conflicting data can leave gaps, including Colombia’s two competing lead-party labels. This review did not independently verify every roster or party role.
+
+The [IPU Syria result](https://data.ipu.org/parliament/SY/SY-LC01/election/SY-LC01-E20251005/) gives no party allocation. Six previously attributed seat counts and results are retained as disputed. Former seats in Burkina Faso, Guinea-Bissau, Kuwait, Mali and Niger follow the [IPU chamber status table](https://data.ipu.org/compare/?field=chamber_status&sort=value_desc&structure=any__lower_chamber). The [Haitian mandates](https://data.ipu.org/parliament/HT/HT-LC01/) and [Palestinian Legislative Council](https://www.un.org/unispal/wp-content/uploads/2019/01/EUSTATE_210119.pdf) are also historical.
+
+The US executive role follows the [presidency](https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/). The [House Clerk roster](https://clerk.house.gov/Members/ViewMemberList) counted 218 Republicans and 213 Democrats excluding delegates. Refresh when the new Congress convenes. The separate November election results were not reverified.
+
 ## Worldwide catalog audit
 
 On 17 December 2026, 1,539 party colors changed. The [color records](data/party-color-sources.json) preserve prior values for 1,537 exact Wikipedia article matches and two artwork samples. Repeated palette values were treated as possible defaults. These references do not establish official brand specifications.

@@ -3,7 +3,12 @@ import fs from 'node:fs/promises';
 const VERIFIED = '2026-12-03';
 
 function makeParty(p) {
+  // The Haitian mandates in this snapshot have expired.
+  if (p.country === 'HT') p = { ...p, formerGovernmentRole: p.governmentRole,
+    historicalRepresentation: p.parliamentaryRepresentation, governmentRole: undefined, parliamentaryRepresentation: undefined };
   return {
+    ...(p.historicalRepresentation?.length ? { historicalRepresentation: p.historicalRepresentation } : {}),
+    ...(p.formerGovernmentRole ? { formerGovernmentRole: p.formerGovernmentRole } : {}),
     id: p.id,
     country: p.country,
     regions: p.regions ?? [],
@@ -39,9 +44,9 @@ const US_NATIONAL = [
     aliases: ['Grand Old Party', 'Republicans'], color: '#E81B23', founded: '1854',
     position: 'right', ideologies: ['Conservatism', 'Right-wing populism', 'Economic liberalism', 'National conservatism'],
     internationalAffiliations: ['IDU / International Democracy Union'],
-    governmentRole: 'main-opposition',
+    governmentRole: 'main-government',
     parliamentaryRepresentation: [
-      { chamber: 'United States House of Representatives', seats: 173, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections' },
+      { chamber: 'United States House of Representatives', seats: 218, checkedAt: '2026-12-17', url: 'https://clerk.house.gov/Members/ViewMemberList' },
     ],
     results: [
       { election: '2026 United States House of Representatives elections', date: '2026-11-03', voteShare: 42.1, seats: 173, source: 'https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections' },
@@ -54,9 +59,9 @@ const US_NATIONAL = [
     aliases: ['Democrats', 'DNC'], color: '#0015BC', founded: '1828',
     position: 'centre-left', ideologies: ['Modern liberalism', 'Social liberalism', 'Progressivism', 'Centrism'],
     internationalAffiliations: ['PA / Progressive Alliance'],
-    governmentRole: 'main-government',
+    governmentRole: 'main-opposition',
     parliamentaryRepresentation: [
-      { chamber: 'United States House of Representatives', seats: 259, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections' },
+      { chamber: 'United States House of Representatives', seats: 213, checkedAt: '2026-12-17', url: 'https://clerk.house.gov/Members/ViewMemberList' },
     ],
     results: [
       { election: '2026 United States House of Representatives elections', date: '2026-11-03', voteShare: 56.3, seats: 259, source: 'https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections' },

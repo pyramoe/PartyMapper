@@ -2422,3 +2422,13 @@ Updated the toolbar, territory list, empty selection guide and light and dark th
 
 - Pinned the official Latin-letter MERA25 SVG for the German, Greek, Italian, Swedish and Dutch chapters. Catalog thumbnails and merged map regions use the same local asset. Recorded the source and license in the logo index and kept the Greek SVG as an alternate for the Greek chapter.
 - Filled the required native-name field from the existing names on the Italian and Swedish chapter records so they load in the editor.
+
+## Party autofill review, 17 December 2026
+
+Main government requires one explicit lead party. Largest and runner-up use positive lower-house or unicameral seats and skip unresolved ties. Bavaria retains its local choices and Iraqi Kurdistan uses its regional parliament. Nonparty authorities remain available manually. Missing or conflicting data can leave gaps, including Colombia’s two competing lead-party labels. This review did not independently verify every roster or party role.
+
+The [IPU Syria result](https://data.ipu.org/parliament/SY/SY-LC01/election/SY-LC01-E20251005/) gives no party allocation. Six previously attributed seat counts and results are retained as disputed. Former seats in Burkina Faso, Guinea-Bissau, Kuwait, Mali and Niger follow the [IPU chamber status table](https://data.ipu.org/compare/?field=chamber_status&sort=value_desc&structure=any__lower_chamber). The [Haitian mandates](https://data.ipu.org/parliament/HT/HT-LC01/) and [Palestinian Legislative Council](https://www.un.org/unispal/wp-content/uploads/2019/01/EUSTATE_210119.pdf) are also historical.
+
+The US executive role follows the [presidency](https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/). The [House Clerk roster](https://clerk.house.gov/Members/ViewMemberList) counted 218 Republicans and 213 Democrats excluding delegates. Refresh when the new Congress convenes. The separate November election results were not reverified.
+
+The six Syria entries supersede the earlier seat attribution in this log. Existing saved selections remain unchanged. Unit tests cover the eight affected legislatures and browser checks exercise both autofill controls.
