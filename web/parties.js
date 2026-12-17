@@ -461,13 +461,19 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     sourceLink(entry.source, "Source"),
   ));
   add(allResults.length > 1 ? "Election results" : "Latest result", resultRows.length ? el("div", { className: "pm-result-list" }, resultRows) : null);
+  add("Status", party.status && titleCase(party.status));
+  add("Reported status", party.reportedStatus && titleCase(party.reportedStatus));
   add("Last checked", party.verifiedAt);
   add("Quality", party.quality ? titleCase(party.quality) : null);
   add("Last documented contact", contact ? [contact.date + " · " + contact.type, sourceLink(contact.url, "Source")] : null);
   add("Relationships", array(party.relationships).map((event) => sourceLink(event?.url, [event.date, event.type, ...array(event.parties).filter((id) => id !== party.id).map((id) => partyName(parties.find((item) => item.id === id) ?? { id }))].filter(Boolean).join(" · "))));
   add("Website", sourceLink(party.website, "Official site"));
   add("Wikipedia", wiki);
+  const entity = party.qid || party.wikidataId;
+  if (/^Q[1-9]\d*$/.test(entity)) add("Wikidata", sourceLink("https://www.wikidata.org/wiki/" + entity, entity));
   add("Sources", sources);
+  add("Source notes", array(party.sourceNotes).join(" · "));
+  add("Notes", party.notes);
   return details;
 }
 
@@ -579,6 +585,7 @@ function buildEditor(party, state, actions, close) {
   const collapsible = (title, ...children) => el("details", { className: "pm-editor-section" }, el("summary", {}, title), ...children);
   const countryCodes = distinct([...array(state.countries).map((country) => country.country || country.id || country), ...state.parties.map((item) => item.country), territory?.country]).sort(collator.compare);
   const currentStatus = draft.status ?? "active";
+  const verificationDay = draft.verifiedAt?.slice(0, 10) ?? "";
   const core = editorGroup("Identity",
     editorInput("Native name", "nativeName", draft.nativeName, { required: true, maxlength: 250, wide: true }),
     editorInput("English name", "englishName", draft.englishName, { maxlength: 250, wide: true }),
@@ -596,10 +603,10 @@ function buildEditor(party, state, actions, close) {
     editorInput("Former names", "formerNames", array(draft.formerNames).join(", ")),
     editorInput("Wikidata ID", "qid", draft.qid, { placeholder: "Q123456", pattern: "Q[1-9][0-9]*" }),
     editorInput("Founding date", "founded", draft.founded, { placeholder: "YYYY or YYYY-MM-DD" }),
-    editorInput("Last verification", "verifiedAt", draft.verifiedAt, { type: "date" }),
+    editorInput("Last verification", "verifiedAt", verificationDay, { type: "date" }),
     editorInput("Data quality", "quality", draft.quality ?? "manual"),
     editorInput("Official website", "website", draft.website, { type: "url", wide: true }),
-    editorInput("Wikipedia links", "wikipedia", (Array.isArray(draft.wikipedia) ? draft.wikipedia : Object.values(draft.wikipedia ?? {})).map((item) => item?.url ?? item).join("\n"), { type: "textarea", hint: "One URL per line.", wide: true }),
+    editorInput("Wikipedia links", "wikipedia", (typeof draft.wikipedia === "string" ? [draft.wikipedia] : Object.values(draft.wikipedia ?? {})).map((item) => item?.url ?? item).join("\n"), { type: "textarea", hint: "One URL per line.", wide: true }),
     editorInput("Sources", "sources", array(draft.sources).map((item) => typeof item === "string" ? item : item?.label ? item.label + " | " + item.url : item?.url).filter(Boolean).join("\n"), { type: "textarea", placeholder: "Label | https://example.org", hint: "Use one URL per line. A label is optional.", wide: true }),
   ));
   const profile = collapsible("Affiliations, elections and relationships", editorGroup("Political profile",
@@ -725,7 +732,7 @@ function buildEditor(party, state, actions, close) {
         englishName: string("englishName") || null,
         abbreviation: string("abbreviation") || null,
         englishAbbreviation: string("englishAbbreviation") || null,
-        aliases: dataArray(string("aliases")),
+        aliases: string("aliases") === array(draft.aliases).join(", ") ? array(draft.aliases) : dataArray(string("aliases")),
         formerNames: dataArray(string("formerNames")),
         qid: string("qid") || null,
         website: validURL("website"),
@@ -736,7 +743,7 @@ function buildEditor(party, state, actions, close) {
         color: data.has("hasColor") ? validColor(string("color")) : null,
         founded: string("founded") || null,
         status: draft.status ?? "active",
-        verifiedAt: string("verifiedAt") || null,
+        verifiedAt: string("verifiedAt") === verificationDay ? draft.verifiedAt ?? null : string("verifiedAt") || null,
         ideologies: dataArray(string("ideologies")),
         position: string("position") || null,
         epGroup: string("epGroup") || null,

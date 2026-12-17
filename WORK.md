@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 17 December 2026 — Worldwide catalog repair
+
+- Restored 257 missing display names from directory records and normalized 533 ideology lists. Kept 210 unmatched active claims unverified. Linked 54 overlapping supplements to primary records so they retain regional limits, status and verification evidence. Split the Cuban Liberal Party and Klasna Solidarnost from unrelated parties using the same IDs.
+- Redirected nine former GB subdivision IDs to Gibraltar, Jersey and the Isle of Man records. Separated parties sharing list or election references and restored the six Belarusian listings from EuropePartyMap. Their listing names still need local-language review. The common council founding date and website now remain outside the individual party fields.
+- Added 2,709 search aliases to 134 records from pinned Wikidata revisions. The editor preserves unchanged timestamps and aliases and handles single Wikipedia URLs. Party details show source notes, status and Wikidata links.
+- Run `node scripts/enrich-search-aliases.mjs` to append supported aliases and `node scripts/catalog-coverage.mjs` to refresh the [gap report](data/catalog-coverage.json). The report tracks field presence. Current activity, ambiguous shared identifiers, affiliation dates and missing citations still need source review.
+
 ## 17 December 2026 — Review auto-fill and navigate territory results
 
 - Added optional review in the Auto-fill dialog. Applying uses the displayed choices in one undo step. Empty-only fills protect regional overrides, including saved picks hidden by the current detail setting.

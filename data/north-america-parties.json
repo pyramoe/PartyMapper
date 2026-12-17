@@ -4285,8 +4285,9 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q3112578",
-    "founded": "1975"
+    "founded": "1975",
+    "contextQid": "Q3112578",
+    "distinctOrganization": true
   },
   {
     "id": "ca-nu-consensus",
@@ -4314,8 +4315,9 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q3112578",
-    "founded": "1999"
+    "founded": "1999",
+    "contextQid": "Q3112578",
+    "distinctOrganization": true
   },
   {
     "id": "us-ak-aip",
@@ -22017,11 +22019,6 @@
       "Bloque Popular Juvenil",
       "RCI El Salvador"
     ],
-    "ideology": [
-      "Marxism",
-      "Trotskyism",
-      "Communism"
-    ],
     "position": "Far-left",
     "color": "#C8102E",
     "website": "https://marxist.com/",
@@ -22032,7 +22029,20 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Salvadoran section of the Revolutionary Communist International (RCI, formerly IMT).",
-    "source": "RCI official sections directory (marxist.com)"
+    "ideologies": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "sourceNotes": [
+      "RCI official sections directory (marxist.com)"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International"
+      }
+    ]
   },
   {
     "id": "pr-ra",
@@ -22042,11 +22052,6 @@
     "abbreviation": "RA",
     "aliases": [
       "RCI Puerto Rico"
-    ],
-    "ideology": [
-      "Marxism",
-      "Trotskyism",
-      "Communism"
     ],
     "position": "Far-left",
     "color": "#C8102E",
@@ -22058,7 +22063,20 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Puerto Rican group affiliated with the Revolutionary Communist International (RCI).",
-    "source": "RCI official sections directory (marxist.com)"
+    "ideologies": [
+      "Marxism",
+      "Trotskyism",
+      "Communism"
+    ],
+    "sourceNotes": [
+      "RCI official sections directory (marxist.com)"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_International"
+      }
+    ]
   },
   {
     "id": "mx-ir",
@@ -22069,11 +22087,6 @@
     "aliases": [
       "Izquierda Revolucionaria México"
     ],
-    "ideology": [
-      "Marxism",
-      "Trotskyism",
-      "Socialism"
-    ],
     "position": "Far-left",
     "color": "#B91C1C",
     "website": "https://izquierdarevolucionaria.mx/",
@@ -22081,7 +22094,20 @@
     "internationalAffiliations": [],
     "status": "extra-parliamentary",
     "notes": "Former IMT tendency originating from the 2009–2010 split; Mexican section of Izquierda Revolucionaria.",
-    "source": "Izquierda Revolucionaria Mexico; historical IMT split records"
+    "ideologies": [
+      "Marxism",
+      "Trotskyism",
+      "Socialism"
+    ],
+    "sourceNotes": [
+      "Izquierda Revolucionaria Mexico; historical IMT split records"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Left_(Spain)"
+      }
+    ]
   },
   {
     "id": "ca-aaprp",
@@ -22096,19 +22122,8 @@
       "A-APRP Canada"
     ],
     "founded": "1968",
-    "ideology": [
-      "Pan-Africanism",
-      "African socialism",
-      "Nkrumaism",
-      "Anti-imperialism"
-    ],
     "position": "Far-left",
     "color": "#C8102E",
-    "colors": [
-      "#C8102E",
-      "#000000",
-      "#00843D"
-    ],
     "website": "https://aaprp-intl.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/All-African_People%27s_Revolutionary_Party",
     "wikidataId": "Q4727764",
@@ -22117,7 +22132,25 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Documented national chapter of the All-African People's Revolutionary Party (A-APRP) in Canada.",
-    "source": "All-African People's Revolutionary Party (aaprp-intl.org); African Liberation Day records"
+    "ideologies": [
+      "Pan-Africanism",
+      "African socialism",
+      "Nkrumaism",
+      "Anti-imperialism"
+    ],
+    "secondaryColors": [
+      "#000000",
+      "#00843D"
+    ],
+    "sourceNotes": [
+      "All-African People's Revolutionary Party (aaprp-intl.org); African Liberation Day records"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/All-African_People%27s_Revolutionary_Party"
+      }
+    ]
   },
   {
     "id": "tt-aaprp",
@@ -22132,19 +22165,8 @@
       "A-APRP Trinidad and Tobago"
     ],
     "founded": "1968",
-    "ideology": [
-      "Pan-Africanism",
-      "African socialism",
-      "Nkrumaism",
-      "Anti-imperialism"
-    ],
     "position": "Far-left",
     "color": "#C8102E",
-    "colors": [
-      "#C8102E",
-      "#000000",
-      "#00843D"
-    ],
     "website": "https://aaprp-intl.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/All-African_People%27s_Revolutionary_Party",
     "wikidataId": "Q4727764",
@@ -22153,7 +22175,25 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Documented national chapter of the All-African People's Revolutionary Party (A-APRP) in Trinidad and Tobago.",
-    "source": "All-African People's Revolutionary Party (aaprp-intl.org); African Liberation Day records"
+    "ideologies": [
+      "Pan-Africanism",
+      "African socialism",
+      "Nkrumaism",
+      "Anti-imperialism"
+    ],
+    "secondaryColors": [
+      "#000000",
+      "#00843D"
+    ],
+    "sourceNotes": [
+      "All-African People's Revolutionary Party (aaprp-intl.org); African Liberation Day records"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/All-African_People%27s_Revolutionary_Party"
+      }
+    ]
   },
   {
     "id": "vi-aaprp",
@@ -22168,19 +22208,8 @@
       "A-APRP the Virgin Islands"
     ],
     "founded": "1968",
-    "ideology": [
-      "Pan-Africanism",
-      "African socialism",
-      "Nkrumaism",
-      "Anti-imperialism"
-    ],
     "position": "Far-left",
     "color": "#C8102E",
-    "colors": [
-      "#C8102E",
-      "#000000",
-      "#00843D"
-    ],
     "website": "https://aaprp-intl.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/All-African_People%27s_Revolutionary_Party",
     "wikidataId": "Q4727764",
@@ -22189,7 +22218,25 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Documented national chapter of the All-African People's Revolutionary Party (A-APRP) in the Virgin Islands.",
-    "source": "All-African People's Revolutionary Party (aaprp-intl.org); African Liberation Day records"
+    "ideologies": [
+      "Pan-Africanism",
+      "African socialism",
+      "Nkrumaism",
+      "Anti-imperialism"
+    ],
+    "secondaryColors": [
+      "#000000",
+      "#00843D"
+    ],
+    "sourceNotes": [
+      "All-African People's Revolutionary Party (aaprp-intl.org); African Liberation Day records"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/All-African_People%27s_Revolutionary_Party"
+      }
+    ]
   },
   {
     "id": "us-aim",
@@ -22202,12 +22249,6 @@
       "AIM"
     ],
     "founded": "1968-07",
-    "ideology": [
-      "Indigenous rights",
-      "Pan-Indianism",
-      "Anti-colonialism",
-      "Self-determination"
-    ],
     "position": "Left-wing",
     "color": "#B91C1C",
     "website": "https://www.aimovement.org/",
@@ -22216,7 +22257,21 @@
     "internationalAffiliations": [],
     "status": "extra-parliamentary",
     "notes": "Indigenous civil rights and sovereignty movement founded in Minneapolis in 1968; historical allied political organization of the All-African People's Revolutionary Party (A-APRP).",
-    "source": "Wikipedia; A-APRP ideological training guidelines"
+    "ideologies": [
+      "Indigenous rights",
+      "Pan-Indianism",
+      "Anti-colonialism",
+      "Self-determination"
+    ],
+    "sourceNotes": [
+      "Wikipedia; A-APRP ideological training guidelines"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/American_Indian_Movement"
+      }
+    ]
   },
   {
     "id": "us-rr",
@@ -22224,11 +22279,6 @@
     "nativeName": "Reform & Revolution",
     "englishName": "Reform & Revolution",
     "abbreviation": "R&R",
-    "ideology": [
-      "Marxism",
-      "Trotskyism",
-      "Democratic socialism"
-    ],
     "position": "Far-left",
     "color": "#DC2626",
     "website": "https://reformandrevolution.org/",
@@ -22237,7 +22287,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Marxist caucus active within DSA; recognized as an affiliated organization of the Fourth International (USFI) at the 18th World Congress (February 2025).",
-    "source": "Fourth International 18th World Congress (2025); reformandrevolution.org"
+    "ideologies": [
+      "Marxism",
+      "Trotskyism",
+      "Democratic socialism"
+    ],
+    "sourceNotes": [
+      "Fourth International 18th World Congress (2025); reformandrevolution.org"
+    ],
+    "sources": []
   },
   {
     "id": "us-tempest",
@@ -22245,11 +22303,6 @@
     "nativeName": "Tempest Collective",
     "englishName": "Tempest Collective",
     "abbreviation": "Tempest",
-    "ideology": [
-      "Revolutionary socialism",
-      "Marxism",
-      "Anti-capitalism"
-    ],
     "position": "Far-left",
     "color": "#B91C1C",
     "website": "https://www.tempestmag.org/",
@@ -22258,7 +22311,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Revolutionary socialist organization in the United States affiliated with / permanent observer to the Fourth International (USFI).",
-    "source": "Fourth International directory; tempestmag.org"
+    "ideologies": [
+      "Revolutionary socialism",
+      "Marxism",
+      "Anti-capitalism"
+    ],
+    "sourceNotes": [
+      "Fourth International directory; tempestmag.org"
+    ],
+    "sources": []
   },
   {
     "id": "mx-csr",
@@ -22266,11 +22327,6 @@
     "nativeName": "Coordinadora Socialista Revolucionaria",
     "englishName": "Revolutionary Socialist Coordinator",
     "abbreviation": "CSR",
-    "ideology": [
-      "Ecosocialism",
-      "Trotskyism",
-      "Anti-capitalism"
-    ],
     "position": "Far-left",
     "color": "#DC2626",
     "website": "https://fourth.international/en/organisations",
@@ -22279,7 +22335,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Mexican revolutionary socialist organization affiliated with the Fourth International (USFI).",
-    "source": "Fourth International official directory"
+    "ideologies": [
+      "Ecosocialism",
+      "Trotskyism",
+      "Anti-capitalism"
+    ],
+    "sourceNotes": [
+      "Fourth International official directory"
+    ],
+    "sources": []
   },
   {
     "id": "pa-mas",
@@ -22287,11 +22351,6 @@
     "nativeName": "Movimiento Alternativa Socialista",
     "englishName": "Socialist Alternative Movement",
     "abbreviation": "MAS",
-    "ideology": [
-      "Ecosocialism",
-      "Trotskyism",
-      "Anti-capitalism"
-    ],
     "position": "Far-left",
     "color": "#DC2626",
     "website": "https://fourth.international/en/organisations",
@@ -22300,7 +22359,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Panamanian section of the Fourth International (USFI).",
-    "source": "Fourth International official directory"
+    "ideologies": [
+      "Ecosocialism",
+      "Trotskyism",
+      "Anti-capitalism"
+    ],
+    "sourceNotes": [
+      "Fourth International official directory"
+    ],
+    "sources": []
   },
   {
     "id": "pr-ds",
@@ -22308,11 +22375,6 @@
     "nativeName": "Democracia Socialista",
     "englishName": "Socialist Democracy",
     "abbreviation": "DS",
-    "ideology": [
-      "Ecosocialism",
-      "Trotskyism",
-      "Puerto Rican independence"
-    ],
     "position": "Far-left",
     "color": "#DC2626",
     "website": "https://democraciasocialista.org/",
@@ -22321,7 +22383,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Puerto Rican section of the Fourth International (USFI).",
-    "source": "Fourth International official directory"
+    "ideologies": [
+      "Ecosocialism",
+      "Trotskyism",
+      "Puerto Rican independence"
+    ],
+    "sourceNotes": [
+      "Fourth International official directory"
+    ],
+    "sources": []
   },
   {
     "id": "mq-grs",
@@ -22329,11 +22399,6 @@
     "nativeName": "Groupe révolution socialiste",
     "englishName": "Socialist Revolution Group",
     "abbreviation": "GRS",
-    "ideology": [
-      "Trotskyism",
-      "Anti-colonialism",
-      "Ecosocialism"
-    ],
     "position": "Far-left",
     "color": "#DC2626",
     "website": "https://www.grs-antilles.org/",
@@ -22342,7 +22407,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "French Antilles (Martinique and Guadeloupe) section of the Fourth International (USFI).",
-    "source": "Fourth International official directory"
+    "ideologies": [
+      "Trotskyism",
+      "Anti-colonialism",
+      "Ecosocialism"
+    ],
+    "sourceNotes": [
+      "Fourth International official directory"
+    ],
+    "sources": []
   },
   {
     "id": "bb-pep",
@@ -22351,11 +22424,6 @@
     "englishName": "People's Empowerment Party",
     "abbreviation": "PEP",
     "founded": "2006",
-    "ideology": [
-      "Democratic socialism",
-      "Pan-Africanism",
-      "Anti-imperialism"
-    ],
     "position": "Left-wing",
     "color": "#DC2626",
     "website": "https://forodesaopaulo.org/",
@@ -22364,7 +22432,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Barbadian socialist political party affiliated with the São Paulo Forum (FSP).",
-    "source": "São Paulo Forum (FSP) official membership directory"
+    "ideologies": [
+      "Democratic socialism",
+      "Pan-Africanism",
+      "Anti-imperialism"
+    ],
+    "sourceNotes": [
+      "São Paulo Forum (FSP) official membership directory"
+    ],
+    "sources": []
   },
   {
     "id": "cw-ps",
@@ -22373,11 +22449,6 @@
     "englishName": "Sovereign People",
     "abbreviation": "PS",
     "founded": "2005",
-    "ideology": [
-      "Social democracy",
-      "Left-wing nationalism",
-      "Curaçao independence"
-    ],
     "position": "Centre-left to left-wing",
     "color": "#2563EB",
     "website": "http://www.pueblosoberano.org/",
@@ -22388,7 +22459,20 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Curaçaoan left-wing nationalist party affiliated with the São Paulo Forum (FSP).",
-    "source": "São Paulo Forum (FSP) directory; Wikipedia"
+    "ideologies": [
+      "Social democracy",
+      "Left-wing nationalism",
+      "Curaçao independence"
+    ],
+    "sourceNotes": [
+      "São Paulo Forum (FSP) directory; Wikipedia"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sovereign_People"
+      }
+    ]
   },
   {
     "id": "do-miu",
@@ -22397,11 +22481,6 @@
     "englishName": "United Left Movement",
     "abbreviation": "MIU",
     "founded": "1993",
-    "ideology": [
-      "Socialism",
-      "Anti-imperialism",
-      "Left-wing nationalism"
-    ],
     "position": "Left-wing",
     "color": "#DC2626",
     "website": "https://miu.org.do/",
@@ -22410,7 +22489,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Dominican Republic left-wing party affiliated with the São Paulo Forum (FSP).",
-    "source": "São Paulo Forum (FSP) official membership directory"
+    "ideologies": [
+      "Socialism",
+      "Anti-imperialism",
+      "Left-wing nationalism"
+    ],
+    "sourceNotes": [
+      "São Paulo Forum (FSP) official membership directory"
+    ],
+    "sources": []
   },
   {
     "id": "pr-pnpr",
@@ -22419,11 +22506,6 @@
     "englishName": "Puerto Rican Nationalist Party",
     "abbreviation": "PNPR",
     "founded": "1922-09-17",
-    "ideology": [
-      "Puerto Rican nationalism",
-      "Anti-colonialism",
-      "Independence"
-    ],
     "position": "Left-wing",
     "color": "#111827",
     "website": "https://forodesaopaulo.org/",
@@ -22434,7 +22516,20 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Historic Puerto Rican independence party affiliated with the São Paulo Forum (FSP).",
-    "source": "São Paulo Forum (FSP) directory; Wikipedia"
+    "ideologies": [
+      "Puerto Rican nationalism",
+      "Anti-colonialism",
+      "Independence"
+    ],
+    "sourceNotes": [
+      "São Paulo Forum (FSP) directory; Wikipedia"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nationalist_Party_of_Puerto_Rico"
+      }
+    ]
   },
   {
     "id": "ni-udc",
@@ -22443,10 +22538,6 @@
     "englishName": "Christian Democratic Union",
     "abbreviation": "UDC",
     "founded": "1992",
-    "ideology": [
-      "Christian democracy",
-      "Social conservatism"
-    ],
     "position": "Centre-right",
     "color": "#15803D",
     "wikipedia": "https://en.wikipedia.org/wiki/Christian_Democratic_Union_(Nicaragua)",
@@ -22457,7 +22548,19 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Nicaraguan Christian democratic party affiliated with ODCA.",
-    "source": "ODCA official membership directory; Wikipedia"
+    "ideologies": [
+      "Christian democracy",
+      "Social conservatism"
+    ],
+    "sourceNotes": [
+      "ODCA official membership directory; Wikipedia"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Union_(Nicaragua)"
+      }
+    ]
   },
   {
     "id": "jm-lands",
@@ -22468,11 +22571,6 @@
     "aliases": [
       "LANDS Jamaica"
     ],
-    "ideology": [
-      "Democratic socialism",
-      "Pan-Africanism",
-      "Anti-imperialism"
-    ],
     "position": "Far-left",
     "color": "#B91C1C",
     "website": "https://albamovimientos.net/",
@@ -22481,7 +22579,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Jamaican socialist political organization affiliated with ALBA Movimientos.",
-    "source": "ALBA Movimientos official organizational directory"
+    "ideologies": [
+      "Democratic socialism",
+      "Pan-Africanism",
+      "Anti-imperialism"
+    ],
+    "sourceNotes": [
+      "ALBA Movimientos official organizational directory"
+    ],
+    "sources": []
   },
   {
     "id": "cw-fol",
@@ -22490,11 +22596,6 @@
     "englishName": "Workers' Liberation Front",
     "abbreviation": "FOL",
     "founded": "1969",
-    "ideology": [
-      "Social democracy",
-      "Populism",
-      "Labourism"
-    ],
     "position": "Centre-left",
     "color": "#EA580C",
     "wikipedia": "https://en.wikipedia.org/wiki/Workers%27_Liberation_Front_(Cura%C3%A7ao)",
@@ -22504,7 +22605,20 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Curaçaoan member party of COPPPAL.",
-    "source": "COPPPAL official membership directory; Wikipedia"
+    "ideologies": [
+      "Social democracy",
+      "Populism",
+      "Labourism"
+    ],
+    "sourceNotes": [
+      "COPPPAL official membership directory; Wikipedia"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Workers%27_Liberation_Front_(Cura%C3%A7ao)"
+      }
+    ]
   },
   {
     "id": "cw-plkp",
@@ -22513,10 +22627,6 @@
     "englishName": "Labour Party People's Crusade",
     "abbreviation": "PLKP",
     "founded": "1997",
-    "ideology": [
-      "Social democracy",
-      "Labourism"
-    ],
     "position": "Centre-left",
     "color": "#DC2626",
     "wikipedia": "https://en.wikipedia.org/wiki/Labour_Party_People%27s_Crusade",
@@ -22526,7 +22636,19 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Curaçaoan social democratic party affiliated with COPPPAL.",
-    "source": "COPPPAL official membership directory; Wikipedia"
+    "ideologies": [
+      "Social democracy",
+      "Labourism"
+    ],
+    "sourceNotes": [
+      "COPPPAL official membership directory; Wikipedia"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Labour_Party_People%27s_Crusade"
+      }
+    ]
   },
   {
     "id": "do-pal",
@@ -22535,10 +22657,6 @@
     "englishName": "Liberal Action Party",
     "abbreviation": "PAL",
     "founded": "2009",
-    "ideology": [
-      "Liberalism",
-      "Social liberalism"
-    ],
     "position": "Centre",
     "color": "#2563EB",
     "website": "https://www.copppal.org/partidos-miembros/",
@@ -22547,7 +22665,14 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Dominican Republic party admitted as a COPPPAL observer on 31 May 2024.",
-    "source": "COPPPAL official directory and May 2024 admissions"
+    "ideologies": [
+      "Liberalism",
+      "Social liberalism"
+    ],
+    "sourceNotes": [
+      "COPPPAL official directory and May 2024 admissions"
+    ],
+    "sources": []
   },
   {
     "id": "do-pp",
@@ -22556,11 +22681,6 @@
     "englishName": "Possible Country Party",
     "abbreviation": "PP",
     "founded": "2019",
-    "ideology": [
-      "Centrism",
-      "Social democracy",
-      "Reformism"
-    ],
     "position": "Centre",
     "color": "#16A34A",
     "website": "https://paisposible.do/",
@@ -22569,7 +22689,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Dominican Republic political party affiliated with COPPPAL.",
-    "source": "COPPPAL official membership directory"
+    "ideologies": [
+      "Centrism",
+      "Social democracy",
+      "Reformism"
+    ],
+    "sourceNotes": [
+      "COPPPAL official membership directory"
+    ],
+    "sources": []
   },
   {
     "id": "us-sda",
@@ -22577,10 +22705,6 @@
     "nativeName": "Social Democrats of America",
     "englishName": "Social Democrats of America",
     "abbreviation": "SDA",
-    "ideology": [
-      "Social democracy",
-      "Progressivism"
-    ],
     "position": "Centre-left",
     "color": "#DC2626",
     "website": "https://www.copppal.org/",
@@ -22589,7 +22713,14 @@
     ],
     "status": "extra-parliamentary",
     "notes": "US social democratic organization admitted as a COPPPAL observer at the 43rd Plenary Meeting (2026).",
-    "source": "COPPPAL 43rd Plenary Meeting (2026)"
+    "ideologies": [
+      "Social democracy",
+      "Progressivism"
+    ],
+    "sourceNotes": [
+      "COPPPAL 43rd Plenary Meeting (2026)"
+    ],
+    "sources": []
   },
   {
     "id": "us-revworkers",
@@ -22601,18 +22732,21 @@
       "Workers Strike Back"
     ],
     "founded": "2024",
-    "ideology": [
-      "Trotskyism",
-      "Revolutionary socialism",
-      "Working-class politics"
-    ],
     "position": "Far-left",
     "color": "#B91C1C",
     "website": "https://www.workersstrikeback.org/",
     "internationalAffiliations": [],
     "status": "extra-parliamentary",
     "notes": "US revolutionary socialist organization founded in 2024 following the departure of Kshama Sawant and former members from Socialist Alternative (ISA).",
-    "source": "Revolutionary Workers / Workers Strike Back announcements (2024)"
+    "ideologies": [
+      "Trotskyism",
+      "Revolutionary socialism",
+      "Working-class politics"
+    ],
+    "sourceNotes": [
+      "Revolutionary Workers / Workers Strike Back announcements (2024)"
+    ],
+    "sources": []
   },
   {
     "id": "us-brrn",
@@ -22626,17 +22760,8 @@
       "Miami Autonomy & Solidarity"
     ],
     "founded": "2014",
-    "ideology": [
-      "Anarchist communism",
-      "Platformism",
-      "Especifismo"
-    ],
     "position": "Far-left",
     "color": "#111827",
-    "colors": [
-      "#111827",
-      "#DC2626"
-    ],
     "website": "https://www.blackrosefed.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/Anarchism_in_the_United_States",
     "wikidataId": "Q265385",
@@ -22646,7 +22771,23 @@
     ],
     "status": "extra-parliamentary",
     "notes": "National especifist/platformist anarchist federation in the United States formed in 2014; member of the Anarkismo Network and ICOA.",
-    "source": "Anarkismo Network; ICOA; Wikipedia"
+    "ideologies": [
+      "Anarchist communism",
+      "Platformism",
+      "Especifismo"
+    ],
+    "secondaryColors": [
+      "#DC2626"
+    ],
+    "sourceNotes": [
+      "Anarkismo Network; ICOA; Wikipedia"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anarchism_in_the_United_States"
+      }
+    ]
   },
   {
     "id": "cr-prt",
@@ -22658,11 +22799,6 @@
       "Partido Revolucionario de las Trabajadoras y los Trabajadores",
       "Revolutionary Workers' Party"
     ],
-    "ideology": [
-      "Trotskyism",
-      "Revolutionary socialism",
-      "Anti-capitalism"
-    ],
     "position": "Far-left",
     "color": "#DC2626",
     "website": "https://lis-isl.org/en/onda-estamos/",
@@ -22671,7 +22807,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Costa Rican section of the International Socialist League (ISL / LIS).",
-    "source": "International Socialist League (lis-isl.org)"
+    "ideologies": [
+      "Trotskyism",
+      "Revolutionary socialism",
+      "Anti-capitalism"
+    ],
+    "sourceNotes": [
+      "International Socialist League (lis-isl.org)"
+    ],
+    "sources": []
   },
   {
     "id": "pa-lis",
@@ -22683,11 +22827,6 @@
       "Liga Internacional Socialista – Panamá",
       "International Socialist League – Panama"
     ],
-    "ideology": [
-      "Trotskyism",
-      "Revolutionary socialism",
-      "Anti-capitalism"
-    ],
     "position": "Far-left",
     "color": "#DC2626",
     "website": "https://lis-isl.org/en/onda-estamos/",
@@ -22696,7 +22835,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Panamanian section of the International Socialist League (ISL / LIS).",
-    "source": "International Socialist League (lis-isl.org)"
+    "ideologies": [
+      "Trotskyism",
+      "Revolutionary socialism",
+      "Anti-capitalism"
+    ],
+    "sourceNotes": [
+      "International Socialist League (lis-isl.org)"
+    ],
+    "sources": []
   },
   {
     "id": "us-sh",
@@ -22708,11 +22855,6 @@
       "Socialist Horizon",
       "Socialist Horizon"
     ],
-    "ideology": [
-      "Trotskyism",
-      "Revolutionary socialism",
-      "Anti-capitalism"
-    ],
     "position": "Far-left",
     "color": "#DC2626",
     "website": "https://lis-isl.org/en/onda-estamos/",
@@ -22721,7 +22863,15 @@
     ],
     "status": "extra-parliamentary",
     "notes": "US section of the International Socialist League (ISL / LIS).",
-    "source": "International Socialist League (lis-isl.org)"
+    "ideologies": [
+      "Trotskyism",
+      "Revolutionary socialism",
+      "Anti-capitalism"
+    ],
+    "sourceNotes": [
+      "International Socialist League (lis-isl.org)"
+    ],
+    "sources": []
   },
   {
     "id": "mx-icc",
@@ -22731,22 +22881,11 @@
     "abbreviation": "CCI-MX",
     "aliases": [
       "Corriente Comunista Internacional",
-      "Revolución Mundial",
       "Grupo Proletario Internacionalista"
     ],
     "founded": "1975",
-    "ideology": [
-      "Left communism",
-      "Council communism",
-      "Anti-parliamentarism",
-      "Internationalism"
-    ],
     "position": "Far-left",
     "color": "#991B1B",
-    "colors": [
-      "#991B1B",
-      "#FFFFFF"
-    ],
     "website": "https://es.internationalism.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Current",
     "wikidataId": "Q2404988",
@@ -22755,7 +22894,24 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Territorial section of the International Communist Current (ICC, founded January 1975); Left Communist organization that rejects parliamentary elections.",
-    "source": "International Communist Current (internationalism.org); 26th Congress (May 2025)"
+    "ideologies": [
+      "Left communism",
+      "Council communism",
+      "Anti-parliamentarism",
+      "Internationalism"
+    ],
+    "secondaryColors": [
+      "#FFFFFF"
+    ],
+    "sourceNotes": [
+      "International Communist Current (internationalism.org); 26th Congress (May 2025)"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_Current"
+      }
+    ]
   },
   {
     "id": "us-icc",
@@ -22764,22 +22920,11 @@
     "englishName": "International Communist Current (United States)",
     "abbreviation": "ICC-US",
     "aliases": [
-      "Internationalism",
       "International Communist Current"
     ],
     "founded": "1975",
-    "ideology": [
-      "Left communism",
-      "Council communism",
-      "Anti-parliamentarism",
-      "Internationalism"
-    ],
     "position": "Far-left",
     "color": "#991B1B",
-    "colors": [
-      "#991B1B",
-      "#FFFFFF"
-    ],
     "website": "https://en.internationalism.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Current",
     "wikidataId": "Q2404988",
@@ -22788,7 +22933,24 @@
     ],
     "status": "extra-parliamentary",
     "notes": "Founding US section of the International Communist Current (1975); rejects parliamentary participation.",
-    "source": "International Communist Current (internationalism.org); 26th Congress (May 2025)"
+    "ideologies": [
+      "Left communism",
+      "Council communism",
+      "Anti-parliamentarism",
+      "Internationalism"
+    ],
+    "secondaryColors": [
+      "#FFFFFF"
+    ],
+    "sourceNotes": [
+      "International Communist Current (internationalism.org); 26th Congress (May 2025)"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_Current"
+      }
+    ]
   },
   {
     "id": "mx-fam",
@@ -22797,24 +22959,26 @@
     "englishName": "Anarchist Federation of Mexico",
     "abbreviation": "FAM",
     "founded": "2014",
-    "ideology": [
-      "Anarchism",
-      "Synthesis anarchism",
-      "Anti-parliamentarism"
-    ],
     "position": "Far-left",
     "color": "#111827",
-    "colors": [
-      "#111827",
-      "#DC2626"
-    ],
     "website": "https://federacionanarquistademexico.org/",
     "internationalAffiliations": [
       "IFA / International of Anarchist Federations"
     ],
     "status": "extra-parliamentary",
     "notes": "Mexican anarchist federation admitted to the International of Anarchist Federations (IFA) at the 2016 Frankfurt Congress; rejects parliamentary elections.",
-    "source": "International of Anarchist Federations (i-f-a.org/members)"
+    "ideologies": [
+      "Anarchism",
+      "Synthesis anarchism",
+      "Anti-parliamentarism"
+    ],
+    "secondaryColors": [
+      "#DC2626"
+    ],
+    "sourceNotes": [
+      "International of Anarchist Federations (i-f-a.org/members)"
+    ],
+    "sources": []
   },
   {
     "founded": "1952",

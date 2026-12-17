@@ -218,8 +218,13 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
   const byName = new Map();
   const aliases = new Map();
   const mergedRecords = new Map();
+  const supplements = [];
   for (const party of [...imported, ...curated]) {
     if (!validPartyId(party?.id) || !party.nativeName || !party.country) continue;
+    if (validPartyId(party.supplementOf)) {
+      supplements.push(party);
+      continue;
+    }
     if (validPartyId(party.mergedInto) && party.mergedInto !== party.id) {
       mergedRecords.set(party.id, party);
       continue;
@@ -249,6 +254,25 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
     for (const aliasId of Array.isArray(merged.aliasIds) ? merged.aliasIds : []) {
       if (validPartyId(aliasId) && aliasId !== existing) aliases.set(aliasId, existing);
     }
+  }
+  // Directory supplements can precede their targets. Keep the primary record's
+  // identity, activity, territory, representation and manual corrections.
+  for (const extra of supplements) {
+    const target = parties.get(aliases.get(extra.supplementOf) ?? extra.supplementOf);
+    if (!target || target.country !== extra.country) continue;
+    if (extra.id !== target.id) aliases.set(extra.id, target.id);
+    if (extra.notes && extra.notes !== target.notes) target.notes = [target.notes, extra.notes].filter(Boolean).join(' ');
+    for (const key of ['website', 'wikipedia', 'founded', 'abbreviation', 'position', 'englishName']) {
+      if (!target[key] && extra[key]) target[key] = extra[key];
+    }
+    for (const key of ['ideologies', 'europeanAffiliations', 'internationalAffiliations', 'sourceNotes', 'secondaryColors']) {
+      if (extra[key]?.length) target[key] = [...new Set([...(target[key] ?? []), ...extra[key]])];
+    }
+    const names = [extra.nativeName, extra.englishName, ...(extra.aliases ?? [])];
+    target.aliases = [...new Set([...(target.aliases ?? []), ...names.filter(name =>
+      name && name !== target.nativeName && name !== target.englishName)])];
+    target.sources = [...new Map([...(extra.sources ?? []), ...(target.sources ?? [])]
+      .map(source => [source?.url ?? source, source])).values()];
   }
   // Keep the national record's scope, representation and artwork when retiring branch IDs.
   for (const [id, branch] of mergedRecords) {
