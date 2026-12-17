@@ -260,7 +260,7 @@
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.12);
   border-radius: .44rem;
-  background: var(--party-color, #627396);
+  background: var(--logo-surface, var(--party-color, #627396));
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
 }
 .pm-party-mark img {
@@ -268,6 +268,14 @@
   box-sizing: border-box;
   width: 100%;
   height: 100%;
+}
+.pm-party-mark[style*="--logo-surface"]:not(.is-transparent)::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 3px;
+  background: var(--party-color);
+  pointer-events: none;
 }
 .pm-party-monogram {
   color: var(--party-ink, #fff);

@@ -4,8 +4,15 @@ import { sanitizeLogoSVG } from './svg-sanitize.js';
 export const isSvgLogo = source => typeof source === 'string'
   && (/^data:image\/svg\+xml[;,]/i.test(source) || /\.svg$/i.test(source));
 
+export function isMonogram(party) {
+  if (party.logoSettings?.variant || party.logo?.startsWith('data:') || party.pinned) return false;
+  return /generated|monogram|initials fallback/i.test([party.evidence, party.author, party.source].join(' '));
+}
+
 export function preferredLogo(party) {
   if (party.logoSettings?.variant) return party.logoSettings.variant;
+  if (isMonogram(party)) return null;
+  if (party.logo?.startsWith('data:')) return party.logo;
   if (party.pinned && party.logo) return party.logo;
   const sources = [party.logo, ...(party.logoVariants ?? []).map(row => typeof row === 'string' ? row : row.src),
     ...(party.logoSettings?.variants ?? []).map(row => row.src)].filter(Boolean);
@@ -45,6 +52,73 @@ function ratio(first, second) {
 export function contrastingInk(background) {
   const color = rgb(background);
   return ratio(color,[0,0,0]) >= ratio(color,[255,255,255]) ? '#000000' : '#ffffff';
+}
+
+// Keep the colors of the actual mark in browsing and quiz contexts. Choose
+// the backing from the visible pixels, ignoring transparent canvas margins.
+export function logoSurface(pixels, partyColor) {
+  const surfaces = [partyColor, '#ffffff', '#111827'];
+  const weights = surfaces.map(() => 0);
+  const keys = surfaces.map(rgb);
+  let total = 0;
+  for (let i=0; i<pixels.length; i+=4) {
+    const alpha = pixels[i+3]/255;
+    if (alpha < 0.25) continue;
+    const color = [pixels[i], pixels[i+1], pixels[i+2]];
+    total += alpha;
+    for (let j=0; j<keys.length; j++) {
+      weights[j] += alpha * Math.min(1, (ratio(color, keys[j])-1)/3);
+    }
+  }
+  const best = Math.max(...weights);
+  return best-weights[0] <= total*0.12 ? partyColor : surfaces[weights.indexOf(best)];
+}
+
+// On a map, a multicolor badge may have readable lettering while its silhouette
+// disappears. Test the perimeter independently from the interior lettering.
+export function needsLogoOutline(pixels, width, background) {
+  const key = rgb(background);
+  let edges = 0, faint = 0;
+  for (let i=0; i<pixels.length; i+=4) {
+    if (pixels[i+3] < 128) continue;
+    const x = (i/4) % width;
+    if (x && x<width-1 && pixels[i-1]>=128 && pixels[i+7]>=128 &&
+        pixels[i-width*4+3]>=128 && pixels[i+width*4+3]>=128) continue;
+    edges++;
+    if (ratio([pixels[i],pixels[i+1],pixels[i+2]],key) < 1.8) faint++;
+  }
+  return edges > 0 && faint / edges >= 0.25;
+}
+
+function sampleArtwork(image) {
+  const canvas = document.createElement('canvas');
+  canvas.width = canvas.height = 48;
+  const context = canvas.getContext('2d');
+  context.drawImage(image, 0, 0, 48, 48);
+  return context.getImageData(0,0,48,48).data;
+}
+
+export async function presentCatalogLogo(image, party) {
+  const settings = party.logoSettings ?? {};
+  const background = logoBackground(party);
+  if (settings.contrast === 'original' || (!background && !['white','black'].includes(settings.contrast))) return;
+  if (settings.backgroundMode || settings.transparent !== undefined || (settings.contrast && settings.contrast !== 'auto')) {
+    const result = await logoPresentation(image.src.startsWith('data:') ? image.src : preferredLogo(party), background, settings.contrast);
+    if (result) {
+      image.dataset.logoTone = result.tone;
+      image.src = result.source;
+    }
+    return;
+  }
+  const surface = logoSurface(sampleArtwork(image), background);
+  image.parentElement?.style.setProperty('--logo-surface', surface);
+  image.dataset.logoTone = 'adapted';
+  const source = preferredLogo(party);
+  if (isSvgLogo(source) && !source.startsWith('data:')) {
+    // Keep the vector intact, including whites and counters in the original mark.
+    const svg = sanitizeLogoSVG(await logoSvgText(source));
+    image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  }
 }
 
 const near = (first,second,tolerance=65) => first.every((value,index)=>Math.abs(value-second[index])<=tolerance);
@@ -137,6 +211,10 @@ export function mapSvgArtwork(source,background,mode='auto') {
     }
   }
   const singleColor = distinctColors.size <= 1;
+  if (mode === 'auto' && singleColor && hasContrastingColor && !removedWhite &&
+      distinctColors.size && ratio([...distinctColors][0].split(',').map(Number), key) >= 4.5) {
+    return new XMLSerializer().serializeToString(root);
+  }
   const preserveMulticolor = !removedWhite && !singleColor && (hasInkForeground || (distinctColors.size >= 2 && hasContrastingColor));
   if (!root.hasAttribute('fill') && (mode==='white'||mode==='black'||(singleColor&&!hasInkForeground)||(!preserveMulticolor&&(ratio([0,0,0],key)<3||isAntiInkNeutral([0,0,0],inkRgb))))) {
     root.setAttribute('fill', ink);
@@ -218,10 +296,12 @@ export function mapRasterArtwork(pixels,width,height,background,mode='auto') {
   for(let i=0;i<output.length;i+=4) {
     if(!output[i+3])continue;
     const color=[...output.slice(i,i+3)];
+    if (mode === 'auto' && ratio(color,key) >= 4.5) continue;
     if (mode === 'auto' && whiteBackground && near(color, [255,255,255], 20)) continue;
     if(mode==='white'||mode==='black'||(!preserveMulticolor&&(tone!=='original'||near(color,key)||isAntiInkNeutral(color,ink)||((isNeutral(color)||sameHue(color,key))&&ratio(color,key)<2.6))))output.set(ink,i);
   }
-  return output;
+  // A solid field may itself be the artwork. Never return an empty derivative.
+  return output.some((value, i) => i % 4 === 3 && value) ? output : new Uint8ClampedArray(pixels);
 }
 
 const aspectCache = new Map();
@@ -291,7 +371,9 @@ export function logoPresentation(source, background, mode = 'auto') {
         try {
           const artwork = mapSvgArtwork(await logoSvgText(source), background, mode);
           if (/<(?:path|rect|circle|ellipse|line|polyline|polygon|text|use)\b/.test(artwork)) {
-            return { source: 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(artwork), tone: 'adapted' };
+            const vector = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(artwork);
+            const outline = mode === 'auto' && needsLogoOutline(sampleArtwork(await loadLogo(vector)),48,background);
+            return { source: vector, tone: 'adapted', outline };
           }
         } catch {
           // A legacy SVG may render as an image even when it cannot be normalized as vector artwork.
@@ -305,7 +387,8 @@ export function logoPresentation(source, background, mode = 'auto') {
       const context=canvas.getContext('2d',{willReadFrequently:true});context.drawImage(image,0,0,canvas.width,canvas.height);
       const data=context.getImageData(0,0,canvas.width,canvas.height);
       data.data.set(mapRasterArtwork(data.data,canvas.width,canvas.height,background,mode));context.putImageData(data,0,0);
-      return {source:canvas.toDataURL('image/png'),tone:'adapted'};
+      return {source:canvas.toDataURL('image/png'),tone:'adapted',
+        outline:mode==='auto' && needsLogoOutline(sampleArtwork(canvas),48,background)};
     } catch {
       return null;
     }

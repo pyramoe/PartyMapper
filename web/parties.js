@@ -1,5 +1,5 @@
 import { sanitizeLogoSVG } from './svg-sanitize.js';
-import { preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoLabel, logoPresentation } from './logo-style.js';
+import { preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoLabel, presentCatalogLogo } from './logo-style.js';
 export { sanitizeLogoSVG } from './svg-sanitize.js';
 import { displayColor } from "./state.js";
 
@@ -262,6 +262,7 @@ function partyMark(party) {
   const abbreviation = logoLabel(party);
   const settings = party.logoSettings ?? {};
   const fallback = el("span", { className: "pm-party-monogram" }, abbreviation);
+  fallback.style.fontSize = Math.max(0.52, Math.min(1, 3.2 / [...abbreviation].length)) + "rem";
   const mark = el("span", { className: "pm-party-mark", "aria-hidden": "true" }, fallback);
   const background = logoBackground(party);
   mark.style.setProperty("--party-color", background ?? displayColor(party));
@@ -273,13 +274,8 @@ function partyMark(party) {
     image.style.objectFit = settings.crop ? "cover" : "contain";
     image.style.transform = "translate(" + (Number(settings.x) || 0) + "px, " + (Number(settings.y) || 0) + "px) scale(" + (Number(settings.scale) || 1) + ")";
     image.style.padding = Math.max(0, Number(settings.padding ?? 3) || 0) + "px";
-    image.addEventListener("load", async () => {
-      if (settings.contrast === 'original' || (!background && !['white', 'black'].includes(settings.contrast))) return;
-      const artwork = await logoPresentation(source, background, settings.contrast);
-      if (artwork) {
-        image.dataset.logoTone = artwork.tone;
-        image.src = artwork.source;
-      }
+    image.addEventListener("load", () => {
+      presentCatalogLogo(image, party).catch(() => { /* Keep the loaded original. */ });
     }, { once: true });
     image.addEventListener("error", () => {
       image.remove();
@@ -474,6 +470,12 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Relationships", array(party.relationships).map((event) => sourceLink(event?.url, [event.date, event.type, ...array(event.parties).filter((id) => id !== party.id).map((id) => partyName(parties.find((item) => item.id === id) ?? { id }))].filter(Boolean).join(" · "))));
   const reportedWebsite = array(party.sources).some(s => s?.label?.startsWith("Wikidata (CC0) ·") && s.label.includes("website"));
   add("Website", sourceLink(party.website, reportedWebsite ? "Website listed on Wikidata" : "Official site"));
+  add("Party color", party.color);
+  add("Color reference", party.colorSource);
+  const artwork = preferredLogo(party);
+  const uploaded = artwork?.startsWith("data:");
+  add("Artwork", !artwork ? "Initials" : uploaded ? "Local artwork" : sourceLink(party.logoSource || party.source, party.evidence || "Artwork source"));
+  if (artwork && !uploaded) add("Artwork license", sourceLink(party.licenseUrl, party.license) || party.license);
   add("Wikipedia", wiki);
   const entity = party.qid || party.wikidataId;
   if (/^Q[1-9]\d*$/.test(entity)) add("Wikidata", sourceLink("https://www.wikidata.org/wiki/" + entity, entity));
@@ -499,6 +501,12 @@ function buildEditor(party, state, actions, close) {
   };
   const draftSettings = draft.logoSettings ?? {};
   const variants = [...array(draftSettings.variants)];
+  for (const entry of array(draft.logoVariants)) {
+    const src = typeof entry === "string" ? entry : entry?.src;
+    if (usableLogo(src) && !variants.some(v => v.src === src)) {
+      variants.push({ src, name: entry.name || "Bundled " + (variants.length + 1) });
+    }
+  }
   let currentLogo = draft.logo ?? null;
   let logoReading = false;
   const notice = el("p", { className: "pm-party-issue", role: "alert", hidden: true });
@@ -732,6 +740,7 @@ function buildEditor(party, state, actions, close) {
       if (regions.some((region) => !/^[A-Z0-9]+(?:-[A-Z0-9]+)*$/.test(region))) throw new Error("Enter valid region codes separated by commas.");
       const wikipedia = newlineValues(string("wikipedia")).map(checkedURL);
       const priorWiki = draft.wikipedia && !Array.isArray(draft.wikipedia) && typeof draft.wikipedia === "object" ? Object.values(draft.wikipedia) : null;
+      const color = data.has("hasColor") ? validColor(string("color")) : null;
       await actions.upsert({
         ...draft,
         nativeName, country, regions, relationships, sources, results, secondaryColors,
@@ -746,7 +755,8 @@ function buildEditor(party, state, actions, close) {
         logo: currentLogo,
         logoSource: validURL("logoSource"),
         logoSettings: settingsFrom(data),
-        color: data.has("hasColor") ? validColor(string("color")) : null,
+        color,
+        colorSource: color?.toLowerCase() === draft.color?.toLowerCase() ? draft.colorSource : color ? "Local edit" : null,
         founded: string("founded") || null,
         status: draft.status ?? "active",
         verifiedAt: string("verifiedAt") === verificationDay ? draft.verifiedAt ?? null : string("verifiedAt") || null,

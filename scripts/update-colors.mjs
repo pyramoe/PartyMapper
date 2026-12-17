@@ -291,7 +291,11 @@ for (const [filename, list] of datasets) {
     if (p.status !== 'active') continue;
     const oldColor = hex6(p.color);
     let newColor = null, source = null;
-    if (wikiHits.has(p.id)) {
+    if (oldColor && p.colorSource) {
+      newColor = oldColor;
+      source = p.colorSource;
+      summary.preserved++;
+    } else if (wikiHits.has(p.id)) {
       newColor = wikiHits.get(p.id).color;
       source = 'wikipedia:' + wikiHits.get(p.id).key;
       summary.wikipedia++;

@@ -224,6 +224,11 @@ try {
       const art=new DOMParser().parseFromString(decodeURIComponent(image.getAttribute('href').split(',').slice(1).join(',')),'image/svg+xml');
       const exported=await buildMapExport(map.svg,{format:'svg',width:3840,height:2160});
       const vector=await exported.text();
+      const badge = {...party, logo:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#c62828"/><circle cx="20" cy="20" r="8" fill="#ffffff"/></svg>')};
+      map.render({config:{mode:'national',selections:{DE:party.id},settings:{...defaults,region:'europe'}},parties:new Map([[party.id,badge]])});
+      const badgeExport=await buildMapExport(map.svg,{format:'svg',width:1440,height:900});
+      const outlined=(await badgeExport.text()).includes('feMorphology');
       const orange=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg"><path fill="#ed4c24" d="M0 0H10V10Z"/></svg>','#c90018'),'image/svg+xml');
       const jcp=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg"><g><path d="M0 0H10V10Z"/></g><path fill="#e6232a" d="M10 0H20V10Z"/></svg>','#db001c'),'image/svg+xml');
       const sdBadge=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect x="6" y="6" width="108" height="108" rx="22" fill="#EA580C" stroke="#ffffff" stroke-width="4"/><text x="60" y="60" fill="#ffffff">SD</text></svg>','#EA580C'),'image/svg+xml');
@@ -231,7 +236,7 @@ try {
       map.render({config:{mode:'national',selections:{DE:party.id},settings:{...defaults,region:'europe'}},parties:new Map([[party.id,missing]])});
       await settleLogoTreatments(map.svg);
       const fallbackMarker = map.svg.querySelector('[data-map-label="DE"]');
-      return {backgrounds:marker.querySelectorAll('[data-logo-background]').length,whiteFrames:art.querySelectorAll('rect').length,nearColorInk:orange.querySelector('path').getAttribute('fill'),
+      return {outlined,backgrounds:marker.querySelectorAll('[data-logo-background]').length,whiteFrames:art.querySelectorAll('rect').length,nearColorInk:orange.querySelector('path').getAttribute('fill'),
         jcpRootFill:jcp.documentElement.getAttribute('fill'),jcpEmblemFill:jcp.querySelectorAll('path')[1].getAttribute('fill'),
         sdRectFill:sdBadge.querySelector('rect').getAttribute('fill'),sdTextFill:sdBadge.querySelector('text').getAttribute('fill'),
         colors:[...art.querySelectorAll('path')].map(path=>path.getAttribute('fill')),
@@ -241,6 +246,7 @@ try {
     } finally {container.remove();}
   });
   assert.equal(logoRendering.backgrounds,0);
+  assert.ok(logoRendering.outlined,'The export retains a contrasting edge around a badge that matches its territory.');
   assert.equal(logoRendering.whiteFrames,0);
   assert.deepEqual(logoRendering.colors,['#ffffff','#00aa3c']);
   assert.equal(logoRendering.nearColorInk,'#ffffff');

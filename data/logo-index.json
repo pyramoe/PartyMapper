@@ -87748,16 +87748,20 @@
     "logoVariants": []
   },
   "bg-bkp": {
-    "logo": "/data/logos/b00618f3ace0753f8652eb90c50e795e1715af8c32d2e3086a377f50e05d8376.jpg",
-    "logoSource": "https://archivek-p.org/",
-    "sha256": "b00618f3ace0753f8652eb90c50e795e1715af8c32d2e3086a377f50e05d8376",
-    "acquiredAt": "2026-12-02T18:15:03.337Z",
-    "evidence": "Official website logo (archivek-p.org)",
-    "format": "jpg",
-    "license": "Official party logo",
-    "licenseUrl": null,
-    "author": null,
-    "logoVariants": []
+    "logo": null,
+    "evidence": "Initials fallback. Previous image was blank or animated with a blank first frame.",
+    "previousArtwork": {
+      "logo": "/data/logos/b00618f3ace0753f8652eb90c50e795e1715af8c32d2e3086a377f50e05d8376.jpg",
+      "logoSource": "https://archivek-p.org/",
+      "sha256": "b00618f3ace0753f8652eb90c50e795e1715af8c32d2e3086a377f50e05d8376",
+      "acquiredAt": "2026-12-02T18:15:03.337Z",
+      "evidence": "Official website logo (archivek-p.org)",
+      "format": "jpg",
+      "license": "Official party logo",
+      "licenseUrl": null,
+      "author": null,
+      "logoVariants": []
+    }
   },
   "al-adr": {
     "logo": "/data/logos/7b71fc0d96404277e596f8fa5a875148da90f2a5e019ee193b581b13e955ae66.png",
@@ -88036,16 +88040,20 @@
     "logoVariants": []
   },
   "epm-by-bya": {
-    "logo": "/data/logos/11e54235305d5cf44175c71473f8b88f0d0fb2b546e51490fef37d1a5d2d232b.svg",
-    "logoSource": "https://coordinationcouncil.org/",
-    "sha256": "11e54235305d5cf44175c71473f8b88f0d0fb2b546e51490fef37d1a5d2d232b",
-    "acquiredAt": "2026-12-02T18:15:03.337Z",
-    "evidence": "Official website logo (coordinationcouncil.org)",
-    "format": "svg",
-    "license": "Official party logo",
-    "licenseUrl": null,
-    "author": null,
-    "logoVariants": []
+    "logo": null,
+    "evidence": "Initials fallback. Previous image represents the umbrella council.",
+    "previousArtwork": {
+      "logo": "/data/logos/11e54235305d5cf44175c71473f8b88f0d0fb2b546e51490fef37d1a5d2d232b.svg",
+      "logoSource": "https://coordinationcouncil.org/",
+      "sha256": "11e54235305d5cf44175c71473f8b88f0d0fb2b546e51490fef37d1a5d2d232b",
+      "acquiredAt": "2026-12-02T18:15:03.337Z",
+      "evidence": "Official website logo (coordinationcouncil.org)",
+      "format": "svg",
+      "license": "Official party logo",
+      "licenseUrl": null,
+      "author": null,
+      "logoVariants": []
+    }
   },
   "de-kpd": {
     "logo": "/data/logos/58a6826f7d2efd7fb39c3fbd228dfecf3aa2872a2b66345fede0ba123125b333.png",
@@ -90188,16 +90196,40 @@
     "logoVariants": []
   },
   "ch-al-zug": {
-    "logo": "/data/logos/8da15f93b77d3fe07c8c4070157d66680c2e470d549e9a7f41a9af416c03b04d.svg",
-    "logoSource": null,
-    "sha256": "8da15f93b77d3fe07c8c4070157d66680c2e470d549e9a7f41a9af416c03b04d",
-    "acquiredAt": "2026-12-02T18:15:03.337Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+    "logo": "/data/logos/737eedd9bdbca076516535c68c8ce6d76c014eff3bf8c2c5e3a59af1d5d0d73d.svg",
+    "logoSource": "https://gruene-zug.ch/wp-content/uploads/sites/10/2022/11/alternative-dark.svg",
+    "author": "Alternative – die Grünen Zug",
+    "license": "Official website · reuse terms unconfirmed",
+    "sha256": "737eedd9bdbca076516535c68c8ce6d76c014eff3bf8c2c5e3a59af1d5d0d73d",
+    "originalSha256": "4ba748b9033a90a8bb18568456d077c5014008aa71a83d45c5e8c5c34797f307",
+    "logoVariants": [
+      {
+        "src": "/data/logos/c60dbcd014e53dddbeb0e6630aa0f2c3a880865db3f237bc9b8082dbbca74a5f.svg",
+        "source": "https://gruene-zug.ch/wp-content/uploads/sites/10/2022/11/alternative-light.svg",
+        "sha256": "c60dbcd014e53dddbeb0e6630aa0f2c3a880865db3f237bc9b8082dbbca74a5f",
+        "originalSha256": "6c8c8347ec8644867feba2a2aedb53b2bb7e2364aa8e2ff838fb004b3c92febe",
+        "author": "Alternative – die Grünen Zug",
+        "license": "Official website · reuse terms unconfirmed",
+        "name": "White lettering"
+      }
+    ],
     "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "sanitized": true,
+    "pinned": true,
+    "evidence": "Party website header and menu",
+    "acquiredAt": "2026-12-17T14:00:06.754Z",
+    "previousArtwork": {
+      "logo": "/data/logos/8da15f93b77d3fe07c8c4070157d66680c2e470d549e9a7f41a9af416c03b04d.svg",
+      "logoSource": null,
+      "sha256": "8da15f93b77d3fe07c8c4070157d66680c2e470d549e9a7f41a9af416c03b04d",
+      "acquiredAt": "2026-12-02T18:15:03.337Z",
+      "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper (generated fallback emblem)",
+      "logoVariants": []
+    }
   },
   "ch-eag": {
     "logo": "/data/logos/e37d9bdd7dd251ce881d6fd944e27e59b48135166714ac431f72f6ed4612ae0f.png",
@@ -91548,16 +91580,30 @@
     "logoVariants": []
   },
   "kz-amanat": {
-    "logo": "/data/logos/6c276b41cc7d20772cc9cd941c1f4d9d640dd40a2537cd709806a0fe19d672b8.svg",
+    "logo": "/data/logos/8432caf95e407d733edefc30357837bbf27d729f76c84d4d0fd8755abd6551e4.svg",
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Logo_of_the_Amanat_political_party.svg",
-    "sha256": "6c276b41cc7d20772cc9cd941c1f4d9d640dd40a2537cd709806a0fe19d672b8",
+    "sha256": "8432caf95e407d733edefc30357837bbf27d729f76c84d4d0fd8755abd6551e4",
     "acquiredAt": "2026-12-09T11:22:33.096Z",
     "evidence": "Wikipedia/Commons official party logo (commons)",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
     "author": "",
-    "logoVariants": []
+    "logoVariants": [],
+    "originalSha256": "6c276b41cc7d20772cc9cd941c1f4d9d640dd40a2537cd709806a0fe19d672b8",
+    "previousArtwork": {
+      "logo": "/data/logos/6c276b41cc7d20772cc9cd941c1f4d9d640dd40a2537cd709806a0fe19d672b8.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Logo_of_the_Amanat_political_party.svg",
+      "sha256": "6c276b41cc7d20772cc9cd941c1f4d9d640dd40a2537cd709806a0fe19d672b8",
+      "acquiredAt": "2026-12-09T11:22:33.096Z",
+      "evidence": "Wikipedia/Commons official party logo (commons)",
+      "format": "svg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "",
+      "logoVariants": []
+    },
+    "sanitized": true
   },
   "kz-qsq": {
     "logo": "/data/logos/892d5b5fc75873c47184ffa67f966a39418083961e3c9c234b24a3b7b8908be7.png",
@@ -92462,16 +92508,30 @@
     "logoVariants": []
   },
   "ru-rmp": {
-    "logo": "/data/logos/8e1852d099a02a2b89029e3a01f0ff878440f8626fc0d661f0903d2099a05e79.svg",
-    "logoSource": null,
-    "sha256": "8e1852d099a02a2b89029e3a01f0ff878440f8626fc0d661f0903d2099a05e79",
-    "acquiredAt": "2026-12-02T18:15:03.337Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+    "logo": "/data/logos/68a18eb5653b1c4b88dd28efb8c0b1044832c4b5b442f4232ba55662245b08a0.svg",
+    "sha256": "68a18eb5653b1c4b88dd28efb8c0b1044832c4b5b442f4232ba55662245b08a0",
+    "originalSha256": "756bdb275d17f4957247494890f42e26840010359c12476475a8796925571e64",
     "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Russian_Maoist_Party_(2022).svg",
+    "author": "PLATEL",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "acquiredAt": "2026-12-17T13:58:39.406Z",
+    "evidence": "Wikidata P154",
+    "logoIdentitySource": "https://www.wikidata.org/wiki/Q1010942?oldid=2464936975",
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/8e1852d099a02a2b89029e3a01f0ff878440f8626fc0d661f0903d2099a05e79.svg",
+      "logoSource": null,
+      "sha256": "8e1852d099a02a2b89029e3a01f0ff878440f8626fc0d661f0903d2099a05e79",
+      "acquiredAt": "2026-12-02T18:15:03.337Z",
+      "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper (generated fallback emblem)",
+      "logoVariants": []
+    }
   },
   "ru-vkpb": {
     "logo": "/data/logos/3dde31ad3d9a9bbfca42e1413b69e60629bc8f5b2483efb86f4c35ca07662790.svg",
@@ -94556,29 +94616,49 @@
     "license": "Wikipedia / Wikimedia Commons"
   },
   "epm-by-latushka": {
-    "logo": "/data/logos/505a04029548264c5c6d0027afb614939bedcaa2fb4c147ff161cd6478f2431f.svg",
-    "source": "https://en.wikipedia.org/wiki/File:%D0%9B%D1%8F%D0%B3%D0%B0%D1%82%D1%8B%D0%BF_%D0%9A%D0%B0%D0%B0%D1%80%D0%B4%D1%8B%D0%BD%D0%B0%D1%86%D1%8B%D0%B9%D0%BD%D0%B0%D0%B5_%D1%80%D0%B0%D0%B4%D1%8B_%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B5%D1%81%D1%8C%D0%BF%D1%8F%D1%87%D1%8D%D0%BD%D1%8C%D0%BD%D1%96_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D1%8D%D1%80%D1%83_%D1%9E%D0%BB%D0%B0%D0%B4%D1%8B.svg",
-    "license": "Wikipedia / Wikimedia Commons"
+    "logo": null,
+    "evidence": "Initials fallback. Previous image represents the umbrella council.",
+    "previousArtwork": {
+      "logo": "/data/logos/505a04029548264c5c6d0027afb614939bedcaa2fb4c147ff161cd6478f2431f.svg",
+      "source": "https://en.wikipedia.org/wiki/File:%D0%9B%D1%8F%D0%B3%D0%B0%D1%82%D1%8B%D0%BF_%D0%9A%D0%B0%D0%B0%D1%80%D0%B4%D1%8B%D0%BD%D0%B0%D1%86%D1%8B%D0%B9%D0%BD%D0%B0%D0%B5_%D1%80%D0%B0%D0%B4%D1%8B_%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B5%D1%81%D1%8C%D0%BF%D1%8F%D1%87%D1%8D%D0%BD%D1%8C%D0%BD%D1%96_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D1%8D%D1%80%D1%83_%D1%9E%D0%BB%D0%B0%D0%B4%D1%8B.svg",
+      "license": "Wikipedia / Wikimedia Commons"
+    }
   },
   "epm-by-nastup": {
-    "logo": "/data/logos/505a04029548264c5c6d0027afb614939bedcaa2fb4c147ff161cd6478f2431f.svg",
-    "source": "https://en.wikipedia.org/wiki/File:%D0%9B%D1%8F%D0%B3%D0%B0%D1%82%D1%8B%D0%BF_%D0%9A%D0%B0%D0%B0%D1%80%D0%B4%D1%8B%D0%BD%D0%B0%D1%86%D1%8B%D0%B9%D0%BD%D0%B0%D0%B5_%D1%80%D0%B0%D0%B4%D1%8B_%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B5%D1%81%D1%8C%D0%BF%D1%8F%D1%87%D1%8D%D0%BD%D1%8C%D0%BD%D1%96_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D1%8D%D1%80%D1%83_%D1%9E%D0%BB%D0%B0%D0%B4%D1%8B.svg",
-    "license": "Wikipedia / Wikimedia Commons"
+    "logo": null,
+    "evidence": "Initials fallback. Previous image represents the umbrella council.",
+    "previousArtwork": {
+      "logo": "/data/logos/505a04029548264c5c6d0027afb614939bedcaa2fb4c147ff161cd6478f2431f.svg",
+      "source": "https://en.wikipedia.org/wiki/File:%D0%9B%D1%8F%D0%B3%D0%B0%D1%82%D1%8B%D0%BF_%D0%9A%D0%B0%D0%B0%D1%80%D0%B4%D1%8B%D0%BD%D0%B0%D1%86%D1%8B%D0%B9%D0%BD%D0%B0%D0%B5_%D1%80%D0%B0%D0%B4%D1%8B_%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B5%D1%81%D1%8C%D0%BF%D1%8F%D1%87%D1%8D%D0%BD%D1%8C%D0%BD%D1%96_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D1%8D%D1%80%D1%83_%D1%9E%D0%BB%D0%B0%D0%B4%D1%8B.svg",
+      "license": "Wikipedia / Wikimedia Commons"
+    }
   },
   "epm-by-nebojsia": {
-    "logo": "/data/logos/505a04029548264c5c6d0027afb614939bedcaa2fb4c147ff161cd6478f2431f.svg",
-    "source": "https://en.wikipedia.org/wiki/File:%D0%9B%D1%8F%D0%B3%D0%B0%D1%82%D1%8B%D0%BF_%D0%9A%D0%B0%D0%B0%D1%80%D0%B4%D1%8B%D0%BD%D0%B0%D1%86%D1%8B%D0%B9%D0%BD%D0%B0%D0%B5_%D1%80%D0%B0%D0%B4%D1%8B_%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B5%D1%81%D1%8C%D0%BF%D1%8F%D1%87%D1%8D%D0%BD%D1%8C%D0%BD%D1%96_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D1%8D%D1%80%D1%83_%D1%9E%D0%BB%D0%B0%D0%B4%D1%8B.svg",
-    "license": "Wikipedia / Wikimedia Commons"
+    "logo": null,
+    "evidence": "Initials fallback. Previous image represents the umbrella council.",
+    "previousArtwork": {
+      "logo": "/data/logos/505a04029548264c5c6d0027afb614939bedcaa2fb4c147ff161cd6478f2431f.svg",
+      "source": "https://en.wikipedia.org/wiki/File:%D0%9B%D1%8F%D0%B3%D0%B0%D1%82%D1%8B%D0%BF_%D0%9A%D0%B0%D0%B0%D1%80%D0%B4%D1%8B%D0%BD%D0%B0%D1%86%D1%8B%D0%B9%D0%BD%D0%B0%D0%B5_%D1%80%D0%B0%D0%B4%D1%8B_%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B5%D1%81%D1%8C%D0%BF%D1%8F%D1%87%D1%8D%D0%BD%D1%8C%D0%BD%D1%96_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D1%8D%D1%80%D1%83_%D1%9E%D0%BB%D0%B0%D0%B4%D1%8B.svg",
+      "license": "Wikipedia / Wikimedia Commons"
+    }
   },
   "epm-by-tvajholas": {
-    "logo": "/data/logos/505a04029548264c5c6d0027afb614939bedcaa2fb4c147ff161cd6478f2431f.svg",
-    "source": "https://en.wikipedia.org/wiki/File:%D0%9B%D1%8F%D0%B3%D0%B0%D1%82%D1%8B%D0%BF_%D0%9A%D0%B0%D0%B0%D1%80%D0%B4%D1%8B%D0%BD%D0%B0%D1%86%D1%8B%D0%B9%D0%BD%D0%B0%D0%B5_%D1%80%D0%B0%D0%B4%D1%8B_%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B5%D1%81%D1%8C%D0%BF%D1%8F%D1%87%D1%8D%D0%BD%D1%8C%D0%BD%D1%96_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D1%8D%D1%80%D1%83_%D1%9E%D0%BB%D0%B0%D0%B4%D1%8B.svg",
-    "license": "Wikipedia / Wikimedia Commons"
+    "logo": null,
+    "evidence": "Initials fallback. Previous image represents the umbrella council.",
+    "previousArtwork": {
+      "logo": "/data/logos/505a04029548264c5c6d0027afb614939bedcaa2fb4c147ff161cd6478f2431f.svg",
+      "source": "https://en.wikipedia.org/wiki/File:%D0%9B%D1%8F%D0%B3%D0%B0%D1%82%D1%8B%D0%BF_%D0%9A%D0%B0%D0%B0%D1%80%D0%B4%D1%8B%D0%BD%D0%B0%D1%86%D1%8B%D0%B9%D0%BD%D0%B0%D0%B5_%D1%80%D0%B0%D0%B4%D1%8B_%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B5%D1%81%D1%8C%D0%BF%D1%8F%D1%87%D1%8D%D0%BD%D1%8C%D0%BD%D1%96_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D1%8D%D1%80%D1%83_%D1%9E%D0%BB%D0%B0%D0%B4%D1%8B.svg",
+      "license": "Wikipedia / Wikimedia Commons"
+    }
   },
   "epm-by-volya": {
-    "logo": "/data/logos/505a04029548264c5c6d0027afb614939bedcaa2fb4c147ff161cd6478f2431f.svg",
-    "source": "https://en.wikipedia.org/wiki/File:%D0%9B%D1%8F%D0%B3%D0%B0%D1%82%D1%8B%D0%BF_%D0%9A%D0%B0%D0%B0%D1%80%D0%B4%D1%8B%D0%BD%D0%B0%D1%86%D1%8B%D0%B9%D0%BD%D0%B0%D0%B5_%D1%80%D0%B0%D0%B4%D1%8B_%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B5%D1%81%D1%8C%D0%BF%D1%8F%D1%87%D1%8D%D0%BD%D1%8C%D0%BD%D1%96_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D1%8D%D1%80%D1%83_%D1%9E%D0%BB%D0%B0%D0%B4%D1%8B.svg",
-    "license": "Wikipedia / Wikimedia Commons"
+    "logo": null,
+    "evidence": "Initials fallback. Previous image represents the umbrella council.",
+    "previousArtwork": {
+      "logo": "/data/logos/505a04029548264c5c6d0027afb614939bedcaa2fb4c147ff161cd6478f2431f.svg",
+      "source": "https://en.wikipedia.org/wiki/File:%D0%9B%D1%8F%D0%B3%D0%B0%D1%82%D1%8B%D0%BF_%D0%9A%D0%B0%D0%B0%D1%80%D0%B4%D1%8B%D0%BD%D0%B0%D1%86%D1%8B%D0%B9%D0%BD%D0%B0%D0%B5_%D1%80%D0%B0%D0%B4%D1%8B_%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B5%D1%81%D1%8C%D0%BF%D1%8F%D1%87%D1%8D%D0%BD%D1%8C%D0%BD%D1%96_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D1%8D%D1%80%D1%83_%D1%9E%D0%BB%D0%B0%D0%B4%D1%8B.svg",
+      "license": "Wikipedia / Wikimedia Commons"
+    }
   },
   "gb-sps": {
     "logo": "/data/logos/a7df33e3e683c869b0ec024a51735643651e283371b37fd853f296c70133b193.jpg",
@@ -95033,14 +95113,22 @@
     "license": "Official party website"
   },
   "gd-mbpm": {
-    "logo": "/data/logos/ad5f8f1006f3c186969509a1c4fab0b9c1284af4bfb7842b7b5e4f008ae2ec5d.png",
-    "source": "https://archive.org/apple-touch-icon.png",
-    "license": "Official party website"
+    "logo": null,
+    "evidence": "Initials fallback. Previous image represents the Internet Archive.",
+    "previousArtwork": {
+      "logo": "/data/logos/ad5f8f1006f3c186969509a1c4fab0b9c1284af4bfb7842b7b5e4f008ae2ec5d.png",
+      "source": "https://archive.org/apple-touch-icon.png",
+      "license": "Official party website"
+    }
   },
   "bb-wpb": {
-    "logo": "/data/logos/ad5f8f1006f3c186969509a1c4fab0b9c1284af4bfb7842b7b5e4f008ae2ec5d.png",
-    "source": "https://archive.org/apple-touch-icon.png",
-    "license": "Official party website"
+    "logo": null,
+    "evidence": "Initials fallback. Previous image represents the Internet Archive.",
+    "previousArtwork": {
+      "logo": "/data/logos/ad5f8f1006f3c186969509a1c4fab0b9c1284af4bfb7842b7b5e4f008ae2ec5d.png",
+      "source": "https://archive.org/apple-touch-icon.png",
+      "license": "Official party website"
+    }
   },
   "cu-pcc": {
     "logo": "/data/logos/dadb91937e97a13ce952791e7fb14f4b5905789b7e7ca38bf4d67b4a24268b7e.svg",
@@ -99557,16 +99645,20 @@
     "logoVariants": []
   },
   "ht-batay-ouvriye": {
-    "logo": "/data/logos/729d0c318ba8f07cd8a3ec63b1331c181d386339421a8ba8ceb767fba33ac235.gif",
-    "logoSource": "http://www.batayouvriye.org/",
-    "sha256": "729d0c318ba8f07cd8a3ec63b1331c181d386339421a8ba8ceb767fba33ac235",
-    "acquiredAt": "2026-12-07T16:08:40.412Z",
-    "evidence": "Official website logo (www.batayouvriye.org)",
-    "format": "gif",
-    "license": "Official party logo",
-    "licenseUrl": null,
-    "author": null,
-    "logoVariants": []
+    "logo": null,
+    "evidence": "Initials fallback. Previous image was blank or animated with a blank first frame.",
+    "previousArtwork": {
+      "logo": "/data/logos/729d0c318ba8f07cd8a3ec63b1331c181d386339421a8ba8ceb767fba33ac235.gif",
+      "logoSource": "http://www.batayouvriye.org/",
+      "sha256": "729d0c318ba8f07cd8a3ec63b1331c181d386339421a8ba8ceb767fba33ac235",
+      "acquiredAt": "2026-12-07T16:08:40.412Z",
+      "evidence": "Official website logo (www.batayouvriye.org)",
+      "format": "gif",
+      "license": "Official party logo",
+      "licenseUrl": null,
+      "author": null,
+      "logoVariants": []
+    }
   },
   "us-colorado-center-party": {
     "logo": "/data/logos/e10232fdf69d4532e77618541c237e40332c74a92a3f591e2d05bec447bef812.jpg",
@@ -103349,16 +103441,30 @@
     "sanitized": true
   },
   "tr-devrim-partisi": {
-    "logo": "/data/logos/c4b80a9043a1862dd3c9563a17397a41598cefe237ff76e8601212d920345cbc.png",
+    "logo": "/data/logos/dc003cb37e05052bebe87fa96e9af354dc03b479bb2237c7d5c3b7386373432d.svg",
     "logoSource": "https://commons.wikimedia.org/wiki/File:Devrim_Partisi_Logo.svg",
-    "sha256": "c4b80a9043a1862dd3c9563a17397a41598cefe237ff76e8601212d920345cbc",
+    "sha256": "dc003cb37e05052bebe87fa96e9af354dc03b479bb2237c7d5c3b7386373432d",
     "acquiredAt": "2026-12-07T16:38:31.730Z",
     "evidence": "Wikimedia Commons (File:Devrim Partisi Logo.svg)",
-    "format": "png",
+    "format": "svg",
     "license": "Wikimedia Commons",
     "licenseUrl": null,
     "author": null,
-    "logoVariants": []
+    "logoVariants": [],
+    "originalSha256": "c4b80a9043a1862dd3c9563a17397a41598cefe237ff76e8601212d920345cbc",
+    "previousArtwork": {
+      "logo": "/data/logos/c4b80a9043a1862dd3c9563a17397a41598cefe237ff76e8601212d920345cbc.png",
+      "logoSource": "https://commons.wikimedia.org/wiki/File:Devrim_Partisi_Logo.svg",
+      "sha256": "c4b80a9043a1862dd3c9563a17397a41598cefe237ff76e8601212d920345cbc",
+      "acquiredAt": "2026-12-07T16:38:31.730Z",
+      "evidence": "Wikimedia Commons (File:Devrim Partisi Logo.svg)",
+      "format": "png",
+      "license": "Wikimedia Commons",
+      "licenseUrl": null,
+      "author": null,
+      "logoVariants": []
+    },
+    "sanitized": true
   },
   "tr-antikapitalist": {
     "logo": "/data/logos/37a8ba4b45d6e022f7c480c8f0675e4f9243803c9db1862da584d13f94d5f0e6.jpg",
@@ -103398,16 +103504,30 @@
     "logoVariants": []
   },
   "gr-eam": {
-    "logo": "/data/logos/c68ad7ab6d5720b12e3bd3c76fc78ca146a61baf9033e9dbb004fb1fc36d5a3b.png",
+    "logo": "/data/logos/32dcb1a0e915705d9953c8855c1c022fd157d529baa2a802e3400ccac64ae3a5.svg",
     "logoSource": "https://commons.wikimedia.org/wiki/File:%CE%95%CF%81%CE%B3%CE%B1%CF%84%CE%B9%CE%BA%CF%8C_%CE%91%CE%BD%CF%84%CE%B9%CE%B9%CE%BC%CF%80%CE%B5%CF%81%CE%B9%CE%B1%CE%BB%CE%B9%CF%83%CF%84%CE%B9%CE%BA%CF%8C_%CE%9C%CE%AD%CF%84%CF%89%CF%80%CE%BF-01.svg",
-    "sha256": "c68ad7ab6d5720b12e3bd3c76fc78ca146a61baf9033e9dbb004fb1fc36d5a3b",
+    "sha256": "32dcb1a0e915705d9953c8855c1c022fd157d529baa2a802e3400ccac64ae3a5",
     "acquiredAt": "2026-12-07T16:38:31.730Z",
     "evidence": "Wikimedia Commons (File:Εργατικό Αντιιμπεριαλιστικό Μέτωπο-01.svg)",
-    "format": "png",
+    "format": "svg",
     "license": "Wikimedia Commons",
     "licenseUrl": null,
     "author": null,
-    "logoVariants": []
+    "logoVariants": [],
+    "originalSha256": "c68ad7ab6d5720b12e3bd3c76fc78ca146a61baf9033e9dbb004fb1fc36d5a3b",
+    "previousArtwork": {
+      "logo": "/data/logos/c68ad7ab6d5720b12e3bd3c76fc78ca146a61baf9033e9dbb004fb1fc36d5a3b.png",
+      "logoSource": "https://commons.wikimedia.org/wiki/File:%CE%95%CF%81%CE%B3%CE%B1%CF%84%CE%B9%CE%BA%CF%8C_%CE%91%CE%BD%CF%84%CE%B9%CE%B9%CE%BC%CF%80%CE%B5%CF%81%CE%B9%CE%B1%CE%BB%CE%B9%CF%83%CF%84%CE%B9%CE%BA%CF%8C_%CE%9C%CE%AD%CF%84%CF%89%CF%80%CE%BF-01.svg",
+      "sha256": "c68ad7ab6d5720b12e3bd3c76fc78ca146a61baf9033e9dbb004fb1fc36d5a3b",
+      "acquiredAt": "2026-12-07T16:38:31.730Z",
+      "evidence": "Wikimedia Commons (File:Εργατικό Αντιιμπεριαλιστικό Μέτωπο-01.svg)",
+      "format": "png",
+      "license": "Wikimedia Commons",
+      "licenseUrl": null,
+      "author": null,
+      "logoVariants": []
+    },
+    "sanitized": true
   },
   "gf-peyi-guyane": {
     "logo": "/data/logos/11d319198086c00b3883ac6d3c1e70c273f115066812e793a6abd240fa904ad1.png",
@@ -103780,16 +103900,30 @@
     "logoVariants": []
   },
   "pf-tavini": {
-    "logo": "/data/logos/3d56614bd18ad898e861419300c2e7212e326a6a210166ed7596e5b9cb7b48cc.png",
+    "logo": "/data/logos/0cb3581f4032f21fe8ef121af7c236c869e4e62cc21411da8b8a45847dd2aabd.svg",
     "logoSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Tavini_Huiraatira.svg",
-    "sha256": "3d56614bd18ad898e861419300c2e7212e326a6a210166ed7596e5b9cb7b48cc",
+    "sha256": "0cb3581f4032f21fe8ef121af7c236c869e4e62cc21411da8b8a45847dd2aabd",
     "acquiredAt": "2026-12-07T17:09:24.512Z",
     "evidence": "Wikimedia Commons (File:Flag of Tavini Huiraatira.svg)",
-    "format": "png",
+    "format": "svg",
     "license": "Wikimedia Commons",
     "licenseUrl": null,
     "author": null,
-    "logoVariants": []
+    "logoVariants": [],
+    "originalSha256": "3d56614bd18ad898e861419300c2e7212e326a6a210166ed7596e5b9cb7b48cc",
+    "previousArtwork": {
+      "logo": "/data/logos/3d56614bd18ad898e861419300c2e7212e326a6a210166ed7596e5b9cb7b48cc.png",
+      "logoSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Tavini_Huiraatira.svg",
+      "sha256": "3d56614bd18ad898e861419300c2e7212e326a6a210166ed7596e5b9cb7b48cc",
+      "acquiredAt": "2026-12-07T17:09:24.512Z",
+      "evidence": "Wikimedia Commons (File:Flag of Tavini Huiraatira.svg)",
+      "format": "png",
+      "license": "Wikimedia Commons",
+      "licenseUrl": null,
+      "author": null,
+      "logoVariants": []
+    },
+    "sanitized": true
   },
   "pf-tapura": {
     "logo": "/data/logos/bd4b4fe1b970fa31b185c55d0fe6536604f2bb6c71050fca6cabe313644d274e.png",
@@ -113555,16 +113689,30 @@
     "logoVariants": []
   },
   "to-dpfi": {
-    "logo": "/data/logos/8094d8eb911df05134b4b08802edcd5eb2aebad19dc4584559702ee01d498d42.svg",
-    "logoSource": "generated:fallback-monogram",
-    "sha256": "8094d8eb911df05134b4b08802edcd5eb2aebad19dc4584559702ee01d498d42",
-    "acquiredAt": "2026-12-08T14:50:56.011Z",
-    "evidence": "Generated monogram emblem (CC0-1.0)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper",
-    "logoVariants": []
+    "logo": "/data/logos/5fdeda114ccae9410045f757d4727310964304f49c3e46a9108cd7fc611b585a.png",
+    "sha256": "5fdeda114ccae9410045f757d4727310964304f49c3e46a9108cd7fc611b585a",
+    "originalSha256": "5fdeda114ccae9410045f757d4727310964304f49c3e46a9108cd7fc611b585a",
+    "format": "png",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Logo-DPFI.png",
+    "author": "Heribor",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "acquiredAt": "2026-12-17T13:58:41.752Z",
+    "evidence": "Wikidata P154",
+    "logoIdentitySource": "https://www.wikidata.org/wiki/Q3366423?oldid=2028989243",
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/8094d8eb911df05134b4b08802edcd5eb2aebad19dc4584559702ee01d498d42.svg",
+      "logoSource": "generated:fallback-monogram",
+      "sha256": "8094d8eb911df05134b4b08802edcd5eb2aebad19dc4584559702ee01d498d42",
+      "acquiredAt": "2026-12-08T14:50:56.011Z",
+      "evidence": "Generated monogram emblem (CC0-1.0)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper",
+      "logoVariants": []
+    }
   },
   "to-tpp": {
     "logo": "/data/logos/d47aab65230ade4a2f0f7a07368a2a038eb282d1ca1e81c97ffb7b21872f32b9.png",
@@ -119855,16 +120003,29 @@
     "logoVariants": []
   },
   "ps-dflp": {
-    "logo": "/data/logos/bca55bed95f2ec5e290571cead06099105aef31a2c7439481c5b3c3d7deb966c.png",
+    "logo": "/data/logos/32d11a788913217d3c78dc309c68fe853e3a69aee922534070852fafc6331123.png",
     "logoSource": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Democratic_Front_for_the_Liberation_of_Palestine.svg",
-    "sha256": "bca55bed95f2ec5e290571cead06099105aef31a2c7439481c5b3c3d7deb966c",
-    "acquiredAt": "2026-12-08T18:24:24.857Z",
-    "evidence": "Wikimedia official party logo",
+    "sha256": "32d11a788913217d3c78dc309c68fe853e3a69aee922534070852fafc6331123",
+    "acquiredAt": "2026-12-17T14:05:25.577Z",
+    "evidence": "Wikimedia Commons · raster rendition",
     "format": "png",
-    "license": "Public domain / Wikimedia Commons",
-    "licenseUrl": "",
-    "author": "",
-    "logoVariants": []
+    "license": "Public domain",
+    "licenseUrl": null,
+    "author": "Original author unknown; Vectorized by Abo Yemen",
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/bca55bed95f2ec5e290571cead06099105aef31a2c7439481c5b3c3d7deb966c.png",
+      "logoSource": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Democratic_Front_for_the_Liberation_of_Palestine.svg",
+      "sha256": "bca55bed95f2ec5e290571cead06099105aef31a2c7439481c5b3c3d7deb966c",
+      "acquiredAt": "2026-12-08T18:24:24.857Z",
+      "evidence": "Wikimedia official party logo",
+      "format": "png",
+      "license": "Public domain / Wikimedia Commons",
+      "licenseUrl": "",
+      "author": "",
+      "logoVariants": []
+    },
+    "sanitized": false
   },
   "ps-ppp": {
     "logo": "/data/logos/e6d05487018f71e050caaa1922fdfbdb2fb87538c036090ba19900170530a1c0.png",
@@ -123025,16 +123186,29 @@
     "logoVariants": []
   },
   "eg-karama": {
-    "logo": "/data/logos/f1978411a1189b0973463a74a1f7c88b9e3badbdf26ec4a6340f9d90455e22dc.svg",
-    "logoSource": "",
-    "sha256": "f1978411a1189b0973463a74a1f7c88b9e3badbdf26ec4a6340f9d90455e22dc",
-    "acquiredAt": "2026-12-09T10:03:14.323Z",
-    "evidence": "Generated monogram badge (no official logo on Wikimedia Commons/Wikipedia)",
-    "format": "svg",
-    "license": "CC0 1.0",
-    "licenseUrl": "",
-    "author": "",
-    "logoVariants": []
+    "logo": "/data/logos/6a902bdb54167ae2c77f4c5f2cf2ebe044b916c72efdf4867e0c9f23c41604bf.gif",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Dignity_Party_of_the_Egyptian_Arab_Republic.gif",
+    "sha256": "6a902bdb54167ae2c77f4c5f2cf2ebe044b916c72efdf4867e0c9f23c41604bf",
+    "acquiredAt": "2026-12-17T14:05:25.578Z",
+    "evidence": "Wikimedia Commons · static original",
+    "format": "gif",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "author": "Dignity Party 'Hizb Al Karama'",
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/f1978411a1189b0973463a74a1f7c88b9e3badbdf26ec4a6340f9d90455e22dc.svg",
+      "logoSource": "",
+      "sha256": "f1978411a1189b0973463a74a1f7c88b9e3badbdf26ec4a6340f9d90455e22dc",
+      "acquiredAt": "2026-12-09T10:03:14.323Z",
+      "evidence": "Generated monogram badge (no official logo on Wikimedia Commons/Wikipedia)",
+      "format": "svg",
+      "license": "CC0 1.0",
+      "licenseUrl": "",
+      "author": "",
+      "logoVariants": []
+    },
+    "sanitized": false
   },
   "eg-npe": {
     "logo": "/data/logos/de26fa773a23ef3926f41c0e9d3d7a033adad5d817a92d35b7f8b6cacef00f64.svg",
@@ -124714,7 +124888,8 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "author": "",
-    "logoVariants": []
+    "logoVariants": [],
+    "solidFlagAspect": 1.6666666666666667
   },
   "ir-komala-tk": {
     "logo": "/data/logos/1eb6588fcec3c97e656f42e2e3a1606c8059a8e28ff864afda3c502f1ca8c6f0.svg",
@@ -127234,7 +127409,8 @@
     "license": "Public domain",
     "licenseUrl": "",
     "author": "Zscout370",
-    "logoVariants": []
+    "logoVariants": [],
+    "solidFlagAspect": 2
   },
   "ly-lpnm": {
     "logo": "/data/logos/91403a9708d6f92932f2adf2088b59a883d3671da07edf6d484dd5c7549a0576.png",
@@ -137309,7 +137485,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Symbol-hammer-and-sickle.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "bc2875465219b728647db335250def19fb7169bf032c8585ce81d36dcc60d1ed",
     "acquiredAt": "2026-12-14T18:22:16.929Z",
-    "evidence": "Wikipedia/Commons official party symbol/logo (commons.wikimedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -137321,7 +137497,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/4/41/Hammer_and_sickle_red_on_transparent.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "19aab51987518f4d1df9175ed12eb834ac3760defa0141a7e4b292dfc6cfc996",
     "acquiredAt": "2026-12-14T18:22:16.929Z",
-    "evidence": "Wikipedia/Commons official party symbol/logo (commons.wikimedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -137333,7 +137509,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Symbol-hammer-and-sickle.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "bc2875465219b728647db335250def19fb7169bf032c8585ce81d36dcc60d1ed",
     "acquiredAt": "2026-12-14T18:22:16.929Z",
-    "evidence": "Wikipedia/Commons official party symbol/logo (commons.wikimedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -137345,7 +137521,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Symbol-hammer-and-sickle.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "bc2875465219b728647db335250def19fb7169bf032c8585ce81d36dcc60d1ed",
     "acquiredAt": "2026-12-14T18:22:16.929Z",
-    "evidence": "Wikipedia/Commons official party symbol/logo (commons.wikimedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -139337,7 +139513,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Symbol-hammer-and-sickle.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "bc2875465219b728647db335250def19fb7169bf032c8585ce81d36dcc60d1ed",
     "acquiredAt": "2026-12-15T12:49:34.982Z",
-    "evidence": "Wikipedia/Commons official party logo (commons.wikimedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -139469,7 +139645,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Symbol-hammer-and-sickle.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "bc2875465219b728647db335250def19fb7169bf032c8585ce81d36dcc60d1ed",
     "acquiredAt": "2026-12-15T12:49:34.982Z",
-    "evidence": "Wikipedia/Commons official party logo (commons.wikimedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -139589,7 +139765,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Symbol-hammer-and-sickle.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "bc2875465219b728647db335250def19fb7169bf032c8585ce81d36dcc60d1ed",
     "acquiredAt": "2026-12-15T12:49:34.982Z",
-    "evidence": "Wikipedia/Commons official party logo (commons.wikimedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -139829,7 +140005,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Symbol-hammer-and-sickle.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "bc2875465219b728647db335250def19fb7169bf032c8585ce81d36dcc60d1ed",
     "acquiredAt": "2026-12-15T12:49:34.982Z",
-    "evidence": "Wikipedia/Commons official party logo (commons.wikimedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -139997,7 +140173,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Symbol-hammer-and-sickle.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "bc2875465219b728647db335250def19fb7169bf032c8585ce81d36dcc60d1ed",
     "acquiredAt": "2026-12-15T12:49:34.982Z",
-    "evidence": "Wikipedia/Commons official party logo (commons.wikimedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -140561,7 +140737,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/4/41/Hammer_and_sickle_red_on_transparent.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "19aab51987518f4d1df9175ed12eb834ac3760defa0141a7e4b292dfc6cfc996",
     "acquiredAt": "2026-12-15T12:49:34.982Z",
-    "evidence": "Wikipedia/Commons official party logo (commons.wikimedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -141605,7 +141781,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/4/41/Hammer_and_sickle_red_on_transparent.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "19aab51987518f4d1df9175ed12eb834ac3760defa0141a7e4b292dfc6cfc996",
     "acquiredAt": "2026-12-15T13:05:36.758Z",
-    "evidence": "Wikipedia/Commons official party logo (en.wikipedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -141905,7 +142081,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/4/41/Hammer_and_sickle_red_on_transparent.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "19aab51987518f4d1df9175ed12eb834ac3760defa0141a7e4b292dfc6cfc996",
     "acquiredAt": "2026-12-15T13:05:36.758Z",
-    "evidence": "Wikipedia/Commons official party logo (en.wikipedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -142061,7 +142237,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/4/41/Hammer_and_sickle_red_on_transparent.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "19aab51987518f4d1df9175ed12eb834ac3760defa0141a7e4b292dfc6cfc996",
     "acquiredAt": "2026-12-15T13:05:36.758Z",
-    "evidence": "Wikipedia/Commons official party logo (en.wikipedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -143033,7 +143209,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Symbol-hammer-and-sickle.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "bc2875465219b728647db335250def19fb7169bf032c8585ce81d36dcc60d1ed",
     "acquiredAt": "2026-12-15T13:19:11.202Z",
-    "evidence": "Wikipedia/Commons official party logo (en.wikipedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -143285,7 +143461,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Symbol-hammer-and-sickle.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "bc2875465219b728647db335250def19fb7169bf032c8585ce81d36dcc60d1ed",
     "acquiredAt": "2026-12-15T13:19:11.202Z",
-    "evidence": "Wikipedia/Commons official party logo (en.wikipedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -144713,7 +144889,7 @@
     "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Symbol-hammer-and-sickle.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "sha256": "bc2875465219b728647db335250def19fb7169bf032c8585ce81d36dcc60d1ed",
     "acquiredAt": "2026-12-15T13:46:29.973Z",
-    "evidence": "Wikipedia/Commons official party logo (en.wikipedia.org)",
+    "evidence": "Shared political symbol · party-specific artwork unverified",
     "format": "svg",
     "license": "Public domain",
     "licenseUrl": "",
@@ -153085,16 +153261,30 @@
     "logoVariants": []
   },
   "al-pgj": {
-    "logo": "/data/logos/6653d0d140f7525559100185bf934156ba1ca0a3dc56cab37ff057bd911ed16c.svg",
-    "logoSource": "https://en.wikipedia.org/wiki/Green_Party_of_Albania",
-    "sha256": "6653d0d140f7525559100185bf934156ba1ca0a3dc56cab37ff057bd911ed16c",
-    "acquiredAt": "2026-12-15T19:39:33.705Z",
-    "evidence": "Generated SVG monogram fallback",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper",
-    "logoVariants": []
+    "logo": "/data/logos/984fca2dca165a777b52eba216f6152b543a57c3215cea6fe643046f3352b2ee.png",
+    "sha256": "984fca2dca165a777b52eba216f6152b543a57c3215cea6fe643046f3352b2ee",
+    "originalSha256": "984fca2dca165a777b52eba216f6152b543a57c3215cea6fe643046f3352b2ee",
+    "format": "png",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Partia_e_Gjelb%C3%ABr_logo.png",
+    "author": "Green Party of Albania",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "acquiredAt": "2026-12-17T13:58:44.371Z",
+    "evidence": "Wikidata P154",
+    "logoIdentitySource": "https://www.wikidata.org/wiki/Q5602970?oldid=2568874055",
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/6653d0d140f7525559100185bf934156ba1ca0a3dc56cab37ff057bd911ed16c.svg",
+      "logoSource": "https://en.wikipedia.org/wiki/Green_Party_of_Albania",
+      "sha256": "6653d0d140f7525559100185bf934156ba1ca0a3dc56cab37ff057bd911ed16c",
+      "acquiredAt": "2026-12-15T19:39:33.705Z",
+      "evidence": "Generated SVG monogram fallback",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper",
+      "logoVariants": []
+    }
   },
   "ad-verds": {
     "logo": "/data/logos/7116e95b2981d08be2c589891b1518d745b7f7ce05796546d9ba04e411dabd4a.svg",

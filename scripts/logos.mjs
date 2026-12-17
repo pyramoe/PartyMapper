@@ -51,7 +51,7 @@ function retryDelay(value, attempt) {
   return Number.isNaN(date) ? 1000 * (2 ** attempt) : Math.max(0, date - Date.now());
 }
 
-async function fetchBounded(value, limit, contentType) {
+export async function fetchBounded(value, limit, contentType) {
   const url = new URL(value);
   if (url.protocol !== 'https:' || url.username || url.password) {
     throw new Error('Logo requests require a public HTTPS URL.');
@@ -105,7 +105,7 @@ async function fetchBounded(value, limit, contentType) {
   throw new Error('Retries exhausted for ' + url.hostname + '.');
 }
 
-async function api(endpoint, parameters) {
+export async function api(endpoint, parameters) {
   const url = new URL(endpoint);
   url.search = new URLSearchParams({ format: 'json', formatversion: '2', ...parameters });
   const { bytes } = await fetchBounded(url, MAX_API_BYTES, 'application/json');
@@ -144,7 +144,7 @@ function plainMetadata(value) {
   return String(value || '').replace(/<[^>]*>/gu, ' ').replace(/\s+/gu, ' ').trim().slice(0, 600);
 }
 
-async function commonsAsset(file) {
+export async function commonsAsset(file) {
   const result = await api(COMMONS, {
     action: 'query',
     redirects: '1',

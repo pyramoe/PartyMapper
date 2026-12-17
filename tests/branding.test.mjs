@@ -1,0 +1,61 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {catalog} from '../scripts/catalog-coverage.mjs';
+import {EP_COLORS, epGroup, partyFill, positionKey, spectrumGroup} from '../web/party-colors.js';
+import {logoSurface, preferredLogo, needsLogoOutline, mapRasterArtwork} from '../web/logo-style.js';
+
+const read = file => JSON.parse(readFileSync('data/'+file+'.json'));
+test('reference colors resolve to their intended parties and retain the prior swatch', () => {
+  const {entries} = read('party-color-sources');
+  for (const [id,entry] of Object.entries(entries)) {
+    assert.match(entry.previous, /^#[a-f0-9]{6}$/i);
+    assert.match(entry.color, /^#[a-f0-9]{6}$/i);
+    assert.equal(catalog.lookup(id)?.color,entry.color,id);
+    assert.ok(entry.source || (entry.title && entry.revision && entry.qid),id);
+  }
+  assert.equal(catalog.lookup('ch-al-zug').color,'#84B414');
+});
+
+test('spectrum and EP categories use the same mapping for labels and fills', () => {
+  for (const side of ['left','right']) {
+    const party={position:side+'-wing'};
+    assert.equal(positionKey(party.position),side);
+    assert.equal(partyFill(party,{colourMode:'spectrum'}),partyFill({position:side},{colourMode:'spectrum'}));
+  }
+  assert.equal(spectrumGroup({}),'Unclassified');
+  assert.equal(spectrumGroup({position:'Big tent'}),'Big tent');
+  assert.equal(spectrumGroup({position:'Centre-left to left-wing'}),'Unclassified');
+  assert.equal(epGroup({epGroups:['Left']}),'The Left');
+  assert.equal(partyFill({epGroups:['ECR']},{colourMode:'ep'}),EP_COLORS.ECR);
+  assert.equal(partyFill({color:'#123456'},{colourMode:'party'}),'#123456');
+});
+
+test('placeholder art yields to current initials or a user-selected asset', () => {
+  const placeholder={logo:'/data/logos/badge.svg',evidence:'Generated SVG monogram fallback'};
+  assert.equal(preferredLogo(placeholder),null);
+  const own='data:image/png;base64,AAAA';
+  assert.equal(preferredLogo({...placeholder,logo:own}),own);
+  assert.equal(preferredLogo({...placeholder,logoSettings:{variant:own}}),own);
+  const index=read('logo-index');
+  for (const id of ['bb-wpb','gd-mbpm','bg-bkp','ht-batay-ouvriye']) assert.equal(preferredLogo(index[id]),null);
+  for (const id of ['tr-devrim-partisi','gr-eam','pf-tavini','kz-amanat','ps-dflp','ch-al-zug','to-dpfi','al-pgj','ru-rmp','eg-karama']) {
+    const entry=index[id], bytes=readFileSync('.'+preferredLogo(entry));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'),entry.sha256,id);
+    assert.ok(entry.license && entry.logoSource,id);
+    if(entry.format==='svg')assert.doesNotMatch(bytes.toString(),/<foreignObject|<script/i);
+  }
+});
+
+test('surface selection ignores transparent padding and edge checks preserve internal detail', () => {
+  const red=[200,0,0,255],white=[255,255,255,255];
+  assert.equal(logoSurface([...red,255,255,255,0],'#C80000'),'#ffffff');
+  assert.equal(logoSurface(white,'#111827'),'#111827');
+  const badge=new Uint8ClampedArray(Array.from({length:9},(_,i)=>i===4?white:red).flat());
+  assert.equal(needsLogoOutline(badge,3,'#C80000'),true);
+  assert.equal(needsLogoOutline(badge,3,'#ffffff'),false);
+  const single=new Uint8ClampedArray([...red,0,0,0,0]);
+  assert.deepEqual(mapRasterArtwork(single,2,1,'#ffffff'),single);
+  assert.deepEqual(mapRasterArtwork(single,2,1,'#ffffff','black').slice(0,4),new Uint8ClampedArray([0,0,0,255]));
+});

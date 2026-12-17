@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 17 December 2026 — Party colors and artwork
+
+Updated 1,539 swatches with [source and previous color records](data/party-color-sources.json). Preserved pinned artwork, prepared map treatments and existing source corrections during automatic matching. Replaced five generated marks with sourced artwork, repaired five files and withdrew ten blank or unrelated images. The [index](data/logo-index.json) retains earlier evidence. Two solid flags keep their proportions and receive borders.
+
+Catalog tiles choose a contrasting background. Map markers and exported artwork can use outlines, prepared artwork or scaled initials. The quiz excludes generated marks and identified generic symbols. Shared palettes keep group colors consistent across views.
+
+An offline Chromium audit found visible content in all 8,718 referenced files. Identity and reuse rights still need individual review. 2,133 active entries use initials, Guatemala’s register blocked retrieval and Zug’s reuse terms remain unclear. See [maintenance notes](docs/logos.md).
+
 ## 17 December 2026 — Dense map legends
 
 The legend scrolls independently and wraps long names. With ten or more entries, search by country, code, party or group. Click the legend header to reclaim map space. Narrow canvases put the list below the map. Browser coverage exercises all three placements with a filled world map and checks that filtering and collapsing preserve every exported entry.

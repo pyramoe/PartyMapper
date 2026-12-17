@@ -1,3 +1,5 @@
+import { EP_COLORS, POSITION_ORDER, positionKey, partyEpGroups, partyFill } from './party-colors.js';
+import { preferredLogo, presentCatalogLogo } from './logo-style.js';
 import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, visibleTerritories } from './map.js';
 import { createPartyPanel, normalizeSearch, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
@@ -132,8 +134,8 @@ function refreshTerritories() {
         const counts = new Map();
         for (const p of regionalSummary) counts.set(p.id, { party: p, n: (counts.get(p.id)?.n ?? 0) + 1 });
         const ranked = [...counts.values()].sort((a, b) => b.n - a.n);
-        const c1 = displayColor(ranked[0].party);
-        const c2 = ranked[1] ? displayColor(ranked[1].party) : null;
+        const c1 = partyFill(ranked[0].party, current.settings);
+        const c2 = ranked[1] ? partyFill(ranked[1].party, current.settings) : null;
         if (c2) swatch.style.background = `linear-gradient(135deg, ${c1} 50%, ${c2} 50%)`;
         else swatch.style.backgroundColor = c1;
         const name = document.createElement('span');
@@ -143,7 +145,7 @@ function refreshTerritories() {
         abbreviation.textContent = ranked.length > 1 ? `${primary} +${ranked.length - 1}` : primary;
         row.append(swatch, name, abbreviation);
       } else {
-        swatch.style.backgroundColor = current.styles[item.id]?.color || (party ? displayColor(party) : current.settings.neutral);
+        swatch.style.backgroundColor = current.styles[item.id]?.color || (party ? partyFill(party, current.settings) : current.settings.neutral);
         const name = document.createElement('span');
         name.textContent = item.name;
         row.append(swatch, name);
@@ -374,28 +376,6 @@ function showToast(message) {
   }, 2400);
 }
 
-const EP_COLORS = {
-  'EPP': '#3399FF', 'S&D': '#E11D48', 'PfE': '#1E3A8A', 'ECR': '#0284C7',
-  'Renew': '#EAB308', 'Greens/EFA': '#16A34A', 'The Left': '#B91C1C',
-  'ESN': '#334155', 'NI': '#64748B', 'Unaffiliated': '#94A3B8'
-};
-const POSITION_ORDER = [
-  ['far-left', 'Far-left', '#991B1B'],
-  ['left', 'Left', '#DC2626'],
-  ['centre-left', 'Centre-left', '#F43F5E'],
-  ['centre', 'Centre', '#EAB308'],
-  ['centre-right', 'Centre-right', '#3B82F6'],
-  ['right', 'Right', '#1D4ED8'],
-  ['far-right', 'Far-right', '#1E293B'],
-  ['syncretic', 'Syncretic / Other', '#8B5CF6']
-];
-
-function partyEpGroups(party) {
-  if (Array.isArray(party?.epGroups) && party.epGroups.length) return party.epGroups;
-  const single = party?.epGroup || party?.europeanParliamentGroup;
-  return single ? [single] : [];
-}
-
 function renderStats() {
   const body = $('stats-body');
   if (!body) return;
@@ -423,8 +403,7 @@ function renderStats() {
     }
     const roleKey = GOV_ORDER.some(([k]) => k === party.governmentRole) ? party.governmentRole : 'extra';
     govCounts.set(roleKey, (govCounts.get(roleKey) ?? 0) + 1);
-    const posRaw = String(party.position || '').toLowerCase().trim();
-    const posKey = POSITION_ORDER.some(([k]) => k === posRaw) ? posRaw : 'syncretic';
+    const posKey = positionKey(party.position);
     posCounts.set(posKey, (posCounts.get(posKey) ?? 0) + 1);
     for (const ideo of party.ideologies ?? []) ideoCounts.set(ideo, (ideoCounts.get(ideo) ?? 0) + 1);
     for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
@@ -504,7 +483,7 @@ function renderStats() {
 
   // Political Tilt Meter
   const scoreMap = { 'far-left': -3, left: -2, 'centre-left': -1, centre: 0, 'centre-right': 1, right: 2, 'far-right': 3 };
-  const scored = picked.map(u => scoreMap[String(activeParty(u.partyId)?.position || '').toLowerCase().trim()]).filter(v => v !== undefined);
+  const scored = picked.map(u => scoreMap[positionKey(activeParty(u.partyId)?.position)]).filter(v => v !== undefined);
   if (scored.length >= 2) {
     const avg = scored.reduce((a, b) => a + b, 0) / scored.length;
     const variance = scored.reduce((a, b) => a + (b - avg) ** 2, 0) / scored.length;
@@ -583,7 +562,7 @@ function buildStatsSummaryText() {
     for (const ep of (groups.length ? groups : ['Unaffiliated'])) {
       epCounts.set(ep, (epCounts.get(ep) ?? 0) + 1);
     }
-    const posRaw = String(party.position || '').toLowerCase().trim();
+    const posRaw = positionKey(party.position);
     const posEntry = POSITION_ORDER.find(([k]) => k === posRaw) ?? POSITION_ORDER.at(-1);
     posCounts.set(posEntry[1], (posCounts.get(posEntry[1]) ?? 0) + 1);
     const govLabel = govLabels[party.governmentRole] ?? 'Extra-parliamentary';
@@ -1008,21 +987,23 @@ function territoryIdForParty(party) {
 function nextQuizQuestion() {
   const poolMode = $('quiz-pool')?.value || 'parliament';
   const allReal = [...new Set(catalog.parties.values())].filter(p =>
-    p.status === 'active' && !p.mergedInto && partyCanBeSelected(p) && p.logo
-    && !String(p.evidence || '').includes('Generated vector monogram')
+    p.status === 'active' && !p.mergedInto && partyCanBeSelected(p) && preferredLogo(p)
+    && !p.solidFlagAspect && !p.evidence?.startsWith('Shared political symbol')
   );
   let pool = allReal;
   if (poolMode === 'parliament') pool = allReal.filter(p => partySeats(p) > 0);
-  else if (poolMode === 'left') pool = allReal.filter(p => ['far-left', 'left'].includes(String(p.position || '').toLowerCase()));
+  else if (poolMode === 'left') pool = allReal.filter(p => ['far-left', 'left'].includes(positionKey(p.position)));
   if (pool.length < 4) pool = allReal;
   const correct = pool[Math.floor(Math.random() * pool.length)];
   const distractors = [];
   const usedNames = new Set([(correct.nativeName || '').toLowerCase()]);
+  const usedLogos = new Set([preferredLogo(correct)]);
   const shuffled = [...pool].sort(() => Math.random() - 0.5);
   for (const cand of shuffled) {
     if (distractors.length >= 3) break;
     const key = (cand.nativeName || '').toLowerCase();
-    if (cand.id === correct.id || usedNames.has(key)) continue;
+    if (cand.id === correct.id || usedNames.has(key) || usedLogos.has(preferredLogo(cand))) continue;
+    usedLogos.add(preferredLogo(cand));
     usedNames.add(key);
     distractors.push(cand);
   }
@@ -1074,9 +1055,10 @@ function renderQuiz() {
 
   const stage = document.createElement('div');
   stage.className = 'quiz-logo-stage';
-  stage.style.backgroundColor = displayColor(correct);
+  stage.style.backgroundColor = 'var(--logo-surface, ' + displayColor(correct) + ')';
   const img = document.createElement('img');
-  img.src = correct.logo;
+  img.addEventListener('load', () => presentCatalogLogo(img, correct).catch(() => {}), {once:true});
+  img.src = preferredLogo(correct);
   img.alt = 'Mystery party logo';
   stage.append(img);
   body.append(stage);
@@ -1219,7 +1201,9 @@ function openContextMenu(event, id) {
       const posLabel = pos.replace(/^./u, c => c.toUpperCase());
       addAction(`Fill map with ${posLabel} parties`, () => runAutofill(
         posLabel,
-        list => [...list].filter(p => String(p.position || '').trim().toLowerCase() === pos.toLowerCase()).sort(comparePartySize)[0] ?? null,
+        list => [...list].filter(p => positionKey(pos) === 'unclassified'
+          ? String(p.position || '').trim().toLowerCase() === pos.toLowerCase()
+          : positionKey(p.position) === positionKey(pos)).sort(comparePartySize)[0] ?? null,
         { emptyOnly: false },
       ));
     }
@@ -1586,7 +1570,7 @@ function bindEvents() {
       const current = config();
       const pid = target.dataset.party || effectiveParty(current, id, item.country);
       const party = activeParty(pid);
-      hoverDot.style.backgroundColor = current.styles[id]?.color || (party ? displayColor(party) : current.settings.neutral);
+      hoverDot.style.backgroundColor = current.styles[id]?.color || (party ? partyFill(party, current.settings) : current.settings.neutral);
       hoverName.textContent = current.styles[id]?.label || item.name;
       if (party) {
         const label = party.nativeName || party.englishName || party.abbreviation;
@@ -1867,7 +1851,7 @@ function bindEvents() {
   if ($('autofill-position-apply')) {
     $('autofill-position-apply').onclick = () => {
       const pos = $('autofill-position').value;
-      runAutofill(pos, list => chooseFromMatches(list.filter(p => String(p.position || '').toLowerCase() === pos)));
+      runAutofill(pos, list => chooseFromMatches(list.filter(p => positionKey(p.position) === pos)));
     };
   }
   if ($('autofill-color-apply')) {
@@ -1904,7 +1888,7 @@ function bindEvents() {
     $('territory-style-title').textContent = item.name + ' style';
     $('custom-label').value = style.label ?? '';
     const party = activeParty(effectiveParty(current, item.id, item.country));
-    $('custom-color').value = style.color ?? (party ? displayColor(party) : current.settings.neutral);
+    $('custom-color').value = style.color ?? (party ? partyFill(party, current.settings) : current.settings.neutral);
     $('territory-dialog').showModal();
   };
   $('save-territory-style').onclick = () => {

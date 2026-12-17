@@ -18,13 +18,19 @@ PartyMapper implements that presentation independently: map artwork has no defau
 
 ## Contrast and backgrounds
 
-Thumbnails and map markers share automatic color and background treatment. The renderer removes recognizable full-canvas white or matching-color SVG rectangles and flat raster backgrounds connected to the border. Enclosed white artwork is preserved. Artwork with poor contrast can be adapted to white or black. Map markers can use a prepared variant when the underlying artwork and party fill match.
+Catalog and quiz thumbnails keep the original colors by default. A sample of visible pixels helps select a party-colored, white or dark background. Generated placeholders give way to live abbreviations or initials. The quiz skips placeholders and known generic symbols.
 
-The selector and editor preview default to a party-colored tile, with readable monochrome treatment where appropriate. Existing explicit transparent/custom background settings are honored. The editor offers **Automatic**, **Original colors**, **White** and **Black**, plus **Party color**, **Transparent** and **Custom color** background choices. A custom map-logo background is drawn only when explicitly selected. Unknown party colors continue to use the application's existing fallback palette rather than being presented as verified colors.
+Map markers can use prepared artwork. Automatic treatment removes recognizable full-canvas white or matching-color SVG rectangles and flat raster backgrounds connected to the border. Enclosed white artwork is preserved. Low-contrast marks can receive contrasting ink or an outline that follows the visible edges. Solid flags keep their field color and a contrasting border.
+
+The editor offers **Automatic**, **Original colors**, **White** and **Black**, plus **Party color**, **Transparent** and **Custom color** background choices. A custom map-logo background is drawn only when explicitly selected. Unknown colors use the fallback palette.
 
 SVG display derivatives retain vector paths; raster originals produce raster derivatives. Exports wait for pending logo processing and embed the same display artwork shown on the map. Font/rendering support remains viewer-dependent. Complex baked-in backgrounds, unusual SVG geometry or artist-specific cropping can need manual review; the automatic treatment is not a universal substitute for per-party artwork curation. White/black overrides work best with transparent artwork. Original colors restores unprocessed appearance.
 
 ## Updating
+
+Run `node scripts/reconcile-brand-colors.mjs` to preview matches. Add `--write` to save. This requires local Wikidata profiles in `data/wikidata-cache/profiles` and the 2 December 2026 snapshot of [Wikipedia party colors](https://en.wikipedia.org/wiki/Module:Political_party) at `data/reference-inspection/wikipedia-party-colors.json` with source, license, capturedAt and a full dictionary keyed by exact article title. These caches are optional for ordinary use. The [color report](../data/party-color-sources.json) includes the old values and Wikidata identity revisions. A repeated palette value is only a candidate for replacement.
+
+Run `node scripts/upgrade-brand-assets.mjs --discover` to find Wikimedia candidates for generated marks. Review `data/reference-cache/brand-candidates.json` for misleading or generic symbols before using `--apply`. These maintenance commands need network access. The app uses local files.
 
 Run `npm run fetch:europe-party-map` for direct reference artwork. This importer stores separate catalog and prepared map files when both are published. It retains an existing SVG primary when the reference provides a raster. Explicit custom logo or contrast choices override the prepared map file. Source URLs and hashes are recorded in the index.
 

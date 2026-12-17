@@ -1,8 +1,9 @@
+import { partyFill, epGroup, spectrumGroup } from './party-colors.js';
 import { displayColor, inheritedParty, isSeparateTerritory, isLatinAmericaCountry } from './state.js';
 import { regionBoundaries, crossBorderBoundaries } from './region-boundaries.js';
 import { transnationalPartyKey } from './transnational.js';
 import { placeLabels } from './label-layout.js';
-import { preferredLogo, logoBackground, logoBackgroundMode, logoLabel, logoPresentation, trackLogoTreatment, logoAspectRatio } from './logo-style.js';
+import { preferredLogo, logoBackground, logoBackgroundMode, logoLabel, logoPresentation, trackLogoTreatment, logoAspectRatio, contrastingInk } from './logo-style.js';
 import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement } from './logo-placement.js';
 
 import { createLegend, legendLabel } from './legend.js';
@@ -207,39 +208,10 @@ function localLogo(value) {
   return value.startsWith('/') ? value : '/' + value;
 }
 
-const epColors = new Map(Object.entries({
-  EPP:'#2871b3', 'S&D':'#d52942', PfE:'#234f91', ECR:'#367c9f', Renew:'#e5af1e',
-  'Greens/EFA':'#288c44', 'The Left':'#a02c40', Left:'#a02c40', ESN:'#277a83', NI:'#71717a',
-}));
-const spectrumColors = new Map(Object.entries({
-  'far-left':'#991B1B', left:'#DC2626', 'centre-left':'#F43F5E', centre:'#EAB308',
-  'centre-right':'#3B82F6', right:'#1D4ED8', 'far-right':'#1E293B', syncretic:'#8B5CF6',
-}));
-const spectrumLabels = new Map(Object.entries({
-  'far-left':'Far-left', left:'Left', 'centre-left':'Centre-left', centre:'Centre',
-  'centre-right':'Centre-right', right:'Right', 'far-right':'Far-right', syncretic:'Syncretic',
-}));
-function epGroup(party) {
-  const group = party.epGroup || party.europeanParliamentGroup || party.referenceEpGroup;
-  return epColors.has(group) ? group : 'No group';
-}
-function spectrumGroup(party) {
-  const pos = String(party?.position || '').toLowerCase().trim();
-  return spectrumLabels.get(pos) ?? 'Unclassified';
-}
-function partyFill(party, settings) {
-  if (settings.colourMode === 'ep') return epColors.get(epGroup(party)) ?? '#838a96';
-  if (settings.colourMode === 'spectrum') {
-    const pos = String(party?.position || '').toLowerCase().trim();
-    return spectrumColors.get(pos) ?? '#94A3B8';
-  }
-  return displayColor(party);
-}
-
 function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
   const options = party.logoSettings ?? {};
   const primary = localLogo(preferredLogo(party));
-  const prepared = territoryFill === displayColor(party) && settings.colourMode === 'party'
+  const prepared = primary && !primary.startsWith('data:') && territoryFill === displayColor(party) && settings.colourMode === 'party'
     && (!party.mapLogoBase || primary === party.mapLogoBase) && !options.variant && (!options.contrast || options.contrast === 'auto')
     && logoBackgroundMode(options) !== 'custom' && localLogo(party.mapLogo);
   const source = prepared || primary;
@@ -252,6 +224,7 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
   const x = clamp(numberOr(options.x,0),-100,100)-width/2;
   const y = clamp(numberOr(options.y,0),-100,100)-width/2;
   const background = logoBackgroundMode(options)==='custom'?logoBackground(party):territoryFill;
+  const flagAspect = !options.variant && !source.startsWith('data:') && party.solidFlagAspect;
   if (logoBackgroundMode(options)==='custom' && background) {
     artwork.append(svgNode('rect',{
       x:-size/2,y:-size/2,width:size,height:size,rx:4,
@@ -262,6 +235,11 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
     const clip = svgNode('clipPath',{id});
     clip.append(svgNode('rect',{x:-size/2,y:-size/2,width:size,height:size,rx:3}));
     artwork.append(clip);
+  }
+  if (flagAspect && !options.crop) {
+    const height = width / flagAspect;
+    artwork.append(svgNode('rect',{x,y:y+(width-height)/2,width,height,fill:'none',
+      stroke:contrastingInk(background),'stroke-width':width*0.045}));
   }
   const image = svgNode('image',{
     x,y,width,height:width,href:source,
@@ -279,7 +257,8 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
     if (image.getAttribute('href') !== source) removeArtwork();
   });
   trackLogoTreatment(root, (async () => {
-    let result = await logoPresentation(source, background, prepared ? 'original' : options.contrast);
+    const preserve = prepared || (flagAspect && (!options.contrast || options.contrast === 'auto'));
+    let result = await logoPresentation(source, background, preserve ? 'original' : options.contrast);
     if (!result && prepared && primary && primary !== prepared) {
       result = await logoPresentation(primary, background, options.contrast);
     }
@@ -289,6 +268,16 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
     }
     image.setAttribute('data-logo-tone',result.tone);
     image.setAttribute('href',result.source);
+    if (result.outline) {
+      const filter = svgNode('filter', {id:id+'-edge',primitiveUnits:'objectBoundingBox'});
+      const merge = svgNode('feMerge');
+      merge.append(svgNode('feMergeNode',{in:'rim'}),svgNode('feMergeNode',{in:'SourceGraphic'}));
+      filter.append(svgNode('feMorphology',{in:'SourceAlpha',operator:'dilate',radius:0.012,result:'edge'}),
+        svgNode('feFlood',{'flood-color':contrastingInk(background),'flood-opacity':0.9,result:'ink'}),
+        svgNode('feComposite',{in:'ink',in2:'edge',operator:'in',result:'rim'}),merge);
+      artwork.prepend(filter);
+      image.setAttribute('filter','url(#'+id+'-edge)');
+    }
   })());
   return true;
 }
@@ -703,7 +692,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       if (territory.hideMarker || hiddenRegionalMarkers.has(territory.id)) continue;
       const markerGroup = !isInset ? regionalMarkerGroups.get(territory.id) : null;
       const hasPaths = Boolean(territory.paths?.length);
-      const adaptive=Boolean(party&&settings.logos&&settings.fitLogos!==false&&hasPaths&&localLogo(preferredLogo(party)));
+      const adaptive=Boolean(party&&settings.logos&&settings.fitLogos!==false&&hasPaths&&(localLogo(preferredLogo(party))||settings.abbreviations));
       let mx=x,my=y,logoSize=settings.logoSize;
       const fitSize = radius => {
         const maxFit = radius * 1.42;
@@ -734,7 +723,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const marker = svgNode('g',{'pointer-events':'none','data-map-label':territory.id,
         'data-label-country':territory.country.id,transform:'translate('+mx+' '+my+')'});
       let abbreviationLabel, titleLabel;
-      const textStyle = { font,size:fontSize,fill:'#131b2f',anchor:'middle',outline:'#f7f9ff' };
+      const labelInk = contrastingInk(fill);
+      const textStyle = { font,size:fontSize,fill:labelInk,anchor:'middle',outline:labelInk==='#ffffff'?'#172033':'#f7f9ff' };
       const logo = party && addPartyLogo(marker,party,{...settings,logoSize},token+'-party-'+(++logoCounter),svg,fill,() => {
         if (settings.abbreviations && !abbreviationLabel) {
           abbreviationLabel = textNode(0, fontSize / 3, logoLabel(party), textStyle);
@@ -748,7 +738,10 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const revealWhenZoomed = !party&&!selectionLabel&&activeId!==territory.selectionId;
       const showTitle = (settings.countryLabels||selectionLabel) && (!territory.point || !revealWhenZoomed);
       if (abbreviation) {
-        abbreviationLabel = textNode(0,logo?logoHalf+fontSize:fontSize/3,abbreviation,textStyle);
+        const fit = adaptive && !logo && !showTitle;
+        const size = fit ? clamp(logoSize / Math.max(2, [...abbreviation].length * 0.8), 3, fontSize*2) : fontSize;
+        abbreviationLabel = textNode(0,logo?logoHalf+fontSize:size/3,abbreviation,
+          fit ? {...textStyle,size,weight:750,outline:undefined} : textStyle);
         marker.append(abbreviationLabel);
       }
       if (showTitle) {
@@ -783,7 +776,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         // so the logo can rotate (e.g. vertically along Sweden) and fill as much space as possible inside borders.
         const logoImage = alwaysVisible ? marker.querySelector('image') : null;
         const logoOpts = party?.logoSettings ?? {};
-        if (logoImage && !logoOpts.crop && !logoOpts.x && !logoOpts.y) {
+        if (logoImage && !party.solidFlagAspect && !logoOpts.crop && !logoOpts.x && !logoOpts.y) {
           const rawHref = logoImage.getAttribute('href');
           const idKey = markerGroup ? markerGroup.members.map(m => m.id).sort().join(',') : territory.id;
           trackLogoTreatment(svg, logoAspectRatio(rawHref).then(aspect => {

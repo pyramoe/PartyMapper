@@ -6,6 +6,10 @@ The editor uses the bundled flag artwork where available and shows territory cod
 
 ## Worldwide catalog audit
 
+On 17 December 2026, 1,539 party colors changed. The [color records](data/party-color-sources.json) preserve prior values for 1,537 exact Wikipedia article matches and two artwork samples. Repeated palette values were treated as possible defaults. These references do not establish official brand specifications.
+
+Chromium decoded all 8,718 referenced artwork files and found visible content in each. This checks rendering only. Of 7,199 active entries, 2,133 use initials. Shared symbols can still appear in the catalog. Guatemala’s electoral register was inaccessible during review and reuse terms for the Zug artwork remain unconfirmed.
+
 On small screens, open **Sort & filter** in Parties to check which filters are active. **Clear filters** clears the search and filters while preserving the sort order. A filtered list can omit eligible parties, and clearing filters still respects territorial eligibility in the picker.
 
 The territory CSV follows the map region, detail level and consolidation settings. It skips duplicate inset drawings. An unpicked area has no displayed selection. An unresolved ID has no matching local party record. Neither status establishes whether a party is active.
