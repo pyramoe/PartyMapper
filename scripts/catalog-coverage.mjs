@@ -3,7 +3,8 @@ import { mergeCatalog } from '../web/state.js';
 import { transnationalRecords } from '../web/transnational.js';
 
 const read = name => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'));
-export const rows = ['parties', 'territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(read);
+export const datasets = new Map(['parties', 'territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].map(name => [name,read(name)]));
+export const rows = [...datasets.values()].flat();
 export const catalog = mergeCatalog(rows, transnationalRecords(read('transnational-parties'), rows), {}, {});
 const entries = [...catalog.parties.values()];
 const active = entries.filter(p => p.status === 'active');

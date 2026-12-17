@@ -3007,6 +3007,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/P%C3%A9yi_Guyane"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q100989633?oldid=2343056410",
+        "retrievedAt": "2026-12-17T13:43:30.709Z"
       }
     ],
     "regions": [],
@@ -3014,7 +3019,10 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q100989633",
-    "website": "https://en.wikipedia.org/wiki/P%C3%A9yi_Guyane"
+    "website": "https://en.wikipedia.org/wiki/P%C3%A9yi_Guyane",
+    "aliases": [
+      "Pays Guyane"
+    ]
   },
   {
     "id": "gf-mdes",
@@ -3789,13 +3797,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/The_Rally_(New_Caledonia)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q3226266?oldid=2581538431",
+        "retrievedAt": "2026-12-17T13:43:30.711Z"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3226266"
+    "qid": "Q3226266",
+    "aliases": [
+      "RCPR",
+      "Rally–UMP",
+      "Rally for Caledonia in the Republic",
+      "Rally for Caledonia"
+    ]
   },
   {
     "id": "ncl-ce",
@@ -4160,7 +4179,13 @@
         "source": "https://en.wikipedia.org/wiki/2023_French_Polynesian_legislative_election"
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q110903754?oldid=2343056364",
+        "retrievedAt": "2026-12-17T13:41:29.856Z"
+      }
+    ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
@@ -4168,7 +4193,10 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/A_here_ia_Porinetia"
     ],
-    "qid": "Q110903754"
+    "qid": "Q110903754",
+    "aliases": [
+      "I Love Polynesia"
+    ]
   },
   {
     "id": "pf-amuitahiraa",
@@ -4535,13 +4563,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Republican_Party_of_Guam"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q7314652?oldid=2270629571",
+        "retrievedAt": "2026-12-17T13:43:30.714Z"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q7314652"
+    "qid": "Q7314652",
+    "aliases": [
+      "Guam Grand Old Party"
+    ]
   },
   {
     "id": "gu-dem",
@@ -4582,13 +4618,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Party_of_Guam"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q5255716?oldid=2542554654",
+        "retrievedAt": "2026-12-17T13:41:29.858Z"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q5255716"
+    "qid": "Q5255716",
+    "aliases": [
+      "Guam Democrats",
+      "Guam Democratic Party"
+    ]
   },
   {
     "id": "mp-ind",
@@ -4728,6 +4773,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Party_of_the_Northern_Mariana_Islands"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q5255688?oldid=2508596331",
+        "retrievedAt": "2026-12-17T13:41:31.307Z"
       }
     ],
     "regions": [],
@@ -4743,6 +4793,12 @@
         "seats": 4,
         "source": "https://en.wikipedia.org/wiki/2024_Northern_Mariana_Islands_general_election"
       }
+    ],
+    "aliases": [
+      "Democratic Party",
+      "Northern Mariana Islands Democratic Party",
+      "NMI Democratic Party",
+      "Democratic Party of the Northern Marianas"
     ]
   },
   {
@@ -4896,12 +4952,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Caledonian_People's_Movement"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q116846180?oldid=2581538345",
+        "retrievedAt": "2026-12-17T13:41:31.308Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q116846180"
+    "qid": "Q116846180",
+    "aliases": [
+      "Caledonian People's Movemen"
+    ]
   },
   {
     "id": "ncl-national-rally",

@@ -1308,7 +1308,6 @@
   },
   {
     "id": "ro-psr",
-    "qid": "Q27795162",
     "country": "RO",
     "regions": [],
     "nativeName": "Partidul Socialist Român",
@@ -1380,7 +1379,8 @@
       }
     ],
     "quality": "verified",
-    "relationships": []
+    "relationships": [],
+    "contextQid": "Q27795162"
   },
   {
     "id": "si-levica",
@@ -6149,7 +6149,8 @@
     "abbreviation": "Munkáspárt",
     "englishAbbreviation": null,
     "aliases": [
-      "Munkáspárt"
+      "Munkáspárt",
+      "Hungarian Communist Workers' Party"
     ],
     "formerNames": [],
     "website": "https://munkaspart.hu/",
@@ -6199,6 +6200,11 @@
       {
         "url": "https://munkaspart.hu/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q584730?oldid=2579935277",
+        "retrievedAt": "2026-12-17T13:44:25.196Z"
       }
     ],
     "quality": "verified",
@@ -8200,7 +8206,6 @@
   {
     "id": "ba-rkp-bih",
     "country": "BA",
-    "qid": "Q3440196",
     "nativeName": "Radničko-komunistička partija Bosne i Hercegovine",
     "englishName": "Workers' Communist Party of Bosnia and Herzegovina",
     "abbreviation": "RKP BiH",
@@ -8230,9 +8235,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Workers%27_Communist_Party_of_Bosnia_and_Herzegovina"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q2490586?oldid=2509199451",
+        "retrievedAt": "2026-12-17T13:45:05.711Z"
       }
     ],
-    "website": "https://www.google.com/books/edition/Party_Politics_in_the_Western_Balkans/CQsjAQAAQBAJ"
+    "website": "https://www.google.com/books/edition/Party_Politics_in_the_Western_Balkans/CQsjAQAAQBAJ",
+    "contextQid": "Q3440196",
+    "qid": "Q2490586"
   },
   {
     "id": "bg-skb",
@@ -8444,7 +8456,6 @@
   {
     "id": "ru-rrp",
     "country": "RU",
-    "qid": "Q4391880",
     "nativeName": "Революционная рабочая партия",
     "englishName": "Revolutionary Workers' Party",
     "transliteration": "Revolyutsionnaya rabochaya partiya",
@@ -8470,8 +8481,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Revolutionary_Workers%27_Party_(Russia)"
+      },
+      {
+        "label": "Wikidata (CC0) · identity, website",
+        "url": "https://www.wikidata.org/wiki/Q4391775?oldid=2418877806",
+        "retrievedAt": "2026-12-17T13:45:05.712Z"
       }
-    ]
+    ],
+    "contextQid": "Q4391880",
+    "qid": "Q4391775",
+    "website": "https://rwp.su/"
   },
   {
     "id": "de-rjd",
@@ -10025,7 +10044,6 @@
     "internationalAffiliations": [],
     "affiliationStatus": "Independent organization",
     "website": null,
-    "qid": "Q3526776",
     "color": "#111827",
     "regions": [],
     "parliamentaryRepresentation": [],
@@ -10039,7 +10057,8 @@
         "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_communiste",
         "retrievedAt": "2026-12-16T01:30:00.000Z"
       }
-    ]
+    ],
+    "contextQid": "Q3526776"
   },
   {
     "id": "gb-endnotes",
@@ -10147,7 +10166,6 @@
     "wikipedia": [
       "https://sv.wikipedia.org/wiki/Malm%C3%B6listan"
     ],
-    "qid": "Q111604480",
     "color": "#1E3A8A",
     "regions": [],
     "parliamentaryRepresentation": [],
@@ -10166,7 +10184,8 @@
         "url": "https://sv.wikipedia.org/wiki/Malm%C3%B6listan",
         "retrievedAt": "2026-12-16T01:36:00.000Z"
       }
-    ]
+    ],
+    "contextQid": "Q111604480"
   },
   {
     "id": "ru-venceremos",
@@ -10291,7 +10310,6 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Party_of_Belgium_(1989)"
     ],
-    "qid": "Q1120545",
     "color": "#DC2626",
     "regions": [
       "BE-WAL",
@@ -10313,7 +10331,8 @@
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Belgium_(1989)",
         "retrievedAt": "2026-12-16T01:36:00.000Z"
       }
-    ]
+    ],
+    "contextQid": "Q1120545"
   },
   {
     "id": "rs-komunisti-srbije",

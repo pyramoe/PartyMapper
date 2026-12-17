@@ -67,8 +67,8 @@ const regions = {
     RS11:'00|Belgrade', RS12:'VO|Vojvodina', RS21:'W|Šumadija and Western Serbia', RS22:'E|Southern and Eastern Serbia',
   },
   CH: {
-    'CH011,CH012,CH021,CH022,CH023,CH024,CH025,CH031,CH032,CH033,CH040,CH051,CH052,CH053,CH054,CH055,CH056,CH057,CH061,CH062,CH063,CH065,CH066':'0|Rest of Switzerland',
-    CH013:'GE|Geneva', CH064:'OW|Obwalden', CH070:'TI|Ticino',
+    'CH011,CH012,CH021,CH022,CH023,CH024,CH025,CH031,CH032,CH033,CH040,CH051,CH052,CH053,CH054,CH055,CH056,CH057,CH061,CH062,CH063,CH065':'0|Rest of Switzerland',
+    CH013:'GE|Geneva', CH064:'OW|Obwalden', CH070:'TI|Ticino', CH066:'ZG|Zug',
   },
   CZ: {
     'CZ020,CZ032,CZ041,CZ052,CZ053,CZ063,CZ064,CZ071,CZ072':'0|Rest of Czechia',
@@ -442,12 +442,7 @@ function buildGeography(raw) {
     country.regions = [];
     if (nuts[id]) {
       country.paths = packRings(nuts[id]([id]), mainlandWindow,0);
-      country.regions = Object.entries(regions[id]).map(([code,descriptor])=>{
-        const [suffix,regionalName] = descriptor.split('|');
-        const paths = packRings(nuts[id](code.split(','),code==='BE3'?new Set(['BE336']):new Set()),mainlandWindow,0);
-        const previousRegion = id === 'FR' && { 64: 'FR-NAQ', 66: 'FR-OCC' }[suffix];
-        return {id:id+'-'+suffix,name:regionalName,paths,label:centroid(paths),...(previousRegion && { previousRegion })};
-      });
+      country.regions = nutsRegions(id, nuts[id]);
     } else if (nutsCountryOnly.has(id)) {
       country.paths = packRings(nuts1Reader([id]), mainlandWindow, 0);
       country.label = centroid(country.paths);
@@ -1961,6 +1956,29 @@ function buildGeography(raw) {
     .map(feature=>packRings(featureRings(feature), worldWindow, 0.035)).filter(paths=>paths.length)
     .map(paths=>({paths}));
   return {version:1,sources,bounds:mainlandWindow,countries,context,contextNA,contextAll};
+}
+
+function nutsRegions(id, reader) {
+  return Object.entries(regions[id]).map(([code,descriptor])=>{
+    const [suffix,regionalName] = descriptor.split('|');
+    const paths = packRings(reader(code.split(','),code==='BE3'?new Set(['BE336']):new Set()),mainlandWindow,0);
+    const previousRegion = id === 'CH' && suffix === 'ZG' ? 'CH-0' : id === 'FR' && { 64: 'FR-NAQ', 66: 'FR-OCC' }[suffix];
+    return {id:id+'-'+suffix,name:regionalName,paths,label:centroid(paths),...(previousRegion && { previousRegion })};
+  });
+}
+
+// Refresh one NUTS country without downloading unrelated world boundaries.
+if (process.argv[2] === '--swiss-cantons') {
+  const file = new URL('../data/geography.json',import.meta.url);
+  const geography = JSON.parse(await readFile(file,'utf8'));
+  const topology = JSON.parse(await readFile(process.argv[3],'utf8'));
+  const reader = topologyReader(topology);
+  const swiss = geography.countries.find(c => c.id === 'CH');
+  if (JSON.stringify(packRings(reader(['CH']), mainlandWindow, 0)) !== JSON.stringify(swiss.paths))
+    throw new Error('Swiss boundary differs from the bundled geography');
+  swiss.regions = nutsRegions('CH',reader);
+  await writeFile(file,JSON.stringify(geography)+'\n');
+  process.exit(0);
 }
 
 const cachedPath = process.argv[2];

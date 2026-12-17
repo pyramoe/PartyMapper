@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 17 December 2026 — Worldwide profile and registration checks
+
+- Enriched 997 records with revision-linked Wikidata evidence. Added 223 reported websites, 45 founding years, four abbreviations, 1,295 search aliases and 27 entity IDs. Separated 93 person, list and disambiguation references from party identities. The [review file](data/profile-review.json) preserves the old revisions, 25 replacements and 123 possible dissolution conflicts. Reported sites have not been independently checked for availability or ownership.
+- To repeat the optional network acquisition, run `node scripts/fetch-catalog-profiles.mjs` and then `node scripts/fetch-catalog-profiles.mjs --titles`. The cache is in `data/wikidata-cache/profiles`. Run `node scripts/enrich-catalog-profiles.mjs` for a preview, add `--write` to apply and then run `node scripts/catalog-coverage.mjs`. Acquisition is separate from ordinary use. The importer requires matching article, party type and name before adding fields. A Wikidata lookup does not refresh activity dates.
+- Checked 29 registrations against the [Guatemalan electoral tribunal](https://tse.org.gt/images/descargas/LPP14122026.pdf), adding 11 parties. Retained electoral history for six cancelled registrations, including [Semilla](https://tse.org.gt/images/descargas/LPP04022026.pdf#page=5) and [five other cancellations](https://dca.gob.gt/noticias-guatemala-diario-centro-america/tse-oficializa-cancelacion-de-los-partidos-pin-y-ur-2/). Marked Egypt’s Freedom and Justice Party and Syria’s HTS dissolved using the linked court reporting and UK country information in their records. Moved seven Ukrainian directory entries linking to people to unverified status.
+- Corrected the [Zug Greens](https://gruene-zug.ch/alg-zug/partei/portrait) and split only CH-ZG from CH-0. The geography builder supports `--swiss-cantons <path to pinned nuts3 JSON>`. Existing map scopes, styles and selections migrate once. The editor now shows the seat year when an exact check date is unavailable. Separate affiliation, government role and seat checks remain outstanding.
+
 ## 17 December 2026 — Guided editing and small screens
 
 - Added a starting guide, help and keyboard shortcuts, party filter reset, and confirmation before clearing the entire map.

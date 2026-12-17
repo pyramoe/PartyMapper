@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { rows, catalog, report } from '../scripts/catalog-coverage.mjs';
 import { partyCanBeSelected, partyIsAvailable } from '../web/parties.js';
+import { normalizeMap } from '../web/state.js';
 
 test('all bundled IDs resolve and regional codes exist under the correct parent', () => {
   const geo = JSON.parse(readFileSync('data/geography.json', 'utf8'));
@@ -33,4 +34,35 @@ test('supplements preserve scope, verification and distinct local identities', (
   assert.equal(party('lv-kds').status, 'unverified');
   assert.ok(party('lv-kds').ideologies.includes('Christian democracy'));
   for (const id of report.unverified) assert.equal(partyCanBeSelected(party(id)), false, id);
+});
+
+test('Zug uses a separate ballot and inherits old regional picks only once', () => {
+  const alg = catalog.lookup('ch-al-zug');
+  assert.equal(partyIsAvailable(alg, {country:'CH', id:'CH-ZG'}), true);
+  assert.equal(partyIsAvailable(alg, {country:'CH', id:'CH-0'}), false);
+  const map = normalizeMap({regionSchema:1, selections:{'CH-0':'ch-sp','FR-NAQ':'fr-poc'},
+    nationalScopes:{CH:['CH-0']}, styles:{'CH-0':{color:'#112233'}}});
+  assert.equal(map.selections['CH-ZG'], 'ch-sp');
+  assert.equal(map.selections['FR-64'], undefined);
+  assert.equal(map.styles['CH-ZG'].color, '#112233');
+  assert.deepEqual(map.nationalScopes.CH, ['CH-0','CH-ZG']);
+  delete map.selections['CH-ZG'];
+  assert.equal(normalizeMap(map).selections['CH-ZG'], undefined);
+});
+
+test('profile corrections keep evidence separate from activity and historical picks', () => {
+  const review = JSON.parse(readFileSync('data/profile-review.json','utf8'));
+  for (const row of review.identityReview) {
+    const party = catalog.lookup(row.id);
+    assert.ok(party, row.id);
+    assert.notEqual(party.qid, row.url.match(/wiki\/(Q\d+)/)[1], row.id);
+  }
+  assert.equal(catalog.lookup('us-gpus').qid,'Q849158');
+  for (const id of ['sy-hts','eg-fjp','gt-semilla','gt-mlp','epm-ua-usyk']) {
+    assert.equal(partyCanBeSelected(catalog.lookup(id)),false,id);
+  }
+  assert.ok(catalog.lookup('gt-semilla').results.length);
+  const registered = rows.filter(p=>p.country==='GT' && p.status==='active' &&
+    p.sources?.some(s=>s.url?.endsWith('/LPP14122026.pdf')));
+  assert.equal(new Set(registered.map(p=>catalog.lookup(p.id).id)).size,29);
 });

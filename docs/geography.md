@@ -4,10 +4,10 @@ The bundled map provides **worldwide coverage** across **World**, **Europe**, **
 
 ## Current inventory
 
-As of **16 December 2026**, the bundled geography snapshot ([`data/geography.json`](../data/geography.json)) contains **238 country-level entries** and **262 nested region shapes**, including sovereign states, microstates, dependencies, autonomous territories, separate-ballot jurisdictions, and mainland carrier shapes used to connect regional rendering with national selections.
+As of **17 December 2026**, the bundled geography snapshot ([`data/geography.json`](../data/geography.json)) contains **238 country-level entries** and **265 nested region shapes**, including sovereign states, microstates, dependencies, autonomous territories, separate-ballot jurisdictions, and mainland carrier shapes used to connect regional rendering with national selections.
 
 Subdivided countries include:
-- **Europe**: Austria, Belgium, Bosnia and Herzegovina, Cyprus, Denmark, Finland, France, Georgia, Germany, Italy, Moldova, Netherlands, Poland, Portugal, Serbia, Spain, Switzerland, and the United Kingdom.
+- **Europe**: Austria, Belgium, Bosnia and Herzegovina, Cyprus, Denmark, Finland, France, Georgia, Germany, Italy, Moldova, Netherlands, Poland, Portugal, Serbia, Spain, Switzerland, and the United Kingdom. Zug (CH-ZG) is separate for the cantonal Alternative – die Grünen ballot. Existing maps inherit their prior CH-0 pick and style once.
 - **Americas**: Canada (13 provinces and territories), Caribbean Netherlands (`BQ-BO`, `BQ-SE`, `BQ-SA`), and the United States (subdivided states + Washington, DC).
 - **Middle East & Oceania**: Iraq (`IQ-KR` Kurdistan Region) and Papua New Guinea (`PG-NSB` Bougainville).
 

@@ -1451,7 +1451,6 @@
         "label": "Wikipedia"
       }
     ],
-    "qid": "Q1217205",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -1470,7 +1469,8 @@
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "1991"
+    "founded": "1991",
+    "contextQid": "Q1217205"
   },
   {
     "id": "al-pl",
@@ -2616,6 +2616,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Hanrapetutyun_Party",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4393593?oldid=2554708909",
+        "retrievedAt": "2026-12-17T13:41:24.436Z"
       }
     ],
     "color": "#F8B202",
@@ -2631,7 +2636,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Hanrapetutyun_Party"
     ],
-    "aliases": [],
+    "aliases": [
+      "Hanrapetutyun Party"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
@@ -3242,6 +3249,11 @@
       {
         "url": "https://www.kpoe.at/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q161118?oldid=2549203991",
+        "retrievedAt": "2026-12-17T13:42:26.519Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -3256,7 +3268,8 @@
     "aliases": [
       "KPÖ",
       "KPO",
-      "KPÖ Plus"
+      "KPÖ Plus",
+      "CPA"
     ],
     "sourceRecords": [
       {
@@ -3362,7 +3375,6 @@
         "label": "Official website"
       }
     ],
-    "qid": "Q1774986",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -3380,7 +3392,8 @@
     "color": "#DE1F26",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "contextQid": "Q1774986"
   },
   {
     "id": "at-neos",
@@ -3793,7 +3806,6 @@
         "label": "Wikipedia (DE)"
       }
     ],
-    "qid": "Q239456",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -3811,7 +3823,8 @@
     "color": "#1A237E",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "contextQid": "Q239456"
   },
   {
     "id": "at-socialist-offensive",
@@ -4444,6 +4457,11 @@
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q22813390?oldid=2555344550",
+        "retrievedAt": "2026-12-17T13:42:29.894Z"
       }
     ],
     "qid": "Q22813390",
@@ -4467,7 +4485,8 @@
     ],
     "color": "#EE3340",
     "aliases": [
-      "Republican Alternative"
+      "Republican Alternative",
+      "Republican Alternative Movement"
     ],
     "formerNames": [
       "Respublikaçı Alternativ Hərəkatı"
@@ -7784,6 +7803,11 @@
       {
         "url": "https://ps.be",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q645787?oldid=2528165041",
+        "retrievedAt": "2026-12-17T13:42:29.912Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -7803,7 +7827,9 @@
     ],
     "aliases": [
       "SP",
-      "Sozialistische Partei"
+      "Sozialistische Partei",
+      "Socialist Party of Belgium",
+      "Belgian Socialist Party"
     ],
     "formerNames": [],
     "parliamentaryRepresentation": [
@@ -7873,6 +7899,11 @@
       {
         "url": "https://www.ptb.be/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q925616?oldid=2575144747",
+        "retrievedAt": "2026-12-17T13:42:29.912Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -7889,7 +7920,9 @@
       "PVDA",
       "PTB",
       "Partij van de Arbeid",
-      "Parti du Travail"
+      "Parti du Travail",
+      "Labor Party of Belgium",
+      "Labour Party of Belgium"
     ],
     "sourceRecords": [
       {
@@ -8253,6 +8286,11 @@
       {
         "url": "https://vooruit.org",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q939354?oldid=2579072351",
+        "retrievedAt": "2026-12-17T13:42:29.914Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -8281,7 +8319,8 @@
       "Socialist Party Differently",
       "Socialist Party Different",
       "Socialistische Partij Anders",
-      "Flemish Socialist Party"
+      "Flemish Socialist Party",
+      "Socialist Party"
     ],
     "formerNames": [
       "Socialistische Partij Anders",
@@ -9931,6 +9970,11 @@
       {
         "url": "https://vmro.bg",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q792527?oldid=2580917128",
+        "retrievedAt": "2026-12-17T13:42:32.169Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -9968,7 +10012,8 @@
     ],
     "aliases": [
       "VMRO-BND",
-      "IMRO-BNM"
+      "IMRO-BNM",
+      "Internal Macedonian Revolutionary Organization – Bulgarian National Movement"
     ],
     "internationalAffiliations": [],
     "formerNames": [],
@@ -10363,7 +10408,6 @@
     "nativeName": "Your Party",
     "englishName": "Your Party",
     "abbreviation": "YP",
-    "qid": "Q135510586",
     "aliases": [],
     "founded": "2025",
     "color": "#FF3131",
@@ -10423,7 +10467,8 @@
         "url": "https://members-api.parliament.uk/api/Parties/StateOfTheParties/1/2026-12-02"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "contextQid": "Q135510586"
   },
   {
     "id": "candidate-21ab4960492132693b0395e8",
@@ -10698,7 +10743,9 @@
   },
   {
     "country": "CH",
-    "regions": [],
+    "regions": [
+      "CH-ZG"
+    ],
     "nativeName": "Alternative – die Grünen Kanton Zug",
     "abbreviation": "ALG",
     "id": "ch-al-zug",
@@ -10709,6 +10756,11 @@
       {
         "url": "https://ws.parlament.ch/odata.svc/MemberCouncil?$filter=Active%20eq%20true%20and%20Language%20eq%20%27DE%27&$select=Council,Party,PartyName,PartyAbbreviation&$format=json",
         "label": "Nationalrat membership source"
+      },
+      {
+        "label": "ALG Zug · official party history",
+        "url": "https://gruene-zug.ch/alg-zug/partei/portrait",
+        "checkedAt": "2026-12-17"
       }
     ],
     "ideologies": [
@@ -10731,11 +10783,9 @@
       }
     ],
     "governmentRole": "opposition",
-    "qid": "Q438397",
-    "englishName": "Thomas Hammarberg",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Thomas_Hammarberg"
-    }
+    "englishName": "Alternative – The Greens Zug",
+    "founded": "2005",
+    "website": "https://gruene-zug.ch/"
   },
   {
     "id": "ch-bfs-mps",
@@ -11389,6 +11439,11 @@
       {
         "url": "https://gruene.ch",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q659739?oldid=2582237272",
+        "retrievedAt": "2026-12-17T13:42:32.177Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -11396,7 +11451,11 @@
     "color": "#84B414",
     "aliases": [
       "GRÜNE",
-      "Grüne Schweiz / Les Vert-e-s suisses"
+      "Grüne Schweiz / Les Vert-e-s suisses",
+      "Les Verts",
+      "Grüne Partei der Schweiz",
+      "Parti écologiste suisse",
+      "PES"
     ],
     "aliasIds": [
       "ch-grune"
@@ -12045,6 +12104,11 @@
       {
         "url": "https://sp-ps.ch",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q303745?oldid=2557606279",
+        "retrievedAt": "2026-12-17T13:42:32.180Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -12068,7 +12132,14 @@
     ],
     "aliases": [
       "Sozialdemokratische Partei der Schweiz / Parti socialiste suisse",
-      "SP"
+      "SP",
+      "Social Democratic Party",
+      "Swiss Socialist Party",
+      "Parti socialiste suisse",
+      "Partito Socialista Svizzero",
+      "Partida Socialdemocrata de la Svizra",
+      "SPS",
+      "PSS"
     ],
     "europeanAffiliations": [
       "PES / Party of European Socialists"
@@ -12177,6 +12248,11 @@
       {
         "url": "https://svp.ch",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q385258?oldid=2581531904",
+        "retrievedAt": "2026-12-17T13:42:32.180Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -12204,7 +12280,9 @@
     ],
     "aliases": [
       "Schweizerische Volkspartei / Union démocratique du centre",
-      "SVP"
+      "SVP",
+      "UDC",
+      "Democratic Union of the Centre"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -12580,11 +12658,19 @@
       {
         "url": "https://animalpartycyprus.com/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q90876966?oldid=2422109818",
+        "retrievedAt": "2026-12-17T13:42:32.182Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
-    "aliases": [],
+    "aliases": [
+      "Animal Party of Cyprus",
+      "Animal Party"
+    ],
     "aliasIds": [
       "epm-cy-animal"
     ],
@@ -13989,6 +14075,11 @@
       {
         "url": "https://anobudelip.cz",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q10728124?oldid=2580998230",
+        "retrievedAt": "2026-12-17T13:42:32.190Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -14004,7 +14095,9 @@
       }
     ],
     "color": "#261060",
-    "aliases": [],
+    "aliases": [
+      "Action of Dissatisfied Citizens"
+    ],
     "aliasIds": [
       "epm-cz-ano"
     ],
@@ -14148,6 +14241,11 @@
       {
         "url": "https://www.kdu.cz",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1142687?oldid=2553402226",
+        "retrievedAt": "2026-12-17T13:42:32.191Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -14173,7 +14271,8 @@
     "color": "#FFDC00",
     "aliases": [
       "Křesťanská a demokratická unie – Československá strana lidová",
-      "Lidovci"
+      "Lidovci",
+      "Christian and Democratic Union – Czech People's Party"
     ],
     "aliasIds": [
       "cz-krestanska-a-demokraticka-unie-ceskoslovenska-st"
@@ -14972,6 +15071,11 @@
       {
         "url": "https://prisaha.cz",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q105425062?oldid=2580994773",
+        "retrievedAt": "2026-12-17T13:42:34.203Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -14984,7 +15088,8 @@
     ],
     "color": "#0033FF",
     "aliases": [
-      "Přísaha"
+      "Přísaha",
+      "Přísaha (politické hnutí)"
     ],
     "aliasIds": [
       "cz-prisaha-2"
@@ -15051,6 +15156,11 @@
       {
         "url": "https://strana-pro.cz",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q113501335?oldid=2553402488",
+        "retrievedAt": "2026-12-17T13:42:34.204Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -15066,7 +15176,9 @@
       }
     ],
     "color": "#009FBF",
-    "aliases": [],
+    "aliases": [
+      "PRO 2022"
+    ],
     "aliasIds": [
       "epm-cz-pro"
     ],
@@ -15703,6 +15815,11 @@
       {
         "url": "https://trikolora.cz",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q64521954?oldid=2553402662",
+        "retrievedAt": "2026-12-17T13:42:34.206Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -15718,7 +15835,10 @@
       }
     ],
     "color": "#2738CD",
-    "aliases": [],
+    "aliases": [
+      "Civic Movement – Tricolour",
+      "Tricolour Citizens' Movement"
+    ],
     "aliasIds": [
       "epm-cz-trikolora"
     ],
@@ -17077,6 +17197,11 @@
       {
         "url": "https://gruene.de",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q49766?oldid=2576239761",
+        "retrievedAt": "2026-12-17T13:42:34.212Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -17101,7 +17226,8 @@
     ],
     "aliases": [
       "Die Grünen",
-      "Grüne"
+      "Grüne",
+      "Green Party"
     ],
     "internationalAffiliations": [
       "GG / Global Greens"
@@ -17597,12 +17723,20 @@
       {
         "url": "https://piratenpartei.de",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q13129?oldid=2583425247",
+        "retrievedAt": "2026-12-17T13:42:34.218Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#FF820A",
-    "aliases": [],
+    "aliases": [
+      "Piratenpartei",
+      "German Pirate Party"
+    ],
     "aliasIds": [
       "epm-de-piraten"
     ],
@@ -18189,13 +18323,19 @@
       {
         "url": "https://tierschutzpartei.de",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q492561?oldid=2548489359",
+        "retrievedAt": "2026-12-17T13:42:34.221Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#00545F",
     "aliases": [
-      "Tierschutzpartei"
+      "Tierschutzpartei",
+      "Party Human Environment Animal Protection"
     ],
     "aliasIds": [
       "epm-de-tierschutz"
@@ -19323,6 +19463,11 @@
       {
         "url": "https://enhedslisten.dk/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q25785?oldid=2576237417",
+        "retrievedAt": "2026-12-17T13:42:34.225Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -19353,7 +19498,8 @@
     ],
     "aliases": [
       "Unity List – The Red–Greens",
-      "Unity List - The Red-Greens"
+      "Unity List - The Red-Greens",
+      "Enhedslisten"
     ],
     "internationalAffiliations": [
       "FI / Fourth International"
@@ -21786,13 +21932,19 @@
       {
         "url": "https://rohelised.ee",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1295694?oldid=2582238598",
+        "retrievedAt": "2026-12-17T13:42:35.784Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#96C93D",
     "aliases": [
-      "Eestimaa Rohelised"
+      "Eestimaa Rohelised",
+      "The Greens"
     ],
     "aliasIds": [
       "epm-ee-eer"
@@ -21998,13 +22150,22 @@
       {
         "url": "https://www.isamaa.ee",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q163347?oldid=2517956836",
+        "retrievedAt": "2026-12-17T13:42:35.785Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#009CE2",
     "aliases": [
-      "Isamaa"
+      "Isamaa",
+      "Pro Patria and Res Publica Union",
+      "Isamaa ja Res Publica Liit",
+      "IRL",
+      "Res Publica"
     ],
     "aliasIds": [
       "ee-isamaa-2"
@@ -23734,7 +23895,8 @@
     "abbreviation": "MP",
     "qid": "Q131360059",
     "aliases": [
-      "Meritocratic Party of Armenia"
+      "Meritocratic Party of Armenia",
+      "MPA"
     ],
     "founded": "2025-02-27",
     "color": "#690869",
@@ -23763,6 +23925,11 @@
       {
         "url": "https://mpa.am",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q131360059?oldid=2492320321",
+        "retrievedAt": "2026-12-17T13:42:35.794Z"
       }
     ],
     "sourceRecords": [
@@ -23970,7 +24137,10 @@
     "englishName": "Orinats Yerkir",
     "abbreviation": "OEK",
     "qid": "Q1346313",
-    "aliases": [],
+    "aliases": [
+      "Country of Law",
+      "Armenian Renaissance"
+    ],
     "founded": "1998",
     "color": "#022161",
     "ideologies": [
@@ -23998,6 +24168,11 @@
       {
         "url": "http://www.oek.am",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1346313?oldid=2559235276",
+        "retrievedAt": "2026-12-17T13:42:35.795Z"
       }
     ],
     "sourceRecords": [
@@ -24037,7 +24212,9 @@
     "englishName": "I Have Honor Alliance",
     "abbreviation": "PA",
     "qid": "Q107087931",
-    "aliases": [],
+    "aliases": [
+      "With Honor Faction"
+    ],
     "founded": "2021-05-15",
     "color": "#D9222A",
     "ideologies": [
@@ -24064,6 +24241,11 @@
       {
         "url": "https://pativunem.am",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q107087931?oldid=2554720508",
+        "retrievedAt": "2026-12-17T13:42:35.796Z"
       }
     ],
     "sourceRecords": [
@@ -24224,7 +24406,11 @@
     "englishName": "Sasna Tsrer Pan-Armenian Party",
     "abbreviation": "ST",
     "qid": "Q57505004",
-    "aliases": [],
+    "aliases": [
+      "Sasna Tsrer",
+      "Sasna Dzrer",
+      "Sasna Dzrer Pan-Armenian Party"
+    ],
     "founded": "2018-09-29",
     "color": "#D42222",
     "ideologies": [
@@ -24257,6 +24443,11 @@
       {
         "url": "http://sasnatsrer.org",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q57505004?oldid=2554721500",
+        "retrievedAt": "2026-12-17T13:42:37.128Z"
       }
     ],
     "sourceRecords": [
@@ -24569,7 +24760,8 @@
     "qid": "Q15805222",
     "aliases": [
       "KEINE",
-      "Keine von denen"
+      "Keine von denen",
+      "The Change"
     ],
     "founded": "2012-09-07",
     "color": "#D32C0B",
@@ -24602,6 +24794,11 @@
       {
         "url": "https://www.derwandel.at/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q15805222?oldid=2583710325",
+        "retrievedAt": "2026-12-17T13:42:37.131Z"
       }
     ],
     "sourceRecords": [
@@ -24776,7 +24973,10 @@
     "englishName": "Azerbaijan National Independence Party",
     "abbreviation": "AMİP",
     "qid": "Q1525051",
-    "aliases": [],
+    "aliases": [
+      "ANIP",
+      "NIPA"
+    ],
     "founded": "1992-07-03",
     "color": "#0B94C2",
     "ideologies": [
@@ -24803,6 +25003,11 @@
       {
         "url": "http://amip.az/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1525051?oldid=2555344479",
+        "retrievedAt": "2026-12-17T13:42:37.132Z"
       }
     ],
     "sourceRecords": [
@@ -25026,7 +25231,9 @@
     "englishName": "Azerbaijan Hope Party",
     "abbreviation": "AUMP",
     "qid": "Q696254",
-    "aliases": [],
+    "aliases": [
+      "Party of Hope (Azerbaijan)"
+    ],
     "founded": "1993",
     "color": "#FFEA00",
     "ideologies": [
@@ -25054,6 +25261,11 @@
       {
         "url": "https://www.umidparty.org/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q696254?oldid=2555344472",
+        "retrievedAt": "2026-12-17T13:42:37.133Z"
       }
     ],
     "sourceRecords": [
@@ -25526,7 +25738,9 @@
     "englishName": "Justice",
     "abbreviation": "Ardarutyun",
     "qid": "Q89502859",
-    "aliases": [],
+    "aliases": [
+      "Artsakh Justice Party"
+    ],
     "founded": "2018-09-07",
     "color": "#2A2F4D",
     "ideologies": [
@@ -25545,6 +25759,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Justice_(Artsakh)",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q89502859?oldid=1993110362",
+        "retrievedAt": "2026-12-17T13:41:24.442Z"
       }
     ],
     "sourceRecords": [
@@ -26524,7 +26743,9 @@
     "englishName": "Croatian Peasant Party",
     "abbreviation": "HSS",
     "qid": "Q18415962",
-    "aliases": [],
+    "aliases": [
+      "HSS BiH"
+    ],
     "founded": "1993",
     "color": "#3D863D",
     "ideologies": [
@@ -26552,6 +26773,11 @@
       {
         "url": "http://www.hss.ba",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q18415962?oldid=2560706999",
+        "retrievedAt": "2026-12-17T13:42:37.141Z"
       }
     ],
     "sourceRecords": [
@@ -28579,7 +28805,9 @@
     "englishName": "Democrats for a Strong Bulgaria",
     "abbreviation": "DSB",
     "qid": "Q127205",
-    "aliases": [],
+    "aliases": [
+      "Democrats for Strong Bulgaria"
+    ],
     "founded": "2004-05-30",
     "color": "#02528A",
     "ideologies": [
@@ -28608,6 +28836,11 @@
       {
         "url": "https://dsb.bg/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q127205?oldid=2556984924",
+        "retrievedAt": "2026-12-17T13:42:38.380Z"
       }
     ],
     "sourceRecords": [
@@ -28644,7 +28877,8 @@
     "abbreviation": "GERB",
     "qid": "Q133968",
     "aliases": [
-      "ГЕРБ"
+      "ГЕРБ",
+      "Coat of Arms"
     ],
     "founded": "2006-12-03",
     "color": "#0054A6",
@@ -28674,6 +28908,11 @@
       {
         "url": "https://gerb.bg",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q133968?oldid=2581537315",
+        "retrievedAt": "2026-12-17T13:42:38.381Z"
       }
     ],
     "sourceRecords": [
@@ -29216,7 +29455,9 @@
     "englishName": "Green Movement",
     "abbreviation": "ZD",
     "qid": "Q283129",
-    "aliases": [],
+    "aliases": [
+      "The Greens"
+    ],
     "founded": "2008-05-18",
     "color": "#63A83D",
     "ideologies": [
@@ -29245,6 +29486,11 @@
       {
         "url": "https://zelenodvizhenie.bg/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q283129?oldid=2418889911",
+        "retrievedAt": "2026-12-17T13:42:38.384Z"
       }
     ],
     "sourceRecords": [
@@ -30011,7 +30257,9 @@
     "englishName": "Swiss Democrats",
     "abbreviation": "SD",
     "qid": "Q660046",
-    "aliases": [],
+    "aliases": [
+      "National Action against the Alienation of the People and the Home"
+    ],
     "founded": "1961",
     "color": "#CD5B45",
     "ideologies": [
@@ -30038,6 +30286,11 @@
       {
         "url": "https://www.schweizer-demokraten.ch/de",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q660046?oldid=2281252868",
+        "retrievedAt": "2026-12-17T13:42:38.387Z"
       }
     ],
     "sourceRecords": [
@@ -30518,7 +30771,9 @@
     "englishName": "Czech Crown",
     "abbreviation": "KČ",
     "qid": "Q1357724",
-    "aliases": [],
+    "aliases": [
+      "Monarchiste.cz"
+    ],
     "founded": "1991-08-29",
     "color": "#00008B",
     "ideologies": [
@@ -30545,6 +30800,11 @@
       {
         "url": "https://korunaceska.cz/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1357724?oldid=2567386037",
+        "retrievedAt": "2026-12-17T13:42:38.391Z"
       }
     ],
     "sourceRecords": [
@@ -30731,7 +30991,9 @@
     "englishName": "Swiss Democracy",
     "abbreviation": "SD",
     "qid": "Q108461571",
-    "aliases": [],
+    "aliases": [
+      "Healthy Hradiště"
+    ],
     "founded": "2021",
     "color": "#D8232A",
     "ideologies": [
@@ -30758,6 +31020,11 @@
       {
         "url": "https://svycarska-demokracie.cz/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q108461571?oldid=2553402650",
+        "retrievedAt": "2026-12-17T13:42:38.393Z"
       }
     ],
     "sourceRecords": [
@@ -32690,7 +32957,8 @@
     "aliases": [
       "Free Party Come To Your Senses",
       "Vabaerakond",
-      "VAP"
+      "VAP",
+      "Estonian Free Party"
     ],
     "founded": "2024-05-26",
     "color": "#007FBE",
@@ -32716,6 +32984,11 @@
       {
         "url": "https://vabaerakond.ee/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q126478298?oldid=2581100633",
+        "retrievedAt": "2026-12-17T13:42:40.253Z"
       }
     ],
     "sourceRecords": [
@@ -33112,7 +33385,10 @@
     "englishName": "Andalusia by Itself",
     "abbreviation": "AxSí",
     "qid": "Q63724627",
-    "aliases": [],
+    "aliases": [
+      "AndalucíaxSí",
+      "Andalucía Por Sí"
+    ],
     "founded": "2016-11-05",
     "color": "#83C141",
     "ideologies": [
@@ -33145,6 +33421,11 @@
       {
         "url": "https://www.andaluciaporsi.com",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q63724627?oldid=2563593226",
+        "retrievedAt": "2026-12-17T13:42:40.256Z"
       }
     ],
     "sourceRecords": [
@@ -33393,7 +33674,11 @@
     "abbreviation": "Cs",
     "qid": "Q1393123",
     "aliases": [
-      "Ciudadanos – Partido de la Ciudadanía"
+      "Ciudadanos – Partido de la Ciudadanía",
+      "Citizens Party",
+      "Citizens – Party of the Citizenry",
+      "Ciutadans",
+      "Citizens (Spanish political party)"
     ],
     "founded": "2006-03-04",
     "color": "#EB6109",
@@ -33421,6 +33706,11 @@
       {
         "url": "https://ciudadanos-cs.org",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1393123?oldid=2573276863",
+        "retrievedAt": "2026-12-17T13:42:40.257Z"
       }
     ],
     "sourceRecords": [
@@ -34076,7 +34366,9 @@
     "englishName": "Andalusian People's Initiative",
     "abbreviation": "IPA",
     "qid": "Q63761258",
-    "aliases": [],
+    "aliases": [
+      "IdPA"
+    ],
     "founded": "2016-02",
     "color": "#007735",
     "ideologies": [
@@ -34102,6 +34394,11 @@
       {
         "url": "https://iniciativadelpuebloandaluz.org/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q63761258?oldid=2557712133",
+        "retrievedAt": "2026-12-17T13:42:40.261Z"
       }
     ],
     "sourceRecords": [
@@ -34706,7 +35003,9 @@
     "englishName": "United for Gran Canaria",
     "abbreviation": "UxGC",
     "qid": "Q21695292",
-    "aliases": [],
+    "aliases": [
+      "United"
+    ],
     "founded": "2015",
     "color": "#26348C",
     "ideologies": [
@@ -34731,6 +35030,11 @@
       {
         "url": "http://www.unidosporgrancanaria.com",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q21695292?oldid=2563241804",
+        "retrievedAt": "2026-12-17T13:42:40.266Z"
       }
     ],
     "sourceRecords": [
@@ -35753,7 +36057,9 @@
     "englishName": "Bonapartist Central Committee",
     "abbreviation": "CCB",
     "qid": "Q2985263",
-    "aliases": [],
+    "aliases": [
+      "Central Bonapartist Committee"
+    ],
     "founded": "1908",
     "color": "#008000",
     "ideologies": [
@@ -35777,6 +36083,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Bonapartist_Central_Committee",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2985263?oldid=2343057221",
+        "retrievedAt": "2026-12-17T13:42:42.236Z"
       }
     ],
     "sourceRecords": [
@@ -35821,7 +36132,9 @@
     "englishName": "The Centrists",
     "abbreviation": "LC",
     "qid": "Q853418",
-    "aliases": [],
+    "aliases": [
+      "New Centre"
+    ],
     "founded": "2007-05-29",
     "color": "#6F97CF",
     "ideologies": [
@@ -35849,6 +36162,11 @@
       {
         "url": "https://www.les-centristes.fr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q853418?oldid=2581994071",
+        "retrievedAt": "2026-12-17T13:42:42.236Z"
       }
     ],
     "sourceRecords": [
@@ -36638,7 +36956,6 @@
     "nativeName": "Progressive Federation",
     "englishName": "Progressive Federation",
     "abbreviation": "FP",
-    "qid": "Q383499",
     "aliases": [],
     "founded": null,
     "color": "#007C3A",
@@ -36672,7 +36989,8 @@
       "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Rebsamen"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "contextQid": "Q383499"
   },
   {
     "id": "epm-fr-gc",
@@ -37465,7 +37783,9 @@
     "englishName": "Democratic Movement",
     "abbreviation": "MoDem",
     "qid": "Q587370",
-    "aliases": [],
+    "aliases": [
+      "Democratic Movement (France)"
+    ],
     "founded": "2007-12-01",
     "color": "#EF5327",
     "ideologies": [
@@ -37493,6 +37813,11 @@
       {
         "url": "https://mouvementdemocrate.fr",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q587370?oldid=2549134494",
+        "retrievedAt": "2026-12-17T13:42:42.246Z"
       }
     ],
     "sourceRecords": [
@@ -37538,7 +37863,9 @@
     "englishName": "Rurality Movement",
     "abbreviation": "MR",
     "qid": "Q1070371",
-    "aliases": [],
+    "aliases": [
+      "Hunting, Fishing, Nature and Traditions"
+    ],
     "founded": "1989",
     "color": "#0049A1",
     "ideologies": [
@@ -37563,6 +37890,11 @@
       {
         "url": "https://www.lemouvrural.fr/fr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1070371?oldid=2567988532",
+        "retrievedAt": "2026-12-17T13:42:42.247Z"
       }
     ],
     "sourceRecords": [
@@ -37650,7 +37982,10 @@
     "englishName": "The Nationalists",
     "abbreviation": "LN",
     "qid": "Q3366551",
-    "aliases": [],
+    "aliases": [
+      "French nationalist party",
+      "PNF"
+    ],
     "founded": null,
     "color": "#0E244A",
     "ideologies": [
@@ -37680,6 +38015,11 @@
       {
         "url": "http://parti-nationaliste-francais.com/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q3366551?oldid=2547790536",
+        "retrievedAt": "2026-12-17T13:42:42.248Z"
       }
     ],
     "sourceRecords": [
@@ -37771,7 +38111,9 @@
     "englishName": "New Energy",
     "abbreviation": "NE",
     "qid": "Q123528596",
-    "aliases": [],
+    "aliases": [
+      "Nouvelle Énergie pour la France"
+    ],
     "founded": "2023",
     "color": "#B0AD85",
     "ideologies": [
@@ -37802,6 +38144,11 @@
       {
         "url": "https://www.unenouvelleenergie.fr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q123528596?oldid=2583489929",
+        "retrievedAt": "2026-12-17T13:42:42.248Z"
       }
     ],
     "sourceRecords": [
@@ -38158,7 +38505,10 @@
     "englishName": "Pirate Party",
     "abbreviation": "Pirate",
     "qid": "Q5291",
-    "aliases": [],
+    "aliases": [
+      "Pirate Party (France)",
+      "French Pirate Party"
+    ],
     "founded": "2006",
     "color": "#8348B5",
     "ideologies": [
@@ -38190,6 +38540,11 @@
       {
         "url": "https://partipirate.org",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q5291?oldid=2517806849",
+        "retrievedAt": "2026-12-17T13:42:42.250Z"
       }
     ],
     "sourceRecords": [
@@ -38320,7 +38675,9 @@
     "englishName": "Party of the Corsican Nation",
     "abbreviation": "PNC",
     "qid": "Q1418625",
-    "aliases": [],
+    "aliases": [
+      "U Partitu di a Nazione Corsa, PNC"
+    ],
     "founded": "2002",
     "color": "#FF8C00",
     "ideologies": [
@@ -38346,6 +38703,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Party_of_the_Corsican_Nation",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1418625?oldid=2553212690",
+        "retrievedAt": "2026-12-17T13:41:24.445Z"
       }
     ],
     "sourceRecords": [
@@ -38555,7 +38917,8 @@
     "abbreviation": "PRC",
     "qid": "Q2989703",
     "aliases": [
-      "Communistes"
+      "Communistes",
+      "PR-C"
     ],
     "founded": "2000",
     "color": "#FF0000",
@@ -38586,6 +38949,11 @@
       {
         "url": "https://www.sitecommunistes.org/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2989703?oldid=2561225275",
+        "retrievedAt": "2026-12-17T13:42:42.252Z"
       }
     ],
     "sourceRecords": [
@@ -38695,7 +39063,8 @@
     "qid": "Q24939885",
     "aliases": [
       "Independent Democratic Workers' Party",
-      "Democratic Independent Workers' Party"
+      "Democratic Independent Workers' Party",
+      "POID"
     ],
     "founded": "2015",
     "color": "#B22222",
@@ -38722,6 +39091,11 @@
       {
         "url": "https://parti-des-travailleurs.fr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q24939885?oldid=2484888686",
+        "retrievedAt": "2026-12-17T13:42:42.253Z"
       }
     ],
     "sourceRecords": [
@@ -38757,7 +39131,9 @@
     "englishName": "Radical Party",
     "abbreviation": "PR",
     "qid": "Q1542710",
-    "aliases": [],
+    "aliases": [
+      "Parti radical valoisien"
+    ],
     "founded": "1901-06-23",
     "color": "#E0B0FF",
     "ideologies": [
@@ -38783,6 +39159,11 @@
       {
         "url": "https://parti-radical.fr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1542710?oldid=2556385191",
+        "retrievedAt": "2026-12-17T13:42:42.253Z"
       }
     ],
     "sourceRecords": [
@@ -38990,7 +39371,9 @@
     "englishName": "Ecological Revolution for the Living",
     "abbreviation": "REV",
     "qid": "Q51844819",
-    "aliases": [],
+    "aliases": [
+      "Rally of Ecologists for the Living"
+    ],
     "founded": "2018-02-08",
     "color": "#0EADB2",
     "ideologies": [
@@ -39017,6 +39400,11 @@
       {
         "url": "https://revolutionecologiquepourlevivant.fr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q51844819?oldid=2576630984",
+        "retrievedAt": "2026-12-17T13:42:42.254Z"
       }
     ],
     "sourceRecords": [
@@ -39373,7 +39761,6 @@
     "nativeName": "Union des centristes et des écologistes",
     "englishName": "Union of Centrists and Ecologists",
     "abbreviation": "UCE",
-    "qid": "Q106920905",
     "aliases": [],
     "founded": null,
     "color": "#438107",
@@ -39408,7 +39795,8 @@
       "https://fr.wikipedia.org/wiki/Union_des_centristes_et_des_%C3%A9cologistes"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "contextQid": "Q106920905"
   },
   {
     "id": "epm-fr-udmf",
@@ -39481,7 +39869,10 @@
     "englishName": "Union of the Right for the Republic",
     "abbreviation": "UDR",
     "qid": "Q127038760",
-    "aliases": [],
+    "aliases": [
+      "Friends of Éric Ciotti",
+      "Union of Rights for the Republic"
+    ],
     "founded": "2012-09-03",
     "color": "#004B8F",
     "ideologies": [
@@ -39507,6 +39898,11 @@
       {
         "url": "https://www.udr.fr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q127038760?oldid=2557758534",
+        "retrievedAt": "2026-12-17T13:42:43.612Z"
       }
     ],
     "sourceRecords": [
@@ -41315,7 +41711,8 @@
     "abbreviation": "Con",
     "qid": "Q3243587",
     "aliases": [
-      "Scottish Conservative and Unionist Party"
+      "Scottish Conservative and Unionist Party",
+      "Scottish Tories"
     ],
     "founded": "1965-04-24",
     "color": "#0087DC",
@@ -41344,6 +41741,11 @@
       {
         "url": "http://www.scottishconservatives.com/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q3243587?oldid=2580917627",
+        "retrievedAt": "2026-12-17T13:42:43.624Z"
       }
     ],
     "sourceRecords": [
@@ -41674,7 +42076,10 @@
     "englishName": "Scottish Liberal Democrats",
     "abbreviation": "LD",
     "qid": "Q3250438",
-    "aliases": [],
+    "aliases": [
+      "Scottish Lib Dems",
+      "Scottish Liberal Democratic Party"
+    ],
     "founded": "1988-03-03",
     "color": "#FAA61A",
     "ideologies": [
@@ -41696,6 +42101,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Scottish_Liberal_Democrats",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q3250438?oldid=2581000944",
+        "retrievedAt": "2026-12-17T13:42:43.626Z"
       }
     ],
     "sourceRecords": [
@@ -44315,7 +44725,6 @@
     "nativeName": "Democrats",
     "englishName": "Democrats",
     "abbreviation": "Dimokrates",
-    "qid": "Q124742081",
     "aliases": [],
     "founded": "2024",
     "color": "#FF6600",
@@ -44346,7 +44755,8 @@
     "internationalAffiliations": [],
     "formerNames": [],
     "epGroup": "Renew",
-    "position": "centre"
+    "position": "centre",
+    "contextQid": "Q124742081"
   },
   {
     "id": "epm-gr-dnra",
@@ -46175,7 +46585,8 @@
     "abbreviation": "Fidesz",
     "qid": "Q387006",
     "aliases": [
-      "Fidesz"
+      "Fidesz",
+      "Fidesz-Magyar Polgári Szövetség-Keresztény Demokrata Néppárt"
     ],
     "founded": "1988-03-30",
     "color": "#FF6A00",
@@ -46211,6 +46622,11 @@
       {
         "url": "https://fidesz.hu",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q387006?oldid=2580968435",
+        "retrievedAt": "2026-12-17T13:42:45.401Z"
       }
     ],
     "sourceRecords": [
@@ -46310,7 +46726,8 @@
     "abbreviation": "LMP",
     "qid": "Q54801",
     "aliases": [
-      "LMP"
+      "LMP",
+      "Lehet Más a Politika"
     ],
     "founded": "2009-02-26",
     "color": "#54B586",
@@ -46340,6 +46757,11 @@
       {
         "url": "https://lmp.hu",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q54801?oldid=2580991417",
+        "retrievedAt": "2026-12-17T13:42:45.402Z"
       }
     ],
     "sourceRecords": [
@@ -48504,7 +48926,8 @@
       "Ring Ring Movement",
       "Drin Drin Movement",
       "Movimento Drin Drin",
-      "Movimento del Drin Drin"
+      "Movimento del Drin Drin",
+      "Ring Ring"
     ],
     "founded": "2024-09-06",
     "color": "#FFDA58",
@@ -48531,6 +48954,11 @@
       {
         "url": "https://movimentodrindrin.it",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q134700794?oldid=2560700832",
+        "retrievedAt": "2026-12-17T13:42:46.934Z"
       }
     ],
     "sourceRecords": [
@@ -48554,7 +48982,9 @@
     "englishName": "Power to the People!",
     "abbreviation": "PaP",
     "qid": "Q46217506",
-    "aliases": [],
+    "aliases": [
+      "Potere al Popolo"
+    ],
     "founded": "2017-12-17",
     "color": "#A0142E",
     "ideologies": [
@@ -48581,6 +49011,11 @@
       {
         "url": "https://poterealpopolo.org",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q46217506?oldid=2538169088",
+        "retrievedAt": "2026-12-17T13:42:46.934Z"
       }
     ],
     "sourceRecords": [
@@ -49861,7 +50296,11 @@
     "englishName": "Gobzems' List",
     "abbreviation": "GS",
     "qid": "Q105427380",
-    "aliases": [],
+    "aliases": [
+      "Law and Order",
+      "For Each and Every One",
+      "Platform 21"
+    ],
     "founded": "2021-01-08",
     "color": "#3F77D3",
     "ideologies": [
@@ -49888,6 +50327,11 @@
       {
         "url": "https://gobzemasaraksts.lv/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q105427380?oldid=2553365845",
+        "retrievedAt": "2026-12-17T13:42:46.943Z"
       }
     ],
     "sourceRecords": [
@@ -50001,7 +50445,9 @@
     "englishName": "Latvian Russian Union",
     "abbreviation": "LKS",
     "qid": "Q1474490",
-    "aliases": [],
+    "aliases": [
+      "For Human Rights in United Latvia"
+    ],
     "founded": "1998",
     "color": "#3560A9",
     "ideologies": [
@@ -50029,6 +50475,11 @@
       {
         "url": "http://www.rusojuz.lv",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1474490?oldid=2564221575",
+        "retrievedAt": "2026-12-17T13:42:48.312Z"
       }
     ],
     "sourceRecords": [
@@ -50078,7 +50529,9 @@
     "englishName": "We Change the Rules",
     "abbreviation": "MMN",
     "qid": "Q108601883",
-    "aliases": [],
+    "aliases": [
+      "Republic"
+    ],
     "founded": "2021-08-28",
     "color": "#19191E",
     "ideologies": [
@@ -50101,6 +50554,11 @@
       {
         "url": "https://republika2030.lv/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q108601883?oldid=2579723892",
+        "retrievedAt": "2026-12-17T13:42:48.312Z"
       }
     ],
     "sourceRecords": [
@@ -50471,7 +50929,9 @@
     "englishName": "Alliance of Liberals and Democrats for Europe",
     "abbreviation": "ALDE",
     "qid": "Q4345959",
-    "aliases": [],
+    "aliases": [
+      "Democratic Action Party"
+    ],
     "founded": "2011-07-21",
     "color": "#EC008C",
     "ideologies": [
@@ -50495,6 +50955,11 @@
       {
         "url": "http://www.padm.md/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4345959?oldid=2553403488",
+        "retrievedAt": "2026-12-17T13:42:48.315Z"
       }
     ],
     "sourceRecords": [
@@ -50732,7 +51197,9 @@
     "englishName": "Ecologist Green Party",
     "abbreviation": "PEVM",
     "qid": "Q796100",
-    "aliases": [],
+    "aliases": [
+      "Ecologist Party of Moldova \"Green Alliance\""
+    ],
     "founded": "1992-04-09",
     "color": "#00C000",
     "ideologies": [
@@ -50763,6 +51230,11 @@
       {
         "url": "http://www.pemave.md/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q796100?oldid=2557207495",
+        "retrievedAt": "2026-12-17T13:42:48.317Z"
       }
     ],
     "sourceRecords": [
@@ -50917,7 +51389,9 @@
     "englishName": "Greater Moldova Party",
     "abbreviation": "PMM",
     "qid": "Q4345962",
-    "aliases": [],
+    "aliases": [
+      "For the Nation and Country Party"
+    ],
     "founded": "2007-05-05",
     "color": "#E8412A",
     "ideologies": [
@@ -50946,6 +51420,11 @@
       {
         "url": "https://moldovamare.md",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4345962?oldid=2552736246",
+        "retrievedAt": "2026-12-17T13:42:48.318Z"
       }
     ],
     "sourceRecords": [
@@ -52059,7 +52538,9 @@
     "englishName": "Alliance for Albanians",
     "abbreviation": "ASh",
     "qid": "Q31360446",
-    "aliases": [],
+    "aliases": [
+      "Alliance of Albanians"
+    ],
     "founded": "2016-11-20",
     "color": "#6D3D87",
     "ideologies": [
@@ -52082,6 +52563,11 @@
       {
         "url": "http://www.ndryshe.eu",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q31360446?oldid=2580721608",
+        "retrievedAt": "2026-12-17T13:42:48.324Z"
       }
     ],
     "sourceRecords": [
@@ -53702,7 +54188,9 @@
     "englishName": "Norway Democrats",
     "abbreviation": "ND",
     "qid": "Q972708",
-    "aliases": [],
+    "aliases": [
+      "Democrats in Norway"
+    ],
     "founded": "2002-08-24",
     "color": "#001F5A",
     "ideologies": [
@@ -53731,6 +54219,11 @@
       {
         "url": "https://norgesdemokratene.no",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q972708?oldid=2568670534",
+        "retrievedAt": "2026-12-17T13:42:49.962Z"
       }
     ],
     "sourceRecords": [
@@ -54950,7 +55443,10 @@
     "englishName": "Agreement",
     "abbreviation": "Porozumienie",
     "qid": "Q42715155",
-    "aliases": [],
+    "aliases": [
+      "Alliance",
+      "Porozumienie Jarosława Gowina"
+    ],
     "founded": "2017-11-04",
     "color": "#230871",
     "ideologies": [
@@ -54976,6 +55472,11 @@
       {
         "url": "https://porozumienie.org.pl",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q42715155?oldid=2469793024",
+        "retrievedAt": "2026-12-17T13:42:49.969Z"
       }
     ],
     "sourceRecords": [
@@ -55625,7 +56126,11 @@
     "englishName": "The Greens",
     "abbreviation": "Zieloni",
     "qid": "Q199007",
-    "aliases": [],
+    "aliases": [
+      "Greens 2004",
+      "The Greens (Poland)",
+      "Partia Zieloni"
+    ],
     "founded": "2003-09-06",
     "color": "#6CB41E",
     "ideologies": [
@@ -55653,6 +56158,11 @@
       {
         "url": "https://partiazieloni.pl",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q199007?oldid=2517442239",
+        "retrievedAt": "2026-12-17T13:42:49.974Z"
       }
     ],
     "sourceRecords": [
@@ -56109,7 +56619,9 @@
     "englishName": "Parliamentary Group of National Minorities",
     "abbreviation": "GPMN",
     "qid": "Q1904908",
-    "aliases": [],
+    "aliases": [
+      "National Minority parliamentary group"
+    ],
     "founded": "1990-06-18",
     "color": "#000000",
     "ideologies": [
@@ -56138,6 +56650,11 @@
       {
         "url": "https://www.cdep.ro/pls/parlam/structura2015.gp?idl=2&cam=2&leg=2024&idg=8",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1904908?oldid=2477499668",
+        "retrievedAt": "2026-12-17T13:42:49.977Z"
       }
     ],
     "sourceRecords": [
@@ -56794,7 +57311,9 @@
     "englishName": "Green Party",
     "abbreviation": "PV",
     "qid": "Q929207",
-    "aliases": [],
+    "aliases": [
+      "Partidul Verde (Verzii)"
+    ],
     "founded": "2022-09-03",
     "color": "#198A3A",
     "ideologies": [
@@ -56829,6 +57348,11 @@
       {
         "url": "http://www.partidulverde.ro",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q929207?oldid=2557204087",
+        "retrievedAt": "2026-12-17T13:42:51.610Z"
       }
     ],
     "sourceRecords": [
@@ -57305,7 +57829,9 @@
     "englishName": "People's Party",
     "abbreviation": "Narodna",
     "qid": "Q28531167",
-    "aliases": [],
+    "aliases": [
+      "People's Movement of Serbia"
+    ],
     "founded": "2017-10-22",
     "color": "#1E90FF",
     "ideologies": [
@@ -57330,6 +57856,11 @@
       {
         "url": "https://narodna.org.rs/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q28531167?oldid=2567994291",
+        "retrievedAt": "2026-12-17T13:42:51.612Z"
       }
     ],
     "sourceRecords": [
@@ -57869,7 +58400,9 @@
     "englishName": "Social Democratic Party",
     "abbreviation": "SDS",
     "qid": "Q15732720",
-    "aliases": [],
+    "aliases": [
+      "New Democratic Party"
+    ],
     "founded": "2014",
     "color": "#FF004F",
     "ideologies": [
@@ -57896,6 +58429,11 @@
       {
         "url": "https://www.sds-org.rs/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q15732720?oldid=2389715263",
+        "retrievedAt": "2026-12-17T13:42:51.616Z"
       }
     ],
     "sourceRecords": [
@@ -57930,7 +58468,9 @@
     "englishName": "United Trade Unions of Serbia",
     "abbreviation": "Sloga",
     "qid": "Q113576312",
-    "aliases": [],
+    "aliases": [
+      "USS Sloga"
+    ],
     "founded": "2008",
     "color": "#940F0F",
     "ideologies": [
@@ -57957,6 +58497,11 @@
       {
         "url": "https://sloga.org.rs/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q113576312?oldid=2563819049",
+        "retrievedAt": "2026-12-17T13:42:51.616Z"
       }
     ],
     "sourceRecords": [
@@ -58175,7 +58720,11 @@
     "englishName": "Serbian Radical Party",
     "abbreviation": "SRS",
     "qid": "Q334410",
-    "aliases": [],
+    "aliases": [
+      "Srpska Radikalna Stranka",
+      "СРС",
+      "Српски четнички покрет"
+    ],
     "founded": "1991-02-23",
     "color": "#0000FF",
     "ideologies": [
@@ -58205,6 +58754,11 @@
       {
         "url": "https://srpskaradikalnastranka.org.rs/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q334410?oldid=2549991988",
+        "retrievedAt": "2026-12-17T13:42:51.618Z"
       }
     ],
     "sourceRecords": [
@@ -58319,7 +58873,11 @@
     "englishName": "Serbian Party Oathkeepers",
     "abbreviation": "SSZ",
     "qid": "Q61360236",
-    "aliases": [],
+    "aliases": [
+      "Serbian Council Oathkeepers",
+      "Oathkeepers of Kosovo and Metohija",
+      "Oathkeepers"
+    ],
     "founded": "2012-02-15",
     "color": "#174B84",
     "ideologies": [
@@ -58346,6 +58904,11 @@
       {
         "url": "https://zavetnici.rs/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q61360236?oldid=2109275625",
+        "retrievedAt": "2026-12-17T13:42:51.619Z"
       }
     ],
     "sourceRecords": [
@@ -58890,7 +59453,9 @@
     "englishName": "Yabloko",
     "abbreviation": "Yabloko",
     "qid": "Q15332",
-    "aliases": [],
+    "aliases": [
+      "Russian United Democratic Party"
+    ],
     "founded": "1993",
     "color": "#00A23D",
     "ideologies": [
@@ -58925,6 +59490,11 @@
       {
         "url": "https://www.yabloko.ru/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q15332?oldid=2557313348",
+        "retrievedAt": "2026-12-17T13:42:51.623Z"
       }
     ],
     "sourceRecords": [
@@ -59789,7 +60359,10 @@
     "englishName": "None of This",
     "abbreviation": "Nič od tega",
     "qid": "Q125112455",
-    "aliases": [],
+    "aliases": [
+      "NOT",
+      "Nothing of That"
+    ],
     "founded": "2024-03",
     "color": "#7F03FB",
     "ideologies": [
@@ -59815,6 +60388,11 @@
       {
         "url": "https://strankanot.si/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q125112455?oldid=2553403415",
+        "retrievedAt": "2026-12-17T13:42:51.627Z"
       }
     ],
     "sourceRecords": [
@@ -60390,7 +60968,9 @@
     "englishName": "Rural Party",
     "abbreviation": "VS",
     "qid": "Q97208925",
-    "aliases": [],
+    "aliases": [
+      "National Coalition / Independent Candidates"
+    ],
     "founded": "2014",
     "color": "#B72025",
     "ideologies": [
@@ -60421,6 +61001,11 @@
       {
         "url": "https://stranavidieka.sk/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q97208925?oldid=2579284979",
+        "retrievedAt": "2026-12-17T13:42:53.240Z"
       }
     ],
     "sourceRecords": [
@@ -60477,7 +61062,11 @@
     "englishName": "Change from Below",
     "abbreviation": "ZZD",
     "qid": "Q11774579",
-    "aliases": [],
+    "aliases": [
+      "Liberálnodemokratická únia",
+      "Demokratická únia Slovenska",
+      "Zmena zdola, DÚ"
+    ],
     "founded": "2000-09-07",
     "color": "#FECE00",
     "ideologies": [
@@ -60501,6 +61090,11 @@
       {
         "url": "https://www.zmenazdola.sk/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q11774579?oldid=2432140555",
+        "retrievedAt": "2026-12-17T13:42:53.241Z"
       }
     ],
     "sourceRecords": [
@@ -60705,7 +61299,9 @@
     "englishName": "Justice Party",
     "abbreviation": "AP",
     "qid": "Q97210769",
-    "aliases": [],
+    "aliases": [
+      "AKP"
+    ],
     "founded": "2023-10-09",
     "color": "#D360BC",
     "ideologies": [
@@ -60736,6 +61332,11 @@
       {
         "url": "https://www.ap.org.tr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q97210769?oldid=2545598360",
+        "retrievedAt": "2026-12-17T13:42:53.244Z"
       }
     ],
     "sourceRecords": [
@@ -60828,7 +61429,9 @@
     "englishName": "Motherland Party",
     "abbreviation": "AP",
     "qid": "Q31192992",
-    "aliases": [],
+    "aliases": [
+      "ANAP"
+    ],
     "founded": "2011-09-07",
     "color": "#FBBA00",
     "ideologies": [
@@ -60858,6 +61461,11 @@
       {
         "url": "https://www.anavatan.org.tr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q31192992?oldid=2332819454",
+        "retrievedAt": "2026-12-17T13:42:53.245Z"
       }
     ],
     "sourceRecords": [
@@ -61002,7 +61610,9 @@
     "englishName": "Rights and Freedoms Party",
     "abbreviation": "HAK-PAR",
     "qid": "Q3674959",
-    "aliases": [],
+    "aliases": [
+      "Partîya Maf û Azadîyan"
+    ],
     "founded": "2002",
     "color": "#E6E600",
     "ideologies": [
@@ -61031,6 +61641,11 @@
       {
         "url": "http://www.hakpar.org.tr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q3674959?oldid=2499659145",
+        "retrievedAt": "2026-12-17T13:42:53.246Z"
       }
     ],
     "sourceRecords": [
@@ -61292,24 +61907,17 @@
     "id": "epm-ua-azov",
     "country": "UA",
     "regions": [],
-    "nativeName": "Прокопенко Денис Геннадійович",
+    "nativeName": "Party of Prokopenko (Azov)",
     "englishName": "Party of Prokopenko (Azov)",
     "abbreviation": "Prokopenko Azov",
-    "qid": "Q111305543",
-    "aliases": [
-      "Denis Prokopenko",
-      "Redis",
-      "Denys Hennadiyovych Prokopenko",
-      "Denis Gennadiyevich Prokopenko"
-    ],
+    "aliases": [],
     "founded": null,
     "color": "#1C3F94",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
-    "status": "active",
+    "status": "unverified",
     "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "quality": "needs-review",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -61326,32 +61934,29 @@
         "sourceId": "UA:azov"
       }
     ],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Denys_Prokopenko"
-    ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "reportedStatus": "active",
+    "sourceNotes": [
+      "The directory links to an individual. Separate party activity has not been established."
+    ],
+    "contextQid": "Q111305543"
   },
   {
     "id": "epm-ua-budanov",
     "country": "UA",
     "regions": [],
-    "nativeName": "Буданов Кирило Олексійович",
+    "nativeName": "Party of Budanov",
     "englishName": "Party of Budanov",
     "abbreviation": "Budanov",
-    "qid": "Q109336893",
-    "aliases": [
-      "Буданов Кирилл Алексеевич",
-      "Кирилл Алексеевич Буданов"
-    ],
+    "aliases": [],
     "founded": null,
     "color": "#37474F",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": "https://www.pravda.com.ua/news/2026/01/02/8014395/",
-    "status": "active",
+    "status": "unverified",
     "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "quality": "needs-review",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -61368,11 +61973,13 @@
         "sourceId": "UA:budanov"
       }
     ],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Kyrylo_Budanov"
-    ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "reportedStatus": "active",
+    "sourceNotes": [
+      "The directory links to an individual. Separate party activity has not been established."
+    ],
+    "contextQid": "Q109336893"
   },
   {
     "id": "epm-ua-dovira",
@@ -61440,22 +62047,17 @@
     "id": "epm-ua-fedorov",
     "country": "UA",
     "regions": [],
-    "nativeName": "Михайло Федоров",
+    "nativeName": "Party of Fedorov",
     "englishName": "Party of Fedorov",
     "abbreviation": "Fedorov",
-    "qid": "Q64495543",
-    "aliases": [
-      "Mykhailo Albertovych Fedorov",
-      "Fedorov Mykhailo"
-    ],
+    "aliases": [],
     "founded": null,
     "color": "#1E88E5",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": "https://www.instagram.com/michael.fedorov?igsh=MTh1ZjRiNmFyenlzbQ%3D%3D",
-    "status": "active",
+    "status": "unverified",
     "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "quality": "needs-review",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -61472,35 +62074,29 @@
         "sourceId": "UA:fedorov"
       }
     ],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Mykhailo_Fedorov"
-    ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "reportedStatus": "active",
+    "sourceNotes": [
+      "The directory links to an individual. Separate party activity has not been established."
+    ],
+    "contextQid": "Q64495543"
   },
   {
     "id": "epm-ua-goncharenko",
     "country": "UA",
     "regions": [],
-    "nativeName": "Гончаренко Олексій Олексійович",
+    "nativeName": "Party of Goncharenko",
     "englishName": "Party of Goncharenko",
     "abbreviation": "Goncharenko",
-    "qid": "Q16172176",
-    "aliases": [
-      "Oleksiy Goncharenko",
-      "Aleksey Goncharenko",
-      "Oleksiy Oleksiyovych Honcharenko",
-      "Aleksey Alekseyevich Goncharenko",
-      "Oleksiy Oleksiyevich Honcharenko"
-    ],
+    "aliases": [],
     "founded": null,
     "color": "#E65100",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": "https://goncharenko.org/",
-    "status": "active",
+    "status": "unverified",
     "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "quality": "needs-review",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -61512,7 +62108,7 @@
       },
       {
         "url": "https://goncharenko.org/",
-        "label": "Official website"
+        "label": "Background reference"
       }
     ],
     "sourceRecords": [
@@ -61521,11 +62117,13 @@
         "sourceId": "UA:goncharenko"
       }
     ],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Oleksiy_Goncharenko"
-    ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "reportedStatus": "active",
+    "sourceNotes": [
+      "The directory links to an individual. Separate party activity has not been established."
+    ],
+    "contextQid": "Q16172176"
   },
   {
     "id": "epm-ua-justice",
@@ -61592,7 +62190,9 @@
     "englishName": "National Corps",
     "abbreviation": "NK",
     "qid": "Q27345297",
-    "aliases": [],
+    "aliases": [
+      "National Corps Party"
+    ],
     "founded": "2016-10-14",
     "color": "#002E52",
     "ideologies": [
@@ -61622,6 +62222,11 @@
       {
         "url": "https://ab3.support",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q27345297?oldid=2577145793",
+        "retrievedAt": "2026-12-17T13:42:53.250Z"
       }
     ],
     "sourceRecords": [
@@ -61767,21 +62372,17 @@
     "id": "epm-ua-prytula",
     "country": "UA",
     "regions": [],
-    "nativeName": "Притула Сергій Дмитрович",
+    "nativeName": "Party of Serhiy Prytula",
     "englishName": "Party of Serhiy Prytula",
     "abbreviation": "Prytula",
-    "qid": "Q4379252",
-    "aliases": [
-      "Serhiy Dmytrovych Prytula"
-    ],
+    "aliases": [],
     "founded": null,
     "color": "#111827",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": "https://serhiyprytula.info/",
-    "status": "active",
+    "status": "unverified",
     "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "quality": "needs-review",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -61793,7 +62394,7 @@
       },
       {
         "url": "https://serhiyprytula.info/",
-        "label": "Official website"
+        "label": "Background reference"
       }
     ],
     "sourceRecords": [
@@ -61802,11 +62403,13 @@
         "sourceId": "UA:prytula"
       }
     ],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Serhiy_Prytula"
-    ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "reportedStatus": "active",
+    "sourceNotes": [
+      "The directory links to an individual. Separate party activity has not been established."
+    ],
+    "contextQid": "Q4379252"
   },
   {
     "id": "epm-ua-pz",
@@ -61816,7 +62419,9 @@
     "englishName": "Party of Greens of Ukraine",
     "abbreviation": "PZU",
     "qid": "Q2415479",
-    "aliases": [],
+    "aliases": [
+      "Green party of Ukraine"
+    ],
     "founded": "1990-09-30",
     "color": "#02A24E",
     "ideologies": [
@@ -61843,6 +62448,11 @@
       {
         "url": "https://greenparty.ua/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2415479?oldid=2553399342",
+        "retrievedAt": "2026-12-17T13:42:53.251Z"
       }
     ],
     "sourceRecords": [
@@ -61944,7 +62554,9 @@
     "englishName": "Radical Party of Oleh Liashko",
     "abbreviation": "RP",
     "qid": "Q2355317",
-    "aliases": [],
+    "aliases": [
+      "Ukrainian Radical-Democratic Party"
+    ],
     "founded": "2010-08-18",
     "color": "#F3534D",
     "ideologies": [
@@ -61968,6 +62580,11 @@
       {
         "url": "http://liashko.ua/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2355317?oldid=2553399870",
+        "retrievedAt": "2026-12-17T13:42:53.252Z"
       }
     ],
     "sourceRecords": [
@@ -62095,7 +62712,9 @@
     "englishName": "Self Reliance",
     "abbreviation": "Samopomich",
     "qid": "Q12139013",
-    "aliases": [],
+    "aliases": [
+      "Self Help"
+    ],
     "founded": "2012-12-29",
     "color": "#006B2D",
     "ideologies": [
@@ -62124,6 +62743,11 @@
       {
         "url": "https://samopomich.ua/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q12139013?oldid=2553399898",
+        "retrievedAt": "2026-12-17T13:42:53.253Z"
       }
     ],
     "sourceRecords": [
@@ -62183,7 +62807,9 @@
     "englishName": "Strength and Honor",
     "abbreviation": "SiCh",
     "qid": "Q15739820",
-    "aliases": [],
+    "aliases": [
+      "Power and Honor"
+    ],
     "founded": "2009-10-26",
     "color": "#1A327B",
     "ideologies": [
@@ -62212,6 +62838,11 @@
       {
         "url": "https://sylaichest.org/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q15739820?oldid=2553399861",
+        "retrievedAt": "2026-12-17T13:42:53.253Z"
       }
     ],
     "sourceRecords": [
@@ -62427,7 +63058,9 @@
     "englishName": "Ukrainian Strategy of Groysman",
     "abbreviation": "USG",
     "qid": "Q65200178",
-    "aliases": [],
+    "aliases": [
+      "Ukrainian Strategy"
+    ],
     "founded": "2019-06-07",
     "color": "#FFDD00",
     "ideologies": [
@@ -62453,6 +63086,11 @@
       {
         "url": "https://strategy.ua/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q65200178?oldid=2553400111",
+        "retrievedAt": "2026-12-17T13:42:53.255Z"
       }
     ],
     "sourceRecords": [
@@ -62496,22 +63134,17 @@
     "id": "epm-ua-usyk",
     "country": "UA",
     "regions": [],
-    "nativeName": "Усик Олександр Олександрович",
+    "nativeName": "Party of Usyk",
     "englishName": "Party of Usyk",
     "abbreviation": "Usyk",
-    "qid": "Q938027",
-    "aliases": [
-      "Oleksandr Oleksandrovych Usyk",
-      "The Cat"
-    ],
+    "aliases": [],
     "founded": null,
     "color": "#0057B7",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
-    "status": "active",
+    "status": "unverified",
     "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "quality": "needs-review",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -62528,34 +63161,29 @@
         "sourceId": "UA:usyk"
       }
     ],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
-    ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "reportedStatus": "active",
+    "sourceNotes": [
+      "The directory links to an individual. Separate party activity has not been established."
+    ],
+    "contextQid": "Q938027"
   },
   {
     "id": "epm-ua-zaluzhnyi",
     "country": "UA",
     "regions": [],
-    "nativeName": "Валерій Залужний",
+    "nativeName": "Party of Zaluzhnyi",
     "englishName": "Party of Zaluzhnyi",
     "abbreviation": "Zaluzhnyi",
-    "qid": "Q54964679",
-    "aliases": [
-      "Valeriy Zaluzhny",
-      "Valerii Fedorovych Zaluzhnyi",
-      "Valeriy Fedorovych Zaluzhnyy",
-      "Valery Zaluzhny"
-    ],
+    "aliases": [],
     "founded": null,
     "color": "#2E5E3E",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
-    "status": "active",
+    "status": "unverified",
     "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "quality": "needs-review",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -62572,11 +63200,13 @@
         "sourceId": "UA:zaluzhnyi"
       }
     ],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Valerii_Zaluzhnyi"
-    ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "reportedStatus": "active",
+    "sourceNotes": [
+      "The directory links to an individual. Separate party activity has not been established."
+    ],
+    "contextQid": "Q54964679"
   },
   {
     "id": "epm-ua-zm",
@@ -62586,7 +63216,9 @@
     "englishName": "For the Future",
     "abbreviation": "ZM",
     "qid": "Q7878407",
-    "aliases": [],
+    "aliases": [
+      "Ukraine of the Future"
+    ],
     "founded": "2007-12-16",
     "color": "#5C068C",
     "ideologies": [
@@ -62611,6 +63243,11 @@
       {
         "url": "https://zamajbutne.com.ua/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q7878407?oldid=2553399812",
+        "retrievedAt": "2026-12-17T13:42:53.255Z"
       }
     ],
     "sourceRecords": [
@@ -65108,7 +65745,10 @@
     "nativeName": "Pirates de Catalunya",
     "englishName": "Pirates of Catalonia",
     "abbreviation": "PIRATA.CAT",
-    "aliases": [],
+    "aliases": [
+      "Pirate Party of Catalonia",
+      "PIRATES.CAT"
+    ],
     "formerNames": [],
     "founded": "2010-10-04",
     "status": "active",
@@ -65136,7 +65776,12 @@
     },
     "color": "#993399",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1578082"
+      "https://www.wikidata.org/wiki/Q1578082",
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1578082?oldid=2565462864",
+        "retrievedAt": "2026-12-17T13:42:55.272Z"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata",
@@ -67871,6 +68516,11 @@
       {
         "url": "https://vasemmisto.fi/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q385927?oldid=2474763882",
+        "retrievedAt": "2026-12-17T13:42:55.283Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -67894,7 +68544,9 @@
       "https://en.wikipedia.org/wiki/Left_Alliance_(Finland)"
     ],
     "aliases": [
-      "Vänsterförbundet"
+      "Vänsterförbundet",
+      "Vasemmistoliitto r.p.",
+      "Vänsterförbundet r.p"
     ],
     "internationalAffiliations": [],
     "formerNames": [],
@@ -68559,7 +69211,6 @@
         "label": "Official website"
       }
     ],
-    "qid": "Q3099349",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -68578,7 +69229,8 @@
     "color": "#E5322C",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "contextQid": "Q3099349"
   },
   {
     "id": "fr-le",
@@ -68959,12 +69611,19 @@
       {
         "url": "https://parti-animaliste.fr",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q27867942?oldid=2434079284",
+        "retrievedAt": "2026-12-17T13:42:57.006Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#9C0D99",
-    "aliases": [],
+    "aliases": [
+      "Animal Party"
+    ],
     "aliasIds": [
       "epm-fr-pa"
     ],
@@ -69137,7 +69796,6 @@
         "label": "Official website"
       }
     ],
-    "qid": "Q92766973",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -69166,7 +69824,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
       }
-    ]
+    ],
+    "contextQid": "Q92766973"
   },
   {
     "id": "fr-poc",
@@ -70234,6 +70893,11 @@
       {
         "url": "https://conservatives.com",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q9626?oldid=2582824880",
+        "retrievedAt": "2026-12-17T13:42:57.013Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -70269,7 +70933,11 @@
       "United Kingdom Conservative Party",
       "Tory Party",
       "Conservative Party (Great Britain) -- Elections",
-      "Conservatives"
+      "Conservatives",
+      "Conservative Party (Great Britain) -- Records and correspondence",
+      "British Conservative Party",
+      "Conservative Party (UK)",
+      "Conservative"
     ],
     "formerNames": [],
     "parliamentaryRepresentation": [
@@ -70794,6 +71462,11 @@
       {
         "url": "https://greenparty.org.uk",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q9669?oldid=2580991928",
+        "retrievedAt": "2026-12-17T13:42:57.016Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -70824,7 +71497,8 @@
     ],
     "aliases": [
       "GPEW",
-      "Green"
+      "Green",
+      "Green Party"
     ],
     "internationalAffiliations": [
       "GG / Global Greens"
@@ -71014,7 +71688,6 @@
         "label": "Wikipedia"
       }
     ],
-    "qid": "Q6053261",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -71032,7 +71705,8 @@
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "1915-09"
+    "founded": "1915-09",
+    "contextQid": "Q6053261"
   },
   {
     "id": "gb-je-reform-jersey",
@@ -71257,6 +71931,11 @@
       {
         "url": "https://libdems.org.uk",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q9624?oldid=2581000887",
+        "retrievedAt": "2026-12-17T13:42:57.018Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -71288,7 +71967,10 @@
     ],
     "aliases": [
       "Scottish Liberal Democrats",
-      "Welsh Liberal Democrats"
+      "Welsh Liberal Democrats",
+      "Lib Dems",
+      "Liberal Democratic Party",
+      "Libdems"
     ],
     "formerNames": [],
     "parliamentaryRepresentation": [
@@ -72189,7 +72871,6 @@
       },
       "https://internationalsocialist.net/links/"
     ],
-    "qid": "Q239456",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -72209,7 +72890,8 @@
     "founded": "2019",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Socialist_Alternative"
-    ]
+    ],
+    "contextQid": "Q239456"
   },
   {
     "id": "gb-socialist-party-england-and-wales",
@@ -72983,7 +73665,6 @@
     ],
     "color": "#0D5E48",
     "transliteration": "koalitsia tsvlilebistvis",
-    "qid": "Q130722101",
     "ideologies": [
       "Opposition alliance"
     ],
@@ -73002,7 +73683,8 @@
         "url": "https://cdn.osce.org/sites/default/files/f/documents/1/6/584029_0.pdf"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "contextQid": "Q130722101"
   },
   {
     "id": "ge-droa",
@@ -73468,7 +74150,9 @@
     "nativeName": "საქართველოს რესპუბლიკური პარტია",
     "englishName": "Republican Party of Georgia",
     "abbreviation": null,
-    "aliases": [],
+    "aliases": [
+      "Republicans"
+    ],
     "formerNames": [],
     "founded": "1978-05-21",
     "status": "active",
@@ -73494,7 +74178,12 @@
     },
     "color": "#F6741E",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1429418"
+      "https://www.wikidata.org/wiki/Q1429418",
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1429418?oldid=2555352792",
+        "retrievedAt": "2026-12-17T13:42:57.029Z"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata"
@@ -74403,6 +75092,11 @@
       {
         "url": "https://www.kke.gr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q192406?oldid=2555913325",
+        "retrievedAt": "2026-12-17T13:42:58.421Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -74433,7 +75127,8 @@
     ],
     "aliases": [
       "KKE",
-      "Kommounistikó Kómma Elládas"
+      "Kommounistikó Kómma Elládas",
+      "Greek Communist Party"
     ],
     "formerNames": [],
     "parliamentaryRepresentation": [
@@ -75046,7 +75741,6 @@
       }
     ],
     "transliteration": "Prasino & Mob",
-    "qid": "Q19922907",
     "ideologies": [
       "Green politics",
       "Progressivism",
@@ -75070,7 +75764,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
       }
-    ]
+    ],
+    "contextQid": "Q19922907"
   },
   {
     "id": "gr-party",
@@ -75441,6 +76136,11 @@
       {
         "url": "https://www.syriza.gr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q222897?oldid=2567566784",
+        "retrievedAt": "2026-12-17T13:42:58.426Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -75466,7 +76166,8 @@
     ],
     "aliases": [
       "SYRIZA",
-      "ΣΥΡΙΖΑ"
+      "ΣΥΡΙΖΑ",
+      "Radical Left Coalition - Progressive Alliance"
     ],
     "internationalAffiliations": [],
     "formerNames": [],
@@ -75835,7 +76536,6 @@
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
-    "qid": "Q60602608",
     "position": "centre-left",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Dalija_Ore%C5%A1kovi%C4%87"
@@ -75855,7 +76555,8 @@
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "contextQid": "Q60602608"
   },
   {
     "id": "hr-domino",
@@ -79028,13 +79729,19 @@
       {
         "url": "https://magyartisza.hu",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q125418097?oldid=2575122613",
+        "retrievedAt": "2026-12-17T13:43:00.044Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#88E8FF",
     "aliases": [
-      "TISZA"
+      "TISZA",
+      "Tisza Party"
     ],
     "aliasIds": [
       "epm-hu-tisza"
@@ -82009,6 +82716,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Action_(Italy)",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q63926676?oldid=2558499838",
+        "retrievedAt": "2026-12-17T13:43:00.055Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -82045,7 +82757,9 @@
     "secondaryColors": [
       "#00309F"
     ],
-    "aliases": [],
+    "aliases": [
+      "We are Europeans"
+    ],
     "aliasIds": [
       "epm-it-az"
     ],
@@ -82971,7 +83685,6 @@
         "label": "Official website"
       }
     ],
-    "qid": "Q107132122",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -83000,7 +83713,8 @@
     "governmentRole": "extra-parliamentary",
     "distinctOrganization": true,
     "notes": "Damenist wing of the Italian Communist Left (Partito Comunista Internazionalista — Battaglia Comunista), founded in 1943 and separated from Amadeo Bordiga's tendency in 1952. Co-founded the International Bureau for the Revolutionary Party (IBRP, 1983), now the Internationalist Communist Tendency (ICT). Distinct from all Bordigist International Communist Parties.",
-    "affiliationStatus": "National section"
+    "affiliationStatus": "National section",
+    "contextQid": "Q107132122"
   },
   {
     "id": "it-italexit",
@@ -83992,6 +84706,11 @@
       {
         "url": "https://partitoliberaldemocratico.com",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q134179024?oldid=2392451299",
+        "retrievedAt": "2026-12-17T13:44:55.510Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -84010,7 +84729,6 @@
         "sourceId": "IT:pld"
       }
     ],
-    "qid": "Q133280326",
     "ideologies": [
       "Liberalism"
     ],
@@ -84030,7 +84748,9 @@
       }
     ],
     "epGroup": "Renew",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "contextQid": "Q133280326",
+    "qid": "Q134179024"
   },
   {
     "id": "it-pli",
@@ -85608,7 +86328,10 @@
     "aliases": [
       "Социалистическое движение Казахстана",
       "SMK",
-      "Қазақстанның социалистік қозғалысы / Социалистическое движение Казахстана"
+      "Қазақстанның социалистік қозғалысы / Социалистическое движение Казахстана",
+      "Socialist Resistance of Kazakhstan",
+      "Socialist Movement Kazakhstan",
+      "Committee for a Workers' International – Kazakhstan"
     ],
     "color": "#C62828",
     "ideologies": [
@@ -85626,6 +86349,11 @@
       {
         "url": "http://socialismkz.info/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4430228?oldid=2555344659",
+        "retrievedAt": "2026-12-17T13:43:02.249Z"
       }
     ],
     "founded": "2011",
@@ -86651,12 +87379,19 @@
       {
         "url": "https://regionupartija.lt/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q51077566?oldid=2567007962",
+        "retrievedAt": "2026-12-17T13:43:03.986Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#FFCC00",
-    "aliases": [],
+    "aliases": [
+      "Social Democratic Labour Party of Lithuania"
+    ],
     "aliasIds": [
       "epm-lt-lrp"
     ],
@@ -86879,6 +87614,11 @@
       {
         "url": "https://lsdp.lt",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4362?oldid=2575581924",
+        "retrievedAt": "2026-12-17T13:43:03.986Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -86908,7 +87648,9 @@
       "Lietuvos Socialdemokratu Partija",
       "Socialdemocratic party of Lithuania",
       "Lithuanian Social-Democratic Party",
-      "Social Democratic Party"
+      "Social Democratic Party",
+      "Lithuanian socialdemocrat party",
+      "Lithuanian social democrates"
     ],
     "formerNames": [],
     "parliamentaryRepresentation": [
@@ -86997,6 +87739,11 @@
       {
         "url": "https://lvzs.lt",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q285817?oldid=2580415460",
+        "retrievedAt": "2026-12-17T13:43:03.987Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -87022,7 +87769,8 @@
       "Lithuanian Peasant Popular Union",
       "LVLS",
       "Peasants and New Democratic Party Union",
-      "Union of Peasants and New Democratic Parties"
+      "Union of Peasants and New Democratic Parties",
+      "VNDS"
     ],
     "formerNames": [
       "Lietuvos valstiečių liaudininkų sąjunga",
@@ -89228,7 +89976,7 @@
     "regions": [],
     "nativeName": "Saskaņas Centrs",
     "englishName": "Harmony Centre",
-    "abbreviation": null,
+    "abbreviation": "SC",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -89240,6 +89988,11 @@
       {
         "url": "http://www.saskanascentrs.lv",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · abbreviation",
+        "url": "https://www.wikidata.org/wiki/Q903671?oldid=2553365790",
+        "retrievedAt": "2026-12-17T13:43:03.996Z"
       }
     ],
     "qid": "Q903671",
@@ -89551,12 +90304,19 @@
       {
         "url": "https://attistibai.lv",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q15379125?oldid=2553365822",
+        "retrievedAt": "2026-12-17T13:43:03.998Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#FFDD00",
-    "aliases": [],
+    "aliases": [
+      "Latvia's Development"
+    ],
     "aliasIds": [
       "epm-lv-la"
     ],
@@ -90023,6 +90783,11 @@
       {
         "url": "https://nacionalaapvieniba.lv",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1576026?oldid=2564217195",
+        "retrievedAt": "2026-12-17T13:43:04.001Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -90049,7 +90814,9 @@
     "internationalAffiliations": [
       "IDU / International Democracy Union"
     ],
-    "aliases": [],
+    "aliases": [
+      "National Alliance \"All For Latvia!\" – \"For Fatherland and Freedom/LNNK\""
+    ],
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
@@ -90181,6 +90948,11 @@
       {
         "url": "https://saskana.eu",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2167704?oldid=2558653850",
+        "retrievedAt": "2026-12-17T13:43:04.002Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -90188,7 +90960,8 @@
     "color": "#EE222B",
     "aliases": [
       "Harmony",
-      "Sociāldemokrātiskā partija „Saskaņa”"
+      "Sociāldemokrātiskā partija „Saskaņa”",
+      "Concord"
     ],
     "aliasIds": [
       "epm-lv-saskana"
@@ -91564,12 +92337,20 @@
       {
         "url": "http://www.psde.md/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1186294?oldid=2572897835",
+        "retrievedAt": "2026-12-17T13:43:05.694Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#D93029",
-    "aliases": [],
+    "aliases": [
+      "PDM",
+      "Democratic Party of Moldova"
+    ],
     "aliasIds": [
       "epm-md-psde"
     ],
@@ -95568,7 +96349,6 @@
         "label": "Official website"
       }
     ],
-    "qid": "Q92838262",
     "ideologies": [
       "Marxism",
       "Socialism"
@@ -95581,7 +96361,8 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "contextQid": "Q92838262"
   },
   {
     "id": "nl-cu",
@@ -96530,7 +97311,9 @@
     "englishName": "Pirate Party of the Netherlands",
     "abbreviation": "PPNL",
     "aliases": [
-      "Pirate Party"
+      "Pirate Party",
+      "Piratenpartij Nederland",
+      "Dutch Pirate Party"
     ],
     "formerNames": [],
     "founded": "2010",
@@ -96561,6 +97344,11 @@
       {
         "label": "Official party website",
         "url": "https://piratenpartij.nl/"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1133908?oldid=2485697600",
+        "retrievedAt": "2026-12-17T13:43:08.724Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -97407,7 +98195,6 @@
         "label": "Wikipedia"
       }
     ],
-    "qid": "Q10672916",
     "ideologies": [
       "Socialism",
       "Marxism"
@@ -97420,7 +98207,8 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "contextQid": "Q10672916"
   },
   {
     "id": "nl-volt",
@@ -98994,6 +99782,11 @@
       {
         "url": "https://roedt.no/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1512994?oldid=2526682555",
+        "retrievedAt": "2026-12-17T13:43:08.734Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -99023,7 +99816,8 @@
     ],
     "aliases": [
       "Rød Valgallianse",
-      "Raudt"
+      "Raudt",
+      "Partiet Rødt"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -100222,7 +101016,9 @@
     "nativeName": "Polska Partia Piratów",
     "englishName": "Pirate Party of Poland",
     "abbreviation": null,
-    "aliases": [],
+    "aliases": [
+      "Pirate Party"
+    ],
     "formerNames": [],
     "founded": "2012-07-23",
     "status": "active",
@@ -100240,7 +101036,12 @@
     },
     "color": "#000000",
     "sources": [
-      "https://www.wikidata.org/wiki/Q7197815"
+      "https://www.wikidata.org/wiki/Q7197815",
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q7197815?oldid=2336622196",
+        "retrievedAt": "2026-12-17T13:43:08.740Z"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata"
@@ -100587,11 +101388,18 @@
       {
         "url": "https://polska2050.pl",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q100979832?oldid=2484472409",
+        "retrievedAt": "2026-12-17T13:43:08.742Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
-    "aliases": [],
+    "aliases": [
+      "PL2050"
+    ],
     "aliasIds": [
       "epm-pl-pl2050"
     ],
@@ -101151,7 +101959,6 @@
       },
       "https://internationalsocialist.net/links/"
     ],
-    "qid": "Q239456",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -101171,7 +101978,8 @@
     ],
     "aliases": [],
     "formerNames": [],
-    "founded": "2004"
+    "founded": "2004",
+    "contextQid": "Q239456"
   },
   {
     "id": "pl-td",
@@ -101693,6 +102501,11 @@
       {
         "url": "https://cds.pt",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1054298?oldid=2498919194",
+        "retrievedAt": "2026-12-17T13:43:10.572Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -101728,7 +102541,8 @@
     ],
     "aliases": [
       "Centro Democrático e Social – Partido Popular",
-      "CDS-PP"
+      "CDS-PP",
+      "Democratic and Social Centre – People's Party"
     ],
     "formerNames": [],
     "parliamentaryRepresentation": [
@@ -102810,6 +103624,11 @@
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2054628?oldid=2444176854",
+        "retrievedAt": "2026-12-17T13:43:10.578Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -102841,7 +103660,9 @@
     "color": "#CC0000",
     "aliases": [
       "Partido Comunista dos Trabalhadores Portugueses – Movimento Reorganizativo do Partido do Proletariado",
-      "PCTP/MRPP"
+      "PCTP/MRPP",
+      "PCTP",
+      "M.R.P.P."
     ],
     "aliasIds": [
       "epm-pt-pctp"
@@ -104460,7 +105281,8 @@
     "englishName": "Party of the Roma",
     "abbreviation": "PRPE",
     "aliases": [
-      "Partida Romilor"
+      "Partida Romilor",
+      "Social Democratic Party of Roma in Romania"
     ],
     "color": "#FF0000",
     "ideologies": [
@@ -104478,6 +105300,11 @@
       {
         "url": "https://partidaromilor.ro/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q948658?oldid=2553335324",
+        "retrievedAt": "2026-12-17T13:43:10.586Z"
       }
     ],
     "founded": "1990",
@@ -108257,10 +109084,14 @@
       {
         "url": "https://en.wikipedia.org/wiki/Russian_Maoist_Party",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Wikidata (CC0) · identity, founding year",
+        "url": "https://www.wikidata.org/wiki/Q1010942?oldid=2464936975",
+        "retrievedAt": "2026-12-17T13:44:55.512Z"
       }
     ],
     "transliteration": "Rossiyskaya maoistskaya partiya",
-    "qid": "Q766570",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -108280,7 +109111,10 @@
     "color": "#1B5E20",
     "europeanAffiliations": [],
     "formerNames": [],
-    "website": "https://minjust.gov.ru/ru/pages/politicheskie-partii/"
+    "website": "https://minjust.gov.ru/ru/pages/politicheskie-partii/",
+    "contextQid": "Q766570",
+    "qid": "Q1010942",
+    "founded": "2000"
   },
   {
     "id": "ru-rodina",
@@ -108536,7 +109370,8 @@
     "englishName": "Russian Party of Freedom and Justice",
     "abbreviation": "РПСС",
     "aliases": [
-      "RPSS"
+      "RPSS",
+      "Communist Party of Social Justice"
     ],
     "color": "#AC0907",
     "ideologies": [
@@ -108557,6 +109392,11 @@
       {
         "url": "http://www.k-p-s-s.ru/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4229917?oldid=2390470323",
+        "retrievedAt": "2026-12-17T13:43:12.624Z"
       }
     ],
     "founded": "2012",
@@ -108881,7 +109721,6 @@
       }
     ],
     "transliteration": "Vsesoyuznaya kommunisticheskaya partiya bolshevikov",
-    "qid": "Q4728338",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -108899,7 +109738,8 @@
     "color": "#263238",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "contextQid": "Q4728338"
   },
   {
     "id": "se-animals-party",
@@ -110781,6 +111621,11 @@
       {
         "url": "https://www.vansterpartiet.se/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q110837?oldid=2556240515",
+        "retrievedAt": "2026-12-17T13:43:12.632Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -110794,7 +111639,8 @@
     ],
     "aliases": [
       "Vansterpartiet",
-      "Vänstern"
+      "Vänstern",
+      "Socialist Left Party"
     ],
     "qid": "Q110837",
     "position": "left",
@@ -113234,13 +114080,21 @@
       {
         "url": "https://szovetseg.sk",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q107224161?oldid=2553403092",
+        "retrievedAt": "2026-12-17T13:43:16.281Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#39A72E",
     "aliases": [
-      "Aliancia – Szövetség"
+      "Aliancia – Szövetség",
+      "Alliance – Hungarians, Nationalities, Regions",
+      "Aliancia",
+      "Szövetség"
     ],
     "aliasIds": [
       "sk-aliancia-szovetseg"
@@ -113864,6 +114718,11 @@
       {
         "url": "https://www.obycajniludia.sk",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q372043?oldid=2583203253",
+        "retrievedAt": "2026-12-17T13:43:16.283Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -113879,7 +114738,9 @@
       }
     ],
     "aliases": [
-      "OĽaNO"
+      "OĽaNO",
+      "Ordinary People",
+      "Ordinary People and Independent Personalities"
     ],
     "aliasIds": [
       "epm-sk-slovensko"
@@ -114947,6 +115808,11 @@
       {
         "url": "http://movimentorete.org/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q25399163?oldid=2417238463",
+        "retrievedAt": "2026-12-17T13:43:16.287Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -114954,7 +115820,8 @@
     "color": "#275956",
     "aliases": [
       "RETE",
-      "Movimento Civico RETE"
+      "Movimento Civico RETE",
+      "Renewal, Equity, Transparency and Eco-sustainability Civic Movement"
     ],
     "aliasIds": [
       "epm-sm-rete"
@@ -115561,6 +116428,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Green_Left_Party",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q725173?oldid=2561172326",
+        "retrievedAt": "2026-12-17T13:43:16.290Z"
       }
     ],
     "color": "#734B9C",
@@ -115583,7 +116455,9 @@
     "aliases": [
       "HEDEP",
       "YSP",
-      "Green Left Party"
+      "Green Left Party",
+      "Greens and the Left Party of the Future",
+      "DEM Party"
     ],
     "formerNames": [
       "Yeşil Sol Parti",
@@ -116702,7 +117576,6 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [],
-    "qid": "Q239456",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -116719,7 +117592,8 @@
     "formerNames": [],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Socialist_Alternative"
-    ]
+    ],
+    "contextQid": "Q239456"
   },
   {
     "id": "tr-sp",
@@ -116747,6 +117621,11 @@
       {
         "url": "https://saadet.org.tr",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1637009?oldid=2568384992",
+        "retrievedAt": "2026-12-17T13:43:18.551Z"
       }
     ],
     "color": "#FF2E84",
@@ -116763,7 +117642,9 @@
     "secondaryColors": [
       "Hot pink"
     ],
-    "aliases": [],
+    "aliases": [
+      "Saadet"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [
       "ICAPP / International Conference of Asian Political Parties"
@@ -116916,6 +117797,11 @@
       {
         "url": "https://tip.org.tr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q59519227?oldid=2486230145",
+        "retrievedAt": "2026-12-17T13:43:18.552Z"
       }
     ],
     "ideologies": [
@@ -116932,7 +117818,9 @@
       "https://en.wikipedia.org/wiki/Workers'_Party_of_Turkey_(2017)"
     ],
     "aliases": [
-      "TIP"
+      "TIP",
+      "Turkish Workers' Party",
+      "Workers' Party"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -117168,11 +118056,18 @@
       {
         "url": "https://yeni-parti.org.tr",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q140644267?oldid=2584013904",
+        "retrievedAt": "2026-12-17T13:43:18.554Z"
       }
     ],
     "color": "#ED1C24",
     "englishName": "New Party",
-    "aliases": [],
+    "aliases": [
+      "Yeni Party"
+    ],
     "aliasIds": [
       "epm-tr-yeni"
     ],
@@ -117642,7 +118537,9 @@
     "englishName": "Bila Tserkva Together",
     "abbreviation": "БЦР",
     "aliases": [
-      "Bila Tserkva razom"
+      "Bila Tserkva razom",
+      "Right Will of Ukraine",
+      "Prava volya Ukrainy"
     ],
     "color": "#E4022E",
     "ideologies": [
@@ -117656,6 +118553,11 @@
       {
         "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%96%D0%BB%D0%B0_%D0%A6%D0%B5%D1%80%D0%BA%D0%B2%D0%B0_%D1%80%D0%B0%D0%B7%D0%BE%D0%BC",
         "label": "Ukrainian Wikipedia party reference"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q61116281?oldid=2553399834",
+        "retrievedAt": "2026-12-17T13:43:18.557Z"
       }
     ],
     "representation": {
@@ -118269,7 +119171,9 @@
     "nativeName": "Соціал-демократична партія України (об'єднана)",
     "englishName": "Social Democratic Party of Ukraine (united)",
     "abbreviation": "СДПУ(о)",
-    "aliases": [],
+    "aliases": [
+      "Social Democratic Party of Ukraine"
+    ],
     "formerNames": [],
     "founded": "1990-05-27",
     "status": "active",
@@ -118290,7 +119194,12 @@
     },
     "color": "#4B0082",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1499300"
+      "https://www.wikidata.org/wiki/Q1499300",
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1499300?oldid=2553399352",
+        "retrievedAt": "2026-12-17T13:43:18.561Z"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata"
@@ -118645,6 +119554,11 @@
       {
         "url": "https://eurosolidarity.org",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4349891?oldid=2553399728",
+        "retrievedAt": "2026-12-17T13:43:18.564Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -118677,7 +119591,8 @@
       "Solidarity",
       "All-Ukrainian Union Solidarity",
       "Petro Poroshenko Bloc",
-      "All-Ukrainian Party of Peace and Unity"
+      "All-Ukrainian Party of Peace and Unity",
+      "National Alliance of Freedom and Ukrainian patriotism \"OFFENSIVE\""
     ],
     "formerNames": [],
     "parliamentaryRepresentation": [
@@ -121261,12 +122176,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Free_Democrats_(Armenia)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q28874562?oldid=2554716836",
+        "retrievedAt": "2026-12-17T13:41:25.725Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q28874562"
+    "qid": "Q28874562",
+    "aliases": [
+      "PFD"
+    ]
   },
   {
     "id": "am-green-party-of-armenia",
@@ -121586,12 +122509,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Progressive_United_Communist_Party_of_Armenia"
+      },
+      {
+        "label": "Wikidata (CC0) · founding year, abbreviation",
+        "url": "https://www.wikidata.org/wiki/Q7248822?oldid=2583611218",
+        "retrievedAt": "2026-12-17T13:41:25.729Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q7248822"
+    "qid": "Q7248822",
+    "founded": "1997",
+    "abbreviation": "ՀԱՄԿԿ"
   },
   {
     "id": "am-shant-alliance-nationalist-party",
@@ -121707,12 +122637,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Team_HC_Strache_%E2%80%93_Alliance_for_Austria"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q78190419?oldid=2362629703",
+        "retrievedAt": "2026-12-17T13:43:20.027Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q78190419"
+    "qid": "Q78190419",
+    "aliases": [
+      "Allianz für Österreich",
+      "The Alliance for Austria",
+      "Alliance for Austria"
+    ]
   },
   {
     "id": "at-alliance-for-the-future-of-austria",
@@ -121767,12 +122707,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Black-Yellow_Alliance"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2549000?oldid=2476411294",
+        "retrievedAt": "2026-12-17T13:43:20.028Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2549000"
+    "qid": "Q2549000",
+    "aliases": [
+      "Schwarz-Gelbe Allianz"
+    ]
   },
   {
     "id": "at-christian-party-of-austria",
@@ -122038,12 +122986,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Solidarity_Party_(Azerbaijan)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q5255556?oldid=2555344537",
+        "retrievedAt": "2026-12-17T13:43:20.030Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q5255556"
+    "qid": "Q5255556",
+    "aliases": [
+      "Democratic Azerbaijani World Party"
+    ]
   },
   {
     "id": "by-republican-coordinating-council-of-heads",
@@ -122981,12 +123937,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Movement_for_the_Salvation_of_the_Fatherland"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q12287934?oldid=2560399099",
+        "retrievedAt": "2026-12-17T13:41:27.167Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q12287934"
+    "qid": "Q12287934",
+    "aliases": [
+      "Nacionalno Dviženie za Spasenie na Otecestvoto"
+    ]
   },
   {
     "id": "bg-union-of-patriotic-forces-and-militaries",
@@ -123460,12 +124424,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Czech_National_Social_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q341111?oldid=2561362882",
+        "retrievedAt": "2026-12-17T13:43:21.594Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q341111"
+    "qid": "Q341111",
+    "aliases": [
+      "Czech Socialist Party",
+      "Czechoslovak Socialist Party",
+      "Czechoslovak National Socialist Party"
+    ]
   },
   {
     "id": "cz-democratic-party-of-greens-for-animal-ri",
@@ -123484,12 +124458,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Party_of_Greens"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1186054?oldid=2553402114",
+        "retrievedAt": "2026-12-17T13:43:21.595Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1186054"
+    "qid": "Q1186054",
+    "aliases": [
+      "DSZ - ZA PRÁVA ZVÍŘAT"
+    ]
   },
   {
     "id": "cz-freeholder-party-of-the-czech-republic",
@@ -123720,12 +124702,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hlas_(Czech_political_party)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q62029792?oldid=2553402682",
+        "retrievedAt": "2026-12-17T13:43:21.598Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q62029792"
+    "qid": "Q62029792",
+    "aliases": [
+      "HLAS movenent"
+    ]
   },
   {
     "id": "cz-us",
@@ -124440,12 +125430,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Saint-Martinois_Rally"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q3326916?oldid=2503350631",
+        "retrievedAt": "2026-12-17T13:41:27.171Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3326916"
+    "qid": "Q3326916",
+    "aliases": [
+      "Movement for the advancement of the people",
+      "Movement for Justice and Prosperity"
+    ]
   },
   {
     "id": "fr-souverainete-identite-et-libertes",
@@ -124469,12 +125468,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Sovereignty%2C_Identity_and_Freedoms"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q3492423?oldid=2553171416",
+        "retrievedAt": "2026-12-17T13:43:21.605Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3492423"
+    "qid": "Q3492423",
+    "aliases": [
+      "Sovereignty, Identity and Freedoms"
+    ]
   },
   {
     "id": "fr-marxist-leninist-communist-organization-",
@@ -124654,6 +125661,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Free_Democrats_(Georgia)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q183331?oldid=2555352781",
+        "retrievedAt": "2026-12-17T13:41:27.174Z"
       }
     ],
     "status": "active",
@@ -124665,6 +125677,9 @@
     ],
     "europeanAffiliations": [
       "ALDE / Alliance of Liberals and Democrats for Europe"
+    ],
+    "aliases": [
+      "Our Georgia – Free Democrats"
     ]
   },
   {
@@ -124805,12 +125820,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Federalists_(Georgia)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q129908092?oldid=2567178357",
+        "retrievedAt": "2026-12-17T13:41:27.177Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q129908092"
+    "qid": "Q129908092",
+    "aliases": [
+      "The Federalists"
+    ]
   },
   {
     "id": "ge-united-neutral-georgia",
@@ -124854,12 +125877,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alliance_for_Human_Rights%2C_Animal_and_Nature_Protection"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q23951319?oldid=2454575939",
+        "retrievedAt": "2026-12-17T13:43:21.606Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q23951319"
+    "qid": "Q23951319",
+    "aliases": [
+      "Alliance for Human Rights, Animal and Nature Protection"
+    ]
   },
   {
     "id": "de-alliance-of-german-democrats",
@@ -125042,12 +126073,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ecological-Left_Liberal_Democratic_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q104853691?oldid=2343058224",
+        "retrievedAt": "2026-12-17T13:43:23.197Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q104853691"
+    "qid": "Q104853691",
+    "aliases": [
+      "SLDP",
+      "Social Liberal Democratic Party"
+    ]
   },
   {
     "id": "de-bildet-berlin",
@@ -125466,6 +126506,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/We_Citizens_(Germany)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q20681849?oldid=2561657462",
+        "retrievedAt": "2026-12-17T13:43:23.203Z"
       }
     ],
     "status": "active",
@@ -125481,6 +126526,13 @@
     "formerNames": [
       "Allianz für Fortschritt und Aufbruch",
       "Liberal-Konservative Reformer"
+    ],
+    "aliases": [
+      "ALFA",
+      "LKR",
+      "Alliance for Progress and Awakening",
+      "Liberal Conservative Reformers",
+      "We Citizens"
     ]
   },
   {
@@ -125954,12 +127006,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_Movement_of_Greece"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q3563409?oldid=2332581313",
+        "retrievedAt": "2026-12-17T13:43:23.207Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3563409"
+    "qid": "Q3563409",
+    "aliases": [
+      "EKKE"
+    ]
   },
   {
     "id": "gr-society-first",
@@ -126132,12 +127192,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Renua"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q18720460?oldid=2501942972",
+        "retrievedAt": "2026-12-17T13:43:23.209Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q18720460"
+    "qid": "Q18720460",
+    "aliases": [
+      "Reboot Ireland",
+      "Renua Ireland"
+    ]
   },
   {
     "id": "it-centrists-for-europe",
@@ -126162,12 +127231,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Centrists_for_Europe"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q28004247?oldid=2558501055",
+        "retrievedAt": "2026-12-17T13:43:23.210Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q28004247"
+    "qid": "Q28004247",
+    "aliases": [
+      "Centrists for Italy"
+    ]
   },
   {
     "id": "it-lega-nord",
@@ -126202,12 +127279,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Lega_Nord"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q47750?oldid=2579272092",
+        "retrievedAt": "2026-12-17T13:43:23.210Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q47750"
+    "qid": "Q47750",
+    "aliases": [
+      "Lega",
+      "Northern League",
+      "Lega Nord per l'Indipendenza della Padania",
+      "Lega Nord Padania"
+    ]
   },
   {
     "id": "it-new-psi",
@@ -126234,12 +127322,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/New_Italian_Socialist_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1631143?oldid=2459337658",
+        "retrievedAt": "2026-12-17T13:43:23.211Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1631143"
+    "qid": "Q1631143",
+    "aliases": [
+      "Nuovo PSI",
+      "Partito Socialista - Nuovo PSI"
+    ]
   },
   {
     "id": "it-popular-construction",
@@ -126323,12 +127420,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Forza_Europa_(2017)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q30607763?oldid=2420218300",
+        "retrievedAt": "2026-12-17T13:43:23.212Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q30607763"
+    "qid": "Q30607763",
+    "aliases": [
+      "Forza Europa"
+    ]
   },
   {
     "id": "it-progressive-party",
@@ -126350,12 +127455,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Progressive_Party_(Sardinia)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q110516978?oldid=2552119288",
+        "retrievedAt": "2026-12-17T13:43:23.212Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q110516978"
+    "qid": "Q110516978",
+    "aliases": [
+      "Sardinian Progressives"
+    ]
   },
   {
     "id": "it-10-times-better",
@@ -126409,12 +127522,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/3V_Movement"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q109000279?oldid=2387183955",
+        "retrievedAt": "2026-12-17T13:43:23.213Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q109000279"
+    "qid": "Q109000279",
+    "aliases": [
+      "Movement 3V Freedom of Choice",
+      "Movimento 3V Libertà di Scelta",
+      "Movement 3V"
+    ]
   },
   {
     "id": "it-august-24th-movement",
@@ -126444,12 +127567,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/August_24th_Movement"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q96372769?oldid=2420083094",
+        "retrievedAt": "2026-12-17T13:43:23.213Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q96372769"
+    "qid": "Q96372769",
+    "aliases": [
+      "M24A"
+    ]
   },
   {
     "id": "it-capybara-party",
@@ -126579,12 +127710,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gay_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q108395956?oldid=2486736743",
+        "retrievedAt": "2026-12-17T13:43:23.215Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q108395956"
+    "qid": "Q108395956",
+    "aliases": [
+      "Gay Party for LGBT+ Rights, Solidary, Environmentalist and Liberal"
+    ]
   },
   {
     "id": "it-humanist-party",
@@ -126714,12 +127853,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Liberal_Democrats_(Italy)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2277776?oldid=2413425404",
+        "retrievedAt": "2026-12-17T13:43:23.217Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2277776"
+    "qid": "Q2277776",
+    "aliases": [
+      "Liberal Democratici per il Rinnovamento",
+      "Liberaldemocratici"
+    ]
   },
   {
     "id": "it-national-front",
@@ -126747,12 +127895,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Front_(Italy%2C_1997)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1470185?oldid=2383276680",
+        "retrievedAt": "2026-12-17T13:43:23.217Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1470185"
+    "qid": "Q1470185",
+    "aliases": [
+      "National Social Front"
+    ]
   },
   {
     "id": "it-new-force",
@@ -126963,12 +128119,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Royal_Italy"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q120457?oldid=2564403371",
+        "retrievedAt": "2026-12-17T13:43:24.627Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q120457"
+    "qid": "Q120457",
+    "aliases": [
+      "Monarchist Alliance",
+      "Alleanza Monarchica"
+    ]
   },
   {
     "id": "it-social-democratic-rebirth",
@@ -127149,12 +128314,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/El_T%C4%B1reg%C4%B1"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q107504464?oldid=2555344616",
+        "retrievedAt": "2026-12-17T13:43:24.629Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-08",
     "quality": "curated",
-    "qid": "Q107504464"
+    "qid": "Q107504464",
+    "aliases": [
+      "El Tıregı Union of Industrialists and Entrepreneurs",
+      "Support of the Nation"
+    ]
   },
   {
     "id": "xk-albanian-christian-democratic-party-of-k",
@@ -127352,6 +128526,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Lithuania_%E2%80%93_For_Everyone"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q12654028?oldid=2567386154",
+        "retrievedAt": "2026-12-17T13:43:24.631Z"
       }
     ],
     "status": "active",
@@ -127360,6 +128539,11 @@
     "qid": "Q12654028",
     "europeanAffiliations": [
       "ECPP / European Christian Political Party"
+    ],
+    "aliases": [
+      "Lithuania – For Everyone",
+      "Lithuania For All",
+      "KSLV"
     ]
   },
   {
@@ -127543,12 +128727,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Movement_of_Professionals_%22Hope%22"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q12735784?oldid=2553481393",
+        "retrievedAt": "2026-12-17T13:41:28.339Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q12735784"
+    "qid": "Q12735784",
+    "aliases": [
+      "Movement of Professionals \"Hope\""
+    ]
   },
   {
     "id": "md-national-liberal-party",
@@ -127600,12 +128792,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/New_Historical_Option"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4400053?oldid=2553475510",
+        "retrievedAt": "2026-12-17T13:43:24.633Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q4400053"
+    "qid": "Q4400053",
+    "aliases": [
+      "Romanian National Party"
+    ]
   },
   {
     "id": "md-party-of-law-and-justice",
@@ -127732,12 +128932,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(Moldova)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2054893?oldid=2560137455",
+        "retrievedAt": "2026-12-17T13:43:24.635Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2054893"
+    "qid": "Q2054893",
+    "aliases": [
+      "PSD"
+    ]
   },
   {
     "id": "md-socialist-party-of-moldova",
@@ -127808,12 +129016,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Working_People's_Party_(Moldova)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q7010570?oldid=2560137442",
+        "retrievedAt": "2026-12-17T13:41:28.341Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q7010570"
+    "qid": "Q7010570",
+    "aliases": [
+      "New National Moldovan Party",
+      "Party for the Union of Moldova",
+      "Working People's Party (Moldova)"
+    ]
   },
   {
     "id": "md-christian-democratic-people-s-party",
@@ -127917,12 +129135,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Heart_for_Freedom"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q106075690?oldid=2503900916",
+        "retrievedAt": "2026-12-17T13:43:24.636Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q106075690"
+    "qid": "Q106075690",
+    "aliases": [
+      "Lijst30"
+    ]
   },
   {
     "id": "nl-jesus-lives",
@@ -128164,12 +129390,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Revolutionary_Socialist_Party_(Netherlands%2C_2022)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q110780090?oldid=2576623050",
+        "retrievedAt": "2026-12-17T13:43:24.639Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q110780090"
+    "qid": "Q110780090",
+    "aliases": [
+      "Socialists"
+    ]
   },
   {
     "id": "nl-united-communist-party",
@@ -128191,12 +129425,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_Communist_Party_(Netherlands)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1961133?oldid=2485700405",
+        "retrievedAt": "2026-12-17T13:43:24.640Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1961133"
+    "qid": "Q1961133",
+    "aliases": [
+      "VCP"
+    ]
   },
   {
     "id": "mk-for-a-european-future",
@@ -128366,12 +129608,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Democratic_Revival"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1717980?oldid=2513367363",
+        "retrievedAt": "2026-12-17T13:43:24.641Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1717980"
+    "qid": "Q1717980",
+    "aliases": [
+      "NDP"
+    ]
   },
   {
     "id": "mk-democratic-union-of-the-vlachs-of-macedo",
@@ -128390,12 +129640,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Union_of_the_Vlachs_of_Macedonia"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q10716525?oldid=1980204266",
+        "retrievedAt": "2026-12-17T13:41:28.345Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q10716525"
+    "qid": "Q10716525",
+    "aliases": [
+      "Democratic Union of the Aromanians of Macedonia",
+      "Democratic Union of Vlachs of Macedonia",
+      "Democratic Union of Aromanians of Macedonia"
+    ]
   },
   {
     "id": "mk-party-of-the-vlachs-of-macedonia",
@@ -128414,12 +129674,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Party_of_the_Vlachs_of_Macedonia"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q109658896?oldid=2574680291",
+        "retrievedAt": "2026-12-17T13:41:28.345Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q109658896"
+    "qid": "Q109658896",
+    "aliases": [
+      "Party of the Vlachs",
+      "Vlach Party",
+      "Party of Aromanians of Macedonia",
+      "Party of Vlachs of Macedonia",
+      "Party of the Aromanians of Macedonia"
+    ]
   },
   {
     "id": "mk-party-for-the-full-emancipation-of-the-r",
@@ -128614,12 +129886,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alliance_of_Democrats_(Poland)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2351138?oldid=2580919096",
+        "retrievedAt": "2026-12-17T13:43:24.643Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2351138"
+    "qid": "Q2351138",
+    "aliases": [
+      "Alliance of Democrats"
+    ]
   },
   {
     "id": "pl-common-powiat",
@@ -128889,12 +130169,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/State_Party_of_Retirees_and_Pensioners"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q3826041?oldid=2569496766",
+        "retrievedAt": "2026-12-17T13:43:24.645Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3826041"
+    "qid": "Q3826041",
+    "aliases": [
+      "National Party of Retirees and Pensioners"
+    ]
   },
   {
     "id": "pl-union-of-war-veterans",
@@ -129200,12 +130488,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_Beyond_Boundaries"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q86673880?oldid=2273874709",
+        "retrievedAt": "2026-12-17T13:41:28.352Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q86673880"
+    "qid": "Q86673880",
+    "aliases": [
+      "United Beyond Divisions"
+    ]
   },
   {
     "id": "pl-volt-poland",
@@ -129279,12 +130575,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/(A)TUA"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q20901233?oldid=2397082039",
+        "retrievedAt": "2026-12-17T13:43:26.432Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q20901233"
+    "qid": "Q20901233",
+    "aliases": [
+      "PURP"
+    ]
   },
   {
     "id": "pt-fazemos",
@@ -129336,12 +130640,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Reconquista_(Portuguese_nationalist_group)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q125956293?oldid=2583467594",
+        "retrievedAt": "2026-12-17T13:43:26.433Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q125956293"
+    "qid": "Q125956293",
+    "aliases": [
+      "Reconquista (Portuguese nationalist group)",
+      "Reconquista Party"
+    ]
   },
   {
     "id": "ro-association-of-italians-of-romania",
@@ -129512,12 +130825,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Federation_of_the_Jewish_Communities_in_Romania"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2053283?oldid=2477504806",
+        "retrievedAt": "2026-12-17T13:43:26.436Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2053283"
+    "qid": "Q2053283",
+    "aliases": [
+      "Federation of the Romanian Jewish Communities"
+    ]
   },
   {
     "id": "ro-forum-of-czechs-in-romania",
@@ -129680,12 +131001,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Union_of_Poles_of_Romania"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2781233?oldid=2477507000",
+        "retrievedAt": "2026-12-17T13:43:26.439Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2781233"
+    "qid": "Q2781233",
+    "aliases": [
+      "UPR",
+      "Union of Poles of Romania"
+    ]
   },
   {
     "id": "ro-union-of-serbs-of-romania",
@@ -129705,12 +131035,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Union_of_Serbs_of_Romania"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q692152?oldid=2477507689",
+        "retrievedAt": "2026-12-17T13:43:26.439Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q692152"
+    "qid": "Q692152",
+    "aliases": [
+      "Democratic Union of Serbs in Romania"
+    ]
   },
   {
     "id": "ro-union-of-the-ukrainians-of-romania",
@@ -129730,12 +131068,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Union_of_the_Ukrainians_of_Romania"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4516806?oldid=2552783778",
+        "retrievedAt": "2026-12-17T13:43:26.439Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q4516806"
+    "qid": "Q4516806",
+    "aliases": [
+      "Union of Ukrainians in Romania"
+    ]
   },
   {
     "id": "ro-aer-pentrufor-romania",
@@ -129848,12 +131194,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Party_for_the_Homeland%2C_Military_and_Police"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q962976?oldid=2552959042",
+        "retrievedAt": "2026-12-17T13:43:26.440Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q962976"
+    "qid": "Q962976",
+    "aliases": [
+      "UNPR"
+    ]
   },
   {
     "id": "ro-new-right",
@@ -130088,12 +131442,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nation_People_Together"
+      },
+      {
+        "label": "Wikidata (CC0) · abbreviation",
+        "url": "https://www.wikidata.org/wiki/Q111938657?oldid=2552807351",
+        "retrievedAt": "2026-12-17T13:41:28.361Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q111938657"
+    "qid": "Q111938657",
+    "abbreviation": "NOI"
   },
   {
     "id": "ro-national-action-league-party",
@@ -130950,12 +132310,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Life_%E2%80%93_National_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q61748110?oldid=2553402892",
+        "retrievedAt": "2026-12-17T13:43:26.446Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q61748110"
+    "qid": "Q61748110",
+    "aliases": [
+      "Život – National Party"
+    ]
   },
   {
     "id": "sk-slovak-democratic-and-christian-union-de",
@@ -131091,12 +132459,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Our_Future_(political_party)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q111376963?oldid=2553403403",
+        "retrievedAt": "2026-12-17T13:43:26.448Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q111376963"
+    "qid": "Q111376963",
+    "aliases": [
+      "SNP"
+    ]
   },
   {
     "id": "si-our-country",
@@ -131216,6 +132592,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Liberal_Democracy_of_Slovenia"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1258672?oldid=2581001053",
+        "retrievedAt": "2026-12-17T13:43:26.450Z"
       }
     ],
     "status": "active",
@@ -131227,6 +132608,9 @@
     ],
     "europeanAffiliations": [
       "ALDE / Alliance of Liberals and Democrats for Europe"
+    ],
+    "aliases": [
+      "LDS"
     ]
   },
   {
@@ -131855,12 +133239,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_November"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q137910611?oldid=2581805611",
+        "retrievedAt": "2026-12-17T13:43:27.911Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q137910611"
+    "qid": "Q137910611",
+    "aliases": [
+      "National Core"
+    ]
   },
   {
     "id": "es-andalusian-left",
@@ -132004,12 +133396,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Proposta_per_les_Illes"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q173240?oldid=2509139557",
+        "retrievedAt": "2026-12-17T13:43:27.912Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q173240"
+    "qid": "Q173240",
+    "aliases": [
+      "Proposal for the Islands"
+    ]
   },
   {
     "id": "es-regionalist-party-of-the-leonese-country",
@@ -132297,12 +133697,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Extremaduran_Coalition"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4891011?oldid=2445032356",
+        "retrievedAt": "2026-12-17T13:43:27.916Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q4891011"
+    "qid": "Q4891011",
+    "aliases": [
+      "PREx-CREx",
+      "Extremadurans"
+    ]
   },
   {
     "id": "es-galician-people-s-front",
@@ -132449,6 +133858,11 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q111449676?oldid=2555632424"
+      },
+      {
+        "label": "Wikidata (CC0) · website",
+        "url": "https://www.wikidata.org/wiki/Q111449676?oldid=2555632424",
+        "retrievedAt": "2026-12-17T13:41:29.847Z"
       }
     ],
     "status": "active",
@@ -132458,7 +133872,8 @@
     "position": "centre-left",
     "aliases": [
       "تحالف المناخ (السويد)"
-    ]
+    ],
+    "website": "https://klimatalliansen.nu/"
   },
   {
     "id": "se-european-workers-party",
@@ -132869,12 +134284,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Party_of_Christian_Socialists"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q55635449?oldid=2553400100",
+        "retrievedAt": "2026-12-17T13:41:29.850Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q55635449"
+    "qid": "Q55635449",
+    "aliases": [
+      "Party of Christian Socialists"
+    ]
   },
   {
     "id": "ua-social-democratic-party-of-ukraine",
@@ -132999,12 +134422,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Spade_(political_party)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q18346923?oldid=2553399890",
+        "retrievedAt": "2026-12-17T13:43:27.922Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q18346923"
+    "qid": "Q18346923",
+    "aliases": [
+      "Spade",
+      "All-Ukrainian Agrarian Association \"Spade\"",
+      "People's Initiative"
+    ]
   },
   {
     "id": "ua-democratic-party-of-ukraine",
@@ -133147,12 +134580,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hromada_(political_party)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1984877?oldid=2553399436",
+        "retrievedAt": "2026-12-17T13:43:27.924Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1984877"
+    "qid": "Q1984877",
+    "aliases": [
+      "All-Ukrainian Association \"Community\""
+    ]
   },
   {
     "id": "ua-christian-democratic-union",
@@ -133207,12 +134648,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Axe"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q56367550?oldid=2553400098",
+        "retrievedAt": "2026-12-17T13:43:27.924Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q56367550"
+    "qid": "Q56367550",
+    "aliases": [
+      "Demokratychna Sokyra"
+    ]
   },
   {
     "id": "ua-5-10",
@@ -133311,12 +134760,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Aktsent"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4110165?oldid=2553399368",
+        "retrievedAt": "2026-12-17T13:43:27.926Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q4110165"
+    "qid": "Q4110165",
+    "aliases": [
+      "Viche"
+    ]
   },
   {
     "id": "ua-volt-ukraine",
@@ -133415,6 +134872,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Organisation_of_Ukrainian_Nationalists"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q844787?oldid=2566532142",
+        "retrievedAt": "2026-12-17T13:43:29.319Z"
       }
     ],
     "status": "active",
@@ -133423,6 +134885,9 @@
     "qid": "Q844787",
     "internationalAffiliations": [
       "WLFD / World League for Freedom and Democracy"
+    ],
+    "aliases": [
+      "OUN"
     ]
   },
   {
@@ -133528,12 +134993,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alliance_for_Workers'_Liberty"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2838234?oldid=2549845760",
+        "retrievedAt": "2026-12-17T13:43:29.321Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2838234"
+    "qid": "Q2838234",
+    "aliases": [
+      "The Alliance for Workers' Liberty",
+      "AWL",
+      "Workers' Liberty"
+    ]
   },
   {
     "id": "gb-britain-first",
@@ -133627,12 +135102,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Party_(UK)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q3402978?oldid=2489047798",
+        "retrievedAt": "2026-12-17T13:43:29.322Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3402978"
+    "qid": "Q3402978",
+    "aliases": [
+      "Christian Party \"Proclaiming Christ's Lordship\"",
+      "Welsh Christian Party"
+    ]
   },
   {
     "id": "gb-christian-peoples-alliance",
@@ -133714,12 +135198,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/The_Common_Good_(political_party)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q7727009?oldid=2198199644",
+        "retrievedAt": "2026-12-17T13:43:29.323Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q7727009"
+    "qid": "Q7727009",
+    "aliases": [
+      "Common Good"
+    ]
   },
   {
     "id": "gb-communist-party-of-ireland",
@@ -133837,12 +135329,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Front_(UK)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q158093?oldid=2517896243",
+        "retrievedAt": "2026-12-17T13:43:29.324Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q158093"
+    "qid": "Q158093",
+    "aliases": [
+      "National Front"
+    ]
   },
   {
     "id": "gb-national-liberal-party",
@@ -133894,12 +135394,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/North_East_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q21061549?oldid=2196755195",
+        "retrievedAt": "2026-12-17T13:43:29.325Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q21061549"
+    "qid": "Q21061549",
+    "aliases": [
+      "The North East Party"
+    ]
   },
   {
     "id": "gb-northern-independence-party",
@@ -133972,12 +135480,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Peace_Party_(UK)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q7157418?oldid=2472593059",
+        "retrievedAt": "2026-12-17T13:43:29.327Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q7157418"
+    "qid": "Q7157418",
+    "aliases": [
+      "The Peace Party - Non-violence, Justice, Environment",
+      "Pacifist Party"
+    ]
   },
   {
     "id": "gb-pirate-party",
@@ -134066,12 +135583,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_Party_of_Britain_(Marxist%E2%80%93Leninist)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q7318765?oldid=2514953368",
+        "retrievedAt": "2026-12-17T13:43:29.327Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q7318765"
+    "qid": "Q7318765",
+    "aliases": [
+      "Revolutionary Communist Party of Britain"
+    ]
   },
   {
     "id": "gb-scottish-libertarian-party",
@@ -134148,6 +135673,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Volt_UK"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q106972260?oldid=2487363297",
+        "retrievedAt": "2026-12-17T13:43:29.328Z"
       }
     ],
     "status": "active",
@@ -134160,7 +135690,8 @@
     "aliases": [
       "Volt Scotland",
       "Volt Wales",
-      "Volt Northern Ireland"
+      "Volt Northern Ireland",
+      "Volt United Kingdom"
     ]
   },
   {
@@ -134263,12 +135794,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Yoruba_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q126435136?oldid=2316012643",
+        "retrievedAt": "2026-12-17T13:41:29.851Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q126435136"
+    "qid": "Q126435136",
+    "aliases": [
+      "The Yoruba Party",
+      "Yoruba Party"
+    ]
   },
   {
     "id": "gb-nir-ff",
@@ -135112,12 +136652,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Maoist_Communist_Party_(Turkey)"
+      },
+      {
+        "label": "Wikidata (CC0) · abbreviation",
+        "url": "https://www.wikidata.org/wiki/Q6028497?oldid=2518797001",
+        "retrievedAt": "2026-12-17T13:43:29.332Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q6028497"
+    "qid": "Q6028497",
+    "abbreviation": "MKP"
   },
   {
     "id": "tr-dhkp-c",
@@ -135237,12 +136783,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Workers_Revolutionary_Party_(UK)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4051005?oldid=2453981923",
+        "retrievedAt": "2026-12-17T13:43:29.334Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q4051005"
+    "qid": "Q4051005",
+    "aliases": [
+      "Socialist Labour League"
+    ]
   },
   {
     "id": "tr-devrim-partisi",
@@ -135268,12 +136822,21 @@
       {
         "label": "Wikipedia",
         "url": "https://tr.wikipedia.org/wiki/Devrim_Partisi"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q114869868?oldid=2464178513",
+        "retrievedAt": "2026-12-17T13:43:29.334Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q114869868"
+    "qid": "Q114869868",
+    "aliases": [
+      "The Movement of Revolution",
+      "The Party of Revolution"
+    ]
   },
   {
     "id": "tr-antikapitalist",

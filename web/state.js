@@ -11,18 +11,20 @@ export const defaults = Object.freeze({
 });
 
 export function newMap(name = 'Untitled map') {
-  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 1 };
+  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 2 };
 }
 
 export function migrateRegionSelections(map) {
-  if (map.regionSchema === 1) return map;
-  const scope = map.nationalScopes?.FR;
-  for (const [previous, added] of [['FR-NAQ', 'FR-64'], ['FR-OCC', 'FR-66']]) {
+  if (map.regionSchema === 2) return map;
+  const splits = [['CH-0', 'CH-ZG']];
+  if (map.regionSchema !== 1) splits.push(['FR-NAQ', 'FR-64'], ['FR-OCC', 'FR-66']);
+  for (const [previous, added] of splits) {
+    const scope = map.nationalScopes?.[previous.split('-')[0]];
     if (map.selections[previous]) map.selections[added] ??= map.selections[previous];
     if (map.styles?.[previous]) map.styles[added] ??= { ...map.styles[previous] };
     if (scope?.includes(previous) && !scope.includes(added)) scope.push(added);
   }
-  map.regionSchema = 1;
+  map.regionSchema = 2;
   return map;
 }
 

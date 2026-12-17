@@ -8,7 +8,13 @@
     "abbreviation": "GOP",
     "aliases": [
       "Grand Old Party",
-      "Republicans"
+      "Republicans",
+      "Republican Party of the United States",
+      "Republican Party (United States)",
+      "United States Republican Party",
+      "American Republican Party",
+      "US Republican Party",
+      "The Republicans"
     ],
     "color": "#E81B23",
     "founded": "1854",
@@ -59,6 +65,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Republican_Party_(United_States)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q29468?oldid=2576837705",
+        "retrievedAt": "2026-12-17T13:43:30.716Z"
       }
     ],
     "status": "active",
@@ -77,7 +88,16 @@
     "abbreviation": "DEM",
     "aliases": [
       "Democrats",
-      "DNC"
+      "DNC",
+      "Democrat",
+      "Democratic Party (United States)",
+      "Dems",
+      "American Democratic Party",
+      "Democratic Party of the United States",
+      "United States Democratic Party",
+      "US Democratic Party",
+      "U.S. Democratic Party",
+      "The Democrats"
     ],
     "color": "#0015BC",
     "founded": "1828",
@@ -124,6 +144,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Party_(United_States)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q29552?oldid=2581973154",
+        "retrievedAt": "2026-12-17T13:43:30.716Z"
       }
     ],
     "status": "active",
@@ -179,7 +204,11 @@
     "englishName": "Green Party of the United States",
     "abbreviation": "GPUS",
     "aliases": [
-      "Green Party"
+      "Green Party",
+      "the Green Party",
+      "American Green Party",
+      "Green Party (United States)",
+      "Green Party (United States of America)"
     ],
     "color": "#17AA5C",
     "founded": "2001",
@@ -207,17 +236,23 @@
     ],
     "website": "https://www.gp.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/Green_Party_of_the_United_States",
-    "qid": "Q504556",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Green_Party_of_the_United_States"
+      },
+      {
+        "label": "Wikidata (CC0) · identity, aliases",
+        "url": "https://www.wikidata.org/wiki/Q849158?oldid=2565663001",
+        "retrievedAt": "2026-12-17T13:44:56.898Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "notes": "Historical associate member of the São Paulo Forum."
+    "notes": "Historical associate member of the São Paulo Forum.",
+    "contextQid": "Q504556",
+    "qid": "Q849158"
   },
   {
     "id": "us-cp",
@@ -455,7 +490,6 @@
     "internationalAffiliations": [],
     "website": "https://www.nolabels.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/No_Labels",
-    "qid": "Q7044225",
     "sources": [
       {
         "label": "Wikipedia",
@@ -464,7 +498,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q7044225"
   },
   {
     "id": "us-reform",
@@ -517,16 +552,25 @@
     "internationalAffiliations": [],
     "website": "https://www.theallianceparty.com/",
     "wikipedia": "https://en.wikipedia.org/wiki/Alliance_Party_(United_States)",
-    "qid": "Q60769386",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alliance_Party_(United_States)"
+      },
+      {
+        "label": "Wikidata (CC0) · identity, aliases",
+        "url": "https://www.wikidata.org/wiki/Q96371808?oldid=2438040518",
+        "retrievedAt": "2026-12-17T13:44:56.902Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q60769386",
+    "qid": "Q96371808",
+    "aliases": [
+      "The Alliance Party"
+    ]
   },
   {
     "id": "us-sa",
@@ -707,16 +751,22 @@
     "internationalAffiliations": [],
     "website": "https://www.workers.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/Workers_World_Party",
-    "qid": "Q1933772",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Workers_World_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q546903?oldid=2518374155",
+        "retrievedAt": "2026-12-17T13:44:56.906Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q1933772",
+    "qid": "Q546903"
   },
   {
     "id": "us-fsp",
@@ -741,7 +791,6 @@
     ],
     "website": "https://socialism.com/",
     "wikipedia": "https://en.wikipedia.org/wiki/Freedom_Socialist_Party",
-    "qid": "Q5500643",
     "sources": [
       {
         "label": "Wikipedia",
@@ -750,7 +799,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q5500643"
   },
   {
     "id": "us-rcp",
@@ -870,16 +920,22 @@
     "internationalAffiliations": [],
     "website": "https://www.prohibitionparty.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/Prohibition_Party",
-    "qid": "Q1468356",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Prohibition_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q515856?oldid=2543419457",
+        "retrievedAt": "2026-12-17T13:44:56.908Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q1468356",
+    "qid": "Q515856"
   },
   {
     "id": "us-unity",
@@ -897,16 +953,22 @@
     "internationalAffiliations": [],
     "website": "https://unityparty.us/",
     "wikipedia": "https://en.wikipedia.org/wiki/Unity_Party_of_America",
-    "qid": "Q7893787",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Unity_Party_of_America"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q7893805?oldid=2071735785",
+        "retrievedAt": "2026-12-17T13:44:56.908Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q7893787",
+    "qid": "Q7893805"
   },
   {
     "id": "us-rca",
@@ -1004,7 +1066,6 @@
     ],
     "website": "https://www.americanpartyoflabor.com/",
     "wikipedia": "https://en.wikipedia.org/wiki/American_Party_of_Labor",
-    "qid": "Q16146601",
     "sources": [
       {
         "label": "Wikipedia",
@@ -1013,7 +1074,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q16146601"
   },
   {
     "id": "us-pcusa",
@@ -1423,12 +1485,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Progressive_Labor_Party_(United_States)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q7248756?oldid=2377430168",
+        "retrievedAt": "2026-12-17T13:43:33.440Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q7248756"
+    "qid": "Q7248756",
+    "aliases": [
+      "Progressive Labor Party (United States)"
+    ]
   },
   {
     "id": "us-socact",
@@ -1564,7 +1634,10 @@
     "aliases": [
       "Parti libéral du Canada",
       "Liberals",
-      "PLC"
+      "PLC",
+      "Canadian Liberal Party",
+      "Canadian Liberals",
+      "Grits"
     ],
     "color": "#D71920",
     "founded": "1867",
@@ -1609,6 +1682,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Liberal_Party_of_Canada"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q138345?oldid=2582875811",
+        "retrievedAt": "2026-12-17T13:43:33.442Z"
       }
     ],
     "status": "active",
@@ -1748,7 +1826,9 @@
     "abbreviation": "NDP",
     "aliases": [
       "Nouveau Parti démocratique",
-      "NPD"
+      "NPD",
+      "New Democratic Party of Canada",
+      "New Democrats"
     ],
     "color": "#F37021",
     "founded": "1961",
@@ -1795,6 +1875,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/New_Democratic_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q130765?oldid=2576038269",
+        "retrievedAt": "2026-12-17T13:43:33.443Z"
       }
     ],
     "status": "active",
@@ -1900,16 +1985,22 @@
     ],
     "website": "https://www.peoplespartyofcanada.ca/",
     "wikipedia": "https://en.wikipedia.org/wiki/People%27s_Party_of_Canada",
-    "qid": "Q56611420",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Party_of_Canada"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q56612740?oldid=2501944408",
+        "retrievedAt": "2026-12-17T13:44:56.912Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q56611420",
+    "qid": "Q56612740"
   },
   {
     "id": "ca-chp",
@@ -1932,16 +2023,22 @@
     "internationalAffiliations": [],
     "website": "https://www.chp.ca/",
     "wikipedia": "https://en.wikipedia.org/wiki/Christian_Heritage_Party_of_Canada",
-    "qid": "Q1080054",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Heritage_Party_of_Canada"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q3366294?oldid=2501943961",
+        "retrievedAt": "2026-12-17T13:44:59.692Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q1080054",
+    "qid": "Q3366294"
   },
   {
     "id": "ca-communist",
@@ -1951,7 +2048,13 @@
     "englishName": "Communist Party of Canada",
     "abbreviation": "CPC-PCC",
     "aliases": [
-      "Parti communiste du Canada"
+      "Parti communiste du Canada",
+      "CPC",
+      "PCC",
+      "Workers' Party of Canada",
+      "Labour-Progressive Party",
+      "Canadian Communist Party",
+      "Cecil-Ross Society"
     ],
     "color": "#CC0000",
     "founded": "1921",
@@ -1967,16 +2070,22 @@
     ],
     "website": "https://communist-party.ca/",
     "wikipedia": "https://en.wikipedia.org/wiki/Communist_Party_of_Canada",
-    "qid": "Q1120545",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Canada"
+      },
+      {
+        "label": "Wikidata (CC0) · identity, aliases",
+        "url": "https://www.wikidata.org/wiki/Q2160378?oldid=2549973517",
+        "retrievedAt": "2026-12-17T13:44:59.693Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q1120545",
+    "qid": "Q2160378"
   },
   {
     "id": "ca-mlpc",
@@ -2355,16 +2464,25 @@
     ],
     "website": "https://socialist.ca/",
     "wikipedia": "https://en.wikipedia.org/wiki/International_Socialists_(Canada)",
-    "qid": "Q6053445",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/International_Socialists_(Canada)"
+      },
+      {
+        "label": "Wikidata (CC0) · identity, aliases",
+        "url": "https://www.wikidata.org/wiki/Q6053301?oldid=2277674254",
+        "retrievedAt": "2026-12-17T13:44:59.696Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q6053445",
+    "qid": "Q6053301",
+    "aliases": [
+      "International Socialists (Canada)"
+    ]
   },
   {
     "id": "ca-salt",
@@ -2707,16 +2825,26 @@
     ],
     "website": "https://pnppr.com/",
     "wikipedia": "https://en.wikipedia.org/wiki/New_Progressive_Party_(Puerto_Rico)",
-    "qid": "Q1414189",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/New_Progressive_Party_(Puerto_Rico)"
+      },
+      {
+        "label": "Wikidata (CC0) · identity, aliases",
+        "url": "https://www.wikidata.org/wiki/Q1076562?oldid=2575753732",
+        "retrievedAt": "2026-12-17T13:44:59.698Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q1414189",
+    "qid": "Q1076562",
+    "aliases": [
+      "NPP",
+      "New Progressive Party of Puerto Rico"
+    ]
   },
   {
     "id": "pr-pip",
@@ -2820,16 +2948,22 @@
     ],
     "website": "https://ppdpr.net/",
     "wikipedia": "https://en.wikipedia.org/wiki/Popular_Democratic_Party_(Puerto_Rico)",
-    "qid": "Q1465830",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Popular_Democratic_Party_(Puerto_Rico)"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q199319?oldid=2517442351",
+        "retrievedAt": "2026-12-17T13:44:59.699Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q1465830",
+    "qid": "Q199319"
   },
   {
     "id": "pr-pd",
@@ -3183,13 +3317,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Independence_Party_of_Alberta"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4711751?oldid=2300543719",
+        "retrievedAt": "2026-12-17T13:43:33.453Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q4711751",
-    "website": "https://albertaindependence.ca/"
+    "website": "https://albertaindependence.ca/",
+    "aliases": [
+      "Alberta Independence Party"
+    ]
   },
   {
     "id": "ca-ab-wlc",
@@ -3249,7 +3391,7 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q18977720"
+    "contextQid": "Q18977720"
   },
   {
     "id": "ca-ab-rp",
@@ -3357,8 +3499,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q16201511",
-    "website": "http://www.elections.bc.ca/index.php/can/polparties/"
+    "website": "http://www.elections.bc.ca/index.php/can/polparties/",
+    "contextQid": "Q16201511"
   },
   {
     "id": "ca-bc-cope",
@@ -3684,13 +3826,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/None_of_the_Above_Direct_Democracy_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q17111035?oldid=2245097951",
+        "retrievedAt": "2026-12-17T13:43:35.432Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q17111035",
-    "website": "https://nota.ca"
+    "website": "https://nota.ca",
+    "aliases": [
+      "None of the Above Party of Ontario"
+    ]
   },
   {
     "id": "ca-on-northern",
@@ -3851,16 +4001,22 @@
     "internationalAffiliations": [],
     "website": "https://quebecsolidaire.net/",
     "wikipedia": "https://en.wikipedia.org/wiki/Qu%C3%A9bec_solidaire",
-    "qid": "Q1577807",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Qu%C3%A9bec_solidaire"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q2660011?oldid=2488177271",
+        "retrievedAt": "2026-12-17T13:44:59.703Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q1577807",
+    "qid": "Q2660011"
   },
   {
     "id": "ca-qc-pq",
@@ -3887,16 +4043,25 @@
     ],
     "website": "https://pq.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/Parti_Qu%C3%A9b%C3%A9cois",
-    "qid": "Q951197",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Parti_Qu%C3%A9b%C3%A9cois"
+      },
+      {
+        "label": "Wikidata (CC0) · identity, aliases",
+        "url": "https://www.wikidata.org/wiki/Q950356?oldid=2559849045",
+        "retrievedAt": "2026-12-17T13:44:59.703Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q951197",
+    "qid": "Q950356",
+    "aliases": [
+      "Péquistes"
+    ]
   },
   {
     "id": "ca-qc-canadian",
@@ -4137,13 +4302,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Saskatchewan_United_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q115551807?oldid=2395575215",
+        "retrievedAt": "2026-12-17T13:43:35.436Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q115551807",
-    "website": "https://saskunited.ca/"
+    "website": "https://saskunited.ca/",
+    "aliases": [
+      "Saskatchewan United"
+    ]
   },
   {
     "id": "ca-sk-buffalo",
@@ -4372,16 +4545,25 @@
     "internationalAffiliations": [],
     "website": "https://www.aipca.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/American_Independent_Party",
-    "qid": "Q465067",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/American_Independent_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · identity, aliases",
+        "url": "https://www.wikidata.org/wiki/Q465099?oldid=2550001865",
+        "retrievedAt": "2026-12-17T13:44:59.706Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q465067",
+    "qid": "Q465099",
+    "aliases": [
+      "AIP"
+    ]
   },
   {
     "id": "us-ca-pfp",
@@ -4405,16 +4587,22 @@
     "internationalAffiliations": [],
     "website": "https://www.peaceandfreedom.org/",
     "wikipedia": "https://en.wikipedia.org/wiki/Peace_and_Freedom_Party",
-    "qid": "Q2586675",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Peace_and_Freedom_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q3098914?oldid=2535691692",
+        "retrievedAt": "2026-12-17T13:44:59.706Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q2586675",
+    "qid": "Q3098914"
   },
   {
     "id": "us-ca-cnp",
@@ -4782,8 +4970,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q47486132",
-    "website": "https://wtop.com/maryland/2022/07/md-gov-results-9-dems-vying-for-nomination-trump-looms-large-in-gop-race/"
+    "website": "https://wtop.com/maryland/2022/07/md-gov-results-9-dems-vying-for-nomination-trump-looms-large-in-gop-race/",
+    "contextQid": "Q47486132"
   },
   {
     "id": "us-ma-grp",
@@ -5015,13 +5203,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Grassroots%E2%80%93Legalize_Cannabis_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q106726853?oldid=2544643758",
+        "retrievedAt": "2026-12-17T13:43:35.445Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q106726853",
-    "website": "http://www.grassrootsparty.net"
+    "website": "http://www.grassrootsparty.net",
+    "aliases": [
+      "G—LC",
+      "Grassroots"
+    ]
   },
   {
     "id": "us-nv-iap",
@@ -5167,13 +5364,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Independence_Party_of_New_York"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q6016157?oldid=2029449944",
+        "retrievedAt": "2026-12-17T13:43:35.447Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q6016157",
-    "website": "http://www.independencepartyny.com/"
+    "website": "http://www.independencepartyny.com/",
+    "aliases": [
+      "Independence Fusion Party"
+    ]
   },
   {
     "id": "us-nd-demnpl",
@@ -5579,13 +5784,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Green_Mountain_Peace_and_Justice_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q6542163?oldid=2501944510",
+        "retrievedAt": "2026-12-17T13:43:37.084Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q6542163",
-    "website": "https://www.libertyunionparty.org/"
+    "website": "https://www.libertyunionparty.org/",
+    "aliases": [
+      "LUP"
+    ]
   },
   {
     "id": "us-wv-mp",
@@ -5656,13 +5869,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Party_of_the_Virgin_Islands"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1562850?oldid=2542554011",
+        "retrievedAt": "2026-12-17T13:43:37.085Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q1562850",
-    "website": "https://democraticpartyvi.org/"
+    "website": "https://democraticpartyvi.org/",
+    "aliases": [
+      "US Virgin Islands Democrats",
+      "U.S. Virgin Islands Democratic Party",
+      "V.I. Democratic Party"
+    ]
   },
   {
     "id": "vi-icm",
@@ -5881,13 +6104,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_Guadeloupe,_Solidary_and_Responsible"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2182920?oldid=2343057354",
+        "retrievedAt": "2026-12-17T13:43:37.086Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q2182920",
-    "website": "https://europeelects.eu/france/"
+    "website": "https://europeelects.eu/france/",
+    "aliases": [
+      "United Guadeloupe, Socialism and Facts",
+      "United Guadeloupe, Socialism and Realities",
+      "United Guadeloupe"
+    ]
   },
   {
     "id": "gp-ps",
@@ -6010,13 +6243,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Union_for_the_Liberation_of_Guadeloupe"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q3064795?oldid=2343057180",
+        "retrievedAt": "2026-12-17T13:43:37.087Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q3064795",
-    "website": "https://la1ere.francetvinfo.fr/guadeloupe/gaston-samut-nouveau-secretaire-general-uplg-584289.html"
+    "website": "https://la1ere.francetvinfo.fr/guadeloupe/gaston-samut-nouveau-secretaire-general-uplg-584289.html",
+    "aliases": [
+      "Union Populaire pour la Liberation de Guadeloupe"
+    ]
   },
   {
     "id": "gp-rn",
@@ -7357,13 +7598,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Democratic_Party_(British_Virgin_Islands)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q6972226?oldid=1549611022",
+        "retrievedAt": "2026-12-17T13:43:37.093Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q6972226",
-    "website": "https://www.bvi.gov.vg/bios/honourable-marlon-penn-mha?width%3D90%2525%26height%3D90%2525%26inline%3Dtrue="
+    "website": "https://www.bvi.gov.vg/bios/honourable-marlon-penn-mha?width%3D90%2525%26height%3D90%2525%26inline%3Dtrue=",
+    "aliases": [
+      "Partido Nacional Demócrata"
+    ]
   },
   {
     "id": "vg-pu",
@@ -7394,7 +7643,6 @@
         "seats": 1
       }
     ],
-    "wikipedia": "https://en.wikipedia.org/wiki/Progressives_United",
     "sources": [
       {
         "label": "Wikipedia",
@@ -7404,7 +7652,10 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q59220630"
+    "contextQid": "Q59220630",
+    "sourceNotes": [
+      "The linked article is a background reference and does not identify this party."
+    ]
   },
   {
     "id": "ai-auf",
@@ -7486,13 +7737,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Anguilla_Progressive_Movement"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4763979?oldid=2501944123",
+        "retrievedAt": "2026-12-17T13:43:37.093Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q4763979",
-    "website": "https://www.voteapm.com/"
+    "website": "https://www.voteapm.com/",
+    "aliases": [
+      "Anguilla United Movement"
+    ]
   },
   {
     "id": "ai-app",
@@ -8225,13 +8484,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Partido_MAN"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2370694?oldid=2551352858",
+        "retrievedAt": "2026-12-17T13:43:37.099Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q2370694",
-    "website": "http://www.partidoman.org/new/"
+    "website": "http://www.partidoman.org/new/",
+    "aliases": [
+      "New Antilles Movement"
+    ]
   },
   {
     "id": "cw-tpk",
@@ -8764,13 +9031,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bonaire_People%27s_Movement"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q97771215?oldid=2549855051",
+        "retrievedAt": "2026-12-17T13:43:38.568Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q97771215",
-    "website": "https://bes-reporter.com/index.php/2019/05/28/d66-wins-in-electoral-college-bonaire/"
+    "website": "https://bes-reporter.com/index.php/2019/05/28/d66-wins-in-electoral-college-bonaire/",
+    "aliases": [
+      "Movement of Bonaire People"
+    ]
   },
   {
     "id": "bq-pdb",
@@ -9421,16 +9696,22 @@
     ],
     "website": "https://www.partidoverde.org.mx/",
     "wikipedia": "https://en.wikipedia.org/wiki/Ecologist_Green_Party_of_Mexico",
-    "qid": "Q1570921",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ecologist_Green_Party_of_Mexico"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q383718?oldid=2563150765",
+        "retrievedAt": "2026-12-17T13:45:01.527Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q1570921",
+    "qid": "Q383718"
   },
   {
     "id": "mx-pt",
@@ -9670,16 +9951,22 @@
     ],
     "website": "https://www.prd.org.mx/",
     "wikipedia": "https://en.wikipedia.org/wiki/Party_of_the_Democratic_Revolution",
-    "qid": "Q829892",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Party_of_the_Democratic_Revolution"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q767010?oldid=2563150012",
+        "retrievedAt": "2026-12-17T13:45:01.529Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "contextQid": "Q829892",
+    "qid": "Q767010"
   },
   {
     "id": "mx-pes",
@@ -10670,13 +10957,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda_Labour_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1277738?oldid=2549933723",
+        "retrievedAt": "2026-12-17T13:43:38.577Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q1277738",
-    "website": "https://ablpantigua.com/"
+    "website": "https://ablpantigua.com/",
+    "aliases": [
+      "Antigua Labour Party",
+      "ALP",
+      "Antigua Labour Party, \"ALP\""
+    ]
   },
   {
     "id": "ag-upp",
@@ -10889,13 +11186,25 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis_Labour_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q250738?oldid=2539070123",
+        "retrievedAt": "2026-12-17T13:43:38.579Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q250738",
-    "website": "http://www.sknlabourparty.com"
+    "website": "http://www.sknlabourparty.com",
+    "aliases": [
+      "Saint Kitts-Nevis Labour Party",
+      "St Kitts Workers' League",
+      "Saint Kitts Workers' League",
+      "St Kitts-Nevis-Anguilla Labour Party",
+      "Saint Kitts-Nevis-Anguilla Labour Party"
+    ]
   },
   {
     "id": "kn-ccm",
@@ -11690,13 +11999,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Barbados_Labour_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q740420?oldid=2563870227",
+        "retrievedAt": "2026-12-17T13:43:38.585Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q740420",
-    "website": "https://www.blp.org.bb"
+    "website": "https://www.blp.org.bb",
+    "aliases": [
+      "Bees"
+    ]
   },
   {
     "id": "bb-dlp",
@@ -11737,13 +12054,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Labour_Party_(Barbados)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q956182?oldid=2501944897",
+        "retrievedAt": "2026-12-17T13:43:38.585Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q956182",
-    "website": "https://dlpbds.org/"
+    "website": "https://dlpbds.org/",
+    "aliases": [
+      "Dems"
+    ]
   },
   {
     "id": "bb-app",
@@ -12887,12 +13212,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Social_Democratic_Co-ordination_of_Cuba"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q7550523?oldid=2265922727",
+        "retrievedAt": "2026-12-17T13:41:31.318Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q7550523"
+    "qid": "Q7550523",
+    "aliases": [
+      "Cuban Social-Democratic Coordinator"
+    ]
   },
   {
     "id": "cu-arco",
@@ -13288,8 +13621,8 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q5255657",
-    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_National_Alliance_(Bahamas)"
+    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_National_Alliance_(Bahamas)",
+    "contextQid": "Q5255657"
   },
   {
     "id": "bs-ucp",
@@ -13317,7 +13650,12 @@
     ],
     "regions": [],
     "englishName": "United Coalition Party",
-    "sources": [],
+    "sources": [
+      {
+        "label": "2021 Bahamian general election · election reference",
+        "url": "https://en.wikipedia.org/wiki/2021_Bahamian_general_election"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -13347,7 +13685,12 @@
     ],
     "regions": [],
     "englishName": "Kingdom Government Movement",
-    "sources": [],
+    "sources": [
+      {
+        "label": "2021 Bahamian general election · election reference",
+        "url": "https://en.wikipedia.org/wiki/2021_Bahamian_general_election"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -13557,7 +13900,12 @@
     "website": "https://www.jppja.com/",
     "regions": [],
     "englishName": "Jamaica Progressive Party",
-    "sources": [],
+    "sources": [
+      {
+        "label": "2025 Jamaican general election · election reference",
+        "url": "https://en.wikipedia.org/wiki/2025_Jamaican_general_election"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -13588,7 +13936,12 @@
     "website": "https://www.uicjamaica.com/",
     "regions": [],
     "englishName": "United Independents' Congress of Jamaica",
-    "sources": [],
+    "sources": [
+      {
+        "label": "2025 Jamaican general election · election reference",
+        "url": "https://en.wikipedia.org/wiki/2025_Jamaican_general_election"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
@@ -13708,12 +14061,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Modern_Revolutionary_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q17515858?oldid=2501000632",
+        "retrievedAt": "2026-12-17T13:43:39.868Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q17515858"
+    "qid": "Q17515858",
+    "aliases": [
+      "Major Revolutionary Party"
+    ]
   },
   {
     "id": "do-fp",
@@ -13820,6 +14181,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Dominican_Liberation_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2511535?oldid=2564642341",
+        "retrievedAt": "2026-12-17T13:43:39.868Z"
       }
     ],
     "status": "active",
@@ -13829,6 +14195,9 @@
     "internationalAffiliations": [
       "FSP / São Paulo Forum",
       "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean"
+    ],
+    "aliases": [
+      "Party of the Dominican Liberation"
     ]
   },
   {
@@ -14196,12 +14565,27 @@
       }
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "2024 Dominican Republic general election · election reference",
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+      },
+      {
+        "label": "2020 Dominican Republic general election · election reference",
+        "url": "https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election"
+      },
+      {
+        "label": "Background reference",
+        "url": "https://en.wikipedia.org/wiki/Liberal_Reformist_Party"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q102319185",
-    "wikipedia": "https://en.wikipedia.org/wiki/Liberal_Reformist_Party"
+    "contextQid": "Q102319185",
+    "sourceNotes": [
+      "The linked article is a background reference and does not identify this party."
+    ]
   },
   {
     "id": "do-pqdc",
@@ -14241,6 +14625,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Quisqueyano_Christian_Democratic_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · website, aliases",
+        "url": "https://www.wikidata.org/wiki/Q25406051?oldid=2552573188",
+        "retrievedAt": "2026-12-17T13:41:31.320Z"
       }
     ],
     "status": "active",
@@ -14251,6 +14640,10 @@
       "IDU / International Democracy Union",
       "UPLA / Union of Latin American Parties",
       "PN / Patriots Network"
+    ],
+    "website": "http://www.pqdc.org/",
+    "aliases": [
+      "PQCD"
     ]
   },
   {
@@ -14286,7 +14679,12 @@
       }
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "2024 Dominican Republic general election · election reference",
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -14328,6 +14726,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Citizen_Will_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q6971514?oldid=1412902675",
+        "retrievedAt": "2026-12-17T13:43:39.871Z"
       }
     ],
     "status": "active",
@@ -14337,6 +14740,9 @@
     "website": "https://pnvc.org/",
     "internationalAffiliations": [
       "ODCA / Christian Democrat Organization of America"
+    ],
+    "aliases": [
+      "National Civic Veterans Party"
     ]
   },
   {
@@ -14622,7 +15028,12 @@
       }
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "2024 Dominican Republic general election · election reference",
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -14651,7 +15062,12 @@
       }
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "2024 Dominican Republic general election · election reference",
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -14954,6 +15370,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Haitian_T%C3%A8t_Kale_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q21207600?oldid=2453527740",
+        "retrievedAt": "2026-12-17T13:43:39.874Z"
       }
     ],
     "status": "active",
@@ -14961,7 +15382,10 @@
     "quality": "curated",
     "qid": "Q21207600",
     "website": "http://phtk.ht/",
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "aliases": [
+      "Tèt Kale"
+    ]
   },
   {
     "id": "ht-verite",
@@ -15457,7 +15881,16 @@
       }
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "2015–16 Haitian parliamentary election (Chamber of Deputies) · election reference",
+        "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "label": "2016–17 Haitian Senate election (one-third renewal) · election reference",
+        "url": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Haitian_Senate_election"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
@@ -15540,7 +15973,12 @@
       }
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "2015–16 Haitian parliamentary election (Chamber of Deputies) · election reference",
+        "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
@@ -15653,7 +16091,16 @@
       }
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "2015–16 Haitian parliamentary election (Chamber of Deputies) · election reference",
+        "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Haitian_parliamentary_election"
+      },
+      {
+        "label": "2016–17 Haitian Senate election (one-third renewal) · election reference",
+        "url": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Haitian_Senate_election"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
@@ -16317,7 +16764,12 @@
       }
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "2026 Costa Rican general election · election reference",
+        "url": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -16346,7 +16798,12 @@
       }
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "2026 Costa Rican general election · election reference",
+        "url": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -16816,13 +17273,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Realizing_Goals"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q106319619?oldid=2462920543",
+        "retrievedAt": "2026-12-17T13:43:41.311Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q106319619",
-    "website": "https://somosrmpa.com/"
+    "website": "https://somosrmpa.com/",
+    "aliases": [
+      "Arrastrados"
+    ]
   },
   {
     "id": "pa-vamos",
@@ -17030,6 +17495,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paname%C3%B1ista_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q628468?oldid=2446370663",
+        "retrievedAt": "2026-12-17T13:43:41.312Z"
       }
     ],
     "status": "active",
@@ -17040,6 +17510,12 @@
     "internationalAffiliations": [
       "CDI / Centrist Democrat International",
       "ODCA / Christian Democrat Organization of America"
+    ],
+    "aliases": [
+      "National Revolutionary Party",
+      "Arnulfista Party",
+      "Authentic Panameñista Party",
+      "Panamanian Party"
     ]
   },
   {
@@ -17130,6 +17606,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Party_(Panama)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2732443?oldid=2454084731",
+        "retrievedAt": "2026-12-17T13:43:41.313Z"
       }
     ],
     "status": "active",
@@ -17139,6 +17620,9 @@
     "website": "http://partidopopular.com.pa/",
     "formerNames": [
       "Partido Demócrata Cristiano"
+    ],
+    "aliases": [
+      "Christian Democratic Party of Panama"
     ]
   },
   {
@@ -17455,7 +17939,8 @@
     "englishName": "People's United Party",
     "abbreviation": "PUP",
     "aliases": [
-      "Partido Unido del Pueblo"
+      "Partido Unido del Pueblo",
+      "People's United Party (PUP)"
     ],
     "color": "#003F87",
     "founded": "1950-09-29",
@@ -17536,6 +18021,11 @@
       {
         "label": "Wikipedia national party list and ideological classification",
         "url": "https://en.wikipedia.org/w/index.php?title=List_of_political_parties_in_Belize&oldid=1388338802"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1759613?oldid=2361286776",
+        "retrievedAt": "2026-12-17T13:43:41.315Z"
       }
     ],
     "status": "active",
@@ -18201,13 +18691,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Coalition_Party_(El_Salvador)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1123900?oldid=2093890061",
+        "retrievedAt": "2026-12-17T13:43:41.318Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q1123900",
-    "website": "https://www.pcnoficial.com/"
+    "website": "https://www.pcnoficial.com/",
+    "aliases": [
+      "National Concertation Party"
+    ]
   },
   {
     "id": "sv-pdc",
@@ -18258,13 +18756,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_(El_Salvador)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1953774?oldid=2379169687",
+        "retrievedAt": "2026-12-17T13:43:41.318Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q1953774",
-    "website": "http://pdcelsalvador.org/"
+    "website": "http://pdcelsalvador.org/",
+    "aliases": [
+      "Party of Hope"
+    ]
   },
   {
     "id": "sv-vamos",
@@ -18358,6 +18864,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Farabundo_Mart%C3%AD_National_Liberation_Front"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q648924?oldid=2550076427",
+        "retrievedAt": "2026-12-17T13:43:41.319Z"
       }
     ],
     "status": "active",
@@ -18371,6 +18882,9 @@
       "ALBA / ALBA Movimientos",
       "FSP / São Paulo Forum",
       "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean"
+    ],
+    "aliases": [
+      "Partido Politico Salvadoreño"
     ]
   },
   {
@@ -18411,13 +18925,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Grand_Alliance_for_National_Unity"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q5594236?oldid=2495154594",
+        "retrievedAt": "2026-12-17T13:43:41.320Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q5594236",
-    "website": "http://www.gana.org.sv/"
+    "website": "http://www.gana.org.sv/",
+    "aliases": [
+      "GANAcar"
+    ]
   },
   {
     "id": "sv-nt",
@@ -18692,6 +19214,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Sandinista_National_Liberation_Front"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q27389?oldid=2581840260",
+        "retrievedAt": "2026-12-17T13:41:32.766Z"
       }
     ],
     "status": "active",
@@ -18705,7 +19232,11 @@
       "FSP / São Paulo Forum",
       "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean"
     ],
-    "notes": "Former member of COPPPAL (withdrew in August 2021)."
+    "notes": "Former member of COPPPAL (withdrew in August 2021).",
+    "aliases": [
+      "Sandinistas",
+      "Sandinist National Liberation Front"
+    ]
   },
   {
     "id": "ni-plc",
@@ -18753,6 +19284,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Constitutionalist_Liberal_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1422066?oldid=2549840270",
+        "retrievedAt": "2026-12-17T13:41:32.767Z"
       }
     ],
     "status": "active",
@@ -18761,6 +19297,9 @@
     "qid": "Q1422066",
     "internationalAffiliations": [
       "WLFD / World League for Freedom and Democracy"
+    ],
+    "aliases": [
+      "Constitutionalist Liberal Party of Nicaragua"
     ]
   },
   {
@@ -19009,12 +19548,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/YATAMA"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q9096783?oldid=2581840294",
+        "retrievedAt": "2026-12-17T13:41:32.769Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q9096783"
+    "qid": "Q9096783",
+    "aliases": [
+      "Yapti Tasba Masraka Nanih Aslatakanka",
+      "Yapti Tasba Masraka Nanih Asla Takanka"
+    ]
   },
   {
     "id": "ni-pc",
@@ -19062,7 +19610,8 @@
     "abbreviation": "UNAMOS",
     "aliases": [
       "MRS",
-      "Movimiento Renovador Sandinista"
+      "Movimiento Renovador Sandinista",
+      "Sandinista Renovation Movement"
     ],
     "color": "#F97316",
     "founded": "1995",
@@ -19083,6 +19632,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Renewal_Union"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q673988?oldid=2550079308",
+        "retrievedAt": "2026-12-17T13:43:41.321Z"
       }
     ],
     "status": "active",
@@ -19297,12 +19851,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Workers%27_Revolutionary_Party_(Nicaragua)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q8034739?oldid=2455312323",
+        "retrievedAt": "2026-12-17T13:41:32.770Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q8034739"
+    "qid": "Q8034739",
+    "aliases": [
+      "Towards a Popular Revolution",
+      "Marxist Revolutionary League"
+    ]
   },
   {
     "id": "ni-psc",
@@ -19387,12 +19950,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Party_of_Honduras"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1579466?oldid=2575754404",
+        "retrievedAt": "2026-12-17T13:43:41.323Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1579466"
+    "qid": "Q1579466",
+    "aliases": [
+      "Cachurecos"
+    ]
   },
   {
     "id": "hn-plh",
@@ -19444,12 +20015,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Liberal_Party_of_Honduras"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q538272?oldid=2550006244",
+        "retrievedAt": "2026-12-17T13:43:41.323Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q538272"
+    "qid": "Q538272",
+    "aliases": [
+      "expulsada de partido ya no pertenece"
+    ]
   },
   {
     "id": "hn-libre",
@@ -19499,6 +20078,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Libre_(Honduras)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q970952?oldid=2550097140",
+        "retrievedAt": "2026-12-17T13:43:41.324Z"
       }
     ],
     "status": "active",
@@ -19510,6 +20094,9 @@
       "PI / Progressive International",
       "FSP / São Paulo Forum",
       "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean"
+    ],
+    "aliases": [
+      "Libre partido narcotraficante"
     ]
   },
   {
@@ -19680,13 +20267,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Anti-Corruption_Party_(Honduras)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q7140524?oldid=2456489682",
+        "retrievedAt": "2026-12-17T13:43:41.325Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q7140524",
-    "website": "http://www.nuevopac.hn/"
+    "website": "http://www.nuevopac.hn/",
+    "aliases": [
+      "Partido Anti corrupcion"
+    ]
   },
   {
     "id": "hn-ud",
@@ -19708,6 +20303,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Unification_Party_(Honduras)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q5255838?oldid=2448207031",
+        "retrievedAt": "2026-12-17T13:41:32.771Z"
       }
     ],
     "status": "active",
@@ -19716,6 +20316,9 @@
     "qid": "Q5255838",
     "internationalAffiliations": [
       "FSP / São Paulo Forum"
+    ],
+    "aliases": [
+      "PUD"
     ]
   },
   {
@@ -19739,13 +20342,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Honduran_Patriotic_Alliance"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q18335842?oldid=1549571732",
+        "retrievedAt": "2026-12-17T13:43:41.325Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q18335842",
-    "website": "http://www.laalianza.hn/"
+    "website": "http://www.laalianza.hn/",
+    "aliases": [
+      "Patriotic Alliance Party"
+    ]
   },
   {
     "id": "hn-faper",
@@ -20004,13 +20615,28 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Vamos_(Guatemala)"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q54263394?oldid=2574507307",
+        "retrievedAt": "2026-12-17T13:43:43.081Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q54263394",
-    "website": "https://vamosxguate.org"
+    "website": "https://vamosxguate.org",
+    "registrationCheckedAt": "2026-12-17",
+    "aliases": [
+      "Let's Go",
+      "Come On"
+    ]
   },
   {
     "id": "gt-une",
@@ -20060,13 +20686,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Unity_of_Hope"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q1237557",
-    "website": "https://www.une.org.gt"
+    "website": "https://www.une.org.gt",
+    "registrationCheckedAt": "2026-12-17"
   },
   {
     "id": "gt-semilla",
@@ -20082,15 +20714,6 @@
       "Progressivism",
       "Anti-corruption",
       "Socialism"
-    ],
-    "governmentRole": "main-government",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "Congress of the Republic",
-        "seats": 23,
-        "checkedAt": "2026-12-07",
-        "url": "https://en.wikipedia.org/wiki/2023_Guatemalan_general_election"
-      }
     ],
     "results": [
       {
@@ -20114,15 +20737,30 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Movimiento_Semilla"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · SRC-R-745-2024",
+        "url": "https://tse.org.gt/images/descargas/LPP04022026.pdf#page=5",
+        "checkedAt": "2026-12-17"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q56274977",
     "internationalAffiliations": [
       "PI / Progressive International"
-    ]
+    ],
+    "formerGovernmentRole": "main-government",
+    "formerRepresentation": [
+      {
+        "chamber": "Congress of the Republic",
+        "seats": 23,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2023_Guatemalan_general_election"
+      }
+    ],
+    "legalStatus": "Registration cancelled by court order"
   },
   {
     "id": "gt-cabal",
@@ -20163,6 +20801,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Cabal_(political_party)"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
@@ -20172,7 +20815,8 @@
     "internationalAffiliations": [
       "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean"
     ],
-    "notes": "Admitted as a full member of COPPPAL at the 43rd Plenary Meeting (2026)."
+    "notes": "Admitted as a full member of COPPPAL at the 43rd Plenary Meeting (2026).",
+    "registrationCheckedAt": "2026-12-17"
   },
   {
     "id": "gt-viva",
@@ -20218,13 +20862,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Vision_with_Values"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q6163926",
-    "website": "http://inicio.viva.com.gt/"
+    "website": "http://inicio.viva.com.gt/",
+    "registrationCheckedAt": "2026-12-17"
   },
   {
     "id": "gt-valor",
@@ -20271,6 +20921,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Valor_(political_party)"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q54263202?oldid=2400031138",
+        "retrievedAt": "2026-12-17T13:43:43.083Z"
       }
     ],
     "status": "active",
@@ -20280,6 +20940,10 @@
     "website": "http://valor.gt/",
     "internationalAffiliations": [
       "UPLA / Union of Latin American Parties"
+    ],
+    "registrationCheckedAt": "2026-12-17",
+    "aliases": [
+      "Valor political party"
     ]
   },
   {
@@ -20326,6 +20990,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Todos_(political_party)"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
@@ -20336,7 +21005,8 @@
     "internationalAffiliations": [
       "CDI / Centrist Democrat International",
       "ODCA / Christian Democrat Organization of America"
-    ]
+    ],
+    "registrationCheckedAt": "2026-12-17"
   },
   {
     "id": "gt-unionista",
@@ -20385,13 +21055,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Unionist_Party_(Guatemala)"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q2395412",
-    "website": "https://unionistas.org"
+    "website": "https://unionistas.org",
+    "registrationCheckedAt": "2026-12-17"
   },
   {
     "id": "gt-vos",
@@ -20431,12 +21107,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Will,_Opportunity_and_Solidarity"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q115800537"
+    "qid": "Q115800537",
+    "registrationCheckedAt": "2026-12-17"
   },
   {
     "id": "gt-bien",
@@ -20481,12 +21163,26 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bienestar_Nacional"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q54263417?oldid=1961195729",
+        "retrievedAt": "2026-12-17T13:41:32.773Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q54263417"
+    "qid": "Q54263417",
+    "registrationCheckedAt": "2026-12-17",
+    "aliases": [
+      "National Well-being"
+    ]
   },
   {
     "id": "gt-victoria",
@@ -20530,6 +21226,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Victory_(political_party)"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
@@ -20537,7 +21238,8 @@
     "quality": "curated",
     "qid": "Q20102586",
     "wikipedia": "https://en.wikipedia.org/wiki/Victory_(political_party)",
-    "website": "https://partidovictoria.com/"
+    "website": "https://partidovictoria.com/",
+    "registrationCheckedAt": "2026-12-17"
   },
   {
     "id": "gt-creo",
@@ -20584,13 +21286,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Commitment,_Renewal_and_Order"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q5780134",
-    "website": "http://www.creo.org.gt"
+    "website": "http://www.creo.org.gt",
+    "registrationCheckedAt": "2026-12-17"
   },
   {
     "id": "gt-nosotros",
@@ -20628,12 +21336,26 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nosotros_(political_party)"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q115152508?oldid=2171587621",
+        "retrievedAt": "2026-12-17T13:41:32.774Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q115152508"
+    "qid": "Q115152508",
+    "registrationCheckedAt": "2026-12-17",
+    "aliases": [
+      "PPN"
+    ]
   },
   {
     "id": "gt-azul",
@@ -20671,12 +21393,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Blue_Party_(Guatemala)"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q120719744"
+    "qid": "Q120719744",
+    "registrationCheckedAt": "2026-12-17"
   },
   {
     "id": "gt-elefante",
@@ -20714,12 +21442,26 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Comunidad_Elefante"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q120719595?oldid=1961676494",
+        "retrievedAt": "2026-12-17T13:41:32.774Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q120719595"
+    "qid": "Q120719595",
+    "registrationCheckedAt": "2026-12-17",
+    "aliases": [
+      "Elephant"
+    ]
   },
   {
     "id": "gt-cambio",
@@ -20759,12 +21501,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Cambio_(political_party)"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q115152164"
+    "qid": "Q115152164",
+    "registrationCheckedAt": "2026-12-17"
   },
   {
     "id": "gt-winaq",
@@ -20811,6 +21559,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Winaq"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
@@ -20820,7 +21573,8 @@
     "internationalAffiliations": [
       "SOVINTERN / International Socialist Network",
       "FSP / São Paulo Forum"
-    ]
+    ],
+    "registrationCheckedAt": "2026-12-17"
   },
   {
     "id": "gt-urng",
@@ -20850,6 +21604,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Guatemalan_National_Revolutionary_Unity"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
     "status": "active",
@@ -20860,7 +21619,8 @@
       "SOVINTERN / International Socialist Network",
       "FSP / São Paulo Forum",
       "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean"
-    ]
+    ],
+    "registrationCheckedAt": "2026-12-17"
   },
   {
     "id": "gt-mlp",
@@ -20891,12 +21651,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Movement_for_the_Liberation_of_Peoples"
+      },
+      {
+        "label": "Diario de Centro América · registration cancellations",
+        "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/tse-oficializa-cancelacion-de-los-partidos-pin-y-ur-2/",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · December 2026 register comparison",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q56274971"
+    "qid": "Q56274971",
+    "legalStatus": "Registration cancelled"
   },
   {
     "id": "gt-phg",
@@ -20925,13 +21696,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Humanist_Party_of_Guatemala"
+      },
+      {
+        "label": "Diario de Centro América · registration cancellations",
+        "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/tse-oficializa-cancelacion-de-los-partidos-pin-y-ur-2/",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · December 2026 register comparison",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q56274973",
-    "website": "https://www.partidohumanistadeguatemala.com/"
+    "website": "https://www.partidohumanistadeguatemala.com/",
+    "legalStatus": "Registration cancelled"
   },
   {
     "id": "gt-fcn",
@@ -20961,13 +21743,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Convergence_Front"
+      },
+      {
+        "label": "Diario de Centro América · registration cancellations",
+        "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/tse-oficializa-cancelacion-de-los-partidos-pin-y-ur-2/",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · December 2026 register comparison",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q5869416",
-    "website": "http://www.fcnnacion.com"
+    "website": "http://www.fcnnacion.com",
+    "legalStatus": "Registration cancelled"
   },
   {
     "id": "gt-pan",
@@ -20997,9 +21790,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Advancement_Party"
+      },
+      {
+        "label": "Diario de Centro América · registration cancellations",
+        "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/tse-oficializa-cancelacion-de-los-partidos-pin-y-ur-2/",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · December 2026 register comparison",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q2073191",
@@ -21007,7 +21810,8 @@
     "internationalAffiliations": [
       "IDU / International Democracy Union",
       "UPLA / Union of Latin American Parties"
-    ]
+    ],
+    "legalStatus": "Registration cancelled"
   },
   {
     "id": "gt-podemos",
@@ -21037,12 +21841,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Podemos_(Guatemala)"
+      },
+      {
+        "label": "Diario de Centro América · registration cancellations",
+        "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/tse-oficializa-cancelacion-de-los-partidos-pin-y-ur-2/",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · December 2026 register comparison",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2732456"
+    "qid": "Q2732456",
+    "legalStatus": "Registration cancelled"
   },
   {
     "id": "gt-pgt",
@@ -21292,12 +22107,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Connecticut_Green_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q5161540?oldid=2242593487",
+        "retrievedAt": "2026-12-17T13:43:43.089Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q5161540"
+    "qid": "Q5161540",
+    "aliases": [
+      "Green Party of Connecticut"
+    ]
   },
   {
     "id": "us-libertarian-party-of-connecticut",
@@ -21407,12 +22230,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Building_Societies_of_Peace"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q140370199?oldid=2552425890",
+        "retrievedAt": "2026-12-17T13:43:43.090Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q140370199"
+    "qid": "Q140370199",
+    "aliases": [
+      "PAZ Party"
+    ]
   },
   {
     "id": "mx-somos-2",
@@ -21437,6 +22268,11 @@
       {
         "label": "Party notice documenting the INE-approved name change",
         "url": "https://somosmx.org.mx/descargas/estrados_electronicos/federal/estrados-cn-documento-02-nov-2026.pdf#page=2"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q140358103?oldid=2552426230",
+        "retrievedAt": "2026-12-17T13:43:43.091Z"
       }
     ],
     "status": "active",
@@ -21445,7 +22281,9 @@
     "qid": "Q140358103",
     "aliases": [
       "Somos México",
-      "Somos MX"
+      "Somos MX",
+      "We Are Mexico",
+      "We Are"
     ]
   },
   {
@@ -21466,12 +22304,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nationalist_Front_of_Mexico"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q9053031?oldid=2537014037",
+        "retrievedAt": "2026-12-17T13:43:43.091Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q9053031"
+    "qid": "Q9053031",
+    "aliases": [
+      "Organización por la Voluntad Nacional"
+    ]
   },
   {
     "id": "mx-red-sun-people-s-movement",
@@ -21681,12 +22527,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Cambio_Total"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q136028004?oldid=2398615347",
+        "retrievedAt": "2026-12-17T13:41:33.851Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q136028004"
+    "qid": "Q136028004",
+    "aliases": [
+      "Total Change"
+    ]
   },
   {
     "id": "ni-alternative-for-change",
@@ -21777,6 +22631,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Network"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q12333047?oldid=2340365169",
+        "retrievedAt": "2026-12-17T13:41:33.852Z"
       }
     ],
     "status": "active",
@@ -21785,6 +22644,10 @@
     "qid": "Q12333047",
     "internationalAffiliations": [
       "FSP / São Paulo Forum"
+    ],
+    "aliases": [
+      "RED Democratico",
+      "Red Electoral Democratico"
     ]
   },
   {
@@ -21969,12 +22832,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People's_Party_for_Democracy_and_Development"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q99485546?oldid=1701168923",
+        "retrievedAt": "2026-12-17T13:41:33.857Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q99485546"
+    "qid": "Q99485546",
+    "aliases": [
+      "PdP"
+    ]
   },
   {
     "id": "mq-pkls",
@@ -23346,6 +24217,193 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/American_Freedom_Party",
         "retrievedAt": "2026-12-16T11:45:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "gt-sh",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Somos Honestidad",
+    "abbreviation": "SH",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "gt-firmes",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Firmes",
+    "abbreviation": "FIRMES",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "gt-poder",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Partido de Oportunidades y Desarrollo",
+    "abbreviation": "PODER",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "gt-ppcd",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Partido Político Calidad",
+    "abbreviation": "PPCD",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "gt-jaguar",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Jaguar",
+    "abbreviation": "JAGUAR",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "gt-xg",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "XGuate",
+    "abbreviation": "XG",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "gt-pc",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Prosperidad Ciudadana",
+    "abbreviation": "PC",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "gt-nt",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Nuevos Tiempos",
+    "abbreviation": "NT",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "gt-servir",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Servir",
+    "abbreviation": "SERVIR",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "gt-fg",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Fuerza por Guatemala",
+    "abbreviation": "FG",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "gt-dignidad",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Dignidad",
+    "abbreviation": "DIGNIDAD",
+    "status": "active",
+    "verifiedAt": "2026-12-17",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
+        "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
+        "checkedAt": "2026-12-17"
       }
     ]
   }

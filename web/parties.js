@@ -61,7 +61,7 @@ const englishSubtitle = (party) => {
 const validColor = (value, fallback = "#627396") => /^#[0-9a-f]{6}$/i.test(value ?? "") ? value : fallback;
 const usableLogo = (value) => typeof value === "string" && (OWN_LOGO.test(value) || /^(?:(?:\.\/|\/)?(?:(?:data|assets|public)\/)?logos\/)[a-z0-9._/-]+\.(?:png|jpe?g|webp|gif|svg)$/i.test(value)) && !value.includes("..");
 const logoFor = preferredLogo;
-const defunctStatuses = ["defunct", "dissolved", "merged"];
+const defunctStatuses = ["defunct", "dissolved", "merged", "inactive"];
 const uncertainStatuses = ["uncertain", "pending", "unverified"];
 const isArchived = (party) => ["archived", "deleted"].includes(party.status) || party.archived === true || party.deleted === true;
 const titleCase = (label) => String(label ?? "").replace(/^./u, (character) => character.toUpperCase()).replace(/[-_]/g, " ");
@@ -377,6 +377,10 @@ const GOVERNMENT_ROLE_TAG = {
 };
 
 const GOVERNMENT_ROLE_DETAIL = {
+  extraparliamentary: "Outside parliament",
+  "extra-parliamentary": "Outside parliament",
+  support: "Supports the government",
+  "junior-government": "Junior government partner",
   "main-government": "Main government party",
   government: "In government",
   "main-opposition": "Main opposition party",
@@ -446,7 +450,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
       : el("span", { className: "pm-color-chip" }, c)));
   }
   const chamberSeats = array(party.parliamentaryRepresentation).map((entry) => el("span", {},
-    entry.chamber + " · " + entry.seats + (entry.seats === 1 ? " seat" : " seats") + " · " + entry.checkedAt,
+    [entry.chamber, entry.seats + (entry.seats === 1 ? " seat" : " seats"), entry.checkedAt || entry.year].filter(Boolean).join(" · "),
     " ", sourceLink(entry.url, "Source")));
   add("Parliament", chamberSeats.length ? chamberSeats : hasRecordedRepresentation(party) ? "Representation recorded" : null);
   const seenResults = new Set();
@@ -464,10 +468,12 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Status", party.status && titleCase(party.status));
   add("Reported status", party.reportedStatus && titleCase(party.reportedStatus));
   add("Last checked", party.verifiedAt);
+  add("Registration checked", party.registrationCheckedAt);
   add("Quality", party.quality ? titleCase(party.quality) : null);
   add("Last documented contact", contact ? [contact.date + " · " + contact.type, sourceLink(contact.url, "Source")] : null);
   add("Relationships", array(party.relationships).map((event) => sourceLink(event?.url, [event.date, event.type, ...array(event.parties).filter((id) => id !== party.id).map((id) => partyName(parties.find((item) => item.id === id) ?? { id }))].filter(Boolean).join(" · "))));
-  add("Website", sourceLink(party.website, "Official site"));
+  const reportedWebsite = array(party.sources).some(s => s?.label?.startsWith("Wikidata (CC0) ·") && s.label.includes("website"));
+  add("Website", sourceLink(party.website, reportedWebsite ? "Website listed on Wikidata" : "Official site"));
   add("Wikipedia", wiki);
   const entity = party.qid || party.wikidataId;
   if (/^Q[1-9]\d*$/.test(entity)) add("Wikidata", sourceLink("https://www.wikidata.org/wiki/" + entity, entity));
