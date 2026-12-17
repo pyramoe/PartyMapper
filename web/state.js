@@ -1,6 +1,6 @@
 export const defaults = Object.freeze({
-  consolidate: false, background: '#e8ede8', sea: '#e8ede8', neutral: '#faf8f0',
-  border: '#a5b1a7', borderWidth: 0.9, regionBorder: '#b5beb2', regionBorderWidth: 0.65,
+  consolidate: false, background: '#eff6ff', sea: '#eff6ff', neutral: '#adc5e2',
+  border: '#ffffff', borderWidth: 1, regionBorder: '#e5eef9', regionBorderWidth: 0.7,
   logos: true, logoSize: 24, abbreviations: true, countryLabels: false,
   declutter: true,
   fitLogos: true, logoAbbreviations: false,

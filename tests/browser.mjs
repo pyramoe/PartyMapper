@@ -223,7 +223,14 @@ try {
   });
   assert.ok(flagRendering, 'The Syria HTS flag should preserve its field, stripe and emblem colors.');
 
+  assert.ok(await query('#territory-list [data-territory="GB"] svg'));
+  await click('#expand-map');
+  assert.ok(await query('.workspace.expanded #expand-map[aria-pressed=true]'));
+  await run(() => document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' })));
+  assert.ok(await query('.workspace:not(.expanded) #expand-map[aria-pressed=false]'));
+  await click('#expand-map');
   await click('#map-canvas [data-territory="GB"]');
+  assert.ok(await query('.workspace:not(.expanded) #expand-map[aria-pressed=false]'));
   assert.ok(await query('[data-party-choice="gb-lab"]'));
   await run(() => document.querySelector('[data-party-choice="gb-lab"]').scrollIntoView({ block: 'nearest' }));
   await eventually(async () => {

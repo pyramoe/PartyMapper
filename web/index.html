@@ -25,17 +25,17 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="/" aria-label="PartyMapper home"><img src="/web/mark.svg" alt=""><span>PartyMapper</span><span class="brand-badge">World</span></a>
+    <a class="brand" href="/" aria-label="PartyMapper home"><img src="/web/mark.svg" alt=""><span>PartyMapper</span></a>
     <div class="top-actions">
       <button id="more-tools" class="button" aria-expanded="false" aria-controls="editor-tools">More ▾</button>
       <div id="editor-tools">
-      <button id="open-help" class="button" title="How to use PartyMapper (?)">Help</button>
-      <button id="open-quiz" class="button" title="Play the World Party Logo Quiz">Logo quiz</button>
-      <button id="theme" class="button icon-button" title="Toggle color theme" aria-label="Toggle color theme">◐</button>
-      <button id="open-settings" class="button">Map settings</button>
-      <button id="copy-map-link" class="button" title="Copy a shareable link to this map">Copy map link</button>
+      <button id="open-help" class="button" title="How to use PartyMapper (?)"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 4 2.8q-1 .4-1 2M12 17v.1"/></svg>Help</button>
+      <button id="open-quiz" class="button" title="Play the World Party Logo Quiz"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3h10v6a5 5 0 0 1-10 0zM7 5H3q0 7 5 7m9-7h4q0 7-5 7m-4 2v6m-4 1h8"/></svg>Logo quiz</button>
+      <button id="theme" class="button icon-button" title="Toggle color theme" aria-label="Toggle color theme"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></svg></button>
+      <button id="open-settings" class="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3M11 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0m7 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0"/></svg>Map settings</button>
+      <button id="copy-map-link" class="button" title="Copy a shareable link to this map"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 6a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg>Copy map link</button>
       </div>
-      <button id="open-export" class="button primary">Export map <span aria-hidden="true">↗</span></button>
+      <button id="open-export" class="button primary"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></svg>Export map</button>
     </div>
   </header>
   <nav class="panel-nav" aria-label="Editor panels">
@@ -49,9 +49,9 @@
         <label for="maps" class="field-label">Saved maps</label>
         <div class="map-picker"><select id="maps"></select><button id="new-map" class="button icon-button" aria-label="New map" title="New map">+</button></div>
         <div class="map-actions">
-          <button id="rename-map">Rename</button>
-          <button id="duplicate-map">Duplicate</button>
-          <button id="delete-map">Delete</button>
+          <button id="rename-map"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 16 17 3l4 4L8 20l-5 1zM14 6l4 4"/></svg>Rename</button>
+          <button id="duplicate-map"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM5 15H3V3h12v2"/></svg>Duplicate</button>
+          <button id="delete-map"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3m-10 0 1 15h12l1-15m-9 4v7m4-7v7"/></svg>Delete</button>
         </div>
         <button id="restore-map" class="link-button" hidden></button>
       </div>
@@ -77,37 +77,39 @@
       <div class="nav-territories">
         <div class="section-title"><h2>Territories</h2><span id="territory-count" role="status"></span></div>
         <div class="territory-filter-row">
-          <input id="territory-search" type="search" placeholder="Find a territory…" aria-label="Find a territory">
+          <input id="territory-search" type="search" placeholder="Search…" aria-label="Find a territory">
           <button id="unpicked-only" type="button" class="mini-pill" aria-pressed="false" title="Show only unpicked territories">Unpicked</button>
         </div>
         <div id="territory-list" class="territory-list" aria-label="Territories"></div>
       </div>
-      <button id="open-db" class="button catalog-button"><span aria-hidden="true">▤</span> Party database</button>
+      <button id="open-db" class="button catalog-button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6a9 3 0 1 1 18 0 9 3 0 1 1-18 0v12a9 3 0 0 0 18 0V6M3 12a9 3 0 0 0 18 0"/></svg>Party database</button>
     </aside>
     <section class="canvas" aria-label="Map editor">
       <div class="canvas-header">
         <div class="canvas-heading"><p class="field-label">Map editor</p><h1 id="map-name">Untitled map</h1></div>
         <button id="find-on-map" class="link-button">Find a territory</button>
         <div class="history">
+
+          <button id="open-autofill" class="button" title="Auto-fill territories worldwide by largest party, government role, EP group, affiliation, or position"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3 12 10 19 12 12 14 10 21 8 14 1 12 8 10ZM19 2v6m-3-3h6"/></svg>Auto-fill</button>
+          <button id="open-stats" class="button" title="View map breakdown by EP group, position, and ideology"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20v-7m7 7V4m7 16V9"/></svg>Stats</button>
+          <button id="undo" class="button icon-button" title="Undo (Ctrl+Z)" aria-label="Undo"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5 3 10l5 5M3 10h11q7 0 7 9"/></svg></button>
+          <button id="redo" class="button icon-button" title="Redo (Ctrl+Shift+Z)" aria-label="Redo"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M16 5l5 5-5 5m5-5H10q-7 0-7 9"/></svg></button>
+          <button id="reset" class="button" title="Clear all territory selections and styles"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3m-10 0 1 15h12l1-15m-9 4v7m4-7v7"/></svg>Clear map</button>
+        </div>
+      </div>
+      <div class="map-stage">
+        <div id="map-canvas" class="map-canvas"></div>
           <div class="segmented" role="group" aria-label="Colour mode" id="colour-segmented">
             <button type="button" data-colour-choice="party" aria-pressed="true" title="Color territories by party">Party</button>
             <button type="button" data-colour-choice="ep" aria-pressed="false" title="Color territories by European Parliament group">EP group</button>
             <button type="button" data-colour-choice="spectrum" aria-pressed="false" title="Color territories by political spectrum (Far-left to Far-right)">Spectrum</button>
           </div>
-          <button id="open-autofill" class="button" title="Auto-fill territories worldwide by largest party, government role, EP group, affiliation, or position">Auto-fill</button>
-          <button id="open-stats" class="button" title="View map breakdown by EP group, position, and ideology">Stats</button>
-          <button id="undo" class="button icon-button" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button>
-          <button id="redo" class="button icon-button" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>
-          <button id="reset" class="button" title="Clear all territory selections and styles">Clear map</button>
-        </div>
-      </div>
-      <div class="map-stage">
-        <div id="map-canvas" class="map-canvas"></div>
+        <button id="expand-map" class="button icon-button" aria-label="Expand map" aria-pressed="false" title="Expand map"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7-7 7M10 21H3v-7m0 7 7-7"/></svg></button>
         <div id="map-hover-pill" class="map-hover-pill" hidden aria-hidden="true"><span class="hover-dot"></span><span class="hover-name"></span><span class="hover-party"></span></div>
         <div class="zoom" aria-label="Zoom controls">
           <button id="zoom-in" aria-label="Zoom in" title="Zoom in (+)">+</button>
           <button id="zoom-out" aria-label="Zoom out" title="Zoom out (−)">−</button>
-          <button id="reset-view" aria-label="Fit map" title="Fit map">⤢</button>
+          <button id="reset-view" aria-label="Fit map" title="Fit map"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
         </div>
       </div>
       <footer class="canvas-footer">
@@ -115,7 +117,7 @@
         <button id="next-unpicked" class="link-button" disabled>Next unpicked →</button>
         <span class="kbd-hints" aria-hidden="true"><kbd>/</kbd> search · <kbd>N</kbd> next · <kbd>R</kbd> random · <kbd>Del</kbd> clear</span>
         <span class="touch-hints" aria-hidden="true">Pinch to zoom · Drag to pan · Double-tap to zoom</span>
-        <span class="footer-credit">© 2026 Moaaz Saadsson · <a href="https://github.com/pyramoe/PartyMapper" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://github.com/pyramoe/PartyMapper/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0</a></span>
+
         <span id="save-status" role="status">Loading local data…</span>
         <button id="retry-save" class="link-button" hidden>Retry save</button>
       </footer>
@@ -130,17 +132,14 @@
         <label id="country-mode-label" class="check compact" hidden><input type="checkbox" id="country-mode"> Show all regions on the map</label>
       </div>
       <div id="start-guide" hidden>
-        <p>Pick a country on the map or find it by name. Then choose a party to color that area.</p>
-        <button id="start-search" class="button primary">Find a territory</button>
+        <p>Select a territory on the map or search by name, then pick a party to color it.</p>
+        <button id="start-search" class="button primary"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0m-2 5 6 6"/></svg>Find a territory</button>
         <section>
-          <h3>Fill several areas at once</h3>
-          <p>Choose a rule and review the proposed picks before applying them.</p>
-          <button id="start-fill" class="button">Preview auto-fill</button>
-        </section>
-        <section>
-          <h3>Have a saved file?</h3>
-          <p>Import a map JSON file as a new map. Your current map stays saved.</p>
-          <button id="start-import" class="button">Import a map</button>
+          <h3>Quick actions</h3>
+          <button id="start-fill" class="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3 12 10 19 12 12 14 10 21 8 14 1 12 8 10ZM19 2v6m-3-3h6"/></svg>Preview auto-fill</button>
+          <p>Review suggested parties for several territories at once.</p>
+          <button id="start-import" class="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M3 15v5h18v-5"/></svg>Import a map</button>
+          <p>Open a saved JSON file as a new map.</p>
         </section>
       </div>
       <div id="party-panel"><p class="empty-note">Loading parties…</p></div>
@@ -165,6 +164,7 @@
         <dt>Ctrl / ⌘ + Z</dt><dd>Undo · add Shift to redo</dd>
         <dt>?</dt><dd>Open this guide</dd>
       </dl>
+        <span class="footer-credit">© 2026 Moaaz Saadsson · <a href="https://github.com/pyramoe/PartyMapper" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://github.com/pyramoe/PartyMapper/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0</a></span>
     </div>
   </dialog>
   <dialog id="settings-dialog" aria-labelledby="settings-title">

@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 17 December 2026 — Editor redesign
+
+Updated the toolbar, territory list, empty selection guide and light and dark themes. The desktop expand button hides both side panels until Escape, a territory selection or a return to compact layout. New maps start with blue land and white boundaries. Existing map settings remain editable. Credits and license links are in Help.
+
 ## 17 December 2026 — Worldwide profile and registration checks
 
 - Enriched 997 records with revision-linked Wikidata evidence. Added 223 reported websites, 45 founding years, four abbreviations, 1,295 search aliases and 27 entity IDs. Separated 93 person, list and disambiguation references from party identities. The [review file](data/profile-review.json) preserves the old revisions, 25 replacements and 123 possible dissolution conflicts. Reported sites have not been independently checked for availability or ownership.

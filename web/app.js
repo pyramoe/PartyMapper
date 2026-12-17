@@ -3,6 +3,7 @@ import { createMap, loadGeography, visibleTerritories } from './map.js';
 import { createPartyPanel, normalizeSearch, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties, exportTerritories } from './export.js';
 import { defaults } from './state.js';
+import { flagIcon } from './flags.js';
 import { organizationAffiliation, retiredEuropartyAffiliation, transnationalPartyKey, transnationalRecords } from './transnational.js';
 
 const $ = id => document.getElementById(id);
@@ -152,6 +153,15 @@ function refreshTerritories() {
           row.append(abbreviation);
         }
       }
+      if (!isRegion) {
+        const flag = flagIcon(item.id, 0, 0, 21, 14);
+        if (flag) row.prepend(flag);
+        if (!party && !regionalSummary && !current.styles[item.id]?.color) {
+          const code = document.createElement('small');
+          code.textContent = item.id;
+          swatch.replaceWith(code);
+        }
+      }
       fragment.append(row);
     };
     if (countryMatches || children.length) {
@@ -251,6 +261,7 @@ function showPanel(panel) {
 
 function openTerritory(id) {
   if (!territories.has(id)) return;
+  setExpanded(false);
   activeTerritory = id;
   databaseMode = false;
   showPanel('parties');
@@ -1448,7 +1459,19 @@ function safePortableParty(raw) {
   return clone;
 }
 
+function setExpanded(expanded) {
+  document.querySelector('.workspace').classList.toggle('expanded', expanded);
+  const toggle = $('expand-map');
+  toggle.setAttribute('aria-pressed', String(expanded));
+  toggle.title = expanded ? 'Restore side panels (Esc)' : 'Expand map';
+}
+
 function bindEvents() {
+  $('expand-map').onclick = () => setExpanded($('expand-map').getAttribute('aria-pressed') !== 'true');
+  compactScreen.addEventListener('change', () => setExpanded(false));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !document.querySelector('dialog[open]')) setExpanded(false);
+  });
   const more = $('more-tools');
   const closeTools = () => more.setAttribute('aria-expanded', 'false');
   more.onclick = () => more.setAttribute('aria-expanded', String(more.getAttribute('aria-expanded') !== 'true'));

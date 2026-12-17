@@ -1,5 +1,7 @@
 # Party data coverage
 
+The editor uses the bundled flag artwork where available and shows territory codes on unpicked rows. Flag availability is independent of party coverage. The interface refresh adds no catalog records or activity evidence.
+
 ## Worldwide catalog audit
 
 On small screens, open **Sort & filter** in Parties to check which filters are active. **Clear filters** clears the search and filters while preserving the sort order. A filtered list can omit eligible parties, and clearing filters still respects territorial eligibility in the picker.
