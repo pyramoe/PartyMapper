@@ -1,3 +1,4 @@
+import { regionalFocus } from './regional.js';
 import { sanitizeLogoSVG } from './svg-sanitize.js';
 import { preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoLabel, presentCatalogLogo } from './logo-style.js';
 export { sanitizeLogoSVG } from './svg-sanitize.js';
@@ -130,10 +131,11 @@ function webAddress(value) {
   }
 }
 
-export function searchParty(party, query) {
+export function searchParty(party, query, regionNames = {}) {
   const tokens = normalizeSearch(query).split(" ").filter(Boolean);
   if (!tokens.length) return true;
-  const values = [party.nativeName, party.englishName, party.transliteration, party.abbreviation, party.englishAbbreviation, ...array(party.aliases), ...array(party.formerNames)]
+  const values = [party.nativeName, party.englishName, party.transliteration, party.abbreviation, party.englishAbbreviation, ...array(party.aliases), ...array(party.formerNames),
+    ...array(party.regions).flatMap(code => [code, regionNames[code]])]
     .filter((value) => typeof value === "string").map(normalizeSearch);
   const initials = values.map((value) => value.split(" ").map((word) => word[0]).join(""));
   return tokens.every((token) => values.some((name) => name.includes(token)) || initials.includes(token));
@@ -838,9 +840,10 @@ export function createPartyPanel(root, actions) {
   }
 
   function searchMatches(party) {
-    if (!searchParty(party, filters.query)) return false;
+    if (!searchParty(party, filters.query, state.regionNames)) return false;
     if (filters.left && !isCommunistOrSocialist(party)) return false;
     if (filters.favorites && !state.favorites.includes(party.id)) return false;
+    if (filters.scope === "focus" && !regionalFocus(party)) return false;
     if (filters.scope === "national" && array(party.regions).length > 0) return false;
     if (filters.scope === "regional" && array(party.regions).length === 0) return false;
     if (filters.role === "gov" && party.governmentRole !== "main-government" && party.governmentRole !== "government") return false;
@@ -920,6 +923,10 @@ export function createPartyPanel(root, actions) {
         // always pin the ruling group at the top when sorted by election results.
         const rulingDiff = rulingWithoutBallot(b) - rulingWithoutBallot(a);
         if (rulingDiff) return rulingDiff;
+        if (filters.scope === "regional") {
+          const priority = Number(Boolean(regionalFocus(b))) - Number(Boolean(regionalFocus(a)));
+          if (priority) return priority;
+        }
         const cycleDiff = inLatestCycle(b) - inLatestCycle(a);
         if (cycleDiff) return cycleDiff;
         const sa = latestShare(a), sb = latestShare(b);
@@ -968,6 +975,9 @@ export function createPartyPanel(root, actions) {
       }
       const regionInfo = formatRegions(party, state.regionNames);
       if (regionInfo) {
+        const focus = regionalFocus(party);
+        if (focus) tags.push(el("span", { className: "pm-party-tag is-regional",
+          title: "Recorded national legislative campaign, representation or support for autonomy, independence or self-determination" }, focus));
         tags.push(el("span", {
           className: "pm-party-tag is-regional",
           data: { regionalScope: regionInfo.codes.join(",") },
@@ -1077,7 +1087,7 @@ export function createPartyPanel(root, actions) {
     const hasRegional = eligible.some((party) => array(party.regions).length > 0);
     const hasNational = eligible.some((party) => array(party.regions).length === 0);
     const scopeButtons = [];
-    if (hasRegional && hasNational) {
+    if (hasRegional) {
       const makeScope = (value, label) => {
         const toggle = button(label, () => {
           filters.scope = filters.scope === value ? "" : value;
@@ -1088,8 +1098,12 @@ export function createPartyPanel(root, actions) {
         scopeButtons.push(toggle);
         return toggle;
       };
-      makeScope("national", "Nationwide parties");
-      makeScope("regional", "Regional parties");
+      if (hasNational) makeScope("national", "Nationwide parties");
+      if (eligible.some(regionalFocus)) {
+        const focus = makeScope("focus", "National contests & self-rule");
+        focus.title = "Regional parties with national election records or autonomy and independence goals";
+      }
+      if (hasNational) makeScope("regional", "Regional parties");
     }
     const hasGov = eligible.some((party) => party.governmentRole === "main-government" || party.governmentRole === "government");
     const hasOpp = eligible.some((party) => party.governmentRole === "main-opposition" || party.governmentRole === "opposition");

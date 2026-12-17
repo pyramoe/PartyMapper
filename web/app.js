@@ -303,7 +303,7 @@ function renderScopeNavigation(item, parent, current) {
   const hint = $('selection-scope-hint');
   const hiddenOverride = isRegion(item) && !subdivided(current, parent.id) && !current.nationalScopes?.[parent.id]?.includes(item.id);
   const help = item.id === parent.id && regularRegions(parent).length
-    ? 'National picks fill regions without their own pick.'
+    ? 'National picks fill unpicked regions. Search by region name or code to find regional parties.'
     : hiddenOverride ? 'Pick a party to show this region individually on the map.'
       : isSeparateTerritory(item) ? 'This territory has its own party selection.' : '';
   hint.textContent = help;
@@ -1252,6 +1252,7 @@ const fields = [
     ['background', 'Canvas color', 'color'], ['sea', 'Sea color', 'color'],
     ['neutral', 'Unselected territory', 'color'], ['border', 'Country border', 'color'],
     ['colourMode', 'Territory colors', { party: 'Party colors', ep: 'European Parliament groups', spectrum: 'Political spectrum' }],
+    ['regionalLines', 'Regional borders', { political: 'National contests & self-rule', all: 'All subdivisions', picks: 'Selection changes only' }],
     ['regionBorder', 'Regional border', 'color'], ['borderWidth', 'Country border width', 'number', 0, 6, 0.1],
     ['regionBorderWidth', 'Regional border width', 'number', 0, 6, 0.1],
     ['projection', 'Projection', { lambert: 'Lambert', equirectangular: 'Equirectangular' }]

@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 17 December 2026 — Regional selection and borders
+
+Added a worldwide national contest and self-rule filter, regional search and three border modes. Rebuilt France, Italy and the UK, taking the map from 265 to 271 subdivisions. [Criteria, evidence and remaining gaps](COVERAGE.md#regional-parties-and-borders-17-december-2026) distinguish movement goals from election results. Older local areas remain individually selectable. No worldwide re-verification of party status was attempted.
+
+Run `node scripts/build-geography.mjs --regional-update nuts2.json nuts3.json uk.json` with the pinned nuts2, nuts3 and uk2016 inputs. The full builder also uses uk2016, so refresh older raw caches before rebuilding. Regional corrections run during import without rewriting source snapshots. Schema 3 carries old selections, styles and national scopes onto successor areas once. Saved assignments may retain a wider footprint than a fresh pick after a scope correction. Re-select the party after clearing outdated overrides to use its new footprint.
+
+Regression coverage checks exact national outline edges, picker availability, political borders, saved-map migration and region-name filtering. Future work includes closer review of disjoint electoral areas, particularly in Iraq, and separating alliance participation from standalone results in the source data.
+
 ## 17 December 2026 — Party colors and artwork
 
 Updated 1,539 swatches with [source and previous color records](data/party-color-sources.json). Preserved pinned artwork, prepared map treatments and existing source corrections during automatic matching. Replaced five generated marks with sourced artwork, repaired five files and withdrew ten blank or unrelated images. The [index](data/logo-index.json) retains earlier evidence. Two solid flags keep their proportions and receive borders.

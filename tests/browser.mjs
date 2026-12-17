@@ -465,6 +465,11 @@ try {
   await click('#map-canvas [data-territory="ES"]');
   assert.ok(await query('[data-scope-filter="national"]'));
   assert.ok(await query('[data-scope-filter="regional"]'));
+  await click('[data-scope-filter="focus"]');
+  await change('input[aria-label="Search parties"]', 'Catalonia', 'input');
+  assert.ok(await query('[data-party-choice="es-cup"]'));
+  assert.ok(!await query('[data-party-choice="es-pce"]'));
+  await click('[data-scope-filter="focus"]');
   await change('input[aria-label="Search parties"]', 'Candidatura', 'input');
   assert.ok(await query('[data-party-choice="es-cup"] [data-regional-scope="ES-CT"]'));
   await click('[data-party-choice="es-cup"]');

@@ -1,6 +1,6 @@
 # PartyMapper
 
-PartyMapper is an offline-first worldwide editor for creating, comparing, and exporting political party maps. It covers **238 countries and territories**, **265 regional subdivisions**, **7,700+ party and movement records** (including borderless worldwide international organizations), and **8,690+ locally bundled logos**.
+PartyMapper is an offline-first worldwide editor for creating, comparing, and exporting political party maps. It covers **238 countries and territories**, **271 regional subdivisions**, **7,700+ party and movement records** (including borderless worldwide international organizations), and **8,690+ locally bundled logos**.
 
 [Open PartyMapper](https://partymapper.pyramoe.com) · [Geographic coverage](docs/geography.md) · [Party data coverage](COVERAGE.md) · [Work log](WORK.md)
 

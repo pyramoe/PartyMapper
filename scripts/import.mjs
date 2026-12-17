@@ -1,3 +1,4 @@
+import { correctRegionalScope } from './regional-scopes.mjs';
 import { createHash, randomUUID } from 'node:crypto';
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -90,6 +91,7 @@ export function buildImport({ seed, previous = [], review = [], excluded: previo
   applyParliamentRosters(known, [...curated, ...territories], parliament, receipts);
   const parties = [], pending = [], excluded = [];
   for (const row of known.values()) {
+    correctRegionalScope(row);
     if (row.country === 'BE' && Array.isArray(row.regions) && row.regions.length === 3
       && row.regions.includes('BE-BRU') && row.regions.includes('BE-VLG') && row.regions.includes('BE-WAL')) {
       row.regions = [];

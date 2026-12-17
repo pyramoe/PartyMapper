@@ -1,5 +1,5 @@
 export const defaults = Object.freeze({
-  consolidate: false, background: '#eff6ff', sea: '#eff6ff', neutral: '#adc5e2',
+  regionalLines: 'political', consolidate: false, background: '#eff6ff', sea: '#eff6ff', neutral: '#adc5e2',
   border: '#ffffff', borderWidth: 1, regionBorder: '#e5eef9', regionBorderWidth: 0.7,
   logos: true, logoSize: 24, abbreviations: true, countryLabels: false,
   declutter: true,
@@ -11,20 +11,27 @@ export const defaults = Object.freeze({
 });
 
 export function newMap(name = 'Untitled map') {
-  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 2 };
+  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 3 };
 }
 
 export function migrateRegionSelections(map) {
-  if (map.regionSchema === 2) return map;
-  const splits = [['CH-0', 'CH-ZG']];
-  if (map.regionSchema !== 1) splits.push(['FR-NAQ', 'FR-64'], ['FR-OCC', 'FR-66']);
+  const version = Number.isInteger(map.regionSchema) ? map.regionSchema : 0;
+  if (version >= 3) return map;
+  const splits = [];
+  if (version < 1) splits.push(['FR-NAQ', 'FR-64'], ['FR-OCC', 'FR-66']);
+  if (version < 2) splits.push(['CH-0', 'CH-ZG']);
+  splits.push(['GB-ENG', 'GB-CON'], ['GB-ENG', 'GB-NE'], ['GB-ENG', 'GB-YKS']);
+  splits.push(['FR-GES', 'FR-6AE'], ['FR-PDL', 'FR-44'], ['IT-32', 'IT-BZ'], ['IT-32', 'IT-TN']);
   for (const [previous, added] of splits) {
     const scope = map.nationalScopes?.[previous.split('-')[0]];
     if (map.selections[previous]) map.selections[added] ??= map.selections[previous];
     if (map.styles?.[previous]) map.styles[added] ??= { ...map.styles[previous] };
     if (scope?.includes(previous) && !scope.includes(added)) scope.push(added);
   }
-  map.regionSchema = 2;
+  delete map.selections['IT-32'];
+  if (map.styles) delete map.styles['IT-32'];
+  if (map.nationalScopes?.IT) map.nationalScopes.IT = map.nationalScopes.IT.filter(id => id !== 'IT-32');
+  map.regionSchema = 3;
   return map;
 }
 
@@ -80,6 +87,7 @@ export function normalizeMap(raw, fallbackName = 'Imported map') {
     ...(typeof value.label === 'string' && { label: limited(value.label, 80) })
   }]));
   const choices = {
+    regionalLines: ['political', 'all', 'picks'],
     legendPlacement: ['left', 'right', 'bottom'],
     legendGroup: ['country', 'ideology', 'affiliation'],
     legendCountryStyle: ['flag-code', 'flag-name', 'code', 'name', 'flag'],
@@ -306,6 +314,11 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
   }
   for (const [id, party] of entries(custom)) {
     if (validPartyId(id) && party?.nativeName && !parties.has(id)) parties.set(id, { ...party, id, custom: true });
+  }
+  // Expand old custom and overridden party scopes as well as saved map picks.
+  for (const [id, party] of parties) {
+    if (party.regions?.includes('IT-32')) parties.set(id, { ...party,
+      regions: [...new Set(party.regions.flatMap(code => code === 'IT-32' ? ['IT-BZ', 'IT-TN'] : [code]))] });
   }
   function lookup(id) { return parties.get(aliases.get(id) ?? id); }
   return { parties, lookup, aliases };

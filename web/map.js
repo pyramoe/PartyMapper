@@ -1,5 +1,7 @@
 import { partyFill, epGroup, spectrumGroup } from './party-colors.js';
 import { displayColor, inheritedParty, isSeparateTerritory, isLatinAmericaCountry } from './state.js';
+import { regionalSignatures } from './regional.js';
+import { partyCanBeSelected } from './parties.js';
 import { regionBoundaries, crossBorderBoundaries } from './region-boundaries.js';
 import { transnationalPartyKey } from './transnational.js';
 import { placeLabels } from './label-layout.js';
@@ -449,6 +451,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   let lastRenderArgs = null, lastAspect = 0, lastWidth = 0, resizeFrame = 0;
   const layoutLegend = createLegend(container,onSelect,()=>render(lastRenderArgs));
 
+  let signatureCatalog, signatures;
   function render(args) {
     lastRenderArgs = args;
     const {config,parties,activeId} = args;
@@ -550,13 +553,18 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const party = parties.get(unit.partyId);
       return colorOr(unit.color, party ? partyFill(party, settings) : neutral);
     };
+    if (settings.regionalLines === 'political' && parties !== signatureCatalog) {
+      signatures = regionalSignatures(parties, partyCanBeSelected);
+      signatureCatalog = parties;
+    }
     const regionalCountries = new Set(selected.filter(territory=>territory.regional).map(territory=>territory.country));
     const hiddenRegionalMarkers = new Set();
     const regionalMarkerGroups = new Map();
     for (const country of regionalCountries) {
       const regional = selected.filter(unit => unit.country === country && unit.regional);
       const { boundaries, joins, hideMarkers, markerGroups } = regionBoundaries(country, regional, {
-        combineNeutral: Boolean(config.nationalScopes?.[country.id] && !subdivisionEnabled(config,country)),
+        lines: subdivisionEnabled(config,country) ? settings.regionalLines : 'picks',
+        signatures,
         activeId, partyKey: resolvePartyKey,
       });
       for (const id of hideMarkers) hiddenRegionalMarkers.add(id);
@@ -575,7 +583,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const paths = [[], []];
       for (const { from, to, disputed, owners } of boundaries) {
         const owner = country.regions.find(region => owners.has(region.id));
-        if (insetSpecFor(owner)) continue;
+        if (insetSpecFor(owner) || (owners.size === 1 && !disputed)) continue;
         const [ax, ay] = mapProject(...from), [bx, by] = mapProject(...to);
         paths[Number(disputed)].push('M'+coordinates(ax)+' '+coordinates(ay)+'L'+coordinates(bx)+' '+coordinates(by));
       }

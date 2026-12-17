@@ -21,7 +21,7 @@ function regionEdges(country) {
   return topology.get(country);
 }
 
-export function regionBoundaries(country, regions, { combineNeutral = false, activeId, partyKey = id => id } = {}) {
+export function regionBoundaries(country, regions, { lines, signatures, activeId, partyKey = id => id } = {}) {
   const units = new Map(regions.map(unit => [unit.id, unit]));
   const representatives = new Map(regions.map(unit => [unit.id, unit.id]));
   function root(id) {
@@ -35,10 +35,13 @@ export function regionBoundaries(country, regions, { combineNeutral = false, act
     if (!owners.length) continue;
     const [first, second] = owners;
     const sameParty = second && partyKey(first.partyId) === partyKey(second.partyId)
-      && (first.partyId || combineNeutral);
+      && (first.partyId || lines === 'picks' || (lines === 'political'
+        && signatures?.get(first.id) === signatures?.get(second.id)
+        && !first.customLabel && !second.customLabel && !first.partyCountries && !second.partyCountries));
     if (owners.length === 2 && sameParty && first.color === second.color && !first.disputed && !second.disputed) {
       representatives.set(root(second.id), root(first.id));
-      joins.push({ ...edge, unit: first });
+      if (lines === 'all') boundaries.push({ ...edge, disputed: false });
+      else joins.push({ ...edge, unit: first });
     } else {
       boundaries.push({ ...edge, disputed: owners.some(unit => unit.disputed) });
     }

@@ -4,14 +4,16 @@ The bundled map provides **worldwide coverage** across **World**, **Europe**, **
 
 ## Current inventory
 
-As of **17 December 2026**, the bundled geography snapshot ([`data/geography.json`](../data/geography.json)) contains **238 country-level entries** and **265 nested region shapes**, including sovereign states, microstates, dependencies, autonomous territories, separate-ballot jurisdictions, and mainland carrier shapes used to connect regional rendering with national selections.
+As of **17 December 2026**, the bundled geography snapshot ([`data/geography.json`](../data/geography.json)) contains **238 country-level entries** and **271 nested region shapes**, including sovereign states, microstates, dependencies, autonomous territories, separate-ballot jurisdictions, and mainland carrier shapes used to connect regional rendering with national selections.
 
 Subdivided countries include:
 - **Europe**: Austria, Belgium, Bosnia and Herzegovina, Cyprus, Denmark, Finland, France, Georgia, Germany, Italy, Moldova, Netherlands, Poland, Portugal, Serbia, Spain, Switzerland, and the United Kingdom. Zug (CH-ZG) is separate for the cantonal Alternative – die Grünen ballot. Existing maps inherit their prior CH-0 pick and style once.
 - **Americas**: Canada (13 provinces and territories), Caribbean Netherlands (`BQ-BO`, `BQ-SE`, `BQ-SA`), and the United States (subdivided states + Washington, DC).
 - **Middle East & Oceania**: Iraq (`IQ-KR` Kurdistan Region) and Papua New Guinea (`PG-NSB` Bougainville).
 
-Where adjacent provinces or states share identical party availability, subdivisions are kept minimal and merged rather than splitting every administrative unit unnecessarily.
+Prioritize distinct national legislative candidacies, self-government or independence movements and separate ballots. Merge adjacent units with the same choices. Municipal lists alone do not justify adding boundaries. Default regional lines hide differences limited to lower-priority lists on unfilled areas. Select **All subdivisions** to see those legacy areas.
+
+The UK uses GB-CON for Cornwall with the Isles of Scilly, GB-YKS for Yorkshire, GB-NE for North East England and GB-ENG for the remainder of England. France separates FR-6AE and FR-44 from the remainder of Grand Est and Pays de la Loire. Italy replaces IT-32 with IT-BZ and IT-TN. See [regional evidence and approximations](../COVERAGE.md#regional-parties-and-borders-17-december-2026).
 
 ## Geographic modes and territorial conventions
 
@@ -27,6 +29,6 @@ Boundaries are generalized and reflect the source datasets and editor convention
 ## Sources and regeneration
 
 - Natural Earth 1:50 million release 5.1.2 supplies global national outlines, subunits, disputed-area inputs, microstate locations, and administrative boundaries. [Natural Earth terms](https://www.naturalearthdata.com/about/terms-of-use/)
-- Eurostat/GISCO NUTS 2024 at 1:20 million supplies European regional shapes (including Belgium, France, Germany, Italy, Poland, Portugal, Spain, and others). Selected NUTS polygons are dissolved into national outlines so edges align cleanly across geographic modes. © EuroGeographics for the administrative boundaries. [GISCO terms](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units)
+- Eurostat/GISCO NUTS 2024 at 1:20 million supplies European regional shapes (including Belgium, France, Germany, Italy, Poland, Portugal, Spain, and others). The UK uses NUTS 2016 at the same scale. Selected NUTS polygons are dissolved into national outlines so edges align cleanly across geographic modes. © EuroGeographics for the administrative boundaries. [GISCO terms](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units)
 
-Run `node scripts/build-geography.mjs` to retrieve the pinned source versions and write `data/geography.json`. To regenerate offline, pass the path to one JSON object with the downloaded source documents under `countries`, `subunits`, `tiny`, `disputed`, `admin1`, `nuts1`, `nuts2`, and `nuts3`. See [data maintenance](data-maintenance.md) for the party data and verification steps that accompany new map coverage.
+Run `node scripts/build-geography.mjs` to retrieve the pinned source versions and write `data/geography.json`. To regenerate offline, pass the path to one JSON object with the downloaded source documents under `countries`, `subunits`, `tiny`, `disputed`, `admin1`, `admin1_10m`, `osm_iq_krg`, `uk2016`, `nuts1`, `nuts2`, and `nuts3`. See [data maintenance](data-maintenance.md) for the party data and verification steps that accompany new map coverage.

@@ -75,7 +75,7 @@ if (!assignment) throw new Error('The EuropePartyMap logo index format changed.'
 const assets = JSON.parse(assignment[1]);
 const regionMap = {
   'CY-N': 'CY-NC', 'MD-TR': 'MD-PMR', 'BE-DG': 'BE-DE',
-  'FR-20R': 'FR-COR', 'IT-BZ': 'IT-32', 'IT-TN': 'IT-32',
+  'FR-20R': 'FR-COR',
 };
 const knownRegions = new Set(geography.countries.flatMap(country => country.regions.map(region => region.id)));
 const countryRegionCount = new Map(geography.countries.map(country => [country.id, country.regions.length]));

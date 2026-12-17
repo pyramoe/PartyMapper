@@ -14,6 +14,11 @@ const countryNames = {
 };
 
 const regions = {
+  GB: {
+    'UKD,UKE13,UKF,UKG,UKH,UKI,UKJ,UKK1,UKK2,UKK4':'ENG|Rest of England',
+    UKC:'NE|North East England', 'UKE11,UKE12,UKE2,UKE3,UKE4':'YKS|Yorkshire',
+    UKK3:'CON|Cornwall and Isles of Scilly', UKM:'SCT|Scotland', UKL:'WLS|Wales', UKN:'NIR|Northern Ireland',
+  },
   ES: {
     'ES23,ES42,ES62,ES63,ES64':'0|Castilla–La Mancha, Murcia, La Rioja, Ceuta & Melilla',
     ES11:'GA|Galicia', ES12:'AS|Asturias', ES13:'CB|Cantabria', ES21:'PV|Basque Country',
@@ -28,7 +33,9 @@ const regions = {
   },
   FR: {
     'FR1,FRB,FRC,FRD,FRE':'0|Northern & Central France',
-    FRF:'GES|Grand Est', FRG:'PDL|Pays de la Loire', FRH:'BRE|Brittany',
+    'FRF2,FRF3':'GES|Grand Est outside Alsace', FRF1:'6AE|Alsace',
+    'FRG02,FRG03,FRG04,FRG05':'PDL|Pays de la Loire outside Loire-Atlantique',
+    FRG01:'44|Loire-Atlantique', FRH:'BRE|Brittany',
     'FRI11,FRI12,FRI13,FRI14,FRI21,FRI22,FRI23,FRI31,FRI32,FRI33,FRI34':'NAQ|Nouvelle-Aquitaine (other departments)',
     FRI15:'64|Pyrénées-Atlantiques',
     'FRJ11,FRJ12,FRJ13,FRJ14,FRJ21,FRJ22,FRJ23,FRJ24,FRJ25,FRJ26,FRJ27,FRJ28':'OCC|Occitanie (other departments)',
@@ -37,7 +44,7 @@ const regions = {
   },
   IT: {
     'ITC1,ITC3,ITC4,ITH3,ITH4,ITH5,ITI1,ITI2,ITI3,ITI4':'0|Northern & Central Italy',
-    ITC2:'23|Aosta Valley', 'ITH1,ITH2':'32|Trentino-Alto Adige/Südtirol',
+    ITC2:'23|Aosta Valley', ITH1:'BZ|South Tyrol / Südtirol', ITH2:'TN|Trentino',
     'ITF1,ITF2,ITF3,ITF4,ITF5,ITF6':'S|Southern Italy',
     ITG1:'82|Sicily', ITG2:'88|Sardinia',
   },
@@ -100,6 +107,7 @@ const sources = {
   disputed:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_breakaway_disputed_areas.geojson',
   admin1:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_1_states_provinces.geojson',
   admin1_10m:'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces.geojson',
+  uk2016:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2016/4326/20M/3.json',
   nuts1:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2024/4326/20M/1.json',
   nuts2:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2024/4326/20M/2.json',
   nuts3:'https://raw.githubusercontent.com/eurostat/Nuts2json/8186be451525164ea24b43560cb943fda7c5520c/pub/v2/2024/4326/20M/3.json',
@@ -453,10 +461,7 @@ function buildGeography(raw) {
       country.regions.push(canary);
       country.paths.push(...canary.paths);
     }
-    if (id==='GB') {
-      country.regions = [['ENG','England'],['SCT','Scotland'],['WLS','Wales'],['NIR','Northern Ireland']]
-        .map(([code,title])=>naturalShape(byCode(raw.subunits,'SU_A3',code),'GB-'+code,title));
-    }
+    if (id==='GB') updateUK(country,raw.uk2016);
     if (id==='MT') {
       for (const r of country.regions) r.point = true;
     }
@@ -1958,25 +1963,42 @@ function buildGeography(raw) {
   return {version:1,sources,bounds:mainlandWindow,countries,context,contextNA,contextAll};
 }
 
+function updateUK(country,topology) {
+  const reader = topologyReader(topology);
+  country.paths = packRings(reader(['UK']),mainlandWindow,0);
+  country.label = centroid(country.paths);
+  country.regions = nutsRegions('GB',reader);
+}
+
 function nutsRegions(id, reader) {
   return Object.entries(regions[id]).map(([code,descriptor])=>{
     const [suffix,regionalName] = descriptor.split('|');
     const paths = packRings(reader(code.split(','),code==='BE3'?new Set(['BE336']):new Set()),mainlandWindow,0);
-    const previousRegion = id === 'CH' && suffix === 'ZG' ? 'CH-0' : id === 'FR' && { 64: 'FR-NAQ', 66: 'FR-OCC' }[suffix];
+    const previousRegion = {
+      'GB-NE':'GB-ENG', 'GB-YKS':'GB-ENG', 'GB-CON':'GB-ENG',
+      'CH-ZG':'CH-0', 'FR-64':'FR-NAQ', 'FR-66':'FR-OCC',
+      'FR-44':'FR-PDL', 'FR-6AE':'FR-GES', 'IT-BZ':'IT-32', 'IT-TN':'IT-32',
+    }[id+'-'+suffix];
     return {id:id+'-'+suffix,name:regionalName,paths,label:centroid(paths),...(previousRegion && { previousRegion })};
   });
 }
 
 // Refresh one NUTS country without downloading unrelated world boundaries.
-if (process.argv[2] === '--swiss-cantons') {
+if (['--swiss-cantons','--regional-update'].includes(process.argv[2])) {
   const file = new URL('../data/geography.json',import.meta.url);
   const geography = JSON.parse(await readFile(file,'utf8'));
-  const topology = JSON.parse(await readFile(process.argv[3],'utf8'));
-  const reader = topologyReader(topology);
-  const swiss = geography.countries.find(c => c.id === 'CH');
-  if (JSON.stringify(packRings(reader(['CH']), mainlandWindow, 0)) !== JSON.stringify(swiss.paths))
-    throw new Error('Swiss boundary differs from the bundled geography');
-  swiss.regions = nutsRegions('CH',reader);
+  const targets = process.argv[2] === '--swiss-cantons' ? ['CH'] : ['IT','FR'];
+  for (const [index,id] of targets.entries()) {
+    const reader = topologyReader(JSON.parse(await readFile(process.argv[3+index],'utf8')));
+    const country = geography.countries.find(c => c.id === id);
+    if (JSON.stringify(packRings(reader([id]), mainlandWindow, 0)) !== JSON.stringify(country.paths))
+      throw new Error(id+' boundary differs from the bundled geography');
+    country.regions = nutsRegions(id,reader);
+  }
+  if (process.argv[2] === '--regional-update') {
+    updateUK(geography.countries.find(c => c.id === 'GB'), JSON.parse(await readFile(process.argv[5],'utf8')));
+    geography.sources.uk2016 = sources.uk2016;
+  }
   await writeFile(file,JSON.stringify(geography)+'\n');
   process.exit(0);
 }

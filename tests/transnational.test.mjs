@@ -71,7 +71,7 @@ test('the Wikipedia country and area list is selectable for each covered organiz
     ['mera25', 'GR DE IT SE NL'],
     ['eusko-alkartasuna', 'ES-PV FR-64'],
     ['forum-for-democracy', 'NL BE-VLG'],
-    ['fpo die-freiheitlichen', 'AT IT-32'],
+    ['fpo die-freiheitlichen', 'AT IT-BZ'],
     ['jamaat-pakistan jamaat-india jamaat-bangladesh', 'PK IN BD'],
     ['ldpr ldpb', 'RU BY MD-PMR'],
     ['sda', 'BA RS-W XK MK ME'],
