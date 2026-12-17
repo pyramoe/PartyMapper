@@ -158,6 +158,52 @@ try {
   await resize(1440);
   await call('Page.reload', { ignoreCache: true });
   await eventually(() => query('.workspace[aria-busy=false]'), 'desktop after mobile workflow');
+  const denseLegend = await run(async () => {
+    const {createMap} = await import('/web/map.js');
+    const {defaults} = await import('/web/state.js');
+    const {buildMapExport} = await import('/web/export.js');
+    const geography = await (await fetch('/data/geography.json')).json();
+    const container = document.createElement('div');
+    container.className = 'map-canvas';
+    container.style.cssText = 'position:fixed;left:-10000px;top:0;width:800px;height:600px';
+    document.body.append(container);
+    try {
+      let selected;
+      const map = createMap(container,{geography,onSelect:id=>{selected=id;}});
+      const parties = new Map(geography.countries.map(({id})=>[id,{
+        id, country:id, abbreviation:'Party '+id, nativeName:'Fixture '+id, color:'#ad3146'
+      }]));
+      const config = {mode:'national', selections:Object.fromEntries([...parties.keys()].map(id=>[id,id])),
+        settings:{...defaults,legend:true,logos:false,legendCountryStyle:'flag-name'}};
+      const results = [];
+      for (const placement of ['right','left','bottom']) {
+        config.settings.legendPlacement = placement;
+        map.render({config,parties});
+        const panel = container.querySelector('.map-key');
+        const list = panel.querySelector('.map-key-list');
+        const input = panel.querySelector('input');
+        const count = list.querySelectorAll('button').length;
+        const readable = count > 180 && list.scrollHeight > list.clientHeight && list.clientHeight > 50 &&
+          list.scrollWidth <= list.clientWidth && parseFloat(getComputedStyle(list.querySelector('button')).fontSize) >= 13;
+        input.value = 'Fixture DE';
+        input.dispatchEvent(new Event('input'));
+        const matches = list.querySelectorAll('button:not([hidden])');
+        matches[0].click();
+        const toggle = panel.querySelector('button');
+        toggle.click();
+        const blob = await buildMapExport(map.svg,{format:'svg',width:1920,height:1080});
+        const vector = new DOMParser().parseFromString(await blob.text(),'image/svg+xml');
+        const key = vector.querySelector('[aria-label="Map legend"]');
+        results.push(readable && selected === 'DE' && matches.length === 1 && list.hidden &&
+          !key.hasAttribute('display') && key.querySelectorAll('.legend-item').length === count);
+        toggle.click();
+        input.value = '';
+        input.dispatchEvent(new Event('input'));
+      }
+      return results;
+    } finally { container.remove(); }
+  });
+  assert.deepEqual(denseLegend,[true,true,true]);
   const logoRendering = await run(async () => {
     const {createMap}=await import('/web/map.js');
     const {defaults}=await import('/web/state.js');

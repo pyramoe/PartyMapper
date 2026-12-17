@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 17 December 2026 — Dense map legends
+
+The legend scrolls independently and wraps long names. With ten or more entries, search by country, code, party or group. Click the legend header to reclaim map space. Narrow canvases put the list below the map. Browser coverage exercises all three placements with a filled world map and checks that filtering and collapsing preserve every exported entry.
+
 ## 17 December 2026 — Editor redesign
 
 Updated the toolbar, territory list, empty selection guide and light and dark themes. The desktop expand button hides both side panels until Escape, a territory selection or a return to compact layout. New maps start with blue land and white boundaries. Existing map settings remain editable. Credits and license links are in Help.

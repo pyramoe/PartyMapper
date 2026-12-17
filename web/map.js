@@ -5,6 +5,7 @@ import { placeLabels } from './label-layout.js';
 import { preferredLogo, logoBackground, logoBackgroundMode, logoLabel, logoPresentation, trackLogoTreatment, logoAspectRatio } from './logo-style.js';
 import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement } from './logo-placement.js';
 
+import { createLegend, legendLabel } from './legend.js';
 import { flagIcon } from './flags.js';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
@@ -326,45 +327,66 @@ function legendRows(territories,parties,settings) {
   return rows.flatMap((row,index)=>row.group===rows[index-1]?.group ? [row] : [{heading:row.group},row]);
 }
 
-function addLegend(svg,rows,frame,settings,font,ink) {
-  if (!rows.length) return;
-  const countryStyle = settings.legendCountryStyle || 'flag-code';
-  const showFlag = countryStyle === 'flag-code' || countryStyle === 'flag-name' || countryStyle === 'flag';
-  const right = ['left','right'].includes(settings.legendPlacement);
-  const columns = right ? Math.ceil(rows.length/Math.max(1,Math.floor((frame.h-48)/20)))
-    : Math.ceil(Math.sqrt(rows.length*6));
-  const itemWidth = (frame.w - 24)/columns;
-  const perColumn = Math.ceil(rows.length/columns);
-  const lineHeight = Math.min(20,(frame.h-30)/perColumn);
-  const fontSize = Math.min(12, itemWidth/8, lineHeight*0.68);
-  const flagW = showFlag ? Math.min(13.5, Math.max(9, fontSize * 1.15)) : 0;
-  const flagH = flagW * (10 / 15);
-  const textOffset = showFlag ? 14 + flagW + 4 : 15;
-  const group = svgNode('g',{'aria-label':'Map legend'});
-  group.append(textNode(frame.x+12,frame.y+17,'Selected parties',{ font,size:12,fill:ink,weight:700 }));
-  const characterLimit = Math.max(5,Math.floor((itemWidth-textOffset-2)/(fontSize*0.54)));
-  for (const [index,row] of rows.entries()) {
-    const column = Math.floor(index/perColumn);
-    const line = index%perColumn;
-    const x = frame.x+12+column*itemWidth;
-    const y = frame.y+29+(line+0.65)*lineHeight;
-    if (row.heading) {
-      const heading = row.heading.length>characterLimit ? row.heading.slice(0,characterLimit-1)+'…' : row.heading;
-      group.append(textNode(x,y,heading,{font,size:fontSize,fill:ink,weight:800}));
-      continue;
+// Static exports include every entry, independent of the editor's scroll/filter state.
+function addExportLegend(svg,rows,frame,settings,font,ink) {
+  const style = settings.legendCountryStyle || 'flag-code';
+  const side = settings.legendPlacement !== 'bottom';
+  const left = settings.legendPlacement === 'left';
+  const measure = document.createElement('canvas').getContext('2d');
+  measure.font = '700 12px ' + font;
+  const blocks = [];
+  let widest = 120;
+  for (const row of rows) {
+    const flag = !row.heading && style.startsWith('flag');
+    const offset = row.heading ? 0 : flag ? 34 : 16;
+    const block = [];
+    let line = '';
+    const flush = () => {
+      block.push({row, line, first:!block.length, offset, flag});
+      widest = Math.max(widest, offset + measure.measureText(line).width + 20);
+      line = '';
+    };
+    for (const word of (row.heading || legendLabel(row,style)).split(/\s+/)) {
+      if (line && measure.measureText(line+' '+word).width > 220-offset) flush();
+      if (line) line += ' ';
+      for (const char of word) {
+        if (measure.measureText(line+char).width > 220-offset && line) flush();
+        line += char;
+      }
     }
-    const prefix = countryStyle === 'flag' ? ''
-      : (countryStyle === 'flag-name' || countryStyle === 'name') ? row.country + ' · '
-        : row.code + ' · ';
-    const label = prefix + row.label;
-    const trimmed = label.length>characterLimit ? label.slice(0,characterLimit-1)+'…' : label;
-    const item = svgNode('g', { 'data-territory': row.territoryId, class: 'legend-item', style: 'cursor:pointer' });
-    item.append(svgNode('title',{},row.country+' · '+row.fullName),
-      svgNode('rect',{x,y:y-8,width:9,height:9,rx:1.75,fill:row.colors}));
-    const flag = showFlag ? flagIcon(row.code, x + 13, y - flagH + 0.5, flagW, flagH) : null;
-    if (flag) item.append(flag);
-    item.append(textNode(x + (flag ? textOffset : 15), y, trimmed, {font,size:fontSize,fill:ink,weight:650}));
-    group.append(item);
+    flush();
+    if (blocks.at(-1)?.[0].row.heading && !row.heading) blocks.at(-1).push(...block);
+    else blocks.push(block);
+  }
+  const total = blocks.reduce((n,block)=>n+block.length,0);
+  const capacity = Math.max(1,Math.floor((VIEW_WIDTH-10)/widest));
+  const perColumn = side ? Math.max(16,Math.floor((frame.h-40)/18)) : Math.ceil(total/capacity);
+  const stacks = [[]];
+  for (const block of blocks) {
+    const current = stacks.at(-1);
+    if (current.length && current.length+block.length>perColumn && (side || stacks.length<capacity)) stacks.push([]);
+    stacks.at(-1).push(...block);
+  }
+  const columns = stacks.length;
+  const width = side ? Math.max(VIEW_WIDTH-frame.w,columns*widest+16) : VIEW_WIDTH;
+  const height = Math.max(side ? frame.h : 0,40+18*Math.max(...stacks.map(stack=>stack.length)));
+  const x0 = left ? frame.x-width : side ? frame.x+frame.w : 0;
+  const y0 = side ? frame.y : frame.y+frame.h;
+  const group = svgNode('g',{'aria-label':'Map legend',display:'none',
+    'data-legend-viewbox':[Math.min(0,x0),0,side ? frame.w+width : VIEW_WIDTH,y0+height].join(' ')});
+  group.append(textNode(x0+10,y0+18,'Selected parties',{font,size:13,fill:ink,weight:700}));
+  for (const [column,stack] of stacks.entries()) for (const [index,{row,line,first,offset,flag}] of stack.entries()) {
+    const x = x0+10+column*widest;
+    const y = y0+38+index*18;
+    if (first && !row.heading) {
+      const item = svgNode('g',{class:'legend-item'});
+      item.append(svgNode('title',{},row.country+' · '+row.fullName),
+        svgNode('rect',{x,y:y-8,width:9,height:9,rx:1.75,fill:row.colors,stroke:ink,'stroke-opacity':0.28,'stroke-width':0.65}));
+      const icon = flag && flagIcon(row.code,x+14,y-9,15,10);
+      if (icon) item.append(icon);
+      group.append(item);
+    }
+    group.append(textNode(x+offset,y,line,{font,size:12,fill:ink,weight:row.heading?800:650}));
   }
   svg.append(group);
 }
@@ -380,7 +402,6 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   });
   const appearance = svgNode('style',{},[
     '.political-map [data-territory]{cursor:pointer}',
-    '.political-map .legend-item:hover text{text-decoration:underline}',
     '.political-map [data-territory]:focus-visible{outline:none}',
     '.political-map [data-territory]:hover .territory-shape,.political-map [data-territory][data-active] .territory-shape,.political-map [data-territory]:focus-visible .territory-shape{stroke:#5046be;stroke-width:2}',
     '.political-map [data-territory]:hover .territory-dot,.political-map [data-territory]:focus-visible .territory-dot{stroke:#5046be;stroke-width:2.5}',
@@ -436,7 +457,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     onViewChange?.({...view});
   }
 
-  let lastRenderArgs = null, lastAspect = 0, resizeFrame = 0;
+  let lastRenderArgs = null, lastAspect = 0, lastWidth = 0, resizeFrame = 0;
+  const layoutLegend = createLegend(container,onSelect,()=>render(lastRenderArgs));
 
   function render(args) {
     lastRenderArgs = args;
@@ -448,6 +470,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const boxW = container.clientWidth, boxH = container.clientHeight;
     const aspect = (boxW > 20 && boxH > 20) ? boxH / boxW : height / width;
     lastAspect = aspect;
+    lastWidth = boxW;
     const viewHeight = VIEW_WIDTH * aspect;
     const font = settings.font || 'system-ui, sans-serif';
     const fontSize = clamp(numberOr(settings.fontSize,11),7,40);
@@ -462,17 +485,16 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const regionBorder = colorOr(settings.regionBorder,'#9b95a8');
     const selected = visibleTerritories(geography,config);
     const rows = legendRows(selected,parties,settings);
-    const sideLegend = rows.length && ['left','right'].includes(settings.legendPlacement);
-    const topLegend = rows.length && settings.legendPlacement==='top';
-    const legendSize = !rows.length ? 0 : sideLegend
-      ? clamp(230 + 80*Math.floor(rows.length/Math.max(1,Math.floor((viewHeight-72)/20))),230,VIEW_WIDTH*0.42)
-      : Math.min(viewHeight*0.43,40+20*Math.ceil(rows.length/Math.ceil(Math.sqrt(rows.length*6))));
     const header = (settings.title ? 41 : 0)+(settings.subtitle ? 24 : 0);
+    const scale = (boxW || width) / VIEW_WIDTH;
+    const {placement,size} = layoutLegend(rows,settings,boxW || width,boxH || height,header*scale);
+    const legendSize = size / scale;
+    const bottom = placement === 'bottom';
     frame = {
-      x:settings.legendPlacement==='left'?legendSize:0,
-      y:header+(topLegend?legendSize:0),
-      w:VIEW_WIDTH-(sideLegend?legendSize:0),
-      h:Math.max(1,viewHeight-header-(sideLegend?0:legendSize)),
+      x:placement==='left'?legendSize:0,
+      y:header,
+      w:VIEW_WIDTH-(bottom?0:legendSize),
+      h:Math.max(1,viewHeight-header-(bottom?legendSize:0)),
     };
     const exportBackground = {'data-export-background':'true'};
     const clipId = token+'-viewport';
@@ -792,12 +814,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         }
       }
     }
-    if (rows.length) {
-      const legendFrame = sideLegend
-        ? {x:settings.legendPlacement==='left'?0:frame.w,y:header,w:legendSize,h:viewHeight-header}
-        : {x:0,y:topLegend?header:header+frame.h,w:VIEW_WIDTH,h:legendSize};
-      addLegend(svg,rows,legendFrame,settings,font,ink);
-    }
+    if (rows.length) addExportLegend(svg,rows,frame,settings,font,ink);
     svg.append(textNode(frame.x+frame.w-9,frame.y+frame.h-8,
       'Made with Natural Earth · © EuroGeographics for the administrative boundaries',{
         font,size:8,fill:ink,anchor:'end',outline:background,
@@ -995,7 +1012,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       if (!lastRenderArgs || resizeFrame) return;
       const boxW = container.clientWidth, boxH = container.clientHeight;
       if (boxW <= 20 || boxH <= 20) return;
-      if (Math.abs(boxH / boxW - lastAspect) < 0.01) return;
+      if (boxW === lastWidth && Math.abs(boxH / boxW - lastAspect) < 0.01) return;
       resizeFrame = requestAnimationFrame(() => {
         resizeFrame = 0;
         if (lastRenderArgs) render(lastRenderArgs);

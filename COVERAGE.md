@@ -1,5 +1,7 @@
 # Party data coverage
 
+The legend lists selected parties in the current map region. Filtering or collapsing it leaves the selections and exported list intact. Large legends expand the exported artwork to fit all entries within the requested image dimensions. Use SVG for zooming or choose a larger raster size for densely filled maps.
+
 The editor uses the bundled flag artwork where available and shows territory codes on unpicked rows. Flag availability is independent of party coverage. The interface refresh adds no catalog records or activity evidence.
 
 ## Worldwide catalog audit

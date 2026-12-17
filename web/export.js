@@ -72,6 +72,18 @@ async function vectorMap(svg, width, height, transparent) {
   clone.setAttribute('width', width);
   clone.setAttribute('height', height);
   clone.removeAttribute('style');
+  const legend = clone.querySelector('[data-legend-viewbox]');
+  if (legend) {
+    const bounds = legend.getAttribute('data-legend-viewbox');
+    clone.setAttribute('viewBox', bounds);
+    legend.removeAttribute('display');
+    legend.removeAttribute('data-legend-viewbox');
+    const [x, , w, h] = bounds.split(' ');
+    const background = clone.querySelector('[data-export-background]');
+    background.setAttribute('x', x);
+    background.setAttribute('width', w);
+    background.setAttribute('height', h);
+  }
   clone.querySelectorAll('[data-export-ignore]').forEach((element) => element.remove());
   if (transparent) {
     clone.querySelectorAll('[data-export-background]').forEach((element) => element.remove());

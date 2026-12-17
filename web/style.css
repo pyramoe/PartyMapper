@@ -1123,3 +1123,52 @@ dialog::backdrop {
   .settings-grid, .export-form { grid-template-columns: 1fr; }
   .stats-kpis { grid-template-columns: 1fr; }
 }
+
+/* Map legend */
+.map-key {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--line);
+  font-size: 13px;
+}
+.map-key[data-placement=left]:not(.collapsed) { left: 0; right: auto; }
+.map-canvas:has(~ #colour-segmented) .map-key:not(.collapsed, [data-placement=bottom]) { padding-top: 60px; }
+.map-key.collapsed { margin: 8px; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
+.map-key button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 10px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  overflow-wrap: anywhere;
+  font-weight: 600;
+  min-height: 34px;
+}
+.map-key > button { justify-content: space-between; min-height: 38px; font-weight: 700; }
+.map-key > button::after { content: '−'; font-size: 16px; }
+.map-key.collapsed > button::after { content: '+'; }
+.map-key button:hover { background: var(--hover); }
+.map-key button:focus-visible { outline-offset: -2px; }
+.map-key input { margin: 0 8px 6px; min-width: 0; padding: 6px; border: 1px solid var(--line); background: var(--surface); border-radius: 6px; }
+.map-key-list {
+  overflow: auto;
+  overscroll-behavior: contain;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  align-content: start;
+  touch-action: pan-y;
+}
+.map-key-list strong, .map-key-list p { grid-column: 1 / -1; padding: 6px 10px; color: var(--muted); }
+.map-key-list strong { background: var(--surface); position: sticky; top: 0; }
+.map-key-list i { flex: none; width: 12px; height: 12px; border-radius: 3px; box-shadow: inset 0 0 0 1px #0003; }
+.map-key-list svg { flex: none; width: 18px; height: 12px; touch-action: pan-y; }
+.map-canvas:has(.map-key:not([hidden])) { touch-action: auto; }
+.map-canvas:has(.map-key[data-placement=left]:not([hidden], .collapsed)) ~ .zoom { left: auto; right: 12px; }
+.map-canvas:has(.map-key[data-placement=bottom]:not([hidden], .collapsed)) ~ .zoom { bottom: calc(var(--legend-bottom) + 10px); }
