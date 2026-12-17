@@ -21,6 +21,10 @@ Party records include native and English names, aliases and former names, colors
 4. Adjust labels, colors, the legend, and logo display in **Map settings**. Adjacent areas with matching or contiguous multinational parties can share a label and logo, and regional overrides are retained when you switch modes.
 5. Use **Export map** for SVG, PNG, JPEG, WebP, or PDF (presets through 8K). Export map JSON to back up or move an editable map, or export the selected parties as CSV or JSON.
 
+In **Find a territory**, type a name or code such as `ES-CT`. Press Enter to open the exact match or first result. Use the arrow keys to browse results and Escape to return to the search field.
+
+In **Auto-fill**, check **Review changes before applying** to see each proposed selection. **Back** discards the preview. **Apply changes** keeps the displayed choices, including random picks. Undo reverses the whole fill in one step.
+
 Named maps, custom parties, and party overrides are saved in IndexedDB for the browser profile and site address you use. The hosted version requires no account. **Copy map link** shares the map configuration on the current site address. Use map JSON to transfer maps with custom party records or between the hosted site and your local copy.
 
 ## Run locally

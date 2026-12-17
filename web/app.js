@@ -114,11 +114,12 @@ function refreshTerritories() {
     const children = regularSelectable.filter(child => eligible(child) && (
       mapChildren.includes(child) ? matchesName(child) || matchesName(country) : query && matchesName(child)
     ));
-    const addRow = (item, isRegion) => {
+    const addRow = (item, isRegion, match = true) => {
       const row = document.createElement('button');
       row.type = 'button';
       row.className = 'territory-row' + (isRegion ? ' region' : '');
       row.dataset.territory = item.id;
+      if (match) row.dataset.match = [item.id, item.name].some(value => normalizeSearch(value) === query) ? 'exact' : 'partial';
       if (item.id === activeTerritory && !databaseMode) row.setAttribute('aria-current', 'true');
       const swatch = document.createElement('span');
       swatch.className = 'swatch';
@@ -152,7 +153,7 @@ function refreshTerritories() {
       fragment.append(row);
     };
     if (countryMatches || children.length) {
-      addRow(country, false);
+      addRow(country, false, countryMatches);
       if (query || activeTerritory === country.id || (territories.get(activeTerritory)?.country === country.id && !isSeparateTerritory(activeTerritory))) {
         for (const child of children) addRow(child, true);
       }
@@ -160,6 +161,23 @@ function refreshTerritories() {
     for (const separate of separateRegions) {
       if (matchesName(separate) && eligible(separate)) addRow(separate, false);
     }
+  }
+  const count = fragment.querySelectorAll('[data-match]').length;
+  $('territory-count').textContent = query || unpickedOnly ? count + (count === 1 ? ' result' : ' results') : count;
+  if (!count) {
+    const note = document.createElement('p');
+    note.className = 'empty-note';
+    note.textContent = query ? 'No matching territories in this view.' : 'All territories in this view have picks.';
+    const clear = document.createElement('button');
+    clear.className = 'button';
+    clear.textContent = 'Clear filters';
+    clear.onclick = () => {
+      $('territory-search').value = '';
+      $('unpicked-only').setAttribute('aria-pressed', 'false');
+      refreshTerritories();
+      $('territory-search').focus();
+    };
+    fragment.append(note, clear);
   }
   const scroll = list.scrollTop;
   const focused = document.activeElement?.dataset.territory;
@@ -782,14 +800,64 @@ function populateAutofillAffiliations() {
   return organizations;
 }
 
-function completeAutofill(label, emptyOnly, count, apply) {
-  if (!count) {
-    showToast(`No matching ${emptyOnly ? 'unselected ' : ''}territories for ${label}`);
+function existingPick(current, territory) {
+  return explicitPartyId(current, territory) || effectiveParty(current, territory.id, territory.country);
+}
+
+function completeAutofill(label, emptyOnly, assignments) {
+  const current = config();
+  const changes = [...assignments.values()].filter(([territory, id]) =>
+    explicitPartyId(current, territory) !== id ||
+    (isRegion(territory) && !subdivided(current, territory.country) &&
+      !current.nationalScopes?.[territory.country]?.includes(territory.id)));
+  const dialog = $('autofill-dialog');
+  if (!changes.length) {
+    const message = assignments.size ? 'Selections already match ' + label + '.'
+      : `No matching ${emptyOnly ? 'unselected ' : ''}territories for ${label}`;
+    if (!dialog.open) return showToast(message);
+    $('fill-feedback').textContent = message;
+    $('fill-feedback').scrollIntoView({ block: 'nearest' });
     return;
   }
-  updateMap(apply);
-  $('autofill-dialog')?.close();
-  showToast(`Filled ${count} ${count === 1 ? 'territory' : 'territories'} (${label}) — Ctrl+Z to undo`);
+  const count = changes.length + (changes.length === 1 ? ' selection' : ' selections');
+  const apply = () => {
+    if (config() !== current) return showToast('Map changed. Run auto-fill again.');
+    updateMap(item => {
+      for (const [territory, partyId] of changes) {
+        const { id, country } = territory;
+        if (isSeparateTerritory(territory)) item.selections[id] = partyId;
+        else if (id === country) assignNationalParty(item, country, partyId);
+        else assignRegionalParty(item, country, [id], partyId);
+      }
+    });
+    dialog.close();
+    showToast(`Updated ${count} (${label}) — Ctrl+Z to undo`);
+  };
+  if (!dialog.open || !$('autofill-preview').checked) return apply();
+
+  const partyName = id => {
+    const party = activeParty(id);
+    return party?.abbreviation || party?.nativeName || id || 'Unpicked';
+  };
+  $('fill-summary').textContent = label + ' · ' + count;
+  const rows = changes.map(([territory, id]) => {
+    const row = document.createElement('div');
+    row.dataset.fillTarget = territory.id;
+    const before = document.createElement('span');
+    const after = document.createElement('b');
+    before.textContent = partyName(existingPick(current, territory)) + ' → ';
+    after.textContent = partyName(id);
+    before.append(after);
+    row.append(territory.name + ' (' + territory.id + ')', before);
+    return row;
+  });
+  $('fill-changes').replaceChildren(...rows);
+  $('fill-review').showModal();
+  $('fill-changes').scrollTop = 0;
+  $('fill-apply').onclick = () => {
+    $('fill-review').close();
+    apply();
+  };
 }
 
 function autofillOrganization({ name, parties }, chooseFromMatches) {
@@ -801,7 +869,7 @@ function autofillOrganization({ name, parties }, chooseFromMatches) {
     const { id, country } = territory;
     if (considered.has(id)) return assignments.has(id);
     considered.add(id);
-    if (emptyOnly && effectiveParty(current, id, country)) return false;
+    if (emptyOnly && existingPick(current, territory)) return false;
     const candidates = parties.filter(party => partyIsAvailable(party, territory) &&
       (id !== country || !party.regions?.length));
     const local = candidates.filter(party => party.country !== 'INT' && !party.worldwide);
@@ -817,14 +885,7 @@ function autofillOrganization({ name, parties }, chooseFromMatches) {
     if (!(regions.length && subdivided(current, id)) && pick(territory)) continue;
     for (const region of regions) pick(territories.get(region.id));
   }
-  completeAutofill(name, emptyOnly, assignments.size, item => {
-    for (const [territory, partyId] of assignments.values()) {
-      const { id, country } = territory;
-      if (isSeparateTerritory(territory)) item.selections[id] = partyId;
-      else if (id === country) assignNationalParty(item, country, partyId);
-      else assignRegionalParty(item, country, [id], partyId);
-    }
-  });
+  completeAutofill(name, emptyOnly, assignments);
 }
 
 function runAutofill(label, pickBest, options = {}) {
@@ -832,16 +893,13 @@ function runAutofill(label, pickBest, options = {}) {
   const current = config();
   const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
   const allActive = [...new Set(catalog.parties.values())].filter(p => p.status === 'active' && !p.mergedInto && !p.archived);
-  const seenIds = new Set();
-  const assignments = [];
-  const scopedAssignments = [];
-  for (const unit of visible) {
-    const targetId = unit.selectionId;
-    if (seenIds.has(targetId)) continue;
-    seenIds.add(targetId);
+  const assignments = new Map();
+  const targets = new Set(visible.map(unit => unit.selectionId));
+  const eligibleTarget = territory => territory && !assignments.has(territory.id) &&
+    !(emptyOnly && existingPick(current, territory));
+  for (const targetId of targets) {
     const territory = territories.get(targetId);
-    if (!territory) continue;
-    if (emptyOnly && effectiveParty(current, territory.id, territory.country)) continue;
+    if (!eligibleTarget(territory)) continue;
     const isNational = territory.id === territory.country && !isSeparateTerritory(territory);
     const regularRegions = isNational
       ? (territory.regions ?? []).filter(r => !isSeparateTerritory(r) && (!r.selectionId || r.selectionId === r.id))
@@ -856,30 +914,18 @@ function runAutofill(label, pickBest, options = {}) {
     const chosen = pickBest(eligible, territory);
     if (!chosen) continue;
     if (isNational && Array.isArray(chosen.regions) && chosen.regions.length > 0) {
-      const covered = regularRegions.filter(r => chosen.regions.includes(r.id)).map(r => r.id);
-      const uncovered = regularRegions.filter(r => !chosen.regions.includes(r.id));
-      const extraPicks = [];
-      for (const rem of uncovered) {
-        const remTerr = territories.get(rem.id);
-        if (!remTerr) continue;
-        const remBest = pickBest(allActive.filter(p => partyIsAvailable(p, remTerr)), remTerr);
-        if (remBest) extraPicks.push([rem.id, remBest.id]);
+      for (const region of regularRegions) {
+        const target = territories.get(region.id);
+        if (!eligibleTarget(target)) continue;
+        const match = chosen.regions.includes(region.id) ? chosen
+          : pickBest(allActive.filter(p => partyIsAvailable(p, target)), target);
+        if (match) assignments.set(region.id, [target, match.id]);
       }
-      scopedAssignments.push({ countryId: targetId, covered, partyId: chosen.id, extraPicks });
     } else {
-      assignments.push([targetId, chosen.id]);
+      assignments.set(targetId, [territory, chosen.id]);
     }
   }
-  completeAutofill(label, emptyOnly, assignments.length + scopedAssignments.length, item => {
-    item.nationalScopes ??= {};
-    for (const [tid, pid] of assignments) item.selections[tid] = pid;
-    for (const { countryId, covered, partyId, extraPicks } of scopedAssignments) {
-      item.nationalScopes[countryId] = [...new Set([...covered, ...extraPicks.map(([r]) => r)])];
-      for (const rid of covered) item.selections[rid] = partyId;
-      for (const [rid, pid] of extraPicks) item.selections[rid] = pid;
-      delete item.selections[countryId];
-    }
-  });
+  completeAutofill(label, emptyOnly, assignments);
 }
 
 function pickRandomPartyForActive() {
@@ -1172,9 +1218,6 @@ function render(redrawPanel = true) {
   $('undo').disabled = !history().undo.length;
   $('redo').disabled = !history().redo.length;
   $('reset').disabled = !Object.keys(current.selections).length && !Object.keys(current.styles).length;
-  const activeCountries = regionCountries(current);
-  const separateCount = activeCountries.reduce((n, c) => n + (c.regions ?? []).filter(isSeparateTerritory).length, 0);
-  $('territory-count').textContent = activeCountries.length + separateCount;
   const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
   const pickedCount = visible.filter(unit => unit.partyId).length;
   const pct = visible.length ? Math.round((pickedCount / visible.length) * 100) : 0;
@@ -1397,12 +1440,36 @@ function bindEvents() {
     const button = event.target.closest('[data-territory]');
     if (button) openTerritory(button.dataset.territory);
   });
-  $('territory-search').addEventListener('input', refreshTerritories);
+  const search = $('territory-search');
+  const list = $('territory-list');
+  search.addEventListener('input', () => {
+    refreshTerritories();
+    list.scrollTop = 0;
+  });
+  search.addEventListener('keydown', event => {
+    if (event.isComposing || !['Enter', 'ArrowDown'].includes(event.key)) return;
+    const match = list.querySelector('[data-match="exact"]') ?? list.querySelector('[data-match]');
+    if (!match) return;
+    event.preventDefault();
+    if (event.key === 'Enter') {
+      openTerritory(match.dataset.territory);
+      list.querySelector('[aria-current]')?.focus();
+    } else match.focus();
+  });
+  list.addEventListener('keydown', event => {
+    if (!event.target.dataset.territory) return;
+    if (event.key === 'ArrowDown') event.target.nextElementSibling?.focus();
+    else if (event.key === 'ArrowUp') (event.target.previousElementSibling ?? search).focus();
+    else if (event.key === 'Escape') search.focus();
+    else return;
+    event.preventDefault();
+  });
   if ($('unpicked-only')) {
     $('unpicked-only').onclick = () => {
       const next = $('unpicked-only').getAttribute('aria-pressed') !== 'true';
       $('unpicked-only').setAttribute('aria-pressed', String(next));
       refreshTerritories();
+      list.scrollTop = 0;
     };
   }
   for (const btn of document.querySelectorAll('[data-region-choice]')) {
@@ -1565,7 +1632,9 @@ function bindEvents() {
   }
   let autofillOrganizations;
   if ($('open-autofill')) {
+    $('autofill-dialog').onchange = () => { $('fill-feedback').textContent = ''; };
     $('open-autofill').onclick = () => {
+      $('fill-feedback').textContent = '';
       autofillOrganizations = populateAutofillAffiliations();
       $('autofill-dialog').showModal();
     };

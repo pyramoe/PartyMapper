@@ -701,6 +701,21 @@ dialog::backdrop {
 
 /* Auto-fill dialog */
 #autofill-dialog { width: min(500px, calc(100vw - 24px)); }
+#fill-feedback:empty { display: none; }
+#fill-feedback { padding: 10px; background: var(--accent-soft); border-radius: 8px; }
+#fill-review { width: min(540px, 100%); }
+#fill-changes { margin-top: 12px; max-height: 48dvh; overflow: auto; }
+#fill-changes > div {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 12px;
+  padding: 9px 4px;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+#fill-changes span { color: var(--muted); }
+#fill-changes b { color: var(--accent); }
 .autofill-body { display: flex; flex-direction: column; gap: 13px; }
 .autofill-lead { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.45; }
 .autofill-options { display: flex; flex-wrap: wrap; gap: 6px 16px; }

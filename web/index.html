@@ -65,7 +65,7 @@
         <label for="consolidate" class="check compact"><input type="checkbox" id="consolidate"> Consolidate matching regions</label>
       </div>
       <div class="nav-territories">
-        <div class="section-title"><h2>Territories</h2><span id="territory-count"></span></div>
+        <div class="section-title"><h2>Territories</h2><span id="territory-count" role="status"></span></div>
         <div class="territory-filter-row">
           <input id="territory-search" type="search" placeholder="Find a territory…" aria-label="Find a territory">
           <button id="unpicked-only" type="button" class="mini-pill" aria-pressed="false" title="Show only unpicked territories">Unpicked</button>
@@ -162,14 +162,27 @@
     <div class="dialog-header"><h2 id="stats-title">Map breakdown</h2><div class="dialog-header-actions"><button id="copy-stats" class="button">Copy summary</button><button class="button icon-button" data-close aria-label="Close stats">×</button></div></div>
     <div id="stats-body" class="dialog-body stats-body"></div>
   </dialog>
+  <dialog id="fill-review" aria-labelledby="fill-title">
+    <div class="dialog-header"><h2 id="fill-title">Review auto-fill</h2><button class="button icon-button" data-close aria-label="Close preview">×</button></div>
+    <div class="dialog-body">
+      <strong id="fill-summary"></strong>
+      <div id="fill-changes" tabindex="0" role="region" aria-label="Proposed selections"></div>
+      <div class="dialog-actions">
+        <button class="button" data-close>Back</button>
+        <button class="button primary" id="fill-apply">Apply changes</button>
+      </div>
+    </div>
+  </dialog>
   <dialog id="autofill-dialog" aria-labelledby="autofill-title">
     <div class="dialog-header"><h2 id="autofill-title">Auto-fill map</h2><button class="button icon-button" data-close aria-label="Close auto-fill">×</button></div>
     <div class="dialog-body autofill-body">
-      <p class="autofill-lead">Fill matching territories in one click. Every action can be undone with <kbd>Ctrl+Z</kbd>.</p>
+      <p class="autofill-lead">Fill matching territories in the current map region. Undo with <kbd>Ctrl+Z</kbd>.</p>
       <div class="autofill-options">
         <label class="check"><input type="checkbox" id="autofill-empty-only" checked> Only fill unselected territories</label>
         <label class="check"><input type="checkbox" id="autofill-random-tie"> Pick randomly among matches</label>
+        <label class="check"><input type="checkbox" id="autofill-preview"> Review changes before applying</label>
       </div>
+      <div id="fill-feedback" role="status"></div>
       <div class="autofill-group">
         <h3>Quick presets</h3>
         <div class="autofill-grid">

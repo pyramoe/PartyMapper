@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 17 December 2026 — Review auto-fill and navigate territory results
+
+- Added optional review in the Auto-fill dialog. Applying uses the displayed choices in one undo step. Empty-only fills protect regional overrides, including saved picks hidden by the current detail setting.
+- Added keyboard navigation, result counts and a way to clear both filters when territory search has no results.
+- The preview lists direct selections. A national pick can also change the appearance of regions inheriting that pick. Map context menu fills still apply immediately.
+
 ## 16 December 2026 — restore Europarty member autofill
 
 - Restored all twelve Europarties to the ordinary affiliation path. Autofill chooses eligible national or regional member parties from the catalog’s affiliation tags. Removed the temporary Europarty country records and their direct autofill routing.

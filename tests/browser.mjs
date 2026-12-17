@@ -300,14 +300,36 @@ try {
     assert.ok(abbreviations.includes(abbreviation), abbreviation);
   }
   await change('#autofill-affiliation', "EPP / European People's Party");
+  await click('#autofill-preview');
   await click('#autofill-affiliation-apply');
+  assert.ok(await query('#fill-review[open] [data-fill-target="DE-BY"]'));
+  await click('#fill-review .dialog-actions [data-close]');
+  assert.ok(await query('#autofill-dialog[open]'));
+  assert.ok(!current(await persisted()).selections['DE-BY']);
+  await click('#autofill-affiliation-apply');
+  await click('#fill-apply');
   const epp = current(await persisted(saved => current(saved).selections['DE-0'] === 'de-cdu'));
   assert.equal(epp.selections['DE-BY'], 'de-csu');
   assert.equal(epp.selections.FR, 'fr-lr');
   assert.ok(Object.values(epp.selections).every(id => !/^[a-z]{2,3}-eu-/.test(id)));
   await click('#undo');
 
+  await click('#map-canvas [data-territory="DE"]');
+  await change('#region-picker', 'DE-BY');
+  await change('input[aria-label="Search parties"]', 'Volt', 'input');
+  await click('[data-party-choice="de-volt"]');
   await click('#open-autofill');
+  await click('#autofill-affiliation-apply');
+  assert.ok(!await query('#fill-review [data-fill-target="DE-BY"]'));
+  await click('#fill-apply');
+  const protectedMap = current(await persisted(saved => current(saved).selections['DE-0'] === 'de-cdu'));
+  assert.equal(protectedMap.selections['DE-BY'], 'de-volt');
+  assert.ok(protectedMap.nationalScopes.DE.includes('DE-BY'));
+  await click('#undo');
+  await click('#undo');
+
+  await click('#open-autofill');
+  await click('#autofill-preview');
   await change('#autofill-affiliation', 'Ba’ath Party (Iraqi-dominated faction) · listed footprint');
   await click('#autofill-affiliation-apply');
   const iraqiBaath = current(await persisted(saved => current(saved).selections.EH === 'eh-iraqi-baath'));
@@ -366,8 +388,12 @@ try {
   assert.ok(await query('[data-open-region-pick="ES-CT"]'));
   await click('[data-clear-region-pick="ES-CT"]');
   await persisted(saved => current(saved).selections.ES === 'es-pce' && !current(saved).nationalScopes?.ES);
+  await change('#territory-search', 'missing-territory-xyz', 'input');
+  assert.equal(await run(() => document.querySelector('#territory-count').textContent), '0 results');
+  await click('#territory-list .button');
   await change('#territory-search', 'ES-CT', 'input');
-  await click('#territory-list [data-territory="ES-CT"]');
+  await call('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Enter', code: 'Enter' });
+  assert.equal(await run(() => document.activeElement.dataset.territory), 'ES-CT');
   assert.equal(await run(() => document.getElementById('region-picker').value), 'ES-CT');
   await change('#territory-search', '', 'input');
 
