@@ -114,6 +114,10 @@ try {
   await call('Page.navigate', { url: origin });
   await eventually(() => query('.workspace[aria-busy=false]'), 'workspace startup');
   assert.ok(await query('#map-canvas svg path'));
+  assert.equal(await run(() => document.documentElement.dataset.theme), 'dark');
+  assert.deepEqual(await run(() => Array.from(document.querySelectorAll('#map-canvas [data-export-background]'),
+    rect => rect.getAttribute('fill'))), ['#10192b', '#10192b']);
+  assert.equal(await run(() => document.querySelector('#map-canvas .territory-shape').getAttribute('fill')), '#394f6b');
   const captureLayout = async name => {
     if (!process.env.PARTYMAPPER_LAYOUT_DIR) return;
     const screenshot = await call('Page.captureScreenshot', { format: 'png' });

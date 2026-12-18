@@ -1,6 +1,6 @@
 export const defaults = Object.freeze({
-  regionalLines: 'political', consolidate: false, background: '#eff6ff', sea: '#eff6ff', neutral: '#adc5e2',
-  border: '#ffffff', borderWidth: 1, regionBorder: '#e5eef9', regionBorderWidth: 0.7,
+  regionalLines: 'political', consolidate: false, background: '#10192b', sea: '#10192b', neutral: '#394f6b',
+  border: '#91a7c2', borderWidth: 1, regionBorder: '#7089a7', regionBorderWidth: 0.7,
   logos: true, logoSize: 24, abbreviations: true, countryLabels: false,
   declutter: true,
   fitLogos: true, logoAbbreviations: false,
@@ -326,7 +326,7 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
 
 export function freshWorkspace() {
   const map = newMap();
-  return { maps: [map], activeId: map.id, favorites: [], overrides: {}, custom: {}, theme: 'light' };
+  return { maps: [map], activeId: map.id, favorites: [], overrides: {}, custom: {}, theme: 'dark' };
 }
 
 export async function openWorkspace() {

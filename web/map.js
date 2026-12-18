@@ -1,5 +1,5 @@
 import { partyFill, epGroup, spectrumGroup } from './party-colors.js';
-import { displayColor, inheritedParty, isSeparateTerritory, isLatinAmericaCountry } from './state.js';
+import { defaults, displayColor, inheritedParty, isSeparateTerritory, isLatinAmericaCountry } from './state.js';
 import { regionalSignatures } from './regional.js';
 import { partyCanBeSelected } from './parties.js';
 import { regionBoundaries, crossBorderBoundaries } from './region-boundaries.js';
@@ -496,15 +496,15 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const viewHeight = VIEW_WIDTH * aspect;
     const font = settings.font || 'system-ui, sans-serif';
     const fontSize = clamp(numberOr(settings.fontSize,11),7,40);
-    const background = colorOr(settings.background,'#edf0f7');
-    const rgb = background.length===7 ? background : '#edf0f7';
+    const background = colorOr(settings.background,defaults.background);
+    const rgb = background.length===7 ? background : defaults.background;
     const luminance = [0.2126,0.7152,0.0722]
       .reduce((sum,weight,i)=>sum+weight*parseInt(rgb.slice(1+i*2,3+i*2),16),0);
     const ink = luminance<130?'#f1f3fc':'#172038';
-    const sea = colorOr(settings.sea,'#dbe5f1');
-    const neutral = colorOr(settings.neutral,'#fdfcf8');
-    const border = colorOr(settings.border,'#828c9d');
-    const regionBorder = colorOr(settings.regionBorder,'#9b95a8');
+    const sea = colorOr(settings.sea,defaults.sea);
+    const neutral = colorOr(settings.neutral,defaults.neutral);
+    const border = colorOr(settings.border,defaults.border);
+    const regionBorder = colorOr(settings.regionBorder,defaults.regionBorder);
     const selected = visibleTerritories(geography,config);
     const rows = legendRows(selected,parties,settings);
     const header = (settings.title ? 41 : 0)+(settings.subtitle ? 24 : 0);

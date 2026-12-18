@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Map appearance, 18 December 2026
+
+Dark defaults leave party and geographic coverage unchanged. Existing workspaces retain their saved theme and map colors.
+
 ## Cabinet parties, 18 December 2026
 
 Governing group prefers the head of government’s party, then the head of state’s party, then the cabinet party with the most lower-house or unicameral seats. Outside supporters and independent blocs are excluded from this last comparison. Ties stay unresolved. Regional authorities and ballot restrictions still apply. The existing main role supplies the leadership choice where office-by-office records are incomplete.

@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 18 December 2026 — Dark defaults
+
+Fresh workspaces start in dark mode. New maps use navy water and canvas, slate land and muted borders. The browser test checks the initial theme and rendered fills.
+
 ## 18 December 2026 — Cabinet parties and organization logos
 
 Updated governing autofill to use executive party affiliations and rank cabinet participants by parliamentary seats. Retained the four replaced cabinet IDs for old maps and refreshed the Jersey and Manx role generator. Added eight published logos with source metadata, hashes and previous artwork. See COVERAGE.md for territorial exceptions, unresolved memberships and outstanding logo gaps. Unit tests cover office priority, ties, cabinet exclusions and both map modes. The offline browser workflow checks the four replacements.
