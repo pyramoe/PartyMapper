@@ -144,7 +144,7 @@ export function searchParty(party, query, regionNames = {}) {
 const selectableStatuses = new Set(['active', 'banned', 'exiled', 'banned/exiled', 'underground']);
 
 export function partyCanBeSelected(party) {
-  return !isArchived(party) && (selectableStatuses.has(party.status) || party.mapSelectable === true || party.manualSelectable === true);
+  return !party.catalogOnly && !isArchived(party) && (selectableStatuses.has(party.status) || party.mapSelectable === true || party.manualSelectable === true);
 }
 
 export function partyIsAvailable(party, territory) {

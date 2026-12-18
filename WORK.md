@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 18 December 2026 — Cabinet parties and organization logos
+
+Updated governing autofill to use executive party affiliations and rank cabinet participants by parliamentary seats. Retained the four replaced cabinet IDs for old maps and refreshed the Jersey and Manx role generator. Added eight published logos with source metadata, hashes and previous artwork. See COVERAGE.md for territorial exceptions, unresolved memberships and outstanding logo gaps. Unit tests cover office priority, ties, cabinet exclusions and both map modes. The offline browser workflow checks the four replacements.
+
 ## 18 December 2026 — Mobile map and party selection
 
 Replaced phone tabs with a persistent map and a scrollable picker. The territory finder uses the picker space. Touch gestures update the camera once per frame and defer label placement until release. Moved the Natural Earth and EuroGeographics credit from the shared map SVG to Help. Chromium emulation covers the split layout and touch gestures. Frame rates on physical phones remain unmeasured.

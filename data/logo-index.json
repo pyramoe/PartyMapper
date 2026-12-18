@@ -4712,35 +4712,49 @@
     "referenceEpGroup": null
   },
   "im-labour": {
-    "logo": "/data/logos/de7fb574e89fe9449d03a127bc9b256d8e13054c58dcf80e6cb20932b0717670.webp",
-    "logoSource": "https://europepartymap.app/img/93218313f04b.webp",
-    "sha256": "de7fb574e89fe9449d03a127bc9b256d8e13054c58dcf80e6cb20932b0717670",
-    "acquiredAt": "2026-12-02T11:47:46.480Z",
-    "evidence": "EuropePartyMap published artwork",
-    "format": "webp",
-    "license": null,
+    "logo": "/data/logos/9ee957e9a231edc83140557618c39c5da1c1588000e5e2c92503d364d677ad57.png",
+    "sha256": "9ee957e9a231edc83140557618c39c5da1c1588000e5e2c92503d364d677ad57",
+    "originalSha256": "9ee957e9a231edc83140557618c39c5da1c1588000e5e2c92503d364d677ad57",
+    "format": "png",
+    "logoSource": "https://en.wikipedia.org/wiki/File:Manx_Labour_Party_logo.png",
+    "license": "PD",
     "licenseUrl": null,
-    "author": null,
+    "author": "Manx Labour Party\n",
+    "acquiredAt": "2026-12-18T00:09:45.052Z",
+    "evidence": "Party logo from Manx Labour Party logo.png",
+    "pinned": true,
     "logoVariants": [],
-    "europePartyMapLogo": {
-      "key": "im/mlp",
-      "side": {
-        "filename": "de7fb574e89fe9449d03a127bc9b256d8e13054c58dcf80e6cb20932b0717670.webp",
-        "sha256": "de7fb574e89fe9449d03a127bc9b256d8e13054c58dcf80e6cb20932b0717670",
-        "sourceUrl": "https://europepartymap.app/img/93218313f04b.webp",
-        "acquiredAt": "2026-12-02T11:47:46.480Z"
+    "previousArtwork": {
+      "logo": "/data/logos/de7fb574e89fe9449d03a127bc9b256d8e13054c58dcf80e6cb20932b0717670.webp",
+      "logoSource": "https://europepartymap.app/img/93218313f04b.webp",
+      "sha256": "de7fb574e89fe9449d03a127bc9b256d8e13054c58dcf80e6cb20932b0717670",
+      "acquiredAt": "2026-12-02T11:47:46.480Z",
+      "evidence": "EuropePartyMap published artwork",
+      "format": "webp",
+      "license": null,
+      "licenseUrl": null,
+      "author": null,
+      "logoVariants": [],
+      "europePartyMapLogo": {
+        "key": "im/mlp",
+        "side": {
+          "filename": "de7fb574e89fe9449d03a127bc9b256d8e13054c58dcf80e6cb20932b0717670.webp",
+          "sha256": "de7fb574e89fe9449d03a127bc9b256d8e13054c58dcf80e6cb20932b0717670",
+          "sourceUrl": "https://europepartymap.app/img/93218313f04b.webp",
+          "acquiredAt": "2026-12-02T11:47:46.480Z"
+        },
+        "map": {
+          "filename": "6e24f6104020ea2392f62b08e3670859f28cf72599c213e7d45a20ad5013b4a7.webp",
+          "sha256": "6e24f6104020ea2392f62b08e3670859f28cf72599c213e7d45a20ad5013b4a7",
+          "sourceUrl": "https://europepartymap.app/img/d256517f7160.webp",
+          "acquiredAt": "2026-12-02T11:47:46.481Z"
+        }
       },
-      "map": {
-        "filename": "6e24f6104020ea2392f62b08e3670859f28cf72599c213e7d45a20ad5013b4a7.webp",
-        "sha256": "6e24f6104020ea2392f62b08e3670859f28cf72599c213e7d45a20ad5013b4a7",
-        "sourceUrl": "https://europepartymap.app/img/d256517f7160.webp",
-        "acquiredAt": "2026-12-02T11:47:46.481Z"
-      }
-    },
-    "mapLogo": "/data/logos/6e24f6104020ea2392f62b08e3670859f28cf72599c213e7d45a20ad5013b4a7.webp",
-    "mapLogoSource": "https://europepartymap.app/img/d256517f7160.webp",
-    "mapLogoBase": "/data/logos/de7fb574e89fe9449d03a127bc9b256d8e13054c58dcf80e6cb20932b0717670.webp",
-    "referenceEpGroup": null
+      "mapLogo": "/data/logos/6e24f6104020ea2392f62b08e3670859f28cf72599c213e7d45a20ad5013b4a7.webp",
+      "mapLogoSource": "https://europepartymap.app/img/d256517f7160.webp",
+      "mapLogoBase": "/data/logos/de7fb574e89fe9449d03a127bc9b256d8e13054c58dcf80e6cb20932b0717670.webp",
+      "referenceEpGroup": null
+    }
   },
   "gg-forward": {
     "logo": "/data/logos/8df59b77bf1b1aca5cb6ad7dfff94e707681e2d239ee49b30159203c8ec3e432.webp",
@@ -4867,35 +4881,49 @@
     "referenceEpGroup": "EPP"
   },
   "je-reform": {
-    "logo": "/data/logos/a6da233d71a7b0e64c4ec8000c5d54a6a85e6fb53d18307024018f389b4af225.webp",
-    "logoSource": "https://europepartymap.app/img/cd20f18bea72.webp",
-    "sha256": "a6da233d71a7b0e64c4ec8000c5d54a6a85e6fb53d18307024018f389b4af225",
-    "acquiredAt": "2026-12-02T11:47:46.651Z",
-    "evidence": "EuropePartyMap published artwork",
-    "format": "webp",
-    "license": null,
+    "logo": "/data/logos/c01849d3a32574bd7218acc6d6f2f3c71f2ddca91b0f628350e8c2fdee131178.png",
+    "sha256": "c01849d3a32574bd7218acc6d6f2f3c71f2ddca91b0f628350e8c2fdee131178",
+    "originalSha256": "c01849d3a32574bd7218acc6d6f2f3c71f2ddca91b0f628350e8c2fdee131178",
+    "format": "png",
+    "logoSource": "https://en.wikipedia.org/wiki/File:Reform_Jersey_logo.png",
+    "license": "Fair use",
     "licenseUrl": null,
     "author": null,
+    "acquiredAt": "2026-12-18T00:09:45.454Z",
+    "evidence": "Party logo from Reform Jersey logo.png",
+    "pinned": true,
     "logoVariants": [],
-    "europePartyMapLogo": {
-      "key": "je/rj",
-      "side": {
-        "filename": "a6da233d71a7b0e64c4ec8000c5d54a6a85e6fb53d18307024018f389b4af225.webp",
-        "sha256": "a6da233d71a7b0e64c4ec8000c5d54a6a85e6fb53d18307024018f389b4af225",
-        "sourceUrl": "https://europepartymap.app/img/cd20f18bea72.webp",
-        "acquiredAt": "2026-12-02T11:47:46.651Z"
+    "previousArtwork": {
+      "logo": "/data/logos/a6da233d71a7b0e64c4ec8000c5d54a6a85e6fb53d18307024018f389b4af225.webp",
+      "logoSource": "https://europepartymap.app/img/cd20f18bea72.webp",
+      "sha256": "a6da233d71a7b0e64c4ec8000c5d54a6a85e6fb53d18307024018f389b4af225",
+      "acquiredAt": "2026-12-02T11:47:46.651Z",
+      "evidence": "EuropePartyMap published artwork",
+      "format": "webp",
+      "license": null,
+      "licenseUrl": null,
+      "author": null,
+      "logoVariants": [],
+      "europePartyMapLogo": {
+        "key": "je/rj",
+        "side": {
+          "filename": "a6da233d71a7b0e64c4ec8000c5d54a6a85e6fb53d18307024018f389b4af225.webp",
+          "sha256": "a6da233d71a7b0e64c4ec8000c5d54a6a85e6fb53d18307024018f389b4af225",
+          "sourceUrl": "https://europepartymap.app/img/cd20f18bea72.webp",
+          "acquiredAt": "2026-12-02T11:47:46.651Z"
+        },
+        "map": {
+          "filename": "916b4de968273580c17f3535ff95e7989020967b05e9d96318f48ef3e280e048.webp",
+          "sha256": "916b4de968273580c17f3535ff95e7989020967b05e9d96318f48ef3e280e048",
+          "sourceUrl": "https://europepartymap.app/img/9e869d7ae18c.webp",
+          "acquiredAt": "2026-12-02T11:47:46.651Z"
+        }
       },
-      "map": {
-        "filename": "916b4de968273580c17f3535ff95e7989020967b05e9d96318f48ef3e280e048.webp",
-        "sha256": "916b4de968273580c17f3535ff95e7989020967b05e9d96318f48ef3e280e048",
-        "sourceUrl": "https://europepartymap.app/img/9e869d7ae18c.webp",
-        "acquiredAt": "2026-12-02T11:47:46.651Z"
-      }
-    },
-    "mapLogo": "/data/logos/916b4de968273580c17f3535ff95e7989020967b05e9d96318f48ef3e280e048.webp",
-    "mapLogoSource": "https://europepartymap.app/img/9e869d7ae18c.webp",
-    "mapLogoBase": "/data/logos/a6da233d71a7b0e64c4ec8000c5d54a6a85e6fb53d18307024018f389b4af225.webp",
-    "referenceEpGroup": null
+      "mapLogo": "/data/logos/916b4de968273580c17f3535ff95e7989020967b05e9d96318f48ef3e280e048.webp",
+      "mapLogoSource": "https://europepartymap.app/img/9e869d7ae18c.webp",
+      "mapLogoBase": "/data/logos/a6da233d71a7b0e64c4ec8000c5d54a6a85e6fb53d18307024018f389b4af225.webp",
+      "referenceEpGroup": null
+    }
   },
   "gi-liberal": {
     "logo": "/data/logos/f405e90802b69116b3f3d8c4c5c6b2f625fb19de0b0248cd4637b3ee61c832e8.webp",
@@ -116061,16 +116089,30 @@
     "logoVariants": []
   },
   "st-mcips": {
-    "logo": "/data/logos/540f761e5c60f205b6cb18be40d83a39de4246039826e73fe50a8f080e2c83d0.svg",
-    "logoSource": "generated:monogram",
-    "sha256": "540f761e5c60f205b6cb18be40d83a39de4246039826e73fe50a8f080e2c83d0",
-    "acquiredAt": "2026-12-08T15:43:46.324Z",
-    "evidence": "Generated CC0-1.0 vector monogram fallback emblem (no official logo published on Wikimedia)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper",
-    "logoVariants": []
+    "logo": "/data/logos/beb8e23f4a343224d465f43ac88bdea7fad87821a4516505f3ae770db35ec8b5.jpg",
+    "sha256": "beb8e23f4a343224d465f43ac88bdea7fad87821a4516505f3ae770db35ec8b5",
+    "originalSha256": "beb8e23f4a343224d465f43ac88bdea7fad87821a4516505f3ae770db35ec8b5",
+    "format": "jpg",
+    "logoSource": "https://fr.wikipedia.org/wiki/Fichier:MCI-PS_Logo.jpg",
+    "license": "marque déposée",
+    "licenseUrl": null,
+    "author": "MCI-PS\n",
+    "acquiredAt": "2026-12-18T00:09:43.334Z",
+    "evidence": "Party logo from MCI-PS Logo.jpg",
+    "pinned": true,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/540f761e5c60f205b6cb18be40d83a39de4246039826e73fe50a8f080e2c83d0.svg",
+      "logoSource": "generated:monogram",
+      "sha256": "540f761e5c60f205b6cb18be40d83a39de4246039826e73fe50a8f080e2c83d0",
+      "acquiredAt": "2026-12-08T15:43:46.324Z",
+      "evidence": "Generated CC0-1.0 vector monogram fallback emblem (no official logo published on Wikimedia)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper",
+      "logoVariants": []
+    }
   },
   "st-basta": {
     "logo": "/data/logos/5d58cfb46981fd7b21c6487f7a632e965bc04cf8895962c6edf416f090a62132.png",
@@ -116457,16 +116499,30 @@
     "logoVariants": []
   },
   "my-pbm": {
-    "logo": "/data/logos/7655159e199361ff574d14db0c87efc52cf4047f1501fc97e3f6c8081a57f730.svg",
-    "logoSource": "generated:monogram",
-    "sha256": "7655159e199361ff574d14db0c87efc52cf4047f1501fc97e3f6c8081a57f730",
-    "acquiredAt": "2026-12-08T15:50:55.102Z",
-    "evidence": "Generated CC0-1.0 vector monogram fallback emblem (no official logo published on Wikimedia)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper",
-    "logoVariants": []
+    "logo": "/data/logos/b9bcf881649278690aef9ab16140630b4c07751bae86016fb0b91cc377290959.png",
+    "sha256": "b9bcf881649278690aef9ab16140630b4c07751bae86016fb0b91cc377290959",
+    "originalSha256": "b9bcf881649278690aef9ab16140630b4c07751bae86016fb0b91cc377290959",
+    "format": "png",
+    "logoSource": "https://static.wixstatic.com/media/db8a3f_2078bd31c32649abbff4d806440f4345~mv2.png",
+    "license": "Rights unconfirmed",
+    "licenseUrl": null,
+    "author": "Parti Bangsa Malaysia",
+    "acquiredAt": "2026-12-18T00:12:39.144Z",
+    "evidence": "pbm_logo.png on https://www.partibangsamalaysia.com/",
+    "pinned": true,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/7655159e199361ff574d14db0c87efc52cf4047f1501fc97e3f6c8081a57f730.svg",
+      "logoSource": "generated:monogram",
+      "sha256": "7655159e199361ff574d14db0c87efc52cf4047f1501fc97e3f6c8081a57f730",
+      "acquiredAt": "2026-12-08T15:50:55.102Z",
+      "evidence": "Generated CC0-1.0 vector monogram fallback emblem (no official logo published on Wikimedia)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper",
+      "logoVariants": []
+    }
   },
   "my-pas": {
     "logo": "/data/logos/4d7d7d4289a66af3f8a538fa447d0ebf76454ce8c26992b9c93ab2a4f9293926.svg",
@@ -117177,16 +117233,30 @@
     "logoVariants": []
   },
   "th-kt": {
-    "logo": "/data/logos/df87980449bb7e61fcc3a9f7073fe2442950fcd02b04cb9158c310454e3e7992.svg",
-    "logoSource": "generated:monogram",
-    "sha256": "df87980449bb7e61fcc3a9f7073fe2442950fcd02b04cb9158c310454e3e7992",
-    "acquiredAt": "2026-12-08T16:04:35.786Z",
-    "evidence": "Generated CC0-1.0 vector monogram fallback emblem (no official logo published on Wikimedia)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper",
-    "logoVariants": []
+    "logo": "/data/logos/53b813158186fea6f56ded8617349e9175e5aee206d18ca02ac50ec0f2390a60.png",
+    "sha256": "53b813158186fea6f56ded8617349e9175e5aee206d18ca02ac50ec0f2390a60",
+    "originalSha256": "53b813158186fea6f56ded8617349e9175e5aee206d18ca02ac50ec0f2390a60",
+    "format": "png",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:KlaTham_Party.png",
+    "license": "Rights disputed on Commons",
+    "licenseUrl": null,
+    "author": "Unknown authorUnknown author",
+    "acquiredAt": "2026-12-18T00:09:44.127Z",
+    "evidence": "Party logo from KlaTham Party.png",
+    "pinned": true,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/df87980449bb7e61fcc3a9f7073fe2442950fcd02b04cb9158c310454e3e7992.svg",
+      "logoSource": "generated:monogram",
+      "sha256": "df87980449bb7e61fcc3a9f7073fe2442950fcd02b04cb9158c310454e3e7992",
+      "acquiredAt": "2026-12-08T16:04:35.786Z",
+      "evidence": "Generated CC0-1.0 vector monogram fallback emblem (no official logo published on Wikimedia)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper",
+      "logoVariants": []
+    }
   },
   "th-pprp": {
     "logo": "/data/logos/5334a7e58cd78fe92139633708e25efc286a68d7ac54bb24fc6870cdeaeea186.png",
@@ -117225,16 +117295,30 @@
     "logoVariants": []
   },
   "th-pct": {
-    "logo": "/data/logos/41466794f2dccb3030cd7df15bef859bd95367a996c5c7b642ff3d078ad772b9.svg",
-    "logoSource": "generated:monogram",
-    "sha256": "41466794f2dccb3030cd7df15bef859bd95367a996c5c7b642ff3d078ad772b9",
-    "acquiredAt": "2026-12-08T16:04:35.786Z",
-    "evidence": "Generated CC0-1.0 vector monogram fallback emblem (no official logo published on Wikimedia)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper",
-    "logoVariants": []
+    "logo": "/data/logos/564d0b77b7a20862374c3f91dd2c41e1fadf9c67472c81d87d9a088f6af3ab88.png",
+    "sha256": "564d0b77b7a20862374c3f91dd2c41e1fadf9c67472c81d87d9a088f6af3ab88",
+    "originalSha256": "564d0b77b7a20862374c3f91dd2c41e1fadf9c67472c81d87d9a088f6af3ab88",
+    "format": "png",
+    "logoSource": "https://th.wikipedia.org/wiki/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C:Pheu_Chart_Thai_Party_Logo.png",
+    "license": "ใช้งานโดยชอบ",
+    "licenseUrl": null,
+    "author": null,
+    "acquiredAt": "2026-12-18T00:13:14.872Z",
+    "evidence": "Party logo from Pheu Chart Thai Party Logo.png",
+    "pinned": true,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/41466794f2dccb3030cd7df15bef859bd95367a996c5c7b642ff3d078ad772b9.svg",
+      "logoSource": "generated:monogram",
+      "sha256": "41466794f2dccb3030cd7df15bef859bd95367a996c5c7b642ff3d078ad772b9",
+      "acquiredAt": "2026-12-08T16:04:35.786Z",
+      "evidence": "Generated CC0-1.0 vector monogram fallback emblem (no official logo published on Wikimedia)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper",
+      "logoVariants": []
+    }
   },
   "th-tst": {
     "logo": "/data/logos/6b60f18bd734f691d5bc78d925041778e2c2ee0fab2dc27c622f5cbd6752c8ac.svg",
@@ -119337,16 +119421,30 @@
     "logoVariants": []
   },
   "ye-gpc": {
-    "logo": "/data/logos/ec765c4d173b6d6bfce2ef875eb485e9ec56907b87352bc1162fabd1006db0e5.svg",
-    "logoSource": "https://commons.wikimedia.org/wiki/File:General_People%27s_Congress_flag.svg",
-    "sha256": "ec765c4d173b6d6bfce2ef875eb485e9ec56907b87352bc1162fabd1006db0e5",
-    "acquiredAt": "2026-12-08T18:11:58.862Z",
-    "evidence": "Wikimedia official party logo",
-    "format": "svg",
-    "license": "Public domain / Wikimedia Commons",
-    "licenseUrl": "",
-    "author": "",
-    "logoVariants": []
+    "logo": "/data/logos/a095f6d4c85050cc567f22a5ef805b2f89749d181ec4198de055ccdcaca23773.png",
+    "sha256": "a095f6d4c85050cc567f22a5ef805b2f89749d181ec4198de055ccdcaca23773",
+    "originalSha256": "a095f6d4c85050cc567f22a5ef805b2f89749d181ec4198de055ccdcaca23773",
+    "format": "png",
+    "logoSource": "https://en.wikipedia.org/wiki/File:Logo_of_the_General_People%27s_Congress_(Yemen).png",
+    "license": "Fair use",
+    "licenseUrl": null,
+    "author": null,
+    "acquiredAt": "2026-12-18T00:09:45.686Z",
+    "evidence": "Party logo from Logo of the General People's Congress (Yemen).png",
+    "pinned": true,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/ec765c4d173b6d6bfce2ef875eb485e9ec56907b87352bc1162fabd1006db0e5.svg",
+      "logoSource": "https://commons.wikimedia.org/wiki/File:General_People%27s_Congress_flag.svg",
+      "sha256": "ec765c4d173b6d6bfce2ef875eb485e9ec56907b87352bc1162fabd1006db0e5",
+      "acquiredAt": "2026-12-08T18:11:58.862Z",
+      "evidence": "Wikimedia official party logo",
+      "format": "svg",
+      "license": "Public domain / Wikimedia Commons",
+      "licenseUrl": "",
+      "author": "",
+      "logoVariants": []
+    }
   },
   "ye-islah": {
     "logo": "/data/logos/a67f3c8d9b1788ef234a5a74a0b9831fd960925f6f6216d809ac87140d67f032.svg",
@@ -121402,16 +121500,30 @@
     "logoVariants": []
   },
   "lb-lf": {
-    "logo": "/data/logos/7101a039df79275788982fb43e1a95f9613d6a0e8d7e5da2caeb6404d4a09d41.jpg",
-    "logoSource": "https://commons.wikimedia.org/wiki/File:FLCross.jpg",
-    "sha256": "7101a039df79275788982fb43e1a95f9613d6a0e8d7e5da2caeb6404d4a09d41",
-    "acquiredAt": "2026-12-08T19:15:56.201Z",
-    "evidence": "Wikimedia official party logo",
-    "format": "jpg",
-    "license": "Public domain / Wikimedia Commons",
-    "licenseUrl": "",
-    "author": "",
-    "logoVariants": []
+    "logo": "/data/logos/3ec771f7ca8b6a1050ae7e9dee3697f112a5becd34c86e7117c9bc5277351ee7.png",
+    "sha256": "3ec771f7ca8b6a1050ae7e9dee3697f112a5becd34c86e7117c9bc5277351ee7",
+    "originalSha256": "3ec771f7ca8b6a1050ae7e9dee3697f112a5becd34c86e7117c9bc5277351ee7",
+    "format": "png",
+    "logoSource": "https://en.wikipedia.org/wiki/File:Lebanese_Forces_logo.png",
+    "license": "Fair use",
+    "licenseUrl": null,
+    "author": null,
+    "acquiredAt": "2026-12-18T00:09:44.462Z",
+    "evidence": "Party logo from Lebanese Forces logo.png",
+    "pinned": true,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/7101a039df79275788982fb43e1a95f9613d6a0e8d7e5da2caeb6404d4a09d41.jpg",
+      "logoSource": "https://commons.wikimedia.org/wiki/File:FLCross.jpg",
+      "sha256": "7101a039df79275788982fb43e1a95f9613d6a0e8d7e5da2caeb6404d4a09d41",
+      "acquiredAt": "2026-12-08T19:15:56.201Z",
+      "evidence": "Wikimedia official party logo",
+      "format": "jpg",
+      "license": "Public domain / Wikimedia Commons",
+      "licenseUrl": "",
+      "author": "",
+      "logoVariants": []
+    }
   },
   "lb-hezbollah": {
     "logo": "/data/logos/053e72becddfa806d8763e9988bd18cac9d8a26560552247739e8eefafd0e5fa.svg",

@@ -1755,6 +1755,11 @@
       {
         "url": "https://www.reformjersey.je/",
         "label": "Official website"
+      },
+      {
+        "label": "Council of Ministers including Catherine Curtis",
+        "url": "https://www.gov.je/News/2026/Pages/FirstCouncilMeeting.aspx",
+        "checkedAt": "2026-12-18"
       }
     ],
     "representation": {
@@ -1788,7 +1793,9 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Reform_Jersey"
       }
-    ]
+    ],
+    "governmentRole": "main-government",
+    "governmentBasis": "largest-cabinet-party"
   },
   {
     "id": "je-people-first",
@@ -1996,6 +2003,11 @@
       {
         "url": "https://www.manxlabour.com/",
         "label": "Official website"
+      },
+      {
+        "label": "Council of Ministers including Sarah Maltby",
+        "url": "https://www.gov.im/news/2026/oct/16/council-of-ministers-unveiled",
+        "checkedAt": "2026-12-18"
       }
     ],
     "color": "#DC241F",
@@ -2037,7 +2049,9 @@
         "seats": 2,
         "source": "https://en.wikipedia.org/wiki/2021_Manx_general_election"
       }
-    ]
+    ],
+    "governmentRole": "main-government",
+    "governmentBasis": "largest-cabinet-party"
   },
   {
     "id": "im-liberal-vannin",
@@ -5603,7 +5617,8 @@
         "url": "https://statesvoting-records.gov.gg/Propositions/Details/2800",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "governmentBasis": "nonparty-cabinet"
   },
   {
     "id": "im-council",
@@ -5615,14 +5630,15 @@
     "color": "#992438",
     "status": "active",
     "verifiedAt": "2026-12-17",
-    "governmentRole": "main-government",
     "sources": [
       {
         "label": "Isle of Man Government",
         "url": "https://www.gov.im/news/2026/oct/16/council-of-ministers-unveiled",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "catalogOnly": true,
+    "replacedByParty": "im-labour"
   },
   {
     "id": "je-council",
@@ -5634,13 +5650,14 @@
     "color": "#bd3544",
     "status": "active",
     "verifiedAt": "2026-12-17",
-    "governmentRole": "main-government",
     "sources": [
       {
         "label": "Government of Jersey",
         "url": "https://www.gov.je/News/2026/Pages/FirstCouncilMeeting.aspx",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "catalogOnly": true,
+    "replacedByParty": "je-reform"
   }
 ]

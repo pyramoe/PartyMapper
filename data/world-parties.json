@@ -51618,9 +51618,15 @@
       {
         "label": "2003 Yemeni parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2003_Yemeni_parliamentary_election"
+      },
+      {
+        "label": "Prime minister affiliation, Sana’a Center",
+        "url": "https://sanaacenter.org/files/Can_the_New_Government_Seize_A_Critical_Opportunity_for_Success_en.pdf#page=6",
+        "checkedAt": "2026-12-18"
       }
     ],
-    "colorSource": "Wikipedia · General People's Congress (Yemen)"
+    "colorSource": "Wikipedia · General People's Congress (Yemen)",
+    "headOfGovernment": true
   },
   {
     "id": "ye-islah",
@@ -58016,8 +58022,14 @@
       {
         "label": "2025 Iraqi parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election"
+      },
+      {
+        "label": "President Nizar Amidi, party affiliation",
+        "url": "https://en.wikipedia.org/wiki/Nizar_Amidi",
+        "checkedAt": "2026-12-18"
       }
-    ]
+    ],
+    "headOfState": true
   },
   {
     "id": "iq-ngm",
@@ -59707,7 +59719,7 @@
     "qid": "Q1146346",
     "website": "http://www.lebanese-forces.com",
     "wikipedia": "https://en.wikipedia.org/wiki/Lebanese_Forces",
-    "governmentRole": "government",
+    "governmentRole": "main-government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Parliament of Lebanon",
@@ -59749,8 +59761,14 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q1146346?oldid=2583203112",
         "retrievedAt": "2026-12-17T13:43:59.418Z"
+      },
+      {
+        "label": "Salam cabinet membership and party shares",
+        "url": "https://en.wikipedia.org/wiki/Nawaf_Salam_cabinet",
+        "checkedAt": "2026-12-18"
       }
-    ]
+    ],
+    "governmentBasis": "largest-cabinet-party"
   },
   {
     "id": "lb-hezbollah",
@@ -81699,7 +81717,6 @@
       "Secularism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Assembly of the Representatives of the People",
@@ -81735,6 +81752,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People's_Movement_(Tunisia)",
         "checkedAt": "2026-12-09T11:58:53.572Z"
+      },
+      {
+        "label": "Cabinet composition",
+        "url": "https://en.wikipedia.org/wiki/Cabinet_of_Tunisia",
+        "checkedAt": "2026-12-18"
       }
     ],
     "status": "active",
@@ -92013,12 +92035,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Alliance_for_the_Betterment_and_Progress_of_Hong_Kong",
         "checkedAt": "2026-12-09T12:42:15.110Z"
+      },
+      {
+        "label": "Executive Council member and DAB chair Gary Chan",
+        "url": "https://www.ceo.gov.hk/exco/eng/Gary-Chan.html",
+        "checkedAt": "2026-12-18"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09T12:42:15.110Z",
     "quality": "verified",
-    "qid": "Q21916"
+    "qid": "Q21916",
+    "governmentRole": "main-government",
+    "governmentBasis": "largest-cabinet-party"
   },
   {
     "id": "hk-bpa",
@@ -94094,7 +94123,6 @@
       "Nationalism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Legislative Assembly",
@@ -94130,6 +94158,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Macau_Federation_of_Trade_Unions",
         "checkedAt": "2026-12-09T12:42:15.110Z"
+      },
+      {
+        "label": "Principal officials of Macao",
+        "url": "https://www.gov.mo/en/about-government/chief-executive-principal-officials-legislature-and-judiciary/",
+        "checkedAt": "2026-12-18"
       }
     ],
     "status": "active",
@@ -94151,7 +94184,6 @@
       "Nationalism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Legislative Assembly",
@@ -94187,6 +94219,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/General_Union_of_Neighbourhood_Associations_of_Macau",
         "checkedAt": "2026-12-09T12:42:15.110Z"
+      },
+      {
+        "label": "Principal officials of Macao",
+        "url": "https://www.gov.mo/en/about-government/chief-executive-principal-officials-legislature-and-judiciary/",
+        "checkedAt": "2026-12-18"
       }
     ],
     "status": "active",
@@ -94208,7 +94245,6 @@
       "Liberalism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Legislative Assembly",
@@ -94244,6 +94280,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Macau-Guangdong_Union",
         "checkedAt": "2026-12-09T12:42:15.110Z"
+      },
+      {
+        "label": "Principal officials of Macao",
+        "url": "https://www.gov.mo/en/about-government/chief-executive-principal-officials-legislature-and-judiciary/",
+        "checkedAt": "2026-12-18"
       }
     ],
     "status": "active",
@@ -94266,7 +94307,6 @@
       "Nationalism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Legislative Assembly",
@@ -94302,6 +94342,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Women's_General_Association_of_Macau",
         "checkedAt": "2026-12-09T12:42:15.110Z"
+      },
+      {
+        "label": "Principal officials of Macao",
+        "url": "https://www.gov.mo/en/about-government/chief-executive-principal-officials-legislature-and-judiciary/",
+        "checkedAt": "2026-12-18"
       }
     ],
     "status": "active",
@@ -94323,7 +94368,6 @@
       "Liberalism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Legislative Assembly",
@@ -94351,6 +94395,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Macau",
         "checkedAt": "2026-12-09T12:42:15.110Z"
+      },
+      {
+        "label": "Principal officials of Macao",
+        "url": "https://www.gov.mo/en/about-government/chief-executive-principal-officials-legislature-and-judiciary/",
+        "checkedAt": "2026-12-18"
       }
     ],
     "status": "active",
@@ -94371,7 +94420,6 @@
       "Centrism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Legislative Assembly",
@@ -94399,6 +94447,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Macau",
         "checkedAt": "2026-12-09T12:42:15.110Z"
+      },
+      {
+        "label": "Principal officials of Macao",
+        "url": "https://www.gov.mo/en/about-government/chief-executive-principal-officials-legislature-and-judiciary/",
+        "checkedAt": "2026-12-18"
       }
     ],
     "status": "active",
@@ -94418,7 +94471,6 @@
       "Conservatism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Legislative Assembly",
@@ -94446,6 +94498,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Macau",
         "checkedAt": "2026-12-09T12:42:15.110Z"
+      },
+      {
+        "label": "Principal officials of Macao",
+        "url": "https://www.gov.mo/en/about-government/chief-executive-principal-officials-legislature-and-judiciary/",
+        "checkedAt": "2026-12-18"
       }
     ],
     "status": "active",
@@ -94466,7 +94523,6 @@
       "Socialism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Legislative Assembly",
@@ -94494,6 +94550,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Macau",
         "checkedAt": "2026-12-09T12:42:15.110Z"
+      },
+      {
+        "label": "Principal officials of Macao",
+        "url": "https://www.gov.mo/en/about-government/chief-executive-principal-officials-legislature-and-judiciary/",
+        "checkedAt": "2026-12-18"
       }
     ],
     "status": "active",
@@ -94513,7 +94574,6 @@
       "Conservatism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "Legislative Assembly",
@@ -94541,6 +94601,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Macau",
         "checkedAt": "2026-12-09T12:42:15.110Z"
+      },
+      {
+        "label": "Principal officials of Macao",
+        "url": "https://www.gov.mo/en/about-government/chief-executive-principal-officials-legislature-and-judiciary/",
+        "checkedAt": "2026-12-18"
       }
     ],
     "status": "active",
@@ -159741,8 +159806,7 @@
     "verifiedAt": "2026-12-15T18:55:54.730Z",
     "quality": "verified",
     "founded": 2022,
-    "qid": "Q111519815",
-    "governmentRole": "main-government"
+    "qid": "Q111519815"
   },
   {
     "id": "ye-nrc",
@@ -159823,7 +159887,8 @@
     "quality": "verified",
     "founded": 2021,
     "qid": "Q105742549",
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "governmentBasis": "nonparty-cabinet"
   },
   {
     "id": "ly-lna",
@@ -182862,7 +182927,8 @@
         "url": "https://www.un.org/sexualviolenceinconflict/wp-content/uploads/2026/04/report/united-nations-integrated-office-in-haiti-report-of-the-secretary-general/8788fc76-904c-49e0-abe6-6bab89bcf2de.pdf#page=1",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "governmentBasis": "nonparty-cabinet"
   },
   {
     "id": "gt-arevalo",
@@ -182881,7 +182947,8 @@
         "url": "https://bernardoarevalo.presidencia.gob.gt/transformando-la-forma-de-hacer-gobierno-presidente-arevalo/",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "governmentBasis": "nonparty-cabinet"
   },
   {
     "id": "gw-command",
@@ -182919,7 +182986,8 @@
         "url": "https://www.parliament.gov.to/en/media-centre/latest-news/prime-minister-lord-fakafanua-announces-ministers-of-cabinet",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "governmentBasis": "nonparty-cabinet"
   },
   {
     "id": "mh-cabinet",
@@ -182938,7 +183006,8 @@
         "url": "https://www.rmiembassyus.org/about-2",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "governmentBasis": "nonparty-cabinet"
   },
   {
     "id": "nr-cabinet",
@@ -182957,7 +183026,8 @@
         "url": "https://www.nauru.gov.nr/government.aspx",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "governmentBasis": "nonparty-cabinet"
   },
   {
     "id": "jo-hashemites",
@@ -182988,14 +183058,15 @@
     "color": "#20815a",
     "status": "active",
     "verifiedAt": "2026-12-17",
-    "governmentRole": "main-government",
     "sources": [
       {
         "label": "L’Orient Today · government statement",
         "url": "https://today.lorientlejour.com/article/1557361/salam-says-government-will-not-reverse-decisions-on-state-sovereignty-under-threat.html",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "catalogOnly": true,
+    "replacedByParty": "lb-lf"
   },
   {
     "id": "tn-saied",
@@ -183014,7 +183085,8 @@
         "url": "https://www.un.org/dgacm/sites/www.un.org/dgacm/files/Documents_Protocol/hspmfmlist.pdf#page=46",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "governmentBasis": "nonparty-cabinet"
   },
   {
     "id": "sy-ngf",
@@ -183047,14 +183119,15 @@
     "color": "#a92c3f",
     "status": "active",
     "verifiedAt": "2026-12-17",
-    "governmentRole": "main-government",
     "sources": [
       {
         "label": "Executive Council membership",
         "url": "https://www.ceo.gov.hk/exco/eng/membership.html",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "catalogOnly": true,
+    "replacedByParty": "hk-dab"
   },
   {
     "id": "mo-executive",
@@ -183073,7 +183146,8 @@
         "url": "https://www.gov.mo/en/about-government/chief-executive-principal-officials-legislature-and-judiciary/",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "governmentBasis": "nonparty-cabinet"
   },
   {
     "id": "ir-leadership",

@@ -70,7 +70,7 @@ test('institutional arms are traceable local artwork and custom logos take prece
   }
   assert.match(index['jo-hashemites'].logoSource, /Coat_of_arms_of_Jordan/);
   for (const [id, entry] of Object.entries(index)) {
-    if (!entry.institutionalEmblem && !['in-ads','in-nishad'].includes(id)) continue;
+    if (!entry.institutionalEmblem && !['in-ads','in-nishad','lb-lf','im-labour','je-reform','ye-gpc','th-kt','th-pct','st-mcips','my-pbm'].includes(id)) continue;
     assert.ok(catalog.lookup(id),id);
     assert.ok(entry.license && entry.logoSource, id);
     const source = preferredLogo(entry);

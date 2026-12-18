@@ -481,6 +481,12 @@ try {
     const filled = current(await persisted(saved => current(saved).selections.US));
     assert.equal(filled.selections.SY, 'sy-hts', mode);
     assert.equal(filled.selections.SA, 'sa-house-of-saud', mode);
+    if (mode === 'main-gov') {
+      assert.equal(filled.selections.LB, 'lb-lf');
+      assert.equal(filled.selections.HK, 'hk-dab');
+      assert.equal(filled.selections.JE, 'je-reform');
+      assert.equal(filled.selections.IM, 'im-labour');
+    }
     const geo = JSON.parse(await readFile('data/geography.json', 'utf8'));
     const gaps = visibleTerritories(geo, filled).filter(unit => !unit.hideMarker && !unit.partyId);
     assert.deepEqual(gaps.map(unit => unit.id), [], mode);

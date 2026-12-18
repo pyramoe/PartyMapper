@@ -22,8 +22,8 @@ const REGIONAL_FALLBACK_LEADERS = {
 // the national choice is unavailable or the regional authority differs.
 const leaders = {
   'DE-BY': 'de-csu', 'BE-WAL': 'be-mr', 'BE-DE': 'epm-be-prodg',
-  'BA-SRP': 'ba-snsd', IQ: 'iq-rdc', 'IQ-KR': 'iq-kdp',
-  CO: 'co-dlp', MM: 'mm-usdp', YE: 'ye-plc', 'YE-N': 'ye-houthis',
+  'BA-SRP': 'ba-snsd', 'IQ-KR': 'iq-kdp',
+  CO: 'co-dlp', MM: 'mm-usdp', 'YE-N': 'ye-houthis',
   'PS-GZZ': 'ps-hamas',
 };
 
@@ -36,11 +36,32 @@ const useLeadership = new Set([
 ]);
 
 export function pickMainGovernment(list, territory) {
-  const preferred = leaders[territory?.id] ?? leaders[territory?.country];
-  const local = preferred && list.find(p => p.id === preferred);
-  if (local) return local;
-  const main = list.filter(p => p.governmentRole === 'main-government');
-  return main.length === 1 ? main[0] : null;
+  const eligible = list.filter(p => !p.catalogOnly);
+  // A separately governed region or a different ballot has its own lead.
+  const local = leaders[territory?.id];
+  if (local && territory?.id !== territory?.country) {
+    const match = eligible.find(p => p.id === local);
+    if (match) return match;
+  }
+  for (const office of ['headOfGovernment', 'headOfState']) {
+    const holders = eligible.filter(p => p[office]);
+    if (holders.length === 1) return holders[0];
+  }
+  const national = leaders[territory?.country ?? territory?.id];
+  const preferred = national && eligible.find(p => p.id === national);
+  if (preferred) return preferred;
+
+  // Legacy main roles identify the executive lead unless explicitly
+  // attributed to cabinet size. Recompute size as seat data changes.
+  const main = eligible.filter(p => p.governmentRole === 'main-government' && !p.governmentBasis);
+  if (main.length === 1) return main[0];
+  const cabinet = eligible.filter(p => p.governmentBasis !== 'nonparty-cabinet' && ['government', 'junior-government', 'main-government'].includes(p.governmentRole)
+    && !/^non-?partisan\b|^independents?$/i.test(p.englishName ?? p.nativeName ?? ''));
+  if (!cabinet.length) {
+    const nonparty = eligible.filter(p => p.governmentBasis === 'nonparty-cabinet');
+    return nonparty.length === 1 ? nonparty[0] : null;
+  }
+  return cabinet.length === 1 ? cabinet[0] : uniqueRank(cabinet, partySeats, 0);
 }
 
 function uniqueRank(list, seats, index) {
