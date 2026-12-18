@@ -5,6 +5,10 @@ export function renderCoverage({ report, reference, picker, wikidata, pickerCove
   const missingRoster = report.countries.map(row => row.id).filter(id => !checked.has(id) && !['AX', 'FO', 'GL', 'GI', 'GG', 'JE', 'IM', 'NC', 'PMR', 'VA'].includes(id));
   return `# Party data coverage
 
+## PPDB directory, 18 December 2026
+
+The database includes all 2,739 PPDB profiles. Expand **PPDB record** in party details for the dated source material. The [workbook audit](docs/ppdb-fields.json) covers all 37 party columns. See the [primary field audit](docs/ppdb-coverage.csv) for gaps and status conflicts and [artwork exceptions](docs/ppdb-missing-artwork.csv) for unavailable files. The older reference snapshot below is separate. Source claims do not verify activity or reuse rights.
+
 ## Worldwide coalition review, 18 December 2026
 
 The [membership audit](docs/coalitions.md) covers 77 coalitions in 37 countries, with 309 membership links to 293 distinct records. The review adds 26 selectable coalitions, one historical coalition and 40 separate member entries. Another existing member, Malaysia’s People's Progressive Party, is selectable following [confirmation of its admission](https://www.bernama.com/en/news.php?id=2513797). Search for **Coalition** in the picker. **Coalition (PPDB)** identifies a directory classification without independently establishing membership or activity.

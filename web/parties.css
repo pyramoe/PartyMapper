@@ -404,6 +404,12 @@
   overflow-wrap: anywhere;
 }
 .pm-party-details dd > * + * { margin-inline-start: .35em; }
+.pm-party-details dd:has(> .pm-ppdb-profile) { grid-column: 1 / -1; }
+.pm-ppdb-profile summary { cursor: pointer; font-weight: 600; }
+.pm-ppdb-profile p { color: var(--muted, #929fb0); }
+.pm-ppdb-text { white-space: pre-line; line-height: 1.5; }
+.pm-ppdb-art { display: flex; align-items: center; gap: .5rem; margin-block: .35rem; }
+.pm-ppdb-art img { width: 3rem; height: 3rem; object-fit: contain; }
 .pm-result-list {
   display: flex;
   flex-direction: column;

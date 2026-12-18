@@ -1,6 +1,6 @@
 id,party,linked,artwork,website,websiteOrArchive,wikipedia,wikidata,founded,labels,statusConflict
 abAND,ppdb-abAND,0,1,1,1,0,0,1,1,0
-abARKKPG,ppdb-abARKKPG,0,1,0,0,1,0,1,1,0
+abARKKPG,ppdb-abARKKPG,0,1,0,0,0,0,1,1,0
 abAidgylara,ppdb-abAidgylara,0,1,0,0,1,1,1,1,0
 abAinar,ge-ab-ainar,1,1,1,1,1,1,1,1,0
 abAitaira,ge-ab-aitaira,1,1,0,0,1,1,1,1,0
@@ -54,7 +54,7 @@ alPKD,al-christian-democratic-party-of-albania-2,1,1,1,1,1,1,1,1,0
 alPKSH,candidate-15a15bc7da7952494a07273b,1,1,1,1,1,1,1,1,0
 alAKPSH,candidate-a955f9b023aa32ad84e52ae4,1,1,0,1,1,0,1,1,0
 alPDK,al-christian-democratic-party-of-albania,1,1,0,1,1,1,1,1,0
-alBD,al-democratic-conviction,1,1,1,1,1,1,1,1,1
+alBD,al-democratic-conviction,1,1,1,1,1,1,1,0,1
 alFDSH,candidate-a3b4650fa2845b3246fd6d84,1,1,0,0,1,1,1,1,0
 alPBKD,candidate-ed5df4d85252f733c8a4e503,1,1,1,1,1,1,1,1,0
 alPD,al-pd,1,1,1,1,1,1,1,1,0
@@ -191,7 +191,7 @@ aiAUF,ai-auf,1,1,1,1,1,1,1,1,0
 agABDM,ppdb-agABDM,0,0,0,0,1,1,1,1,0
 agABLP,ag-ablp,1,1,1,1,1,1,1,1,0
 agABTLP,ppdb-agABTLP,0,1,1,1,0,0,1,1,0
-agACLM,ag-aclm,1,1,0,0,1,1,1,1,1
+agACLM,ag-aclm,1,0,0,0,1,1,1,1,1
 agADLP,ppdb-agADLP,0,0,0,0,1,1,1,1,0
 agAFP,ppdb-agAFP,0,0,0,0,1,1,1,1,0
 agANP,ppdb-agANP,0,0,0,0,1,1,1,1,0
@@ -246,7 +246,7 @@ arJSF,ppdb-arJSF,0,1,0,0,0,0,1,1,0
 arFORJA,ar-forja,1,1,1,1,1,1,1,1,0
 arLTP,ppdb-arLTP,0,1,0,0,0,0,1,1,0
 arFdT,ppdb-arFdT,0,1,0,1,1,0,1,1,0
-arFP,ppdb-arFP,0,1,1,1,1,0,1,1,0
+arFP,ar-fuerza-patria,1,1,1,1,1,0,1,1,0
 arFyL,ppdb-arFyL,0,0,0,0,0,0,1,1,0
 arGEN,ar-gen,1,1,1,1,1,1,1,1,0
 arHacemos,ppdb-arHacemos,0,1,0,0,1,0,1,1,0
@@ -294,13 +294,13 @@ arRU,ar-ru,1,1,1,1,1,1,1,1,0
 arVcV,ppdb-arVcV,0,1,0,0,1,0,1,1,0
 arPdV,ar-pv,1,1,1,1,1,1,1,1,0
 arSER,ppdb-arSER,0,1,1,1,1,1,1,1,0
-arFITU,ppdb-arFITU,0,1,1,1,1,0,1,1,0
+arFITU,ar-fit-u,1,1,1,1,1,0,1,1,0
 arPO,ar-po,1,1,1,1,1,1,1,1,0
 arMST,ar-mst,1,1,1,1,1,1,1,1,0
 arMIJD2021,ppdb-arMIJD2021,0,1,0,0,1,1,1,1,0
 am5165NCM,candidate-5b45ea8275404613878dfc66,1,1,0,0,1,0,1,1,0
 amAdekvad,am-adequate-party,1,1,1,1,1,1,1,1,0
-amAADP,am-against-everyone-democratic-party,1,1,0,1,0,0,1,1,1
+amAADP,am-against-everyone-democratic-party,1,0,0,1,0,0,1,1,1
 amANSP,candidate-110797cf8ca8682e4b24e909,1,1,0,0,1,1,1,1,0
 amAND,candidate-dbbdce622d2f1c718a44256e,1,1,0,0,1,1,1,1,0
 amAlliance,candidate-20c069a0403c4db609f6e4b8,1,1,1,1,1,1,1,1,0
@@ -327,7 +327,7 @@ amDY,candidate-0ba39739c8550d744ee65c91,1,1,0,0,1,0,1,1,0
 amEPA,epm-am-epa,1,1,1,1,1,1,1,1,0
 amFAP,candidate-b4938cfbe2ff242220d74644,1,1,0,0,1,1,1,1,0
 amFRP,epm-am-ftr,1,1,1,1,1,1,1,1,0
-amFP2024,candidate-e0f6b3adada0797a5a63e30b,1,1,1,1,0,0,1,1,0
+amFP2024,am-araj,1,1,1,1,0,0,1,1,0
 amFD,am-party-of-free-democrats,1,1,0,1,1,1,1,1,0
 amFHA,candidate-3bee667af8c5efa11438bb71,1,1,0,0,1,1,1,1,0
 amFP,candidate-76737fb2b5f7fececef145c9,1,1,0,1,1,1,1,1,0
@@ -353,7 +353,7 @@ amNPP,epm-am-npp,1,1,1,1,1,1,1,1,0
 amNUP,candidate-b17087cf49e965e2d1f1092b,1,1,0,0,1,1,1,1,0
 amNE,candidate-94b38e3ea6427ac10fa8a2ac,1,1,0,0,0,0,1,1,0
 amNP,epm-am-newpower,1,1,1,1,1,1,1,1,0
-amOAP,am-one-armenia-party,1,1,0,1,1,1,1,1,1
+amOAP,am-one-armenia-party,1,1,0,1,1,1,1,0,1
 amOEK,epm-am-oek,1,1,1,1,1,1,1,1,0
 amPANM,candidate-c564d208245d47090b8770dd,1,1,1,1,1,1,1,1,0
 amPPA,am-people-s-party-of-armenia,1,1,0,1,1,1,1,1,0
@@ -372,7 +372,7 @@ amTRP,candidate-0cd016a65e5031826e215a94,1,1,1,1,1,1,1,1,0
 amTA,candidate-7bcff214f7040fd1a92c9346,1,1,0,1,1,0,1,1,0
 amUNSD,am-union-for-national-self-determination,1,1,1,1,1,1,1,1,0
 amUHP,candidate-0ba77db3b1e21b9188615041,1,1,0,0,1,1,1,1,0
-amULP,am-united-labour-party,1,1,0,1,1,1,1,1,0
+amULP,am-united-labour-party,1,1,0,1,1,1,1,0,0
 amYelk,candidate-4e5e0b544c7a890fc388dc01,1,1,0,0,1,0,1,1,0
 amMenk,candidate-68f537e4a27f9140103c0807,1,1,0,0,1,0,1,1,0
 amWU,epm-am-wings,1,1,1,1,1,1,1,1,0
@@ -420,7 +420,7 @@ auLM,ppdb-auLM,0,1,0,0,1,0,1,1,0
 auLNP,au-lnp,1,1,1,1,1,1,1,1,0
 auLiberal1909,ppdb-auLiberal1909,0,1,0,0,1,1,1,1,0
 auLiberal,au-lp,1,1,1,1,1,1,1,1,0
-auCoalition,ppdb-auCoalition,0,1,0,0,1,0,1,1,0
+auCoalition,au-coalition,1,1,0,0,1,0,1,1,0
 auLP,au-lib,1,1,1,1,1,1,1,1,0
 auLN,ppdb-auLN,0,1,0,1,1,1,1,1,0
 auNLP,ppdb-auNLP,0,0,0,0,1,1,1,1,0
@@ -495,7 +495,7 @@ atGrune,at-grune,1,1,1,1,1,1,1,1,0
 atDU,candidate-ed19151742aa3d785f542b82,1,1,0,1,1,1,1,1,0
 atSGA,at-black-yellow-alliance,1,1,1,1,1,1,1,1,0
 atANDRS,candidate-bc10c7ca78cac60646c9af9c,1,1,1,1,1,0,1,1,0
-atSoL,at-the-social-liberals,1,1,0,1,1,1,1,1,1
+atSoL,at-the-social-liberals,1,1,0,1,1,1,1,0,1
 atWEISSE,candidate-235dd8a335a4dae3cbb1cf3a,1,1,0,1,1,0,1,1,0
 atGELB,at-gelb,1,1,1,1,0,0,1,1,0
 atGfW,candidate-f950220d04ef469240f3eecc,1,1,1,1,1,0,1,1,0
@@ -525,7 +525,7 @@ bsCOI,bs-coi,1,1,1,1,1,1,1,1,0
 bsDNA,bs-dna,1,1,1,1,1,1,1,1,0
 bsFNM,bs-fnm,1,1,1,1,1,1,1,1,0
 bsPLP,bs-plp,1,1,1,1,1,1,1,1,0
-bd11PA,ppdb-bd11PA,0,1,1,1,1,0,1,1,0
+bd11PA,bd-11pa,1,1,1,1,1,0,1,1,0
 bdABP,bd-abp,1,1,1,1,1,1,1,1,0
 bdAJD,ppdb-bdAJD,0,1,1,1,1,1,1,1,0
 bdAL,bd-al,1,1,1,1,1,1,1,1,0
@@ -588,15 +588,15 @@ bbAPP,bb-app,1,1,1,1,1,1,1,1,1
 bbBFP,bb-bfp,1,1,1,1,1,1,1,1,0
 bbBLP,bb-blp,1,1,1,1,1,1,1,1,0
 bbBSP,bb-bs,1,1,1,1,0,0,1,1,0
-bbCBLP,ppdb-bbCBLP,0,1,0,0,1,1,1,1,0
+bbCBLP,bb-cblp,1,1,0,0,1,1,1,1,0
 bbDLP,bb-dlp,1,1,1,1,1,1,1,1,0
 bbFOD,bb-fod,1,1,0,1,1,1,1,1,0
-bbNNP,ppdb-bbNNP,0,1,0,0,1,1,1,1,0
+bbNNP,bb-nnp,1,1,0,0,1,1,1,1,0
 bbPCP,bb-people-s-coalition-for-progress,1,1,0,0,1,1,1,1,0
 bbPdP,bb-people-s-party-for-democracy-and-develop,1,1,0,0,1,1,1,1,0
 bbRB,ppdb-bbRB,0,1,0,1,0,0,1,1,0
 bbSB,bb-sb,1,1,1,1,1,1,1,1,0
-bbUPP,ppdb-bbUPP,0,1,1,1,1,1,1,1,0
+bbUPP,bb-upp,1,1,1,1,1,1,1,1,0
 byPUAZ,ppdb-byPUAZ,0,0,0,0,1,1,1,1,0
 byPAP,ppdb-byPAP,0,1,0,0,1,1,1,1,0
 byBAP,candidate-39c0256ed793111992cea0f5,1,1,0,0,1,1,1,1,0
@@ -609,7 +609,7 @@ byBEP,ppdb-byBEP,0,0,0,0,1,1,1,1,0
 byBEZ,ppdb-byBEZ,0,1,0,0,0,0,1,1,0
 byBPS,candidate-3233f5da03a1cfe3cd6a4e28,1,1,1,1,1,1,1,1,0
 byBPZ,by-greens,1,1,1,1,1,1,1,1,0
-byBNB,by-belarusian-independence-bloc,1,1,0,0,1,1,1,1,1
+byBNB,by-belarusian-independence-bloc,1,0,0,0,1,1,1,1,1
 byBNP,ppdb-byBNP,0,0,0,0,1,1,1,1,0
 byBPP1993,candidate-b270b43dc305dcaefc89c3ba,1,1,0,0,1,1,1,1,0
 byBPL,by-just-world,1,1,1,1,1,1,1,1,0
@@ -673,7 +673,7 @@ byPZD,ppdb-byPZD,0,0,0,0,1,1,1,1,0
 byZPD,ppdb-byZPD,0,1,0,0,1,0,1,1,0
 byRazam,epm-by-razam,1,1,1,1,1,1,1,1,0
 byKPLiB,ppdb-byKPLiB,0,0,0,0,1,1,1,1,0
-byRKSKPPGA,by-republican-coordinating-council-of-heads,1,0,0,0,1,1,1,1,1
+byRKSKPPGA,by-republican-coordinating-council-of-heads,1,0,0,0,1,1,1,0,1
 byRP,by-rp,1,1,1,1,1,1,1,1,0
 byRPTS,by-rpts,1,1,1,1,1,1,1,1,0
 byRD,candidate-5ae9193202156f23ba800d85,1,1,1,1,1,1,1,1,0
@@ -736,7 +736,7 @@ beVoorU,epm-be-vooru,1,1,1,1,1,1,1,1,0
 beVooruit,be-vooruit,1,1,1,1,1,1,1,1,0
 bePTB,be-pvda-ptb,1,1,1,1,1,1,1,1,0
 beLO,candidate-30f9b4c3c4c36c004b8ae19e,1,1,1,1,1,1,1,1,0
-bzBGIP,bz-bgip,1,1,0,0,1,1,1,1,0
+bzBGIP,bz-bgip,1,0,0,0,1,1,1,1,0
 bzBPF,bz-bpf,1,1,0,1,1,1,1,1,0
 bzBPP,bz-bpp,1,1,1,1,1,1,1,1,0
 bzBJM,bz-bjm,1,1,0,0,0,0,1,1,0
@@ -770,8 +770,8 @@ btBTP,bt-btp,1,1,1,1,1,1,1,1,0
 btBUSDP,ppdb-btBUSDP,0,1,0,1,0,0,1,1,0
 btCPBMLM,ppdb-btCPBMLM,0,1,0,0,1,1,1,1,0
 btDCT,ppdb-btDCT,0,1,1,1,1,1,1,1,0
-btDGT,bt-druk-gaki-tshogpa,1,1,0,1,1,0,1,1,1
-btDKT,bt-druk-kuenphen-tshogpa,1,1,0,0,1,0,1,1,0
+btDGT,bt-druk-gaki-tshogpa,1,0,0,1,1,0,1,1,1
+btDKT,bt-druk-kuenphen-tshogpa,1,0,0,0,1,0,1,1,0
 btDMT,ppdb-btDMT,0,0,0,0,0,0,1,1,0
 btDNC,bt-dnc,1,1,0,1,1,0,1,1,0
 btDNT,bt-dnt,1,1,1,1,1,1,1,1,0
@@ -783,7 +783,7 @@ boOICH,ppdb-boOICH,0,1,0,0,0,0,1,1,0
 boPDC,bo-pdc,1,1,1,1,1,1,1,1,0
 boCC,bo-cc,1,1,0,1,1,1,1,1,1
 boPCB,bo-pcb,1,1,1,1,1,1,1,1,0
-boLibre,ppdb-boLibre,0,1,1,1,0,0,1,1,0
+boLibre,bo-libre,1,1,1,1,1,1,1,1,0
 boMASIPSP,bo-mas,1,1,0,1,1,1,1,1,0
 boADN,bo-adn,1,1,0,0,1,1,1,1,1
 boNGP,ppdb-boNGP,0,1,1,1,1,1,1,1,0
@@ -844,7 +844,7 @@ bwUDC,bw-udc,1,1,1,1,1,1,1,1,0
 brAGIR,ppdb-brAGIR,0,1,0,1,0,0,1,1,0
 brAPB,ppdb-brAPB,0,1,0,1,0,0,1,1,0
 brAVA,br-avante,1,1,1,1,1,1,1,1,0
-brFEBrasil,ppdb-brFEBrasil,0,1,1,1,1,1,1,1,0
+brFEBrasil,br-fe,1,1,1,1,1,1,1,1,0
 brUNIAO,br-uniao,1,1,1,1,1,1,1,1,0
 brPCB,br-pcb,1,1,1,1,1,1,1,1,0
 brMDB,br-mdb,1,1,1,1,1,1,1,1,0
@@ -874,9 +874,9 @@ brPODE,br-pode,1,1,1,1,1,1,1,1,0
 brUP,br-up,1,1,1,1,1,1,1,1,0
 brPP,br-pp,1,1,1,1,1,1,1,1,0
 brPRP,ppdb-brPRP,0,1,0,1,0,0,1,1,0
-brUPB,ppdb-brUPB,0,1,0,0,0,0,1,1,0
-brPSDBC,ppdb-brPSDBC,0,1,0,0,1,1,1,1,0
-brPSOLREDE,ppdb-brPSOLREDE,0,1,1,1,1,1,1,1,0
+brUPB,br-up-federation,1,1,0,0,0,0,1,1,0
+brPSDBC,br-psdb-cid,1,1,0,0,1,1,1,1,0
+brPSOLREDE,br-psol-rede,1,1,1,1,1,1,1,1,0
 brPROS,ppdb-brPROS,0,1,0,1,0,0,1,1,0
 brREP,br-rep,1,1,1,1,1,1,1,1,0
 brPSC,ppdb-brPSC,0,1,0,1,0,0,1,1,0
@@ -890,7 +890,7 @@ brPCO,br-pco,1,1,1,1,1,1,1,1,0
 brPGT,ppdb-brPGT,0,1,0,0,1,1,1,1,0
 brPT,br-pt,1,1,1,1,1,1,1,1,0
 vgNDP,vg-ndp,1,1,1,1,1,1,1,1,0
-vgPVIM,vg-pvim,1,1,1,1,1,1,1,1,1
+vgPVIM,vg-pvim,1,0,1,1,1,1,1,1,1
 vgPU,vg-pu,1,1,1,1,0,0,1,1,0
 vgVIP,vg-vip,1,1,1,1,1,1,1,1,0
 bnPPB,bn-ndp,1,1,1,1,1,1,1,1,0
@@ -939,7 +939,7 @@ bgDB,bg-db,1,1,1,1,1,1,1,1,0
 bgDSB,epm-bg-dsb,1,1,1,1,1,1,1,1,0
 bgDOST,bg-democrats-for-responsibility-solidarity-,1,1,0,1,1,1,1,1,0
 bgPD,bg-party-4,1,1,1,1,1,0,1,1,0
-bgEdinenie,candidate-d5bf6bf5f31f33e8f5cc76a4,1,1,1,1,0,0,1,1,0
+bgEdinenie,bg-edinenie,1,1,1,1,0,0,1,1,0
 bgESI,bg-civil-union-roma,1,1,0,1,1,1,1,1,0
 bgZVB,candidate-4f7b15ae5bf3172ff4fc223b,1,1,1,1,1,0,1,1,0
 bgSI,candidate-f96f581b48624c951a6286ff,1,1,0,1,0,0,1,1,0
@@ -949,7 +949,7 @@ bgZD,epm-bg-zd,1,1,1,1,1,1,1,1,0
 bgZP,bg-green-party,1,1,1,1,1,1,1,1,0
 bgZS,candidate-ea022f29bbd0d6e9bff1483b,1,1,0,0,0,0,1,1,0
 bgLSChSR,candidate-ad8a2b7cad4f9af476a57ef6,1,1,0,0,1,1,1,1,0
-bgSEK,candidate-92273851c942b327ae488735,1,1,1,1,1,1,1,1,0
+bgSEK,bg-sek,1,1,1,1,1,1,1,1,0
 bgMIR,candidate-a8cf2521068c4d678bce20e5,1,1,1,1,1,1,1,1,0
 bgMECh,bg-mech,1,1,1,1,1,1,1,1,0
 bgD21,candidate-4f93b76777ca6a930592abab,1,1,1,1,1,1,1,1,0
@@ -1013,7 +1013,7 @@ bgVelichie,bg-velichie,1,1,1,1,1,1,1,1,0
 bgVMRO,bg-vmro,1,1,1,1,1,1,1,1,0
 bgVolt,epm-bg-volt,1,1,1,1,1,1,1,1,0
 bgVolya,bg-volya,1,1,1,1,1,1,1,1,1
-bgNI,candidate-429d30e9b029b79fe3248294,1,1,1,1,1,1,1,1,0
+bgNI,bg-ni,1,1,1,1,1,1,1,1,0
 bgPP,bg-pp,1,1,1,1,1,1,1,1,0
 bgPPDB,bg-pp-db,1,1,1,1,1,1,1,1,1
 bgDaB,epm-bg-da,1,1,1,1,1,1,1,1,0
@@ -1102,7 +1102,7 @@ czSOM,candidate-0f76ee6404f4bf7cea9780bc,1,1,1,1,1,1,1,1,0
 czSLK,epm-cz-slk,1,1,1,1,1,1,1,1,0
 czMoravane,cz-moravane,1,1,1,1,1,1,1,1,0
 czMSPirati,candidate-8546c99c861e9228ea91c78f,1,1,0,0,1,1,1,1,0
-czMZH,cz-mzh,1,1,1,1,1,1,1,1,0
+czMZH,cz-mzh,1,1,1,1,0,0,1,1,0
 czAUTO,cz-motoriste,1,1,1,1,1,1,1,1,0
 czMourek,candidate-a4e905712bbcc8b95d615f00,1,1,1,1,1,1,1,1,0
 czHOP,candidate-a384ba62213feb4de8917e1f,1,1,1,1,0,0,1,1,0
@@ -1146,7 +1146,7 @@ czScz,cz-severocesi-cz,1,1,1,1,1,1,1,1,0
 czSNKED,cz-snk-european-democrats,1,1,1,1,1,1,1,1,0
 czSOCDEM,cz-socdem,1,1,1,1,1,1,1,1,0
 czSolidarita,candidate-5de0f0fd2ba5b0963860d1d8,1,1,0,1,1,0,1,1,0
-czSPOLU,candidate-7d663ef8a51c51593074b3cb,1,1,0,1,1,0,1,1,0
+czSPOLU,cz-spolu,1,1,0,1,1,0,1,1,0
 czSportovci,candidate-c33a7cbe8f18b4d895dd0be4,1,1,0,1,1,0,1,1,0
 czSPRO,candidate-1f451b5025cc9405ecb63318,1,1,0,1,1,1,1,1,0
 czStacilo,epm-cz-stacilo,1,1,1,1,1,1,1,1,0
@@ -1275,7 +1275,7 @@ grDSK,candidate-8a470daa58303349674d8c91,1,1,0,0,1,1,1,1,0
 grDE1958,candidate-f97edf0c832f282e091027ed,1,0,0,0,1,1,1,1,0
 grDE1956,candidate-d296ba10d2df57d520521ad4,1,1,0,0,1,0,1,1,0
 grDE1922,candidate-feb3fe728f5f8d96ded9af1e,1,1,0,0,1,1,1,1,0
-grDIMO,epm-gr-dimokrates,1,1,1,1,1,1,1,1,1
+grDIMO,epm-gr-dimokrates,1,1,0,1,1,1,1,1,1
 grDim,candidate-0d1c901c8cae9ebee28d18f2,1,1,0,1,1,1,1,1,0
 grDPK2024,epm-gr-dem,1,1,1,1,1,1,1,1,0
 grPSEO,candidate-ee3ea823d4358ba19c7374e1,1,1,0,1,0,0,1,1,0
@@ -1346,7 +1346,7 @@ grESI,candidate-1ed06199d4c6be922ab68b26,1,1,0,0,1,1,1,1,0
 grEAK,candidate-51d70469221c0faac6cddbc9,1,0,0,0,1,1,1,1,0
 grEP1977,candidate-73673c11dba79320f897e053,1,1,0,0,1,1,1,1,0
 grEK1865,candidate-20cace452959f431b179dc6c,1,0,0,0,1,1,1,1,0
-grED,candidate-880ee5a0c6db74ac7ad9f38a,1,1,0,1,1,0,1,1,0
+grED,candidate-880ee5a0c6db74ac7ad9f38a,1,1,0,1,0,0,1,1,0
 grEDE,candidate-c1ff3d33d00f8aa702e26010,1,1,0,0,1,1,1,1,0
 grEM2012,epm-gr-em,1,1,1,1,1,1,1,1,0
 grETHEL,candidate-aebccfe1ad887c060f0a6904,1,1,1,1,1,1,1,1,0
@@ -1403,7 +1403,7 @@ grKNF,candidate-fc0ebb3c67f827825d287147,1,1,0,0,1,1,1,1,0
 grPASOKKINAL,gr-pasok,1,1,1,1,1,1,1,1,0
 grPATRIS,candidate-f725a4dfaf5d9a10e92ee6dd,1,1,0,1,1,1,1,1,0
 grPS2015,candidate-ea568fce2d9b14c6a79316c7,1,1,1,1,0,0,1,1,0
-grPS2023,gr-party,1,1,0,0,1,1,1,1,1
+grPS2023,gr-party,1,0,0,0,1,1,1,0,1
 grPATRIDA,epm-gr-pdy,1,1,0,1,1,1,1,1,1
 grPANAK,candidate-401ff893a3ae57e19aa702fd,1,1,0,0,1,1,1,1,0
 grPATRIE,candidate-24bba5703f8ceead5cdc2cb1,1,1,0,1,1,0,1,1,0
@@ -1422,7 +1422,7 @@ grLAOS,epm-gr-laos,1,1,1,1,1,1,1,1,0
 grLKK,candidate-7ea1294d36c22ab3b7b66e90,1,0,0,0,1,1,1,1,0
 grLEYKO,gr-popular-unions-of-bipartisan-social-grou,1,1,1,1,1,1,1,1,0
 grLAE,gr-lae,1,1,1,1,1,1,1,1,0
-grPM,gr-p-m,1,1,0,1,1,0,1,1,1
+grPM,gr-p-m,1,0,0,1,1,0,1,1,1
 grSPAD,candidate-c7e551b610cd82d68c56e95c,1,1,0,0,1,1,1,1,0
 grPADE,candidate-fb1b3118a30d5022f2c114d0,1,1,0,0,1,1,1,1,0
 grPEK,candidate-00cd8d99343338de8f4f01c5,1,0,0,0,1,1,1,1,0
@@ -1455,7 +1455,7 @@ grSKE,candidate-3f874e23c4387f0aedc1f9f0,1,1,0,0,1,1,1,1,0
 grSWF,candidate-b85cf5a2d86dc43a774040d4,1,1,0,0,1,0,1,1,0
 grSEK,gr-sek,1,1,1,1,1,1,1,1,0
 grKoinonia,candidate-32d5e0bab05e395efb88dbfc,1,1,1,1,1,1,1,1,0
-grIKP,gr-society-first,1,1,0,1,1,1,1,1,0
+grIKP,gr-society-first,1,0,0,1,1,1,1,1,0
 grKA,candidate-a515b30ebe8ee4dfdaa0bba4,1,1,1,1,1,1,1,1,0
 grKE1908,candidate-6560a6ba548d5313bd78cbb4,1,0,0,0,1,0,1,1,0
 grSp,epm-gr-spartans,1,1,1,1,1,1,1,1,0
@@ -1596,12 +1596,12 @@ ilEYS,ppdb-ilEYS,0,1,0,1,1,1,1,1,0
 ilLehi,ppdb-ilLehi,0,1,0,0,1,0,1,1,0
 ilFL,ppdb-ilFL,0,1,0,0,1,1,1,1,0
 ilFC,ppdb-ilFC,0,1,0,0,1,1,1,1,0
-ilFDI,il-fdi,1,1,0,1,1,0,1,1,1
+ilFDI,il-fdi,1,0,0,1,1,0,1,1,1
 ilGZ,ppdb-ilGZ,0,1,0,0,1,1,1,1,0
 ilGesher2018,ppdb-ilGesher2018,0,1,1,1,1,1,1,1,0
 ilGesher1996,ppdb-ilGesher1996,0,1,0,0,1,1,1,1,0
 ilGeulat,ppdb-ilGeulat,0,1,1,1,1,1,1,1,0
-ilGil,il-dor,1,1,0,1,1,1,1,1,0
+ilGil,il-dor,1,0,0,1,1,1,1,1,0
 ilGP,il-green,1,1,1,1,1,1,1,1,0
 ilHT,ppdb-ilHT,0,1,0,0,1,0,1,1,0
 ilHaganah,ppdb-ilHaganah,0,1,0,0,1,0,1,1,0
@@ -1644,7 +1644,7 @@ ilLM,ppdb-ilLM,0,1,0,1,1,0,1,1,0
 ilSheli,ppdb-ilSheli,0,1,1,1,1,1,1,1,0
 ilLikud,il-likud,1,1,1,1,1,1,1,1,0
 ilLYB,ppdb-ilLYB,0,1,0,1,1,0,1,1,0
-ilMeimad,il-meimad,1,1,1,1,1,1,1,1,0
+ilMeimad,il-meimad,1,1,0,1,1,1,1,1,0
 ilMeretz,ppdb-ilMeretz,0,1,1,1,1,1,1,1,0
 ilMizrachi,ppdb-ilMizrachi,0,1,0,0,1,1,1,1,0
 ilMoked,ppdb-ilMoked,0,1,0,0,1,1,1,1,0
@@ -1794,7 +1794,7 @@ mtMomentum,mt-m,1,1,1,1,1,1,1,1,0
 mtMG,candidate-6bb961b990c75b7aa110b9cc,1,1,1,1,1,0,1,1,0
 mtMPM,candidate-92770116cf26197333f315a1,1,1,1,1,1,1,1,1,0
 mtAN,candidate-f1aacc69c48e29c98117bf88,1,1,1,1,1,1,1,1,0
-mtPN1903,candidate-2efe5fbf35f4ed62dab2bb28,1,0,0,0,1,0,1,1,0
+mtPN1903,candidate-2efe5fbf35f4ed62dab2bb28,1,0,0,0,0,0,1,1,0
 mtPN,mt-pn,1,1,1,1,1,1,1,1,0
 mtPP,mt-pp,1,0,0,0,1,1,1,1,1
 mtCP,candidate-eb76a217cb338247213e0db5,1,0,0,0,0,0,1,1,0
@@ -2135,7 +2135,7 @@ rsZES2012,candidate-78e6f25749e5003703d5b139,1,1,0,1,1,0,1,1,0
 rsPE,candidate-a8dbea6f48b6161ad3178a12,1,1,0,1,1,0,1,1,0
 rsG17,candidate-2b7391da042cc8b72e80b018,1,1,1,1,1,1,1,1,0
 rsDJS,candidate-c841e99741f323923f518463,1,1,0,0,1,0,1,1,0
-rsZEPZeleni,candidate-a20e4756287444cad922e090,1,1,0,1,1,0,1,1,0
+rsZEPZeleni,candidate-a20e4756287444cad922e090,1,1,0,1,0,0,1,1,0
 rsZES2014,rs-zelena,1,1,1,1,1,1,1,1,0
 rsZLF,rs-zlf,1,1,1,1,1,1,1,1,0
 rsZeleni,epm-rs-zeleni,1,1,1,1,1,1,1,1,0
@@ -2224,7 +2224,7 @@ rsSarmu,candidate-1eba4aecdf6cef82245b3107,1,1,1,1,1,1,1,1,0
 rsSDS2011,candidate-419c392b07995ef2dc2e1b64,1,1,0,1,1,1,1,1,0
 rsSDS1990,candidate-11f7b6764d3e49a16078fe7c,1,1,0,0,1,0,1,1,0
 rsS21,candidate-b78eef7bc2a2c14658034fdd,1,1,0,1,1,1,1,1,0
-rsSPN,rs-spn,1,1,0,1,1,1,1,1,1
+rsSPN,rs-spn,1,0,0,1,1,1,1,1,1
 rsSRCE,epm-rs-srce,1,1,1,1,1,1,1,1,0
 rsSZD2SP,candidate-62760b314bb2f66045d68073,1,1,0,0,0,0,1,1,0
 rsSA,rs-srbska-akcija,1,1,1,1,1,1,1,1,0
@@ -2332,7 +2332,7 @@ esAA2021,candidate-a867df21590a7cef6f6df0d4,1,1,1,1,1,1,1,1,0
 esAC2019,epm-es-ahora,1,1,1,1,1,1,1,1,0
 esGITV,candidate-86819cf703df5663d4bd3a99,1,1,1,1,0,0,1,1,0
 esALM,candidate-bfb5dc522f565eed4f6d37c3,1,1,1,1,1,1,1,1,0
-esAlternatiba,candidate-347e9f1ef3e2c1a904f98f78,1,1,1,1,1,1,1,1,0
+esAlternatiba,es-alternatiba,1,1,1,1,1,1,1,1,0
 esPA2023,epm-es-pa,1,1,1,1,1,1,1,1,0
 esIdPA,epm-es-ipa,1,1,1,1,1,1,1,1,0
 esPACMA,es-pacma,1,1,1,1,1,1,1,1,0
@@ -2341,7 +2341,7 @@ esAra,candidate-b3b541838abcd5a16ea70c10,1,1,1,1,1,1,1,1,0
 esAraMes,candidate-1bc7e9917d3b98f1c2abd4cb,1,1,1,1,1,0,1,1,0
 esPAR,es-par,1,1,1,1,1,1,1,1,0
 esIAS,es-asturian-left,1,1,0,1,1,1,1,1,0
-esAtarrabia,candidate-a7bcdf6b55e7ba7d48f0be9a,1,1,1,1,1,1,1,1,0
+esAtarrabia,es-atarrabia,1,1,1,1,1,1,1,1,0
 esEAJPNV,es-pnv,1,1,1,1,1,1,1,1,0
 esEA,es-ea,1,1,1,1,1,1,1,1,0
 esBatzarre,es-batzarre,1,1,1,1,1,1,1,1,0
@@ -2357,7 +2357,7 @@ esComuns,epm-es-comuns,1,1,1,1,1,1,1,1,0
 esCHA,es-cha,1,1,1,1,1,1,1,1,0
 esCs,epm-es-cs,1,1,1,1,1,1,1,1,0
 esFC,candidate-73d1784336040b28e0c024a4,1,1,0,1,1,0,1,1,0
-esCCPV,candidate-feed5e241098441c6f6a5171,1,1,1,1,1,0,1,1,0
+esCCPV,es-compromis,1,1,1,1,1,1,1,1,0
 esCpM,candidate-f035a3682fba1e7345444e27,1,1,1,1,1,1,1,1,0
 esPCE,es-pce,1,1,1,1,1,1,1,1,0
 esPCPE,es-pcpe,1,1,1,1,1,1,1,1,0
@@ -2381,7 +2381,7 @@ esXH,candidate-86e0557dc583e427c2aa8c79,1,1,0,1,0,0,1,1,0
 esPMR,candidate-f50cf5e2a1cc5fe0fda05ea0,1,1,1,1,1,1,1,1,0
 esBNG,es-bng,1,1,1,1,1,1,1,1,0
 esGBai,epm-es-gb,1,1,1,1,1,1,1,1,0
-esGSV,candidate-2afe85377232d9a5032716e0,1,1,1,1,1,1,1,1,0
+esGSV,es-geroa-socialverdes,1,1,1,1,1,1,1,1,0
 esASG,es-asg,1,1,1,1,1,1,1,1,0
 esAV,candidate-10ba9c3af713bf706b64a019,1,1,1,1,1,0,1,1,0
 esEV2021,es-green-left,1,1,1,1,1,1,1,1,0
@@ -2399,7 +2399,7 @@ esLB,candidate-e5d567a611f00348f9bd6b88,1,1,0,1,0,0,1,1,0
 esMM,es-mm,1,1,1,1,1,1,1,1,0
 esMP,es-mas-pais,1,1,0,1,1,0,1,1,0
 esMES,candidate-d10a687f9fd54f40bf495b59,1,1,1,1,1,1,1,1,0
-esMxMe,es-mxme,1,1,1,1,1,1,1,1,0
+esMxMe,es-mxme,1,1,1,1,1,0,1,1,0
 esMesC,es-mes,1,1,1,1,1,1,1,1,0
 esUM,candidate-29434e4c04eed56c7202dfa4,1,1,1,1,0,0,1,1,0
 esNN,es-nucleo-nacional,1,1,1,1,1,1,1,1,0
@@ -2432,7 +2432,7 @@ esIU,es-iu,1,1,1,1,1,1,1,1,0
 esBNV,candidate-91fc146a75f438e9c66cba7b,1,1,0,1,1,0,1,1,0
 esIdPV,es-idpv,1,1,1,1,1,1,1,1,0
 esEVB,candidate-2bd1d408729b1c693f79c38c,1,1,1,1,0,0,1,1,0
-esVerds,candidate-4e4bde2d9c0cb9ceb1227809,1,1,1,1,1,0,1,1,0
+esVerds,es-verds-equo-pv,1,1,1,1,1,0,1,1,0
 esVeus,candidate-3d0a3c41f7c3dd10d27e18d2,1,1,0,1,1,0,1,1,0
 esVB,candidate-31d818483a1d5e094e201a62,1,1,1,1,0,0,1,1,0
 esVox,es-vox,1,1,1,1,1,1,1,1,0
@@ -2445,7 +2445,7 @@ seAlliansen,candidate-a8de4968b7cf605beb4aba64,1,1,0,1,1,0,1,1,0
 seALP,candidate-102a42ff23ebf8da576387cd,1,1,0,1,1,1,1,1,0
 seAfS,epm-se-afs,1,1,1,1,1,1,1,1,0
 seAS,epm-se-ambition,1,1,1,1,1,1,1,1,0
-seDjuP,se-animals-party,1,1,1,1,1,1,1,1,1
+seDjuP,se-animals-party,1,1,1,1,1,1,1,0,1
 seBSS,candidate-2817b03a106c81c57e8fd9d0,1,1,0,0,1,1,1,1,0
 seCaps,candidate-96c488b14405de258f91cf03,1,0,0,0,1,1,1,1,0
 seCD,candidate-c2aac817cdc63de99c7fd74f,1,1,0,1,1,1,1,1,0
@@ -2628,7 +2628,7 @@ uaPPal,candidate-21d8cde31f234878f08aabc0,1,1,0,1,1,0,1,1,0
 uaPDVU,candidate-c91b2c2cdda69c069391ecb4,1,0,0,0,1,1,1,1,0
 uaPRSS,candidate-2d921425f8c04a1e12e85ce7,1,1,0,1,1,0,1,1,0
 uaPZU,epm-ua-pz,1,1,1,1,1,1,1,1,0
-uaPPPU,ua-party-of-industrialists-and-entrepreneur,1,1,1,1,1,1,1,1,1
+uaPPPU,ua-party-of-industrialists-and-entrepreneur,1,1,1,1,1,1,1,0,1
 uaPT,candidate-e041a089fb99b2790d65c4ed,1,1,0,0,1,1,1,1,0
 uaPARMS,candidate-8adaa699aa2f67a8a2cc6fa1,1,1,1,1,1,1,1,1,0
 uaPR,candidate-c9be9276db1c5242d0d52e87,1,1,1,1,1,1,1,1,0

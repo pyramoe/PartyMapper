@@ -137,6 +137,7 @@ export function searchParty(party, query, regionNames = {}) {
   if (!tokens.length) return true;
   const values = [coalitionLabel(party), party.nativeName, party.englishName, party.transliteration, party.abbreviation, party.englishAbbreviation, ...array(party.aliases), ...array(party.formerNames),
     party.ppdb?.id, party.ppdb?.name, party.ppdb?.native, party.ppdb?.literal, party.ppdb?.acronym,
+    party.ppdb?.formerNames, ...array(party.ppdb?.redirects).map(entry => entry.id),
     ...array(party.ppdb?.territories), ...array(party.regions).flatMap(code => [code, regionNames[code]])]
     .filter((value) => typeof value === "string").map(normalizeSearch);
   const initials = values.map((value) => value.split(" ").map((word) => word[0]).join(""));
@@ -407,6 +408,71 @@ function formatRegions(party, regionNames = {}) {
   return { codes, names, short, full: names.join(", ") };
 }
 
+function ppdbText(value) {
+  if (!value) return null;
+  const node = el("span", { className: "pm-ppdb-text" });
+  let offset = 0;
+  for (const match of value.matchAll(/\[\[([^|\]]+)(?:\|([^\]]+))?\]\]/g)) {
+    const [, id, label] = match;
+    node.append(value.slice(offset, match.index),
+      sourceLink("https://platelru.github.io/ppdb/party/" + encodeURIComponent(id) + "/", label || id));
+    offset = match.index + match[0].length;
+  }
+  node.append(value.slice(offset));
+  return node;
+}
+
+function ppdbArtwork({ logo, url, until, comment }, title) {
+  const caption = [comment || title, until && "until " + until].filter(Boolean).join(" · ");
+  const image = /^\/data\/logos\/[a-f0-9]{64}\.webp$/.test(logo)
+    ? el("img", { loading: "lazy", src: logo, alt: caption }) : null;
+  return el("div", { className: "pm-ppdb-art" }, image, sourceLink(url, caption));
+}
+
+function ppdbDetails(party) {
+  const p = party.ppdb;
+  const fields = el("dl", { className: "pm-party-details" });
+  function add(label, value) {
+    if (value == null || value === "" || (Array.isArray(value) && !value.some(Boolean))) return;
+    fields.append(el("dt", {}, label), el("dd", {}, value));
+  }
+  const dated = p.lastEdited ? "Last edited " + p.lastEdited : "Undated";
+  add("Directory", [p.id, ...p.territories].join(" · "));
+  add("Name", [p.name, p.acronym].filter(Boolean).join(" · "));
+  add("Earlier IDs", p.redirects?.map(x => [x.id, x.color].filter(Boolean).join(" ")).join(" · "));
+  add("Local names", ppdbText(p.native));
+  add("Literal name", p.literal);
+  add("Former names", ppdbText(p.formerNames));
+  add("Organization", p.types?.map((name, i) => distinct([name, p.typeNames?.[i]]).join(" / ")).join(" · "));
+  add("Reported status", p.status);
+  if (!p.defaultColor) add("Reported color", p.color);
+  add("Established", p.established);
+  add("Periods", p.periods?.map(period => [period.established, period.dissolved].filter(Boolean).join(" – ")).join(" · "));
+  add("Registered", p.registered);
+  add("Delegalised", p.delegalised);
+  add("Dissolved", p.dissolved);
+  add("Leadership", ppdbText(p.leadership));
+  add("Seats", p.chambers?.map(c => [c.name, c.seats, c.total != null && "of " + c.total]
+    .filter(v => v !== false).join(" ")).join(" · "));
+  add("Alliances", p.alliances?.map((name, i) => p.allianceIds?.[i]
+    ? sourceLink("https://platelru.github.io/ppdb/party/" + encodeURIComponent(p.allianceIds[i]) + "/", name) : name));
+  add("Labels", p.labels?.map((label, i) => distinct([label, p.categories?.[i]]).join(" / ")).join(" · "));
+  add("Ideology", ppdbText(p.ideology));
+  add("Relationships", ppdbText(p.relations));
+  add("Description", ppdbText(p.description));
+  add("Listed website", sourceLink(p.website, p.website));
+  add("Archived sites", [p.archive, p.otherArchive].map(url => sourceLink(url, url)));
+  add("Social accounts", Object.entries(p.socials ?? {}).map(([name, url]) => sourceLink(url, name)));
+  if (p.artUrl) add("Artwork", ppdbArtwork({ logo: p.referenceArtwork?.logo || p.logo, url: p.artUrl }, "PPDB image"));
+  add("Past artwork", p.pastArtwork?.map((art, i) => ppdbArtwork(art, "Logo " + (i + 1))));
+  add("References", p.references?.map(url => webAddress(url) && sourceLink(url, new URL(url).hostname)));
+  add("Source notes", p.sourceNotes?.join(" · "));
+  return el("details", { className: "pm-ppdb-profile" },
+    el("summary", {}, "PPDB record · " + dated),
+    el("p", {}, "These are PPDB’s claims at the time of editing. PartyMapper’s current record appears above."),
+    fields);
+}
+
 function showPartyDetails(party, parties, relatedTo, regionNames) {
   const contact = latestContact(party, parties, relatedTo);
   const details = el("dl", { className: "pm-party-details" });
@@ -502,30 +568,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Sources", sources);
   add("Source notes", array(party.sourceNotes).join(" · "));
   add("Notes", party.notes);
-  const profile = party.ppdb;
-  if (profile) {
-    add("PPDB record", [profile.id, profile.lastEdited, ...profile.territories].filter(Boolean).join(" · "));
-    add("PPDB status", profile.status);
-    add("Organization", profile.types?.join(" · "));
-    add("Local names", profile.native?.split("\n").join(" · "));
-    add("Literal name", profile.literal);
-    add("Former names (PPDB)", profile.formerNames);
-    add("Established", profile.established);
-    add("Periods", profile.periods?.map(period => [period.established, period.dissolved].filter(Boolean).join(" – ")).join(" · "));
-    add("Registered", profile.registered);
-    add("Delegalised", profile.delegalised);
-    add("Dissolution (PPDB)", profile.dissolved);
-    add("Leadership (PPDB)", profile.leadership?.replaceAll("\n", " "));
-    add("Labels (PPDB)", profile.labels?.join(" · "));
-    add("Alliances", profile.alliances?.join(" · "));
-    add("Seats (PPDB)", Object.entries(profile.seats ?? {}).map(([name, count]) => name + " " + count).join(" · "));
-    add("Archived site", sourceLink(profile.archive, "Website archive"));
-    if (profile.website !== party.website) add("PPDB website", sourceLink(profile.website, "Listed site"));
-    if (profile.artUrl !== party.logoSource) add("PPDB artwork", sourceLink(profile.artUrl, "Original image"));
-    add("Past artwork", array(profile.formerLogos).map((url, i) => sourceLink(url, "Logo " + (i + 1))));
-    add("Social accounts", Object.entries(profile.socials ?? {}).map(([name, url]) => sourceLink(url, name)));
-    add("PPDB references", array(profile.references).map(url => webAddress(url) && sourceLink(url, new URL(url).hostname)));
-  }
+  if (party.ppdb) add("PPDB", ppdbDetails(party));
   return details;
 }
 

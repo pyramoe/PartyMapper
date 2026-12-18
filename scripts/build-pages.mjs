@@ -63,11 +63,12 @@ const stampedHtml = rawHtml
 fs.writeFileSync(path.join(dist, 'index.html'), stampedHtml, 'utf8');
 fs.writeFileSync(path.join(dist, 'web', 'index.html'), stampedHtml, 'utf8');
 
-// 3. Copy only logo files actually referenced by logo-index.json (keeps deploy lean and fast)
+// 3. Include current and historical artwork used by the offline directory.
 const logoIndex = JSON.parse(fs.readFileSync(path.join(root, 'data', 'logo-index.json'), 'utf8'));
 const referenced = new Set();
 const ppdb = JSON.parse(fs.readFileSync(path.join(root, 'data', 'ppdb.json'), 'utf8'));
-for (const entry of [...Object.values(logoIndex), ...ppdb]) {
+const directoryArt = ppdb.flatMap(row => [row, row.referenceArtwork, ...(row.pastArtwork ?? [])]);
+for (const entry of [...Object.values(logoIndex), ...directoryArt]) {
   if (!entry || typeof entry !== 'object') continue;
   for (const field of ['logo', 'mapLogo', 'mapLogoBase']) {
     const val = entry[field];

@@ -4,9 +4,11 @@ Ukraine's Народний фронт uses [the public-domain party logo](https:
 
 ## PPDB directory, 18 December 2026
 
-The [PPDB index](https://platelru.github.io/ppdb/) and the PartyMapper database share all 2,739 PPDB IDs. Select **PPDB** in the database with **All countries** selected. Of these, 2,157 link to existing records and 582 are additional database entries. The [field audit](docs/ppdb-coverage.csv) uses 1 for present and 0 for absent. It counts 2,511 with local artwork excluding generated substitutes, 2,490 with Wikipedia references, 2,047 with Wikidata IDs, 1,512 with non-archive websites and 1,941 with a website or archive. Founding years and ideology labels each cover 2,738.
+The [PPDB index](https://platelru.github.io/ppdb/) and PartyMapper share all 2,739 PPDB IDs. Select **PPDB** in the database with **All countries** selected. Of these, 2,169 link to existing records and 570 are additional database entries. Open **PPDB record** in party details for the dated source material. The [workbook audit](docs/ppdb-fields.json) records the source IDs with data in each of 37 columns as a count and SHA-256 digest. The tests check the same IDs for each column, covering 50,009 populated cells. The source claims still require independent verification.
 
-The remaining 228 records use initials or generated substitutes. PPDB supplies no logo for 227 and its byBNP image and thumbnail returned 404. Some Wikipedia references cover related organizations, lists or historical versions. Website availability, ownership, article identity and artwork licensing are not independently verified throughout. The audit flags 57 existing active records reported dissolved by PPDB. These need independent review. Pending records are searchable without automatically qualifying for map selection.
+The [primary field audit](docs/ppdb-coverage.csv) counts 2,498 profiles with non-generated artwork, 2,486 with Wikipedia references, 2,047 with Wikidata IDs, 1,510 with non-archive websites and 1,941 with a website or archive. Founding years cover 2,738 and primary ideology labels cover 2,730. These counts exclude some source-only material. The 57 existing active records reported dissolved by PPDB need independent review. Pending records are searchable without automatically qualifying for map selection.
+
+Local source images cover 2,510 of 2,512 current and 988 of 1,001 former artwork entries. PPDB gives no logo for 227 records. The [15 unavailable files](docs/ppdb-missing-artwork.csv) retain their URLs. Some Wikipedia references cover related organizations, lists or historical versions. Website availability, ownership, article identity and artwork licensing are not independently verified throughout.
 
 ## Worldwide selection, 18 December 2026
 

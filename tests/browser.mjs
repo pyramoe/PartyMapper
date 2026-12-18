@@ -338,6 +338,10 @@ try {
   await change('input[aria-label="Search parties"]', 'abAND', 'input');
   assert.ok(await query('[data-party-detail="ppdb-abAND"]'));
   await click('[data-party-detail="ppdb-abAND"]');
+  await click('.pm-ppdb-profile summary');
+  assert.ok(await query('.pm-ppdb-profile[open] .pm-ppdb-art img'));
+  assert.ok(await query('.pm-ppdb-profile a[href="https://platelru.github.io/ppdb/party/abFNEA/"]'));
+  assert.match(await run(() => document.querySelector('.pm-ppdb-profile').innerText), /October 2020/);
   assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /Adgur Ardzinba/);
   assert.ok(await query('a[href="https://platelru.github.io/ppdb/party/abAND/"]'));
   await button('PPDB');

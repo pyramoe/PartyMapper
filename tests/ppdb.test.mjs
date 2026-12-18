@@ -31,10 +31,11 @@ test('every live PPDB ID resolves once in the offline database', () => {
       assert.ok(!partyCanBeSelected(result));
       assert.ok(!catalog.lookup(result.id) && !review.has(result.id));
     }
-    if (row.logo) {
-      const digest = createHash('sha256').update(fs.readFileSync('.' + row.logo)).digest('hex');
-      assert.equal(row.logo, '/data/logos/' + digest + '.webp');
-      assert.ok(row.artUrl && row.originalHash);
+    for (const art of [row, row.referenceArtwork, ...(row.pastArtwork ?? [])]) {
+      if (!art?.logo) continue;
+      const digest = createHash('sha256').update(fs.readFileSync('.' + art.logo)).digest('hex');
+      assert.equal(art.logo, '/data/logos/' + digest + '.webp');
+      assert.ok((art.url || row.artUrl) && art.originalHash);
     }
   }
 });
@@ -46,4 +47,50 @@ test('PPDB supplements preserve corrections and explicit field removals', () => 
   assert.equal(enriched.logo, party.logo);
   assert.equal(enriched.abbreviation, undefined);
   assert.equal(enriched.status, party.status);
+});
+
+test('all populated cells in the 37 PPDB party columns have a source record', () => {
+  const { columns } = JSON.parse(fs.readFileSync('docs/ppdb-fields.json'));
+  const fields = {
+    COUNTRY: p => p.territories[0], ID: p => p.id, NAME: p => p.name,
+    NATIVE_NAME: p => p.native, LITERAL_NAME: p => p.literal, ACRONYM: p => p.acronym,
+    LEGISLATURE: p => p.chambers?.some(c => c.field === 'legislature'),
+    LOWER_HOUSE: p => p.chambers?.some(c => c.field === 'lowerHouse'),
+    UPPER_HOUSE: p => p.chambers?.some(c => c.field === 'upperHouse'),
+    MEP: p => p.chambers?.some(c => c.field === 'mep'),
+    LOGO: p => p.artUrl, COLORCODE: p => !p.defaultColor && p.color,
+    ESTABLISHMENT: p => p.established, REGISTERED: p => p.registered,
+    DELEGALISED: p => p.delegalised, DISSOLUTION: p => p.dissolved || p.periods?.some(t => t.dissolved),
+    LABELS: p => p.labels?.length, TYPE: p => !p.defaultType && p.types?.length,
+    STATUS: p => p.status, RELATIONS: p => p.relations, DESCRIPTION: p => p.description,
+    Ideology: p => p.ideology, LEADERSHIP: p => p.leadership,
+    FORMER_LOGO: p => p.pastArtwork?.length, FORMER_NAMES: p => p.formerNames,
+    WEBSITE: p => p.website || (p.archivedPrimary && p.archive),
+    ARCHIVED_WEBSITE: p => p.archivedPrimary ? p.otherArchive : p.archive,
+    FACEBOOK: p => p.socials?.facebook, YOUTUBE: p => p.socials?.youtube, XTWITTER: p => p.socials?.x,
+    INSTAGRAM: p => p.socials?.instagram, TIKTOK: p => p.socials?.tiktok,
+    TELEGRAM: p => p.socials?.telegram, VK: p => p.socials?.vk,
+    ALLIANCES: p => p.alliances?.length, LAST_EDITED: p => p.lastEdited,
+    SOURCES: p => p.references?.length || p.sourceNotes?.length,
+  };
+  assert.deepEqual(Object.keys(fields), Object.keys(columns));
+  for (const [field, present] of Object.entries(fields)) {
+    const ids = profiles.filter(present).map(p => p.id).sort();
+    assert.equal(ids.length, columns[field].count, field);
+    assert.equal(createHash('sha256').update(JSON.stringify(ids)).digest('hex'), columns[field].idsHash, field);
+  }
+  assert.equal(profiles.flatMap(p => p.pastArtwork ?? []).length, 1001);
+  assert.equal(profiles.flatMap(p => p.chambers ?? []).length, 678);
+  assert.equal(profiles.flatMap(p => p.redirects ?? []).length, 113);
+});
+
+test('PPDB source claims never override more current data or promote conflicting identities', () => {
+  const current = { status: 'active', founded: 2005, color: '#123456', parliament: 10, qid: 'Q123' };
+  const old = { id: 'old', status: 'Dissolved', established: '1985', color: '#abcdef', website: 'https://old.example/', logo: '/old.png' };
+  const result = enrichFromPpdb(current, old);
+  assert.deepEqual(result, { ...current, ppdb: old, sources: result.sources });
+  const unrelated = enrichFromPpdb(current, { ...old, qid: 'Q456', name: 'Other group' });
+  assert.equal(unrelated.englishName, undefined);
+  assert.equal(unrelated.qid, 'Q123');
+  assert.equal(profiles.find(p => p.id === 'ptCDU').references[0], 'https://en.wikipedia.org/wiki/Unitary_Democratic_Coalition');
 });

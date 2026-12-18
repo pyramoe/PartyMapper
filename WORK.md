@@ -4,6 +4,12 @@
 
 Replaced the Hotline Finance image for `ua-nf` with the sanitized Commons logo and excluded this party from website scraping.
 
+## PPDB source details, 18 December 2026
+
+Compared all 37 party columns at revision c58f8653534ee262f4fd6f639118366339095e78. Added dated descriptions, ideology notes, relationships, chamber totals, historical logos and their dates, additional archives, source notes and 113 usable redirect IDs. Recovered both registration dates for bdBML and uaSU from the workbook. The bdJGP and bdJPE redirects lack valid targets. Kept the live bdJPE record. PPDB’s local file path for byBNP is represented by its file name and page number.
+
+Existing current data takes priority. Conflicting dissolution reports cannot supply current contacts, artwork or ideology. Related articles for abARKKPG, grED, mtPN1903, rsZEPZeleni and uaOUNvU stay in references. Preserved original artwork hashes and local WebP copies. Corrected double-encoded commas in two Wikimedia URLs. See COVERAGE.md for outstanding media, licensing and identity gaps.
+
 ## PPDB directory, 18 December 2026
 
 Rebuilt the [current workbook](https://github.com/PLATELru/ppdb/tree/c58f8653534ee262f4fd6f639118366339095e78/data) with its upstream importer. The checked-in upstream parties.json had 2,439 profiles. All 2,739 generated IDs matched the [published index](https://platelru.github.io/ppdb/data/party-index.json). The older 2,628-row reference snapshot remains intact for import provenance.

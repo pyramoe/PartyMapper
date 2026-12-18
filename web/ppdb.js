@@ -15,25 +15,33 @@ export function ppdbCandidate(row) {
   };
 }
 
+// PPDB cites a predecessor, successor or related organization for these records.
+const relatedArticles = new Set(['abARKKPG', 'grED', 'mtPN1903', 'rsZEPZeleni', 'uaOUNvU']);
+
 export function enrichFromPpdb(party, row, overrides = {}) {
   if (!row) return party;
   const source = { label: 'PPDB · ' + row.id, url: 'https://platelru.github.io/ppdb/party/' + encodeURIComponent(row.id) + '/' };
   const sources = [...(party.sources ?? [])];
   if (!sources.some(s => s.url === source.url)) sources.push(source);
-  if (row.qid) sources.push({
+  if (row.qid && !sources.some(s => s.url?.includes('/' + row.qid + '.json?revision='))) sources.push({
     label: 'Wikidata (CC0) · ' + row.qid + (row.wdWebsite ? ' · website' : ''),
     url: 'https://www.wikidata.org/wiki/Special:EntityData/' + row.qid + '.json?revision=' + row.revision,
   });
   const result = { ...party, ppdb: row, sources: overrides.sources ?? sources };
+  // Keep the source record accessible without mixing different identities or
+  // presenting historic branding and contacts as the current party's.
+  const qid = party.qid || party.wikidataId;
+  if (qid && row.qid && qid !== row.qid) return result;
+  const historicalConflict = party.status === 'active' && (row.status === 'Dissolved' || row.dissolved);
   const wiki = row.references?.filter(url => /^https?:\/\/[a-z-]+\.wikipedia\.org\/(wiki\/|w\/index)/.test(url))
     .sort((a,b) => Number(b.includes('//en.')) - Number(a.includes('//en.')));
   const fields = {
-    website: row.website || row.wdWebsite,
-    wikipedia: row.wdWiki || wiki,
+    website: historicalConflict ? null : row.website || row.wdWebsite,
+    wikipedia: row.wdWiki || (relatedArticles.has(row.id) ? null : wiki),
     abbreviation: row.acronym,
     englishName: row.name,
     founded: row.established?.slice(0, 4),
-    ideologies: row.labels,
+    ideologies: historicalConflict ? null : row.labels?.filter((_, i) => !row.secondaryLabels?.includes(i)),
     qid: row.qid,
   };
   for (const [key, value] of Object.entries(fields)) {
@@ -41,7 +49,7 @@ export function enrichFromPpdb(party, row, overrides = {}) {
     const empty = !current || (typeof current === 'object' && !Object.keys(current).length);
     if (value?.length && empty && !Object.hasOwn(overrides, key)) result[key] = value;
   }
-  if (row.logo && !Object.hasOwn(overrides, 'logo') &&
+  if (row.logo && !historicalConflict && !Object.hasOwn(overrides, 'logo') &&
       (!party.logo || /initial|generated|monogram/i.test([party.evidence, party.author].join(' ')))) {
     Object.assign(result, {
       logo: row.logo, logoSource: row.artUrl, evidence: 'PPDB artwork', license: null,
