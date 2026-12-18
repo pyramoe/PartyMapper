@@ -296,3 +296,40 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
     assert.ok(!latAmIds.has(id), 'Latin America view should exclude ' + id);
   }
 });
+
+test('Iraq stops at the Gulf coast and both regions share one continuous border', () => {
+  const iraq = countryForTerritory(geography,'IQ');
+  const [federal,kurdistan] = ['IQ-0','IQ-KR'].map(id=>iraq.regions.find(r=>r.id===id));
+  function contains(unit,x,y) {
+    const [p] = unit.paths;
+    let inside = false;
+    for (let i=0,j=p.length-2; i<p.length; j=i,i+=2) {
+      if ((p[i+1]>y) !== (p[j+1]>y) && x < p[i]+(y-p[i+1])*(p[j]-p[i])/(p[j+1]-p[i+1])) inside = !inside;
+    }
+    return inside;
+  }
+  for (const unit of [iraq,federal]) {
+    assert.ok(contains(unit,48.47,29.97),'Al-Faw peninsula');
+    assert.ok(!contains(unit,48.60,29.80),'open Gulf');
+  }
+  for (const [town,x,y,expected] of [
+    ['Erbil',44.01,36.19,kurdistan], ['Dohuk',42.99,36.87,kurdistan],
+    ['Sulaymaniyah',45.44,35.56,kurdistan], ['Halabja',45.986,35.18,kurdistan],
+    ['Akre',43.89,36.74,kurdistan], ['Shekhan',43.35,36.69,kurdistan],
+    ['Bardarash',43.58,36.50,kurdistan], ['Kalar',45.32,34.63,kurdistan],
+    ['Kifri',44.97,34.69,kurdistan], ['Makhmur',43.61,35.78,federal],
+    ['Kirkuk',44.39,35.47,federal], ['Mosul',43.13,36.34,federal], ['Baghdad',44.37,33.31,federal],
+  ]) assert.deepEqual(iraq.regions.filter(r=>contains(r,x,y)).map(r=>r.id),[expected.id],town);
+
+  const units = iraq.regions.map(r=>({...r,partyId:'same'}));
+  const { boundaries, joins } = regionBoundaries(iraq,units,{lines:'picks'});
+  const [path] = iraq.paths;
+  const edge = (a,b) => [String(a),String(b)].sort().join('|');
+  const outer = [];
+  for (let i=0; i<path.length; i+=2) {
+    const j = (i+2)%path.length;
+    outer.push(edge(path.slice(i,i+2),path.slice(j,j+2)));
+  }
+  assert.deepEqual(boundaries.map(({from,to})=>edge(from,to)).sort(),outer.sort());
+  assert.ok(joins.length>0);
+});

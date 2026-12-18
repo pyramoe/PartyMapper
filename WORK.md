@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-18 Iraq coastline and Kurdistan Region
+
+Rebuilt only Iraq with `node scripts/build-geography.mjs --iraq countries.geojson osm_iq_krg.json` using the countries and osm_iq_krg URLs recorded in data/geography.json. The national outline uses Natural Earth coastal and neighboring border vertices. The two regions reuse the same inland OpenStreetMap boundary in opposite directions. A side-by-side rendering showed the offshore wedge and mismatched seams were gone. Regression checks cover the Gulf, 13 towns and the combined outline. District-level coverage remains approximate in disputed areas.
+
 ## 2026-12-18 Map logo readability
 
 Checked eight Egyptian map markers against their source images in Chromium. Automatic rendering keeps a soft margin around lettering blended into white paper (Al-Wasat), preserves enclosed white and dark details (Egyptian Social Democratic Party), and masks the outline so it leaves already contrasting lettering alone (SPAP). Added pixel checks for raster treatment and the rendered SPAP emblem and wordmark.

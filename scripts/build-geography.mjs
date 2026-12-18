@@ -419,6 +419,124 @@ function australianRegions(admin1) {
   }).sort((a,b) => a.id.localeCompare(b.id));
 }
 
+function buildIraq(raw, countries) {
+  // OSM R5392650 plus Akre, Bardarash, Shekhan and Kifri, excluding Makhmur.
+  const osmById = Object.fromEntries(raw.osm_iq_krg.map(x => ['R' + x.osm_id, x.geojson]));
+  const osmToRings = g => g.type === 'Polygon' ? g.coordinates : g.type === 'MultiPolygon' ? g.coordinates.flat() : [];
+  const ringSignedArea = ring => {
+    let a = 0;
+    for (let i = 0; i < ring.length - 1; i++) a += ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1];
+    return a / 2;
+  };
+  const orientCCW = ring => ringSignedArea(ring) < 0 ? [...ring].reverse() : ring;
+  const dissolveOsmRings = rings => {
+    const key = p => `${p[0].toFixed(5)},${p[1].toFixed(5)}`;
+    const edgeMap = new Map();
+    const ptMap = new Map();
+    for (const ring of rings) {
+      for (let i = 0; i < ring.length - 1; i++) {
+        const a = key(ring[i]), b = key(ring[i + 1]);
+        if (a === b) continue;
+        ptMap.set(a, ring[i]);
+        ptMap.set(b, ring[i + 1]);
+        const rev = `${b}|${a}`;
+        if (edgeMap.has(rev)) edgeMap.delete(rev);
+        else edgeMap.set(`${a}|${b}`, [a, b]);
+      }
+    }
+    const adj = new Map();
+    for (const [a, b] of edgeMap.values()) {
+      if (!adj.has(a)) adj.set(a, []);
+      adj.get(a).push(b);
+    }
+    const out = [];
+    const used = new Set();
+    for (const [eKey, [start, next]] of edgeMap.entries()) {
+      if (used.has(eKey)) continue;
+      const ring = [ptMap.get(start)];
+      used.add(eKey);
+      let cur = next;
+      while (cur !== start) {
+        ring.push(ptMap.get(cur));
+        const nxt = (adj.get(cur) || []).find(n => !used.has(`${cur}|${n}`));
+        if (!nxt) break;
+        used.add(`${cur}|${nxt}`);
+        cur = nxt;
+      }
+      ring.push(ring[0]);
+      out.push(ring);
+    }
+    return out.sort((a, b) => Math.abs(ringSignedArea(b)) - Math.abs(ringSignedArea(a)));
+  };
+  const krgDissolved = dissolveOsmRings(['R5392650', 'R3829510', 'R11069936', 'R3829511', 'R11063403'].flatMap(id => osmToRings(osmById[id]).map(orientCCW)))[0];
+  const iqOuterRings = osmToRings(osmById['R304934']).map(orientCCW);
+
+  // Only the inland arc belongs here. OSM's national relation includes territorial waters.
+  const exterior = new Set(iqOuterRings.flat().map(String));
+  const ring = krgDissolved.slice(0,-1);
+  const first = ring.findIndex(p => exterior.has(String(p)));
+  if (first < 0) throw new Error('Kurdistan Region does not meet the Iraqi border');
+  const cycle = [...ring.slice(first), ...ring.slice(0,first+1)];
+  let divider = [], start = 0;
+  for (let i=1; i<cycle.length; i++) {
+    if (!exterior.has(String(cycle[i]))) continue;
+    if (i-start+1 > divider.length) divider = cycle.slice(start,i+1);
+    start = i;
+  }
+
+  // Retain the same Natural Earth vertices as the six surrounding countries,
+  // plus the short stretch of coast between Kuwait and Iran.
+  const neighbors = new Set();
+  for (const country of countries) {
+    if (!['TR','IR','KW','SA','JO','SY'].includes(country.id)) continue;
+    for (const path of country.paths) {
+      for (let i=0; i<path.length; i+=2) neighbors.add(path[i]+','+path[i+1]);
+    }
+  }
+  const iraq = raw.countries.features.find(f => f.properties.ISO_A2_EH === 'IQ');
+  const outline = featureRings(iraq)[0].slice(0,-1).map(p=>p.map(rounded))
+    .filter(p=>neighbors.has(String(p)) || (p[0] > 47.98 && p[1] < 30.05));
+
+  // Project each junction onto the land outline before sharing the simplified arc.
+  function junction([x,y]) {
+    let best = Infinity, index, point;
+    for (let i=0; i<outline.length; i++) {
+      const [a,b] = outline[i], [c,d] = outline[(i+1)%outline.length];
+      const dx=c-a, dy=d-b;
+      const t=Math.max(0,Math.min(1,((x-a)*dx+(y-b)*dy)/(dx*dx+dy*dy)));
+      const candidate = [rounded(a+t*dx),rounded(b+t*dy)];
+      const distance = Math.hypot(x-candidate[0],y-candidate[1]);
+      if (distance < best) {
+        best = distance;
+        index = i+1;
+        point = candidate;
+      }
+    }
+    if (best > 0.05) throw new Error('Unexpected Iraqi border junction');
+    if (!outline.some(p=>samePoint(p,point))) outline.splice(index,0,point);
+    return point;
+  }
+  if (divider.length < 3 || divider[0][0] >= divider.at(-1)[0]) throw new Error('Invalid Kurdistan Region divider');
+  const west = junction(divider[0]), east = junction(divider.at(-1));
+  const w = outline.findIndex(p=>samePoint(p,west)), e = outline.findIndex(p=>samePoint(p,east));
+  const interior = simplify(divider,0.02).slice(1,-1).map(p=>p.map(rounded));
+  const arc = (a,b) => a<b ? outline.slice(a,b+1) : [...outline.slice(a),...outline.slice(0,b+1)];
+  const iqOuterPaths = [outline.flat()];
+  const iqFedPaths = [[...arc(e,w),...interior].flat()];
+  const krgPaths = [[...arc(w,e),...interior.reverse()].flat()];
+  return {
+    id: 'IQ',
+    name: 'Iraq',
+    continent: 'AS',
+    paths: iqOuterPaths,
+    label: [43.68, 33.22],
+    regions: [
+      { id: 'IQ-0', name: 'Iraq', paths: iqFedPaths, label: centroid(iqFedPaths) },
+      { id: 'IQ-KR', name: 'Kurdistan Region', paths: krgPaths, label: centroid(krgPaths) },
+    ],
+  };
+}
+
 function buildGeography(raw) {
   const byCode = (collection, property, code)=>collection.features.find(f=>f.properties[property]===code);
   const nuts1Reader = topologyReader(raw.nuts1);
@@ -1443,71 +1561,8 @@ function buildGeography(raw) {
     regions: psRegions,
   });
 
-  // Iraq (IQ) — 2 regions from OpenStreetMap: Kurdistan Region (R5392650 + Akre/Bardarash/Shekhan/Kifri, excl. Makhmur) and Iraq (R304934 \ IQ-KR)
-  const osmById = Object.fromEntries(raw.osm_iq_krg.map(x => ['R' + x.osm_id, x.geojson]));
-  const osmToRings = g => g.type === 'Polygon' ? g.coordinates : g.type === 'MultiPolygon' ? g.coordinates.flat() : [];
-  const ringSignedArea = ring => {
-    let a = 0;
-    for (let i = 0; i < ring.length - 1; i++) a += ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1];
-    return a / 2;
-  };
-  const orientCCW = ring => ringSignedArea(ring) < 0 ? [...ring].reverse() : ring;
-  const dissolveOsmRings = rings => {
-    const key = p => `${p[0].toFixed(5)},${p[1].toFixed(5)}`;
-    const edgeMap = new Map();
-    const ptMap = new Map();
-    for (const ring of rings) {
-      for (let i = 0; i < ring.length - 1; i++) {
-        const a = key(ring[i]), b = key(ring[i + 1]);
-        if (a === b) continue;
-        ptMap.set(a, ring[i]);
-        ptMap.set(b, ring[i + 1]);
-        const rev = `${b}|${a}`;
-        if (edgeMap.has(rev)) edgeMap.delete(rev);
-        else edgeMap.set(`${a}|${b}`, [a, b]);
-      }
-    }
-    const adj = new Map();
-    for (const [a, b] of edgeMap.values()) {
-      if (!adj.has(a)) adj.set(a, []);
-      adj.get(a).push(b);
-    }
-    const out = [];
-    const used = new Set();
-    for (const [eKey, [start, next]] of edgeMap.entries()) {
-      if (used.has(eKey)) continue;
-      const ring = [ptMap.get(start)];
-      used.add(eKey);
-      let cur = next;
-      while (cur !== start) {
-        ring.push(ptMap.get(cur));
-        const nxt = (adj.get(cur) || []).find(n => !used.has(`${cur}|${n}`));
-        if (!nxt) break;
-        used.add(`${cur}|${nxt}`);
-        cur = nxt;
-      }
-      ring.push(ring[0]);
-      out.push(ring);
-    }
-    return out.sort((a, b) => Math.abs(ringSignedArea(b)) - Math.abs(ringSignedArea(a)));
-  };
-  const krgDissolved = dissolveOsmRings(['R5392650', 'R3829510', 'R11069936', 'R3829511', 'R11063403'].flatMap(id => osmToRings(osmById[id]).map(orientCCW)))[0];
-  const iqOuterRings = osmToRings(osmById['R304934']).map(orientCCW);
-  const iqFedDissolved = dissolveOsmRings([...iqOuterRings, [...krgDissolved].reverse()])[0];
-  const krgPaths = packRings([krgDissolved], worldWindow, 0.012);
-  const iqFedPaths = packRings([iqFedDissolved], worldWindow, 0.012);
-  const iqOuterPaths = packRings(iqOuterRings, worldWindow, 0.015);
-  countries.push({
-    id: 'IQ',
-    name: 'Iraq',
-    continent: 'AS',
-    paths: iqOuterPaths,
-    label: [43.68, 33.22],
-    regions: [
-      { id: 'IQ-0', name: 'Iraq', paths: iqFedPaths, label: centroid(iqFedPaths) },
-      { id: 'IQ-KR', name: 'Kurdistan Region', paths: krgPaths, label: centroid(krgPaths) },
-    ],
-  });
+  // Build Iraq after its neighbors so it can reuse their simplified borders.
+  const iraqIndex = countries.length;
 
   // Lebanon (LB)
   const lbShape = byCode(raw.countries, 'ISO_A2_EH', 'LB');
@@ -1571,6 +1626,8 @@ function buildGeography(raw) {
     label: [53.69, 32.43],
     regions: irRegions,
   });
+
+  countries.splice(iraqIndex, 0, buildIraq(raw, countries));
 
   // Central Asia: Uzbekistan (UZ), Kyrgyzstan (KG), Tajikistan (TJ), Turkmenistan (TM)
   // (Kazakhstan KZ is already included in transcontinental Europe/Asia)
@@ -2019,6 +2076,17 @@ function nutsRegions(id, reader) {
 }
 
 // Refresh from cached admin1, nuts1, nuts2 and nuts3 files in that order.
+if (process.argv[2] === '--iraq') {
+  const file = new URL('../data/geography.json',import.meta.url);
+  const geography = JSON.parse(await readFile(file,'utf8'));
+  const [countries,osm_iq_krg] = await Promise.all(process.argv.slice(3).map(async path => JSON.parse(await readFile(path,'utf8'))));
+  const index = geography.countries.findIndex(c=>c.id==='IQ');
+  if (index < 0) throw new Error('Missing Iraq in geography');
+  geography.countries[index] = buildIraq({countries,osm_iq_krg},geography.countries);
+  await writeFile(file,JSON.stringify(geography)+'\n');
+  process.exit(0);
+}
+
 if (process.argv[2] === '--complete-regions') {
   const file = new URL('../data/geography.json',import.meta.url);
   const geography = JSON.parse(await readFile(file,'utf8'));
