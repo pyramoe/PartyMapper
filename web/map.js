@@ -5,7 +5,7 @@ import { partyCanBeSelected } from './parties.js';
 import { regionBoundaries, crossBorderBoundaries } from './region-boundaries.js';
 import { transnationalPartyKey } from './transnational.js';
 import { placeLabels } from './label-layout.js';
-import { governmentSymbol, preferredLogo, logoBackground, logoBackgroundMode, logoLabel, logoPresentation, trackLogoTreatment, logoAspectRatio, contrastingInk } from './logo-style.js';
+import { preferredLogo, logoBackground, logoBackgroundMode, logoLabel, logoPresentation, trackLogoTreatment, logoAspectRatio, contrastingInk } from './logo-style.js';
 import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement } from './logo-placement.js';
 
 import { createLegend, legendLabel } from './legend.js';
@@ -237,7 +237,9 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
   // Match the exact source so a replacement or custom variant keeps its own framing.
   const emblem = party.id === 'sy-hts' && !options.variant && !options.crop &&
     source === '/data/logos/93f552b05ec794ba6c58802f6c8b4301d23d8b6f2f74157323d8d8d9adcd34b8.svg';
-  const symbol = governmentSymbol(party);
+  // Keep the arms upright and in their original tinctures. A user replacement
+  // has its own layout and contrast settings.
+  const institutional = !options.variant && party.institutionalEmblem === source;
   if (emblem) {
     const clip = svgNode('clipPath', {id});
     clip.append(svgNode('circle', {cx:x+width/2, cy:y+width/2, r:width/2}));
@@ -257,7 +259,7 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
   const image = svgNode('image',{
     x:x + (width-imageWidth)/2, y:y + (width-imageHeight)/2,
     width:imageWidth, height:imageHeight, href:source,
-    'data-upright':emblem ? 'emblem' : symbol || undefined,
+    'data-upright':emblem ? 'emblem' : institutional ? 'arms' : undefined,
     preserveAspectRatio:options.crop?'xMidYMid slice':'xMidYMid meet',
     'clip-path':options.crop||emblem?'url(#'+id+')':undefined,
   });
@@ -272,7 +274,7 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
     if (image.getAttribute('href') !== source) removeArtwork();
   });
   trackLogoTreatment(root, (async () => {
-    const preserve = prepared || ((flagAspect || emblem || symbol) && (!options.contrast || options.contrast === 'auto'));
+    const preserve = prepared || ((flagAspect || emblem || institutional) && (!options.contrast || options.contrast === 'auto'));
     let result = await logoPresentation(source, background, preserve ? 'original' : options.contrast);
     if (!result && prepared && primary && primary !== prepared) {
       result = await logoPresentation(primary, background, options.contrast);

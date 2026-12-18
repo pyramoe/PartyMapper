@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {catalog} from '../scripts/catalog-coverage.mjs';
 import {EP_COLORS, epGroup, partyFill, positionKey, spectrumGroup} from '../web/party-colors.js';
-import {governmentSymbol, logoSurface, preferredLogo, needsLogoOutline, mapRasterArtwork} from '../web/logo-style.js';
+import {logoSurface, preferredLogo, needsLogoOutline, mapRasterArtwork} from '../web/logo-style.js';
 
 const read = file => JSON.parse(readFileSync('data/'+file+'.json'));
 test('reference colors resolve to their intended parties and retain the prior swatch', () => {
@@ -60,23 +60,26 @@ test('surface selection ignores transparent padding and edge checks preserve int
   assert.deepEqual(mapRasterArtwork(single,2,1,'#ffffff','black').slice(0,4),new Uint8ClampedArray([0,0,0,255]));
 });
 
-test('governing groups have artwork and editorial symbols yield to custom logos', () => {
+test('institutional arms are traceable local artwork and custom logos take precedence', () => {
   const index = read('logo-index');
-  const roles = [...catalog.parties.values()].filter(p => ['main-government','government'].includes(p.governmentRole));
-  assert.ok(roles.length > 600);
-  for (const record of roles) {
-    const party = { ...record, ...index[record.id] };
-    const source = preferredLogo(party);
-    assert.ok(source, party.id);
-    if (governmentSymbol(party)) {
-      assert.match(source, /^data:image\/svg\+xml/);
-      assert.doesNotMatch(decodeURIComponent(source), /<text|<script/);
-      const upload = { ...party, logo:'data:image/png;base64,AAAA' };
-      assert.equal(preferredLogo(upload), upload.logo);
-      assert.equal(governmentSymbol(upload), null);
-    }
+  for (const id of ['jo-hashemites', 'gw-command', 'gg-prc', 'ir-leadership', 'mh-cabinet', 'qa-nonpartisan']) {
+    assert.ok(index[id].institutionalEmblem, id);
   }
-  assert.equal(governmentSymbol(catalog.lookup('jo-hashemites')), 'crown');
-  assert.equal(governmentSymbol(catalog.lookup('gw-command')), 'shield');
-  assert.equal(governmentSymbol({ ...catalog.lookup('sy-hts'), ...index['sy-hts'] }), null);
+  for (const party of catalog.parties.values()) {
+    if (party.governmentRole === 'main-government') assert.ok(preferredLogo({ ...party, ...index[party.id] }), party.id);
+  }
+  assert.match(index['jo-hashemites'].logoSource, /Coat_of_arms_of_Jordan/);
+  for (const [id, entry] of Object.entries(index)) {
+    if (!entry.institutionalEmblem && !['in-ads','in-nishad'].includes(id)) continue;
+    assert.ok(catalog.lookup(id),id);
+    assert.ok(entry.license && entry.logoSource, id);
+    const source = preferredLogo(entry);
+    assert.equal(source,entry.institutionalEmblem ?? entry.logo);
+    assert.equal(createHash('sha256').update(readFileSync('.'+source)).digest('hex'),entry.sha256,id);
+    const upload = { ...entry, logo:'data:image/png;base64,AAAA' };
+    assert.equal(preferredLogo(upload), upload.logo);
+  }
+  for (const governmentRole of ['main-government','government']) {
+    assert.equal(preferredLogo({governmentRole}),null);
+  }
 });

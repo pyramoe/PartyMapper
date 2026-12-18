@@ -1,6 +1,6 @@
 import { partySeats, pickMainGovernment, pickRankedForTerritory } from './autofill.js';
 import { EP_COLORS, POSITION_ORDER, positionKey, partyEpGroups, partyFill } from './party-colors.js';
-import { governmentSymbol, preferredLogo, presentCatalogLogo } from './logo-style.js';
+import { preferredLogo, presentCatalogLogo } from './logo-style.js';
 import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, visibleTerritories } from './map.js';
 import { createPartyPanel, normalizeSearch, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
@@ -914,8 +914,8 @@ function territoryIdForParty(party) {
 function nextQuizQuestion() {
   const poolMode = $('quiz-pool')?.value || 'parliament';
   const allReal = [...new Set(catalog.parties.values())].filter(p =>
-    p.status === 'active' && !p.mergedInto && partyCanBeSelected(p) && !governmentSymbol(p) && preferredLogo(p)
-    && !p.solidFlagAspect && !p.evidence?.startsWith('Shared political symbol')
+    p.status === 'active' && !p.mergedInto && partyCanBeSelected(p) && preferredLogo(p)
+    && !p.institutionalEmblem && !p.solidFlagAspect && !p.evidence?.startsWith('Shared political symbol')
   );
   let pool = allReal;
   if (poolMode === 'parliament') pool = allReal.filter(p => partySeats(p) > 0);

@@ -8,9 +8,13 @@ The legend lists selected parties in the current map region. Filtering or collap
 
 The editor uses the bundled flag artwork where available and shows territory codes on unpicked rows. Flag availability is independent of party coverage. The interface refresh adds no catalog records or activity evidence.
 
-## Governing group artwork, 17 December 2026
+## Governing group artwork, 18 December 2026
 
-All 612 catalog entries marked as lead or partner in government have a visual marker. The 97 entries without usable artwork include 30 lead groups and 67 partners. They use 27 simplified territory flags, six crowns, one shield, one leaf and 62 ballot symbols. These are shared PartyMapper illustrations. They do not establish an official group emblem or endorsement. The party details identify the symbol and the quiz excludes it. Uploaded artwork takes priority.
+All 252 lead governing records have artwork. The 30 leads previously shown with generic illustrations now use documented arms, seals or territorial emblems. Jordan’s Hashemites use the [coat of arms described by the Royal Hashemite Court](https://rhc.jo/en/coat-of-arms), with a [public-domain vector](https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Jordan.svg). Institutional emblems stay upright in their original colors by default and are excluded from the party logo quiz. User-selected artwork takes priority.
+
+Three leads use their jurisdiction’s arms as a government marker while party artwork remains unverified. These are Les Loyalistes in New Caledonia, Unis pour Saint-Barthélemy and the Progressive Labour Party in Sint Eustatius. The arms identify the jurisdiction only. Seven other nonpartisan records use the state emblems already bundled for their royal houses.
+
+Apna Dal (Soneylal) and NISHAD use their [cup and saucer](https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Cup_and_Saucer.jpg) and [thali](https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Thali.jpg) ballot symbols. Another 58 coalition partners still lack verified artwork and display their abbreviations. The [Kla Tham artwork](https://commons.wikimedia.org/wiki/File:KlaTham_Party_(2023).png) had a disputed license. Live Commons checks could not confirm the Malaysian and São Toméan party files. Attribution, license, checksums and prior artwork are preserved in the logo index.
 
 The Syria HTS marker displays the center of the [bundled flag](data/logos/93f552b05ec794ba6c58802f6c8b4301d23d8b6f2f74157323d8d8d9adcd34b8.svg) at its original proportions. The catalog retains the full flag and the [artwork index](data/logo-index.json) retains source and license information.
 

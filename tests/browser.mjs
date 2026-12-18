@@ -469,17 +469,29 @@ try {
         const image = marker.querySelector('image[data-upright="emblem"]');
         const circle = marker.querySelector('clipPath circle');
         const diameter = 2 * Number(circle.getAttribute('r'));
-        const flags = [...doc.querySelectorAll('image[data-upright="flag"]')];
+        const arms = [...doc.querySelectorAll('image[data-upright="arms"]')];
+        const index = await (await fetch('/data/logo-index.json')).json();
+        const tokelau = new Image();
+        tokelau.src = index['tk-nonpartisan'].logo;
+        await tokelau.decode();
+        const canvas = document.createElement('canvas');
+        const context = canvas.getContext('2d');
+        context.drawImage(tokelau, 0, 0, 64, 64);
+        const pixels = context.getImageData(0, 0, 64, 64).data;
+        const jordan = doc.querySelector('[data-map-label="JO"] image[data-upright="arms"]');
+        const original = await (await fetch(index['jo-hashemites'].logo)).text();
         return {
           embedded: image.getAttribute('href').startsWith('data:image/svg+xml'),
           upright: !marker.getAttribute('transform').includes('rotate('),
           fitted: Math.abs(Number(image.getAttribute('width')) * 440 / 1024 - diameter) < 0.001,
-          flags: flags.length > 0 && flags.every(node => node.getAttribute('href').startsWith('data:image/svg+xml')),
-          crown: !!doc.querySelector('[data-map-label="JO"] image[data-upright="crown"]'),
-          shield: !!doc.querySelector('[data-map-label="GW"] image[data-upright="shield"]'),
+          tokelau: pixels.some((channel,i) => i % 4 === 3 && channel > 128),
+          arms: arms.length > 0 && arms.every(node => node.getAttribute('href').startsWith('data:image/svg+xml')),
+          jordan: new TextDecoder().decode(Uint8Array.from(atob(jordan.getAttribute('href').split(',')[1]), c => c.charCodeAt(0))) === original &&
+            !jordan.closest('[data-map-label]').getAttribute('transform').includes('rotate('),
+          guineaBissau: !!doc.querySelector('[data-map-label="GW"] image[data-upright="arms"]'),
         };
       });
-      assert.deepEqual(result, { embedded:true, upright:true, fitted:true, flags:true, crown:true, shield:true });
+      assert.deepEqual(result, { embedded:true, upright:true, fitted:true, tokelau:true, arms:true, jordan:true, guineaBissau:true });
     }
     await click('#undo');
   }

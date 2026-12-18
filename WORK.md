@@ -4,6 +4,12 @@
 
 Restored 20 missing branch IDs from before 094e197 and six Pakistani IDs with their original logo evidence from before 72438ae. Reopened manual selection for sy-baath and hn-prtc. Kept historical status and regional limits, preserved current party records and excluded defunct choices from ranked and governing autofill. The active count remains 7,214. See [coverage](COVERAGE.md) for the remaining date gaps.
 
+## 18 December 2026 — Sourced government emblems
+
+Removed the generic governing symbols. Bundled 30 state and territorial emblems and two Indian ballot symbols, and reused seven existing state emblems. The [coverage notes](COVERAGE.md#governing-group-artwork-18-december-2026) identify three territorial substitutes and remaining coalition gaps. Original logo files, manual overrides, status evidence and HTS framing remain intact.
+
+The SVG importer now preserves static switch containers, which prevented Tokelau’s badge from rendering when dropped. Visually inspected the new local artwork. Tests check that the exported Jordanian arms match the local file, the Tokelau badge has visible pixels and all lead governing groups resolve artwork.
+
 ## 17 December 2026 — Governing group artwork
 
 Added offline symbols to the picker and map for governing records missing usable artwork. Existing artwork and user choices take precedence. The quiz excludes these shared symbols. No party status, license or original logo files changed.
