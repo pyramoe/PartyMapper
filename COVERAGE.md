@@ -1,5 +1,13 @@
 # Party data coverage
 
+## 2026-12-18 Rote Jugend Deutschland logo rendering
+
+Cleaned `de-rjd` artwork from the [official website SVG](https://rotejugend.net/wp-content/uploads/2026/07/logo_symbol.svg), removing the hidden embedded raster and hidden path while retaining the visible vector artwork. Removed the prepared-map override so the normal contrast treatment applies on the red party background. The prior SVG and source evidence remain indexed.
+
+## 2026-12-18 Portugal PS logo
+
+Pinned the official vertical transparent red fist-and-PS artwork for `pt-ps` from the [party graphic resources](https://ps.pt/elementos-graficos/). The local PNG retains its SHA-256 and source ZIP; the previous EuropePartyMap artwork is retained in the index. Reuse terms remain unverified.
+
 ## Party profiles and artwork, 18 December 2026
 
 Of 7,859 core records, 5,510 display artwork after shared logos and PPDB overrides. The [remaining 2,349 IDs](data/catalog-coverage.json) include 1,969 active records. This audit excludes review-only and directory-only candidates. It measures whether the app selects an image. It cannot certify that every existing image is current or correctly attributed.

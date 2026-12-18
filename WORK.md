@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-18 Rote Jugend Deutschland logo rendering
+
+Cleaned `de-rjd` artwork from the [official website SVG](https://rotejugend.net/wp-content/uploads/2026/07/logo_symbol.svg), removing the hidden embedded raster and hidden path while retaining the visible vector artwork. Removed the prepared-map override so the normal contrast treatment applies on the red party background. The prior SVG and source evidence remain indexed.
+
+## 2026-12-18 Portugal PS logo
+
+Pinned the official vertical transparent red fist-and-PS artwork for `pt-ps` from the [party graphic resources](https://ps.pt/elementos-graficos/). The local PNG retains its SHA-256 and source ZIP; the previous EuropePartyMap artwork is retained in the index. Reuse terms remain unverified.
+
 ## 2026-12-18 Electoral register and party-list update
 
 Updated 181 distinct records. Added 61 local images from Kenya (28), the Dominican Republic (16), the Philippines (9), Aruba (6), Ireland and Türkiye (one each). Matched PDF rows to their embedded symbols and checked the rendered artwork. The index retains source URLs, PDF hashes, page references and local hashes. The Dominican UDC file was decoded from JPEG 2000 to PNG. Reuse terms for registry artwork remain unverified. The [coverage report](COVERAGE.md) lists the sources and remaining gaps.

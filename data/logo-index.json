@@ -21450,34 +21450,50 @@
     "referenceEpGroup": "EPP"
   },
   "pt-ps": {
-    "logo": "/data/logos/fe09edf9dd05047c55d21d84f20fc67ecf494cd8a144af9fcb3922e05cab52a8.webp",
-    "logoSource": "https://europepartymap.app/img/68f2b4ad800a.webp",
-    "sha256": "fe09edf9dd05047c55d21d84f20fc67ecf494cd8a144af9fcb3922e05cab52a8",
-    "acquiredAt": "2026-12-02T11:47:45.427Z",
-    "evidence": "EuropePartyMap published artwork",
-    "format": "webp",
+    "logo": "/data/logos/fb72b4fbc0008fb036a86273f7730117510e90c7c27cfdf164a6dba5f9f8fe1c.png",
+    "sha256": "fb72b4fbc0008fb036a86273f7730117510e90c7c27cfdf164a6dba5f9f8fe1c",
+    "originalSha256": "fb72b4fbc0008fb036a86273f7730117510e90c7c27cfdf164a6dba5f9f8fe1c",
+    "format": "png",
+    "logoSource": "https://ps.pt/wp-content/uploads/2021/03/logos-PS-png.zip",
+    "logoIdentitySource": "https://ps.pt/elementos-graficos/",
+    "author": "Partido Socialista",
     "license": null,
     "licenseUrl": null,
-    "author": null,
+    "acquiredAt": "2026-12-18T15:36:08.101Z",
+    "evidence": "Official party graphic resources, vertical transparent PNG; reuse terms unverified",
+    "pinned": true,
     "logoVariants": [],
-    "europePartyMapLogo": {
-      "key": "pt/ps",
-      "side": {
-        "filename": "fe09edf9dd05047c55d21d84f20fc67ecf494cd8a144af9fcb3922e05cab52a8.webp",
-        "sha256": "fe09edf9dd05047c55d21d84f20fc67ecf494cd8a144af9fcb3922e05cab52a8",
-        "sourceUrl": "https://europepartymap.app/img/68f2b4ad800a.webp",
-        "acquiredAt": "2026-12-02T11:47:45.427Z"
+    "previousArtwork": {
+      "logo": "/data/logos/fe09edf9dd05047c55d21d84f20fc67ecf494cd8a144af9fcb3922e05cab52a8.webp",
+      "logoSource": "https://europepartymap.app/img/68f2b4ad800a.webp",
+      "sha256": "fe09edf9dd05047c55d21d84f20fc67ecf494cd8a144af9fcb3922e05cab52a8",
+      "acquiredAt": "2026-12-02T11:47:45.427Z",
+      "evidence": "EuropePartyMap published artwork",
+      "format": "webp",
+      "license": null,
+      "licenseUrl": null,
+      "author": null,
+      "logoVariants": [],
+      "europePartyMapLogo": {
+        "key": "pt/ps",
+        "side": {
+          "filename": "fe09edf9dd05047c55d21d84f20fc67ecf494cd8a144af9fcb3922e05cab52a8.webp",
+          "sha256": "fe09edf9dd05047c55d21d84f20fc67ecf494cd8a144af9fcb3922e05cab52a8",
+          "sourceUrl": "https://europepartymap.app/img/68f2b4ad800a.webp",
+          "acquiredAt": "2026-12-02T11:47:45.427Z"
+        },
+        "map": {
+          "filename": "95354eb46aed72237d4a71d7b82c41f236b5957c9a0cbb0126b1e179e32f3ba8.webp",
+          "sha256": "95354eb46aed72237d4a71d7b82c41f236b5957c9a0cbb0126b1e179e32f3ba8",
+          "sourceUrl": "https://europepartymap.app/img/153a7e14039b.webp",
+          "acquiredAt": "2026-12-02T11:47:45.287Z"
+        }
       },
-      "map": {
-        "filename": "95354eb46aed72237d4a71d7b82c41f236b5957c9a0cbb0126b1e179e32f3ba8.webp",
-        "sha256": "95354eb46aed72237d4a71d7b82c41f236b5957c9a0cbb0126b1e179e32f3ba8",
-        "sourceUrl": "https://europepartymap.app/img/153a7e14039b.webp",
-        "acquiredAt": "2026-12-02T11:47:45.287Z"
-      }
+      "mapLogo": "/data/logos/95354eb46aed72237d4a71d7b82c41f236b5957c9a0cbb0126b1e179e32f3ba8.webp",
+      "mapLogoSource": "https://europepartymap.app/img/153a7e14039b.webp",
+      "mapLogoBase": "/data/logos/fe09edf9dd05047c55d21d84f20fc67ecf494cd8a144af9fcb3922e05cab52a8.webp",
+      "referenceEpGroup": "S&D"
     },
-    "mapLogo": "/data/logos/95354eb46aed72237d4a71d7b82c41f236b5957c9a0cbb0126b1e179e32f3ba8.webp",
-    "mapLogoSource": "https://europepartymap.app/img/153a7e14039b.webp",
-    "mapLogoBase": "/data/logos/fe09edf9dd05047c55d21d84f20fc67ecf494cd8a144af9fcb3922e05cab52a8.webp",
     "referenceEpGroup": "S&D"
   },
   "pt-il": {
@@ -93635,18 +93651,32 @@
     "logoVariants": []
   },
   "de-rjd": {
-    "logo": "/data/logos/683c4a14190088918011d75c5fad53fdf669556fc0951f4baac4eef53eeb3f71.svg",
-    "mapLogo": "/data/logos/683c4a14190088918011d75c5fad53fdf669556fc0951f4baac4eef53eeb3f71.svg",
-    "mapLogoBase": "/data/logos/683c4a14190088918011d75c5fad53fdf669556fc0951f4baac4eef53eeb3f71.svg",
+    "logo": "/data/logos/0c400c578d99218056d23743215888df713132a5058e98117c97093e4f1cbf39.svg",
     "logoSource": "https://rotejugend.net/wp-content/uploads/2026/07/logo_symbol.svg",
-    "sha256": "683c4a14190088918011d75c5fad53fdf669556fc0951f4baac4eef53eeb3f71",
+    "sha256": "0c400c578d99218056d23743215888df713132a5058e98117c97093e4f1cbf39",
     "format": "svg",
     "acquiredAt": "2026-12-02T23:31:41.302Z",
-    "evidence": "Official website logo (rotejugend.net)",
+    "evidence": "Official website vector paths; hidden raster reference removed for safe rendering and automatic map contrast",
     "license": "Official party logo",
     "licenseUrl": null,
     "author": null,
-    "logoVariants": []
+    "logoVariants": [],
+    "originalSha256": "683c4a14190088918011d75c5fad53fdf669556fc0951f4baac4eef53eeb3f71",
+    "pinned": true,
+    "previousArtwork": {
+      "logo": "/data/logos/683c4a14190088918011d75c5fad53fdf669556fc0951f4baac4eef53eeb3f71.svg",
+      "mapLogo": "/data/logos/683c4a14190088918011d75c5fad53fdf669556fc0951f4baac4eef53eeb3f71.svg",
+      "mapLogoBase": "/data/logos/683c4a14190088918011d75c5fad53fdf669556fc0951f4baac4eef53eeb3f71.svg",
+      "logoSource": "https://rotejugend.net/wp-content/uploads/2026/07/logo_symbol.svg",
+      "sha256": "683c4a14190088918011d75c5fad53fdf669556fc0951f4baac4eef53eeb3f71",
+      "format": "svg",
+      "acquiredAt": "2026-12-02T23:31:41.302Z",
+      "evidence": "Official website logo (rotejugend.net)",
+      "license": "Official party logo",
+      "licenseUrl": null,
+      "author": null,
+      "logoVariants": []
+    }
   },
   "de-revolinks": {
     "logo": "/data/logos/08eba2fa9b5a031778fb87f2b0b38201343db0425ef6f7c2e1a2e84d01cebf31.png",
