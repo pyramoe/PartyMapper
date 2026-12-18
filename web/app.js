@@ -8,6 +8,7 @@ import { createPartyPanel, normalizeSearch, partyCanBeSelected, partyIsAvailable
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties, exportTerritories } from './export.js';
 import { defaults } from './state.js';
 import { flagIcon } from './flags.js';
+import { coalitionCatalog } from './coalitions.js';
 import { organizationAffiliation, retiredEuropartyAffiliation, transnationalPartyKey, transnationalRecords } from './transnational.js';
 
 const $ = id => document.getElementById(id);
@@ -1925,13 +1926,17 @@ async function start() {
     ...(Array.isArray(worldParties) ? worldParties : worldParties.parties ?? []),
     ...(Array.isArray(left) ? left : left.parties ?? []),
   ];
+  const coalitionRows = coalitionCatalog(imported, curated);
+  const reviewedIds = new Map(coalitionRows.flatMap(row => (row.aliasIds ?? []).map(alias => [alias, row.id])));
   curated.push(...transnationalRecords(transnational, [...imported, ...curated]));
+  curated.push(...coalitionRows);
   logos = localLogos.logos ?? localLogos;
   review = Array.isArray(candidates) ? candidates : candidates.parties ?? [];
   for (const row of profiles) {
     const candidate = ppdbCandidate(row);
-    ppdb.set(row.target || candidate.id, row);
-    if (!row.target) review.push(candidate);
+    const target = reviewedIds.get(row.target || candidate.id) || row.target;
+    ppdb.set(target || candidate.id, row);
+    if (!target) review.push(candidate);
   }
   for (const country of geography.countries) {
     territories.set(country.id, { ...country, country: country.id });

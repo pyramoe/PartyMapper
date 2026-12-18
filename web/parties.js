@@ -1,3 +1,4 @@
+import { coalitionLabel } from './coalitions.js';
 import { regionalFocus } from './regional.js';
 import { sanitizeLogoSVG } from './svg-sanitize.js';
 import { preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoLabel, presentCatalogLogo } from './logo-style.js';
@@ -134,7 +135,7 @@ function webAddress(value) {
 export function searchParty(party, query, regionNames = {}) {
   const tokens = normalizeSearch(query).split(" ").filter(Boolean);
   if (!tokens.length) return true;
-  const values = [party.nativeName, party.englishName, party.transliteration, party.abbreviation, party.englishAbbreviation, ...array(party.aliases), ...array(party.formerNames),
+  const values = [coalitionLabel(party), party.nativeName, party.englishName, party.transliteration, party.abbreviation, party.englishAbbreviation, ...array(party.aliases), ...array(party.formerNames),
     party.ppdb?.id, party.ppdb?.name, party.ppdb?.native, party.ppdb?.literal, party.ppdb?.acronym,
     ...array(party.ppdb?.territories), ...array(party.regions).flatMap(code => [code, regionNames[code]])]
     .filter((value) => typeof value === "string").map(normalizeSearch);
@@ -427,6 +428,13 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   const euAff = textValues(party.europeanAffiliations);
   const intlAff = textValues(party.internationalAffiliations);
   const secColors = array(party.secondaryColors).filter(Boolean);
+  if (party.coalition) {
+    const { members, year, url } = party.coalition;
+    const names = members.map(id => parties.find(item => item.id === id || item.aliasIds?.includes(id)))
+      .filter(Boolean).map(partyName);
+    add("Organization", sourceLink(url, year ? "Coalition · " + year : "Coalition"));
+    add("Known members", names.join(" · "));
+  }
   add("English name", englishSubtitle(party));
   add("Transliteration", party.transliteration);
   add("Abbreviation", [party.abbreviation, party.englishAbbreviation && party.englishAbbreviation !== party.abbreviation ? `EN: ${party.englishAbbreviation}` : null].filter(Boolean).join(" · "));
@@ -998,7 +1006,7 @@ export function createPartyPanel(root, actions) {
       const result = latestResult(party, activeTerritory, latestCycleMs);
       const selectedHere = party.id === selected;
       const description = distinct([
-        party.id === "fr-epr" ? "Coalition" : null,
+        coalitionLabel(party),
         party.abbreviation,
         englishSubtitle(party),
         databaseOpen ? party.country : null,

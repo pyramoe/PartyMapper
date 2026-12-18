@@ -5,6 +5,12 @@ export function renderCoverage({ report, reference, picker, wikidata, pickerCove
   const missingRoster = report.countries.map(row => row.id).filter(id => !checked.has(id) && !['AX', 'FO', 'GL', 'GI', 'GG', 'JE', 'IM', 'NC', 'PMR', 'VA'].includes(id));
   return `# Party data coverage
 
+## Worldwide coalition review, 18 December 2026
+
+The [membership audit](docs/coalitions.md) covers 77 coalitions in 37 countries, with 309 membership links to 293 distinct records. The review adds 26 selectable coalitions, one historical coalition and 40 separate member entries. Another existing member, Malaysia’s People's Progressive Party, is selectable following [confirmation of its admission](https://www.bernama.com/en/news.php?id=2513797). Search for **Coalition** in the picker. **Coalition (PPDB)** identifies a directory classification without independently establishing membership or activity.
+
+Coverage remains partial. Some lists describe a specific election. The audit identifies artwork gaps, conflicting reports and regional limits. Membership never changes saved selections.
+
 ## France, 18 December 2026
 
 The picker labels Ensemble pour la République (fr-epr) as a coalition and uses its [2024 campaign logo](https://commons.wikimedia.org/wiki/File:Ensemble_2024_B.png) credited to Parti Renaissance under CC0 on Commons. The manual logo manifest pins this choice. Renaissance (epm-fr-ren) keeps its party logo. Both still share yellow on the map.
