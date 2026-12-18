@@ -839,7 +839,7 @@ function runAutofill(label, pickBest, options = {}) {
   const emptyOnly = options.emptyOnly ?? ($('autofill-empty-only')?.checked ?? true);
   const current = config();
   const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
-  const allActive = [...new Set(catalog.parties.values())].filter(p => partyCanBeSelected(p) && !p.mergedInto && (p.status === 'active' || p.mapSelectable));
+  const allActive = [...new Set(catalog.parties.values())].filter(p => partyCanBeSelected(p) && !p.mergedInto && (p.status === 'active' || (p.mapSelectable && p.status !== 'defunct')));
   const assignments = new Map();
   const targets = new Set(visible.map(unit => unit.selectionId));
   const eligibleTarget = territory => territory && !assignments.has(territory.id) &&

@@ -5,6 +5,10 @@ export function renderCoverage({ report, reference, picker, wikidata, pickerCove
   const missingRoster = report.countries.map(row => row.id).filter(id => !checked.has(id) && !['AX', 'FO', 'GL', 'GI', 'GG', 'JE', 'IM', 'NC', 'PMR', 'VA'].includes(id));
   return `# Party data coverage
 
+## Historical map choices, 18 December 2026
+
+The catalog now includes 7,785 records. All 28 marked defunct are available for manual selection and excluded from current-party autofill. They include 20 restored transnational branches, six Pakistani parties and two previously hidden records for Syria and Honduras. The [Pakistan review](https://github.com/pyramoe/PartyMapper/commit/72438ae) groups mergers and dissolutions together. Individual end dates remain unverified.
+
 ## Party autofill review, 17 December 2026
 
 **Governing group** includes cabinets, royal houses, regimes, armed factions and political parties. **Largest party or group** uses a clear lower-house or unicameral seat lead, including electoral alliances where results are published by list. It uses the governing group on a tie, without usable seats, when recorded independents outnumber organized groups, or in the nonparty and divided systems listed in [the autofill rules](web/autofill.js). Runner-up still requires a distinct result. The bundled map has 248 national-view targets and 450 regional-view targets, including separately governed territories. Both primary fills cover all targets on a blank map. Archived records, user overrides and existing picks can affect coverage.

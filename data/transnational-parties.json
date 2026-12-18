@@ -2321,5 +2321,389 @@
         ]
       }
     ]
+  },
+  {
+    "id": "adalat",
+    "name": "Adalat Party",
+    "abbreviation": "Adalat",
+    "color": "#A52323",
+    "wikipedia": "https://en.wikipedia.org/wiki/Adalat_Party_(Azerbaijan)",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1917",
+    "dissolved": "1920",
+    "ideologies": [
+      "Communism",
+      "Bolshevism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Adalat_Party_(Azerbaijan)"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      },
+      {
+        "label": "Historical source",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/adalat-party"
+      }
+    ],
+    "members": [
+      {
+        "id": "az-adalat-1917",
+        "country": "AZ",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "ir-adalat-1917",
+        "country": "IR",
+        "status": "defunct",
+        "mapSelectable": true
+      }
+    ]
+  },
+  {
+    "id": "paigc",
+    "name": "African Party for the Independence of Guinea and Cape Verde",
+    "abbreviation": "PAIGC",
+    "color": "#DC2626",
+    "wikipedia": "https://en.wikipedia.org/wiki/African_Party_for_the_Independence_of_Guinea_and_Cape_Verde",
+    "logoId": "gw-paigc",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "website": "https://paigc.gw/",
+    "founded": "1956",
+    "ideologies": [
+      "African nationalism",
+      "Democratic socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/African_Party_for_the_Independence_of_Guinea_and_Cape_Verde"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://paigc.gw/"
+      }
+    ],
+    "members": [
+      {
+        "id": "cv-paigc",
+        "country": "CV",
+        "status": "defunct",
+        "mapSelectable": true,
+        "dissolved": "1981"
+      }
+    ]
+  },
+  {
+    "id": "baath-original",
+    "name": "Arab Socialist Ba’ath Party (pre-1966)",
+    "abbreviation": "Ba’ath",
+    "color": "#267044",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ba'ath_Party",
+    "logoId": "ye-asbp",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1947",
+    "dissolved": "1966",
+    "ideologies": [
+      "Ba’athism",
+      "Arab nationalism",
+      "Arab socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Ba'ath_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      }
+    ],
+    "members": [
+      {
+        "id": "sy-baath-original",
+        "country": "SY",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "iq-baath-original",
+        "country": "IQ",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "jo-baath-original",
+        "country": "JO",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "lb-baath-original",
+        "country": "LB",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "ye-baath-original",
+        "country": "YE",
+        "status": "defunct",
+        "mapSelectable": true
+      }
+    ]
+  },
+  {
+    "id": "cdc",
+    "name": "Democratic Convergence of Catalonia",
+    "abbreviation": "CDC",
+    "color": "#16378C",
+    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1974",
+    "dissolved": "2016",
+    "ideologies": [
+      "Catalan nationalism",
+      "Liberalism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      }
+    ],
+    "members": [
+      {
+        "id": "es-cdc",
+        "country": "ES",
+        "regions": [
+          "ES-CT"
+        ],
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "fr-cdc-66",
+        "country": "FR",
+        "regions": [
+          "FR-66"
+        ],
+        "status": "defunct",
+        "mapSelectable": true
+      }
+    ],
+    "logoId": "transnational:cdc"
+  },
+  {
+    "id": "democratic-left-ireland",
+    "name": "Democratic Left",
+    "abbreviation": "DL",
+    "color": "#B31A39",
+    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Left_(Ireland)",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1992",
+    "dissolved": "1999",
+    "ideologies": [
+      "Democratic socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Left_(Ireland)"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      },
+      {
+        "label": "National Library of Ireland party archive",
+        "url": "https://catalogue.nli.ie/Collection/vtls000578082?recordID=vtls000630382"
+      }
+    ],
+    "members": [
+      {
+        "id": "ie-democratic-left-historical",
+        "country": "IE",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "gb-nir-democratic-left-historical",
+        "country": "GB",
+        "regions": [
+          "GB-NIR"
+        ],
+        "status": "defunct",
+        "mapSelectable": true
+      }
+    ],
+    "logoId": "transnational:democratic-left-ireland"
+  },
+  {
+    "id": "pcf",
+    "name": "French Communist Party",
+    "abbreviation": "PCF",
+    "color": "#DC2626",
+    "wikipedia": "https://en.wikipedia.org/wiki/French_Communist_Party",
+    "logoId": "fr-pcf",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "website": "https://www.pcf.fr/",
+    "founded": "1920",
+    "ideologies": [
+      "Communism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/French_Communist_Party"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      }
+    ],
+    "members": [
+      {
+        "id": "mc-pcf-1944",
+        "country": "MC",
+        "status": "defunct",
+        "mapSelectable": true,
+        "founded": "1944",
+        "dissolved": "1950"
+      }
+    ]
+  },
+  {
+    "id": "jewish-labour-bund",
+    "name": "General Jewish Labour Bund",
+    "abbreviation": "Bund",
+    "color": "#B71C1C",
+    "wikipedia": "https://en.wikipedia.org/wiki/General_Jewish_Labour_Bund",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1897",
+    "ideologies": [
+      "Socialism",
+      "Jewish autonomism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/General_Jewish_Labour_Bund"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      }
+    ],
+    "members": [
+      {
+        "id": "lt-jewish-labour-bund",
+        "country": "LT",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "pl-jewish-labour-bund",
+        "country": "PL",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "ru-jewish-labour-bund",
+        "country": "RU",
+        "status": "defunct",
+        "mapSelectable": true
+      }
+    ]
+  },
+  {
+    "id": "prtc",
+    "name": "Revolutionary Party of Central American Workers",
+    "abbreviation": "PRTC",
+    "color": "#991B1B",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Party_of_Central_American_Workers",
+    "status": "uncertain",
+    "quality": "curated",
+    "transnationalScope": "Historical footprint",
+    "founded": "1976",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Central American unionism"
+    ],
+    "sources": [
+      {
+        "label": "Party profile",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Party_of_Central_American_Workers"
+      },
+      {
+        "label": "Transnational party list",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      },
+      {
+        "label": "University of El Salvador historical study",
+        "url": "https://repositorio.ues.edu.sv/bitstreams/d25ae134-4bdf-4abc-8b91-f4bc40af18a4/download#page=162"
+      }
+    ],
+    "members": [
+      {
+        "id": "hn-prtc",
+        "status": "defunct",
+        "mapSelectable": true
+      },
+      {
+        "id": "sv-prtc-historical",
+        "country": "SV",
+        "status": "defunct",
+        "mapSelectable": true,
+        "nativeName": "Partido Revolucionario de los Trabajadores Centroamericanos"
+      },
+      {
+        "id": "gt-prtc-historical",
+        "country": "GT",
+        "status": "defunct",
+        "mapSelectable": true,
+        "nativeName": "Partido Revolucionario de los Trabajadores Centroamericanos"
+      },
+      {
+        "id": "cr-prtc-historical",
+        "country": "CR",
+        "status": "defunct",
+        "mapSelectable": true,
+        "nativeName": "Partido Revolucionario de los Trabajadores Centroamericanos"
+      },
+      {
+        "id": "ni-prtc-historical",
+        "country": "NI",
+        "status": "defunct",
+        "mapSelectable": true,
+        "nativeName": "Partido Revolucionario de los Trabajadores Centroamericanos"
+      }
+    ],
+    "logoId": "transnational:prtc"
   }
 ]

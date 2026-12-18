@@ -28,7 +28,8 @@ test('bundled transnational entries resolve to the intended selectable ballot an
     for (const member of group.members) {
       const id = typeof member === 'string' ? member : member.id;
       const party = lookup(id);
-      assert.notEqual(party.status, 'defunct', id);
+      if (group.transnationalScope === 'Historical footprint') assert.equal(party.status, 'defunct', id);
+      else assert.notEqual(party.status, 'defunct', id);
       assert.equal(transnationalPartyKey(party), key, id);
       assert.equal(party.color, group.color, id);
       if (group.logoId) assert.equal(party.logo, logos[group.logoId].logo, id);
@@ -44,10 +45,14 @@ test('bundled transnational entries resolve to the intended selectable ballot an
   }
   assert.notEqual(transnationalPartyKey(lookup('jo-jasbp')), transnationalPartyKey(lookup('jo-abpp')));
   assert.notEqual(transnationalPartyKey(lookup('at-fpo')), transnationalPartyKey(lookup('epm-it-freiheitl')));
-  assert.equal(lookup('sy-baath').status, 'defunct');
-  assert.ok(!partyIsAvailable(lookup('sy-baath'), countries.get('SY')));
-  assert.ok(!partyIsAvailable(lookup('hn-prtc'), countries.get('HN')));
-  for (const id of ['az-adalat-1917', 'mc-pcf-1944', 'cv-paigc']) assert.equal(lookup(id), undefined, id);
+  for (const id of ['sy-baath', 'hn-prtc', 'az-adalat-1917', 'mc-pcf-1944', 'cv-paigc',
+    'pk-smp', 'pk-lpp', 'pk-wpp', 'pk-nwp', 'pk-psp', 'pk-cmkp']) {
+    const party = lookup(id);
+    assert.equal(party.status, 'defunct', id);
+    assert.ok(partyIsAvailable(party, countries.get(party.country)), id);
+    assert.ok(!party.autofillMapCoverage, id);
+  }
+  assert.ok(!partyIsAvailable(lookup('fr-cdc-66'), territories.get('FR-64')));
   for (const id of ['md-aur', 'pmr-ldpr', 'me-sda', 'hr-serbian-radical-party', 'ba-serbian-radical-party', 'mk-serbian-radical-party']) {
     assert.equal(lookup(id).status, 'inactive', id);
     assert.ok(!lookup(id).autofillMapCoverage, id);

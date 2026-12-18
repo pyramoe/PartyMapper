@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Historical map choices, 18 December 2026
+
+The catalog now includes 7,785 records. All 28 marked defunct are available for manual selection and excluded from current-party autofill. They include 20 restored transnational branches, six Pakistani parties and two previously hidden records for Syria and Honduras. The [Pakistan review](https://github.com/pyramoe/PartyMapper/commit/72438ae) groups mergers and dissolutions together. Individual end dates remain unverified.
+
 The legend lists selected parties in the current map region. Filtering or collapsing it leaves the selections and exported list intact. Large legends expand the exported artwork to fit all entries within the requested image dimensions. Use SVG for zooming or choose a larger raster size for densely filled maps.
 
 The editor uses the bundled flag artwork where available and shows territory codes on unpicked rows. Flag availability is independent of party coverage. The interface refresh adds no catalog records or activity evidence.

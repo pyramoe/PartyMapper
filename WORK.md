@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 18 December 2026 — Historical parties
+
+Restored 20 missing branch IDs from before 094e197 and six Pakistani IDs with their original logo evidence from before 72438ae. Reopened manual selection for sy-baath and hn-prtc. Kept historical status and regional limits, preserved current party records and excluded defunct choices from ranked and governing autofill. The active count remains 7,214. See [coverage](COVERAGE.md) for the remaining date gaps.
+
 ## 17 December 2026 — Governing group artwork
 
 Added offline symbols to the picker and map for governing records missing usable artwork. Existing artwork and user choices take precedence. The quiz excludes these shared symbols. No party status, license or original logo files changed.

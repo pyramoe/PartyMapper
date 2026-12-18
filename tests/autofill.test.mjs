@@ -9,7 +9,7 @@ import { visibleTerritories } from '../web/map.js';
 import { normalizeMap } from '../web/state.js';
 
 const geo = JSON.parse(readFileSync('data/geography.json', 'utf8'));
-const parties = [...new Set(catalog.parties.values())].filter(p => !p.mergedInto && (p.status === 'active' || p.mapSelectable));
+const parties = [...new Set(catalog.parties.values())].filter(p => !p.mergedInto && (p.status === 'active' || (p.mapSelectable && p.status !== 'defunct')));
 
 test('government and largest cover every target in both map modes', () => {
   const territories = new Map(geo.countries.flatMap(c => [c,...c.regions].map(t => [t.id, {...t,country:c.id}])));

@@ -62516,7 +62516,8 @@
       }
     ],
     "coverageNote": "Dissolved by the Syrian transitional authorities in January 2025.",
-    "dissolved": "2025"
+    "dissolved": "2025",
+    "mapSelectable": true
   },
   {
     "id": "sy-ssnp",
@@ -183139,5 +183140,234 @@
         "checkedAt": "2026-12-17"
       }
     ]
+  },
+  {
+    "id": "pk-psp",
+    "nativeName": "پاکستان سوشلسٹ پارٹی",
+    "englishName": "Pakistan Socialist Party",
+    "abbreviation": "PSP",
+    "color": "#BE123C",
+    "founded": 1948,
+    "position": "Left-wing",
+    "ideologies": [
+      "Democratic socialism",
+      "Socialism",
+      "Secularism"
+    ],
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Pakistan_Socialist_Party",
+    "country": "PK",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pakistan_Socialist_Party",
+        "checkedAt": "2026-12-14T16:51:12.160Z"
+      },
+      {
+        "label": "Pakistan catalog review",
+        "url": "https://github.com/pyramoe/PartyMapper/commit/72438ae"
+      }
+    ],
+    "status": "defunct",
+    "quality": "curated",
+    "qid": "Q7125702",
+    "mapSelectable": true,
+    "coverageNote": "Former or merged party. See the Pakistan catalog review of 14 December 2026."
+  },
+  {
+    "id": "pk-cmkp",
+    "nativeName": "کمیونسٹ مزدور کسان پارٹی",
+    "englishName": "Communist Mazdoor Kissan Party",
+    "abbreviation": "CMKP",
+    "color": "#991B1B",
+    "founded": 1995,
+    "position": "Far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": "http://cmkp.wordpress.com/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Communist_Mazdoor_Kissan_Party",
+    "country": "PK",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Communist_Mazdoor_Kissan_Party",
+        "checkedAt": "2026-12-14T16:51:12.160Z"
+      },
+      {
+        "label": "Pakistan catalog review",
+        "url": "https://github.com/pyramoe/PartyMapper/commit/72438ae"
+      }
+    ],
+    "status": "defunct",
+    "quality": "curated",
+    "qid": "Q5154309",
+    "mapSelectable": true,
+    "coverageNote": "Former or merged party. See the Pakistan catalog review of 14 December 2026."
+  },
+  {
+    "id": "pk-lpp",
+    "nativeName": "لیبر پارٹی پاکستان",
+    "englishName": "Labour Party Pakistan",
+    "abbreviation": "LPP",
+    "color": "#A31621",
+    "founded": 1997,
+    "position": "Far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "Fourth International"
+    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": "http://www.laborpakistan.org/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Labour_Party_Pakistan",
+    "country": "PK",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Labour_Party_Pakistan",
+        "checkedAt": "2026-12-14T16:51:12.160Z"
+      },
+      {
+        "label": "Pakistan catalog review",
+        "url": "https://github.com/pyramoe/PartyMapper/commit/72438ae"
+      }
+    ],
+    "status": "defunct",
+    "quality": "curated",
+    "qid": "Q6467496",
+    "mapSelectable": true,
+    "coverageNote": "Former or merged party. See the Pakistan catalog review of 14 December 2026."
+  },
+  {
+    "id": "pk-smp",
+    "nativeName": "سوشلسٹ موومنٹ پاکستان",
+    "englishName": "Socialist Movement Pakistan",
+    "abbreviation": "SMP",
+    "color": "#9F1239",
+    "founded": 1986,
+    "position": "Far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "ISA"
+    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": "https://www.socialistworld.net",
+    "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Movement_Pakistan",
+    "country": "PK",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Movement_Pakistan",
+        "checkedAt": "2026-12-14T16:51:12.160Z"
+      },
+      {
+        "label": "Pakistan catalog review",
+        "url": "https://github.com/pyramoe/PartyMapper/commit/72438ae"
+      }
+    ],
+    "status": "defunct",
+    "quality": "curated",
+    "qid": "Q158073",
+    "mapSelectable": true,
+    "coverageNote": "Former or merged party. See the Pakistan catalog review of 14 December 2026."
+  },
+  {
+    "id": "pk-nwp",
+    "nativeName": "نیشنل ورکرز پارٹی",
+    "englishName": "National Workers Party",
+    "abbreviation": "NWP",
+    "color": "#C62828",
+    "founded": 1999,
+    "position": "Far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/National_Workers_Party_(Pakistan)",
+    "country": "PK",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/National_Workers_Party_(Pakistan)",
+        "checkedAt": "2026-12-14T16:51:12.160Z"
+      },
+      {
+        "label": "Pakistan catalog review",
+        "url": "https://github.com/pyramoe/PartyMapper/commit/72438ae"
+      }
+    ],
+    "status": "defunct",
+    "quality": "curated",
+    "qid": "Q6979461",
+    "mapSelectable": true,
+    "coverageNote": "Former or merged party. See the Pakistan catalog review of 14 December 2026."
+  },
+  {
+    "id": "pk-wpp",
+    "nativeName": "ورکرز پارٹی پاکستان",
+    "englishName": "Workers Party Pakistan",
+    "abbreviation": "WPP",
+    "color": "#DC2626",
+    "founded": 2010,
+    "position": "Left-wing",
+    "ideologies": [
+      "Socialism",
+      "Communism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Workers_Party_Pakistan",
+    "country": "PK",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Workers_Party_Pakistan",
+        "checkedAt": "2026-12-14T16:51:12.160Z"
+      },
+      {
+        "label": "Pakistan catalog review",
+        "url": "https://github.com/pyramoe/PartyMapper/commit/72438ae"
+      }
+    ],
+    "status": "defunct",
+    "quality": "curated",
+    "qid": "Q104829808",
+    "mapSelectable": true,
+    "coverageNote": "Former or merged party. See the Pakistan catalog review of 14 December 2026."
   }
 ]
