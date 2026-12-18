@@ -1,4 +1,5 @@
 import { correctRegionalScope } from './regional-scopes.mjs';
+import { normalizeProfile } from './normalize-catalog.mjs';
 import { createHash, randomUUID } from 'node:crypto';
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -154,6 +155,7 @@ export async function runImport(directory = root) {
   const reference = [...bundledReference.filter(row => !(row.source === 'ppdb' && ppdb.length)
     && !(row.source === 'europe-vote' && europeVote.length)), ...ppdb, ...europeVote, ...europePartyMap];
   const result = buildImport({ seed, previous, review, excluded, snapshots: [...reference, ...picker, ...wikidata], curated, territories, parliament });
+  result.parties = result.parties.map(normalizeProfile);
   const merged = mergeCatalog(result.parties, [...curated, ...territories], {}, {}, logos);
   const catalog = [...merged.parties.values()];
   const audit = buildAudit({ catalog, result, aliases: merged.aliases, acquisitionReport: wikidataReport, referenceReport: referencesReport });

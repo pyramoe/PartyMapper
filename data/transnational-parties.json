@@ -4,7 +4,9 @@
     "name": "Alliance for the Union of Romanians",
     "abbreviation": "AUR",
     "color": "#FCB21F",
-    "wikipedia": "https://en.wikipedia.org/wiki/Alliance_for_the_Union_of_Romanians",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Alliance_for_the_Union_of_Romanians"
+    ],
     "logoId": "ro-aur",
     "status": "uncertain",
     "quality": "curated",
@@ -33,7 +35,9 @@
     "name": "Alliance for the Union of Romanians (Moldova)",
     "abbreviation": "AUR Moldova",
     "color": "#FCB21F",
-    "wikipedia": "https://en.wikipedia.org/wiki/2021_Moldovan_parliamentary_election",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/2021_Moldovan_parliamentary_election"
+    ],
     "website": "https://partidulaur.md/",
     "status": "inactive",
     "quality": "curated",
@@ -51,7 +55,9 @@
         "nativeName": "Alianța pentru Unirea Românilor",
         "status": "inactive",
         "mapSelectable": true,
-        "wikipedia": "https://en.wikipedia.org/wiki/2021_Moldovan_parliamentary_election",
+        "wikipedia": [
+          "https://en.wikipedia.org/wiki/2021_Moldovan_parliamentary_election"
+        ],
         "sources": [
           {
             "label": "Moldovan public broadcaster on rebranding",
@@ -71,7 +77,9 @@
     "name": "American Communist Party",
     "abbreviation": "ACP",
     "color": "#9E1B32",
-    "wikipedia": "https://en.wikipedia.org/wiki/American_Communist_Party_(2024)",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/American_Communist_Party_(2024)"
+    ],
     "status": "uncertain",
     "quality": "curated",
     "founded": "2024",
@@ -101,7 +109,9 @@
       {
         "id": "us-acp",
         "qid": "Q131566835",
-        "wikipedia": "https://en.wikipedia.org/wiki/American_Communist_Party_(2024)"
+        "wikipedia": [
+          "https://en.wikipedia.org/wiki/American_Communist_Party_(2024)"
+        ]
       },
       {
         "id": "ca-american-communist-party",
@@ -119,7 +129,9 @@
     "name": "Aontú",
     "abbreviation": "Aontú",
     "color": "#44532A",
-    "wikipedia": "https://en.wikipedia.org/wiki/Aont%C3%BA",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Aont%C3%BA"
+    ],
     "logoId": "ie-aon",
     "status": "uncertain",
     "quality": "curated",
@@ -153,7 +165,9 @@
     "name": "Armenian Revolutionary Federation",
     "abbreviation": "ARF",
     "color": "#AA0000",
-    "wikipedia": "https://en.wikipedia.org/wiki/Armenian_Revolutionary_Federation",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Armenian_Revolutionary_Federation"
+    ],
     "logoId": "am-arf",
     "status": "uncertain",
     "quality": "curated",
@@ -192,7 +206,9 @@
     "name": "Ba’ath Party (Iraqi-dominated faction)",
     "abbreviation": "Ba’ath",
     "color": "#007A3D",
-    "wikipedia": "https://en.wikipedia.org/wiki/Ba'ath_Party_(Iraqi-dominated_faction)",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Ba'ath_Party_(Iraqi-dominated_faction)"
+    ],
     "logoId": "transnational:baath-iraqi",
     "status": "uncertain",
     "quality": "curated",
@@ -315,7 +331,9 @@
     "name": "Ba’ath Party (Syrian-dominated faction)",
     "abbreviation": "Ba’ath",
     "color": "#166B52",
-    "wikipedia": "https://en.wikipedia.org/wiki/Ba'ath_Party_(Syrian-dominated_faction)",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Ba'ath_Party_(Syrian-dominated_faction)"
+    ],
     "logoId": "transnational:baath-syrian",
     "status": "uncertain",
     "quality": "curated",
@@ -410,7 +428,9 @@
     "name": "Basque Nationalist Party",
     "abbreviation": "EAJ-PNV",
     "color": "#4AAE4A",
-    "wikipedia": "https://en.wikipedia.org/wiki/Basque_Nationalist_Party",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Basque_Nationalist_Party"
+    ],
     "logoId": "es-pnv",
     "status": "uncertain",
     "quality": "curated",
@@ -466,7 +486,9 @@
     "name": "Communist Party of Ireland",
     "abbreviation": "CPI",
     "color": "#E3170D",
-    "wikipedia": "https://en.wikipedia.org/wiki/Communist_Party_of_Ireland",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Ireland"
+    ],
     "logoId": "ie-cpi",
     "status": "uncertain",
     "quality": "curated",
@@ -500,7 +522,9 @@
     "name": "Croatian Democratic Union",
     "abbreviation": "HDZ",
     "color": "#005BAA",
-    "wikipedia": "https://en.wikipedia.org/wiki/Croatian_Democratic_Union",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Croatian_Democratic_Union"
+    ],
     "logoId": "hr-hdz",
     "status": "uncertain",
     "quality": "curated",
@@ -529,7 +553,9 @@
     "name": "Economic Freedom Fighters",
     "abbreviation": "EFF",
     "color": "#852A2A",
-    "wikipedia": "https://en.wikipedia.org/wiki/Economic_Freedom_Fighters",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Economic_Freedom_Fighters"
+    ],
     "logoId": "za-eff",
     "status": "uncertain",
     "quality": "curated",
@@ -553,7 +579,9 @@
     "name": "Lesotho Economic Freedom Fighters",
     "abbreviation": "LEFF",
     "color": "#A4202B",
-    "wikipedia": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Lesotho",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/List_of_political_parties_in_Lesotho"
+    ],
     "status": "uncertain",
     "quality": "curated",
     "sources": [
@@ -598,7 +626,9 @@
     "name": "Economic Freedom Fighters of Swaziland",
     "abbreviation": "EFF",
     "color": "#B91C1C",
-    "wikipedia": "https://en.wikipedia.org/wiki/Economic_Freedom_Fighters_of_Swaziland",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Economic_Freedom_Fighters_of_Swaziland"
+    ],
     "logoId": "sz-economic-freedom-fighters-of-swaziland",
     "status": "uncertain",
     "quality": "curated",
@@ -621,7 +651,9 @@
     "name": "Namibia Economic Freedom Fighters",
     "abbreviation": "NEFF",
     "color": "#B91C1C",
-    "wikipedia": "https://en.wikipedia.org/wiki/Namibian_Economic_Freedom_Fighters",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Namibian_Economic_Freedom_Fighters"
+    ],
     "logoId": "na-neff",
     "status": "uncertain",
     "quality": "curated",
@@ -648,7 +680,9 @@
     "name": "Endavant",
     "abbreviation": "Endavant",
     "color": "#A90020",
-    "wikipedia": "https://en.wikipedia.org/wiki/Endavant",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Endavant"
+    ],
     "status": "uncertain",
     "quality": "curated",
     "founded": "2000",
@@ -704,7 +738,9 @@
     "name": "European Realistic Disobedience Front (MERA25)",
     "abbreviation": "MERA25",
     "color": "#E65100",
-    "wikipedia": "https://en.wikipedia.org/wiki/Democracy_in_Europe_Movement_2025",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democracy_in_Europe_Movement_2025"
+    ],
     "logoId": "gr-m25",
     "status": "uncertain",
     "quality": "curated",
@@ -753,7 +789,9 @@
     "name": "Eusko Alkartasuna",
     "abbreviation": "EA",
     "color": "#77AC1C",
-    "wikipedia": "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+    ],
     "logoId": "es-ea",
     "status": "uncertain",
     "quality": "curated",
@@ -792,7 +830,9 @@
     "name": "Forum for Democracy",
     "abbreviation": "FvD",
     "color": "#841818",
-    "wikipedia": "https://en.wikipedia.org/wiki/Forum_for_Democracy",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Forum_for_Democracy"
+    ],
     "logoId": "nl-fvd",
     "status": "uncertain",
     "quality": "curated",
@@ -836,7 +876,9 @@
     "name": "Freedom Party of Austria",
     "abbreviation": "FPÖ",
     "color": "#0056A2",
-    "wikipedia": "https://en.wikipedia.org/wiki/Freedom_Party_of_Austria",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Freedom_Party_of_Austria"
+    ],
     "logoId": "at-fpo",
     "status": "uncertain",
     "quality": "curated",
@@ -860,7 +902,9 @@
     "name": "Die Freiheitlichen",
     "abbreviation": "dF",
     "color": "#1560BD",
-    "wikipedia": "https://en.wikipedia.org/wiki/Die_Freiheitlichen",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Die_Freiheitlichen"
+    ],
     "logoId": "epm-it-freiheitl",
     "status": "uncertain",
     "quality": "curated",
@@ -884,7 +928,9 @@
     "name": "Hizb ut-Tahrir",
     "abbreviation": "HT",
     "color": "#111111",
-    "wikipedia": "https://en.wikipedia.org/wiki/Hizb_ut-Tahrir",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Hizb_ut-Tahrir"
+    ],
     "logoId": "ye-ht",
     "status": "uncertain",
     "quality": "curated",
@@ -1146,7 +1192,9 @@
     "name": "Irish Republican Socialist Party",
     "abbreviation": "IRSP",
     "color": "#004400",
-    "wikipedia": "https://en.wikipedia.org/wiki/Irish_Republican_Socialist_Party",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Irish_Republican_Socialist_Party"
+    ],
     "logoId": "ie-irsp",
     "status": "uncertain",
     "quality": "curated",
@@ -1180,7 +1228,9 @@
     "name": "Jamaat-e-Islami Pakistan",
     "abbreviation": "JI",
     "color": "#0284C7",
-    "wikipedia": "https://en.wikipedia.org/wiki/Jamaat-e-Islami_Pakistan",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Jamaat-e-Islami_Pakistan"
+    ],
     "logoId": "pk-ji",
     "status": "uncertain",
     "quality": "curated",
@@ -1204,7 +1254,9 @@
     "name": "Jamaat-e-Islami Hind",
     "abbreviation": "JIH",
     "color": "#16764A",
-    "wikipedia": "https://en.wikipedia.org/wiki/Jamaat-e-Islami_Hind",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Jamaat-e-Islami_Hind"
+    ],
     "status": "uncertain",
     "quality": "curated",
     "founded": "1948",
@@ -1242,7 +1294,9 @@
     "name": "Bangladesh Jamaat-e-Islami",
     "abbreviation": "BJI",
     "color": "#15803D",
-    "wikipedia": "https://en.wikipedia.org/wiki/Bangladesh_Jamaat-e-Islami",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Bangladesh_Jamaat-e-Islami"
+    ],
     "logoId": "bd-jamaat",
     "status": "uncertain",
     "quality": "curated",
@@ -1269,7 +1323,9 @@
     "name": "Liberal Democratic Party of Russia",
     "abbreviation": "LDPR",
     "color": "#4488CC",
-    "wikipedia": "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_of_Russia",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_of_Russia"
+    ],
     "logoId": "ru-ldpr",
     "status": "uncertain",
     "quality": "curated",
@@ -1309,7 +1365,9 @@
     "name": "Liberal Democratic Party of Belarus",
     "abbreviation": "LDPB",
     "color": "#3574AD",
-    "wikipedia": "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_of_Belarus",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_of_Belarus"
+    ],
     "logoId": "by-ldpb",
     "status": "uncertain",
     "quality": "curated",
@@ -1333,7 +1391,9 @@
     "name": "Militant Left",
     "abbreviation": "ML",
     "color": "#DC241F",
-    "wikipedia": "https://en.wikipedia.org/wiki/Committee_for_a_Workers%27_International",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Committee_for_a_Workers%27_International"
+    ],
     "logoId": "ie-militant-left",
     "status": "uncertain",
     "quality": "curated",
@@ -1372,7 +1432,9 @@
     "name": "Party of Democratic Action",
     "abbreviation": "SDA",
     "color": "#00A859",
-    "wikipedia": "https://en.wikipedia.org/wiki/Party_of_Democratic_Action",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Party_of_Democratic_Action"
+    ],
     "logoId": "ba-sda",
     "status": "uncertain",
     "quality": "curated",
@@ -1406,7 +1468,9 @@
         "nativeName": "Bošnjačka stranka demokratske akcije Kosova",
         "status": "uncertain",
         "mapSelectable": true,
-        "wikipedia": "https://en.wikipedia.org/wiki/Bosniak_Party_of_Democratic_Action_of_Kosovo"
+        "wikipedia": [
+          "https://en.wikipedia.org/wiki/Bosniak_Party_of_Democratic_Action_of_Kosovo"
+        ]
       },
       {
         "id": "mk-sda",
@@ -1414,7 +1478,9 @@
         "nativeName": "Stranka demokratske akcije Makedonije",
         "status": "uncertain",
         "mapSelectable": true,
-        "wikipedia": "https://en.wikipedia.org/wiki/Party_of_Democratic_Action_of_Macedonia"
+        "wikipedia": [
+          "https://en.wikipedia.org/wiki/Party_of_Democratic_Action_of_Macedonia"
+        ]
       },
       {
         "id": "me-sda",
@@ -1431,7 +1497,9 @@
     "name": "People Before Profit",
     "abbreviation": "PBP",
     "color": "#E91D50",
-    "wikipedia": "https://en.wikipedia.org/wiki/People_Before_Profit",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/People_Before_Profit"
+    ],
     "logoId": "epm-ie-pbp",
     "status": "uncertain",
     "quality": "curated",
@@ -1465,7 +1533,9 @@
     "name": "Progressive Labor Party",
     "abbreviation": "PLP",
     "color": "#CC0000",
-    "wikipedia": "https://en.wikipedia.org/wiki/Progressive_Labor_Party_(United_States)",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Progressive_Labor_Party_(United_States)"
+    ],
     "status": "uncertain",
     "quality": "curated",
     "founded": "1962",
@@ -1565,7 +1635,9 @@
     "name": "Ramgavar",
     "abbreviation": "ADL",
     "color": "#2554C7",
-    "wikipedia": "https://en.wikipedia.org/wiki/Ramgavar",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Ramgavar"
+    ],
     "logoId": "epm-am-ramgavar",
     "status": "uncertain",
     "quality": "curated",
@@ -1595,7 +1667,9 @@
     "name": "Republican Left of Catalonia",
     "abbreviation": "ERC",
     "color": "#FFB232",
-    "wikipedia": "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+    ],
     "logoId": "es-erc",
     "status": "uncertain",
     "quality": "curated",
@@ -1646,7 +1720,9 @@
     "name": "Republican Network for Unity",
     "abbreviation": "RNU",
     "color": "#004400",
-    "wikipedia": "https://en.wikipedia.org/wiki/Republican_Network_for_Unity",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Republican_Network_for_Unity"
+    ],
     "logoId": "ie-rnu",
     "status": "uncertain",
     "quality": "curated",
@@ -1681,7 +1757,9 @@
     "name": "Saoradh",
     "abbreviation": "Saoradh",
     "color": "#A0242A",
-    "wikipedia": "https://en.wikipedia.org/wiki/Saoradh",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Saoradh"
+    ],
     "status": "uncertain",
     "quality": "curated",
     "website": "https://saoradh.irish/",
@@ -1731,7 +1809,9 @@
     "name": "Serbian Progressive Party",
     "abbreviation": "SNS",
     "color": "#242970",
-    "wikipedia": "https://en.wikipedia.org/wiki/Serbian_Progressive_Party",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Serbian_Progressive_Party"
+    ],
     "logoId": "rs-sns",
     "status": "uncertain",
     "quality": "curated",
@@ -1767,7 +1847,9 @@
         "nativeName": "Srpska napredna stranka",
         "status": "uncertain",
         "mapSelectable": true,
-        "wikipedia": "https://en.wikipedia.org/wiki/Serbian_Progressive_Party_(Republika_Srpska)"
+        "wikipedia": [
+          "https://en.wikipedia.org/wiki/Serbian_Progressive_Party_(Republika_Srpska)"
+        ]
       }
     ]
   },
@@ -1776,7 +1858,9 @@
     "name": "Serbian Radical Party",
     "abbreviation": "SRS",
     "color": "#0000FF",
-    "wikipedia": "https://en.wikipedia.org/wiki/Serbian_Radical_Party",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Serbian_Radical_Party"
+    ],
     "logoId": "epm-rs-srs",
     "status": "uncertain",
     "quality": "curated",
@@ -1835,7 +1919,9 @@
     "name": "Sinn Féin",
     "abbreviation": "SF",
     "color": "#326760",
-    "wikipedia": "https://en.wikipedia.org/wiki/Sinn_F%C3%A9in",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Sinn_F%C3%A9in"
+    ],
     "logoId": "ie-sf",
     "status": "uncertain",
     "quality": "curated",
@@ -1869,7 +1955,9 @@
     "name": "Social Democrat Hunchakian Party",
     "abbreviation": "SDHP",
     "color": "#CC0000",
-    "wikipedia": "https://en.wikipedia.org/wiki/Social_Democrat_Hunchakian_Party",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Social_Democrat_Hunchakian_Party"
+    ],
     "logoId": "epm-am-sdhp",
     "status": "uncertain",
     "quality": "curated",
@@ -1902,7 +1990,9 @@
     "name": "Socialist Workers Network",
     "abbreviation": "SWN",
     "color": "#660000",
-    "wikipedia": "https://en.wikipedia.org/wiki/Socialist_Workers_Network",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Socialist_Workers_Network"
+    ],
     "logoId": "ie-swn",
     "status": "uncertain",
     "quality": "curated",
@@ -1945,7 +2035,9 @@
     "name": "Sortu",
     "abbreviation": "Sortu",
     "color": "#9C0C57",
-    "wikipedia": "https://en.wikipedia.org/wiki/Sortu",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Sortu"
+    ],
     "status": "uncertain",
     "quality": "curated",
     "website": "https://sortu.eus/",
@@ -1985,7 +2077,9 @@
     "name": "Syrian Social Nationalist Party",
     "abbreviation": "SSNP",
     "color": "#B71C1C",
-    "wikipedia": "https://en.wikipedia.org/wiki/Syrian_Social_Nationalist_Party",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Syrian_Social_Nationalist_Party"
+    ],
     "logoId": "lb-ssnp",
     "status": "uncertain",
     "quality": "curated",
@@ -2014,7 +2108,9 @@
     "name": "Vetëvendosje",
     "abbreviation": "LVV",
     "color": "#CC0033",
-    "wikipedia": "https://en.wikipedia.org/wiki/Vet%C3%ABvendosje",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Vet%C3%ABvendosje"
+    ],
     "logoId": "xk-lvv",
     "status": "uncertain",
     "quality": "curated",
@@ -2056,7 +2152,9 @@
     "name": "Volt Europa",
     "abbreviation": "Volt",
     "color": "#502379",
-    "wikipedia": "https://en.wikipedia.org/wiki/Volt_Europa",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Volt_Europa"
+    ],
     "logoId": "de-volt",
     "status": "uncertain",
     "quality": "curated",
@@ -2288,7 +2386,9 @@
     "name": "Workers’ Party of Ireland",
     "abbreviation": "WP",
     "color": "#C31230",
-    "wikipedia": "https://en.wikipedia.org/wiki/Workers'_Party_(Ireland)",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Workers'_Party_(Ireland)"
+    ],
     "logoId": "ie-workers-party",
     "status": "uncertain",
     "quality": "curated",
@@ -2327,7 +2427,9 @@
     "name": "Adalat Party",
     "abbreviation": "Adalat",
     "color": "#A52323",
-    "wikipedia": "https://en.wikipedia.org/wiki/Adalat_Party_(Azerbaijan)",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Adalat_Party_(Azerbaijan)"
+    ],
     "status": "uncertain",
     "quality": "curated",
     "transnationalScope": "Historical footprint",
@@ -2371,7 +2473,9 @@
     "name": "African Party for the Independence of Guinea and Cape Verde",
     "abbreviation": "PAIGC",
     "color": "#DC2626",
-    "wikipedia": "https://en.wikipedia.org/wiki/African_Party_for_the_Independence_of_Guinea_and_Cape_Verde",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/African_Party_for_the_Independence_of_Guinea_and_Cape_Verde"
+    ],
     "logoId": "gw-paigc",
     "status": "uncertain",
     "quality": "curated",
@@ -2411,7 +2515,9 @@
     "name": "Arab Socialist Ba’ath Party (pre-1966)",
     "abbreviation": "Ba’ath",
     "color": "#267044",
-    "wikipedia": "https://en.wikipedia.org/wiki/Ba'ath_Party",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Ba'ath_Party"
+    ],
     "logoId": "ye-asbp",
     "status": "uncertain",
     "quality": "curated",
@@ -2471,7 +2577,9 @@
     "name": "Democratic Convergence of Catalonia",
     "abbreviation": "CDC",
     "color": "#16378C",
-    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+    ],
     "status": "uncertain",
     "quality": "curated",
     "transnationalScope": "Historical footprint",
@@ -2518,7 +2626,9 @@
     "name": "Democratic Left",
     "abbreviation": "DL",
     "color": "#B31A39",
-    "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Left_(Ireland)",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democratic_Left_(Ireland)"
+    ],
     "status": "uncertain",
     "quality": "curated",
     "transnationalScope": "Historical footprint",
@@ -2565,7 +2675,9 @@
     "name": "French Communist Party",
     "abbreviation": "PCF",
     "color": "#DC2626",
-    "wikipedia": "https://en.wikipedia.org/wiki/French_Communist_Party",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/French_Communist_Party"
+    ],
     "logoId": "fr-pcf",
     "status": "uncertain",
     "quality": "curated",
@@ -2601,7 +2713,9 @@
     "name": "General Jewish Labour Bund",
     "abbreviation": "Bund",
     "color": "#B71C1C",
-    "wikipedia": "https://en.wikipedia.org/wiki/General_Jewish_Labour_Bund",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/General_Jewish_Labour_Bund"
+    ],
     "status": "uncertain",
     "quality": "curated",
     "transnationalScope": "Historical footprint",
@@ -2646,7 +2760,9 @@
     "name": "Revolutionary Party of Central American Workers",
     "abbreviation": "PRTC",
     "color": "#991B1B",
-    "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Party_of_Central_American_Workers",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Revolutionary_Party_of_Central_American_Workers"
+    ],
     "status": "uncertain",
     "quality": "curated",
     "transnationalScope": "Historical footprint",

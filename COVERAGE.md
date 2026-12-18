@@ -1,5 +1,11 @@
 # Party data coverage
 
+## 2026-12-19 Profile consistency
+
+All five party files and the transnational groups follow the same profile formatting rules. Removed 38 membership directory links from Wikipedia fields while keeping their source entries. Reclassified three Wikipedia pages and four PDFs listed as websites. The [coverage report](data/catalog-coverage.json) now counts 3,015 active profiles without a website before PPDB enrichment. Some remaining sites represent umbrella organizations.
+
+No activity was reverified. Of 7,136 active profiles, 806 lack a founding date, 304 lack ideology tags and 509 lack a political position. Shared Wikidata references and parliamentary labels used as statuses still need individual review. The date, source and election gaps below remain open.
+
 ## 2026-12-18 Data verification
 
 The [catalog report](data/catalog-coverage.json) now lists 7,136 active and 216 unverified records. Rastriya Pariwartan's independent status needs confirmation. Its previous artwork belongs to Ujyaalo Nepal. The logo scan below predates that correction.

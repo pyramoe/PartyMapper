@@ -484,7 +484,11 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   const sources = array(party.sources).map((item) => sourceLink(item?.url ?? item, item?.label)).filter(Boolean);
   const wiki = typeof party.wikipedia === "object" && !Array.isArray(party.wikipedia)
     ? Object.entries(party.wikipedia ?? {}).map(([language, url]) => sourceLink(url, language))
-    : array(party.wikipedia).map((item) => sourceLink(item?.url ?? item, item?.label ?? "Wikipedia"));
+    : array(party.wikipedia).map((item) => {
+      const url = item?.url ?? item;
+      const language = String(url).match(/^https?:\/\/([a-z\d-]+)\.wikipedia\.org\//i)?.[1];
+      return sourceLink(url, item?.label ?? (language ? "Wikipedia (" + language + ")" : "Wikipedia"));
+    });
   if (!wiki.length) {
     const fallbackWiki = primaryWikipedia(party);
     if (fallbackWiki) wiki.push(sourceLink(fallbackWiki, "Wikipedia"));
@@ -546,7 +550,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add(allResults.length > 1 ? "Election results" : "Latest result", resultRows.length ? el("div", { className: "pm-result-list" }, resultRows) : null);
   add("Status", party.status && titleCase(party.status));
   add("Reported status", party.reportedStatus && titleCase(party.reportedStatus));
-  add("Last checked", party.verifiedAt);
+  add("Last checked", party.verifiedAt?.slice(0, 10));
   add("Registration checked", party.registrationCheckedAt);
   add("Quality", party.quality ? titleCase(party.quality) : null);
   add("Last documented contact", contact ? [contact.date + " · " + contact.type, sourceLink(contact.url, "Source")] : null);

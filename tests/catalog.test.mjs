@@ -4,6 +4,34 @@ import { readFileSync } from 'node:fs';
 import { rows, catalog, report } from '../scripts/catalog-coverage.mjs';
 import { partyCanBeSelected, partyIsAvailable, searchParty } from '../web/parties.js';
 import { normalizeMap } from '../web/state.js';
+import { normalizeProfile } from '../scripts/normalize-catalog.mjs';
+
+test('bundled party and transnational profiles use consistent field formats', () => {
+  const groups = JSON.parse(readFileSync('data/transnational-parties.json', 'utf8'));
+  for (const row of [...rows, ...groups]) {
+    assert.deepEqual(normalizeProfile(row), row, row.id + ' needs npm run normalize:catalog');
+    for (const source of row.sources) assert.match(source.url, /^https?:\/\//i, row.id);
+    for (const url of row.wikipedia ?? []) assert.match(url, /^https?:\/\/[a-z\d-]+\.wikipedia\.org\/(wiki|w)\//i, row.id);
+  }
+});
+
+test('normalization preserves evidence, date precision and mixed positions', () => {
+  const source = { url: 'https://example.org/list', label: 'Directory', checkedAt: '2026-01-02' };
+  const en = 'https://en.wikipedia.org/wiki/Example';
+  const fr = 'https://fr.wikipedia.org/wiki/Exemple';
+  const p = normalizeProfile({
+    founded: 1985, position: 'Centre-left to left-wing', status: 'unverified',
+    wikipedia: { fr, en }, website: fr, sources: [source, en],
+    ideologies: ['Marxism-Leninism', 'Marxism–Leninism'],
+  });
+  assert.deepEqual(p, {
+    founded: '1985', position: 'centre-left to left-wing', status: 'unverified',
+    wikipedia: [en, fr], sources: [source, { url: en }], ideologies: ['Marxism–Leninism'],
+  });
+  assert.deepEqual(normalizeProfile({ wikipedia: source.url, sources: [source] }), { sources: [source] });
+  assert.deepEqual(normalizeProfile({ website: 'https://example.org/file.pdf' }),
+    { sources: [{ url: 'https://example.org/file.pdf' }] });
+});
 
 test('all bundled IDs resolve and regional codes exist under the correct parent', () => {
   const geo = JSON.parse(readFileSync('data/geography.json', 'utf8'));

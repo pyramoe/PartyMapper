@@ -3,9 +3,10 @@ import { mergeCatalog } from '../web/state.js';
 import { transnationalRecords } from '../web/transnational.js';
 import { enrichFromPpdb } from '../web/ppdb.js';
 import { preferredLogo } from '../web/logo-style.js';
+import { partyFiles } from './normalize-catalog.mjs';
 
 const read = name => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'));
-export const datasets = new Map(['parties', 'territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].map(name => [name,read(name)]));
+export const datasets = new Map(partyFiles.map(name => [name,read(name)]));
 export const rows = [...datasets.values()].flat();
 export const catalog = mergeCatalog(rows, transnationalRecords(read('transnational-parties'), rows), {}, {});
 const entries = [...catalog.parties.values()];

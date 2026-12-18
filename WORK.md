@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-19 Catalog consistency
+
+Normalized 5,828 of 7,974 input rows and all 53 transnational groups. Run `npm run normalize:catalog` after editing the bundled profiles to standardize fields and refresh coverage. The importer and North America builder also apply these rules. Tests check that a second pass leaves the data unchanged.
+
+Founding dates now use strings at their recorded precision. Political positions use lowercase keys, retaining ranges and mixed descriptions. Unified seven ideology spelling variants, standardized hex casing, removed duplicate aliases within lists and omitted empty scalar values. Wikipedia links use ordered arrays with language labels in the UI. Source links use objects and retain existing labels and timestamps. The profile shows the verification day while storage retains the original precision.
+
+Compared the merged catalog with the previous version. All 7,859 identities, regional scopes, activity statuses, results and artwork stayed intact. The two Militant Left entries now inherit the group's ML abbreviation. Kept legacy Wikidata references separate from identity keys after a trial conversion merged distinct records in France, Italy and Belgium. Raw snapshots, PPDB and license evidence remain unchanged.
+
 ## 2026-12-18 Catalog and election checks
 
 Checked 7,859 core records and 3,838 election rows. Reviewed seven election groups whose apparent totals exceeded 100%. Added ballot counts and tests for distinct lists. Shared list votes remain visible on member profiles. Count each `electoralList` once per ballot when aggregating votes. Seat allocations can refer to a component or a whole list, as labeled.

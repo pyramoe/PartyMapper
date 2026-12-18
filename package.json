@@ -19,6 +19,7 @@
     "build:pages": "node scripts/build-pages.mjs",
     "test": "node --test tests/*.test.mjs",
     "test:browser": "node tests/browser.mjs",
+    "normalize:catalog": "node scripts/normalize-catalog.mjs && node scripts/catalog-coverage.mjs",
     "update:parties": "node scripts/import.mjs",
     "fetch:wikidata": "node scripts/wikidata.mjs",
     "fetch:references": "node scripts/fetch-references.mjs",

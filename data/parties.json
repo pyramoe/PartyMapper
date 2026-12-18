@@ -688,8 +688,6 @@
     "country": "AD",
     "regions": [],
     "nativeName": "PS–SDP",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -729,8 +727,6 @@
         "label": "Andorran Court of Auditors registered party filings"
       }
     ],
-    "founded": null,
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -745,7 +741,6 @@
     "regions": [],
     "nativeName": "Desperta Laurèdia",
     "englishName": "Wake Up Laurèdia",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -852,7 +847,6 @@
     "regions": [],
     "nativeName": "Partia Komuniste e Shqipërisë 8 Nëntori",
     "englishName": "Communist Party of Albania 8 November",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -864,6 +858,9 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1632444?oldid=2017752644"
+      },
+      {
+        "url": "http://www.cec.org.al/2004/Zgjedhejekuvendfiles/partite%20e%20regjistruara/partit2005.pdf"
       }
     ],
     "qid": "Q1632444",
@@ -885,8 +882,7 @@
       "Strollad Kumunour Albania 8 a viz Du",
       "阿尔巴尼亚十一月八日共产党"
     ],
-    "formerNames": [],
-    "website": "http://www.cec.org.al/2004/Zgjedhejekuvendfiles/partite%20e%20regjistruara/partit2005.pdf"
+    "formerNames": []
   },
   {
     "id": "al-dzh",
@@ -1174,7 +1170,6 @@
     "abbreviation": "PD",
     "founded": "1990-12-12",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/albania/parties",
@@ -1334,8 +1329,6 @@
     "country": "AL",
     "regions": [],
     "nativeName": "PD – Aleanca për Shqipërinë Madhështore",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -1361,7 +1354,6 @@
     "abbreviation": "PDIU",
     "founded": "2011-02-17",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/albania/parties",
@@ -1490,7 +1482,6 @@
     "abbreviation": "PL",
     "founded": "2004",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/albania/parties",
@@ -1903,10 +1894,10 @@
       "SI / Socialist International"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Socialist_Party_of_Albania",
-      "sq": "https://sq.wikipedia.org/wiki/Partia_Socialiste_e_Shqip%C3%ABris%C3%AB"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Socialist_Party_of_Albania",
+      "https://sq.wikipedia.org/wiki/Partia_Socialiste_e_Shqip%C3%ABris%C3%AB"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "Parliament",
@@ -2073,7 +2064,6 @@
     "regions": [],
     "nativeName": "«Բոլորին դեմ եմ» ժողովրդավարական կուսակցություն",
     "englishName": "Against Everyone Democratic Party",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -2684,7 +2674,6 @@
     "regions": [],
     "nativeName": "Հայաստանի միացյալ կոմունիստական կուսակցություն",
     "englishName": "United Communist Party of Armenia",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -2771,7 +2760,6 @@
     "abbreviation": "DNA",
     "founded": "2023",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/austria/parties",
@@ -3249,7 +3237,6 @@
         "source": "https://www.atlaselections.com/explore/countries/austria/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/austria/parties",
@@ -3329,7 +3316,6 @@
     "regions": [],
     "nativeName": "LINKS",
     "englishName": "LEFT",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -3382,7 +3368,6 @@
     "regions": [],
     "nativeName": "Linkswende",
     "englishName": "Left Turn",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -3714,14 +3699,12 @@
     "regions": [],
     "nativeName": "Piratenpartei Österreichs",
     "englishName": "Pirate Party of Austria",
-    "abbreviation": null,
     "aliases": [],
     "formerNames": [],
     "founded": "2006-07-31",
     "status": "active",
     "position": "centre-left",
     "ideologies": [],
-    "epGroup": null,
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
@@ -3729,13 +3712,15 @@
       "PPI / Pirate Parties International"
     ],
     "website": "https://www.piratenpartei.at",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Pirate_Party_of_Austria",
-      "de": "https://de.wikipedia.org/wiki/Piratenpartei_%C3%96sterreichs"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Pirate_Party_of_Austria",
+      "https://de.wikipedia.org/wiki/Piratenpartei_%C3%96sterreichs"
+    ],
     "color": "#572B85",
     "sources": [
-      "https://www.wikidata.org/wiki/Q695270"
+      {
+        "url": "https://www.wikidata.org/wiki/Q695270"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata"
@@ -3804,9 +3789,9 @@
     ],
     "position": "far-left",
     "website": "https://slp.at",
-    "wikipedia": {
-      "de": "https://de.wikipedia.org/wiki/Sozialistische_Linkspartei"
-    },
+    "wikipedia": [
+      "https://de.wikipedia.org/wiki/Sozialistische_Linkspartei"
+    ],
     "color": "#CC0033",
     "aliases": [
       "ISA"
@@ -3842,9 +3827,9 @@
     "internationalAffiliations": [
       "FI / Fourth International"
     ],
-    "wikipedia": {
-      "de": "https://de.wikipedia.org/wiki/Sozialistische_Alternative_(SOAL)"
-    },
+    "wikipedia": [
+      "https://de.wikipedia.org/wiki/Sozialistische_Alternative_(SOAL)"
+    ],
     "color": "#1A237E",
     "europeanAffiliations": [],
     "aliases": [],
@@ -3866,7 +3851,9 @@
         "url": "https://sozialistischeoffensive.home.blog",
         "label": "Official website"
       },
-      "https://internationalsocialist.net/links/"
+      {
+        "url": "https://internationalsocialist.net/links/"
+      }
     ],
     "ideologies": [
       "Communism",
@@ -4100,7 +4087,6 @@
     "regions": [],
     "nativeName": "Arbeiter*innenstandpunkt",
     "englishName": "Workers' Perspective",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -4139,7 +4125,6 @@
     "regions": [],
     "nativeName": "Azerbaijan Communist Party (Marxism-Leninism Platform)",
     "englishName": "Azerbaijan Communist Party (Marxism-Leninism Platform)",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -4202,7 +4187,6 @@
       "chamber": "Milli Majlis"
     },
     "aliases": [],
-    "founded": null,
     "website": "https://bapaz.az/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -4916,7 +4900,6 @@
     "regions": [],
     "nativeName": "Komunistička partija Bosne i Hercegovine",
     "englishName": "Communist Party of Bosnia and Herzegovina",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -5130,8 +5113,6 @@
     "country": "BA",
     "regions": [],
     "nativeName": "DF–GS",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -5160,8 +5141,6 @@
       "BA-BRC"
     ],
     "nativeName": "DNS–NPS",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -5351,10 +5330,10 @@
       "IDU / International Democracy Union"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Croatian_Democratic_Union_of_Bosnia_and_Herzegovina",
-      "bs": "https://bs.wikipedia.org/wiki/Hrvatska_demokratska_zajednica_Bosne_i_Hercegovine"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Croatian_Democratic_Union_of_Bosnia_and_Herzegovina",
+      "https://bs.wikipedia.org/wiki/Hrvatska_demokratska_zajednica_Bosne_i_Hercegovine"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "HoP BiH",
@@ -5403,8 +5382,6 @@
       "BA-BRC"
     ],
     "nativeName": "Hrvatska petorka",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -5449,7 +5426,6 @@
       "Naprijed!",
       "Forward!"
     ],
-    "founded": null,
     "website": "https://naprijed.ba/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -5467,8 +5443,6 @@
     "country": "BA",
     "regions": [],
     "nativeName": "Narod i Pravda – Socijaldemokrati",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -5496,8 +5470,6 @@
     "country": "BA",
     "regions": [],
     "nativeName": "NES–PDA–Naprijed!",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -5821,7 +5793,6 @@
     "regions": [],
     "nativeName": "Partija rada Bosne i Hercegovine",
     "englishName": "Party of Labour of Bosnia and Herzegovina",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -5858,7 +5829,6 @@
     "abbreviation": "PDP",
     "founded": "1999",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/bosnia-and-herzegovina/parties",
@@ -5997,7 +5967,6 @@
       "RCI / Revolutionary Communist International"
     ],
     "website": "https://komunizam.org",
-    "color": null,
     "europeanAffiliations": [],
     "aliases": [
       "Crveni"
@@ -6450,8 +6419,6 @@
       "BA-BRC"
     ],
     "nativeName": "SP–DEMOS",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -6736,7 +6703,6 @@
     "abbreviation": "CSP",
     "founded": "1971",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/belgium/parties",
@@ -7373,7 +7339,9 @@
         "url": "https://socialisme.be",
         "label": "Official website"
       },
-      "https://internationalsocialist.net/links/"
+      {
+        "url": "https://internationalsocialist.net/links/"
+      }
     ],
     "qid": "Q2428334",
     "ideologies": [
@@ -7717,7 +7685,6 @@
       "RCI / Revolutionary Communist International"
     ],
     "website": "https://marxiste.be",
-    "color": null,
     "europeanAffiliations": [],
     "aliases": [
       "Vonk",
@@ -8170,7 +8137,6 @@
     "regions": [],
     "nativeName": "Demain",
     "englishName": "Tomorrow",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -8564,7 +8530,6 @@
         "source": "https://www.atlaselections.com/explore/countries/bulgaria/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/bulgaria/parties",
@@ -8683,7 +8648,6 @@
         "source": "https://www.atlaselections.com/explore/countries/bulgaria/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/bulgaria/parties",
@@ -8855,13 +8819,15 @@
       "IDU / International Democracy Union"
     ],
     "website": "http://grajdani.bg",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Bulgaria_for_Citizens_Movement",
-      "bg": "https://bg.wikipedia.org/wiki/%D0%94%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%E2%80%9E%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F_%D0%BD%D0%B0_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8%D1%82%D0%B5%E2%80%9C"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Bulgaria_for_Citizens_Movement",
+      "https://bg.wikipedia.org/wiki/%D0%94%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%E2%80%9E%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F_%D0%BD%D0%B0_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8%D1%82%D0%B5%E2%80%9C"
+    ],
     "color": "#0018A8",
     "sources": [
-      "https://www.wikidata.org/wiki/Q10785508"
+      {
+        "url": "https://www.wikidata.org/wiki/Q10785508"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata",
@@ -8880,7 +8846,6 @@
     "regions": [],
     "nativeName": "Българска комунистическа партия – марксисти",
     "englishName": "Bulgarian Communist Party – Marxists",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -8913,7 +8878,6 @@
     "regions": [],
     "nativeName": "Българска работническа партия (комунисти)",
     "englishName": "Bulgarian Workers' Party (Communists)",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -8990,7 +8954,6 @@
     "abbreviation": "DB",
     "founded": "2018",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/bulgaria/parties",
@@ -9275,7 +9238,6 @@
     "abbreviation": "ITN",
     "founded": "2020",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/bulgaria/parties",
@@ -9449,7 +9411,6 @@
         "source": "https://www.atlaselections.com/explore/countries/bulgaria/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/bulgaria/parties",
@@ -9496,8 +9457,6 @@
     "country": "BG",
     "regions": [],
     "nativeName": "Антикорупционен блок",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -9524,8 +9483,6 @@
     "country": "BG",
     "regions": [],
     "nativeName": "България може",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -9537,7 +9494,6 @@
     ],
     "transliteration": "B\"lgaria moze",
     "website": "https://bulgariamozhe.bg/",
-    "color": null,
     "ideologies": [],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -9549,8 +9505,6 @@
     "country": "BG",
     "regions": [],
     "nativeName": "Пряка демокрация",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -9661,7 +9615,6 @@
     "abbreviation": "PP",
     "founded": "2021",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/bulgaria/parties",
@@ -9821,7 +9774,6 @@
     "regions": [],
     "nativeName": "Левицата!",
     "englishName": "The Left!",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -10037,7 +9989,6 @@
         "source": "https://www.atlaselections.com/explore/countries/bulgaria/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/bulgaria/parties",
@@ -10097,7 +10048,6 @@
     "abbreviation": "VMRO",
     "founded": "1989",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/bulgaria/parties",
@@ -10204,7 +10154,6 @@
     "regions": [],
     "nativeName": "Белорусская коммунистическая партия трудящихся",
     "englishName": "Belarusian Communist Party of Workers",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -10237,7 +10186,6 @@
     "abbreviation": "BR",
     "founded": "2023",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/belarus/parties",
@@ -10311,7 +10259,6 @@
     "abbreviation": "KPB",
     "founded": "1996",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/belarus/parties",
@@ -10389,7 +10336,6 @@
     "abbreviation": "LDPB",
     "founded": "1994",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/belarus/parties",
@@ -10411,7 +10357,7 @@
     "qid": "Q2994036",
     "ideologies": [
       "Nationalism",
-      "Pan-slavism",
+      "Pan-Slavism",
       "Euroscepticism",
       "Right-wing populism",
       "Populism"
@@ -10455,7 +10401,6 @@
     "regions": [],
     "nativeName": "Красный клин",
     "englishName": "Red Wedge",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -10488,7 +10433,6 @@
     "abbreviation": "RPTS",
     "founded": "1993",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/belarus/parties",
@@ -10724,7 +10668,7 @@
       "L'Alternativa (Dinamarca)",
       "オルタナティヴ"
     ],
-    "founded": "+2013-00-00T00:00:00Z",
+    "founded": "2013",
     "color": "#18942D",
     "ideologies": [
       "Green politics",
@@ -11403,8 +11347,6 @@
     "country": "CH",
     "regions": [],
     "nativeName": "Feministische Grüne Alternative",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -11643,10 +11585,10 @@
       "GG / Global Greens"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Green_Party_of_Switzerland",
-      "de": "https://de.wikipedia.org/wiki/Gr%C3%BCne_Schweiz"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Green_Party_of_Switzerland",
+      "https://de.wikipedia.org/wiki/Gr%C3%BCne_Schweiz"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamberId": "CH-LC01",
@@ -11726,9 +11668,9 @@
     "governmentRole": "opposition",
     "qid": "Q1822974",
     "englishName": "Nubarashen District",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Nubarashen_District"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Nubarashen_District"
+    ],
     "website": "https://www.armstat.am/en/?nid=82&id=2623"
   },
   {
@@ -12161,7 +12103,6 @@
     "country": "CH",
     "regions": [],
     "nativeName": "Partei der Arbeit / Solidarität",
-    "englishName": null,
     "abbreviation": "PdA",
     "founded": "1944",
     "status": "active",
@@ -12174,7 +12115,6 @@
         "source": "https://www.atlaselections.com/explore/countries/switzerland/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/switzerland/parties",
@@ -12594,10 +12534,10 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Direct_Democracy_Cyprus",
-      "el": "https://el.wikipedia.org/wiki/%CE%86%CE%BC%CE%B5%CF%83%CE%B7_%CE%94%CE%B7%CE%BC%CE%BF%CE%BA%CF%81%CE%B1%CF%84%CE%AF%CE%B1_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Direct_Democracy_Cyprus",
+      "https://el.wikipedia.org/wiki/%CE%86%CE%BC%CE%B5%CF%83%CE%B7_%CE%94%CE%B7%CE%BC%CE%BF%CE%BA%CF%81%CE%B1%CF%84%CE%AF%CE%B1_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamberId": "CY-LC01",
@@ -12615,8 +12555,6 @@
     "country": "CY",
     "regions": [],
     "nativeName": "Agronómos Agricultural Labour Party",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -12829,7 +12767,6 @@
     "abbreviation": "APC",
     "founded": "2014-04-27",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/cyprus/parties",
@@ -12884,9 +12821,9 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Animal_Party_Cyprus"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Animal_Party_Cyprus"
+    ],
     "results": [
       {
         "date": "2019-05-26",
@@ -12917,8 +12854,6 @@
     "country": "CY",
     "regions": [],
     "nativeName": "Democratic Change",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -13096,7 +13031,6 @@
         "source": "https://www.atlaselections.com/explore/countries/cyprus/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/cyprus/parties",
@@ -13332,7 +13266,6 @@
         "source": "https://www.atlaselections.com/explore/countries/cyprus/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/cyprus/parties",
@@ -13496,7 +13429,7 @@
       "https://el.wikipedia.org/wiki/%CE%95%CE%B8%CE%BD%CE%B9%CE%BA%CF%8C_%CE%9B%CE%B1%CF%8A%CE%BA%CF%8C_%CE%9C%CE%AD%CF%84%CF%89%CF%80%CE%BF"
     ],
     "secondaryColors": [
-      "white"
+      "White"
     ],
     "aliases": [
       "National People's Front",
@@ -13562,7 +13495,6 @@
         "source": "https://www.atlaselections.com/explore/countries/cyprus/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/cyprus/parties",
@@ -13617,9 +13549,9 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Active_Citizens_%E2%80%93_Movement_of_Cypriot_United_Hunters"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Active_Citizens_%E2%80%93_Movement_of_Cypriot_United_Hunters"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "Municipal Councils",
@@ -13638,7 +13570,6 @@
     "abbreviation": "KOSP",
     "founded": "1996",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/cyprus/parties",
@@ -14077,8 +14008,6 @@
     "country": "CY",
     "regions": [],
     "nativeName": "Stand Up",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -14120,7 +14049,6 @@
         "source": "https://www.atlaselections.com/explore/countries/cyprus/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/cyprus/parties",
@@ -14193,7 +14121,6 @@
     "regions": [],
     "nativeName": "Εργατική Δημοκρατία",
     "englishName": "Workers' Democracy",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -14405,8 +14332,6 @@
       }
     ],
     "aliases": [],
-    "founded": null,
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -14424,7 +14349,6 @@
     "abbreviation": "KDU–ČSL",
     "founded": "1919",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/czech-republic/parties",
@@ -14515,10 +14439,10 @@
       "IDU / International Democracy Union"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/KDU-%C4%8CSL",
-      "cs": "https://cs.wikipedia.org/wiki/KDU-%C4%8CSL"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/KDU-%C4%8CSL",
+      "https://cs.wikipedia.org/wiki/KDU-%C4%8CSL"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "Chamber of Deputies",
@@ -14610,7 +14534,6 @@
     "abbreviation": "KSČM",
     "founded": "1990",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/czech-republic/parties",
@@ -14706,7 +14629,6 @@
       "Marek Hilšer to Senate"
     ],
     "founded": "2018-06",
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -14843,7 +14765,6 @@
     "abbreviation": "Naše Česko",
     "founded": "2025",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/czech-republic/parties",
@@ -14915,7 +14836,6 @@
     "abbreviation": "ODS",
     "founded": "1991",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/czech-republic/parties",
@@ -15283,7 +15203,6 @@
         "source": "https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/czech-republic/parties",
@@ -15339,10 +15258,10 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/P%C5%99%C3%ADsaha",
-      "cs": "https://cs.wikipedia.org/wiki/P%C5%99%C3%ADsaha_ob%C4%8Dansk%C3%A9_hnut%C3%AD"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/P%C5%99%C3%ADsaha",
+      "https://cs.wikipedia.org/wiki/P%C5%99%C3%ADsaha_ob%C4%8Dansk%C3%A9_hnut%C3%AD"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "Local councilors",
@@ -15368,7 +15287,6 @@
     "abbreviation": "PRO",
     "founded": "2022",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/czech-republic/parties",
@@ -15462,19 +15380,22 @@
       "Anti-capitalism",
       "Communism"
     ],
-    "epGroup": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [
       "ISA / International Socialist Alternative"
     ],
     "website": "https://budoucnost.org/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Socialist_Alternative_Future"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Socialist_Alternative_Future"
+    ],
     "color": "#D71920",
     "sources": [
-      "https://internationalsocialist.net/links/",
-      "https://en.wikipedia.org/wiki/Socialist_Alternative_Future"
+      {
+        "url": "https://internationalsocialist.net/links/"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Socialist_Alternative_Future"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "curated"
@@ -15488,7 +15409,6 @@
     "abbreviation": "SOCDEM",
     "founded": "1878-04-07",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/czech-republic/parties",
@@ -15596,7 +15516,6 @@
     "regions": [],
     "nativeName": "Socialistická Solidarita",
     "englishName": "Socialist Solidarity",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -15900,7 +15819,6 @@
     "abbreviation": "TOP 09",
     "founded": "2009-06-11",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/czech-republic/parties",
@@ -16035,7 +15953,6 @@
     "abbreviation": "Trikolora",
     "founded": "2019",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/czech-republic/parties",
@@ -16119,7 +16036,6 @@
     "regions": [],
     "nativeName": "Avantgarda",
     "englishName": "Vanguard",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -16196,7 +16112,6 @@
     "abbreviation": "Z",
     "founded": "1990",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/czech-republic/parties",
@@ -16419,7 +16334,6 @@
     "abbreviation": "BP",
     "founded": "1946-10-28",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -16533,7 +16447,6 @@
         "source": "https://en.wikipedia.org/wiki/2025_German_federal_election"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -16769,7 +16682,6 @@
     "abbreviation": "CSU",
     "founded": "1945-10-13",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -16902,7 +16814,6 @@
     "abbreviation": "Die PARTEI",
     "founded": "2004",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -17004,7 +16915,6 @@
     "abbreviation": "dieBasis",
     "founded": "2020",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -17075,7 +16985,6 @@
     "abbreviation": "Familie",
     "founded": "1981",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -17190,7 +17099,6 @@
         "source": "https://en.wikipedia.org/wiki/2025_German_federal_election"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -17310,7 +17218,6 @@
         "source": "https://en.wikipedia.org/wiki/2025_German_federal_election"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -17413,9 +17320,9 @@
       "ISL / International Socialist League"
     ],
     "website": "https://arbeiterinnenmacht.de",
-    "wikipedia": {
-      "de": "https://de.wikipedia.org/wiki/Gruppe_ArbeiterInnenmacht"
-    },
+    "wikipedia": [
+      "https://de.wikipedia.org/wiki/Gruppe_ArbeiterInnenmacht"
+    ],
     "color": "#E13024",
     "europeanAffiliations": [],
     "aliases": [],
@@ -17591,7 +17498,6 @@
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Internationale_Sozialistische_Organisation_(Deutschland)"
     ],
-    "color": null,
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": []
@@ -17840,7 +17746,6 @@
     "abbreviation": "ÖDP",
     "founded": "1982",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -17924,7 +17829,6 @@
     "abbreviation": "PdF",
     "founded": "2020",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -18004,7 +17908,6 @@
     "abbreviation": "Piraten",
     "founded": "2006-09-10",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -18101,7 +18004,6 @@
     "abbreviation": "REP",
     "founded": "1983",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -18196,7 +18098,9 @@
         "url": "https://sozialismus.info",
         "label": "Official website"
       },
-      "https://internationalsocialist.net/links/"
+      {
+        "url": "https://internationalsocialist.net/links/"
+      }
     ],
     "qid": "Q85769696",
     "ideologies": [
@@ -18211,9 +18115,9 @@
       "ISA / International Socialist Alternative"
     ],
     "website": "https://www.sozialismus.info/",
-    "wikipedia": {
-      "de": "https://de.wikipedia.org/wiki/Sozialistische_Alternative"
-    },
+    "wikipedia": [
+      "https://de.wikipedia.org/wiki/Sozialistische_Alternative"
+    ],
     "aliases": [
       "ISA"
     ],
@@ -18607,7 +18511,6 @@
         "source": "https://en.wikipedia.org/wiki/2025_German_federal_election"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -18667,10 +18570,10 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Partei_Mensch_Klima_Tierschutz",
-      "de": "https://de.wikipedia.org/wiki/Partei_Mensch_Klima_Tierschutz"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Partei_Mensch_Klima_Tierschutz",
+      "https://de.wikipedia.org/wiki/Partei_Mensch_Klima_Tierschutz"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "European Parliament",
@@ -18719,7 +18622,6 @@
         "source": "https://en.wikipedia.org/wiki/2025_German_federal_election"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -18785,7 +18687,6 @@
     "regions": [],
     "nativeName": "Arbeit Zukunft",
     "englishName": "Work Future",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -18806,7 +18707,6 @@
       "ICMLPO / International Conference of Marxist–Leninist Parties and Organizations"
     ],
     "website": "https://arbeit-zukunft.de",
-    "color": null,
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": []
@@ -18820,7 +18720,6 @@
     "abbreviation": "Zentrum",
     "founded": "1870",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/germany/parties",
@@ -19179,10 +19078,10 @@
       "IDU / International Democracy Union"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Denmark_Democrats",
-      "da": "https://da.wikipedia.org/wiki/Danmarksdemokraterne"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Denmark_Democrats",
+      "https://da.wikipedia.org/wiki/Danmarksdemokraterne"
+    ],
     "position": "right",
     "parliamentaryRepresentation": [
       {
@@ -21365,7 +21264,6 @@
     "abbreviation": "N",
     "founded": "1972",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/denmark/parties",
@@ -22022,10 +21920,10 @@
       "LI / Liberal International"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Venstre_(Denmark)",
-      "da": "https://da.wikipedia.org/wiki/Venstre"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Venstre_(Denmark)",
+      "https://da.wikipedia.org/wiki/Venstre"
+    ],
     "position": "centre-right",
     "parliamentaryRepresentation": [
       {
@@ -22092,12 +21990,14 @@
     ],
     "internationalAffiliations": [],
     "website": "https://www.voltdanmark.org/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Volt_Denmark"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Volt_Denmark"
+    ],
     "color": "#502379",
     "sources": [
-      "https://www.wikidata.org/wiki/Q108291251",
+      {
+        "url": "https://www.wikidata.org/wiki/Q108291251"
+      },
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q108291251?oldid=2561553966"
@@ -22251,7 +22151,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Estonia"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/estonia/parties",
@@ -22534,10 +22433,10 @@
       "CDI / Centrist Democrat International"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Isamaa",
-      "et": "https://et.wikipedia.org/wiki/Isamaa_Erakond"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Isamaa",
+      "https://et.wikipedia.org/wiki/Isamaa_Erakond"
+    ],
     "position": "centre-right",
     "parliamentaryRepresentation": [
       {
@@ -22683,7 +22582,6 @@
     "abbreviation": "Koos",
     "founded": "2022",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/estonia/parties",
@@ -22789,7 +22687,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Estonia"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/estonia/parties",
@@ -22882,8 +22779,6 @@
         "label": "ERR coverage of 2025 Plaan B launch and local council seats"
       }
     ],
-    "founded": null,
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -23127,7 +23022,6 @@
     "abbreviation": "VL",
     "founded": "2008-06-28",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/estonia/parties",
@@ -23488,7 +23382,6 @@
     "abbreviation": "UNP",
     "qid": "Q20104539",
     "aliases": [],
-    "founded": null,
     "color": "#FFD700",
     "ideologies": [
       "Liberalism",
@@ -23497,7 +23390,6 @@
       "Economic interventionism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -23531,15 +23423,12 @@
     "nativeName": "Right 1912",
     "englishName": "Right 1912",
     "abbreviation": "1912",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#143560",
     "ideologies": [
       "Conservatism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -23818,13 +23707,11 @@
     "abbreviation": "PK",
     "qid": "Q16351584",
     "aliases": [],
-    "founded": null,
     "color": "#0087DC",
     "ideologies": [
       "Conservatism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -24582,7 +24469,7 @@
       "https://en.wikipedia.org/wiki/Orinats_Yerkir"
     ],
     "secondaryColors": [
-      "blue"
+      "Blue"
     ],
     "formerNames": [],
     "results": [
@@ -25541,15 +25428,12 @@
     "nativeName": "Azerbaijani Popular Front Party",
     "englishName": "Azerbaijani Popular Front Party",
     "abbreviation": "AXCP",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#5C5858",
     "ideologies": [],
     "europeanAffiliations": [
       "ECR / European Conservatives and Reformists"
     ],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -25772,7 +25656,6 @@
     "abbreviation": "AKK",
     "qid": "Q3896728",
     "aliases": [],
-    "founded": null,
     "color": "#FF1111",
     "ideologies": [
       "Marxism",
@@ -25781,7 +25664,6 @@
       "Socialism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -25821,13 +25703,10 @@
     "nativeName": "Democratic Enlightenment",
     "englishName": "Democratic Enlightenment",
     "abbreviation": "DMP",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#7C8EBC",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -26025,7 +25904,6 @@
       "Socialism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -26184,7 +26062,6 @@
       "Liberalism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -26510,7 +26387,6 @@
       "United Armenia (Armenia-Artsakh unification)"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -27030,9 +26906,7 @@
     "nativeName": "Croatian Christian Democratic Party",
     "englishName": "Croatian Christian Democratic Party",
     "abbreviation": "HDS",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#ED1B24",
     "ideologies": [
       "Christian democracy",
@@ -27040,7 +26914,6 @@
       "Centrism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -27420,13 +27293,10 @@
     "nativeName": "Party of Democratic Activity",
     "englishName": "Party of Democratic Activity",
     "abbreviation": "PDA",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#0A5A91",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -27802,13 +27672,10 @@
     "nativeName": "Social Democrats of Bosnia and Herzegovina",
     "englishName": "Social Democrats of Bosnia and Herzegovina",
     "abbreviation": "SD BiH",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#D10000",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -28720,7 +28587,6 @@
       "Nationalism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -28877,13 +28743,10 @@
     "nativeName": "Viva Palestina",
     "englishName": "Viva Palestina",
     "abbreviation": "VP",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#56965A",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -28911,13 +28774,10 @@
     "nativeName": "VolksLiga Mechelen",
     "englishName": "VolksLiga Mechelen",
     "abbreviation": "VLM",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#530053",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -29811,7 +29671,6 @@
       "Anti-corruption"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -30168,13 +30027,11 @@
     "abbreviation": "EV",
     "qid": "Q134456670",
     "aliases": [],
-    "founded": null,
     "color": "#6495ED",
     "ideologies": [
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -30644,13 +30501,10 @@
     "nativeName": "Alternative Left",
     "englishName": "Alternative Left",
     "abbreviation": "AL",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#960018",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -31908,13 +31762,10 @@
     "nativeName": "Svobodní",
     "englishName": "Svobodní",
     "abbreviation": "Svobodní",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#009682",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -32668,10 +32519,10 @@
       }
     ],
     "position": "left",
-    "wikipedia": {
-      "de": "https://de.wikipedia.org/wiki/MERA25_(Deutschland)",
-      "en": "https://en.wikipedia.org/wiki/MERA25"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/MERA25",
+      "https://de.wikipedia.org/wiki/MERA25_(Deutschland)"
+    ],
     "internationalAffiliations": [
       "PI / Progressive International",
       "DiEM25 / Democracy in Europe Movement 2025"
@@ -33967,7 +33818,6 @@
     "nativeName": "Asambleas Municipales de Fuerteventura",
     "englishName": "Municipal Assemblies of Fuerteventura",
     "abbreviation": "AMF",
-    "qid": null,
     "aliases": [],
     "founded": "2007",
     "color": "#0806AF",
@@ -34166,13 +34016,10 @@
     "nativeName": "100x100 United",
     "englishName": "100x100 United",
     "abbreviation": "100x100",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#E96211",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -34660,7 +34507,6 @@
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -35059,7 +34905,6 @@
     "abbreviation": "JM+",
     "qid": "Q120411280",
     "aliases": [],
-    "founded": null,
     "color": "#276B3B",
     "ideologies": [
       "Regionalism",
@@ -35301,13 +35146,10 @@
     "nativeName": "For Andalusia",
     "englishName": "For Andalusia",
     "abbreviation": "PorA",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#009B7D",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -36470,7 +36312,6 @@
       "Progressivism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -36643,13 +36484,10 @@
     "nativeName": "The Builders",
     "englishName": "The Builders",
     "abbreviation": "LB",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#091E5D",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -37274,16 +37112,13 @@
     "nativeName": "Écologie Positive",
     "englishName": "Écologie Positive",
     "abbreviation": "EP",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#16B00F",
     "ideologies": [
       "Green politics",
       "Environmentalism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -37310,13 +37145,10 @@
     "nativeName": "Les Écolos Solidaires",
     "englishName": "Les Écolos Solidaires",
     "abbreviation": "LES",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#0E7C71",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -37670,11 +37502,9 @@
     "englishName": "Progressive Federation",
     "abbreviation": "FP",
     "aliases": [],
-    "founded": null,
     "color": "#007C3A",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -37712,13 +37542,10 @@
     "nativeName": "Citizens' Left",
     "englishName": "Citizens' Left",
     "abbreviation": "GC",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#70A512",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -37878,13 +37705,10 @@
     "nativeName": "Ideal Citizens",
     "englishName": "Ideal Citizens",
     "abbreviation": "IC",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#130050",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -38310,16 +38134,13 @@
     "nativeName": "The Popular Greens",
     "englishName": "The Popular Greens",
     "abbreviation": "LVP",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#27B380",
     "ideologies": [
       "Green politics",
       "Environmentalism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -38726,7 +38547,6 @@
       "French nationalist party",
       "PNF"
     ],
-    "founded": null,
     "color": "#0E244A",
     "ideologies": [
       "Nationalism",
@@ -38916,13 +38736,10 @@
     "nativeName": "We France",
     "englishName": "We France",
     "abbreviation": "NF",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#61B0DE",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -39000,13 +38817,10 @@
     "nativeName": "Dare France",
     "englishName": "Dare France",
     "abbreviation": "OLF",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#ED0F1A",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -39344,7 +39158,6 @@
     "nativeName": "Parti de la Liberté",
     "englishName": "Freedom Party",
     "abbreviation": "PL",
-    "qid": null,
     "aliases": [],
     "founded": "2004",
     "color": "#D51920",
@@ -39356,7 +39169,6 @@
       "Socialism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -39387,7 +39199,6 @@
     "nativeName": "Parti libertarien",
     "englishName": "Libertarian Party",
     "abbreviation": "PLIB",
-    "qid": null,
     "aliases": [],
     "founded": "1993-10-20",
     "color": "#1170CE",
@@ -39397,7 +39208,6 @@
       "Conservatism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -39449,7 +39259,6 @@
     "europeanAffiliations": [
       "EFA / European Free Alliance"
     ],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -40551,7 +40360,6 @@
     "englishName": "Union of Centrists and Ecologists",
     "abbreviation": "UCE",
     "aliases": [],
-    "founded": null,
     "color": "#438107",
     "ideologies": [
       "Green politics",
@@ -40559,7 +40367,6 @@
       "Environmentalism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -40790,11 +40597,9 @@
     "abbreviation": "Utiles",
     "qid": "Q124963155",
     "aliases": [],
-    "founded": null,
     "color": "#2D9B9E",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -41166,7 +40971,6 @@
     "abbreviation": "Abolish",
     "qid": "Q106314557",
     "aliases": [],
-    "founded": null,
     "color": "#1D8DFF",
     "ideologies": [
       "Scottish Parliament abolition",
@@ -42966,9 +42770,9 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Scottish_Liberal_Democrats"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Scottish_Liberal_Democrats"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "House of Commons, (Scottish seats)",
@@ -43111,9 +42915,9 @@
       }
     ],
     "position": "left",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Solidarity_(Scotland)"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Solidarity_(Scotland)"
+    ],
     "internationalAffiliations": [],
     "formerNames": []
   },
@@ -43396,9 +43200,9 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Welsh_Conservatives"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Welsh_Conservatives"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "Senedd",
@@ -43616,9 +43420,9 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Welsh_Liberal_Democrats"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Welsh_Liberal_Democrats"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "House of Commons",
@@ -43771,7 +43575,6 @@
       "Nationalism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -43927,7 +43730,6 @@
     "abbreviation": "Armenian Community",
     "qid": "Q133321792",
     "aliases": [],
-    "founded": null,
     "color": "#210C4E",
     "ideologies": [
       "Armenian interests",
@@ -43976,7 +43778,6 @@
       "Nationalism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -44317,7 +44118,6 @@
       "Nationalism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -44603,7 +44403,6 @@
       "Greens/EFA / Greens–European Free Alliance",
       "EGP / European Green Party"
     ],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -44654,7 +44453,6 @@
       "Nationalism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -44971,13 +44769,10 @@
     "nativeName": "People's Party",
     "englishName": "People's Party",
     "abbreviation": "PP",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#F39C12",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -45017,7 +44812,6 @@
       "Socialism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -45159,7 +44953,6 @@
       "Russophilia"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -45644,7 +45437,6 @@
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -45677,9 +45469,7 @@
     "nativeName": "Democratic National Reform Association",
     "englishName": "Democratic National Reform Association",
     "abbreviation": "DNRA",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#FEDD00",
     "ideologies": [
       "Nationalism",
@@ -45687,7 +45477,6 @@
       "Centrism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -46423,9 +46212,7 @@
     "nativeName": "Greek Pulse",
     "englishName": "Greek Pulse",
     "abbreviation": "Palmos",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#0155A3",
     "ideologies": [
       "Conservatism",
@@ -46621,7 +46408,6 @@
       "Nationalism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -46726,13 +46512,10 @@
     "nativeName": "Alliance of Greeks",
     "englishName": "Alliance of Greeks",
     "abbreviation": "SE",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#263788",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -48397,7 +48180,6 @@
       "Anti-immigration"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -49060,7 +48842,6 @@
     "nativeName": "Vinstrið",
     "englishName": "Left Party",
     "abbreviation": "VIN",
-    "qid": null,
     "aliases": [],
     "founded": "2026",
     "color": "#AA0000",
@@ -49078,8 +48859,12 @@
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
     "sources": [
-      "https://vinstrid.is/",
-      "https://europepartymap.app/"
+      {
+        "url": "https://vinstrid.is/"
+      },
+      {
+        "url": "https://europepartymap.app/"
+      }
     ],
     "sourceRecords": [
       {
@@ -49088,7 +48873,6 @@
       }
     ],
     "position": "left",
-    "wikipedia": {},
     "secondaryColors": [
       "Green"
     ],
@@ -49379,13 +49163,10 @@
     "nativeName": "The Civic List",
     "englishName": "The Civic List",
     "abbreviation": "Civica",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#0173BA",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -49426,7 +49207,6 @@
       "Liberalism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -49663,13 +49443,10 @@
     "nativeName": "Free Group",
     "englishName": "Free Group",
     "abbreviation": "FF",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#0B6E82",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -50854,13 +50631,10 @@
     "nativeName": "Us Citizens",
     "englishName": "Us Citizens",
     "abbreviation": "WB-NC",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#B4422A",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -50947,7 +50721,6 @@
     "abbreviation": "VJ",
     "qid": "Q140321084",
     "aliases": [],
-    "founded": null,
     "color": "#8162FF",
     "ideologies": [],
     "europeanAffiliations": [],
@@ -51228,13 +51001,10 @@
     "nativeName": "Lietuvos centro partija",
     "englishName": "Centre Party",
     "abbreviation": "LCP",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#0CA13B",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -51311,7 +51081,6 @@
     "abbreviation": "MdV",
     "qid": "Q128803486",
     "aliases": [],
-    "founded": null,
     "color": "#205DAA",
     "ideologies": [],
     "europeanAffiliations": [],
@@ -51760,13 +51529,10 @@
     "nativeName": "Génération Monaco",
     "englishName": "Génération Monaco",
     "abbreviation": "GM",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#D71B3D",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -52541,7 +52307,6 @@
       "Nationalism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -52590,13 +52355,10 @@
     "nativeName": "Center Party of Unity",
     "englishName": "Center Party of Unity",
     "abbreviation": "CPJ",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#475DA8",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -53249,13 +53011,10 @@
     "nativeName": "Democratic Party",
     "englishName": "Democratic Party",
     "abbreviation": "PD",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#09B2ED",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -53285,13 +53044,10 @@
     "nativeName": "Turnaround",
     "englishName": "Turnaround",
     "abbreviation": "Preokret",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#7F3E98",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -53485,7 +53241,6 @@
     "abbreviation": "SEP",
     "qid": "Q127417045",
     "aliases": [],
-    "founded": null,
     "color": "#0982CC",
     "ideologies": [
       "Pro-Europeanism"
@@ -53788,8 +53543,8 @@
       "https://mk.wikipedia.org/wiki/%D0%94%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D1%81%D0%BA%D0%B0_%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%B0_%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
     ],
     "secondaryColors": [
-      "yellow",
-      "red"
+      "Yellow",
+      "Red"
     ],
     "internationalAffiliations": [
       "GG / Global Greens"
@@ -54474,7 +54229,6 @@
     "abbreviation": "Floriana First",
     "qid": "Q134454547",
     "aliases": [],
-    "founded": null,
     "color": "#407E01",
     "ideologies": [
       "Floriana localism"
@@ -56192,7 +55946,6 @@
     "europeanAffiliations": [
       "EPP / European People's Party"
     ],
-    "website": "https://eurofamnet.eu/system/files/wg2_childandfamilysupportpoliciesacrosseurope_2.pdf",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -56204,6 +55957,9 @@
       {
         "url": "https://en.wikipedia.org/wiki/German_Minority_Electoral_Committee",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "url": "https://eurofamnet.eu/system/files/wg2_childandfamilysupportpoliciesacrosseurope_2.pdf"
       }
     ],
     "sourceRecords": [
@@ -56639,11 +56395,9 @@
     "abbreviation": "Polexit",
     "qid": "Q126362779",
     "aliases": [],
-    "founded": null,
     "color": "#3FBF5A",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -57969,7 +57723,6 @@
     "abbreviation": "PAC",
     "qid": "Q122713690",
     "aliases": [],
-    "founded": null,
     "color": "#1F3356",
     "ideologies": [
       "Conservatism"
@@ -57978,7 +57731,6 @@
       "ECR / European Conservatives and Reformists",
       "ECPP / European Christian Political Party"
     ],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -58360,14 +58112,12 @@
     "abbreviation": "PNȚ-MM",
     "qid": "Q133500031",
     "aliases": [],
-    "founded": null,
     "color": "#FEE502",
     "ideologies": [
       "Liberalism",
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -58596,9 +58346,9 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/United_Social_Democratic_Party_(Romania)"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/United_Social_Democratic_Party_(Romania)"
+    ],
     "results": [
       {
         "date": "2024-12-01",
@@ -58790,16 +58540,13 @@
     "nativeName": "National Union for Innovation and Tradition",
     "englishName": "National Union for Innovation and Tradition",
     "abbreviation": "UNIT",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#1A1543",
     "ideologies": [
       "Nationalism",
       "Conservatism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -58879,13 +58626,10 @@
     "nativeName": "Democratic Party of Serbia",
     "englishName": "Democratic Party of Serbia",
     "abbreviation": "DSS",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#126180",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -59041,13 +58785,10 @@
     "nativeName": "United Serbia",
     "englishName": "United Serbia",
     "abbreviation": "JS",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#800000",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -60564,7 +60305,6 @@
     "abbreviation": "BOAK",
     "qid": "Q113510491",
     "aliases": [],
-    "founded": null,
     "color": "#F82B00",
     "ideologies": [
       "Communism",
@@ -61806,15 +61546,12 @@
     "nativeName": "Solution – Party of Pensioners Velenje",
     "englishName": "Solution – Party of Pensioners Velenje",
     "abbreviation": "Rešitev",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#0A6494",
     "ideologies": [
       "Pensioners' interests"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -62526,15 +62263,12 @@
     "nativeName": "Democratic Area",
     "englishName": "Democratic Area",
     "abbreviation": "AD",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#A81A18",
     "ideologies": [
       "Centrism"
     ],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -62632,13 +62366,10 @@
     "nativeName": "Socialist Party",
     "englishName": "Socialist Party",
     "abbreviation": "PS",
-    "qid": null,
     "aliases": [],
-    "founded": null,
     "color": "#4EB7F0",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -62670,11 +62401,9 @@
     "abbreviation": "ABP",
     "qid": "Q117794481",
     "aliases": [],
-    "founded": null,
     "color": "#32CD32",
     "ideologies": [],
     "europeanAffiliations": [],
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -63355,7 +63084,6 @@
       "Денис Прокопенко",
       "Denys Prokopenko"
     ],
-    "founded": null,
     "color": "#1C3F94",
     "ideologies": [],
     "europeanAffiliations": [],
@@ -63405,7 +63133,6 @@
       "Кирило Буданов",
       "Kyrylo Budanov"
     ],
-    "founded": null,
     "color": "#37474F",
     "ideologies": [],
     "europeanAffiliations": [],
@@ -63517,7 +63244,6 @@
       "Михайло Федоров",
       "Mykhailo Fedorov"
     ],
-    "founded": null,
     "color": "#1E88E5",
     "ideologies": [],
     "europeanAffiliations": [],
@@ -63568,7 +63294,6 @@
       "Oleksiy Goncharenko",
       "Oleksii Honcharenko"
     ],
-    "founded": null,
     "color": "#E65100",
     "ideologies": [],
     "europeanAffiliations": [],
@@ -63882,7 +63607,6 @@
       "Serhiy Prytula",
       "Serhii Prytula"
     ],
-    "founded": null,
     "color": "#111827",
     "ideologies": [],
     "europeanAffiliations": [],
@@ -64680,7 +64404,6 @@
       "Олександр Усик",
       "Oleksandr Usyk"
     ],
-    "founded": null,
     "color": "#0057B7",
     "ideologies": [],
     "europeanAffiliations": [],
@@ -64731,7 +64454,6 @@
       "Valerii Zaluzhnyi",
       "Valery Zaluzhny"
     ],
-    "founded": null,
     "color": "#2E5E3E",
     "ideologies": [],
     "europeanAffiliations": [],
@@ -65055,7 +64777,6 @@
     "regions": [],
     "nativeName": "Anticapitalistas",
     "englishName": "Anticapitalists",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -65192,7 +64913,6 @@
     ],
     "nativeName": "Andecha Astur",
     "englishName": "Asturian Andecha",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -65340,8 +65060,6 @@
       "ES-NC"
     ],
     "nativeName": "Bultza Herri Ekimena",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -65471,7 +65189,6 @@
     "abbreviation": "CHA",
     "founded": "1986",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -65550,7 +65267,6 @@
     ],
     "nativeName": "Crida Comunista",
     "englishName": "Communist Call",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -65580,7 +65296,6 @@
     "regions": [],
     "nativeName": "Iniciativa Comunista",
     "englishName": "Communist Initiative",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -65615,7 +65330,6 @@
     ],
     "nativeName": "Comunistes de Catalunya",
     "englishName": "Communists of Catalonia",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -65663,7 +65377,6 @@
     "abbreviation": "Compromís",
     "founded": "2010",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -65770,7 +65483,6 @@
     "abbreviation": "CUP",
     "founded": "1986-12-14",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -65862,7 +65574,6 @@
     "abbreviation": "EA",
     "founded": "1986-09-04",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -66299,7 +66010,6 @@
     "abbreviation": "Foro",
     "founded": "2011-01-19",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -66441,14 +66151,12 @@
     ],
     "nativeName": "Esquerra Verda",
     "englishName": "Green Left",
-    "abbreviation": null,
     "aliases": [],
     "formerNames": [],
     "founded": "2021-03-13",
     "status": "active",
     "position": "left",
     "ideologies": [],
-    "epGroup": null,
     "europeanAffiliations": [
       "EGP / European Green Party"
     ],
@@ -66457,13 +66165,15 @@
       "SOVINTERN / International Socialist Network"
     ],
     "website": "http://www.esquerraverda.cat/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Green_Left_(Catalonia)",
-      "es": "https://es.wikipedia.org/wiki/Esquerra_Verda"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Green_Left_(Catalonia)",
+      "https://es.wikipedia.org/wiki/Esquerra_Verda"
+    ],
     "color": "#EF150F",
     "sources": [
-      "https://www.wikidata.org/wiki/Q105946706"
+      {
+        "url": "https://www.wikidata.org/wiki/Q105946706"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata"
@@ -66595,7 +66305,6 @@
     "abbreviation": "IU",
     "founded": "1986",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -66815,8 +66524,6 @@
     "country": "ES",
     "regions": [],
     "nativeName": "Marx21",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -67079,7 +66786,6 @@
     "abbreviation": "PACMA",
     "founded": "2003",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -67151,7 +66857,6 @@
     "abbreviation": "PAR",
     "founded": "1977",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -67216,7 +66921,6 @@
     "abbreviation": "PCE",
     "founded": "1921",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -67368,7 +67072,6 @@
     "formerNames": [],
     "founded": "2010-10-04",
     "status": "active",
-    "position": null,
     "ideologies": [
       "Pirate politics",
       "Freedom of information",
@@ -67378,7 +67081,6 @@
       "Direct democracy",
       "Catalan right of self-determination"
     ],
-    "epGroup": null,
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
@@ -67386,13 +67088,15 @@
       "PPI / Pirate Parties International"
     ],
     "website": "https://pirates.cat/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Pirate_Party_of_Catalonia",
-      "es": "https://es.wikipedia.org/wiki/Pirates_de_Catalunya"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Pirate_Party_of_Catalonia",
+      "https://es.wikipedia.org/wiki/Pirates_de_Catalunya"
+    ],
     "color": "#993399",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1578082",
+      {
+        "url": "https://www.wikidata.org/wiki/Q1578082"
+      },
       {
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q1578082?oldid=2565462864",
@@ -67537,7 +67241,6 @@
     "abbreviation": "Podemos",
     "founded": "2014",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -67793,7 +67496,6 @@
     "abbreviation": "PRC",
     "founded": "1978",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -68032,7 +67734,6 @@
         "source": "https://www.atlaselections.com/explore/countries/spain/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -68151,7 +67852,6 @@
     "abbreviation": "Sumar",
     "founded": "2023",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -68229,7 +67929,6 @@
     "abbreviation": "TE",
     "founded": "1999",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/spain/parties",
@@ -68462,8 +68161,6 @@
       "ES-NC"
     ],
     "nativeName": "UPN–PP",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -68695,7 +68392,6 @@
     "regions": [],
     "nativeName": "Kommunistiliitto",
     "englishName": "Communist League",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -68956,10 +68652,10 @@
       "IDU / International Democracy Union"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Christian_Democrats_(Finland)",
-      "fi": "https://fi.wikipedia.org/wiki/Suomen_Kristillisdemokraatit"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Christian_Democrats_(Finland)",
+      "https://fi.wikipedia.org/wiki/Suomen_Kristillisdemokraatit"
+    ],
     "position": "centre-right",
     "parliamentaryRepresentation": [
       {
@@ -69161,10 +68857,10 @@
       "LI / Liberal International"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Centre_Party_(Finland)",
-      "fi": "https://fi.wikipedia.org/wiki/Suomen_Keskusta"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Centre_Party_(Finland)",
+      "https://fi.wikipedia.org/wiki/Suomen_Keskusta"
+    ],
     "position": "centre",
     "parliamentaryRepresentation": [
       {
@@ -69351,10 +69047,10 @@
       "IDU / International Democracy Union",
       "CDI / Centrist Democrat International"
     ],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/National_Coalition_Party",
-      "fi": "https://fi.wikipedia.org/wiki/Kansallinen_Kokoomus"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/National_Coalition_Party",
+      "https://fi.wikipedia.org/wiki/Kansallinen_Kokoomus"
+    ],
     "position": "centre-right",
     "parliamentaryRepresentation": [
       {
@@ -69712,7 +69408,6 @@
     "regions": [],
     "nativeName": "Vallankumous",
     "englishName": "Revolution",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -69915,10 +69610,10 @@
       "SI / Socialist International"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Finland",
-      "fi": "https://fi.wikipedia.org/wiki/Suomen_Sosialidemokraattinen_Puolue"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Finland",
+      "https://fi.wikipedia.org/wiki/Suomen_Sosialidemokraattinen_Puolue"
+    ],
     "position": "centre-left",
     "parliamentaryRepresentation": [
       {
@@ -70087,10 +69782,10 @@
       "LI / Liberal International"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Swedish_People's_Party_of_Finland",
-      "fi": "https://fi.wikipedia.org/wiki/Suomen_ruotsalainen_kansanpuolue"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Swedish_People's_Party_of_Finland",
+      "https://fi.wikipedia.org/wiki/Suomen_ruotsalainen_kansanpuolue"
+    ],
     "position": "centre",
     "parliamentaryRepresentation": [
       {
@@ -70136,16 +69831,16 @@
       "Anti-capitalism",
       "Communism"
     ],
-    "epGroup": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [
       "ISA / International Socialist Alternative"
     ],
     "website": "https://internationalsocialist.net/finland/",
-    "wikipedia": {},
     "color": "#D71920",
     "sources": [
-      "https://internationalsocialist.net/links/"
+      {
+        "url": "https://internationalsocialist.net/links/"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "curated"
@@ -70401,10 +70096,10 @@
     "internationalAffiliations": [
       "GG / Global Greens"
     ],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Green_League",
-      "fi": "https://fi.wikipedia.org/wiki/Vihre%C3%A4_liitto"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Green_League",
+      "https://fi.wikipedia.org/wiki/Vihre%C3%A4_liitto"
+    ],
     "position": "centre-left",
     "parliamentaryRepresentation": [
       {
@@ -70435,7 +70130,6 @@
     "regions": [],
     "nativeName": "Unité communiste",
     "englishName": "Communist Unity",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -70456,7 +70150,6 @@
       "ICOR / International Coordination of Revolutionary Parties and Organizations"
     ],
     "website": "https://unitecommuniste.fr",
-    "color": null,
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": []
@@ -70470,7 +70163,6 @@
     "abbreviation": "DLF",
     "founded": "2008",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/france/parties",
@@ -70550,7 +70242,6 @@
     "abbreviation": "ÉAC",
     "founded": "2021",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/france/parties",
@@ -70695,7 +70386,6 @@
     "abbreviation": "G·s",
     "founded": "2017-07-01",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/france/parties",
@@ -70930,7 +70620,6 @@
     "abbreviation": "LÉ",
     "founded": "2010",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/france/parties",
@@ -71022,7 +70711,6 @@
     "abbreviation": "LFI",
     "founded": "2016",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/france/parties",
@@ -71283,7 +70971,6 @@
     "abbreviation": "PA",
     "founded": "2016-11-14",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/france/parties",
@@ -71365,7 +71052,6 @@
     "abbreviation": "PCF",
     "founded": "1920",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/france/parties",
@@ -71510,7 +71196,6 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Revolutionary_Communist_Party"
     ],
-    "color": null,
     "europeanAffiliations": [],
     "aliases": [
       "Révolution"
@@ -71588,7 +71273,6 @@
     "abbreviation": "PS",
     "founded": "1969",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/france/parties",
@@ -71742,7 +71426,6 @@
     "abbreviation": "REC",
     "founded": "2021",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/france/parties",
@@ -71849,7 +71532,6 @@
     "regions": [],
     "nativeName": "République et socialisme",
     "englishName": "Republic and Socialism",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -71884,7 +71566,6 @@
     "abbreviation": "Résistons",
     "founded": "2016-03-10",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/france/parties",
@@ -72076,7 +71757,6 @@
     ],
     "nativeName": "A Manca",
     "englishName": "The Left (Corsica)",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -72290,7 +71970,6 @@
     "abbreviation": "UPR",
     "founded": "2007-03-25",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/france/parties",
@@ -72551,9 +72230,9 @@
       "LI / Liberal International"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Alliance_Party_of_Northern_Ireland"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Alliance_Party_of_Northern_Ireland"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamberId": "GB-LC01",
@@ -73014,7 +72693,6 @@
     ],
     "nativeName": "ecosocialist.scot",
     "englishName": "ecosocialist.scot",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -73308,7 +72986,6 @@
     "regions": [],
     "nativeName": "Isle of Man Green Party",
     "englishName": "Isle of Man Green Party",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -73404,7 +73081,6 @@
     "regions": [],
     "nativeName": "Transform Isle of Man",
     "englishName": "Transform Isle of Man",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -73464,7 +73140,6 @@
     "regions": [],
     "nativeName": "Reform Jersey",
     "englishName": "Reform Jersey",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -73969,7 +73644,6 @@
     "abbreviation": "RB",
     "founded": "2025",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/united-kingdom/parties",
@@ -74640,7 +74314,9 @@
         "url": "https://socialistalternative.info",
         "label": "Official website"
       },
-      "https://internationalsocialist.net/links/"
+      {
+        "url": "https://internationalsocialist.net/links/"
+      }
     ],
     "ideologies": [
       "Communism",
@@ -74676,7 +74352,6 @@
     ],
     "nativeName": "Socialist Party (England and Wales)",
     "englishName": "Socialist Party (England and Wales)",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -74722,7 +74397,6 @@
     ],
     "nativeName": "Socialists for the Independence of Scotland",
     "englishName": "Socialists for the Independence of Scotland",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -75166,7 +74840,6 @@
         "source": "https://www.atlaselections.com/explore/countries/united-kingdom/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/united-kingdom/parties",
@@ -75230,7 +74903,6 @@
     "regions": [],
     "nativeName": "ახალი",
     "englishName": "Ahali",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -75356,8 +75028,6 @@
     "country": "GE",
     "regions": [],
     "nativeName": "Change Georgia",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -75389,7 +75059,6 @@
     "regions": [],
     "nativeName": "მოქალაქეები",
     "englishName": "Citizens",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -75401,6 +75070,9 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q107074183?oldid=2567171457"
+      },
+      {
+        "url": "https://library.fes.de/pdf-files/bueros/georgien/18697.pdf"
       }
     ],
     "transliteration": "mokalakeebi",
@@ -75418,8 +75090,7 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2020",
-    "website": "https://library.fes.de/pdf-files/bueros/georgien/18697.pdf"
+    "founded": "2020"
   },
   {
     "id": "ge-coalition-for-change",
@@ -75489,7 +75160,6 @@
     "regions": [],
     "nativeName": "დროა",
     "englishName": "Droa",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -75529,7 +75199,6 @@
     "regions": [],
     "nativeName": "ევროპული საქართველო",
     "englishName": "European Georgia",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -75585,7 +75254,6 @@
     "regions": [],
     "nativeName": "საქართველოსთვის",
     "englishName": "For Georgia",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -75624,10 +75292,10 @@
     "internationalAffiliations": [],
     "formerNames": [],
     "founded": "2021-05-29",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/For_Georgia",
-      "ka": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1%E1%83%97%E1%83%95%E1%83%98%E1%83%A1"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/For_Georgia",
+      "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1%E1%83%97%E1%83%95%E1%83%98%E1%83%A1"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "Parliament of Georgia",
@@ -75784,8 +75452,6 @@
     "country": "GE",
     "regions": [],
     "nativeName": "Georgian Unity",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -75864,7 +75530,6 @@
     "regions": [],
     "nativeName": "ლელო საქართველოსთვის",
     "englishName": "Lelo for Georgia",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -75932,8 +75597,6 @@
     "country": "GE",
     "regions": [],
     "nativeName": "Party of Georgian Unity and Development",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -75966,7 +75629,6 @@
     "regions": [],
     "nativeName": "საქართველოს რესპუბლიკური პარტია",
     "englishName": "Republican Party of Georgia",
-    "abbreviation": null,
     "aliases": [
       "Republicans"
     ],
@@ -75979,7 +75641,6 @@
       "Social democracy",
       "Socialism"
     ],
-    "epGroup": null,
     "europeanAffiliations": [
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
@@ -75989,13 +75650,15 @@
       "ICAPP / International Conference of Asian Political Parties"
     ],
     "website": "https://europeelects.eu/georgia/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Republican_Party_of_Georgia",
-      "ka": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9E%E1%83%90%E1%83%A0%E1%83%A2%E1%83%98%E1%83%90"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Republican_Party_of_Georgia",
+      "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9E%E1%83%90%E1%83%A0%E1%83%A2%E1%83%98%E1%83%90"
+    ],
     "color": "#F6741E",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1429418",
+      {
+        "url": "https://www.wikidata.org/wiki/Q1429418"
+      },
       {
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q1429418?oldid=2555352792",
@@ -76010,8 +75673,6 @@
     "country": "GE",
     "regions": [],
     "nativeName": "Sakartvelo",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -76085,8 +75746,6 @@
     "country": "GE",
     "regions": [],
     "nativeName": "Socialist Platform",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -76116,7 +75775,6 @@
     "regions": [],
     "nativeName": "სტრატეგია აღმაშენებელი",
     "englishName": "Strategy Aghmashenebeli",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -76229,8 +75887,6 @@
     "country": "GE",
     "regions": [],
     "nativeName": "Tribune",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -76469,7 +76125,6 @@
     "regions": [],
     "nativeName": "Σύλλογος Αγώνα για την Επαναστατική Ενοποίηση της Ανθρωπότητας",
     "englishName": "Collective of Struggle for the Revolutionary Unification of Humanity",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -76500,7 +76155,6 @@
     "regions": [],
     "nativeName": "Κομμουνιστική Επανάσταση",
     "englishName": "Communist Revolution",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -76748,7 +76402,6 @@
     "abbreviation": "FL",
     "founded": "2023-03-23",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/greece/parties",
@@ -77059,7 +76712,6 @@
     "abbreviation": "Kosmos",
     "founded": "2021",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/greece/parties",
@@ -77201,7 +76853,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Greece"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/greece/parties",
@@ -77258,7 +76909,6 @@
     "abbreviation": "NA",
     "founded": "2023-12-04",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/greece/parties",
@@ -77639,8 +77289,6 @@
     "country": "GR",
     "regions": [],
     "nativeName": "Πατριωτικός Συνασπισμός",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -77663,8 +77311,6 @@
     "country": "GR",
     "regions": [],
     "nativeName": "Κίνημα ΕΦ",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -78077,7 +77723,6 @@
     "regions": [],
     "nativeName": "Ξεκίνημα",
     "englishName": "Xekinima",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -78107,7 +77752,6 @@
       "https://en.wikipedia.org/wiki/Xekinima",
       "https://el.wikipedia.org/wiki/%CE%9E%CE%B5%CE%BA%CE%AF%CE%BD%CE%B7%CE%BC%CE%B1"
     ],
-    "color": null,
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": [],
@@ -78119,8 +77763,6 @@
     "country": "HR",
     "regions": [],
     "nativeName": "Agrarna stranka – Akcija za promjene",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -78146,7 +77788,6 @@
     "regions": [],
     "nativeName": "Autohtona hrvatska stranka prava",
     "englishName": "Autochthonous Croatian Party of Rights",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -78283,7 +77924,6 @@
     "abbreviation": "Centar",
     "founded": "2013",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/croatia/parties",
@@ -78414,7 +78054,6 @@
       "seats": 1,
       "chamber": "Hrvatski sabor"
     },
-    "founded": null,
     "website": "https://dosip.hr/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -78450,7 +78089,6 @@
     "abbreviation": "DOMiNO",
     "founded": "2024-09-28",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/croatia/parties",
@@ -78632,8 +78270,6 @@
     "country": "HR",
     "regions": [],
     "nativeName": "DP coalition",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -78831,8 +78467,6 @@
     "country": "HR",
     "regions": [],
     "nativeName": "Fokus–Republika",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -79104,8 +78738,6 @@
     "country": "HR",
     "regions": [],
     "nativeName": "HDZ coalition",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -79135,7 +78767,6 @@
     "abbreviation": "HNS",
     "founded": "1990-10-13",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/croatia/parties",
@@ -79218,7 +78849,6 @@
     "abbreviation": "HS",
     "founded": "2019",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/croatia/parties",
@@ -79352,8 +78982,6 @@
     "country": "HR",
     "regions": [],
     "nativeName": "HSP–HB–HDSS",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -79379,7 +79007,6 @@
     "abbreviation": "HSS",
     "founded": "1904-12-22",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/croatia/parties",
@@ -79472,7 +79099,6 @@
     "abbreviation": "HSU",
     "founded": "1996",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/croatia/parties",
@@ -79631,8 +79257,6 @@
       "HR-08"
     ],
     "nativeName": "IDS coalition",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -79845,8 +79469,6 @@
     "country": "HR",
     "regions": [],
     "nativeName": "Most–Hrvatski suverenisti",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -80119,7 +79741,6 @@
     "country": "HR",
     "regions": [],
     "nativeName": "Odlučnost i pravednost",
-    "englishName": null,
     "abbreviation": "OiP",
     "founded": "2023",
     "status": "active",
@@ -80132,7 +79753,6 @@
         "source": "https://www.atlaselections.com/explore/countries/croatia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/croatia/parties",
@@ -80226,7 +79846,6 @@
     "abbreviation": "PiP",
     "founded": "2024",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/croatia/parties",
@@ -80286,7 +79905,6 @@
     "regions": [],
     "nativeName": "Restart koalicija",
     "englishName": "Restart Coalition",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -80335,7 +79953,6 @@
     "abbreviation": "RF",
     "founded": "2014",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/croatia/parties",
@@ -80381,7 +79998,6 @@
     "regions": [],
     "nativeName": "Rijeke pravde",
     "englishName": "Restart Coalition",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -80759,7 +80375,6 @@
         "label": "Official website"
       }
     ],
-    "qid": null,
     "position": "centre",
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -80779,8 +80394,6 @@
     "country": "HR",
     "regions": [],
     "nativeName": "UZ–SU–BUZ–DSU",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -80806,7 +80419,6 @@
     "regions": [],
     "nativeName": "Radnička borba",
     "englishName": "Workers' Struggle",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -80866,7 +80478,6 @@
         "source": "https://www.atlaselections.com/explore/countries/hungary/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/hungary/parties",
@@ -81101,7 +80712,6 @@
     "abbreviation": "Jobbik",
     "founded": "2003-10-24",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/hungary/parties",
@@ -81345,7 +80955,6 @@
         "source": "https://www.atlaselections.com/explore/countries/hungary/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/hungary/parties",
@@ -81421,7 +81030,6 @@
     "abbreviation": "MM",
     "founded": "2017",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/hungary/parties",
@@ -81554,7 +81162,6 @@
     "abbreviation": "MSZP",
     "founded": "1989-10-07",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/hungary/parties",
@@ -81627,29 +81234,28 @@
     "regions": [],
     "nativeName": "„Történelmi” Szociáldemokrata Párt",
     "englishName": "Social Democratic Party",
-    "abbreviation": null,
     "aliases": [],
     "formerNames": [],
     "founded": "1890-12-07",
     "status": "active",
-    "position": null,
     "ideologies": [
       "Social democracy",
       "Socialism"
     ],
-    "epGroup": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [
       "SI / Socialist International"
     ],
     "website": "http://www.szdp.hu/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(Hungary)",
-      "hu": "https://hu.wikipedia.org/wiki/Szoci%C3%A1ldemokrata_P%C3%A1rt_(Magyarorsz%C3%A1g)"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Social_Democratic_Party_(Hungary)",
+      "https://hu.wikipedia.org/wiki/Szoci%C3%A1ldemokrata_P%C3%A1rt_(Magyarorsz%C3%A1g)"
+    ],
     "color": "#BE1F2E",
     "sources": [
-      "https://www.wikidata.org/wiki/Q839826"
+      {
+        "url": "https://www.wikidata.org/wiki/Q839826"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata"
@@ -81963,7 +81569,6 @@
     "regions": [],
     "nativeName": "Éirígí",
     "englishName": "Éirígí",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -82408,7 +82013,6 @@
     "abbreviation": "IFP",
     "founded": "2018",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/ireland/parties",
@@ -82587,7 +82191,6 @@
     "regions": [],
     "nativeName": "Ireland First",
     "englishName": "Ireland First",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -82801,7 +82404,6 @@
     "regions": [],
     "nativeName": "Militant Left",
     "englishName": "Militant Left",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -82971,7 +82573,6 @@
     "regions": [],
     "nativeName": "Red Network Ireland",
     "englishName": "Red Network Ireland",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -83364,7 +82965,6 @@
     "regions": [],
     "nativeName": "Socialist Democracy",
     "englishName": "Socialist Democracy",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -83550,7 +83150,6 @@
     "regions": [],
     "nativeName": "The Irish People",
     "englishName": "The Irish People",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -84123,7 +83722,6 @@
         "source": "https://www.atlaselections.com/explore/countries/iceland/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/iceland/parties",
@@ -84329,7 +83927,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_Icelandic_parliamentary_election"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/iceland/parties",
@@ -84593,7 +84190,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_Icelandic_parliamentary_election"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/iceland/parties",
@@ -84688,7 +84284,6 @@
     "abbreviation": "A",
     "founded": "2019-11-21",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -84808,7 +84403,6 @@
     "regions": [],
     "nativeName": "Sinistra Anticapitalista",
     "englishName": "Anti-capitalist Left",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -85109,8 +84703,6 @@
     "country": "IT",
     "regions": [],
     "nativeName": "Communia Network",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -85567,7 +85159,6 @@
     "abbreviation": "FN",
     "founded": "2026-02-03",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -85644,7 +85235,6 @@
     "regions": [],
     "nativeName": "Rete Quarta",
     "englishName": "Fourth Network",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -85763,7 +85353,6 @@
     "regions": [],
     "nativeName": "Italexit per l'Italia",
     "englishName": "Italexit",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -85817,18 +85406,19 @@
       "Animal welfare",
       "Environmentalism"
     ],
-    "epGroup": null,
     "europeanAffiliations": [
       "APEU / Animal Politics EU"
     ],
     "internationalAffiliations": [],
     "website": "http://www.partitoanimalista.it",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Italian_Animalist_Party"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Italian_Animalist_Party"
+    ],
     "color": "#E60C0C",
     "sources": [
-      "https://www.wikidata.org/wiki/Q6092628",
+      {
+        "url": "https://www.wikidata.org/wiki/Q6092628"
+      },
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388997608"
@@ -85844,7 +85434,6 @@
     "regions": [],
     "nativeName": "Partito Pirata",
     "englishName": "Italian Pirate Party",
-    "abbreviation": null,
     "aliases": [
       "Pirati",
       "Partito Pirata Italiano"
@@ -85852,14 +85441,12 @@
     "formerNames": [],
     "founded": "2006-09-16",
     "status": "active",
-    "position": null,
     "ideologies": [
       "Pirate politics",
       "Freedom of information",
       "Anti-fascism",
       "Republicanism"
     ],
-    "epGroup": null,
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
@@ -85867,13 +85454,15 @@
       "PPI / Pirate Parties International"
     ],
     "website": "https://www.partito-pirata.it/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Italian_Pirate_Party",
-      "de": "https://de.wikipedia.org/wiki/Partito_Pirata_Italiano"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Italian_Pirate_Party",
+      "https://de.wikipedia.org/wiki/Partito_Pirata_Italiano"
+    ],
     "color": "#CC4400",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1737170",
+      {
+        "url": "https://www.wikidata.org/wiki/Q1737170"
+      },
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies, aliases",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389009465"
@@ -85899,7 +85488,6 @@
       "Liberalism",
       "Libertarianism"
     ],
-    "epGroup": null,
     "europeanAffiliations": [
       "ALDE / Alliance of Liberals and Democrats for Europe"
     ],
@@ -85907,13 +85495,15 @@
       "LI / Liberal International"
     ],
     "website": "https://www.radicali.it",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Italian_Radicals",
-      "it": "https://it.wikipedia.org/wiki/Radicali_Italiani"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Italian_Radicals",
+      "https://it.wikipedia.org/wiki/Radicali_Italiani"
+    ],
     "color": "#FFD700",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1450384",
+      {
+        "url": "https://www.wikidata.org/wiki/Q1450384"
+      },
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392072839"
@@ -85931,7 +85521,6 @@
     "abbreviation": "IV",
     "founded": "2019-09-18",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -86303,7 +85892,6 @@
     "abbreviation": "MpA",
     "founded": "2005-04-30",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -86409,7 +85997,6 @@
     "abbreviation": "NM",
     "founded": "2022",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -86796,7 +86383,6 @@
     "abbreviation": "PLD",
     "founded": "2025",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -86969,13 +86555,15 @@
       "IDU / International Democracy Union"
     ],
     "website": "https://www.alternativapopolare.it/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Popular_Alternative",
-      "it": "https://it.wikipedia.org/wiki/Alternativa_Popolare"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Popular_Alternative",
+      "https://it.wikipedia.org/wiki/Alternativa_Popolare"
+    ],
     "color": "#0158A8",
     "sources": [
-      "https://www.wikidata.org/wiki/Q28962342"
+      {
+        "url": "https://www.wikidata.org/wiki/Q28962342"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata"
@@ -87005,12 +86593,14 @@
       "IDU / International Democracy Union"
     ],
     "website": "https://basepopolare.com/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Popular_Base"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Popular_Base"
+    ],
     "color": "#16516F",
     "sources": [
-      "https://www.wikidata.org/wiki/Q124139869"
+      {
+        "url": "https://www.wikidata.org/wiki/Q124139869"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata",
@@ -87029,7 +86619,6 @@
     "regions": [],
     "nativeName": "Resistenza Popolare",
     "englishName": "Popular Resistance",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -87062,7 +86651,6 @@
     "abbreviation": "PRC",
     "founded": "1991-12-12",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -87120,7 +86708,6 @@
     "abbreviation": "PRI",
     "founded": "1895-04-21",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -87172,7 +86759,6 @@
     "abbreviation": "PSd'Az",
     "founded": "1921-04-17",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -87273,11 +86859,9 @@
     "country": "IT",
     "regions": [],
     "nativeName": "Partito Radicale",
-    "englishName": null,
     "abbreviation": "Radicals",
     "founded": "1955",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -87298,8 +86882,6 @@
     "country": "IT",
     "regions": [],
     "nativeName": "Risorgere",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -87334,7 +86916,6 @@
     "abbreviation": "RS",
     "founded": "1993",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -87460,7 +87041,6 @@
     "regions": [],
     "nativeName": "Italia Sovrana e Popolare",
     "englishName": "Sovereign and Popular Italy",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -87622,7 +87202,6 @@
     "abbreviation": "UAL",
     "founded": "1983",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -87999,8 +87578,6 @@
         "label": "RFE/RL reporting on Alga Qazaqstan registration bids"
       }
     ],
-    "founded": null,
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -89014,7 +88591,6 @@
     "abbreviation": "DP",
     "founded": "2003",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/lithuania/parties",
@@ -89212,19 +88788,20 @@
     "status": "active",
     "position": "right",
     "ideologies": [],
-    "epGroup": null,
     "europeanAffiliations": [
       "ECPP / European Christian Political Party"
     ],
     "internationalAffiliations": [],
     "website": "https://lkdpartija.lt/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Lithuanian_Christian_Democracy_Party",
-      "lt": "https://lt.wikipedia.org/wiki/Lietuvos_krik%C5%A1%C4%8Dioni%C5%A1kosios_demokratijos_partija"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Lithuanian_Christian_Democracy_Party",
+      "https://lt.wikipedia.org/wiki/Lietuvos_krik%C5%A1%C4%8Dioni%C5%A1kosios_demokratijos_partija"
+    ],
     "color": "#375699",
     "sources": [
-      "https://www.wikidata.org/wiki/Q939150",
+      {
+        "url": "https://www.wikidata.org/wiki/Q939150"
+      },
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, abbreviation",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389037397"
@@ -89273,7 +88850,6 @@
         "source": "https://www.atlaselections.com/explore/countries/lithuania/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/lithuania/parties",
@@ -89484,7 +89060,6 @@
         "source": "https://www.atlaselections.com/explore/countries/lithuania/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/lithuania/parties",
@@ -89557,7 +89132,6 @@
     "abbreviation": "LRP",
     "founded": "2021",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/lithuania/parties",
@@ -90025,7 +89599,6 @@
     "abbreviation": "LŽP",
     "founded": "2011",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/lithuania/parties",
@@ -90569,7 +90142,6 @@
     "abbreviation": "TTS",
     "founded": "2020",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/lithuania/parties",
@@ -91095,7 +90667,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Luxembourg"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/luxembourg/parties",
@@ -91381,7 +90952,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Luxembourg"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/luxembourg/parties",
@@ -91505,7 +91075,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Luxembourg"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/luxembourg/parties",
@@ -91587,7 +91156,6 @@
         "source": "https://www.atlaselections.com/explore/countries/luxembourg/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/luxembourg/parties",
@@ -91943,7 +91511,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Luxembourg"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/luxembourg/parties",
@@ -92111,7 +91678,6 @@
     "abbreviation": "CP",
     "founded": "2023",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/latvia/parties",
@@ -92186,7 +91752,6 @@
     ],
     "nativeName": "Latvijai un Ventspilij",
     "englishName": "For Latvia and Ventspils",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -92465,7 +92030,6 @@
     "abbreviation": "KP",
     "founded": "2017-08-26",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/latvia/parties",
@@ -92558,7 +92122,6 @@
         "source": "https://www.atlaselections.com/explore/countries/latvia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/latvia/parties",
@@ -92640,7 +92203,6 @@
     "regions": [],
     "nativeName": "Latvijas Komunistu savienība",
     "englishName": "League of Communists of Latvia",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -93232,7 +92794,6 @@
     "abbreviation": "SC",
     "founded": "2005",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/latvia/parties",
@@ -93370,7 +92931,6 @@
         "source": "https://www.atlaselections.com/explore/countries/latvia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/latvia/parties",
@@ -93418,8 +92978,6 @@
     "country": "LV",
     "regions": [],
     "nativeName": "Suverēnā vara / Apvienība Jaunlatvieši",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -93525,7 +93083,6 @@
     "regions": [],
     "nativeName": "Vienotība",
     "englishName": "Unity",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -93612,7 +93169,6 @@
         "source": "https://www.atlaselections.com/explore/countries/latvia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/latvia/parties",
@@ -93745,8 +93301,6 @@
     "country": "MD",
     "regions": [],
     "nativeName": "Alianța Moldovenii",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -93768,8 +93322,6 @@
     "country": "MD",
     "regions": [],
     "nativeName": "Alianța pentru Unirea Românilor",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -93791,7 +93343,6 @@
     "country": "MD",
     "regions": [],
     "nativeName": "Coaliția pentru Unire și Bunăstare",
-    "englishName": null,
     "abbreviation": "CUB",
     "founded": "2024",
     "status": "active",
@@ -93804,7 +93355,6 @@
         "source": "https://www.atlaselections.com/explore/countries/moldova/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/moldova/parties",
@@ -93835,7 +93385,6 @@
     "country": "MD",
     "regions": [],
     "nativeName": "Liga Orașelor și Comunelor",
-    "englishName": null,
     "abbreviation": "LOC",
     "founded": "2023",
     "status": "active",
@@ -93848,7 +93397,6 @@
         "source": "https://www.atlaselections.com/explore/countries/moldova/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/moldova/parties",
@@ -93877,7 +93425,6 @@
     "abbreviation": "MAN",
     "founded": "2022",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/moldova/parties",
@@ -93955,7 +93502,6 @@
     "abbreviation": "PAC–CC",
     "founded": "2019",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/moldova/parties",
@@ -94152,7 +93698,6 @@
     "abbreviation": "PCRM",
     "founded": "1993",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/moldova/parties",
@@ -94230,7 +93775,6 @@
     "abbreviation": "PDCM",
     "founded": "2021-04-17",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/moldova/parties",
@@ -94413,7 +93957,6 @@
     "abbreviation": "PNM",
     "founded": "2023",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/moldova/parties",
@@ -94566,7 +94109,6 @@
     "abbreviation": "PRIM",
     "founded": "2024-11-05",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/moldova/parties",
@@ -94655,7 +94197,6 @@
         "source": "https://en.wikipedia.org/wiki/2025_Moldovan_parliamentary_election"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/moldova/parties",
@@ -94743,7 +94284,6 @@
     "abbreviation": "PSRM",
     "founded": "1997-06-29",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/moldova/parties",
@@ -94830,7 +94370,6 @@
     "abbreviation": "PVM",
     "founded": "2022",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/moldova/parties",
@@ -95010,7 +94549,6 @@
     "regions": [],
     "nativeName": "Blocul electoral Împreună",
     "englishName": "Together",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -95185,7 +94723,6 @@
     "regions": [],
     "nativeName": "Albanski forum",
     "englishName": "Albanian Forum",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -95245,8 +94782,6 @@
     "country": "ME",
     "regions": [],
     "nativeName": "Aleksa i Dritan – Hrabro se broji!",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -95368,8 +94903,6 @@
     "country": "ME",
     "regions": [],
     "nativeName": "Da. Mi možemo!",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -95395,7 +94928,6 @@
     "abbreviation": "DCG",
     "founded": "2015-04-19",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/montenegro/parties",
@@ -95463,7 +94995,6 @@
     "abbreviation": "DPS",
     "founded": "1991-06-22",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/montenegro/parties",
@@ -95552,11 +95083,9 @@
     "country": "ME",
     "regions": [],
     "nativeName": "Evropski savez",
-    "englishName": null,
     "abbreviation": "ES",
     "founded": "2025",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/montenegro/parties",
@@ -95701,8 +95230,6 @@
     "country": "ME",
     "regions": [],
     "nativeName": "Narodna koalicija – Složno i tačka",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -95725,7 +95252,6 @@
     "regions": [],
     "nativeName": "Nova komunistička partija Crne Gore",
     "englishName": "New Communist Party of Montenegro",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -95864,8 +95390,6 @@
     "country": "ME",
     "regions": [],
     "nativeName": "Pravda za sve!",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96107,8 +95631,6 @@
     "country": "ME",
     "regions": [],
     "nativeName": "SNP–Demos",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96153,7 +95675,6 @@
     "abbreviation": "URA",
     "founded": "2015",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/montenegro/parties",
@@ -96226,8 +95747,6 @@
     "country": "ME",
     "regions": [],
     "nativeName": "Zajedno! Za budućnost koja ti pripada",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96353,7 +95872,6 @@
       }
     ],
     "transliteration": "Demokratsko dvizhenje",
-    "qid": null,
     "ideologies": [
       "Albanian minority politics",
       "Social liberalism",
@@ -96580,7 +96098,6 @@
     "regions": [],
     "nativeName": "Европски фронт",
     "englishName": "European Front",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96753,7 +96270,6 @@
     "regions": [],
     "nativeName": "Нова алтернатива",
     "englishName": "New Alternative",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96788,8 +96304,6 @@
     "country": "MK",
     "regions": [],
     "nativeName": "Коалиција за европска иднина",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96814,8 +96328,6 @@
     "country": "MK",
     "regions": [],
     "nativeName": "Храбро за Македонија",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96838,8 +96350,6 @@
     "country": "MK",
     "regions": [],
     "nativeName": "АВАЈА",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96862,8 +96372,6 @@
     "country": "MK",
     "regions": [],
     "nativeName": "Твоја партија",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96886,8 +96394,6 @@
     "country": "MK",
     "regions": [],
     "nativeName": "Родина Македонија",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96927,8 +96433,6 @@
     "country": "MK",
     "regions": [],
     "nativeName": "Македонска трета ера",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96951,8 +96455,6 @@
     "country": "MK",
     "regions": [],
     "nativeName": "Демократи",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -96975,8 +96477,6 @@
     "country": "MK",
     "regions": [],
     "nativeName": "Десна",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -97168,7 +96668,6 @@
     "regions": [],
     "nativeName": "Унија на Роми",
     "englishName": "Union of Roma",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -97195,7 +96694,6 @@
     "regions": [],
     "nativeName": "Единствена Македонија",
     "englishName": "United Macedonia",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -97441,7 +96939,6 @@
     "regions": [],
     "nativeName": "Твоја Македонија",
     "englishName": "Your Macedonia",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -97580,7 +97077,6 @@
         "source": "https://www.atlaselections.com/explore/countries/malta/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/malta/parties",
@@ -97686,7 +97182,6 @@
         "source": "https://www.atlaselections.com/explore/countries/malta/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/malta/parties",
@@ -97778,7 +97273,6 @@
         "source": "https://www.atlaselections.com/explore/countries/malta/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/malta/parties",
@@ -98180,8 +97674,6 @@
         "label": "Wikipedia party reference"
       }
     ],
-    "founded": null,
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -98470,7 +97962,6 @@
     "abbreviation": "BIJ1",
     "founded": "2016",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/netherlands/parties",
@@ -98556,7 +98047,6 @@
     "abbreviation": "BVNL",
     "founded": "2021-08-07",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/netherlands/parties",
@@ -98766,7 +98256,6 @@
     "regions": [],
     "nativeName": "Communistisch Platform",
     "englishName": "Communist Platform",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -99777,7 +99266,6 @@
       "Direct democracy",
       "Freedom of information"
     ],
-    "epGroup": null,
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
@@ -99785,14 +99273,16 @@
       "PPI / Pirate Parties International"
     ],
     "website": "https://piratenpartij.nl/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Pirate_Party_(Netherlands)",
-      "nl": "https://nl.wikipedia.org/wiki/Piratenpartij_(Nederland)",
-      "de": "https://de.wikipedia.org/wiki/Piratenpartij"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Pirate_Party_(Netherlands)",
+      "https://nl.wikipedia.org/wiki/Piratenpartij_(Nederland)",
+      "https://de.wikipedia.org/wiki/Piratenpartij"
+    ],
     "color": "#580091",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1133908",
+      {
+        "url": "https://www.wikidata.org/wiki/Q1133908"
+      },
       {
         "label": "Official party website",
         "url": "https://piratenpartij.nl/"
@@ -100042,7 +99532,6 @@
         "source": "https://www.atlaselections.com/explore/countries/netherlands/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/netherlands/parties",
@@ -100283,7 +99772,6 @@
     "regions": [],
     "nativeName": "Revolutionaire Communisten",
     "englishName": "Revolutionary Communists",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -100516,7 +100004,9 @@
         "url": "https://socialistischalternatief.nl/",
         "label": "Official website"
       },
-      "https://internationalsocialist.net/links/"
+      {
+        "url": "https://internationalsocialist.net/links/"
+      }
     ],
     "qid": "Q85769696",
     "ideologies": [
@@ -100528,9 +100018,9 @@
     ],
     "position": "far-left",
     "website": "https://socialistischalternatief.nl/",
-    "wikipedia": {
-      "nl": "https://nl.wikipedia.org/wiki/Socialistisch_Alternatief"
-    },
+    "wikipedia": [
+      "https://nl.wikipedia.org/wiki/Socialistisch_Alternatief"
+    ],
     "aliases": [
       "ISA"
     ],
@@ -100661,7 +100151,6 @@
     "regions": [],
     "nativeName": "De Socialisten",
     "englishName": "The Socialists",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -100731,7 +100220,6 @@
         "source": "https://www.atlaselections.com/explore/countries/netherlands/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/netherlands/parties",
@@ -101195,7 +100683,6 @@
     "regions": [],
     "nativeName": "Motmakt",
     "englishName": "Counterpower",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -101576,7 +101063,6 @@
     "regions": [],
     "nativeName": "Forbundet Internasjonalen",
     "englishName": "International League",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -101671,16 +101157,16 @@
       "Anti-capitalism",
       "Communism"
     ],
-    "epGroup": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [
       "ISA / International Socialist Alternative"
     ],
     "website": "https://internationalsocialist.net/links/norway/",
-    "wikipedia": {},
     "color": "#D71920",
     "sources": [
-      "https://internationalsocialist.net/links/norway/"
+      {
+        "url": "https://internationalsocialist.net/links/norway/"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "curated"
@@ -102084,7 +101570,6 @@
     "regions": [],
     "nativeName": "ML-kommunistisk plattform",
     "englishName": "ML Communist Platform",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -102212,11 +101697,9 @@
     "formerNames": [],
     "founded": "2012-12-17",
     "status": "active",
-    "position": null,
     "ideologies": [
       "Pirate politics"
     ],
-    "epGroup": null,
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
@@ -102224,13 +101707,15 @@
       "PPI / Pirate Parties International"
     ],
     "website": "https://piratpartiet.no",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Pirate_Party_(Norway)",
-      "nb": "https://nb.wikipedia.org/wiki/Piratpartiet_(Norge)"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Pirate_Party_(Norway)",
+      "https://nb.wikipedia.org/wiki/Piratpartiet_(Norge)"
+    ],
     "color": "#FF8800",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1284257",
+      {
+        "url": "https://www.wikidata.org/wiki/Q1284257"
+      },
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1284257?oldid=2438112758"
@@ -102353,7 +101838,6 @@
     "regions": [],
     "nativeName": "Revolusjon",
     "englishName": "Revolution",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -102386,7 +101870,6 @@
     "regions": [],
     "nativeName": "Revolusjon (RCI)",
     "englishName": "Revolution (RCI)",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -102883,8 +102366,6 @@
     "country": "PL",
     "regions": [],
     "nativeName": "Antypartia",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -102919,7 +102400,6 @@
     "abbreviation": "K'15",
     "founded": "2015",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/poland/parties",
@@ -103002,7 +102482,6 @@
     "abbreviation": "KKP",
     "founded": "2019-09-07",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/poland/parties",
@@ -103533,28 +103012,27 @@
     "regions": [],
     "nativeName": "Polska Partia Piratów",
     "englishName": "Pirate Party of Poland",
-    "abbreviation": null,
     "aliases": [
       "Pirate Party"
     ],
     "formerNames": [],
     "founded": "2012-07-23",
     "status": "active",
-    "position": null,
     "ideologies": [],
-    "epGroup": null,
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
     "internationalAffiliations": [],
     "website": "http://polskapartiapiratow.pl",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Polish_Pirate_Party",
-      "pl": "https://pl.wikipedia.org/wiki/Polska_Partia_Pirat%C3%B3w"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Polish_Pirate_Party",
+      "https://pl.wikipedia.org/wiki/Polska_Partia_Pirat%C3%B3w"
+    ],
     "color": "#000000",
     "sources": [
-      "https://www.wikidata.org/wiki/Q7197815",
+      {
+        "url": "https://www.wikidata.org/wiki/Q7197815"
+      },
       {
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q7197815?oldid=2336622196",
@@ -103728,7 +103206,6 @@
         "source": "https://www.atlaselections.com/explore/countries/poland/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/poland/parties",
@@ -103900,7 +103377,6 @@
     "abbreviation": "Polska 2050",
     "founded": "2020-06-30",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/poland/parties",
@@ -103955,10 +103431,10 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Poland_2050",
-      "pl": "https://pl.wikipedia.org/wiki/Polska_2050"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Poland_2050",
+      "https://pl.wikipedia.org/wiki/Polska_2050"
+    ],
     "results": [
       {
         "date": "2023-10-15",
@@ -104082,7 +103558,6 @@
     "abbreviation": "PSL",
     "founded": "1895",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/poland/parties",
@@ -104211,7 +103686,6 @@
     "abbreviation": "R+",
     "founded": "2026",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/poland/parties",
@@ -104286,7 +103760,6 @@
     "abbreviation": "Razem",
     "founded": "2015",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/poland/parties",
@@ -104377,7 +103850,6 @@
     "regions": [],
     "nativeName": "Unia Polityki Realnej",
     "englishName": "Real Politics Union",
-    "abbreviation": null,
     "aliases": [
       "Konserwatywno-Liberalna Partia Unia Polityki Realnej"
     ],
@@ -104386,19 +103858,20 @@
     "status": "active",
     "position": "right",
     "ideologies": [],
-    "epGroup": null,
     "europeanAffiliations": [
       "ECPP / European Christian Political Party"
     ],
     "internationalAffiliations": [],
     "website": "http://uniapolitykirealnej.org.pl/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Real_Politics_Union",
-      "pl": "https://pl.wikipedia.org/wiki/Unia_Polityki_Realnej"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Real_Politics_Union",
+      "https://pl.wikipedia.org/wiki/Unia_Polityki_Realnej"
+    ],
     "color": "#151A3A",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1270771",
+      {
+        "url": "https://www.wikidata.org/wiki/Q1270771"
+      },
       {
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q1270771?oldid=2336620869"
@@ -104413,7 +103886,6 @@
     "regions": [],
     "nativeName": "Czerwony Front",
     "englishName": "Red Front",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -104516,7 +103988,9 @@
         "url": "https://alternatywasocjalistyczna.pl",
         "label": "Official website"
       },
-      "https://internationalsocialist.net/links/"
+      {
+        "url": "https://internationalsocialist.net/links/"
+      }
     ],
     "ideologies": [
       "Communism",
@@ -104527,9 +104001,9 @@
     ],
     "position": "far-left",
     "website": "https://alternatywasocjalistyczna.pl/",
-    "wikipedia": {
-      "pl": "https://pl.wikipedia.org/wiki/Alternatywa_Socjalistyczna"
-    },
+    "wikipedia": [
+      "https://pl.wikipedia.org/wiki/Alternatywa_Socjalistyczna"
+    ],
     "color": "#A6181C",
     "europeanAffiliations": [],
     "internationalAffiliations": [
@@ -104650,7 +104124,6 @@
     "regions": [],
     "nativeName": "Pracownicza Demokracja",
     "englishName": "Workers' Democracy",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -104808,7 +104281,6 @@
         "source": "https://www.atlaselections.com/explore/countries/portugal/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -104881,7 +104353,6 @@
     "regions": [],
     "nativeName": "Rede Anticapitalista",
     "englishName": "Anticapitalist Network",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -105045,7 +104516,6 @@
     "abbreviation": "CDS-PP",
     "founded": "1974-07-19",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -105517,7 +104987,6 @@
     "regions": [],
     "nativeName": "Em Luta",
     "englishName": "In Struggle",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -105670,7 +105139,6 @@
         "source": "https://www.atlaselections.com/explore/countries/portugal/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -105782,7 +105250,6 @@
     "abbreviation": "MAS",
     "founded": "2013",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -105839,7 +105306,6 @@
     "abbreviation": "NC",
     "founded": "2015",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -105929,7 +105395,6 @@
     "abbreviation": "ND",
     "founded": "2024",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -106105,7 +105570,6 @@
     "abbreviation": "PCP",
     "founded": "1921",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -106188,7 +105652,6 @@
     "abbreviation": "PCTP/MRPP",
     "founded": "1970",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -106266,7 +105729,6 @@
     "abbreviation": "PEV",
     "founded": "1982",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -106329,7 +105791,6 @@
     "abbreviation": "PLS",
     "founded": "2025",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -106386,7 +105847,6 @@
     "abbreviation": "PPD/PSD",
     "founded": "1974-05-06",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -106504,7 +105964,6 @@
     "abbreviation": "PPM",
     "founded": "1974-05-23",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -106725,7 +106184,6 @@
     "abbreviation": "PTP",
     "founded": "2009",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -106792,7 +106250,6 @@
     "regions": [],
     "nativeName": "Toupeira Vermelha",
     "englishName": "Red Mole",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -106827,7 +106284,6 @@
     "abbreviation": "RIR",
     "founded": "2019-05-30",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -106901,7 +106357,6 @@
     "abbreviation": "TU",
     "founded": "2026",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -106995,7 +106450,6 @@
     "abbreviation": "VP",
     "founded": "2020",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/portugal/parties",
@@ -107204,19 +106658,20 @@
       "Czech",
       "Christian democracy"
     ],
-    "epGroup": null,
     "europeanAffiliations": [
       "ECPP / European Christian Political Party"
     ],
     "internationalAffiliations": [],
     "website": "https://udscr.com.ro/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Democratic_Union_of_Slovaks_and_Czechs_of_Romania",
-      "ro": "https://ro.wikipedia.org/wiki/Uniunea_Democratic%C4%83_a_Slovacilor_%C8%99i_Cehilor_din_Rom%C3%A2nia"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democratic_Union_of_Slovaks_and_Czechs_of_Romania",
+      "https://ro.wikipedia.org/wiki/Uniunea_Democratic%C4%83_a_Slovacilor_%C8%99i_Cehilor_din_Rom%C3%A2nia"
+    ],
     "color": "#1136F2",
     "sources": [
-      "https://www.wikidata.org/wiki/Q19760553"
+      {
+        "url": "https://www.wikidata.org/wiki/Q19760553"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata",
@@ -107235,11 +106690,9 @@
     "country": "RO",
     "regions": [],
     "nativeName": "Dreptate și Respect în Europa pentru Toți",
-    "englishName": null,
     "abbreviation": "DREPT",
     "founded": "2023",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/romania/parties",
@@ -107284,7 +106737,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_Romanian_parliamentary_election"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/romania/parties",
@@ -107468,7 +106920,6 @@
     "regions": [],
     "nativeName": "Militanții Muncii",
     "englishName": "Labour Militants",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -107499,8 +106950,6 @@
     "country": "RO",
     "regions": [],
     "nativeName": "Partidul Social Democrat Unit",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -107516,7 +106965,6 @@
       "Socialism"
     ],
     "position": "centre-left",
-    "color": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
@@ -107527,8 +106975,6 @@
     "country": "RO",
     "regions": [],
     "nativeName": "Patrioții Poporului Român",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -107583,7 +107029,6 @@
     "abbreviation": "PMP",
     "founded": "2014",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/romania/parties",
@@ -108149,7 +107594,6 @@
     "abbreviation": "PUSL",
     "founded": "2015",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/romania/parties",
@@ -108239,7 +107683,6 @@
     "abbreviation": "REPER",
     "founded": "2022-05-31",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/romania/parties",
@@ -108332,7 +107775,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_Romanian_parliamentary_election"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/romania/parties",
@@ -108926,9 +108368,9 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Albanian_Coalition"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Albanian_Coalition"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "National Assembly",
@@ -108945,8 +108387,6 @@
     "country": "RS",
     "regions": [],
     "nativeName": "Aleksandar Vučić – Ujedinjena Srbija",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -108972,8 +108412,6 @@
     "country": "RS",
     "regions": [],
     "nativeName": "Alternativa za Srbiju",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -108995,8 +108433,6 @@
     "country": "RS",
     "regions": [],
     "nativeName": "Autentična desnica",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -109025,7 +108461,6 @@
     "abbreviation": "DS",
     "founded": "1990-02-03",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/serbia/parties",
@@ -109157,8 +108592,6 @@
     "country": "RS",
     "regions": [],
     "nativeName": "Evropska Srbija",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -109182,8 +108615,6 @@
     "country": "RS",
     "regions": [],
     "nativeName": "Ivica Dačić – Faktor stabilnosti!",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -109214,7 +108645,6 @@
     "abbreviation": "KP",
     "founded": "2020",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/serbia/parties",
@@ -109322,8 +108752,6 @@
     "country": "RS",
     "regions": [],
     "nativeName": "Majka Srbija – Gruda",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -109346,7 +108774,6 @@
     "regions": [],
     "nativeName": "Marks21",
     "englishName": "Marx21",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -109457,7 +108884,6 @@
     "abbreviation": "MI–SN",
     "founded": "2024",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/serbia/parties",
@@ -109518,7 +108944,6 @@
         "source": "https://www.atlaselections.com/explore/countries/serbia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/serbia/parties",
@@ -109660,7 +109085,6 @@
     "abbreviation": "NPS",
     "founded": "2014",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/serbia/parties",
@@ -109811,7 +109235,6 @@
     "country": "RS",
     "regions": [],
     "nativeName": "Platforma za evropsku Srbiju",
-    "englishName": null,
     "abbreviation": "PES",
     "founded": "2025",
     "status": "active",
@@ -109824,7 +109247,6 @@
         "source": "https://www.atlaselections.com/explore/countries/serbia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/serbia/parties",
@@ -109973,8 +109395,6 @@
     "country": "RS",
     "regions": [],
     "nativeName": "Rasim Ljajić – Ljudski",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -110148,7 +109568,6 @@
     "country": "RS",
     "regions": [],
     "nativeName": "Ljudski (SDP – CDP)",
-    "englishName": null,
     "abbreviation": "SDP",
     "founded": "2009",
     "status": "active",
@@ -110286,7 +109705,6 @@
     "regions": [],
     "nativeName": "Solidarnost",
     "englishName": "Solidarity",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -110373,7 +109791,6 @@
     "abbreviation": "SPP",
     "founded": "2010",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/serbia/parties",
@@ -110448,8 +109865,6 @@
     "country": "RS",
     "regions": [],
     "nativeName": "SPP – Pokret za ujedinjenje",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -110498,7 +109913,6 @@
         "source": "https://www.atlaselections.com/explore/countries/serbia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/serbia/parties",
@@ -110588,8 +110002,6 @@
     "country": "RS",
     "regions": [],
     "nativeName": "Stranka rusko-srpskog jedinstva",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -110820,7 +110232,6 @@
     "abbreviation": "ZLF",
     "founded": "2023-07-14",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/serbia/parties",
@@ -111031,7 +110442,6 @@
         "source": "https://www.atlaselections.com/explore/countries/russia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/russia/parties",
@@ -111153,14 +110563,11 @@
     "regions": [],
     "nativeName": "Союз зелёных России",
     "englishName": "Green Russia",
-    "abbreviation": null,
     "aliases": [],
     "formerNames": [],
     "founded": "2005",
     "status": "active",
-    "position": null,
     "ideologies": [],
-    "epGroup": null,
     "europeanAffiliations": [
       "EGP / European Green Party"
     ],
@@ -111168,12 +110575,14 @@
       "GG / Global Greens"
     ],
     "website": "http://rus-green.ru/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Union_of_Greens_of_Russia"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Union_of_Greens_of_Russia"
+    ],
     "color": "#FFB600",
     "sources": [
-      "https://www.wikidata.org/wiki/Q12356419"
+      {
+        "url": "https://www.wikidata.org/wiki/Q12356419"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata"
@@ -111203,7 +110612,6 @@
         "source": "https://www.atlaselections.com/explore/countries/russia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/russia/parties",
@@ -111341,7 +110749,7 @@
       "Statism",
       "Social conservatism",
       "Euroscepticism",
-      "Pan-slavism",
+      "Pan-Slavism",
       "Populism",
       "Neo-fascism",
       "Conservatism",
@@ -111445,7 +110853,6 @@
     "regions": [],
     "nativeName": "Марксистско-ленинская платформа",
     "englishName": "Marxist-Leninist Platform",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -111637,7 +111044,6 @@
         "source": "https://www.atlaselections.com/explore/countries/russia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/russia/parties",
@@ -111856,7 +111262,6 @@
         "source": "https://www.atlaselections.com/explore/countries/russia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/russia/parties",
@@ -112016,7 +111421,6 @@
         "source": "https://www.atlaselections.com/explore/countries/russia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/russia/parties",
@@ -112166,7 +111570,9 @@
         "url": "https://internationalsocialist.net/",
         "label": "Official website"
       },
-      "https://internationalsocialist.net/links/"
+      {
+        "url": "https://internationalsocialist.net/links/"
+      }
     ],
     "transliteration": "Sotsialisticheskaya alternativa",
     "qid": "Q85769696",
@@ -112179,9 +111585,9 @@
     ],
     "position": "far-left",
     "website": "https://internationalsocialist.net/russia/",
-    "wikipedia": {
-      "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%B0"
-    },
+    "wikipedia": [
+      "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%B0"
+    ],
     "aliases": [
       "ISA"
     ],
@@ -112477,7 +111883,6 @@
     "regions": [],
     "nativeName": "Djurens parti",
     "englishName": "Animals' Party",
-    "abbreviation": null,
     "aliases": [
       "Partit pels Animals",
       "動物黨",
@@ -112486,21 +111891,21 @@
     "formerNames": [],
     "founded": "2014",
     "status": "active",
-    "position": null,
     "ideologies": [],
-    "epGroup": null,
     "europeanAffiliations": [
       "APEU / Animal Politics EU"
     ],
     "internationalAffiliations": [],
     "website": "https://djurensparti.se/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Animals'_Party",
-      "sv": "https://sv.wikipedia.org/wiki/Djurens_parti"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Animals'_Party",
+      "https://sv.wikipedia.org/wiki/Djurens_parti"
+    ],
     "color": "#EC671A",
     "sources": [
-      "https://www.wikidata.org/wiki/Q112061554",
+      {
+        "url": "https://www.wikidata.org/wiki/Q112061554"
+      },
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q112061554?oldid=2555632104"
@@ -114012,7 +113417,9 @@
         "url": "https://www.socialisterna.org/",
         "label": "Official website"
       },
-      "https://internationalsocialist.net/links/",
+      {
+        "url": "https://internationalsocialist.net/links/"
+      },
       {
         "label": "Wikidata aliases (CC0) · Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1796251?oldid=2555631416"
@@ -114032,10 +113439,10 @@
       "ISA / International Socialist Alternative"
     ],
     "website": "https://www.socialisterna.org/",
-    "wikipedia": {
-      "sv": "https://sv.wikipedia.org/wiki/Socialistiskt_Alternativ",
-      "en": "https://en.wikipedia.org/wiki/Socialist_Alternative_(Sweden)"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Socialist_Alternative_(Sweden)",
+      "https://sv.wikipedia.org/wiki/Socialistiskt_Alternativ"
+    ],
     "color": "#ED1C32",
     "aliases": [
       "Arbetarförbundet Offensiv",
@@ -114449,9 +113856,9 @@
       "ISL / International Socialist League"
     ],
     "website": "https://www.arbetarmakt.com/",
-    "wikipedia": {
-      "sv": "https://sv.wikipedia.org/wiki/Arbetarmakt"
-    },
+    "wikipedia": [
+      "https://sv.wikipedia.org/wiki/Arbetarmakt"
+    ],
     "color": "#CD0000",
     "europeanAffiliations": [],
     "aliases": [
@@ -114467,7 +113874,6 @@
     "regions": [],
     "nativeName": "Alternativa za Slovenijo",
     "englishName": "Alternative for Slovenia",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -114522,7 +113928,6 @@
     "regions": [],
     "nativeName": "Skupaj v Akcijo",
     "englishName": "Coalition of NSi, SLS and FOKUS",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -114589,31 +113994,30 @@
     "regions": [],
     "nativeName": "Konkretno",
     "englishName": "Concretely",
-    "abbreviation": null,
     "aliases": [],
     "formerNames": [],
     "founded": "2021-12-04",
     "status": "active",
-    "position": null,
     "ideologies": [
       "Liberalism",
       "Conservative liberalism",
       "Pro-Europeanism",
       "Conservatism"
     ],
-    "epGroup": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [
       "LI / Liberal International"
     ],
     "website": "https://konkretno.si/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Concretely",
-      "sl": "https://sl.wikipedia.org/wiki/Konkretno"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Concretely",
+      "https://sl.wikipedia.org/wiki/Konkretno"
+    ],
     "color": "#0053A5",
     "sources": [
-      "https://www.wikidata.org/wiki/Q109923639"
+      {
+        "url": "https://www.wikidata.org/wiki/Q109923639"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata",
@@ -114694,10 +114098,10 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Democrats_(Slovenia)",
-      "sl": "https://sl.wikipedia.org/wiki/Demokrati._An%C5%BEeta_Logarja"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democrats_(Slovenia)",
+      "https://sl.wikipedia.org/wiki/Demokrati._An%C5%BEeta_Logarja"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "National Assembly",
@@ -114981,7 +114385,6 @@
     "regions": [],
     "nativeName": "Levica–VESNA",
     "englishName": "Left–Vesna",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -115012,7 +114415,6 @@
     "abbreviation": "MI!",
     "founded": "2025-11-16",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovenia/parties",
@@ -115073,7 +114475,6 @@
     "country": "SI",
     "regions": [],
     "nativeName": "NSi, SLS in Fokus",
-    "englishName": null,
     "abbreviation": "NSF",
     "founded": "2025",
     "status": "active",
@@ -115131,7 +114532,6 @@
     "abbreviation": "NSi",
     "founded": "2000-08-04",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovenia/parties",
@@ -115250,7 +114650,6 @@
         "source": "https://www.atlaselections.com/explore/countries/slovenia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovenia/parties",
@@ -115322,7 +114721,6 @@
         "source": "https://www.atlaselections.com/explore/countries/slovenia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovenia/parties",
@@ -115767,7 +115165,6 @@
     "abbreviation": "SLS",
     "founded": "1988",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovenia/parties",
@@ -115902,7 +115299,6 @@
         "source": "https://www.atlaselections.com/explore/countries/slovenia/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovenia/parties",
@@ -115980,7 +115376,6 @@
     "abbreviation": "V",
     "founded": "2022-02-09",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovenia/parties",
@@ -116061,7 +115456,6 @@
     "abbreviation": "Zeleni",
     "founded": "1991",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovenia/parties",
@@ -116105,10 +115499,10 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Greens_of_Slovenia",
-      "sl": "https://sl.wikipedia.org/wiki/Zeleni_Slovenije"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Greens_of_Slovenia",
+      "https://sl.wikipedia.org/wiki/Zeleni_Slovenije"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "Municipal councillors",
@@ -116140,8 +115534,6 @@
     "country": "SI",
     "regions": [],
     "nativeName": "Zeleni Slovenije in Stranka generacij",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -116194,7 +115586,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Slovakia"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovakia/parties",
@@ -116301,29 +115692,28 @@
     "regions": [],
     "nativeName": "Strana zelených",
     "englishName": "Green Party",
-    "abbreviation": null,
     "aliases": [],
     "formerNames": [],
     "founded": "1989",
     "status": "active",
-    "position": null,
     "ideologies": [
       "Green politics",
       "Environmentalism"
     ],
-    "epGroup": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [
       "GG / Global Greens"
     ],
     "website": "http://www.stranazelenychpuchov.sk",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Green_Party_(Slovakia)",
-      "sk": "https://sk.wikipedia.org/wiki/Strana_zelen%C3%BDch_(Slovensko)"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Green_Party_(Slovakia)",
+      "https://sk.wikipedia.org/wiki/Strana_zelen%C3%BDch_(Slovensko)"
+    ],
     "color": "#00FF00",
     "sources": [
-      "https://www.wikidata.org/wiki/Q259098"
+      {
+        "url": "https://www.wikidata.org/wiki/Q259098"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata"
@@ -116617,7 +116007,6 @@
     "abbreviation": "KÚ",
     "founded": "2019",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovakia/parties",
@@ -116711,7 +116100,6 @@
     "abbreviation": "ĽSNS",
     "founded": "2010",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovakia/parties",
@@ -116775,10 +116163,10 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/People's_Party_Our_Slovakia",
-      "sk": "https://sk.wikipedia.org/wiki/Kotlebovci_%E2%80%93_%C4%BDudov%C3%A1_strana_Na%C5%A1e_Slovensko"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/People's_Party_Our_Slovakia",
+      "https://sk.wikipedia.org/wiki/Kotlebovci_%E2%80%93_%C4%BDudov%C3%A1_strana_Na%C5%A1e_Slovensko"
+    ],
     "results": [
       {
         "date": "2019-05-26",
@@ -116856,7 +116244,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Slovakia"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovakia/parties",
@@ -116912,11 +116299,11 @@
       "IDU / International Democracy Union"
     ],
     "formerNames": [],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)",
-      "sk": "https://sk.wikipedia.org/wiki/Magyar_Sz%C3%B6vets%C3%A9g_%E2%80%93_Ma%C4%8Farsk%C3%A1_aliancia",
-      "cs": "https://cs.wikipedia.org/wiki/Ma%C4%8Farsk%C3%A1_aliancia"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)",
+      "https://sk.wikipedia.org/wiki/Magyar_Sz%C3%B6vets%C3%A9g_%E2%80%93_Ma%C4%8Farsk%C3%A1_aliancia",
+      "https://cs.wikipedia.org/wiki/Ma%C4%8Farsk%C3%A1_aliancia"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "Regional deputies",
@@ -116944,8 +116331,6 @@
     "country": "SK",
     "regions": [],
     "nativeName": "Modrí, Most–Híd",
-    "englishName": null,
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -117224,7 +116609,6 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Slovakia"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovakia/parties",
@@ -117308,7 +116692,6 @@
     "regions": [],
     "nativeName": "Vzdor – strana práce",
     "englishName": "Resistance – Labour Party",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -117574,10 +116957,10 @@
     "formerNames": [
       "Obyčajní ľudia a nezávislé osobnosti"
     ],
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Slovakia_Movement",
-      "sk": "https://sk.wikipedia.org/wiki/Hnutie_SLOVENSKO"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Slovakia_Movement",
+      "https://sk.wikipedia.org/wiki/Hnutie_SLOVENSKO"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "National Council",
@@ -117860,7 +117243,7 @@
       "https://en.wikipedia.org/wiki/Slovak_National_Party"
     ],
     "secondaryColors": [
-      "red"
+      "Red"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -117894,7 +117277,6 @@
     "regions": [],
     "nativeName": "Avantgarda",
     "englishName": "Vanguard",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -117930,7 +117312,6 @@
     "abbreviation": "ZĽ",
     "founded": "2019",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/slovakia/parties",
@@ -118096,7 +117477,6 @@
     "regions": [],
     "nativeName": "ДЕМОС",
     "englishName": "Demos",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -118228,7 +117608,6 @@
     "country": "SM",
     "regions": [],
     "nativeName": "Democrazia Solidale",
-    "englishName": null,
     "abbreviation": "DS",
     "founded": "2024",
     "status": "active",
@@ -118241,7 +117620,6 @@
         "source": "https://www.atlaselections.com/explore/countries/san-marino/elections"
       }
     ],
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/san-marino/parties",
@@ -118282,8 +117660,6 @@
         "label": "San Marino RTV coverage of 2024–2026 Elego political activity"
       }
     ],
-    "founded": null,
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -119050,7 +118426,6 @@
     ],
     "founded": "1981",
     "position": "far-left",
-    "epGroup": null,
     "website": "https://bolsevikparti.org/",
     "qid": "Q891583"
   },
@@ -120006,7 +119381,6 @@
     "regions": [],
     "nativeName": "Memleket Partisi",
     "englishName": "Homeland Party",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -120239,7 +119613,6 @@
     "regions": [],
     "nativeName": "Marksizm Şimdi",
     "englishName": "Marxism Now",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -120507,7 +119880,6 @@
     "regions": [],
     "nativeName": "Sosyalist Alternatif",
     "englishName": "Socialist Alternative",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -121585,7 +120957,6 @@
     "regions": [],
     "nativeName": "Боротьба",
     "englishName": "Borotba",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -121626,7 +120997,6 @@
     "regions": [],
     "nativeName": "Громадянська позиція",
     "englishName": "Civil Position",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -121883,31 +121253,30 @@
     "regions": [],
     "nativeName": "Партія угорців України",
     "englishName": "Party of Hungarians of Ukraine (KMKSZ)",
-    "abbreviation": null,
     "aliases": [],
     "formerNames": [],
     "founded": "2005-02-17",
     "status": "active",
-    "position": null,
     "ideologies": [
       "Hungarian minority interests",
       "Regionalism",
       "Conservatism",
       "Christian democracy"
     ],
-    "epGroup": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [
       "CDI / Centrist Democrat International"
     ],
     "website": "https://kmksz.com.ua/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Party_of_Hungarians_of_Ukraine_(KMKSZ)",
-      "uk": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D1%83%D0%B3%D0%BE%D1%80%D1%86%D1%96%D0%B2_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Party_of_Hungarians_of_Ukraine_(KMKSZ)",
+      "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D1%83%D0%B3%D0%BE%D1%80%D1%86%D1%96%D0%B2_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8"
+    ],
     "color": "#0B8A43",
     "sources": [
-      "https://www.wikidata.org/wiki/Q4345974"
+      {
+        "url": "https://www.wikidata.org/wiki/Q4345974"
+      }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata",
@@ -121974,7 +121343,6 @@
     "regions": [],
     "nativeName": "Партія «Відродження»",
     "englishName": "Revival Party",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -122176,19 +121544,20 @@
       "Social democracy",
       "Socialism"
     ],
-    "epGroup": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [
       "SI / Socialist International"
     ],
     "website": "http://www.sdpuo.com/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Ukraine_(united)",
-      "uk": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB-%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8_(%D0%BE%D0%B1'%D1%94%D0%B4%D0%BD%D0%B0%D0%BD%D0%B0)"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Ukraine_(united)",
+      "https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB-%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8_(%D0%BE%D0%B1'%D1%94%D0%B4%D0%BD%D0%B0%D0%BD%D0%B0)"
+    ],
     "color": "#4B0082",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1499300",
+      {
+        "url": "https://www.wikidata.org/wiki/Q1499300"
+      },
       {
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q1499300?oldid=2553399352",
@@ -122207,7 +121576,6 @@
     "abbreviation": "Svoboda",
     "founded": "1995",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/ukraine/parties",
@@ -122295,7 +121663,6 @@
     "abbreviation": "UDAR",
     "founded": "2005",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/ukraine/parties",
@@ -122828,8 +122195,6 @@
         "label": "Wikipedia"
       }
     ],
-    "founded": null,
-    "website": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -122849,7 +122214,6 @@
     "regions": [],
     "nativeName": "Partia e Pavarur Liberale (Kosovë)",
     "englishName": "Independent Liberal Party",
-    "abbreviation": null,
     "aliases": [],
     "formerNames": [],
     "founded": "2006-04-18",
@@ -122858,19 +122222,20 @@
     "ideologies": [
       "Liberalism"
     ],
-    "epGroup": null,
     "europeanAffiliations": [],
     "internationalAffiliations": [
       "LI / Liberal International"
     ],
     "website": "http://www.sls-ks.org",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Independent_Liberal_Party_(Kosovo)",
-      "sq": "https://sq.wikipedia.org/wiki/Partia_e_Pavarur_Liberale_(Kosov%C3%AB)"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Independent_Liberal_Party_(Kosovo)",
+      "https://sq.wikipedia.org/wiki/Partia_e_Pavarur_Liberale_(Kosov%C3%AB)"
+    ],
     "color": "#FFD700",
     "sources": [
-      "https://www.wikidata.org/wiki/Q6016749",
+      {
+        "url": "https://www.wikidata.org/wiki/Q6016749"
+      },
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389010575"
@@ -123137,7 +122502,6 @@
       }
     ],
     "aliases": [],
-    "founded": null,
     "website": "http://www.levizjaperbashkim.com",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -124136,9 +123500,9 @@
       "Nationalism"
     ],
     "website": "https://shqiperiabehet.al/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Albania_Becomes_Movement"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Albania_Becomes_Movement"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "Parliament",
@@ -124186,9 +123550,9 @@
       "Liberalism"
     ],
     "website": "https://www.bierpartei.eu/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/The_Beer_Party_(Austria)"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/The_Beer_Party_(Austria)"
+    ],
     "results": [
       {
         "election": "2024 Austrian legislative election",
@@ -124238,9 +123602,9 @@
       "Socialism"
     ],
     "website": "https://kinimadimokratias.gr/",
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Movement_for_Democracy_(Greece)"
-    },
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Movement_for_Democracy_(Greece)"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "Hellenic Parliament",
@@ -124774,7 +124138,7 @@
     "founded": "2007",
     "ideologies": [
       "Communism",
-      "Marxism-Leninism",
+      "Marxism–Leninism",
       "Hoxhaism"
     ],
     "wikipedia": [
@@ -126261,7 +125625,7 @@
     "ideologies": [
       "Nationalism",
       "Whole Azerbaijan",
-      "Turkish-Islamic synthesis"
+      "Turkish–Islamic synthesis"
     ],
     "website": "https://www.mdhp.az",
     "wikipedia": [
@@ -126331,7 +125695,7 @@
     "founded": "1993",
     "ideologies": [
       "Communism",
-      "Marxism-Leninism"
+      "Marxism–Leninism"
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Azerbaijan_United_Communist_Party"
@@ -135389,7 +134753,7 @@
     "color": "#429A29",
     "founded": "2004-07-06",
     "ideologies": [
-      "Pan-slavism",
+      "Pan-Slavism",
       "Nationalism",
       "Polish nationalism"
     ],
@@ -137900,7 +137264,7 @@
     "ideologies": [
       "Slovenian nationalism",
       "Direct democracy",
-      "Soft euroscepticism"
+      "Soft Euroscepticism"
     ],
     "website": "https://www.ssn.si",
     "wikipedia": [
@@ -140183,7 +139547,7 @@
     "founded": "1990-12-16",
     "ideologies": [
       "Social democracy",
-      "National Democracy"
+      "National democracy"
     ],
     "website": "http://dpu.com.ua/",
     "wikipedia": [
@@ -141841,7 +141205,6 @@
     ],
     "nativeName": "Éirígí",
     "englishName": "Éirígí",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -141974,7 +141337,6 @@
     ],
     "nativeName": "Socialist Democracy",
     "englishName": "Socialist Democracy",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -142020,7 +141382,6 @@
     ],
     "nativeName": "Militant Left",
     "englishName": "Militant Left",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -142143,7 +141504,6 @@
     ],
     "nativeName": "Red Network Ireland",
     "englishName": "Red Network Ireland",
-    "abbreviation": null,
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -142179,7 +141539,6 @@
     "abbreviation": "IFP",
     "founded": "2018",
     "status": "active",
-    "representation": null,
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/ireland/parties",
@@ -142886,7 +142245,9 @@
       "Консервативно-христианская партия — БНФ"
     ],
     "qid": "Q2632652",
-    "wikipedia": "https://en.wikipedia.org/wiki/Conservative_Christian_Party_%E2%80%93_BPF",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Conservative_Christian_Party_%E2%80%93_BPF"
+    ],
     "founded": "1999",
     "color": "#B01418",
     "colorSource": "Bundled party logo",
@@ -142954,7 +142315,9 @@
       "Белорусская социал-демократическая Грамада"
     ],
     "qid": "Q815274",
-    "wikipedia": "https://en.wikipedia.org/wiki/Belarusian_Social_Democratic_Assembly",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Belarusian_Social_Democratic_Assembly"
+    ],
     "founded": "1991",
     "color": "#EE0012",
     "colorSource": "Bundled party logo",
@@ -143023,7 +142386,9 @@
       "Белорусская патриотическая партия"
     ],
     "qid": "Q1977920",
-    "wikipedia": "https://en.wikipedia.org/wiki/Belarusian_Patriotic_Party",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Belarusian_Patriotic_Party"
+    ],
     "founded": "1994",
     "color": "#C51C37",
     "colorSource": "Editorial map swatch",
@@ -143062,7 +142427,7 @@
     "results": [],
     "parliamentaryRepresentation": [],
     "distinctOrganization": true,
-    "position": "left-wing",
+    "position": "left",
     "restriction": {
       "date": "2023",
       "kind": "banned",
@@ -143088,7 +142453,9 @@
       "Republican Party (Belarus)"
     ],
     "qid": "Q4393619",
-    "wikipedia": "https://en.wikipedia.org/wiki/Republican_Party_(Belarus)",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Republican_Party_(Belarus)"
+    ],
     "founded": "1994",
     "color": "#76211F",
     "colorSource": "Bundled party logo",
@@ -143155,7 +142522,9 @@
       "Социал-демократическая партия Народного согласия"
     ],
     "qid": "Q2471167",
-    "wikipedia": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Popular_Accord",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Popular_Accord"
+    ],
     "founded": "1997",
     "color": "#AB2544",
     "colorSource": "Editorial map swatch",
@@ -143215,7 +142584,9 @@
       "Белорусская социально-спортивная партия"
     ],
     "qid": "Q2669991",
-    "wikipedia": "https://en.wikipedia.org/wiki/Belarusian_Social_Sporting_Party",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Belarusian_Social_Sporting_Party"
+    ],
     "founded": "1994",
     "color": "#E4B820",
     "colorSource": "Editorial map swatch",
@@ -143276,7 +142647,9 @@
       "Vladimir Kozlov"
     ],
     "qid": "Q4060624",
-    "wikipedia": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%B0%21_%28%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F%29",
+    "wikipedia": [
+      "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%B0%21_%28%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F%29"
+    ],
     "founded": "2004",
     "color": "#126698",
     "colorSource": "Editorial map swatch",
@@ -143329,7 +142702,9 @@
       "Civil Initiative"
     ],
     "qid": "Q19908506",
-    "wikipedia": "https://en.wikipedia.org/wiki/Civic_Initiative_(Russia)",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Civic_Initiative_(Russia)"
+    ],
     "founded": "2013",
     "color": "#32489D",
     "colorSource": "Bundled party logo",
@@ -143386,7 +142761,9 @@
       "Russian All-People's Union"
     ],
     "qid": "Q4398111",
-    "wikipedia": "https://en.wikipedia.org/wiki/Russian_All-People's_Union",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Russian_All-People's_Union"
+    ],
     "founded": "1991",
     "color": "#F99D0A",
     "colorSource": "Bundled party logo",
@@ -143410,7 +142787,7 @@
     "results": [],
     "parliamentaryRepresentation": [],
     "distinctOrganization": true,
-    "position": "left-wing",
+    "position": "left",
     "restriction": {
       "date": "2025-07-21",
       "kind": "dissolved",
@@ -143436,7 +142813,9 @@
       "Grazhdanskaya Sila"
     ],
     "qid": "Q1021156",
-    "wikipedia": "https://en.wikipedia.org/wiki/Civilian_Power",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Civilian_Power"
+    ],
     "founded": "2002",
     "color": "#539841",
     "colorSource": "Editorial map swatch",

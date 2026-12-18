@@ -12,6 +12,7 @@ const logoIndexRaw = JSON.parse(await fs.readFile(LOGO_INDEX_PATH, 'utf8'));
 const logoMap = logoIndexRaw.logos ?? logoIndexRaw;
 
 function wikiTitle(url) {
+  if (Array.isArray(url)) return url.map(wikiTitle).find(Boolean);
   if (!url) return null;
   const m = String(url).match(/en\.wikipedia\.org\/wiki\/(.+)$/);
   return m ? decodeURIComponent(m[1]).replace(/_/g, ' ') : null;

@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import { normalizeProfile } from './normalize-catalog.mjs';
 
 const VERIFIED = '2026-12-03';
 
@@ -3656,5 +3657,5 @@ for (const p of all) {
   seen.add(p.id);
 }
 
-await fs.writeFile(catalogUrl, JSON.stringify(all, null, 2) + '\n');
+await fs.writeFile(catalogUrl, JSON.stringify(all.map(normalizeProfile), null, 2) + '\n');
 console.log(`Wrote ${all.length} North American parties${country ? ` after updating ${country}` : ''}.`);
