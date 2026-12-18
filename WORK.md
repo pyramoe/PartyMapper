@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-18 Ukrainian People's Front
+
+Replaced the Hotline Finance image for `ua-nf` with the sanitized Commons logo and excluded this party from website scraping.
+
 ## PPDB directory, 18 December 2026
 
 Rebuilt the [current workbook](https://github.com/PLATELru/ppdb/tree/c58f8653534ee262f4fd6f639118366339095e78/data) with its upstream importer. The checked-in upstream parties.json had 2,439 profiles. All 2,739 generated IDs matched the [published index](https://platelru.github.io/ppdb/data/party-index.json). The older 2,628-row reference snapshot remains intact for import provenance.

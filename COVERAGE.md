@@ -1,5 +1,7 @@
 # Party data coverage
 
+Ukraine's Народний фронт uses [the public-domain party logo](https://commons.wikimedia.org/wiki/File:Popular_Front_Ukraine_logo.svg). Other website-sourced logos remain unaudited in this correction.
+
 ## PPDB directory, 18 December 2026
 
 The [PPDB index](https://platelru.github.io/ppdb/) and the PartyMapper database share all 2,739 PPDB IDs. Select **PPDB** in the database with **All countries** selected. Of these, 2,157 link to existing records and 582 are additional database entries. The [field audit](docs/ppdb-coverage.csv) uses 1 for present and 0 for absent. It counts 2,511 with local artwork excluding generated substitutes, 2,490 with Wikipedia references, 2,047 with Wikidata IDs, 1,512 with non-archive websites and 1,941 with a website or archive. Founding years and ideology labels each cover 2,738.

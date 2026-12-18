@@ -136,6 +136,8 @@ let cursor = 0;
 async function scrapeWorker() {
   while (cursor < stillMissingAfterT1.length) {
     const p = stillMissingAfterT1[cursor++];
+    // nfront.org.ua previously supplied a Hotline Finance logo for People's Front.
+    if (p.id === 'ua-nf') continue;
     try {
       const r = await fetch(p.website, {
         headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
