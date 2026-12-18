@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 18 December 2026 — Restored profile enrichment
+
+Added searchable names, source links and context for all 15 choices affected by 5aae8d9. Expanded Guatemalan congressional and Egyptian presidential results. Kept the Ukrainian polling scenarios separate from elections and preserved all activity statuses, verification dates and logo evidence. [Coverage](COVERAGE.md#restored-profiles-18-december-2026) records the vote correction and unresolved identities.
+
 ## 18 December 2026 — December 17 picker changes
 
 Compared the catalog before and after 5aae8d9. Of 15 hidden choices, sy-hts was already selectable again. Restored the other 14 for manual selection with their existing status and evidence. The seven Ukrainian entries remain unverified. No new active records or autofill candidates were added.

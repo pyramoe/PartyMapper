@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Restored profiles, 18 December 2026
+
+The seven Ukrainian entries use [parliamentary survey labels](https://1tv.com.ua/ukrayina/yaki-kandydaty-u-prezydenty-ta-partiyi-matymut-najbilshu-pidtrymku-ukrayincziv-na-mozhlyvyh-vyborah-rezultaty-opytuvannya/). Poll figures stay in the profile notes. Party registration, ideology and official artwork remain unverified. The map keeps the generated monograms.
+
+For the six Guatemalan parties, [TSE agreement 1361-2023](https://www.tse.org.gt/images/Acuerdos2023/1361-2023.pdf#page=2) supplies the national-list votes. Seats include district mandates. Semilla received 488,323 of 4,172,070 valid list votes (11.70%), replacing the earlier 14.61%. Egypt’s FJP profile separates the [two presidential rounds](https://www.cartercenter.org/resources/pdfs/news/peace_publications/election_reports/egypt-final-presidential-elections-2012.pdf#page=67). Syria’s HTS profile explains why a dissolved group represents the transitional leadership on the map.
+
 ## Historical map choices, 18 December 2026
 
 Manual selection also includes Egypt’s dissolved Freedom and Justice Party, six inactive Guatemalan parties and seven unverified Ukrainian entries from the [17 December review](https://github.com/pyramoe/PartyMapper/commit/5aae8d9). The Ukrainian directory links identified people and did not establish party activity. These 14 choices are excluded from autofill.

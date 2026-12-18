@@ -62007,7 +62007,10 @@
       "Syrian Salvation Government",
       "Tahrir al-Sham",
       "Syrian transitional government",
-      "Ahmed al-Sharaa"
+      "Ahmed al-Sharaa",
+      "Hayat Tahrir al Sham",
+      "Hayat Tahrir ash-Sham",
+      "Ahmad al-Sharaa"
     ],
     "formerNames": [
       "Al-Nusra Front",
@@ -62056,12 +62059,20 @@
         "label": "EUAA · transitional cabinet and former HTS leadership",
         "url": "https://www.euaa.europa.eu/country-guidance-syria-2026/1-recent-developments-syria",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "UK Home Office · HTS origins and transitional presidency",
+        "url": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes/country-policy-and-information-note-returnees-after-fall-of-al-assad-regime-syria-july-2025-accessible",
+        "checkedAt": "2026-12-18"
       }
     ],
     "dissolved": "2025-01-29",
     "mapSelectable": true,
     "governmentRole": "main-government",
-    "notes": "Map representative for the Syrian transitional leadership through its former HTS leadership. HTS formally dissolved on 29 January 2025."
+    "notes": "Map representative for the Syrian transitional leadership through its former HTS leadership. HTS formally dissolved on 29 January 2025.",
+    "transliteration": "Hayʾat Taḥrīr al-Shām",
+    "legalStatus": "Formally dissolved in January 2025",
+    "coverageNote": "HTS formed in a merger of armed factions in 2017. Its map entry represents the transitional leadership because former HTS leader Ahmad al-Sharaa became interim president on 29 January 2025."
   },
   {
     "id": "sy-kdps",
@@ -67906,7 +67917,10 @@
     "englishName": "Freedom and Justice Party",
     "abbreviation": "FJP",
     "aliases": [
-      "Al-Horreya wal-Adala"
+      "Al-Horreya wal-Adala",
+      "Hizb al-Hurriya wal-Adala",
+      "Freedom & Justice Party",
+      "Egyptian Freedom and Justice Party"
     ],
     "formerNames": [],
     "founded": "2011",
@@ -67936,11 +67950,20 @@
     "parliamentaryRepresentation": [],
     "results": [
       {
-        "election": "2012 Egyptian presidential election (Mohamed Morsi)",
+        "election": "2012 Egyptian presidential runoff (Mohamed Morsi)",
         "date": "2012-06-17",
         "voteShare": 51.73,
         "seats": null,
-        "source": "https://en.wikipedia.org/wiki/2012_Egyptian_presidential_election"
+        "source": "https://en.wikipedia.org/wiki/2012_Egyptian_presidential_election",
+        "votes": 13230131
+      },
+      {
+        "election": "2012 Egyptian presidential first round (Mohamed Morsi)",
+        "date": "2012-05-24",
+        "votes": 5764952,
+        "voteShare": 24.78,
+        "seats": null,
+        "source": "https://www.cartercenter.org/resources/pdfs/news/peace_publications/election_reports/egypt-final-presidential-elections-2012.pdf#page=67"
       },
       {
         "election": "2011–12 Egyptian parliamentary election",
@@ -67959,10 +67982,23 @@
         "label": "Ahram Online · High Administrative Court dissolution order",
         "url": "https://english.ahram.org.eg/NewsContent/1/0/108081/Egypt/0/Egyptian-court-dissolves-Brotherhood%E2%80%99s-Freedom-and.aspx",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Carter Center · 2012 presidential election, both rounds",
+        "url": "https://www.cartercenter.org/resources/pdfs/news/peace_publications/election_reports/egypt-final-presidential-elections-2012.pdf#page=67",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ahram Online · founding and FJP seat count",
+        "url": "https://english.ahram.org.eg/NewsContent/1/64/78706/Egypt/Politics-/-Egypts-postMorsi-political-map.aspx",
+        "checkedAt": "2026-12-18"
       }
     ],
     "dissolved": "2014-08-09",
-    "formerGovernmentRole": "extraparliamentary"
+    "formerGovernmentRole": "extraparliamentary",
+    "transliteration": "Ḥizb al-Ḥurriya wa-l-ʿAdāla",
+    "legalStatus": "Dissolved by the High Administrative Court",
+    "coverageNote": "The Muslim Brotherhood founded the FJP in 2011. The parliamentary vote share covers the Democratic Alliance list. The 213 seats count FJP members only."
   },
   {
     "id": "eg-mb",

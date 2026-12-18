@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { rows, catalog, report } from '../scripts/catalog-coverage.mjs';
-import { partyCanBeSelected, partyIsAvailable } from '../web/parties.js';
+import { partyCanBeSelected, partyIsAvailable, searchParty } from '../web/parties.js';
 import { normalizeMap } from '../web/state.js';
 
 test('all bundled IDs resolve and regional codes exist under the correct parent', () => {
@@ -79,4 +79,25 @@ test('profile corrections keep evidence separate from activity and historical pi
   const registered = rows.filter(p=>p.country==='GT' && p.status==='active' &&
     p.sources?.some(s=>s.url?.endsWith('/LPP14122026.pdf')));
   assert.equal(new Set(registered.map(p=>catalog.lookup(p.id).id)).size,29);
+});
+
+test('restored profiles separate poll scenarios, national lists and presidential rounds', () => {
+  const restored = [...catalog.parties.values()].filter(p => p.manualSelectable || p.id === 'sy-hts');
+  assert.equal(restored.length, 15);
+  for (const p of restored) {
+    assert.ok(p.coverageNote && p.aliases.length && p.sources.length, p.id);
+    if (p.country === 'UA') {
+      assert.match(p.nativeName, /^Партія /);
+      assert.ok(searchParty(p, p.aliases[0]));
+      assert.ok(!p.results?.length && !p.qid, p.id);
+    }
+    if (p.country === 'GT') {
+      const result = p.results.find(r => r.date === '2023-06-25');
+      assert.equal(result.voteShare, Math.round(result.votes * 10000 / 4172070) / 100);
+      assert.equal(result.seats, p.id === 'gt-semilla' ? 23 : 0);
+    }
+  }
+  assert.ok(searchParty(catalog.lookup('eg-fjp'), 'Hizb al-Hurriya'));
+  assert.deepEqual(catalog.lookup('eg-fjp').results.filter(r => r.date.startsWith('2012-0') && r.seats == null)
+    .map(r => r.voteShare), [51.73, 24.78]);
 });
