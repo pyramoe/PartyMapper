@@ -8127,7 +8127,7 @@
   {
     "id": "by-fair-world",
     "country": "BY",
-    "qid": "Q1061508",
+    "qid": "Q772928",
     "nativeName": "Беларуская партыя левых «Справядлівы свет»",
     "englishName": "Belarusian Left Party \"A Just World\"",
     "transliteration": "Biełaruskaja partyja levych \"Spraviadlivy sviet\"",
@@ -8155,7 +8155,7 @@
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Belarusian_Left_Party_%22A_Just_World%22"
     },
-    "status": "active",
+    "status": "banned",
     "legalStatus": "banned",
     "quality": "curated",
     "verifiedAt": "2026-12-03",
@@ -8163,14 +8163,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Belarusian_Left_Party_%22A_Just_World%22"
+      },
+      {
+        "label": "Wikidata · linked party identity",
+        "url": "https://www.wikidata.org/wiki/Q772928",
+        "checkedAt": "2026-12-18"
       }
     ],
-    "website": "https://socialistproject.ca/2020/08/belarus-left-is-fighting-to-put-social-demands-at-the-heart-of-the-protests/"
+    "website": "https://socialistproject.ca/2020/08/belarus-left-is-fighting-to-put-social-demands-at-the-heart-of-the-protests/",
+    "preReviewStatus": "active",
+    "previousQid": "Q1061508"
   },
   {
     "id": "by-greens",
     "country": "BY",
-    "qid": "Q2363206",
+    "qid": "Q1938537",
     "nativeName": "Беларуская партыя «Зялёныя»",
     "englishName": "Belarusian Green Party",
     "transliteration": "Biełaruskaja partyja \"Zialonyja\"",
@@ -8195,7 +8202,7 @@
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Belarusian_Green_Party"
     },
-    "status": "active",
+    "status": "banned",
     "legalStatus": "banned",
     "quality": "curated",
     "verifiedAt": "2026-12-03",
@@ -8203,9 +8210,41 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Belarusian_Green_Party"
+      },
+      {
+        "label": "Ban · 2023 · www.lawtrend.org",
+        "url": "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.euaa.europa.eu",
+        "url": "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · bti-project.org",
+        "url": "https://bti-project.org/en/reports/country-report/BLR",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Wikidata · linked party identity",
+        "url": "https://www.wikidata.org/wiki/Q1938537",
+        "checkedAt": "2026-12-18"
       }
     ],
-    "website": "https://belgreens.net/en"
+    "website": "https://belgreens.net/en",
+    "restriction": {
+      "date": "2023",
+      "kind": "banned",
+      "detail": "Belarus required every party to register again. These proceedings ended the party’s legal registration.",
+      "sources": [
+        "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "https://bti-project.org/en/reports/country-report/BLR"
+      ]
+    },
+    "preReviewStatus": "active",
+    "previousQid": "Q2363206"
   },
   {
     "id": "ba-rkp-bih",

@@ -140648,16 +140648,27 @@
     "logoVariants": []
   },
   "bf-adf-rda": {
-    "logo": "/data/logos/0e0e89cfa4b16d0889824c955cdbf55a18d28463750b9ebf1a5ee2350890dd23.svg",
-    "logoSource": "generated:monogram",
-    "sha256": "0e0e89cfa4b16d0889824c955cdbf55a18d28463750b9ebf1a5ee2350890dd23",
-    "acquiredAt": "2026-12-15T12:58:51.396Z",
-    "evidence": "Generated SVG monogram fallback emblem",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper",
-    "logoVariants": []
+    "logo": "/data/logos/dc100da77176e053e5a893338abf59ad1427bfccb5cae841fcfeb9ad5f4cefec.png",
+    "sha256": "dc100da77176e053e5a893338abf59ad1427bfccb5cae841fcfeb9ad5f4cefec",
+    "format": "png",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/en/4/47/Alliance_for_Democracy_and_Federation_%E2%80%93_African_Democratic_Rally.png",
+    "source": "https://en.wikipedia.org/wiki/File:Alliance_for_Democracy_and_Federation_%E2%80%93_African_Democratic_Rally.png",
+    "acquiredAt": "2026-12-18T00:20:45.369Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/Alliance_for_Democracy_and_Federation_%E2%80%93_African_Democratic_Rally",
+    "license": "Non-free logo · reuse rights unconfirmed",
+    "author": "Alliance pour la démocratie et la fédération – Rassemblement démocratique africain",
+    "previousArtwork": {
+      "logo": "/data/logos/0e0e89cfa4b16d0889824c955cdbf55a18d28463750b9ebf1a5ee2350890dd23.svg",
+      "logoSource": "generated:monogram",
+      "sha256": "0e0e89cfa4b16d0889824c955cdbf55a18d28463750b9ebf1a5ee2350890dd23",
+      "acquiredAt": "2026-12-15T12:58:51.396Z",
+      "evidence": "Generated SVG monogram fallback emblem",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper",
+      "logoVariants": []
+    }
   },
   "bf-pai": {
     "logo": "/data/logos/bc2875465219b728647db335250def19fb7169bf032c8585ce81d36dcc60d1ed.svg",
@@ -154484,11 +154495,22 @@
     "format": "svg"
   },
   "ru-parnas": {
-    "url": "/data/logos/14a62ee64097889381f3136c70a3135ef007d5ddd90edc4b1cfc722935aa66f5.svg",
-    "source": "monogram",
-    "verified": false,
-    "logo": "/data/logos/14a62ee64097889381f3136c70a3135ef007d5ddd90edc4b1cfc722935aa66f5.svg",
-    "format": "svg"
+    "logo": "/data/logos/3ae3e72d027eaeae5fdba4bc2823622d15f8ea7889344b970cdc8724239d23ff.svg",
+    "sha256": "3ae3e72d027eaeae5fdba4bc2823622d15f8ea7889344b970cdc8724239d23ff",
+    "format": "svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/9/94/PARNAS_logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:PARNAS_logo.svg",
+    "acquiredAt": "2026-12-18T00:20:46.304Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/People%27s_Freedom_Party_(Russia) · Sanitized for offline use",
+    "license": "Public domain per Wikimedia Commons",
+    "author": "Партия народной свободы",
+    "previousArtwork": {
+      "url": "/data/logos/14a62ee64097889381f3136c70a3135ef007d5ddd90edc4b1cfc722935aa66f5.svg",
+      "source": "monogram",
+      "verified": false,
+      "logo": "/data/logos/14a62ee64097889381f3136c70a3135ef007d5ddd90edc4b1cfc722935aa66f5.svg",
+      "format": "svg"
+    }
   },
   "sd-sfp": {
     "url": "/data/logos/e17347be18dae7a6f708bd7fdca71ec3b393d28975997dce70f99f5da4b24eaf.svg",
@@ -160105,5 +160127,159 @@
     "pinned": true,
     "logoVariants": [],
     "institutionalEmblem": "/data/logos/5d28424db6b1ab2af5a366e2d36cbf3d6e8ab7175b3452d00a3d86b761477641.svg"
+  },
+  "th-mfp": {
+    "logo": "/data/logos/da4bf24ce85e575daa646699677d921a061e57266b9acf98520b6b829b2ad4db.svg",
+    "sha256": "da4bf24ce85e575daa646699677d921a061e57266b9acf98520b6b829b2ad4db",
+    "format": "svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/1/11/Move_Forward_Party_Logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Move_Forward_Party_Logo.svg",
+    "acquiredAt": "2026-12-18T00:15:28.998Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/Move_Forward_Party · Sanitized for offline use",
+    "license": "Public domain per Wikimedia Commons",
+    "author": "พรรคก้าวไกล"
+  },
+  "th-ffp": {
+    "logo": "/data/logos/93ad6ae9fc00fd214c5b20e2bebb42f3603eb6d381fdd64afdc9e32b8f6f166b.svg",
+    "sha256": "93ad6ae9fc00fd214c5b20e2bebb42f3603eb6d381fdd64afdc9e32b8f6f166b",
+    "format": "svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/9/93/Future_Forward_Party_logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Future_Forward_Party_logo.svg",
+    "acquiredAt": "2026-12-18T00:15:29.809Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/Future_Forward_Party · Sanitized for offline use",
+    "license": "Public domain per Wikimedia Commons",
+    "author": "พรรคอนาคตใหม่"
+  },
+  "th-trc": {
+    "logo": "/data/logos/1f7e021329b257557c307cdda5ae5c0cebc9f26963d8ab8de753dea5178b60a9.png",
+    "sha256": "1f7e021329b257557c307cdda5ae5c0cebc9f26963d8ab8de753dea5178b60a9",
+    "format": "png",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/9/91/Thai_Raksa_Chart_Party_Logo.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Thai_Raksa_Chart_Party_Logo.png",
+    "acquiredAt": "2026-12-18T00:15:30.670Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/Thai_Raksa_Chart_Party",
+    "license": "Public domain per Wikimedia Commons",
+    "author": "พรรคไทยรักษาชาติ"
+  },
+  "by-cchp": {
+    "logo": "/data/logos/9a59de99af44500906e9405a9053e043f93d250bf80237cc0a849ddfc0af146d.svg",
+    "sha256": "9a59de99af44500906e9405a9053e043f93d250bf80237cc0a849ddfc0af146d",
+    "format": "svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/en/9/9d/Logo_of_the_Conservative_Christian_Party_%E2%80%93_BPF.svg",
+    "source": "https://en.wikipedia.org/wiki/File:Logo_of_the_Conservative_Christian_Party_%E2%80%93_BPF.svg",
+    "acquiredAt": "2026-12-18T00:15:31.317Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/Conservative_Christian_Party_–_BPF · Sanitized for offline use",
+    "license": "Non-free logo · reuse rights unconfirmed",
+    "author": "Кансерватыўна-хрысціянская партыя — БНФ"
+  },
+  "by-bsdh": {
+    "logo": "/data/logos/b1940c0615689c59041b5525c6cad6ad39da4ae3a2368f5f52512e39b4c097b7.svg",
+    "sha256": "b1940c0615689c59041b5525c6cad6ad39da4ae3a2368f5f52512e39b4c097b7",
+    "format": "svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/en/3/32/Logo_of_the_Belarusian_Social_Democratic_Assembly.svg",
+    "source": "https://en.wikipedia.org/wiki/File:Logo_of_the_Belarusian_Social_Democratic_Assembly.svg",
+    "acquiredAt": "2026-12-18T00:15:32.050Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/Belarusian_Social_Democratic_Assembly · Sanitized for offline use",
+    "license": "Non-free logo · reuse rights unconfirmed",
+    "author": "Беларуская сацыял-дэмакратычная Грамада"
+  },
+  "by-bpp": {
+    "logo": "/data/logos/1b8623178fa772309130230ebf2f17940d3feb2fc2f6332960fdc58b87e248e3.png",
+    "sha256": "1b8623178fa772309130230ebf2f17940d3feb2fc2f6332960fdc58b87e248e3",
+    "format": "png",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/en/f/f7/Belarusian_Patriotic_Party_logo.png",
+    "source": "https://en.wikipedia.org/wiki/File:Belarusian_Patriotic_Party_logo.png",
+    "acquiredAt": "2026-12-18T00:15:32.541Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/Belarusian_Patriotic_Party",
+    "license": "Non-free logo · reuse rights unconfirmed",
+    "author": "Беларуская патрыятычная партыя"
+  },
+  "by-rp": {
+    "logo": "/data/logos/46dff68e70a5d94e8430447153df1c5735d595daa309db63e45f9ab203b10a83.svg",
+    "sha256": "46dff68e70a5d94e8430447153df1c5735d595daa309db63e45f9ab203b10a83",
+    "format": "svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/4/44/Logo_of_the_Republican_Party_%28Belarus%29.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Republican_Party_%28Belarus%29.svg",
+    "acquiredAt": "2026-12-18T00:15:34.143Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/Republican_Party_(Belarus) · Sanitized for offline use",
+    "license": "CC BY-SA 4.0",
+    "author": "Turtle-bienhoa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "kz-alga-historical": {
+    "logo": "/data/logos/a68f94cbd9d47faa514681ede2ceddb45afd7156c3005ea09a7ad2d02d10fc67.jpg",
+    "sha256": "a68f94cbd9d47faa514681ede2ceddb45afd7156c3005ea09a7ad2d02d10fc67",
+    "format": "jpg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/ru/3/39/Logotip_NP_Alga.jpg",
+    "source": "https://ru.wikipedia.org/wiki/File:Logotip_NP_Alga.jpg",
+    "acquiredAt": "2026-12-18T00:15:35.185Z",
+    "evidence": "Party infobox at https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%B0%21_%28%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F%29",
+    "license": "Non-free logo · reuse rights unconfirmed",
+    "author": "«Алға!» халық партиясы"
+  },
+  "by-bssp": {
+    "logo": "/data/logos/383a5198b555cd72f541702837f72b7c5673c818302d9610d4e69035d2e7b857.svg",
+    "sha256": "383a5198b555cd72f541702837f72b7c5673c818302d9610d4e69035d2e7b857",
+    "format": "svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Logo_of_the_Belarusian_Social_Sporting_Party.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Belarusian_Social_Sporting_Party.svg",
+    "acquiredAt": "2026-12-18T00:16:25.658Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/Belarusian_Social_Sporting_Party · Sanitized for offline use",
+    "license": "CC BY-SA 4.0",
+    "author": "Ivan Ch RU",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "ru-grani": {
+    "logo": "/data/logos/66afdac47689ddaf3e9d58b5182a53510acc70586e833d01e81c7f5003366a48.svg",
+    "sha256": "66afdac47689ddaf3e9d58b5182a53510acc70586e833d01e81c7f5003366a48",
+    "format": "svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D0%93%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D1%82%D0%B8%D0%B2%D0%B0_%D0%BB%D0%BE%D0%B3%D0%BE.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D1%82%D0%B8%D0%B2%D0%B0_%D0%BB%D0%BE%D0%B3%D0%BE.svg",
+    "acquiredAt": "2026-12-18T00:17:45.853Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/Civic_Initiative_(Russia) · Sanitized for offline use",
+    "license": "CC BY-SA 4.0",
+    "author": "Партия Гражданская инициатива",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "ru-civilian-power": {
+    "logo": "/data/logos/b25b213de896394d0e1c4d9303246193b1ca017966d45c7a8433e156a4555f09.png",
+    "sha256": "b25b213de896394d0e1c4d9303246193b1ca017966d45c7a8433e156a4555f09",
+    "format": "png",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/en/6/62/Civilian_Power_logo.png",
+    "source": "https://en.wikipedia.org/wiki/File:Civilian_Power_logo.png",
+    "acquiredAt": "2026-12-18T00:17:46.574Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/Civilian_Power",
+    "license": "Non-free logo · reuse rights unconfirmed",
+    "author": "Гражданская сила"
+  },
+  "ru-ros": {
+    "logo": "/data/logos/55e848633ef04bf17272d87b66b46d2e94b396e332f44c2dc864bbe4154795f8.svg",
+    "sha256": "55e848633ef04bf17272d87b66b46d2e94b396e332f44c2dc864bbe4154795f8",
+    "format": "svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/8/80/Logo_of_the_Russian_All-People%27s_Union.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Russian_All-People%27s_Union.svg",
+    "acquiredAt": "2026-12-18T00:17:47.468Z",
+    "evidence": "Party infobox at https://en.wikipedia.org/wiki/Russian_All-People's_Union · Sanitized for offline use",
+    "license": "CC BY-SA 4.0",
+    "author": "Haisollokopas",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "by-sdppa": {
+    "logo": "/data/logos/8c69392cc11b2c8e24d6cebf0a5beaf4b5862f2bdf7548d5142aab206f059b8e.svg",
+    "sha256": "8c69392cc11b2c8e24d6cebf0a5beaf4b5862f2bdf7548d5142aab206f059b8e",
+    "format": "svg",
+    "author": "PartyMapper",
+    "license": "CC0-1.0",
+    "logoSource": "generated:monogram",
+    "evidence": "Generated monogram. No verified party artwork located."
+  },
+  "sy-sdu": {
+    "logo": "/data/logos/804ce232b9d81cba19fed734694f674f55dac20a06d5e6c8c50c0150e8629a34.svg",
+    "sha256": "804ce232b9d81cba19fed734694f674f55dac20a06d5e6c8c50c0150e8629a34",
+    "format": "svg",
+    "author": "PartyMapper",
+    "license": "CC0-1.0",
+    "logoSource": "generated:monogram",
+    "evidence": "Generated monogram. No verified party artwork located."
   }
 }

@@ -19674,15 +19674,7 @@
       "Regionalism",
       "Autonomism"
     ],
-    "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Assembly",
-        "seats": 1,
-        "checkedAt": "2026-12-07",
-        "url": "https://en.wikipedia.org/wiki/2021_Nicaraguan_general_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "results": [
       {
         "election": "2021 Nicaraguan general election",
@@ -19711,15 +19703,40 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q9096783?oldid=2581840294",
         "retrievedAt": "2026-12-17T13:41:32.769Z"
+      },
+      {
+        "label": "Registration cancelled or refused · 2023-10-04 · www.oas.org",
+        "url": "https://www.oas.org/en/iachr/reports/pdfs/2025/informe_afro_%20ind%C3%ADgenas_nicaragua_eng.pdf#page=79",
+        "checkedAt": "2026-12-18"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q9096783",
     "aliases": [
       "Yapti Tasba Masraka Nanih Aslatakanka",
       "Yapti Tasba Masraka Nanih Asla Takanka"
+    ],
+    "restriction": {
+      "date": "2023-10-04",
+      "kind": "inactive",
+      "detail": "The electoral council revoked the regional party’s legal personality.",
+      "sources": [
+        "https://www.oas.org/en/iachr/reports/pdfs/2025/informe_afro_%20ind%C3%ADgenas_nicaragua_eng.pdf#page=79"
+      ]
+    },
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "legalStatus": "Registration cancelled or refused (2023)",
+    "formerGovernmentRole": "opposition",
+    "formerRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 1,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2021_Nicaraguan_general_election"
+      }
     ]
   },
   {
@@ -19749,9 +19766,14 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)"
+      },
+      {
+        "label": "Registration cancelled or refused · 2021 · www.oas.org",
+        "url": "https://www.oas.org/fpdb/press/Informe-Nicaragua-Elecciones-2021.pdf#page=7",
+        "checkedAt": "2026-12-18"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q1816516",
@@ -19759,7 +19781,18 @@
     "internationalAffiliations": [
       "UPLA / Union of Latin American Parties"
     ],
-    "colorSource": "Wikipedia · Conservative Party (Nicaragua)"
+    "colorSource": "Wikipedia · Conservative Party (Nicaragua)",
+    "restriction": {
+      "date": "2021",
+      "kind": "inactive",
+      "detail": "The electoral council cancelled legal personality before the presidential election.",
+      "sources": [
+        "https://www.oas.org/fpdb/press/Informe-Nicaragua-Elecciones-2021.pdf#page=7"
+      ]
+    },
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "legalStatus": "Registration cancelled or refused (2021)"
   },
   {
     "id": "ni-unamos",
@@ -19828,12 +19861,28 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Citizens_for_Liberty"
+      },
+      {
+        "label": "Registration cancelled or refused · 2021 · www.oas.org",
+        "url": "https://www.oas.org/fpdb/press/Informe-Nicaragua-Elecciones-2021.pdf#page=7",
+        "checkedAt": "2026-12-18"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q61721782"
+    "qid": "Q61721782",
+    "restriction": {
+      "date": "2021",
+      "kind": "inactive",
+      "detail": "The electoral council cancelled legal personality before the presidential election.",
+      "sources": [
+        "https://www.oas.org/fpdb/press/Informe-Nicaragua-Elecciones-2021.pdf#page=7"
+      ]
+    },
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "legalStatus": "Registration cancelled or refused (2021)"
   },
   {
     "id": "ni-prd",
@@ -19850,10 +19899,33 @@
       "Conservatism"
     ],
     "regions": [],
-    "sources": [],
-    "status": "active",
+    "sources": [
+      {
+        "label": "Registration cancelled or refused · 2021 · www.oas.org",
+        "url": "https://www.oas.org/fpdb/press/Informe-Nicaragua-Elecciones-2021.pdf#page=7",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Wikipedia · list or election context",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Nicaragua_de_2021",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "status": "inactive",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "restriction": {
+      "date": "2021",
+      "kind": "inactive",
+      "detail": "The electoral council cancelled legal personality before the presidential election.",
+      "sources": [
+        "https://www.oas.org/fpdb/press/Informe-Nicaragua-Elecciones-2021.pdf#page=7"
+      ]
+    },
+    "wikipedia": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Nicaragua_de_2021",
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "legalStatus": "Registration cancelled or refused (2021)"
   },
   {
     "id": "ni-pven",

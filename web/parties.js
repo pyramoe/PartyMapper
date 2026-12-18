@@ -438,6 +438,10 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Founded", party.founded);
   add("Dissolved", party.dissolved);
   add("Legal status", party.legalStatus);
+  if (party.restriction) {
+    const { date, detail } = party.restriction;
+    add("Restriction history", [date, detail].join(" · "));
+  }
   add("Position", party.position ? titleCase(party.position) : null);
   add("Ideology", array(party.ideologies).join("; "));
   add("EP group", epList.length ? epList.join(", ") : null);
@@ -806,7 +810,7 @@ export function createPartyPanel(root, actions) {
   root.classList.add("pm-party-panel");
 
   function emptyFilters() {
-    return { query: "", ideology: "", legal: "", affiliation: "", left: false, favorites: false, scope: "", role: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
+    return { query: "", ideology: "", legal: "", affiliation: "", left: false, restrictions: false, favorites: false, scope: "", role: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
   }
 
   function displayEditor(id) {
@@ -842,6 +846,7 @@ export function createPartyPanel(root, actions) {
   function searchMatches(party) {
     if (!searchParty(party, filters.query, state.regionNames)) return false;
     if (filters.left && !isCommunistOrSocialist(party)) return false;
+    if (filters.restrictions && !party.restriction) return false;
     if (filters.favorites && !state.favorites.includes(party.id)) return false;
     if (filters.scope === "focus" && !regionalFocus(party)) return false;
     if (filters.scope === "national" && array(party.regions).length > 0) return false;
@@ -1122,7 +1127,9 @@ export function createPartyPanel(root, actions) {
       if (hasGov) makeRole("gov", "Gov");
       if (hasOpp) makeRole("opp", "Opp");
     }
-    return el("div", { className: "pm-party-chips" }, ...scopeButtons, ...roleButtons, chip("favorites", "Favorites"));
+    return el("div", { className: "pm-party-chips" }, ...scopeButtons, ...roleButtons,
+      (filters.restrictions || eligible.some(party => party.restriction)) && chip("restrictions", "Ban history"),
+      chip("favorites", "Favorites"));
   }
 
   function render(next) {

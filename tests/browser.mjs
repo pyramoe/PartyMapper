@@ -338,6 +338,14 @@ try {
   assert.deepEqual(await pirateChoices(), ['nl-pirate-party-of-the-netherlands']);
   await button('Back to map');
 
+  await click('#map-canvas [data-territory="TH"]');
+  await button('Ban history');
+  assert.ok(await query('[data-party-choice="th-mfp"]'));
+  assert.ok(!await query('[data-party-choice="th-pple"]'));
+  await click('[data-party-detail="th-mfp"]');
+  assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /2024-08-07.*Constitutional Court/);
+  await click('[data-party-choice="th-mfp"]');
+  assert.ok(await query('#map-canvas [data-territory="TH"][data-party="th-mfp"]'));
   await click('#map-canvas [data-territory="BZ"]');
   await click('[data-party-detail="bz-bpf"]');
   assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /São Paulo Forum/);

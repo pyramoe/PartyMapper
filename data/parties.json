@@ -29947,7 +29947,7 @@
       "EPP / European People's Party"
     ],
     "website": "http://www.ucpb.org",
-    "status": "active",
+    "status": "banned",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
     "sources": [
@@ -29962,6 +29962,21 @@
       {
         "url": "http://www.ucpb.org",
         "label": "Official website"
+      },
+      {
+        "label": "Ban · 2023 · www.lawtrend.org",
+        "url": "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.euaa.europa.eu",
+        "url": "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · bti-project.org",
+        "url": "https://bti-project.org/en/reports/country-report/BLR",
+        "checkedAt": "2026-12-18"
       }
     ],
     "sourceRecords": [
@@ -29981,7 +29996,19 @@
     "secondaryColors": [
       "White"
     ],
-    "formerNames": []
+    "formerNames": [],
+    "restriction": {
+      "date": "2023",
+      "kind": "banned",
+      "detail": "Belarus required every party to register again. These proceedings ended the party’s legal registration.",
+      "sources": [
+        "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "https://bti-project.org/en/reports/country-report/BLR"
+      ]
+    },
+    "preReviewStatus": "active",
+    "legalStatus": "Ban (2023)"
   },
   {
     "id": "epm-by-volya",
@@ -50021,7 +50048,7 @@
     ],
     "europeanAffiliations": [],
     "website": "https://sites.google.com/view/kazdvk/",
-    "status": "active",
+    "status": "banned",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
     "sources": [
@@ -50036,6 +50063,11 @@
       {
         "url": "https://sites.google.com/view/kazdvk/",
         "label": "Official website"
+      },
+      {
+        "label": "Ban · 2018-03-13 · www.gov.kz",
+        "url": "https://www.gov.kz/memleket/entities/prokuror/press/news/details/64515?lang=en",
+        "checkedAt": "2026-12-18"
       }
     ],
     "sourceRecords": [
@@ -50050,7 +50082,17 @@
       "https://en.wikipedia.org/wiki/Democratic_Choice_of_Kazakhstan"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "restriction": {
+      "date": "2018-03-13",
+      "kind": "banned",
+      "detail": "A court prohibited the Democratic Choice of Kazakhstan movement as extremist.",
+      "sources": [
+        "https://www.gov.kz/memleket/entities/prokuror/press/news/details/64515?lang=en"
+      ]
+    },
+    "preReviewStatus": "active",
+    "legalStatus": "Ban (2018)"
   },
   {
     "id": "epm-li-du",
@@ -59412,7 +59454,7 @@
     ],
     "europeanAffiliations": [],
     "website": "https://shtab.navalny.com",
-    "status": "active",
+    "status": "banned",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
     "sources": [
@@ -59427,6 +59469,11 @@
       {
         "url": "https://shtab.navalny.com",
         "label": "Official website"
+      },
+      {
+        "label": "Ban · 2021-06-09 · www.hrw.org",
+        "url": "https://www.hrw.org/news/2021/04/19/russia-ban-sought-groups-linked-navalny",
+        "checkedAt": "2026-12-18"
       }
     ],
     "sourceRecords": [
@@ -59444,7 +59491,17 @@
       "Red"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "restriction": {
+      "date": "2021-06-09",
+      "kind": "banned",
+      "detail": "Moscow City Court banned the regional headquarters network as extremist. It was an opposition network rather than a registered electoral party.",
+      "sources": [
+        "https://www.hrw.org/news/2021/04/19/russia-ban-sought-groups-linked-navalny"
+      ]
+    },
+    "preReviewStatus": "active",
+    "legalStatus": "Ban (2021)"
   },
   {
     "id": "epm-ru-rvc",
@@ -137380,5 +137437,614 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q118907085"
+  },
+  {
+    "id": "by-cchp",
+    "country": "BY",
+    "regions": [],
+    "nativeName": "Кансерватыўна-хрысціянская партыя — БНФ",
+    "englishName": "Conservative Christian Party – BPF",
+    "abbreviation": "КХП-БНФ",
+    "aliases": [
+      "CChP-BPF",
+      "KChP-BNF",
+      "Консервативно-христианская партия — БНФ"
+    ],
+    "qid": "Q2632652",
+    "wikipedia": "https://en.wikipedia.org/wiki/Conservative_Christian_Party_%E2%80%93_BPF",
+    "founded": "1999",
+    "color": "#B01418",
+    "colorSource": "Bundled party logo",
+    "ideologies": [
+      "Belarusian nationalism",
+      "National conservatism",
+      "Social conservatism",
+      "Christian right"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · historical party profile",
+        "url": "https://en.wikipedia.org/wiki/Conservative_Christian_Party_%E2%80%93_BPF",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Historical website listed in the party profile · current ownership unverified",
+        "url": "https://narodnaja-partyja.org/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.lawtrend.org",
+        "url": "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.euaa.europa.eu",
+        "url": "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · bti-project.org",
+        "url": "https://bti-project.org/en/reports/country-report/BLR",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "quality": "curated",
+    "results": [],
+    "parliamentaryRepresentation": [],
+    "distinctOrganization": true,
+    "position": "centre-right to right-wing",
+    "restriction": {
+      "date": "2023",
+      "kind": "banned",
+      "detail": "Belarus required every party to register again. These proceedings ended the party’s legal registration.",
+      "sources": [
+        "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "https://bti-project.org/en/reports/country-report/BLR"
+      ]
+    },
+    "status": "banned",
+    "legalStatus": "Ban (2023)"
+  },
+  {
+    "id": "by-bsdh",
+    "country": "BY",
+    "regions": [],
+    "nativeName": "Беларуская сацыял-дэмакратычная Грамада",
+    "englishName": "Belarusian Social Democratic Assembly",
+    "abbreviation": "БСДГ",
+    "aliases": [
+      "BSDH",
+      "BSDG",
+      "Белорусская социал-демократическая Грамада"
+    ],
+    "qid": "Q815274",
+    "wikipedia": "https://en.wikipedia.org/wiki/Belarusian_Social_Democratic_Assembly",
+    "founded": "1991",
+    "color": "#EE0012",
+    "colorSource": "Bundled party logo",
+    "ideologies": [
+      "Social democracy",
+      "Civic nationalism",
+      "Pro-Europeanism"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · historical party profile",
+        "url": "https://en.wikipedia.org/wiki/Belarusian_Social_Democratic_Assembly",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Historical website listed in the party profile · current ownership unverified",
+        "url": "https://bsdg.by/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.lawtrend.org",
+        "url": "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.euaa.europa.eu",
+        "url": "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · bti-project.org",
+        "url": "https://bti-project.org/en/reports/country-report/BLR",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "quality": "curated",
+    "results": [],
+    "parliamentaryRepresentation": [],
+    "distinctOrganization": true,
+    "position": "centre-left",
+    "sourceNotes": [
+      "The assembly was reconstituted in 1998 after its original 1991 founding."
+    ],
+    "restriction": {
+      "date": "2023",
+      "kind": "banned",
+      "detail": "Belarus required every party to register again. These proceedings ended the party’s legal registration.",
+      "sources": [
+        "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "https://bti-project.org/en/reports/country-report/BLR"
+      ]
+    },
+    "status": "banned",
+    "legalStatus": "Ban (2023)"
+  },
+  {
+    "id": "by-bpp",
+    "country": "BY",
+    "regions": [],
+    "nativeName": "Беларуская патрыятычная партыя",
+    "englishName": "Belarusian Patriotic Party",
+    "abbreviation": "БПП",
+    "aliases": [
+      "BPP",
+      "Белорусская патриотическая партия"
+    ],
+    "qid": "Q1977920",
+    "wikipedia": "https://en.wikipedia.org/wiki/Belarusian_Patriotic_Party",
+    "founded": "1994",
+    "color": "#C51C37",
+    "colorSource": "Editorial map swatch",
+    "ideologies": [
+      "Socialism",
+      "Socialist patriotism"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · historical party profile",
+        "url": "https://en.wikipedia.org/wiki/Belarusian_Patriotic_Party",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Historical website listed in the party profile · current ownership unverified",
+        "url": "https://ulahovich.by/partiya/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.lawtrend.org",
+        "url": "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.euaa.europa.eu",
+        "url": "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · bti-project.org",
+        "url": "https://bti-project.org/en/reports/country-report/BLR",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "quality": "curated",
+    "results": [],
+    "parliamentaryRepresentation": [],
+    "distinctOrganization": true,
+    "position": "left-wing",
+    "restriction": {
+      "date": "2023",
+      "kind": "banned",
+      "detail": "Belarus required every party to register again. These proceedings ended the party’s legal registration.",
+      "sources": [
+        "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "https://bti-project.org/en/reports/country-report/BLR"
+      ]
+    },
+    "status": "banned",
+    "legalStatus": "Ban (2023)"
+  },
+  {
+    "id": "by-rp",
+    "country": "BY",
+    "regions": [],
+    "nativeName": "Рэспубліканская партыя",
+    "englishName": "Republican Party of Belarus",
+    "abbreviation": "РП",
+    "aliases": [
+      "Республиканская партия",
+      "Republican Party (Belarus)"
+    ],
+    "qid": "Q4393619",
+    "wikipedia": "https://en.wikipedia.org/wiki/Republican_Party_(Belarus)",
+    "founded": "1994",
+    "color": "#76211F",
+    "colorSource": "Bundled party logo",
+    "ideologies": [
+      "Eurasianism",
+      "Euroscepticism",
+      "Populism",
+      "Economic nationalism"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · historical party profile",
+        "url": "https://en.wikipedia.org/wiki/Republican_Party_(Belarus)",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Historical website listed in the party profile · current ownership unverified",
+        "url": "https://rprb.narod.ru/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.lawtrend.org",
+        "url": "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.euaa.europa.eu",
+        "url": "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · bti-project.org",
+        "url": "https://bti-project.org/en/reports/country-report/BLR",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "quality": "curated",
+    "results": [],
+    "parliamentaryRepresentation": [],
+    "distinctOrganization": true,
+    "position": "centre",
+    "restriction": {
+      "date": "2023",
+      "kind": "banned",
+      "detail": "Belarus required every party to register again. These proceedings ended the party’s legal registration.",
+      "sources": [
+        "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "https://bti-project.org/en/reports/country-report/BLR"
+      ]
+    },
+    "status": "banned",
+    "legalStatus": "Ban (2023)"
+  },
+  {
+    "id": "by-sdppa",
+    "country": "BY",
+    "regions": [],
+    "nativeName": "Сацыял-дэмакратычная партыя Народнай Згоды",
+    "englishName": "Social Democratic Party of Popular Accord",
+    "abbreviation": "СДПНЗ",
+    "aliases": [
+      "Social Democratic Party of People’s Consent",
+      "Социал-демократическая партия Народного согласия"
+    ],
+    "qid": "Q2471167",
+    "wikipedia": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Popular_Accord",
+    "founded": "1997",
+    "color": "#AB2544",
+    "colorSource": "Editorial map swatch",
+    "ideologies": [
+      "Social democracy"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · historical party profile",
+        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Popular_Accord",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.lawtrend.org",
+        "url": "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.euaa.europa.eu",
+        "url": "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · bti-project.org",
+        "url": "https://bti-project.org/en/reports/country-report/BLR",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "quality": "curated",
+    "results": [],
+    "parliamentaryRepresentation": [],
+    "distinctOrganization": true,
+    "position": "centre-left",
+    "restriction": {
+      "date": "2023",
+      "kind": "banned",
+      "detail": "Belarus required every party to register again. These proceedings ended the party’s legal registration.",
+      "sources": [
+        "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "https://bti-project.org/en/reports/country-report/BLR"
+      ]
+    },
+    "status": "banned",
+    "legalStatus": "Ban (2023)"
+  },
+  {
+    "id": "by-bssp",
+    "country": "BY",
+    "regions": [],
+    "nativeName": "Беларуская сацыяльна-спартыўная партыя",
+    "englishName": "Belarusian Social Sporting Party",
+    "abbreviation": "БССП",
+    "aliases": [
+      "BSSP",
+      "Belarusian Social and Sports Party",
+      "Белорусская социально-спортивная партия"
+    ],
+    "qid": "Q2669991",
+    "wikipedia": "https://en.wikipedia.org/wiki/Belarusian_Social_Sporting_Party",
+    "founded": "1994",
+    "color": "#E4B820",
+    "colorSource": "Editorial map swatch",
+    "ideologies": [
+      "Social democracy",
+      "Sports politics"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · historical party profile",
+        "url": "https://en.wikipedia.org/wiki/Belarusian_Social_Sporting_Party",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.lawtrend.org",
+        "url": "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · www.euaa.europa.eu",
+        "url": "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2023 · bti-project.org",
+        "url": "https://bti-project.org/en/reports/country-report/BLR",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "quality": "curated",
+    "results": [],
+    "parliamentaryRepresentation": [],
+    "distinctOrganization": true,
+    "restriction": {
+      "date": "2023",
+      "kind": "banned",
+      "detail": "Belarus required every party to register again. These proceedings ended the party’s legal registration.",
+      "sources": [
+        "https://www.lawtrend.org/english/monitoring-the-situation-of-freedom-of-association-and-civil-society-organisations-in-the-republic-of-belarus-september-2023",
+        "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/113-political-parties",
+        "https://bti-project.org/en/reports/country-report/BLR"
+      ]
+    },
+    "status": "banned",
+    "legalStatus": "Ban (2023)"
+  },
+  {
+    "id": "kz-alga-historical",
+    "country": "KZ",
+    "regions": [],
+    "nativeName": "«Алға!» халық партиясы",
+    "englishName": "Alga! People’s Party",
+    "abbreviation": "Алға!",
+    "aliases": [
+      "Alga!",
+      "Forward!",
+      "Народная партия «Алга!»",
+      "Vladimir Kozlov"
+    ],
+    "qid": "Q4060624",
+    "wikipedia": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%B0%21_%28%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F%29",
+    "founded": "2004",
+    "color": "#126698",
+    "colorSource": "Editorial map swatch",
+    "ideologies": [
+      "Liberal democracy"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · historical party profile",
+        "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%B0%21_%28%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F%29",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Historical website listed in the party profile · current ownership unverified",
+        "url": "https://algadvk.kz/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ban · 2012-12-21 · www.hrw.org",
+        "url": "https://www.hrw.org/news/2013/06/27/uk-raise-rights-during-kazakhstan-visit",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "quality": "curated",
+    "results": [],
+    "parliamentaryRepresentation": [],
+    "distinctOrganization": true,
+    "restriction": {
+      "date": "2012-12-21",
+      "kind": "banned",
+      "detail": "The court banned Vladimir Kozlov’s Alga! as extremist. This entry is separate from the later Alga, Qazaqstan registration effort.",
+      "sources": [
+        "https://www.hrw.org/news/2013/06/27/uk-raise-rights-during-kazakhstan-visit",
+        "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%B0%21_%28%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F%29"
+      ]
+    },
+    "status": "banned",
+    "legalStatus": "Ban (2012)"
+  },
+  {
+    "id": "ru-grani",
+    "country": "RU",
+    "regions": [],
+    "nativeName": "Гражданская инициатива",
+    "englishName": "Civic Initiative",
+    "abbreviation": "ГРАНИ",
+    "aliases": [
+      "GRANI",
+      "Grazhdanskaya Initsiativa",
+      "Civil Initiative"
+    ],
+    "qid": "Q19908506",
+    "wikipedia": "https://en.wikipedia.org/wiki/Civic_Initiative_(Russia)",
+    "founded": "2013",
+    "color": "#32489D",
+    "colorSource": "Bundled party logo",
+    "ideologies": [
+      "Liberal conservatism",
+      "Economic liberalism",
+      "Liberal democracy"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · historical party profile",
+        "url": "https://en.wikipedia.org/wiki/Civic_Initiative_(Russia)",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Historical website listed in the party profile · current ownership unverified",
+        "url": "https://grazhdan-in.ru/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Forced dissolution · 2025-06-17 · www.themoscowtimes.com",
+        "url": "https://www.themoscowtimes.com/2025/06/17/russias-supreme-court-disbands-civic-initiative-party-a89471",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "quality": "curated",
+    "results": [],
+    "parliamentaryRepresentation": [],
+    "distinctOrganization": true,
+    "position": "centre-right",
+    "restriction": {
+      "date": "2025-06-17",
+      "kind": "dissolved",
+      "detail": "The Supreme Court ordered liquidation for insufficient election participation.",
+      "sources": [
+        "https://www.themoscowtimes.com/2025/06/17/russias-supreme-court-disbands-civic-initiative-party-a89471"
+      ]
+    },
+    "status": "dissolved",
+    "manualSelectable": true,
+    "dissolved": "2025",
+    "legalStatus": "Forced dissolution (2025)"
+  },
+  {
+    "id": "ru-ros",
+    "country": "RU",
+    "regions": [],
+    "nativeName": "Российский общенародный союз",
+    "englishName": "Russian All-People’s Union",
+    "abbreviation": "РОС",
+    "aliases": [
+      "ROS",
+      "Rossiyskiy obshchenarodnyy soyuz",
+      "Russian All-People's Union"
+    ],
+    "qid": "Q4398111",
+    "wikipedia": "https://en.wikipedia.org/wiki/Russian_All-People's_Union",
+    "founded": "1991",
+    "color": "#F99D0A",
+    "colorSource": "Bundled party logo",
+    "ideologies": [
+      "Left-wing nationalism",
+      "Left conservatism"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · historical party profile",
+        "url": "https://en.wikipedia.org/wiki/Russian_All-People's_Union",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Forced dissolution · 2025-07-21 · atlas.vyborov.org",
+        "url": "https://atlas.vyborov.org/en/articles/58",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "quality": "curated",
+    "results": [],
+    "parliamentaryRepresentation": [],
+    "distinctOrganization": true,
+    "position": "left-wing",
+    "restriction": {
+      "date": "2025-07-21",
+      "kind": "dissolved",
+      "detail": "The Supreme Court ordered liquidation for insufficient election participation.",
+      "sources": [
+        "https://atlas.vyborov.org/en/articles/58"
+      ]
+    },
+    "status": "dissolved",
+    "manualSelectable": true,
+    "dissolved": "2025",
+    "legalStatus": "Forced dissolution (2025)"
+  },
+  {
+    "id": "ru-civilian-power",
+    "country": "RU",
+    "regions": [],
+    "nativeName": "Гражданская сила",
+    "englishName": "Civilian Power",
+    "abbreviation": "ГС",
+    "aliases": [
+      "Civic Force",
+      "Grazhdanskaya Sila"
+    ],
+    "qid": "Q1021156",
+    "wikipedia": "https://en.wikipedia.org/wiki/Civilian_Power",
+    "founded": "2002",
+    "color": "#539841",
+    "colorSource": "Editorial map swatch",
+    "ideologies": [
+      "Liberalism",
+      "Green liberalism"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · historical party profile",
+        "url": "https://en.wikipedia.org/wiki/Civilian_Power",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Historical website listed in the party profile · current ownership unverified",
+        "url": "https://gr-sila.ru/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Forced dissolution · 2025-01-15 · atlas.vyborov.org",
+        "url": "https://atlas.vyborov.org/en/articles/58",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "quality": "curated",
+    "results": [],
+    "parliamentaryRepresentation": [],
+    "distinctOrganization": true,
+    "position": "centre to centre-right",
+    "sourceNotes": [
+      "Founded in 2002 and re-established in 2012 after an earlier merger."
+    ],
+    "restriction": {
+      "date": "2025-01-15",
+      "kind": "dissolved",
+      "detail": "The Supreme Court ordered liquidation for insufficient election participation.",
+      "sources": [
+        "https://atlas.vyborov.org/en/articles/58"
+      ]
+    },
+    "status": "dissolved",
+    "manualSelectable": true,
+    "dissolved": "2025",
+    "legalStatus": "Forced dissolution (2025)"
   }
 ]

@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Ban history, 18 December 2026
+
+Use **Ban history** in the party picker or database. The [worldwide register](docs/party-restrictions.md) links 167 records in 22 countries and territories to the available evidence. It separates bans, forced dissolutions, registration decisions, closures under pressure and a lifted ban. The review runs from 18 December 2011 to 18 December 2026 and includes military-influenced governments. Nationwide decrees do not establish which groups remained active on the date of the order. Smaller parties and later registrations remain incompletely covered.
+
+All entries have local artwork and Wikipedia references. 61 use generated initials, 10 link to a list or election page, 10 lack an established party Wikidata ID and six lack a founding year. Historical website ownership and some artwork reuse rights remain unverified.
+
 ## National chamber additions, 18 December 2026
 
 The [Philippine 20th Congress](https://en.wikipedia.org/w/index.php?oldid=1392031510) accounts for 57 party lists and 64 House seats, including 48 newly catalogued lists. Replacement members count once. The lists are selectable nationally unless an existing scope applies.

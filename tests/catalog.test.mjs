@@ -82,7 +82,7 @@ test('profile corrections keep evidence separate from activity and historical pi
 });
 
 test('restored profiles separate poll scenarios, national lists and presidential rounds', () => {
-  const restored = [...catalog.parties.values()].filter(p => p.manualSelectable || p.id === 'sy-hts');
+  const restored = [...catalog.parties.values()].filter(p => (p.manualSelectable && ['UA', 'GT'].includes(p.country)) || ['eg-fjp', 'sy-hts'].includes(p.id));
   assert.equal(restored.length, 15);
   for (const p of restored) {
     assert.ok(p.coverageNote && p.aliases.length && p.sources.length, p.id);

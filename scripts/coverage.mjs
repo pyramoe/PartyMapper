@@ -5,6 +5,12 @@ export function renderCoverage({ report, reference, picker, wikidata, pickerCove
   const missingRoster = report.countries.map(row => row.id).filter(id => !checked.has(id) && !['AX', 'FO', 'GL', 'GI', 'GG', 'JE', 'IM', 'NC', 'PMR', 'VA'].includes(id));
   return `# Party data coverage
 
+## Ban history, 18 December 2026
+
+Use **Ban history** in the party picker or database. The [worldwide register](docs/party-restrictions.md) links 167 records in 22 countries and territories to the available evidence. It separates bans, forced dissolutions, registration decisions, closures under pressure and a lifted ban. The review runs from 18 December 2011 to 18 December 2026 and includes military-influenced governments. Nationwide decrees do not establish which groups remained active on the date of the order. Smaller parties and later registrations remain incompletely covered.
+
+All entries have local artwork and Wikipedia references. 61 use generated initials, 10 link to a list or election page, 10 lack an established party Wikidata ID and six lack a founding year. Historical website ownership and some artwork reuse rights remain unverified.
+
 ## Cabinet parties, 18 December 2026
 
 Governing group prefers the head of government’s party, then the head of state’s party, then the cabinet party with the most lower-house or unicameral seats. Outside supporters and independent blocs are excluded from this last comparison. Ties stay unresolved. Regional authorities and ballot restrictions still apply. The existing main role supplies the leadership choice where office-by-office records are incomplete.
