@@ -7,6 +7,8 @@ export function renderCoverage({ report, reference, picker, wikidata, pickerCove
 
 ## Historical map choices, 18 December 2026
 
+Manual selection also includes Egypt’s dissolved Freedom and Justice Party, six inactive Guatemalan parties and seven unverified Ukrainian entries from the [17 December review](https://github.com/pyramoe/PartyMapper/commit/5aae8d9). The Ukrainian directory links identified people and did not establish party activity. These 14 choices are excluded from autofill.
+
 The catalog now includes 7,785 records. All 28 marked defunct are available for manual selection and excluded from current-party autofill. They include 20 restored transnational branches, six Pakistani parties and two previously hidden records for Syria and Honduras. The [Pakistan review](https://github.com/pyramoe/PartyMapper/commit/72438ae) groups mergers and dissolutions together. Individual end dates remain unverified.
 
 ## Party autofill review, 17 December 2026

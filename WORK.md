@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 18 December 2026 — December 17 picker changes
+
+Compared the catalog before and after 5aae8d9. Of 15 hidden choices, sy-hts was already selectable again. Restored the other 14 for manual selection with their existing status and evidence. The seven Ukrainian entries remain unverified. No new active records or autofill candidates were added.
+
 ## 18 December 2026 — Historical parties
 
 Restored 20 missing branch IDs from before 094e197 and six Pakistani IDs with their original logo evidence from before 72438ae. Reopened manual selection for sy-baath and hn-prtc. Kept historical status and regional limits, preserved current party records and excluded defunct choices from ranked and governing autofill. The active count remains 7,214. See [coverage](COVERAGE.md) for the remaining date gaps.

@@ -33,7 +33,7 @@ test('supplements preserve scope, verification and distinct local identities', (
   assert.equal(partyIsAvailable(party('ca-nt-consensus'), {country:'CA', id:'CA-NU'}), false);
   assert.equal(party('lv-kds').status, 'unverified');
   assert.ok(party('lv-kds').ideologies.includes('Christian democracy'));
-  for (const id of report.unverified) assert.equal(partyCanBeSelected(party(id)), false, id);
+  assert.equal(report.unverified.filter(id => partyCanBeSelected(party(id))).length, 7);
 });
 
 test('Zug uses a separate ballot and inherits old regional picks only once', () => {
@@ -60,8 +60,20 @@ test('profile corrections keep evidence separate from activity and historical pi
   assert.equal(catalog.lookup('us-gpus').qid,'Q849158');
   assert.equal(catalog.lookup('sy-hts').status, 'dissolved');
   assert.ok(partyCanBeSelected(catalog.lookup('sy-hts')));
-  for (const id of ['eg-fjp','gt-semilla','gt-mlp','epm-ua-usyk']) {
-    assert.equal(partyCanBeSelected(catalog.lookup(id)),false,id);
+  const restored = {
+    dissolved: ['eg-fjp'],
+    inactive: ['gt-semilla', 'gt-mlp', 'gt-phg', 'gt-fcn', 'gt-pan', 'gt-podemos'],
+    unverified: ['epm-ua-azov', 'epm-ua-budanov', 'epm-ua-fedorov', 'epm-ua-goncharenko',
+      'epm-ua-prytula', 'epm-ua-usyk', 'epm-ua-zaluzhnyi'],
+  };
+  for (const [status, ids] of Object.entries(restored)) {
+    for (const id of ids) {
+      const party = catalog.lookup(id);
+      assert.equal(party.status, status, id);
+      assert.ok(partyIsAvailable(party, { id: party.country, country: party.country }), id);
+      assert.ok(!party.mapSelectable && !party.autofillMapCoverage, id);
+      assert.ok(!partyCanBeSelected({ ...party, archived: true }), id);
+    }
   }
   assert.ok(catalog.lookup('gt-semilla').results.length);
   const registered = rows.filter(p=>p.country==='GT' && p.status==='active' &&
