@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-18 Party profile and logo audit
+
+Updated 2,404 core profiles with 68 missing founding years, 816 more precise dates, 190 websites, 194 positions, 110 ideology lists, three abbreviations and 1,637 additional Wikipedia links. Used revision-linked English Wikipedia infoboxes and cached Wikidata claims and sitelinks. Dates refined from Wikidata match the existing year. Preserved IDs, activity evidence, regional scope and manual branding.
+
+Added 27 local Commons logos from party-specific articles and Wikidata logo claims. Validated raster formats, sanitized SVGs and checked file hashes. Removed a hidden raster layer from the For a European Future SVG and expanded the Carlist Party SVG namespace declarations before sanitizing. All 109 unit tests, the browser workflow with remote requests blocked and the Pages build passed.
+
+Run `node scripts/catalog-coverage.mjs` and `node scripts/ppdb-coverage.mjs --write` to refresh the reports. The artwork audit lists 2,466 core records still using initials. Further work needs party-specific evidence and reusable artwork.
+
 ## 2026-12-18 Iran regional borders
 
 Rebuilt Iran with `node scripts/build-geography.mjs --iran admin1_10m.geojson` using the pinned Natural Earth admin1_10m source. English province names restore Ardabil to IR-AZ. The six regions reuse shared inland dividers and the existing national perimeter. Checked before and after renderings, tested eight locations and verified that merging all picks leaves only the national outline. Small islands remain limited to the national map's resolution.

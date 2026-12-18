@@ -1,5 +1,13 @@
 # Party data coverage
 
+## Party profiles and artwork, 18 December 2026
+
+Of 7,859 core records, 5,393 display artwork after shared logos and PPDB overrides. The [remaining 2,466 IDs](data/catalog-coverage.json) include 2,041 active records. This audit excludes review-only and directory-only candidates. It measures whether the app selects an image. It cannot certify that every existing image is current or correctly attributed.
+
+Among 7,137 active records, 820 lack founding dates, 3,010 lack websites, 319 lack ideology lists and 550 lack positions before PPDB enrichment. Wikipedia and Wikidata revisions are linked in individual profiles. Website links may be stale. Political labels reflect the cited articles. Neither establishes current activity. The 27 new [Commons images](data/logo-index.json) retain source and license information. Ambiguous parent-party marks, generic flags and files without clear reuse terms remain excluded from this update.
+
+## Regional and rendering notes
+
 Iran's six selection areas follow [Natural Earth 5.1.2 province boundaries](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_1_states_provinces.geojson) inland and the bundled national outline along the coast and international borders. IR-AZ includes East Azerbaijan, Ardabil and Zanjan. IR-KR retains West Azerbaijan, Kurdistan, Kermanshah and Ilam. These groupings approximate party availability. Small offshore islands omitted from the national outline are also absent in regional mode. Selection IDs and party records are unchanged.
 
 National mode's map picker uses the same selectable regions as the party panel. Merged areas remain a single choice. Countries without mapped subdivisions have no region picker on the map. Separate ballots remain independent. No geography, party eligibility or source data changed.
@@ -14,7 +22,7 @@ Ukraine's Народний фронт uses [the public-domain party logo](https:
 
 The [PPDB index](https://platelru.github.io/ppdb/) and PartyMapper share all 2,739 PPDB IDs. Select **PPDB** in the database with **All countries** selected. Of these, 2,169 link to existing records and 570 are additional database entries. Open **PPDB record** in party details for the dated source material. The [workbook audit](docs/ppdb-fields.json) records the source IDs with data in each of 37 columns as a count and SHA-256 digest. The tests check the same IDs for each column, covering 50,009 populated cells. The source claims still require independent verification.
 
-The [primary field audit](docs/ppdb-coverage.csv) counts 2,498 profiles with non-generated artwork, 2,486 with Wikipedia references, 2,047 with Wikidata IDs, 1,510 with non-archive websites and 1,941 with a website or archive. Founding years cover 2,738 and primary ideology labels cover 2,730. These counts exclude some source-only material. The 57 existing active records reported dissolved by PPDB need independent review. Pending records are searchable without automatically qualifying for map selection.
+The [primary field audit](docs/ppdb-coverage.csv) counts 2,498 profiles with non-generated artwork, 2,486 with Wikipedia references, 2,047 with Wikidata IDs, 1,526 with non-archive websites and 1,942 with a website or archive. Founding years cover 2,738 and primary ideology labels cover 2,730. These counts exclude some source-only material. The 57 existing active records reported dissolved by PPDB need independent review. Pending records are searchable without automatically qualifying for map selection.
 
 Local source images cover 2,510 of 2,512 current and 988 of 1,001 former artwork entries. PPDB gives no logo for 227 records. The [15 unavailable files](docs/ppdb-missing-artwork.csv) retain their URLs. Some Wikipedia references cover related organizations, lists or historical versions. Website availability, ownership, article identity and artwork licensing are not independently verified throughout.
 

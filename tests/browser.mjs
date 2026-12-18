@@ -315,6 +315,24 @@ try {
   assert.ok(logoRendering.noDuplicateAbbreviation&&logoRendering.sourcePreserved&&logoRendering.vectorLogo);
   assert.equal(logoRendering.missingFallback, 'Fixture');
 
+  const failedArtwork = await run(async () => {
+    const index = await (await fetch('/data/logo-index.json')).json();
+    const failed = [];
+    for (const [id, entry] of Object.entries(index)) {
+      if (!entry.evidence?.startsWith('Wikimedia Commons · ')) continue;
+      const image = new Image();
+      image.src = entry.logo;
+      try {
+        await image.decode();
+        if (!image.naturalWidth || !image.naturalHeight) failed.push(id);
+      } catch {
+        failed.push(id);
+      }
+    }
+    return failed;
+  });
+  assert.deepEqual(failedArtwork, [], 'Bundled Commons artwork should decode offline');
+
   const flagRendering = await run(async () => {
     const { logoPresentation } = await import('/web/logo-style.js');
     const { sanitizeLogoSVG } = await import('/web/svg-sanitize.js');
