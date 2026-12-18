@@ -969,6 +969,7 @@ export function createPartyPanel(root, actions) {
       const result = latestResult(party, activeTerritory, latestCycleMs);
       const selectedHere = party.id === selected;
       const description = distinct([
+        party.id === "fr-epr" ? "Coalition" : null,
         party.abbreviation,
         englishSubtitle(party),
         databaseOpen ? party.country : null,

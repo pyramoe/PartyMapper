@@ -1,5 +1,9 @@
 # Party data coverage
 
+## France, 18 December 2026
+
+The picker labels Ensemble pour la République (fr-epr) as a coalition and uses its [2024 campaign logo](https://commons.wikimedia.org/wiki/File:Ensemble_2024_B.png) credited to Parti Renaissance under CC0 on Commons. The manual logo manifest pins this choice. Renaissance (epm-fr-ren) keeps its party logo. Both still share yellow on the map.
+
 ## Ban history, 18 December 2026
 
 Use **Ban history** in the party picker or database. The [worldwide register](docs/party-restrictions.md) links 167 records in 22 countries and territories to the available evidence. It separates bans, forced dissolutions, registration decisions, closures under pressure and a lifted ban. The review runs from 18 December 2011 to 18 December 2026 and includes military-influenced governments. Nationwide decrees do not establish which groups remained active on the date of the order. Smaller parties and later registrations remain incompletely covered.

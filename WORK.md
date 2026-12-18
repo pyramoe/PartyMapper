@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## France, 18 December 2026
+
+The picker labels Ensemble pour la République (fr-epr) as a coalition and uses its [2024 campaign logo](https://commons.wikimedia.org/wiki/File:Ensemble_2024_B.png) credited to Parti Renaissance under CC0 on Commons. The manual logo manifest pins this choice. Renaissance (epm-fr-ren) keeps its party logo. Both still share yellow on the map.
+
 ## 18 December 2026 — Worldwide ban history
 
 Added 14 historical parties across Belarus, Kazakhstan, Russia, Syria and Thailand and reviewed 153 existing records. The Ban history filter and dated profile notes use the [restriction register](docs/party-restrictions.md). Preserved old identifiers, party sources, former seats and indexed logo evidence. Reconciled the two Belarusian Just World entries, corrected election IDs and kept Bangladesh’s lifted ban separate. Checked the manual picker, dated sources, logo hashes, aliases, regional restrictions and Thai election results. Smaller parties, current status after blanket orders, missing dates and official logos still need research.
