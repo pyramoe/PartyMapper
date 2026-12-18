@@ -333,6 +333,14 @@ try {
     .map(item => item.dataset.partyChoice));
   assert.deepEqual(await pirateChoices(), ['nl-pirate-party-of-the-netherlands']);
   await click('#open-db');
+  await change('select[name="databaseCountry"]', 'GE');
+  await button('PPDB');
+  await change('input[aria-label="Search parties"]', 'abAND', 'input');
+  assert.ok(await query('[data-party-detail="ppdb-abAND"]'));
+  await click('[data-party-detail="ppdb-abAND"]');
+  assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /Adgur Ardzinba/);
+  assert.ok(await query('a[href="https://platelru.github.io/ppdb/party/abAND/"]'));
+  await button('PPDB');
   await change('select[name="databaseCountry"]', 'NL');
   await change('input[aria-label="Search parties"]', 'Pirate Party', 'input');
   assert.deepEqual(await pirateChoices(), ['nl-pirate-party-of-the-netherlands']);

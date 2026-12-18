@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## PPDB directory, 18 December 2026
+
+Rebuilt the [current workbook](https://github.com/PLATELru/ppdb/tree/c58f8653534ee262f4fd6f639118366339095e78/data) with its upstream importer. The checked-in upstream parties.json had 2,439 profiles. All 2,739 generated IDs matched the [published index](https://platelru.github.io/ppdb/data/party-index.json). The older 2,628-row reference snapshot remains intact for import provenance.
+
+The database PPDB filter uses data/ppdb.json. Matching uses territory, names, Wikipedia links, Wikidata IDs and founding dates. Existing corrections take priority. Additional records stay in database review. Abkhazia uses GE-AB. Former states and international groups do not add map areas. PPDB seat counts and reported statuses are separate from verified representation and activity. Retained pt-cdu's Wikipedia article because PPDB cites LIVRE. Shared articles and similarly named successors can still cause ambiguous matches.
+
+Wikidata supplements use revision links. PPDB artwork was converted to local lossless WebP with original hashes. Source URLs and prior license records are retained. The absence of clear reuse terms remains unresolved. Run `node scripts/ppdb-coverage.mjs --write` to refresh the field audit. See COVERAGE.md for outstanding gaps.
+
 ## Banned branches, 18 December 2026
 
 Organization autofill now includes selectable banned branches and uses local records before worldwide fallbacks. Added browser coverage for all nine banned Hizb ut-Tahrir branches and a worldwide fallback in Brazil. Manual selection already allowed banned records.

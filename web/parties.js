@@ -135,7 +135,8 @@ export function searchParty(party, query, regionNames = {}) {
   const tokens = normalizeSearch(query).split(" ").filter(Boolean);
   if (!tokens.length) return true;
   const values = [party.nativeName, party.englishName, party.transliteration, party.abbreviation, party.englishAbbreviation, ...array(party.aliases), ...array(party.formerNames),
-    ...array(party.regions).flatMap(code => [code, regionNames[code]])]
+    party.ppdb?.id, party.ppdb?.name, party.ppdb?.native, party.ppdb?.literal, party.ppdb?.acronym,
+    ...array(party.ppdb?.territories), ...array(party.regions).flatMap(code => [code, regionNames[code]])]
     .filter((value) => typeof value === "string").map(normalizeSearch);
   const initials = values.map((value) => value.split(" ").map((word) => word[0]).join(""));
   return tokens.every((token) => values.some((name) => name.includes(token)) || initials.includes(token));
@@ -477,7 +478,10 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Last documented contact", contact ? [contact.date + " · " + contact.type, sourceLink(contact.url, "Source")] : null);
   add("Relationships", array(party.relationships).map((event) => sourceLink(event?.url, [event.date, event.type, ...array(event.parties).filter((id) => id !== party.id).map((id) => partyName(parties.find((item) => item.id === id) ?? { id }))].filter(Boolean).join(" · "))));
   const reportedWebsite = array(party.sources).some(s => s?.label?.startsWith("Wikidata (CC0) ·") && s.label.includes("website"));
-  add("Website", sourceLink(party.website, reportedWebsite ? "Website listed on Wikidata" : "Official site"));
+  const siteLabel = party.website?.includes("web.archive.org/") ? "Archived website"
+    : party.ppdb?.website === party.website ? "Website listed by PPDB"
+    : reportedWebsite ? "Website listed on Wikidata" : "Official site";
+  add("Website", sourceLink(party.website, siteLabel));
   add("Party color", party.color);
   add("Color reference", party.colorSource);
   const artwork = preferredLogo(party);
@@ -490,6 +494,30 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Sources", sources);
   add("Source notes", array(party.sourceNotes).join(" · "));
   add("Notes", party.notes);
+  const profile = party.ppdb;
+  if (profile) {
+    add("PPDB record", [profile.id, profile.lastEdited, ...profile.territories].filter(Boolean).join(" · "));
+    add("PPDB status", profile.status);
+    add("Organization", profile.types?.join(" · "));
+    add("Local names", profile.native?.split("\n").join(" · "));
+    add("Literal name", profile.literal);
+    add("Former names (PPDB)", profile.formerNames);
+    add("Established", profile.established);
+    add("Periods", profile.periods?.map(period => [period.established, period.dissolved].filter(Boolean).join(" – ")).join(" · "));
+    add("Registered", profile.registered);
+    add("Delegalised", profile.delegalised);
+    add("Dissolution (PPDB)", profile.dissolved);
+    add("Leadership (PPDB)", profile.leadership?.replaceAll("\n", " "));
+    add("Labels (PPDB)", profile.labels?.join(" · "));
+    add("Alliances", profile.alliances?.join(" · "));
+    add("Seats (PPDB)", Object.entries(profile.seats ?? {}).map(([name, count]) => name + " " + count).join(" · "));
+    add("Archived site", sourceLink(profile.archive, "Website archive"));
+    if (profile.website !== party.website) add("PPDB website", sourceLink(profile.website, "Listed site"));
+    if (profile.artUrl !== party.logoSource) add("PPDB artwork", sourceLink(profile.artUrl, "Original image"));
+    add("Past artwork", array(profile.formerLogos).map((url, i) => sourceLink(url, "Logo " + (i + 1))));
+    add("Social accounts", Object.entries(profile.socials ?? {}).map(([name, url]) => sourceLink(url, name)));
+    add("PPDB references", array(profile.references).map(url => webAddress(url) && sourceLink(url, new URL(url).hostname)));
+  }
   return details;
 }
 
@@ -810,7 +838,7 @@ export function createPartyPanel(root, actions) {
   root.classList.add("pm-party-panel");
 
   function emptyFilters() {
-    return { query: "", ideology: "", legal: "", affiliation: "", left: false, restrictions: false, favorites: false, scope: "", role: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
+    return { query: "", ideology: "", legal: "", affiliation: "", left: false, restrictions: false, ppdb: false, favorites: false, scope: "", role: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
   }
 
   function displayEditor(id) {
@@ -847,6 +875,7 @@ export function createPartyPanel(root, actions) {
     if (!searchParty(party, filters.query, state.regionNames)) return false;
     if (filters.left && !isCommunistOrSocialist(party)) return false;
     if (filters.restrictions && !party.restriction) return false;
+    if (filters.ppdb && !party.ppdb) return false;
     if (filters.favorites && !state.favorites.includes(party.id)) return false;
     if (filters.scope === "focus" && !regionalFocus(party)) return false;
     if (filters.scope === "national" && array(party.regions).length > 0) return false;
@@ -989,7 +1018,7 @@ export function createPartyPanel(root, actions) {
           data: { regionalScope: regionInfo.codes.join(",") },
           title: `Applies only to ${regionInfo.full}`,
         }, `Regional · ${regionInfo.short}`));
-      } else if (party.worldwide === true || String(party.country || "").toUpperCase() === "INT") {
+      } else if (partyCanBeSelected(party) && (party.worldwide === true || String(party.country || "").toUpperCase() === "INT")) {
         tags.push(el("span", {
           className: "pm-party-tag is-regional",
           title: "International organization selectable in any country or territory worldwide",
@@ -1130,6 +1159,7 @@ export function createPartyPanel(root, actions) {
     }
     return el("div", { className: "pm-party-chips" }, ...scopeButtons, ...roleButtons,
       (filters.restrictions || eligible.some(party => party.restriction)) && chip("restrictions", "Ban history"),
+      databaseOpen && chip("ppdb", "PPDB"),
       chip("favorites", "Favorites"));
   }
 

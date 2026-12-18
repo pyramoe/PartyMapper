@@ -23,6 +23,7 @@ const runtimeFiles = [
   'transnational-parties.json',
   'logo-index.json',
   'review.json',
+  'ppdb.json',
 ];
 const versionHash = crypto.createHash('sha256');
 for (const file of runtimeFiles) {
@@ -65,7 +66,8 @@ fs.writeFileSync(path.join(dist, 'web', 'index.html'), stampedHtml, 'utf8');
 // 3. Copy only logo files actually referenced by logo-index.json (keeps deploy lean and fast)
 const logoIndex = JSON.parse(fs.readFileSync(path.join(root, 'data', 'logo-index.json'), 'utf8'));
 const referenced = new Set();
-for (const entry of Object.values(logoIndex)) {
+const ppdb = JSON.parse(fs.readFileSync(path.join(root, 'data', 'ppdb.json'), 'utf8'));
+for (const entry of [...Object.values(logoIndex), ...ppdb]) {
   if (!entry || typeof entry !== 'object') continue;
   for (const field of ['logo', 'mapLogo', 'mapLogoBase']) {
     const val = entry[field];
