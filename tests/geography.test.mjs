@@ -297,17 +297,45 @@ test('North America geography covers US (50 states + DC), Canada (13 provinces/t
   }
 });
 
-test('Iraq stops at the Gulf coast and both regions share one continuous border', () => {
-  const iraq = countryForTerritory(geography,'IQ');
-  const [federal,kurdistan] = ['IQ-0','IQ-KR'].map(id=>iraq.regions.find(r=>r.id===id));
-  function contains(unit,x,y) {
-    const [p] = unit.paths;
-    let inside = false;
+function contains(unit,x,y) {
+  let inside = false;
+  for (const p of unit.paths) {
     for (let i=0,j=p.length-2; i<p.length; j=i,i+=2) {
       if ((p[i+1]>y) !== (p[j+1]>y) && x < p[i]+(y-p[i+1])*(p[j]-p[i])/(p[j+1]-p[i+1])) inside = !inside;
     }
-    return inside;
   }
+  return inside;
+}
+
+function checkMergedOutline(country) {
+  const units = country.regions.map(r=>({...r,partyId:'same'}));
+  const { boundaries, joins } = regionBoundaries(country,units,{lines:'picks'});
+  const edge = (a,b) => [String(a),String(b)].sort().join('|');
+  const outer = [];
+  for (const path of country.paths) {
+    for (let i=0; i<path.length; i+=2) {
+      const j = (i+2)%path.length;
+      outer.push(edge(path.slice(i,i+2),path.slice(j,j+2)));
+    }
+  }
+  assert.deepEqual(boundaries.map(({from,to})=>edge(from,to)).sort(),outer.sort());
+  assert.ok(joins.length>0);
+}
+
+test('Iran shares regional borders, includes Ardabil and encloses Fars without overlap', () => {
+  const iran = countryForTerritory(geography,'IR');
+  checkMergedOutline(iran);
+  for (const [town,x,y,expected] of [
+    ['Ardabil',48.29,38.25,'IR-AZ'], ['Tabriz',46.29,38.08,'IR-AZ'],
+    ['Urmia',45.07,37.55,'IR-KR'], ['Khorramabad',48.36,33.49,'IR-LO'],
+    ['Shiraz',52.54,29.61,'IR-FA'], ['Gorgan',54.44,36.84,'IR-GO'],
+    ['Tehran',51.39,35.69,'IR-0'], ['Qeshm',55.8,26.8,'IR-0'],
+  ]) assert.deepEqual(iran.regions.filter(r=>contains(r,x,y)).map(r=>r.id),[expected],town);
+});
+
+test('Iraq stops at the Gulf coast and both regions share one continuous border', () => {
+  const iraq = countryForTerritory(geography,'IQ');
+  const [federal,kurdistan] = ['IQ-0','IQ-KR'].map(id=>iraq.regions.find(r=>r.id===id));
   for (const unit of [iraq,federal]) {
     assert.ok(contains(unit,48.47,29.97),'Al-Faw peninsula');
     assert.ok(!contains(unit,48.60,29.80),'open Gulf');
@@ -321,15 +349,5 @@ test('Iraq stops at the Gulf coast and both regions share one continuous border'
     ['Kirkuk',44.39,35.47,federal], ['Mosul',43.13,36.34,federal], ['Baghdad',44.37,33.31,federal],
   ]) assert.deepEqual(iraq.regions.filter(r=>contains(r,x,y)).map(r=>r.id),[expected.id],town);
 
-  const units = iraq.regions.map(r=>({...r,partyId:'same'}));
-  const { boundaries, joins } = regionBoundaries(iraq,units,{lines:'picks'});
-  const [path] = iraq.paths;
-  const edge = (a,b) => [String(a),String(b)].sort().join('|');
-  const outer = [];
-  for (let i=0; i<path.length; i+=2) {
-    const j = (i+2)%path.length;
-    outer.push(edge(path.slice(i,i+2),path.slice(j,j+2)));
-  }
-  assert.deepEqual(boundaries.map(({from,to})=>edge(from,to)).sort(),outer.sort());
-  assert.ok(joins.length>0);
+  checkMergedOutline(iraq);
 });

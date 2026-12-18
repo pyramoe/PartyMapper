@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-18 Iran regional borders
+
+Rebuilt Iran with `node scripts/build-geography.mjs --iran admin1_10m.geojson` using the pinned Natural Earth admin1_10m source. English province names restore Ardabil to IR-AZ. The six regions reuse shared inland dividers and the existing national perimeter. Checked before and after renderings, tested eight locations and verified that merging all picks leaves only the national outline. Small islands remain limited to the national map's resolution.
+
 ## 2026-12-18 Single-region map picker
 
 In National mode, the party panel can temporarily outline the selected country's regions for a click or keyboard selection. Escape or Cancel region pick closes the picker. The chosen region stays highlighted while editing. Preview paths are excluded from exports and leave saved selections untouched. Browser coverage exercises cancellation and a Catalonia override with Spain's default preserved.

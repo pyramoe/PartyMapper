@@ -419,6 +419,104 @@ function australianRegions(admin1) {
   }).sort((a,b) => a.id.localeCompare(b.id));
 }
 
+function iranRegions(features, paths) {
+  const groups = [
+    ['IR-0', 'Rest of Iran', []],
+    ['IR-KR', 'Iranian Kurdistan', ['Kurdistan','Kermanshah','West Azerbaijan','Ilam']],
+    ['IR-AZ', 'Iranian Azerbaijan', ['East Azerbaijan','Ardabil','Zanjan']],
+    ['IR-LO', 'Lorestan', ['Lorestan']],
+    ['IR-GO', 'Golestan (Turkmensahra)', ['Golestan']],
+    ['IR-FA', 'Fars', ['Fars']],
+  ];
+  // Keep only province edges shared by two different selection regions.
+  const edges = new Map(), borders = new Map();
+  for (const feature of features) {
+    if (feature.properties.iso_a2 !== 'IR') continue;
+    const owner = Math.max(0, groups.findIndex(([,,names]) => names.includes(feature.properties.name_en)));
+    for (const ring of featureRings(feature)) {
+      for (let i=1; i<ring.length; i++) {
+        const a = ring[i-1], b = ring[i];
+        const other = edges.get(b+'|'+a);
+        if (other === undefined) edges.set(a+'|'+b,owner);
+        else if (owner !== other) {
+          const key = [owner,other].sort().join('');
+          if (!borders.has(key)) borders.set(key,new Map());
+          if (owner < other) borders.get(key).set(String(a),b);
+          else borders.get(key).set(String(b),a);
+        }
+      }
+    }
+  }
+
+  // Simplify each continuous divider once, retaining all three-way junctions.
+  const arcs = groups.map(() => []);
+  for (const [pair, next] of borders) {
+    const ends = new Set([...next.values()].map(String));
+    const starts = [...next.keys()].filter(a => !ends.has(a));
+    if (!starts.length) starts.push(next.keys().next().value); // enclosed Fars
+    for (const start of starts) {
+      const line = [start.split(',').map(Number)];
+      let key = start;
+      while (next.has(key)) {
+        const point = next.get(key);
+        next.delete(key);
+        line.push(point);
+        key = String(point);
+      }
+      const arc = simplify(line,0.012).map(p => p.map(rounded));
+      arcs[pair[0]].push(arc);
+      arcs[pair[1]].push(arc.toReversed());
+    }
+    if (next.size) throw new Error('Untraced Iranian border '+pair);
+  }
+
+  // Open ends meet the lower-resolution national outline. Snap both sides
+  // to the same vertex and follow the mainland clockwise between junctions.
+  const [main,...islands] = paths.toSorted((a,b) => b.length-a.length);
+  const coast = Array.from({length:main.length/2},(_,i) => main.slice(i*2,i*2+2));
+  const nearest = ([x,y]) => {
+    const distances = coast.map(([u,v]) => (x-u)**2+(y-v)**2);
+    const distance = Math.min(...distances);
+    if (distance > 0.15**2) throw new Error('Unmatched inland junction in Iran');
+    return distances.indexOf(distance);
+  };
+  return groups.map(([id,name],index) => {
+    const lines = arcs[index];
+    if (!lines.length) throw new Error('Missing Iranian region '+id);
+    const starts = new Map(lines.map(line => [String(line[0]),line]));
+    const ends = new Set(lines.map(line => String(line.at(-1))));
+    const entries = lines.filter(line => !ends.has(String(line[0])));
+    for (const line of lines) {
+      if (starts.has(String(line.at(-1)))) continue;
+      const from = nearest(line.at(-1));
+      const steps = i => (i-from+coast.length)%coast.length;
+      const entry = entries.toSorted((a,b) => steps(nearest(a[0]))-steps(nearest(b[0])))[0];
+      const to = nearest(entry[0]);
+      line.pop();
+      line.push(...coast.concat(coast).slice(from,from+steps(to)+1));
+      entry[0] = coast[to];
+    }
+    starts.clear();
+    for (const line of lines) starts.set(String(line[0]),line);
+    const rings = [];
+    while (starts.size) {
+      const start = starts.keys().next().value;
+      let key = start;
+      const ring = [];
+      do {
+        const line = starts.get(key);
+        if (!line) throw new Error('Broken Iranian boundary '+id);
+        starts.delete(key);
+        ring.push(...line.slice(0,-1));
+        key = String(line.at(-1));
+      } while (key !== start);
+      rings.push(ring.flat());
+    }
+    if (index === 0) rings.push(...islands);
+    return {id,name,paths:rings,label:centroid(rings)};
+  });
+}
+
 function buildIraq(raw, countries) {
   // OSM R5392650 plus Akre, Bardarash, Shekhan and Kifri, excluding Makhmur.
   const osmById = Object.fromEntries(raw.osm_iq_krg.map(x => ['R' + x.osm_id, x.geojson]));
@@ -1607,24 +1705,14 @@ function buildGeography(raw) {
 
   // Iran (IR) — 6 minimal regions: Rest of Iran (IR-0), Iranian Kurdistan (IR-KR), Iranian Azerbaijan (IR-AZ), Lorestan (IR-LO), Golestan / Turkmensahra (IR-GO), Fars (IR-FA)
   const irShape = byCode(raw.countries, 'ISO_A2_EH', 'IR');
-  const irFeats = admin10Features.filter(f => f.properties.iso_a2 === 'IR' && f.properties.iso_3166_2 && !f.properties.iso_3166_2.includes('~'));
-  const irKrRe = /kordest|kurdist|kermansh|west az[ae]r|ilam/i;
-  const irAzRe = /east az[ae]r|ardabil|zanjan/i;
-  const irRegions = buildGroupedRegions(irFeats, [
-    { id: 'IR-0', name: 'Rest of Iran', rest: true },
-    { id: 'IR-KR', name: 'Iranian Kurdistan', match: f => irKrRe.test(f.properties.name || '') },
-    { id: 'IR-AZ', name: 'Iranian Azerbaijan', match: f => irAzRe.test(f.properties.name || '') },
-    { id: 'IR-LO', name: 'Lorestan', match: f => /lorest/i.test(f.properties.name || '') },
-    { id: 'IR-GO', name: 'Golestan (Turkmensahra)', match: f => /golest/i.test(f.properties.name || '') },
-    { id: 'IR-FA', name: 'Fars', match: f => /^fars$/i.test((f.properties.name || '').trim()) },
-  ], { window: worldWindow, tolerance: 0.02 });
+  const irPaths = packRings(featureRings(irShape), worldWindow, 0.02);
   countries.push({
     id: 'IR',
     name: 'Iran',
     continent: 'AS',
-    paths: packRings(featureRings(irShape), worldWindow, 0.02),
+    paths: irPaths,
     label: [53.69, 32.43],
-    regions: irRegions,
+    regions: iranRegions(admin10Features,irPaths),
   });
 
   countries.splice(iraqIndex, 0, buildIraq(raw, countries));
@@ -2075,7 +2163,16 @@ function nutsRegions(id, reader) {
   });
 }
 
-// Refresh from cached admin1, nuts1, nuts2 and nuts3 files in that order.
+if (process.argv[2] === '--iran') {
+  const file = new URL('../data/geography.json',import.meta.url);
+  const geography = JSON.parse(await readFile(file,'utf8'));
+  const admin = JSON.parse(await readFile(process.argv[3],'utf8'));
+  const iran = geography.countries.find(c => c.id === 'IR');
+  iran.regions = iranRegions(admin.features,iran.paths);
+  await writeFile(file,JSON.stringify(geography)+'\n');
+  process.exit(0);
+}
+
 if (process.argv[2] === '--iraq') {
   const file = new URL('../data/geography.json',import.meta.url);
   const geography = JSON.parse(await readFile(file,'utf8'));
@@ -2087,6 +2184,7 @@ if (process.argv[2] === '--iraq') {
   process.exit(0);
 }
 
+// Refresh from cached admin1, nuts1, nuts2 and nuts3 files in that order.
 if (process.argv[2] === '--complete-regions') {
   const file = new URL('../data/geography.json',import.meta.url);
   const geography = JSON.parse(await readFile(file,'utf8'));
