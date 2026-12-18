@@ -623,7 +623,15 @@ try {
   await persisted(saved => current(saved).selections.ES === 'es-pce');
   assert.equal(await run(() => document.querySelector('.pm-party-selection strong').textContent), 'Partido Comunista de España');
 
-  await change('#region-picker', 'ES-CT');
+  await click('#pick-region');
+  assert.ok(await query('.region-preview [data-territory="ES-GA"]'));
+  await click('#pick-region');
+  assert.equal(await query('.region-preview'), false);
+  await click('#pick-region');
+  await click('.region-preview [data-territory="ES-CT"]');
+  assert.equal(await run(() => document.getElementById('region-picker').value), 'ES-CT');
+  assert.equal(await run(() => document.querySelectorAll('.region-preview[data-export-ignore] path').length), 1);
+  assert.ok(await query('#map-canvas [data-territory="ES"][data-party="es-pce"]'));
   assert.match(await run(() => document.querySelector('.pm-party-selection').textContent), /Inherited selection/);
   await change('input[aria-label="Search parties"]', 'Candidatura', 'input');
   await click('[data-party-choice="es-cup"]');

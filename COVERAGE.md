@@ -1,5 +1,7 @@
 # Party data coverage
 
+National mode's map picker uses the same selectable regions as the party panel. Merged areas remain a single choice. Countries without mapped subdivisions have no region picker on the map. Separate ballots remain independent. No geography, party eligibility or source data changed.
+
 Iraq uses the [Natural Earth 5.1.2 land outline](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_admin_0_countries.geojson) along the Persian Gulf and international borders. The inland divider uses [OpenStreetMap contributors’ data](https://www.openstreetmap.org/copyright) under the ODbL. It retains [the Kurdistan Region](https://www.openstreetmap.org/relation/5392650) plus Akre, Bardarash, Shekhan and Kifri, excluding Makhmur. This simplified district grouping does not resolve disputed areas or show current lines of control. Party eligibility and saved selection IDs are unchanged.
 
 The shared map renderer now protects fine lettering and multicolor details. Visual checks covered eight Egyptian logos, including Al-Wasat and SPAP. Other logos have not all been inspected individually. Small lettering remains limited by source resolution and marker size. No source artwork or attribution changed.

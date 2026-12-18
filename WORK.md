@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-18 Single-region map picker
+
+In National mode, the party panel can temporarily outline the selected country's regions for a click or keyboard selection. Escape or Cancel region pick closes the picker. The chosen region stays highlighted while editing. Preview paths are excluded from exports and leave saved selections untouched. Browser coverage exercises cancellation and a Catalonia override with Spain's default preserved.
+
 ## 2026-12-18 Iraq coastline and Kurdistan Region
 
 Rebuilt only Iraq with `node scripts/build-geography.mjs --iraq countries.geojson osm_iq_krg.json` using the countries and osm_iq_krg URLs recorded in data/geography.json. The national outline uses Natural Earth coastal and neighboring border vertices. The two regions reuse the same inland OpenStreetMap boundary in opposite directions. A side-by-side rendering showed the offshore wedge and mismatched seams were gone. Regression checks cover the Gulf, 13 towns and the combined outline. District-level coverage remains approximate in disputed areas.

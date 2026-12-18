@@ -853,6 +853,21 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         }
       }
     }
+    // Keep temporary region boundaries out of assignments, marker layout and exports.
+    if (args.regionPreview?.length) {
+      const overlay = svgNode('g', { 'data-export-ignore': true, class: 'region-preview' });
+      for (const region of args.regionPreview) {
+        const path = svgNode('path', {
+          d: pathData(region.paths, projectFor(region)), 'fill-rule': 'evenodd',
+          'vector-effect': 'non-scaling-stroke',
+          ...(args.pickingRegion ? {
+            'data-territory': region.id, role: 'button', tabindex: 0, 'aria-label': region.name,
+          } : { 'pointer-events': 'none', 'aria-hidden': true }),
+        });
+        overlay.append(path);
+      }
+      cameraLayer.append(overlay);
+    }
     if (rows.length) addExportLegend(svg,rows,frame,settings,font,ink);
     // Measure rendered text and logos together, including per-party scale and offsets.
     for (const marker of labels) {

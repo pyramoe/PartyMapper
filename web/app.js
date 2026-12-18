@@ -1156,7 +1156,7 @@ function openContextMenu(event, id) {
   menu.style.top = Math.max(8, top) + 'px';
 }
 
-function render(redrawPanel = true) {
+function render(redrawPanel = true, pickingRegion = false) {
   const current = config();
   document.documentElement.dataset.theme = state.theme;
   $('maps').replaceChildren(...state.maps.map(item => new Option(item.name, item.id, false, item.id === current.id)));
@@ -1189,7 +1189,15 @@ function render(redrawPanel = true) {
   const selected = territories.get(activeTerritory);
   const mapActiveId = isRegion(selected) && !visible.some(unit => unit.selectionId === activeTerritory)
     ? selected.country : activeTerritory;
-  map.render({ config: current, parties: catalog.parties, activeId: mapActiveId });
+  const picker = $('pick-region');
+  const regions = current.mode === 'national' && selected && !databaseMode && !isSeparateTerritory(selected)
+    ? regularRegions(countryFor(selected)) : [];
+  picker.hidden = !regions.length;
+  picker.setAttribute('aria-pressed', String(pickingRegion));
+  picker.textContent = pickingRegion ? 'Cancel region pick' : 'Pick a region on the map';
+  const regionPreview = pickingRegion ? regions : regions.filter(region => region.id === activeTerritory);
+  map.render({ config: current, parties: catalog.parties, activeId: regionPreview.length ? activeTerritory : mapActiveId,
+    regionPreview, pickingRegion });
   if (redrawPanel) renderPanel();
 }
 
@@ -1577,11 +1585,13 @@ function bindEvents() {
       pickRandomPartyForActive();
     } else if (event.key === 'Escape') {
       closeContextMenu();
-      if (databaseMode) { databaseMode = false; render(); }
+      if ($('pick-region').getAttribute('aria-pressed') === 'true') render();
+      else if (databaseMode) { databaseMode = false; render(); }
       else if (activeTerritory) { activeTerritory = null; render(); }
     }
   });
   $('parent-country').onclick = () => openTerritory(territories.get(activeTerritory)?.country);
+  $('pick-region').onclick = () => render(false, $('pick-region').getAttribute('aria-pressed') !== 'true');
   $('region-picker').onchange = event => openTerritory(event.target.value);
   $('country-mode').onchange = event => {
     const country = territories.get(activeTerritory)?.country;

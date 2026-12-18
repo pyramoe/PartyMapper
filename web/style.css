@@ -447,6 +447,23 @@ input[type=checkbox] { accent-color: var(--accent); }
 .map-canvas svg [data-territory] .territory-shape {
   transition: filter 120ms ease, opacity 120ms ease;
 }
+.region-preview path {
+  fill: var(--accent);
+  fill-opacity: .16;
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 1px white);
+}
+.region-preview [data-territory] {
+  cursor: crosshair;
+  fill-opacity: .03;
+  stroke-width: 1;
+}
+.region-preview [data-territory]:is(:hover, :focus-visible) {
+  fill-opacity: .32;
+  stroke-width: 2;
+}
 .map-canvas svg [data-territory]:hover .territory-shape {
   filter: brightness(0.95) saturate(1.08);
 }
