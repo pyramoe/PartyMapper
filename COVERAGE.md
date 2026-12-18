@@ -2,9 +2,17 @@
 
 ## Party profiles and artwork, 18 December 2026
 
-Of 7,859 core records, 5,449 display artwork after shared logos and PPDB overrides. The [remaining 2,410 IDs](data/catalog-coverage.json) include 2,024 active records. This audit excludes review-only and directory-only candidates. It measures whether the app selects an image. It cannot certify that every existing image is current or correctly attributed.
+Of 7,859 core records, 5,510 display artwork after shared logos and PPDB overrides. The [remaining 2,349 IDs](data/catalog-coverage.json) include 1,969 active records. This audit excludes review-only and directory-only candidates. It measures whether the app selects an image. It cannot certify that every existing image is current or correctly attributed.
 
-Among 7,137 active records, 807 lack founding dates, 3,010 lack websites, 315 lack ideology lists, 509 lack positions and 82 lack source links before PPDB enrichment. Wikipedia and Wikidata revisions are linked in individual profiles. Website links may be stale. Political labels reflect the cited articles. Neither establishes current activity.
+Among 7,137 active records, 806 lack founding dates, 3,008 lack websites, 304 lack ideology lists, 509 lack positions and 75 lack source links before PPDB enrichment. Wikipedia and Wikidata revisions are linked in individual profiles. Website links may be stale. Political labels reflect the cited articles. Neither establishes current activity.
+
+### Electoral registers and ballot results
+
+The [Kenyan party register](https://orpp.or.ke/wp-content/uploads/2025/08/Fully-registered-political-parties-November-2026.pdf) supplies certificate details for 44 records and 28 symbols. Dates refer to certificate issuance. The [Dominican electoral directory](https://jce.gob.do/DesktopModules/Bring2mind/DMX/Download.aspx?Command=Core_Download&EntryId=27328&PortalId=1&TabId=657&language=es-ES) supplies 16 historical logos, and [Aruba's certified results](https://www.gobierno.aw/en/certification-election-results-2024) supply six. Reuse terms for these 50 images remain unverified. Eleven further images from Wikimedia have individual license records. No activity status was inferred from a symbol or election result.
+
+The [Philippine ballot list](https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf) identifies 59 matched groups. The [dated results table](https://en.wikipedia.org/w/index.php?oldid=1388341136) uses 39,611,775 valid votes after disqualifications and includes the [October proclamations](https://www.pna.gov.ph/index.php/articles/1260124). The matched groups account for all 64 party-list seats. The [South African national ballot](https://results.elections.org.za/home/NPEPublicReports/1334/National%20Ballot/Results%20Report/National.pdf) supplies vote totals for 34 parties. Neither set includes all unsuccessful lists.
+
+The [Bermuda registry](https://elections.gov.bm/results/GE-2025-01) and [OAS island council report](https://www.eerstekamer.nl/overig/20230925/bijlage_20_island_council_and/document#page=27) include votes for lists or independents outside the catalog. Historical council seats and current representation are separate. Bonaire's current caucus breakdown still needs review. Boneiru Awor could not be matched to the 2023 results.
 
 The [logo index](data/logo-index.json) distinguishes the earlier 27 Commons images from 38 additional organization-site images covering 56 records. Website artwork has source URLs and hashes. Reuse terms remain unverified. The International Communist Current and 18 territorial sections use the same mark found on nine language editions. A site icon can differ from a registered ballot symbol. Some listed domains returned unrelated material, including es-dn and mx-pos. Their website links need review before reuse.
 

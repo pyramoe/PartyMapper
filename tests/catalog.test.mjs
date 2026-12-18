@@ -30,6 +30,29 @@ test('Sint Maarten August 2024 results reconcile with the final count', () => {
   }
 });
 
+test('vote shares use the denominator for the relevant ballot, including unlisted parties', () => {
+  for (const [country, date, valid, seats, filter] of [
+    ['AW', '2024-12-06', 55487, 21],
+    ['BM', '2025-02-18', 24779, 36],
+    ['PH', '2025-05-12', 39611775, 64, /party-list/i],
+    ['ZA', '2024-05-29', 16077342, 400],
+    ['BQ', '2023-03-15', 10232, 9, /Bonaire/],
+    ['BQ', '2023-03-15', 1040, 5, /Saba/],
+    ['BQ', '2023-03-15', 1759, 5, /Sint Eustatius/],
+  ]) {
+    const results = [...catalog.parties.values()].filter(p => p.country === country)
+      .flatMap(p => p.results ?? []).filter(r => r.date === date && (!filter || filter.test(r.election)));
+    assert.equal(results.reduce((sum, r) => sum + (r.seats ?? 0), 0), seats, country);
+    const votes = results.reduce((sum, r) => sum + r.votes, 0);
+    assert.ok(votes <= valid, country);
+    if (country === 'AW') assert.equal(votes, valid);
+    for (const r of results) {
+      assert.equal(r.voteShare, Math.round(10000 * r.votes / valid) / 100, r.election);
+      assert.match(r.source, /^https:\/\//);
+    }
+  }
+});
+
 test('supplements preserve scope, verification and distinct local identities', () => {
   const party = catalog.lookup;
   assert.equal(party('gb-gi-gsd'), party('gi-gsd'));

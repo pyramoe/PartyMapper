@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-18 Electoral register and party-list update
+
+Updated 181 distinct records. Added 61 local images from Kenya (28), the Dominican Republic (16), the Philippines (9), Aruba (6), Ireland and Türkiye (one each). Matched PDF rows to their embedded symbols and checked the rendered artwork. The index retains source URLs, PDF hashes, page references and local hashes. The Dominican UDC file was decoded from JPEG 2000 to PNG. Reuse terms for registry artwork remain unverified. The [coverage report](COVERAGE.md) lists the sources and remaining gaps.
+
+Updated results on 119 records. The Philippine party-list allocation includes later proclamations. South African votes come from the national ballot. The Aruba results sum to 55,487 votes and 21 seats. PPA has one direct seat, confirmed by Caribisch Netwerk, despite a zero in the official page's total column. Separated RED's Dutch and Papiamento names. Corrected Bermuda EMP to 116 votes out of 24,779.
+
+The OAS report gives the 2023 Bonaire election allocation as MPB 2, PDB 3, UPB 3 and M21 1. Kept current representation separate. Removed the unsupported 2023 FSP (3.88%) and Boneiru Awor (2.75%) results. FSP has a [documented 2019 result](https://www.verkiezingsuitslagen.nl/verkiezingen/detail/ER20190320). Recalculated percentages for each island independently. The catalog test checks valid-vote denominators and seat totals. The artwork audit still lists 2,349 records using initials.
+
 ## 2026-12-18 Organization websites and profile gaps
 
 Updated 499 profiles. Added search names to 290, refined 127 founding years to dates, filled 14 missing dates and added 41 political ranges, four ideology lists and 27 English Wikipedia links. Nineteen active records gained source links. Checked revised fields against linked article revisions, Wikidata claims and electoral or organization sources. Identification and historical results do not change activity status.
