@@ -451,3 +451,7 @@ These are reported source list counts, not a census of all parties.
 ## 18 December 2026 — International Communist Party labels
 
 All 25 records across the five organizations use publication initials after ICP. ICP-PC identifies Il Programma Comunista, ICP-LP Le Prolétaire, ICP-IPCI Il Partito Comunista Internazionale (Florence), ICP-IPC Il Partito Comunista and ICP-EC El Comunista. These are editorial labels. The unrelated Iraqi Communist Party retains ICP.
+
+## Regional coverage, 18 December 2026
+
+336 subdivisions. US includes all 50 states and DC, Australia has six states and two mainland territories, Germany 16 states, Czechia 14 regions and Spain 17 communities plus Ceuta and Melilla. Metropolitan France retains four finer party areas and Italy retains separate Trentino and South Tyrol. Italian regional parties formerly assigned to the entire north and centre now use Tuscany, Friuli-Venezia Giulia or Emilia-Romagna as applicable. Romagna is approximated by Emilia-Romagna. Two-region countries are unchanged. Other grouped areas including Philippine and Ethiopian regions remain incomplete.

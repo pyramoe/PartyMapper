@@ -1,5 +1,5 @@
 export const defaults = Object.freeze({
-  regionalLines: 'political', consolidate: false, background: '#10192b', sea: '#10192b', neutral: '#394f6b',
+  regionalLines: 'all', consolidate: false, background: '#10192b', sea: '#10192b', neutral: '#394f6b',
   border: '#91a7c2', borderWidth: 1, regionBorder: '#7089a7', regionBorderWidth: 0.7,
   logos: true, logoSize: 24, abbreviations: true, countryLabels: false,
   declutter: true,
@@ -11,27 +11,47 @@ export const defaults = Object.freeze({
 });
 
 export function newMap(name = 'Untitled map') {
-  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 3 };
+  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 4 };
 }
 
 export function migrateRegionSelections(map) {
   const version = Number.isInteger(map.regionSchema) ? map.regionSchema : 0;
-  if (version >= 3) return map;
+  if (version >= 4) return map;
+  // Switch the former default once. Keep maps explicitly limited to selection changes.
+  if (map.settings?.regionalLines === 'political') map.settings.regionalLines = 'all';
   const splits = [];
   if (version < 1) splits.push(['FR-NAQ', 'FR-64'], ['FR-OCC', 'FR-66']);
   if (version < 2) splits.push(['CH-0', 'CH-ZG']);
-  splits.push(['GB-ENG', 'GB-CON'], ['GB-ENG', 'GB-NE'], ['GB-ENG', 'GB-YKS']);
-  splits.push(['FR-GES', 'FR-6AE'], ['FR-PDL', 'FR-44'], ['IT-32', 'IT-BZ'], ['IT-32', 'IT-TN']);
+  if (version < 3) splits.push(['GB-ENG', 'GB-CON'], ['GB-ENG', 'GB-NE'], ['GB-ENG', 'GB-YKS']);
+  if (version < 3) splits.push(['FR-GES', 'FR-6AE'], ['FR-PDL', 'FR-44'], ['IT-32', 'IT-BZ'], ['IT-32', 'IT-TN']);
+  const retired = {
+    'US-0': 'AL AR AZ GA ID IL IN KS KY MO MS MT NC NM OH OK SD TN VA WA WI WY',
+    'US-IANE': 'IA NE',
+    'AU-0': 'NSW WA ACT',
+    'ES-0': 'RI CM MC CE ML',
+    'DE-0': 'BW BE HB HH HE MV NI NW RP SL ST',
+    'CZ-0': '20 32 41 52 53 63 64 71 72',
+    'FR-0': 'IDF CVL BFC NOR HDF',
+    'FR-SE': 'ARA PAC',
+    'IT-0': '21 42 25 34 36 45 52 55 57 62',
+    'IT-S': '65 67 72 75 77 78',
+  };
+  for (const [parent, codes] of Object.entries(retired)) {
+    for (const code of codes.split(' ')) splits.push([parent, parent.slice(0, 3) + code]);
+  }
   for (const [previous, added] of splits) {
     const scope = map.nationalScopes?.[previous.split('-')[0]];
     if (map.selections[previous]) map.selections[added] ??= map.selections[previous];
     if (map.styles?.[previous]) map.styles[added] ??= { ...map.styles[previous] };
     if (scope?.includes(previous) && !scope.includes(added)) scope.push(added);
   }
-  delete map.selections['IT-32'];
-  if (map.styles) delete map.styles['IT-32'];
-  if (map.nationalScopes?.IT) map.nationalScopes.IT = map.nationalScopes.IT.filter(id => id !== 'IT-32');
-  map.regionSchema = 3;
+  for (const id of ['IT-32', ...Object.keys(retired)]) {
+    delete map.selections[id];
+    if (map.styles) delete map.styles[id];
+    const country = id.slice(0, 2);
+    if (map.nationalScopes?.[country]) map.nationalScopes[country] = map.nationalScopes[country].filter(code => code !== id);
+  }
+  map.regionSchema = 4;
   return map;
 }
 

@@ -2497,3 +2497,7 @@ Verification passed for all 85 unit tests, the offline browser workflow and the 
 ## 18 December 2026 — ICP abbreviations
 
 Aligned the five international entries and 20 national sections with their logo initials. Party abbreviations and affiliation labels now agree. Previous codes including PCI-EC, IntCP and ICP-FI remain searchable aliases. IDs and evidence are unchanged.
+
+## 18 December 2026 — Regional borders
+
+Rebuilt seven countries using the pinned Natural Earth 50m admin1 and Eurostat NUTS 2024 sources. Run node scripts/build-geography.mjs --complete-regions admin1.tmp.json nuts1.tmp.json nuts2.tmp.json nuts3.tmp.json with the corresponding cached inputs. US mainland and Australian paths retain shared vertices. Schema 4 expands saved selections, styles and national scopes, preserving explicit child picks. All subdivisions is the default, including for maps using the former political default. Selection changes only remains unchanged. Political filtering can be reselected in settings.

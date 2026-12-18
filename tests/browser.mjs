@@ -442,7 +442,7 @@ try {
   assert.ok(!current(await persisted()).selections['DE-BY']);
   await click('#autofill-affiliation-apply');
   await click('#fill-apply');
-  const epp = current(await persisted(saved => current(saved).selections['DE-0'] === 'de-cdu'));
+  const epp = current(await persisted(saved => current(saved).selections['DE-BW'] === 'de-cdu'));
   assert.equal(epp.selections['DE-BY'], 'de-csu');
   assert.equal(epp.selections.FR, 'fr-lr');
   assert.ok(Object.values(epp.selections).every(id => !/^[a-z]{2,3}-eu-/.test(id)));
@@ -456,7 +456,7 @@ try {
   await click('#autofill-affiliation-apply');
   assert.ok(!await query('#fill-review [data-fill-target="DE-BY"]'));
   await click('#fill-apply');
-  const protectedMap = current(await persisted(saved => current(saved).selections['DE-0'] === 'de-cdu'));
+  const protectedMap = current(await persisted(saved => current(saved).selections['DE-BW'] === 'de-cdu'));
   assert.equal(protectedMap.selections['DE-BY'], 'de-volt');
   assert.ok(protectedMap.nationalScopes.DE.includes('DE-BY'));
   await click('#undo');
@@ -625,7 +625,7 @@ try {
   assert.deepEqual((await markerLayout()).visible, overviewLabels.visible);
   await run(() => {
     const svg = document.querySelector('#map-canvas svg');
-    const shape = svg.querySelector('[data-territory="ES-0"] .territory-shape').getBoundingClientRect();
+    const shape = svg.querySelector('[data-territory="ES-CM"] .territory-shape').getBoundingClientRect();
     for (let i = 0; i < 2; i++) svg.dispatchEvent(new WheelEvent('wheel', {
       clientX: shape.x + shape.width / 2, clientY: shape.y + shape.height / 2,
       deltaY: -350, bubbles: true, cancelable: true,
@@ -732,7 +732,7 @@ try {
   });
   const restored = await persisted(data => current(data).name === 'Portable map');
   assert.equal(current(restored).selections['ES-CT'], 'es-cup');
-  assert.equal(current(restored).selections['DE-0'], 'de-cdu');
+  assert.equal(current(restored).selections['DE-BW'], 'de-cdu');
   assert.equal(current(restored).selections['DE-BY'], 'de-csu');
   assert.equal(current(restored).selections.SI, undefined);
   assert.equal(restored.custom['de-eu-epp'], undefined);

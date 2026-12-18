@@ -40,19 +40,21 @@ test('regional focus includes lost national contests and non-electoral movements
   assert.ok(!signatures.get('GB-ENG').includes('gb-mk'));
 });
 
+const shared = (edges, a, b) => edges.some(e => e.owners.has(a) && e.owners.has(b));
+
 test('political lines use shared edges, retain different picks and protect disputed boundaries', () => {
   const country = geo.countries.find(c => c.id === 'FR');
-  const shared = (edges, a, b) => edges.some(e => e.owners.has(a) && e.owners.has(b));
+
   const result = (lines, units = country.regions) => regionBoundaries(country, units, { signatures, lines });
-  assert.ok(shared(result('political').joins, 'FR-GES', 'FR-0'));
+  assert.ok(shared(result('political').joins, 'FR-GES', 'FR-BFC'));
   assert.ok(shared(result('political').boundaries, 'FR-GES', 'FR-6AE'));
   assert.ok(shared(result('picks').joins, 'FR-GES', 'FR-6AE'));
   const picked = country.regions.map(r => ({ ...r, partyId: 'one' }));
   assert.ok(shared(result('all', picked).boundaries, 'FR-GES', 'FR-6AE'));
   picked.find(r => r.id === 'FR-6AE').partyId = 'two';
   assert.ok(shared(result('picks', picked).boundaries, 'FR-GES', 'FR-6AE'));
-  picked.find(r => r.id === 'FR-0').disputed = true;
-  assert.ok(shared(result('picks', picked).boundaries, 'FR-GES', 'FR-0'));
+  picked.find(r => r.id === 'FR-BFC').disputed = true;
+  assert.ok(shared(result('picks', picked).boundaries, 'FR-GES', 'FR-BFC'));
 });
 
 test('schema 3 expands saved scopes once without replacing explicit styles or selections', () => {
@@ -78,8 +80,31 @@ test('rebuilt subdivisions tile each national outline without missing or stray e
     return new Set(boundaries.filter(edge => edge.owners.size === 1)
       .map(edge => [edge.from.join(','), edge.to.join(',')].sort().join('|')));
   }
-  for (const id of ['FR', 'IT', 'GB']) {
+  for (const id of ['FR', 'IT', 'GB', 'DE', 'CZ', 'ES']) {
     const country = geo.countries.find(c => c.id === id);
     assert.deepEqual(outline(country.regions), outline([country]), id);
   }
+});
+
+test('complete regions show shared lines and migrate grouped picks once', () => {
+  const map = normalizeMap({ regionSchema: 3, settings: { regionalLines: 'political' },
+    selections: { 'US-IANE': 'one', 'US-NE': 'two', 'US-0': 'three' },
+    styles: { 'US-IANE': { color: '#113355' } }, nationalScopes: { US: ['US-IANE'] } });
+  assert.equal(map.settings.regionalLines, 'all');
+  assert.equal(map.selections['US-IA'], 'one');
+  assert.equal(map.selections['US-NE'], 'two');
+  assert.equal(map.selections['US-WY'], 'three');
+  assert.equal(map.selections['US-0'], undefined);
+  assert.deepEqual(map.nationalScopes.US, ['US-IA','US-NE']);
+  assert.equal(map.styles['US-NE'].color, '#113355');
+  for (const [id,count] of Object.entries({US:51,AU:8,DE:16,ES:19,FR:17,IT:21,CZ:14,AT:2})) {
+    const country = geo.countries.find(c => c.id === id);
+    assert.equal(new Set(country.regions.map(r => r.id)).size, count, id);
+    assert.ok(country.regions.every(r => r.paths.length), id);
+  }
+  const us = geo.countries.find(c => c.id === 'US');
+  const units = us.regions.map(r => ({ ...r, partyId: 'one' }));
+  const { boundaries } = regionBoundaries(us, units, { lines: map.settings.regionalLines });
+  assert.ok(shared(boundaries, 'US-IA', 'US-NE'));
+  assert.ok(shared(boundaries, 'US-DC', 'US-MD'));
 });
