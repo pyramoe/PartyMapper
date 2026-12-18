@@ -12040,6 +12040,12 @@
         "chamber": "House of Assembly of Barbados",
         "seats": 30,
         "checkedAt": "2026-12-03"
+      },
+      {
+        "chamber": "Senate of Barbados",
+        "seats": 12,
+        "checkedAt": "2026-12-18",
+        "url": "https://en.wikipedia.org/wiki/Senate_of_Barbados"
       }
     ],
     "results": [
@@ -12067,6 +12073,10 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q740420?oldid=2563870227",
         "retrievedAt": "2026-12-17T13:43:38.585Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · Senate of Barbados",
+        "url": "https://en.wikipedia.org/wiki/Senate_of_Barbados"
       }
     ],
     "status": "active",
@@ -12123,6 +12133,14 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q956182?oldid=2501944897",
         "retrievedAt": "2026-12-17T13:43:38.585Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · Senate of Barbados",
+        "url": "https://en.wikipedia.org/wiki/Senate_of_Barbados"
+      },
+      {
+        "label": "Nation News · opposition senators sworn in",
+        "url": "https://nationnews.com/2026/02/20/walters-goodridge-sworn-in-as-opposition-senators/"
       }
     ],
     "status": "active",
@@ -12133,7 +12151,15 @@
     "aliases": [
       "Dems"
     ],
-    "colorSource": "Wikipedia · Democratic Labour Party (Barbados)"
+    "colorSource": "Wikipedia · Democratic Labour Party (Barbados)",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Senate of Barbados",
+        "seats": 1,
+        "checkedAt": "2026-12-18",
+        "url": "https://en.wikipedia.org/wiki/Senate_of_Barbados"
+      }
+    ]
   },
   {
     "id": "bb-app",
@@ -24720,6 +24746,48 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "bb-fod",
+    "country": "BB",
+    "nativeName": "Friends of Democracy",
+    "englishName": "Friends of Democracy",
+    "abbreviation": "FOD",
+    "aliases": [],
+    "formerNames": [],
+    "founded": "",
+    "status": "active",
+    "position": "",
+    "ideologies": [],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "color": "#687989",
+    "secondaryColors": [],
+    "regions": [],
+    "qid": "",
+    "website": "",
+    "wikipedia": "https://en.wikipedia.org/wiki/Friends_of_Democracy",
+    "results": [],
+    "sources": [
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · Senate of Barbados",
+        "url": "https://en.wikipedia.org/wiki/Senate_of_Barbados"
+      },
+      {
+        "label": "Nation News · opposition senators sworn in",
+        "url": "https://nationnews.com/2026/02/20/walters-goodridge-sworn-in-as-opposition-senators/"
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "quality": "curated",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Senate of Barbados",
+        "seats": 1,
+        "checkedAt": "2026-12-18",
+        "url": "https://en.wikipedia.org/wiki/Senate_of_Barbados"
       }
     ]
   }

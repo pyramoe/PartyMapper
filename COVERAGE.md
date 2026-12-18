@@ -1,5 +1,13 @@
 # Party data coverage
 
+## National chamber additions, 18 December 2026
+
+The [Philippine 20th Congress](https://en.wikipedia.org/w/index.php?oldid=1392031510) accounts for 57 party lists and 64 House seats, including 48 newly catalogued lists. Replacement members count once. The lists are selectable nationally unless an existing scope applies.
+
+[Myanmar's election tables](https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election) identify 22 parties with 419 elected seats across both houses, including ten new entries. The [upper house summary](https://en.wikipedia.org/wiki/Amyotha_Hluttaw) lists four Naga seats. The election table gives one upper and four lower, so the catalog uses one upper pending verification. Military appointments and the independent seat are excluded. The USDP retains its combined count.
+
+[Community Strong Australia](https://www.communitystrong.org.au/) and [Friends of Democracy in Barbados](https://nationnews.com/2026/02/20/walters-goodridge-sworn-in-as-opposition-senators/) are included. Appointed senators count for representation. Profile details, local names, regional scope and artwork remain incomplete. The worldwide scan could miss unlinked parties, recent changes, coalition members and chambers lacking party breakdowns. No worldwide completeness claim is warranted.
+
 ## Map appearance, 18 December 2026
 
 Dark defaults leave party and geographic coverage unchanged. Existing workspaces retain their saved theme and map colors.

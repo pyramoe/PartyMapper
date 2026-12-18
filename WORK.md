@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 18 December 2026 — National chamber review
+
+Screened public chamber summaries from the [legislature directory](https://en.wikipedia.org/wiki/List_of_legislatures_by_country) against catalog names, aliases and article links. The directory includes subnational bodies. Only 295 of 340 pages returned linked group data, and a link match alone cannot establish current membership. Reviewed additions in PH, MM, AU and BB supply 60 new records. Added tests for Philippine seat totals and distinct parties sharing abbreviations. See COVERAGE.md for outstanding checks. Further work needs dated member lists for both houses worldwide, including unaffiliated caucus members' party identities.
+
 ## 18 December 2026 — Dark defaults
 
 Fresh workspaces start in dark mode. New maps use navy water and canvas, slate land and muted borders. The browser test checks the initial theme and rendered fills.
