@@ -1,3 +1,4 @@
+import { enrichFromPpdb, ppdbCandidate } from './ppdb.js';
 import { partySeats, pickMainGovernment, pickRankedForTerritory } from './autofill.js';
 import { EP_COLORS, POSITION_ORDER, positionKey, partyEpGroups, partyFill } from './party-colors.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
@@ -12,6 +13,7 @@ import { organizationAffiliation, retiredEuropartyAffiliation, transnationalPart
 const $ = id => document.getElementById(id);
 const selectionsHistory = new Map();
 const territories = new Map();
+const ppdb = new Map();
 const sortNames = new Intl.Collator('en', { sensitivity: 'base' });
 let geography, store, state, map, partyPanel, catalog, imported, curated, review, logos;
 let activeTerritory = null;
@@ -73,6 +75,10 @@ function rebuildCatalog() {
   const resolvedReview = review.filter(party => party.mergedInto || Object.hasOwn(state.overrides, party.id));
   const custom = Object.fromEntries(Object.entries(state.custom ?? {}).filter(([id]) => !retiredEuropartyAffiliation(id)));
   const merged = mergeCatalog([...imported, ...resolvedReview], curated, state.overrides, custom, logos);
+  for (const [id, row] of ppdb) {
+    const party = merged.parties.get(id);
+    if (party) merged.parties.set(id, enrichFromPpdb(party, row, state.overrides[id]));
+  }
   for (const [alias, id] of merged.aliases) merged.parties.set(alias, merged.parties.get(id));
   state.favorites = [...new Set(state.favorites.map(id => merged.aliases.get(id) ?? id))];
   catalog = merged;
@@ -332,7 +338,7 @@ function renderPanel() {
   $('party-panel').hidden = starting;
   const unique = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto || databaseMode);
   if (databaseMode) unique.push(...review.filter(party => !activeParty(party.id))
-    .map(party => ({ ...party, ...(logos[party.id] ?? {}) })));
+    .map(party => enrichFromPpdb({ ...party, ...(logos[party.id] ?? {}) }, ppdb.get(party.id))));
   if (!databaseMode && !item) {
     partyPanel.render({ territory: null, database: false, parties: [], favorites: [] });
     return;
@@ -700,13 +706,15 @@ function populateAutofillAffiliations() {
   const organizations = new Map();
   const selectable = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto && partyCanBeSelected(party));
   // Sharing a map identity across branches does not make a party an affiliation.
-  const worldwide = new Set(selectable.filter(party => party.status === 'active' &&
-    (party.country === 'INT' || party.worldwide)).map(transnationalPartyKey));
+  const worldwide = new Set(selectable.filter(party =>
+    party.country === 'INT' || party.worldwide).map(transnationalPartyKey));
   for (const party of selectable) {
     const active = party.status === 'active';
     const key = transnationalPartyKey(party);
     const affiliation = organizationAffiliation(key);
-    if ((active && (affiliation || worldwide.has(key))) || (affiliation && party.autofillMapCoverage === true)) {
+    // Worldwide records defer to local branches, including banned ones.
+    const banned = party.status === 'banned' || party.status === 'banned/exiled';
+    if (worldwide.has(key) || (affiliation && (active || banned || party.autofillMapCoverage === true))) {
       const value = affiliation ?? 'organization:' + key;
       const group = organizations.get(value) ?? { name: party.englishName || party.nativeName, parties: [] };
       group.name = affiliation || party.transnationalName || group.name;
@@ -1903,9 +1911,9 @@ async function start() {
     localData('/data/curated-left.json', []), localData('/data/logo-index.json', {}),
     localData('/data/review.json', []), localData('/data/territory-parties.json', []),
     localData('/data/north-america-parties.json', []), localData('/data/world-parties.json', []),
-    localData('/data/transnational-parties.json', []),
+    localData('/data/transnational-parties.json', []), localData('/data/ppdb.json', []),
   ]);
-  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational] = values;
+  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles] = values;
   geography = { ...geo, countries: [...geo.countries].sort((a, b) => sortNames.compare(a.name, b.name)) };
   store = database;
   state = store.state;
@@ -1920,6 +1928,11 @@ async function start() {
   curated.push(...transnationalRecords(transnational, [...imported, ...curated]));
   logos = localLogos.logos ?? localLogos;
   review = Array.isArray(candidates) ? candidates : candidates.parties ?? [];
+  for (const row of profiles) {
+    const candidate = ppdbCandidate(row);
+    ppdb.set(row.target || candidate.id, row);
+    if (!row.target) review.push(candidate);
+  }
   for (const country of geography.countries) {
     territories.set(country.id, { ...country, country: country.id });
     for (const region of country.regions ?? []) territories.set(region.id, { ...region, country: country.id });

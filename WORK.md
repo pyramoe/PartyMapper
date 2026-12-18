@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Banned branches, 18 December 2026
+
+Organization autofill now includes selectable banned branches and uses local records before worldwide fallbacks. Added browser coverage for all nine banned Hizb ut-Tahrir branches and a worldwide fallback in Brazil. Manual selection already allowed banned records.
+
 ## France, 18 December 2026
 
 The picker labels Ensemble pour la République (fr-epr) as a coalition and uses its [2024 campaign logo](https://commons.wikimedia.org/wiki/File:Ensemble_2024_B.png) credited to Parti Renaissance under CC0 on Commons. The manual logo manifest pins this choice. Renaissance (epm-fr-ren) keeps its party logo. Both still share yellow on the map.

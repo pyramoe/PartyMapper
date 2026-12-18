@@ -487,6 +487,15 @@ try {
   assert.equal(syrianBaath.selections.JO, 'jo-abpp');
   assert.equal(syrianBaath.selections.EG, undefined);
   await click('#undo');
+  await click('#open-autofill');
+  await change('#autofill-affiliation', 'HT / Hizb ut-Tahrir');
+  await click('#autofill-affiliation-apply');
+  const ht = current(await persisted(saved => current(saved).selections.US === 'us-ht'));
+  for (const code of ['AZ', 'CN', 'DE', 'GB', 'ID', 'IN', 'RU', 'TM', 'TR']) {
+    assert.equal(ht.selections[code], code.toLowerCase() + '-ht');
+  }
+  assert.equal(ht.selections.BR, 'int-hizb-ut-tahrir');
+  await click('#undo');
   for (const mode of ['main-gov', 'largest']) {
     await click('#open-autofill');
     await click('#autofill-' + mode);

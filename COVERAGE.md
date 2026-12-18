@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Worldwide selection, 18 December 2026
+
+Hizb ut-Tahrir can be mapped worldwide, including through banned local branches. Map availability does not establish legal status, local activity or electoral eligibility. Existing geographic limits still apply to national and regional parties.
+
 ## France, 18 December 2026
 
 The picker labels Ensemble pour la République (fr-epr) as a coalition and uses its [2024 campaign logo](https://commons.wikimedia.org/wiki/File:Ensemble_2024_B.png) credited to Parti Renaissance under CC0 on Commons. The manual logo manifest pins this choice. Renaissance (epm-fr-ren) keeps its party logo. Both still share yellow on the map.
