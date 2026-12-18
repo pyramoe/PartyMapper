@@ -14,7 +14,8 @@
       "United States Republican Party",
       "American Republican Party",
       "US Republican Party",
-      "The Republicans"
+      "The Republicans",
+      "Rep"
     ],
     "color": "#E81B23",
     "founded": "1854-03-20",
@@ -67,7 +68,7 @@
         "url": "https://en.wikipedia.org/wiki/Republican_Party_(United_States)"
       },
       {
-        "label": "Wikidata (CC0) · aliases · founded",
+        "label": "Wikidata (CC0) · aliases, founded",
         "url": "https://www.wikidata.org/wiki/Q29468?oldid=2576837705",
         "retrievedAt": "2026-12-17T13:43:30.716Z"
       }
@@ -1160,7 +1161,12 @@
       "IST / International Socialist Tendency"
     ],
     "website": "https://marx21us.org/",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Organization website",
+        "url": "https://marx21us.org/"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -1217,7 +1223,12 @@
       "CWI / Committee for a Workers' International"
     ],
     "website": "https://independentsocialistgroup.org/",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Organization website",
+        "url": "https://independentsocialistgroup.org/"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -1245,7 +1256,12 @@
       "ISL / International Socialist League"
     ],
     "website": "https://workersvoiceus.org/",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Organization website",
+        "url": "https://workersvoiceus.org/"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -1328,7 +1344,12 @@
       "ICT / Internationalist Communist Tendency"
     ],
     "website": "https://www.leftcom.org/",
-    "sources": [],
+    "sources": [
+      {
+        "label": "1919 · North American affiliates, February 2021",
+        "url": "https://www.leftcom.org/files/1919-Issue-no1.pdf#page=2"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
@@ -3414,7 +3435,12 @@
       "Separatism"
     ],
     "internationalAffiliations": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Elections Alberta · party name changes",
+        "url": "https://www.elections.ab.ca/political-participants/parties/"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -3436,7 +3462,12 @@
       "Conservatism"
     ],
     "internationalAffiliations": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Elections Alberta · party name changes",
+        "url": "https://www.elections.ab.ca/political-participants/parties/"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -3917,7 +3948,12 @@
       "Populism"
     ],
     "internationalAffiliations": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Elections PEI · registered parties",
+        "url": "https://www.electionspei.ca/provincial-election-by-elections/registered-political-parties"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -4201,7 +4237,12 @@
     "internationalAffiliations": [
       "ICT / Internationalist Communist Tendency"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "1919 · North American affiliates, February 2021",
+        "url": "https://www.leftcom.org/files/1919-Issue-no1.pdf#page=2"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
@@ -4448,7 +4489,12 @@
       "Libertarianism"
     ],
     "internationalAffiliations": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Elections Yukon · registration history",
+        "url": "https://electionsyukon.ca/sites/default/files/2024-06/2023_annual-revenue-return_0.pdf#page=31"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -4860,7 +4906,12 @@
       "Green politics"
     ],
     "internationalAffiliations": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Florida Division of Elections · November 2024 party list",
+        "url": "https://files.floridados.gov/media/708531/party-list-pdf-11-08-24.pdf#page=2"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -4913,7 +4964,12 @@
       "Populism"
     ],
     "internationalAffiliations": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Hawaii Office of Elections · 2024 parties",
+        "url": "https://elections.hawaii.gov/wp-content/uploads/Office-of-Elections-Political-Parties.pdf#page=1"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -5111,7 +5167,12 @@
       "Conservatism"
     ],
     "internationalAffiliations": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Michigan Secretary of State · November 2024 ballot access",
+        "url": "https://www.michigan.gov/sos/-/media/Project/Websites/sos/Elections/Candidate-information/Ballot-Access-Information-for-Presidential-Candidates.pdf?hash=A38AA85CC3F10FFEE5B6CC013334CCFC&rev=59f8c871c3514476b22a11a242968d4c#page=3"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -7714,7 +7775,8 @@
     "qid": "Q6972226",
     "website": "https://www.bvi.gov.vg/bios/honourable-marlon-penn-mha?width%3D90%2525%26height%3D90%2525%26inline%3Dtrue=",
     "aliases": [
-      "Partido Nacional Demócrata"
+      "Partido Nacional Demócrata",
+      "PDN"
     ],
     "colorSource": "Wikipedia · National Democratic Party (British Virgin Islands)"
   },
@@ -8790,8 +8852,10 @@
       {
         "election": "2024 Sint Maarten general election (August)",
         "date": "2024-08-19",
-        "voteShare": 16.51,
-        "seats": 3
+        "voteShare": 16.52,
+        "seats": 3,
+        "votes": 2262,
+        "source": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/National_Alliance_(Sint_Maarten)",
@@ -8799,6 +8863,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Alliance_(Sint_Maarten)"
+      },
+      {
+        "label": "Sint Maarten · final votes and seat allocation, August 2024",
+        "url": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
     "status": "active",
@@ -8834,8 +8902,10 @@
       {
         "election": "2024 Sint Maarten general election (August)",
         "date": "2024-08-19",
-        "voteShare": 16.25,
-        "seats": 3
+        "voteShare": 16.24,
+        "seats": 3,
+        "votes": 2224,
+        "source": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/Unified_Resilient_St._Maarten_Movement",
@@ -8847,6 +8917,10 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q124343902?oldid=2451651761"
+      },
+      {
+        "label": "Sint Maarten · final votes and seat allocation, August 2024",
+        "url": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
     "status": "active",
@@ -8883,8 +8957,10 @@
       {
         "election": "2024 Sint Maarten general election (August)",
         "date": "2024-08-19",
-        "voteShare": 15.1,
-        "seats": 3
+        "voteShare": 15.12,
+        "seats": 3,
+        "votes": 2071,
+        "source": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/Democratic_Party_(Sint_Maarten)",
@@ -8892,6 +8968,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Party_(Sint_Maarten)"
+      },
+      {
+        "label": "Sint Maarten · final votes and seat allocation, August 2024",
+        "url": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
     "status": "active",
@@ -8926,8 +9006,10 @@
       {
         "election": "2024 Sint Maarten general election (August)",
         "date": "2024-08-19",
-        "voteShare": 14.95,
-        "seats": 2
+        "voteShare": 14.92,
+        "seats": 2,
+        "votes": 2043,
+        "source": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/United_People%27s_Party_(Sint_Maarten)",
@@ -8935,6 +9017,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_People%27s_Party_(Sint_Maarten)"
+      },
+      {
+        "label": "Sint Maarten · final votes and seat allocation, August 2024",
+        "url": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
     "status": "active",
@@ -8971,8 +9057,10 @@
       {
         "election": "2024 Sint Maarten general election (August)",
         "date": "2024-08-19",
-        "voteShare": 14.17,
-        "seats": 2
+        "voteShare": 14.21,
+        "seats": 2,
+        "votes": 1946,
+        "source": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/Party_for_Progress",
@@ -8980,6 +9068,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Party_for_Progress"
+      },
+      {
+        "label": "Sint Maarten · final votes and seat allocation, August 2024",
+        "url": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
     "status": "active",
@@ -9013,11 +9105,18 @@
       {
         "election": "2024 Sint Maarten general election (August)",
         "date": "2024-08-19",
-        "voteShare": 9.09,
-        "seats": 1
+        "voteShare": 9.13,
+        "seats": 1,
+        "votes": 1250,
+        "source": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Sint Maarten · final votes and seat allocation, August 2024",
+        "url": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -9048,11 +9147,18 @@
       {
         "election": "2024 Sint Maarten general election (August)",
         "date": "2024-08-19",
-        "voteShare": 9.07,
-        "seats": 1
+        "voteShare": 9.08,
+        "seats": 1,
+        "votes": 1243,
+        "source": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Sint Maarten · final votes and seat allocation, August 2024",
+        "url": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -9104,11 +9210,18 @@
       {
         "election": "2024 Sint Maarten general election (August)",
         "date": "2024-08-19",
-        "voteShare": 0.55,
-        "seats": 0
+        "voteShare": 0.99,
+        "seats": 0,
+        "votes": 136,
+        "source": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Sint Maarten · final votes and seat allocation, August 2024",
+        "url": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -9131,11 +9244,18 @@
       {
         "election": "2024 Sint Maarten general election (August)",
         "date": "2024-08-19",
-        "voteShare": 0.52,
-        "seats": 0
+        "voteShare": 3.8,
+        "seats": 0,
+        "votes": 521,
+        "source": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Sint Maarten · final votes and seat allocation, August 2024",
+        "url": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -13510,6 +13630,10 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q7550523?oldid=2265922727",
         "retrievedAt": "2026-12-17T13:41:31.318Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388980356"
       }
     ],
     "status": "active",
@@ -13517,7 +13641,8 @@
     "quality": "curated",
     "qid": "Q7550523",
     "aliases": [
-      "Cuban Social-Democratic Coordinator"
+      "Cuban Social-Democratic Coordinator",
+      "Corriente Socialdemócrata Cubana"
     ]
   },
   {
@@ -14012,7 +14137,12 @@
     "website": "https://bcpparty.org/",
     "regions": [],
     "englishName": "Bahamas Constitution Party",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Organization website",
+        "url": "https://bcpparty.org/"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated"
@@ -14261,7 +14391,7 @@
     "nativeName": "National Democratic Movement",
     "abbreviation": "NDM",
     "color": "#0C8DE0",
-    "founded": "1995",
+    "founded": "1995-10-29",
     "position": "centre",
     "ideologies": [
       "Liberalism",
@@ -14275,6 +14405,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Democratic_Movement_(Jamaica)"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388977848"
       }
     ],
     "status": "active",
@@ -14424,7 +14558,10 @@
       }
     ],
     "website": "https://fuerzadelpueblo.do/",
-    "wikipedia": "https://es.wikipedia.org/wiki/Fuerza_del_Pueblo",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Fuerza_del_Pueblo",
+      "https://en.wikipedia.org/wiki/People's_Force"
+    ],
     "regions": [],
     "sources": [
       {
@@ -14432,7 +14569,7 @@
         "url": "https://en.wikipedia.org/wiki/People%27s_Force_(Dominican_Republic)"
       },
       {
-        "label": "Wikidata (CC0) · founded",
+        "label": "Wikidata (CC0) · founded, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q75670036?oldid=2521126411"
       }
     ],
@@ -14850,12 +14987,19 @@
         "source": "https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election"
       }
     ],
-    "wikipedia": "https://es.wikipedia.org/wiki/Partido_C%C3%ADvico_Renovador",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Partido_C%C3%ADvico_Renovador",
+      "https://en.wikipedia.org/wiki/Civic_Renovation_Party"
+    ],
     "regions": [],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Partido_C%C3%ADvico_Renovador"
+      },
+      {
+        "label": "Wikidata (CC0) · Wikipedia",
+        "url": "https://www.wikidata.org/wiki/Q19903841?oldid=2082979573"
       }
     ],
     "status": "active",
@@ -15261,6 +15405,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Institutional_Social_Democratic_Bloc"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391484579"
       }
     ],
     "status": "active",
@@ -15271,7 +15419,10 @@
       "FSP / São Paulo Forum",
       "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean"
     ],
-    "colorSource": "Wikipedia · Social Democratic Institutional Bloc"
+    "colorSource": "Wikipedia · Social Democratic Institutional Bloc",
+    "aliases": [
+      "Bloque Institucional Socialdemócrata"
+    ]
   },
   {
     "id": "do-ppc",
@@ -16083,7 +16234,7 @@
     "englishName": "Patriotic Unity",
     "abbreviation": "INITE",
     "color": "#2563EB",
-    "founded": "2009",
+    "founded": "2009-11-28",
     "position": "centre-left",
     "ideologies": [
       "Social democracy",
@@ -16123,6 +16274,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Inite"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389020759"
       }
     ],
     "status": "active",
@@ -16337,6 +16492,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Renmen_Ayiti"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389977948"
       }
     ],
     "status": "active",
@@ -16345,7 +16504,10 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Renmen_Ayiti",
     "qid": "Q137538064",
     "formerGovernmentRole": "government",
-    "colorSource": "Wikipedia · Renmen Ayiti"
+    "colorSource": "Wikipedia · Renmen Ayiti",
+    "aliases": [
+      "Aimer Haïti"
+    ]
   },
   {
     "id": "ht-consortium",
@@ -16748,7 +16910,10 @@
         "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
       }
     ],
-    "wikipedia": "https://es.wikipedia.org/wiki/Partido_Pueblo_Soberano",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Partido_Pueblo_Soberano",
+      "https://en.wikipedia.org/wiki/Sovereign_People's_Party_(Costa_Rica)"
+    ],
     "regions": [],
     "sources": [
       {
@@ -16756,7 +16921,7 @@
         "url": "https://es.wikipedia.org/wiki/Partido_Pueblo_Soberano"
       },
       {
-        "label": "Wikidata (CC0) · founded",
+        "label": "Wikidata (CC0) · founded, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q135553930?oldid=2575778507"
       }
     ],
@@ -17098,7 +17263,7 @@
         "url": "https://en.wikipedia.org/wiki/New_Republic_Party_(Costa_Rica)"
       },
       {
-        "label": "Wikidata (CC0) · wikipedia",
+        "label": "Wikidata (CC0) · Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q61862296?oldid=2438960942"
       }
     ],
@@ -17106,7 +17271,10 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q61862296",
-    "website": "https://nuevarepublica.cr/"
+    "website": "https://nuevarepublica.cr/",
+    "aliases": [
+      "Nueva República"
+    ]
   },
   {
     "id": "cr-plp",
@@ -17446,6 +17614,10 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3326706?oldid=2438664353"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388965779"
       }
     ],
     "status": "active",
@@ -17456,7 +17628,10 @@
       "LI / Liberal International",
       "RELIAL / Liberal Network for Latin America"
     ],
-    "colorSource": "Wikipedia · Libertarian Movement (Costa Rica)"
+    "colorSource": "Wikipedia · Libertarian Movement (Costa Rica)",
+    "aliases": [
+      "Partido Movimiento Libertario"
+    ]
   },
   {
     "id": "cr-pase",
@@ -17838,12 +18013,19 @@
       }
     ],
     "website": "https://vamosporpanama.com/",
-    "wikipedia": "https://es.wikipedia.org/wiki/Coalici%C3%B3n_Vamos",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Coalici%C3%B3n_Vamos",
+      "https://en.wikipedia.org/wiki/Coalici%C3%B3n_Vamos"
+    ],
     "regions": [],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Coalici%C3%B3n_Vamos"
+      },
+      {
+        "label": "Wikidata (CC0) · Wikipedia",
+        "url": "https://www.wikidata.org/wiki/Q127386808?oldid=2266471852"
       }
     ],
     "status": "active",
@@ -17903,14 +18085,17 @@
         "url": "https://en.wikipedia.org/wiki/Democratic_Revolutionary_Party"
       },
       {
-        "label": "Wikidata (CC0) · founded",
+        "label": "Wikidata (CC0) · founded, aliases",
         "url": "https://www.wikidata.org/wiki/Q1630365?oldid=2549841325"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q1630365"
+    "qid": "Q1630365",
+    "aliases": [
+      "PRDh"
+    ]
   },
   {
     "id": "pa-cd",
@@ -18438,12 +18623,19 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Partido_Socialista_de_los_Trabajadores_(Panam%C3%A1)"
+      },
+      {
+        "label": "Wikidata (CC0) · Wikipedia",
+        "url": "https://www.wikidata.org/wiki/Q8034751?oldid=2252911662"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "wikipedia": "https://es.wikipedia.org/wiki/Partido_Socialista_de_los_Trabajadores_(Panam%C3%A1)",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Partido_Socialista_de_los_Trabajadores_(Panam%C3%A1)",
+      "https://en.wikipedia.org/wiki/Socialist_Workers_Party_(Panama)"
+    ],
     "qid": "Q8034751"
   },
   {
@@ -19498,7 +19690,7 @@
         "url": "https://en.wikipedia.org/wiki/Grand_Alliance_for_National_Unity"
       },
       {
-        "label": "Wikidata (CC0) · aliases · founded",
+        "label": "Wikidata (CC0) · aliases, founded",
         "url": "https://www.wikidata.org/wiki/Q5594236?oldid=2495154594",
         "retrievedAt": "2026-12-17T13:43:41.320Z"
       }
@@ -19509,7 +19701,8 @@
     "qid": "Q5594236",
     "website": "http://www.gana.org.sv/",
     "aliases": [
-      "GANAcar"
+      "GANAcar",
+      "ARENAA"
     ]
   },
   {
@@ -20493,7 +20686,12 @@
       "Marxism"
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Wikidata · identity",
+        "url": "https://www.wikidata.org/wiki/Q1827173"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
@@ -20974,7 +21172,10 @@
         "source": "https://en.wikipedia.org/wiki/2021_Honduran_general_election"
       }
     ],
-    "wikipedia": "https://es.wikipedia.org/wiki/Partido_Anticorrupci%C3%B3n",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Partido_Anticorrupci%C3%B3n",
+      "https://en.wikipedia.org/wiki/Anti-Corruption_Party"
+    ],
     "regions": [],
     "sources": [
       {
@@ -20982,7 +21183,7 @@
         "url": "https://en.wikipedia.org/wiki/Anti-Corruption_Party_(Honduras)"
       },
       {
-        "label": "Wikidata (CC0) · aliases",
+        "label": "Wikidata (CC0) · aliases, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q7140524?oldid=2456489682",
         "retrievedAt": "2026-12-17T13:43:41.325Z"
       }
@@ -21010,7 +21211,10 @@
       "Socialism",
       "Anti-imperialism"
     ],
-    "wikipedia": "https://es.wikipedia.org/wiki/Unificaci%C3%B3n_Democr%C3%A1tica",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Unificaci%C3%B3n_Democr%C3%A1tica",
+      "https://en.wikipedia.org/wiki/Democratic_Unification_Party"
+    ],
     "regions": [],
     "sources": [
       {
@@ -21018,7 +21222,7 @@
         "url": "https://en.wikipedia.org/wiki/Democratic_Unification_Party_(Honduras)"
       },
       {
-        "label": "Wikidata (CC0) · aliases · founded",
+        "label": "Wikidata (CC0) · aliases, founded, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q5255838?oldid=2448207031",
         "retrievedAt": "2026-12-17T13:41:32.771Z"
       }
@@ -21359,7 +21563,7 @@
     "englishName": "National Unity of Hope",
     "abbreviation": "UNE",
     "color": "#50A700",
-    "founded": "2002",
+    "founded": "2002-09-06",
     "position": "centre",
     "ideologies": [
       "Social democracy",
@@ -21405,6 +21609,10 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389803776"
       }
     ],
     "status": "active",
@@ -22211,7 +22419,10 @@
         "source": "https://en.wikipedia.org/wiki/2023_Guatemalan_general_election"
       }
     ],
-    "wikipedia": "https://es.wikipedia.org/wiki/Comunidad_Elefante",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Comunidad_Elefante",
+      "https://en.wikipedia.org/wiki/Elephant_Community"
+    ],
     "regions": [],
     "sources": [
       {
@@ -22224,7 +22435,7 @@
         "checkedAt": "2026-12-17"
       },
       {
-        "label": "Wikidata (CC0) · aliases",
+        "label": "Wikidata (CC0) · aliases, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q120719595?oldid=1961676494",
         "retrievedAt": "2026-12-17T13:41:32.774Z"
       }
@@ -23430,7 +23641,7 @@
         "url": "https://en.wikipedia.org/wiki/Christian_Movement_for_a_New_Haiti"
       },
       {
-        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies, position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388989341"
       }
     ],
@@ -23438,7 +23649,8 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q5109944",
-    "colorSource": "Wikipedia · Christian Movement for a New Haiti"
+    "colorSource": "Wikipedia · Christian Movement for a New Haiti",
+    "position": "centre to centre-right"
   },
   {
     "id": "ht-christian-national-union-for-the-reconst",
@@ -23501,13 +23713,18 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q15890143?oldid=2254500301"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389017918"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q15890143",
-    "colorSource": "Wikipedia · Christian Democratic Alliance (Costa Rica)"
+    "colorSource": "Wikipedia · Christian Democratic Alliance (Costa Rica)",
+    "position": "centre-right to right-wing"
   },
   {
     "id": "sv-salvadoran-democracy-party",
@@ -23640,12 +23857,17 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q7551565?oldid=2572861818"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388986452"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q7551565"
+    "qid": "Q7551565",
+    "position": "left-wing to far-left"
   },
   {
     "id": "ai-anguilla-strategic-alliance",
@@ -23847,7 +24069,7 @@
         "url": "https://en.wikipedia.org/wiki/United_Progressive_Party_(Saint_Vincent_and_the_Grenadines)"
       },
       {
-        "label": "English Wikipedia (CC BY-SA 4.0) · founded, ideologies, website",
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, ideologies, website, position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030112"
       }
     ],
@@ -23856,8 +24078,9 @@
     "quality": "curated",
     "qid": "Q104848109",
     "colorSource": "Wikipedia · United Progressive Party (Saint Vincent and the Grenadines)",
-    "founded": "2020",
-    "website": "https://uppsvg.com"
+    "founded": "2020-01-02",
+    "website": "https://uppsvg.com",
+    "position": "centre to centre-left"
   },
   {
     "id": "bb-people-s-coalition-for-progress",
@@ -23873,13 +24096,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People's_Coalition_for_Progress"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389599945"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q138300216",
-    "colorSource": "Wikipedia · People's Coalition for Progress"
+    "colorSource": "Wikipedia · People's Coalition for Progress",
+    "founded": "2026-01-19",
+    "position": "centre-left to centre-right"
   },
   {
     "id": "bb-clement-payne-movement",
@@ -24571,7 +24800,7 @@
     "nativeName": "Frente Obrero Liberashon 30 di Mei",
     "englishName": "Workers' Liberation Front",
     "abbreviation": "FOL",
-    "founded": "1969",
+    "founded": "1969-06-05",
     "position": "Centre-left",
     "color": "#EA580C",
     "wikipedia": "https://en.wikipedia.org/wiki/Workers%27_Liberation_Front_(Cura%C3%A7ao)",
@@ -24593,7 +24822,14 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Workers%27_Liberation_Front_(Cura%C3%A7ao)"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, aliases",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388982090"
       }
+    ],
+    "aliases": [
+      "Frente Obrero Liberashon"
     ]
   },
   {

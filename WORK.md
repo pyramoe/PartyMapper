@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-18 Organization websites and profile gaps
+
+Updated 499 profiles. Added search names to 290, refined 127 founding years to dates, filled 14 missing dates and added 41 political ranges, four ideology lists and 27 English Wikipedia links. Nineteen active records gained source links. Checked revised fields against linked article revisions, Wikidata claims and electoral or organization sources. Identification and historical results do not change activity status.
+
+Recalculated all nine August 2024 Sint Maarten vote shares from the final results, preserving seats. The catalog test now checks the total, percentages and source links. Local artwork now reaches 56 more records through 38 distinct website images. Inspected a rendered contact sheet, rejected unrelated assets, retained original hashes and sanitized SVGs. Rights for website artwork remain unverified. The browser test checks decoding with remote requests blocked.
+
+The [coverage audit](data/catalog-coverage.json) still lists 2,410 core records without artwork. Review stale domains and ambiguous symbols before adopting new images. All 110 unit tests and the offline browser workflow passed.
+
 ## 2026-12-18 Party profile and logo audit
 
 Updated 2,404 core profiles with 68 missing founding years, 816 more precise dates, 190 websites, 194 positions, 110 ideology lists, three abbreviations and 1,637 additional Wikipedia links. Used revision-linked English Wikipedia infoboxes and cached Wikidata claims and sitelinks. Dates refined from Wikidata match the existing year. Preserved IDs, activity evidence, regional scope and manual branding.

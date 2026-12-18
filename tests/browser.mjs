@@ -319,7 +319,8 @@ try {
     const index = await (await fetch('/data/logo-index.json')).json();
     const failed = [];
     for (const [id, entry] of Object.entries(index)) {
-      if (!entry.evidence?.startsWith('Wikimedia Commons · ')) continue;
+      if (!entry.evidence?.startsWith('Wikimedia Commons · ') &&
+          !(entry.sourceMedia && entry.originalSha256 && entry.logoSource)) continue;
       const image = new Image();
       image.src = entry.logo;
       try {
@@ -331,7 +332,7 @@ try {
     }
     return failed;
   });
-  assert.deepEqual(failedArtwork, [], 'Bundled Commons artwork should decode offline');
+  assert.deepEqual(failedArtwork, [], 'Bundled source artwork should decode offline');
 
   const flagRendering = await run(async () => {
     const { logoPresentation } = await import('/web/logo-style.js');

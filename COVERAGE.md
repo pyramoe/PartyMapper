@@ -2,9 +2,13 @@
 
 ## Party profiles and artwork, 18 December 2026
 
-Of 7,859 core records, 5,393 display artwork after shared logos and PPDB overrides. The [remaining 2,466 IDs](data/catalog-coverage.json) include 2,041 active records. This audit excludes review-only and directory-only candidates. It measures whether the app selects an image. It cannot certify that every existing image is current or correctly attributed.
+Of 7,859 core records, 5,449 display artwork after shared logos and PPDB overrides. The [remaining 2,410 IDs](data/catalog-coverage.json) include 2,024 active records. This audit excludes review-only and directory-only candidates. It measures whether the app selects an image. It cannot certify that every existing image is current or correctly attributed.
 
-Among 7,137 active records, 820 lack founding dates, 3,010 lack websites, 319 lack ideology lists and 550 lack positions before PPDB enrichment. Wikipedia and Wikidata revisions are linked in individual profiles. Website links may be stale. Political labels reflect the cited articles. Neither establishes current activity. The 27 new [Commons images](data/logo-index.json) retain source and license information. Ambiguous parent-party marks, generic flags and files without clear reuse terms remain excluded from this update.
+Among 7,137 active records, 807 lack founding dates, 3,010 lack websites, 315 lack ideology lists, 509 lack positions and 82 lack source links before PPDB enrichment. Wikipedia and Wikidata revisions are linked in individual profiles. Website links may be stale. Political labels reflect the cited articles. Neither establishes current activity.
+
+The [logo index](data/logo-index.json) distinguishes the earlier 27 Commons images from 38 additional organization-site images covering 56 records. Website artwork has source URLs and hashes. Reuse terms remain unverified. The International Communist Current and 18 territorial sections use the same mark found on nine language editions. A site icon can differ from a registered ballot symbol. Some listed domains returned unrelated material, including es-dn and mx-pos. Their website links need review before reuse.
+
+The August 2024 Sint Maarten results use the [final vote and seat calculation](https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf). The nine lists account for 13,696 valid votes and 15 seats.
 
 ## Regional and rendering notes
 

@@ -3184,7 +3184,8 @@
       }
     ],
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Guyane_rassemblement"
+      "https://fr.wikipedia.org/wiki/Guyane_rassemblement",
+      "https://en.wikipedia.org/wiki/Guiana_Rally"
     ],
     "sources": [
       {
@@ -3192,7 +3193,7 @@
         "url": "https://fr.wikipedia.org/wiki/Guyane_rassemblement"
       },
       {
-        "label": "Wikidata (CC0) · founded",
+        "label": "Wikidata (CC0) · founded, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q106899676?oldid=2343056394"
       }
     ],
@@ -3625,12 +3626,17 @@
     ],
     "governmentRole": "government",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Mouvement_pour_le_d%C3%A9veloppement_de_Mayotte"
+      "https://fr.wikipedia.org/wiki/Mouvement_pour_le_d%C3%A9veloppement_de_Mayotte",
+      "https://en.wikipedia.org/wiki/Movement_for_the_Development_of_Mayotte"
     ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://fr.wikipedia.org/wiki/Mouvement_pour_le_d%C3%A9veloppement_de_Mayotte"
+      },
+      {
+        "label": "Wikidata (CC0) · Wikipedia",
+        "url": "https://www.wikidata.org/wiki/Q3326671?oldid=2459300760"
       }
     ],
     "regions": [],
@@ -4095,7 +4101,7 @@
     "englishName": "Labour Party (New Caledonia)",
     "abbreviation": "PT",
     "color": "#991B1B",
-    "founded": "2007",
+    "founded": "2007-11-18",
     "position": "far-left",
     "ideologies": [
       "Socialism",
@@ -4110,13 +4116,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Labour_Party_(New_Caledonia)"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, aliases",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001000"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q283184"
+    "qid": "Q283184",
+    "aliases": [
+      "Parti travailliste"
+    ]
   },
   {
     "id": "pf-tavini",
@@ -4327,6 +4340,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ia_Ora_te_Nuna'a"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034953"
       }
     ],
     "regions": [],
@@ -4334,7 +4351,10 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q116692767",
-    "colorSource": "Wikipedia · Ia Ora te Nuna'a"
+    "colorSource": "Wikipedia · Ia Ora te Nuna'a",
+    "aliases": [
+      "Ia Ora te Nunaʻa"
+    ]
   },
   {
     "id": "wf-nonpartisan",
@@ -4956,13 +4976,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Republican_Party_of_American_Samoa"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389518305"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q7314639"
+    "qid": "Q7314639",
+    "aliases": [
+      "Vaega Faaupufai Fa'asao o Amerika Sāmoa"
+    ]
   },
   {
     "id": "as-dem",
@@ -5249,7 +5276,7 @@
     "nativeName": "Here ai’a",
     "englishName": "Here ai’a",
     "color": "#D97706",
-    "founded": "1965",
+    "founded": "1965-02-09",
     "position": "centre",
     "ideologies": [
       "Autonomism"
@@ -5262,6 +5289,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Here_Ai'a"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001606"
       }
     ],
     "status": "active",

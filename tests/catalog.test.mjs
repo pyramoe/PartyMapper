@@ -18,6 +18,18 @@ test('all bundled IDs resolve and regional codes exist under the correct parent'
   assert.deepEqual(report, JSON.parse(readFileSync('data/catalog-coverage.json', 'utf8')), 'Refresh with node scripts/catalog-coverage.mjs');
 });
 
+test('Sint Maarten August 2024 results reconcile with the final count', () => {
+  const results = [...catalog.parties.values()].filter(p => p.country === 'SX')
+    .flatMap(p => p.results ?? []).filter(r => r.date === '2024-08-19');
+  assert.equal(results.length, 9);
+  assert.equal(results.reduce((sum, r) => sum + r.votes, 0), 13696);
+  assert.equal(results.reduce((sum, r) => sum + r.seats, 0), 15);
+  for (const result of results) {
+    assert.match(result.source, /^https:\/\/www\.sintmaartengov\.org\/Election\/Documents\/Final/);
+    assert.equal(result.voteShare, Math.round(result.votes * 10000 / 13696) / 100);
+  }
+});
+
 test('supplements preserve scope, verification and distinct local identities', () => {
   const party = catalog.lookup;
   assert.equal(party('gb-gi-gsd'), party('gi-gsd'));
