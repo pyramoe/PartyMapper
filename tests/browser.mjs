@@ -134,13 +134,23 @@ try {
   await click('#open-help');
   assert.ok(await query('#help-dialog[open]'));
   await click('#help-dialog [data-close]');
-  await click('button[data-panel="parties"]');
+  const splitVisible = () => run(() => {
+    const map = document.querySelector('#map-canvas').getBoundingClientRect();
+    const picker = document.querySelector('.inspector').getBoundingClientRect();
+    return map.height > 150 && picker.height > 150 && picker.bottom <= innerHeight &&
+      (map.bottom <= picker.top || map.right <= picker.left);
+  });
+  assert.ok(await splitVisible());
+  assert.ok(await run(() => !document.querySelector('#map-canvas svg').textContent.includes('EuroGeographics')));
+  await call('Emulation.setDeviceMetricsOverride', { width: 844, height: 390, deviceScaleFactor: 1, mobile: true });
+  assert.ok(await splitVisible());
+  await resize(390);
   await click('#start-search');
-  assert.ok(await query('.workspace[data-panel="territories"]'));
+  assert.ok(await run(() => document.querySelector('#territory-search').offsetWidth && document.querySelector('#map-canvas').offsetWidth));
   await change('#territory-search', 'Spain', 'input');
   await captureLayout('finder');
   await click('#territory-list [data-territory="ES"]');
-  assert.ok(await query('.workspace[data-panel="parties"]'));
+  assert.ok(await splitVisible());
   await click('.pm-filter-toggle');
   assert.ok(await run(() => document.querySelector('.pm-party-options').offsetWidth > 0));
   await click('.pm-filter-toggle');
@@ -148,9 +158,24 @@ try {
   await click('.pm-clear-filters');
   assert.ok(await query('.pm-party-choice'));
   await captureLayout('picker');
+  assert.ok(await run(() => document.querySelector('.pm-party-choice').getBoundingClientRect().bottom <= innerHeight));
+  await call('Emulation.setTouchEmulationEnabled', { enabled: true });
+  const touch = (type, xs) => call('Input.dispatchTouchEvent', {
+    type, touchPoints: xs.map((x, id) => ({x, y: 220, id})),
+  });
+  await touch('touchStart', [130, 230]);
+  await touch('touchMove', [90, 270]);
+  await touch('touchEnd', []);
+  const zoomed = await persisted(data => current(data).view.zoom > 1);
+  await touch('touchStart', [150]);
+  await touch('touchMove', [200]);
+  await touch('touchEnd', []);
+  await persisted(data => current(data).view.x !== current(zoomed).view.x);
+  await call('Emulation.setTouchEmulationEnabled', { enabled: false });
+  await click('#reset-view');
   await change('input[aria-label="Search parties"]', 'Partido Comunista de España', 'input');
   await click('[data-party-choice="es-pce"]');
-  assert.ok(await query('.workspace[data-panel="map"]'));
+  assert.ok(await splitVisible());
   await click('#reset');
   await click('#text-dialog .dialog-actions [value="cancel"]');
   await persisted(data => current(data).selections.ES === 'es-pce');

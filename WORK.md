@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 18 December 2026 — Mobile map and party selection
+
+Replaced phone tabs with a persistent map and a scrollable picker. The territory finder uses the picker space. Touch gestures update the camera once per frame and defer label placement until release. Moved the Natural Earth and EuroGeographics credit from the shared map SVG to Help. Chromium emulation covers the split layout and touch gestures. Frame rates on physical phones remain unmeasured.
+
 ## 18 December 2026 — Restored profile enrichment
 
 Added searchable names, source links and context for all 15 choices affected by 5aae8d9. Expanded Guatemalan congressional and Egyptian presidential results. Kept the Ukrainian polling scenarios separate from elections and preserved all activity statuses, verification dates and logo evidence. [Coverage](COVERAGE.md#restored-profiles-18-december-2026) records the vote correction and unresolved identities.

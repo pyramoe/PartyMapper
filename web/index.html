@@ -38,13 +38,8 @@
       <button id="open-export" class="button primary"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></svg>Export map</button>
     </div>
   </header>
-  <nav class="panel-nav" aria-label="Editor panels">
-    <button data-panel="map" aria-pressed="true">Map</button>
-    <button data-panel="territories" aria-pressed="false">Territories</button>
-    <button data-panel="parties" aria-pressed="false">Parties</button>
-  </nav>
-  <main class="workspace" data-panel="map" aria-busy="true">
-    <aside class="navigator" aria-label="Maps and territories">
+  <main class="workspace" aria-busy="true">
+    <aside id="navigator" class="navigator" aria-label="Maps and territories">
       <div class="nav-top">
         <label for="maps" class="field-label">Saved maps</label>
         <div class="map-picker"><select id="maps"></select><button id="new-map" class="button icon-button" aria-label="New map" title="New map">+</button></div>
@@ -87,7 +82,7 @@
     <section class="canvas" aria-label="Map editor">
       <div class="canvas-header">
         <div class="canvas-heading"><p class="field-label">Map editor</p><h1 id="map-name">Untitled map</h1></div>
-        <button id="find-on-map" class="link-button">Find a territory</button>
+        <button id="find-on-map" aria-controls="navigator" aria-expanded="false" class="link-button">Find a territory</button>
         <div class="history">
 
           <button id="open-autofill" class="button" title="Auto-fill territories worldwide by largest party, government role, EP group, affiliation, or position"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3 12 10 19 12 12 14 10 21 8 14 1 12 8 10ZM19 2v6m-3-3h6"/></svg>Auto-fill</button>
@@ -164,6 +159,7 @@
         <dt>Ctrl / ⌘ + Z</dt><dd>Undo · add Shift to redo</dd>
         <dt>?</dt><dd>Open this guide</dd>
       </dl>
+      <p>Made with Natural Earth · © EuroGeographics for the administrative boundaries</p>
         <span class="footer-credit">© 2026 Moaaz Saadsson · <a href="https://github.com/pyramoe/PartyMapper" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://github.com/pyramoe/PartyMapper/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0</a></span>
     </div>
   </dialog>

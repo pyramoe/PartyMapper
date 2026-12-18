@@ -254,12 +254,12 @@ function traverseHistory(direction) {
 }
 
 const compactScreen = matchMedia('(max-width: 860px)');
-function showPanel(panel) {
-  document.querySelector('.workspace').dataset.panel = panel;
-  for (const button of document.querySelectorAll('.panel-nav button')) {
-    button.setAttribute('aria-pressed', String(button.dataset.panel === panel));
-  }
-  if (compactScreen.matches) window.scrollTo(0, 0);
+function toggleFinder(open) {
+  const button = $('find-on-map');
+  button.setAttribute('aria-expanded', String(open));
+  button.textContent = open ? 'Back to parties' : 'Find a territory';
+  document.querySelector('.workspace').classList.toggle('finding', open);
+  if (open && compactScreen.matches) $('navigator').scrollTop = 0;
 }
 
 function openTerritory(id) {
@@ -267,9 +267,9 @@ function openTerritory(id) {
   setExpanded(false);
   activeTerritory = id;
   databaseMode = false;
-  showPanel('parties');
+  toggleFinder(false);
   render();
-  if (compactScreen.matches) $('party-panel').scrollTop = 0;
+  if (compactScreen.matches) document.querySelector('.inspector').scrollTop = 0;
 }
 
 function renderScopeNavigation(item, parent, current) {
@@ -1189,7 +1189,7 @@ function switchMap(id) {
   state.activeId = id;
   activeTerritory = null;
   databaseMode = false;
-  showPanel('map');
+  toggleFinder(false);
   map.setView(config().view);
   persist();
   render();
@@ -1391,16 +1391,16 @@ function bindEvents() {
     if (!more.contains(event.target)) closeTools();
   });
   compactScreen.addEventListener('change', closeTools);
-  for (const button of document.querySelectorAll('.panel-nav button')) {
-    button.onclick = () => showPanel(button.dataset.panel);
-  }
   $('open-help').onclick = () => $('help-dialog').showModal();
   $('start-search').onclick = () => {
-    showPanel('territories');
+    toggleFinder(true);
     $('territory-search').focus();
     $('territory-search').select();
   };
-  $('find-on-map').onclick = $('start-search').onclick;
+  $('find-on-map').onclick = () => {
+    if ($('find-on-map').getAttribute('aria-expanded') === 'true') toggleFinder(false);
+    else $('start-search').click();
+  };
   $('start-fill').onclick = () => {
     $('autofill-preview').checked = true;
     $('open-autofill').click();
@@ -1475,7 +1475,7 @@ function bindEvents() {
       }
       updateMap(item => { item.settings.region = btn.dataset.regionChoice; });
       map.resetView();
-      showPanel('map');
+      toggleFinder(false);
     };
   }
   for (const btn of document.querySelectorAll('[data-mode-choice]')) {
@@ -1490,6 +1490,7 @@ function bindEvents() {
     const hoverName = hoverPill.querySelector('.hover-name');
     const hoverParty = hoverPill.querySelector('.hover-party');
     $('map-canvas').addEventListener('pointermove', event => {
+      if (event.pointerType === 'touch') return;
       const target = event.target.closest?.('[data-territory]');
       if (!target) { hoverPill.hidden = true; return; }
       const id = target.dataset.territory;
@@ -1541,8 +1542,8 @@ function bindEvents() {
     } else if (event.key === '/') {
       event.preventDefault();
       const partySearch = document.querySelector('#party-panel input[type="search"]');
-      const useParty = partySearch && !(compactScreen.matches && document.querySelector('.workspace').dataset.panel === 'territories');
-      showPanel(useParty ? 'parties' : 'territories');
+      const useParty = partySearch && !(compactScreen.matches && document.querySelector('.workspace').classList.contains('finding'));
+      toggleFinder(!useParty);
       (useParty ? partySearch : $('territory-search')).focus();
     } else if (event.key.toLowerCase() === 'n') {
       const id = nextUnpicked(config());
@@ -1630,7 +1631,7 @@ function bindEvents() {
     persist();
     render(false);
   };
-  $('open-db').onclick = () => { databaseMode = true; showPanel('parties'); render(); };
+  $('open-db').onclick = () => { databaseMode = true; toggleFinder(false); render(); };
   if ($('random-party')) $('random-party').onclick = pickRandomPartyForActive;
   if ($('open-quiz')) {
     $('open-quiz').onclick = () => {
@@ -1934,8 +1935,6 @@ async function start() {
       const territory = territories.get(activeTerritory);
       const party = activeParty(id);
       assignParty(territory, party);
-      showPanel('map');
-      if (compactScreen.matches) showToast(territory.name + ' · ' + (party.abbreviation || party.nativeName));
     },
     clear() { clearParty(territories.get(activeTerritory)); },
     favorite(id) {
@@ -1959,7 +1958,7 @@ async function start() {
     openRegion(regionId) { openTerritory(regionId); },
     clearRegion(regionId) { clearParty(territories.get(regionId)); },
     openDatabase() { databaseMode = true; render(); },
-    closeDatabase() { databaseMode = false; showPanel('map'); render(); }
+    closeDatabase() { databaseMode = false; toggleFinder(false); render(); }
   });
   bindEvents();
   render();

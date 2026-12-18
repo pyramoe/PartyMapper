@@ -424,14 +424,24 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   let drag;
   let skipClick = false;
 
+  let gestureMatrix;
   function svgPoint(clientX,clientY) {
-    const matrix = svg.getScreenCTM();
+    const matrix = gestureMatrix ?? svg.getScreenCTM()?.inverse();
     if (!matrix) return [frame.x+frame.w/2,frame.y+frame.h/2];
-    const point = new DOMPoint(clientX,clientY).matrixTransform(matrix.inverse());
+    const point = new DOMPoint(clientX,clientY).matrixTransform(matrix);
     return [point.x,point.y];
   }
 
-  function adjustView(next) {
+  // Keep the latest camera position synchronous for pinch-to-drag transitions.
+  // During a gesture only move the parent group, then settle labels on release.
+  let motionFrame = 0;
+  function paintCamera() {
+    motionFrame = 0;
+    const {x,y,zoom} = view;
+    cameraLayer?.setAttribute('transform','translate('+x+' '+y+') scale('+zoom+')');
+  }
+
+  function adjustView(next, moving = false) {
     const zoom = clamp(numberOr(next.zoom,1),1,24);
     const padX = frame.w*0.2, padY = frame.h*0.2;
     let x;
@@ -445,7 +455,12 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     }
     const y = clamp(numberOr(next.y,0), (1-zoom)*(frame.y+frame.h)-padY,(1-zoom)*frame.y+padY);
     view = {zoom,x,y};
-    cameraLayer?.setAttribute('transform','translate('+x+' '+y+') scale('+zoom+')');
+    if (moving) {
+      if (!motionFrame) motionFrame = requestAnimationFrame(paintCamera);
+      return;
+    }
+    if (motionFrame) cancelAnimationFrame(motionFrame);
+    paintCamera();
     const visibleLabels = placeLabels(labels.filter(marker => marker.bounds),view,frame,{avoidOverlap:avoidLabelOverlap});
     for (const marker of labels) {
       const {x:mx,y:my,node,fixed,scalable,alwaysVisible,angle} = marker;
@@ -831,10 +846,6 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       }
     }
     if (rows.length) addExportLegend(svg,rows,frame,settings,font,ink);
-    svg.append(textNode(frame.x+frame.w-9,frame.y+frame.h-8,
-      'Made with Natural Earth · © EuroGeographics for the administrative boundaries',{
-        font,size:8,fill:ink,anchor:'end',outline:background,
-      }));
     // Measure rendered text and logos together, including per-party scale and offsets.
     for (const marker of labels) {
       if (!marker.key) continue; // Interactive microstate dots are never culled.
@@ -907,12 +918,14 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
 
   svg.addEventListener('pointerdown', event => {
     if (event.pointerType === 'mouse' && event.button !== 0) return;
+    if (!activePointers.size) gestureMatrix = svg.getScreenCTM()?.inverse();
     const pt = svgPoint(event.clientX, event.clientY);
     activePointers.set(event.pointerId, { x: pt[0], y: pt[1], clientX: event.clientX, clientY: event.clientY, type: event.pointerType });
     if (activePointers.size === 1) {
       skipClick = false;
       pinch = null;
       beginSingleDrag(event.pointerId, pt);
+      drag.clientStart = [event.clientX, event.clientY];
     } else if (activePointers.size === 2) {
       skipClick = true;
       for (const pid of activePointers.keys()) {
@@ -941,38 +954,40 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const nextZoom = clamp(pinch.startZoom * (dist / pinch.startDist), 1, 20);
       const nextX = mid[0] - pinch.worldMid[0] * nextZoom;
       const nextY = mid[1] - pinch.worldMid[1] * nextZoom;
-      adjustView({ zoom: nextZoom, x: nextX, y: nextY });
+      adjustView({ zoom: nextZoom, x: nextX, y: nextY }, true);
       return;
     }
 
     if (!drag || drag.pointer !== event.pointerId) return;
     const dx = x - drag.start[0], dy = y - drag.start[1];
     const deadzone = event.pointerType === 'touch' ? 6 : 4;
-    if (!drag.moved && Math.hypot(dx, dy) < deadzone) return;
+    if (!drag.moved && Math.hypot(event.clientX - drag.clientStart[0], event.clientY - drag.clientStart[1]) < deadzone) return;
     if (!drag.moved) {
       drag.moved = true;
       lastTap = null;
       svg.setAttribute('data-dragging', 'true');
       try { svg.setPointerCapture(event.pointerId); } catch {}
     }
-    adjustView({ zoom: view.zoom, x: drag.x + dx, y: drag.y + dy });
+    adjustView({ zoom: view.zoom, x: drag.x + dx, y: drag.y + dy }, true);
   });
 
   function finishPointer(event) {
     const wasTracked = activePointers.delete(event.pointerId);
+    if (!activePointers.size) gestureMatrix = null;
     if (!wasTracked && (!drag || drag.pointer !== event.pointerId)) return;
 
     if (pinch) {
       if (activePointers.size < 2) {
         pinch = null;
         skipClick = true;
-        onViewChange?.({ ...view });
         if (activePointers.size === 1) {
           const [[remainingId, rem]] = activePointers.entries();
           beginSingleDrag(remainingId, [rem.x, rem.y]);
           drag.moved = true;
         } else {
           drag = null;
+          adjustView(view);
+          onViewChange?.({ ...view });
           svg.removeAttribute('data-dragging');
         }
       }
@@ -985,6 +1000,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     svg.removeAttribute('data-dragging');
 
     if (wasMoved) {
+      adjustView(view);
       skipClick = true;
       onViewChange?.({ ...view });
       return;
