@@ -7,6 +7,29 @@ import {EP_COLORS, epGroup, partyFill, positionKey, spectrumGroup} from '../web/
 import {logoSurface, preferredLogo, needsLogoOutline, mapRasterArtwork} from '../web/logo-style.js';
 
 const read = file => JSON.parse(readFileSync('data/'+file+'.json'));
+test('indexed logos, variants and map artwork match their recorded and filename hashes', () => {
+  const hashes = new Map();
+  function check(id, path, expected) {
+    if (!path) return;
+    assert.match(path, /^\/data\/logos\/[^/\\]+$/, id);
+    if (!hashes.has(path)) {
+      hashes.set(path, createHash('sha256').update(readFileSync('.' + path)).digest('hex'));
+    }
+    const actual = hashes.get(path);
+    const filenameHash = path.match(/\/([a-f0-9]{64})\./)?.[1];
+    if (filenameHash) assert.equal(actual, filenameHash, id + ' ' + path);
+    if (expected) assert.equal(actual, expected, id + ' ' + path);
+  }
+  for (const [id, entry] of Object.entries(read('logo-index'))) {
+    check(id, entry.logo, entry.sha256);
+    check(id, entry.mapLogo);
+    check(id, entry.mapLogoBase);
+    for (const variant of entry.logoVariants ?? []) {
+      check(id, typeof variant === 'string' ? variant : variant.src, variant.sha256);
+    }
+  }
+});
+
 test('reference colors resolve to their intended parties and retain the prior swatch', () => {
   const {entries} = read('party-color-sources');
   for (const [id,entry] of Object.entries(entries)) {

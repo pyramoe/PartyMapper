@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-18 Offline logo verification
+
+Scanned 13,179 local files in Chromium using image decoding and a 96 × 96 canvas. Rechecked the Portugal PS and Rote Jugend images alongside both repairs. Renamed the transparent `us-dsa` SVG to match its current SHA-256 without changing the artwork. Added hash checks for indexed logos, variants, map images and their bases.
+
+The directory-only `yuSKPJ` WebP was fully transparent. Rendered the [recorded SVG](https://upload.wikimedia.org/wikipedia/commons/6/67/Yugoslav_Star.svg) again after confirming its original SHA-256. Verified the red star and yellow outline visually. The prior derivative remains in storage under `a5fef00bc02a7e8a4a71db5c40de34f87f46169e0b0207115a8df38b76d3f436.webp`. No activity or affiliation changes.
+
 ## 2026-12-18 Rote Jugend Deutschland logo rendering
 
 Cleaned `de-rjd` artwork from the [official website SVG](https://rotejugend.net/wp-content/uploads/2026/07/logo_symbol.svg), removing the hidden embedded raster and hidden path while retaining the visible vector artwork. Removed the prepared-map override so the normal contrast treatment applies on the red party background. The prior SVG and source evidence remain indexed.

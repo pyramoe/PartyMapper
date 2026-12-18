@@ -1,5 +1,11 @@
 # Party data coverage
 
+## 2026-12-18 Logo integrity
+
+All 5,114 distinct images selected for 5,510 core records decoded in Chromium. The index references 8,778 distinct files including variants and prepared map artwork. Two solid-color flags (`ir-komala-cpi` and `ly-pfll`) were retained pending identity review. A blank directory image for `yuSKPJ` was repaired separately.
+
+Outside the current index selections, five files failed decoding, one SVG blocked canvas readback and three other files sampled as blank or uniform. These historical or unused files remain available for provenance. Rendering and hash checks do not establish current party identity or license terms. The 2,349 core records without selected artwork remain unchanged.
+
 ## 2026-12-18 Rote Jugend Deutschland logo rendering
 
 Cleaned `de-rjd` artwork from the [official website SVG](https://rotejugend.net/wp-content/uploads/2026/07/logo_symbol.svg), removing the hidden embedded raster and hidden path while retaining the visible vector artwork. Removed the prepared-map override so the normal contrast treatment applies on the red party background. The prior SVG and source evidence remain indexed.
