@@ -89847,16 +89847,11 @@
     "logoVariants": []
   },
   "be-pc-wb": {
-    "logo": "/data/logos/0a23710c1cd920538ba31ba8beb40e6c5671f18e795c05ae8d51eff02484fdf2.jpg",
-    "logoSource": "https://www.pcb-cpb.com/",
-    "sha256": "0a23710c1cd920538ba31ba8beb40e6c5671f18e795c05ae8d51eff02484fdf2",
-    "acquiredAt": "2026-12-02T18:15:03.337Z",
-    "evidence": "Official website logo (www.pcb-cpb.com)",
-    "format": "jpg",
-    "license": "Official party logo",
-    "licenseUrl": null,
-    "author": null,
-    "logoVariants": []
+    "file": "logos/be-cwb.svg",
+    "source": "PartyMapper monogram",
+    "verified": false,
+    "logo": "/data/logos/be-cwb.svg",
+    "format": "svg"
   },
   "xk-psd": {
     "logo": "/data/logos/74a4859e93cd0071778603391b56497233121e276cb81f2a1223d05f6b6faca7.jpg",
@@ -156051,11 +156046,17 @@
     "format": "svg"
   },
   "be-pcb-kpb": {
-    "url": "/data/logos/2bcf86cdd49950c401761f5527477a698856ca46a3500427a241f7821d9d78f1.svg",
-    "source": "wikipedia",
-    "verified": true,
     "logo": "/data/logos/2bcf86cdd49950c401761f5527477a698856ca46a3500427a241f7821d9d78f1.svg",
-    "format": "svg"
+    "logoSource": "https://en.wikipedia.org/wiki/Communist_Party_of_Belgium_(1989)",
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "author": null,
+    "acquiredAt": "2026-12-16T11:22:00.000Z",
+    "evidence": "Wikipedia (en.wikipedia.org) File:Communist Party of Belgium (1989).svg",
+    "sha256": "2bcf86cdd49950c401761f5527477a698856ca46a3500427a241f7821d9d78f1",
+    "logoVariants": [],
+    "format": "svg",
+    "sanitized": true
   },
   "bg-23s": {
     "url": "/data/logos/8063f8e75f64bf5f94d5ebe045fb3494502218dbb13cf1d7dc538b84795ba09d.svg",
@@ -160022,17 +160023,16 @@
     "sanitized": true
   },
   "be-pcb": {
-    "logo": "/data/logos/2bcf86cdd49950c401761f5527477a698856ca46a3500427a241f7821d9d78f1.svg",
-    "logoSource": "https://en.wikipedia.org/wiki/Communist_Party_of_Belgium_(1989)",
+    "logo": "/data/logos/0a23710c1cd920538ba31ba8beb40e6c5671f18e795c05ae8d51eff02484fdf2.jpg",
+    "logoSource": "https://www.pcb-cpb.com/",
+    "sha256": "0a23710c1cd920538ba31ba8beb40e6c5671f18e795c05ae8d51eff02484fdf2",
+    "acquiredAt": "2026-12-02T18:15:03.337Z",
+    "evidence": "Official website logo (www.pcb-cpb.com)",
+    "format": "jpg",
     "license": "Official party logo",
     "licenseUrl": null,
     "author": null,
-    "acquiredAt": "2026-12-16T11:22:00.000Z",
-    "evidence": "Wikipedia (en.wikipedia.org) File:Communist Party of Belgium (1989).svg",
-    "sha256": "2bcf86cdd49950c401761f5527477a698856ca46a3500427a241f7821d9d78f1",
-    "logoVariants": [],
-    "format": "svg",
-    "sanitized": true
+    "logoVariants": []
   },
   "rs-komunisti-srbije": {
     "logo": "/data/logos/2c264c3650d3b6608e43ed16ddc22b0663148527561981b8787fb99beb502338.jpg",

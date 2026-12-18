@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-19 Belgian communist parties
+
+Reconciled four IDs into two profiles. The directory IDs be-pcb-kpb and be-cwb now resolve to be-pcb and be-pc-wb respectively. Moved Q1789010, PPDB bePCBCPB, the official PCB-CPB logo and the [2019 Chamber result](https://www.dekamer.be/pdf_sections/publications/annualreport/rappannuel2019-2020.pdf#page=7) to the national profile. Preserved the alternative SVG attribution under be-pcb-kpb. The [PCB-CPB notice](https://www.solidnet.org/.galleries/documents/PCB-CPB-a-warning-from-Communist-Party-of-Belgium.pdf) explains why the older directory URL is unreliable.
+
+Used 1989 for the organization that adopted the bilingual name in 2018 and 2018 for the separately organized [Communistes de Wallonie-Bruxelles](https://communisteswalloniebruxelles.org/about/). These dates distinguish the organizations without adjudicating claims to the historical party. Added tests for saved IDs, geography, affiliations, directory linkage and election attribution.
+
 ## 2026-12-19 Catalog consistency
 
 Normalized 5,828 of 7,974 input rows and all 53 transnational groups. Run `npm run normalize:catalog` after editing the bundled profiles to standardize fields and refresh coverage. The importer and North America builder also apply these rules. Tests check that a second pass leaves the data unchanged.

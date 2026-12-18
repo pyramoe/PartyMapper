@@ -95,75 +95,57 @@
   },
   {
     "id": "be-pc-wb",
-    "qid": "Q1789010",
     "country": "BE",
     "regions": [
       "BE-WAL",
       "BE-BRU"
     ],
-    "nativeName": "Parti communiste Wallonie-Bruxelles",
-    "englishName": "Communist Party of Wallonia-Brussels",
-    "abbreviation": "PC",
+    "nativeName": "Communistes de Wallonie-Bruxelles",
+    "englishName": "Communists of Wallonia-Brussels",
+    "abbreviation": "PCWB",
     "aliases": [
-      "Mouvement des communistes Wallonie-Bruxelles",
-      "MCWB",
-      "Communist Party of Belgium (PCB-CPB)",
-      "Communist Party of Belgium"
+      "Parti communiste Wallonie-Bruxelles",
+      "Communist Party of Wallonia-Brussels",
+      "PC W-B",
+      "PC"
     ],
-    "formerNames": [
-      "Parti communiste de Belgique"
-    ],
-    "website": "http://www.pcb-cpb.com",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Belgium_(1989)"
-    ],
+    "website": "https://communisteswalloniebruxelles.org/",
     "color": "#8B0000",
     "secondaryColors": [],
-    "founded": "1989",
+    "founded": "2018",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-19",
     "ideologies": [
       "Communism",
-      "Marxism–Leninism",
-      "Marxism",
-      "Socialism"
+      "Marxism"
     ],
-    "position": "left",
+    "position": "far-left",
     "europeanAffiliations": [
       "PEL / Party of the European Left"
     ],
-    "internationalAffiliations": [
-      "WAP / World Anti-Imperialist Platform",
-      "IMCWP / International Meeting of Communist and Workers' Parties"
-    ],
+    "internationalAffiliations": [],
     "affiliations": [
       "Party of the European Left"
     ],
-    "results": [
-      {
-        "date": "2019-05-26",
-        "election": "2019 Belgian federal election",
-        "voteShare": 0.02,
-        "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_Belgian_federal_election"
-      }
-    ],
+    "results": [],
     "sources": [
+      {
+        "label": "Communistes de Wallonie-Bruxelles on the 2018 split",
+        "url": "https://communisteswalloniebruxelles.org/about/"
+      },
       {
         "url": "https://www.appf.europa.eu/cmsdata/305287/European%20Left%20List%20of%20Full%20Members%202026-02-25.pdf",
         "label": "EU Authority for European Political Parties and European Political Foundations, full member list as of 25 February 2026"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Belgium_(1989)",
-        "label": "Wikipedia"
-      },
-      {
-        "url": "http://www.pcb-cpb.com",
-        "label": "Official website"
+        "label": "Communistes de Wallonie-Bruxelles",
+        "url": "https://communisteswalloniebruxelles.org/"
       }
     ],
     "quality": "verified",
-    "relationships": []
+    "relationships": [],
+    "governmentRole": "extra-parliamentary",
+    "notes": "In June 2018, members who opposed the change to PCB-CPB retained the Wallonia-Brussels name and European Left affiliation."
   },
   {
     "id": "be-ptb-pvda",
@@ -9909,52 +9891,72 @@
   {
     "id": "be-pcb",
     "country": "BE",
-    "nativeName": "Parti communiste de Belgique",
+    "nativeName": "Parti Communiste de Belgique / Communistische Partij van België",
     "englishName": "Communist Party of Belgium",
-    "abbreviation": "PCB",
+    "abbreviation": "PCB-CPB",
     "aliases": [
-      "Kommunistische Partij van België",
-      "KPB",
-      "PCB-CPB"
+      "Parti Communiste de Belgique",
+      "Communistische Partij van België",
+      "PCB",
+      "CPB",
+      "Communist Party of Belgium (PCB-CPB)"
     ],
     "formerNames": [
       "Parti communiste Wallonie-Bruxelles"
     ],
-    "founded": "1921",
+    "founded": "1989",
     "status": "active",
     "governmentRole": "extra-parliamentary",
     "position": "far-left",
     "ideologies": [
       "Communism",
-      "Marxism–Leninism",
-      "Anti-capitalism",
-      "Eco-socialism"
+      "Marxism–Leninism"
     ],
-    "europeanAffiliations": [
-      "PEL / Party of the European Left"
-    ],
+    "europeanAffiliations": [],
     "internationalAffiliations": [
+      "WAP / World Anti-Imperialist Platform",
       "IMCWP / International Meeting of Communist and Workers' Parties"
     ],
-    "website": "https://www.particommuniste.be/",
+    "website": "https://www.pcb-cpb.com/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Party_of_Belgium_(1989)"
     ],
     "color": "#DC2626",
-    "regions": [
-      "BE-WAL",
-      "BE-BRU"
-    ],
+    "regions": [],
     "parliamentaryRepresentation": [],
-    "results": [],
-    "verifiedAt": "2026-12-16",
-    "quality": "curated",
-    "notes": "Francophone Belgian communist party (Wallonia-Brussels) continuing the historical 1921 PCB lineage after the 1989 linguistic split; distinct from PTB/PVDA.",
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 Belgian federal election",
+        "voteShare": 0.02,
+        "seats": 0,
+        "source": "https://www.dekamer.be/pdf_sections/publications/annualreport/rappannuel2019-2020.pdf#page=7",
+        "votes": 1626
+      }
+    ],
+    "verifiedAt": "2026-12-19",
+    "quality": "verified",
+    "notes": "The French-speaking successor to the historic Belgian party in 1989 adopted the bilingual PCB-CPB name in 2018 and left the Party of the European Left. It now organizes nationally.",
     "sources": [
       {
-        "label": "Official website",
-        "url": "https://www.particommuniste.be/",
-        "retrievedAt": "2026-12-16T01:36:00.000Z"
+        "label": "PCB-CPB, French and Dutch publications (May 2026)",
+        "url": "https://www.pcb-cpb.com/"
+      },
+      {
+        "label": "Communistes de Wallonie-Bruxelles on the 2018 split",
+        "url": "https://communisteswalloniebruxelles.org/about/"
+      },
+      {
+        "label": "PCB-CPB notice about the former website",
+        "url": "https://www.solidnet.org/.galleries/documents/PCB-CPB-a-warning-from-Communist-Party-of-Belgium.pdf"
+      },
+      {
+        "label": "World Anti-Imperialist Platform, November 2025",
+        "url": "https://wap21.org/wp-content/uploads/2025/11/Platform-No.-30-English.pdf#page=30"
+      },
+      {
+        "label": "Belgian Chamber of Representatives, 2019 federal results",
+        "url": "https://www.dekamer.be/pdf_sections/publications/annualreport/rappannuel2019-2020.pdf#page=7"
       },
       {
         "label": "Wikipedia",
@@ -9962,7 +9964,10 @@
         "retrievedAt": "2026-12-16T01:36:00.000Z"
       }
     ],
-    "contextQid": "Q1120545"
+    "qid": "Q1789010",
+    "sourceNotes": [
+      "The former particommuniste.be address recorded by PPDB and checked on 2026-12-16 was disclaimed by PCB-CPB."
+    ]
   },
   {
     "id": "rs-komunisti-srbije",

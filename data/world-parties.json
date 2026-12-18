@@ -184086,44 +184086,21 @@
   {
     "id": "be-pcb-kpb",
     "country": "BE",
-    "name": "Parti communiste de Belgique / Kommunistische Partij van België",
+    "supplementOf": "be-pcb",
+    "nativeName": "Parti Communiste de Belgique / Communistische Partij van België",
     "englishName": "Communist Party of Belgium",
-    "fullName": "Parti communiste de Belgique / Kommunistische Partij van België",
-    "abbreviation": "PCB-KPB",
-    "founded": "1989",
-    "color": "#C8102E",
-    "status": "unverified",
-    "governmentRole": "extra-parliamentary",
-    "internationalAffiliations": [
-      "WAP / World Anti-Imperialist Platform",
-      "IMCWP / International Meeting of Communist and Workers' Parties"
-    ],
-    "wikidataId": "Q1789010",
-    "website": "https://www.particommuniste.be/",
-    "logoUrl": "/data/logos/2bcf86cdd49950c401761f5527477a698856ca46a3500427a241f7821d9d78f1.svg",
-    "sources": [
-      {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Belgium_(1989)"
-      }
-    ],
-    "nativeName": "Parti communiste de Belgique / Kommunistische Partij van België",
-    "reportedStatus": "active",
-    "quality": "needs-review",
-    "ideologies": [
-      "Communism",
-      "Marxism–Leninism"
-    ],
-    "position": "far-left",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Belgium_(1989)"
-    ],
     "secondaryColors": [
       "#F2C200"
     ],
     "sourceNotes": [
       "World Anti-Imperialist Platform",
       "Wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Belgium_(1989)",
+        "label": "Wikipedia"
+      }
     ]
   },
   {
@@ -193938,25 +193915,13 @@
   {
     "id": "be-cwb",
     "country": "BE",
+    "supplementOf": "be-pc-wb",
     "regions": [
       "BE-WAL",
       "BE-BRU"
     ],
     "nativeName": "Communistes de Wallonie-Bruxelles",
     "englishName": "Communists of Wallonia-Brussels",
-    "abbreviation": "PC",
-    "position": "far-left",
-    "color": "#B91C1C",
-    "website": "https://www.particommuniste.be/",
-    "europeanAffiliations": [
-      "PEL / Party of the European Left"
-    ],
-    "status": "extra-parliamentary",
-    "notes": "Francophone Belgian communist organization affiliated with the Party of the European Left (PEL).",
-    "ideologies": [
-      "Communism",
-      "Marxism"
-    ],
     "sourceNotes": [
       "PEL official directory"
     ],

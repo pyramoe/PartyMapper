@@ -213,3 +213,25 @@ test('restored profiles separate poll scenarios, national lists and presidential
   assert.deepEqual(catalog.lookup('eg-fjp').results.filter(r => r.date.startsWith('2012-0') && r.seats == null)
     .map(r => r.voteShare), [51.73, 24.78]);
 });
+
+test('Belgian communist directory IDs resolve to the two post-2018 organizations', () => {
+  const pcb = catalog.lookup('be-pcb');
+  const regional = catalog.lookup('be-pc-wb');
+  assert.equal(catalog.lookup('be-pcb-kpb'), pcb);
+  assert.equal(catalog.lookup('be-cwb'), regional);
+  assert.equal(pcb.qid, 'Q1789010');
+  assert.equal(regional.qid, undefined);
+  assert.equal(pcb.website, 'https://www.pcb-cpb.com/');
+  assert.equal(regional.website, 'https://communisteswalloniebruxelles.org/');
+  assert.deepEqual(pcb.europeanAffiliations, []);
+  assert.ok(regional.europeanAffiliations.includes('PEL / Party of the European Left'));
+  assert.deepEqual(regional.internationalAffiliations, []);
+  assert.equal(pcb.results.find(r => r.date === '2019-05-26').votes, 1626);
+  assert.deepEqual(regional.results, []);
+  for (const id of ['BE-WAL', 'BE-BRU', 'BE-VLG', 'BE-DE']) {
+    assert.ok(partyIsAvailable(pcb, { country: 'BE', id }));
+    assert.equal(partyIsAvailable(regional, { country: 'BE', id }), ['BE-WAL', 'BE-BRU'].includes(id));
+  }
+  const ppdb = JSON.parse(readFileSync('data/ppdb.json', 'utf8'));
+  assert.equal(ppdb.find(row => row.id === 'bePCBCPB').target, pcb.id);
+});

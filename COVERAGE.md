@@ -1,5 +1,9 @@
 # Party data coverage
 
+## 2026-12-19 Belgium
+
+The 7,974 rows now resolve to 7,857 profiles. [PCB-CPB](https://www.pcb-cpb.com/) is selectable throughout Belgium based on its national bilingual identity. This does not imply it fields candidates in every constituency. [Communistes de Wallonie-Bruxelles](https://communisteswalloniebruxelles.org/) is selectable in BE-WAL and BE-BRU and retains the [European Left membership](https://www.appf.europa.eu/cmsdata/305287/European%20Left%20List%20of%20Full%20Members%202026-02-25.pdf). Its artwork remains a monogram. No separate election result was verified for this group.
+
 ## 2026-12-19 Profile consistency
 
 All five party files and the transnational groups follow the same profile formatting rules. Removed 38 membership directory links from Wikipedia fields while keeping their source entries. Reclassified three Wikipedia pages and four PDFs listed as websites. The [coverage report](data/catalog-coverage.json) now counts 3,015 active profiles without a website before PPDB enrichment. Some remaining sites represent umbrella organizations.
