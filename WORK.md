@@ -2489,3 +2489,7 @@ Regional choices include the Houthis in North Yemen, the Presidential Leadership
 
 Added 15 executive records, the Sweida National Guard and three Chilean electoral alliances. Updated the role generator and coverage report. The activity and source fields remain separate from electoral representation. Kazakhstan’s former Mäjilis seats are historical. The Kurultai now supplies the seat ranking.
 Verification passed for all 85 unit tests, the offline browser workflow and the Cloudflare Pages build.
+
+## 18 December 2026 — ICP abbreviations
+
+Aligned the five international entries and 20 national sections with their logo initials. Party abbreviations and affiliation labels now agree. Previous codes including PCI-EC, IntCP and ICP-FI remain searchable aliases. IDs and evidence are unchanged.

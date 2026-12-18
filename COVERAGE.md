@@ -439,3 +439,7 @@ These are reported source list counts, not a census of all parties.
 | FO | 7 | 0 | no party list parsed |
 | GL | unknown | 0 | unavailable |
 | AX | unknown | 0 | unavailable |
+
+## 18 December 2026 — International Communist Party labels
+
+All 25 records across the five organizations use publication initials after ICP. ICP-PC identifies Il Programma Comunista, ICP-LP Le Prolétaire, ICP-IPCI Il Partito Comunista Internazionale (Florence), ICP-IPC Il Partito Comunista and ICP-EC El Comunista. These are editorial labels. The unrelated Iraqi Communist Party retains ICP.
