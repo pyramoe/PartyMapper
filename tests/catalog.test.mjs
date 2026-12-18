@@ -53,6 +53,55 @@ test('vote shares use the denominator for the relevant ballot, including unliste
   }
 });
 
+test('shared lists count once and district votes stay separate from list votes', () => {
+  for (const [country, date, valid, represented, count] of [
+    ['HN', '2025-11-30', 20226745, 20226745, 5],
+    ['NI', '2021-11-07', 2750181, 2750181, 6],
+    ['KR', '2024-04-10', 28344519, 27722718, 8],
+    ['GY', '2020-03-02', 460352, 458399, 8],
+    ['GY', '2025-09-01', 438467, 438467, 6],
+    ['PS', '2006-01-25', 990873, 983464, 9],
+    ['VE', '2025-05-25', 6014183, 5832257, 4],
+  ]) {
+    const lists = new Map();
+    let seats = 0;
+    for (const party of catalog.parties.values()) {
+      if (party.country !== country) continue;
+      const row = party.results?.find(r => r.date === date);
+      if (!row) continue;
+      seats += row.seats ?? 0;
+      if (party.id === 've-lapiz') {
+        assert.equal(row.voteShare, undefined);
+        continue;
+      }
+      const district = { 'ni-yatama': 2762291, 'kr-pp': 29234129 }[party.id];
+      assert.equal(row.voteShare, Math.round(10000 * row.votes / (district ?? valid)) / 100, party.id);
+      if (district) {
+        assert.match(row.election, /constituency/);
+        continue;
+      }
+      const key = row.electoralList ?? party.id;
+      if (lists.has(key)) assert.equal(row.votes, lists.get(key), party.id);
+      lists.set(key, row.votes);
+    }
+    assert.equal(lists.size, count, country);
+    assert.equal([...lists.values()].reduce((a,b) => a+b, 0), represented, country);
+    if (country === 'HN') assert.equal(seats, 128);
+    if (country === 'NI') assert.equal(seats, 90);
+  }
+});
+
+test('the Nepal joint list does not confer Ujyaalo identity or artwork', () => {
+  const party = catalog.lookup('np-rastriya-pariwartan-party');
+  assert.equal(party.status, 'unverified');
+  assert.equal(party.qid, undefined);
+  assert.equal(party.website, undefined);
+  assert.equal(catalog.lookup('np-ujyaalo-nepal-party').qid, 'Q137049435');
+  const logos = JSON.parse(readFileSync('data/logo-index.json', 'utf8'));
+  assert.equal(logos[party.id].logo, null);
+  assert.equal(logos[party.id].previousArtwork.logo, logos['np-ujyaalo-nepal-party'].logo);
+});
+
 test('supplements preserve scope, verification and distinct local identities', () => {
   const party = catalog.lookup;
   assert.equal(party('gb-gi-gsd'), party('gi-gsd'));

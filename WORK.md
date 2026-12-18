@@ -1,5 +1,14 @@
 # PartyMapper work log
 
+## 2026-12-18 Catalog and election checks
+
+Checked 7,859 core records and 3,838 election rows. Reviewed seven election groups whose apparent totals exceeded 100%. Added ballot counts and tests for distinct lists. Shared list votes remain visible on member profiles. Count each `electoralList` once per ballot when aggregating votes. Seat allocations can refer to a component or a whole list, as labeled.
+
+* [Honduras](https://data.ipu.org/parliament/HN/HN-LC01/election/HN-LC01-E20251130/) has 128 congressional seats, including one for DC. [Nicaragua](https://data.ipu.org/parliament/NI/NI-LC01/election/NI-LC01-E20211107/) elected 90 members, including nine for PLC. Separated YATAMA's constituency share from the national list.
+* [South Korea](https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election#Results) now distinguishes the Democratic Alliance's list vote from DPK's 161 district and eight list seats. Current representation is separate.
+* Identified shared lists in Guyana ([2020 recount](https://en.wikipedia.org/wiki/2020_Guyanese_general_election#Results) and [2025](https://en.wikipedia.org/wiki/2025_Guyanese_general_election#Results)), [Palestine](https://en.wikipedia.org/wiki/2006_Palestinian_legislative_election#Results) and [Venezuela](https://efectococuyo.com/politica/cne-adjudica-diputados-psuv-alianzas-opositoras-25-de-mayo/). Withheld the unsupported 1% Lápiz share. The reported 181,926 votes cover multiple organizations.
+* Preserved both Nepal IDs and archived the misassigned Ujyaalo logo. [Setopati](https://en.setopati.com/political/165774) describes the joint list and [The Kathmandu Post](https://kathmandupost.com/national/2026/01/22/parties-ramp-up-social-media-spending-ahead-of-elections) reports a merger. Rastriya Pariwartan's separate activity remains unverified.
+
 ## 2026-12-18 Offline logo verification
 
 Scanned 13,179 local files in Chromium using image decoding and a 96 × 96 canvas. Rechecked the Portugal PS and Rote Jugend images alongside both repairs. Renamed the transparent `us-dsa` SVG to match its current SHA-256 without changing the artwork. Added hash checks for indexed logos, variants, map images and their bases.

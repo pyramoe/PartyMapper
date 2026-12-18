@@ -1,5 +1,13 @@
 # Party data coverage
 
+## 2026-12-18 Data verification
+
+The [catalog report](data/catalog-coverage.json) now lists 7,136 active and 216 unverified records. Rastriya Pariwartan's independent status needs confirmation. Its previous artwork belongs to Ujyaalo Nepal. The logo scan below predates that correction.
+
+Of the active records, 1,109 lack a verification date and 75 lack a source link before PPDB enrichment. Seven lack both fields (`mh-upp`, `ncl-tc`, `pf-hau-maohi`, `pf-hotuatau`, `pf-tahoe-tatou`, `fr-crpcc`, `es-crv`). Six groups of International Communist Party branches still share identifiers within their respective scopes. They were kept distinct.
+
+Of 3,838 election rows, 750 lack a result-level source URL. Seven election groups received [targeted checks](WORK.md). The remaining rows passed numeric range checks only. Party sources and link syntax do not establish current activity or verify each result.
+
 ## 2026-12-18 Logo integrity
 
 All 5,114 distinct images selected for 5,510 core records decoded in Chromium. The index references 8,778 distinct files including variants and prepared map artwork. Two solid-color flags (`ir-komala-cpi` and `ly-pfll`) were retained pending identity review. A blank directory image for `yuSKPJ` was repaired separately.
@@ -16,9 +24,9 @@ Pinned the official vertical transparent red fist-and-PS artwork for `pt-ps` fro
 
 ## Party profiles and artwork, 18 December 2026
 
-Of 7,859 core records, 5,510 display artwork after shared logos and PPDB overrides. The [remaining 2,349 IDs](data/catalog-coverage.json) include 1,969 active records. This audit excludes review-only and directory-only candidates. It measures whether the app selects an image. It cannot certify that every existing image is current or correctly attributed.
+Of 7,859 core records, 5,509 display artwork after shared logos and PPDB overrides. The [remaining 2,350 IDs](data/catalog-coverage.json) include 1,969 active records. This audit excludes review-only and directory-only candidates. It measures whether the app selects an image. It cannot certify that every existing image is current or correctly attributed.
 
-Among 7,137 active records, 806 lack founding dates, 3,008 lack websites, 304 lack ideology lists, 509 lack positions and 75 lack source links before PPDB enrichment. Wikipedia and Wikidata revisions are linked in individual profiles. Website links may be stale. Political labels reflect the cited articles. Neither establishes current activity.
+Among 7,136 active records, 806 lack founding dates, 3,008 lack websites, 304 lack ideology lists, 509 lack positions and 75 lack source links before PPDB enrichment. Wikipedia and Wikidata revisions are linked in individual profiles. Website links may be stale. Political labels reflect the cited articles. Neither establishes current activity.
 
 ### Electoral registers and ballot results
 
