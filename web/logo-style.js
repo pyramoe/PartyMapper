@@ -233,6 +233,29 @@ export function mapSvgArtwork(source,background,mode='auto') {
   return new XMLSerializer().serializeToString(root);
 }
 
+// A scan or JPEG has antialiasing baked into the paper. Keep a narrow,
+// feathered margin of that paper instead of recoloring the blended pixels.
+function retainPaper(output, width, height, exterior) {
+  const radius = Math.max(2, Math.min(width, height) * 0.035);
+  const distance = new Float32Array(width * height);
+  for (const i of exterior) if (!output[i*4+3]) distance[i] = radius;
+  for (const step of [1, -1]) {
+    for (let i = step === 1 ? 0 : distance.length-1; i >= 0 && i < distance.length; i += step) {
+      if (!distance[i]) continue;
+      const prev = i - step * width;
+      const left = i % width > 0, right = i % width < width-1;
+      if (step === 1 ? left : right) distance[i] = Math.min(distance[i], distance[i-step]+1);
+      if (prev < 0 || prev >= distance.length) continue;
+      distance[i] = Math.min(distance[i], distance[prev]+1,
+        left ? distance[prev-1]+Math.SQRT2 : Infinity, right ? distance[prev+1]+Math.SQRT2 : Infinity);
+    }
+  }
+  for (const i of exterior) {
+    if (distance[i]) output[i*4+3] = 255 * Math.min(1, (radius-distance[i]) / Math.max(1,radius*0.35));
+  }
+  return output;
+}
+
 export function mapRasterArtwork(pixels,width,height,background,mode='auto') {
   const output = new Uint8ClampedArray(pixels), key = rgb(background);
   if(mode==='original')return output;
@@ -273,32 +296,45 @@ export function mapRasterArtwork(pixels,width,height,background,mode='auto') {
     const visited = new Uint8Array(width*height), queue = [];
     const enqueue=index=>{if(!visited[index]){visited[index]=1;queue.push(index);}};
     border.forEach(index => { if (matches(index, edge)) enqueue(index); });
+    let boundary = 0, blended = 0;
     for (let cursor=0;cursor<queue.length;cursor++) {
       const index = queue[cursor];
-      if (!output[index*4+3] || !near(colorAt(index),edge,40)) continue;
+      if (!output[index*4+3]) continue;
+      if (!near(colorAt(index),edge,40)) {
+        boundary++;
+        if (near(colorAt(index),edge,120)) blended++;
+        continue;
+      }
       output[index*4+3]=0;
       const x=index%width,y=Math.floor(index/width);
       if(x)enqueue(index-1);if(x+1<width)enqueue(index+1);if(y)enqueue(index-width);if(y+1<height)enqueue(index+width);
+    }
+    if (mode === 'auto' && whiteBackground && boundary && blended / boundary > 0.25 &&
+        pixels.every((value,i) => i%4 !== 3 || value === 255)) {
+      return retainPaper(output,width,height,queue);
     }
   }
   const tone = logoPixelTone(output,background);
   const ink = rgb(mode==='white'?'#ffffff':mode==='black'?'#000000':contrastingInk(background));
   let opaqueCount = 0, contrastingCount = 0;
-  if (!whiteBackground && mode === 'auto') {
+  if (mode === 'auto') {
     for (let i = 0; i < output.length; i += 4) {
       if (output[i + 3] < 24) continue;
       opaqueCount++;
       const pixel = [output[i], output[i + 1], output[i + 2]];
-      if (near(pixel, ink, 40) || (tone === 'original' && !isAntiInkNeutral(pixel, ink) && ratio(pixel, key) >= 2.2)) contrastingCount++;
+      // White left inside a badge after flood fill can separate dark details.
+      if (whiteBackground ? near(pixel, [255,255,255], 20) :
+          near(pixel, ink, 40) || (tone === 'original' && !isAntiInkNeutral(pixel, ink) && ratio(pixel, key) >= 2.2)) contrastingCount++;
     }
   }
   const preserveMulticolor = opaqueCount > 0 && (contrastingCount / opaqueCount) >= 0.03;
+  if (preserveMulticolor) return output;
   for(let i=0;i<output.length;i+=4) {
     if(!output[i+3])continue;
     const color=[...output.slice(i,i+3)];
     if (mode === 'auto' && ratio(color,key) >= 4.5) continue;
     if (mode === 'auto' && whiteBackground && near(color, [255,255,255], 20)) continue;
-    if(mode==='white'||mode==='black'||(!preserveMulticolor&&(tone!=='original'||near(color,key)||isAntiInkNeutral(color,ink)||((isNeutral(color)||sameHue(color,key))&&ratio(color,key)<2.6))))output.set(ink,i);
+    if(mode==='white'||mode==='black'||tone!=='original'||near(color,key)||isAntiInkNeutral(color,ink)||((isNeutral(color)||sameHue(color,key))&&ratio(color,key)<2.6))output.set(ink,i);
   }
   // A solid field may itself be the artwork. Never return an empty derivative.
   return output.some((value, i) => i % 4 === 3 && value) ? output : new Uint8ClampedArray(pixels);

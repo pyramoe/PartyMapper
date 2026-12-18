@@ -1,5 +1,7 @@
 # Party data coverage
 
+The shared map renderer now protects fine lettering and multicolor details. Visual checks covered eight Egyptian logos, including Al-Wasat and SPAP. Other logos have not all been inspected individually. Small lettering remains limited by source resolution and marker size. No source artwork or attribution changed.
+
 Ukraine's Народний фронт uses [the public-domain party logo](https://commons.wikimedia.org/wiki/File:Popular_Front_Ukraine_logo.svg). Other website-sourced logos remain unaudited in this correction.
 
 ## PPDB directory, 18 December 2026

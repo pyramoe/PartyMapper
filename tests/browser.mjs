@@ -259,6 +259,30 @@ try {
       map.render({config:{mode:'national',selections:{DE:party.id},settings:{...defaults,region:'europe'}},parties:new Map([[party.id,badge]])});
       const badgeExport=await buildMapExport(map.svg,{format:'svg',width:1440,height:900});
       const outlined=(await badgeExport.text()).includes('feMorphology');
+      // SPAP's gold field needs an edge, but the separate black wordmark
+      // below it should cover the same area as the unfiltered lettering.
+      const logos = await (await fetch('/data/logo-index.json')).json();
+      const spap = {...party, color:'#E1A95F', logo:logos['eg-spap'].logo};
+      map.render({config:{mode:'national',selections:{DE:party.id},settings:{...defaults,region:'europe'}},parties:new Map([[party.id,spap]])});
+      await settleLogoTreatments(map.svg);
+      const mark = map.svg.querySelector('[data-map-label="DE"] image').parentNode.cloneNode(true);
+      mark.removeAttribute('transform');
+      const size = Number(mark.querySelector('image').getAttribute('width'));
+      async function coverage() {
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="421" height="421" viewBox="${-size/2} ${-size/2} ${size} ${size}">${new XMLSerializer().serializeToString(mark)}</svg>`;
+        const image = new Image();
+        image.src = 'data:image/svg+xml,' + encodeURIComponent(svg);
+        await image.decode();
+        const canvas = document.createElement('canvas');
+        canvas.width = canvas.height = 421;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(image,0,0);
+        const area = (y,h) => ctx.getImageData(0,y,421,h).data.reduce((sum,v,i)=>sum+(i%4===3?v:0),0);
+        return [area(30,300),area(388,33)];
+      }
+      const [field, text] = await coverage();
+      mark.querySelector('image').removeAttribute('filter');
+      const [plainField, plainText] = await coverage();
       const orange=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg"><path fill="#ed4c24" d="M0 0H10V10Z"/></svg>','#c90018'),'image/svg+xml');
       const jcp=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg"><g><path d="M0 0H10V10Z"/></g><path fill="#e6232a" d="M10 0H20V10Z"/></svg>','#db001c'),'image/svg+xml');
       const sdBadge=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect x="6" y="6" width="108" height="108" rx="22" fill="#EA580C" stroke="#ffffff" stroke-width="4"/><text x="60" y="60" fill="#ffffff">SD</text></svg>','#EA580C'),'image/svg+xml');
@@ -266,7 +290,7 @@ try {
       map.render({config:{mode:'national',selections:{DE:party.id},settings:{...defaults,region:'europe'}},parties:new Map([[party.id,missing]])});
       await settleLogoTreatments(map.svg);
       const fallbackMarker = map.svg.querySelector('[data-map-label="DE"]');
-      return {outlined,backgrounds:marker.querySelectorAll('[data-logo-background]').length,whiteFrames:art.querySelectorAll('rect').length,nearColorInk:orange.querySelector('path').getAttribute('fill'),
+      return {outlined,field,text,plainField,plainText,backgrounds:marker.querySelectorAll('[data-logo-background]').length,whiteFrames:art.querySelectorAll('rect').length,nearColorInk:orange.querySelector('path').getAttribute('fill'),
         jcpRootFill:jcp.documentElement.getAttribute('fill'),jcpEmblemFill:jcp.querySelectorAll('path')[1].getAttribute('fill'),
         sdRectFill:sdBadge.querySelector('rect').getAttribute('fill'),sdTextFill:sdBadge.querySelector('text').getAttribute('fill'),
         colors:[...art.querySelectorAll('path')].map(path=>path.getAttribute('fill')),
@@ -276,6 +300,9 @@ try {
     } finally {container.remove();}
   });
   assert.equal(logoRendering.backgrounds,0);
+  assert.ok(logoRendering.field > logoRendering.plainField, 'SPAP retains an edge around its gold field');
+  assert.ok(logoRendering.plainText > 0 && Math.abs(logoRendering.text / logoRendering.plainText - 1) < 0.05,
+    'SPAP lettering stays thin');
   assert.ok(logoRendering.outlined,'The export retains a contrasting edge around a badge that matches its territory.');
   assert.equal(logoRendering.whiteFrames,0);
   assert.deepEqual(logoRendering.colors,['#ffffff','#00aa3c']);

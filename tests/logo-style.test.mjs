@@ -69,6 +69,18 @@ test('raster map derivatives remove white background and retain other logo color
   assert.deepEqual([...pixels.slice(0,4)],white);
 });
 
+test('soft white edges keep gray lettering and clear distant paper in auto mode', () => {
+  const pixels = new Uint8ClampedArray(11*11*4).fill(255);
+  const gray = [120,120,120,255];
+  for (const i of [49,59,61,71]) pixels.set([180,180,180,255],i*4);
+  pixels.set(gray,60*4);
+  const result = mapRasterArtwork(pixels,11,11,'#00796B');
+  assert.deepEqual([...result.slice(240,244)],gray);
+  assert.equal(result[48*4+3],255);
+  assert.equal(result[3],0);
+  assert.equal(mapRasterArtwork(pixels,11,11,'#00796B','white')[240],255);
+});
+
 test('background removal leaves enclosed white artwork intact', () => {
   const white = [255, 255, 255, 255], blue = [0, 0, 200, 255];
   const pixels = Array.from({ length: 25 }, (_, index) =>
@@ -76,6 +88,10 @@ test('background removal leaves enclosed white artwork intact', () => {
   const result = mapRasterArtwork(new Uint8ClampedArray(pixels), 5, 5, '#ab1234');
   assert.equal(result[3], 0);
   assert.deepEqual([...result.slice(48, 52)], white);
+  const black = [0,0,0,255];
+  pixels.splice(6*4,4,...black);
+  const badge = mapRasterArtwork(new Uint8ClampedArray(pixels),5,5,'#ab1234');
+  assert.deepEqual([...badge.slice(24,28)],black);
 });
 
 test('automatic raster treatment preserves a white field with an edge-to-edge stripe', () => {

@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-18 Map logo readability
+
+Checked eight Egyptian map markers against their source images in Chromium. Automatic rendering keeps a soft margin around lettering blended into white paper (Al-Wasat), preserves enclosed white and dark details (Egyptian Social Democratic Party), and masks the outline so it leaves already contrasting lettering alone (SPAP). Added pixel checks for raster treatment and the rendered SPAP emblem and wordmark.
+
 ## 2026-12-18 Ukrainian People's Front
 
 Replaced the Hotline Finance image for `ua-nf` with the sanitized Commons logo and excluded this party from website scraping.
