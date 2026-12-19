@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-19 CWI directory and branding
+
+Compared the [CWI directory](https://www.socialistworld.net/sections-of-cwi/) with the merged catalog. Added seven profiles for Algeria, Finland, India, Japan, Malaysia, Russian supporters and South Africa. Updated 12 existing profiles, including both records for [Militant Left](https://militant-left.org/launch-of-militant-left-for-workers-unity-and-a-socialist-future/). Retained Romania's ID and prior names for search. Removing the English and Welsh Wikidata ID from Scotland restored a separate selectable profile. The catalog now resolves 8,001 rows to 7,877 profiles.
+
+Removed current CWI tags from Belgium's LSP/PSL and Nigeria's SPN. The former followed the ISA side of the split and the latter was [formed with DSM participation](https://www.socialistworld.net/2018/03/13/international-women-s-day-celebrated-across-the-globe/). DSM holds the Nigerian listing. Pakistan retains historical availability. Removed the unrelated [Q1144139](https://www.wikidata.org/wiki/Q1144139) mapping from both Wikidata scripts and the redirected 2019 article from the Wikipedia importer.
+
+Inspected the artwork and installed 11 section assets. Preserved previous local variants including Sri Lanka's election symbol. Austria previously used the [ISA emblem](https://internationalsocialist.net/) and Chile used the [CWI emblem](https://commons.wikimedia.org/wiki/File:LOGO_CWI.png) by the Committee for a Workers International ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)). Retained the original files without offering these as local logos. The old Sri Lankan .com and South African .org.za domains served gambling content. Used [USP](https://www.lankasocialist.net/) and [MWP](https://marxistworkersparty.net/) instead. See COVERAGE.md for outstanding gaps.
+
 ## 2026-12-19 Socialist Movement Pakistan
 
 Kept `pk-smp` and its historical selection rules. Removed the CWI website, Wikidata Q158073 and CWI logo assignment. The shared CC0 artwork and attribution remain under `cl-sr`. Retained the Wikipedia redirect as a labeled source. The [May Day report](https://www.socialistworld.net/2004/05/17/pakistan-socialist-movement-receives-enthusiastic-welcome-on-mayday/) supports 2004 as the formation year. The [first congress report](https://www.socialistworld.net/2005/03/22/pakistan-end-for-capitalism-demanded/) documents the historical CWI affiliation. Replaced the unsupported ISA tag and added a regression test.

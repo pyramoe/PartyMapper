@@ -1,5 +1,17 @@
 # Party data coverage
 
+## 2026-12-19 Committee for a Workers' International
+
+All 18 entries in the [CWI directory](https://www.socialistworld.net/sections-of-cwi/) have profiles. The main table lists 17 entries and a separate card lists Romania. Militant Left has separate Ireland and Northern Ireland records, giving 19 active map profiles. The directory describes Russia as a supporters group. Directory inclusion establishes a public CWI connection, without establishing electoral registration, seats or recent independent activity in every country.
+
+| Directory coverage | Entries | Evidence and gaps |
+| --- | ---: | --- |
+| Section site and local artwork | 14 | Austria, Chile, England and Wales, France, Germany, India, Ireland, Malaysia, Nigeria, Romania, Scotland, South Africa, Sri Lanka and the US |
+| Directory social link and initials | 3 | Algeria and Japan use Facebook links. Russia uses the directory's VK post. Access may require signing in. |
+| Direct contact through directory and initials | 1 | Finland has a [section report](https://www.socialistworld.net/2026/11/23/finland-country-wide-protest-wave-against-data-centres/) but no verified separate site. |
+
+Founding dates remain unresolved for Algeria, Chile, Finland, India, Japan, Malaysia, Romania, Russia and Scotland. Scotland's 2010 name change and earlier CWI activity in India and Malaysia do not establish formation dates. The Russian display name is translated. New map colors are approximate. The logo index records source URLs and hashes. Public display on a section website does not establish an open reuse license.
+
 ## 2026-12-19 Socialist Movement Pakistan
 
 The map uses SMP initials pending verified local artwork. A dedicated website, Wikipedia article, Wikidata item and end date remain unconfirmed. The existing Pakistan review still governs historical availability.

@@ -57,7 +57,7 @@ const INTL_AFFILIATIONS = new Map([
   ['Q126114328', 'RCI / Revolutionary Communist International'],
   ['Q1518229', 'IST / International Socialist Tendency'],
   ['Q957054', 'ISA / International Socialist Alternative'],
-  ['Q1144139', 'CWI / Committee for a Workers\' International'],
+  // CWI membership is checked against the section directory. Q158073 spans the 2019 split.
   ['Q742560', 'PPI / Pirate Parties International'],
   ['Q48797023', 'PI / Progressive International'],
 ]);

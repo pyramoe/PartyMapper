@@ -36,7 +36,7 @@ const ORG_MAP = {
   Q463506: { field: 'internationalAffiliations', label: 'FI / Fourth International' },
   Q219428: { field: 'internationalAffiliations', label: 'FI / Fourth International' },
   Q957054: { field: 'internationalAffiliations', label: 'ISA / International Socialist Alternative' },
-  Q1144139: { field: 'internationalAffiliations', label: "CWI / Committee for a Workers' International" },
+  // The CWI section directory distinguishes current sections from pre-2019 affiliations.
   Q126114328: { field: 'internationalAffiliations', label: 'RCI / Revolutionary Communist International' },
   Q1518229: { field: 'internationalAffiliations', label: 'IST / International Socialist Tendency' },
   Q742560: { field: 'internationalAffiliations', label: 'PPI / Pirate Parties International' },

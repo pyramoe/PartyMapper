@@ -9844,17 +9844,29 @@
     "website": "https://socialismorevolucionario.cl/",
     "country": "CL",
     "regions": [],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Committee_for_a_Workers%27_International"
-    ],
     "sources": [
       {
-        "label": "Wikipedia",
+        "label": "Prior reference · redirect, ambiguous or unavailable",
         "url": "https://en.wikipedia.org/wiki/Committee_for_a_Workers%27_International"
+      },
+      {
+        "label": "Socialismo Revolucionario · programme",
+        "url": "https://socialismorevolucionario.cl/nosotros/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Section website",
+        "url": "https://socialismorevolucionario.cl/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-07",
+    "verifiedAt": "2026-12-19",
     "quality": "curated"
   },
   {
@@ -110289,7 +110301,7 @@
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
     "results": [],
-    "website": "http://www.lankasocialist.com/",
+    "website": "https://www.lankasocialist.net/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/United_Socialist_Party_(Sri_Lanka)"
     ],
@@ -110299,10 +110311,20 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_Socialist_Party_(Sri_Lanka)",
         "checkedAt": "2026-12-14T16:30:42.083Z"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Section website",
+        "url": "https://www.lankasocialist.net/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-14T16:30:42.083Z",
+    "verifiedAt": "2026-12-19",
     "quality": "verified",
     "qid": "Q15980727"
   },
@@ -153362,9 +153384,7 @@
       "Trotskyism",
       "Anti-capitalism"
     ],
-    "internationalAffiliations": [
-      "CWI / Committee for a Workers' International"
-    ],
+    "internationalAffiliations": [],
     "website": "https://socialistpartyofnigeria.org.ng",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Socialist_Party_of_Nigeria"
@@ -153377,11 +153397,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Socialist_Party_of_Nigeria",
         "checkedAt": "2026-12-15T14:04:26.687Z"
+      },
+      {
+        "label": "CWI directory · current section review",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · DSM and the formation of SPN",
+        "url": "https://www.socialistworld.net/2018/03/13/international-women-s-day-celebrated-across-the-globe/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T14:04:26.687Z",
-    "quality": "verified"
+    "quality": "verified",
+    "notes": "The DSM helped form the SPN with other activists. The CWI lists DSM as its Nigerian section."
   },
   {
     "id": "ng-dsm",
@@ -153412,10 +153443,20 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Socialist_Movement_(Nigeria)",
         "checkedAt": "2026-12-15T14:04:26.687Z"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Section website",
+        "url": "https://www.socialistnigeria.org",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-15T14:04:26.687Z",
+    "verifiedAt": "2026-12-19",
     "quality": "verified"
   },
   {
@@ -205060,5 +205101,327 @@
     "europeanAffiliations": [
       "PEL / Party of the European Left"
     ]
+  },
+  {
+    "id": "dz-eyet",
+    "country": "DZ",
+    "regions": [],
+    "nativeName": "اليسار الثوري",
+    "englishName": "Revolutionary Left",
+    "abbreviation": "EYT",
+    "aliases": [
+      "Thamuɣli thazelmaḍt",
+      "Gauche révolutionnaire",
+      "El Yassar El Thawri"
+    ],
+    "color": "#DC2626",
+    "colorSource": "Editorial red for CWI groups without verified local artwork",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CWI / Committee for a Workers' International"
+    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": "https://www.facebook.com/elyassarelthawri",
+    "sources": [
+      {
+        "label": "Joint statement by the Algerian and French sections",
+        "url": "https://www.socialistworld.net/2019/07/06/algeria-victory-to-the-revolutionary-struggle-of-the-algerian-people/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Social link listed by CWI",
+        "url": "https://www.facebook.com/elyassarelthawri",
+        "checkedAt": "2026-12-19"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-19",
+    "quality": "source-checked"
+  },
+  {
+    "id": "fi-cwi",
+    "country": "FI",
+    "regions": [],
+    "nativeName": "CWI Finland",
+    "englishName": "CWI Finland",
+    "abbreviation": "CWI",
+    "aliases": [
+      "CWI Suomi"
+    ],
+    "color": "#DC2626",
+    "colorSource": "Editorial red for CWI groups without verified local artwork",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CWI / Committee for a Workers' International"
+    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "CWI Finland · November 2026 report",
+        "url": "https://www.socialistworld.net/2026/11/23/finland-country-wide-protest-wave-against-data-centres/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-19",
+    "quality": "source-checked",
+    "notes": "The CWI directory lists direct contact details for Finland. No separate website is listed."
+  },
+  {
+    "id": "in-nsa",
+    "country": "IN",
+    "regions": [],
+    "nativeName": "New Socialist Alternative",
+    "englishName": "New Socialist Alternative",
+    "abbreviation": "NSA",
+    "aliases": [],
+    "color": "#AF2026",
+    "colorSource": "Approximation from section artwork",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CWI / Committee for a Workers' International"
+    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": "https://www.socialism.in/",
+    "sources": [
+      {
+        "label": "Wikipedia · New Socialist Alternative",
+        "url": "https://en.wikipedia.org/wiki/New_Socialist_Alternative_(India)",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "New Socialist Alternative · programme",
+        "url": "https://www.socialism.in/about-us/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Section website",
+        "url": "https://www.socialism.in/",
+        "checkedAt": "2026-12-19"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-19",
+    "quality": "source-checked",
+    "qid": "Q7011558",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/New_Socialist_Alternative_(India)"
+    ]
+  },
+  {
+    "id": "jp-cwi",
+    "country": "JP",
+    "regions": [],
+    "nativeName": "国際連帯（CWI日本支部）",
+    "englishName": "CWI Japan",
+    "abbreviation": "CWI",
+    "aliases": [
+      "CWI Japan",
+      "国際連帯"
+    ],
+    "color": "#DC2626",
+    "colorSource": "Editorial red for CWI groups without verified local artwork",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CWI / Committee for a Workers' International"
+    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": "https://www.facebook.com/CWI-JAPAN-%E5%9B%BD%E9%9A%9B%E9%80%A3%E5%B8%AF-cwi%E6%97%A5%E6%9C%AC%E6%94%AF%E9%83%A8-561281067359116/",
+    "sources": [
+      {
+        "label": "CWI Japan · December 2026 report",
+        "url": "https://www.socialistworld.net/2026/12/07/takaichis-dilemma-america-china-and-japanese-nationalism/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Social link listed by CWI",
+        "url": "https://www.facebook.com/CWI-JAPAN-%E5%9B%BD%E9%9A%9B%E9%80%A3%E5%B8%AF-cwi%E6%97%A5%E6%9C%AC%E6%94%AF%E9%83%A8-561281067359116/",
+        "checkedAt": "2026-12-19"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-19",
+    "quality": "source-checked",
+    "notes": "The CWI directory links to the Japanese section on Facebook."
+  },
+  {
+    "id": "my-sa",
+    "country": "MY",
+    "regions": [],
+    "nativeName": "Sosialis Alternatif",
+    "englishName": "Socialist Alternative",
+    "abbreviation": "SA",
+    "aliases": [
+      "Socialist Alternatif"
+    ],
+    "color": "#E2201A",
+    "colorSource": "Approximation from section artwork",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CWI / Committee for a Workers' International"
+    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": "https://sosialisalternatif.org/",
+    "sources": [
+      {
+        "label": "CWI · Malaysian national meeting",
+        "url": "https://www.socialistworld.net/2026/02/10/sosialis-alternatif-cwi-malaysia-hold-successful-national-meeting-on-regional-and-global-developments/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Section website",
+        "url": "https://sosialisalternatif.org/",
+        "checkedAt": "2026-12-19"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-19",
+    "quality": "source-checked"
+  },
+  {
+    "id": "ru-cwi",
+    "country": "RU",
+    "regions": [],
+    "nativeName": "Сторонники КРИ в России",
+    "englishName": "Supporters of CWI in Russia",
+    "abbreviation": "КРИ",
+    "aliases": [
+      "CWI Russia",
+      "Комитет за рабочий интернационал"
+    ],
+    "color": "#DC2626",
+    "colorSource": "Editorial red for CWI groups without verified local artwork",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CWI / Committee for a Workers' International"
+    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": "https://vk.com/wall-194903580_7",
+    "sources": [
+      {
+        "label": "CWI directory · supporters in Russia",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Social link listed by CWI",
+        "url": "https://vk.com/wall-194903580_7",
+        "checkedAt": "2026-12-19"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-19",
+    "quality": "source-checked",
+    "notes": "The CWI lists a supporters group in Russia. Its directory links to a VK post. The Russian display name is a translation."
+  },
+  {
+    "id": "za-mwp",
+    "country": "ZA",
+    "regions": [],
+    "nativeName": "Marxist Workers Party",
+    "englishName": "Marxist Workers Party",
+    "abbreviation": "MWP",
+    "aliases": [],
+    "color": "#ED1C24",
+    "colorSource": "Approximation from section artwork",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [
+      "CWI / Committee for a Workers' International"
+    ],
+    "parliamentaryRepresentation": [],
+    "results": [],
+    "website": "https://marxistworkersparty.net/",
+    "sources": [
+      {
+        "label": "CWI · 2019 split in WASP",
+        "url": "https://socialistworld.net/theory/2025/11/06/a-brief-history-of-the-mwt/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "MWP · programme",
+        "url": "https://marxistworkersparty.net/?page_id=925",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Section website",
+        "url": "https://marxistworkersparty.net/",
+        "checkedAt": "2026-12-19"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-19",
+    "quality": "source-checked",
+    "founded": "2019"
   }
 ]

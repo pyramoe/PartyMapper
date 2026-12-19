@@ -32,7 +32,7 @@ const ORG_PAGES = [
   ['Global Greens', 'internationalAffiliations', 'GG / Global Greens'],
   ["International Meeting of Communist and Workers' Parties", 'internationalAffiliations', "IMCWP / International Meeting of Communist and Workers' Parties"],
   ['Fourth International (post-reunification)', 'internationalAffiliations', 'FI / Fourth International'],
-  ["Committee for a Workers' International (2019)", 'internationalAffiliations', "CWI / Committee for a Workers' International"],
+  // The CWI (2019) page redirects to a history covering both sides of the split.
   ['Revolutionary Communist International', 'internationalAffiliations', 'RCI / Revolutionary Communist International'],
   ['International Socialist Tendency', 'internationalAffiliations', 'IST / International Socialist Tendency'],
   ['Pirate Parties International', 'internationalAffiliations', 'PPI / Pirate Parties International'],

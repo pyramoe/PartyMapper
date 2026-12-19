@@ -3919,7 +3919,7 @@
     "englishName": "Socialist Offensive",
     "abbreviation": "SO",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-19",
     "quality": "source-checked",
     "sources": [
       {
@@ -3927,7 +3927,18 @@
         "label": "Official website"
       },
       {
-        "url": "https://internationalsocialist.net/links/"
+        "url": "https://internationalsocialist.net/links/",
+        "label": "Previous ISA comparison · separate organisation"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Section website",
+        "url": "https://sozialistischeoffensive.net/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "ideologies": [
@@ -3941,20 +3952,15 @@
     "internationalAffiliations": [
       "CWI / Committee for a Workers' International"
     ],
-    "website": "https://sozialistischeoffensive.home.blog/",
+    "website": "https://sozialistischeoffensive.net/",
     "color": "#D71920",
     "europeanAffiliations": [],
     "aliases": [
-      "ISA Österreich",
-      "Sozialistische Alternative",
-      "vorwärts"
+      "SO Österreich"
     ],
-    "formerNames": [
-      "Internationale Sozialistische Alternative",
-      "Sozialistische LinksPartei"
-    ],
+    "formerNames": [],
     "founded": "2019",
-    "notes": "Former Austrian section of International Socialist Alternative (departed October 2024; refounded as vorwärts in August 2025)."
+    "notes": "Austrian section of the CWI."
   },
   {
     "id": "at-spo",
@@ -7480,6 +7486,11 @@
       },
       {
         "url": "https://internationalsocialist.net/links/"
+      },
+      {
+        "label": "CWI directory · current section review",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "qid": "Q2428334",
@@ -7491,9 +7502,7 @@
       "Anti-capitalism"
     ],
     "position": "far-left",
-    "internationalAffiliations": [
-      "CWI / Committee for a Workers' International"
-    ],
+    "internationalAffiliations": [],
     "website": "https://socialisme.be/",
     "wikipedia": [
       "https://nl.wikipedia.org/wiki/Linkse_Socialistische_Partij"
@@ -7505,7 +7514,7 @@
     "europeanAffiliations": [],
     "formerNames": [],
     "founded": "1992",
-    "notes": "Former Belgian section of International Socialist Alternative (departed 2024; dissolved 2025, succeeded by Marxistische Activisten and ROOD / ROUGE)."
+    "notes": "Former Belgian section of International Socialist Alternative (departed 2024; dissolved 2025, succeeded by Marxistische Activisten and ROOD / ROUGE). The Belgian party followed the majority at the 2019 CWI split."
   },
   {
     "id": "be-mr",
@@ -18581,16 +18590,26 @@
     "englishName": "Socialist Organisation Solidarity",
     "abbreviation": "Sol",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-19",
     "quality": "source-checked",
     "sources": [
       {
         "url": "https://de.wikipedia.org/wiki/Sozialistische_Organisation_Solidarit%C3%A4t",
-        "label": "Wikipedia"
+        "label": "Prior reference · redirect, ambiguous or unavailable"
       },
       {
         "url": "https://solidaritaet.info",
         "label": "Official website"
+      },
+      {
+        "label": "Sol · founding conference",
+        "url": "https://solidaritaet.info/2019/09/der-kampf-fuer-sozialismus-geht-weiter/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "ideologies": [
@@ -18604,13 +18623,11 @@
       "CWI / Committee for a Workers' International"
     ],
     "website": "https://solidaritaet.info",
-    "wikipedia": [
-      "https://de.wikipedia.org/wiki/Sozialistische_Organisation_Solidarit%C3%A4t"
-    ],
     "color": "#800101",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2019"
   },
   {
     "id": "de-spd",
@@ -71276,16 +71293,26 @@
     "englishName": "Revolutionary Left",
     "abbreviation": "GR",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-19",
     "quality": "source-checked",
     "sources": [
       {
         "url": "https://fr.wikipedia.org/wiki/Gauche_r%C3%A9volutionnaire",
-        "label": "Wikipedia"
+        "label": "Prior reference · redirect, ambiguous or unavailable"
       },
       {
         "url": "https://www.gaucherevolutionnaire.fr",
         "label": "Official website"
+      },
+      {
+        "label": "Gauche révolutionnaire · organisation",
+        "url": "https://www.gaucherevolutionnaire.fr/qui-sommes-nous/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "ideologies": [
@@ -71299,15 +71326,12 @@
       "CWI / Committee for a Workers' International"
     ],
     "website": "https://www.gaucherevolutionnaire.fr",
-    "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Gauche_r%C3%A9volutionnaire",
-      "https://en.wikipedia.org/wiki/Revolutionary_Left"
-    ],
     "color": "#E5322C",
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "contextQid": "Q3099349"
+    "contextQid": "Q3099349",
+    "founded": "1992"
   },
   {
     "id": "fr-le",
@@ -75109,7 +75133,7 @@
     "nativeName": "Socialist Party (England and Wales)",
     "englishName": "Socialist Party (England and Wales)",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-19",
     "quality": "source-checked",
     "sources": [
       {
@@ -75119,6 +75143,11 @@
       {
         "url": "https://www.socialistparty.org.uk",
         "label": "Official website"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "qid": "Q367894",
@@ -75143,7 +75172,8 @@
     ],
     "europeanAffiliations": [],
     "formerNames": [],
-    "founded": "1991"
+    "founded": "1991",
+    "abbreviation": "SP"
   },
   {
     "id": "gb-socialists-for-the-independence-of-scotland",
@@ -75235,19 +75265,28 @@
     "englishName": "Socialist Party Scotland",
     "abbreviation": "SPS",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-19",
     "quality": "source-checked",
     "sources": [
       {
         "url": "https://en.wikipedia.org/wiki/Socialist_Party_Scotland",
-        "label": "Wikipedia"
+        "label": "Prior reference · redirect, ambiguous or unavailable"
       },
       {
         "url": "https://socialistpartyscotland.org",
         "label": "Official website"
+      },
+      {
+        "label": "CWI · Scottish name change",
+        "url": "https://www.socialistworld.net/2010/06/10/scotland-socialist-party-scotland-to-be-launched/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
       }
     ],
-    "qid": "Q367894",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -75259,17 +75298,15 @@
       "CWI / Committee for a Workers' International"
     ],
     "website": "https://socialistpartyscotland.org",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Socialist_Party_Scotland"
-    ],
     "color": "#ED1941",
     "aliases": [
-      "Militant Labour",
-      "Socialist Alternative"
+      "International Socialists"
     ],
     "europeanAffiliations": [],
-    "formerNames": [],
-    "founded": "1991"
+    "formerNames": [
+      "International Socialists"
+    ],
+    "notes": "Launched under the Socialist Party Scotland name in 2010."
   },
   {
     "id": "gb-srp",
@@ -83327,16 +83364,26 @@
     "nativeName": "Militant Left",
     "englishName": "Militant Left",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-19",
     "quality": "source-checked",
     "sources": [
       {
         "url": "https://en.wikipedia.org/wiki/Militant_Left",
-        "label": "Wikipedia"
+        "label": "Prior reference · redirect, ambiguous or unavailable"
       },
       {
         "url": "https://militant-left.org",
         "label": "Official website"
+      },
+      {
+        "label": "Militant Left · launch statement",
+        "url": "https://militant-left.org/launch-of-militant-left-for-workers-unity-and-a-socialist-future/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "ideologies": [
@@ -83350,14 +83397,14 @@
       "CWI / Committee for a Workers' International"
     ],
     "website": "https://militant-left.org",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Militant_Left"
-    ],
     "color": "#DC241F",
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "transnationalId": "transnational:ie-militant-left"
+    "transnationalId": "transnational:ie-militant-left",
+    "abbreviation": "ML",
+    "founded": "2020",
+    "notes": "Militant Left launched in June 2020 and organises across Ireland."
   },
   {
     "id": "ie-pbp-s",
@@ -108290,15 +108337,20 @@
     "id": "ro-labour-militants",
     "country": "RO",
     "regions": [],
-    "nativeName": "Militanții Muncii",
-    "englishName": "Labour Militants",
+    "nativeName": "CWI în România",
+    "englishName": "CWI Romania",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-19",
     "quality": "source-checked",
     "sources": [
       {
         "url": "https://militantiimuncii.ro",
         "label": "Official website"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "ideologies": [
@@ -108314,8 +108366,13 @@
     "website": "https://militantiimuncii.ro",
     "color": "#DB0101",
     "europeanAffiliations": [],
-    "aliases": [],
-    "formerNames": []
+    "aliases": [
+      "Militanții Muncii",
+      "Labour Militants"
+    ],
+    "formerNames": [],
+    "abbreviation": "CWI",
+    "notes": "Publishes Pâlnia."
   },
   {
     "id": "ro-partidul-social-democrat-unit",
@@ -143120,16 +143177,26 @@
     "nativeName": "Militant Left",
     "englishName": "Militant Left",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-19",
     "quality": "source-checked",
     "sources": [
       {
         "url": "https://en.wikipedia.org/wiki/Militant_Left",
-        "label": "Wikipedia"
+        "label": "Prior reference · redirect, ambiguous or unavailable"
       },
       {
         "url": "https://militant-left.org",
         "label": "Official website"
+      },
+      {
+        "label": "Militant Left · launch statement",
+        "url": "https://militant-left.org/launch-of-militant-left-for-workers-unity-and-a-socialist-future/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "CWI · section directory",
+        "url": "https://www.socialistworld.net/sections-of-cwi/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "ideologies": [
@@ -143143,14 +143210,14 @@
       "CWI / Committee for a Workers' International"
     ],
     "website": "https://militant-left.org",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Militant_Left"
-    ],
     "color": "#DC241F",
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "transnationalId": "transnational:ie-militant-left"
+    "transnationalId": "transnational:ie-militant-left",
+    "abbreviation": "ML",
+    "founded": "2020",
+    "notes": "Militant Left launched in June 2020 and organises across Ireland."
   },
   {
     "id": "gb-nir-rci",

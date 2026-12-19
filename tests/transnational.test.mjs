@@ -19,6 +19,35 @@ const countries = new Map(geography.countries.map(country => [country.id, { ...c
 const territories = new Map([...countries, ...geography.countries.flatMap(country =>
   country.regions.map(region => [region.id, { ...region, country: country.id }]))]);
 
+test('CWI directory resolves to distinct current sections and the listed Russian supporters', () => {
+  const expected = [
+    'at-socialist-offensive', 'dz-eyet', 'cl-sr', 'gb-socialist-party-england-and-wales',
+    'fi-cwi', 'fr-gr', 'de-sol', 'in-nsa', 'ie-militant-left', 'gb-nir-militant-left',
+    'jp-cwi', 'my-sa', 'ng-dsm', 'ro-labour-militants', 'ru-cwi', 'gb-sps', 'za-mwp',
+    'lk-usp', 'us-isg',
+  ];
+  const current = [...parties.values()].filter(p => p.status === 'active' &&
+    p.internationalAffiliations?.includes("CWI / Committee for a Workers' International"));
+  assert.deepEqual(current.map(p => p.id).sort(), expected.sort());
+  for (const p of current) {
+    assert.ok(p.sources.some(s => s.url === 'https://www.socialistworld.net/sections-of-cwi/'), p.id);
+    if (p.id !== 'fi-cwi') assert.match(p.website, /^https:\/\//, p.id);
+    if (!['dz-eyet', 'fi-cwi', 'jp-cwi', 'ru-cwi'].includes(p.id)) {
+      assert.match(p.logo, /^\/data\/logos\//, p.id);
+      assert.ok(logos[p.id].license && logos[p.id].logoSource, p.id);
+    }
+  }
+  assert.equal(new URL(lookup('lk-usp').website).hostname, 'www.lankasocialist.net');
+  assert.equal(new URL(lookup('za-mwp').website).hostname, 'marxistworkersparty.net');
+  for (const [region, id] of Object.entries({
+    'GB-SCT': 'gb-sps', 'GB-NIR': 'gb-nir-militant-left',
+    'GB-ENG': 'gb-socialist-party-england-and-wales', 'GB-WLS': 'gb-socialist-party-england-and-wales',
+  })) {
+    assert.deepEqual(current.filter(p => p.country === 'GB' && partyIsAvailable(p, territories.get(region)))
+      .map(p => p.id), [id]);
+  }
+});
+
 test('Socialist Movement Pakistan retains its own identity within the historical CWI', () => {
   const smp = lookup('pk-smp');
   assert.equal(smp.country, 'PK');
