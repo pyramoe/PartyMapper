@@ -21,6 +21,22 @@ test('bundled duplicate IDs resolve to the correct selectable parties', () => {
   assert.equal(pirate.website, 'https://piratenpartij.nl/');
   assert.equal(pirate.qid, 'Q1133908');
 
+  for (const [country, nationalId] of Object.entries({
+    DE: 'de-piraten', DK: 'dk-piratpartiet', GR: 'gr-pirate-party-of-greece', LU: 'lu-pplu',
+    NO: 'no-pirate-party-of-norway', PL: 'pl-pirate-party-of-poland',
+    RO: 'ro-romanian-pirate-party', SI: 'si-pir',
+  })) {
+    const oldId = country.toLowerCase() + '-pirate-party';
+    const map = normalizeMap({ selections: { [country]: oldId } });
+    const national = catalog.lookup(effectiveParty(map, country, country));
+    assert.equal(national.id, nationalId);
+    assert.equal(national.qid, imported.find(row => row.id === nationalId).qid);
+    assert.ok(![...catalog.parties.values()].some(p => p.country === country && p.qid === 'Q3664326'));
+  }
+  assert.equal(catalog.lookup('dk-pirate-party').status, 'dissolved');
+  assert.equal(catalog.lookup('de-by-piraten').id, 'de-by-piraten');
+  assert.equal(catalog.lookup('gb-pirate-party').id, 'gb-pirate-party');
+
   const ainar = catalog.lookup('epm-ge-ainar');
   assert.ok(partyIsAvailable(ainar, { id: 'GE-AB', country: 'GE', partyCountries: ['AB'] }));
   assert.equal(partyIsAvailable(ainar, { id: 'GE', country: 'GE' }), false);

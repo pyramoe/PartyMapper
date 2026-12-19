@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-19 Pirate Party deduplication
+
+Redirected eight international movement entries (Q3664326) and eleven review candidates to their national records using the existing mergedInto field. The Danish national record comes from the pending Wikidata candidate Q7197806. Its reported dissolution and PPI’s [former member list](https://pp-international.net/pirate-parties/) agree on 2017. It remains available for historical reference. Three generic records without national counterparts remain unresolved.
+
+Refreshed catalog coverage and extended the saved-selection regression test to all eight redirects. National identities, source links and distinct regional records remain available. No geography change was needed.
+
 ## 2026-12-19 Party union directories
 
 Appended evidence to 508 existing rows and added 19 records in the world supplement. The five party files gained 99 affiliation values and 736 source entries. Three values already reached the same profile through catalog merging. All 96 additional relationships survived the merge. Compared old and new rows and resolved profiles to check every old ID, status, affiliation and source. No existing party or tag was removed. Refreshed the catalog coverage report without changing geography, user selections or runtime behavior.

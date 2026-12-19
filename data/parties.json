@@ -129814,14 +129814,15 @@
     "regions": [],
     "sources": [
       {
-        "label": "Wikipedia",
+        "label": "Wikipedia background on the international Pirate Party movement",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3664326"
+    "qid": "Q3664326",
+    "mergedInto": "dk-piratpartiet"
   },
   {
     "id": "dk-progress-party",
@@ -131440,14 +131441,15 @@
     "regions": [],
     "sources": [
       {
-        "label": "Wikipedia",
+        "label": "Wikipedia background on the international Pirate Party movement",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3664326"
+    "qid": "Q3664326",
+    "mergedInto": "de-piraten"
   },
   {
     "id": "de-tenant-party",
@@ -132097,14 +132099,15 @@
     "regions": [],
     "sources": [
       {
-        "label": "Wikipedia",
+        "label": "Wikipedia background on the international Pirate Party movement",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3664326"
+    "qid": "Q3664326",
+    "mergedInto": "gr-pirate-party-of-greece"
   },
   {
     "id": "gr-lepen",
@@ -134200,14 +134203,15 @@
     "regions": [],
     "sources": [
       {
-        "label": "Wikipedia",
+        "label": "Wikipedia background on the international Pirate Party movement",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3664326"
+    "qid": "Q3664326",
+    "mergedInto": "lu-pplu"
   },
   {
     "id": "md-centrist-union-of-moldova",
@@ -135587,14 +135591,15 @@
     "regions": [],
     "sources": [
       {
-        "label": "Wikipedia",
+        "label": "Wikipedia background on the international Pirate Party movement",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3664326"
+    "qid": "Q3664326",
+    "mergedInto": "no-pirate-party-of-norway"
   },
   {
     "id": "no-feminist-initiative",
@@ -136205,14 +136210,15 @@
     "regions": [],
     "sources": [
       {
-        "label": "Wikipedia",
+        "label": "Wikipedia background on the international Pirate Party movement",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3664326"
+    "qid": "Q3664326",
+    "mergedInto": "pl-pirate-party-of-poland"
   },
   {
     "id": "pl-polish-party-of-animal-protection",
@@ -137318,14 +137324,15 @@
     "regions": [],
     "sources": [
       {
-        "label": "Wikipedia",
+        "label": "Wikipedia background on the international Pirate Party movement",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3664326"
+    "qid": "Q3664326",
+    "mergedInto": "ro-romanian-pirate-party"
   },
   {
     "id": "ro-national-union-for-the-progress-of-roman",
@@ -138821,14 +138828,15 @@
     "regions": [],
     "sources": [
       {
-        "label": "Wikipedia",
+        "label": "Wikipedia background on the international Pirate Party movement",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3664326"
+    "qid": "Q3664326",
+    "mergedInto": "si-pir"
   },
   {
     "id": "si-sloga",
@@ -144589,5 +144597,48 @@
     "manualSelectable": true,
     "dissolved": "2025",
     "legalStatus": "Forced dissolution (2025)"
+  },
+  {
+    "id": "dk-piratpartiet",
+    "country": "DK",
+    "regions": [],
+    "nativeName": "Piratpartiet Danmark",
+    "englishName": "Pirate Party of Denmark",
+    "abbreviation": "PP",
+    "qid": "Q7197806",
+    "aliases": [
+      "Piratpartiet (Dänemark)",
+      "Dánmárkku piráhtabellodat",
+      "Tanskan piraattipuolue",
+      "Danish Pirate Party",
+      "Pirate Party",
+      "Piratenpartei Dänemark",
+      "Pirattpeällõk",
+      "Piiraatpiäládâh",
+      "Piráhtabellodat",
+      "Piraattipuolue"
+    ],
+    "color": "#64748B",
+    "ideologies": [
+      "Pirate politics"
+    ],
+    "status": "dissolved",
+    "dissolved": "2017-02-18",
+    "quality": "curated",
+    "notes": "Former ordinary member of Pirate Parties International. PPI reports dissolution in 2017. The exact date comes from the Wikidata snapshot.",
+    "sources": [
+      {
+        "url": "https://www.wikidata.org/wiki/Q7197806",
+        "label": "Wikidata entity (activity unverified)"
+      },
+      {
+        "label": "PPI · former ordinary members and dissolution year",
+        "url": "https://pp-international.net/pirate-parties/"
+      },
+      {
+        "label": "PPI · Danish party name and abbreviation",
+        "url": "https://wiki.pp-international.net/wiki/index.php?title=Pirate_Party_of_Denmark"
+      }
+    ]
   }
 ]

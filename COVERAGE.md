@@ -1,5 +1,11 @@
 # Party data coverage
 
+## 2026-12-19 Pirate Party duplicates
+
+The 7,994 source rows now resolve to 7,869 profiles. Germany, Greece, Luxembourg, Norway, Poland, Romania and Slovenia each keep the national party in place of the generic international movement entry. Denmark keeps its historical national party in the database. [Pirate Parties International](https://pp-international.net/pirate-parties/) lists Denmark as dissolved in 2017. The [Danish profile](https://wiki.pp-international.net/wiki/index.php?title=Pirate_Party_of_Denmark) supplies the national name.
+
+The Netherlands already used this redirect. Bosnia and Herzegovina, Kazakhstan and the United Kingdom have no separate national record to merge with the generic one. Those entries and independently listed regional branches remain unchanged.
+
 ## 2026-12-19 International and European affiliation review
 
 The 7,993 source rows resolve to 7,876 profiles. The update adds 19 profiles and 96 distinct party–organization links across 90 profiles after merging. Sources and notes distinguish party membership, consultation, observation, association, partnership, suspension and former membership where documented. Affiliation autofill still uses the shared tag. An existing tag can therefore still select a former member.
