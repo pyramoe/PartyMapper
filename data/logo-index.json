@@ -89596,16 +89596,16 @@
     "logoVariants": []
   },
   "se-animals-party": {
-    "logo": "/data/logos/9f1cb4ed861446639cdd82bbf426d058b580eadc06a0c4d46316f822971c3472.svg",
-    "logoSource": "https://djurensparti.se/",
-    "sha256": "9f1cb4ed861446639cdd82bbf426d058b580eadc06a0c4d46316f822971c3472",
-    "acquiredAt": "2026-12-02T18:15:03.337Z",
-    "evidence": "Official website logo (djurensparti.se)",
-    "format": "svg",
-    "license": "Official party logo",
+    "logo": "/data/logos/d16d0a0a95b796fbd4c11ee23a846963a7610c236e1746534edf5b1f28d41c10.webp",
+    "sha256": "d16d0a0a95b796fbd4c11ee23a846963a7610c236e1746534edf5b1f28d41c10",
+    "originalSha256": "cebee696bffb197086c54c7e1ba5259bd3e06ac53d03eedb208e89892b904ba6",
+    "format": "webp",
+    "author": "Djurens parti",
+    "logoSource": "https://ppdb-media.tifmch.workers.dev/media/logos/seDjuP.png",
+    "license": "Party logo, reuse terms unspecified",
     "licenseUrl": null,
-    "author": null,
-    "logoVariants": []
+    "evidence": "PPDB seDjuP animal and heart emblem. Original PNG hash verified against the archived WebP reference record.",
+    "acquiredAt": "2026-12-19T23:21:29.104Z"
   },
   "ru-rpss": {
     "logo": "/data/logos/b8b12e87f19a28f5b5013961e76b31b98502505ccb6565dbe81163ee922d58fc.jpg",
@@ -93647,18 +93647,16 @@
     "sanitized": true
   },
   "se-enighetspartiet": {
-    "logo": "/data/logos/135b6990e8a726554a8e8c4635fa2b4a0e8a3d52468a53b02ecdf5b4354642fc.svg",
-    "logoSource": "https://enighetspartiet.se/",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper generated fallback",
-    "acquiredAt": "2026-12-02T20:10:27.227Z",
-    "evidence": "Generated vector monogram emblem (enighetspartiet.se unreachable)",
-    "sha256": "135b6990e8a726554a8e8c4635fa2b4a0e8a3d52468a53b02ecdf5b4354642fc",
-    "logoVariants": [],
-    "format": "svg",
-    "originalSha256": "5251352be72fde825bf0f37c736c2e681c2d6c8c7ab5848933cc8d4b436a6a5b",
-    "sanitized": true
+    "logo": "/data/logos/595582f017c1aa6d5f8e2546d2fce12458f84b4d87b946375e19b889d67a069c.png",
+    "sha256": "595582f017c1aa6d5f8e2546d2fce12458f84b4d87b946375e19b889d67a069c",
+    "format": "png",
+    "author": "Enighetspartiet",
+    "logoSource": "https://en.wikipedia.org/wiki/File:Logo_of_the_Unity_Party_(Sweden).png",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/en/2/2b/Logo_of_the_Unity_Party_%28Sweden%29.png",
+    "license": "Non-free logo",
+    "licenseUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Unity_Party_(Sweden).png",
+    "evidence": "Flower emblem. File description credits enighetspartiet.se.",
+    "acquiredAt": "2026-12-19T23:19:50.274Z"
   },
   "me-rks": {
     "logo": "/data/logos/683ff2c6d3b1f3276f807be5b76e114a33287844334302084f31fc152d0b8ea5.png",
@@ -158207,11 +158205,16 @@
     "logoVariants": []
   },
   "se-is": {
-    "file": "logos/se-is.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/se-is.svg",
-    "format": "svg"
+    "logo": "/data/logos/c2de361a8cf17e469917ef2cd9fd8327c4e54294dd2162b2b9eee4b5a786c2d6.png",
+    "sha256": "c2de361a8cf17e469917ef2cd9fd8327c4e54294dd2162b2b9eee4b5a786c2d6",
+    "format": "png",
+    "author": "International Socialist Tendency",
+    "logoSource": "https://www.internationalsocialists.org/organisation/internationella-socialistersweden",
+    "assetUrl": "https://www.internationalsocialists.org/images/red-fist.png",
+    "license": "Organization logo, reuse terms unspecified",
+    "licenseUrl": null,
+    "evidence": "Shared IST emblem from the Swedish member page. A separate Swedish section logo remains unverified.",
+    "acquiredAt": "2026-12-19T23:19:50.276Z"
   },
   "th-swt": {
     "file": "logos/th-swt.svg",
@@ -160031,30 +160034,28 @@
     "logoVariants": []
   },
   "se-folkets-rost": {
-    "logo": "/data/logos/5f5daa8ed334ae9d0797fb19ebf3a1778b02708e3f9ec3c222b151e5577e08c2.svg",
-    "logoSource": null,
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper generated emblem",
-    "acquiredAt": "2026-12-16T01:36:00.000Z",
-    "evidence": "Generated vector monogram emblem for People's Voice",
-    "sha256": "5f5daa8ed334ae9d0797fb19ebf3a1778b02708e3f9ec3c222b151e5577e08c2",
-    "logoVariants": [],
-    "format": "svg",
-    "sanitized": true
+    "logo": "/data/logos/6f92ab2f2cda597632600d3641a4e2ea2fcab1e7828f5c28953b091aef34e746.png",
+    "sha256": "6f92ab2f2cda597632600d3641a4e2ea2fcab1e7828f5c28953b091aef34e746",
+    "format": "png",
+    "author": "Folkets Röst",
+    "logoSource": "https://rattvisaforalla.se/events/valet-fore-valet-2026",
+    "assetUrl": "https://cdn.sanity.io/images/l4j0bhih/production/4329086e93ca367ba989fc1525fe819c5f902f1b-767x325.png",
+    "license": "Organization logo, reuse terms unspecified",
+    "licenseUrl": null,
+    "evidence": "Organizer wordmark linked to @folketsrost.se on the Valet före Valet 2026 conference page.",
+    "acquiredAt": "2026-12-19T23:19:50.275Z"
   },
   "se-malmolistan": {
-    "logo": "/data/logos/63c7711a3f6987bc3a5bf0690af4b7d8113ff42944b4de95f166a79bc175dcdd.svg",
-    "logoSource": "https://malmolistan.se/",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper generated emblem",
-    "acquiredAt": "2026-12-16T01:36:00.000Z",
-    "evidence": "Generated vector monogram emblem for The Malmö List",
-    "sha256": "63c7711a3f6987bc3a5bf0690af4b7d8113ff42944b4de95f166a79bc175dcdd",
-    "logoVariants": [],
-    "format": "svg",
-    "sanitized": true
+    "logo": "/data/logos/bce1ba913b322583ae7d54897e72ea42aff6f8697998a0a6011d3ff094b0a0f6.png",
+    "sha256": "bce1ba913b322583ae7d54897e72ea42aff6f8697998a0a6011d3ff094b0a0f6",
+    "format": "png",
+    "author": "Malmölistan",
+    "logoSource": "https://www.malmolistan.se/",
+    "assetUrl": "https://static.wixstatic.com/media/a5e548_d6f430a22c4241deb22811ca804b6799~mv2.png/v1/fit/w_1200,h_263/malmolistan_logga.png",
+    "license": "Organization logo, reuse terms unspecified",
+    "licenseUrl": null,
+    "evidence": "Official site header, malmölistan_logga.png.",
+    "acquiredAt": "2026-12-19T23:19:50.276Z"
   },
   "ru-venceremos": {
     "logo": "/data/logos/75409a34b3742a5ee05d72e1c5407866b1a6d110b19964ea3f95d5678d8d8c1c.svg",

@@ -1,5 +1,9 @@
 # Party data coverage
 
+## 2026-12-19 Sweden
+
+All 53 Swedish profiles in the merged editor catalog have local artwork. Internationella Socialister uses the [international organization's emblem](https://www.internationalsocialists.org/organisation/internationella-socialistersweden). A distinct Swedish emblem remains unverified. Djurens parti uses archived PPDB artwork because its listed domain now serves unrelated content. The [Enighetspartiet file](https://en.wikipedia.org/wiki/File:Logo_of_the_Unity_Party_(Sweden).png) is marked non-free. No open license was established for the other four updated marks.
+
 ## 2026-12-19 Committee for a Workers' International
 
 All 18 entries in the [CWI directory](https://www.socialistworld.net/sections-of-cwi/) have profiles. The main table lists 17 entries and a separate card lists Romania. Militant Left has separate Ireland and Northern Ireland records, giving 19 active map profiles. The directory describes Russia as a supporters group. Directory inclusion establishes a public CWI connection, without establishing electoral registration, seats or recent independent activity in every country.

@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-19 Swedish party logos
+
+Replaced four initials with artwork from [Malmölistan](https://www.malmolistan.se/), [Enighetspartiet via Wikipedia](https://en.wikipedia.org/wiki/File:Logo_of_the_Unity_Party_(Sweden).png), the [Folkets Röst conference listing](https://rattvisaforalla.se/events/valet-fore-valet-2026) and the [IST Sweden listing](https://www.internationalsocialists.org/organisation/internationella-socialistersweden). The last uses the shared IST fist. Recorded sources, hashes and rights information in the logo index.
+
+Visual inspection found an unrelated icon for Djurens parti. Its former domain now serves casino content. Reused the archived PPDB seDjuP WebP after matching the [source PNG](https://ppdb-media.tifmch.workers.dev/media/logos/seDjuP.png) to its recorded hash. The superseded SVG remains on disk under hash 9f1cb4ed861446639cdd82bbf426d058b580eadc06a0c4d46316f822971c3472. Party identities, activity records and selections are unchanged.
+
 ## 2026-12-19 CWI directory and branding
 
 Compared the [CWI directory](https://www.socialistworld.net/sections-of-cwi/) with the merged catalog. Added seven profiles for Algeria, Finland, India, Japan, Malaysia, Russian supporters and South Africa. Updated 12 existing profiles, including both records for [Militant Left](https://militant-left.org/launch-of-militant-left-for-workers-unity-and-a-socialist-future/). Retained Romania's ID and prior names for search. Removing the English and Welsh Wikidata ID from Scotland restored a separate selectable profile. The catalog now resolves 8,001 rows to 7,877 profiles.
