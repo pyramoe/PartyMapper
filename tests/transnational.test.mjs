@@ -19,6 +19,17 @@ const countries = new Map(geography.countries.map(country => [country.id, { ...c
 const territories = new Map([...countries, ...geography.countries.flatMap(country =>
   country.regions.map(region => [region.id, { ...region, country: country.id }]))]);
 
+test('Socialist Movement Pakistan retains its own identity within the historical CWI', () => {
+  const smp = lookup('pk-smp');
+  assert.equal(smp.country, 'PK');
+  assert.equal(smp.founded, '2004');
+  assert.deepEqual(smp.internationalAffiliations, ["CWI / Committee for a Workers' International"]);
+  assert.notEqual(smp.qid, 'Q158073');
+  assert.notEqual(smp.logo, logos['cl-sr'].logo);
+  assert.ok(!smp.wikipedia?.includes('https://en.wikipedia.org/wiki/Socialist_Movement_Pakistan'));
+  assert.doesNotMatch(smp.website ?? '', /socialistworld\.net/);
+});
+
 test('bundled transnational entries resolve to the intended selectable ballot and shared branding', () => {
   assert.ok(groups.every(group => !group.id.startsWith('eu-')));
   for (const group of groups) {

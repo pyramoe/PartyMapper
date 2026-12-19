@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-19 Socialist Movement Pakistan
+
+Kept `pk-smp` and its historical selection rules. Removed the CWI website, Wikidata Q158073 and CWI logo assignment. The shared CC0 artwork and attribution remain under `cl-sr`. Retained the Wikipedia redirect as a labeled source. The [May Day report](https://www.socialistworld.net/2004/05/17/pakistan-socialist-movement-receives-enthusiastic-welcome-on-mayday/) supports 2004 as the formation year. The [first congress report](https://www.socialistworld.net/2005/03/22/pakistan-end-for-capitalism-demanded/) documents the historical CWI affiliation. Replaced the unsupported ISA tag and added a regression test.
+
 ## 2026-12-19 Pirate Party deduplication
 
 Redirected eight international movement entries (Q3664326) and eleven review candidates to their national records using the existing mergedInto field. The Danish national record comes from the pending Wikidata candidate Q7197806. Its reported dissolution and PPI’s [former member list](https://pp-international.net/pirate-parties/) agree on 2017. It remains available for historical reference. Three generic records without national counterparts remain unresolved.

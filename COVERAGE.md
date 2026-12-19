@@ -1,5 +1,9 @@
 # Party data coverage
 
+## 2026-12-19 Socialist Movement Pakistan
+
+The map uses SMP initials pending verified local artwork. A dedicated website, Wikipedia article, Wikidata item and end date remain unconfirmed. The existing Pakistan review still governs historical availability.
+
 ## 2026-12-19 Pirate Party duplicates
 
 The 7,994 source rows now resolve to 7,869 profiles. Germany, Greece, Luxembourg, Norway, Poland, Romania and Slovenia each keep the national party in place of the generic international movement entry. Denmark keeps its historical national party in the database. [Pirate Parties International](https://pp-international.net/pirate-parties/) lists Denmark as dissolved in 2017. The [Danish profile](https://wiki.pp-international.net/wiki/index.php?title=Pirate_Party_of_Denmark) supplies the national name.
