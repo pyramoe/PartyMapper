@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Internationella Socialister banner
+
+Replaced the shared [IST fist](https://www.internationalsocialists.org/images/red-fist.png) on `se-is` with the Swedish section's red fist from the supplied archived website banner. Verified all 52 × 80 pixels against the original at offset (16, 0). The logo index records both SHA-256 hashes. The archive URL, capture date and reuse terms remain unknown. The previous IST asset remains on disk.
+
 ## 2026-12-19 Swedish party logos
 
 Replaced four initials with artwork from [Malmölistan](https://www.malmolistan.se/), [Enighetspartiet via Wikipedia](https://en.wikipedia.org/wiki/File:Logo_of_the_Unity_Party_(Sweden).png), the [Folkets Röst conference listing](https://rattvisaforalla.se/events/valet-fore-valet-2026) and the [IST Sweden listing](https://www.internationalsocialists.org/organisation/internationella-socialistersweden). The last uses the shared IST fist. Recorded sources, hashes and rights information in the logo index.
