@@ -1,5 +1,19 @@
 # Party data coverage
 
+## 2026-12-20 Swedish profile coverage
+
+All 53 existing Swedish profiles have notes, sources, political positions, ideology tags and local artwork. The catalog includes political associations and historical records. It covers a subset of Swedish ballot names. No unreviewed ballot names were promoted to active party records.
+
+| Valmyndigheten election | Matched profiles | Votes on matched lists | Valid votes | Seats accounted for |
+| --- | ---: | ---: | ---: | ---: |
+| 2022 Riksdag | 26 | 6,475,366 | 6,477,970 | 349 of 349 |
+| 2024 European Parliament | 23 | 4,166,383 | 4,198,011 | 21 of 21 |
+| 2026 Riksdag | 27 | 6,765,998 | 6,767,429 | 349 of 349 |
+
+The [2026 returns](https://www.val.se/valresultat-och-statistik/statistik-och-data/radata-val-2026.html) provide 431 regional and 4,194 municipal results for 32 profiles. Tables include areas with positive votes for the matched ballot. A missing row does not establish a boycott, inactivity or zero votes. Mandates describe the election outcome. Joint national votes for [Enad Röst](https://solidariteten.se/) appear once. Liberalt Initiativ covers the Uppsala list. Separate Habo and Ulricehamn lists and regional health care parties are excluded from those profiles’ totals.
+
+The founding dates of Internationella Socialister and MERA25 Sverige remain unconfirmed. The [DiEM25 vote](https://i.diem25.org/eo/vote/467/public) approved the proposal for a party. Current national registration remains unclear. No current website was verified for Nordiska motståndsrörelsen. Folkets Röst links to the account listed by its [conference host](https://rattvisaforalla.se/events/valet-fore-valet-2026). PPDB remains a separate historical source and can differ from the main profile, including dates for Socialdemokraterna and Vänsterpartiet. Local electoral results do not impose new map boundaries.
+
 ## Sidebar selection
 
 The scroll position fix affects only the editor. Party availability, geography and existing data gaps are unchanged.

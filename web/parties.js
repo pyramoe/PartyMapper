@@ -473,6 +473,25 @@ function ppdbDetails(party) {
     fields);
 }
 
+function localElectionDetails(group) {
+  const rows = array(group.rows);
+  const panel = el("details", { className: "pm-local-results" },
+    el("summary", {}, group.chamber + " · " + group.date + " (" + rows.length + ")"),
+    el("div", {}, group.ballot, " · ", sourceLink(group.source, "Votes"), " · ", sourceLink(group.seatsSource, "Seats")));
+  panel.addEventListener("toggle", () => {
+    if (!panel.open || panel.querySelector("table")) return;
+    const table = el("table", { "aria-label": group.chamber },
+      el("thead", {}, el("tr", {}, ["Council", "Votes", "Share", "Seats"].map(label => el("th", { scope: "col" }, label)))),
+      el("tbody", {}, rows.map(row => el("tr", {},
+        el("th", { scope: "row" }, row.area),
+        el("td", {}, row.votes.toLocaleString()),
+        el("td", {}, voteLabel({ voteShare: 100 * row.votes / row.validVotes })),
+        el("td", {}, row.seats)))));
+    panel.append(el("div", { className: "pm-council-scroll" }, table));
+  });
+  return panel;
+}
+
 function showPartyDetails(party, parties, relatedTo, regionNames) {
   const contact = latestContact(party, parties, relatedTo);
   const details = el("dl", { className: "pm-party-details" });
@@ -544,10 +563,13 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     return true;
   }).slice(0, 6);
   const resultRows = allResults.map((entry) => el("div", { className: "pm-result-row" },
-    [entry.election, entry.date, voteLabel(entry), entry.seats != null ? `${entry.seats} ${entry.seats === 1 ? "seat" : "seats"}` : null].filter(Boolean).join(" · "),
+    [entry.election, entry.date, voteLabel(entry),
+      Number.isSafeInteger(entry.votes) ? `${entry.votes.toLocaleString()} ${entry.votes === 1 ? "vote" : "votes"}` : null,
+      entry.seats != null ? `${entry.seats} ${entry.seats === 1 ? "seat" : "seats"}` : null].filter(Boolean).join(" · "),
     sourceLink(entry.source, "Source"),
   ));
   add(allResults.length > 1 ? "Election results" : "Latest result", resultRows.length ? el("div", { className: "pm-result-list" }, resultRows) : null);
+  add("Local results", array(party.localResults).map(localElectionDetails));
   add("Status", party.status && titleCase(party.status));
   add("Reported status", party.reportedStatus && titleCase(party.reportedStatus));
   add("Last checked", party.verifiedAt?.slice(0, 10));
@@ -577,6 +599,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
 }
 
 function voteLabel(result) {
+  if (result?.voteShare > 0 && result.voteShare < 0.01) return "<0.01%";
   return result?.voteShare != null && Number.isFinite(Number(result.voteShare)) ? Number(result.voteShare).toLocaleString(undefined, { maximumFractionDigits: 2 }) + "%" : null;
 }
 

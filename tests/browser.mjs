@@ -775,6 +775,10 @@ try {
   await click('[data-party-detail="se-s"]');
   assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /Riksdag · 99 seats · 2026-12-02/);
   assert.ok(await query('.pm-party-details a[href^="https://data.riksdagen.se/personlista/"]'));
+  await run(() => document.querySelectorAll('.pm-local-results')[1].open = true);
+  await eventually(() => run(() => document.querySelectorAll('.pm-local-results tbody tr').length === 290), 'Swedish municipal vote totals');
+  assert.deepEqual(await run(() => [...document.querySelector('.pm-local-results tbody tr').cells]
+    .map(cell => cell.textContent).filter((_, i) => i === 0 || i === 3)), ['Ale', '15']);
 
   const candidate = await run(async () => (await (await fetch('/data/review.json')).json())
     .find(party => party.country === 'SE' && party.status === 'pending'

@@ -405,6 +405,12 @@
 }
 .pm-party-details dd > * + * { margin-inline-start: .35em; }
 .pm-party-details dd:has(> .pm-ppdb-profile) { grid-column: 1 / -1; }
+.pm-party-details dd:has(> .pm-local-results) { grid-column: 1 / -1; min-width: 0; }
+.pm-local-results summary { cursor: pointer; padding-block: .35rem; }
+.pm-council-scroll { max-height: 18rem; overflow: auto; }
+.pm-council-scroll table { width: 100%; font-variant-numeric: tabular-nums; }
+.pm-council-scroll :is(th, td) { text-align: end; padding: .2rem; }
+.pm-council-scroll th:first-child { text-align: start; }
 .pm-ppdb-profile summary { cursor: pointer; font-weight: 600; }
 .pm-ppdb-profile p { color: var(--muted, #929fb0); }
 .pm-ppdb-text { white-space: pre-line; line-height: 1.5; }

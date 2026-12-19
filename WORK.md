@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-20 Swedish profiles and election returns
+
+Reviewed all 53 merged Swedish profiles. Added background notes, Swedish and English article links where available, former names, political labels and source records. Matched the present Centre Party to [Q110832](https://www.wikidata.org/wiki/Q110832) and PPDB seC. Retained the older Örebro namesake [Q14202541](https://www.wikidata.org/wiki/Q14202541) as its own historical PPDB entry. Replaced the constituency ID on Nordiska motståndsrörelsen with [Q3359231](https://www.wikidata.org/wiki/Q3359231). Kept existing party IDs, map selections and artwork.
+
+Used Valmyndigheten’s final [2022](https://www.val.se/valresultat-och-statistik/statistik-och-data/radata-fran-val-2002-2022), [2024](https://www.val.se/valresultat-och-statistik/statistik-och-data/radata-fran-eu-val) and [2026](https://www.val.se/valresultat-och-statistik/statistik-och-data/radata-val-2026.html) results. Read national totals from PivotAntal in 2022 and 2024. Summed the 21 county rows of Antal_län for 2026 and reconciled all 6,767,429 valid votes to Hela riket. Used valid votes as the denominator, excluding blank and invalid ballots. Matched the 2026 Antal_region and Antal_kommun sheets to the mandate workbook by area code and ballot name, using the 2026 seat column. The detail panel loads local tables on expansion. Local returns stay separate from the national vote ranking.
+
+Checked the coalition against the [4 December declaration](https://www.regeringen.se/tal/2026/12/regeringsforklaringen-den-4-december-2026). Used [the Swedish association’s own account](https://www.paneuropa.se/p/vusion-verksamhet.html) and [ICC section history](https://en.internationalism.org/content/625/1995-20-years-icc) for local foundations in 1992 and 1980. Marked Djurens parti inactive following its [reported pause](https://en.wikipedia.org/wiki/Animals%27_Party) and retained the archived website. Marked the national health care party uncertain. See COVERAGE.md for outstanding questions.
+
 ## Party list scroll position
 
 The sidebar restores the list's scroll offset after a party selection in the same territory. Switching territories or views still starts a fresh list. Added a browser check that scrolls down the UK list and compares the offset before and after selection.

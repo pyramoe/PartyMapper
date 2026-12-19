@@ -184038,13 +184038,29 @@
     "fullName": "MERA25 Sverige",
     "abbreviation": "MERA25",
     "color": "#E65100",
-    "status": "active",
+    "status": "uncertain",
     "governmentRole": "extra-parliamentary",
     "internationalAffiliations": [
       "PI / Progressive International",
       "DiEM25 / Democracy in Europe Movement 2025"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Background · diem25.org",
+        "url": "https://diem25.org/mera25-joins-stockholm-demonstration-for-palestine/",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "DiEM25 · establishment vote",
+        "url": "https://i.diem25.org/eo/vote/467/public",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "MERA25 Sverige · statutes",
+        "url": "https://diem25.org/wp-content/uploads/2023/12/MERA25_Sweden_Statutes_Swedish.pdf",
+        "checkedAt": "2026-12-20"
+      }
+    ],
     "logoUrl": "/data/logos/d2ebcc145ab8b1089308127a7a356c4a3f9f5e94945b606b0253c1212bedbf0b.svg",
     "ideologies": [
       "Democratic socialism",
@@ -184063,7 +184079,8 @@
     "sourceNotes": [
       "Progressive International",
       "DiEM25"
-    ]
+    ],
+    "notes": "DiEM25 members approved the proposal for MERA25 Sverige. The Swedish statutes describe a nationwide association. DiEM25 documented participation in a Stockholm demonstration in 2025. The formal founding date and electoral registration remain unverified."
   },
   {
     "id": "ch-fa",
@@ -189947,11 +189964,16 @@
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
     "results": [],
-    "notes": "Active unregistered Scandinavian branch in Sweden",
+    "notes": "The Scandinavian branch advocates a transnational caliphate. The linked encyclopedia entry describes the international movement.",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hizb_ut-Tahrir"
+      },
+      {
+        "label": "Organization or membership directory",
+        "url": "https://www.hizb-ut-tahrir.info/",
+        "checkedAt": "2026-12-20"
       }
     ]
   },
@@ -193138,7 +193160,6 @@
       "Internationale Paneuropa-Union",
       "Union paneuropéenne internationale"
     ],
-    "founded": "1922",
     "position": "centre to centre-right",
     "color": "#003399",
     "website": "https://www.paneuropa.se/",
@@ -193151,7 +193172,7 @@
     ],
     "internationalAffiliations": [],
     "status": "extra-parliamentary",
-    "notes": "Documented national/regional member organization of the International Paneuropean Union (IPU), a transnational European political movement founded in 1922; does not contest elections directly.",
+    "notes": "The Swedish association began in 1992. It promotes European unity, cultural exchange and minority rights through public debate and cooperation with the European Movement.",
     "ideologies": [
       "European federalism",
       "Pan-European nationalism",
@@ -193170,8 +193191,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "Organization or membership directory",
+        "url": "https://www.paneuropa.se/",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Background · www.paneuropa.se",
+        "url": "https://www.paneuropa.se/p/historia_12.html",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Svenska Paneuropaföreningen · history and objectives",
+        "url": "https://www.paneuropa.se/p/vusion-verksamhet.html",
+        "checkedAt": "2026-12-20"
       }
-    ]
+    ],
+    "founded": "1992"
   },
   {
     "id": "ch-peu",
@@ -193788,14 +193825,14 @@
       "Volt Sverige",
       "Volt Sweden"
     ],
-    "founded": "2017",
+    "founded": "2018-07-02",
     "position": "centre to centre-left",
     "color": "#502379",
     "website": "https://voltsverige.org/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Volt_Sweden"
     ],
-    "wikidataId": "Q65206934",
+    "wikidataId": "Q114083036",
     "europeanAffiliations": [
       "Volt / Volt Europa"
     ],
@@ -194982,12 +195019,12 @@
     ],
     "position": "far-left",
     "color": "#DC2626",
-    "website": "https://internationalsocialists.org/organisations",
+    "website": "https://www.internationalsocialists.org/organisation/internationella-socialistersweden",
     "internationalAffiliations": [
       "IST / International Socialist Tendency"
     ],
     "status": "extra-parliamentary",
-    "notes": "Member organization of the International Socialist Tendency (IST).",
+    "notes": "The International Socialist Tendency lists Internationella Socialister as its Swedish member. The Swedish group used the red fist shown here on its archived website. Its founding date and recent independent activity remain unverified.",
     "ideologies": [
       "Trotskyism",
       "Revolutionary socialism",
@@ -194997,7 +195034,13 @@
     "sourceNotes": [
       "International Socialist Tendency official directory (internationalsocialists.org)"
     ],
-    "sources": []
+    "sources": [
+      {
+        "label": "Organization or membership directory",
+        "url": "https://www.internationalsocialists.org/organisation/internationella-socialistersweden",
+        "checkedAt": "2026-12-20"
+      }
+    ]
   },
   {
     "id": "th-swt",
@@ -198041,7 +198084,6 @@
       "International Communist Current",
       "ICC"
     ],
-    "founded": "1975",
     "position": "far-left",
     "color": "#991B1B",
     "website": "https://sv.internationalism.org/",
@@ -198053,7 +198095,7 @@
       "ICC / International Communist Current"
     ],
     "status": "extra-parliamentary",
-    "notes": "Territorial section of the International Communist Current (ICC, founded January 1975); Left Communist organization that rejects parliamentary elections.",
+    "notes": "The International Communist Current established its Swedish section in 1980. It publishes Internationell Revolution and rejects parliamentary participation.",
     "ideologies": [
       "Left communism",
       "Council communism",
@@ -198070,8 +198112,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/International_Communist_Current"
+      },
+      {
+        "label": "Organization or membership directory",
+        "url": "https://sv.internationalism.org/",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Background · sv.internationalism.org",
+        "url": "https://sv.internationalism.org/files/sv/leninsomfilosofwebb.pdf",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "ICC · history of the Swedish section",
+        "url": "https://en.internationalism.org/content/625/1995-20-years-icc",
+        "checkedAt": "2026-12-20"
       }
-    ]
+    ],
+    "founded": "1980"
   },
   {
     "id": "ch-icc",
@@ -199774,20 +199832,58 @@
     ],
     "transnationalId": "transnational:nmr",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Nordic_Resistance_Movement"
+      "https://en.wikipedia.org/wiki/Nordic_Resistance_Movement",
+      "https://sv.wikipedia.org/wiki/Nordiska_motst%C3%A5ndsr%C3%B6relsen"
     ],
-    "qid": "Q10602460",
+    "qid": "Q3359231",
     "color": "#005A32",
     "regions": [],
     "parliamentaryRepresentation": [],
-    "results": [],
-    "verifiedAt": "2026-12-16",
+    "results": [
+      {
+        "date": "2022-09-11",
+        "election": "2022 Swedish general election",
+        "votes": 847,
+        "voteShare": 0.013075,
+        "seats": 0,
+        "source": "https://www.val.se/download/18.162047b519a91d0533118f4b/1764336897948/Roster-per-distrikt-slutligt-antal-roster-inklusive-totalt-valdeltagande-riksdagsvalet-2022.xlsx"
+      },
+      {
+        "date": "2026-09-13",
+        "election": "2026 Swedish general election",
+        "votes": 355,
+        "voteShare": 0.005246,
+        "seats": 0,
+        "source": "https://www.val.se/download/18.7faaad3f1a0b0c300e458a/1790069872234/roster-per-distrikt-slutligt-antal-roster-inklusive-totalt-valdeltagande-riksdagsvalet-2026.xlsx"
+      }
+    ],
+    "verifiedAt": "2026-12-20",
     "quality": "curated",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nordic_Resistance_Movement",
         "retrievedAt": "2026-12-16T11:45:00.000Z"
+      },
+      {
+        "label": "Wikidata · identity and article links (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q3359231?oldid=2577146505",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Valmyndigheten · 2022 Swedish general election",
+        "url": "https://www.val.se/download/18.162047b519a91d0533118f4b/1764336897948/Roster-per-distrikt-slutligt-antal-roster-inklusive-totalt-valdeltagande-riksdagsvalet-2022.xlsx",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Valmyndigheten · 2026 Swedish general election",
+        "url": "https://www.val.se/download/18.7faaad3f1a0b0c300e458a/1790069872234/roster-per-distrikt-slutligt-antal-roster-inklusive-totalt-valdeltagande-riksdagsvalet-2026.xlsx",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Expo · organization and restrictions",
+        "url": "https://expo.se/granskning/efter-expos-fragor-nmr-forlorar-annu-en-insamlingstjanst/",
+        "checkedAt": "2026-12-20"
       }
     ],
     "id": "se-nmr",
@@ -199802,7 +199898,7 @@
     "formerNames": [
       "Svenska motståndsrörelsen (1997–2016)"
     ],
-    "notes": "Pan-Nordic neo-Nazi organization and registered political party in Sweden (founded 1997). Its Finnish branch was outlawed by the Supreme Court of Finland in September 2020; the organization and several leaders were designated Specially Designated Global Terrorists (SDGT) by the United States in June 2024."
+    "notes": "Pan-Nordic neo-Nazi organization and registered political party in Sweden (founded 1997). Its Finnish branch was outlawed by the Supreme Court of Finland in September 2020; the organization and several leaders were designated Specially Designated Global Terrorists (SDGT) by the United States in June 2024. The Swedish ballot carried the name Nordiska motståndsrörelsen in both 2022 and 2026."
   },
   {
     "founded": "1997",
