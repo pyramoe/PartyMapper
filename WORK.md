@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-19 Party union directories
+
+Appended evidence to 508 existing rows and added 19 records in the world supplement. The five party files gained 99 affiliation values and 736 source entries. Three values already reached the same profile through catalog merging. All 96 additional relationships survived the merge. Compared old and new rows and resolved profiles to check every old ID, status, affiliation and source. No existing party or tag was removed. Refreshed the catalog coverage report without changing geography, user selections or runtime behavior.
+
+Checked the 53 transnational rosters for unresolved member IDs. Cross-checked party directories and added evidence across 24 affiliations. See [coverage and limitations](COVERAGE.md#2026-12-19-international-and-european-affiliation-review). The [European Pirate register](https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers) lists two Italian organizations and independent regional observer seats. The [January 2026 minutes](https://wiki.ppeu.net/doku.php?id=20th_council_meeting_minute) record Ukraine’s admission and Catalonia’s move to observer status. The [Azerbaijani dissolution notice](https://justice.gov.az/en/announcements/azerbaycan-sosial-demokrat-partiyasi-legv-olunmasi-ile-bagli) takes precedence over directory presence for activity.
+
+Older tags can conflict with current directories, including former Pirate members. Prior editorial notes remain intact even where the current European Left directory lists a different category for SOL Parti or Democratic Left Scotland. The review did not establish completeness for all international networks.
+
+Verification passed for all 117 unit tests, the browser workflow with remote requests blocked, the Cloudflare Pages build and the additive catalog comparison.
+
 ## 2026-12-19 Belgian communist parties
 
 Reconciled four IDs into two profiles. The directory IDs be-pcb-kpb and be-cwb now resolve to be-pcb and be-pc-wb respectively. Moved Q1789010, PPDB bePCBCPB, the official PCB-CPB logo and the [2019 Chamber result](https://www.dekamer.be/pdf_sections/publications/annualreport/rappannuel2019-2020.pdf#page=7) to the national profile. Preserved the alternative SVG attribution under be-pcb-kpb. The [PCB-CPB notice](https://www.solidnet.org/.galleries/documents/PCB-CPB-a-warning-from-Communist-Party-of-Belgium.pdf) explains why the older directory URL is unreliable.

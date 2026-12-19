@@ -1198,6 +1198,16 @@
       {
         "label": "Wikidata aliases (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q845743?oldid=2477275779"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -1322,7 +1332,8 @@
         "source": "https://en.wikipedia.org/wiki/2025_Albanian_parliamentary_election"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "al-pd-aleanca-per-shqiperine-madheshtore",
@@ -1674,6 +1685,16 @@
       {
         "label": "Wikidata aliases (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1838820?oldid=2553199626"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "ECR · global partner",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "aliases": [
@@ -1730,7 +1751,8 @@
         "url": "https://en.wikipedia.org/wiki/Republican_Party_of_Albania"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "ECR · global partner."
   },
   {
     "id": "al-ps",
@@ -1788,6 +1810,16 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q642882?oldid=2576613125"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -2106,6 +2138,16 @@
       {
         "url": "https://www.arfd.am/",
         "label": "Official website"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "color": "#AA0000",
@@ -2415,6 +2457,11 @@
       {
         "url": "https://komunist.am/",
         "label": "Official website"
+      },
+      {
+        "label": "UCP-CPSU · listed member party, independent of domestic legal status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001160",
+        "checkedAt": "2026-12-19"
       }
     ],
     "founded": "1991",
@@ -2427,7 +2474,8 @@
     "position": "left",
     "internationalAffiliations": [
       "WAP / World Anti-Imperialist Platform",
-      "IMCWP / International Meeting of Communist and Workers' Parties"
+      "IMCWP / International Meeting of Communist and Workers' Parties",
+      "UCP-CPSU / Union of Communist Parties – Communist Party of the Soviet Union"
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Armenian_Communist_Party"
@@ -3327,6 +3375,11 @@
       {
         "url": "https://links.wien",
         "label": "Official website"
+      },
+      {
+        "label": "PEL · listed partner",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "qid": "Q98398802",
@@ -3360,7 +3413,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/LINKS_(Austria)"
       }
-    ]
+    ],
+    "notes": "PEL · listed partner."
   },
   {
     "id": "at-left-turn",
@@ -3619,6 +3673,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q186867?oldid=2563991808"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -3720,10 +3784,21 @@
     "sources": [
       {
         "url": "https://www.wikidata.org/wiki/Q695270"
+      },
+      {
+        "label": "PPEU · observer member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · listed as a former ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
-    "quality": "wikidata"
+    "quality": "wikidata",
+    "notes": "PPEU · observer member. PPI · listed as a former ordinary member."
   },
   {
     "id": "at-rkp",
@@ -3958,6 +4033,16 @@
       {
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q179111?oldid=2581526779"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -5201,6 +5286,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Croatian_Democratic_Union_1990",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "EPP · observer member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -5248,7 +5338,8 @@
     "position": "centre-right",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Projektion_(Statistik)"
-    ]
+    ],
+    "notes": "EPP · observer member party."
   },
   {
     "id": "ba-hdz-bih",
@@ -5301,6 +5392,16 @@
       {
         "label": "Wikidata (CC0) · founded, aliases",
         "url": "https://www.wikidata.org/wiki/Q16792?oldid=2549841705"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -5372,7 +5473,8 @@
         "url": "https://en.wikipedia.org/wiki/Croatian_Democratic_Union_of_Bosnia_and_Herzegovina"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "ba-hrvatska-petorka",
@@ -5841,6 +5943,16 @@
       {
         "url": "https://www.pdp.rs.ba/",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -5898,7 +6010,8 @@
         "source": "https://en.wikipedia.org/wiki/2022_Bosnian_general_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "ba-pss",
@@ -6025,6 +6138,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q1132677?oldid=2532891675"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -6108,7 +6226,8 @@
         "url": "https://en.wikipedia.org/wiki/Party_of_Democratic_Action"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "ba-sdp-bih",
@@ -6158,6 +6277,21 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q1143161?oldid=2538895542"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -6622,6 +6756,11 @@
       {
         "url": "https://cdenv.be",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -7582,6 +7721,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q28982?oldid=2582114154"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -7891,6 +8035,21 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q645787?oldid=2528165041",
         "retrievedAt": "2026-12-17T13:42:29.912Z"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -7988,6 +8147,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q925616?oldid=2575144747",
         "retrievedAt": "2026-12-17T13:42:29.912Z"
+      },
+      {
+        "label": "PEL · member party",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -8144,6 +8308,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "PEL · observer",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "ideologies": [
@@ -8157,7 +8326,8 @@
     "color": "#1B5E20",
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "notes": "PEL · observer."
   },
   {
     "id": "be-vb",
@@ -8378,6 +8548,16 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q939354?oldid=2579072351",
         "retrievedAt": "2026-12-17T13:42:29.914Z"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -8668,6 +8848,21 @@
       {
         "label": "Wikidata (CC0) · founded, Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q752259?oldid=2522093710"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -8827,6 +9022,11 @@
     "sources": [
       {
         "url": "https://www.wikidata.org/wiki/Q10785508"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -9250,6 +9450,11 @@
       {
         "url": "https://pp-itn.bg/",
         "label": "Official website"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -11990,6 +12195,11 @@
       {
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q100934025?oldid=2571408307"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -12065,7 +12275,8 @@
         "url": "https://en.wikipedia.org/wiki/The_Centre_(political_party)"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "ch-mlgs",
@@ -12123,6 +12334,11 @@
       {
         "url": "https://www.atlaselections.com/explore/countries/switzerland/elections",
         "label": "ATLAS parliamentary election results"
+      },
+      {
+        "label": "PEL · associated member",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -12134,7 +12350,8 @@
     ],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "notes": "PEL · associated member."
   },
   {
     "id": "ch-rkp-pcr",
@@ -12232,6 +12449,16 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q303745?oldid=2557606279",
         "retrievedAt": "2026-12-17T13:42:32.180Z"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -12717,6 +12944,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Alma_%E2%80%93_Citizens_for_Cyprus",
         "label": "Wikipedia"
+      },
+      {
+        "label": "EDP · party directory",
+        "url": "https://democrats.eu/parties/alma/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -12727,7 +12959,9 @@
       "epm-cy-alma"
     ],
     "qid": "Q139552238",
-    "europeanAffiliations": [],
+    "europeanAffiliations": [
+      "EDP / European Democratic Party"
+    ],
     "sourceRecords": [
       {
         "source": "europe-party-map",
@@ -13169,6 +13403,16 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q644973?oldid=2575826453"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -13286,6 +13530,21 @@
       {
         "url": "https://edek.org.cy",
         "label": "Official website"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -13401,6 +13660,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q2748384?oldid=2580415476"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -13676,6 +13940,21 @@
       {
         "url": "https://cumhuriyetciturkpartisi.org/",
         "label": "Official website"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "representation": {
@@ -13787,6 +14066,11 @@
       {
         "url": "http://www.toplumcudemokrasipartisi.com/",
         "label": "Official website"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "representation": {
@@ -14390,6 +14674,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q1142687?oldid=2553402226",
         "retrievedAt": "2026-12-17T13:42:32.191Z"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -14860,6 +15149,16 @@
       {
         "url": "https://ods.cz",
         "label": "Official website"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -15064,6 +15363,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q341085?oldid=2558783039"
+      },
+      {
+        "label": "PPEU · ordinary member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -15433,6 +15742,21 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q341148?oldid=2557604064"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -15735,6 +16059,11 @@
       {
         "url": "https://starostove-nezavisli.cz",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -15859,6 +16188,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q651129?oldid=2553402653"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -16573,6 +16912,16 @@
       {
         "label": "Wikidata (CC0) · founded, Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q49762?oldid=2565485748"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -16702,6 +17051,16 @@
       {
         "label": "Wikidata (CC0) · founded, Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q49763?oldid=2571440638"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -17560,6 +17919,11 @@
       {
         "url": "https://kommunistischepartei.de",
         "label": "Official website"
+      },
+      {
+        "label": "ECA · observer party",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390153256",
+        "checkedAt": "2026-12-19"
       }
     ],
     "qid": "Q138781836",
@@ -17581,7 +17945,8 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2024"
+    "founded": "2024",
+    "notes": "ECA · observer party."
   },
   {
     "id": "de-kpd",
@@ -17672,6 +18037,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q49764?oldid=2567111459"
+      },
+      {
+        "label": "PEL · member party",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -17929,6 +18299,16 @@
         "label": "Wikidata (CC0) · aliases · founded · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q13129?oldid=2583425247",
         "retrievedAt": "2026-12-17T13:42:34.218Z"
+      },
+      {
+        "label": "PPEU · ordinary member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -18298,6 +18678,16 @@
       {
         "label": "Wikidata (CC0) · founded, Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q49768?oldid=2580927488"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -18840,6 +19230,16 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q212101?oldid=2538171100"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -19045,6 +19445,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q112677506?oldid=2580416099"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -19346,6 +19751,16 @@
       {
         "label": "Wikidata aliases (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q902619?oldid=2556406333"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -20680,6 +21095,11 @@
       {
         "label": "Wikidata aliases (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q478180?oldid=2550003090"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -22399,6 +22819,16 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q163347?oldid=2517956836",
         "retrievedAt": "2026-12-17T13:42:35.785Z"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -22522,6 +22952,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q928652?oldid=2537539202"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -22963,6 +23398,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q913551?oldid=2528586061"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -24133,6 +24578,11 @@
       {
         "url": "https://heritage.am/",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · observer member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -24151,7 +24601,8 @@
       "IDU / International Democracy Union",
       "ICAPP / International Conference of Asian Political Parties"
     ],
-    "formerNames": []
+    "formerNames": [],
+    "notes": "EPP · observer member party."
   },
   {
     "id": "epm-am-merit",
@@ -24651,6 +25102,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1144610?oldid=2576070966"
+      },
+      {
+        "label": "EPP · observer member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -24679,7 +25135,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2018_Armenian_parliamentary_election"
       }
-    ]
+    ],
+    "notes": "EPP · observer member party."
   },
   {
     "id": "epm-am-sasna",
@@ -25310,6 +25767,11 @@
         "label": "Wikidata (CC0) · aliases, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1525051?oldid=2555344479",
         "retrievedAt": "2026-12-17T13:42:37.132Z"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -29210,6 +29672,11 @@
         "label": "Wikidata (CC0) · aliases, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q127205?oldid=2556984924",
         "retrievedAt": "2026-12-17T13:42:38.380Z"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -29283,6 +29750,16 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q133968?oldid=2581537315",
         "retrievedAt": "2026-12-17T13:42:38.381Z"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -29627,6 +30104,11 @@
       {
         "label": "Wikidata (CC0) · Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q841253?oldid=2556984426"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -29954,6 +30436,11 @@
       {
         "url": "https://bchd.info/",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · observer member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -29971,7 +30458,8 @@
       "CDI / Centrist Democrat International",
       "IDU / International Democracy Union"
     ],
-    "formerNames": []
+    "formerNames": [],
+    "notes": "EPP · observer member party."
   },
   {
     "id": "epm-by-bya",
@@ -30348,6 +30836,16 @@
         "label": "Ban · 2023 · bti-project.org",
         "url": "https://bti-project.org/en/reports/country-report/BLR",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "EPP · observer member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -30379,7 +30877,8 @@
       ]
     },
     "preReviewStatus": "active",
-    "legalStatus": "Ban (2023)"
+    "legalStatus": "Ban (2023)",
+    "notes": "EPP · observer member party."
   },
   {
     "id": "epm-by-volya",
@@ -33221,6 +33720,11 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1789199?oldid=2571426383"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -35943,6 +36447,16 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1459085?oldid=2580476341"
+      },
+      {
+        "label": "PPEU · ordinary member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · observer member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -35980,7 +36494,8 @@
         "source": "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election"
       }
     ],
-    "epGroup": "Greens/EFA"
+    "epGroup": "Greens/EFA",
+    "notes": "PPI · observer member."
   },
   {
     "id": "epm-fi-sml",
@@ -37768,6 +38283,11 @@
       {
         "url": "https://identite-libertes.fr/",
         "label": "Official website"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -39117,6 +39637,16 @@
         "label": "Wikidata (CC0) · aliases, founded",
         "url": "https://www.wikidata.org/wiki/Q5291?oldid=2517806849",
         "retrievedAt": "2026-12-17T13:42:42.250Z"
+      },
+      {
+        "label": "PPEU · ordinary member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · listed as a former ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -39149,7 +39679,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
       }
-    ]
+    ],
+    "notes": "PPI · listed as a former ordinary member."
   },
   {
     "id": "epm-fr-pl",
@@ -39397,6 +39928,11 @@
       {
         "url": "https://place-publique.eu",
         "label": "Official website"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -49873,6 +50409,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q941224?oldid=2336621384"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -50319,7 +50860,9 @@
     "ideologies": [
       "Christian democracy"
     ],
-    "europeanAffiliations": [],
+    "europeanAffiliations": [
+      "EDP / European Democratic Party"
+    ],
     "website": "https://piattaformapopolare.net",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -50336,6 +50879,11 @@
       {
         "url": "https://piattaformapopolare.net",
         "label": "Official website"
+      },
+      {
+        "label": "EDP · member parties",
+        "url": "https://democrats.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -51936,6 +52484,11 @@
       {
         "url": "http://www.kp-pmr.ru/",
         "label": "Official website"
+      },
+      {
+        "label": "UCP-CPSU · listed member party, independent of domestic legal status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001160",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -51949,7 +52502,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Transnistrian_Communist_Party"
     ],
-    "internationalAffiliations": [],
+    "internationalAffiliations": [
+      "UCP-CPSU / Union of Communist Parties – Communist Party of the Soviet Union"
+    ],
     "formerNames": [],
     "governmentRole": "main-opposition"
   },
@@ -51991,6 +52546,11 @@
       {
         "url": "https://platformada.md/",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · observer member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -52027,7 +52587,8 @@
         "source": "https://en.wikipedia.org/wiki/2021_Moldovan_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "EPP · observer member party."
   },
   {
     "id": "epm-md-pevm",
@@ -53183,6 +53744,21 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q2713129?oldid=2501001491"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -57470,6 +58046,11 @@
       {
         "url": "https://www.alternativadreapta.ro",
         "label": "Official website"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -58259,6 +58840,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q47454194?oldid=2533153993"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -59438,6 +60024,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1273056?oldid=2468572060"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -59523,6 +60114,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q15732720?oldid=2389715263",
         "retrievedAt": "2026-12-17T13:42:51.616Z"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -59946,6 +60542,11 @@
       {
         "url": "https://ssp.rs",
         "label": "Official website"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -61369,6 +61970,11 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q208602?oldid=2565461590"
+      },
+      {
+        "label": "PPEU · ordinary member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -61991,6 +62597,11 @@
       {
         "url": "https://www.slovenskipirati.sk/",
         "label": "Official website"
+      },
+      {
+        "label": "PPEU · ordinary member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -64000,6 +64611,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q12139013?oldid=2553399898",
         "retrievedAt": "2026-12-17T13:42:53.253Z"
+      },
+      {
+        "label": "EPP · observer member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "sourceRecords": [
@@ -64049,7 +64665,8 @@
         "source": "https://en.wikipedia.org/wiki/2019_Ukrainian_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "EPP · observer member party."
   },
   {
     "id": "epm-ua-sic",
@@ -66317,6 +66934,11 @@
       {
         "url": "https://izquierdaunida.org/",
         "label": "Official website"
+      },
+      {
+        "label": "PEL · member party",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -67101,6 +67723,21 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q1578082?oldid=2565462864",
         "retrievedAt": "2026-12-17T13:42:55.272Z"
+      },
+      {
+        "label": "PPEU · ordinary member in the December 2025 register",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPEU · observer membership approved on 31 January 2026",
+        "url": "https://wiki.ppeu.net/doku.php?id=20th_council_meeting_minute",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -67112,7 +67749,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party_of_Catalonia"
       }
-    ]
+    ],
+    "notes": "PPEU · observer membership approved on 31 January 2026."
   },
   {
     "id": "es-pnv",
@@ -67406,6 +68044,16 @@
       {
         "label": "Wikidata (CC0) · founded, Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q185088?oldid=2583817869"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -67601,6 +68249,21 @@
       {
         "label": "Wikidata (CC0) · founded, Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q138198?oldid=2573774483"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -68567,6 +69230,11 @@
       {
         "label": "Wikidata aliases (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q1138982?oldid=2570285256"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -68955,6 +69623,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q304191?oldid=2580473205"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -69272,6 +69950,11 @@
       {
         "label": "Wikidata (CC0) · founded, Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q634277?oldid=2580994949"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -69500,6 +70183,21 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q499029?oldid=2557211433"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -70855,6 +71553,11 @@
       {
         "url": "https://www.republicains.fr",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -71289,6 +71992,21 @@
       {
         "url": "https://parti-socialiste.fr",
         "label": "Official website"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -71539,6 +72257,11 @@
       {
         "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_et_socialisme",
         "label": "Wikipedia"
+      },
+      {
+        "label": "PEL · listed partner",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "ideologies": [
@@ -71555,7 +72278,8 @@
     "color": "#0D47A1",
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "notes": "PEL · listed partner."
   },
   {
     "id": "fr-resistons",
@@ -72312,6 +73036,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q9626?oldid=2582824880",
         "retrievedAt": "2026-12-17T13:42:57.013Z"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -73206,6 +73935,21 @@
       {
         "url": "https://labour.org.uk",
         "label": "Official website"
+      },
+      {
+        "label": "SI · observer party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -73228,7 +73972,8 @@
       "PES / Party of European Socialists"
     ],
     "internationalAffiliations": [
-      "PA / Progressive Alliance"
+      "PA / Progressive Alliance",
+      "SI / Socialist International"
     ],
     "website": "https://labour.org.uk",
     "wikipedia": [
@@ -73305,7 +74050,8 @@
         "url": "https://en.wikipedia.org/wiki/Labour_Party_(UK)"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "notes": "SI · observer party."
   },
   {
     "id": "gb-ld",
@@ -73985,6 +74731,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q175443?oldid=2510528965"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -74404,6 +75160,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "PEL · associated member",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "ideologies": [
@@ -74417,7 +75178,8 @@
     "color": "#0D47A1",
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "notes": "PEL · associated member."
   },
   {
     "id": "gb-spgb",
@@ -75214,6 +75976,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q28408322?oldid=2567178276"
+      },
+      {
+        "label": "EPP · observer member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "transliteration": "evropuli sakartvelo",
@@ -75246,7 +76013,8 @@
       "IDU / International Democracy Union"
     ],
     "formerNames": [],
-    "founded": "2017"
+    "founded": "2017",
+    "notes": "EPP · observer member party."
   },
   {
     "id": "ge-for-georgia",
@@ -75716,6 +76484,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1327025?oldid=2555343893"
+      },
+      {
+        "label": "UCP-CPSU · listed member party, independent of domestic legal status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001160",
+        "checkedAt": "2026-12-19"
       }
     ],
     "transliteration": "Sakartvelos ertiani komunisturi partia",
@@ -75728,7 +76501,8 @@
     ],
     "position": "far-left",
     "internationalAffiliations": [
-      "IMCWP / International Meeting of Communist and Workers' Parties"
+      "IMCWP / International Meeting of Communist and Workers' Parties",
+      "UCP-CPSU / Union of Communist Parties – Communist Party of the Soviet Union"
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Unified_Communist_Party_of_Georgia",
@@ -75994,6 +76768,16 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1057495?oldid=2567170543"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "color": "#BC0000",
@@ -76033,7 +76817,8 @@
       "Unity"
     ],
     "formerNames": [],
-    "founded": "2001-10"
+    "founded": "2001-10",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "gr-antarsya",
@@ -76925,6 +77710,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q123688546?oldid=2548120432"
+      },
+      {
+        "label": "PEL · member party",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -77020,6 +77810,16 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q223153?oldid=2570179177"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -77394,6 +78194,21 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q46505372?oldid=2555665778"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -78109,6 +78924,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q130378788?oldid=2553192975"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -78512,6 +79332,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1055317?oldid=2572208697"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "qid": "Q1055317",
@@ -78673,6 +79498,16 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q738439?oldid=2563894288"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -78869,6 +79704,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q97289787?oldid=2553193450"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -79023,6 +79863,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q638194?oldid=2549851575"
+      },
+      {
+        "label": "EPP · party directory, membership category unspecified",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -79416,6 +80261,11 @@
       {
         "url": "https://most-hrvatska.hr",
         "label": "Official website"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -79969,6 +80819,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q18608794?oldid=2548117937"
+      },
+      {
+        "label": "PEL · member party",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -80142,6 +80997,21 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q830323?oldid=2559961091"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -80498,6 +81368,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q847504?oldid=2565021926"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -80681,6 +81556,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q97342813?oldid=2433365659"
+      },
+      {
+        "label": "PEL · listed partner",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "qid": "Q97342813",
@@ -80701,7 +81581,8 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2020"
+    "founded": "2020",
+    "notes": "PEL · listed partner."
   },
   {
     "id": "hu-jobbik",
@@ -80975,6 +81856,11 @@
       {
         "url": "http://mkkp.hu/",
         "label": "Official website"
+      },
+      {
+        "label": "PPEU · observer member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -81019,7 +81905,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Hungarian_Two-tailed_Dog_Party"
       }
-    ]
+    ],
+    "notes": "PPEU · observer member."
   },
   {
     "id": "hu-mm",
@@ -81178,6 +82065,21 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q753223?oldid=2489187730"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -81816,6 +82718,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q247135?oldid=2573059717"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -82331,6 +83238,21 @@
       {
         "url": "https://labour.ie",
         "label": "Official website"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -83494,6 +84416,16 @@
       {
         "label": "Wikidata aliases (CC0) · founded · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q218303?oldid=2549974055"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -83579,7 +84511,8 @@
         "url": "https://www.althingi.is/thingmenn/thingflokkar/thingflokkar/"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "is-f",
@@ -83832,6 +84765,11 @@
       {
         "label": "Wikidata aliases (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q41280154?oldid=2553200566"
+      },
+      {
+        "label": "ECR · global partner",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -83893,7 +84831,8 @@
         "url": "https://www.althingi.is/thingmenn/thingflokkar/thingflokkar/"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "ECR · global partner."
   },
   {
     "id": "is-p",
@@ -83951,6 +84890,16 @@
       {
         "label": "Wikidata aliases (CC0) · founded · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q198403?oldid=2517402798"
+      },
+      {
+        "label": "PPEU · ordinary member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · listed as a former ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -84021,7 +84970,8 @@
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
-    "formerNames": []
+    "formerNames": [],
+    "notes": "PPI · listed as a former ordinary member."
   },
   {
     "id": "is-s",
@@ -84086,6 +85036,11 @@
       {
         "label": "Wikidata aliases (CC0) · founded · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1141127?oldid=2549926883"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -84972,6 +85927,16 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1757843?oldid=2558497825"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -85082,6 +86047,16 @@
       {
         "url": "https://www.forzaitalia.it",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -85466,6 +86441,16 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies, aliases",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389009465"
+      },
+      {
+        "label": "PPEU · ordinary member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -86013,6 +86998,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q113563752?oldid=2527664663"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -86261,6 +87251,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q47729?oldid=2570462824"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -86563,6 +87563,11 @@
     "sources": [
       {
         "url": "https://www.wikidata.org/wiki/Q28962342"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -86600,6 +87605,11 @@
     "sources": [
       {
         "url": "https://www.wikidata.org/wiki/Q124139869"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -86667,6 +87677,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q780997?oldid=2549853534"
+      },
+      {
+        "label": "PEL · member party",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -86827,6 +87842,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q281745?oldid=2575898597"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "aliases": [],
@@ -87123,6 +88148,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q606620?oldid=2581532251"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -87288,6 +88318,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q47781?oldid=2557021033"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -87766,6 +88801,11 @@
       {
         "label": "Wikidata (CC0) · Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q1569210?oldid=2555344632"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "representation": {
@@ -88972,6 +90012,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1357218?oldid=2576935724"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -89397,6 +90442,21 @@
         "label": "Wikidata (CC0) · aliases, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q4362?oldid=2575581924",
         "retrievedAt": "2026-12-17T13:43:03.986Z"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -89525,6 +90585,11 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q285817?oldid=2580415460",
         "retrievedAt": "2026-12-17T13:43:03.987Z"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -90064,6 +91129,16 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q81556?oldid=2575582079"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -90312,6 +91387,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q339280?oldid=2553198040"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -90432,6 +91512,11 @@
       {
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q1344670?oldid=2570275179"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -90770,6 +91855,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q1270494?oldid=2525813528"
+      },
+      {
+        "label": "PEL · member party",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -91269,6 +92359,16 @@
       {
         "label": "Wikidata (CC0) · founded, aliases",
         "url": "https://www.wikidata.org/wiki/Q1070311?oldid=2559136310"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -91437,6 +92537,16 @@
       {
         "label": "Wikidata (CC0) · founded, aliases",
         "url": "https://www.wikidata.org/wiki/Q3079953?oldid=2556110303"
+      },
+      {
+        "label": "PPEU · ordinary member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -92210,6 +93320,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "UCP-CPSU · listed member party, independent of domestic legal status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001160",
+        "checkedAt": "2026-12-19"
       }
     ],
     "ideologies": [
@@ -92219,7 +93334,9 @@
     "position": "far-left",
     "color": "#9E1B1B",
     "europeanAffiliations": [],
-    "internationalAffiliations": [],
+    "internationalAffiliations": [
+      "UCP-CPSU / Union of Communist Parties – Communist Party of the Soviet Union"
+    ],
     "aliases": [],
     "formerNames": []
   },
@@ -92646,6 +93763,16 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q1576026?oldid=2564217195",
         "retrievedAt": "2026-12-17T13:43:04.001Z"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -92815,6 +93942,16 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q2167704?oldid=2558653850",
         "retrievedAt": "2026-12-17T13:43:04.002Z"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -93098,6 +94235,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q992046?oldid=2553365806"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "qid": "Q992046",
@@ -93633,6 +94775,16 @@
       {
         "url": "https://unpaspentru.md",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -93687,7 +94839,8 @@
         "url": "https://en.wikipedia.org/wiki/Party_of_Action_and_Solidarity"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "md-pcrm",
@@ -94222,6 +95375,21 @@
         "label": "Wikidata (CC0) · aliases · founded",
         "url": "https://www.wikidata.org/wiki/Q1186294?oldid=2572897835",
         "retrievedAt": "2026-12-17T13:43:05.694Z"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -94853,6 +96021,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q4947380?oldid=2212186413"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -94896,7 +96069,8 @@
         "url": "https://en.wikipedia.org/wiki/Bosniak_Party"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "me-da-mi-mozemo",
@@ -95011,6 +96185,21 @@
       {
         "label": "Wikidata (CC0) · founded, aliases",
         "url": "https://www.wikidata.org/wiki/Q648211?oldid=2518585045"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -95323,6 +96512,16 @@
       {
         "url": "https://evropasad.com",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -95383,7 +96582,8 @@
         "url": "https://en.wikipedia.org/wiki/Europe_Now!"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "me-pravda-za-sve",
@@ -96571,6 +97771,21 @@
       {
         "label": "Wikidata (CC0) · founded, Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q160188?oldid=2517909007"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -96872,6 +98087,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q945717?oldid=2579450627"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -96931,7 +98156,8 @@
         "url": "https://en.wikipedia.org/wiki/VMRO-DPMNE"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "mk-your-macedonia",
@@ -97444,6 +98670,16 @@
       {
         "url": "https://partitlaburista.org",
         "label": "Official website"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -97581,6 +98817,11 @@
       {
         "url": "https://pn.org.mt",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -98184,6 +99425,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q273749?oldid=2571557156"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -99291,6 +100537,16 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1133908?oldid=2485697600",
         "retrievedAt": "2026-12-17T13:43:08.724Z"
+      },
+      {
+        "label": "PPEU · ordinary member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -99404,6 +100660,11 @@
       {
         "url": "https://groenlinkspvda.nl",
         "label": "Official website"
+      },
+      {
+        "label": "PA · directory lists predecessor PvdA, successor participation not confirmed by this entry",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -99485,7 +100746,7 @@
       "Greens/EFA"
     ],
     "governmentRole": "main-opposition",
-    "notes": "Merged successor of GroenLinks (former EGP member) and Partij van de Arbeid (PvdA) formed in July 2026 as Progressief Nederland; voted on 25 September 2026 to join the Party of European Socialists (PES) rather than retaining EGP membership."
+    "notes": "Merged successor of GroenLinks (former EGP member) and Partij van de Arbeid (PvdA) formed in July 2026 as Progressief Nederland; voted on 25 September 2026 to join the Party of European Socialists (PES) rather than retaining EGP membership. PA · directory lists predecessor PvdA, successor participation not confirmed by this entry."
   },
   {
     "id": "nl-pvdd",
@@ -100521,6 +101782,16 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q190219?oldid=2557220226"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -100948,6 +102219,16 @@
       {
         "label": "Wikidata aliases (CC0) · founded · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q586364?oldid=2556186407"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -101055,7 +102336,8 @@
         "url": "https://en.wikipedia.org/wiki/Conservative_Party_(Norway)"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "no-international-league",
@@ -101312,6 +102594,11 @@
       {
         "label": "Wikidata aliases (CC0) · founded · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1166025?oldid=2538481727"
+      },
+      {
+        "label": "EPP · observer member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -101422,7 +102709,8 @@
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_(Norway)"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "EPP · observer member party."
   },
   {
     "id": "no-mdg",
@@ -101723,10 +103011,21 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies, abbreviation",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389014951"
+      },
+      {
+        "label": "PPEU · former member, resigned in 2024",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
-    "quality": "wikidata"
+    "quality": "wikidata",
+    "notes": "PPEU · former member, resigned in 2024."
   },
   {
     "id": "no-r",
@@ -102610,6 +103909,11 @@
       {
         "url": "https://koalicjaobywatelska.pl/",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -102874,6 +104178,16 @@
       {
         "url": "https://klub-lewica.org.pl",
         "label": "Official website"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -103022,7 +104336,9 @@
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
-    "internationalAffiliations": [],
+    "internationalAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
     "website": "http://polskapartiapiratow.pl",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Polish_Pirate_Party",
@@ -103037,10 +104353,21 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q7197815?oldid=2336622196",
         "retrievedAt": "2026-12-17T13:43:08.740Z"
+      },
+      {
+        "label": "PPEU · former member, removed on 1 January 2025",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
-    "quality": "wikidata"
+    "quality": "wikidata",
+    "notes": "PPEU · former member, removed on 1 January 2025."
   },
   {
     "id": "pl-pis",
@@ -103108,6 +104435,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q156874?oldid=2557605881"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -103578,6 +104910,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q218477?oldid=2566118872"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -104545,6 +105882,16 @@
         "label": "Wikidata (CC0) · aliases · founded · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1054298?oldid=2498919194",
         "retrievedAt": "2026-12-17T13:43:10.572Z"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -105875,6 +107222,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q595575?oldid=2549149345"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -106101,6 +107453,21 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q847263?oldid=2536379224"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -106562,6 +107929,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q97193048?oldid=2553208107"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -107049,6 +108421,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q15732550?oldid=2548028863"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -107189,6 +108566,16 @@
       {
         "url": "https://pnl.ro",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -107492,6 +108879,21 @@
       {
         "url": "https://psd.ro",
         "label": "Official website"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -108050,6 +109452,11 @@
       {
         "url": "https://udmr.ro",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -108477,6 +109884,16 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q281986?oldid=2532161340"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -109648,6 +111065,16 @@
       {
         "url": "https://www.sns.org.rs",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · membership suspended under Article 9 of the EPP statutes",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -109697,7 +111124,8 @@
         "url": "https://en.wikipedia.org/wiki/Serbian_Progressive_Party"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "notes": "EPP · membership suspended under Article 9 of the EPP statutes."
   },
   {
     "id": "rs-solidarity",
@@ -109716,6 +111144,11 @@
       {
         "url": "https://www.solidarnost25.rs/",
         "label": "Official website"
+      },
+      {
+        "label": "PEL · associated member",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "ideologies": [
@@ -109733,7 +111166,8 @@
     "color": "#FF5A00",
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "notes": "PEL · associated member."
   },
   {
     "id": "rs-spn",
@@ -110078,6 +111512,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q1076922?oldid=2564721020"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -110130,7 +111569,8 @@
         "url": "https://en.wikipedia.org/wiki/Alliance_of_Vojvodina_Hungarians"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "rs-z",
@@ -110349,6 +111789,11 @@
       {
         "label": "Wikidata (CC0) · founded, Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q192187?oldid=2505530929"
+      },
+      {
+        "label": "UCP-CPSU · listed member party, independent of domestic legal status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001160",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -110380,7 +111825,8 @@
     "internationalAffiliations": [
       "WAP / World Anti-Imperialist Platform",
       "IMCWP / International Meeting of Communist and Workers' Parties",
-      "ICAPP / International Conference of Asian Political Parties"
+      "ICAPP / International Conference of Asian Political Parties",
+      "UCP-CPSU / Union of Communist Parties – Communist Party of the Soviet Union"
     ],
     "website": "https://kprf.ru/",
     "wikipedia": [
@@ -112225,6 +113671,16 @@
       {
         "label": "Wikidata aliases (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q213654?oldid=2568250059"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -112697,6 +114153,16 @@
       {
         "label": "Wikidata aliases (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q110843?oldid=2558898026"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -113205,6 +114671,16 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q105112?oldid=2557219547"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -113539,6 +115015,11 @@
       {
         "label": "Wikidata aliases (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q504069?oldid=2573939147"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -114327,6 +115808,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q30668436?oldid=2563848646"
+      },
+      {
+        "label": "PEL · member party",
+        "url": "https://www.european-left.org/about-us/our-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -114548,6 +116034,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q1258564?oldid=2522093617"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -114666,6 +116157,16 @@
       {
         "url": "https://piratskastranka.si/",
         "label": "Official website"
+      },
+      {
+        "label": "PPEU · ordinary member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · observer member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -114701,7 +116202,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party_(Slovenia)"
       }
-    ]
+    ],
+    "notes": "PPI · observer member."
   },
   {
     "id": "si-pvp",
@@ -114980,6 +116482,16 @@
       {
         "url": "https://socialnidemokrati.si",
         "label": "Official website"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -115096,6 +116608,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q526294?oldid=2553403285"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -115177,6 +116699,11 @@
       {
         "url": "https://www.sls.si",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -115618,6 +117145,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q51586047?oldid=2553403003"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -115925,6 +117457,11 @@
       {
         "url": "https://www.kdh.sk",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -116265,6 +117802,11 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q107224161?oldid=2553403092",
         "retrievedAt": "2026-12-17T13:43:16.281Z"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -116783,6 +118325,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q220847?oldid=2580918463"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -116915,6 +118462,11 @@
         "label": "Wikidata (CC0) · aliases, founded",
         "url": "https://www.wikidata.org/wiki/Q372043?oldid=2583203253",
         "retrievedAt": "2026-12-17T13:43:16.283Z"
+      },
+      {
+        "label": "EPP · ordinary member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -117066,6 +118618,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q821929?oldid=2581010487"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -117563,6 +119120,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q105475605?oldid=2575754503"
+      },
+      {
+        "label": "ECR · global partner",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -117601,7 +119163,8 @@
         "url": "https://en.wikipedia.org/wiki/Domani_Motus_Liberi"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "ECR · global partner."
   },
   {
     "id": "sm-ds",
@@ -117833,6 +119396,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q44282?oldid=2557639177"
+      },
+      {
+        "label": "EPP · observer member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -117867,7 +119435,8 @@
         "url": "https://en.wikipedia.org/wiki/Sammarinese_Christian_Democratic_Party"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "notes": "EPP · observer member party."
   },
   {
     "id": "sm-psd",
@@ -117917,6 +119486,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q44102?oldid=2565111982"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -118459,6 +120038,11 @@
       {
         "label": "Wikidata (CC0) · Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q19079?oldid=2565823059"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "ideologies": [
@@ -118669,6 +120253,21 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q725173?oldid=2561172326",
         "retrievedAt": "2026-12-17T13:43:16.290Z"
+      },
+      {
+        "label": "SI · consultative party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "color": "#734B9C",
@@ -120401,6 +122000,11 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q140644267?oldid=2584013904",
         "retrievedAt": "2026-12-17T13:43:18.554Z"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "color": "#ED1C24",
@@ -120835,6 +122439,16 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q45376?oldid=2553399556"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -120883,7 +122497,8 @@
         "url": "https://en.wikipedia.org/wiki/Batkivshchyna"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "ua-bila-tserkva-razom",
@@ -121174,6 +122789,11 @@
       {
         "url": "https://web.archive.org/web/20220104153250/https://kpu.ua/",
         "label": "Official website"
+      },
+      {
+        "label": "UCP-CPSU · listed member party, independent of domestic legal status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001160",
+        "checkedAt": "2026-12-19"
       }
     ],
     "transliteration": "Komunistychna partiia Ukrainy",
@@ -121186,7 +122806,8 @@
     ],
     "position": "left",
     "internationalAffiliations": [
-      "IMCWP / International Meeting of Communist and Workers' Parties"
+      "IMCWP / International Meeting of Communist and Workers' Parties",
+      "UCP-CPSU / Union of Communist Parties – Communist Party of the Soviet Union"
     ],
     "website": "https://web.archive.org/web/20220104153250/https://kpu.ua/",
     "wikipedia": [
@@ -121679,6 +123300,11 @@
       {
         "url": "https://udar.party/",
         "label": "Official website"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -121728,7 +123354,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/UDAR"
       }
-    ]
+    ],
+    "notes": "EPP · associated member party."
   },
   {
     "id": "ua-ukrop",
@@ -121925,6 +123552,16 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q4349891?oldid=2553399728",
         "retrievedAt": "2026-12-17T13:43:18.564Z"
+      },
+      {
+        "label": "EPP · associated member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -121976,7 +123613,8 @@
         "url": "https://en.wikipedia.org/wiki/European_Solidarity"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "notes": "EPP · associated member party."
   },
   {
     "id": "xk-aak",
@@ -122557,6 +124195,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q1164022?oldid=2506543866"
+      },
+      {
+        "label": "EPP · observer member party",
+        "url": "https://www.epp.eu/parties-and-partners",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -122610,7 +124253,8 @@
         "url": "https://en.wikipedia.org/wiki/Democratic_League_of_Kosovo"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "EPP · observer member party."
   },
   {
     "id": "xk-lvv",
@@ -122653,6 +124297,21 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q29534?oldid=2545184907"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PES · party directory",
+        "url": "https://pes.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -129952,6 +131611,11 @@
         "label": "Wikidata (CC0) · aliases · founded",
         "url": "https://www.wikidata.org/wiki/Q20681849?oldid=2561657462",
         "retrievedAt": "2026-12-17T13:43:23.203Z"
+      },
+      {
+        "label": "ECR · EU member party",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -130169,6 +131833,16 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1343742?oldid=2384205973"
+      },
+      {
+        "label": "PPEU · former member, resigned on 13 June 2025",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · listed as a former ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -130181,7 +131855,8 @@
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
-    "colorSource": "Wikipedia · Pirate Party of Greece"
+    "colorSource": "Wikipedia · Pirate Party of Greece",
+    "notes": "PPEU · former member, resigned on 13 June 2025. PPI · listed as a former ordinary member."
   },
   {
     "id": "gr-ecologists-of-greece",
@@ -130842,6 +132517,11 @@
         "label": "Wikidata (CC0) · aliases · founded",
         "url": "https://www.wikidata.org/wiki/Q47750?oldid=2579272092",
         "retrievedAt": "2026-12-17T13:43:23.210Z"
+      },
+      {
+        "label": "PfE · listed jointly as Lega Nord / Salvini Premier",
+        "url": "https://patriots.eu/parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -130854,7 +132534,10 @@
       "Lega Nord per l'Indipendenza della Padania",
       "Lega Nord Padania"
     ],
-    "colorSource": "Wikipedia · Lega Nord"
+    "colorSource": "Wikipedia · Lega Nord",
+    "europeanAffiliations": [
+      "PfE / Patriots for Europe"
+    ]
   },
   {
     "id": "it-new-psi",
@@ -134006,6 +135689,11 @@
         "label": "Wikidata (CC0) · aliases · founded · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q2351138?oldid=2580919096",
         "retrievedAt": "2026-12-17T13:43:24.643Z"
+      },
+      {
+        "label": "EDP · member parties",
+        "url": "https://democrats.eu/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -134015,7 +135703,10 @@
     "aliases": [
       "Alliance of Democrats"
     ],
-    "colorSource": "Wikipedia · Alliance of Democrats (Poland)"
+    "colorSource": "Wikipedia · Alliance of Democrats (Poland)",
+    "europeanAffiliations": [
+      "EDP / European Democratic Party"
+    ]
   },
   {
     "id": "pl-common-powiat",
@@ -135581,6 +137272,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party_Romania"
+      },
+      {
+        "label": "PPEU · ordinary member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · observer member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -135590,7 +137291,10 @@
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
-    "notes": "Readmitted to the European Pirate Party (PPEU) at the 19th Council Meeting in 2025."
+    "notes": "Readmitted to the European Pirate Party (PPEU) at the 19th Council Meeting in 2025. PPI · observer member.",
+    "internationalAffiliations": [
+      "PPI / Pirate Parties International"
+    ]
   },
   {
     "id": "ro-pirate-party",
@@ -136876,6 +138580,16 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389009439"
+      },
+      {
+        "label": "PPEU · observer member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PPI · ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -136888,7 +138602,8 @@
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
-    "position": "centre"
+    "position": "centre",
+    "notes": "PPEU · observer member."
   },
   {
     "id": "rs-serbian-right",
@@ -139377,6 +141092,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389014554"
+      },
+      {
+        "label": "SI · full member party (SDPU, sdpu.in.ua)",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -139384,7 +141104,10 @@
     "quality": "curated",
     "qid": "Q4430186",
     "colorSource": "Wikipedia · Social Democratic Party of Ukraine",
-    "position": "left"
+    "position": "left",
+    "internationalAffiliations": [
+      "SI / Socialist International"
+    ]
   },
   {
     "id": "ua-ukraine-forward",
@@ -140730,6 +142453,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party"
+      },
+      {
+        "label": "PPI · observer member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -140741,7 +142469,8 @@
     ],
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
-    ]
+    ],
+    "notes": "PPI · observer member."
   },
   {
     "id": "gb-republican-network-for-unity",

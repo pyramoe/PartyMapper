@@ -73,6 +73,16 @@
         "label": "Wikidata (CC0) · aliases, founded",
         "url": "https://www.wikidata.org/wiki/Q29468?oldid=2576837705",
         "retrievedAt": "2026-12-17T13:43:30.716Z"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "ECR · global partner",
+        "url": "https://ecrparty.eu/about-us/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -80,7 +90,8 @@
     "quality": "curated",
     "europeanAffiliations": [
       "ECR / European Conservatives and Reformists"
-    ]
+    ],
+    "notes": "ECR · global partner."
   },
   {
     "id": "us-dem",
@@ -154,6 +165,11 @@
         "label": "Wikidata (CC0) · aliases · founded",
         "url": "https://www.wikidata.org/wiki/Q29552?oldid=2581973154",
         "retrievedAt": "2026-12-17T13:43:30.716Z"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -230,7 +246,8 @@
     ],
     "internationalAffiliations": [
       "GG / Global Greens",
-      "FSP / São Paulo Forum"
+      "FSP / São Paulo Forum",
+      "FPVA / Federation of Green Parties of the Americas"
     ],
     "results": [
       {
@@ -254,6 +271,11 @@
         "label": "Wikidata (CC0) · identity, aliases",
         "url": "https://www.wikidata.org/wiki/Q849158?oldid=2565663001",
         "retrievedAt": "2026-12-17T13:44:56.898Z"
+      },
+      {
+        "label": "FPVA · Global Greens · Americas federation roster",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -943,6 +965,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_States_Pirate_Party"
+      },
+      {
+        "label": "PPI · ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -1818,7 +1845,8 @@
       "Liberalism"
     ],
     "internationalAffiliations": [
-      "IDU / International Democracy Union"
+      "IDU / International Democracy Union",
+      "APDU / Asia Pacific Democracy Union"
     ],
     "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [
@@ -1854,6 +1882,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Conservative_Party_of_Canada"
+      },
+      {
+        "label": "APDU · listed member party",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389150744",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -1989,6 +2027,11 @@
         "label": "Wikidata (CC0) · aliases · founded",
         "url": "https://www.wikidata.org/wiki/Q130765?oldid=2576038269",
         "retrievedAt": "2026-12-17T13:43:33.443Z"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -2014,7 +2057,8 @@
       "Environmentalism"
     ],
     "internationalAffiliations": [
-      "GG / Global Greens"
+      "GG / Global Greens",
+      "FPVA / Federation of Green Parties of the Americas"
     ],
     "governmentRole": "opposition",
     "parliamentaryRepresentation": [
@@ -2050,6 +2094,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Green_Party_of_Canada"
+      },
+      {
+        "label": "FPVA · Global Greens · Americas federation roster",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -2497,12 +2546,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party_of_Canada"
+      },
+      {
+        "label": "PPI · listed as a former ordinary member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "website": "http://elections.ca/content.aspx?section=pol&dir=par&document=index&lang=e#ppc"
+    "website": "http://elections.ca/content.aspx?section=pol&dir=par&document=index&lang=e#ppc",
+    "notes": "PPI · listed as a former ordinary member."
   },
   {
     "id": "ca-rcp",
@@ -3062,6 +3117,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Puerto_Rican_Independence_Party"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -7971,7 +8031,8 @@
       "Liberal conservatism"
     ],
     "internationalAffiliations": [
-      "IDU / International Democracy Union"
+      "IDU / International Democracy Union",
+      "CDU / Caribbean Democrat Union"
     ],
     "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [
@@ -7996,6 +8057,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Democratic_Movement_(Turks_and_Caicos_Islands)"
+      },
+      {
+        "label": "CDU · listed member party",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1373396646",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -10563,7 +10629,8 @@
       "Centrism"
     ],
     "internationalAffiliations": [
-      "GG / Global Greens"
+      "GG / Global Greens",
+      "FPVA / Federation of Green Parties of the Americas"
     ],
     "governmentRole": "government",
     "parliamentaryRepresentation": [
@@ -10609,6 +10676,11 @@
         "label": "Wikidata (CC0) · identity",
         "url": "https://www.wikidata.org/wiki/Q383718?oldid=2563150765",
         "retrievedAt": "2026-12-17T13:45:01.527Z"
+      },
+      {
+        "label": "FPVA · Global Greens · Americas federation roster",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -10814,6 +10886,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Citizens%27_Movement_(Mexico)"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -10872,6 +10949,11 @@
         "label": "Wikidata (CC0) · identity · founded",
         "url": "https://www.wikidata.org/wiki/Q767010?oldid=2563150012",
         "retrievedAt": "2026-12-17T13:45:01.529Z"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -12325,6 +12407,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q3102757?oldid=2468984191"
+      },
+      {
+        "label": "CDU · listed member party",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1373396646",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -12560,7 +12647,8 @@
       "Liberalism"
     ],
     "internationalAffiliations": [
-      "IDU / International Democracy Union"
+      "IDU / International Democracy Union",
+      "CDU / Caribbean Democrat Union"
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Dominica_Freedom_Party"
@@ -12569,6 +12657,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Dominica_Freedom_Party"
+      },
+      {
+        "label": "CDU · listed member party",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1373396646",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -12649,6 +12742,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Saint_Lucia_Labour_Party"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -12674,7 +12772,8 @@
       "Liberalism"
     ],
     "internationalAffiliations": [
-      "IDU / International Democracy Union"
+      "IDU / International Democracy Union",
+      "CDU / Caribbean Democrat Union"
     ],
     "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [
@@ -12706,6 +12805,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_Workers_Party_(Saint_Lucia)"
+      },
+      {
+        "label": "CDU · listed member party",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1373396646",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -12808,7 +12917,8 @@
       "Liberal conservatism"
     ],
     "internationalAffiliations": [
-      "IDU / International Democracy Union"
+      "IDU / International Democracy Union",
+      "CDU / Caribbean Democrat Union"
     ],
     "governmentRole": "main-government",
     "parliamentaryRepresentation": [
@@ -12844,6 +12954,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q1255291?oldid=2506926178"
+      },
+      {
+        "label": "CDU · listed member party",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1373396646",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -13394,7 +13514,8 @@
       "Liberalism"
     ],
     "internationalAffiliations": [
-      "IDU / International Democracy Union"
+      "IDU / International Democracy Union",
+      "CDU / Caribbean Democrat Union"
     ],
     "governmentRole": "main-opposition",
     "parliamentaryRepresentation": [
@@ -13426,6 +13547,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/New_National_Party_(Grenada)"
+      },
+      {
+        "label": "CDU · listed member party",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1373396646",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -14179,12 +14310,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_of_Cuba"
+      },
+      {
+        "label": "IDU · associate member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q5109518"
+    "qid": "Q5109518",
+    "notes": "IDU · associate member."
   },
   {
     "id": "cu-mcl",
@@ -14975,7 +15112,8 @@
       "Nationalism"
     ],
     "internationalAffiliations": [
-      "IDU / International Democracy Union"
+      "IDU / International Democracy Union",
+      "CDU / Caribbean Democrat Union"
     ],
     "governmentRole": "main-government",
     "parliamentaryRepresentation": [
@@ -15016,6 +15154,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q1539301?oldid=2515908026"
+      },
+      {
+        "label": "CDU · listed member party",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1373396646",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -15076,6 +15219,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_National_Party_(Jamaica)"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -15287,6 +15435,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q17515858?oldid=2501000632",
         "retrievedAt": "2026-12-17T13:43:39.868Z"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -15673,6 +15826,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q31284?oldid=2564644753"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -16472,7 +16630,8 @@
       "Socialism"
     ],
     "internationalAffiliations": [
-      "GG / Global Greens"
+      "GG / Global Greens",
+      "FPVA / Federation of Green Parties of the Americas"
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Dominican_Green_Party"
@@ -16490,6 +16649,11 @@
       {
         "label": "Dominican JCE · recognized parties, September 2023",
         "url": "https://jce.gob.do/DesktopModules/Bring2mind/DMX/Download.aspx?Command=Core_Download&EntryId=27328&PortalId=1&TabId=657&language=es-ES#page=13"
+      },
+      {
+        "label": "FPVA · Global Greens · Americas federation roster",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -17260,6 +17424,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fusion_of_Haitian_Social_Democrats"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -17871,6 +18040,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q82591?oldid=2574107303"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -18003,6 +18177,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1056879?oldid=2564628532"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -18249,6 +18428,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q2033977?oldid=2497509519"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -18999,6 +19183,11 @@
       {
         "label": "Wikidata (CC0) · founded, aliases",
         "url": "https://www.wikidata.org/wiki/Q1630365?oldid=2549841325"
+      },
+      {
+        "label": "SI · full member party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -19793,6 +19982,11 @@
       {
         "label": "IDU announcement of the Caribbean Democrat Union board",
         "url": "https://idu.org/meet-the-new-caribbean-democratic-union-board/"
+      },
+      {
+        "label": "CDU · listed member party",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1373396646",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -21466,12 +21660,23 @@
         "label": "Wikidata (CC0) · aliases · founded",
         "url": "https://www.wikidata.org/wiki/Q673988?oldid=2550079308",
         "retrievedAt": "2026-12-17T13:43:41.321Z"
+      },
+      {
+        "label": "SI · observer party",
+        "url": "https://www.socialistinternational.org/about-us/members/",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PA · participating party",
+        "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q673988"
+    "qid": "Q673988",
+    "notes": "SI · observer party."
   },
   {
     "id": "ni-cxl",
@@ -23053,6 +23258,11 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "IDU · full member",
+        "url": "https://idu.org/members/",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
@@ -24968,13 +25178,21 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388986452"
+      },
+      {
+        "label": "FSP · official member list",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391072384",
+        "checkedAt": "2026-12-19"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q7551565",
-    "position": "left-wing to far-left"
+    "position": "left-wing to far-left",
+    "internationalAffiliations": [
+      "FSP / São Paulo Forum"
+    ]
   },
   {
     "id": "ai-anguilla-strategic-alliance",

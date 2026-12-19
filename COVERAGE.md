@@ -1,5 +1,26 @@
 # Party data coverage
 
+## 2026-12-19 International and European affiliation review
+
+The 7,993 source rows resolve to 7,876 profiles. The update adds 19 profiles and 96 distinct party–organization links across 90 profiles after merging. Sources and notes distinguish party membership, consultation, observation, association, partnership, suspension and former membership where documented. Affiliation autofill still uses the shared tag. An existing tag can therefore still select a former member.
+
+The review matched the following published lists to profiles. Counts refer to entries in those lists, including inactive records. They do not measure active selectable parties.
+
+| Directory | Entries matched | Scope |
+| --- | ---: | --- |
+| [Socialist International](https://www.socialistinternational.org/about-us/members/) | 120 | Full, consultative and observer parties |
+| [Progressive Alliance](https://progressive-alliance.info/network/parties-and-organisations/) | 119 | Political parties, including PvdA under its successor’s former names |
+| [European People's Party](https://www.epp.eu/parties-and-partners) | 86 | Includes partners, a suspension and a listing without a category |
+| [International Democracy Union](https://idu.org/members/) | 77 | Full, associate and observer parties. Paraguay is listed as MDR – Partido Colorado |
+| [Party of the European Left](https://www.european-left.org/about-us/our-parties/) | 40 | Members, observers, partners and associated members |
+| [European Conservatives and Reformists](https://ecrparty.eu/about-us/) | 27 | EU parties and global partners |
+| [African Greens Federation](https://africangreens.org/african-greens-federation-members/) | 22 | Includes two associates |
+| [Council of Asian Liberals and Democrats](https://cald.org/members/) | 9 | Eight listed parties and one observer |
+
+This is a partial worldwide review. The inventory includes 105 raw labels, including aliases and parliamentary groups. Other directories have gaps. In particular, [PPI](https://pp-international.net/pirate-parties/) distinguishes older and newer organizations in Japan and Türkiye. Matching each to a separate party remains unresolved. The [Asia Pacific Greens directory](https://en.wikipedia.org/w/index.php?oldid=1383363988) names a National Green Party of Iraq whose identity needs confirmation. Some regional lists rely on secondary sources. Event attendees, individuals, publications and nonparty institutional partners were not automatically classified as political parties.
+
+Activity is separate from listing. Eleven new profiles have active status. Current activity is unverified for the Internet Party of New Zealand, Pokret Napred, the La Rioja and New York Pirates and Zimbabwe’s MDC Alliance. The Azerbaijani Social Democrats, Russia’s Union of Right Forces and Hungary’s Táncsics remain historical entries. Regional records use existing areas. The Potsdam observer is limited to DE-BB, which is broader than the city. New colors are editorial swatches and artwork remains outstanding.
+
 ## 2026-12-19 Belgium
 
 The 7,974 rows now resolve to 7,857 profiles. [PCB-CPB](https://www.pcb-cpb.com/) is selectable throughout Belgium based on its national bilingual identity. This does not imply it fields candidates in every constituency. [Communistes de Wallonie-Bruxelles](https://communisteswalloniebruxelles.org/) is selectable in BE-WAL and BE-BRU and retains the [European Left membership](https://www.appf.europa.eu/cmsdata/305287/European%20Left%20List%20of%20Full%20Members%202026-02-25.pdf). Its artwork remains a monogram. No separate election result was verified for this group.
