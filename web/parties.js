@@ -1219,6 +1219,7 @@ export function createPartyPanel(root, actions) {
   }
 
   function render(next) {
+    let scrollTop = 0;
     if (next) {
       const changed = (next.territory?.id ?? null) !== (state?.territory?.id ?? null);
       const databaseChanged = typeof next.database === "boolean" && next.database !== databaseOpen;
@@ -1230,6 +1231,8 @@ export function createPartyPanel(root, actions) {
         visibleLimit = 90;
         expanded = null;
         if (!databaseOpen || databaseChanged) editor = null;
+      } else if (list?.isConnected) {
+        scrollTop = list.scrollTop;
       }
     }
     if (!state) return;
@@ -1356,6 +1359,7 @@ export function createPartyPanel(root, actions) {
     const filterGroup = el("div", { className: "pm-filter-group" }, chips(), tools);
     root.replaceChildren(heading, banner || document.createDocumentFragment(), regionalSummary || document.createDocumentFragment(), status, search, filterToggle, filterGroup, resultsHeader, list);
     refreshList();
+    if (scrollTop) list.scrollTop = scrollTop;
     if (oldSearchRange) {
       search.focus();
       search.setSelectionRange(...oldSearchRange);

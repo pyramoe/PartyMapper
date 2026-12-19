@@ -372,6 +372,17 @@ try {
     assert.ok(!await query(`[data-party-choice="${id}"]`));
   }
   assert.ok(await query('[data-party-choice="epm-gb-coop"]'));
+  const partyScroll = await run(() => {
+    const list = document.querySelector('.pm-party-list');
+    const choice = list.querySelectorAll('[data-party-choice]')[10];
+    choice.scrollIntoView({ block: 'center' });
+    const before = list.scrollTop;
+    choice.click();
+    return before;
+  });
+  assert.ok(partyScroll > 0);
+  assert.equal(await run(() => document.querySelector('.pm-party-list').scrollTop), partyScroll);
+  await click('#undo');
 
   await click('#map-canvas [data-territory="NL"]');
   await change('input[aria-label="Search parties"]', 'Pirate Party', 'input');

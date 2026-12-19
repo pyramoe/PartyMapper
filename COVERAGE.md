@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Sidebar selection
+
+The scroll position fix affects only the editor. Party availability, geography and existing data gaps are unchanged.
+
 ## 2026-12-19 Sweden
 
 All 53 Swedish profiles in the merged editor catalog have local artwork. Internationella Socialister uses the [red fist](data/logos/62552142902955cdd190ecd3e0e0ffe259dbc8908d3c5e8c1cf0189b2b5facf1.png) from a user-supplied archived Swedish website banner. The archive URL and capture date remain unknown. Djurens parti uses archived PPDB artwork because its listed domain now serves unrelated content. The [Enighetspartiet file](https://en.wikipedia.org/wiki/File:Logo_of_the_Unity_Party_(Sweden).png) is marked non-free. No open license was established for the other four updated marks.

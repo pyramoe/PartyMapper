@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Party list scroll position
+
+The sidebar restores the list's scroll offset after a party selection in the same territory. Switching territories or views still starts a fresh list. Added a browser check that scrolls down the UK list and compares the offset before and after selection.
+
 ## Internationella Socialister banner
 
 Replaced the shared [IST fist](https://www.internationalsocialists.org/images/red-fist.png) on `se-is` with the Swedish section's red fist from the supplied archived website banner. Verified all 52 × 80 pixels against the original at offset (16, 0). The logo index records both SHA-256 hashes. The archive URL, capture date and reuse terms remain unknown. The previous IST asset remains on disk.
