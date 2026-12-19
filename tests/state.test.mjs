@@ -5,6 +5,26 @@ import { newMap, effectiveParty, inheritedParty, subdivided, normalizeMap, merge
 import { transnationalPartyKey } from '../web/transnational.js';
 import { searchParty, partyIsAvailable, isCommunistOrSocialist } from '../web/parties.js';
 
+test('seminar history is searchable independently of current affiliations and map scope', () => {
+  const data = file => JSON.parse(readFileSync(new URL(`../data/${file}.json`, import.meta.url), 'utf8'));
+  const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(data);
+  const catalog = mergeCatalog(data('parties'), curated, {}, {}, data('logo-index'));
+  const event = 'International Communist Seminar';
+  const roster = [...catalog.parties.values()].filter(p => p.historicalEvents?.some(e => e.includes(event)));
+  assert.equal(roster.length, 54);
+  for (const p of roster) {
+    assert.ok(searchParty(p, event) && searchParty(p, 'ICS'), p.id);
+    assert.ok(!p.internationalAffiliations?.some(name => name.includes(event)), p.id);
+    assert.ok(p.wikipedia?.length && p.logo && p.sources.some(s => s.label?.includes(event)), p.id);
+  }
+  const geneva = catalog.lookup('ch-pcg');
+  assert.ok(partyIsAvailable(geneva, { country: 'CH', id: 'CH-GE' }));
+  assert.ok(!partyIsAvailable(geneva, { country: 'CH', id: 'CH-TI' }));
+  assert.ok(searchParty(catalog.lookup('nl-ncpn'), 'Nieuwe Communistische Partij van Nederland'));
+  assert.ok(searchParty(catalog.lookup('af-abadi'), 'حزب آبادی افغانستان'));
+  assert.ok(searchParty(catalog.lookup('fr-pcrf'), 'URCF'));
+});
+
 test('bundled duplicate IDs resolve to the correct selectable parties', () => {
   const data = file => JSON.parse(readFileSync(new URL(`../data/${file}.json`, import.meta.url), 'utf8'));
   const imported = [...data('parties'), ...data('review').filter(party => party.mergedInto)];

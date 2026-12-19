@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-20 International Communist Seminar
+
+Matched the 54 requested names against the merged catalog and [historical roster](https://en.wikipedia.org/w/index.php?oldid=1392122764). Added the Afghan Abadi party and Geneva’s Les Communistes. Enriched 52 existing profiles with history, source revisions, names and language links. Historical events appear in party details and search, separate from current international affiliations. Search for “International Communist Seminar” or “ICS”.
+
+[Bamdaad](https://www.bamdaad.org/politics/3674-2020-06-05-13-28-39.html) records the 2015 merger and 2018 rename. Kept the Afghan predecessor ID with merged status. Recorded the French URCF connection through the PCRF merger. Kept nl-ncpn through the [Dutch name change](https://cpn.nl/). Corrected the Azerbaijani and Cuban party Wikidata IDs to Q724085 and Q371402. Geneva uses the existing CH-GE region. The [other Swiss Communist Party](https://en.wikipedia.org/wiki/Communist_Party_(Switzerland)) has also organized outside its southern base.
+
+Extracted the Abadi emblem from the [program cover](https://bamdaad.org/eqtesady/5257-abadi-party-s-program.html), added the [Belarusian flag](https://vestnikburi.com/levyie-v-belarusi/), the Soviet emblem shown for the 2001 party and the [Geneva logo](https://fr.wikipedia.org/wiki/Fichier:Logo_parti_communiste_genevois.png). Matched ten existing files to Wikimedia originals and recorded attribution and license evidence. Added regression checks for historical search, former names and regional availability. Refreshed catalog coverage and checked all 54 image paths in the Pages build.
+
 ## 2026-12-20 Swedish profiles and election returns
 
 Reviewed all 53 merged Swedish profiles. Added background notes, Swedish and English article links where available, former names, political labels and source records. Matched the present Centre Party to [Q110832](https://www.wikidata.org/wiki/Q110832) and PPDB seC. Retained the older Örebro namesake [Q14202541](https://www.wikidata.org/wiki/Q14202541) as its own historical PPDB entry. Replaced the constituency ID on Nordiska motståndsrörelsen with [Q3359231](https://www.wikidata.org/wiki/Q3359231). Kept existing party IDs, map selections and artwork.

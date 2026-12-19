@@ -8161,6 +8161,16 @@
         "label": "PEL · member party",
         "url": "https://www.european-left.org/about-us/our-parties/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (organizer)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389756186",
+        "checkedAt": "2026-12-20"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -8179,7 +8189,8 @@
       "Partij van de Arbeid",
       "Parti du Travail",
       "Labor Party of Belgium",
-      "Labour Party of Belgium"
+      "Labour Party of Belgium",
+      "Partij van de Arbeid van België / Parti du Travail de Belgique"
     ],
     "sourceRecords": [
       {
@@ -8202,7 +8213,10 @@
     ],
     "website": "https://www.ptb.be/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Workers'_Party_of_Belgium"
+      "https://en.wikipedia.org/wiki/Workers'_Party_of_Belgium",
+      "https://nl.wikipedia.org/wiki/Partij_van_de_Arbeid_van_België",
+      "https://fr.wikipedia.org/wiki/Parti_du_travail_de_Belgique",
+      "https://de.wikipedia.org/wiki/Partei_der_Arbeit_Belgiens"
     ],
     "secondaryColors": [
       "Dark red"
@@ -8258,7 +8272,11 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "The Workers’ Party of Belgium organized the International Communist Seminar in Brussels. Ludo Martens launched the conference in 1992.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · organizer"
+    ]
   },
   {
     "id": "be-sap",
@@ -10366,15 +10384,35 @@
     "id": "by-belarusian-communist-party-of-workers",
     "country": "BY",
     "regions": [],
-    "nativeName": "Белорусская коммунистическая партия трудящихся",
-    "englishName": "Belarusian Communist Party of Workers",
+    "nativeName": "Беларуская камуністычная партыя працоўных",
+    "englishName": "Belarusian Communist Workers' Party",
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "quality": "curated",
     "sources": [
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Vestnik Buri · formation, registration and flag",
+        "url": "https://vestnikburi.com/levyie-v-belarusi/",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Initiative · Belarusian section contact site",
+        "url": "https://www.initiative-cwpe.org/en/participating-parties/",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Minsk · organizing committee delegation, December 2025",
+        "url": "https://vkpb-andreeva.ru/com-akeeba/nasha-borba/1584-103-yu-godovshchinu-obrazovaniya-sssr-i-106-yu-godovshchinu-obrazovaniya-bssr-bolsheviki-otmetili-v-minske.html",
+        "checkedAt": "2026-12-20"
       }
     ],
     "transliteration": "Belorusskaya kommunisticheskaya partiya trudyashchikhsya",
@@ -10388,8 +10426,23 @@
     ],
     "color": "#1B5E20",
     "europeanAffiliations": [],
-    "aliases": [],
-    "formerNames": []
+    "aliases": [
+      "BKPT",
+      "Белорусская коммунистическая партия трудящихся",
+      "Belarusian Communist Party of Workers"
+    ],
+    "formerNames": [],
+    "abbreviation": "БКПТ",
+    "founded": "2010",
+    "website": "https://s-kps.by/",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Communist_Seminar"
+    ],
+    "legalStatus": "unregistered",
+    "notes": "Former members of two Belarusian communist parties formed the group in 2010. Its organizing committee took part in a Minsk commemoration in December 2025. The listed website belongs to the associated SKPS.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "by-br",
@@ -80450,6 +80503,16 @@
       {
         "url": "https://thecommunists.org",
         "label": "Official website"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389017094",
+        "checkedAt": "2026-12-20"
       }
     ],
     "qid": "Q1120572",
@@ -80475,9 +80538,15 @@
       "White"
     ],
     "europeanAffiliations": [],
-    "aliases": [],
+    "aliases": [
+      "Communist Party of Great Britain (Marxist–Leninist)"
+    ],
     "formerNames": [],
-    "founded": "2004"
+    "founded": "2004",
+    "notes": "The party formed in 2004 after a split from the Socialist Labour Party.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "gb-cpgb-pcc",
@@ -99394,7 +99463,7 @@
     "nativeName": "Kommunistesch Partei vu Lëtzebuerg",
     "englishName": "Communist Party of Luxembourg",
     "abbreviation": "KPL",
-    "founded": "1921",
+    "founded": "1921-01-02",
     "status": "active",
     "results": [
       {
@@ -99446,6 +99515,16 @@
       {
         "url": "https://kpl.lu",
         "label": "Official website"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391464217",
+        "checkedAt": "2026-12-20"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -99476,7 +99555,10 @@
     ],
     "website": "https://kpl.lu",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Luxembourg"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Luxembourg",
+      "https://lb.wikipedia.org/wiki/Kommunistesch_Partei_Lëtzebuerg",
+      "https://fr.wikipedia.org/wiki/Parti_communiste_luxembourgeois",
+      "https://de.wikipedia.org/wiki/Kommunistesch_Partei_Lëtzebuerg"
     ],
     "europeanAffiliations": [],
     "formerNames": [],
@@ -99487,6 +99569,10 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Luxembourg"
       }
+    ],
+    "notes": "The party was founded in Niederkorn on 2 January 1921.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
     ]
   },
   {
@@ -105838,6 +105924,16 @@
       {
         "url": "http://communistpartymalta.blogspot.com",
         "label": "Official website"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388979711",
+        "checkedAt": "2026-12-20"
       }
     ],
     "qid": "Q1911801",
@@ -105859,7 +105955,11 @@
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "1969"
+    "founded": "1969",
+    "notes": "The founding congress met in secret in Gwardamanġa in 1969.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "mt-pl",
@@ -119065,6 +119165,16 @@
         "label": "UCP-CPSU · listed member party, independent of domestic legal status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389001160",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389403404",
+        "checkedAt": "2026-12-20"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -119132,7 +119242,11 @@
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_the_Russian_Federation"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "notes": "The CPRF formed in 1993 following the dissolution of the Soviet Union.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "ru-cr",
@@ -119878,6 +119992,16 @@
       {
         "url": "http://www.rkrp-rpk.ru",
         "label": "Official website"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389886310",
+        "checkedAt": "2026-12-20"
       }
     ],
     "transliteration": "Rossiyskaya kommunisticheskaya rabochaya partiya",
@@ -119896,15 +120020,22 @@
     ],
     "website": "http://www.rkrp-rpk.ru",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Russian_Communist_Workers'_Party_of_the_Communist_Party_of_the_Soviet_Union"
+      "https://en.wikipedia.org/wiki/Russian_Communist_Workers'_Party_of_the_Communist_Party_of_the_Soviet_Union",
+      "https://ru.wikipedia.org/wiki/Российская_коммунистическая_рабочая_партия"
     ],
     "color": "#A9231B",
     "aliases": [
-      "RCWP-CPSU"
+      "RCWP-CPSU",
+      "Российская коммунистическая рабочая партия в составе КПСС",
+      "Russian Communist Workers' Party of the Communist Party of the Soviet Union"
     ],
     "europeanAffiliations": [],
     "formerNames": [],
-    "founded": "2001"
+    "founded": "2001",
+    "notes": "The organization emerged from a 2001 merger and serves as the Russian section of the revived CPSU.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "ru-rmp",
@@ -146018,6 +146149,16 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1335307?oldid=2502561146"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388991590",
+        "checkedAt": "2026-12-20"
       }
     ],
     "color": "#FFDE4D",
@@ -146067,7 +146208,11 @@
         "url": "https://en.wikipedia.org/wiki/Labour_Party_(Turkey)"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "notes": "The party has used both Emek Partisi and Emeğin Partisi under the abbreviation EMEP.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "tr-esp",
@@ -153506,7 +153651,10 @@
     "abbreviation": "PBK",
     "color": "#D82226",
     "founded": "1999",
-    "ideologies": [],
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Party_of_the_Bulgarian_Communists",
       "https://bg.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%BD%D0%B0_%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D0%B8%D1%81%D1%82%D0%B8"
@@ -153520,6 +153668,21 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q12290025?oldid=2252029117"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Party statutes and name change",
+        "url": "https://pbk.bg/ustav/",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391462409",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
@@ -153529,7 +153692,16 @@
     "internationalAffiliations": [
       "IMCWP / International Meeting of Communist and Workers' Parties"
     ],
-    "colorSource": "Wikipedia · Party of the Bulgarian Communists"
+    "colorSource": "Wikipedia · Party of the Bulgarian Communists",
+    "aliases": [
+      "ПБК"
+    ],
+    "website": "https://pbk.bg/",
+    "position": "far-left",
+    "notes": "Founded under the Georgi Dimitrov name in 1999, the party registered under its present name in 2006.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "bg-agrarian-union-aleksandar-stamboliyski",
@@ -164491,19 +164663,35 @@
     ],
     "website": "http://www.pcoe.net",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Spanish_Communist_Workers'_Party_(1973)"
+      "https://en.wikipedia.org/wiki/Spanish_Communist_Workers'_Party_(1973)",
+      "https://es.wikipedia.org/wiki/Partido_Comunista_Obrero_Español_(1973)"
     ],
     "regions": [],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Spanish_Communist_Workers'_Party_(1973)"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388976188",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1786349"
+    "qid": "Q1786349",
+    "abbreviation": "PCOE",
+    "notes": "Enrique Líster founded the PCOE in 1973 after breaking with the PCE.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "es-marxist-leninist-party-communist-reconst",

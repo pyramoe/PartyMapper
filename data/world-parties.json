@@ -6904,7 +6904,8 @@
     "country": "TW",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Labor_Party_(Taiwan)"
+      "https://en.wikipedia.org/wiki/Labor_Party_(Taiwan)",
+      "https://zh.wikipedia.org/wiki/勞動黨_(臺灣)"
     ],
     "sources": [
       {
@@ -6915,6 +6916,16 @@
         "label": "Wikidata (CC0) · website, aliases · founded",
         "url": "https://www.wikidata.org/wiki/Q835664?oldid=2560982340",
         "retrievedAt": "2026-12-17T13:41:33.871Z"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391717188",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
@@ -6924,6 +6935,10 @@
     "website": "http://taiwanlaborparty.com/",
     "aliases": [
       "Labor Party (Taiwan)"
+    ],
+    "notes": "Striking trade unionists in Xinpu, Hsinchu County, founded the party in March 1989.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
     ]
   },
   {
@@ -8406,19 +8421,34 @@
     "country": "CO",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Colombian_Communist_Party"
+      "https://en.wikipedia.org/wiki/Colombian_Communist_Party",
+      "https://es.wikipedia.org/wiki/Partido_Comunista_Colombiano"
     ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Colombian_Communist_Party"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389665702",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q2665253",
-    "colorSource": "Wikipedia · Colombian Communist Party"
+    "colorSource": "Wikipedia · Colombian Communist Party",
+    "notes": "The party began in 1930 under the name Partido Comunista de Colombia.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "co-pcc-ml",
@@ -14798,18 +14828,33 @@
     "country": "BR",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Brazil"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Brazil",
+      "https://pt.wikipedia.org/wiki/Partido_Comunista_do_Brasil"
     ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Brazil"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390349766",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q504000"
+    "qid": "Q504000",
+    "notes": "The current PCdoB emerged from the 1962 split in Brazil’s communist movement. It traces its origins to 1922.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "br-pv",
@@ -21978,7 +22023,8 @@
     ],
     "website": "https://prensapcv.wordpress.com/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Venezuela"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Venezuela",
+      "https://es.wikipedia.org/wiki/Partido_Comunista_de_Venezuela"
     ],
     "qid": "Q847914",
     "country": "VE",
@@ -21991,12 +22037,26 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q847914?oldid=2515885159"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392393255",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "colorSource": "Wikipedia · Communist Party of Venezuela"
+    "colorSource": "Wikipedia · Communist Party of Venezuela",
+    "notes": "The party began underground in 1931 during the rule of Juan Vicente Gómez.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "ve-mas",
@@ -45912,7 +45972,9 @@
     "nativeName": "Partido Komunista ng Pilipinas-1930",
     "englishName": "Philippine Communist Party (PKP-1930)",
     "abbreviation": "PKP-1930",
-    "aliases": [],
+    "aliases": [
+      "Communist Party of the Philippines-1930"
+    ],
     "formerNames": [],
     "founded": "1930-08-26",
     "status": "active",
@@ -45934,7 +45996,8 @@
     "qid": "Q2712402",
     "website": "https://www.pkp-1930.com/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Partido_Komunista_ng_Pilipinas-1930"
+      "https://en.wikipedia.org/wiki/Partido_Komunista_ng_Pilipinas-1930",
+      "https://tl.wikipedia.org/wiki/Partido_Komunista_ng_Pilipinas-1930"
     ],
     "parliamentaryRepresentation": [],
     "results": [],
@@ -45951,7 +46014,21 @@
         "label": "Wikidata (CC0) · website · founded",
         "url": "https://www.wikidata.org/wiki/Q2712402?oldid=2527949306",
         "retrievedAt": "2026-12-17T13:41:47.182Z"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392398241",
+        "checkedAt": "2026-12-20"
       }
+    ],
+    "notes": "The 1930 suffix distinguishes this organization from the Communist Party of the Philippines founded in 1968.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
     ]
   },
   {
@@ -59214,9 +59291,23 @@
         "label": "Wikidata (CC0) · aliases, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q212884?oldid=2550979270",
         "retrievedAt": "2026-12-17T13:43:59.402Z"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389016023",
+        "checkedAt": "2026-12-20"
       }
     ],
-    "colorSource": "Wikipedia · Popular Front for the Liberation of Palestine"
+    "colorSource": "Wikipedia · Popular Front for the Liberation of Palestine",
+    "notes": "The front formed in 1967 and later joined the Palestine Liberation Organization.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "ps-thirdway",
@@ -59592,7 +59683,8 @@
     "qid": "Q21716320",
     "website": "http://pallcp.ps",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Palestinian_Communist_Party_(1991)"
+      "https://en.wikipedia.org/wiki/Palestinian_Communist_Party_(1991)",
+      "https://ar.wikipedia.org/wiki/الحزب_الشيوعي_الفلسطيني_(1991)"
     ],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
@@ -59605,7 +59697,21 @@
       {
         "label": "Official website",
         "url": "http://pallcp.ps"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391112942",
+        "checkedAt": "2026-12-20"
       }
+    ],
+    "notes": "The present party formed in 1991 when the earlier Palestinian Communist Party became the Palestinian People’s Party.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
     ]
   },
   {
@@ -65677,7 +65783,21 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1349604?oldid=2552505771"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390961745",
+        "checkedAt": "2026-12-20"
       }
+    ],
+    "notes": "The 1924 date refers to the shared Syrian–Lebanese organization. The Lebanese and Syrian parties completed their separation in 1964.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
     ]
   },
   {
@@ -79469,7 +79589,8 @@
     "englishName": "Tudeh Party of Iran",
     "abbreviation": "Tudeh",
     "aliases": [
-      "Hezb-e Tudeh Iran"
+      "Hezb-e Tudeh Iran",
+      "حزب تودهٔ ایران"
     ],
     "formerNames": [],
     "founded": "1941-09-29",
@@ -79511,9 +79632,23 @@
         "label": "Wikidata (CC0) · aliases · founded · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1339294?oldid=2583853807",
         "retrievedAt": "2026-12-17T13:44:03.012Z"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391980766",
+        "checkedAt": "2026-12-20"
       }
     ],
-    "colorSource": "Wikipedia · Tudeh Party of Iran"
+    "colorSource": "Wikipedia · Tudeh Party of Iran",
+    "notes": "Soleiman Mirza Eskandari led the party at its foundation in 1941.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "ir-cpi-comm",
@@ -88076,7 +88211,8 @@
     "regions": [],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Algerian_Party_for_Democracy_and_Socialism",
-      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A_%D9%84%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D9%8A%D8%A9"
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A_%D9%84%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D9%8A%D8%A9",
+      "https://fr.wikipedia.org/wiki/Parti_algérien_pour_la_démocratie_et_le_socialisme,_Parti_des_communistes_algériens"
     ],
     "sources": [
       {
@@ -88087,12 +88223,26 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q2297976?oldid=2420397308"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388976916",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09T11:58:53.572Z",
     "quality": "verified",
-    "qid": "Q2297976"
+    "qid": "Q2297976",
+    "notes": "Abdelhamid Benzine led the Marxist–Leninist current that broke with Ettehadi in 1993. The party publishes Le Lien des Ouvriers et Paysans.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "dz-pst",
@@ -89690,7 +89840,8 @@
     "regions": [],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Democratic_Patriots'_Unified_Party",
-      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D9%8A%D9%86_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF"
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D9%8A%D9%86_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF",
+      "https://fr.wikipedia.org/wiki/Parti_unifié_des_patriotes_démocrates"
     ],
     "sources": [
       {
@@ -89702,6 +89853,16 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3326636?oldid=2171639204",
         "retrievedAt": "2026-12-17T13:41:57.256Z"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1377638939",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
@@ -89711,7 +89872,11 @@
     "aliases": [
       "Democratic Patriots' Movement"
     ],
-    "colorSource": "Wikipedia · Democratic Patriots' Unified Party"
+    "colorSource": "Wikipedia · Democratic Patriots' Unified Party",
+    "notes": "The party grew out of the Democratic Patriots’ Movement. Its former website was www.wataduni.org.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "tn-ps",
@@ -96631,20 +96796,38 @@
     "country": "CN",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Chinese_Communist_Party"
+      "https://en.wikipedia.org/wiki/Chinese_Communist_Party",
+      "https://zh.wikipedia.org/wiki/中国共产党"
     ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Chinese_Communist_Party",
         "checkedAt": "2026-12-09T12:25:10.417Z"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392451893",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09T12:25:10.417Z",
     "quality": "verified",
     "qid": "Q17427",
-    "transnationalId": "transnational:ccp"
+    "transnationalId": "transnational:ccp",
+    "aliases": [
+      "Communist Party of China"
+    ],
+    "notes": "The party was founded in 1921 and established the People’s Republic of China in 1949.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "cn-jiusan",
@@ -97573,20 +97756,35 @@
     "country": "KP",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Workers'_Party_of_Korea"
+      "https://en.wikipedia.org/wiki/Workers'_Party_of_Korea",
+      "https://ko.wikipedia.org/wiki/조선로동당"
     ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Workers'_Party_of_Korea",
         "checkedAt": "2026-12-09T12:25:10.417Z"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389002046",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09T12:25:10.417Z",
     "quality": "verified",
     "qid": "Q49623",
-    "transnationalId": "transnational:wpk"
+    "transnationalId": "transnational:wpk",
+    "notes": "The northern and southern Korean workers’ parties merged in 1949.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "kp-ksdp",
@@ -104237,19 +104435,34 @@
     "country": "VN",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Vietnam"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Vietnam",
+      "https://vi.wikipedia.org/wiki/Đảng_Cộng_sản_Việt_Nam"
     ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Vietnam",
         "checkedAt": "2026-12-09T12:59:02.173Z"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392214438",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09T12:59:02.173Z",
     "quality": "verified",
-    "qid": "Q427325"
+    "qid": "Q427325",
+    "notes": "The party formed in 1930 through the unification of communist groups under Hồ Chí Minh’s leadership.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "vn-viettan",
@@ -104578,12 +104791,26 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q756180?oldid=2549388361"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389756485",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09T12:59:02.173Z",
     "quality": "verified",
-    "qid": "Q756180"
+    "qid": "Q756180",
+    "notes": "Founded as the Lao People’s Party in 1955, it adopted its present name in 1972.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "la-lsp",
@@ -109363,7 +109590,8 @@
     "website": "https://www.jvpsrilanka.com/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Janatha_Vimukthi_Peramuna",
-      "https://si.wikipedia.org/wiki/%E0%B6%A2%E0%B6%B1%E0%B6%AD%E0%B7%8F_%E0%B7%80%E0%B7%92%E0%B6%B8%E0%B7%94%E0%B6%9A%E0%B7%8A%E0%B6%AD%E0%B7%92_%E0%B6%B4%E0%B7%99%E0%B6%BB%E0%B6%B8%E0%B7%94%E0%B6%AB"
+      "https://si.wikipedia.org/wiki/%E0%B6%A2%E0%B6%B1%E0%B6%AD%E0%B7%8F_%E0%B7%80%E0%B7%92%E0%B6%B8%E0%B7%94%E0%B6%9A%E0%B7%8A%E0%B6%AD%E0%B7%92_%E0%B6%B4%E0%B7%99%E0%B6%BB%E0%B6%B8%E0%B7%94%E0%B6%AB",
+      "https://ta.wikipedia.org/wiki/மக்கள்_விடுதலை_முன்னணி"
     ],
     "regions": [],
     "sources": [
@@ -109376,6 +109604,16 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1682545?oldid=2560853273",
         "retrievedAt": "2026-12-17T13:44:10.433Z"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389560652",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
@@ -109385,6 +109623,10 @@
     "aliases": [
       "PLF",
       "People's Liberation Front"
+    ],
+    "notes": "The JVP was founded by Rohana Wijeweera and later became a leading member of National People’s Power.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
     ]
   },
   {
@@ -113077,11 +113319,17 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Afghanistan",
         "checkedAt": "2026-12-14T16:37:52.485Z"
+      },
+      {
+        "label": "Bamdaad · 2015 merger and 2018 congress",
+        "url": "https://www.bamdaad.org/politics/3674-2020-06-05-13-28-39.html",
+        "checkedAt": "2026-12-20"
       }
     ],
-    "status": "active",
+    "status": "merged",
     "verifiedAt": "2026-12-14T16:37:52.485Z",
-    "quality": "verified"
+    "quality": "verified",
+    "notes": "Joined the National Progress Party in 2015. The combined party adopted the Abadi name in 2018."
   },
   {
     "id": "af-youth-solidarity-party-of-afghanistan",
@@ -138545,7 +138793,7 @@
     "englishName": "Communist Party of South Sudan",
     "abbreviation": "CPSS",
     "color": "#B91C1C",
-    "founded": "2011",
+    "founded": "2011-06",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -138555,7 +138803,8 @@
     "country": "SS",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_South_Sudan"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_South_Sudan",
+      "https://ar.wikipedia.org/wiki/الحزب_الشيوعي_لجنوب_السودان"
     ],
     "sources": [
       {
@@ -138566,6 +138815,21 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389012763"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "South Sudan Political Parties Council · PPC-018",
+        "url": "https://ppc.gov.ss/list-of-registered-political-parties/",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389012763",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
@@ -138577,6 +138841,11 @@
     ],
     "aliases": [
       "حزب الشيوعي جنوب السودان"
+    ],
+    "legalStatus": "registered",
+    "notes": "The southern organization of the Sudanese Communist Party became a separate party in June 2011. The Political Parties Council lists it as PPC-018.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
     ]
   },
   {
@@ -155237,6 +155506,16 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q4896906?oldid=2221565038",
         "retrievedAt": "2026-12-17T13:44:19.921Z"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985670",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
@@ -155245,7 +155524,11 @@
     "aliases": [
       "Communist Party of Dahomey"
     ],
-    "colorSource": "Wikipedia · Communist Party of Benin"
+    "colorSource": "Wikipedia · Communist Party of Benin",
+    "notes": "The Union of Communists of Dahomey founded the party in 1977.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ]
   },
   {
     "id": "bj-prd",
@@ -187793,29 +188076,50 @@
     "abbreviation": "CPSU",
     "founded": "2001",
     "color": "#C8102E",
-    "status": "unverified",
+    "status": "active",
     "governmentRole": "extra-parliamentary",
     "internationalAffiliations": [
       "IMCWP / International Meeting of Communist and Workers' Parties"
     ],
     "wikidataId": "Q4229911",
-    "logoUrl": "/data/logos/91826af915646d17978b6a53579db1ecb7b75ff43dc5d992f75663dedfe09243.svg",
+    "logoUrl": "/data/logos/7126d05aa8fe5b2546c893c46cc8bbce5b10b914f95fa318d70e113345133d03.svg",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_the_Soviet_Union_(2001)"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "CPSU · December 2026 publications",
+        "url": "https://cpsu.by/",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "CPSU · congress records",
+        "url": "https://cpsu.by/life/matermalyi_syezdov_kpss/",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001164",
+        "checkedAt": "2026-12-20"
       }
     ],
     "nativeName": "Коммунистическая партия Советского Союза (2001)",
     "reportedStatus": "active",
-    "quality": "needs-review",
+    "quality": "source-checked",
     "ideologies": [
       "Communism",
       "Marxism–Leninism"
     ],
     "position": "far-left",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_the_Soviet_Union_(2001)"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_the_Soviet_Union_(2001)",
+      "https://ru.wikipedia.org/wiki/Коммунистическая_партия_Советского_Союза_(2001)"
     ],
     "secondaryColors": [
       "#F2C200"
@@ -187823,6 +188127,17 @@
     "sourceNotes": [
       "IMCWP",
       "Wikipedia"
+    ],
+    "aliases": [
+      "Коммунистическая партия Советского Союза",
+      "КПСС"
+    ],
+    "qid": "Q4229911",
+    "website": "https://cpsu.by/",
+    "verifiedAt": "2026-12-20",
+    "notes": "Oleg Shenin led the 2001 split from the Union of Communist Parties–CPSU. This record covers the organization formed by that split.",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
     ]
   },
   {

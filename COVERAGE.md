@@ -1,5 +1,13 @@
 # Party data coverage
 
+## 2026-12-20 International Communist Seminar
+
+The requested set covers 54 profiles, including the Belgian organizer and two successors. The [roster](https://en.wikipedia.org/w/index.php?oldid=1392122764) is secondary evidence and does not establish attendance at individual sessions or present activity. All 54 have offline artwork, dates, political labels, notes and sources. 52 have party articles and Wikidata IDs. Afghanistan and Belarus link to the seminar article for context. The Afghan entry uses the merger year and the short name Abadi.
+
+50 profiles have website links, including the [associated organization listed for Belarus](https://www.initiative-cwpe.org/en/participating-parties/). Website coverage includes existing links whose current availability has not been rechecked. The former Azerbaijani and Genevan domains serve unrelated material. Tunisia’s former domain did not resolve. No separate site or dedicated artwork was confirmed for [South Sudan](https://ppc.gov.ss/list-of-registered-political-parties/). Its shared hammer and sickle remains labeled as such. Belarus uses a party flag and the Russian 2001 organization uses shared Soviet arms. Local storage does not establish unrestricted reuse rights.
+
+Recent activity for [Les Communistes](https://fr.wikipedia.org/wiki/Parti_communiste_genevois) remains uncertain. The profile is selectable in Geneva. The Afghan activity source documents organizing abroad. The evidence does not establish domestic registration.
+
 ## 2026-12-20 Swedish profile coverage
 
 All 53 existing Swedish profiles have notes, sources, political positions, ideology tags and local artwork. The catalog includes political associations and historical records. It covers a subset of Swedish ballot names. No unreviewed ballot names were promoted to active party records.

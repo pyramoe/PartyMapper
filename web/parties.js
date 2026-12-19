@@ -136,6 +136,7 @@ export function searchParty(party, query, regionNames = {}) {
   const tokens = normalizeSearch(query).split(" ").filter(Boolean);
   if (!tokens.length) return true;
   const values = [coalitionLabel(party), party.nativeName, party.englishName, party.transliteration, party.abbreviation, party.englishAbbreviation, ...array(party.aliases), ...array(party.formerNames),
+    ...array(party.historicalEvents),
     party.ppdb?.id, party.ppdb?.name, party.ppdb?.native, party.ppdb?.literal, party.ppdb?.acronym,
     party.ppdb?.formerNames, ...array(party.ppdb?.redirects).map(entry => entry.id),
     ...array(party.ppdb?.territories), ...array(party.regions).flatMap(code => [code, regionNames[code]])]
@@ -546,6 +547,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Parliamentary role", GOVERNMENT_ROLE_DETAIL[party.governmentRole] ?? null);
   add("European", euAff.length ? euAff.join("; ") : null);
   add("International", intlAff.length ? intlAff.join("; ") : null);
+  add("Historical events", array(party.historicalEvents).join("; "));
   if (secColors.length) {
     add("Secondary colours", secColors.map((c) => /^#[0-9a-f]{6}$/i.test(c)
       ? el("span", { className: "pm-color-chip" }, el("span", { className: "pm-color-dot", style: `background:${c}` }), c)
