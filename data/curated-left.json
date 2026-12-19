@@ -12637,26 +12637,28 @@
   {
     "id": "lt-slf",
     "country": "LT",
-    "qid": "Q2359315",
+    "qid": "Q2641902",
     "nativeName": "Socialistinis liaudies frontas",
     "englishName": "Socialist People's Front",
     "abbreviation": "SLF",
-    "founded": "2009",
+    "founded": "2009-12-19",
     "color": "#CC0000",
     "position": "far-left",
     "ideologies": [
       "Democratic socialism",
       "Communism",
       "Euroscepticism",
-      "Socialism"
+      "Socialism",
+      "Marxism"
     ],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Socialist_People%27s_Front"
+      "https://en.wikipedia.org/wiki/Socialist_People%27s_Front",
+      "https://lt.wikipedia.org/wiki/Socialistinis_liaudies_frontas"
     ],
-    "status": "active",
-    "legalStatus": "unregistered",
+    "status": "dissolved",
+    "legalStatus": "deregistered",
     "quality": "curated",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-20",
     "sources": [
       {
         "label": "Wikipedia",
@@ -12664,6 +12666,59 @@
       },
       {
         "url": "http://www.tm.lt/dok/2014-10-01%20Politini%C5%B3%20partij%C5%B3%20nari%C5%B3%20sarasai.pdf"
+      },
+      {
+        "label": "International Communist Seminar · historical roster (participant)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392122764",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Rekvizitai · legal form and deregistration",
+        "url": "https://rekvizitai.vz.lt/imone/socialistinis_liaudies_frontas/juridinis-asmuo/",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Lithuanian Wikipedia · founding congress and program",
+        "url": "https://lt.wikipedia.org/wiki/Socialistinis_liaudies_frontas",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "SLF · historical party website",
+        "url": "http://www.slfrontas.lt/",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Lithuanian Central Electoral Commission · 2012 candidate list",
+        "url": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/KandidatuSarasai/RinkimuOrganizacija4558_1.html",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "2012 Seimas election · national party-list results",
+        "url": "https://en.wikipedia.org/wiki/2012_Lithuanian_parliamentary_election",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "aliases": [
+      "Lithuanian Socialist People's Front",
+      "Socialist People's Front of Lithuania",
+      "SPF"
+    ],
+    "englishAbbreviation": "SPF",
+    "dissolved": "2023-07-12",
+    "mapSelectable": true,
+    "website": "http://www.slfrontas.lt/",
+    "historicalEvents": [
+      "International Communist Seminar (ICS) · participant"
+    ],
+    "notes": "The Front Party and the Socialist Party of Lithuania merged in Vilnius on 19 December 2009. Algirdas Paleckis headed the 2012 parliamentary list. The registry recorded a change from party to association on 3 January 2018 and deregistration on 12 July 2023. The former party website preserves news from 2016.",
+    "results": [
+      {
+        "date": "2012-10-14",
+        "election": "2012 Lithuanian parliamentary election",
+        "votes": 16515,
+        "voteShare": 1.26,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2012_Lithuanian_parliamentary_election"
       }
     ]
   },

@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-20 Lithuanian Socialist People’s Front
+
+Added the existing lt-slf profile to the [seminar roster](https://en.wikipedia.org/w/index.php?oldid=1392122764), bringing coverage to 55. Corrected its Wikidata ID to Q2641902 and added Lithuanian and English search names, [party history](https://lt.wikipedia.org/wiki/Socialistinis_liaudies_frontas), the historical website and [2012 Seimas results](https://en.wikipedia.org/wiki/2012_Lithuanian_parliamentary_election). Matched the local PNG byte for byte with the [non-free party logo](https://en.wikipedia.org/wiki/File:Socialist_People%27s_Front_(Lithuania)_logo.png). Kept it selectable for historical maps after deregistration.
+
 ## 2026-12-20 International Communist Seminar
 
 Matched the 54 requested names against the merged catalog and [historical roster](https://en.wikipedia.org/w/index.php?oldid=1392122764). Added the Afghan Abadi party and Geneva’s Les Communistes. Enriched 52 existing profiles with history, source revisions, names and language links. Historical events appear in party details and search, separate from current international affiliations. Search for “International Communist Seminar” or “ICS”.

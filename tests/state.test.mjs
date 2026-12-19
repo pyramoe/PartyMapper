@@ -11,7 +11,11 @@ test('seminar history is searchable independently of current affiliations and ma
   const catalog = mergeCatalog(data('parties'), curated, {}, {}, data('logo-index'));
   const event = 'International Communist Seminar';
   const roster = [...catalog.parties.values()].filter(p => p.historicalEvents?.some(e => e.includes(event)));
-  assert.equal(roster.length, 54);
+  assert.equal(roster.length, 55);
+  const slf = roster.find(p => p.id === 'lt-slf');
+  assert.equal(slf.status, 'dissolved');
+  assert.ok(searchParty(slf, "Lithuanian Socialist People's Front"));
+  assert.ok(partyIsAvailable(slf, { country: 'LT', id: 'LT' }));
   for (const p of roster) {
     assert.ok(searchParty(p, event) && searchParty(p, 'ICS'), p.id);
     assert.ok(!p.internationalAffiliations?.some(name => name.includes(event)), p.id);
