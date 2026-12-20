@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-20 Egyptian party logos
+
+Filled 53 artwork gaps with 14 sourced emblems and 39 original Arabic wordmarks. Also replaced the Democratic Front Party's duplicate Free Egyptians logo with an unofficial wordmark. Kept prior indexed artwork and attribution in `previousArtwork`. Extracted the Ghad El-Thawra emblem from its press graphic. Party IDs, status, colors and geography are unchanged.
+
+Added a regression test for distinct local artwork, source and license fields, and disclosure of unofficial wordmarks. [Egyptian coverage](COVERAGE.md#egyptian-party-artwork) lists the remaining verification and image quality limits.
+
 ## 2026-12-20 Red logo outlines
 
 Adjusted the automatic black outline mask to retain saturated red edges on the US Republican elephant and Angola’s MPLA wordmark. Browser tests compare each rendered logo with and without its filter. White outlines retain their existing weights.

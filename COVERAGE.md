@@ -1,5 +1,13 @@
 # Party data coverage
 
+## Egyptian party artwork
+
+As of 20 December 2026, all 105 Egyptian profiles have distinct offline artwork. **65 use sourced artwork and 40 use unofficial Arabic wordmarks.** All 15 Egyptian entries in the ruling list have sourced artwork. These counts include historical and unverified profiles and do not establish party activity.
+
+The [logo index](data/logo-index.json) records the source pages, original image URLs and hashes for 14 additions. The [Democratic Generation Party](https://dgparty.org/) supplies its own emblem. Press and archival sources include [Knights of Egypt](https://www.elbalad.news/1281315) and the [Egyptian Popular Current](https://www.alborsaanews.com/2013/03/04/369379). No open license was verified for the 14 additions. Some press thumbnails crop the edges of the emblems, especially New Independents and Young Egypt.
+
+Where an emblem could not be verified, PartyMapper uses the catalog's Arabic name and party color. These CC0 wordmarks use outlined Noto Kufi Arabic lettering and are identified as unofficial in the artwork field. To find the 40 remaining sourcing gaps, filter Egyptian entries in the logo index by author `PartyMapper`. The catalog's missing artwork count measures display coverage, not official logo verification.
+
 ## 2026-12-20 Map logo contrast
 
 Added browser coverage for the bundled US Republican Party and Angolan MPLA logos on their default red fills. Other custom backgrounds and variants remain untested for these two parties. No catalog or source changes.

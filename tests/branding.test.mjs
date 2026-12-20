@@ -7,6 +7,23 @@ import {EP_COLORS, epGroup, partyFill, positionKey, spectrumGroup} from '../web/
 import {logoSurface, preferredLogo, needsLogoOutline, mapRasterArtwork} from '../web/logo-style.js';
 
 const read = file => JSON.parse(readFileSync('data/'+file+'.json'));
+test('Egyptian parties have distinct offline artwork with visible attribution', () => {
+  const logos = read('logo-index');
+  const paths = new Set();
+  for (const party of read('world-parties').filter(p => p.country === 'EG')) {
+    const entry = logos[party.id];
+    const path = preferredLogo({...party, ...entry});
+    assert.match(path, /^\/data\/logos\//, party.id);
+    assert.ok(!paths.has(path), party.id);
+    paths.add(path);
+    assert.ok(entry.license && entry.logoSource, party.id);
+    if (entry.author === 'PartyMapper') {
+      assert.match(entry.evidence, /unofficial/i);
+      assert.ok(readFileSync('.' + path, 'utf8').includes(party.nativeName));
+    }
+  }
+});
+
 test('indexed logos, variants and map artwork match their recorded and filename hashes', () => {
   const hashes = new Map();
   function check(id, path, expected) {
