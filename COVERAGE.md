@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Map logo display on 20 December 2026
+
+Zoom scaling and territory previews use existing local artwork. No party records, geography, sources or licences changed. Territories without artwork still use the existing abbreviation fallback when enabled. Touch-only layouts retain pinch zoom without a hover preview.
+
 ## Historical organizations reviewed on 20 December 2026
 
 The [numbered index](docs/historical-organizations.md) covers 100 requests. Each has a manually selectable defunct record, local artwork, a Wikidata ID, a Wikipedia article and a history note. Of the 100 principal records, 83 link to more than one Wikipedia edition, 53 have election results and 37 have structured founder details. Election histories, founders and affiliations remain incomplete. Dates and classifications draw partly on Wikipedia contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Secondary references identified through articles are labeled as such.

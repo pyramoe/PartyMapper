@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-20 Map logo previews and zoom
+
+Fitted standalone logos grow with their territory until they reach one fifth of the shorter map dimension or their initial size, whichever is larger. Growth then slows smoothly during wheel and pinch zoom. The map keeps the chosen anchor, orientation and border clip. Fixed insets and markers with captions retain their existing layout.
+
+The territory tooltip shows an upright local logo on hover or keyboard focus when logos are enabled. Missing artwork falls back to the colour dot. The preview respects reduced motion and stays outside the exported SVG.
+
 ## 2026-12-20 Historical party review
 
 Added or enriched [100 historical organizations](docs/historical-organizations.md). Preserved existing IDs and separated namesakes in Nepal, Thailand, Kenya and Peru. Kept the Hungarian Democratic Forum and JESZ distinct and linked the Spanish and French records for Batasuna. Reconciled 13 PPDB profiles with selectable records. Added 40 historical election results across the listed organizations and JESZ.

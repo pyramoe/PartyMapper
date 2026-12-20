@@ -3,7 +3,7 @@ import { partySeats, pickMainGovernment, pickRankedForTerritory } from './autofi
 import { EP_COLORS, POSITION_ORDER, positionKey, partyEpGroups, partyFill } from './party-colors.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
 import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
-import { createMap, loadGeography, visibleTerritories } from './map.js';
+import { createMap, loadGeography, localLogo, visibleTerritories } from './map.js';
 import { createPartyPanel, normalizeSearch, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties, exportTerritories } from './export.js';
 import { defaults } from './state.js';
@@ -1197,6 +1197,7 @@ function render(redrawPanel = true, pickingRegion = false) {
   picker.setAttribute('aria-pressed', String(pickingRegion));
   picker.textContent = pickingRegion ? 'Cancel region pick' : 'Pick a region on the map';
   const regionPreview = pickingRegion ? regions : regions.filter(region => region.id === activeTerritory);
+  $('map-hover-pill').hidden = true;
   map.render({ config: current, parties: catalog.parties, activeId: regionPreview.length ? activeTerritory : mapActiveId,
     regionPreview, pickingRegion });
   if (redrawPanel) renderPanel();
@@ -1507,10 +1508,13 @@ function bindEvents() {
     const hoverDot = hoverPill.querySelector('.hover-dot');
     const hoverName = hoverPill.querySelector('.hover-name');
     const hoverParty = hoverPill.querySelector('.hover-party');
-    $('map-canvas').addEventListener('pointermove', event => {
+    let lastTarget;
+    const showPreview = event => {
       if (event.pointerType === 'touch') return;
       const target = event.target.closest?.('[data-territory]');
       if (!target) { hoverPill.hidden = true; return; }
+      if (target === lastTarget && !hoverPill.hidden) return;
+      lastTarget = target;
       const id = target.dataset.territory;
       const item = territories.get(id);
       if (!item) { hoverPill.hidden = true; return; }
@@ -1518,6 +1522,17 @@ function bindEvents() {
       const pid = target.dataset.party || effectiveParty(current, id, item.country);
       const party = activeParty(pid);
       hoverDot.style.backgroundColor = current.styles[id]?.color || (party ? partyFill(party, current.settings) : current.settings.neutral);
+      const source = party && current.settings.logos && localLogo(preferredLogo(party));
+      hoverDot.replaceChildren();
+      hoverDot.style.removeProperty('--logo-surface');
+      if (source) {
+        const image = new Image();
+        image.alt = '';
+        image.addEventListener('load', () => presentCatalogLogo(image, party).catch(() => {}), { once:true });
+        image.addEventListener('error', () => image.remove(), { once:true });
+        hoverDot.append(image);
+        image.src = source;
+      }
       hoverName.textContent = current.styles[id]?.label || item.name;
       if (party) {
         const label = party.nativeName || party.englishName || party.abbreviation;
@@ -1528,7 +1543,10 @@ function bindEvents() {
         hoverParty.textContent = '· Click to pick';
       }
       hoverPill.hidden = false;
-    });
+    };
+    $('map-canvas').addEventListener('pointermove', showPreview);
+    $('map-canvas').addEventListener('focusin', showPreview);
+    $('map-canvas').addEventListener('focusout', () => { hoverPill.hidden = true; });
     $('map-canvas').addEventListener('pointerleave', () => { hoverPill.hidden = true; });
   }
   $('map-canvas').addEventListener('contextmenu', event => {

@@ -251,6 +251,11 @@ try {
       await settleLogoTreatments(map.svg);
       const marker=map.svg.querySelector('[data-map-label="DE"]');
       const image=marker.querySelector('image');
+      const initialWidth = image.getBoundingClientRect().width;
+      map.setView({zoom: 12});
+      const zoomRatio = image.getBoundingClientRect().width / initialWidth;
+      map.resetView();
+      const resetRatio = image.getBoundingClientRect().width / initialWidth;
       const art=new DOMParser().parseFromString(decodeURIComponent(image.getAttribute('href').split(',').slice(1).join(',')),'image/svg+xml');
       const exported=await buildMapExport(map.svg,{format:'svg',width:3840,height:2160});
       const vector=await exported.text();
@@ -301,7 +306,7 @@ try {
       map.render({config:{mode:'national',selections:{DE:party.id},settings:{...defaults,region:'europe'}},parties:new Map([[party.id,missing]])});
       await settleLogoTreatments(map.svg);
       const fallbackMarker = map.svg.querySelector('[data-map-label="DE"]');
-      return {outlined,field,text,plainField,plainText,backgrounds:marker.querySelectorAll('[data-logo-background]').length,whiteFrames:art.querySelectorAll('rect').length,nearColorInk:orange.querySelector('path').getAttribute('fill'),
+      return {zoomRatio,resetRatio,outlined,field,text,plainField,plainText,backgrounds:marker.querySelectorAll('[data-logo-background]').length,whiteFrames:art.querySelectorAll('rect').length,nearColorInk:orange.querySelector('path').getAttribute('fill'),
         jcpRootFill:jcp.documentElement.getAttribute('fill'),jcpEmblemFill:jcp.querySelectorAll('path')[1].getAttribute('fill'),
         sdRectFill:sdBadge.querySelector('rect').getAttribute('fill'),sdTextFill:sdBadge.querySelector('text').getAttribute('fill'),
         colors:[...art.querySelectorAll('path')].map(path=>path.getAttribute('fill')),
@@ -311,6 +316,8 @@ try {
     } finally {container.remove();}
   });
   assert.equal(logoRendering.backgrounds,0);
+  assert.ok(logoRendering.zoomRatio > 1 && logoRendering.zoomRatio < 12);
+  assert.equal(logoRendering.resetRatio, 1);
   assert.ok(logoRendering.field > logoRendering.plainField, 'SPAP retains an edge around its gold field');
   assert.ok(logoRendering.plainText > 0 && Math.abs(logoRendering.text / logoRendering.plainText - 1) < 0.05,
     'SPAP lettering stays thin');
@@ -379,6 +386,16 @@ try {
       return thumbnail?.src.startsWith('data:image/svg+xml') && thumbnail.complete && thumbnail.naturalWidth > 0;
     }, selector);
   }, 'adapted Labour thumbnail');
+  await click('[data-party-choice="gb-lab"]');
+  await eventually(() => query('#map-canvas [data-party="gb-lab"][tabindex]'), 'assigned Labour territory');
+  await call('Emulation.setFocusEmulationEnabled', { enabled:true });
+  await run(() => document.querySelector('#map-canvas [data-party="gb-lab"][tabindex]').focus());
+  await eventually(() => run(() => document.querySelector('#map-hover-pill:not([hidden]) img')?.naturalWidth > 0),
+    'keyboard logo preview');
+  await call('Emulation.setFocusEmulationEnabled', { enabled:false });
+  await run(() => document.querySelector('#map-canvas [data-territory="NL"]').dispatchEvent(new PointerEvent('pointermove', { bubbles:true })));
+  assert.ok(!await query('#map-hover-pill img'));
+  await click('#undo');
   for (const id of ['epm-gb-slab', 'epm-gb-wlab', 'epm-gb-lpni', 'gb-labour-co-operative']) {
     assert.ok(!await query(`[data-party-choice="${id}"]`));
   }

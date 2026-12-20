@@ -202,7 +202,7 @@ function textNode(x,y,content,{ font='system-ui, sans-serif', size=12, fill='#1e
   },content);
 }
 
-function localLogo(value) {
+export function localLogo(value) {
   if (typeof value !== 'string' || value.startsWith('//')) return null;
   if (/^data:image\/(?:png|jpeg|webp|gif|svg\+xml);base64,[a-z0-9+/=]+$/i.test(value)) return value;
   if (/^data:image\/svg\+xml;charset=utf-8,(?:%[a-f0-9]{2}|[a-z0-9_.!~*'()-])+$/i.test(value)) return value;
@@ -444,10 +444,25 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   // Keep the latest camera position synchronous for pinch-to-drag transitions.
   // During a gesture only move the parent group, then settle labels on release.
   let motionFrame = 0;
+  let paintedZoom;
+  function positionLogo(marker) {
+    const {x,y,angle,extent} = marker;
+    // Keep the full territorial fit until the mark spans a fifth of the short axis.
+    // Ease toward a ceiling without shrinking any logo at the initial view.
+    const limit = Math.max(extent, Math.min(frame.w, frame.h) / 5);
+    const span = extent * view.zoom;
+    const excess = span - limit;
+    const scale = excess > 0 ? (limit + excess / (1 + 2 * excess / limit)) / span : 1;
+    marker.node.setAttribute('transform', 'translate('+x+' '+y+')'+(angle?' rotate('+angle+')':'')+' scale('+scale+')');
+  }
   function paintCamera() {
     motionFrame = 0;
     const {x,y,zoom} = view;
     cameraLayer?.setAttribute('transform','translate('+x+' '+y+') scale('+zoom+')');
+    if (zoom !== paintedZoom) {
+      for (const marker of labels) if (marker.extent) positionLogo(marker);
+      paintedZoom = zoom;
+    }
   }
 
   function adjustView(next, moving = false) {
@@ -473,7 +488,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const visibleLabels = placeLabels(labels.filter(marker => marker.bounds),view,frame,{avoidOverlap:avoidLabelOverlap});
     for (const marker of labels) {
       const {x:mx,y:my,node,fixed,scalable,alwaysVisible,angle} = marker;
-      if (!fixed) node.setAttribute('transform','translate('+mx+' '+my+')'+(angle?' rotate('+angle+')':'')+' scale('+(scalable?1:1/zoom)+')');
+      if (!fixed && !marker.extent) node.setAttribute('transform','translate('+mx+' '+my+')'+(angle?' rotate('+angle+')':'')+' scale('+(scalable?1:1/zoom)+')');
       if (alwaysVisible) node.setAttribute('visibility','visible');
       else if (marker.bounds) node.setAttribute('visibility',visibleLabels.has(marker.key)?'visible':'hidden');
     }
@@ -665,6 +680,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const markers = svgNode('g',{'pointer-events':'none','aria-hidden':'true'});
     const fixed = svgNode('g');
     labels = [];
+    paintedZoom = undefined;
     if (!isEurope && !isNA) {
       wrapWorldWidth = Math.abs(mapProject(180, 0)[0] - mapProject(-180, 0)[0]);
       const worldTileId = token + '-world-tile';
@@ -815,6 +831,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         const explicit = regional && config.selections?.[territory.selectionId] != null;
         const alwaysVisible = Boolean(adaptive && logo && !abbreviation && !showTitle);
         const labelEntry = {x:mx,y:my,node:marker,key:alwaysVisible?null:territory.id,alwaysVisible,angle:0,fixed:isInset,scalable:adaptive,
+          extent:alwaysVisible && !isInset ? logoSize : 0,
           priority:activeId===territory.selectionId?1000:selectionLabel?800:explicit?600:party?(regional?300:500):100,
           minZoom:regional&&revealWhenZoomed&&!territory.inset?2.8:1,
           bounds:null};
@@ -849,7 +866,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
             labelEntry.x = oriented.x;
             labelEntry.y = oriented.y;
             labelEntry.angle = oriented.angle;
-            marker.setAttribute('transform', 'translate(' + oriented.x + ' ' + oriented.y + ')' + (oriented.angle ? ' rotate(' + oriented.angle + ')' : '') + ' scale(1)');
+            if (!isInset) labelEntry.extent = Math.max(w, h);
+            positionLogo(labelEntry);
           }));
         }
       }
