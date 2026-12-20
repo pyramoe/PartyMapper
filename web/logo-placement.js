@@ -100,6 +100,92 @@ function ringsToSegments(rings) {
   return segs;
 }
 
+// Keep the projected boundary with the cached whole-country placement. Merged
+// regions supply only their exterior edges so a logo can straddle internal seams.
+export function logoBoundary(rings, segments = ringsToSegments(rings)) {
+  let left = Infinity, right = -Infinity, top = Infinity, bottom = -Infinity;
+  for (const [ax,ay,bx,by] of segments) {
+    left = Math.min(left,ax,bx);
+    right = Math.max(right,ax,bx);
+    top = Math.min(top,ay,by);
+    bottom = Math.max(bottom,ay,by);
+  }
+  return {left,right,top,bottom,segments};
+}
+
+/** Search for a large fixed-aspect rectangle within both the boundary and the camera. */
+export function visibleLogoPlacement(boundary, viewport, aspect, rotate = false) {
+  const left = Math.max(boundary.left,viewport.left), right = Math.min(boundary.right,viewport.right);
+  const top = Math.max(boundary.top,viewport.top), bottom = Math.min(boundary.bottom,viewport.bottom);
+  if (left >= right || top >= bottom) return null;
+  const midX = (left+right)/2, midY = (top+bottom)/2;
+  // Edges to the right are still needed for the even-odd containment test.
+  const edges = boundary.segments.filter(([ax,ay,bx,by]) =>
+    Math.max(ax,bx) >= left && Math.min(ay,by) <= bottom && Math.max(ay,by) >= top);
+  function search(ratio) {
+    let best = null, bestRadius = 0, nearest = Infinity;
+    const upper = Math.min((right-left)/ratio,bottom-top)/2;
+    function consider(x,y) {
+      let radius = Math.min((x-left)/ratio,(right-x)/ratio,y-top,bottom-y);
+      if (radius <= 0 || radius < bestRadius) return;
+      let inside = false;
+      for (let i=0; i<edges.length; i++) {
+        const edge = edges[i];
+        const ax=edge[0], ay=edge[1], bx=edge[2], by=edge[3];
+        const dx=bx-ax, dy=by-ay;
+        if ((ay>y)!==(by>y) && x < ax+(y-ay)*dx/dy) inside = !inside;
+        if (Math.min(ax,bx) >= x+radius*ratio || Math.max(ax,bx) <= x-radius*ratio ||
+            Math.min(ay,by) >= y+radius || Math.max(ay,by) <= y-radius) continue;
+        // Separating axes for the rectangle and segment: x, y and the edge normal.
+        // The last axis catches diagonal coastlines even when all corners are inland.
+        const distance = Math.max(
+          (Math.min(ax,bx)-x)/ratio,(x-Math.max(ax,bx))/ratio,
+          Math.min(ay,by)-y,y-Math.max(ay,by),
+          Math.abs(dx*(y-ay)-dy*(x-ax))/(Math.abs(dx)+ratio*Math.abs(dy) || 1));
+        radius = Math.min(radius,distance);
+        if (radius <= 0 || radius < bestRadius) return;
+      }
+      if (!inside) return;
+      const offset = (x-midX)**2+(y-midY)**2;
+      if (radius === bestRadius && offset >= nearest) return;
+      bestRadius = radius;
+      nearest = offset;
+      best = {x,y,width:2*radius*ratio,height:2*radius};
+    }
+    consider(midX,midY);
+    if (bestRadius === upper) return best;
+    let sx=(right-left)/10, sy=(bottom-top)/10;
+    for (let i=0;i<10;i++) for (let j=0;j<10;j++) consider(left+(i+.5)*sx,top+(j+.5)*sy);
+    // Narrow islands and slivers may fall between samples.
+    if (!best) {
+      for (const [ax,ay,bx,by] of edges) {
+        const dx=bx-ax, dy=by-ay;
+        if ((!dx && (ax<=left || ax>=right)) || (!dy && (ay<=top || ay>=bottom))) continue;
+        const start = Math.max(0, dx ? ((dx>0?left:right)-ax)/dx : 0, dy ? ((dy>0?top:bottom)-ay)/dy : 0);
+        const end = Math.min(1, dx ? ((dx>0?right:left)-ax)/dx : 1, dy ? ((dy>0?bottom:top)-ay)/dy : 1);
+        if (end<=start) continue;
+        const t = (start+end)/2, x=ax+t*dx, y=ay+t*dy;
+        const margin = Math.min(x-left,right-x,y-top,bottom-y);
+        const step = margin/(Math.hypot(dx,dy) || 1);
+        for (const k of [.5,-.5,.01,-.01]) consider(x+k*dy*step,y-k*dx*step);
+        if (best) break;
+      }
+    }
+    for (let pass=0; best && pass<6 && bestRadius<upper; pass++) {
+      const {x,y} = best;
+      sx/=2; sy/=2;
+      for (let i=-1;i<=1;i++) for (let j=-1;j<=1;j++) if (i || j) consider(x+i*sx,y+j*sy);
+    }
+    return best;
+  }
+  const upright = search(aspect);
+  const turned = rotate && search(1/aspect);
+  if (turned && (!upright || turned.width > upright.height*1.18)) {
+    return {x:turned.x,y:turned.y,width:turned.height,height:turned.width,angle:-90};
+  }
+  return upright && {...upright,angle:0};
+}
+
 /**
  * Finds the largest inscribed rectangle of the given aspect ratio (width / height)
  * inside a territory or merged group polygon, rotating only when rotation yields

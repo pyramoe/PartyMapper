@@ -301,6 +301,21 @@ try {
       map.setView({zoom: 12});
       const zoomRatio = image.getBoundingClientRect().width / initialWidth;
       map.resetView();
+      const {e:cx,f:cy} = marker.transform.baseVal.consolidate().matrix;
+      const frame = map.svg.viewBox.baseVal;
+      const screen = map.svg.getBoundingClientRect();
+      // Pan far enough to take the original anchor entirely offscreen while still inland.
+      for (const dx of [0, frame.width*.65]) {
+        map.setView({zoom:96,x:frame.width/2-96*cx+dx,y:frame.height/2-96*cy});
+        const box = image.getBoundingClientRect();
+        if (box.width < screen.width*.9 || box.left < screen.left || box.right > screen.right ||
+            box.top < screen.top || box.bottom > screen.bottom ||
+            Math.abs(box.left+box.width/2-screen.left-screen.width/2)>1 ||
+            Math.abs(box.top+box.height/2-screen.top-screen.height/2)>1) {
+          throw new Error('Logo should fill and center within the visible interior: '+JSON.stringify({box,screen,dx}));
+        }
+      }
+      map.resetView();
       const resetRatio = image.getBoundingClientRect().width / initialWidth;
       const art=new DOMParser().parseFromString(decodeURIComponent(image.getAttribute('href').split(',').slice(1).join(',')),'image/svg+xml');
       const exported=await buildMapExport(map.svg,{format:'svg',width:3840,height:2160});

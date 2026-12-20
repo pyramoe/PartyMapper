@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Partially visible territories on 21 December 2026
+
+Viewport fitting uses the existing boundaries for individual territories and merged regions. Fixed insets, point-only markers and labels with captions retain their original layout. The search approximates the largest fit on irregular borders. Narrow fragments can still leave too little room for legible text.
+
 ## Small territory display on 21 December 2026
 
 World map regression checks cover square and 3:1 marks in Luxembourg. The change uses existing geography and artwork. Very small islands can still have limited space for lettering, and deliberate custom crops or offsets can clip artwork.

@@ -6,7 +6,7 @@ import { regionBoundaries, crossBorderBoundaries } from './region-boundaries.js'
 import { transnationalPartyKey } from './transnational.js';
 import { placeLabels } from './label-layout.js';
 import { preferredLogo, logoBackground, logoBackgroundMode, logoLabel, logoPresentation, trackLogoTreatment, logoAspectRatio, contrastingInk } from './logo-style.js';
-import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement } from './logo-placement.js';
+import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement, logoBoundary, visibleLogoPlacement } from './logo-placement.js';
 
 import { createLegend, legendLabel } from './legend.js';
 import { flagIcon } from './flags.js';
@@ -431,6 +431,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   let labels = [];
   let avoidLabelOverlap = true;
   const logoPlacements = new Map();
+  let placementFrame;
   let drag;
   let skipClick = false;
 
@@ -443,18 +444,43 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   }
 
   // Keep the latest camera position synchronous for pinch-to-drag transitions.
-  // During a gesture only move the parent group, then settle labels on release.
+  // During a gesture move the camera and fitted artwork, then settle text on release.
   let motionFrame = 0;
   let paintedZoom;
   function positionLogo(marker, reposition = false) {
-    const {x,y,angle,extent} = marker;
+    const {extent,boundary} = marker;
+    let {x,y,angle} = marker;
     // Keep the full territorial fit until the mark spans a fifth of the short axis.
     // Ease toward a ceiling without shrinking any logo at the initial view.
     const limit = Math.max(extent, Math.min(frame.w, frame.h) / 5);
     const span = extent * view.zoom;
     const excess = span - limit;
-    const scale = excess > 0 ? (limit + excess / (1 + 2 * excess / limit)) / span : 1;
-    if (!reposition && scale === marker.logoScale) return;
+    let scale = excess > 0 ? (limit + excess / (1 + 2 * excess / limit)) / span : 1;
+    if (boundary && marker.node.contains(marker.image)) {
+      const {zoom} = view;
+      const left = (frame.x-view.x)/zoom, top = (frame.y-view.y)/zoom;
+      const right = left+frame.w/zoom, bottom = top+frame.h/zoom;
+      let fit = null;
+      const copies = wrapWorldWidth ? 1 : 0;
+      for (let tile = -copies; tile <= copies; tile++) {
+        const shift = tile * wrapWorldWidth;
+        if (boundary.bottom<=top || boundary.top>=bottom ||
+            boundary.right+shift<=left || boundary.left+shift>=right) continue;
+        if (boundary.left+shift>=left && boundary.right+shift<=right &&
+            boundary.top>=top && boundary.bottom<=bottom) { fit = null; break; }
+        const candidate = visibleLogoPlacement(boundary,
+          {left:left-shift,right:right-shift,top,bottom},marker.width/marker.height,marker.rotate);
+        if (candidate && (!fit || candidate.width>fit.width)) fit = candidate;
+      }
+      if (fit) {
+        ({x,y,angle} = fit);
+        scale = fit.width/marker.width * marker.sizeFactor * 0.96;
+      }
+    }
+    if (!reposition && scale === marker.logoScale && x === marker.drawX && y === marker.drawY && angle === marker.drawAngle) return;
+    marker.drawX = x;
+    marker.drawY = y;
+    marker.drawAngle = angle;
     marker.logoScale = scale;
     marker.node.setAttribute('transform', 'translate('+x+' '+y+')'+(angle?' rotate('+angle+')':'')+' scale('+scale+')');
   }
@@ -462,6 +488,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     motionFrame = 0;
     const {x,y,zoom} = view;
     cameraLayer?.setAttribute('transform','translate('+x+' '+y+') scale('+zoom+')');
+    for (const marker of labels) if (marker.extent) positionLogo(marker);
   }
 
   function adjustView(next, moving = false) {
@@ -487,10 +514,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const visibleLabels = placeLabels(labels.filter(marker => marker.bounds),view,frame,{avoidOverlap:avoidLabelOverlap});
     for (const marker of labels) {
       const {x:mx,y:my,node,fixed,scalable,alwaysVisible} = marker;
-      if (alwaysVisible) {
-        if (marker.extent && zoom !== paintedZoom) positionLogo(marker);
-        continue;
-      }
+      if (alwaysVisible) continue;
       if (!fixed && !scalable && zoom !== paintedZoom) node.setAttribute('transform','translate('+mx+' '+my+') scale('+(1/zoom)+')');
       if (marker.bounds) {
         const visibility = visibleLabels.has(marker.key) ? 'visible' : 'hidden';
@@ -577,6 +601,11 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     if (settings.subtitle) svg.append(textNode(18,header-8,settings.subtitle,{font,size:13,fill:ink,weight:500}));
 
     const regionView = settings.region ?? 'world';
+    const projectionKey = [regionView,settings.projection,frame.x,frame.y,frame.w,frame.h].join('|');
+    if (projectionKey !== placementFrame) {
+      logoPlacements.clear();
+      placementFrame = projectionKey;
+    }
     const isEurope = regionView === 'europe';
     const isNA = regionView === 'north-america';
     const isLatAm = regionView === 'latin-america';
@@ -775,7 +804,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const markerGroup = !isInset ? regionalMarkerGroups.get(territory.id) : null;
       const hasPaths = Boolean(territory.paths?.length);
       const adaptive=Boolean(party&&settings.logos&&settings.fitLogos!==false&&hasPaths&&(localLogo(preferredLogo(party))||settings.abbreviations));
-      let mx=x,my=y,logoSize=settings.logoSize;
+      let mx=x,my=y,logoSize=settings.logoSize,boundary;
       const fitSize = radius => {
         const maxFit = radius * 1.4;
         const desired = radius * 1.38 * numberOr(settings.logoSize, 24) / 24;
@@ -788,19 +817,22 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
           const memberRings = markerGroup.members.map(member =>
             (member.paths ?? []).map(ring => Array.from({length:ring.length/2},(_,index)=>project(ring[index*2],ring[index*2+1]))));
           const outerSegments = markerGroup.outerEdges.map(({from, to}) => [...project(...from), ...project(...to)]);
-          logoPlacements.set(key, interiorGroupPlacement(memberRings, outerSegments, [x, y]));
+          logoPlacements.set(key, {...interiorGroupPlacement(memberRings, outerSegments, [x, y]),
+            boundary:logoBoundary(memberRings.flat(),outerSegments)});
         }
         const placement = logoPlacements.get(key);
         mx = placement.x; my = placement.y;
+        boundary = placement.boundary;
         if (adaptive) logoSize = fitSize(placement.radius);
       } else if(adaptive) {
         const key=[territory.id,regionView,settings.projection,frame.x,frame.y,frame.w,frame.h].join('|');
         if(!logoPlacements.has(key)) {
           const rings=(territory.paths??[]).map(ring=>Array.from({length:ring.length/2},(_,index)=>project(ring[index*2],ring[index*2+1])));
-          logoPlacements.set(key,interiorLogoPlacement(rings,[x,y]));
+          logoPlacements.set(key,{...interiorLogoPlacement(rings,[x,y]),boundary:logoBoundary(rings)});
         }
         const placement=logoPlacements.get(key);mx=placement.x;my=placement.y;
         logoSize = fitSize(placement.radius);
+        boundary = placement.boundary;
       }
       const marker = svgNode('g',{'pointer-events':'none','data-map-label':territory.id,
         'data-label-country':territory.country.id,transform:'translate('+mx+' '+my+')'});
@@ -852,7 +884,9 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         if (alwaysVisible) marker.setAttribute('visibility','visible');
         const labelEntry = {x:mx,y:my,node:marker,key:alwaysVisible?null:territory.id,alwaysVisible,angle:0,fixed:isInset,scalable:adaptive,
           extent:alwaysVisible && !isInset ? logoSize : 0,
-          logoScale:1,
+          logoScale:1,drawX:mx,drawY:my,drawAngle:0,
+          boundary:!isInset && alwaysVisible ? boundary : null,width:logoSize,height:logoSize,
+          sizeFactor:Math.min(1,numberOr(settings.logoSize,24)/24),
           priority:activeId===territory.selectionId?1000:selectionLabel?800:explicit?600:party?(regional?300:500):100,
           minZoom:regional&&revealWhenZoomed&&!territory.inset?2.8:1,
           bounds:null};
@@ -860,12 +894,13 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         // For elongated logos (wide wordmarks / tall emblems), compute maximal inscribed oriented rectangle
         // so the logo can rotate (e.g. vertically along Sweden) and fill as much space as possible inside borders.
         const logoImage = alwaysVisible ? marker.querySelector('image') : null;
+        labelEntry.image = logoImage;
         const logoOpts = party?.logoSettings ?? {};
         if (logoImage && !logoImage.hasAttribute('data-upright') && !party.solidFlagAspect && !logoOpts.crop && !logoOpts.x && !logoOpts.y) {
           const rawHref = logoImage.getAttribute('href');
           const idKey = markerGroup ? markerGroup.members.map(m => m.id).sort().join(',') : territory.id;
           trackLogoTreatment(svg, logoAspectRatio(rawHref).then(aspect => {
-            if (!marker.contains(logoImage) || !Number.isFinite(aspect) || (aspect >= 0.78 && aspect <= 1.28)) return;
+            if (!svg.contains(marker) || !marker.contains(logoImage) || !Number.isFinite(aspect) || (aspect >= 0.78 && aspect <= 1.28)) return;
             const oKey = ['oriented', idKey, Math.round(aspect * 20), settings.projection, frame.x, frame.y, frame.w, frame.h].join('|');
             if (!logoPlacements.has(oKey)) {
               const mRings = markerGroup
@@ -887,6 +922,9 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
             labelEntry.x = oriented.x;
             labelEntry.y = oriented.y;
             labelEntry.angle = oriented.angle;
+            labelEntry.width = w;
+            labelEntry.height = h;
+            labelEntry.rotate = true;
             if (!isInset) labelEntry.extent = Math.max(w, h);
             positionLogo(labelEntry, true);
           }));

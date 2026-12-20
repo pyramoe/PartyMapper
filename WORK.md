@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-21 Fitted logos follow the visible territory
+
+When a territory extends beyond the map frame, standalone fitted logos now follow the visible land during pan and zoom. A bounded search tests each candidate rectangle against the viewport and exterior edges, favors central positions on ties and leaves a 2% margin per side at the default size. The full-territory placement returns when the entire shape comes back into view. Projected boundaries are reused until the frame or projection changes.
+
+The browser test pans the original anchor offscreen in Germany and checks the full wordmark against the viewport before resetting. Geometry tests cover strips, rotation, diagonal coastlines, small slivers and detached islands.
+
 ## 2026-12-21 Small-country logo fit and zoom performance
 
 Removed the two-unit minimum that pushed square marks and wide wordmarks outside Luxembourg at world scale. Wheel, button and pinch zoom now share a 96× ceiling. The browser test checks both shapes against Luxembourg's outline, counts redundant marker updates and checks that five wheel events in one frame share one view update.

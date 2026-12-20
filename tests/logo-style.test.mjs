@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { existsSync, readFileSync } from 'node:fs';
 import { preferredLogo, logoBackground, logoPixelTone, contrastingInk, mapRasterArtwork } from '../web/logo-style.js';
-import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement } from '../web/logo-placement.js';
+import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement, logoBoundary, visibleLogoPlacement } from '../web/logo-placement.js';
 import { sanitizedSvgBytes, chooseCommonsImage } from '../scripts/logos.mjs';
 
 test('all indexed local logo files can be bundled for offline use', () => {
@@ -162,6 +162,25 @@ test('contiguous multi-region logo anchors center on the combined area across sh
   const placement=interiorGroupPlacement([left,right],outer,[25,50]);
   assert.ok(Math.abs(placement.x-50)<1 && Math.abs(placement.y-50)<1, `Expected center near (50,50), got (${placement.x},${placement.y})`);
   assert.ok(placement.radius>49, `Expected combined radius > 49, got ${placement.radius}`);
+});
+
+test('partial territories center the largest fitting mark within the visible strip', () => {
+  const land = logoBoundary([[[0,0],[100,0],[100,100],[0,100]]]);
+  const strip = {left:80,right:180,top:10,bottom:90};
+  assert.deepEqual(visibleLogoPlacement(land,strip,1), {x:90,y:50,width:20,height:20,angle:0});
+  assert.deepEqual(visibleLogoPlacement(land,strip,4,true), {x:90,y:50,width:80,height:20,angle:-90});
+  assert.equal(visibleLogoPlacement(land,{...strip,left:101},1), null);
+});
+
+test('visible artwork stays inside diagonal coastlines and follows the largest visible island', () => {
+  const land = logoBoundary([[[0,0],[100,0],[0,100]],[[110,20],[140,20],[140,50],[110,50]]]);
+  const frame = {left:20,right:160,top:0,bottom:100};
+  const fit = visibleLogoPlacement(land,frame,1);
+  assert.ok(fit.width>39 && fit.x+fit.y+fit.width<=100 && fit.x-fit.width/2>=20);
+  const island = visibleLogoPlacement(land,{...frame,left:80},1);
+  assert.ok(Math.abs(island.x-125)<.3 && Math.abs(island.y-35)<.3 && island.width>29);
+  const sliver = visibleLogoPlacement(land,{left:70,top:29,right:100,bottom:100},1);
+  assert.ok(sliver.width>0 && sliver.x+sliver.y+sliver.width<=100);
 });
 
 test('wide logos rotate inside tall territories and stay upright inside wide territories', () => {
