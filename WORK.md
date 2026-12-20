@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-21 Zoom performance and logo size
+
+Removed the zoom ceiling on fitted logo size. The map reuses the whole-territory fit while it stays in frame and compares the previous placement with new fits when the frame cuts through the artwork. Square marks also use a rectangular fit at overview scale when that gives more room.
+
+The renderer skips offscreen copies of the world and pauses outline and land filters during navigation. Effects return 140 ms after movement stops. Browser checks cover wrapping across the seam and the size of a centered wordmark at 16 zoom levels through 96×.
+
 ## 2026-12-21 Banned-party list since 2000
 
 Reviewed [Wikipedia revision 1391829092](https://en.wikipedia.org/w/index.php?oldid=1391829092) and linked articles. The [row index](docs/banned-parties.md) records inclusion and outstanding continuity questions. Added 76 organizations and enriched 74 existing profiles, including Japan as context only. Added 44 election results from party articles. Source dates, historical restrictions and verified current activity are separate fields. The Ban history chip now includes the historical list alongside the earlier restriction survey.

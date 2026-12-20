@@ -114,7 +114,7 @@ export function logoBoundary(rings, segments = ringsToSegments(rings)) {
 }
 
 /** Search for a large fixed-aspect rectangle within both the boundary and the camera. */
-export function visibleLogoPlacement(boundary, viewport, aspect, rotate = false) {
+export function visibleLogoPlacement(boundary, viewport, aspect, rotate = false, previous = null) {
   const left = Math.max(boundary.left,viewport.left), right = Math.min(boundary.right,viewport.right);
   const top = Math.max(boundary.top,viewport.top), bottom = Math.min(boundary.bottom,viewport.bottom);
   if (left >= right || top >= bottom) return null;
@@ -122,7 +122,7 @@ export function visibleLogoPlacement(boundary, viewport, aspect, rotate = false)
   // Edges to the right are still needed for the even-odd containment test.
   const edges = boundary.segments.filter(([ax,ay,bx,by]) =>
     Math.max(ax,bx) >= left && Math.min(ay,by) <= bottom && Math.max(ay,by) >= top);
-  function search(ratio) {
+  function search(ratio, angle) {
     let best = null, bestRadius = 0, nearest = Infinity;
     const upper = Math.min((right-left)/ratio,bottom-top)/2;
     function consider(x,y) {
@@ -154,6 +154,14 @@ export function visibleLogoPlacement(boundary, viewport, aspect, rotate = false)
     }
     consider(midX,midY);
     if (bestRadius === upper) return best;
+    if (previous?.angle === angle) {
+      consider(previous.x,previous.y);
+      // Slide the last good rectangle inside a newly cropped viewport before
+      // sampling. This keeps small changes in the search grid from losing it.
+      const r = Math.min(upper,(angle ? previous.width : previous.height)/2);
+      consider(Math.max(left+r*ratio,Math.min(right-r*ratio,previous.x)),
+        Math.max(top+r,Math.min(bottom-r,previous.y)));
+    }
     let sx=(right-left)/10, sy=(bottom-top)/10;
     for (let i=0;i<10;i++) for (let j=0;j<10;j++) consider(left+(i+.5)*sx,top+(j+.5)*sy);
     // Narrow islands and slivers may fall between samples.
@@ -178,9 +186,9 @@ export function visibleLogoPlacement(boundary, viewport, aspect, rotate = false)
     }
     return best;
   }
-  const upright = search(aspect);
-  const turned = rotate && search(1/aspect);
-  if (turned && (!upright || turned.width > upright.height*1.18)) {
+  const upright = search(aspect,0);
+  const turned = rotate && search(1/aspect,-90);
+  if (turned && (!upright || turned.width > upright.height)) {
     return {x:turned.x,y:turned.y,width:turned.height,height:turned.width,angle:-90};
   }
   return upright && {...upright,angle:0};

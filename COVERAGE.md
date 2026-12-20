@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Logo scaling during navigation on 21 December 2026
+
+Fitted standalone logos use the available land and screen space without a zoom-dependent size cap. Zooming toward an edge can leave less visible land and require a smaller fit to keep the artwork intact. The browser test measures the logo along its own axis so rotation counts correctly. No source artwork or territory data changed in this update.
+
 ## Banned political parties
 
 The [21 December 2026 review](docs/banned-parties.md) maps 148 qualifying entries to 149 selectable records because one entry names two organizations. An additional record covers the proposed ban in Japan. The index also identifies 77 earlier entries for which continuation into 2000 was not established. The review includes named movements and alliances and distinguishes electoral exclusions, dissolved parties and lifted bans. Latvia's underground continuity is particularly uncertain.

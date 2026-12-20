@@ -444,6 +444,13 @@ input[type=checkbox] { accent-color: var(--accent); }
 .map-canvas { position: absolute; inset: 0; display: grid; place-items: stretch; touch-action: none; }
 .map-canvas svg { width: 100%; height: 100%; display: block; touch-action: none; }
 .map-canvas svg [data-territory] { cursor: pointer; }
+/* Expensive SVG outlines and land filters repaint at every zoom step.
+   Keep the source artwork visible and restore effects once movement stops. */
+.political-map[data-navigating] [data-map-label] image[filter],
+.map-canvas svg[data-navigating] [data-territory] .territory-shape {
+  filter: none;
+  transition: none;
+}
 .map-canvas svg [data-territory] .territory-shape {
   transition: filter 120ms ease, opacity 120ms ease;
 }

@@ -428,6 +428,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   let view = {zoom:1,x:0,y:0};
   let cameraLayer;
   let wrapWorldWidth = 0;
+  let worldCopies = [];
   let labels = [];
   let avoidLabelOverlap = true;
   const logoPlacements = new Map();
@@ -446,35 +447,47 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   // Keep the latest camera position synchronous for pinch-to-drag transitions.
   // During a gesture move the camera and fitted artwork, then settle text on release.
   let motionFrame = 0;
-  let paintedZoom;
+  let paintedZoom, navigationTimer;
+  function markNavigation() {
+    if (!navigationTimer) svg.setAttribute('data-navigating','');
+    clearTimeout(navigationTimer);
+    navigationTimer = setTimeout(() => {
+      svg.removeAttribute('data-navigating');
+      navigationTimer = 0;
+    }, 140);
+  }
   function positionLogo(marker, reposition = false) {
-    const {extent,boundary} = marker;
+    const {boundary} = marker;
     let {x,y,angle} = marker;
-    // Keep the full territorial fit until the mark spans a fifth of the short axis.
-    // Ease toward a ceiling without shrinking any logo at the initial view.
-    const limit = Math.max(extent, Math.min(frame.w, frame.h) / 5);
-    const span = extent * view.zoom;
-    const excess = span - limit;
-    let scale = excess > 0 ? (limit + excess / (1 + 2 * excess / limit)) / span : 1;
-    if (boundary && marker.node.contains(marker.image)) {
+    let scale = 1;
+    if (boundary) {
       const {zoom} = view;
       const left = (frame.x-view.x)/zoom, top = (frame.y-view.y)/zoom;
       const right = left+frame.w/zoom, bottom = top+frame.h/zoom;
-      let fit = null;
+      let fit = null, originalScale = 0;
       const copies = wrapWorldWidth ? 1 : 0;
       for (let tile = -copies; tile <= copies; tile++) {
         const shift = tile * wrapWorldWidth;
         if (boundary.bottom<=top || boundary.top>=bottom ||
             boundary.right+shift<=left || boundary.left+shift>=right) continue;
-        if (boundary.left+shift>=left && boundary.right+shift<=right &&
-            boundary.top>=top && boundary.bottom<=bottom) { fit = null; break; }
+        // The largest whole-country fit is still optimal until its own edges
+        // cross the viewport. A distant island leaving the frame changes nothing.
+        const available = Math.min((x+shift-left)/marker.halfW,(right-x-shift)/marker.halfW,
+          (y-top)/marker.halfH,(bottom-y)/marker.halfH);
+        if (available >= 1) { fit = null; break; }
+        originalScale = Math.max(originalScale,available);
+        if (!marker.node.contains(marker.image)) break;
         const candidate = visibleLogoPlacement(boundary,
-          {left:left-shift,right:right-shift,top,bottom},marker.width/marker.height,marker.rotate);
+          {left:left-shift,right:right-shift,top,bottom},marker.width/marker.height,marker.rotate,marker.lastFit);
         if (candidate && (!fit || candidate.width>fit.width)) fit = candidate;
       }
-      if (fit) {
+      marker.lastFit = fit;
+      if (fit && fit.width/marker.width * marker.sizeFactor * 0.96 >= originalScale) {
         ({x,y,angle} = fit);
         scale = fit.width/marker.width * marker.sizeFactor * 0.96;
+      } else if (fit && originalScale > 0) {
+        // A diagonal wordmark may still beat both axis-aligned candidates.
+        scale = originalScale;
       }
     }
     if (!reposition && scale === marker.logoScale && x === marker.drawX && y === marker.drawY && angle === marker.drawAngle) return;
@@ -487,8 +500,16 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   function paintCamera() {
     motionFrame = 0;
     const {x,y,zoom} = view;
+    if (paintedZoom !== undefined && (zoom !== paintedZoom || drag?.moved || pinch)) markNavigation();
     cameraLayer?.setAttribute('transform','translate('+x+' '+y+') scale('+zoom+')');
-    for (const marker of labels) if (marker.extent) positionLogo(marker);
+    // SVG use trees can still run image filters outside the map's clip path.
+    for (const copy of worldCopies) {
+      const visible = x+zoom*copy.right >= frame.x-8 && x+zoom*copy.left <= frame.x+frame.w+8;
+      if (copy.visible === visible) continue;
+      copy.visible = visible;
+      copy.node.setAttribute('display',visible?'inline':'none');
+    }
+    for (const marker of labels) if (marker.boundary) positionLogo(marker);
   }
 
   function adjustView(next, moving = false) {
@@ -729,16 +750,18 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const fixed = svgNode('g');
     labels = [];
     paintedZoom = undefined;
+    worldCopies = [];
     if (!isEurope && !isNA) {
       wrapWorldWidth = Math.abs(mapProject(180, 0)[0] - mapProject(-180, 0)[0]);
       const worldTileId = token + '-world-tile';
       const worldTile = svgNode('g', { id: worldTileId });
       worldTile.append(contextLayer, land, regionJoins, countryLines, crossBorderJoins, pointLayer, markers);
-      cameraLayer.append(
-        svgNode('use', { href: '#' + worldTileId, x: coordinates(-wrapWorldWidth), 'pointer-events': 'none', 'aria-hidden': 'true' }),
-        svgNode('use', { href: '#' + worldTileId, x: coordinates(wrapWorldWidth), 'pointer-events': 'none', 'aria-hidden': 'true' }),
-        worldTile,
-      );
+      for (const offset of [-wrapWorldWidth,wrapWorldWidth]) {
+        const node = svgNode('use', { href: '#' + worldTileId, x: coordinates(offset), 'pointer-events': 'none', 'aria-hidden': 'true' });
+        worldCopies.push({node,left:mapProject(-180,0)[0]+offset,right:mapProject(180,0)[0]+offset});
+        cameraLayer.append(node);
+      }
+      cameraLayer.append(worldTile);
     } else {
       wrapWorldWidth = 0;
       cameraLayer.append(contextLayer,land,regionJoins,countryLines,crossBorderJoins,pointLayer,markers);
@@ -834,6 +857,19 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         logoSize = fitSize(placement.radius);
         boundary = placement.boundary;
       }
+      // Use the same rectangular fit at overview and detail scales. The circle
+      // anchor remains available for text, custom offsets and very small islands.
+      if (adaptive && boundary && !settings.countryLabels && !selectionLabel &&
+          !settings.logoAbbreviations && !party.logoSettings?.x && !party.logoSettings?.y && localLogo(preferredLogo(party))) {
+        if (boundary.square === undefined) boundary.square = visibleLogoPlacement(boundary,boundary,1);
+        const square = boundary.square;
+        const side = square && square.width * 0.96 * Math.min(1,numberOr(settings.logoSize,24)/24);
+        if (side > logoSize) {
+          mx = square.x;
+          my = square.y;
+          logoSize = side;
+        }
+      }
       const marker = svgNode('g',{'pointer-events':'none','data-map-label':territory.id,
         'data-label-country':territory.country.id,transform:'translate('+mx+' '+my+')'});
       let abbreviationLabel, titleLabel;
@@ -883,7 +919,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         const alwaysVisible = Boolean(adaptive && logo && !abbreviation && !showTitle);
         if (alwaysVisible) marker.setAttribute('visibility','visible');
         const labelEntry = {x:mx,y:my,node:marker,key:alwaysVisible?null:territory.id,alwaysVisible,angle:0,fixed:isInset,scalable:adaptive,
-          extent:alwaysVisible && !isInset ? logoSize : 0,
+          halfW:logoHalf,halfH:logoHalf,
           logoScale:1,drawX:mx,drawY:my,drawAngle:0,
           boundary:!isInset && alwaysVisible ? boundary : null,width:logoSize,height:logoSize,
           sizeFactor:Math.min(1,numberOr(settings.logoSize,24)/24),
@@ -925,7 +961,10 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
             labelEntry.width = w;
             labelEntry.height = h;
             labelEntry.rotate = true;
-            if (!isInset) labelEntry.extent = Math.max(w, h);
+            const radians = oriented.angle * RAD;
+            const cos = Math.abs(Math.cos(radians)), sin = Math.abs(Math.sin(radians));
+            labelEntry.halfW = (w*cos+h*sin)/2;
+            labelEntry.halfH = (w*sin+h*cos)/2;
             positionLogo(labelEntry, true);
           }));
         }

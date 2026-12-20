@@ -257,7 +257,11 @@ try {
         const image = marker.querySelector('image');
         const observer = new MutationObserver(() => {});
         observer.observe(marker, {attributes:true});
-        map.setView({zoom:2});
+        map.setView({zoom:2,x:-map.svg.viewBox.baseVal.width/2});
+        if ([...map.svg.querySelectorAll('use')].some(copy => copy.getAttribute('display') !== 'none'))
+          throw new Error('Offscreen world copies should not paint');
+        map.setView({zoom:2,x:0});
+        if (!map.svg.querySelector('use[display="inline"]')) throw new Error('World copy missing after crossing the seam');
         const writes = observer.takeRecords().length;
         observer.disconnect();
         const rect = map.svg.getBoundingClientRect();
@@ -297,13 +301,22 @@ try {
       await settleLogoTreatments(map.svg);
       const marker=map.svg.querySelector('[data-map-label="DE"]');
       const image=marker.querySelector('image');
-      const initialWidth = image.getBoundingClientRect().width;
-      map.setView({zoom: 12});
-      const zoomRatio = image.getBoundingClientRect().width / initialWidth;
-      map.resetView();
+      const logoSpan = () => {
+        const matrix = image.getScreenCTM();
+        return image.getBBox().width * Math.hypot(matrix.a,matrix.b);
+      };
+      const initialWidth = logoSpan();
       const {e:cx,f:cy} = marker.transform.baseVal.consolidate().matrix;
       const frame = map.svg.viewBox.baseVal;
       const screen = map.svg.getBoundingClientRect();
+      let previousWidth = initialWidth;
+      for (const zoom of [2,3,4,5,6,8,10,12,14,16,20,24,32,48,64,96]) {
+        map.setView({zoom,x:frame.width/2-zoom*cx,y:frame.height/2-zoom*cy});
+        const width = logoSpan();
+        if (width < previousWidth-1) throw new Error('Centered logo shrank at '+zoom+'x from '+previousWidth+' to '+width);
+        previousWidth = width;
+      }
+      const zoomRatio = previousWidth / initialWidth;
       // Pan far enough to take the original anchor entirely offscreen while still inland.
       for (const dx of [0, frame.width*.65]) {
         map.setView({zoom:96,x:frame.width/2-96*cx+dx,y:frame.height/2-96*cy});
@@ -316,7 +329,7 @@ try {
         }
       }
       map.resetView();
-      const resetRatio = image.getBoundingClientRect().width / initialWidth;
+      const resetRatio = logoSpan() / initialWidth;
       const art=new DOMParser().parseFromString(decodeURIComponent(image.getAttribute('href').split(',').slice(1).join(',')),'image/svg+xml');
       const exported=await buildMapExport(map.svg,{format:'svg',width:3840,height:2160});
       const vector=await exported.text();
@@ -377,7 +390,7 @@ try {
     } finally {container.remove();}
   });
   assert.equal(logoRendering.backgrounds,0);
-  assert.ok(logoRendering.zoomRatio > 1 && logoRendering.zoomRatio < 12);
+  assert.ok(logoRendering.zoomRatio > 1);
   assert.equal(logoRendering.resetRatio, 1);
   assert.ok(logoRendering.field > logoRendering.plainField, 'SPAP retains an edge around its gold field');
   assert.ok(logoRendering.plainText > 0 && Math.abs(logoRendering.text / logoRendering.plainText - 1) < 0.05,
