@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-20 Map footer
+
+Restored the creator credit and GitHub and AGPL-3.0 links below the map. Help retains its copyright notice.
+
 ## 2026-12-20 Swedish Enhet logo
 
 Replaced the white flower on the map and in the party list with the emblem from the [registered 2026 artwork](https://data.val.se/assets/valtillfallen/val2026/partisymboler/189_Val%202026.png). Pinned all three Enhet records and retained the previous import evidence.

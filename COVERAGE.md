@@ -1,5 +1,9 @@
 # Party data coverage
 
+## 2026-12-20 Map footer
+
+Restoring the author and repository links leaves party coverage and outstanding data gaps unchanged.
+
 ## 2026-12-20 Swedish Enhet logo
 
 Sweden’s Enhet uses the [Election Authority](https://data.val.se/val2026/partier/anmalda) symbol for party 189. Reuse rights remain unverified.
