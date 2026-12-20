@@ -256,7 +256,42 @@
       {
         "id": "dz-baath",
         "status": "uncertain",
-        "mapSelectable": true
+        "mapSelectable": true,
+        "qid": "Q25302621",
+        "founded": "1988",
+        "aliases": [
+          "Arab Socialist Ba'ath Party of Algeria"
+        ],
+        "wikipedia": [
+          "https://en.wikipedia.org/wiki/Arab_Socialist_Ba'ath_Party_of_Algeria",
+          "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%A8%D8%B9%D8%AB_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A_%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1"
+        ],
+        "historicalEvents": [
+          "The list identifies this organization without a date for the restriction."
+        ],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+            "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+            "checkedAt": "2026-12-21"
+          },
+          {
+            "url": "https://en.wikipedia.org/w/index.php?oldid=1389012693",
+            "label": "Wikipedia contributors · Arab Socialist Ba'ath Party of Algeria (CC BY-SA 4.0)",
+            "checkedAt": "2026-12-21"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q25302621",
+            "label": "Wikidata · identifier (CC0)",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "restrictionHistory": {
+          "jurisdiction": "DZ",
+          "period": "undated",
+          "type": "Ban or restriction",
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+        }
       },
       {
         "id": "tn-baath",
@@ -293,23 +328,43 @@
         "englishName": "Arab Socialist Ba’ath Party – Egypt Region",
         "aliases": [
           "Egyptian Baath Party",
-          "Egypt Region"
+          "Egypt Region",
+          "Arab Socialist Ba'ath Party - Egypt Region"
         ],
         "transliteration": "Hizb al-Baath al-Arabi al-Ishtiraki – Misr",
         "qid": "Q56063002",
         "wikipedia": [
           "https://en.wikipedia.org/wiki/Arab_Socialist_Ba%27ath_Party_%E2%80%93_Egypt_Region",
-          "https://en.wikipedia.org/wiki/Ba'ath_Party_(Iraqi-dominated_faction)"
+          "https://en.wikipedia.org/wiki/Ba'ath_Party_(Iraqi-dominated_faction)",
+          "https://en.wikipedia.org/wiki/Arab_Socialist_Ba'ath_Party_-_Egypt_Region",
+          "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%A8%D8%B9%D8%AB_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A_%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D9%8A_(%D9%85%D8%B5%D8%B1)"
         ],
         "historicalEvents": [
-          "The Egyptian regional organization aligned with the Iraqi-led faction of the Arab Socialist Ba’ath Party."
+          "The Egyptian regional organization aligned with the Iraqi-led faction of the Arab Socialist Ba’ath Party.",
+          "The list identifies this organization without a date for the restriction."
         ],
         "sources": [
           {
             "label": "English Wikipedia (CC BY-SA 4.0) · Egypt branch",
             "url": "https://en.wikipedia.org/w/index.php?oldid=1389016303"
+          },
+          {
+            "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+            "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+            "checkedAt": "2026-12-21"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q56063002",
+            "label": "Wikidata · identifier (CC0)",
+            "checkedAt": "2026-12-21"
           }
-        ]
+        ],
+        "restrictionHistory": {
+          "jurisdiction": "EG",
+          "period": "undated",
+          "type": "Ban or restriction",
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+        }
       },
       {
         "id": "eh-iraqi-baath",
@@ -1163,7 +1218,35 @@
         "id": "gb-ht",
         "mapSelectable": true,
         "legalStatus": "Banned",
-        "coverageNote": "Mapped organizational presence. Prohibited in this jurisdiction."
+        "coverageNote": "Mapped organizational presence. Prohibited in this jurisdiction.",
+        "aliases": [
+          "Hizb ut-Tahrir Britain"
+        ],
+        "wikipedia": [
+          "https://en.wikipedia.org/wiki/Hizb_ut-Tahrir_Britain",
+          "https://en.wikipedia.org/wiki/Hizb_ut-Tahrir"
+        ],
+        "historicalEvents": [
+          "Ban or restriction in United Kingdom (2024)."
+        ],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+            "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+            "checkedAt": "2026-12-21"
+          },
+          {
+            "url": "https://en.wikipedia.org/w/index.php?oldid=1391703010",
+            "label": "Wikipedia contributors · Hizb ut-Tahrir Britain (CC BY-SA 4.0)",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "restrictionHistory": {
+          "jurisdiction": "GB",
+          "period": "2024",
+          "type": "Ban or restriction",
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+        }
       },
       {
         "id": "us-ht",

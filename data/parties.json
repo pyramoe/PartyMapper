@@ -18751,6 +18751,21 @@
         "label": "PES · party directory",
         "url": "https://pes.eu/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392100104",
+        "label": "Wikipedia contributors · Social Democratic Party of Germany (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q49768",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -18816,7 +18831,16 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "historicalEvents": [
+      "Former ban in Germany (1933). The Nazi-era prohibition ended in 1945."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "DE",
+      "period": "1933",
+      "type": "Former ban",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "de-ssw",
@@ -47063,6 +47087,21 @@
       {
         "url": "https://spartiates.gr/",
         "label": "Official website"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035560",
+        "label": "Wikipedia contributors · Spartans (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q119458066",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "sourceRecords": [
@@ -47074,7 +47113,8 @@
     "transliteration": "Spartiates",
     "position": "far-right",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Spartans_(Greek_political_party)"
+      "https://en.wikipedia.org/wiki/Spartans_(Greek_political_party)",
+      "https://el.wikipedia.org/wiki/%CE%A3%CF%80%CE%B1%CF%81%CF%84%CE%B9%CE%AC%CF%84%CE%B5%CF%82_(%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CF%8C_%CE%BA%CF%8C%CE%BC%CE%BC%CE%B1)"
     ],
     "internationalAffiliations": [],
     "formerNames": [],
@@ -47095,7 +47135,16 @@
         "url": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "historicalEvents": [
+      "Excluded from election in Greece (2024)."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "GR",
+      "period": "2024",
+      "type": "Excluded from election",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "epm-gr-sye",
@@ -61015,7 +61064,7 @@
     ],
     "europeanAffiliations": [],
     "website": "https://legionliberty.army/",
-    "status": "active",
+    "status": "banned",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
     "sources": [
@@ -61030,6 +61079,21 @@
       {
         "url": "https://legionliberty.army/",
         "label": "Official website"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389490347",
+        "label": "Wikipedia contributors · Freedom of Russia Legion (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q111507712",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "sourceRecords": [
@@ -61041,10 +61105,21 @@
     "transliteration": "Legion <<Svoboda Rossii>>",
     "position": "centre",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Freedom_of_Russia_Legion"
+      "https://en.wikipedia.org/wiki/Freedom_of_Russia_Legion",
+      "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD_%C2%AB%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B0_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8%C2%BB"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "previousStatus": "active",
+    "historicalEvents": [
+      "Ban or restriction in Russia (2023)."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "RU",
+      "period": "2023",
+      "type": "Ban or restriction",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "epm-ru-gp",
@@ -61151,6 +61226,21 @@
         "label": "Ban · 2021-06-09 · www.hrw.org",
         "url": "https://www.hrw.org/news/2021/04/19/russia-ban-sought-groups-linked-navalny",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034108",
+        "label": "Wikipedia contributors · Navalny Headquarters (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q111678059",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "sourceRecords": [
@@ -61162,7 +61252,8 @@
     "transliteration": "Shtaby Naval'nogo",
     "position": "centre",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Navalny_Headquarters"
+      "https://en.wikipedia.org/wiki/Navalny_Headquarters",
+      "https://ru.wikipedia.org/wiki/%D0%A8%D1%82%D0%B0%D0%B1%D1%8B_%D0%9D%D0%B0%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE"
     ],
     "secondaryColors": [
       "Red"
@@ -61178,7 +61269,16 @@
       ]
     },
     "preReviewStatus": "active",
-    "legalStatus": "Ban (2021)"
+    "legalStatus": "Ban (2021)",
+    "historicalEvents": [
+      "Ban or restriction in Russia (2021). The list groups Navalny Headquarters and the Anti-Corruption Foundation in the 2021 ruling."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "RU",
+      "period": "2021",
+      "type": "Ban or restriction",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "epm-ru-rvc",
@@ -61197,7 +61297,7 @@
     ],
     "europeanAffiliations": [],
     "website": "https://rusvolcorps.com/",
-    "status": "active",
+    "status": "banned",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
     "sources": [
@@ -61212,6 +61312,21 @@
       {
         "url": "https://rusvolcorps.com/",
         "label": "Official website"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378373182",
+        "label": "Wikipedia contributors · Russian Volunteer Corps (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q113993499",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "sourceRecords": [
@@ -61224,10 +61339,21 @@
     "transliteration": "Russkii dobrovol'cheskii korpus",
     "position": "far-right",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Russian_Volunteer_Corps"
+      "https://en.wikipedia.org/wiki/Russian_Volunteer_Corps",
+      "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%BE%D0%B1%D1%80%D0%BE%D0%B2%D0%BE%D0%BB%D1%8C%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "previousStatus": "active",
+    "historicalEvents": [
+      "Ban or restriction in Russia (2023)."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "RU",
+      "period": "2023",
+      "type": "Ban or restriction",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "epm-ru-yabloko",
@@ -102975,6 +103101,21 @@
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389015546",
+        "label": "Wikipedia contributors · Revival Party (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q7318528",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "qid": "Q7318528",
@@ -102985,7 +103126,9 @@
     "position": "right",
     "website": "http://rrm.md/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Revival_Party_(Moldova)"
+      "https://en.wikipedia.org/wiki/Revival_Party_(Moldova)",
+      "https://ro.wikipedia.org/wiki/Partidul_%E2%80%9ERena%C8%99tere%E2%80%9D_(Republica_Moldova)",
+      "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%C2%AB%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%C2%BB_(%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0)"
     ],
     "color": "#DA0712",
     "aliases": [
@@ -103014,7 +103157,16 @@
       }
     ],
     "founded": "2011-10-29",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "historicalEvents": [
+      "Excluded from election in Moldova (2025)."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "MD",
+      "period": "2025",
+      "type": "Excluded from election",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "md-together",
@@ -114335,6 +114487,21 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q2054628?oldid=2444176854",
         "retrievedAt": "2026-12-17T13:43:10.578Z"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391465393",
+        "label": "Wikipedia contributors · Reorganizing Movement of the Party of the Proletariat (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q2054628",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -114369,14 +114536,24 @@
       "Partido Comunista dos Trabalhadores Portugueses – Movimento Reorganizativo do Partido do Proletariado",
       "PCTP/MRPP",
       "PCTP",
-      "M.R.P.P."
+      "M.R.P.P.",
+      "Reorganizing Movement of the Party of the Proletariat"
     ],
     "aliasIds": [
       "epm-pt-pctp"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "historicalEvents": [
+      "Excluded from election in Portugal (1975)."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "PT",
+      "period": "1975",
+      "type": "Excluded from election",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "pt-pev",
@@ -145367,6 +145544,21 @@
         "label": "PA · participating party",
         "url": "https://progressive-alliance.info/network/parties-and-organisations/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391690074",
+        "label": "Wikipedia contributors · Republican People's Party (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q19079",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
@@ -145457,7 +145649,16 @@
       }
     ],
     "governmentRole": "opposition",
-    "notes": "Suspended associate member of the Party of European Socialists (PES, 2026); distinct from YENİ Parti."
+    "notes": "Suspended associate member of the Party of European Socialists (PES, 2026); distinct from YENİ Parti.",
+    "historicalEvents": [
+      "Former ban in Türkiye (1981). The party re-established itself in 1992."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "TR",
+      "period": "1981",
+      "type": "Former ban",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "country": "TR",
@@ -146604,6 +146805,21 @@
       {
         "label": "Wikidata (CC0) · Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q251077?oldid=2574282193"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388981051",
+        "label": "Wikipedia contributors · Nationalist Movement Party (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q251077",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "color": "#C83737",
@@ -146698,7 +146914,16 @@
         "url": "https://en.wikipedia.org/wiki/Nationalist_Movement_Party"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "historicalEvents": [
+      "Former ban in Türkiye (1981)."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "TR",
+      "period": "1981",
+      "type": "Former ban",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "tr-mlkp",
@@ -148116,7 +148341,7 @@
     "nativeName": "Комуністична партія України",
     "englishName": "Communist Party of Ukraine",
     "abbreviation": "KPU",
-    "status": "active",
+    "status": "banned",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
@@ -148132,6 +148357,21 @@
         "label": "UCP-CPSU · listed member party, independent of domestic legal status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389001160",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391466372",
+        "label": "Wikipedia contributors · Communist Party of Ukraine (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1122797",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "transliteration": "Komunistychna partiia Ukrainy",
@@ -148149,13 +148389,25 @@
     ],
     "website": "https://web.archive.org/web/20220104153250/https://kpu.ua/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Ukraine"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Ukraine",
+      "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B",
+      "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D1%83%D0%BD%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8_(1993%E2%80%942022)"
     ],
     "color": "#B70100",
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "1993-06-19"
+    "founded": "1993-06-19",
+    "previousStatus": "active",
+    "historicalEvents": [
+      "Ban or restriction in Ukraine (2015 and 2022). Court decisions in 2015 and 2022 restricted this post-Soviet party."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "UA",
+      "period": "2015 and 2022",
+      "type": "Ban or restriction",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "ua-nf",
@@ -166215,6 +166467,16 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q6097092?oldid=2319785024"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q6097092",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "status": "active",
@@ -166222,7 +166484,17 @@
     "quality": "curated",
     "qid": "Q6097092",
     "colorSource": "Wikipedia · Socialist Workers' Party of Turkey",
-    "position": "far-left"
+    "position": "far-left",
+    "aliases": [],
+    "historicalEvents": [
+      "Former ban in Türkiye (1981). Former members re-established the party in 1993."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "TR",
+      "period": "1981",
+      "type": "Former ban",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "tr-true-path-party",

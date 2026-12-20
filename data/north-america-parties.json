@@ -684,11 +684,31 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_USA"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391087164",
+        "label": "Wikipedia contributors · Communist Party USA (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [],
+    "historicalEvents": [
+      "Ban or restriction in United States (1954). The list cites the 1954 Communist Control Act. The party continued to organize."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "US",
+      "period": "1954",
+      "type": "Ban or restriction",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "us-spusa",

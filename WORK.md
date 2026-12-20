@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-21 Banned-party list since 2000
+
+Reviewed [Wikipedia revision 1391829092](https://en.wikipedia.org/w/index.php?oldid=1391829092) and linked articles. The [row index](docs/banned-parties.md) records inclusion and outstanding continuity questions. Added 76 organizations and enriched 74 existing profiles, including Japan as context only. Added 44 election results from party articles. Source dates, historical restrictions and verified current activity are separate fields. The Ban history chip now includes the historical list alongside the earlier restriction survey.
+
+Preserved the two Victory identities in Moldova and the distinct Turkish Democrat Party relaunched in 1992. Kept the Bhutan Tiger Force ID as an alias so the armed wing no longer overwrites the party name. Historical organizations remain manually selectable. No change to geography, local overrides or saved selections.
+
+The directory regression test checks all 150 records after alias, coalition and roster resolution. Browser coverage includes two Thai dissolutions from 2007 and 2008. Windows checkout changed the bytes of hashed SVGs during verification. Disabled line-ending conversion for indexed SVG artwork and restored the eight pre-existing files whose original bytes differed from Git's normalized copies. See [coverage](COVERAGE.md#banned-political-parties) for incomplete metadata, regional mapping and artwork rights.
+
+Reconciled the 63 new European profiles with the European directory, adding organization types and sourced headquarters where available.
+
 ## 2026-12-21 European profile enrichment
 
 Added [European profile data](data/europe-profiles.json) for all 2,770 European picker records. Reconciled incorrect entity links and removed unrelated sites and articles, including a Yerevan district linked to the Basel LDP, a television series linked to Fjala, and a 1917 namesake linked to Moldova’s modern PNM. Kept regional scope, selection IDs, activity evidence and user overrides intact.

@@ -1,5 +1,15 @@
 # Party data coverage
 
+## Banned political parties
+
+The [21 December 2026 review](docs/banned-parties.md) maps 148 qualifying entries to 149 selectable records because one entry names two organizations. An additional record covers the proposed ban in Japan. The index also identifies 77 earlier entries for which continuation into 2000 was not established. The review includes named movements and alliances and distinguishes electoral exclusions, dissolved parties and lifted bans. Latvia's underground continuity is particularly uncertain.
+
+Of the 150 records across 37 territories, 140 have a Wikidata ID, 144 have a founding or registration date, 145 have ideology tags, 125 have a political position, 97 have a website, 45 have founder details and 40 have election results. All have Wikipedia links and 120 link to multiple language editions. Ten rely on related articles. Some short labels and colors are display choices. Websites, mandates, present-day activity and current legal status were not universally verified.
+
+All 150 have offline artwork. Of 76 new records, 58 use published images including historical flags or emblems and 18 use unofficial PartyMapper wordmarks. Four earlier records also use PartyMapper artwork. Original wordmark layouts are [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The [index](data/logo-index.json) identifies 23 new images with Wikipedia-specific non-free rationales. Those rationales do not grant general reuse rights. Ten existing EuropePartyMap images have unconfirmed terms. More work is needed to verify rights and find missing party marks.
+
+No countries were added. Russia and Ukraine still have country-level selection only. Regional associations such as Bashkortostan, Donetsk and Kherson are documented in the relevant profiles. Existing Basque and Navarre selection limits remain in place.
+
 ## European profiles on 21 December 2026
 
 The [offline profile additions](data/europe-profiles.json) cover 2,770 picker records, including Åland, the Faroe Islands, Transnistria, coalition additions and historical organizations. Of these, 2,262 include a revisioned Wikidata reference. The other 508 use catalog evidence, editorial classifications, translations, cross-border links or additional sources. For 601 records the only field added by the profile file is a category. Categories describe the catalog entry and do not establish legal registration. Search translations are editorial aids.

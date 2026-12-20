@@ -8717,7 +8717,8 @@
       "colorSource": "Wikipedia infobox",
       "qid": "Q126597325",
       "aliases": [
-        "Victory (political bloc)"
+        "Victory (political bloc)",
+        "Victory (bloc)"
       ],
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Victory_(political_bloc)",
@@ -8741,8 +8742,27 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q126597325?oldid=2553471718"
+        },
+        {
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+          "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+          "checkedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q126597325",
+          "label": "Wikidata · identifier (CC0)",
+          "checkedAt": "2026-12-21"
         }
-      ]
+      ],
+      "historicalEvents": [
+        "Campaign and election restrictions in Moldova (2024 and 2025). The list records restrictions on campaigning in 2024 and participation in 2025. The bloc and the member party named Victory are distinct."
+      ],
+      "restrictionHistory": {
+        "jurisdiction": "MD",
+        "period": "2024 and 2025",
+        "type": "Campaign and election restrictions",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+      }
     },
     "md-sor-party": {
       "listed": [
@@ -8796,6 +8816,16 @@
           "url": "https://www.justice.gov.md/ro/content/comisia-de-lichidare-partidului-politic-sor-fost-constituita",
           "label": "Ministry of Justice · liquidation commission",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+          "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+          "checkedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q3624010",
+          "label": "Wikidata · identifier (CC0)",
+          "checkedAt": "2026-12-21"
         }
       ],
       "previousStatus": "dissolved",
@@ -8811,7 +8841,8 @@
         "Ravnopravie"
       ],
       "historicalEvents": [
-        "Moldova’s Constitutional Court declared Ilan Șor’s party unconstitutional."
+        "Moldova’s Constitutional Court declared Ilan Șor’s party unconstitutional.",
+        "Ban or restriction in Moldova (2023)."
       ],
       "formerWebsite": "https://partidulsor.com/",
       "website": "https://partidulsor.com/",
@@ -8830,7 +8861,13 @@
           "seats": 6,
           "source": "https://en.wikipedia.org/wiki/%C8%98or_Party"
         }
-      ]
+      ],
+      "restrictionHistory": {
+        "jurisdiction": "MD",
+        "period": "2023",
+        "type": "Ban or restriction",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+      }
     },
     "md-revival": {
       "listed": [

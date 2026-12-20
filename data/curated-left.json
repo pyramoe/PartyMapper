@@ -3718,6 +3718,16 @@
         "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391921352",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q192406",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "quality": "verified",
@@ -3741,8 +3751,15 @@
     "governmentRole": "opposition",
     "notes": "The Socialist Labour Party of Greece adopted the KKE name in 1924.",
     "historicalEvents": [
-      "International Communist Seminar (ICS) · participant"
-    ]
+      "International Communist Seminar (ICS) · participant",
+      "Former ban in Greece (1936). Legalization followed in 1974."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "GR",
+      "period": "1936",
+      "type": "Former ban",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "ie-workers-party",
@@ -6859,7 +6876,9 @@
     "formerNames": [],
     "website": "https://kom-pol.org/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Poland_(2002)"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Poland_(2002)",
+      "https://en.wikipedia.org/wiki/Polish_Communist_Party_(2002)",
+      "https://pl.wikipedia.org/wiki/Komunistyczna_Partia_Polski_(2002)"
     ],
     "color": "#E20001",
     "secondaryColors": [],
@@ -6894,10 +6913,34 @@
       {
         "url": "https://kom-pol.org/",
         "label": "Official website"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391464658",
+        "label": "Wikipedia contributors · Polish Communist Party (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q2080724",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "quality": "verified",
-    "relationships": []
+    "relationships": [],
+    "historicalEvents": [
+      "Former ban in Poland (2025). The article reports a ban in December 2025 and reinstatement on 17 April 2026."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "PL",
+      "period": "2025",
+      "type": "Former ban",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "rs-partija-rada",
@@ -7667,6 +7710,16 @@
         "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392387784",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391829092",
+        "label": "Wikipedia contributors · List of banned political parties (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q769829",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "quality": "verified",
@@ -7700,8 +7753,15 @@
     ],
     "notes": "The party grew out of the Portuguese trade union movement and held its founding meeting in Lisbon in 1921.",
     "historicalEvents": [
-      "International Communist Seminar (ICS) · participant"
-    ]
+      "International Communist Seminar (ICS) · participant",
+      "Former ban in Portugal (1926). The party was legalized after the 1974 revolution."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "PT",
+      "period": "1926",
+      "type": "Former ban",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
+    }
   },
   {
     "id": "hu-munkaspart",

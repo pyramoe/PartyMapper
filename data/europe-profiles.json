@@ -6133,6 +6133,17 @@
       "organizationType": "political party"
     }
   },
+  "cz-workers-party": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Workers'_Party_(Czech_Republic)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "cz-z": {
     "item": "Q631218",
     "revision": 2553402191,
@@ -8001,6 +8012,17 @@
     "fields": {
       "organizationType": "political party"
     }
+  },
+  "ee-communist-party-of-estonia": {
+    "fields": {
+      "organizationType": "communist party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Estonia_(CPSU)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ee-e200": {
     "item": "Q56249403",
@@ -21932,6 +21954,17 @@
       ]
     }
   },
+  "ge-centrists": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/2016_Georgian_parliamentary_election",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ge-change-georgia": {
     "fields": {
       "organizationType": "political movement"
@@ -21956,6 +21989,17 @@
         "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B0%D0%BB%D0%B8%D1%86%D0%B8%D1%8F_%D0%B7%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D1%8B"
       ]
     }
+  },
+  "ge-conservative-movement": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Conservative_Movement_(Georgia)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ge-conservative-party-of-georgia": {
     "item": "Q3646446",
@@ -22105,6 +22149,17 @@
         "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D1%83%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BC%D0%B5%D1%87%D1%82%D0%B0"
       ]
     }
+  },
+  "ge-georgian-idea": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Georgian_Idea",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ge-georgian-march": {
     "item": "Q55394462",
@@ -22792,6 +22847,20 @@
       "organizationType": "political party"
     }
   },
+  "gr-golden-dawn": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Athens (formerly)"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Golden_Dawn_(Greece)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "gr-greek-hunters-fishermen-party": {
     "item": "Q7141083",
     "revision": 2507381130,
@@ -22937,6 +23006,34 @@
         "https://el.wikipedia.org/wiki/%CE%9D%CE%AD%CE%B1_%CE%91%CF%81%CE%B9%CF%83%CF%84%CE%B5%CF%81%CE%AC_(%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1)"
       ]
     }
+  },
+  "gr-national-party-greeks": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Athens"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Party_–_Greeks",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "gr-national-popular-consciousness": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Athens"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Popular_Consciousness",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "gr-national-unity-association": {
     "item": "Q6979197",
@@ -26901,6 +26998,20 @@
       "position": "centre-right"
     }
   },
+  "lt-communist-party-of-lithuania": {
+    "fields": {
+      "organizationType": "communist party",
+      "headquarters": [
+        "Vilnius"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Lithuania",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "lt-dp": {
     "item": "Q1142007",
     "revision": 2575581370,
@@ -27578,6 +27689,20 @@
       ]
     }
   },
+  "lv-communist-party-of-latvia": {
+    "fields": {
+      "organizationType": "communist party",
+      "headquarters": [
+        "Riga"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Latvia",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "lv-cp": {
     "item": "Q65297684",
     "revision": 2553365786,
@@ -27980,6 +28105,20 @@
       ]
     }
   },
+  "md-agrarian-party-of-moldova": {
+    "fields": {
+      "organizationType": "agrarian party",
+      "headquarters": [
+        "Chișinău"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Agrarian_Party_of_Moldova",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "md-alianta-moldovenii": {
     "fields": {
       "englishName": "Moldovans Alliance"
@@ -28024,6 +28163,17 @@
       ]
     }
   },
+  "md-chance-political-party": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Chance_Political_Party",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "md-christian-democratic-people-s-party": {
     "item": "Q1811403",
     "revision": 2560137445,
@@ -28055,6 +28205,17 @@
     "fields": {
       "englishName": "Coalition for Unity and Welfare"
     }
+  },
+  "md-fasm": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Victory_(political_bloc)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "md-loc": {
     "item": "Q135988813",
@@ -28634,6 +28795,17 @@
         "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F_%D1%81%D0%B8%D0%BB%D0%B0_(%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0)"
       ]
     }
+  },
+  "md-victorie-party": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Victory_(political_bloc)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "md-victory": {
     "item": "Q126597325",
@@ -31502,6 +31674,17 @@
       ]
     }
   },
+  "pt-christian-democratic-party": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_(Portugal)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "pt-coletivo-ruptura": {
     "fields": {
       "organizationType": "political collective"
@@ -33472,6 +33655,17 @@
       ]
     }
   },
+  "ru-adat-peoples-movement": {
+    "fields": {
+      "organizationType": "political movement"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Adat_People's_Movement",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ru-all-russia-people-s-front": {
     "item": "Q730786",
     "revision": 2542729212,
@@ -33495,6 +33689,45 @@
       ]
     }
   },
+  "ru-all-tatar-public-center": {
+    "fields": {
+      "organizationType": "political association",
+      "headquarters": [
+        "Kazan"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/All-Tatar_Public_Center",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ru-artpodgotovka": {
+    "fields": {
+      "organizationType": "political movement",
+      "headquarters": [
+        "Saratov (2013–2016)"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Artpodgotovka",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ru-bashkort": {
+    "fields": {
+      "organizationType": "regional political organization"
+    },
+    "sources": [
+      {
+        "url": "https://ru.wikipedia.org/wiki/Башкирская_общественная_организация_«Башкорт»",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ru-civilian-power": {
     "item": "Q1021156",
     "revision": 2501001227,
@@ -33516,6 +33749,17 @@
         "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B8%D0%BB%D0%B0"
       ]
     }
+  },
+  "ru-course-of-truth-and-unity": {
+    "fields": {
+      "organizationType": "political movement"
+    },
+    "sources": [
+      {
+        "url": "https://ru.wikipedia.org/wiki/Концептуальная_партия_«Единение»",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ru-cprf": {
     "item": "Q192187",
@@ -33580,6 +33824,17 @@
       "organizationType": "political organization"
     }
   },
+  "ru-dpni": {
+    "fields": {
+      "organizationType": "political movement"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Movement_Against_Illegal_Immigration",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ru-dr-nazbols": {
     "item": "Q2070568",
     "revision": 2584001701,
@@ -33601,6 +33856,28 @@
         "Другая Россия"
       ]
     }
+  },
+  "ru-ethnic-national-union": {
+    "fields": {
+      "organizationType": "political movement"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ethnic_National_Union",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ru-fbk": {
+    "fields": {
+      "organizationType": "anti-corruption foundation"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Anti-Corruption_Foundation",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ru-for-a-new-socialism": {
     "item": "Q86674552",
@@ -33788,10 +34065,38 @@
       ]
     }
   },
+  "ru-male-state": {
+    "fields": {
+      "organizationType": "political movement",
+      "headquarters": [
+        "Moscow"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Male_State",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ru-marxist-leninist-platform": {
     "fields": {
       "organizationType": "political platform"
     }
+  },
+  "ru-minin-and-pozharskys-peoples-militia": {
+    "fields": {
+      "organizationType": "political movement",
+      "headquarters": [
+        "Moscow"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/People's_Militia_named_after_Minin_and_Pozharsky",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ru-movement-in-support-of-the-army": {
     "item": "Q4155729",
@@ -33809,6 +34114,56 @@
         "Движение в поддержку армии, оборонной промышленности и военной науки"
       ]
     }
+  },
+  "ru-nation-and-freedom-committee": {
+    "fields": {
+      "organizationType": "political movement",
+      "headquarters": [
+        "Moscow"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Nation_and_Freedom_Committee",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ru-national-bolshevik-party": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Moscow"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Bolshevik_Party",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ru-national-socialist-society": {
+    "fields": {
+      "organizationType": "political movement"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Socialist_Society",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ru-northern-brotherhood": {
+    "fields": {
+      "organizationType": "political movement"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Northern_Brotherhood",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ru-np": {
     "item": "Q98842815",
@@ -33828,6 +34183,17 @@
         "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D1%8B%D0%B5_%D0%BB%D1%8E%D0%B4%D0%B8_(%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F)"
       ]
     }
+  },
+  "ru-nsrpr": {
+    "fields": {
+      "organizationType": "regional political organization"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Russia",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ru-nts": {
     "item": "Q523678",
@@ -33849,6 +34215,20 @@
         "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE-%D1%82%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9_%D1%81%D0%BE%D1%8E%D0%B7_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D1%85_%D1%81%D0%BE%D0%BB%D0%B8%D0%B4%D0%B0%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2"
       ]
     }
+  },
+  "ru-oirat-kalmyk-peoples-congress": {
+    "fields": {
+      "organizationType": "political association",
+      "headquarters": [
+        "New York City"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Oirat-Kalmyk_People's_Congress",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ru-oki": {
     "fields": {
@@ -33887,6 +34267,34 @@
         "РПР"
       ]
     }
+  },
+  "ru-peoples-self-defense": {
+    "fields": {
+      "organizationType": "anarchist organization",
+      "headquarters": [
+        "Moscow"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/People's_Self-Defense_(Russia)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ru-peoples-will-army": {
+    "fields": {
+      "organizationType": "political movement",
+      "headquarters": [
+        "Moscow"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/People's_Will_Army",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ru-pirate": {
     "item": "Q1069440",
@@ -34119,6 +34527,56 @@
       ]
     }
   },
+  "ru-russian-all-national-union": {
+    "fields": {
+      "organizationType": "political movement",
+      "headquarters": [
+        "Moscow"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Russian_All-National_Union",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ru-russian-national-unity": {
+    "fields": {
+      "organizationType": "political movement",
+      "headquarters": [
+        "Moscow"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Russian_National_Unity",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ru-russians": {
+    "fields": {
+      "organizationType": "political movement"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Russians_(organization)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ru-slavic-union": {
+    "fields": {
+      "organizationType": "political movement"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Slavic_Union_(Russia)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ru-socialist-alternative": {
     "fields": {
       "organizationType": "political current"
@@ -34229,10 +34687,35 @@
       "organizationType": "political movement"
     }
   },
+  "ru-vesna": {
+    "fields": {
+      "organizationType": "youth organization",
+      "headquarters": [
+        "Saint Petersburg"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Vesna_(Russia)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ru-vkpb": {
     "fields": {
       "organizationType": "political party"
     }
+  },
+  "ru-volya": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://ru.wikipedia.org/wiki/Лада-Русь,_Светлана_Михайловна",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ru-za": {
     "item": "Q97210374",
@@ -35912,6 +36395,17 @@
       ]
     }
   },
+  "tr-dp-1992": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://tr.wikipedia.org/wiki/Demokrat_Parti_(1992)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "tr-dsip": {
     "item": "Q13573560",
     "revision": 2434299582,
@@ -36725,6 +37219,34 @@
       ]
     }
   },
+  "ua-derzhava": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Kyiv"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Derzhava_(Ukrainian_party)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ua-donetsk-republic": {
+    "fields": {
+      "organizationType": "political movement",
+      "headquarters": [
+        "Donetsk"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Donetsk_Republic_(movement)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ua-epu": {
     "item": "Q2617120",
     "revision": 2553399799,
@@ -36740,6 +37262,42 @@
         "https://uk.wikipedia.org/wiki/%D0%84%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8"
       ]
     }
+  },
+  "ua-eurasian-youth-union": {
+    "fields": {
+      "organizationType": "youth organization",
+      "headquarters": [
+        "Moscow"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Eurasian_Youth_Union",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ua-great-ukraine": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://uk.wikipedia.org/wiki/Політична_партія_«Велика_Україна»",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ua-happy-ukraine": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://uk.wikipedia.org/wiki/Щаслива_Україна",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ua-holos": {
     "item": "Q63869413",
@@ -36810,6 +37368,42 @@
       "organizationType": "political party"
     }
   },
+  "ua-justice-and-development": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Ukraine",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ua-kpdnr": {
+    "fields": {
+      "organizationType": "communist party",
+      "headquarters": [
+        "Donetsk"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_the_Donetsk_People's_Republic",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ua-kprs": {
+    "fields": {
+      "organizationType": "communist party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Workers_and_Peasants",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ua-kpu": {
     "item": "Q1122797",
     "revision": 2555590994,
@@ -36832,6 +37426,17 @@
         "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D1%83%D0%BD%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8_(1993%E2%80%942022)"
       ]
     }
+  },
+  "ua-kpu-renewed": {
+    "fields": {
+      "organizationType": "communist party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Ukraine_(renewed)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ua-ksrr": {
     "fields": {
@@ -36861,6 +37466,17 @@
       ]
     }
   },
+  "ua-left-opposition": {
+    "fields": {
+      "organizationType": "political coalition"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Left_Opposition_(Ukraine)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ua-liberal-democratic-party-of-ukraine": {
     "item": "Q4260831",
     "revision": 2553399387,
@@ -36884,6 +37500,34 @@
       ]
     }
   },
+  "ua-nashi": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Kharkiv"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Nashi_(political_party)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ua-new-russia-party": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Donetsk"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/New_Russia_Party",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ua-nf": {
     "item": "Q18015490",
     "revision": 2553399933,
@@ -36896,6 +37540,31 @@
         "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9_%D1%84%D1%80%D0%BE%D0%BD%D1%82_(%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0)"
       ]
     }
+  },
+  "ua-one-rus": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/One_Rus",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ua-opposition-bloc-2019": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Kyiv"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Opposition_Bloc_(2019)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ua-opzzh": {
     "item": "Q4127627",
@@ -36930,6 +37599,20 @@
         "Організація українських нацiоналiстiв"
       ]
     }
+  },
+  "ua-our-land": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Kyiv"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Our_Land_(Ukraine)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ua-our-ukraine": {
     "item": "Q2299546",
@@ -36982,6 +37665,20 @@
         "Партія промисловців та підприємців"
       ]
     }
+  },
+  "ua-party-of-shariy": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Kharkiv"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Party_of_Shariy",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ua-peasant-party-of-ukraine": {
     "item": "Q4415027",
@@ -37116,6 +37813,42 @@
       ]
     }
   },
+  "ua-rpu-ml": {
+    "fields": {
+      "organizationType": "communist party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Workers_Party_of_Ukraine_(Marxist–Leninist)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ua-russian-bloc": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Russian_Bloc_(party)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ua-russian-unity": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Simferopol"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Russian_Unity",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ua-sku": {
     "item": "Q12154891",
     "revision": 2553399397,
@@ -37188,6 +37921,28 @@
         "count": 405000
       }
     }
+  },
+  "ua-socialist-party-of-ukraine": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Socialist_Party_of_Ukraine",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
+  "ua-socialists": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Socialists_(Ukraine)",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ua-sotsialnyi-rukh": {
     "item": "Q113482141",
@@ -37298,6 +38053,20 @@
       ]
     }
   },
+  "ua-union-of-left-forces": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Kyiv"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Union_of_Left_Forces",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
+      }
+    ]
+  },
   "ua-union-party": {
     "item": "Q4430448",
     "revision": 2553399487,
@@ -37348,6 +38117,20 @@
       {
         "url": "https://ialp.net/ialp-members/",
         "label": "IALP · directory for comparison, affiliation unconfirmed"
+      }
+    ]
+  },
+  "ua-volodymyr-saldo-bloc": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Kherson"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Volodymyr_Saldo_Bloc",
+        "label": "Wikipedia contributors · organizational context (CC BY-SA 4.0)"
       }
     ]
   },

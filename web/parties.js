@@ -153,6 +153,13 @@ export function searchParty(party, query, regionNames = {}) {
 
 const selectableStatuses = new Set(['active', 'banned', 'exiled', 'banned/exiled', 'underground']);
 
+// The historical list includes lifted bans and electoral exclusions, as well
+// as a proposal in Japan that did not result in a ban on the party.
+export function hasBanHistory(party) {
+  const history = party.restrictionHistory;
+  return Boolean(party.restriction || (history && history.type !== "Proposed ban"));
+}
+
 export function partyCanBeSelected(party) {
   return !party.catalogOnly && !isArchived(party) && (selectableStatuses.has(party.status) || party.mapSelectable === true || party.manualSelectable === true);
 }
@@ -513,6 +520,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     : array(party.wikipedia).map((item) => {
       const url = item?.url ?? item;
       const language = String(url).match(/^https?:\/\/([a-z\d-]+)\.wikipedia\.org\//i)?.[1];
+      if (url === party.wikipediaContext) return sourceLink(url, "Related article (" + language + ")");
       return sourceLink(url, item?.label ?? (language ? "Wikipedia (" + language + ")" : "Wikipedia"));
     });
   if (!wiki.length) {
@@ -979,7 +987,7 @@ export function createPartyPanel(root, actions) {
     if (!searchParty(party, filters.query, state.regionNames)) return false;
     if (filters.jointLists && !party.coalition?.jointList) return false;
     if (filters.left && !isCommunistOrSocialist(party)) return false;
-    if (filters.restrictions && !party.restriction) return false;
+    if (filters.restrictions && !hasBanHistory(party)) return false;
     if (filters.defunct && (!defunctStatuses.includes(party.status) || isArchived(party))) return false;
     if (filters.ppdb && !party.ppdb) return false;
     if (filters.favorites && !state.favorites.includes(party.id)) return false;
@@ -1268,7 +1276,7 @@ export function createPartyPanel(root, actions) {
       if (hasOpp) makeRole("opp", "Opp");
     }
     return el("div", { className: "pm-party-chips" }, ...scopeButtons, ...roleButtons,
-      (filters.restrictions || eligible.some(party => party.restriction)) && chip("restrictions", "Ban history"),
+      (filters.restrictions || eligible.some(hasBanHistory)) && chip("restrictions", "Ban history"),
       (databaseOpen || eligible.some(party => defunctStatuses.includes(party.status))) && chip("defunct", "Defunct"),
       (filters.jointLists || eligible.some(party => party.coalition?.jointList)) && chip("jointLists", "Joint election lists"),
       databaseOpen && chip("ppdb", "PPDB"),

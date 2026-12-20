@@ -523,6 +523,8 @@ try {
   assert.ok(await query('[data-party-choice="th-trt"]'));
   await button('Defunct');
   await button('Ban history');
+  assert.ok(await query('[data-party-choice="th-pandin-thai"]'));
+  assert.ok(await query('[data-party-choice="th-neutral-democratic-party"]'));
   assert.ok(await query('[data-party-choice="th-mfp"]'));
   assert.ok(!await query('[data-party-choice="th-pple"]'));
   await click('[data-party-detail="th-mfp"]');
