@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-20 Historical party review
+
+Added or enriched [100 historical organizations](docs/historical-organizations.md). Preserved existing IDs and separated namesakes in Nepal, Thailand, Kenya and Peru. Kept the Hungarian Democratic Forum and JESZ distinct and linked the Spanish and French records for Batasuna. Reconciled 13 PPDB profiles with selectable records. Added 40 historical election results across the listed organizations and JESZ.
+
+Added a Defunct filter and visible status tags to the picker and database. Historical records remain available for manual maps. The [Syrian transitional cabinet](https://www.euaa.europa.eu/country-guidance-syria-2026/1-recent-developments-syria/) now represents the executive in government and largest-party fills. HTS and both Syrian Ba’ath entries remain selectable for historical maps. Other countries’ branches retain their existing footprints. Geography and saved selections were left intact.
+
+Refreshed catalog coverage and checked identities, sources, regional eligibility, artwork hashes, filtering and export. All 131 tests and the offline browser workflow passed. [Coverage notes](COVERAGE.md#historical-organizations-reviewed-on-20-december-2026) describe the five unofficial wordmarks, website and licensing limits, and dates with qualified evidence.
+
 ## 2026-12-20 Egyptian party profiles
 
 Reviewed all 105 domestic profiles and the Egyptian Ba’ath branch. Added Arabic transliterations, names, historical context and source references. Corrected the 2011 Socialist Party identity and the Workers and Peasants Party link. Added the People Party and Ba’ath branch identifiers.

@@ -439,6 +439,11 @@ try {
   }
 
   await click('#map-canvas [data-territory="TH"]');
+  await button('Defunct');
+  assert.ok(await query('[data-party-choice="th-ppp-1998"]'));
+  assert.ok(!await query('[data-party-choice="th-ppp"]'));
+  assert.ok(await query('[data-party-choice="th-trt"]'));
+  await button('Defunct');
   await button('Ban history');
   assert.ok(await query('[data-party-choice="th-mfp"]'));
   assert.ok(!await query('[data-party-choice="th-pple"]'));
@@ -583,7 +588,7 @@ try {
   await change('#autofill-affiliation', 'Ba’ath Party (Syrian-dominated faction) · listed footprint');
   await click('#autofill-affiliation-apply');
   const syrianBaath = current(await persisted(saved => current(saved).selections.EH === 'eh-syrian-baath'));
-  assert.equal(syrianBaath.selections.SY, 'sy-syrian-baath');
+  assert.equal(syrianBaath.selections.SY, undefined);
   assert.equal(syrianBaath.selections.JO, 'jo-abpp');
   assert.equal(syrianBaath.selections.EG, undefined);
   await click('#undo');
@@ -600,7 +605,7 @@ try {
     await click('#open-autofill');
     await click('#autofill-' + mode);
     const filled = current(await persisted(saved => current(saved).selections.US));
-    assert.equal(filled.selections.SY, 'sy-hts', mode);
+    assert.equal(filled.selections.SY, 'sy-transitional-government', mode);
     assert.equal(filled.selections.SA, 'sa-house-of-saud', mode);
     if (mode === 'main-gov') {
       assert.equal(filled.selections.LB, 'lb-lf');
@@ -612,6 +617,12 @@ try {
     const gaps = visibleTerritories(geo, filled).filter(unit => !unit.hideMarker && !unit.partyId);
     assert.deepEqual(gaps.map(unit => unit.id), [], mode);
     if (mode === 'main-gov') {
+      assert.ok(await query('[data-map-label="SY"] image[data-upright="arms"]'));
+      // Check the historical flag's custom framing only after a manual selection.
+      await click('#map-canvas [data-territory="SY"]');
+      await button('Defunct');
+      await click('[data-party-choice="sy-hts"]');
+      await persisted(saved => current(saved).selections.SY === 'sy-hts');
       const result = await run(async () => {
         const { buildMapExport } = await import('/web/export.js');
         const svg = document.querySelector('#map-canvas svg');
@@ -644,6 +655,8 @@ try {
         };
       });
       assert.deepEqual(result, { embedded:true, upright:true, fitted:true, tokelau:true, arms:true, jordan:true, guineaBissau:true });
+      await click('#undo');
+      await persisted(saved => current(saved).selections.SY === 'sy-transitional-government');
     }
     await click('#undo');
   }

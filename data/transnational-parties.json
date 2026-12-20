@@ -431,8 +431,22 @@
       {
         "id": "sy-syrian-baath",
         "country": "SY",
-        "mapSelectable": true,
-        "coverageNote": "Wikipedia lists this faction in Syria. The former ruling party in Syria was dissolved in January 2025. This record represents the listed faction footprint."
+        "coverageNote": "The Syrian authorities dissolved the ruling branch on 29 January 2025. The Syrian-led faction dates to the 1966 party split.",
+        "status": "defunct",
+        "manualSelectable": true,
+        "autofillMapCoverage": false,
+        "dissolved": "2025-01-29",
+        "qid": "Q797513",
+        "aliases": [
+          "Arab Socialist Ba'ath Party (Syrian-led faction)"
+        ],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Ba%27ath_Party_(Syrian-dominated_faction)",
+            "label": "Wikipedia · Syrian branch history (CC BY-SA 4.0)",
+            "checkedAt": "2026-12-20"
+          }
+        ]
       },
       {
         "id": "tn-syrian-baath",

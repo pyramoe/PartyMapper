@@ -68,7 +68,7 @@ test('bundled transnational entries resolve to the intended selectable ballot an
     for (const member of group.members) {
       const id = typeof member === 'string' ? member : member.id;
       const party = lookup(id);
-      if (group.transnationalScope === 'Historical footprint') assert.equal(party.status, 'defunct', id);
+      if (group.transnationalScope === 'Historical footprint' || id === 'sy-syrian-baath') assert.equal(party.status, 'defunct', id);
       else assert.notEqual(party.status, 'defunct', id);
       assert.equal(transnationalPartyKey(party), key, id);
       assert.equal(party.color, group.color, id);
@@ -140,7 +140,9 @@ test('the Wikipedia country and area list is selectable for each covered organiz
       assert.ok(branches.some(party => partyIsAvailable(party, territories.get(area))), `${ids} in ${area}`);
     }
     if (ids.startsWith('baath-')) {
-      assert.ok(branches.every(party => party.autofillMapCoverage));
+      for (const party of branches) {
+        assert.equal(party.autofillMapCoverage, party.id !== 'sy-syrian-baath', party.id);
+      }
       assert.deepEqual(branches.map(party => party.country).sort(), areas.split(' ').sort(), ids);
     }
   }

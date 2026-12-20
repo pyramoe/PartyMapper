@@ -139,7 +139,7 @@ export function searchParty(party, query, regionNames = {}) {
     party.coalition && "Coalition",
     party.coalition?.jointList && "Joint election lists",
     ...array(party.jointLists).flatMap(list => [list.nativeName, list.englishName, list.abbreviation]),
-    ...array(party.historicalEvents),
+    ...array(party.founders), ...array(party.historicalEvents),
     party.ppdb?.id, party.ppdb?.name, party.ppdb?.native, party.ppdb?.literal, party.ppdb?.acronym,
     party.ppdb?.formerNames, ...array(party.ppdb?.redirects).map(entry => entry.id),
     ...array(party.ppdb?.territories), ...array(party.regions).flatMap(code => [code, regionNames[code]])]
@@ -542,7 +542,8 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Map coverage", party.transnationalScope);
   add("Coverage evidence", party.coverageNote);
   add("Founded", party.founded);
-  add("Dissolved", party.dissolved);
+  add("Founders", array(party.founders).join(", "));
+  add(party.status === "defunct" ? "Ended" : "Dissolved", party.dissolved);
   add("Legal status", party.legalStatus);
   if (party.restriction) {
     const { date, detail } = party.restriction;
@@ -926,7 +927,7 @@ export function createPartyPanel(root, actions) {
   root.classList.add("pm-party-panel");
 
   function emptyFilters() {
-    return { query: "", ideology: "", legal: "", affiliation: "", left: false, restrictions: false, jointLists: false, ppdb: false, favorites: false, scope: "", role: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
+    return { query: "", ideology: "", legal: "", affiliation: "", left: false, restrictions: false, defunct: false, jointLists: false, ppdb: false, favorites: false, scope: "", role: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
   }
 
   function displayEditor(id) {
@@ -964,6 +965,7 @@ export function createPartyPanel(root, actions) {
     if (filters.jointLists && !party.coalition?.jointList) return false;
     if (filters.left && !isCommunistOrSocialist(party)) return false;
     if (filters.restrictions && !party.restriction) return false;
+    if (filters.defunct && (!defunctStatuses.includes(party.status) || isArchived(party))) return false;
     if (filters.ppdb && !party.ppdb) return false;
     if (filters.favorites && !state.favorites.includes(party.id)) return false;
     if (filters.scope === "focus" && !regionalFocus(party)) return false;
@@ -1098,7 +1100,7 @@ export function createPartyPanel(root, actions) {
           ["On " + (list.englishName || partyName(list)), list.year].filter(Boolean).join(" · ")));
       }
       if (partyCanBeSelected(party) && party.status !== "active") {
-        const status = party.status === "defunct" ? "Historical" : titleCase(party.status);
+        const status = titleCase(party.status);
         tags.push(el("span", { className: "pm-party-tag" }, status));
       }
       const regionInfo = formatRegions(party, state.regionNames);
@@ -1166,8 +1168,8 @@ export function createPartyPanel(root, actions) {
       const siteLink = siteHref && el("a", {
         href: siteHref, target: "_blank", rel: "noreferrer",
         className: "pm-party-icon pm-party-link",
-        title: "Official website",
-        "aria-label": "Official website for " + partyName(party),
+        title: party.websiteEvidence || "Official website",
+        "aria-label": (party.websiteEvidence || "Official website") + " for " + partyName(party),
         data: { partyWebsite: party.id },
       }, globeIcon());
       const wikiLink = wikiHref && el("a", {
@@ -1252,6 +1254,7 @@ export function createPartyPanel(root, actions) {
     }
     return el("div", { className: "pm-party-chips" }, ...scopeButtons, ...roleButtons,
       (filters.restrictions || eligible.some(party => party.restriction)) && chip("restrictions", "Ban history"),
+      (databaseOpen || eligible.some(party => defunctStatuses.includes(party.status))) && chip("defunct", "Defunct"),
       (filters.jointLists || eligible.some(party => party.coalition?.jointList)) && chip("jointLists", "Joint election lists"),
       databaseOpen && chip("ppdb", "PPDB"),
       chip("favorites", "Favorites"));

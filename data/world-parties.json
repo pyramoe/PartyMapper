@@ -3213,7 +3213,7 @@
       "Social democracy",
       "Socialism"
     ],
-    "website": "https://alliance.org.nz/",
+    "website": "https://allianceparty.nz/",
     "country": "NZ",
     "regions": [],
     "wikipedia": [
@@ -3227,12 +3227,23 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q4732275?oldid=2501944114"
+      },
+      {
+        "url": "https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties",
+        "label": "Electoral Commission · Alliance registered 5 August 2026",
+        "checkedAt": "2026-12-20"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-07",
+    "verifiedAt": "2026-12-20",
     "quality": "curated",
-    "qid": "Q4732275"
+    "qid": "Q4732275",
+    "aliases": [
+      "Alliance Party of Aotearoa New Zealand"
+    ],
+    "historicalEvents": [
+      "The previous registration ended in 2015. The Alliance Party of Aotearoa New Zealand registered on 5 August 2026."
+    ]
   },
   {
     "id": "nz-mana",
@@ -40409,23 +40420,26 @@
     "abbreviation": "PPM",
     "aliases": [],
     "formerNames": [],
-    "founded": "2011",
-    "status": "active",
+    "founded": "2011-10-27",
+    "status": "defunct",
     "position": "right",
     "ideologies": [
       "Conservatism",
       "Islamism",
-      "Nationalism"
+      "Nationalism",
+      "Social conservatism",
+      "Maldivian nationalism",
+      "Right-wing populism"
     ],
     "europeanAffiliations": [
-      "ECR / European Conservatives and Reformists"
+      "ECR / European Conservatives and Reformists",
+      "European Conservatives and Reformists Party (regional partner, until 2022)"
     ],
     "internationalAffiliations": [],
     "color": "#EC407A",
     "secondaryColors": [],
     "regions": [],
     "qid": "Q7248786",
-    "website": "http://ppm.mv/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Progressive_Party_of_Maldives"
     ],
@@ -40443,7 +40457,25 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Progressive_Party_of_Maldives"
+      },
+      {
+        "url": "https://www.elections.gov.mv/en/parties/details/5",
+        "label": "Maldives Elections Commission · registration and dissolution",
+        "checkedAt": "2026-12-20"
       }
+    ],
+    "previousStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2025-01-30",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The party governed under Abdulla Yameen before its leadership opted to wind up in favour of the People’s National Congress."
+    ],
+    "formerWebsite": "http://ppm.mv/",
+    "founders": [
+      "Maumoon Abdul Gayoom",
+      "Ahmed Faris Maumoon"
     ]
   },
   {
@@ -66911,7 +66943,6 @@
       "Organization for the Liberation of the Levant",
       "Syrian Salvation Government",
       "Tahrir al-Sham",
-      "Syrian transitional government",
       "Ahmed al-Sharaa",
       "Hayat Tahrir al Sham",
       "Hayat Tahrir ash-Sham",
@@ -66921,8 +66952,8 @@
       "Al-Nusra Front",
       "Jabhat Fateh al-Sham"
     ],
-    "founded": "2017",
-    "status": "dissolved",
+    "founded": "2017-01-28",
+    "status": "defunct",
     "position": "right-wing to far-right",
     "ideologies": [
       "Sunni Islamism",
@@ -66943,7 +66974,8 @@
     "regions": [],
     "qid": "Q28540613",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Hay%27at_Tahrir_al-Sham"
+      "https://en.wikipedia.org/wiki/Hay%27at_Tahrir_al-Sham",
+      "https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D8%A6%D8%A9_%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%B4%D8%A7%D9%85"
     ],
     "parliamentaryRepresentation": [],
     "results": [],
@@ -66973,12 +67005,18 @@
       }
     ],
     "dissolved": "2025-01-29",
-    "mapSelectable": true,
-    "governmentRole": "main-government",
-    "notes": "Map representative for the Syrian transitional leadership through its former HTS leadership. HTS formally dissolved on 29 January 2025.",
+    "notes": "Armed factions formed HTS in 2017. Its dissolution coincided with the appointment of its former leader Ahmed al-Sharaa as interim president.",
     "transliteration": "Hayʾat Taḥrīr al-Shām",
     "legalStatus": "Formally dissolved in January 2025",
-    "coverageNote": "HTS formed in a merger of armed factions in 2017. Its map entry represents the transitional leadership because former HTS leader Ahmad al-Sharaa became interim president on 29 January 2025."
+    "coverageNote": "Historical armed coalition. The transitional cabinet has a separate map entry.",
+    "previousStatus": "dissolved",
+    "manualSelectable": true,
+    "formerGovernmentRole": "main-government",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Armed factions formed HTS in 2017. Its dissolution coincided with the appointment of its former leader Ahmed al-Sharaa as interim president."
+    ]
   },
   {
     "id": "sy-kdps",
@@ -67384,7 +67422,11 @@
     "nativeName": "حزب البعث العربي الاشتراكي – قطر سوريا",
     "englishName": "Arab Socialist Ba'ath Party – Syria Region",
     "abbreviation": "Ba'ath",
-    "aliases": [],
+    "aliases": [
+      "Arab Socialist Ba'ath Party (Syrian-led faction)",
+      "Ba’ath",
+      "Syrian-led Ba’ath Party"
+    ],
     "formerNames": [],
     "founded": "1947",
     "status": "defunct",
@@ -67395,19 +67437,22 @@
       "Arab nationalism",
       "Secularism",
       "Socialism",
-      "Nationalism"
+      "Nationalism",
+      "Pan-Arabism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [
-      "Ba'ath / Arab Socialist Ba'ath Party"
+      "Ba'ath / Arab Socialist Ba'ath Party",
+      "Axis of Resistance"
     ],
     "color": "#007A3D",
     "secondaryColors": [],
     "regions": [],
     "qid": "Q16243030",
-    "website": "http://www.baathparty.sy",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Arab_Socialist_Ba%27ath_Party_%E2%80%93_Syria_Region"
+      "https://en.wikipedia.org/wiki/Arab_Socialist_Ba%27ath_Party_%E2%80%93_Syria_Region",
+      "https://en.wikipedia.org/wiki/Ba%27ath_Party_(Syrian-dominated_faction)",
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%A8%D8%B9%D8%AB_(%D8%A7%D9%84%D9%81%D8%B5%D9%8A%D9%84_%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A)"
     ],
     "parliamentaryRepresentation": [],
     "results": [
@@ -67430,7 +67475,7 @@
         "url": "https://en.wikipedia.org/wiki/Arab_Socialist_Ba%27ath_Party_%E2%80%93_Syria_Region"
       },
       {
-        "label": "Official website",
+        "label": "Former website · historical reference",
         "url": "http://www.baathparty.sy"
       },
       {
@@ -67458,11 +67503,15 @@
         "label": "Forced dissolution · 2025-01-29 · en.wikipedia.org",
         "url": "https://en.wikipedia.org/wiki/National_Progressive_Front_(Syria)",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ba%27ath_Party_(Syrian-dominated_faction)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
       }
     ],
     "coverageNote": "Dissolved by the Syrian transitional authorities in January 2025.",
-    "dissolved": "2025",
-    "mapSelectable": true,
+    "dissolved": "2025-01-29",
     "restriction": {
       "date": "2025-01-29",
       "kind": "dissolved",
@@ -67473,7 +67522,14 @@
       ]
     },
     "legalStatus": "Forced dissolution (2025)",
-    "formerGovernmentRole": "extraparliamentary"
+    "formerGovernmentRole": "extraparliamentary",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The Syrian authorities dissolved the ruling branch on 29 January 2025. The Syrian-led faction dates to the 1966 party split."
+    ],
+    "formerWebsite": "http://www.baathparty.sy"
   },
   {
     "id": "sy-ssnp",
@@ -73928,7 +73984,7 @@
     ],
     "formerNames": [],
     "founded": "1978-10-02",
-    "status": "dissolved",
+    "status": "defunct",
     "position": "big tent",
     "ideologies": [
       "Egyptian nationalism",
@@ -73939,16 +73995,18 @@
       "Liberalism"
     ],
     "europeanAffiliations": [],
-    "internationalAffiliations": [],
+    "internationalAffiliations": [
+      "Socialist International (1989–2011)"
+    ],
     "color": "#1565C0",
     "secondaryColors": [
       "#FFFFFF"
     ],
     "regions": [],
     "qid": "Q841133",
-    "website": "http://www.ndp.org.eg",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/National_Democratic_Party_(Egypt)"
+      "https://en.wikipedia.org/wiki/National_Democratic_Party_(Egypt)",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A_(%D9%85%D8%B5%D8%B1)"
     ],
     "parliamentaryRepresentation": [],
     "results": [
@@ -73981,7 +74039,7 @@
         "url": "https://en.wikipedia.org/wiki/National_Democratic_Party_(Egypt)"
       },
       {
-        "label": "Official website",
+        "label": "Former website · historical reference",
         "url": "http://www.ndp.org.eg"
       },
       {
@@ -74007,13 +74065,23 @@
     ],
     "transliteration": "Al-Hizb al-Watani al-Dimuqrati",
     "historicalEvents": [
-      "Anwar Sadat founded the NDP in 1978. An Egyptian court ordered its dissolution on 16 April 2011 after Hosni Mubarak left office."
+      "Anwar Sadat founded the NDP in 1978. An Egyptian court ordered its dissolution on 16 April 2011 after Hosni Mubarak left office.",
+      "The party governed under Anwar Sadat and Hosni Mubarak."
     ],
     "preReviewStatus": "active",
     "manualSelectable": true,
     "legalStatus": "Dissolved by court order",
     "dissolved": "2011-04-16",
-    "formerGovernmentRole": "extraparliamentary"
+    "formerGovernmentRole": "extraparliamentary",
+    "previousStatus": "dissolved",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "formerWebsite": "http://www.ndp.org.eg",
+    "website": "https://web.archive.org/web/20090626121041/http://www.ndp.org.eg/en/Index.aspx/",
+    "websiteEvidence": "Archived website",
+    "founders": [
+      "Anwar Sadat"
+    ]
   },
   {
     "id": "eg-fjp",
@@ -74031,18 +74099,22 @@
     "formerNames": [],
     "founded": "2011-04-30",
     "manualSelectable": true,
-    "status": "dissolved",
+    "status": "defunct",
     "position": "right",
     "ideologies": [
       "Sunni Islamism",
       "Islamic democracy",
       "Social conservatism",
       "Islamism",
-      "Conservatism"
+      "Conservatism",
+      "Mixed economy",
+      "Economic liberalism",
+      "Neoliberalism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [
-      "MB / Muslim Brotherhood"
+      "MB / Muslim Brotherhood",
+      "Muslim Brotherhood"
     ],
     "color": "#2E7D32",
     "secondaryColors": [
@@ -74052,7 +74124,8 @@
     "regions": [],
     "qid": "Q685715",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Freedom_and_Justice_Party_(Egypt)"
+      "https://en.wikipedia.org/wiki/Freedom_and_Justice_Party_(Egypt)",
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9"
     ],
     "parliamentaryRepresentation": [],
     "results": [
@@ -74113,6 +74186,10 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · 2011–12 parliamentary results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1384365240"
+      },
+      {
+        "url": "https://www.theguardian.com/world/2014/aug/09/egyptian-court-muslim-brotherhood-freedom-and-justice-party",
+        "label": "www.theguardian.com · closure history cited by Wikipedia"
       }
     ],
     "dissolved": "2014-08-09",
@@ -74129,8 +74206,14 @@
       ]
     },
     "historicalEvents": [
-      "Mohamed Morsi led the first round of the 2012 presidential election and defeated independent candidate Ahmed Shafik in the runoff."
-    ]
+      "Mohamed Morsi led the first round of the 2012 presidential election and defeated independent candidate Ahmed Shafik in the runoff.",
+      "The Muslim Brotherhood formed the party to contest elections after the 2011 uprising."
+    ],
+    "previousStatus": "dissolved",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "website": "https://www.fj-p.com/",
+    "websiteEvidence": "Party website · historical material"
   },
   {
     "id": "eg-mb",
@@ -85975,26 +86058,31 @@
     "nativeName": "Қазақстан Коммунистік партиясы",
     "englishName": "Communist Party of Kazakhstan",
     "abbreviation": "CPK-KZ",
-    "aliases": [],
+    "aliases": [
+      "Коммунистическая партия Казахстана",
+      "CPK"
+    ],
     "formerNames": [],
-    "founded": "1991",
-    "status": "dissolved",
+    "founded": "1991-10-16",
+    "status": "defunct",
     "position": "far-left",
     "ideologies": [
       "Communism",
       "Marxism–Leninism",
       "Marxism",
-      "Socialism"
+      "Socialism",
+      "Left-conservatism",
+      "Soviet patriotism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [
-      "IMCWP / International Meeting of Communist and Workers' Parties"
+      "IMCWP / International Meeting of Communist and Workers' Parties",
+      "IMCWP"
     ],
     "color": "#D40000",
     "secondaryColors": [],
     "regions": [],
     "qid": "Q81216525",
-    "website": "https://comparty.kz/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Party_of_Kazakhstan",
       "https://kk.wikipedia.org/wiki/%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD_%D0%9A%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D1%81%D1%82%D1%96%D0%BA_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F%D1%81%D1%8B"
@@ -86007,7 +86095,7 @@
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Kazakhstan"
       },
       {
-        "label": "Official website",
+        "label": "Former website · historical reference",
         "url": "https://comparty.kz/"
       },
       {
@@ -86033,7 +86121,17 @@
     "manualSelectable": true,
     "dissolved": "2015",
     "legalStatus": "Forced dissolution (2015)",
-    "formerGovernmentRole": "extraparliamentary"
+    "formerGovernmentRole": "extraparliamentary",
+    "previousStatus": "dissolved",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "An Almaty court ordered liquidation in 2015 over membership requirements. The Communist People’s Party was a separate organization."
+    ],
+    "formerWebsite": "https://comparty.kz/",
+    "website": "https://web.archive.org/web/20070103075317/http://comparty.kz/",
+    "websiteEvidence": "Archived website",
+    "coverageNote": "Map artwork is an unofficial PartyMapper wordmark."
   },
   {
     "id": "kz-dpk",
@@ -91490,23 +91588,35 @@
     "englishName": "Constitutional Democratic Rally",
     "abbreviation": "RCD",
     "color": "#991B1B",
-    "founded": "1988",
+    "founded": "1988-02-27",
     "position": "centre",
     "ideologies": [
       "Bourguibism",
       "Tunisian nationalism",
       "Nationalism",
       "Secularism",
-      "Authoritarianism"
+      "Authoritarianism",
+      "Big tent"
     ],
-    "internationalAffiliations": [],
-    "governmentRole": "extraparliamentary",
+    "internationalAffiliations": [
+      "Socialist International (1992–2011)"
+    ],
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2009 Chamber of Deputies",
+        "date": "2009-10-25",
+        "votes": 3754559,
+        "voteShare": 84.5,
+        "seats": 161,
+        "source": "https://en.wikipedia.org/wiki/Democratic_Constitutional_Rally"
+      }
+    ],
     "country": "TN",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Democratic_Constitutional_Rally"
+      "https://en.wikipedia.org/wiki/Democratic_Constitutional_Rally",
+      "https://fr.wikipedia.org/wiki/Rassemblement_constitutionnel_d%C3%A9mocratique"
     ],
     "sources": [
       {
@@ -91515,10 +91625,22 @@
         "checkedAt": "2026-12-09T11:58:53.572Z"
       }
     ],
-    "status": "dissolved",
-    "verifiedAt": "2026-12-09T11:58:53.572Z",
-    "quality": "verified",
-    "qid": "Q1137248"
+    "status": "defunct",
+    "verifiedAt": "2026-12-20",
+    "quality": "source-checked",
+    "qid": "Q1137248",
+    "previousStatus": "dissolved",
+    "manualSelectable": true,
+    "formerGovernmentRole": "extraparliamentary",
+    "dissolved": "2011-03-09",
+    "aliases": [
+      "Rassemblement constitutionnel démocratique"
+    ],
+    "formerNames": [],
+    "historicalEvents": [
+      "A Tunis court dissolved Ben Ali’s former ruling party after the Tunisian revolution."
+    ],
+    "europeanAffiliations": []
   },
   {
     "id": "tn-pt",
@@ -102091,12 +102213,14 @@
     "englishName": "Democratic Party",
     "abbreviation": "DP",
     "color": "#5FB04A",
-    "founded": "1994",
+    "founded": "1994-10-02",
     "position": "centre",
     "ideologies": [
       "Liberalism",
       "Social liberalism",
-      "Pro-democracy"
+      "Pro-democracy",
+      "Liberalism (HK)",
+      "Liberal democracy"
     ],
     "internationalAffiliations": [
       "LI / Liberal International"
@@ -102112,11 +102236,11 @@
         "voteShare": 9.22
       }
     ],
-    "website": "http://www.dphk.org/",
     "country": "HK",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Democratic_Party_(Hong_Kong)"
+      "https://en.wikipedia.org/wiki/Democratic_Party_(Hong_Kong)",
+      "https://zh.wikipedia.org/wiki/%E6%B0%91%E4%B8%BB%E9%BB%A8_(%E9%A6%99%E6%B8%AF)"
     ],
     "sources": [
       {
@@ -102133,11 +102257,15 @@
         "label": "Disbanded under pressure · 2025-12 · www.gov.uk",
         "url": "https://www.gov.uk/government/publications/six-monthly-report-on-hong-kong-january-to-june-2025/six-monthly-report-on-hong-kong-1-january-to-30-june-2025",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://apnews.com/article/hong-kong-democratic-party-disband-vote-china-614950a8f77f3fdf89045852decf353f",
+        "label": "apnews.com · closure history cited by Wikipedia"
       }
     ],
-    "status": "dissolved",
-    "verifiedAt": "2026-12-09T12:42:15.110Z",
-    "quality": "verified",
+    "status": "defunct",
+    "verifiedAt": "2026-12-20",
+    "quality": "source-checked",
     "qid": "Q21892",
     "restriction": {
       "date": "2025-12",
@@ -102149,9 +102277,17 @@
       ]
     },
     "manualSelectable": true,
-    "dissolved": "2025",
+    "dissolved": "2025-12-14",
     "legalStatus": "Disbanded under pressure (2025)",
-    "formerGovernmentRole": "extraparliamentary"
+    "formerGovernmentRole": "extraparliamentary",
+    "previousStatus": "dissolved",
+    "aliases": [],
+    "formerNames": [],
+    "historicalEvents": [
+      "Members voted to dissolve the party formed by the merger of the United Democrats and Meeting Point."
+    ],
+    "formerWebsite": "http://www.dphk.org/",
+    "europeanAffiliations": []
   },
   {
     "id": "hk-cp",
@@ -102159,13 +102295,14 @@
     "englishName": "Civic Party",
     "abbreviation": "CP",
     "color": "#7F3F98",
-    "founded": "2006",
+    "founded": "2006-03-19",
     "position": "centre",
     "ideologies": [
       "Liberalism",
       "Social liberalism",
       "Constitutionalism",
-      "Pro-democracy"
+      "Pro-democracy",
+      "Liberalism (Hong Kong)"
     ],
     "internationalAffiliations": [],
     "parliamentaryRepresentation": [],
@@ -102179,11 +102316,11 @@
         "voteShare": 9.59
       }
     ],
-    "website": "https://www.civicparty.hk",
     "country": "HK",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Civic_Party"
+      "https://en.wikipedia.org/wiki/Civic_Party",
+      "https://zh.wikipedia.org/wiki/%E5%85%AC%E6%B0%91%E9%BB%A8_(%E9%A6%99%E6%B8%AF)"
     ],
     "sources": [
       {
@@ -102195,11 +102332,15 @@
         "label": "Disbanded under pressure · 2023 · www.theguardian.com",
         "url": "https://www.theguardian.com/world/2023/may/27/hong-kong-prominent-pro-democracy-civic-party-votes-to-disband",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://hongkongfp.com/2023/05/27/breaking-hong-kongs-pro-democracy-civic-party-votes-to-dissolve/",
+        "label": "hongkongfp.com · closure history cited by Wikipedia"
       }
     ],
-    "status": "dissolved",
-    "verifiedAt": "2026-12-09T12:42:15.110Z",
-    "quality": "verified",
+    "status": "defunct",
+    "verifiedAt": "2026-12-20",
+    "quality": "source-checked",
     "qid": "Q23055",
     "restriction": {
       "date": "2023",
@@ -102210,9 +102351,19 @@
       ]
     },
     "manualSelectable": true,
-    "dissolved": "2023",
-    "legalStatus": "Disbanded under pressure (2023)",
-    "formerGovernmentRole": "extraparliamentary"
+    "dissolved": "2024-03-27",
+    "legalStatus": "Winding-up vote in 2023, liquidation completed in 2024",
+    "formerGovernmentRole": "extraparliamentary",
+    "previousStatus": "dissolved",
+    "aliases": [],
+    "formerNames": [],
+    "historicalEvents": [
+      "Members voted to wind up on 27 May 2023. The liquidation concluded in March 2024."
+    ],
+    "formerWebsite": "https://www.civicparty.hk",
+    "website": "https://web.archive.org/web/20230201004019/https://www.civicparty.hk/",
+    "websiteEvidence": "Archived website",
+    "europeanAffiliations": []
   },
   {
     "id": "hk-lsd",
@@ -102220,13 +102371,14 @@
     "englishName": "League of Social Democrats",
     "abbreviation": "LSD",
     "color": "#E0050D",
-    "founded": "2006",
+    "founded": "2006-10-01",
     "position": "left",
     "ideologies": [
       "Social democracy",
       "Socialism",
       "Left-wing populism",
-      "Pro-democracy"
+      "Pro-democracy",
+      "Direct democracy"
     ],
     "internationalAffiliations": [],
     "parliamentaryRepresentation": [],
@@ -102240,11 +102392,11 @@
         "voteShare": 2.61
       }
     ],
-    "website": "https://lsd.org.hk",
     "country": "HK",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/League_of_Social_Democrats"
+      "https://en.wikipedia.org/wiki/League_of_Social_Democrats",
+      "https://zh.wikipedia.org/wiki/%E7%A4%BE%E6%9C%83%E6%B0%91%E4%B8%BB%E9%80%A3%E7%B7%9A"
     ],
     "sources": [
       {
@@ -102256,11 +102408,15 @@
         "label": "Disbanded under pressure · 2025-06 · www.rfa.org",
         "url": "https://www.rfa.org/english/china/2025/06/27/social-democrats-hong-kong-disband/",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2025/6/29/hong-kong-league-of-social-democrats-announces-disbandment",
+        "label": "www.aljazeera.com · closure history cited by Wikipedia"
       }
     ],
-    "status": "dissolved",
-    "verifiedAt": "2026-12-09T12:42:15.110Z",
-    "quality": "verified",
+    "status": "defunct",
+    "verifiedAt": "2026-12-20",
+    "quality": "source-checked",
     "qid": "Q1026514",
     "restriction": {
       "date": "2025-06",
@@ -102271,9 +102427,19 @@
       ]
     },
     "manualSelectable": true,
-    "dissolved": "2025",
+    "dissolved": "2025-06-29",
     "legalStatus": "Disbanded under pressure (2025)",
-    "formerGovernmentRole": "extraparliamentary"
+    "formerGovernmentRole": "extraparliamentary",
+    "previousStatus": "dissolved",
+    "aliases": [],
+    "formerNames": [],
+    "historicalEvents": [
+      "The league announced its dissolution under political pressure in June 2025."
+    ],
+    "formerWebsite": "https://lsd.org.hk",
+    "website": "https://lsd.org.hk/",
+    "websiteEvidence": "Party website · historical material",
+    "europeanAffiliations": []
   },
   {
     "id": "hk-labour",
@@ -102372,13 +102538,16 @@
     "englishName": "Neo Democrats",
     "abbreviation": "ND",
     "color": "#F9B924",
-    "founded": "2010",
+    "founded": "2010-10-02",
     "position": "centre",
     "ideologies": [
       "Localism",
       "Liberalism",
       "Populism",
-      "Pro-democracy"
+      "Pro-democracy",
+      "Localism (HK)",
+      "Liberalism (HK)",
+      "Direct Democracy"
     ],
     "internationalAffiliations": [],
     "parliamentaryRepresentation": [],
@@ -102392,11 +102561,11 @@
         "voteShare": 1.46
       }
     ],
-    "website": "http://www.neodemocrats.hk/",
     "country": "HK",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Neo_Democrats"
+      "https://en.wikipedia.org/wiki/Neo_Democrats",
+      "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%B0%91%E4%B8%BB%E5%90%8C%E7%9B%9F"
     ],
     "sources": [
       {
@@ -102413,11 +102582,15 @@
         "label": "Disbanded under pressure · 2021-06 · eur-lex.europa.eu",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52022JC0016",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://news.rthk.hk/rthk/en/component/k2/1597838-20210626.htm?",
+        "label": "news.rthk.hk · closure history cited by Wikipedia"
       }
     ],
-    "status": "dissolved",
-    "verifiedAt": "2026-12-09T12:42:15.110Z",
-    "quality": "verified",
+    "status": "defunct",
+    "verifiedAt": "2026-12-20",
+    "quality": "source-checked",
     "qid": "Q1026702",
     "restriction": {
       "date": "2021-06",
@@ -102429,9 +102602,17 @@
       ]
     },
     "manualSelectable": true,
-    "dissolved": "2021",
+    "dissolved": "2021-06-26",
     "legalStatus": "Disbanded under pressure (2021)",
-    "formerGovernmentRole": "extraparliamentary"
+    "formerGovernmentRole": "extraparliamentary",
+    "previousStatus": "dissolved",
+    "aliases": [],
+    "formerNames": [],
+    "historicalEvents": [
+      "Former Democratic Party members founded this localist group in 2010. It disbanded in June 2021."
+    ],
+    "formerWebsite": "http://www.neodemocrats.hk/",
+    "europeanAffiliations": []
   },
   {
     "id": "hk-nwsc",
@@ -102535,13 +102716,14 @@
     "englishName": "Demosistō",
     "abbreviation": "Demosistō",
     "color": "#37C8AB",
-    "founded": "2016",
+    "founded": "2016-04-10",
     "position": "centre-left",
     "ideologies": [
       "Progressivism",
       "Localism",
       "Liberalism",
-      "Pro-democracy"
+      "Pro-democracy",
+      "Left-wing localism"
     ],
     "internationalAffiliations": [],
     "parliamentaryRepresentation": [],
@@ -102555,11 +102737,11 @@
         "voteShare": 2.34
       }
     ],
-    "website": "https://www.demosisto.hk/",
     "country": "HK",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Demosisto"
+      "https://en.wikipedia.org/wiki/Demosisto",
+      "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%9C%BE%E5%BF%97"
     ],
     "sources": [
       {
@@ -102571,11 +102753,15 @@
         "label": "Disbanded under pressure · 2020-06-30 · www.amnesty.org",
         "url": "https://www.amnesty.org/en/latest/news/2020/07/hong-kong-national-security-law-10-things-you-need-to-know/",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://hongkongfp.com/2020/06/30/breaking-joshua-wongs-pro-democracy-group-demosisto-disbands-hours-after-hong-kong-security-law-passed/",
+        "label": "hongkongfp.com · closure history cited by Wikipedia"
       }
     ],
-    "status": "dissolved",
-    "verifiedAt": "2026-12-09T12:42:15.110Z",
-    "quality": "verified",
+    "status": "defunct",
+    "verifiedAt": "2026-12-20",
+    "quality": "source-checked",
     "qid": "Q23739107",
     "restriction": {
       "date": "2020-06-30",
@@ -102586,9 +102772,22 @@
       ]
     },
     "manualSelectable": true,
-    "dissolved": "2020",
+    "dissolved": "2020-06-30",
     "legalStatus": "Disbanded under pressure (2020)",
-    "formerGovernmentRole": "extraparliamentary"
+    "formerGovernmentRole": "extraparliamentary",
+    "previousStatus": "dissolved",
+    "aliases": [],
+    "formerNames": [],
+    "historicalEvents": [
+      "The group disbanded on the day Hong Kong’s national security law was enacted."
+    ],
+    "formerWebsite": "https://www.demosisto.hk/",
+    "europeanAffiliations": [],
+    "founders": [
+      "Nathan Law",
+      "Joshua Wong",
+      "Agnes Chow"
+    ]
   },
   {
     "id": "hk-civic-passion",
@@ -102596,12 +102795,13 @@
     "englishName": "Civic Passion",
     "abbreviation": "CP-HK",
     "color": "#FBDD07",
-    "founded": "2012",
+    "founded": "2012-02-29",
     "position": "right",
     "ideologies": [
       "Localism",
       "Hong Kong nationalism",
-      "Nationalism"
+      "Nationalism",
+      "Localism (HK)"
     ],
     "internationalAffiliations": [],
     "parliamentaryRepresentation": [],
@@ -102615,11 +102815,11 @@
         "voteShare": 7.09
       }
     ],
-    "website": "https://civicpassion.hk/",
     "country": "HK",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Civic_Passion"
+      "https://en.wikipedia.org/wiki/Civic_Passion",
+      "https://zh.wikipedia.org/wiki/%E7%86%B1%E8%A1%80%E5%85%AC%E6%B0%91"
     ],
     "sources": [
       {
@@ -102631,11 +102831,15 @@
         "label": "Disbanded under pressure · 2021-09 · eur-lex.europa.eu",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52022JC0016",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://hongkongfp.com/2021/09/03/breaking-hong-kongs-civic-passion-disbands-citing-no-way-forward-after-chairman-ousted-from-legislature/",
+        "label": "hongkongfp.com · closure history cited by Wikipedia"
       }
     ],
-    "status": "dissolved",
-    "verifiedAt": "2026-12-09T12:42:15.110Z",
-    "quality": "verified",
+    "status": "defunct",
+    "verifiedAt": "2026-12-20",
+    "quality": "source-checked",
     "qid": "Q16923430",
     "restriction": {
       "date": "2021-09",
@@ -102646,9 +102850,19 @@
       ]
     },
     "manualSelectable": true,
-    "dissolved": "2021",
+    "dissolved": "2021-09-03",
     "legalStatus": "Disbanded under pressure (2021)",
-    "formerGovernmentRole": "extraparliamentary"
+    "formerGovernmentRole": "extraparliamentary",
+    "previousStatus": "dissolved",
+    "aliases": [
+      "CP"
+    ],
+    "formerNames": [],
+    "historicalEvents": [
+      "Civic Passion dissolved after its legislator Cheng Chung-tai lost his seat."
+    ],
+    "formerWebsite": "https://civicpassion.hk/",
+    "europeanAffiliations": []
   },
   {
     "id": "hk-youngspiration",
@@ -168343,11 +168557,14 @@
     "position": "centre-left",
     "ideologies": [
       "Social democracy",
-      "Progressivism"
+      "Progressivism",
+      "Democratic socialism"
     ],
     "internationalAffiliations": [
       "SI / Socialist International",
-      "PA / Progressive Alliance"
+      "PA / Progressive Alliance",
+      "Progressive Alliance",
+      "Socialist International"
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Rally_of_the_Guinean_People",
@@ -168386,9 +168603,9 @@
         "checkedAt": "2026-12-19"
       }
     ],
-    "status": "dissolved",
-    "verifiedAt": "2026-12-15T15:07:01.528Z",
-    "quality": "verified",
+    "status": "defunct",
+    "verifiedAt": "2026-12-20",
+    "quality": "source-checked",
     "restriction": {
       "date": "2026-03-06",
       "kind": "dissolved",
@@ -168400,8 +168617,15 @@
     },
     "preReviewStatus": "active",
     "manualSelectable": true,
-    "dissolved": "2026",
-    "legalStatus": "Forced dissolution (2026)"
+    "dissolved": "2026-03-06",
+    "legalStatus": "Forced dissolution (2026)",
+    "previousStatus": "dissolved",
+    "aliases": [],
+    "formerNames": [],
+    "historicalEvents": [
+      "Alpha Condé’s former governing party was among the organizations dissolved by ministerial order in March 2026."
+    ],
+    "europeanAffiliations": []
   },
   {
     "id": "gn-ufr",
@@ -168542,7 +168766,8 @@
       "Conservatism"
     ],
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Parti_de_l%27unit%C3%A9_et_du_progr%C3%A8s"
+      "https://fr.wikipedia.org/wiki/Parti_de_l%27unit%C3%A9_et_du_progr%C3%A8s",
+      "https://en.wikipedia.org/wiki/Unity_and_Progress_Party"
     ],
     "regions": [],
     "sources": [
@@ -168560,11 +168785,16 @@
         "label": "Forced dissolution · 2026-03-06 · www.legisguinee.com",
         "url": "https://www.legisguinee.com/textes/arrete-2026-021-dissolution-41-partis-politiques",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Unity_and_Progress_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
       }
     ],
-    "status": "dissolved",
-    "verifiedAt": "2026-12-15T15:31:29.462Z",
-    "quality": "verified",
+    "status": "defunct",
+    "verifiedAt": "2026-12-20",
+    "quality": "source-checked",
     "qid": "Q1583061",
     "restriction": {
       "date": "2026-03-06",
@@ -168577,8 +168807,32 @@
     },
     "preReviewStatus": "active",
     "manualSelectable": true,
-    "dissolved": "2026",
-    "legalStatus": "Forced dissolution (2026)"
+    "dissolved": "2026-03-06",
+    "legalStatus": "Forced dissolution (2026)",
+    "previousStatus": "dissolved",
+    "aliases": [
+      "Unity and Progress Party"
+    ],
+    "formerNames": [],
+    "historicalEvents": [
+      "Lansana Conté’s former ruling party was included in the March 2026 dissolution order."
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Lansana Conté"
+    ],
+    "results": [
+      {
+        "election": "2013 National Assembly",
+        "date": "2013-09-28",
+        "votes": 13503,
+        "voteShare": 0.43,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Unity_and_Progress_Party"
+      }
+    ],
+    "coverageNote": "Map artwork is an unofficial PartyMapper wordmark."
   },
   {
     "id": "gn-pts",
@@ -182474,9 +182728,9 @@
       "RPR-PARNAS",
       "Партия народной свободы (ПАРНАС)"
     ],
-    "founded": "1990",
+    "founded": "1990-11-17",
     "color": "#0055A4",
-    "status": "dissolved",
+    "status": "defunct",
     "internationalAffiliations": [
       "LI / Liberal International"
     ],
@@ -182490,21 +182744,30 @@
         "label": "Forced dissolution · 2023-05-25 · www.rferl.org",
         "url": "https://www.rferl.org/a/russia-shuts-down-parnas-opposition-party/32427534.html",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://meduza.io/en/news/2023/05/25/russia-s-supreme-court-dissolves-parnas-political-party",
+        "label": "meduza.io · closure history cited by Wikipedia"
       }
     ],
     "logoUrl": "/data/logos/14a62ee64097889381f3136c70a3135ef007d5ddd90edc4b1cfc722935aa66f5.svg",
     "europeanAffiliations": [
-      "ALDE / Alliance of Liberals and Democrats for Europe"
+      "ALDE / Alliance of Liberals and Democrats for Europe",
+      "Alliance of Liberals and Democrats for Europe Party"
     ],
     "nativeName": "Партия народной свободы",
     "ideologies": [
       "Liberalism",
       "Economic liberalism",
-      "Pro-Europeanism"
+      "Pro-Europeanism",
+      "Republicanism",
+      "Anti-Putinism",
+      "Conservative liberalism"
     ],
     "position": "centre-right",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/People%27s_Freedom_Party_(Russia)"
+      "https://en.wikipedia.org/wiki/People%27s_Freedom_Party_(Russia)",
+      "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9_%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D1%8B"
     ],
     "secondaryColors": [
       "#F5B800"
@@ -182525,9 +182788,34 @@
     "qid": "Q1559990",
     "preReviewStatus": "banned",
     "manualSelectable": true,
-    "dissolved": "2023",
+    "dissolved": "2023-05-25",
     "legalStatus": "Forced dissolution (2023)",
-    "formerGovernmentRole": "extra-parliamentary"
+    "formerGovernmentRole": "extra-parliamentary",
+    "regions": [],
+    "previousStatus": "dissolved",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "formerNames": [
+      "RPR–PARNAS"
+    ],
+    "historicalEvents": [
+      "The Republican Party and PARNAS merged in 2012. Russia’s Supreme Court dissolved the resulting party in 2023."
+    ],
+    "founders": [
+      "Vladimir Lysenko",
+      "Stepan Sulakshin",
+      "Vyacheslav Shostakovsky"
+    ],
+    "results": [
+      {
+        "election": "2016 State Duma",
+        "date": "2016-09-18",
+        "votes": 384675,
+        "voteShare": 0.74,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/People%27s_Freedom_Party_(Russia)"
+      }
+    ]
   },
   {
     "id": "sd-sfp",
@@ -196700,32 +196988,55 @@
     "formerNames": [
       "Democracia Popular – Unión Demócrata Cristiana"
     ],
-    "founded": "1964",
+    "founded": "1977",
     "position": "centre",
     "color": "#16A34A",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Christian_Democratic_Union_(Ecuador)"
+      "https://en.wikipedia.org/wiki/Christian_Democratic_Union_(Ecuador)",
+      "https://es.wikipedia.org/wiki/Democracia_Popular_(Ecuador)"
     ],
-    "wikidataId": "Q5255586",
     "internationalAffiliations": [
       "ODCA / Christian Democrat Organization of America",
-      "CDI / Centrist Democrat International"
+      "CDI / Centrist Democrat International",
+      "Centrist Democrat International"
     ],
-    "status": "extra-parliamentary",
+    "status": "defunct",
     "notes": "Ecuadorian Christian democratic party (formerly Democracia Popular – UDC) historically affiliated with ODCA.",
     "ideologies": [
       "Christian democracy",
-      "Centrism"
+      "Centrism",
+      "Social democracy"
     ],
     "sourceNotes": [
-      "ODCA directory; Wikipedia"
+      "ODCA directory; Wikipedia",
+      "Legacy entry cited Q5255586 and 1964. The Popular Democracy organization dates to 1977."
     ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Union_(Ecuador)"
+      },
+      {
+        "url": "https://es.wikipedia.org/wiki/Democracia_Popular_(Ecuador)",
+        "label": "Local Wikipedia · historical artwork and names (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
       }
-    ]
+    ],
+    "regions": [],
+    "previousStatus": "extra-parliamentary",
+    "manualSelectable": true,
+    "dissolved": "2013",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "aliases": [
+      "Popular Democracy",
+      "Democracia Popular"
+    ],
+    "historicalEvents": [
+      "Popular Democracy adopted the Christian Democratic Union name. Its national congress dissolved the party in 2013."
+    ],
+    "qid": "Q913715",
+    "europeanAffiliations": []
   },
   {
     "id": "nl-mera25",
@@ -203174,9 +203485,10 @@
     ],
     "qid": "Q87647572",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Move_Forward_Party"
+      "https://en.wikipedia.org/wiki/Move_Forward_Party",
+      "https://th.wikipedia.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B8%81%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B9%84%E0%B8%81%E0%B8%A5"
     ],
-    "founded": "2014",
+    "founded": "2014-05-01",
     "color": "#FF7F2A",
     "colorSource": "Bundled party logo",
     "ideologies": [
@@ -203203,9 +203515,13 @@
         "label": "Forced dissolution · 2024-08-07 · researchbriefings.files.parliament.uk",
         "url": "https://researchbriefings.files.parliament.uk/documents/CBP-10141/CBP-10141.pdf#page=13",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.bangkokpost.com/thailand/politics/2843182/court-dissolves-move-forward-party",
+        "label": "www.bangkokpost.com · closure history cited by Wikipedia"
       }
     ],
-    "quality": "curated",
+    "quality": "source-checked",
     "results": [
       {
         "election": "2023 Thai general election",
@@ -203230,10 +203546,20 @@
         "https://researchbriefings.files.parliament.uk/documents/CBP-10141/CBP-10141.pdf#page=13"
       ]
     },
-    "status": "dissolved",
+    "status": "defunct",
     "manualSelectable": true,
-    "dissolved": "2024",
-    "legalStatus": "Forced dissolution (2024)"
+    "dissolved": "2024-08-07",
+    "legalStatus": "Forced dissolution (2024)",
+    "previousStatus": "dissolved",
+    "verifiedAt": "2026-12-20",
+    "formerNames": [],
+    "historicalEvents": [
+      "The Constitutional Court dissolved Move Forward. Most of its MPs regrouped in the People’s Party."
+    ],
+    "website": "https://moveforwardparty.org/",
+    "websiteEvidence": "Party website · historical material",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
   },
   {
     "id": "th-ffp",
@@ -203248,14 +203574,17 @@
     ],
     "qid": "Q50549434",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Future_Forward_Party"
+      "https://en.wikipedia.org/wiki/Future_Forward_Party",
+      "https://th.wikipedia.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B8%AD%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%95%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88"
     ],
-    "founded": "2018",
+    "founded": "2018-03-15",
     "color": "#EE7421",
     "colorSource": "Bundled party logo",
     "ideologies": [
       "Progressivism",
-      "Social democracy"
+      "Social democracy",
+      "Republicanism (alleged)",
+      "Antimilitarism"
     ],
     "sources": [
       {
@@ -203277,9 +203606,13 @@
         "label": "Forced dissolution · 2020-02-21 · researchbriefings.files.parliament.uk",
         "url": "https://researchbriefings.files.parliament.uk/documents/CBP-10141/CBP-10141.pdf#page=13",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.khaosodenglish.com/politics/2020/02/21/future-forward-party-found-guilty-disbanded-by-court/",
+        "label": "www.khaosodenglish.com · closure history cited by Wikipedia"
       }
     ],
-    "quality": "curated",
+    "quality": "source-checked",
     "results": [
       {
         "election": "2019 Thai general election",
@@ -203301,10 +203634,24 @@
         "https://researchbriefings.files.parliament.uk/documents/CBP-10141/CBP-10141.pdf#page=13"
       ]
     },
-    "status": "dissolved",
+    "status": "defunct",
     "manualSelectable": true,
-    "dissolved": "2020",
-    "legalStatus": "Forced dissolution (2020)"
+    "dissolved": "2020-02-21",
+    "legalStatus": "Forced dissolution (2020)",
+    "previousStatus": "dissolved",
+    "verifiedAt": "2026-12-20",
+    "formerNames": [],
+    "historicalEvents": [
+      "A Constitutional Court ruling over a loan from the party leader dissolved Future Forward."
+    ],
+    "internationalAffiliations": [
+      "Progressive Alliance (2018–2020; guest)"
+    ],
+    "europeanAffiliations": [],
+    "founders": [
+      "Thanathorn Juangroongruangkit",
+      "Piyabutr Saengkanokkul"
+    ]
   },
   {
     "id": "th-trc",
@@ -203319,9 +203666,10 @@
     ],
     "qid": "Q58372064",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Thai_Raksa_Chart_Party"
+      "https://en.wikipedia.org/wiki/Thai_Raksa_Chart_Party",
+      "https://th.wikipedia.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4"
     ],
-    "founded": "2009",
+    "founded": "2009-07-27",
     "color": "#CC2035",
     "colorSource": "Editorial map swatch",
     "ideologies": [
@@ -203345,9 +203693,13 @@
         "label": "Forced dissolution · 2019-03-07 · www.hrw.org",
         "url": "https://www.hrw.org/news/2019/03/19/thailand-structural-flaws-subvert-election",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.bangkokpost.com/news/politics/1640796/constitutional-court-disbands-thai-raksa-chart",
+        "label": "www.bangkokpost.com · closure history cited by Wikipedia"
       }
     ],
-    "quality": "curated",
+    "quality": "source-checked",
     "results": [],
     "parliamentaryRepresentation": [],
     "distinctOrganization": true,
@@ -203360,10 +203712,18 @@
         "https://www.hrw.org/news/2019/03/19/thailand-structural-flaws-subvert-election"
       ]
     },
-    "status": "dissolved",
+    "status": "defunct",
     "manualSelectable": true,
-    "dissolved": "2019",
-    "legalStatus": "Forced dissolution (2019)"
+    "dissolved": "2019-03-07",
+    "legalStatus": "Forced dissolution (2019)",
+    "previousStatus": "dissolved",
+    "verifiedAt": "2026-12-20",
+    "formerNames": [],
+    "historicalEvents": [
+      "The Constitutional Court dissolved the party over its nomination of Princess Ubolratana for prime minister."
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
   },
   {
     "id": "ph-list-1-rider",
@@ -207100,8 +207460,8 @@
     "englishName": "Internet Party of New Zealand",
     "abbreviation": "IP",
     "color": "#FF820A",
-    "status": "unverified",
-    "quality": "curated",
+    "status": "defunct",
+    "quality": "source-checked",
     "internationalAffiliations": [
       "PPI / Pirate Parties International"
     ],
@@ -207115,9 +207475,41 @@
         "label": "Electoral Commission · cancellation of party registration in 2018",
         "url": "https://elections.nz/media-and-news/2018/cancellation-of-party-registration",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Internet_Party_(New_Zealand)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
       }
     ],
-    "notes": "PPI · ordinary member sharing a vote with the Pirate Party of New Zealand. Current activity unverified."
+    "notes": "The former electoral registration is historical. PPI lists the organization as a member.",
+    "founded": "2014-01",
+    "previousStatus": "unverified",
+    "manualSelectable": true,
+    "dissolved": "2018-06-12",
+    "legalStatus": "Electoral registration cancelled",
+    "verifiedAt": "2026-12-20",
+    "aliases": [],
+    "formerNames": [],
+    "historicalEvents": [
+      "The Electoral Commission cancelled registration after paid membership fell below 500. The decision concerned electoral registration.",
+      "The party registered in May 2014 and contested the general election in alliance with Mana."
+    ],
+    "qid": "Q15987269",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Internet_Party_(New_Zealand)"
+    ],
+    "ideologies": [
+      "Collaborative e-democracy",
+      "Internet freedom",
+      "Privacy",
+      "Copyright reform"
+    ],
+    "position": "syncretic",
+    "europeanAffiliations": [],
+    "founders": [
+      "Kim Dotcom"
+    ]
   },
   {
     "id": "rs-pokret-napred",
@@ -207602,5 +207994,3516 @@
     "verifiedAt": "2026-12-19",
     "quality": "source-checked",
     "founded": "2019"
+  },
+  {
+    "id": "th-trt",
+    "country": "TH",
+    "regions": [],
+    "nativeName": "พรรคไทยรักไทย",
+    "englishName": "Thai Rak Thai Party",
+    "abbreviation": "TRT",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#FF0000",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Thai_Rak_Thai_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://web.archive.org/web/20160303171034/http://www.nationmultimedia.com/2007/05/30/headlines/headlines_30035646.php",
+        "label": "web.archive.org · closure history cited by Wikipedia"
+      }
+    ],
+    "founded": "1998-07-14",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2007-05-30",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "A constitutional tribunal dissolved Thaksin Shinawatra’s party over the annulled 2006 election."
+    ],
+    "qid": "Q1542181",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Thai_Rak_Thai_Party",
+      "https://th.wikipedia.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%84%E0%B8%97%E0%B8%A2"
+    ],
+    "ideologies": [
+      "Civic nationalism",
+      "Populism",
+      "Reformism",
+      "Thaksinomics"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Thaksin Shinawatra"
+    ]
+  },
+  {
+    "id": "np-ncp-2018",
+    "country": "NP",
+    "regions": [],
+    "nativeName": "नेपाल कम्युनिष्ट पार्टी",
+    "englishName": "Nepal Communist Party (2018)",
+    "abbreviation": "NCP",
+    "aliases": [
+      "नेकपा",
+      "Nepal Communist Party",
+      "नेपाली कम्युनिष्ट पार्टी"
+    ],
+    "formerNames": [],
+    "color": "#DD232C",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Nepal_Communist_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://kathmandupost.com/national/2021/03/07/supreme-court-awards-nepal-communist-party-to-rishiram-kattel",
+        "label": "Kathmandu Post · Supreme Court judgment",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2018-05-17",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2021-03-07",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The Supreme Court invalidated the name registration, restoring the UML and Maoist Centre as separate parties."
+    ],
+    "qid": "Q53700514",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Nepal_Communist_Party",
+      "https://ne.wikipedia.org/wiki/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2_%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F_%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%80_(%E0%A5%A8%E0%A5%A6%E0%A5%AD%E0%A5%AB%E2%80%93%E0%A5%A8%E0%A5%A6%E0%A5%AD%E0%A5%AD)"
+    ],
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "People's Multiparty Democracy",
+      "Democratic centralism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [
+      "IMCWP"
+    ],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "ua-pr",
+    "country": "UA",
+    "regions": [],
+    "nativeName": "Партія регіонів",
+    "englishName": "Party of Regions",
+    "abbreviation": "PR",
+    "aliases": [
+      "Партия регионов",
+      "Partiia rehioniv"
+    ],
+    "formerNames": [],
+    "color": "#003F81",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Party_of_Regions",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://en.interfax.com.ua/news/general/892955.html",
+        "label": "Interfax Ukraine · court ban",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1997-10-26",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2023-02-21",
+    "legalStatus": "Banned by court order",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "A Ukrainian court banned Viktor Yanukovych’s former governing party and ordered its assets transferred to the state."
+    ],
+    "qid": "Q4266",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Party_of_Regions",
+      "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D1%80%D0%B5%D0%B3%D1%96%D0%BE%D0%BD%D1%96%D0%B2"
+    ],
+    "website": "https://web.archive.org/web/20140402012259/http://partyofregions.ua/news/53370dc9f620d2c2450000be",
+    "websiteEvidence": "Archived party news",
+    "ideologies": [
+      "Social democracy",
+      "Regionalism",
+      "Russophilia",
+      "Euroscepticism"
+    ],
+    "position": "centre-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [
+      "Progressive Alliance of Socialists and Democrats (Cooperation, until 2014)"
+    ],
+    "founders": [
+      "Mykola Azarov",
+      "Yukhym Zvyahilsky",
+      "Volodymyr Rybak"
+    ],
+    "aliasIds": [
+      "candidate-c9be9276db1c5242d0d52e87",
+      "ppdb-uaPR"
+    ],
+    "results": [
+      {
+        "election": "2012 Verkhovna Rada (list vote, total seats)",
+        "date": "2012-10-28",
+        "votes": 6116746,
+        "voteShare": 30,
+        "seats": 185,
+        "source": "https://en.wikipedia.org/wiki/Party_of_Regions"
+      }
+    ]
+  },
+  {
+    "id": "il-kadima",
+    "country": "IL",
+    "regions": [],
+    "nativeName": "קדימה",
+    "englishName": "Kadima",
+    "abbreviation": "Kadima",
+    "aliases": [
+      "Forward"
+    ],
+    "formerNames": [],
+    "color": "#2D4277",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kadima",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2005-11-24",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2015-03",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Ariel Sharon formed Kadima after leaving Likud. It did not contest the 2015 Knesset election."
+    ],
+    "qid": "Q39655",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Kadima",
+      "https://he.wikipedia.org/wiki/%D7%A7%D7%93%D7%99%D7%9E%D7%94_(%D7%9E%D7%A4%D7%9C%D7%92%D7%94)"
+    ],
+    "website": "https://web.archive.org/web/20140516202806/http://kadima.org.il/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Liberalism (Israeli)",
+      "Liberal Zionism"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [
+      "World Zionist Organization",
+      "Alliance of Democrats"
+    ],
+    "europeanAffiliations": [],
+    "aliasIds": [
+      "ppdb-ilKadima"
+    ],
+    "results": [
+      {
+        "election": "2013 Knesset",
+        "date": "2013-01-22",
+        "votes": 79081,
+        "voteShare": 2.09,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/Kadima"
+      }
+    ]
+  },
+  {
+    "id": "th-ppp-1998",
+    "country": "TH",
+    "regions": [],
+    "nativeName": "พรรคพลังประชาชน",
+    "englishName": "People's Power Party (1998–2008)",
+    "abbreviation": "PPP",
+    "aliases": [
+      "People's Power Party"
+    ],
+    "formerNames": [],
+    "color": "#FF0800",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/People%27s_Power_Party_(Thailand)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://web.archive.org/web/20081205090117/http://www.google.com/hostednews/afp/article/ALeqM5hfJ-lAMzPxNPjyXUtOzsYlEvJeow",
+        "label": "web.archive.org · closure history cited by Wikipedia"
+      }
+    ],
+    "distinctOrganization": true,
+    "founded": "1998-11-09",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2008-12-02",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Former Thai Rak Thai politicians joined this party for the 2007 election. A court dissolved it in 2008."
+    ],
+    "qid": "Q112051",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/People%27s_Power_Party_(Thailand)",
+      "https://th.wikipedia.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%8A%E0%B8%99_(%E0%B8%9E.%E0%B8%A8._2541)"
+    ],
+    "ideologies": [
+      "Liberal conservatism",
+      "Neoliberalism",
+      "Populism",
+      "Thaksinomics"
+    ],
+    "position": "centre to centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Garn Tienkaew"
+    ],
+    "results": [
+      {
+        "election": "2007 House of Representatives (list vote, total seats)",
+        "date": "2007-12-23",
+        "votes": 14071799,
+        "voteShare": 39.6,
+        "seats": 233,
+        "source": "https://en.wikipedia.org/wiki/People%27s_Power_Party_(Thailand)"
+      }
+    ]
+  },
+  {
+    "id": "tr-fp",
+    "country": "TR",
+    "regions": [],
+    "nativeName": "Fazilet Partisi",
+    "englishName": "Virtue Party",
+    "abbreviation": "FP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#FF2E84",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Virtue_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1997-12-17",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2001-06-22",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "After the Constitutional Court banned Virtue, its factions formed the Felicity Party and the Justice and Development Party."
+    ],
+    "qid": "Q1399162",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Virtue_Party",
+      "https://tr.wikipedia.org/wiki/Fazilet_Partisi"
+    ],
+    "ideologies": [
+      "Millî Görüş",
+      "Islamism",
+      "Pan-Islamism",
+      "Social conservatism"
+    ],
+    "position": "far-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "İsmail Alptekin"
+    ]
+  },
+  {
+    "id": "sk-ls-hzds",
+    "country": "SK",
+    "regions": [],
+    "nativeName": "Ľudová strana – Hnutie za demokratické Slovensko",
+    "englishName": "People's Party – Movement for a Democratic Slovakia",
+    "abbreviation": "ĽS-HZDS",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#185CB4",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/People%27s_Party_%E2%80%93_Movement_for_a_Democratic_Slovakia",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1991-04-27",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2014-01-11",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Vladimír Mečiar led the movement through Slovakia’s independence. Members voted to dissolve it in 2014."
+    ],
+    "qid": "Q828392",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/People%27s_Party_%E2%80%93_Movement_for_a_Democratic_Slovakia",
+      "https://sk.wikipedia.org/wiki/%C4%BDudov%C3%A1_strana_%E2%80%93_Hnutie_za_demokratick%C3%A9_Slovensko"
+    ],
+    "ideologies": [
+      "Conservatism",
+      "Nationalism",
+      "Populism"
+    ],
+    "position": "syncretic",
+    "internationalAffiliations": [
+      "Alliance of Democrats"
+    ],
+    "europeanAffiliations": [
+      "European Democratic Party (2009–2014)"
+    ],
+    "founders": [
+      "Vladimír Mečiar"
+    ],
+    "aliasIds": [
+      "candidate-750f9760ff7c8e18b4eed4d0",
+      "ppdb-skLSHZDS"
+    ],
+    "results": [
+      {
+        "election": "2012 National Council",
+        "date": "2012-03-10",
+        "votes": 23772,
+        "voteShare": 0.9,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/People%27s_Party_%E2%80%93_Movement_for_a_Democratic_Slovakia"
+      }
+    ]
+  },
+  {
+    "id": "es-ciu",
+    "country": "ES",
+    "regions": [
+      "ES-CT"
+    ],
+    "nativeName": "Convergència i Unió",
+    "englishName": "Convergence and Union",
+    "abbreviation": "CiU",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#18307B",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Convergence_and_Union",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1978-09-19",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2015-06-18",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Democratic Convergence and Democratic Union ended their Catalan federation amid disagreement over independence."
+    ],
+    "qid": "Q150398",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Convergence_and_Union",
+      "https://ca.wikipedia.org/wiki/Converg%C3%A8ncia_i_Uni%C3%B3"
+    ],
+    "ideologies": [
+      "Catalan nationalism",
+      "Populism",
+      "Christian democracy",
+      "Liberalism"
+    ],
+    "position": "centre to centre-right",
+    "internationalAffiliations": [
+      "Liberal International (CDC)",
+      "Centrist Democrat International (UDC)"
+    ],
+    "europeanAffiliations": [
+      "ALDE Party (CDC)",
+      "EPP (UDC)"
+    ],
+    "results": [
+      {
+        "election": "2012 Parliament of Catalonia",
+        "date": "2012-11-25",
+        "votes": 1116259,
+        "voteShare": 30.7,
+        "seats": 50,
+        "source": "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      }
+    ]
+  },
+  {
+    "id": "pe-peru-posible",
+    "country": "PE",
+    "regions": [],
+    "nativeName": "Perú Posible",
+    "englishName": "Peru Possible",
+    "abbreviation": "PP",
+    "aliases": [
+      "Possible Peru"
+    ],
+    "formerNames": [
+      "País Posible"
+    ],
+    "color": "#007244",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Possible_Peru",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://larepublica.pe/politica/855810-peru-posible-no-va-mas-y-sera-liquidado-anuncia-marcial-ayaypoma/",
+        "label": "larepublica.pe · closure history cited by Wikipedia"
+      }
+    ],
+    "founded": "1994",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2017-07-13",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Alejandro Toledo’s party lost its registration after the 2016 general election."
+    ],
+    "qid": "Q1420702",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Possible_Peru",
+      "https://es.wikipedia.org/wiki/Per%C3%BA_Posible"
+    ],
+    "ideologies": [
+      "Third Way",
+      "Social liberalism",
+      "Big tent"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Alejandro Toledo"
+    ],
+    "results": [
+      {
+        "election": "2016 Congress",
+        "date": "2016-04-10",
+        "votes": 286980,
+        "voteShare": 2.4,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Possible_Peru"
+      }
+    ]
+  },
+  {
+    "id": "hu-mdf",
+    "country": "HU",
+    "regions": [],
+    "nativeName": "Magyar Demokrata Fórum",
+    "englishName": "Hungarian Democratic Forum",
+    "abbreviation": "MDF",
+    "aliases": [
+      "JESZ"
+    ],
+    "formerNames": [],
+    "color": "#009A68",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Democratic_Community_of_Welfare_and_Freedom",
+        "label": "Wikipedia · successor JESZ (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hungarian_Democratic_Forum",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1987-09-27",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2011-04-08",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The forum governed after Hungary’s 1990 election. Its successor JESZ lasted until June 2023."
+    ],
+    "qid": "Q766275",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Hungarian_Democratic_Forum",
+      "https://hu.wikipedia.org/wiki/Magyar_Demokrata_F%C3%B3rum"
+    ],
+    "website": "https://web.archive.org/web/20040929085337/http://www.mdf.hu/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Christian democracy",
+      "Conservatism",
+      "Hungarian nationalism",
+      "National conservatism"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [
+      "Centrist Democrat International"
+    ],
+    "europeanAffiliations": [
+      "European People's Party (2004–2009)",
+      "Alliance of European Conservatives and Reformists (from 2009)"
+    ],
+    "results": [
+      {
+        "election": "2009 European Parliament",
+        "date": "2009-06-07",
+        "votes": 153660,
+        "voteShare": 5.31,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/Hungarian_Democratic_Forum"
+      }
+    ]
+  },
+  {
+    "id": "hu-szdsz",
+    "country": "HU",
+    "regions": [],
+    "nativeName": "Szabad Demokraták Szövetsége – a Magyar Liberális Párt",
+    "englishName": "Alliance of Free Democrats",
+    "abbreviation": "SZDSZ",
+    "aliases": [
+      "Szabad Demokraták Szövetsége"
+    ],
+    "formerNames": [],
+    "color": "#1CA8E6",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Alliance_of_Free_Democrats",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1988-11-13",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2013-10-30",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The liberal alliance left parliament in 2010 and formally ceased to exist in October 2013."
+    ],
+    "qid": "Q200599",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Alliance_of_Free_Democrats",
+      "https://hu.wikipedia.org/wiki/Szabad_Demokrat%C3%A1k_Sz%C3%B6vets%C3%A9ge"
+    ],
+    "website": "https://web.archive.org/web/20130808140845/http://www.szdsz.hu/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Social liberalism",
+      "Economic liberalism",
+      "Pro-Europeanism",
+      "Liberalism"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [
+      "Liberal International"
+    ],
+    "europeanAffiliations": [
+      "Alliance of Liberals and Democrats for Europe"
+    ],
+    "results": [
+      {
+        "election": "2009 European Parliament",
+        "date": "2009-06-07",
+        "votes": 62527,
+        "voteShare": 2.16,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Alliance_of_Free_Democrats"
+      }
+    ]
+  },
+  {
+    "id": "ua-opzzh",
+    "country": "UA",
+    "regions": [],
+    "nativeName": "Опозиційна платформа – За життя",
+    "englishName": "Opposition Platform – For Life",
+    "abbreviation": "OPZZh",
+    "aliases": [
+      "ОПЗЖ",
+      "Оппозиционная платформа – За жизнь"
+    ],
+    "formerNames": [
+      "For Life",
+      "За життя",
+      "All-Ukrainian Union Center"
+    ],
+    "color": "#1B62B0",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Opposition_Platform_%E2%80%93_For_Life",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://en.interfax.com.ua/news/general/831704.html",
+        "label": "Interfax Ukraine · parliamentary faction",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2018-11-09",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2022-09-15",
+    "legalStatus": "Court ban upheld on appeal",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The parliamentary faction ended in spring 2022. A court banned the party on 20 June and the final appeal failed on 15 September."
+    ],
+    "qid": "Q4127627",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Opposition_Platform_%E2%80%93_For_Life",
+      "https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D1%96%D0%B9%D0%BD%D0%B0_%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0_%E2%80%94_%D0%97%D0%B0_%D0%B6%D0%B8%D1%82%D1%82%D1%8F"
+    ],
+    "website": "https://web.archive.org/web/20220214141120/https://zagittya.com.ua/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Social democracy",
+      "Left-wing populism",
+      "Regionalism",
+      "Euroscepticism"
+    ],
+    "position": "centre to left-wing",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Yuriy Boyko",
+      "Vadim Rabinovich",
+      "Viktor Medvedchuk",
+      "Dmytro Firtash"
+    ],
+    "aliasIds": [
+      "candidate-18c6205d8715da07e40b5411",
+      "ppdb-uaOPZZh"
+    ],
+    "results": [
+      {
+        "election": "2019 Verkhovna Rada (list vote, total seats)",
+        "date": "2019-07-21",
+        "votes": 1908111,
+        "voteShare": 13.06,
+        "seats": 43,
+        "source": "https://en.wikipedia.org/wiki/Opposition_Platform_%E2%80%93_For_Life"
+      }
+    ]
+  },
+  {
+    "id": "ec-pre",
+    "country": "EC",
+    "regions": [],
+    "nativeName": "Partido Roldosista Ecuatoriano",
+    "englishName": "Ecuadorian Roldosist Party",
+    "abbreviation": "PRE",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#CC0000",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ecuadorian_Roldosist_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1982-12",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2014-07-03",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Abdalá Bucaram’s party lost registration in the electoral council’s 2014 review."
+    ],
+    "qid": "Q580666",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Ecuadorian_Roldosist_Party",
+      "https://es.wikipedia.org/wiki/Partido_Roldosista_Ecuatoriano"
+    ],
+    "ideologies": [
+      "Populism"
+    ],
+    "position": "big tent",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Abdalá Bucaram"
+    ]
+  },
+  {
+    "id": "bo-mir-nm",
+    "country": "BO",
+    "regions": [],
+    "nativeName": "Movimiento de la Izquierda Revolucionaria – Nueva Mayoría",
+    "englishName": "Revolutionary Left Movement – New Majority",
+    "abbreviation": "MIR-NM",
+    "aliases": [
+      "MIR",
+      "Movimiento de Izquierda Revolucionaria"
+    ],
+    "formerNames": [],
+    "color": "#FF8000",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Left_Movement_(Bolivia)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1971-09-07",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2006",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Jaime Paz Zamora led the movement into government in 1989. It later lost its legal status."
+    ],
+    "qid": "Q1951202",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Revolutionary_Left_Movement_(Bolivia)",
+      "https://es.wikipedia.org/wiki/Movimiento_de_Izquierda_Revolucionaria_(Bolivia)"
+    ],
+    "ideologies": [
+      "Social democracy",
+      "Left-wing nationalism"
+    ],
+    "position": "centre-left to left-wing",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "in-ljp",
+    "country": "IN",
+    "regions": [],
+    "nativeName": "लोक जनशक्ति पार्टी",
+    "englishName": "Lok Janshakti Party",
+    "abbreviation": "LJP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#0093DD",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lok_Janshakti_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2000-11-28",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2021-10-05",
+    "legalStatus": "Split into two parties",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The split produced the Rashtriya Lok Janshakti Party and Lok Janshakti Party (Ram Vilas)."
+    ],
+    "qid": "Q3634933",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Lok_Janshakti_Party",
+      "https://hi.wikipedia.org/wiki/%E0%A4%B2%E0%A5%8B%E0%A4%95_%E0%A4%9C%E0%A4%A8%E0%A4%B6%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF_%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%80"
+    ],
+    "ideologies": [
+      "Dalit interests",
+      "Social justice"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Ram Vilas Paswan"
+    ],
+    "results": [
+      {
+        "election": "2020 Bihar Legislative Assembly",
+        "date": "2020-11-07",
+        "votes": 2383739,
+        "voteShare": 5.66,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/Lok_Janshakti_Party"
+      }
+    ]
+  },
+  {
+    "id": "lv-tp",
+    "country": "LV",
+    "regions": [],
+    "nativeName": "Tautas partija",
+    "englishName": "People's Party",
+    "abbreviation": "TP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#EF9D48",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/People%27s_Party_(Latvia)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1998",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2011",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Andris Šķēle founded the party. Its congress voted for dissolution after the 2010 election."
+    ],
+    "qid": "Q1250133",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/People%27s_Party_(Latvia)",
+      "https://lv.wikipedia.org/wiki/Tautas_partija"
+    ],
+    "ideologies": [
+      "Conservatism",
+      "National conservatism",
+      "Economic liberalism"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [
+      "European People's Party"
+    ]
+  },
+  {
+    "id": "ke-ldp-2002",
+    "country": "KE",
+    "regions": [],
+    "nativeName": "Liberal Democratic Party",
+    "englishName": "Liberal Democratic Party (2002)",
+    "abbreviation": "LDP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#E87821",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_(Kenya)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "distinctOrganization": true,
+    "founded": "2002",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2005",
+    "legalStatus": "Political split in 2005, registration ended in 2008",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The party left the NARC government after the 2005 referendum. Its registration lapsed in December 2008."
+    ],
+    "qid": "Q2729481",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_(Kenya)",
+      "https://sw.wikipedia.org/wiki/LDP_(Kenya)"
+    ],
+    "ideologies": [
+      "Liberalism"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "coverageNote": "Map artwork is an unofficial PartyMapper wordmark."
+  },
+  {
+    "id": "co-primero",
+    "country": "CO",
+    "regions": [],
+    "nativeName": "Primero Colombia",
+    "englishName": "Colombia First",
+    "abbreviation": "PC",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#800080",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Colombia_First",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2001",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2010",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "This electoral movement backed Álvaro Uribe’s presidential campaigns in 2002 and 2006."
+    ],
+    "qid": "Q1993239",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Colombia_First",
+      "https://es.wikipedia.org/wiki/Primero_Colombia"
+    ],
+    "ideologies": [
+      "Uribism",
+      "Conservatism",
+      "Nationalism",
+      "Neoliberalism"
+    ],
+    "position": "right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "es-udc",
+    "country": "ES",
+    "regions": [
+      "ES-CT"
+    ],
+    "nativeName": "Unió Democràtica de Catalunya",
+    "englishName": "Democratic Union of Catalonia",
+    "abbreviation": "UDC",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#0053A1",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Democratic_Union_of_Catalonia",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.lavanguardia.com/politica/20170324/421152016470/unio-udc-disolucion-quiebra.html",
+        "label": "www.lavanguardia.com · closure history cited by Wikipedia"
+      }
+    ],
+    "founded": "1931-11-07",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2017-03-24",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "After leaving Convergence and Union in 2015, the party entered insolvency and dissolved."
+    ],
+    "qid": "Q1628993",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democratic_Union_of_Catalonia",
+      "https://ca.wikipedia.org/wiki/Uni%C3%B3_Democr%C3%A0tica_de_Catalunya"
+    ],
+    "ideologies": [
+      "Regionalism",
+      "Christian democracy",
+      "Pro-Europeanism"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [
+      "Centrist Democrat International",
+      "White International"
+    ],
+    "europeanAffiliations": [
+      "European People's Party"
+    ],
+    "results": [
+      {
+        "election": "2015 Parliament of Catalonia",
+        "date": "2015-09-27",
+        "votes": 103293,
+        "voteShare": 2.51,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Democratic_Union_of_Catalonia"
+      }
+    ]
+  },
+  {
+    "id": "es-pdecat",
+    "country": "ES",
+    "regions": [
+      "ES-CT"
+    ],
+    "nativeName": "Partit Demòcrata Europeu Català",
+    "englishName": "Catalan European Democratic Party",
+    "abbreviation": "PDeCAT",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#0263AC",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Catalan_European_Democratic_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.catalannews.com/politics/item/pdecat-announces-end-to-political-activity",
+        "label": "Catalan News · dissolution announcement",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2016-07-10",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2023-10",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Delegates voted in 2023 to dissolve the successor to Democratic Convergence of Catalonia."
+    ],
+    "qid": "Q25713876",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Catalan_European_Democratic_Party",
+      "https://ca.wikipedia.org/wiki/Partit_Dem%C3%B2crata_Europeu_Catal%C3%A0"
+    ],
+    "ideologies": [
+      "Catalan independence",
+      "Catalan nationalism",
+      "Liberalism"
+    ],
+    "position": "centre to centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [
+      "Alliance of Liberals and Democrats for Europe (until 2018)"
+    ],
+    "founders": [
+      "Artur Mas"
+    ],
+    "aliasIds": [
+      "candidate-46e317a8b55583734f6d5cc6",
+      "ppdb-esPDeCAT"
+    ],
+    "results": [
+      {
+        "election": "2021 Parliament of Catalonia",
+        "date": "2021-02-14",
+        "votes": 77250,
+        "voteShare": 2.72,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Catalan_European_Democratic_Party"
+      }
+    ]
+  },
+  {
+    "id": "tr-dtp",
+    "country": "TR",
+    "regions": [],
+    "nativeName": "Demokratik Toplum Partisi",
+    "englishName": "Democratic Society Party",
+    "abbreviation": "DTP",
+    "aliases": [
+      "Partiya Civaka Demokratîk"
+    ],
+    "formerNames": [],
+    "color": "#FFDD00",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Democratic_Society_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://hudoc.echr.coe.int/app/conversion/pdf/?id=003-5268448-6546204&library=ECHR",
+        "label": "ECHR · DTP closure",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2005-08-17",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2009-12-11",
+    "legalStatus": "Banned by the Constitutional Court",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Turkey’s Constitutional Court ordered the closure of this pro-Kurdish party in December 2009."
+    ],
+    "qid": "Q1138606",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democratic_Society_Party",
+      "https://tr.wikipedia.org/wiki/Demokratik_Toplum_Partisi"
+    ],
+    "website": "https://web.archive.org/web/20080825014159/http://www.dtp.org.tr/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Social democracy",
+      "Kurdish nationalism",
+      "Left-wing nationalism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [
+      "Socialist International (observer member)"
+    ],
+    "europeanAffiliations": [
+      "Party of European Socialists (associate member)"
+    ]
+  },
+  {
+    "id": "tr-hadep",
+    "country": "TR",
+    "regions": [],
+    "nativeName": "Halkın Demokrasi Partisi",
+    "englishName": "People's Democracy Party",
+    "abbreviation": "HADEP",
+    "aliases": [
+      "Partiya Demokrasiya Gel"
+    ],
+    "formerNames": [],
+    "color": "#003683",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/People%27s_Democracy_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://tr.wikipedia.org/wiki/Halk%C4%B1n_Demokrasi_Partisi",
+        "label": "Local Wikipedia · historical artwork and names (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1994-05-11",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2003-03-13",
+    "legalStatus": "Banned by the Constitutional Court",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The European Court of Human Rights ruled in 2010 that the party’s dissolution violated freedom of association."
+    ],
+    "qid": "Q1571253",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/People%27s_Democracy_Party",
+      "https://tr.wikipedia.org/wiki/Halk%C4%B1n_Demokrasi_Partisi"
+    ],
+    "ideologies": [
+      "Kurdish nationalism",
+      "Social democracy"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "nl-lpf",
+    "country": "NL",
+    "regions": [],
+    "nativeName": "Lijst Pim Fortuyn",
+    "englishName": "Pim Fortuyn List",
+    "abbreviation": "LPF",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#FCE11F",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pim_Fortuyn_List",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2002-02-14",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2008-01-01",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The list joined the Dutch government in 2002 after its founder Pim Fortuyn was assassinated."
+    ],
+    "qid": "Q1573190",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Pim_Fortuyn_List",
+      "https://nl.wikipedia.org/wiki/Lijst_Pim_Fortuyn"
+    ],
+    "ideologies": [
+      "Classical liberalism",
+      "Conservative liberalism",
+      "Fortuynism",
+      "Right-wing populism"
+    ],
+    "position": "right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Pim Fortuyn"
+    ],
+    "results": [
+      {
+        "election": "2006 House of Representatives",
+        "date": "2006-11-22",
+        "votes": 20956,
+        "voteShare": 0.2,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Pim_Fortuyn_List"
+      }
+    ]
+  },
+  {
+    "id": "kr-upp",
+    "country": "KR",
+    "regions": [],
+    "nativeName": "통합진보당",
+    "englishName": "Unified Progressive Party",
+    "abbreviation": "UPP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#663399",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Unified_Progressive_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.dw.com/en/south-korea-court-orders-party-with-pro-north-korea-views-be-disbanded/a-18140824",
+        "label": "www.dw.com · closure history cited by Wikipedia"
+      }
+    ],
+    "founded": "2011-12-13",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2014-12-19",
+    "legalStatus": "Dissolved by the Constitutional Court",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The Constitutional Court ordered dissolution and removed the party’s legislators from office."
+    ],
+    "qid": "Q483365",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Unified_Progressive_Party",
+      "https://ko.wikipedia.org/wiki/%ED%86%B5%ED%95%A9%EC%A7%84%EB%B3%B4%EB%8B%B9"
+    ],
+    "ideologies": [
+      "Progressivism (South Korean)"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [
+      {
+        "election": "2012 National Assembly (list vote, total seats)",
+        "date": "2012-04-11",
+        "votes": 2198405,
+        "voteShare": 10.31,
+        "seats": 13,
+        "source": "https://en.wikipedia.org/wiki/Unified_Progressive_Party"
+      }
+    ]
+  },
+  {
+    "id": "pk-apml",
+    "country": "PK",
+    "regions": [],
+    "nativeName": "آل پاکستان مسلم لیگ",
+    "englishName": "All Pakistan Muslim League",
+    "abbreviation": "APML",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#556B2F",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/All_Pakistan_Muslim_League",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.dawn.com/news/1780991",
+        "label": "www.dawn.com · closure history cited by Wikipedia"
+      }
+    ],
+    "founded": "2010-10-01",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2023-10-13",
+    "legalStatus": "Delisted",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Pakistan’s Election Commission announced the delisting of Pervez Musharraf’s party."
+    ],
+    "qid": "Q3130113",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/All_Pakistan_Muslim_League",
+      "https://ur.wikipedia.org/wiki/%D8%A2%D9%84_%D9%BE%D8%A7%DA%A9%D8%B3%D8%AA%D8%A7%D9%86_%D9%85%D8%B3%D9%84%D9%85_%D9%84%DB%8C%DA%AF"
+    ],
+    "ideologies": [
+      "Liberalism",
+      "Pakistani nationalism",
+      "Atlanticism",
+      "Islamic democracy"
+    ],
+    "position": "centre to centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Pervez Musharraf"
+    ],
+    "results": [
+      {
+        "election": "2018 National Assembly",
+        "date": "2018-07-25",
+        "votes": 36566,
+        "voteShare": 0.07,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/All_Pakistan_Muslim_League"
+      }
+    ]
+  },
+  {
+    "id": "mv-drp",
+    "country": "MV",
+    "regions": [],
+    "nativeName": "ދިވެހި ރައްޔިތުންގެ ޕާޓީ",
+    "englishName": "Dhivehi Rayyithunge Party",
+    "abbreviation": "DRP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#0171BB",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Dhivehi_Rayyithunge_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.elections.gov.mv/en/parties/details/2",
+        "label": "Maldives Elections Commission · registration and dissolution",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2005-07-21",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2023-03-15",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Maumoon Abdul Gayoom founded the party in 2005. It later lost registration."
+    ],
+    "qid": "Q2477147",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Dhivehi_Rayyithunge_Party",
+      "https://dv.wikipedia.org/wiki/%DE%8B%DE%A8%DE%88%DE%AC%DE%80%DE%A8_%DE%83%DE%A6%DE%87%DE%B0%DE%94%DE%A8%DE%8C%DE%AA%DE%82%DE%B0%DE%8E%DE%AC_%DE%95%DE%A7%DE%93%DE%A9"
+    ],
+    "website": "https://web.archive.org/web/20120324173118/http://www.drp.mv",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Conservatism",
+      "Populism",
+      "Islamic democracy",
+      "Nationalism"
+    ],
+    "position": "centre-right to right-wing",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [
+      {
+        "election": "2009 People’s Majlis",
+        "date": "2009-05-09",
+        "votes": 40886,
+        "voteShare": 24.62,
+        "seats": 26,
+        "source": "https://en.wikipedia.org/wiki/Dhivehi_Rayyithunge_Party"
+      }
+    ]
+  },
+  {
+    "id": "es-batasuna",
+    "country": "ES",
+    "regions": [
+      "ES-PV",
+      "ES-NC"
+    ],
+    "nativeName": "Batasuna",
+    "englishName": "Batasuna",
+    "abbreviation": "Batasuna",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#FF2400",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Batasuna",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.rtve.es/noticias/20130103/batasuna-anuncia-su-disolucion-francia/595104.shtml",
+        "label": "RTVE · dissolution in France and earlier ban in Spain",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2001-05-23",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2013-01-03",
+    "legalStatus": "Banned in Spain in 2003, dissolved in France in 2013",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Spain outlawed Batasuna in 2003. The organization continued in the French Basque Country until announcing its dissolution in 2013."
+    ],
+    "qid": "Q209546",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Batasuna",
+      "https://eu.wikipedia.org/wiki/Batasuna"
+    ],
+    "ideologies": [
+      "Abertzale left",
+      "Basque independence",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "transnationalId": "transnational:batasuna"
+  },
+  {
+    "id": "ie-pd",
+    "country": "IE",
+    "regions": [],
+    "nativeName": "An Páirtí Daonlathach",
+    "englishName": "Progressive Democrats",
+    "abbreviation": "PD",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#1251A2",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Progressive_Democrats",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://web.archive.org/web/20081211110548/http://www.rte.ie/news/2008/1108/pd.html",
+        "label": "web.archive.org · closure history cited by Wikipedia"
+      }
+    ],
+    "founded": "1985-12-21",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2009-11-20",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The party voted in 2008 to wind up after heavy losses in 2007. It formally dissolved in 2009."
+    ],
+    "qid": "Q661973",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Progressive_Democrats"
+    ],
+    "website": "https://web.archive.org/web/20030609174002/http://www.progressivedemocrats.ie/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Conservative liberalism",
+      "Economic liberalism"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [
+      "Liberal International"
+    ],
+    "europeanAffiliations": [
+      "European Liberal Democrat and Reform Party"
+    ],
+    "founders": [
+      "Desmond O'Malley"
+    ],
+    "results": [
+      {
+        "election": "2007 Dáil Éireann (first preferences)",
+        "date": "2007-05-24",
+        "votes": 56396,
+        "voteShare": 2.7,
+        "seats": 2,
+        "source": "https://en.wikipedia.org/wiki/Progressive_Democrats"
+      }
+    ]
+  },
+  {
+    "id": "jp-minna",
+    "country": "JP",
+    "regions": [],
+    "nativeName": "みんなの党",
+    "englishName": "Your Party",
+    "abbreviation": "Minna",
+    "aliases": [
+      "Minna no Tō"
+    ],
+    "formerNames": [],
+    "color": "#EC0A4D",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Your_Party_(Japan)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2009-08-08",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2014-11-28",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Yoshimi Watanabe founded the party after leaving the Liberal Democratic Party. It broke up before the 2014 election."
+    ],
+    "qid": "Q1355093",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Your_Party_(Japan)",
+      "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E5%85%9A"
+    ],
+    "ideologies": [
+      "Conservatism",
+      "Neoliberalism"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Yoshimi Watanabe"
+    ],
+    "results": [
+      {
+        "election": "2012 House of Representatives (proportional vote, total seats)",
+        "date": "2012-12-16",
+        "votes": 5245586,
+        "voteShare": 8.77,
+        "seats": 18,
+        "source": "https://en.wikipedia.org/wiki/Your_Party_(Japan)"
+      }
+    ]
+  },
+  {
+    "id": "rs-urs",
+    "country": "RS",
+    "regions": [],
+    "nativeName": "Уједињени региони Србије",
+    "englishName": "United Regions of Serbia",
+    "abbreviation": "URS",
+    "aliases": [
+      "Ujedinjeni regioni Srbije"
+    ],
+    "formerNames": [],
+    "color": "#3BB9FF",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/United_Regions_of_Serbia",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2010-05-16",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2015-11-13",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The regional alliance formed in 2010, became a party in 2013 and failed to enter parliament in 2014."
+    ],
+    "qid": "Q3931958",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/United_Regions_of_Serbia",
+      "https://sr.wikipedia.org/wiki/%D0%A3%D1%98%D0%B5%D0%B4%D0%B8%D1%9A%D0%B5%D0%BD%D0%B8_%D1%80%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%B8_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5"
+    ],
+    "website": "https://web.archive.org/web/20140723115043/http://ujedinjeniregionisrbije.rs/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Regionalism",
+      "Liberal conservatism",
+      "Pro-Europeanism"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [
+      "International Democrat Union"
+    ],
+    "europeanAffiliations": [
+      "European People's Party (associate)"
+    ],
+    "founders": [
+      "Mlađan Dinkić"
+    ],
+    "aliasIds": [
+      "candidate-aa26b2b83cbdd2925978d095",
+      "ppdb-rsURS"
+    ],
+    "results": [
+      {
+        "election": "2014 National Assembly",
+        "date": "2014-03-16",
+        "votes": 109167,
+        "voteShare": 3.04,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/United_Regions_of_Serbia"
+      }
+    ]
+  },
+  {
+    "id": "lv-lpp-lc",
+    "country": "LV",
+    "regions": [],
+    "nativeName": "Latvijas Pirmā partija/Latvijas Ceļš",
+    "englishName": "Latvia's First Party/Latvian Way",
+    "abbreviation": "LPP/LC",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#682376",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Latvia%27s_First_Party/Latvian_Way",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2007-08-25",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2011-12-01",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Latvia’s First Party and Latvian Way combined in 2007. The merged party dissolved after the 2011 election."
+    ],
+    "qid": "Q1756085",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Latvia%27s_First_Party/Latvian_Way",
+      "https://lv.wikipedia.org/wiki/LPP/LC"
+    ],
+    "ideologies": [
+      "Conservative liberalism",
+      "Social conservatism"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [
+      "Liberal International"
+    ],
+    "europeanAffiliations": [
+      "European Liberal Democrat and Reform Party"
+    ]
+  },
+  {
+    "id": "nz-alliance-1991",
+    "country": "NZ",
+    "regions": [],
+    "nativeName": "Alliance (1991–2015)",
+    "englishName": "Alliance (1991–2015)",
+    "abbreviation": "Alliance",
+    "aliases": [
+      "Alliance"
+    ],
+    "formerNames": [],
+    "color": "#33CC66",
+    "sources": [
+      {
+        "url": "https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties",
+        "label": "Electoral Commission · Alliance registered 5 August 2026",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Alliance_(New_Zealand_political_party)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://elections.nz/media-and-news/2015/amendments-to-the-register-of-political-parties-3",
+        "label": "Electoral Commission · cancellation",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "distinctOrganization": true,
+    "founded": "1991-12-01",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2015-05-26",
+    "legalStatus": "Former electoral registration",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The Electoral Commission cancelled the registration and logo at the party’s request. A later registration began on 5 August 2026."
+    ],
+    "qid": "Q4732275",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Alliance_(New_Zealand_political_party)"
+    ],
+    "ideologies": [
+      "Democratic socialism",
+      "Social democracy"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Jim Anderton"
+    ]
+  },
+  {
+    "id": "nz-united-future",
+    "country": "NZ",
+    "regions": [],
+    "nativeName": "United Future",
+    "englishName": "United Future",
+    "abbreviation": "UF",
+    "aliases": [
+      "Te Rōpū Unaititi Heke Mai"
+    ],
+    "formerNames": [],
+    "color": "#501557",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/United_Future",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2000",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2017-11-14",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The party dissolved after Peter Dunne retired and it lost its sole parliamentary seat."
+    ],
+    "qid": "Q211656",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/United_Future"
+    ],
+    "ideologies": [
+      "Liberal conservatism",
+      "Christian democracy"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Peter Dunne"
+    ],
+    "results": [
+      {
+        "election": "2017 House of Representatives",
+        "date": "2017-09-23",
+        "votes": 1782,
+        "voteShare": 0.07,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/United_Future"
+      }
+    ]
+  },
+  {
+    "id": "it-fli",
+    "country": "IT",
+    "regions": [],
+    "nativeName": "Futuro e Libertà per l'Italia",
+    "englishName": "Future and Freedom",
+    "abbreviation": "FLI",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#1C39BB",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Future_and_Freedom",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2010-07-30",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2014",
+    "legalStatus": "De facto cessation",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Gianfranco Fini’s breakaway from the People of Freedom ceased operating after the 2013 election."
+    ],
+    "qid": "Q47795",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Future_and_Freedom",
+      "https://it.wikipedia.org/wiki/Futuro_e_Libert%C3%A0_per_l%27Italia"
+    ],
+    "ideologies": [
+      "Liberal conservatism",
+      "National conservatism (minority)"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "cz-vv",
+    "country": "CZ",
+    "regions": [],
+    "nativeName": "Věci veřejné",
+    "englishName": "Public Affairs",
+    "abbreviation": "VV",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#00B0F0",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Public_Affairs_(political_party)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2002-07-22",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2015-11-12",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Public Affairs entered the governing coalition in 2010 and later split over continued participation."
+    ],
+    "qid": "Q1784683",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Public_Affairs_(political_party)",
+      "https://cs.wikipedia.org/wiki/V%C4%9Bci_ve%C5%99ejn%C3%A9"
+    ],
+    "website": "https://web.archive.org/web/20140111064200/http://veciverejne.cz/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Conservative liberalism",
+      "Direct democracy",
+      "Populism"
+    ],
+    "position": "centre to centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "aliasIds": [
+      "candidate-8b1d70e90cb3bfa6b89da1de",
+      "ppdb-czVV"
+    ],
+    "results": [
+      {
+        "election": "2010 Chamber of Deputies",
+        "date": "2010-05-29",
+        "votes": 569127,
+        "voteShare": 10.8,
+        "seats": 24,
+        "source": "https://en.wikipedia.org/wiki/Public_Affairs_(political_party)"
+      }
+    ]
+  },
+  {
+    "id": "cz-dawn",
+    "country": "CZ",
+    "regions": [],
+    "nativeName": "Úsvit přímé demokracie Tomia Okamury",
+    "englishName": "Dawn of Direct Democracy",
+    "abbreviation": "Úsvit",
+    "aliases": [
+      "Dawn – National Coalition",
+      "Úsvit – Národní koalice"
+    ],
+    "formerNames": [],
+    "color": "#004071",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Dawn_%E2%80%93_National_Coalition",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2013-06-13",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2018-03-20",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Tomio Okamura left in 2015. The movement continued under the Dawn – National Coalition name."
+    ],
+    "qid": "Q14923603",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Dawn_%E2%80%93_National_Coalition",
+      "https://cs.wikipedia.org/wiki/%C3%9Asvit_%E2%80%93_N%C3%A1rodn%C3%AD_Koalice"
+    ],
+    "ideologies": [
+      "Right-wing populism",
+      "Euroscepticism"
+    ],
+    "position": "far-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "aliasIds": [
+      "candidate-14b633af8c3a4bb81cd3979f",
+      "ppdb-czUsvit"
+    ],
+    "results": [
+      {
+        "election": "2013 Chamber of Deputies",
+        "date": "2013-10-26",
+        "votes": 342339,
+        "voteShare": 6.88,
+        "seats": 14,
+        "source": "https://en.wikipedia.org/wiki/Dawn_%E2%80%93_National_Coalition"
+      }
+    ]
+  },
+  {
+    "id": "es-upyd",
+    "country": "ES",
+    "regions": [],
+    "nativeName": "Unión, Progreso y Democracia",
+    "englishName": "Union, Progress and Democracy",
+    "abbreviation": "UPyD",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#E9008C",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Union,_Progress_and_Democracy",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2007-09-26",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2020-12-06",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The party wound up after losing its parliamentary seats and entering insolvency proceedings."
+    ],
+    "qid": "Q1144342",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Union,_Progress_and_Democracy",
+      "https://es.wikipedia.org/wiki/Uni%C3%B3n_Progreso_y_Democracia"
+    ],
+    "ideologies": [
+      "Social liberalism",
+      "Progressivism",
+      "Radical centrism",
+      "Centralism"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [
+      {
+        "election": "2014 European Parliament",
+        "date": "2014-05-25",
+        "votes": 1022232,
+        "voteShare": 6.5,
+        "seats": 4,
+        "source": "https://en.wikipedia.org/wiki/Union,_Progress_and_Democracy"
+      }
+    ]
+  },
+  {
+    "id": "pl-tr",
+    "country": "PL",
+    "regions": [],
+    "nativeName": "Twój Ruch",
+    "englishName": "Your Movement",
+    "abbreviation": "TR",
+    "aliases": [],
+    "formerNames": [
+      "Palikot's Movement",
+      "Ruch Palikota"
+    ],
+    "color": "#F08705",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Your_Movement",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://migam.org/wp-content/uploads/2024/07/MSIG_134_2024.pdf#page=21",
+        "label": "Monitor Sądowy i Gospodarczy 134/2024 · Warsaw court order",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2011-06-01",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2024-05-23",
+    "legalStatus": "Removed from the register",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The party disbanded in January 2023. The Warsaw court ordered its removal from the party register in May 2024."
+    ],
+    "qid": "Q15052137",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Your_Movement",
+      "https://pl.wikipedia.org/wiki/Tw%C3%B3j_Ruch"
+    ],
+    "website": "https://web.archive.org/web/20210705103545/http://twojruch.eu/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Social liberalism",
+      "Progressivism",
+      "Secularism"
+    ],
+    "position": "syncretic",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Janusz Palikot"
+    ]
+  },
+  {
+    "id": "dk-cd",
+    "country": "DK",
+    "regions": [],
+    "nativeName": "Centrum-Demokraterne",
+    "englishName": "Centre Democrats",
+    "abbreviation": "CD",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#800080",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Centre_Democrats_(Denmark)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1973-11-07",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2008-01-26",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Erhard Jakobsen founded the party after leaving the Social Democrats. Members voted to dissolve it in 2008."
+    ],
+    "qid": "Q1054386",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Centre_Democrats_(Denmark)",
+      "https://da.wikipedia.org/wiki/Centrum-Demokraterne"
+    ],
+    "ideologies": [
+      "Social democracy",
+      "Liberal conservatism"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "aliasIds": [
+      "candidate-82700d15c0b46632dd242206"
+    ]
+  },
+  {
+    "id": "fi-blue-reform",
+    "country": "FI",
+    "regions": [],
+    "nativeName": "Sininen tulevaisuus",
+    "englishName": "Blue Reform",
+    "abbreviation": "SIN",
+    "aliases": [
+      "Korjausliike",
+      "Finnish Reform Movement",
+      "Blue Future"
+    ],
+    "formerNames": [],
+    "color": "#FF5500",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Blue_Reform",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2017-06-13",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2023-06-11",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Former Finns Party MPs established Blue Reform in 2017. It dissolved under the Finnish Reform Movement name."
+    ],
+    "qid": "Q30337076",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Blue_Reform",
+      "https://fi.wikipedia.org/wiki/Sininen_tulevaisuus"
+    ],
+    "ideologies": [
+      "Economic liberalism",
+      "National conservatism"
+    ],
+    "position": "right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [
+      "European Conservatives and Reformists Party (until 2022)"
+    ],
+    "founders": [
+      "Sampo Terho",
+      "Timo Soini"
+    ],
+    "aliasIds": [
+      "candidate-d27da8b4ec6fa439a7314a1c"
+    ],
+    "results": [
+      {
+        "election": "2023 Parliament",
+        "date": "2023-04-02",
+        "votes": 1362,
+        "voteShare": 0.04,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Blue_Reform"
+      }
+    ]
+  },
+  {
+    "id": "se-nyd",
+    "country": "SE",
+    "regions": [],
+    "nativeName": "Ny Demokrati",
+    "englishName": "New Democracy",
+    "abbreviation": "NyD",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#006BA6",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/New_Democracy_(Sweden)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1991-02-04",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2000-02-25",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The party entered the Riksdag in 1991, lost its seats in 1994 and later went bankrupt."
+    ],
+    "qid": "Q967278",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/New_Democracy_(Sweden)",
+      "https://sv.wikipedia.org/wiki/Ny_demokrati_(Sverige)"
+    ],
+    "ideologies": [
+      "Right-wing populism",
+      "National liberalism",
+      "National conservatism",
+      "Economic liberalism"
+    ],
+    "position": "right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Ian Wachtmeister",
+      "Bert Karlsson"
+    ],
+    "aliasIds": [
+      "candidate-d23ccdb27c04f2d485580e71",
+      "ppdb-seNyD"
+    ],
+    "results": [
+      {
+        "election": "1998 Riksdag",
+        "date": "1998-09-20",
+        "votes": 8297,
+        "voteShare": 0.2,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/New_Democracy_(Sweden)"
+      }
+    ]
+  },
+  {
+    "id": "ec-prian",
+    "country": "EC",
+    "regions": [],
+    "nativeName": "Partido Renovador Institucional de Acción Nacional",
+    "englishName": "Institutional Renewal Party of National Action",
+    "abbreviation": "PRIAN",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#F6B800",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Institutional_Renewal_Party_of_National_Action",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2002",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2014",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Álvaro Noboa’s party lost its registration in the electoral council’s 2014 review."
+    ],
+    "qid": "Q1425186",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Institutional_Renewal_Party_of_National_Action",
+      "https://es.wikipedia.org/wiki/Partido_Renovador_Institucional_Acci%C3%B3n_Nacional"
+    ],
+    "ideologies": [
+      "Populism"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "ec-mpd",
+    "country": "EC",
+    "regions": [],
+    "nativeName": "Movimiento Popular Democrático",
+    "englishName": "Democratic People's Movement",
+    "abbreviation": "MPD",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C71325",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Democratic_People%27s_Movement",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1978-03-17",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2014-07-03",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The electoral council cancelled the movement’s registration in 2014. Supporters later organized Popular Unity."
+    ],
+    "qid": "Q908274",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democratic_People%27s_Movement",
+      "https://es.wikipedia.org/wiki/Movimiento_Popular_Democr%C3%A1tico"
+    ],
+    "website": "https://web.archive.org/web/20061208204727/http://www.mpd15.org.ec/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Socialism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "cl-pro",
+    "country": "CL",
+    "regions": [],
+    "nativeName": "Partido Progresista",
+    "englishName": "Progressive Party",
+    "abbreviation": "PRO",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#FF1493",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Progressive_Party_(Chile)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2010-05-10",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2022-02-03",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Marco Enríquez-Ominami’s party lost registration following the 2021 elections."
+    ],
+    "qid": "Q6064239",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Progressive_Party_(Chile)",
+      "https://es.wikipedia.org/wiki/Partido_Progresista_(Chile)"
+    ],
+    "ideologies": [
+      "Democratic socialism",
+      "Progressivism",
+      "Environmentalism",
+      "Feminism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Marco Enriquez-Ominami"
+    ]
+  },
+  {
+    "id": "pe-fim",
+    "country": "PE",
+    "regions": [],
+    "nativeName": "Frente Independiente Moralizador",
+    "englishName": "Independent Moralizing Front",
+    "abbreviation": "FIM",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#F08080",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Independent_Moralizing_Front",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1990",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2007",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Fernando Olivera’s movement participated in Alejandro Toledo’s government and lost representation in 2006."
+    ],
+    "qid": "Q6016822",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Independent_Moralizing_Front",
+      "https://es.wikipedia.org/wiki/Frente_Independiente_Moralizador"
+    ],
+    "ideologies": [
+      "Reformism"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "nz-progressive",
+    "country": "NZ",
+    "regions": [],
+    "nativeName": "Jim Anderton's Progressive Party",
+    "englishName": "Jim Anderton's Progressive Party",
+    "abbreviation": "Progressive",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#A91D26",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Jim_Anderton%27s_Progressive_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://elections.nz/media-and-news/2012/cancellation-of-jim-andertons-progressive-party-and-logo",
+        "label": "Electoral Commission · registration cancelled",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2002-07-27",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2012-03-09",
+    "legalStatus": "Deregistered",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Jim Anderton formed the party after leaving the Alliance. Registration ended after his parliamentary retirement."
+    ],
+    "qid": "Q1071444",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Jim_Anderton%27s_Progressive_Party"
+    ],
+    "website": "https://web.archive.org/web/20130406220418/http://www.progressive.org.nz/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Progressivism",
+      "Social democracy"
+    ],
+    "position": "centre-left to left-wing",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Jim Anderton"
+    ],
+    "results": [
+      {
+        "election": "2008 House of Representatives",
+        "date": "2008-11-08",
+        "votes": 21241,
+        "voteShare": 0.91,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/wiki/Jim_Anderton%27s_Progressive_Party"
+      }
+    ]
+  },
+  {
+    "id": "au-cdp",
+    "country": "AU",
+    "regions": [],
+    "nativeName": "Christian Democratic Party",
+    "englishName": "Christian Democratic Party",
+    "abbreviation": "CDP",
+    "aliases": [],
+    "formerNames": [
+      "Call to Australia"
+    ],
+    "color": "#800080",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_(Australia)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1977",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2022-03-29",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Fred Nile founded the movement as Call to Australia. The party wound up in 2022."
+    ],
+    "qid": "Q745466",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Christian_Democratic_Party_(Australia)"
+    ],
+    "website": "https://web.archive.org/web/20220329142933/http://www.cdp.org.au/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Conservatism (Australian)",
+      "Social conservatism",
+      "Christian right"
+    ],
+    "position": "right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "au-conservatives",
+    "country": "AU",
+    "regions": [],
+    "nativeName": "Australian Conservatives",
+    "englishName": "Australian Conservatives",
+    "abbreviation": "AC",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#00B9FB",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Australian_Conservatives",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://emailfooter.aec.gov.au/Parties_and_Representatives/Party_Registration/Deregistered_parties/files/18-19-041-web-notice-s-135-voluntary-deregistration-australian-conservatives.pdf",
+        "label": "AEC · voluntary deregistration",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2017-02-07",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2019-06-25",
+    "legalStatus": "Voluntarily deregistered",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Cory Bernardi left the Liberal Party to establish the Australian Conservatives. They voluntarily deregistered in June 2019."
+    ],
+    "qid": "Q29021047",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Australian_Conservatives"
+    ],
+    "website": "https://web.archive.org/web/20190515105208/https://www.conservatives.org.au/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Conservatism (Australian)",
+      "Social conservatism",
+      "Economic liberalism"
+    ],
+    "position": "right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Cory Bernardi"
+    ],
+    "aliasIds": [
+      "ppdb-auConservatives"
+    ]
+  },
+  {
+    "id": "ru-rsd",
+    "country": "RU",
+    "regions": [],
+    "nativeName": "Российское социалистическое движение",
+    "englishName": "Russian Socialist Movement",
+    "abbreviation": "RSD",
+    "aliases": [
+      "RSM",
+      "РСД"
+    ],
+    "formerNames": [],
+    "color": "#D62B24",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Russian_Socialist_Movement",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2011-03-07",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2024-05-08",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The movement announced its dissolution after Russia designated it a foreign agent."
+    ],
+    "qid": "Q4398257",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Russian_Socialist_Movement",
+      "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B5_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5"
+    ],
+    "website": "https://anticapitalist.ru/",
+    "websiteEvidence": "Party website · historical material",
+    "ideologies": [
+      "Democratic socialism",
+      "Trotskyism",
+      "Anti-fascism",
+      "Socialist feminism"
+    ],
+    "position": "left-wing to far-left",
+    "internationalAffiliations": [
+      "Fourth International"
+    ],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "gb-respect",
+    "country": "GB",
+    "regions": [],
+    "nativeName": "Respect Party",
+    "englishName": "Respect Party",
+    "abbreviation": "Respect",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#46801C",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Respect_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.independent.co.uk/news/uk/politics/george-galloway-respect-party-deregisters-labour-jeremy-corbyn-member-a7202191.html",
+        "label": "www.independent.co.uk · closure history cited by Wikipedia"
+      }
+    ],
+    "founded": "2004-01-25",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2016-08-18",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The anti-war coalition launched in 2004 and later deregistered as a political party."
+    ],
+    "qid": "Q287031",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Respect_Party"
+    ],
+    "ideologies": [
+      "Anti-Zionism",
+      "Euroscepticism",
+      "Socialism"
+    ],
+    "position": "left-wing to far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [
+      "European Anti-Capitalist Left"
+    ]
+  },
+  {
+    "id": "gb-change-uk",
+    "country": "GB",
+    "regions": [],
+    "nativeName": "Change UK",
+    "englishName": "Change UK",
+    "abbreviation": "CHUK",
+    "aliases": [],
+    "formerNames": [
+      "The Independent Group",
+      "The Independent Group for Change"
+    ],
+    "color": "#222221",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Change_UK",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.bbc.com/news/uk-politics-50858811",
+        "label": "www.bbc.com · closure history cited by Wikipedia"
+      }
+    ],
+    "founded": "2019-02-18",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2019-12-19",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The Independent Group formed when MPs left Labour and the Conservatives. It dissolved following the December election."
+    ],
+    "qid": "Q61751194",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Change_UK"
+    ],
+    "ideologies": [
+      "Centrism",
+      "Pro-Europeanism"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [
+      {
+        "election": "2019 House of Commons",
+        "date": "2019-12-12",
+        "votes": 10006,
+        "voteShare": 0.03,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Change_UK"
+      }
+    ]
+  },
+  {
+    "id": "be-volksunie",
+    "country": "BE",
+    "regions": [
+      "BE-VLG",
+      "BE-BRU"
+    ],
+    "nativeName": "Volksunie",
+    "englishName": "People's Union",
+    "abbreviation": "VU",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#FCBA02",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/People%27s_Union_(Belgium)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1954-12-15",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2001-10-13",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The Flemish party split into the New Flemish Alliance and Spirit."
+    ],
+    "qid": "Q1725837",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/People%27s_Union_(Belgium)",
+      "https://nl.wikipedia.org/wiki/Volksunie"
+    ],
+    "website": "https://web.archive.org/web/20000229030444/http://www.volksunie.be/public/frames/pub_frameset.asp",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Flemish nationalism",
+      "Liberalism"
+    ],
+    "position": "big tent",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [
+      "European Free Alliance"
+    ],
+    "aliasIds": [
+      "candidate-f1310aaff9eb3975909bc6b8",
+      "ppdb-beVU"
+    ]
+  },
+  {
+    "id": "be-pp",
+    "country": "BE",
+    "regions": [
+      "BE-WAL",
+      "BE-BRU",
+      "BE-DE"
+    ],
+    "nativeName": "Parti populaire",
+    "englishName": "People's Party",
+    "abbreviation": "PP",
+    "aliases": [
+      "Volkspartij"
+    ],
+    "formerNames": [],
+    "color": "#842973",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/People%27s_Party_(Belgium)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2009-11-26",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2019-06-18",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Party members voted to dissolve after losing their federal parliamentary seat."
+    ],
+    "qid": "Q929882",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/People%27s_Party_(Belgium)",
+      "https://fr.wikipedia.org/wiki/Parti_populaire_(Belgique)"
+    ],
+    "ideologies": [
+      "Right-wing populism",
+      "Euroscepticism"
+    ],
+    "position": "far-right",
+    "internationalAffiliations": [
+      "The Movement"
+    ],
+    "europeanAffiliations": [
+      "Alliance for Direct Democracy in Europe (2014–2016)"
+    ],
+    "results": [
+      {
+        "election": "2019 Chamber of Representatives",
+        "date": "2019-05-26",
+        "votes": 75096,
+        "voteShare": 1.11,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/People%27s_Party_(Belgium)"
+      }
+    ]
+  },
+  {
+    "id": "at-team-stronach",
+    "country": "AT",
+    "regions": [],
+    "nativeName": "Team Stronach",
+    "englishName": "Team Stronach",
+    "abbreviation": "TS",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#E5CC00",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Team_Stronach",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2012-09-27",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2017-08",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Frank Stronach’s party entered the National Council in 2013 and withdrew from national politics in 2017."
+    ],
+    "qid": "Q103748",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Team_Stronach",
+      "https://de.wikipedia.org/wiki/Team_Stronach"
+    ],
+    "ideologies": [
+      "Economic liberalism",
+      "Right-wing populism",
+      "Populism",
+      "Euroscepticism"
+    ],
+    "position": "centre-right to right-wing",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Frank Stronach"
+    ],
+    "aliasIds": [
+      "candidate-026a087d83a3a06223d71f79",
+      "ppdb-atTS"
+    ]
+  },
+  {
+    "id": "nl-ln",
+    "country": "NL",
+    "regions": [],
+    "nativeName": "Leefbaar Nederland",
+    "englishName": "Livable Netherlands",
+    "abbreviation": "LN",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#FF4400",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Livable_Netherlands",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1999-03-25",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2007-09-10",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The party entered parliament in 2002, lost its seats the next year and voted to dissolve in 2007."
+    ],
+    "qid": "Q1416031",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Livable_Netherlands",
+      "https://nl.wikipedia.org/wiki/Leefbaar_Nederland_(1999-2007)"
+    ],
+    "ideologies": [
+      "Populism",
+      "Nationalism",
+      "Republicanism"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [
+      {
+        "election": "2003 House of Representatives",
+        "date": "2003-01-22",
+        "votes": 38894,
+        "voteShare": 0.4,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Livable_Netherlands"
+      }
+    ]
+  },
+  {
+    "id": "se-jl",
+    "country": "SE",
+    "regions": [],
+    "nativeName": "Junilistan",
+    "englishName": "June List",
+    "abbreviation": "JL",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#FF9900",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/June_List",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2004",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2014",
+    "legalStatus": "Inactive after 2014",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The list won three European Parliament seats in 2004. It became inactive after the 2014 European election."
+    ],
+    "qid": "Q1163309",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/June_List",
+      "https://sv.wikipedia.org/wiki/Junilistan"
+    ],
+    "ideologies": [
+      "Euroscepticism",
+      "Decentralisation",
+      "Regionalism"
+    ],
+    "position": "big tent",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [
+      "EUDemocrats"
+    ],
+    "aliasIds": [
+      "candidate-f20e9e9368d5eb434ef709a1",
+      "ppdb-seJL"
+    ],
+    "results": [
+      {
+        "election": "2004 European Parliament",
+        "date": "2004-06-13",
+        "votes": 363472,
+        "voteShare": 14.47,
+        "seats": 3,
+        "source": "https://en.wikipedia.org/wiki/June_List"
+      }
+    ]
+  },
+  {
+    "id": "sk-ano",
+    "country": "SK",
+    "regions": [],
+    "nativeName": "Aliancia nového občana",
+    "englishName": "Alliance of the New Citizen",
+    "abbreviation": "ANO",
+    "aliases": [
+      "IDEA"
+    ],
+    "formerNames": [],
+    "color": "#FFB200",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Alliance_of_the_New_Citizen",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2001",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2017",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The alliance changed names several times after 2011 and ended under the name IDEA."
+    ],
+    "qid": "Q1552951",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Alliance_of_the_New_Citizen",
+      "https://sk.wikipedia.org/wiki/IDEA"
+    ],
+    "ideologies": [
+      "Liberalism",
+      "Populism",
+      "Conservative liberalism",
+      "Economic liberalism"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [
+      "Liberal International (2001–2009)"
+    ],
+    "europeanAffiliations": [
+      "ELDR"
+    ],
+    "coverageNote": "Map artwork is an unofficial PartyMapper wordmark."
+  },
+  {
+    "id": "si-zares",
+    "country": "SI",
+    "regions": [],
+    "nativeName": "Zares — socialno-liberalni",
+    "englishName": "Zares",
+    "abbreviation": "Zares",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#F47820",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Zares",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2007",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2015",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The party emerged from Liberal Democracy of Slovenia and served in Borut Pahor’s coalition."
+    ],
+    "qid": "Q147910",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Zares",
+      "https://sl.wikipedia.org/wiki/Zares"
+    ],
+    "website": "https://www.zares.si/",
+    "websiteEvidence": "Party website · historical material",
+    "ideologies": [
+      "Social liberalism",
+      "Pro-Europeanism"
+    ],
+    "position": "centre to centre-left",
+    "internationalAffiliations": [
+      "Liberal International (observer)"
+    ],
+    "europeanAffiliations": [
+      "Alliance of Liberals and Democrats for Europe"
+    ]
+  },
+  {
+    "id": "pl-rop",
+    "country": "PL",
+    "regions": [],
+    "nativeName": "Ruch Odbudowy Polski",
+    "englishName": "Movement for the Reconstruction of Poland",
+    "abbreviation": "ROP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#DB1736",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Movement_for_the_Reconstruction_of_Poland",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1995-11-18",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2012-06-23",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Former prime minister Jan Olszewski founded the movement after his 1995 presidential campaign."
+    ],
+    "qid": "Q1271959",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Movement_for_the_Reconstruction_of_Poland",
+      "https://pl.wikipedia.org/wiki/Ruch_Odbudowy_Polski"
+    ],
+    "ideologies": [
+      "Conservatism",
+      "Pro-Europeanism"
+    ],
+    "position": "right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "za-nadeco",
+    "country": "ZA",
+    "regions": [],
+    "nativeName": "National Democratic Convention",
+    "englishName": "National Democratic Convention",
+    "abbreviation": "NADECO",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#244780",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Democratic_Convention_(South_Africa)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2005-09",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2009",
+    "legalStatus": "Approximate end of activity",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Ziba Jiyane founded this Inkatha breakaway. It lost parliamentary representation in 2009. The end year is approximate."
+    ],
+    "qid": "Q1540096",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/National_Democratic_Convention_(South_Africa)"
+    ],
+    "ideologies": [
+      "Conservatism",
+      "Federalism"
+    ],
+    "position": "right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Ziba Jiyane"
+    ],
+    "results": [
+      {
+        "election": "2009 National Assembly",
+        "date": "2009-04-22",
+        "votes": 10830,
+        "voteShare": 0.06,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/National_Democratic_Convention_(South_Africa)"
+      }
+    ]
+  },
+  {
+    "id": "jp-pnp",
+    "country": "JP",
+    "regions": [],
+    "nativeName": "国民新党",
+    "englishName": "People's New Party",
+    "abbreviation": "PNP",
+    "aliases": [
+      "Kokumin Shintō"
+    ],
+    "formerNames": [],
+    "color": "#FFA500",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/People%27s_New_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2005-08-17",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2013-03-22",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Opponents of postal privatization established the party in 2005. It dissolved after losing most of its seats."
+    ],
+    "qid": "Q241325",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/People%27s_New_Party",
+      "https://ja.wikipedia.org/wiki/%E5%9B%BD%E6%B0%91%E6%96%B0%E5%85%9A"
+    ],
+    "ideologies": [
+      "Conservatism"
+    ],
+    "position": "right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "jp-npn",
+    "country": "JP",
+    "regions": [],
+    "nativeName": "新党日本",
+    "englishName": "New Party Nippon",
+    "abbreviation": "NPN",
+    "aliases": [
+      "Shintō Nippon"
+    ],
+    "formerNames": [],
+    "color": "#ED1B23",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/New_Party_Nippon",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2005-08-21",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2015-01-31",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Former Nagano governor Yasuo Tanaka led the party formed during the postal privatization dispute."
+    ],
+    "qid": "Q60658",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/New_Party_Nippon",
+      "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%85%9A%E6%97%A5%E6%9C%AC"
+    ],
+    "ideologies": [
+      "Liberalism",
+      "Social liberalism"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Yasuo Tanaka"
+    ]
+  },
+  {
+    "id": "kr-ckp",
+    "country": "KR",
+    "regions": [],
+    "nativeName": "창조한국당",
+    "englishName": "Creative Korea Party",
+    "abbreviation": "CKP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#B30000",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Creative_Korea_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2007-11-07",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2012-04-12",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The party backed Moon Kook-hyun’s presidential campaign and lost registration after the 2012 election."
+    ],
+    "qid": "Q490133",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Creative_Korea_Party",
+      "https://ko.wikipedia.org/wiki/%EC%B0%BD%EC%A1%B0%ED%95%9C%EA%B5%AD%EB%8B%B9"
+    ],
+    "website": "https://web.archive.org/web/20071221200721/http://www.ckp.kr/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Centrist reformism"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [
+      {
+        "election": "2012 National Assembly (list vote)",
+        "date": "2012-04-11",
+        "votes": 91935,
+        "voteShare": 0.43,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Creative_Korea_Party"
+      }
+    ]
+  },
+  {
+    "id": "tw-taip",
+    "country": "TW",
+    "regions": [],
+    "nativeName": "建國黨",
+    "englishName": "Taiwan Independence Party",
+    "abbreviation": "TAIP",
+    "aliases": [
+      "Jiànguódǎng"
+    ],
+    "formerNames": [],
+    "color": "#6EC5DC",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Taiwan_Independence_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1996-10-06",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2020-04-29",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Advocates of Taiwanese independence formed this breakaway from the Democratic Progressive Party in 1996."
+    ],
+    "qid": "Q711428",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Taiwan_Independence_Party",
+      "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%9C%8B%E9%BB%A8"
+    ],
+    "ideologies": [
+      "Progressivism",
+      "Anti-imperialism",
+      "Taiwanese independence",
+      "Anti-Chinese nationalism"
+    ],
+    "position": "left-wing to far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [
+      {
+        "election": "2016 Legislative Yuan",
+        "date": "2016-01-16",
+        "votes": 27496,
+        "voteShare": 0.23,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Taiwan_Independence_Party"
+      }
+    ]
+  },
+  {
+    "id": "au-amep",
+    "country": "AU",
+    "regions": [],
+    "nativeName": "Australian Motoring Enthusiast Party",
+    "englishName": "Australian Motoring Enthusiast Party",
+    "abbreviation": "AMEP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#D32728",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Australian_Motoring_Enthusiast_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/Party_Registration/Deregistered_parties/amep.htm",
+        "label": "AEC · registration history",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2013-05-11",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2017-02-08",
+    "legalStatus": "Deregistered",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Ricky Muir won a Senate seat in 2013. The party deregistered after the 2016 double dissolution election."
+    ],
+    "qid": "Q14866895",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Australian_Motoring_Enthusiast_Party"
+    ],
+    "ideologies": [
+      "Motoring interests",
+      "Single-issue politics"
+    ],
+    "position": "single-issue",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "hu-jesz",
+    "country": "HU",
+    "regions": [],
+    "nativeName": "Jólét és Szabadság Demokrata Közösség",
+    "englishName": "Democratic Community of Welfare and Freedom",
+    "abbreviation": "JESZ",
+    "aliases": [
+      "MDF successor"
+    ],
+    "formerNames": [],
+    "color": "#80BB3D",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Democratic_Community_of_Welfare_and_Freedom",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2011-04-08",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2023-06",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The successor to the Hungarian Democratic Forum contested the 2014 election and dissolved in June 2023."
+    ],
+    "qid": "Q684639",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democratic_Community_of_Welfare_and_Freedom",
+      "https://hu.wikipedia.org/wiki/J%C3%B3l%C3%A9t_%C3%A9s_Szabads%C3%A1g_Demokrata_K%C3%B6z%C3%B6ss%C3%A9g"
+    ],
+    "ideologies": [
+      "Liberal conservatism",
+      "Christian democracy"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [
+      {
+        "election": "2014 National Assembly",
+        "date": "2014-04-06",
+        "votes": 9925,
+        "voteShare": 0.2,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Democratic_Community_of_Welfare_and_Freedom"
+      }
+    ]
+  },
+  {
+    "id": "sy-transitional-government",
+    "country": "SY",
+    "regions": [],
+    "englishName": "Syrian transitional government",
+    "nativeName": "الحكومة السورية الانتقالية",
+    "abbreviation": "STG",
+    "aliases": [
+      "Ahmed al-Sharaa",
+      "Ahmad al-Sharaa"
+    ],
+    "status": "active",
+    "governmentRole": "main-government",
+    "founded": "2025-03-29",
+    "position": "nonpartisan",
+    "ideologies": [
+      "Transitional government"
+    ],
+    "color": "#007A54",
+    "verifiedAt": "2026-12-20",
+    "quality": "source-checked",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Syrian_transitional_government"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia (Syrian transitional government)",
+        "url": "https://en.wikipedia.org/wiki/Syrian_transitional_government"
+      },
+      {
+        "label": "EUAA · transitional cabinet and former HTS leadership",
+        "url": "https://www.euaa.europa.eu/country-guidance-syria-2026/1-recent-developments-syria",
+        "checkedAt": "2026-12-17"
+      }
+    ],
+    "coverageNote": "Non-party executive led by Ahmed al-Sharaa. The cabinet formed in March 2025 and was reshuffled in May 2026."
+  },
+  {
+    "id": "fr-batasuna",
+    "country": "FR",
+    "regions": [
+      "FR-64"
+    ],
+    "nativeName": "Batasuna",
+    "englishName": "Batasuna",
+    "abbreviation": "Batasuna",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#FF2400",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Batasuna",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.rtve.es/noticias/20130103/batasuna-anuncia-su-disolucion-francia/595104.shtml",
+        "label": "RTVE · dissolution in France and earlier ban in Spain",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2001-05-23",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2013-01-03",
+    "legalStatus": "Banned in Spain in 2003, dissolved in France in 2013",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Spain outlawed Batasuna in 2003. The organization continued in the French Basque Country until announcing its dissolution in 2013."
+    ],
+    "qid": "Q209546",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Batasuna",
+      "https://eu.wikipedia.org/wiki/Batasuna"
+    ],
+    "ideologies": [
+      "Abertzale left",
+      "Basque independence",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "transnationalId": "transnational:batasuna"
   }
 ]

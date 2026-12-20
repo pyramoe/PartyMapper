@@ -24079,12 +24079,13 @@
     "englishName": "National Convergence Front",
     "abbreviation": "FCN",
     "color": "#1E3A8A",
-    "founded": "2008",
+    "founded": "2008-01-07",
     "position": "right",
     "ideologies": [
       "Nationalism",
       "Social conservatism",
-      "Conservatism"
+      "Conservatism",
+      "Christian right"
     ],
     "results": [
       {
@@ -24104,7 +24105,8 @@
       }
     ],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/National_Convergence_Front"
+      "https://en.wikipedia.org/wiki/National_Convergence_Front",
+      "https://es.wikipedia.org/wiki/Frente_de_Convergencia_Nacional"
     ],
     "regions": [],
     "sources": [
@@ -24131,21 +24133,36 @@
         "label": "2023 Congress · national and district seats",
         "url": "https://en.wikipedia.org/wiki/2023_Guatemalan_general_election#Congress",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.soy502.com/articulo/oficial-tse-notifico-cancelacion-estos-partidos-101567",
+        "label": "www.soy502.com · closure history cited by Wikipedia"
       }
     ],
     "manualSelectable": true,
-    "status": "inactive",
-    "verifiedAt": "2026-12-07",
-    "quality": "curated",
+    "status": "defunct",
+    "verifiedAt": "2026-12-20",
+    "quality": "source-checked",
     "qid": "Q5869416",
-    "website": "http://www.fcnnacion.com",
     "legalStatus": "Registration cancelled",
     "aliases": [
       "FCN-Nación",
       "FCN Nacion",
-      "Frente de Convergencia Nacional Nación"
+      "Frente de Convergencia Nacional Nación",
+      "FCN–Nación"
     ],
-    "coverageNote": "Congress results show national-list vote shares and total seats across both tiers. In 2023 the party received 29,152 of 4,172,070 valid national-list votes."
+    "coverageNote": "Congress results show national-list vote shares and total seats across both tiers. In 2023 the party received 29,152 of 4,172,070 valid national-list votes.",
+    "previousStatus": "inactive",
+    "dissolved": "2024-01-08",
+    "formerNames": [],
+    "historicalEvents": [
+      "Jimmy Morales won the presidency in 2015. The party lost its registration after the 2023 election."
+    ],
+    "formerWebsite": "http://www.fcnnacion.com",
+    "website": "https://www.fcnnacion.com/",
+    "websiteEvidence": "Party website · historical material",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
   },
   {
     "id": "gt-pan",
@@ -24159,7 +24176,10 @@
     "ideologies": [
       "Conservatism",
       "Economic liberalism",
-      "Liberalism"
+      "Liberalism",
+      "Neoliberalism",
+      "Progressivism",
+      "Pro-privatization"
     ],
     "results": [
       {
@@ -24211,24 +24231,39 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q2073191?oldid=2529789293"
+      },
+      {
+        "url": "https://www.soy502.com/articulo/oficial-tse-notifico-cancelacion-estos-partidos-101567",
+        "label": "www.soy502.com · closure history cited by Wikipedia"
       }
     ],
     "manualSelectable": true,
-    "status": "inactive",
-    "verifiedAt": "2026-12-07",
-    "quality": "curated",
+    "status": "defunct",
+    "verifiedAt": "2026-12-20",
+    "quality": "source-checked",
     "qid": "Q2073191",
-    "website": "http://www.panresponde.com",
     "internationalAffiliations": [
       "IDU / International Democracy Union",
-      "UPLA / Union of Latin American Parties"
+      "UPLA / Union of Latin American Parties",
+      "International Democrat Union"
     ],
     "legalStatus": "Registration cancelled",
     "aliases": [
       "PAN Guatemala",
       "National Advancement Party of Guatemala"
     ],
-    "coverageNote": "Congress results show national-list vote shares and total seats across both tiers. In 2023 the party received 49,326 of 4,172,070 valid national-list votes."
+    "coverageNote": "Congress results show national-list vote shares and total seats across both tiers. In 2023 the party received 49,326 of 4,172,070 valid national-list votes.",
+    "previousStatus": "inactive",
+    "dissolved": "2024-01-08",
+    "formerNames": [],
+    "historicalEvents": [
+      "The electoral authority cancelled the former governing party after it failed to retain representation in 2023."
+    ],
+    "formerWebsite": "http://www.panresponde.com",
+    "europeanAffiliations": [],
+    "founders": [
+      "Álvaro Arzú"
+    ]
   },
   {
     "id": "gt-podemos",
@@ -27242,6 +27277,465 @@
         "seats": 1,
         "checkedAt": "2026-12-18",
         "url": "https://en.wikipedia.org/wiki/Senate_of_Barbados"
+      }
+    ]
+  },
+  {
+    "id": "gt-frg",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Frente Republicano Guatemalteco",
+    "englishName": "Guatemalan Republican Front",
+    "abbreviation": "FRG",
+    "aliases": [
+      "PRI",
+      "Institutional Republican Party",
+      "Partido Republicano Institucional",
+      "Partido Republicano Institucional de Guatemala"
+    ],
+    "formerNames": [],
+    "color": "#0F4D92",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Institutional_Republican_Party",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1989",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2015-11-28",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The Guatemalan Republican Front adopted the Institutional Republican Party name in 2013 before losing registration."
+    ],
+    "qid": "Q116740520",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Institutional_Republican_Party",
+      "https://es.wikipedia.org/wiki/Partido_Republicano_Institucional"
+    ],
+    "ideologies": [
+      "Conservatism",
+      "Right-wing populism",
+      "Anti-communism",
+      "Christian right"
+    ],
+    "position": "right-wing to far-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Efraín Ríos Montt"
+    ]
+  },
+  {
+    "id": "gt-pp",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Partido Patriota",
+    "englishName": "Patriotic Party",
+    "abbreviation": "PP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#FF8000",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Patriotic_Party_(Guatemala)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.prensalibre.com/guatemala/politica/partido-patriota-queda-formalmente-cancelado/",
+        "label": "www.prensalibre.com · closure history cited by Wikipedia"
+      }
+    ],
+    "founded": "2001-03-13",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2017-01-31",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Otto Pérez Molina’s party was cancelled following proceedings over campaign finances."
+    ],
+    "qid": "Q1803640",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Patriotic_Party_(Guatemala)",
+      "https://es.wikipedia.org/wiki/Partido_Patriota"
+    ],
+    "ideologies": [
+      "Liberal conservatism",
+      "Conservatism"
+    ],
+    "position": "centre-right to right-wing",
+    "internationalAffiliations": [
+      "Liberal International"
+    ],
+    "europeanAffiliations": [],
+    "coverageNote": "Map artwork is an unofficial PartyMapper wordmark."
+  },
+  {
+    "id": "gt-gana",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Gran Alianza Nacional",
+    "englishName": "Grand National Alliance",
+    "abbreviation": "GANA",
+    "aliases": [
+      "Crecer",
+      "Grow"
+    ],
+    "formerNames": [],
+    "color": "#0047AB",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Grand_National_Alliance_(Guatemala)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2002-08-30",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2018-09-28",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The alliance became a party in 2005, changed its name to Crecer in 2017 and dissolved the next year."
+    ],
+    "qid": "Q1062788",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Grand_National_Alliance_(Guatemala)",
+      "https://es.wikipedia.org/wiki/Gran_Alianza_Nacional"
+    ],
+    "ideologies": [
+      "Conservatism",
+      "Familism",
+      "Central American integration"
+    ],
+    "position": "centre-right to right-wing",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "us-slp",
+    "country": "US",
+    "regions": [],
+    "nativeName": "Socialist Labor Party of America",
+    "englishName": "Socialist Labor Party of America",
+    "abbreviation": "SLP",
+    "aliases": [],
+    "formerNames": [
+      "Workingmen's Party of the United States"
+    ],
+    "color": "#DD051D",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Socialist_Labor_Party_of_America",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1877-12-26",
+    "status": "defunct",
+    "manualSelectable": true,
+    "legalStatus": "Inactive nationally, formal dissolution unconfirmed",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The organization grew from the Workingmen’s Party established in 1876 and adopted a socialist labor name in 1877.",
+      "The national office closed in 2008 and The People ceased publication in 2011. A formal dissolution date remains unconfirmed."
+    ],
+    "qid": "Q2982544",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Socialist_Labor_Party_of_America"
+    ],
+    "website": "https://www.slp.org/",
+    "websiteEvidence": "Party website · historical material",
+    "ideologies": [
+      "Socialism",
+      "Marxism",
+      "Impossibilism",
+      "Syndicalism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "gt-lider",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Libertad Democrática Renovada",
+    "englishName": "Renewed Democratic Liberty",
+    "abbreviation": "LIDER",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#FF0000",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Renewed_Democratic_Liberty",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2010-11-25",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2016-02-16",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The electoral tribunal cancelled Manuel Baldizón’s party after the 2015 campaign."
+    ],
+    "qid": "Q5944368",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Renewed_Democratic_Liberty",
+      "https://es.wikipedia.org/wiki/Libertad_Democr%C3%A1tica_Renovada"
+    ],
+    "ideologies": [
+      "Conservatism",
+      "Populism"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "us-iso",
+    "country": "US",
+    "regions": [],
+    "nativeName": "International Socialist Organization",
+    "englishName": "International Socialist Organization",
+    "abbreviation": "ISO",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C82026",
+    "sources": [
+      {
+        "url": "https://www.socialistworker.org/",
+        "label": "Socialist Worker · ISO publication archive",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/International_Socialist_Organization",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://socialistworker.org/2019/04/02/the-isos-vote-to-dissolve-and-what-comes-next",
+        "label": "socialistworker.org · closure history cited by Wikipedia"
+      }
+    ],
+    "founded": "1977-03-12",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2019",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Members voted to dissolve the organization in 2019. Its publication Socialist Worker survives as an archive."
+    ],
+    "qid": "Q15980865",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/International_Socialist_Organization"
+    ],
+    "ideologies": [
+      "Communism",
+      "Socialism",
+      "Trotskyism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [
+      "Fourth International (permanent observer)"
+    ],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "us-labor-1996",
+    "country": "US",
+    "regions": [],
+    "nativeName": "Labor Party",
+    "englishName": "Labor Party (1996)",
+    "abbreviation": "LP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#19194A",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Labor_Party_(United_States,_1996)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "1996",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2007",
+    "legalStatus": "National operations suspended",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The national organization suspended operations in 2007. Its South Carolina branch continued separately."
+    ],
+    "qid": "Q4257411",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Labor_Party_(United_States,_1996)"
+    ],
+    "website": "https://thelaborparty.org/",
+    "websiteEvidence": "Party website · historical material",
+    "ideologies": [
+      "Democratic socialism",
+      "Labourism",
+      "Left-wing populism",
+      "Progressivism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": []
+  },
+  {
+    "id": "us-americans-elect",
+    "country": "US",
+    "regions": [],
+    "nativeName": "Americans Elect",
+    "englishName": "Americans Elect",
+    "abbreviation": "AE",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#225490",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Americans_Elect",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2010-04-06",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2014",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The organization abandoned its online presidential nomination process in 2012 without selecting a candidate."
+    ],
+    "qid": "Q4745606",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Americans_Elect"
+    ],
+    "website": "https://web.archive.org/web/20140804195659/http://www.americanselect.org/",
+    "websiteEvidence": "Archived website",
+    "ideologies": [
+      "Electoral reform",
+      "Nonpartisanship"
+    ],
+    "position": "nonpartisan",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Peter Ackerman (Chairman)"
+    ]
+  },
+  {
+    "id": "mx-psd",
+    "country": "MX",
+    "regions": [],
+    "nativeName": "Partido Social Demócrata",
+    "englishName": "Social Democratic Party",
+    "abbreviation": "PSD",
+    "aliases": [],
+    "formerNames": [
+      "Social Democratic and Peasant Alternative"
+    ],
+    "color": "#E02128",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(Mexico)",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      }
+    ],
+    "founded": "2005",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2009",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "The party lost national registration after falling below the vote threshold in the 2009 election."
+    ],
+    "qid": "Q1803295",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Social_Democratic_Party_(Mexico)",
+      "https://es.wikipedia.org/wiki/Partido_Socialdem%C3%B3crata_(M%C3%A9xico)"
+    ],
+    "ideologies": [
+      "Secularism",
+      "Social democracy",
+      "New Left",
+      "Feminism"
+    ],
+    "position": "centre-left to left-wing",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founders": [
+      "Patricia Mercado",
+      "Ignacio Irys Salomon"
+    ]
+  },
+  {
+    "id": "gt-encuentro",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Encuentro por Guatemala",
+    "englishName": "Encounter for Guatemala",
+    "abbreviation": "EG",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#8ED201",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Encuentro_por_Guatemala",
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.prensalibre.com/guatemala/politica/tse-publica-cancelacion-de-seis-partidos-politicos/",
+        "label": "www.prensalibre.com · closure history cited by Wikipedia"
+      }
+    ],
+    "founded": "2007",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "2020-02-27",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-20",
+    "historicalEvents": [
+      "Nineth Montenegro’s party lost registration following the 2019 general election."
+    ],
+    "qid": "Q4613840",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Encuentro_por_Guatemala",
+      "https://es.wikipedia.org/wiki/Encuentro_por_Guatemala"
+    ],
+    "ideologies": [
+      "Ethnic interests of the Indigenous",
+      "Social democracy",
+      "Progressivism"
+    ],
+    "position": "centre-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [
+      {
+        "election": "2019 Congress",
+        "date": "2019-06-16",
+        "votes": 71668,
+        "voteShare": 1.78,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Encuentro_por_Guatemala"
       }
     ]
   }

@@ -36,7 +36,7 @@ export function enrichFromPpdb(party, row, overrides = {}) {
   const wiki = row.references?.filter(url => /^https?:\/\/[a-z-]+\.wikipedia\.org\/(wiki\/|w\/index)/.test(url))
     .sort((a,b) => Number(b.includes('//en.')) - Number(a.includes('//en.')));
   const fields = {
-    website: historicalConflict ? null : row.website || row.wdWebsite,
+    website: historicalConflict || party.status === 'defunct' ? null : row.website || row.wdWebsite,
     wikipedia: row.wdWiki || (relatedArticles.has(row.id) ? null : wiki),
     abbreviation: row.acronym,
     englishName: row.name,

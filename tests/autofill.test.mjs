@@ -13,7 +13,7 @@ const parties = [...new Set(catalog.parties.values())].filter(p => !p.mergedInto
 
 test('government and largest cover every target in both map modes', () => {
   const territories = new Map(geo.countries.flatMap(c => [c,...c.regions].map(t => [t.id, {...t,country:c.id}])));
-  const expected = {SY:'sy-hts', SA:'sa-house-of-saud', AF:'af-taliban', SD:'sd-saf', HT:'ht-cabinet',
+  const expected = {SY:'sy-transitional-government', SA:'sa-house-of-saud', AF:'af-taliban', SD:'sd-saf', HT:'ht-cabinet',
     'YE-N':'ye-houthis','YE-S':'ye-gpc','PS-GZZ':'ps-hamas','IQ-KR':'iq-kdp', KZ:'kz-adilet'};
   for (const mode of ['national','regional']) {
     const targets = visibleTerritories(geo, normalizeMap({mode,selections:{},settings:{region:'world',consolidate:false}}));

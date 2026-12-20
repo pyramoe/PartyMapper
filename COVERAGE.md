@@ -1,5 +1,17 @@
 # Party data coverage
 
+## Historical organizations reviewed on 20 December 2026
+
+The [numbered index](docs/historical-organizations.md) covers 100 requests. Each has a manually selectable defunct record, local artwork, a Wikidata ID, a Wikipedia article and a history note. Of the 100 principal records, 83 link to more than one Wikipedia edition, 53 have election results and 37 have structured founder details. Election histories, founders and affiliations remain incomplete. Dates and classifications draw partly on Wikipedia contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Secondary references identified through articles are labeled as such.
+
+Nine websites returned relevant party material. Another 21 links point to historical captures listed by Wikipedia. Archive playback and continuing domain ownership are unverified. The remaining 70 records have no website button. Former addresses may remain in source records. A surviving site does not establish current political activity.
+
+Five unofficial wordmarks identify Guatemala’s Patriotic Party, Guinea’s PUP, Kenya’s 2002 LDP, Kazakhstan’s Communist Party and Slovakia’s ANO. Ecuador’s UDC uses its Popular Democracy predecessor’s mark. Some other entries use flags, election symbols or later names. The [artwork index](data/logo-index.json) preserves credits and earlier artwork. For 31 principal records the file description gives a Wikipedia fair-use rationale only. Open licenses were also unconfirmed for the US Labor Party header and Sweden’s New Democracy artwork.
+
+The end date can refer to a ban, split, cancellation or the last documented political activity. The [US Socialist Labor Party](https://en.wikipedia.org/wiki/Socialist_Labor_Party_of_America) closed its national office in 2008 and its paper ended in 2011. Formal dissolution is unverified. Kenya’s LDP left government in 2005 and lost registration in 2008. June List’s inactivity and NADECO’s approximate end year remain less certain. The [Internet Party decision](https://elections.nz/media-and-news/2018/cancellation-of-party-registration) establishes deregistration only.
+
+The New Zealand Alliance has separate records for the [2015 cancellation](https://elections.nz/media-and-news/2015/amendments-to-the-register-of-political-parties-3) and [2026 registration](https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties). FijiFirst’s [2024 deregistration](https://www.feo.org.fj/fijifirst-deregistered/) preceded its [2025 winding-up order](https://www.fijitimes.com.fj/fijifirst-party-is-no-more/). Batasuna covers the Basque Country and Navarre in Spain and Pyrénées-Atlantiques in France. The French department extends beyond the French Basque Country.
+
 ## Egyptian profiles and elections
 
 The 20 December 2026 review covers 105 [domestic profiles](data/world-parties.json) and the [Egyptian branch of the Iraqi-led Ba’ath faction](data/transnational-parties.json). All 106 have Arabic names, searchable Latin spellings, historical context and linked evidence. The Latin spellings are search aids. The domestic catalog has 104 founding dates, 97 Wikidata IDs, 97 Wikipedia links and 38 website or social links. Older domains may have changed hands.

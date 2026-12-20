@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFileSync, existsSync } from 'node:fs';
 import { mergeCatalog } from '../web/state.js';
 import { coalitionCatalog } from '../web/coalitions.js';
@@ -14,6 +15,41 @@ const rows = [...curated, ...transnationalRecords(data('transnational-parties'),
   ...coalitionCatalog(seed, curated)];
 const logos = data('logo-index');
 const catalog = mergeCatalog(seed, rows, {}, {}, logos, roster);
+
+test('historical organizations retain selectable identities, evidence and offline artwork', () => {
+  const ids = `
+    sy-baath eg-ndp tn-rcd eg-fjp th-trt np-ncp-2018 ua-pr il-kadima th-mfp th-ppp-1998
+    sy-hts fj-fijifirst mv-ppm gn-rpg tr-fp sk-ls-hzds es-ciu hk-dp pe-peru-posible gt-frg
+    gt-pp gt-pan gn-pup hu-mdf hu-szdsz th-ffp ua-opzzh ec-pre bo-mir-nm gt-fcn
+    hk-cp in-ljp lv-tp ke-ldp-2002 gt-gana co-primero es-udc es-pdecat tr-dtp tr-hadep
+    nl-lpf kr-upp pk-apml mv-drp es-batasuna ie-pd jp-minna us-slp gt-lider rs-urs
+    lv-lpp-lc nz-alliance-1991 nz-united-future md-sor-party it-fli cz-vv cz-dawn es-upyd pl-tr dk-cd
+    fi-blue-reform se-nyd ec-prian ec-udc ec-mpd cl-pro pe-fim th-trc nz-progressive au-cdp
+    au-conservatives hk-lsd hk-demosisto hk-civic-passion hk-neo kz-cpk ru-parnas ru-rsd us-iso us-labor-1996
+    gb-respect gb-change-uk be-volksunie be-pp at-team-stronach nl-ln se-jl sk-ano si-zares pl-rop
+    za-nadeco jp-pnp jp-npn kr-ckp tw-taip nz-internet us-americans-elect mx-psd au-amep gt-encuentro
+    hu-jesz fr-batasuna
+  `.trim().split(/\s+/);
+  for (const id of ids) {
+    const p = catalog.lookup(id);
+    assert.equal(p?.id, id);
+    assert.equal(p.status, 'defunct', id);
+    assert.ok(partyIsAvailable(p, { country: p.country, id: p.regions[0] || p.country }), id);
+    assert.ok(!p.governmentRole && !p.autofillMapCoverage, id);
+    assert.ok(p.qid && p.founded && p.position && p.ideologies.length && p.historicalEvents.length, id);
+    assert.ok(p.sources.length && p.wikipedia.some(url => url.startsWith('https://en.wikipedia.org/wiki/')), id);
+    if (id !== 'us-slp') assert.ok(p.founded <= p.dissolved, id);
+    assert.ok(logos[id].license && logos[id].logoSource, id);
+    assert.equal(createHash('sha256').update(readFileSync('.' + p.logo)).digest('hex'), logos[id].sha256, id);
+  }
+  for (const id of ['nz-alliance', 'np-ncp', 'th-ppp', 'pe-pp', 'ke-ldp']) assert.equal(catalog.lookup(id).status, 'active', id);
+  assert.equal(catalog.lookup('us-slp').dissolved, undefined);
+  assert.equal(catalog.lookup('fj-fijifirst').dissolved, '2025-10-16');
+  assert.ok(searchParty(catalog.lookup('gt-gana'), 'Crecer'));
+  assert.ok(searchParty(catalog.lookup('pl-tr'), 'Palikot'));
+  assert.ok(!partyIsAvailable(catalog.lookup('es-ciu'), { country:'ES', id:'ES-MD' }));
+  assert.ok(!partyIsAvailable(catalog.lookup('fr-batasuna'), { country:'FR', id:'FR-IDF' }));
+});
 
 test('the ruling list resolves to sourced profiles and valid geography', () => {
   const geo = new Map(data('geography').countries.map(c => [c.id, c]));
@@ -57,7 +93,7 @@ test('branches have national search targets and independent regional parties ret
   const mes = catalog.lookup('es-mes-mallorca');
   assert.ok(partyIsAvailable(mes, { id: 'ES-IB', country: 'ES' }));
   assert.ok(!partyIsAvailable(mes, { id: 'ES-VC', country: 'ES' }));
-  assert.equal(catalog.lookup('fj-fijifirst').status, 'dissolved');
+  assert.equal(catalog.lookup('fj-fijifirst').status, 'defunct');
   assert.equal(catalog.lookup('fj-fijifirst').governmentRole, undefined);
 });
 

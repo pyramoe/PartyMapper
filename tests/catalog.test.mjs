@@ -206,11 +206,11 @@ test('profile corrections keep evidence separate from activity and historical pi
     assert.notEqual(party.qid, row.url.match(/wiki\/(Q\d+)/)[1], row.id);
   }
   assert.equal(catalog.lookup('us-gpus').qid,'Q849158');
-  assert.equal(catalog.lookup('sy-hts').status, 'dissolved');
+  assert.equal(catalog.lookup('sy-hts').status, 'defunct');
   assert.ok(partyCanBeSelected(catalog.lookup('sy-hts')));
   const restored = {
-    dissolved: ['eg-fjp'],
-    inactive: ['gt-semilla', 'gt-mlp', 'gt-phg', 'gt-fcn', 'gt-pan', 'gt-podemos'],
+    defunct: ['eg-fjp', 'gt-fcn', 'gt-pan'],
+    inactive: ['gt-semilla', 'gt-mlp', 'gt-phg', 'gt-podemos'],
     unverified: ['epm-ua-azov', 'epm-ua-budanov', 'epm-ua-fedorov', 'epm-ua-goncharenko',
       'epm-ua-prytula', 'epm-ua-usyk', 'epm-ua-zaluzhnyi'],
   };
@@ -230,7 +230,9 @@ test('profile corrections keep evidence separate from activity and historical pi
 });
 
 test('restored profiles separate poll scenarios, national lists and presidential rounds', () => {
-  const restored = [...catalog.parties.values()].filter(p => (p.manualSelectable && ['UA', 'GT'].includes(p.country)) || ['eg-fjp', 'sy-hts'].includes(p.id));
+  const restored = [...catalog.parties.values()].filter(p =>
+    (p.manualSelectable && p.country === 'UA' && p.status === 'unverified') ||
+    ['gt-semilla', 'gt-mlp', 'gt-phg', 'gt-fcn', 'gt-pan', 'gt-podemos', 'eg-fjp', 'sy-hts'].includes(p.id));
   assert.equal(restored.length, 15);
   for (const p of restored) {
     assert.ok(p.coverageNote && p.aliases.length && p.sources.length, p.id);

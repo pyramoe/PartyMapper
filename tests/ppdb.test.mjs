@@ -47,6 +47,10 @@ test('PPDB supplements preserve corrections and explicit field removals', () => 
   assert.equal(enriched.logo, party.logo);
   assert.equal(enriched.abbreviation, undefined);
   assert.equal(enriched.status, party.status);
+  const former = enrichFromPpdb({ ...party, status: 'defunct', website: undefined },
+    { id: 'old', wdWebsite: 'https://example.org/' });
+  assert.equal(former.website, undefined);
+  assert.equal(former.ppdb.wdWebsite, 'https://example.org/');
 });
 
 test('all populated cells in the 37 PPDB party columns have a source record', () => {
