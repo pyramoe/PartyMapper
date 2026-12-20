@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-20 Egyptian party profiles
+
+Reviewed all 105 domestic profiles and the Egyptian Ba’ath branch. Added Arabic transliterations, names, historical context and source references. Corrected the 2011 Socialist Party identity and the Workers and Peasants Party link. Added the People Party and Ba’ath branch identifiers.
+
+Separated House appointments from election results, recorded Senate seats and expanded presidential and parliamentary vote counts. Moved independent presidential campaigns into historical context and assigned Sabahi’s 2014 result to the Popular Current. Preserved IDs, artwork and geography.
+
+Kept ten former active entries available for manual historical maps. These include the [dissolved NDP](https://www.ynetnews.com/articles/0%2C7340%2CL-4057549%2C00.html), five merged parties including the [Democratic Front](https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=89692) and [Egyptian Current](https://english.ahram.org.eg/NewsPrint/112173.aspx), the earlier Free Social Constitutional name, and three organizations with unverified activity. Refreshed catalog coverage and added checks for names, evidence, selection and election accounting. All 130 tests and the offline browser workflow passed. [Coverage notes](COVERAGE.md#egyptian-profiles-and-elections) record remaining gaps.
+
 ## 2026-12-20 Egyptian party logos
 
 Filled 53 artwork gaps with 14 sourced emblems and 39 original Arabic wordmarks. Also replaced the Democratic Front Party's duplicate Free Egyptians logo with an unofficial wordmark. Kept prior indexed artwork and attribution in `previousArtwork`. Extracted the Ghad El-Thawra emblem from its press graphic. Party IDs, status, colors and geography are unchanged.

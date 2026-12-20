@@ -15,6 +15,40 @@ test('bundled party and transnational profiles use consistent field formats', ()
   }
 });
 
+test('Egyptian profiles have searchable local names, history and evidence', () => {
+  const parties = [...catalog.parties.values()].filter(p => p.country === 'EG');
+  assert.ok(parties.length >= 106);
+  for (const p of parties) {
+    assert.ok(p.transliteration && searchParty(p, p.transliteration), p.id);
+    assert.ok(p.historicalEvents?.length && p.sources.some(s => s.url?.startsWith('https://')), p.id);
+  }
+  assert.equal(catalog.lookup('eg-esp').qid, 'Q7551669');
+  assert.equal(catalog.lookup('eg-iraqi-baath').qid, 'Q56063002');
+  assert.equal(catalog.lookup('eg-ndp').dissolved, '2011-04-16');
+  for (const id of ['eg-ndp', 'eg-current', 'eg-dfp', 'eg-ecp', 'eg-easp', 'eg-aeup', 'eg-fscp']) {
+    const party = catalog.lookup(id);
+    assert.notEqual(party.status, 'active', id);
+    assert.ok(partyIsAvailable(party, {id:'EG', country:'EG'}), id);
+  }
+});
+
+test('Egyptian election results separate elected seats, appointments and independent candidates', () => {
+  const egypt = [...catalog.parties.values()].filter(p => p.country === 'EG');
+  const entries = egypt.flatMap(p => p.results ?? []);
+  const seats = date => entries.filter(r => r.date === date).reduce((sum,r) => sum + r.seats, 0);
+  assert.equal(seats('2026-01-10'), 568 - 105); // Excludes elected independents.
+  assert.equal(seats('2025-08-28'), 200);
+  const nfp = catalog.lookup('eg-nfp');
+  assert.equal(nfp.results.find(r => r.date === '2026-01-10').seats, 227);
+  assert.equal(nfp.parliamentaryRepresentation.find(r => r.chamber === 'House of Representatives').seats, 231);
+  for (const id of ['eg-epm', 'eg-strong-egypt', 'eg-bread-freedom', 'eg-beginning']) {
+    assert.ok(!catalog.lookup(id).results.some(r => r.election.includes('2012 Egyptian presidential')), id);
+  }
+  for (const result of entries.filter(r => r.date === '2023-12-18')) {
+    assert.equal(result.voteShare, Math.round(result.votes * 10000 / 44288361) / 100);
+  }
+});
+
 test('normalization preserves evidence, date precision and mixed positions', () => {
   const source = { url: 'https://example.org/list', label: 'Directory', checkedAt: '2026-01-02' };
   const en = 'https://en.wikipedia.org/wiki/Example';
@@ -145,7 +179,9 @@ test('supplements preserve scope, verification and distinct local identities', (
   assert.equal(partyIsAvailable(party('ca-nt-consensus'), {country:'CA', id:'CA-NU'}), false);
   assert.equal(party('lv-kds').status, 'unverified');
   assert.ok(party('lv-kds').ideologies.includes('Christian democracy'));
-  assert.equal(report.unverified.filter(id => partyCanBeSelected(party(id))).length, 7);
+  const manual = report.unverified.filter(id => partyCanBeSelected(party(id)));
+  assert.deepEqual(manual.filter(id => party(id).country === 'EG'), ['eg-apm', 'eg-ecwp', 'eg-udep']);
+  assert.equal(manual.filter(id => party(id).country !== 'EG').length, 7);
 });
 
 test('Zug uses a separate ballot and inherits old regional picks only once', () => {

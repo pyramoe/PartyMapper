@@ -1,5 +1,17 @@
 # Party data coverage
 
+## Egyptian profiles and elections
+
+The 20 December 2026 review covers 105 [domestic profiles](data/world-parties.json) and the [Egyptian branch of the Iraqi-led Ba’ath faction](data/transnational-parties.json). All 106 have Arabic names, searchable Latin spellings, historical context and linked evidence. The Latin spellings are search aids. The domestic catalog has 104 founding dates, 97 Wikidata IDs, 97 Wikipedia links and 38 website or social links. Older domains may have changed hands.
+
+The 52 domestic profiles with results contain 126 election entries, including 35 with vote counts. The [2011–12 parliamentary table](https://en.wikipedia.org/w/index.php?oldid=1384365240) gives list votes and overall seats. For the FJP and Al-Nour, votes cover the whole alliance while seats count only the named party. Presidential figures draw on [2005 results](https://en.wikipedia.org/w/index.php?oldid=1379328522), the [Carter Center’s 2012 report](https://www.cartercenter.org/resources/pdfs/news/peace_publications/election_reports/egypt-final-presidential-elections-2012.pdf#page=67), [2014](https://en.wikipedia.org/w/index.php?oldid=1379328637), [2018](https://en.wikipedia.org/w/index.php?oldid=1379328686) and [National Election Authority totals for December 2023](https://www.elections.eg/archive/pres-2024/pres-2024-result).
+
+The [2025 Senate results](https://en.wikipedia.org/w/index.php?oldid=1379344255) cover 200 elected seats. The [House election concluded on 10 January 2026](https://sis.gov.eg/en/media-center/news/nea-reports-3241-voter-turnout-as-egypt-completes-longest-parliamentary-election/). Parties won 463 seats and independents won 105. The [House delegation totals](https://en.wikipedia.org/w/index.php?oldid=1379344091) also include presidential appointments. For Nation’s Future in 2020, the [election table](https://en.wikipedia.org/w/index.php?oldid=1381186961) gives 317 and [Al-Ahram Weekly](https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=560462) gives 314. The earlier total remains flagged.
+
+The January House results document activity for 15 parties. Of the other domestic entries, 76 retain an active label without a verification date. Current registration remains unconfirmed for these entries. The [ICOR archive](https://archive.icor.info/icor-documents/africa/egypt/revolutionary-communist-party-of-egypt-rcp) identifies the Revolutionary Communist Party but supplies no founding date. The Arabic name of the Egyptian Reform Party remains disputed. The Egyptian Ba’ath entry uses the parent faction’s founding year and retains uncertain local status.
+
+Party histories use revision links in each profile. English Wikipedia material is credited to Wikipedia contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikidata identifiers are CC0. Existing artwork credits remain in the logo index.
+
 ## Egyptian party artwork
 
 As of 20 December 2026, all 105 Egyptian profiles have distinct offline artwork. **65 use sourced artwork and 40 use unofficial Arabic wordmarks.** All 15 Egyptian entries in the ruling list have sourced artwork. These counts include historical and unverified profiles and do not establish party activity.
