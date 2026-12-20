@@ -1,5 +1,11 @@
 # Party data coverage
 
+## 2026-12-20 Joint election lists
+
+The [ballot audit](docs/joint-lists.md) records 55 selectable lists in 22 countries with 174 membership links. SPOLU remains historical. [Israel’s 2026 Joint List](https://en.idi.org.il/israeli-elections-and-parties/parties/the-joint-list) includes Hadash, Ta’al and Balad. Ra’am ran separately. The [Brazilian register](https://www.tse.jus.br/partidos/federacoes-registradas-no-tse) includes Avante in Renovação Solidária. The Bulgarian rows follow the commission’s [BSP registration](https://www.cik.bg/bg/decisions/4526/2026-03-03) and [Progressive Bulgaria registration](https://www.cik.bg/bg/decisions/4528/2026-03-03).
+
+Election lineups describe a particular ballot. They can differ from current parliamentary groups. Coverage is incomplete worldwide, especially for regional elections, smaller partners and disputed party identities. New profiles without verified artwork use initials. Existing vote and seat records remain on their original profiles and can include list totals.
+
 ## 2026-12-20 Nordic artwork
 
 196 of 198 merged Nordic profiles display local artwork. Denmark has 39 of 41, Finland 31 of 31, Norway 35 of 35, Sweden 53 of 53, Iceland 15 of 15, Åland 10 of 10, the Faroe Islands 7 of 7 and Greenland 6 of 6. Denmark also carries some territory-linked entries. These are counts of editor profiles.

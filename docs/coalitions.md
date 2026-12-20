@@ -1,5 +1,7 @@
 # Coalition membership audit
 
+See the [20 December joint election list review](joint-lists.md) for updated ballot membership, including Israel, Bulgaria, Brazil and Croatia. The table below preserves the earlier snapshot.
+
 Reviewed 18 December 2026. Each coalition name links to evidence for its lineup. A year describes a snapshot. Later changes are possible, especially for electoral lists. “Active” is the editor’s existing selection status and does not establish that an alliance is still contesting elections together. Historical lists retain their previous status to preserve saved maps. SPOLU’s national profile is included as defunct.
 
 The member column lists independently selectable organizations. Some rosters are partial, particularly India’s national alliances, Argentina’s Fuerza Patria, Albania’s opposition alliance and Uruguay’s Frente Amplio. Coalition membership does not automatically expand a party’s standalone ballot. For example, the Basque Nationalist Party participates in Geroa Bai in Navarre but keeps its existing standalone map scope. Directory-only classifications do not appear in this table.

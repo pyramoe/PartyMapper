@@ -26,7 +26,45 @@ const navarre = 'https://geroabai.eus/es/actualidad/geroa-bai-designa-a-uxue-bar
 const extremadura = 'https://www.juntaelectoralcentral.es/cs/jec/documentos/comunicacion.pdf';
 const bulgaria = 'https://akblok.bg/about-us/';
 const angola = 'https://www.novojornal.co.ao/politica/detalhe/tres-pre-candidatos-concorrem-a-presidencia-do-partido-palma-coligado-na-casa-ce-67352.html';
+const israel = wiki('2026_Israeli_legislative_election');
+const croatia = wiki('2024_Croatian_parliamentary_election');
+const bsp = 'https://www.cik.bg/bg/decisions/4526/2026-03-03';
+const pb = 'https://www.cik.bg/bg/decisions/4528/2026-03-03';
+const republics = 'https://www.esquerra.cat/esquerra-erc-bildu-bng-ara-mes-coalicio-ara-republiques/';
+const venezuela = wiki('2025_Venezuelan_parliamentary_election');
+const venezuelanBallot = 'https://efectococuyo.com/politica/partidos-nacionales-para-el-25-de-mayo-reinan-tarjetas-judicializadas-y-de-aprobacion-expres/';
+const apnu = 'https://newsroom.gy/2025/06/26/new-parties-join-apnu-coalition/';
+
+function ballot(id, nativeName, abbreviation, url, color, englishName) {
+  return { ...record(id, nativeName, abbreviation, url, [], color, englishName),
+    verifiedAt: '2026-12-20', distinctOrganization: true };
+}
+
 const additions = [
+  { ...ballot('il-together', 'ביחד', 'Together', israel, '#275392', 'Together'),
+    aliases: ['Beyachad', "Be’Yahad", 'Together list'] },
+  ballot('il-rzp-zehut', 'הציונות הדתית – זהות', 'RZP–Zehut', israel, '#277BB0', 'Religious Zionism – Zehut'),
+  ballot('il-reservists-nep', 'המילואימניקים – המפלגה הכלכלית החדשה', 'Reservists–NEP', israel, '#285A77', 'The Reservists – New Economic Party'),
+  ballot('il-israelfirst-aleyarok', 'ישראל תחילה – עלה ירוק', 'IF–AY', israel, '#388A50', 'Israel First – Ale Yarok'),
+  ballot('ve-unt-unica', 'Un Nuevo Tiempo – Unión y Cambio', 'UNT–UNICA', venezuela, '#186DB2'),
+  ballot('ve-gpp', 'Gran Polo Patriótico Simón Bolívar', 'GPPSB', venezuelanBallot, '#C62231', 'Great Patriotic Pole'),
+  ballot('ve-alianza-democratica', 'Alianza Democrática', 'Alianza Democrática', venezuelanBallot, '#256799', 'Democratic Alliance'),
+  record('ve-futuro', 'Futuro Venezuela', 'Futuro', venezuelanBallot),
+  record('ve-enamorate', 'Enamórate Venezuela', 'Enamórate', venezuelanBallot),
+  record('ve-uvv', 'Unidad Visión Venezuela', 'UVV', venezuelanBallot),
+  record('ve-mr', 'Movimiento Republicano', 'MR', venezuelanBallot),
+  record('ve-vu', 'Venezuela Unida', 'VU', venezuelanBallot),
+  record('gy-lc', 'Legalize Cannabis', 'LC', apnu),
+  record('gy-amfi', 'A Movement for Improvement', 'AMFI', apnu),
+  record('gy-klm', 'Kingdom Liberation Movement', 'KLM', apnu),
+  record('es-ara-mes', 'Ara Més', 'Ara Més', republics, ['ES-IB']),
+  record('bg-sdp', 'Социалдемократическа партия', 'СДП', pb, [], null, 'Social Democratic Party'),
+  record('bg-dnn', 'Движение Нашият народ', 'ДНН', pb, [], null, 'Our People Movement'),
+  record('bg-dsh', 'Движение за социален хуманизъм', 'ДСХ', bsp, [], null, 'Movement for Social Humanism'),
+  record('bg-eg', 'Политически клуб „Екогласност“', 'ЕГ', bsp, [], null, 'Political Club Ekoglasnost'),
+  record('bg-trakiya', 'Политически клуб Тракия', 'Тракия', bsp, [], null, 'Political Club Trakiya'),
+  record('bg-so', 'Съюз за отечеството', 'СО', bsp, [], null, 'Union for the Fatherland'),
+  record('bg-podem', 'Подем', 'Подем', bsp, [], null, 'Podem'),
   record('bb-upp', 'United Progressive Party', 'UPP', barbados),
   record('bb-nnp', 'New National Party', 'NNP', barbados),
   record('bb-cblp', 'Conservative Barbados Leadership Party', 'CBLP', barbados),
@@ -98,67 +136,80 @@ const additions = [
   record('ke-kenya-kwanza', 'Kenya Kwanza', 'KK', wiki('Kenya_Kwanza'), [], '#E9BE20', 'Kenya First'),
 ];
 
-// The fourth field identifies election-specific lineups. Links can be partial.
+// Only shared ballots get the list marker. Seat-sharing agreements and
+// parliamentary alliances can have a lineup and year without a joint ballot.
 const lineups = [
-  ['am-armenia-alliance', 'am-arf am-araj', armenia, 2026],
-  ['al-dzh', 'al-djathtas-1912 epm-al-lzhk', 'https://kqz.gov.al/media/documents/Vendim-KSHZ_2025_236_Per-Shqyrtimin-e-kerkeses-per-Regjistrimin-e-Koalicionit-Djathtas.pdf', 2025],
-  ['al-alliance-for-a-great-albania', 'al-pd al-pr al-pl al-pbdnj al-pdiu al-legality-movement-party al-albanian-national-front-party al-environmentalist-agrarian-party al-liberal-democratic-union al-new-democratic-spirit', wiki('Alliance_for_a_Magnificent_Albania'), 2025],
-  ['bg-party-2', 'bg-edinenie bg-ni epm-bg-zd bg-sek', bulgaria],
+  ['am-armenia-alliance', 'am-arf am-araj', armenia, 2026, 'list'],
+  ['al-dzh', 'al-djathtas-1912 epm-al-lzhk', 'https://kqz.gov.al/media/documents/Vendim-KSHZ_2025_236_Per-Shqyrtimin-e-kerkeses-per-Regjistrimin-e-Koalicionit-Djathtas.pdf', 2025, 'list'],
+  ['al-alliance-for-a-great-albania', 'al-pd al-pr al-pl al-pbdnj al-pdiu al-legality-movement-party al-albanian-national-front-party al-environmentalist-agrarian-party al-liberal-democratic-union al-new-democratic-spirit', wiki('Alliance_for_a_Magnificent_Albania'), 2025, 'list'],
+  ['bg-party-2', 'bg-edinenie bg-ni epm-bg-zd bg-sek', bulgaria, undefined, 'list'],
   ['rs-pes', 'epm-rs-ssp epm-rs-srce epm-rs-psg rs-solidarity', 'https://www.rts.rs/lat/vesti/politika/5977165/dogovor-cetiri-stranke-i-pokreta-o-zajednickom-delovanju-u-okviru-platforme-za-evropsku-srbiju.html', 2026],
-  ['epm-es-gb', 'es-geroa-socialverdes es-pnv es-atarrabia', navarre],
-  ['es-extremaduran-coalition', 'es-prex es-crex', extremadura, 2025],
+  ['epm-es-gb', 'es-geroa-socialverdes es-pnv es-atarrabia', navarre, undefined, 'list'],
+  ['es-extremaduran-coalition', 'es-prex es-crex', extremadura, 2025, 'list'],
   ['bb-people-s-coalition-for-progress', 'bb-upp bb-nnp bb-cblp', barbados, 2026],
   ['ao-casace', 'ao-palma ao-ppa ao-padda-ap ao-pnsa', angola, 2025],
   ['ke-tua', 'ke-wiper ke-jubilee ke-kanu ke-dapk ke-ccu ke-pnu ke-dp ke-dep ke-ppd ke-tmp ke-narc ke-udp ke-ldp ke-farmers ke-kmm', kenya],
-  ['xk-vakat', 'xk-dsb xk-vatan', kosovo, 2026],
-  ['xk-ashkali-united', 'xk-ashkali-party-for-integration xk-pdshk-ashkali xk-lvp', kosovo, 2026],
-  ['xk-lvv-list', 'xk-lvv epm-xk-guxo epm-xk-alternativa xk-albanian-christian-democratic-party-of-k', kosovo, 2026],
+  ['xk-vakat', 'xk-dsb xk-vatan', kosovo, 2026, 'list'],
+  ['xk-ashkali-united', 'xk-ashkali-party-for-integration xk-pdshk-ashkali xk-lvp', kosovo, 2026, 'list'],
+  ['xk-lvv-list', 'xk-lvv epm-xk-guxo epm-xk-alternativa xk-albanian-christian-democratic-party-of-k', kosovo, 2026, 'list'],
   ['sg-par', 'sg-pv sg-dpp', 'https://www.channelnewsasia.com/singapore/peoples-alliance-reform-par-opposition-kenneth-jeyaretnam-lim-tean-5225051'],
   ['sg-sda', 'sg-pkms sg-sjp', 'https://www.channelnewsasia.com/singapore/ge2025-sda-pasir-ris-changi-grc-duty-residents-punggol-workers-party-5018776'],
   ['es-fa', 'es-sumar es-iu es-mm epm-es-comuns', 'https://efe.com/espana/2026-10-05/sumar-reunion-partidos/', 2026],
-  ['ar-fuerza-patria', 'ar-pj ar-fr ar-fpg', argentina, 2025],
-  ['bo-libre', 'bo-mds bo-fri', 'https://libre.com.bo/1982-2/', 2025],
-  ['es-compromis', 'es-mes es-idpv es-verds-equo-pv', compromis],
+  ['ar-fuerza-patria', 'ar-pj ar-fr ar-fpg', argentina, 2025, 'list'],
+  ['bo-libre', 'bo-mds bo-fri', 'https://libre.com.bo/1982-2/', 2025, 'list'],
+  ['es-compromis', 'es-mes es-idpv es-verds-equo-pv', compromis, undefined, 'list'],
   ['bd-11pa', 'bd-jamaat bd-ncp bd-bkm bd-bangladesh-nizam-e-islam-party bd-bangladesh-development-party bd-jatiya-ganotantrik-party bd-ldp bd-abp bd-bangladesh-labour-party', wiki('11_Party_Alliance')],
   ['il-hadash', 'il-maki', wiki('Hadash')],
-  ['gr-antarsya', 'gr-okde-spartakos gr-sek gr-ka gr-revolutionary-communist-movement-of-gree', wiki('Anticapitalist_Left_Cooperation_for_the_Overthrow')],
+  ['gr-antarsya', 'gr-okde-spartakos gr-sek gr-ka gr-revolutionary-communist-movement-of-gree', wiki('Anticapitalist_Left_Cooperation_for_the_Overthrow'), undefined, 'list'],
   ['fr-epr', 'epm-fr-ren epm-fr-modem epm-fr-hor', 'https://www.touteleurope.eu/vie-politique-des-etats-membres/elections-legislatives-2024-quel-est-le-programme-de-la-majorite-presidentielle-sur-l-europe/', 2024],
   ['fr-new-people-s-front', 'fr-lfi fr-ps fr-pcf fr-le epm-fr-pp', wiki('New_Popular_Front'), 2024],
   ['de-union', 'de-cdu de-csu', wiki('CDU/CSU')],
-  ['cz-spolu', 'cz-ods cz-top-09 cz-kdu-csl', wiki('SPOLU_(Czech_Republic)'), 2025],
-  ['pt-ad', 'pt-ppd-psd pt-cds-pp', portugal, 2025],
-  ['pt-cdu', 'pt-pcp pt-pev', portugal, 2025],
-  ['es-eh-bildu', 'es-sortu es-ea es-alternatiba', basque],
+  ['cz-spolu', 'cz-ods cz-top-09 cz-kdu-csl', wiki('SPOLU_(Czech_Republic)'), 2025, 'list'],
+  ['pt-ad', 'pt-ppd-psd pt-cds-pp', portugal, 2025, 'list'],
+  ['pt-cdu', 'pt-pcp pt-pev', portugal, 2025, 'list'],
+  ['es-eh-bildu', 'es-sortu es-ea es-alternatiba', basque, undefined, 'list'],
   ['es-iu', 'es-pce', wiki('United_Left_(Spain)')],
   ['epm-gb-tusc', 'gb-socialist-party-england-and-wales', 'https://www.tusc.org.uk/about/'],
   ['ie-pbp-s', 'epm-ie-pbp ie-sol', wiki('People_Before_Profit–Solidarity')],
-  ['si-coalition-of-nsi-sls-and-fokus', 'si-nsi si-sls si-fokus', slovenia, 2026],
-  ['si-left-vesna', 'si-l si-v', slovenia, 2026],
-  ['bg-gerb-sds', 'epm-bg-gerb epm-bg-sds', 'https://pace.coe.int/en/files/36054/html', 2026],
+  ['si-coalition-of-nsi-sls-and-fokus', 'si-nsi si-sls si-fokus', slovenia, 2026, 'list'],
+  ['si-left-vesna', 'si-l si-v', slovenia, 2026, 'list'],
+  ['bg-gerb-sds', 'epm-bg-gerb epm-bg-sds', 'https://pace.coe.int/en/files/36054/html', 2026, 'list'],
   ['bg-db', 'epm-bg-da epm-bg-dsb', wiki('Democratic_Bulgaria')],
-  ['bg-pp-db', 'bg-pp bg-db', wiki('We_Continue_the_Change_–_Democratic_Bulgaria'), 2026],
-  ['bg-bsp-ol', 'bg-bsp', wiki('BSP_–_United_Left'), 2026],
-  ['hu-fidesz-kdnp', 'epm-hu-fidesz epm-hu-kdnp', wiki('Fidesz–KDNP'), 2026],
-  ['me-zbcg', 'epm-me-nsd epm-me-dnp', wiki('For_the_Future_of_Montenegro'), 2023],
-  ['ge-strong-georgia', 'ge-lelo-for-georgia ge-citizens epm-ge-fsq epm-ge-ftp', wiki('Strong_Georgia'), 2024],
-  ['ge-coalition-for-change', 'ge-ahali ge-droa ge-girchi-mf ge-republican-party-of-georgia', wiki('Coalition_for_Change'), 2024],
-  ['ge-u-nm', 'ge-unm ge-strategy-aghmashenebeli', wiki('Unity_–_National_Movement'), 2024],
-  ['hr-hdz-coalition', 'hr-hdz epm-hr-hsls hr-hds hr-hsu hr-hns', wiki('2024_Croatian_parliamentary_election'), 2024],
-  ['hr-dp-coalition', 'hr-dp', wiki('2024_Croatian_parliamentary_election'), 2024],
-  ['hr-ids-coalition', 'hr-ids hr-pgs', wiki('2024_Croatian_parliamentary_election'), 2024],
+  ['bg-pp-db', 'bg-pp bg-db', wiki('We_Continue_the_Change_–_Democratic_Bulgaria'), 2026, 'list'],
+  ['bg-bsp-ol', 'bg-bsp bg-abv bg-bulgarian-social-democracy-euroleft bg-dsh bg-civil-union-roma bg-kpb bg-eg bg-trakiya bg-so bg-podem', bsp, 2026, 'list'],
+  ['bg-pb', 'bg-political-movement-social-democrats bg-sdp bg-dnn', pb, 2026, 'list'],
+  ['se-enad-rost', 'epm-se-fi se-solidaritet', 'https://enadrost.se/', 2026, 'list'],
+  ['it-avs', 'epm-it-ev it-sinistra-italiana', wiki('Greens_and_Left_Alliance'), undefined, 'list'],
+  ['epm-es-ar', 'es-erc es-eh-bildu es-bng es-ara-mes', republics, 2024, 'list'],
+  ['ve-unt-unica', 've-unt ve-unica', venezuela, 2025, 'list'],
+  // Only link identifiable organizations. Some ballot cards were controlled
+  // by court-appointed boards separate from the catalogued leadership.
+  ['ve-gpp', 've-psuv ve-tupamaro ve-ppt ve-mep ve-podemos ve-ora ve-upv ve-msv ve-apc ve-pvv ve-futuro ve-enamorate', venezuelanBallot, 2025, 'list'],
+  ['ve-alianza-democratica', 've-elcambio ve-ap ve-uvv ve-cambiemos ve-mr ve-vu', venezuelanBallot, 2025, 'list'],
+  ['gy-apnu', 'gy-pncr gy-lc gy-amfi gy-klm', apnu, 2025, 'list'],
+  ['hu-fidesz-kdnp', 'epm-hu-fidesz epm-hu-kdnp', wiki('Fidesz–KDNP'), 2026, 'list'],
+  ['me-zbcg', 'epm-me-nsd epm-me-dnp', wiki('For_the_Future_of_Montenegro'), 2023, 'list'],
+  ['ge-strong-georgia', 'ge-lelo-for-georgia ge-citizens epm-ge-fsq epm-ge-ftp', wiki('Strong_Georgia'), 2024, 'list'],
+  ['ge-coalition-for-change', 'ge-ahali ge-droa ge-girchi-mf ge-republican-party-of-georgia', wiki('Coalition_for_Change'), 2024, 'list'],
+  ['ge-u-nm', 'ge-unm ge-strategy-aghmashenebeli', wiki('Unity_–_National_Movement'), 2024, 'list'],
+  ['hr-hdz-coalition', 'hr-hdz epm-hr-hsls hr-hds hr-hsu hr-hns hr-milan-bandic-365-the-party-of-labour-and hr-hdssb', croatia, 2024, 'list'],
+  ['hr-dp-coalition', 'hr-dp hr-pip epm-hr-blok', croatia, 2024, 'list'],
+  ['hr-most-hrvatski-suverenisti', 'hr-most hr-hs hr-nezavisna-lista-mladih-stranka', croatia, 2024, 'list'],
+  ['hr-fokus-republika', 'hr-fokus epm-hr-republika', croatia, 2024, 'list'],
+  ['hr-ids-coalition', 'hr-ids hr-pgs', wiki('2024_Croatian_parliamentary_election'), 2024, 'list'],
   ['hr-restart-coalition', 'hr-sdp hr-hss epm-hr-glas', wiki('Restart_Coalition'), 2020],
-  ['mk-european-front', 'mk-dui epm-mk-pdsh', wiki('European_Front_(North_Macedonia)'), 2024],
-  ['mk-your-macedonia', 'mk-vmro-dpmne epm-mk-spm', wiki('2024_North_Macedonian_parliamentary_election'), 2024],
-  ['mk-for-a-european-future', 'mk-sdsm epm-mk-ldp epm-mk-nsdp', wiki('2024_North_Macedonian_parliamentary_election'), 2024],
+  ['mk-european-front', 'mk-dui epm-mk-pdsh', wiki('European_Front_(North_Macedonia)'), 2024, 'list'],
+  ['mk-your-macedonia', 'mk-vmro-dpmne epm-mk-spm', wiki('2024_North_Macedonian_parliamentary_election'), 2024, 'list'],
+  ['mk-for-a-european-future', 'mk-sdsm epm-mk-ldp epm-mk-nsdp', wiki('2024_North_Macedonian_parliamentary_election'), 2024, 'list'],
   ['au-coalition', 'au-lp au-np au-lnp au-clp', wiki('Coalition_(Australia)')],
-  ['ar-fit-u', 'ar-pts ar-po ar-is ar-mst', 'https://es.wikipedia.org/wiki/Frente_de_Izquierda_y_de_Trabajadores_-_Unidad'],
-  ['br-fe', 'br-pt br-pcdob br-pv', brazil],
-  ['br-psol-rede', 'br-psol br-rede', brazil],
-  ['br-psdb-cid', 'br-psdb br-cid', brazil],
-  ['br-up-federation', 'br-uniao br-pp', brazil],
-  ['br-renovacao', 'br-prd br-sd', brazil],
+  ['ar-fit-u', 'ar-pts ar-po ar-is ar-mst', 'https://es.wikipedia.org/wiki/Frente_de_Izquierda_y_de_Trabajadores_-_Unidad', undefined, 'list'],
+  ['br-fe', 'br-pt br-pcdob br-pv', brazil, 2026, 'list'],
+  ['br-psol-rede', 'br-psol br-rede', brazil, 2026, 'list'],
+  ['br-psdb-cid', 'br-psdb br-cid', brazil, 2026, 'list'],
+  ['br-up-federation', 'br-uniao br-pp', brazil, 2026, 'list'],
+  ['br-renovacao', 'br-prd br-sd br-avante', brazil, 2026, 'list'],
   ['uy-fa', 'uy-ps uy-pcu uy-mpp uy-pvp uy-au uy-ne uy-pdc uy-va', 'https://www.frenteamplio.uy/sectores/'],
-  ['cr-cac', 'cr-pac cr-adn', costaRica, 2026],
+  ['cr-cac', 'cr-pac cr-adn', costaRica, 2026, 'list'],
   ['bw-udc', 'bw-ap bw-bnf bw-bpp', 'https://membership.udc.org.bw/apply'],
   ['ke-kenya-kwanza', 'ke-uda ke-ford-k ke-ccm ke-paa', wiki('Kenya_Kwanza')],
   ['my-ph', 'my-pkr my-dap my-amanah', wiki('Pakatan_Harapan')],
@@ -173,8 +224,12 @@ const lineups = [
   ['in-mahayuti', 'in-bjp in-ss in-ncp', wiki('Mahayuti')],
   ['in-mva', 'in-inc in-ssubt in-ncpsp', wiki('Maha_Vikas_Aghadi')],
   ['tr-cumhur', 'tr-ak-parti tr-mhp tr-bbp', wiki("People%27s_Alliance_(Turkey)")],
-  ['il-utj', 'il-degel il-agudat', wiki('United_Torah_Judaism')],
-  ['il-jointlist', 'il-hadash il-taal il-balad il-raam', wiki('Joint_List'), 2020],
+  ['il-utj', 'il-degel il-agudat', israel, 2026, 'list'],
+  ['il-jointlist', 'il-hadash il-taal il-balad', 'https://en.idi.org.il/israeli-elections-and-parties/parties/the-joint-list', 2026, 'list'],
+  ['il-together', 'il-bennett il-yeshatid', israel, 2026, 'list'],
+  ['il-rzp-zehut', 'il-rzp il-zehut', israel, 2026, 'list'],
+  ['il-reservists-nep', 'il-reservists il-nep', israel, 2026, 'list'],
+  ['il-israelfirst-aleyarok', 'il-israelfirst il-aleyarok', israel, 2026, 'list'],
   ['ph-makabayan', 'ph-bayanmuna ph-gabriela ph-act ph-kabataan', wiki('Makabayan')],
   ['lk-npp', 'lk-jvp', wiki("National_People%27s_Power")],
 ];
@@ -182,6 +237,16 @@ const lineups = [
 // The same organizations already had review IDs. Preserve saved selections and
 // route directory enrichment to the reviewed entries, including their artwork.
 const aliases = {
+  'il-together': ['ppdb-ilTogether'],
+  'il-reservists-nep': ['ppdb-ilMiluKal'],
+  'es-ara-mes': ['candidate-1bc7e9917d3b98f1c2abd4cb'],
+  'bg-sdp': ['candidate-ccf9f32ad361d22ab3b3fe8a'],
+  'bg-dnn': ['candidate-3bcd45335cc3cbbac5fe93cb'],
+  'bg-dsh': ['candidate-a1aa11e50a4ad7377745f6ae'],
+  'bg-eg': ['candidate-776713b2834c2894ef6904bf'],
+  'bg-trakiya': ['candidate-81c7bd7410361da813844611'],
+  'bg-so': ['candidate-55ff1729663b2233f7024eb9'],
+  'bg-podem': ['candidate-1e496d677d8ff668e1050ca6'],
   'bb-upp': ['ppdb-bbUPP'],
   'bb-nnp': ['ppdb-bbNNP'],
   'bb-cblp': ['ppdb-bbCBLP'],
@@ -215,15 +280,19 @@ export function coalitionCatalog(imported, curated) {
     const row = byId.get(id);
     if (!row) return;
     patches.push({ id, nativeName: row.nativeName, country: row.country, ...change,
-      sources: [{ label: change.coalition ? 'Coalition membership' : 'Member activity', url }] });
+      sources: [row.sources?.find(source => source.url === url) ??
+        { label: change.coalition ? 'Coalition membership' : 'Member activity', url }] });
   }
   patch('my-myppp', { status: 'active', verifiedAt: '2026-12-18' }, bn);
+  patch('ve-pvv', { status: 'active', verifiedAt: '2026-12-20' }, venezuelanBallot);
+  patch('bg-civil-union-roma', { englishName: 'European Security and Integration',
+    aliases: ['Civil Union "Roma"'] }, bsp);
   for (const id of ['in-rjd', 'in-ncpsp', 'in-aitc']) {
     patch(id, { regions: ['IN-KL'] }, id === 'in-aitc' ? udf : ldf);
   }
-  for (const [id, ids, url, year] of lineups) {
+  for (const [id, ids, url, year, kind] of lineups) {
     const members = ids.split(' ');
-    patch(id, { coalition: { members, year, url } }, url);
+    patch(id, { coalition: { members, year, url, jointList: kind === 'list' } }, url);
   }
   return [...additions, ...patches].map(row => aliases[row.id]
     ? { ...row, aliasIds: aliases[row.id] } : row);
@@ -232,6 +301,7 @@ export function coalitionCatalog(imported, curated) {
 // A directory label alone must never change map eligibility. Mixed types
 // include individual parties that used to be alliances (e.g. SYRIZA).
 export function coalitionLabel(party) {
+  if (party.coalition?.jointList) return 'Joint election list';
   if (party.coalition) return 'Coalition';
   const types = party.ppdb?.types;
   if (types?.length === 1 && ['Coalition', 'Coaltion', 'Electoral bloc'].includes(types[0])) {

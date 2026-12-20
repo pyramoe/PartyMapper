@@ -136,6 +136,9 @@ export function searchParty(party, query, regionNames = {}) {
   const tokens = normalizeSearch(query).split(" ").filter(Boolean);
   if (!tokens.length) return true;
   const values = [coalitionLabel(party), party.nativeName, party.englishName, party.transliteration, party.abbreviation, party.englishAbbreviation, ...array(party.aliases), ...array(party.formerNames),
+    party.coalition && "Coalition",
+    party.coalition?.jointList && "Joint election lists",
+    ...array(party.jointLists).flatMap(list => [list.nativeName, list.englishName, list.abbreviation]),
     ...array(party.historicalEvents),
     party.ppdb?.id, party.ppdb?.name, party.ppdb?.native, party.ppdb?.literal, party.ppdb?.acronym,
     party.ppdb?.formerNames, ...array(party.ppdb?.redirects).map(entry => entry.id),
@@ -521,10 +524,14 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   if (party.coalition) {
     const { members, year, url } = party.coalition;
     const names = members.map(id => parties.find(item => item.id === id || item.aliasIds?.includes(id)))
-      .filter(Boolean).map(partyName);
-    add("Organization", sourceLink(url, year ? "Coalition · " + year : "Coalition"));
-    add("Known members", names.join(" · "));
+      .filter(Boolean).map(member => party.coalition.jointList
+        ? distinct([partyName(member), englishSubtitle(member)]).join(" / ")
+        : partyName(member));
+    add("Organization", sourceLink(url, [coalitionLabel(party), year].filter(Boolean).join(" · ")));
+    add(party.coalition.jointList ? "Constituent parties" : "Known members", names.join(" · "));
   }
+  add("Joint election lists", array(party.jointLists).map(list =>
+    sourceLink(list.url, [list.englishName || partyName(list), list.year].filter(Boolean).join(" · "))));
   add("English name", englishSubtitle(party));
   add("Transliteration", party.transliteration);
   add("Abbreviation", [party.abbreviation, party.englishAbbreviation && party.englishAbbreviation !== party.abbreviation ? `EN: ${party.englishAbbreviation}` : null].filter(Boolean).join(" · "));
@@ -918,7 +925,7 @@ export function createPartyPanel(root, actions) {
   root.classList.add("pm-party-panel");
 
   function emptyFilters() {
-    return { query: "", ideology: "", legal: "", affiliation: "", left: false, restrictions: false, ppdb: false, favorites: false, scope: "", role: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
+    return { query: "", ideology: "", legal: "", affiliation: "", left: false, restrictions: false, jointLists: false, ppdb: false, favorites: false, scope: "", role: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
   }
 
   function displayEditor(id) {
@@ -953,6 +960,7 @@ export function createPartyPanel(root, actions) {
 
   function searchMatches(party) {
     if (!searchParty(party, filters.query, state.regionNames)) return false;
+    if (filters.jointLists && !party.coalition?.jointList) return false;
     if (filters.left && !isCommunistOrSocialist(party)) return false;
     if (filters.restrictions && !party.restriction) return false;
     if (filters.ppdb && !party.ppdb) return false;
@@ -1084,6 +1092,10 @@ export function createPartyPanel(root, actions) {
         databaseOpen ? party.country : null,
       ]).join(" · ");
       const tags = [];
+      for (const list of array(party.jointLists)) {
+        tags.push(el("span", { className: "pm-party-tag" },
+          ["On " + (list.englishName || partyName(list)), list.year].filter(Boolean).join(" · ")));
+      }
       if (partyCanBeSelected(party) && party.status !== "active") {
         const status = party.status === "defunct" ? "Historical" : titleCase(party.status);
         tags.push(el("span", { className: "pm-party-tag" }, status));
@@ -1239,6 +1251,7 @@ export function createPartyPanel(root, actions) {
     }
     return el("div", { className: "pm-party-chips" }, ...scopeButtons, ...roleButtons,
       (filters.restrictions || eligible.some(party => party.restriction)) && chip("restrictions", "Ban history"),
+      (filters.jointLists || eligible.some(party => party.coalition?.jointList)) && chip("jointLists", "Joint election lists"),
       databaseOpen && chip("ppdb", "PPDB"),
       chip("favorites", "Favorites"));
   }
@@ -1347,7 +1360,7 @@ export function createPartyPanel(root, actions) {
         : state.regional ? "Regional override"
           : state.separateBallot ? "Selected party" : "National default"
       : "Inherited selection from the national pick";
-    const bannerSub = selected ? distinct([selected.abbreviation, englishSubtitle(selected)]).join(" · ") : "";
+    const bannerSub = selected ? distinct([coalitionLabel(selected), selected.abbreviation, englishSubtitle(selected)]).join(" · ") : "";
     const banner = !databaseOpen && selected && el("div", { className: "pm-party-selection" },
       partyMark(selected),
       el("div", {},

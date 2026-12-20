@@ -341,6 +341,18 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
       regions: [...new Set(party.regions.flatMap(code => code === 'IT-32' ? ['IT-BZ', 'IT-TN'] : [code]))] });
   }
   function lookup(id) { return parties.get(aliases.get(id) ?? id); }
+  // Resolve the reverse links after aliases and local name edits. Keep the
+  // ballot's scope, results and selection separate from each member's.
+  for (const list of parties.values()) {
+    if (!list.coalition?.jointList) continue;
+    const { members, year, url } = list.coalition;
+    const { id, nativeName, englishName, abbreviation } = list;
+    for (const memberId of members) {
+      const member = lookup(memberId);
+      if (!member) continue;
+      (member.jointLists ??= []).push({ id, nativeName, englishName, abbreviation, year, url });
+    }
+  }
   return { parties, lookup, aliases };
 }
 

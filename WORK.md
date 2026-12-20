@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-20 Joint election lists
+
+Marked shared ballots in the reviewed coalition catalog and added a **Joint election lists** filter. Searching by list name also finds its members. Profiles show sourced membership in both directions. The editor resolves links after merging aliases and preserves independent regional scope, saved picks and election totals.
+
+Updated Israel’s lineup from 2020 to 2026 and added four missing ballots, including two below the threshold. Expanded the [international review](docs/joint-lists.md) with additional lists and member profiles. Retained directory IDs and the former English name for European Security and Integration. New list colors are display choices. Worldwide coverage and some rosters remain incomplete, including disputed Venezuelan party cards. No geographic changes were needed.
+
+Unit tests check list labels, membership, aliases, regional restrictions and historical entries. The offline browser workflow filters Israel, inspects both sides of the relationship, and selects and undoes the list and Hadash independently.
+
 ## 2026-12-20 Nordic logo review
 
 Reviewed 198 merged Nordic profiles and added offline artwork to 15. Recorded source and asset URLs, authors, usage information and hashes in the [logo index](data/logo-index.json). Preserved old assets and all party IDs. No party activity or affiliation was inferred from the artwork.

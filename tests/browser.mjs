@@ -407,6 +407,26 @@ try {
   assert.deepEqual(await pirateChoices(), ['nl-pirate-party-of-the-netherlands']);
   await button('Back to map');
 
+  await click('#map-canvas [data-territory="IL"]');
+  await button('Joint election lists');
+  assert.ok(await query('[data-party-choice="il-together"]'));
+  assert.ok(!await query('[data-party-choice="il-hadash"]'));
+  await button('Joint election lists');
+  await change('input[aria-label="Search parties"]', 'Joint List', 'input');
+  for (const id of ['il-jointlist', 'il-hadash', 'il-balad', 'il-taal']) {
+    assert.ok(await query(`[data-party-choice="${id}"]`), id);
+  }
+  assert.ok(!await query('[data-party-choice="il-raam"]'));
+  await click('[data-party-detail="il-jointlist"]');
+  assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /Joint election list · 2026.*Hadash.*Ta'al.*Balad/);
+  await click('[data-party-detail="il-balad"]');
+  assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /Joint List · 2026/);
+  for (const id of ['il-jointlist', 'il-hadash']) {
+    await click(`[data-party-choice="${id}"]`);
+    assert.ok(await query(`#map-canvas [data-territory="IL"][data-party="${id}"]`));
+    await click('#undo');
+  }
+
   await click('#map-canvas [data-territory="TH"]');
   await button('Ban history');
   assert.ok(await query('[data-party-choice="th-mfp"]'));

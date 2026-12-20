@@ -15,6 +15,42 @@ const changes = coalitionCatalog(seed, curated);
 const catalog = mergeCatalog(seed, [...curated, ...transnationalRecords(data('transnational-parties'), [...seed, ...curated]), ...changes], {}, {}, data('logo-index'));
 const coalitions = [...catalog.parties.values()].filter(party => party.coalition);
 
+test('joint ballots link both ways and general alliances stay distinct', () => {
+  for (const list of coalitions.filter(row => row.coalition.jointList)) {
+    assert.equal(coalitionLabel(list), 'Joint election list');
+    assert.ok(searchParty(list, 'joint election lists'));
+    assert.ok(list.coalition.members.length >= 2, list.id);
+    for (const id of list.coalition.members) {
+      const member = catalog.lookup(id);
+      assert.equal(member.jointLists.filter(link => link.id === list.id).length, 1, id);
+      assert.ok(searchParty(member, list.nativeName), id);
+    }
+  }
+  for (const id of ['in-nda', 'de-union', 'au-coalition']) {
+    assert.equal(coalitionLabel(catalog.lookup(id)), 'Coalition');
+  }
+  assert.equal(catalog.lookup('bg-bsp-ol').coalition.members.length, 10);
+  assert.equal(catalog.lookup('candidate-3bcd45335cc3cbbac5fe93cb').id, 'bg-dnn');
+  assert.ok(searchParty(catalog.lookup('br-avante'), 'Renovação Solidária'));
+  assert.ok(searchParty(catalog.lookup('se-solidaritet'), 'Enad Röst'));
+  assert.ok(!partyIsAvailable(catalog.lookup('es-ara-mes'), { country: 'ES', id: 'ES-CT' }));
+});
+
+test('Israel uses the 2026 ballot including lists below the threshold', () => {
+  const ballots = coalitions.filter(row => row.country === 'IL' && row.coalition.jointList);
+  assert.equal(ballots.length, 6);
+  for (const list of ballots) {
+    assert.equal(list.coalition.year, 2026);
+    assert.ok(partyCanBeSelected(list));
+  }
+  assert.deepEqual(catalog.lookup('il-jointlist').coalition.members, ['il-hadash', 'il-taal', 'il-balad']);
+  assert.equal(catalog.lookup('il-raam').jointLists, undefined);
+  assert.equal(catalog.lookup('ppdb-ilTogether').id, 'il-together');
+  assert.equal(catalog.lookup('ppdb-ilMiluKal').id, 'il-reservists-nep');
+  assert.deepEqual(catalog.lookup('il-hadash').coalition.members, ['il-maki']);
+  assert.equal(catalog.lookup('il-hadash').results[0].voteShare, null);
+});
+
 test('coalition links resolve to independently selectable organizations', () => {
   assert.equal(coalitions.length, changes.filter(row => row.coalition).length);
   for (const party of coalitions) {
