@@ -1,5 +1,13 @@
 # Party data coverage
 
+## 2026-12-20 Nordic artwork
+
+196 of 198 merged Nordic profiles display local artwork. Denmark has 39 of 41, Finland 31 of 31, Norway 35 of 35, Sweden 53 of 53, Iceland 15 of 15, Åland 10 of 10, the Faroe Islands 7 of 7 and Greenland 6 of 6. Denmark also carries some territory-linked entries. These are counts of editor profiles.
+
+Denmark’s Social Balance and Folkebevægelsen Ret- & Velfærd retain initials. No attributable artwork was recovered from the available records. Archive.org identified historical captures, but the replay service returned HTTP 429. Arquivo.pt returned no captures for either domain.
+
+Coverage includes shared movement symbols for Denmark’s former Pirate Party, Finland’s CWI contact and Norway’s Forbundet Internasjonalen. Both Norwegian platform records use KPML branding. För Åland uses its campaign heading. Pro Åland uses a photographed badge. Distinct local originals for the shared marks and a standalone coalition emblem remain unverified. The [logo index](data/logo-index.json) records rights evidence per file. Most organization sites did not specify reuse terms.
+
 ## 2026-12-20 International Communist Seminar
 
 The requested set covers 55 profiles, including the Belgian organizer and two successors. The [roster](https://en.wikipedia.org/w/index.php?oldid=1392122764) is secondary evidence and does not establish attendance at individual sessions or present activity. All 55 have offline artwork, dates, political labels, notes and sources. 53 have party articles and Wikidata IDs. Afghanistan and Belarus link to the seminar article for context. The Afghan entry uses the merger year and the short name Abadi.

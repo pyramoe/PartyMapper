@@ -1,5 +1,14 @@
 # PartyMapper work log
 
+## 2026-12-20 Nordic logo review
+
+Reviewed 198 merged Nordic profiles and added offline artwork to 15. Recorded source and asset URLs, authors, usage information and hashes in the [logo index](data/logo-index.json). Preserved old assets and all party IDs. No party activity or affiliation was inferred from the artwork.
+
+- Denmark uses the [KAF flag](https://kaf2026.dk/), [Antiimperialistisk Aktion badge](https://antiimperialister.org/), [historical Fremskridtspartiet logo](https://folkevalgte.dk/fremskridtspartiet/) and the masthead from [Vision, October 2008](https://www.yumpu.com/da/document/view/18510486/visionspartiet-politik-med-hoved-og-hjerte). The former Visions-Partiet domain serves casino content. Restored the shared Pirate signet from the older Danish ID to the historical party profile.
+- Finland uses the [Communist League site icon](https://kommunistienliitto.org/), [Sosialistiliitto avatar](https://sosialistiliitto.wordpress.com/), the heading from the [2023 För Åland campaign platform](https://liberalerna.ax/app/uploads/2023/02/for-aland-riksdagsval-valprogram-2023.pdf) and the [shared CWI emblem](https://commons.wikimedia.org/wiki/File:LOGO_CWI.png).
+- Norway uses [Kampkomiteen’s header](https://kampkomiteen.net/) and the [KPML badge](https://www.revolusjon.no/om-revolusjon/kp-ml) for both platform entries. Forbundet Internasjonalen uses the [Fourth International symbol](https://commons.wikimedia.org/wiki/File:Logo_of_the_Fourth_International.svg) as a sympathizing group.
+- Åland uses the [Grön Vänster association avatar](https://www.govserv.org/FI/Mariehamn/726162713920742/Gr%C3%B6n-V%C3%A4nster-rf.) and the Pro Åland badge shown in [Felicia Bredenberg’s launch photograph for Ålands Radio](https://alandsradio.ax/nyheter/veronica-thornroos-nya-parti-heter-pro-aland).
+
 ## 2026-12-20 Lithuanian Socialist People’s Front
 
 Added the existing lt-slf profile to the [seminar roster](https://en.wikipedia.org/w/index.php?oldid=1392122764), bringing coverage to 55. Corrected its Wikidata ID to Q2641902 and added Lithuanian and English search names, [party history](https://lt.wikipedia.org/wiki/Socialistinis_liaudies_frontas), the historical website and [2012 Seimas results](https://en.wikipedia.org/wiki/2012_Lithuanian_parliamentary_election). Matched the local PNG byte for byte with the [non-free party logo](https://en.wikipedia.org/wiki/File:Socialist_People%27s_Front_(Lithuania)_logo.png). Kept it selectable for historical maps after deregistration.
