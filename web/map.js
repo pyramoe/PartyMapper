@@ -292,10 +292,11 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
       // Exclude already dark lettering from a black rim (and light lettering
       // from a white rim). Dilating the whole alpha mask fills small counters.
       const ink = contrastingInk(background);
-      const gain = ink === '#000000' ? 5 : -5;
-      const bias = gain > 0 ? -1 : 4;
+      // Saturated reds have low luminance even when far from black.
+      // Weight channels equally for black rims so red edges stay visible.
+      const mask = ink === '#000000' ? '2 2 2 0 -0.75' : '-1.065 -3.575 -0.36 0 4';
       filter.append(svgNode('feColorMatrix',{in:'SourceGraphic',type:'matrix','color-interpolation-filters':'sRGB',
-        values:`0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  ${gain*0.213} ${gain*0.715} ${gain*0.072} 0 ${bias}`,result:'contrast'}),
+        values:`0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  ${mask}`,result:'contrast'}),
         svgNode('feComposite',{in:'contrast',in2:'SourceAlpha',operator:'in',result:'mask'}),
         svgNode('feMorphology',{in:'mask',operator:'dilate',radius:0.012,result:'edge'}),
         svgNode('feFlood',{'flood-color':ink,'flood-opacity':0.9,result:'ink'}),

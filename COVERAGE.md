@@ -1,5 +1,9 @@
 # Party data coverage
 
+## 2026-12-20 Map logo contrast
+
+Added browser coverage for the bundled US Republican Party and Angolan MPLA logos on their default red fills. Other custom backgrounds and variants remain untested for these two parties. No catalog or source changes.
+
 ## 2026-12-20 Ruling and other parties
 
 The [source edition](https://en.wikipedia.org/w/index.php?oldid=1392180484) maps to 1,804 profiles across the sovereign, dependent, subnational and disputed territory tables. Of those, 1,659 use existing records and 145 are additions. The [snapshot](data/ruling-list.json) preserves 2,113 distinct placements. “Other” includes groups that support the government. A listing alone does not establish a current opposition or cabinet role.

@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-20 Red logo outlines
+
+Adjusted the automatic black outline mask to retain saturated red edges on the US Republican elephant and Angola’s MPLA wordmark. Browser tests compare each rendered logo with and without its filter. White outlines retain their existing weights.
+
 ## 2026-12-20 Ruling and other parties
 
 Reconciled the first three tables of [Wikipedia revision 1392180484](https://en.wikipedia.org/w/index.php?oldid=1392180484) by territory, article, Wikidata identity, names and manual review. Added 145 records and linked 1,659 existing IDs. The source has 2,021 distinct jurisdiction and link combinations before exclusions. Local-language equivalents, biographies, generic election labels and repeated links require separate review. Added unlinked groups including Argentine and Congolese blocs. National records carry branch names and placements. Independent provincial organizations retain their own scopes. The EU table supplies no separate selectable organizations.

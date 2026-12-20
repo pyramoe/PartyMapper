@@ -268,7 +268,7 @@ try {
       const mark = map.svg.querySelector('[data-map-label="DE"] image').parentNode.cloneNode(true);
       mark.removeAttribute('transform');
       const size = Number(mark.querySelector('image').getAttribute('width'));
-      async function coverage() {
+      async function coverage(mark) {
         const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="421" height="421" viewBox="${-size/2} ${-size/2} ${size} ${size}">${new XMLSerializer().serializeToString(mark)}</svg>`;
         const image = new Image();
         image.src = 'data:image/svg+xml,' + encodeURIComponent(svg);
@@ -280,9 +280,20 @@ try {
         const area = (y,h) => ctx.getImageData(0,y,421,h).data.reduce((sum,v,i)=>sum+(i%4===3?v:0),0);
         return [area(30,300),area(388,33)];
       }
-      const [field, text] = await coverage();
+      const [field, text] = await coverage(mark);
       mark.querySelector('image').removeAttribute('filter');
-      const [plainField, plainText] = await coverage();
+      const [plainField, plainText] = await coverage(mark);
+      for (const [id,color] of [['us-gop','#E81B23'],['ao-mpla','#F0001C']]) {
+        const candidate = {...party,id,color,logo:logos[id].logo};
+        map.render({config:{mode:'national',selections:{DE:id},settings:{...defaults,region:'europe'}},parties:new Map([[id,candidate]])});
+        await settleLogoTreatments(map.svg);
+        const logo = map.svg.querySelector('[data-map-label="DE"] image').parentNode.cloneNode(true);
+        logo.removeAttribute('transform');
+        const [rimmed] = await coverage(logo);
+        logo.querySelector('image').removeAttribute('filter');
+        const [plain] = await coverage(logo);
+        if (rimmed <= plain * 1.02) throw new Error(`${id} missing visible rim: ${rimmed} vs ${plain}`);
+      }
       const orange=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg"><path fill="#ed4c24" d="M0 0H10V10Z"/></svg>','#c90018'),'image/svg+xml');
       const jcp=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg"><g><path d="M0 0H10V10Z"/></g><path fill="#e6232a" d="M10 0H20V10Z"/></svg>','#db001c'),'image/svg+xml');
       const sdBadge=new DOMParser().parseFromString(mapSvgArtwork('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect x="6" y="6" width="108" height="108" rx="22" fill="#EA580C" stroke="#ffffff" stroke-width="4"/><text x="60" y="60" fill="#ffffff">SD</text></svg>','#EA580C'),'image/svg+xml');
