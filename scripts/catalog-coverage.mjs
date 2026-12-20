@@ -10,15 +10,16 @@ const read = name => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'));
 export const datasets = new Map(partyFiles.map(name => [name,read(name)]));
 export const rows = [...datasets.values()].flat();
 const roster = read('ruling-list');
+const europeanProfiles = read('europe-profiles');
 const additions = transnationalRecords(read('transnational-parties'), rows);
 // PPDB reconciliation operates on the base catalog before runtime coalition aliases.
-export const catalog = mergeCatalog(rows, additions, {}, {});
+export const catalog = mergeCatalog(rows, additions, {}, {}, {}, null, europeanProfiles);
 const entries = [...catalog.parties.values()];
 const active = entries.filter(p => p.status === 'active');
 const missing = filter => active.filter(filter).map(p => p.id).sort();
 // Measure the artwork actually displayed, including shared party logos and PPDB.
-const artwork = mergeCatalog(rows, additions, {}, {}, read('logo-index'));
-const directory = mergeCatalog(rows, [...additions, ...coalitionCatalog(rows, [])], {}, {}, read('logo-index'), roster);
+const artwork = mergeCatalog(rows, additions, {}, {}, read('logo-index'), null, europeanProfiles);
+const directory = mergeCatalog(rows, [...additions, ...coalitionCatalog(rows, [])], {}, {}, read('logo-index'), roster, europeanProfiles);
 const profiles = new Map(read('ppdb').map(row => [row.target, row]));
 const missingArtwork = entries.filter(p =>
   !preferredLogo(enrichFromPpdb(artwork.lookup(p.id), profiles.get(p.id))));

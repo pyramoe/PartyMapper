@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-21 European profile enrichment
+
+Added [European profile data](data/europe-profiles.json) for all 2,770 European picker records. Reconciled incorrect entity links and removed unrelated sites and articles, including a Yerevan district linked to the Basel LDP, a television series linked to Fjala, and a 1917 namesake linked to Moldova’s modern PNM. Kept regional scope, selection IDs, activity evidence and user overrides intact.
+
+The app loads the profiles offline after party identities are resolved and before local edits. Details and search include organizational history, founders, places and translations. Dated membership figures appear in details. The Pages build bundles the dataset and includes it in cache versioning. Tests compare European coverage and eligibility before and after the additions, verify source revisions and exercise search and overrides. See [coverage and remaining gaps](COVERAGE.md#european-profiles-on-21-december-2026).
+
 ## 2026-12-21 Fitted logos follow the visible territory
 
 When a territory extends beyond the map frame, standalone fitted logos now follow the visible land during pan and zoom. A bounded search tests each candidate rectangle against the viewport and exterior edges, favors central positions on ties and leaves a 2% margin per side at the default size. The full-territory placement returns when the entire shape comes back into view. Projected boundaries are reused until the frame or projection changes.

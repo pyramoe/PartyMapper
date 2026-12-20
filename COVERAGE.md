@@ -1,5 +1,28 @@
 # Party data coverage
 
+## European profiles on 21 December 2026
+
+The [offline profile additions](data/europe-profiles.json) cover 2,770 picker records, including Åland, the Faroe Islands, Transnistria, coalition additions and historical organizations. Of these, 2,262 include a revisioned Wikidata reference. The other 508 use catalog evidence, editorial classifications, translations, cross-border links or additional sources. For 601 records the only field added by the profile file is a category. Categories describe the catalog entry and do not establish legal registration. Search translations are editorial aids.
+
+| Field | Records with additions or refinements |
+| --- | ---: |
+| Reported headquarters | 1,373 |
+| Wikipedia links | 1,284 |
+| Aliases | 1,227 |
+| Founders | 490 |
+| Dated member counts | 363 |
+| Founding dates | 274 |
+| Places of formation | 216 |
+| Organizations replaced | 119 |
+| Splits from other organizations | 92 |
+| Other European territories in the catalog | 79 |
+
+Wikidata statements use [CC0](https://www.wikidata.org/wiki/Wikidata:Licensing). Each item and revision resolves to a source link in party details. Founder lists may be incomplete. Member counts show the statement date and may be historical. A headquarters can be a city, street or building. Different sources may date an organization from its founding, registration, merger or relaunch. The import retains existing years when they disagree and excludes ambiguous dates. Directory links labeled as background do not confirm individual membership. A listed website may be stale.
+
+The current Moldovan PNM uses [its own programme](https://www.pnm.md/program), separate from the 1917 namesake. The Macedonian League of Communists entry remains unverified and separate from the [1992 Communist Party](https://en.wikipedia.org/wiki/Communist_Party_of_Macedonia_(1992)). The Irish People is linked to the [2024 electoral register](https://cdn.electoralcommission.ie/app/uploads/2024/11/08150949/Register-of-Political-Parties-5-November-2024-ACT-Website_accessible.pdf#page=11).
+
+After enrichment, 501 records lack a website, 408 lack a political position, 324 lack a Wikipedia link, 300 lack a founding date and 164 lack ideology labels. Seven still lack a structured source link (`ro-rmkdm`, `al-pal`, `gr-ph`, `tr-mb`, `es-s21`, `gb-aif`, `az-haqiqat`). Verification dates and activity classifications did not change.
+
 ## Partially visible territories on 21 December 2026
 
 Viewport fitting uses the existing boundaries for individual territories and merged regions. Fixed insets, point-only markers and labels with captions retain their original layout. The search approximates the largest fit on irregular borders. Narrow fragments can still leave too little room for legible text.

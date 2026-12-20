@@ -140,6 +140,9 @@ export function searchParty(party, query, regionNames = {}) {
     party.coalition?.jointList && "Joint election lists",
     ...array(party.jointLists).flatMap(list => [list.nativeName, list.englishName, list.abbreviation]),
     ...array(party.founders), ...array(party.historicalEvents),
+    party.organizationType, ...array(party.headquarters), ...array(party.formationPlaces),
+    ...array(party.searchTranslations),
+    ...array(party.predecessors), ...array(party.successors), ...array(party.splitFrom),
     party.ppdb?.id, party.ppdb?.name, party.ppdb?.native, party.ppdb?.literal, party.ppdb?.acronym,
     party.ppdb?.formerNames, ...array(party.ppdb?.redirects).map(entry => entry.id),
     ...array(party.ppdb?.territories), ...array(party.regions).flatMap(code => [code, regionNames[code]])]
@@ -536,13 +539,25 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Transliteration", party.transliteration);
   add("Abbreviation", [party.abbreviation, party.englishAbbreviation && party.englishAbbreviation !== party.abbreviation ? `EN: ${party.englishAbbreviation}` : null].filter(Boolean).join(" · "));
   add("Aliases", array(party.aliases).join("; "));
+  add("Search translations", array(party.searchTranslations).join("; "));
   add("Former names", array(party.formerNames).join("; "));
   add("Availability", regionInfo ? `Regional · ${regionInfo.full}` : null);
   add("Transnational organization", party.transnationalName);
   add("Map coverage", party.transnationalScope);
   add("Coverage evidence", party.coverageNote);
   add("Founded", party.founded);
+  add("Catalog category", party.organizationType);
+  if (party.relatedTerritories?.length) {
+    const names = new Intl.DisplayNames(["en"], { type: "region" });
+    add("Also catalogued in", party.relatedTerritories.map(code => names.of(code)).join(" · "));
+  }
+  add("Founded in", array(party.formationPlaces).join(" · "));
   add("Founders", array(party.founders).join(", "));
+  add("Split from", array(party.splitFrom).join(" · "));
+  add("Replaced", array(party.predecessors).join(" · "));
+  add("Replaced by", array(party.successors).join(" · "));
+  add("Reported headquarters", array(party.headquarters).join(" · "));
+  if (party.membership) add("Reported membership", party.membership.count.toLocaleString() + " · " + party.membership.date);
   add(party.status === "defunct" ? "Ended" : "Dissolved", party.dissolved);
   add("Legal status", party.legalStatus);
   if (party.restriction) {

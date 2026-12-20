@@ -244,7 +244,39 @@ function identity(party) {
   return [catalogScope(party), party.nativeName].join(':').normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ');
 }
 
-export function mergeCatalog(imported, curated, overrides, custom, logos = {}, rulingList) {
+const profileFields = new Set([
+  'qid', 'aliases', 'englishName', 'abbreviation', 'searchTranslations', 'wikipedia', 'website',
+  'organizationType', 'ideologies', 'position', 'founded', 'founders', 'formationPlaces',
+  'splitFrom', 'predecessors', 'successors', 'historicalEvents', 'headquarters', 'membership',
+  'relatedTerritories',
+]);
+
+// Apply research after resolving aliases, before local edits. A reference item
+// must never merge parties or change a party's scope or eligibility.
+function applyProfile(party, profile) {
+  const { item, revision, fields, sources = [] } = profile;
+  const known = party.qid || party.wikidataId;
+  if (item && known && item !== known) return;
+  for (const [key, value] of Object.entries(fields)) {
+    if (!profileFields.has(key)) continue;
+    if (key === 'aliases' || key === 'wikipedia') {
+      party[key] = [...new Set([...(party[key] ?? []), ...value])];
+    } else if (key === 'founded' && /^\d{4}$/.test(party.founded) && value.startsWith(party.founded + '-')) {
+      party.founded = value;
+    } else if (!party[key] || (Array.isArray(party[key]) && !party[key].length)) {
+      party[key] = value;
+    }
+  }
+  const refs = [...sources];
+  if (item) refs.push({
+    label: 'Wikidata (CC0) · ' + Object.keys(fields).map(key =>
+      key.replace(/[A-Z]/g, letter => ' ' + letter.toLowerCase())).join(', '),
+    url: 'https://www.wikidata.org/wiki/' + item + '?oldid=' + revision,
+  });
+  if (refs.length) party.sources = [...(party.sources ?? []), ...refs];
+}
+
+export function mergeCatalog(imported, curated, overrides, custom, logos = {}, rulingList, profiles = {}) {
   const parties = new Map();
   const byQid = new Map();
   const byName = new Map();
@@ -316,6 +348,10 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}, r
       .map(source => [source?.url ?? source, source])).values()];
   }
   if (rulingList) applyRulingList({ parties, lookup }, rulingList);
+  for (const [id, profile] of Object.entries(profiles)) {
+    const party = parties.get(id);
+    if (party) applyProfile(party, profile);
+  }
   const reverseAliases = new Map();
   for (const [alias, target] of aliases) {
     if (!reverseAliases.has(target)) reverseAliases.set(target, []);
