@@ -1,5 +1,25 @@
 # Party data coverage
 
+## 2026-12-20 Ruling and other parties
+
+The [source edition](https://en.wikipedia.org/w/index.php?oldid=1392180484) maps to 1,804 profiles across the sovereign, dependent, subnational and disputed territory tables. Of those, 1,659 use existing records and 145 are additions. The [snapshot](data/ruling-list.json) preserves 2,113 distinct placements. “Other” includes groups that support the government. A listing alone does not establish a current opposition or cabinet role.
+
+| Field | Present | Missing |
+|---|---:|---:|
+| Wikipedia links | 1,762 | 42 |
+| Website or social links | 1,482 | 322 |
+| Local artwork | 1,746 | 58 |
+| Wikidata ID | 1,734 | 70 |
+| Founding year | 1,755 | 49 |
+| Ideology | 1,746 | 58 |
+| Political position | 1,716 | 88 |
+
+These are populated fields in the merged catalog before local edits. Some existing Wikipedia links lead to related articles. The 170 added web links include 30 social pages, nine archived pages and 47 reported sites whose availability remains unconfirmed. Several domains redirected to unrelated content and were excluded. Existing links were not all rechecked. The [coverage report](data/catalog-coverage.json) lists missing IDs under `rosterGaps`. Some electoral labels, cabinets and temporary blocs have no confirmed separate site or symbol.
+
+Of the additions, 127 have uncertain activity, 16 have dissolution evidence and two appear on Lesotho’s [current register](https://iec.org.ls/political-parties/). The map retains historical choices. The French UXD electoral classification is directory-only. The TBT abbreviation remains unresolved. Geographic limits include Kaah’s approximate Puntland scope in Bari and Nugaal, which omits northern Mudug, and province-level parties represented at the existing Spanish autonomous community scale.
+
+Wikipedia contributors supplied the roster and article metadata under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Names, jurisdictions and roles were reconciled with local records. Wikidata facts are CC0. The [artwork index](data/logo-index.json) records per-file evidence, including non-free marks, campaign imagery and shared symbols. A Wikipedia fair-use rationale does not establish reuse rights elsewhere.
+
 ## 2026-12-20 Map footer
 
 Restoring the author and repository links leaves party coverage and outstanding data gaps unchanged.

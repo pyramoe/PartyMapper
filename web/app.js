@@ -15,6 +15,7 @@ const $ = id => document.getElementById(id);
 const selectionsHistory = new Map();
 const territories = new Map();
 const ppdb = new Map();
+let rulingList;
 const sortNames = new Intl.Collator('en', { sensitivity: 'base' });
 let geography, store, state, map, partyPanel, catalog, imported, curated, review, logos;
 let activeTerritory = null;
@@ -75,7 +76,7 @@ async function localData(path, fallback) {
 function rebuildCatalog() {
   const resolvedReview = review.filter(party => party.mergedInto || Object.hasOwn(state.overrides, party.id));
   const custom = Object.fromEntries(Object.entries(state.custom ?? {}).filter(([id]) => !retiredEuropartyAffiliation(id)));
-  const merged = mergeCatalog([...imported, ...resolvedReview], curated, state.overrides, custom, logos);
+  const merged = mergeCatalog([...imported, ...resolvedReview], curated, state.overrides, custom, logos, rulingList);
   for (const [id, row] of ppdb) {
     const party = merged.parties.get(id);
     if (party) merged.parties.set(id, enrichFromPpdb(party, row, state.overrides[id]));
@@ -1923,8 +1924,10 @@ async function start() {
     localData('/data/review.json', []), localData('/data/territory-parties.json', []),
     localData('/data/north-america-parties.json', []), localData('/data/world-parties.json', []),
     localData('/data/transnational-parties.json', []), localData('/data/ppdb.json', []),
+    localData('/data/ruling-list.json', null),
   ]);
-  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles] = values;
+  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster] = values;
+  rulingList = roster;
   geography = { ...geo, countries: [...geo.countries].sort((a, b) => sortNames.compare(a.name, b.name)) };
   store = database;
   state = store.state;

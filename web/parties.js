@@ -581,6 +581,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Local results", array(party.localResults).map(localElectionDetails));
   add("Status", party.status && titleCase(party.status));
   add("Reported status", party.reportedStatus && titleCase(party.reportedStatus));
+  add("Wikipedia roster", party.rulingList?.join(" • "));
   add("Last checked", party.verifiedAt?.slice(0, 10));
   add("Registration checked", party.registrationCheckedAt);
   add("Quality", party.quality ? titleCase(party.quality) : null);
@@ -590,7 +591,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   const siteLabel = party.website?.includes("web.archive.org/") ? "Archived website"
     : party.ppdb?.website === party.website ? "Website listed by PPDB"
     : reportedWebsite ? "Website listed on Wikidata" : "Official site";
-  add("Website", sourceLink(party.website, siteLabel));
+  add("Website", sourceLink(party.website, party.websiteEvidence || siteLabel));
   add("Party color", party.color);
   add("Color reference", party.colorSource);
   const artwork = preferredLogo(party);

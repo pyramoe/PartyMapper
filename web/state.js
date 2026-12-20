@@ -1,3 +1,5 @@
+import { applyRulingList } from './ruling-list.js';
+
 export const defaults = Object.freeze({
   regionalLines: 'all', consolidate: false, background: '#10192b', sea: '#10192b', neutral: '#394f6b',
   border: '#91a7c2', borderWidth: 1, regionBorder: '#7089a7', regionBorderWidth: 0.7,
@@ -242,7 +244,7 @@ function identity(party) {
   return [catalogScope(party), party.nativeName].join(':').normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ');
 }
 
-export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
+export function mergeCatalog(imported, curated, overrides, custom, logos = {}, rulingList) {
   const parties = new Map();
   const byQid = new Map();
   const byName = new Map();
@@ -313,6 +315,7 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}) {
     target.sources = [...new Map([...(target.sources ?? []), ...(branch.sources ?? [])]
       .map(source => [source?.url ?? source, source])).values()];
   }
+  if (rulingList) applyRulingList({ parties, lookup }, rulingList);
   const reverseAliases = new Map();
   for (const [alias, target] of aliases) {
     if (!reverseAliases.has(target)) reverseAliases.set(target, []);

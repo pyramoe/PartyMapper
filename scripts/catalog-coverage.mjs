@@ -1,5 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { mergeCatalog } from '../web/state.js';
+import { coalitionCatalog } from '../web/coalitions.js';
 import { transnationalRecords } from '../web/transnational.js';
 import { enrichFromPpdb } from '../web/ppdb.js';
 import { preferredLogo } from '../web/logo-style.js';
@@ -8,17 +9,24 @@ import { partyFiles } from './normalize-catalog.mjs';
 const read = name => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'));
 export const datasets = new Map(partyFiles.map(name => [name,read(name)]));
 export const rows = [...datasets.values()].flat();
-export const catalog = mergeCatalog(rows, transnationalRecords(read('transnational-parties'), rows), {}, {});
+const roster = read('ruling-list');
+const additions = transnationalRecords(read('transnational-parties'), rows);
+// PPDB reconciliation operates on the base catalog before runtime coalition aliases.
+export const catalog = mergeCatalog(rows, additions, {}, {});
 const entries = [...catalog.parties.values()];
 const active = entries.filter(p => p.status === 'active');
 const missing = filter => active.filter(filter).map(p => p.id).sort();
 // Measure the artwork actually displayed, including shared party logos and PPDB.
-const artwork = mergeCatalog(rows, transnationalRecords(read('transnational-parties'), rows), {}, {}, read('logo-index'));
+const artwork = mergeCatalog(rows, additions, {}, {}, read('logo-index'));
+const directory = mergeCatalog(rows, [...additions, ...coalitionCatalog(rows, [])], {}, {}, read('logo-index'), roster);
 const profiles = new Map(read('ppdb').map(row => [row.target, row]));
 const missingArtwork = entries.filter(p =>
   !preferredLogo(enrichFromPpdb(artwork.lookup(p.id), profiles.get(p.id))));
 export const report = {
   inputRows: rows.length,
+  rosterGaps: Object.fromEntries(['logo', 'wikipedia', 'website', 'qid', 'founded', 'ideologies', 'position'].map(field => [
+    field, Object.keys(roster.profiles).filter(id => !directory.lookup(id)?.[field]?.length).sort(),
+  ])),
   canonicalRecords: entries.length,
   missingArtwork: missingArtwork.map(p => p.id).sort(),
   statuses: Object.fromEntries(Object.entries(Object.groupBy(entries, p => p.status)).map(([key, group]) => [key, group.length])),

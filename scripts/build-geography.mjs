@@ -635,6 +635,93 @@ function buildIraq(raw, countries) {
   };
 }
 
+const dissolveAdmin1Group = (features, { window: win = worldWindow, tolerance = 0.015 } = {}) => {
+  const key = p => `${p[0].toFixed(4)},${p[1].toFixed(4)}`;
+  const edgeMap = new Map();
+  const ptMap = new Map();
+  for (const f of features) {
+    for (const ring of featureRings(f)) {
+      for (let i = 0; i < ring.length - 1; i++) {
+        const a = key(ring[i]), b = key(ring[i + 1]);
+        if (a === b) continue;
+        ptMap.set(a, ring[i]);
+        ptMap.set(b, ring[i + 1]);
+        const rev = `${b}|${a}`;
+        if (edgeMap.has(rev)) edgeMap.delete(rev);
+        else edgeMap.set(`${a}|${b}`, [a, b]);
+      }
+    }
+  }
+  const adj = new Map();
+  for (const [a, b] of edgeMap.values()) {
+    if (!adj.has(a)) adj.set(a, []);
+    adj.get(a).push(b);
+  }
+  const rings = [];
+  const used = new Set();
+  for (const [eKey, [start, next]] of edgeMap.entries()) {
+    if (used.has(eKey)) continue;
+    const ring = [ptMap.get(start)];
+    used.add(eKey);
+    let cur = next;
+    while (cur !== start) {
+      ring.push(ptMap.get(cur));
+      const nxt = (adj.get(cur) || []).find(n => !used.has(`${cur}|${n}`));
+      if (!nxt) break;
+      used.add(`${cur}|${nxt}`);
+      cur = nxt;
+    }
+    ring.push(ring[0]);
+    rings.push(ring);
+  }
+  return packRings(rings, win, tolerance);
+};
+const buildGroupedRegions = (features, groups, { window: win = worldWindow, tolerance = 0.015 } = {}) => {
+  const out = [];
+  const claimed = new Set();
+  for (const g of groups) {
+    if (g.rest) continue;
+    const matched = features.filter(f => g.match(f));
+    for (const f of matched) claimed.add(f);
+    const paths = dissolveAdmin1Group(matched, { window: win, tolerance: g.point ? 0.003 : tolerance });
+    out.push({ id: g.id, name: g.name, paths, label: g.label ?? centroid(paths), ...(g.point ? { point: true } : {}) });
+  }
+  const restGroup = groups.find(g => g.rest);
+  if (restGroup) {
+    const restFeats = features.filter(f => !claimed.has(f));
+    const paths = dissolveAdmin1Group(restFeats, { window: win, tolerance });
+    out.unshift({ id: restGroup.id, name: restGroup.name, paths, label: restGroup.label ?? centroid(paths) });
+  }
+  return out;
+};
+
+function updatePartyRegions(countries, features) {
+  const provinces = {
+    'AR-N': 'Misiones', 'AR-Q': 'Neuquén', 'AR-R': 'Río Negro',
+    'AR-T': 'Tucumán', 'AR-W': 'Corrientes', 'AR-J': 'San Juan',
+    'AR-Z': 'Santa Cruz', 'AR-V': 'Tierra del Fuego', 'AR-S': 'Santa Fe',
+  };
+  const argentina = countries.find(c => c.id === 'AR');
+  argentina.regions = buildGroupedRegions(features.filter(f => f.properties.iso_a2 === 'AR'), [
+    { id: 'AR-0', name: 'Rest of Argentina', rest: true },
+    ...Object.entries(provinces).map(([id, name]) => ({ id, name, match: f => f.properties.iso_3166_2 === id })),
+  ], { tolerance: 0.022 });
+  const bolivia = countries.find(c => c.id === 'BO');
+  bolivia.regions = buildGroupedRegions(features.filter(f => f.properties.iso_a2 === 'BO'), [
+    { id: 'BO-0', name: 'Rest of Bolivia', rest: true },
+    { id: 'BO-C', name: 'Cochabamba', match: f => f.properties.iso_3166_2 === 'BO-C' },
+  ]);
+  // Natural Earth does not divide Mudug along the Puntland–Galmudug boundary.
+  const somalia = countries.find(c => c.id === 'SO');
+  somalia.regions = buildGroupedRegions(features.filter(f => f.properties.iso_a2 === 'SO'), [
+    { id: 'SO-0', name: 'Rest of Somalia', rest: true },
+    { id: 'SO-BR', name: 'Bari and Nugaal', match: f => ['SO-BR', 'SO-NU'].includes(f.properties.iso_3166_2) },
+  ], { tolerance: 0.025 });
+  for (const region of [...argentina.regions, ...bolivia.regions, ...somalia.regions]) {
+    if (!region.paths.length) throw new Error('Empty region ' + region.id);
+  }
+}
+
 function buildGeography(raw) {
   const byCode = (collection, property, code)=>collection.features.find(f=>f.properties[property]===code);
   const nuts1Reader = topologyReader(raw.nuts1);
@@ -662,65 +749,6 @@ function buildGeography(raw) {
       })
       .filter(r => r.paths.length || r.point)
       .sort((a, b) => a.id.localeCompare(b.id));
-  const dissolveAdmin1Group = (features, { window: win = worldWindow, tolerance = 0.015 } = {}) => {
-    const key = p => `${p[0].toFixed(4)},${p[1].toFixed(4)}`;
-    const edgeMap = new Map();
-    const ptMap = new Map();
-    for (const f of features) {
-      for (const ring of featureRings(f)) {
-        for (let i = 0; i < ring.length - 1; i++) {
-          const a = key(ring[i]), b = key(ring[i + 1]);
-          if (a === b) continue;
-          ptMap.set(a, ring[i]);
-          ptMap.set(b, ring[i + 1]);
-          const rev = `${b}|${a}`;
-          if (edgeMap.has(rev)) edgeMap.delete(rev);
-          else edgeMap.set(`${a}|${b}`, [a, b]);
-        }
-      }
-    }
-    const adj = new Map();
-    for (const [a, b] of edgeMap.values()) {
-      if (!adj.has(a)) adj.set(a, []);
-      adj.get(a).push(b);
-    }
-    const rings = [];
-    const used = new Set();
-    for (const [eKey, [start, next]] of edgeMap.entries()) {
-      if (used.has(eKey)) continue;
-      const ring = [ptMap.get(start)];
-      used.add(eKey);
-      let cur = next;
-      while (cur !== start) {
-        ring.push(ptMap.get(cur));
-        const nxt = (adj.get(cur) || []).find(n => !used.has(`${cur}|${n}`));
-        if (!nxt) break;
-        used.add(`${cur}|${nxt}`);
-        cur = nxt;
-      }
-      ring.push(ring[0]);
-      rings.push(ring);
-    }
-    return packRings(rings, win, tolerance);
-  };
-  const buildGroupedRegions = (features, groups, { window: win = worldWindow, tolerance = 0.015 } = {}) => {
-    const out = [];
-    const claimed = new Set();
-    for (const g of groups) {
-      if (g.rest) continue;
-      const matched = features.filter(f => g.match(f));
-      for (const f of matched) claimed.add(f);
-      const paths = dissolveAdmin1Group(matched, { window: win, tolerance: g.point ? 0.003 : tolerance });
-      out.push({ id: g.id, name: g.name, paths, label: g.label ?? centroid(paths), ...(g.point ? { point: true } : {}) });
-    }
-    const restGroup = groups.find(g => g.rest);
-    if (restGroup) {
-      const restFeats = features.filter(f => !claimed.has(f));
-      const paths = dissolveAdmin1Group(restFeats, { window: win, tolerance });
-      out.unshift({ id: restGroup.id, name: restGroup.name, paths, label: restGroup.label ?? centroid(paths) });
-    }
-    return out;
-  };
   const countries = [];
   for (const [id,name] of Object.entries(countryNames)) {
     const shape = byCode(raw.countries,'ISO_A2_EH',id) ?? byCode(raw.tiny,'ISO_A2_EH',id);
@@ -1177,22 +1205,15 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  // Argentina (AR) — 4 regions: Rest of Argentina, Misiones, Neuquén, Río Negro
+  // Argentina (AR)
   const arShape = byCode(raw.countries, 'ISO_A2_EH', 'AR');
-  const arFeats = admin10Features.filter(f => f.properties.iso_a2 === 'AR' && f.properties.iso_3166_2);
-  const arRegions = buildGroupedRegions(arFeats, [
-    { id: 'AR-0', name: 'Rest of Argentina', rest: true },
-    { id: 'AR-N', name: 'Misiones', match: f => f.properties.iso_3166_2 === 'AR-N' },
-    { id: 'AR-Q', name: 'Neuquén', match: f => f.properties.iso_3166_2 === 'AR-Q' },
-    { id: 'AR-R', name: 'Río Negro', match: f => f.properties.iso_3166_2 === 'AR-R' },
-  ], { window: worldWindow, tolerance: 0.022 });
   countries.push({
     id: 'AR',
     name: 'Argentina',
     continent: 'SA',
     paths: packRings(featureRings(arShape), worldWindow, 0.022),
     label: [-64.5, -35.5],
-    regions: arRegions,
+    regions: [],
   });
 
   // Peru (PE)
@@ -2058,6 +2079,7 @@ function buildGeography(raw) {
       regions: [],
     });
   }
+  updatePartyRegions(countries, admin10Features);
   const xsShape = byCode(raw.countries, 'ADM0_A3', 'SOL');
   countries.push({
     id: 'XS',
@@ -2161,6 +2183,14 @@ function nutsRegions(id, reader) {
     }[id+'-'+suffix];
     return {id:id+'-'+suffix,name:regionalName,paths,label:centroid(paths),...(previousRegion && { previousRegion })};
   });
+}
+
+if (process.argv[2] === '--party-regions') {
+  const file = new URL('../data/geography.json', import.meta.url);
+  const geography = JSON.parse(await readFile(file, 'utf8'));
+  updatePartyRegions(geography.countries, JSON.parse(await readFile(process.argv[3], 'utf8')).features);
+  await writeFile(file, JSON.stringify(geography) + '\n');
+  process.exit(0);
 }
 
 if (process.argv[2] === '--iran') {
