@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-21 Small-country logo fit and zoom performance
+
+Removed the two-unit minimum that pushed square marks and wide wordmarks outside Luxembourg at world scale. Wheel, button and pinch zoom now share a 96× ceiling. The browser test checks both shapes against Luxembourg's outline, counts redundant marker updates and checks that five wheel events in one frame share one view update.
+
+Pinch gestures move the camera until release. Unchanged logo transforms and visibility attributes stay untouched. Pointer previews wait 100 ms before loading artwork to avoid processing every territory crossed during a quick sweep.
+
 ## 2026-12-21 European party artwork
 
 Filled 387 gaps in the European picker, including 28 beyond the base catalog. Added or linked 39 published, historical or shared marks and created 348 unofficial wordmarks. Kept prior artwork metadata and left party IDs, status, geography and selections unchanged. See [coverage and rights notes](COVERAGE.md#european-party-artwork) for outstanding work.

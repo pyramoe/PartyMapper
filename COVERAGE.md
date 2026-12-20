@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Small territory display on 21 December 2026
+
+World map regression checks cover square and 3:1 marks in Luxembourg. The change uses existing geography and artwork. Very small islands can still have limited space for lettering, and deliberate custom crops or offsets can clip artwork.
+
 ## European party artwork
 
 All 2,770 records in the European picker have offline artwork as of 21 December 2026. This includes coalition additions, historical parties, Åland, the Faroe Islands and Transnistria. Unresolved review candidates and user-created parties are outside this count.

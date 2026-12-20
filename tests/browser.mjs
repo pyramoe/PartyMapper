@@ -234,6 +234,52 @@ try {
     } finally { container.remove(); }
   });
   assert.deepEqual(denseLegend,[true,true,true]);
+  const smallLogos = await run(async () => {
+    const {createMap} = await import('/web/map.js');
+    const {defaults} = await import('/web/state.js');
+    const {settleLogoTreatments} = await import('/web/logo-style.js');
+    const container = document.createElement('div');
+    container.style.cssText = 'position:fixed;left:-10000px;top:0;width:800px;height:600px';
+    document.body.append(container);
+    try {
+      const geography = await (await fetch('/data/geography.json')).json();
+      let updates = 0;
+      const map = createMap(container,{geography,onViewChange:() => updates++});
+      const results = [];
+      for (const width of [40, 120]) {
+        const logo = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
+          `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} 40"><rect width="${width}" height="40" fill="white"/></svg>`);
+        const party = {id:'fixture',country:'LU',nativeName:'Fixture',color:'#123456',status:'active',logo};
+        map.render({config:{mode:'national', selections:{LU:party.id}, settings:{...defaults}}, parties:new Map([[party.id,party]])});
+        await settleLogoTreatments(map.svg);
+        const marker = map.svg.querySelector('[data-map-label="LU"]');
+        const shape = map.svg.querySelector('[data-geometry-id="LU"] .territory-shape');
+        const image = marker.querySelector('image');
+        const observer = new MutationObserver(() => {});
+        observer.observe(marker, {attributes:true});
+        map.setView({zoom:2});
+        const writes = observer.takeRecords().length;
+        observer.disconnect();
+        const rect = map.svg.getBoundingClientRect();
+        updates = 0;
+        for (let i=0; i<5; i++) map.svg.dispatchEvent(new WheelEvent('wheel', {
+          clientX:rect.left+rect.width/2, clientY:rect.top+rect.height/2, deltaY:-10,
+        }));
+        await new Promise(requestAnimationFrame);
+        if (updates !== 1 || map.getView().zoom <= 2) throw new Error('Wheel events should share one layout per frame');
+        map.focusTerritory('LU');
+        map.zoomBy(100);
+        const transform = shape.getCTM().inverse().multiply(image.getCTM());
+        const box = image.getBBox();
+        const fits = [0,1].every(i => [0,1].every(j => shape.isPointInFill(
+          new DOMPoint(box.x+i*box.width,box.y+j*box.height).matrixTransform(transform))));
+        results.push({fits,writes,pixels:Math.max(box.width, box.height)*Math.hypot(image.getCTM().a,image.getCTM().b)});
+        map.resetView();
+      }
+      return results;
+    } finally { container.remove(); }
+  });
+  assert.ok(smallLogos.every(item => item.fits && item.pixels >= 48 && !item.writes), JSON.stringify(smallLogos));
   const logoRendering = await run(async () => {
     const {createMap}=await import('/web/map.js');
     const {defaults}=await import('/web/state.js');

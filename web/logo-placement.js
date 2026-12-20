@@ -173,7 +173,7 @@ export function interiorOrientedPlacement(memberRings, outerSegments, aspect, fa
     }
   }
   if (!centers.length) {
-    const side = Math.max(2, base.radius * 1.38);
+    const side = base.radius * 1.38;
     return { x: base.x, y: base.y, width: side, height: side, angle: 0 };
   }
 
@@ -189,7 +189,7 @@ export function interiorOrientedPlacement(memberRings, outerSegments, aspect, fa
     for (const [cx, cy] of centers) {
       const activeBest = angle === 0 ? bestUpright : bestRotated;
       // Quick lower-bound check before binary searching
-      const probe = Math.max((activeBest.score / weight) * 1.01, 0.5);
+      const probe = Math.max((activeBest.score / weight) * 1.01, Math.min(0.5, maxH / 32));
       if (!fits(cx, cy, probe * safeAspect, probe, cos, sin)) continue;
       let lo = probe, hi = maxH;
       for (let step = 0; step < 9; step++) {
@@ -207,7 +207,8 @@ export function interiorOrientedPlacement(memberRings, outerSegments, aspect, fa
 
   // Only rotate when it yields at least an 18% linear size gain over upright 0°
   const chosen = bestRotated.height >= bestUpright.height * 1.18 ? bestRotated : bestUpright;
-  const finalH = Math.max(2, chosen.height * 0.94);
+  if (!chosen.height) return null;
+  const finalH = chosen.height * 0.94;
   return {
     x: chosen.x,
     y: chosen.y,

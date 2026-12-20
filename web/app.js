@@ -1508,12 +1508,13 @@ function bindEvents() {
     const hoverDot = hoverPill.querySelector('.hover-dot');
     const hoverName = hoverPill.querySelector('.hover-name');
     const hoverParty = hoverPill.querySelector('.hover-party');
-    let lastTarget;
+    let lastTarget, previewTimer;
     const showPreview = event => {
-      if (event.pointerType === 'touch') return;
+      if (event.pointerType === 'touch' || event.buttons) return;
       const target = event.target.closest?.('[data-territory]');
       if (!target) { hoverPill.hidden = true; return; }
       if (target === lastTarget && !hoverPill.hidden) return;
+      clearTimeout(previewTimer);
       lastTarget = target;
       const id = target.dataset.territory;
       const item = territories.get(id);
@@ -1525,14 +1526,15 @@ function bindEvents() {
       const source = party && current.settings.logos && localLogo(preferredLogo(party));
       hoverDot.replaceChildren();
       hoverDot.style.removeProperty('--logo-surface');
-      if (source) {
+      const loadPreview = () => {
+        if (hoverPill.hidden || !target.isConnected) return;
         const image = new Image();
         image.alt = '';
         image.addEventListener('load', () => presentCatalogLogo(image, party).catch(() => {}), { once:true });
         image.addEventListener('error', () => image.remove(), { once:true });
         hoverDot.append(image);
         image.src = source;
-      }
+      };
       hoverName.textContent = current.styles[id]?.label || item.name;
       if (party) {
         const label = party.nativeName || party.englishName || party.abbreviation;
@@ -1543,6 +1545,10 @@ function bindEvents() {
         hoverParty.textContent = '· Click to pick';
       }
       hoverPill.hidden = false;
+      if (source) {
+        if (event.type === 'focusin') loadPreview();
+        else previewTimer = setTimeout(loadPreview, 100);
+      }
     };
     $('map-canvas').addEventListener('pointermove', showPreview);
     $('map-canvas').addEventListener('focusin', showPreview);

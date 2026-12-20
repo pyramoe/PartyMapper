@@ -14,6 +14,7 @@ import { flagIcon } from './flags.js';
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const RAD = Math.PI / 180;
 const VIEW_WIDTH = 1120;
+const MAX_ZOOM = 96;
 const clamp = (number, low, high) => Math.min(high, Math.max(low, number));
 const numberOr = (value, fallback) => value != null && Number.isFinite(Number(value)) ? Number(value) : fallback;
 const coordinates = value => String(Math.round(value * 100) / 100);
@@ -219,8 +220,8 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
   const source = prepared || primary;
   if (!settings.logos || !source) return false;
   const artwork = svgNode('g');
-  const size = clamp(numberOr(settings.logoSize,34),2,420);
-  const padding = clamp(numberOr(options.padding,0),0,size/2-1);
+  const size = clamp(numberOr(settings.logoSize,34),0.001,420);
+  const padding = clamp(numberOr(options.padding,0),0,Math.max(0,size/2-1));
   const scale = clamp(numberOr(options.scale,1),0.25,3);
   const width = (size - 2*padding)*scale;
   const x = clamp(numberOr(options.x,0),-100,100)-width/2;
@@ -445,7 +446,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   // During a gesture only move the parent group, then settle labels on release.
   let motionFrame = 0;
   let paintedZoom;
-  function positionLogo(marker) {
+  function positionLogo(marker, reposition = false) {
     const {x,y,angle,extent} = marker;
     // Keep the full territorial fit until the mark spans a fifth of the short axis.
     // Ease toward a ceiling without shrinking any logo at the initial view.
@@ -453,20 +454,18 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const span = extent * view.zoom;
     const excess = span - limit;
     const scale = excess > 0 ? (limit + excess / (1 + 2 * excess / limit)) / span : 1;
+    if (!reposition && scale === marker.logoScale) return;
+    marker.logoScale = scale;
     marker.node.setAttribute('transform', 'translate('+x+' '+y+')'+(angle?' rotate('+angle+')':'')+' scale('+scale+')');
   }
   function paintCamera() {
     motionFrame = 0;
     const {x,y,zoom} = view;
     cameraLayer?.setAttribute('transform','translate('+x+' '+y+') scale('+zoom+')');
-    if (zoom !== paintedZoom) {
-      for (const marker of labels) if (marker.extent) positionLogo(marker);
-      paintedZoom = zoom;
-    }
   }
 
   function adjustView(next, moving = false) {
-    const zoom = clamp(numberOr(next.zoom,1),1,24);
+    const zoom = clamp(numberOr(next.zoom,1),1,MAX_ZOOM);
     const padX = frame.w*0.2, padY = frame.h*0.2;
     let x;
     if (wrapWorldWidth > 0) {
@@ -487,18 +486,38 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     paintCamera();
     const visibleLabels = placeLabels(labels.filter(marker => marker.bounds),view,frame,{avoidOverlap:avoidLabelOverlap});
     for (const marker of labels) {
-      const {x:mx,y:my,node,fixed,scalable,alwaysVisible,angle} = marker;
-      if (!fixed && !marker.extent) node.setAttribute('transform','translate('+mx+' '+my+')'+(angle?' rotate('+angle+')':'')+' scale('+(scalable?1:1/zoom)+')');
-      if (alwaysVisible) node.setAttribute('visibility','visible');
-      else if (marker.bounds) node.setAttribute('visibility',visibleLabels.has(marker.key)?'visible':'hidden');
+      const {x:mx,y:my,node,fixed,scalable,alwaysVisible} = marker;
+      if (alwaysVisible) {
+        if (marker.extent && zoom !== paintedZoom) positionLogo(marker);
+        continue;
+      }
+      if (!fixed && !scalable && zoom !== paintedZoom) node.setAttribute('transform','translate('+mx+' '+my+') scale('+(1/zoom)+')');
+      if (marker.bounds) {
+        const visibility = visibleLabels.has(marker.key) ? 'visible' : 'hidden';
+        if (visibility !== marker.visibility) node.setAttribute('visibility',visibility);
+        marker.visibility = visibility;
+      }
     }
+    paintedZoom = zoom;
   }
 
-  function zoomBy(factor, point = [frame.x+frame.w/2,frame.y+frame.h/2]) {
-    const zoom = clamp(view.zoom*numberOr(factor,1),1,24);
+  function zoomBy(factor, point = [frame.x+frame.w/2,frame.y+frame.h/2], wheel = false) {
+    const zoom = clamp(view.zoom*numberOr(factor,1),1,MAX_ZOOM);
+    if (zoom === view.zoom) return;
     const ratio = zoom/view.zoom;
     const [x,y] = point;
-    adjustView({zoom,x:x-(x-view.x)*ratio,y:y-(y-view.y)*ratio});
+    const next = {zoom,x:x-(x-view.x)*ratio,y:y-(y-view.y)*ratio};
+    if (wheel) {
+      // Accumulate trackpad events against the latest view before laying out labels once.
+      view = next;
+      if (!wheelFrame) wheelFrame = requestAnimationFrame(() => {
+        wheelFrame = 0;
+        adjustView(view);
+        onViewChange?.({...view});
+      });
+      return;
+    }
+    adjustView(next);
     onViewChange?.({...view});
   }
 
@@ -758,9 +777,9 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const adaptive=Boolean(party&&settings.logos&&settings.fitLogos!==false&&hasPaths&&(localLogo(preferredLogo(party))||settings.abbreviations));
       let mx=x,my=y,logoSize=settings.logoSize;
       const fitSize = radius => {
-        const maxFit = radius * 1.42;
+        const maxFit = radius * 1.4;
         const desired = radius * 1.38 * numberOr(settings.logoSize, 24) / 24;
-        return clamp(Math.min(maxFit, desired), 2, 420);
+        return Math.min(maxFit, desired, 420);
       };
       if (markerGroup && hasPaths) {
         const ids = markerGroup.members.map(member => member.id).sort().join(',');
@@ -796,7 +815,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         abbreviationLabel?.setAttribute('y', fontSize / 3);
         titleLabel?.setAttribute('y', abbreviationLabel ? fontSize * 1.5 : fontSize / 3);
       });
-      const logoHalf = logo ? clamp(numberOr(logoSize,34),2,420)/2 : 0;
+      const logoHalf = logo ? numberOr(logoSize,34)/2 : 0;
       const abbreviation = settings.abbreviations && party && (!logo||settings.logoAbbreviations) ? logoLabel(party) : null;
       const revealWhenZoomed = !party&&!selectionLabel&&activeId!==territory.selectionId;
       const showTitle = (settings.countryLabels||selectionLabel) && (!territory.point || !revealWhenZoomed);
@@ -830,8 +849,10 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         (isInset ? fixed : markers).append(host);
         const explicit = regional && config.selections?.[territory.selectionId] != null;
         const alwaysVisible = Boolean(adaptive && logo && !abbreviation && !showTitle);
+        if (alwaysVisible) marker.setAttribute('visibility','visible');
         const labelEntry = {x:mx,y:my,node:marker,key:alwaysVisible?null:territory.id,alwaysVisible,angle:0,fixed:isInset,scalable:adaptive,
           extent:alwaysVisible && !isInset ? logoSize : 0,
+          logoScale:1,
           priority:activeId===territory.selectionId?1000:selectionLabel?800:explicit?600:party?(regional?300:500):100,
           minZoom:regional&&revealWhenZoomed&&!territory.inset?2.8:1,
           bounds:null};
@@ -867,7 +888,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
             labelEntry.y = oriented.y;
             labelEntry.angle = oriented.angle;
             if (!isInset) labelEntry.extent = Math.max(w, h);
-            positionLogo(labelEntry);
+            positionLogo(labelEntry, true);
           }));
         }
       }
@@ -918,13 +939,14 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       zoomBy(key==='-'?0.8:1.25);
     }
   });
+  let wheelFrame = 0;
   svg.addEventListener('wheel',event=>{
     const point = svgPoint(event.clientX,event.clientY);
     if (point[0]<frame.x || point[0]>frame.x+frame.w ||
       point[1]<frame.y || point[1]>frame.y+frame.h) return;
     event.preventDefault();
     const delta = event.deltaMode===1 ? event.deltaY*16 : event.deltaY;
-    zoomBy(Math.exp(clamp(-delta*0.0014,-0.5,0.5)),point);
+    zoomBy(Math.exp(clamp(-delta*0.0014,-0.5,0.5)),point,true);
   },{passive:false});
   const activePointers = new Map();
   let pinch = null;
@@ -993,7 +1015,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const dist = Math.hypot(b.x - a.x, b.y - a.y);
       if (dist < 4) return;
       const mid = [(a.x + b.x) / 2, (a.y + b.y) / 2];
-      const nextZoom = clamp(pinch.startZoom * (dist / pinch.startDist), 1, 20);
+      const nextZoom = clamp(pinch.startZoom * (dist / pinch.startDist), 1, MAX_ZOOM);
       const nextX = mid[0] - pinch.worldMid[0] * nextZoom;
       const nextY = mid[1] - pinch.worldMid[1] * nextZoom;
       adjustView({ zoom: nextZoom, x: nextX, y: nextY }, true);
