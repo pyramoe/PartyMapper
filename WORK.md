@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-20 Swedish Enhet logo
+
+Replaced the white flower on the map and in the party list with the emblem from the [registered 2026 artwork](https://data.val.se/assets/valtillfallen/val2026/partisymboler/189_Val%202026.png). Pinned all three Enhet records and retained the previous import evidence.
+
 ## 2026-12-20 Joint election lists
 
 Marked shared ballots in the reviewed coalition catalog and added a **Joint election lists** filter. Searching by list name also finds its members. Profiles show sourced membership in both directions. The editor resolves links after merging aliases and preserves independent regional scope, saved picks and election totals.

@@ -1,5 +1,9 @@
 # Party data coverage
 
+## 2026-12-20 Swedish Enhet logo
+
+Sweden’s Enhet uses the [Election Authority](https://data.val.se/val2026/partier/anmalda) symbol for party 189. Reuse rights remain unverified.
+
 ## 2026-12-20 Joint election lists
 
 The [ballot audit](docs/joint-lists.md) records 55 selectable lists in 22 countries with 174 membership links. SPOLU remains historical. [Israel’s 2026 Joint List](https://en.idi.org.il/israeli-elections-and-parties/parties/the-joint-list) includes Hadash, Ta’al and Balad. Ra’am ran separately. The [Brazilian register](https://www.tse.jus.br/partidos/federacoes-registradas-no-tse) includes Avante in Renovação Solidária. The Bulgarian rows follow the commission’s [BSP registration](https://www.cik.bg/bg/decisions/4526/2026-03-03) and [Progressive Bulgaria registration](https://www.cik.bg/bg/decisions/4528/2026-03-03).
