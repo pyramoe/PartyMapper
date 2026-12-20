@@ -1,5 +1,13 @@
 # Party data coverage
 
+## European party artwork
+
+All 2,770 records in the European picker have offline artwork as of 21 December 2026. This includes coalition additions, historical parties, Åland, the Faroe Islands and Transnistria. Unresolved review candidates and user-created parties are outside this count.
+
+Of the 387 gaps filled, 27 use files from Wikimedia or organization websites, six use historical PPDB artwork and six use a shared organization mark. File descriptions, source links, available credits, rights notes and earlier entries are preserved in [the logo index](data/logo-index.json). Some files have unverified reuse terms or a non-free rationale specific to Wikipedia. Check the original terms before redistribution.
+
+The other 348 entries use **unofficial wordmarks** based on catalog names, abbreviations and display colors. PartyMapper releases its original layouts under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The artwork details and SVG titles identify them as unofficial. Matching published marks remain an open research task. The coverage count measures whether artwork displays offline. It does not certify party endorsement, current branding or activity.
+
 ## Map logo display on 20 December 2026
 
 Zoom scaling and territory previews use existing local artwork. No party records, geography, sources or licences changed. Territories without artwork still use the existing abbreviation fallback when enabled. Touch-only layouts retain pinch zoom without a hover preview.

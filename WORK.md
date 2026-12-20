@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-21 European party artwork
+
+Filled 387 gaps in the European picker, including 28 beyond the base catalog. Added or linked 39 published, historical or shared marks and created 348 unofficial wordmarks. Kept prior artwork metadata and left party IDs, status, geography and selections unchanged. See [coverage and rights notes](COVERAGE.md#european-party-artwork) for outstanding work.
+
+Added a regression test for local artwork after coalition, roster and PPDB reconciliation. Refreshed catalog coverage and checked that all 2,770 European records resolve to files in the Pages build.
+
 ## 2026-12-20 Map logo previews and zoom
 
 Fitted standalone logos grow with their territory until they reach one fifth of the shorter map dimension or their initial size, whichever is larger. Growth then slows smoothly during wheel and pinch zoom. The map keeps the chosen anchor, orientation and border clip. Fixed insets and markers with captions retain their existing layout.
