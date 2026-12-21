@@ -6,6 +6,14 @@ Added result-level sources to 58 election rows and corrected seven of them in Na
 
 Several sources confirm only part of a row and were not linked. The Bhutanese general election release and the Senegalese Constitutional Council summary give seats without every vote share. Trinidad and Tobago's 2020 preliminary report gives votes without seats. The Rwandan results PDF needs a visual check because its extracted table does not pair parties with figures reliably.
 
+## 2026-12-21 Parties marked dissolved in PPDB
+
+Checked the 55 records listed as active here and as dissolved in PPDB. Of these, 24 are now defunct, 10 merged and four inactive after deregistration. Blue and White in Israel and PP–DB in Bulgaria stay active because PPDB describes an earlier alliance or a split that did not end the partnership. The other 15 stay uncertain and unchanged. The [review](docs/ppdb-dissolved-review.md) lists every verdict with its sources.
+
+The Democratic Party of Afghanistan entry duplicates the People’s Democratic Party of Afghanistan and the catalog merges the two by Wikidata ID. Both now carry the 1990 end date. The merged profile still shows the duplicate’s name.
+
+The Americas builder writes every record as active. Rebuilding Antigua and Barbuda, Barbados or the British Virgin Islands would undo the corrections to ag-aclm, bb-app and vg-pvim. Refreshed the catalog and PPDB coverage reports.
+
 ## 2026-12-21 Activity, archive and artwork review
 
 The 190 uncertain entries and 238 wordmarks overlapped across 251 profiles. Of the 190, 41 now have evidence of recent activity, three have merger or dissolution evidence, one is historical and four resolve to another profile. The remaining 141 are still uncertain. A change of publisher in Mexico did not establish the dissolution of La Marx, bringing the uncertain total to 142.
