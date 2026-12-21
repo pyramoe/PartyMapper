@@ -1,5 +1,15 @@
 # Party data coverage
 
+## Communist organization rosters
+
+The 21 December 2026 import adds 304 profiles and supplements 836 existing records. It uses the Organizations, Affiliations and Internationals sheets in the supplied communist-organizations-and-affiliations.xlsx. The catalog retains 1,937 distinct AFF references across 96 international profiles. The 2025 Argentine Fourth International delegation has two organizations on one reference. The Italian party founded in 2014 has no Comintern link. The roster describes its earlier namesake.
+
+The import includes parties, political fronts, sections and identifiable political currents with evidence of a presence since 2000, including historical organizations. It excludes youth, student, labor, sectoral and single-issue bodies, publications and unnamed contacts. Some undated historical listings have only indirect evidence from a roster covering the period. Their dates and continuity need further review. Ambiguous territory assignments such as ORG-1159 and ORG-1165, international-only records such as ORG-1235 and unresolved collective entries remain gaps. The map uses existing territory IDs and subdivisions.
+
+The 304 additions include 10 active profiles, 33 with reported dissolution dates, 10 historical profiles and 251 with uncertain status. Of these, 67 have a website or section link, 50 have Wikipedia articles, 46 have Wikidata IDs and 33 have organization artwork. The remaining 271 use clearly credited unofficial PartyMapper wordmarks. See the [profile gap list](docs/organization-profile-gaps.md). Catalog artwork retains its own source and license information. A site icon or non-free logo carries no presumption of a free license.
+
+The profile displays roster roles separately from affiliations. A conference appearance, signature, directory listing or supporting faction alone cannot establish continuing membership. The original source column, roster IDs and organization IDs allow review against the supplied workbook. Where labels conflict, check the linked register and the organization's own records. For example, the [ICL contacts](https://iclfi.org/contact/en) identify its sections and the [Fourth International congress report](https://fourth.international/fr/congres-mondiaux/874/676) records changes in 2025. Wikimedia article references retain their source links, Wikidata revisions use CC0 and the workbook itself is outside the distribution.
+
 ## Gibraltar on 21 December 2026
 
 GI now has a land outline for fitted party logos in addition to the selection dot. Artwork can occupy less than a pixel at overview scale. Hover or focus the dot for a readable preview. The map uses the generalized Natural Earth outline documented in [geographic coverage](docs/geography.md). Party records and assignments are unchanged.

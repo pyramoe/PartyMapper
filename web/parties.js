@@ -140,6 +140,8 @@ export function searchParty(party, query, regionNames = {}) {
     party.coalition?.jointList && "Joint election lists",
     ...array(party.jointLists).flatMap(list => [list.nativeName, list.englishName, list.abbreviation]),
     ...array(party.founders), ...array(party.historicalEvents),
+    ...array(party.internationalAffiliations), ...array(party.europeanAffiliations),
+    ...array(party.rosterLinks).map(link => link.international + " " + link.role),
     party.organizationType, ...array(party.headquarters), ...array(party.formationPlaces),
     ...array(party.searchTranslations),
     ...array(party.predecessors), ...array(party.successors), ...array(party.splitFrom),
@@ -578,6 +580,14 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Parliamentary role", GOVERNMENT_ROLE_DETAIL[party.governmentRole] ?? null);
   add("European", euAff.length ? euAff.join("; ") : null);
   add("International", intlAff.length ? intlAff.join("; ") : null);
+  const rosters = new Map();
+  for (const { international, role } of array(party.rosterLinks)) {
+    if (!rosters.has(international)) rosters.set(international, new Set());
+    rosters.get(international).add(role);
+  }
+  for (const [international, roles] of rosters) {
+    add("Roster evidence", international + " · " + [...roles].join(", "));
+  }
   add("Historical events", array(party.historicalEvents).join("; "));
   if (secColors.length) {
     add("Secondary colours", secColors.map((c) => /^#[0-9a-f]{6}$/i.test(c)

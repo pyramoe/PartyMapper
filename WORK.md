@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-21 Communist organizations and affiliation evidence
+
+Added 304 profiles and 836 supplements to the offline catalog. Supplements preserve the primary ID, geographic scope, activity and local edits. Roster corrections supersede specific outdated labels, including the former FT-CI name. Search covers international names and recorded roles. The profile separates current labels from participant, signatory, observer, former and other roster evidence.
+
+Reviewed misleading classifications including organizations named Solidarity, regional ICOR headings that mention inactive members, and ICFI sections whose former names were parsed as former membership. Retained the dated Belgian European Left evidence alongside the later omission. Separated the 2010 Mexican current from its namesake and the two Argentine organizations represented together in 2025.
+
+The [coverage notes](COVERAGE.md#communist-organization-rosters) and [profile inventory](docs/organization-profile-gaps.md) record open identity, timing and metadata gaps. Article and organization artwork is local. Unavailable artwork uses the existing unofficial wordmark convention. No geographic data or server settings changed.
+
+Verification covers roster source IDs, searchable qualifications, local asset hashes, historical namesakes and geographic availability in tests/organization-rosters.test.mjs. Refreshed the catalog report and verified the unit suite, offline browser workflow and static Pages build.
+
 ## 2026-12-21 Gibraltar logo containment
 
 Added Gibraltar’s land polygon from the pinned Natural Earth 5.1.2 1:10m administrative layer. The cached source matched the pinned download byte for byte. Regenerated only GI’s paths and retained its click point and selection ID. Microstate outlines and their logo clips use full projected precision to avoid rounding across the artwork.

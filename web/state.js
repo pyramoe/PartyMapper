@@ -325,11 +325,17 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}, r
     const target = parties.get(aliases.get(extra.supplementOf) ?? extra.supplementOf);
     if (!target || target.country !== extra.country) continue;
     if (extra.id !== target.id) aliases.set(extra.id, target.id);
+    // Roster corrections apply only to the named labels, before user edits.
+    if (extra.supersededAffiliations?.length) {
+      for (const key of ['internationalAffiliations', 'europeanAffiliations']) {
+        if (target[key]) target[key] = target[key].filter(name => !extra.supersededAffiliations.includes(name));
+      }
+    }
     if (extra.notes && extra.notes !== target.notes) target.notes = [target.notes, extra.notes].filter(Boolean).join(' ');
     for (const key of ['website', 'wikipedia', 'founded', 'abbreviation', 'position', 'englishName']) {
       if (!target[key] && extra[key]) target[key] = extra[key];
     }
-    for (const key of ['ideologies', 'europeanAffiliations', 'internationalAffiliations', 'sourceNotes', 'secondaryColors']) {
+    for (const key of ['ideologies', 'europeanAffiliations', 'internationalAffiliations', 'sourceNotes', 'secondaryColors', 'rosterLinks']) {
       if (extra[key]?.length) target[key] = [...new Set([...(target[key] ?? []), ...extra[key]])];
     }
     const names = [extra.nativeName, extra.englishName, ...(extra.aliases ?? [])];
