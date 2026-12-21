@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-21 Election result sources, batch 1
+
+Added result-level sources to 51 election rows without changing any figure. Shares were checked against published percentages or calculated from the published votes. The [gap list](docs/election-source-gaps.md) records 700 remaining rows and seven conflicts with official figures in Namibia, Macau and Bhutan.
+
+Several sources confirm only part of a row and were not linked. The Bhutanese general election release and the Senegalese Constitutional Council summary give seats without every vote share. Trinidad and Tobago's 2020 preliminary report gives votes without seats. The Rwandan results PDF needs a visual check because its extracted table does not pair parties with figures reliably.
+
 ## 2026-12-21 Activity, archive and artwork review
 
 The 190 uncertain entries and 238 wordmarks overlapped across 251 profiles. Of the 190, 41 now have evidence of recent activity, three have merger or dissolution evidence, one is historical and four resolve to another profile. The remaining 141 are still uncertain. A change of publisher in Mexico did not establish the dissolution of La Marx, bringing the uncertain total to 142.
