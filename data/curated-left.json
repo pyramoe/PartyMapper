@@ -41800,19 +41800,16 @@
         "organization": "ORG-0871",
         "reference": "AFF-01161",
         "international": "ISp / Internationalist Standpoint",
-        "role": "Directory listing",
+        "role": "Supporting group",
         "url": "https://www.internationaliststandpoint.org/contact-us/"
       }
     ],
     "sources": [
       {
-        "label": "ISp / Internationalist Standpoint · roster evidence",
+        "label": "ISp / Internationalist Standpoint · roster evidence · Internationalist Standpoint · directory of supporters",
         "url": "https://www.internationaliststandpoint.org/contact-us/",
         "checkedAt": "2026-12-21"
       }
-    ],
-    "internationalAffiliations": [
-      "ISp / Internationalist Standpoint"
     ],
     "ideologies": [
       "Marxism"
@@ -41902,7 +41899,7 @@
     "regions": [],
     "nativeName": "Convergencia Socialista",
     "organizationType": "Political organization / section",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -41911,14 +41908,34 @@
         "organization": "ORG-0892",
         "reference": "AFF-01186",
         "international": "RCIT / Revolutionary Communist International Tendency",
-        "role": "Associate / affiliate",
+        "role": "Section · 19 July 2021",
         "url": "https://www.thecommunists.net/"
       }
     ],
     "sources": [
       {
-        "label": "RCIT / Revolutionary Communist International Tendency · roster evidence",
+        "label": "RCIT / Revolutionary Communist International Tendency · roster evidence · RCIT · national organization links",
         "url": "https://www.thecommunists.net/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://convergenciadecombate.blogspot.com/",
+        "label": "Organization website · Activity · Convergencia Socialista · 21 December 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.thecommunists.net/rcit/argentina-25-years-of-building-convergencia-socialista/",
+        "label": "RCIT · Convergencia Socialista executive committee history, 23 July 2022",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://convergenciadecombate.blogspot.com/2026/12/una-critica-al-pacifismo-utopico-y-al.html",
+        "label": "Publication archive · 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.thecommunists.net/rcit/successful-fusion-of-rcit-and-convergencia-socialista-argentina/",
+        "label": "RCIT · section declaration, 19 July 2021",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -41926,8 +41943,13 @@
       "RCIT / Revolutionary Communist International Tendency"
     ],
     "ideologies": [
-      "Socialism"
-    ]
+      "Socialism",
+      "Trotskyism"
+    ],
+    "website": "https://convergenciadecombate.blogspot.com/",
+    "founded": "1997",
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "ar-org-1054",
@@ -41936,7 +41958,7 @@
     "nativeName": "Corriente Obrera Revolucionaria",
     "abbreviation": "COR",
     "organizationType": "Political current / faction",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -41951,14 +41973,25 @@
     ],
     "sources": [
       {
-        "label": "TRCI / Tendency for the Reconstruction of the Fourth International · roster evidence",
+        "label": "TRCI / Tendency for the Reconstruction of the Fourth International · roster evidence · TRCI · national organization links",
         "url": "https://trci-web.org/en/general/about-us/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://trci-web.org/category/cor-argentina/",
+        "label": "TRCI · national section archive · Activity · COR Argentina · 14 November 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "TRCI / Tendency for the Reconstruction of the Fourth International"
-    ]
+    ],
+    "website": "https://trci-web.org/category/cor-argentina/",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "ar-org-1543",
@@ -42012,14 +42045,20 @@
     ],
     "sources": [
       {
-        "label": "CIR / International Committee for Reconstruction · roster evidence",
+        "label": "CIR / International Committee for Reconstruction · roster evidence · CIR · founding statement and sections, December 2025",
         "url": "https://cir-internacional.org/en/about-us/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.instagram.com/grupoobrerointernacionalista/",
+        "label": "Section contact listed by CIR",
         "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "CIR / International Committee for Reconstruction"
-    ]
+    ],
+    "website": "https://www.instagram.com/grupoobrerointernacionalista/"
   },
   {
     "id": "ar-org-1130",
@@ -42118,7 +42157,7 @@
         "organization": "ORG-1015",
         "reference": "AFF-01315",
         "international": "CoReP / Permanent Revolution Collective",
-        "role": "Associate / affiliate",
+        "role": "Roster listing · continuity unconfirmed",
         "url": "https://www.revolucionpermanente.com/english/2022/10/31/presentation-of-the-permanent-revolution-collective-at-the-ito-conference/"
       }
     ],
@@ -42127,11 +42166,14 @@
         "label": "CoReP / Permanent Revolution Collective · roster evidence",
         "url": "https://www.revolucionpermanente.com/english/2022/10/31/presentation-of-the-permanent-revolution-collective-at-the-ito-conference/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://octubrerojoorg.wordpress.com",
+        "label": "CoReP · current Argentine group identifies itself as Octubre Rojo",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "internationalAffiliations": [
-      "CoReP / Permanent Revolution Collective"
-    ]
+    "notes": "The directory links to Octubre Rojo. Continuity with Organización Revolucionaria is unconfirmed."
   },
   {
     "id": "ar-org-1338",
@@ -42170,7 +42212,7 @@
     "nativeName": "Partido de la Causa Obrera",
     "abbreviation": "PCO",
     "organizationType": "Political party",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -42185,11 +42227,22 @@
     ],
     "sources": [
       {
-        "label": "CE-IOR / Comité de Enlace por una Internacional Obrera Revolucionaria · roster evidence",
+        "label": "CE-IOR / Comité de Enlace por una Internacional Obrera Revolucionaria · roster evidence · CE-IOR · national organization links",
         "url": "https://comitedeenlaceinternacional-ior.com/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.causa-obrera.org/",
+        "label": "Organization website · Activity · Causa Obrera · 2 November 2026",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "website": "https://www.causa-obrera.org/",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "ar-org-1033",
@@ -42198,7 +42251,7 @@
     "nativeName": "Partido Obrero Revolucionario",
     "abbreviation": "POR",
     "organizationType": "Political party",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -42213,11 +42266,17 @@
     ],
     "sources": [
       {
-        "label": "CERCI / Liaison Committee for the Reconstruction of the Fourth International · roster evidence",
+        "label": "CERCI / Liaison Committee for the Reconstruction of the Fourth International · roster evidence · Organization website · CERCI · national organization links · Activity · Masas · issue 515, 13 December 2026",
         "url": "https://por-cerci.org/",
         "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "website": "https://por-cerci.org/",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "ar-org-1028",
@@ -42243,11 +42302,17 @@
         "label": "CRIR / Committee for Revolutionary International Regroupment · roster evidence",
         "url": "https://socialism.com/committee-revolutionary-international-regroupment-crir/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://pslar.wordpress.com/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "website": "https://pslar.wordpress.com/"
   },
   {
     "id": "ar-org-404",
@@ -42367,8 +42432,7 @@
     "nativeName": "International Socialist Organisation",
     "abbreviation": "ISO",
     "organizationType": "Organization / network",
-    "status": "historical",
-    "mapSelectable": true,
+    "status": "dissolved",
     "quality": "needs-review",
     "distinctOrganization": true,
     "rosterLinks": [
@@ -42385,11 +42449,19 @@
         "label": "IST / International Socialist Tendency · roster evidence",
         "url": "https://www.internationalsocialists.org/organisations",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/International_Socialist_Organisation_(Australia)",
+        "label": "Successor article · organizational history",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "dissolved": "2008",
+    "notes": "Merged into Solidarity in Australia in 2008.",
+    "mapSelectable": true
   },
   {
     "id": "at-org-829",
@@ -42452,7 +42524,7 @@
     "regions": [],
     "nativeName": "Gruppe Klassenkampf",
     "abbreviation": "GKK",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -42467,14 +42539,25 @@
     ],
     "sources": [
       {
-        "label": "CoReP / Permanent Revolution Collective · roster evidence",
+        "label": "CoReP / Permanent Revolution Collective · roster evidence · CoReP · national organization links",
         "url": "https://www.revolucionpermanente.com/english/2022/10/31/presentation-of-the-permanent-revolution-collective-at-the-ito-conference/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://klassenkampf.net/",
+        "label": "Organization website · Activity · Klassenkampf · 16 December 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "CoReP / Permanent Revolution Collective"
-    ]
+    ],
+    "website": "https://klassenkampf.net/",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "at-org-893",
@@ -42486,6 +42569,7 @@
     "quality": "needs-review",
     "distinctOrganization": true,
     "ideologies": [
+      "Trotskyism",
       "Communism"
     ],
     "rosterLinks": [
@@ -42514,11 +42598,25 @@
         "label": "L5I / League for the Fifth International · roster evidence",
         "url": "https://workerspower.uk/fifth-international/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.rkob.net/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.rkob.net/wer-wir-sind-1/gründungserklärung/",
+        "label": "RKOB · founding declaration, 5 April 2011",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "RCIT / Revolutionary Communist International Tendency"
-    ]
+    ],
+    "website": "https://www.rkob.net/",
+    "founded": "2011-04-05",
+    "abbreviation": "RKOB",
+    "position": "far-left"
   },
   {
     "id": "az-org-974",
@@ -42780,18 +42878,24 @@
         "label": "IWL-FI / International Workers League – Fourth International · roster evidence",
         "url": "https://litci.org/en/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "http://www.lct-cwb.be/index.php",
+        "label": "Belgian section link listed by IWL-FI",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "IWL-FI / International Workers League – Fourth International"
-    ]
+    ],
+    "website": "http://www.lct-cwb.be/index.php"
   },
   {
     "id": "be-org-951",
     "country": "BE",
     "regions": [],
     "nativeName": "Lutte Ouvrière",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -42806,8 +42910,13 @@
     ],
     "sources": [
       {
-        "label": "UCI / Internationalist Communist Union · roster evidence",
+        "label": "UCI / Internationalist Communist Union · roster evidence · UCI · national organization links",
         "url": "https://www.union-communiste.org/en",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "http://www.lutte-ouvriere.be/",
+        "label": "Activity · Lutte Ouvrière Belgique · 21 December 2026",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -42817,7 +42926,12 @@
     ],
     "aliases": [
       "Arbeidersstrijd"
-    ]
+    ],
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "bo-org-776",
@@ -42844,11 +42958,17 @@
         "label": "UIT-CI / International Workers' Unity – Fourth International · roster evidence",
         "url": "https://uit-ci.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://uit-ci.org/index.php/2020/06/04/bolivia-arpt-alternativa-revolucionaria-del-pueblo-trabajador-fuerza/",
+        "label": "UIT-CI · section directory and publications",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "UIT-CI / International Workers' Unity – Fourth International"
-    ]
+    ],
+    "website": "https://uit-ci.org/index.php/2020/06/04/bolivia-arpt-alternativa-revolucionaria-del-pueblo-trabajador-fuerza/"
   },
   {
     "id": "bo-org-2956",
@@ -43166,11 +43286,10 @@
     "id": "br-org-2923",
     "country": "BR",
     "regions": [],
-    "nativeName": "Free Fatherland Party",
+    "nativeName": "Partido Pátria Livre",
     "organizationType": "Political party",
-    "founded": "2009",
-    "status": "uncertain",
-    "mapSelectable": true,
+    "founded": "2009-04-21",
+    "status": "dissolved",
     "quality": "needs-review",
     "distinctOrganization": true,
     "rosterLinks": [
@@ -43187,8 +43306,49 @@
         "label": "ICS / International Communist Seminar · roster evidence",
         "url": "https://en.wikipedia.org/wiki/International_Communist_Seminar",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://pt.wikipedia.org/wiki/Partido_P%C3%A1tria_Livre",
+        "label": "Organization history · pt Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5499876",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "http://www.partidopatrialivre.org.br/",
+        "label": "Historical party website",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2019/Maio/plenario-aprova-incorporacao-do-ppl-ao-pcdob",
+        "label": "Tribunal Superior Eleitoral · approval of incorporation into PCdoB, 28 May 2019",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "qid": "Q5499876",
+    "wikipedia": [
+      "https://pt.wikipedia.org/wiki/Partido_P%C3%A1tria_Livre",
+      "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E7%A5%96%E5%9B%BD%E5%85%9A_(%E5%B7%B4%E8%A5%BF)",
+      "https://en.wikipedia.org/wiki/Free_Fatherland_Party_(Brazil)",
+      "https://es.wikipedia.org/wiki/Partido_Patria_Libre_(Brasil)"
+    ],
+    "position": "left",
+    "ideologies": [
+      "Socialism",
+      "Left-wing nationalism"
+    ],
+    "abbreviation": "PPL",
+    "aliases": [
+      "Free Fatherland Party"
+    ],
+    "englishName": "Free Fatherland Party",
+    "dissolved": "2019-05-28",
+    "website": "http://www.partidopatrialivre.org.br/",
+    "notes": "The end date records electoral court approval of incorporation into PCdoB following the 2018 party decision.",
+    "mapSelectable": true
   },
   {
     "id": "br-org-1049",
@@ -43228,7 +43388,7 @@
     "nativeName": "Liga Operária Internacionalista",
     "abbreviation": "LOI",
     "organizationType": "Organization / network",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -43243,14 +43403,25 @@
     ],
     "sources": [
       {
-        "label": "TRCI / Tendency for the Reconstruction of the Fourth International · roster evidence",
+        "label": "TRCI / Tendency for the Reconstruction of the Fourth International · roster evidence · TRCI · national organization links",
         "url": "https://trci-web.org/en/general/about-us/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://trci-web.org/pt/category/loi-brasil-pt/",
+        "label": "TRCI · national section archive · Activity · LOI Brasil · 14 October 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "TRCI / Tendency for the Reconstruction of the Fourth International"
-    ]
+    ],
+    "website": "https://trci-web.org/pt/category/loi-brasil-pt/",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "br-org-1006",
@@ -43350,8 +43521,7 @@
     "nativeName": "Movimento por um Partido Revolucionário",
     "abbreviation": "MPR",
     "organizationType": "Political party",
-    "status": "uncertain",
-    "mapSelectable": true,
+    "status": "dissolved",
     "quality": "needs-review",
     "distinctOrganization": true,
     "rosterLinks": [
@@ -43359,7 +43529,7 @@
         "organization": "ORG-1024",
         "reference": "AFF-01324",
         "international": "CIR / International Committee for Reconstruction",
-        "role": "Constituent group",
+        "role": "Former constituent group",
         "url": "https://cir-internacional.org/en/about-us/"
       }
     ],
@@ -43373,12 +43543,28 @@
         "label": "Organization website or section page",
         "url": "https://mpr-nacional.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://partidorevolucao.org/quem-somos/",
+        "label": "MPR · founding account, November 2025",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://partidorevolucao.org/congresso-do-mrs-aprova-novo-partido-com-o-mpr/",
+        "label": "MRS · joint party proposal, November 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://partidorevolucao.org/saiu-o-revolucao-no-0/",
+        "label": "Partido Revolução · merger and end of MPR, 10 December 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "internationalAffiliations": [
-      "CIR / International Committee for Reconstruction"
-    ],
-    "website": "https://mpr-nacional.org/"
+    "website": "https://mpr-nacional.org/",
+    "founded": "2025",
+    "notes": "MPR and MRS formed Partido Revolução. The new party confirmed the end of MPR and its newspaper on 10 December 2026.",
+    "dissolved": "2026",
+    "mapSelectable": true
   },
   {
     "id": "br-org-1030",
@@ -43387,8 +43573,7 @@
     "nativeName": "Movimento Revolucionário Socialista",
     "abbreviation": "MRS",
     "organizationType": "Political organization / section",
-    "status": "uncertain",
-    "mapSelectable": true,
+    "status": "dissolved",
     "quality": "needs-review",
     "distinctOrganization": true,
     "rosterLinks": [
@@ -43405,11 +43590,24 @@
         "label": "CRIR / Committee for Revolutionary International Regroupment · roster evidence",
         "url": "https://socialism.com/committee-revolutionary-international-regroupment-crir/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://partidorevolucao.org/congresso-do-mrs-aprova-novo-partido-com-o-mpr/",
+        "label": "MRS · congress on CRIR involvement and merger with MPR",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://partidorevolucao.org/saiu-o-revolucao-no-0/",
+        "label": "Partido Revolução · MPR and MRS merger announcement, 10 December 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "dissolved": "2026",
+    "notes": "Joined the MPR to form Partido Revolução in 2026.",
+    "mapSelectable": true
   },
   {
     "id": "br-org-1245",
@@ -43418,7 +43616,7 @@
     "nativeName": "O Trabalho",
     "abbreviation": "PT",
     "organizationType": "Political party",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -43436,11 +43634,22 @@
         "label": "FI-LV / Fourth International (La Vérité) · roster evidence",
         "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_(lambertiste)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://otrabalho.org.br/",
+        "label": "Organization publication · Activity · O Trabalho · 10 December 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "FI-LV / Fourth International (La Vérité)"
-    ]
+    ],
+    "website": "https://otrabalho.org.br/",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "br-org-1035",
@@ -43449,7 +43658,7 @@
     "nativeName": "Partido Operário Revolucionário",
     "abbreviation": "POR",
     "organizationType": "Political party",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -43458,17 +43667,36 @@
         "organization": "ORG-1035",
         "reference": "AFF-01335",
         "international": "CERCI / Liaison Committee for the Reconstruction of the Fourth International",
-        "role": "Participant",
+        "role": "Section",
         "url": "https://por-cerci.org/"
       }
     ],
     "sources": [
       {
-        "label": "CERCI / Liaison Committee for the Reconstruction of the Fourth International · roster evidence",
+        "label": "CERCI / Liaison Committee for the Reconstruction of the Fourth International · roster evidence · CERCI · national organization links",
         "url": "https://por-cerci.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.pormassas.org/",
+        "label": "Organization website · Activity · POR Massas · editorial, 5 December 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.pormassas.org/2026/12/05/eleicoes-na-espanha-retomada-da-governabilidade-pelo-partido-da-direita/",
+        "label": "Publication archive · 2026",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "website": "https://www.pormassas.org/",
+    "internationalAffiliations": [
+      "CERCI / Liaison Committee for the Reconstruction of the Fourth International"
+    ],
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "br-org-1200",
@@ -43476,7 +43704,7 @@
     "regions": [],
     "nativeName": "Socialismo ou Barbárie Brasil",
     "organizationType": "Political organization",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -43494,11 +43722,23 @@
         "label": "SoB / Corriente Internacional Socialismo o Barbarie · roster evidence",
         "url": "https://izquierdawebcr.com/index.php/2026/03/05/un-mundo-en-combustion-que-alimenta-el-retorno-de-la-revolucion/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://esquerdaweb.com/",
+        "label": "Esquerda Web · Brazilian publication",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://esquerdaweb.com/newsletters/",
+        "label": "Socialismo ou Barbárie · newsletter 44, December 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "website": "https://esquerdaweb.com/",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "br-org-2910",
@@ -43788,7 +44028,7 @@
     "nativeName": "Corriente Obrera Revolucionaria",
     "abbreviation": "COR",
     "organizationType": "Political current / faction",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -43803,14 +44043,25 @@
     ],
     "sources": [
       {
-        "label": "TRCI / Tendency for the Reconstruction of the Fourth International · roster evidence",
+        "label": "TRCI / Tendency for the Reconstruction of the Fourth International · roster evidence · TRCI · national organization links",
         "url": "https://trci-web.org/en/general/about-us/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://trci-web.org/category/cor-chile/",
+        "label": "TRCI · national section archive · Activity · COR Chile · 13 November 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "TRCI / Tendency for the Reconstruction of the Fourth International"
-    ]
+    ],
+    "website": "https://trci-web.org/category/cor-chile/",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "cl-org-968",
@@ -43818,7 +44069,7 @@
     "regions": [],
     "nativeName": "La Voz Obrera",
     "organizationType": "Political organization / section",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -43838,12 +44089,13 @@
         "checkedAt": "2026-12-21"
       },
       {
-        "label": "Organization website or section page",
+        "label": "Organization website or section page · Activity · La Voz Obrera · report on 25 November 2026",
         "url": "https://lavozobrera.cl/",
         "checkedAt": "2026-12-21"
       }
     ],
-    "website": "https://lavozobrera.cl/"
+    "website": "https://lavozobrera.cl/",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "cl-org-1089",
@@ -43877,10 +44129,10 @@
     "id": "cl-org-1036",
     "country": "CL",
     "regions": [],
-    "nativeName": "Partido Obrero Revolucionario",
+    "nativeName": "Comité Constructor del Partido Obrero Revolucionario",
     "abbreviation": "POR",
     "organizationType": "Political party",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -43889,7 +44141,7 @@
         "organization": "ORG-1036",
         "reference": "AFF-01336",
         "international": "CERCI / Liaison Committee for the Reconstruction of the Fourth International",
-        "role": "Participant",
+        "role": "Section",
         "url": "https://por-cerci.org/"
       },
       {
@@ -43910,8 +44162,34 @@
         "label": "CRFI / Coordinating Committee for the Refoundation of the Fourth International · roster evidence",
         "url": "https://en.wikipedia.org/wiki/Coordinating_Committee_for_the_Refoundation_of_the_Fourth_International",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://tendenciaclasistarevolucionaria.wordpress.com/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://tendenciaclasistarevolucionaria.wordpress.com/about/",
+        "label": "Comité Constructor · self-identification as Chilean CERCI section",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://tendenciaclasistarevolucionaria.wordpress.com/wp-content/uploads/2026/11/lo83.pdf",
+        "label": "Lucha Obrera · issue 83, November 2026",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "website": "https://tendenciaclasistarevolucionaria.wordpress.com/",
+    "aliases": [
+      "Partido Obrero Revolucionario"
+    ],
+    "internationalAffiliations": [
+      "CERCI / Liaison Committee for the Reconstruction of the Fourth International"
+    ],
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "cl-org-831",
@@ -44019,7 +44297,7 @@
         "organization": "ORG-0779",
         "reference": "AFF-01058",
         "international": "UIT-CI / International Workers' Unity – Fourth International",
-        "role": "Directory listing",
+        "role": "Roster listing · continuity unconfirmed",
         "url": "https://uit-ci.org/"
       }
     ],
@@ -44028,11 +44306,14 @@
         "label": "UIT-CI / International Workers' Unity – Fourth International · roster evidence",
         "url": "https://uit-ci.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://uit-ci.org/index.php/2021/07/12/colombia-colectivos-unidos/",
+        "label": "UIT-CI · section directory and publications",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "internationalAffiliations": [
-      "UIT-CI / International Workers' Unity – Fourth International"
-    ]
+    "notes": "The directory menu lists Colectivos Unidos, but the linked profile names Unidad de Izquierda Revolucionaria (UNIR). Continuity is unconfirmed."
   },
   {
     "id": "co-org-832",
@@ -44105,7 +44386,7 @@
     "englishName": "Revolutionary Communist Group of Colombia",
     "organizationType": "Political organization",
     "founded": "1980",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -44140,6 +44421,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7318752?oldid=2171590830",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://comrev.co/",
+        "label": "Activity · ComRevCo · 24 November 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "website": "https://comrev.co/",
@@ -44151,7 +44437,8 @@
       "https://zh.wikipedia.org/wiki/%E9%9D%A9%E5%91%BD%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%9B%A2%E4%BD%93_(%E5%93%A5%E4%BC%A6%E6%AF%94%E4%BA%9A)"
     ],
     "qid": "Q7318752",
-    "notes": "Reported publication: Alborada Comunista"
+    "notes": "Reported publication: Alborada Comunista",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "co-org-1090",
@@ -44562,7 +44849,7 @@
     "regions": [],
     "nativeName": "Movimiento Socialista de Trabajadoras y Trabajadores",
     "organizationType": "Organization / network",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -44582,8 +44869,18 @@
         "checkedAt": "2026-12-21"
       },
       {
-        "label": "Organization website or section page",
+        "label": "Organization website or section page · Activity · MST · 13 December 2026",
         "url": "https://mst-rd.org/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://uit-ci.org/index.php/2020/06/04/republica-dominicana-movimiento-socialista-de-los-trabajadores/",
+        "label": "UIT-CI · section directory and publications",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://mst-rd.org/2026/12/13/protesta-contra-la-complicidad-de-abinader-con-el-genocidio-en-gaza-y-por-la-ruptura-de-relaciones-con-israel/",
+        "label": "Publication archive · 2026",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -44593,7 +44890,8 @@
     "website": "https://mst-rd.org/",
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "do-org-2891",
@@ -44979,7 +45277,7 @@
     "id": "fr-org-965",
     "country": "FR",
     "regions": [],
-    "nativeName": "Étincelle",
+    "nativeName": "Fraction L’Étincelle",
     "status": "uncertain",
     "mapSelectable": true,
     "quality": "needs-review",
@@ -44998,8 +45296,37 @@
         "label": "UCI / Internationalist Communist Union · roster evidence",
         "url": "https://www.union-communiste.org/en",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://fr.wikipedia.org/wiki/Fraction_L%27%C3%89tincelle",
+        "label": "Organization history · fr Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q3592454",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.convergencesrevolutionnaires.org/",
+        "label": "Convergences révolutionnaires · fraction archive",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "qid": "Q3592454",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Fraction_L%27%C3%89tincelle"
+    ],
+    "founded": "1996",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "aliases": [
+      "Étincelle"
+    ],
+    "website": "https://www.convergencesrevolutionnaires.org/",
+    "notes": "Expelled from Lutte ouvrière in 2008. Later organized within the NPA."
   },
   {
     "id": "fr-org-509",
@@ -45175,7 +45502,7 @@
     "regions": [],
     "nativeName": "Groupe Marxiste Internationaliste",
     "abbreviation": "GMI",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -45190,8 +45517,18 @@
     ],
     "sources": [
       {
-        "label": "CoReP / Permanent Revolution Collective · roster evidence",
+        "label": "CoReP / Permanent Revolution Collective · roster evidence · CoReP · national organization links",
         "url": "https://www.revolucionpermanente.com/english/2022/10/31/presentation-of-the-permanent-revolution-collective-at-the-ito-conference/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://groupemarxiste.info/",
+        "label": "Organization website · Activity · GMI · 7 December 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://groupemarxiste.info/2026/12/07/en-defense-dandreas-malm/",
+        "label": "Publication archive · 2026",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -45199,8 +45536,12 @@
       "CoReP / Permanent Revolution Collective"
     ],
     "ideologies": [
-      "Marxism"
-    ]
+      "Marxism",
+      "Trotskyism"
+    ],
+    "website": "https://groupemarxiste.info/",
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "fr-org-935",
@@ -45266,9 +45607,8 @@
     "id": "fr-org-347",
     "country": "FR",
     "regions": [],
-    "nativeName": "National Association of Communists",
-    "status": "uncertain",
-    "mapSelectable": true,
+    "nativeName": "Association nationale des communistes",
+    "status": "dissolved",
     "quality": "needs-review",
     "distinctOrganization": true,
     "ideologies": [
@@ -45288,8 +45628,33 @@
         "label": "WAP / World Anti-Imperialist Platform · roster evidence",
         "url": "https://wap21.org/?p=6944",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://rassemblementcommuniste.fr/",
+        "label": "Rassemblement communiste · merger notice, 1 November 2024",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://urcommuniste.fr/qui-sommes-nous/",
+        "label": "Union pour la reconstruction communiste · organizational history",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://ancommunistes.fr/",
+        "label": "Former ANC address · redirects to Le Manifeste",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "dissolved": "2024-11-01",
+    "abbreviation": "ANC",
+    "position": "far-left",
+    "notes": "ANC and RC merged into the Union pour la reconstruction communiste on 1 November 2024.",
+    "website": "https://ancommunistes.fr/",
+    "aliases": [
+      "National Association of Communists"
+    ],
+    "englishName": "National Association of Communists",
+    "mapSelectable": true
   },
   {
     "id": "fr-org-836",
@@ -45326,7 +45691,7 @@
     "regions": [],
     "nativeName": "Parti de l'égalité socialiste",
     "abbreviation": "PES",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -45344,6 +45709,21 @@
         "label": "ICFI / International Committee of the Fourth International · roster evidence",
         "url": "https://www.wsws.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wsws.org/fr/special/pages/sep",
+        "label": "PES · party page",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wsws.org/fr/articles/2026/12/19/vdst-d19.html",
+        "label": "PES France · signed statement, 19 December 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wsws.org/en/articles/2016/11/15/icfi-n15.html",
+        "label": "ICFI · founding of the French section, November 2016",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
@@ -45351,15 +45731,18 @@
     ],
     "ideologies": [
       "Trotskyism"
-    ]
+    ],
+    "website": "https://www.wsws.org/fr/special/pages/sep",
+    "verifiedAt": "2026-12-21",
+    "founded": "2016",
+    "position": "far-left"
   },
   {
     "id": "fr-org-355",
     "country": "FR",
     "regions": [],
     "nativeName": "Rassemblement Communiste",
-    "status": "uncertain",
-    "mapSelectable": true,
+    "status": "dissolved",
     "quality": "needs-review",
     "distinctOrganization": true,
     "ideologies": [
@@ -45379,8 +45762,24 @@
         "label": "WAP / World Anti-Imperialist Platform · roster evidence",
         "url": "https://wap21.org/?p=6944",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://rassemblementcommuniste.fr/",
+        "label": "Rassemblement communiste · merger notice, 1 November 2024 · Historical website",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://urcommuniste.fr/qui-sommes-nous/",
+        "label": "Union pour la reconstruction communiste · organizational history",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "dissolved": "2024-11-01",
+    "abbreviation": "RC",
+    "position": "far-left",
+    "notes": "ANC and RC merged into the Union pour la reconstruction communiste on 1 November 2024.",
+    "website": "https://rassemblementcommuniste.fr/",
+    "mapSelectable": true
   },
   {
     "id": "fr-org-3129",
@@ -45602,7 +46001,7 @@
     "country": "DE",
     "regions": [],
     "nativeName": "Bund Revolutionärer Arbeiter",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -45617,15 +46016,30 @@
     ],
     "sources": [
       {
-        "label": "UCI / Internationalist Communist Union · roster evidence",
+        "label": "UCI / Internationalist Communist Union · roster evidence · UCI · national organization links",
         "url": "https://www.union-communiste.org/en",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.dasrotetuch.org/2026/12/18/arbeiterinnen-und-arbeiter-lassen-wir-uns-nicht-weiter-spalten/",
+        "label": "Publication archive · 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "http://www.bund-revolutionaerer-arbeiter.org/",
+        "label": "Activity · Das Rote Tuch · 18 December 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "website": "http://www.bund-revolutionaerer-arbeiter.org/",
     "internationalAffiliations": [
       "UCI / Internationalist Communist Union"
-    ]
+    ],
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "de-org-837",
@@ -45770,7 +46184,7 @@
     "regions": [],
     "nativeName": "Offensiv",
     "abbreviation": "IRL",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -45800,11 +46214,19 @@
         "label": "CWI / Committee for a Workers' International · roster evidence",
         "url": "https://www.socialistworld.net/sections-of-cwi/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://offensiv.net/",
+        "label": "Organization website · Activity · Offensiv conference · 6 December 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "IRL / International Revolutionary Left"
-    ]
+    ],
+    "website": "https://offensiv.net/",
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "de-org-1445",
@@ -45876,7 +46298,7 @@
     "regions": [],
     "nativeName": "Revolutionär Sozialistische Organisation",
     "abbreviation": "RSO",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -45906,11 +46328,29 @@
         "label": "Paris Internationalist Meetings · roster evidence",
         "url": "https://npa-revolutionnaires.org/conference-de-paris-2026/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.sozialismus.click/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://speakoutsocialists.org/international-links/",
+        "label": "Speak Out Socialists · distinct German and Austrian contacts",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.sozialismus.click/ig-metall-mehr-geld-und-sicherheit-fuers-kapital/",
+        "label": "RSO Deutschland · IG Metall article, 12 December 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "website": "https://www.sozialismus.click/",
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "de-org-817",
@@ -45920,7 +46360,7 @@
     "englishName": "Revolutionary Internationalist Organisation",
     "abbreviation": "RIO",
     "founded": "2007",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -45957,6 +46397,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q48785366?oldid=2487248183",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://klassegegenklasse.org/",
+        "label": "Activity · Klasse Gegen Klasse · issue 29, July 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "website": "https://klassegegenklasse.org/",
@@ -45969,7 +46414,8 @@
     "internationalAffiliations": [
       "PR-CFI / Permanent Revolution – Current for the Fourth International"
     ],
-    "notes": "Reported publication: Klasse Gegen Klasse"
+    "notes": "Reported publication: Klasse Gegen Klasse",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "de-org-3127",
@@ -46060,6 +46506,16 @@
         "label": "International Communist League · national contacts",
         "url": "https://iclfi.org/contact/en",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Spartakist-Arbeiterpartei_Deutschlands",
+        "label": "Organization history · de Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1520751",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
@@ -46070,7 +46526,14 @@
     "ideologies": [
       "Trotskyism"
     ],
-    "position": "far-left"
+    "position": "far-left",
+    "qid": "Q1520751",
+    "wikipedia": [
+      "https://de.wikipedia.org/wiki/Spartakist-Arbeiterpartei_Deutschlands"
+    ],
+    "founded": "1990-01-21",
+    "abbreviation": "SpAD",
+    "notes": "The German party was constituted in Berlin in 1990. The earlier Spartacist organization dates to the 1970s."
   },
   {
     "id": "de-org-252",
@@ -46130,8 +46593,7 @@
     "regions": [],
     "nativeName": "Vereinigte Sozialistische Partei",
     "abbreviation": "VSP",
-    "status": "historical",
-    "mapSelectable": true,
+    "status": "dissolved",
     "quality": "needs-review",
     "distinctOrganization": true,
     "rosterLinks": [
@@ -46148,11 +46610,31 @@
         "label": "FI / Fourth International · roster evidence",
         "url": "https://internationalviewpoint.org/-Fourth-International-",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Vereinigte_Sozialistische_Partei",
+        "label": "Organization history · de Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q883448",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
-      "Socialism"
-    ]
+      "Socialism",
+      "Trotskyism"
+    ],
+    "qid": "Q883448",
+    "wikipedia": [
+      "https://de.wikipedia.org/wiki/Vereinigte_Sozialistische_Partei"
+    ],
+    "founded": "1986-10",
+    "position": "far-left",
+    "dissolved": "2000-12",
+    "notes": "Founded at the Dortmund congress in October 1986. The record covers the party and its reorganization through December 2000.",
+    "mapSelectable": true
   },
   {
     "id": "gr-org-475",
@@ -46185,7 +46667,7 @@
     "country": "GR",
     "regions": [],
     "nativeName": "OKDE–TPT",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -46205,12 +46687,19 @@
         "checkedAt": "2026-12-21"
       },
       {
-        "label": "Fourth International directory · organization page",
+        "label": "Fourth International directory · organization page · Activity · Τετάρτη Διεθνής · issue 16, November 2026",
         "url": "https://tpt4.org/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://tpt4.org/2026/11/21/%ce%bf%ce%b9-%ce%b3%ce%b7%cf%81%ce%b1%ce%b9%ce%bf%ce%af-%ce%b9%cf%80%cf%80%cf%8c%cf%84%ce%b5%cf%82-%cf%84%ce%bf%cf%85-%ce%ba%ce%b5%cf%86%ce%b1%ce%bb%ce%b1%ce%af%ce%bf%cf%85-%cf%83%cf%80%cf%81%cf%8e/",
+        "label": "Publication archive · 2026",
         "checkedAt": "2026-12-21"
       }
     ],
-    "website": "https://tpt4.org/"
+    "website": "https://tpt4.org/",
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "gr-org-3128",
@@ -46340,7 +46829,7 @@
     "regions": [],
     "nativeName": "Combat Ouvrier",
     "organizationType": "Political organization / section",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -46355,15 +46844,49 @@
     ],
     "sources": [
       {
-        "label": "UCI / Internationalist Communist Union · roster evidence",
+        "label": "UCI / Internationalist Communist Union · roster evidence · UCI · national organization links",
         "url": "https://www.union-communiste.org/en",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://fr.wikipedia.org/wiki/Combat_ouvrier",
+        "label": "Organization history · fr Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q2984984",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://combat-ouvrier.com/co-n1382-5-decembre-2026/",
+        "label": "Publication archive · 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://combat-ouvrier.com/",
+        "label": "Activity · Combat ouvrier · issue 1382, 5 December 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "website": "https://combat-ouvrier.com/",
     "internationalAffiliations": [
       "UCI / Internationalist Communist Union"
-    ]
+    ],
+    "qid": "Q2984984",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Combat_ouvrier",
+      "https://zh.wikipedia.org/wiki/%E5%B7%A5%E4%BA%BA%E6%88%98%E6%96%97_(%E6%B3%95%E5%B1%9E%E5%AE%89%E7%9A%84%E5%88%97%E6%96%AF)"
+    ],
+    "founded": "1965-11-16",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "abbreviation": "CO",
+    "supplementOf": "mq-co",
+    "notes": "Founded as the Ligue antillaise des travailleurs communistes. Combat ouvrier has used its current name since 1971 and operates in Martinique and Guadeloupe.",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "gt-org-1592",
@@ -46703,7 +47226,7 @@
     "id": "ir-org-191",
     "country": "IR",
     "regions": [],
-    "nativeName": "Hezb-e Ranjbaran-e Iran",
+    "nativeName": "حزب رنجبران ایران",
     "organizationType": "Political party",
     "status": "uncertain",
     "mapSelectable": true,
@@ -46723,12 +47246,45 @@
         "label": "ICOR / International Coordination of Revolutionary Parties and Organizations · roster evidence",
         "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://fa.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%B1%D9%86%D8%AC%D8%A8%D8%B1%D8%A7%D9%86_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+        "label": "Organization history · fa Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5958387",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "http://www.ranjbaran.org/",
+        "label": "Website listed in the Persian article",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "ICOR / International Coordination of Revolutionary Parties and Organizations"
     ],
-    "englishName": "Proletarian Party of Iran"
+    "englishName": "Laborers' Party of Iran",
+    "qid": "Q5958387",
+    "wikipedia": [
+      "https://fa.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%B1%D9%86%D8%AC%D8%A8%D8%B1%D8%A7%D9%86_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+      "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%9C%97%E5%8A%B3%E5%8A%A8%E8%80%85%E5%85%9A",
+      "https://en.wikipedia.org/wiki/Laborers%27_Party_of_Iran",
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%B9%D9%85%D8%A7%D9%84_%D8%A5%D9%8A%D8%B1%D8%A7%D9%86"
+    ],
+    "founded": "1979",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Maoism"
+    ],
+    "aliases": [
+      "Hezb-e Ranjbaran-e Iran"
+    ],
+    "supplementOf": "ir-ranjbaran",
+    "website": "http://www.ranjbaran.org/"
   },
   {
     "id": "ir-org-874",
@@ -46736,7 +47292,7 @@
     "regions": [],
     "nativeName": "Iranian Revolutionary Marxist Tendency",
     "organizationType": "Political current / faction",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -46745,7 +47301,7 @@
         "organization": "ORG-0874",
         "reference": "AFF-01166",
         "international": "ISp / Internationalist Standpoint",
-        "role": "Directory listing",
+        "role": "Supporting group",
         "url": "https://www.internationaliststandpoint.org/contact-us/"
       },
       {
@@ -46758,7 +47314,7 @@
     ],
     "sources": [
       {
-        "label": "ISp / Internationalist Standpoint · roster evidence",
+        "label": "ISp / Internationalist Standpoint · roster evidence · Internationalist Standpoint · directory of supporters",
         "url": "https://www.internationaliststandpoint.org/contact-us/",
         "checkedAt": "2026-12-21"
       },
@@ -46766,14 +47322,19 @@
         "label": "Paris Internationalist Meetings · roster evidence",
         "url": "https://npa-revolutionnaires.org/conference-de-paris-2026/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://militaant.com/",
+        "label": "Organization publication · Activity · Militaant · 10 December 2026",
+        "checkedAt": "2026-12-21"
       }
-    ],
-    "internationalAffiliations": [
-      "ISp / Internationalist Standpoint"
     ],
     "ideologies": [
       "Marxism"
-    ]
+    ],
+    "website": "https://militaant.com/",
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "ir-org-334",
@@ -46981,7 +47542,7 @@
     "regions": [],
     "nativeName": "Internationalist Socialist League",
     "organizationType": "Organization / network",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -46996,8 +47557,13 @@
     ],
     "sources": [
       {
-        "label": "RCIT / Revolutionary Communist International Tendency · roster evidence",
+        "label": "RCIT / Revolutionary Communist International Tendency · roster evidence · RCIT · national organization links",
         "url": "https://www.thecommunists.net/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://the-isleague.com/",
+        "label": "Organization website · Activity · ISL · 21 December 2026",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -47005,14 +47571,18 @@
       "RCIT / Revolutionary Communist International Tendency"
     ],
     "ideologies": [
-      "Socialism"
-    ]
+      "Socialism",
+      "Trotskyism"
+    ],
+    "website": "https://the-isleague.com/",
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "il-org-735",
     "country": "IL",
     "regions": [],
-    "nativeName": "Socialist Struggle Movement",
+    "nativeName": "תנועת מאבק סוציאליסטי",
     "organizationType": "Organization / network",
     "status": "uncertain",
     "mapSelectable": true,
@@ -47056,11 +47626,44 @@
         "label": "ISA / International Socialist Alternative · roster evidence",
         "url": "https://internationalsocialist.net/links/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%A0%D7%95%D7%A2%D7%AA_%D7%9E%D7%90%D7%91%D7%A7_%D7%A1%D7%95%D7%A6%D7%99%D7%90%D7%9C%D7%99%D7%A1%D7%98%D7%99",
+        "label": "Organization history · he Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1711222",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://socialiststruggle.org/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
-      "Socialism"
-    ]
+      "Socialism",
+      "Trotskyism",
+      "Democratic socialism"
+    ],
+    "qid": "Q1711222",
+    "wikipedia": [
+      "https://he.wikipedia.org/wiki/%D7%AA%D7%A0%D7%95%D7%A2%D7%AA_%D7%9E%D7%90%D7%91%D7%A7_%D7%A1%D7%95%D7%A6%D7%99%D7%90%D7%9C%D7%99%D7%A1%D7%98%D7%99",
+      "https://en.wikipedia.org/wiki/Socialist_Struggle_Movement",
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D9%86%D8%B6%D8%A7%D9%84_%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D9%8A",
+      "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%83%B4%E3%82%A1%E3%82%AF",
+      "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E6%96%97%E4%BA%89%E8%BF%90%E5%8A%A8"
+    ],
+    "founded": "1999",
+    "position": "far-left",
+    "aliases": [
+      "Socialist Struggle Movement",
+      "حركة النضال الاشتراكي"
+    ],
+    "englishName": "Socialist Struggle Movement",
+    "website": "https://socialiststruggle.org/"
   },
   {
     "id": "it-org-2862",
@@ -47135,7 +47738,7 @@
     "regions": [],
     "nativeName": "Frazione Internazionalista Rivoluzionaria",
     "abbreviation": "FIR",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -47153,18 +47756,35 @@
         "label": "PR-CFI / Permanent Revolution – Current for the Fourth International · roster evidence",
         "url": "https://www.laizquierdadiario.com/Red-Internacional/en/index.html",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.lavocedellelotte.it/category/frazioneinternazionalistarivoluzionaria/",
+        "label": "FIR · party statements and international affiliation",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.lavocedellelotte.it/author/frazione-internazionalista-rivoluzionaria-fir/",
+        "label": "FIR · signed statements, June 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "PR-CFI / Permanent Revolution – Current for the Fourth International"
-    ]
+    ],
+    "website": "https://www.lavocedellelotte.it/category/frazioneinternazionalistarivoluzionaria/",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Revolutionary socialism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "it-org-956",
     "country": "IT",
     "regions": [],
     "nativeName": "L'Internazionale",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -47179,15 +47799,25 @@
     ],
     "sources": [
       {
-        "label": "UCI / Internationalist Communist Union · roster evidence",
+        "label": "UCI / Internationalist Communist Union · roster evidence · UCI · national organization links",
         "url": "https://www.union-communiste.org/en",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://linternazionale.it/",
+        "label": "Organization website · Activity · L’Internazionale · 18 December 2026",
         "checkedAt": "2026-12-21"
       }
     ],
-    "website": "http://www.linternazionale.it/",
+    "website": "https://linternazionale.it/",
     "internationalAffiliations": [
       "UCI / Internationalist Communist Union"
-    ]
+    ],
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "it-org-938",
@@ -47546,9 +48176,9 @@
     "id": "ke-org-1336",
     "country": "KE",
     "regions": [],
-    "nativeName": "Congrès révolutionnaire permanent",
+    "nativeName": "Permanent Revolutionary Congress",
     "organizationType": "Political organization",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -47566,8 +48196,19 @@
         "label": "Paris Internationalist Meetings · roster evidence",
         "url": "https://npa-revolutionnaires.org/conference-de-paris-2026/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://prca.world/",
+        "label": "Organization website · Activity · PRC congress · 11 October 2026",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "website": "https://prca.world/",
+    "aliases": [
+      "Congrès révolutionnaire permanent"
+    ],
+    "abbreviation": "PRC",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "lt-org-106",
@@ -47692,7 +48333,7 @@
     "regions": [],
     "nativeName": "Grupo de Acción Revolucionaria",
     "organizationType": "Political organization",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -47710,8 +48351,37 @@
         "label": "CRFI / Coordinating Committee for the Refoundation of the Fourth International · roster evidence",
         "url": "https://en.wikipedia.org/wiki/Coordinating_Committee_for_the_Refoundation_of_the_Fourth_International",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://es.wikipedia.org/wiki/Grupo_de_Acci%C3%B3n_Revolucionaria",
+        "label": "Organization history · es Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5886520",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://grupodeaccionrevolucionaria.org",
+        "label": "Organization website · Activity · GAR · 20 October 2026",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "qid": "Q5886520",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Grupo_de_Acci%C3%B3n_Revolucionaria",
+      "https://zh.wikipedia.org/wiki/%E9%9D%A9%E5%91%BD%E8%A1%8C%E5%8A%A8%E5%9B%A2%E4%BD%93"
+    ],
+    "founded": "2005",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Trotskyism"
+    ],
+    "abbreviation": "GAR",
+    "website": "https://grupodeaccionrevolucionaria.org",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "mx-org-939",
@@ -47811,8 +48481,13 @@
     ],
     "sources": [
       {
-        "label": "IWL-FI / International Workers League – Fourth International · roster evidence",
+        "label": "IWL-FI / International Workers League – Fourth International · roster evidence · IWL-FI · Mexico contacts",
         "url": "https://litci.org/en/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.facebook.com/people/Gso-Mexico/100012280639292/",
+        "label": "GSO · Mexican contact listed by IWL-FI",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -47821,7 +48496,8 @@
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "website": "https://www.facebook.com/people/Gso-Mexico/100012280639292/"
   },
   {
     "id": "mx-org-1126",
@@ -47830,7 +48506,7 @@
     "nativeName": "Núcleo Trotskista Internacionalista–Cuarta Internacional",
     "abbreviation": "NTI-CI",
     "organizationType": "Political organization / section",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -47867,7 +48543,7 @@
         "checkedAt": "2026-12-21"
       },
       {
-        "label": "NTI-CI / Núcleo Trotskista Internacionalista–Cuarta Internacional · roster evidence",
+        "label": "NTI-CI / Núcleo Trotskista Internacionalista–Cuarta Internacional · roster evidence · Activity · NTI-CI · 14 December 2026",
         "url": "https://ntici1938.wordpress.com/",
         "checkedAt": "2026-12-21"
       },
@@ -47880,12 +48556,19 @@
         "label": "Organization website or section page",
         "url": "https://ntici1938.wordpress.com/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://ntici1938.wordpress.com/2026/12/14/successful-9th-international-conference-of-the-lci-a-triumph-of-opportunism-and-a-step-forward-in-the-liquidation-of-marxism/",
+        "label": "Publication archive · 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "CE-IOR / Comité de Enlace por una Internacional Obrera Revolucionaria"
     ],
-    "website": "https://ntici1938.wordpress.com/"
+    "website": "https://ntici1938.wordpress.com/",
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "mx-org-521",
@@ -47932,7 +48615,7 @@
         "organization": "ORG-0896",
         "reference": "AFF-01190",
         "international": "RCIT / Revolutionary Communist International Tendency",
-        "role": "Listed organization",
+        "role": "Section · 8 July 2016",
         "url": "https://www.thecommunists.net/"
       }
     ],
@@ -47941,6 +48624,16 @@
         "label": "RCIT / Revolutionary Communist International Tendency · roster evidence",
         "url": "https://www.thecommunists.net/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.thecommunists.net/home/espa%C3%B1ol/fusion-als-rcit/",
+        "label": "RCIT · section declaration, 8 July 2016",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://agrupaciondeluchasocialistablog.wordpress.com/",
+        "label": "Website in the Mexican fusion declaration",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
@@ -47948,7 +48641,9 @@
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "abbreviation": "ALS",
+    "website": "https://agrupaciondeluchasocialistablog.wordpress.com/"
   },
   {
     "id": "md-org-2877",
@@ -48137,7 +48832,7 @@
         "organization": "ORG-0897",
         "reference": "AFF-01191",
         "international": "RCIT / Revolutionary Communist International Tendency",
-        "role": "Associate / affiliate",
+        "role": "Section · July 2020",
         "url": "https://www.thecommunists.net/"
       }
     ],
@@ -48146,6 +48841,21 @@
         "label": "RCIT / Revolutionary Communist International Tendency · roster evidence",
         "url": "https://www.thecommunists.net/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.thecommunists.net/rcit/rsv-nigeria-becomes-full-section-of-the-rcit/",
+        "label": "RCIT · section declaration, July 2020",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://revolutionarysocialistvanguard.wordpress.com/",
+        "label": "Website in the Nigerian section program",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.thecommunists.net/rcit/platform-of-rsv-nigerian-sympathizing-section-of-the-rcit/",
+        "label": "RSV · sympathizing section platform, October 2018",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
@@ -48153,7 +48863,9 @@
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "abbreviation": "RSV",
+    "website": "https://revolutionarysocialistvanguard.wordpress.com/"
   },
   {
     "id": "no-org-523",
@@ -48393,8 +49105,14 @@
         "label": "ISL / International Socialist League · roster evidence",
         "url": "https://lis-isl.org/en/onda-estamos/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.facebook.com/profile.php?id=61587170235398",
+        "label": "Panama contact listed by ISL",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/profile.php?id=61587170235398"
   },
   {
     "id": "pa-org-783",
@@ -48420,6 +49138,11 @@
         "label": "UIT-CI / International Workers' Unity – Fourth International · roster evidence",
         "url": "https://uit-ci.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://uit-ci.org/index.php/2021/12/27/panama-propuesta-socialista/",
+        "label": "UIT-CI · section directory and publications",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
@@ -48427,7 +49150,8 @@
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "website": "https://uit-ci.org/index.php/2021/12/27/panama-propuesta-socialista/"
   },
   {
     "id": "py-org-1026",
@@ -48457,7 +49181,7 @@
     ],
     "sources": [
       {
-        "label": "CIR / International Committee for Reconstruction · roster evidence",
+        "label": "CIR / International Committee for Reconstruction · roster evidence · CIR · founding statement and sections, December 2025",
         "url": "https://cir-internacional.org/en/about-us/",
         "checkedAt": "2026-12-21"
       },
@@ -48465,11 +49189,17 @@
         "label": "IWL-FI / International Workers League – Fourth International · roster evidence",
         "url": "https://litci.org/en/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.instagram.com/insurgenciapy/",
+        "label": "Section contact listed by CIR",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "CIR / International Committee for Reconstruction"
-    ]
+    ],
+    "website": "https://www.instagram.com/insurgenciapy/"
   },
   {
     "id": "py-org-1599",
@@ -48698,11 +49428,17 @@
         "label": "UIT-CI / International Workers' Unity – Fourth International · roster evidence",
         "url": "https://uit-ci.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://uit-ci.org/index.php/2021/07/12/peru-partido-de-los-trabajadores-unios/",
+        "label": "UIT-CI · section directory and publications",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "UIT-CI / International Workers' Unity – Fourth International"
-    ]
+    ],
+    "website": "https://uit-ci.org/index.php/2021/07/12/peru-partido-de-los-trabajadores-unios/"
   },
   {
     "id": "pe-org-1610",
@@ -48740,8 +49476,7 @@
     "regions": [],
     "nativeName": "Tierra y Libertad",
     "organizationType": "Political organization",
-    "status": "uncertain",
-    "mapSelectable": true,
+    "status": "dissolved",
     "quality": "needs-review",
     "distinctOrganization": true,
     "rosterLinks": [
@@ -48749,7 +49484,7 @@
         "organization": "ORG-1606",
         "reference": "AFF-01973",
         "international": "FSP / São Paulo Forum",
-        "role": "Member",
+        "role": "Former member",
         "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_Forum"
       }
     ],
@@ -48758,11 +49493,39 @@
         "label": "FSP / São Paulo Forum · roster evidence",
         "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_Forum",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://es.wikipedia.org/wiki/Tierra_y_Libertad_(Per%C3%BA)",
+        "label": "Organization history · es Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q6146742",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "http://tierraylibertad.pe/",
+        "label": "Historical website",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "internationalAffiliations": [
-      "FSP / São Paulo Forum"
-    ]
+    "qid": "Q6146742",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Tierra_y_Libertad_(Per%C3%BA)",
+      "https://pt.wikipedia.org/wiki/Terra_e_Liberdade_(Peru)",
+      "https://zh.wikipedia.org/wiki/%E5%9C%9F%E5%9C%B0%E5%92%8C%E8%87%AA%E7%94%B1_(%E7%A7%98%E9%B2%81)"
+    ],
+    "founded": "2009-04-25",
+    "position": "centre-left",
+    "ideologies": [
+      "Ecosocialism",
+      "Liberation theology"
+    ],
+    "dissolved": "2023",
+    "website": "http://tierraylibertad.pe/",
+    "notes": "Founded by Marco Arana. The Spanish article gives 2009 in its introduction and 2010 in its history. It reports a merger with Movimiento Sembrar. The São Paulo Forum listing is historical.",
+    "mapSelectable": true
   },
   {
     "id": "ph-org-940",
@@ -48920,8 +49683,7 @@
     "regions": [],
     "nativeName": "Organización Socialista Internacional",
     "organizationType": "Organization / network",
-    "status": "uncertain",
-    "mapSelectable": true,
+    "status": "dissolved",
     "quality": "needs-review",
     "distinctOrganization": true,
     "rosterLinks": [
@@ -48938,11 +49700,31 @@
         "label": "IST / International Socialist Tendency · roster evidence",
         "url": "https://www.internationalsocialists.org/organisations",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Socialista_Internacional",
+        "label": "Organization history · es Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q6052504",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
-      "Socialism"
-    ]
+      "Socialism",
+      "Revolutionary socialism"
+    ],
+    "qid": "Q6052504",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Socialista_Internacional"
+    ],
+    "founded": "1993",
+    "position": "far-left",
+    "abbreviation": "OSI",
+    "dissolved": "2014",
+    "mapSelectable": true
   },
   {
     "id": "cg-org-2958",
@@ -49088,7 +49870,7 @@
         "organization": "ORG-0899",
         "reference": "AFF-01193",
         "international": "RCIT / Revolutionary Communist International Tendency",
-        "role": "Associate / affiliate",
+        "role": "Roster listing · continuity unconfirmed",
         "url": "https://www.thecommunists.net/"
       }
     ],
@@ -49097,11 +49879,14 @@
         "label": "RCIT / Revolutionary Communist International Tendency · roster evidence",
         "url": "https://www.thecommunists.net/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.thecommunists.net/rcit/about-the-work-of-the-rcit-section-in-russia/",
+        "label": "RCIT · Russian section statement, 11 September 2024",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "internationalAffiliations": [
-      "RCIT / Revolutionary Communist International Tendency"
-    ]
+    "notes": "The 2024 declaration names Socialist Tendency and reports formal dissolution with continued political work. Identity with Communist Tendency remains unresolved."
   },
   {
     "id": "ru-org-2852",
@@ -49555,6 +50340,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q8034786?oldid=2516970645",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.workersinternational.org.za/",
+        "label": "WIVP · statements through September 2025",
+        "checkedAt": "2026-12-21"
       }
     ],
     "wikipedia": [
@@ -49567,7 +50357,8 @@
     ],
     "aliases": [
       "Workers International Vanguard League"
-    ]
+    ],
+    "website": "https://www.workersinternational.org.za/"
   },
   {
     "id": "za-org-530",
@@ -49708,9 +50499,9 @@
     "id": "kr-org-900",
     "country": "KR",
     "regions": [],
-    "nativeName": "Workers’ Revolutionary Party (Preparation Group)",
+    "nativeName": "노동자혁명당(준)",
     "organizationType": "Political party",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -49725,21 +50516,41 @@
     ],
     "sources": [
       {
-        "label": "RCIT / Revolutionary Communist International Tendency · roster evidence",
+        "label": "RCIT / Revolutionary Communist International Tendency · roster evidence · RCIT · national organization links",
         "url": "https://www.thecommunists.net/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://blog.wrpkorea.org/",
+        "label": "Organization website · Activity · 노동자혁명당(준) · 15 December 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://blog.wrpkorea.org/2026/12/hd.html",
+        "label": "Publication archive · 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "RCIT / Revolutionary Communist International Tendency"
-    ]
+    ],
+    "website": "https://blog.wrpkorea.org/",
+    "aliases": [
+      "Workers’ Revolutionary Party (Preparation Group)"
+    ],
+    "englishName": "Workers’ Revolutionary Party (Preparation Group)",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "es-org-3138",
     "country": "ES",
     "regions": [],
-    "nativeName": "Alternative Space",
-    "status": "uncertain",
+    "nativeName": "Espacio Alternativo",
+    "status": "historical",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -49757,8 +50568,23 @@
         "label": "EACL / European Anti-Capitalist Left · roster evidence",
         "url": "https://en.wikipedia.org/wiki/European_Anti-Capitalist_Left#Participants",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://es.wikipedia.org/wiki/Espacio_Alternativo",
+        "label": "Successor article · organizational history",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "aliases": [
+      "Alternative Space"
+    ],
+    "founded": "1995",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Anticapitalism"
+    ],
+    "notes": "Organized within Izquierda Unida from 1998. Reconstituted as Izquierda Anticapitalista in 2008."
   },
   {
     "id": "es-org-1346",
@@ -49906,7 +50732,7 @@
     "country": "ES",
     "regions": [],
     "nativeName": "Lucha Internacionalista",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -49924,11 +50750,49 @@
         "label": "UIT-CI / International Workers' Unity – Fourth International · roster evidence",
         "url": "https://uit-ci.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://es.wikipedia.org/wiki/Lucha_Internacionalista",
+        "label": "Organization history · es Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q3752776",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.luchainternacionalista.org/",
+        "label": "Organization website · Activity · Lucha Internacionalista · issue 213, December 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://uit-ci.org/index.php/category/secciones/",
+        "label": "UIT-CI · Spanish section",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "UIT-CI / International Workers' Unity – Fourth International"
-    ]
+    ],
+    "qid": "Q3752776",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Lucha_Internacionalista",
+      "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E4%B8%BB%E4%B9%89%E6%96%97%E4%BA%89",
+      "https://ca.wikipedia.org/wiki/Lluita_Internacionalista",
+      "https://eu.wikipedia.org/wiki/Borroka_Internazionalista_(alderdi_politikoa)"
+    ],
+    "founded": "1999",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "abbreviation": "LI",
+    "aliases": [
+      "Lluita Internacionalista"
+    ],
+    "website": "https://www.luchainternacionalista.org/",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "es-org-840",
@@ -49964,7 +50828,7 @@
     "country": "ES",
     "regions": [],
     "nativeName": "Partido Obrero Socialista Internacionalista",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -49994,14 +50858,47 @@
         "label": "FI-LV / Fourth International (La Vérité) · roster evidence",
         "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_(lambertiste)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://es.wikipedia.org/wiki/Partido_Obrero_Socialista_Internacionalista",
+        "label": "Organization history · es Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q3118726",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://posicuarta.org/cartasblog/",
+        "label": "Organization website · Activity · POSI · 21 December 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "FI-LV / Fourth International (La Vérité)"
     ],
     "ideologies": [
-      "Socialism"
-    ]
+      "Socialism",
+      "Trotskyism"
+    ],
+    "qid": "Q3118726",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Partido_Obrero_Socialista_Internacionalista",
+      "https://gl.wikipedia.org/wiki/Partido_Obrero_Socialista_Internacionalista",
+      "https://eu.wikipedia.org/wiki/Langile_Alderdi_Sozialista_Internazionalista",
+      "https://fr.wikipedia.org/wiki/Parti_ouvrier_socialiste_internationaliste",
+      "https://ca.wikipedia.org/wiki/Partit_Obrer_Socialista_Internacionalista",
+      "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E4%B8%BB%E4%B9%89%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%B7%A5%E4%BA%BA%E5%85%9A",
+      "https://en.wikipedia.org/wiki/Internationalist_Socialist_Workers%27_Party",
+      "https://pt.wikipedia.org/wiki/Partido_Oper%C3%A1rio_Socialista_Internacionalista"
+    ],
+    "founded": "1980",
+    "position": "far-left",
+    "abbreviation": "POSI",
+    "notes": "Registered in Spain in 1984.",
+    "website": "https://posicuarta.org/cartasblog/",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "es-org-169",
@@ -50075,8 +50972,8 @@
     "regions": [
       "ES-CT"
     ],
-    "nativeName": "Revolta Global–Esquerra Anticapitalista",
-    "status": "uncertain",
+    "nativeName": "Anticapitalistes",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -50094,15 +50991,48 @@
         "label": "FI / Fourth International · roster evidence",
         "url": "https://internationalviewpoint.org/-Fourth-International-",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://ca.wikipedia.org/wiki/Anticapitalistes",
+        "label": "Organization history · ca Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q9068499",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.anticapitalistes.cat/",
+        "label": "Organization website · Activity · Anticapitalistes · 27 November 2026",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "qid": "Q9068499",
+    "wikipedia": [
+      "https://ca.wikipedia.org/wiki/Anticapitalistes",
+      "https://zh.wikipedia.org/wiki/%E5%8F%8D%E8%B5%84%E6%9C%AC%E4%B8%BB%E4%B9%89%E8%80%85_(%E5%8A%A0%E6%B3%B0%E7%BD%97%E5%B0%BC%E4%BA%9A)"
+    ],
+    "founded": "2004",
+    "position": "far-left",
+    "ideologies": [
+      "Anticapitalism",
+      "Trotskyism"
+    ],
+    "aliases": [
+      "Revolta Global–Esquerra Anticapitalista",
+      "Revolta Global"
+    ],
+    "notes": "Catalan organization founded as Revolta Global. It adopted the name Anticapitalistes in 2018.",
+    "website": "https://www.anticapitalistes.cat/",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "es-org-957",
     "country": "ES",
     "regions": [],
     "nativeName": "Voz Obrera",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -50117,15 +51047,30 @@
     ],
     "sources": [
       {
-        "label": "UCI / Internationalist Communist Union · roster evidence",
+        "label": "UCI / Internationalist Communist Union · roster evidence · UCI · national organization links",
         "url": "https://www.union-communiste.org/en",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://vozobrera.org/periodico/mensual-octubre-2026/",
+        "label": "Publication archive · 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "http://vozobrera.org/",
+        "label": "Activity · Voz Obrera · October issue 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "website": "http://vozobrera.org/",
     "internationalAffiliations": [
       "UCI / Internationalist Communist Union"
-    ]
+    ],
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "es-org-3139",
@@ -50523,8 +51468,8 @@
     "id": "tr-org-1019",
     "country": "TR",
     "regions": [],
-    "nativeName": "EKİB",
-    "status": "uncertain",
+    "nativeName": "Enternasyonal Komünist İşçi Birliği",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -50539,21 +51484,41 @@
     ],
     "sources": [
       {
-        "label": "CoReP / Permanent Revolution Collective · roster evidence",
+        "label": "CoReP / Permanent Revolution Collective · roster evidence · CoReP · national organization links",
         "url": "https://www.revolucionpermanente.com/english/2022/10/31/presentation-of-the-permanent-revolution-collective-at-the-ito-conference/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.patronsuzdunya.com/",
+        "label": "Organization publication · Activity · Patronsuz Dünya · 15 November 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.patronsuzdunya.com/patronsuz-dunya-nedir/",
+        "label": "Patronsuz Dünya · political program",
         "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "CoReP / Permanent Revolution Collective"
-    ]
+    ],
+    "website": "https://www.patronsuzdunya.com/",
+    "aliases": [
+      "EKİB"
+    ],
+    "abbreviation": "EKİB",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "tr-org-787",
     "country": "TR",
     "regions": [],
     "nativeName": "İşçi Demokrasisi Partisi",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -50573,15 +51538,26 @@
         "checkedAt": "2026-12-21"
       },
       {
-        "label": "Organization website or section page",
+        "label": "Organization website or section page · Activity · Gazete Nisan · issue 96, June 2026",
         "url": "https://idp.net.tr/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://uit-ci.org/index.php/2021/06/09/turquia-partido-de-la-democracia-obrera/",
+        "label": "UIT-CI · section directory and publications",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://idp.net.tr/wp-content/uploads/2026/06/nisan-96.pdf",
+        "label": "Publication archive · 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "UIT-CI / International Workers' Unity – Fourth International"
     ],
-    "website": "https://idp.net.tr/"
+    "website": "https://idp.net.tr/",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "tr-org-613",
@@ -50650,7 +51626,7 @@
     "country": "TR",
     "regions": [],
     "nativeName": "Sınıf Mücadelesi",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -50665,22 +51641,32 @@
     ],
     "sources": [
       {
-        "label": "UCI / Internationalist Communist Union · roster evidence",
+        "label": "UCI / Internationalist Communist Union · roster evidence · UCI · national organization links",
         "url": "https://www.union-communiste.org/en",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "http://www.sinifmucadelesi.net/",
+        "label": "Activity · Sınıf Mücadelesi · issue 332, December 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "website": "http://www.sinifmucadelesi.net/",
     "internationalAffiliations": [
       "UCI / Internationalist Communist Union"
-    ]
+    ],
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "tr-org-915",
     "country": "TR",
     "regions": [],
-    "nativeName": "Sosyalist Eşitlik Grubu",
-    "status": "uncertain",
+    "nativeName": "Sosyalist Eşitlik Partisi",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -50689,7 +51675,7 @@
         "organization": "ORG-0915",
         "reference": "AFF-01209",
         "international": "ICFI / International Committee of the Fourth International",
-        "role": "Listed organization",
+        "role": "Section",
         "url": "https://www.wsws.org/"
       }
     ],
@@ -50698,6 +51684,26 @@
         "label": "ICFI / International Committee of the Fourth International · roster evidence",
         "url": "https://www.wsws.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.sosyalistesitlik.org/",
+        "label": "Predecessor group · Sosyalist Eşitlik archive",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://sosyalistesitlikpartisi.org/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wsws.org/tr/special/pages/icfi/socialist-equality-group.html",
+        "label": "ICFI · Turkish section founding statement",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wsws.org/tr/articles/2026/04/29/zlqh-a29.html",
+        "label": "Turkish section · May Day statement, 29 April 2026 and founding date",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
@@ -50705,13 +51711,22 @@
     ],
     "ideologies": [
       "Trotskyism"
-    ]
+    ],
+    "website": "https://sosyalistesitlikpartisi.org/",
+    "aliases": [
+      "Sosyalist Eşitlik Grubu"
+    ],
+    "abbreviation": "SEP",
+    "englishName": "Socialist Equality Party",
+    "founded": "2025-06",
+    "notes": "The former Sosyalist Eşitlik Grubu established the Turkish ICFI section in June 2025. It is separate from Sosyalist Emekçiler Partisi.",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "ua-org-901",
     "country": "UA",
     "regions": [],
-    "nativeName": "Spalakh",
+    "nativeName": "Спалах",
     "status": "uncertain",
     "mapSelectable": true,
     "quality": "needs-review",
@@ -50721,7 +51736,7 @@
         "organization": "ORG-0901",
         "reference": "AFF-01195",
         "international": "RCIT / Revolutionary Communist International Tendency",
-        "role": "Associate / affiliate",
+        "role": "Section · 4 April 2024",
         "url": "https://www.thecommunists.net/"
       }
     ],
@@ -50730,11 +51745,25 @@
         "label": "RCIT / Revolutionary Communist International Tendency · roster evidence",
         "url": "https://www.thecommunists.net/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.thecommunists.net/rcit/fusion-declaration-between-spalakh-ukraine-and-rcit/",
+        "label": "RCIT · section declaration, 4 April 2024",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://t.me/spalakh_ch",
+        "label": "Channel listed in the Ukrainian fusion declaration",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "RCIT / Revolutionary Communist International Tendency"
-    ]
+    ],
+    "aliases": [
+      "Spalakh"
+    ],
+    "website": "https://t.me/spalakh_ch"
   },
   {
     "id": "ua-org-2863",
@@ -51024,7 +52053,7 @@
     "regions": [],
     "nativeName": "Socialist Equality Party",
     "abbreviation": "SEP",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -51044,7 +52073,7 @@
         "checkedAt": "2026-12-21"
       },
       {
-        "label": "Organization website or section page",
+        "label": "Organization website or section page · Activity · SEP Britain · 21 December 2026",
         "url": "https://www.wsws.org/en/special/pages/sep/uk/home.html",
         "checkedAt": "2026-12-21"
       }
@@ -51055,7 +52084,9 @@
     "website": "https://www.wsws.org/en/special/pages/sep/uk/home.html",
     "ideologies": [
       "Trotskyism"
-    ]
+    ],
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "gb-org-1124",
@@ -51080,11 +52111,17 @@
         "label": "LCFI / Liaison Committee for the Fourth International · roster evidence",
         "url": "https://www.consistent-democrats.org/letter-from-lcfi-to-iclfi-new-spartacists/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://socialistfight.com/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "website": "https://socialistfight.com/"
   },
   {
     "id": "gb-org-543",
@@ -51178,8 +52215,7 @@
     "country": "GB",
     "regions": [],
     "nativeName": "Transform",
-    "status": "uncertain",
-    "mapSelectable": true,
+    "status": "dissolved",
     "quality": "needs-review",
     "distinctOrganization": true,
     "rosterLinks": [
@@ -51196,15 +52232,43 @@
         "label": "PEL / Party of the European Left · roster evidence",
         "url": "https://www.european-left.org/about-us/statutes/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Transform_(political_party)",
+        "label": "Organization history · en Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q124134879",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://transformpolitics.uk/",
+        "label": "Historical website",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "qid": "Q124134879",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Transform_(political_party)"
+    ],
+    "founded": "2023-11-25",
+    "position": "left",
+    "ideologies": [
+      "Socialism"
+    ],
+    "dissolved": "2025-12",
+    "website": "https://transformpolitics.uk/",
+    "notes": "The party voted in December 2025 to dissolve and merge into Your Party.",
+    "mapSelectable": true
   },
   {
     "id": "gb-org-959",
     "country": "GB",
     "regions": [],
     "nativeName": "Workers' Fight",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -51226,7 +52290,7 @@
     ],
     "sources": [
       {
-        "label": "UCI / Internationalist Communist Union · roster evidence",
+        "label": "UCI / Internationalist Communist Union · roster evidence · UCI · national organization links",
         "url": "https://www.union-communiste.org/en",
         "checkedAt": "2026-12-21"
       },
@@ -51234,19 +52298,28 @@
         "label": "Organization website or section page",
         "url": "https://www.w-fight.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.union-communiste.org/en/workers-fight-monthly",
+        "label": "UCI · Workers’ Fight issue 178, 15 November 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "UCI / Internationalist Communist Union"
     ],
-    "website": "https://www.w-fight.org/"
+    "website": "https://www.w-fight.org/",
+    "ideologies": [
+      "Trotskyism"
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "gb-org-1397",
     "country": "GB",
     "regions": [],
     "nativeName": "Workers' International Network",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -51264,8 +52337,15 @@
         "label": "WIN / Workers' International Network · roster evidence",
         "url": "https://aplutsoc.org/wp-content/uploads/2021/05/what-is-win_rsilverman_may-2021.pdf",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://workersinternationalnetwork.net/",
+        "label": "Organization website · Activity · WIN manifesto · 13 December 2026",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "website": "https://workersinternationalnetwork.net/",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "us-org-1051",
@@ -51274,7 +52354,7 @@
     "nativeName": "Communist Workers Group",
     "abbreviation": "CWG-USA",
     "organizationType": "Organization / network",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -51297,7 +52377,7 @@
         "checkedAt": "2026-12-21"
       },
       {
-        "label": "Organization website or section page",
+        "label": "Organization website or section page · Activity · CWG · 29 November 2026",
         "url": "https://www.cwgusa.org/",
         "checkedAt": "2026-12-21"
       }
@@ -51305,7 +52385,8 @@
     "internationalAffiliations": [
       "ILTT / International Leninist Trotskyist Tendency"
     ],
-    "website": "https://www.cwgusa.org/"
+    "website": "https://www.cwgusa.org/",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "us-org-1027",
@@ -51328,14 +52409,20 @@
     ],
     "sources": [
       {
-        "label": "CIR / International Committee for Reconstruction · roster evidence",
+        "label": "CIR / International Committee for Reconstruction · roster evidence · CIR · founding statement and sections, December 2025",
         "url": "https://cir-internacional.org/en/about-us/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.instagram.com/corrienteobrera_mpr/",
+        "label": "Section contact listed by CIR",
         "checkedAt": "2026-12-21"
       }
     ],
     "internationalAffiliations": [
       "CIR / International Committee for Reconstruction"
-    ]
+    ],
+    "website": "https://www.instagram.com/corrienteobrera_mpr/"
   },
   {
     "id": "us-org-1962",
@@ -51375,7 +52462,7 @@
     "regions": [],
     "nativeName": "International Marxist-Humanist Organization",
     "organizationType": "Organization / network",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -51395,7 +52482,7 @@
         "checkedAt": "2026-12-21"
       },
       {
-        "label": "Organization website or section page",
+        "label": "Organization website or section page · Activity · IMHO Journal · 18 December 2026",
         "url": "https://imhojournal.org/",
         "checkedAt": "2026-12-21"
       }
@@ -51403,7 +52490,8 @@
     "website": "https://imhojournal.org/",
     "ideologies": [
       "Marxist humanism"
-    ]
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "us-org-1010",
@@ -51412,7 +52500,7 @@
     "nativeName": "Internationalist Group",
     "abbreviation": "IG",
     "organizationType": "Organization / network",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -51432,7 +52520,7 @@
         "checkedAt": "2026-12-21"
       },
       {
-        "label": "Organization website or section page",
+        "label": "Organization website or section page · Activity · Internationalist Group · 10 December 2026",
         "url": "https://www.internationalist.org/",
         "checkedAt": "2026-12-21"
       }
@@ -51443,7 +52531,9 @@
     "website": "https://www.internationalist.org/",
     "ideologies": [
       "Trotskyism"
-    ]
+    ],
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "us-org-1134",
@@ -51538,7 +52628,7 @@
     "regions": [],
     "nativeName": "Marxist Unity Group",
     "organizationType": "Organization / network",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -51558,15 +52648,21 @@
         "checkedAt": "2026-12-21"
       },
       {
-        "label": "Organization website or section page",
+        "label": "Organization website or section page · Activity · Tasks and Perspectives 2026",
         "url": "https://www.marxistunity.com/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.marxistunity.com/2026-tasks-perspectives/",
+        "label": "Publication archive · 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "website": "https://www.marxistunity.com/",
     "ideologies": [
       "Marxism"
-    ]
+    ],
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "us-org-1120",
@@ -51617,7 +52713,7 @@
     "regions": [],
     "nativeName": "Socialist Organizer",
     "organizationType": "Political organization / section",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -51635,19 +52731,28 @@
         "label": "OCRFI / Organising Committee for the Reconstitution of the Fourth International · roster evidence",
         "url": "https://buildingtheinternational.wordpress.com/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://socialistorganizer.org/",
+        "label": "Organization website · Activity · Socialist Organizer · October 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
-      "Socialism"
-    ]
+      "Socialism",
+      "Trotskyism"
+    ],
+    "website": "https://socialistorganizer.org/",
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "us-org-1352",
     "country": "US",
     "regions": [],
-    "nativeName": "Speak Out Now!",
+    "nativeName": "Speak Out Socialists",
     "organizationType": "Organization / network",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -51677,8 +52782,19 @@
         "label": "Paris Internationalist Meetings · roster evidence",
         "url": "https://npa-revolutionnaires.org/conference-de-paris-2026/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://speakoutsocialists.org/",
+        "label": "Organization website · Activity · Speak Out Socialists · 14 December 2026",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "website": "https://speakoutsocialists.org/",
+    "aliases": [
+      "Speak Out Now!"
+    ],
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "us-org-2865",
@@ -51741,7 +52857,7 @@
     "id": "uy-org-1071",
     "country": "UY",
     "regions": [],
-    "nativeName": "Partido Obrero Revolucionario (Posadist)",
+    "nativeName": "Partido Obrero Revolucionario",
     "organizationType": "Political party",
     "status": "uncertain",
     "mapSelectable": true,
@@ -51761,8 +52877,43 @@
         "label": "FI-P / Fourth International–Posadist · roster evidence",
         "url": "https://en.wikipedia.org/wiki/Fourth_International%E2%80%93Posadist",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://es.wikipedia.org/wiki/Partido_Obrero_Revolucionario_(Uruguay)",
+        "label": "Organization history · es Wikipedia",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q2944446",
+        "label": "Wikidata · identity and language editions",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://por.uy/",
+        "label": "Website listed by Wikidata",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "qid": "Q2944446",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Partido_Obrero_Revolucionario_(Uruguay)",
+      "https://fr.wikipedia.org/wiki/Parti_ouvrier_r%C3%A9volutionnaire_(Uruguay)",
+      "https://ca.wikipedia.org/wiki/Partit_Obrer_Revolucionari_(Uruguai)",
+      "https://en.wikipedia.org/wiki/Revolutionary_Workers%27_Party_(Uruguay)",
+      "https://zh.wikipedia.org/wiki/%E9%9D%A9%E5%91%BD%E5%B7%A5%E4%BA%BA%E5%85%9A_(%E4%B9%8C%E6%8B%89%E5%9C%AD)"
+    ],
+    "founded": "1944",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Posadism"
+    ],
+    "abbreviation": "POR",
+    "aliases": [
+      "Partido Obrero Revolucionario (Posadist)"
+    ],
+    "website": "https://por.uy/",
+    "notes": "Posadist organization in Uruguay. Joined the Frente Amplio in 1971."
   },
   {
     "id": "ve-org-1256",
@@ -51771,7 +52922,7 @@
     "nativeName": "Corriente Socialista Revolucionaria El Topo Obrero",
     "abbreviation": "CSR",
     "organizationType": "Political current / faction",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -51786,14 +52937,28 @@
     ],
     "sources": [
       {
-        "label": "CE-IOR / Comité de Enlace por una Internacional Obrera Revolucionaria · roster evidence",
+        "label": "CE-IOR / Comité de Enlace por una Internacional Obrera Revolucionaria · roster evidence · CE-IOR · national organization links",
         "url": "https://comitedeenlaceinternacional-ior.com/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://eltopoobrerovzla.blogspot.com/",
+        "label": "Organization website · Activity · El Topo Obrero · 7 December 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://eltopoobrerovzla.blogspot.com/2026/12/los-237544-millones-en-deuda-y-la-farsa.html",
+        "label": "Publication archive · 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
-      "Socialism"
-    ]
+      "Socialism",
+      "Trotskyism"
+    ],
+    "website": "https://eltopoobrerovzla.blogspot.com/",
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "ve-org-703",
@@ -51891,12 +53056,13 @@
     "nativeName": "Union Africaine des Travailleurs Communistes Internationalistes",
     "abbreviation": "UATCI",
     "organizationType": "Organization / network",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
     "ideologies": [
-      "Communism"
+      "Communism",
+      "Trotskyism"
     ],
     "rosterLinks": [
       {
@@ -51909,15 +53075,22 @@
     ],
     "sources": [
       {
-        "label": "UCI / Internationalist Communist Union · roster evidence",
+        "label": "UCI / Internationalist Communist Union · roster evidence · UCI · national organization links",
         "url": "https://www.union-communiste.org/en",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "http://www.uatci.org/",
+        "label": "Activity · Le Pouvoir aux travailleurs · issue 532, November 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "website": "http://www.uatci.org/",
     "internationalAffiliations": [
       "UCI / Internationalist Communist Union"
-    ]
+    ],
+    "position": "far-left",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "ye-org-903",
@@ -52199,6 +53372,11 @@
         "label": "Organization website or section page",
         "url": "https://www.bolshevik.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.bolshevik.org/whats_new.html",
+        "label": "IBT international bulletin · 7 December 2026, national attribution unresolved",
+        "checkedAt": "2026-12-21"
       }
     ],
     "website": "https://www.bolshevik.org/"
@@ -52297,7 +53475,7 @@
     "regions": [],
     "nativeName": "International Communist Workers Party",
     "organizationType": "Political organization",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -52320,7 +53498,7 @@
         "checkedAt": "2026-12-21"
       },
       {
-        "label": "Organization website or section page",
+        "label": "Organization website or section page · Activity · Red Flag · vol. 17, issue 17, December 2026",
         "url": "https://icwpredflag.org/",
         "checkedAt": "2026-12-21"
       }
@@ -52328,7 +53506,8 @@
     "internationalAffiliations": [
       "ICWP / International Communist Workers Party"
     ],
-    "website": "https://icwpredflag.org/"
+    "website": "https://icwpredflag.org/",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "ar-org-1069",

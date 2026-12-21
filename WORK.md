@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-21 Native-language roster research
+
+Updated 88 of the original 304 additions. The Persian and French records for ORG-0191 and ORG-0953 now resolve to the existing Iranian and Martinique IDs. Guadeloupe and Martinique retain separate geographic records for Combat ouvrier. Added multilingual Wikipedia links and Wikidata identifiers, national publication dates, contact details, and 34 locally stored artwork updates across the import. The artwork index keeps attribution, rights evidence, hashes and prior versions.
+
+Recorded the ANC and RC merger in France, both sides of the Brazilian MPR and MRS merger, the PPL incorporation ruling and Turkey’s transition from group to ICFI section. Distinguished Internationalist Standpoint supporters from members and checked the Chilean CERCI organizing committee. The German RSO uses its German site and artwork. Historical organizations remain selectable. No geography or server changes.
+
+The [coverage notes](COVERAGE.md#communist-organization-rosters) and [profile inventory](docs/organization-profile-gaps.md) track remaining questions about identity, activity, dates and artwork. Regression checks cover aliases, namesakes, mergers, historical selection, supporter roles and section membership.
+
 ## 2026-12-21 Communist organizations and affiliation evidence
 
 Added 304 profiles and 836 supplements to the offline catalog. Supplements preserve the primary ID, geographic scope, activity and local edits. Roster corrections supersede specific outdated labels, including the former FT-CI name. Search covers international names and recorded roles. The profile separates current labels from participant, signatory, observer, former and other roster evidence.

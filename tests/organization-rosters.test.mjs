@@ -9,6 +9,25 @@ const { lookup } = catalog;
 const rosters = rows.filter(p => p.rosterLinks);
 const logos = JSON.parse(readFileSync('data/logo-index.json', 'utf8'));
 
+test('native sources resolve roster aliases, mergers and section status', () => {
+  assert.equal(lookup('ir-org-191').id, 'ir-ranjbaran');
+  assert.equal(lookup('mq-org-953').id, 'mq-co');
+  assert.equal(logos['gp-co'].sha256, logos['mq-co'].sha256);
+  assert.ok(searchParty(lookup('es-org-533'), 'Revolta Global'));
+  assert.equal(lookup('tr-org-915').nativeName, 'Sosyalist Eşitlik Partisi');
+  assert.notEqual(lookup('tr-org-915').id, lookup('tr-sep').id);
+  assert.equal(lookup('br-org-2923').dissolved, '2019-05-28');
+  for (const id of ['br-org-1024', 'br-org-1030', 'fr-org-347', 'fr-org-355']) {
+    const party = lookup(id);
+    assert.equal(party.status, 'dissolved');
+    assert.ok(partyIsAvailable(party, { country: party.country }));
+    assert.ok(!party.internationalAffiliations?.length);
+  }
+  assert.ok(lookup('cl-org-1036').internationalAffiliations.some(v => v.startsWith('CERCI / ')));
+  assert.ok(!lookup('ir-org-874').internationalAffiliations?.length);
+  assert.ok(lookup('ir-org-874').rosterLinks.some(r => r.role === 'Supporting group'));
+});
+
 test('roster links retain source IDs, qualifications and local artwork', () => {
   for (const row of rosters) {
     const party = lookup(row.id);
