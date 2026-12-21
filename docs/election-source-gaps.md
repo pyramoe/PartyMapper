@@ -1,12 +1,12 @@
 # Election results without a source
 
-Counted on 21 December 2026 across the five party files, 700 of 4,022 result rows have no `source` link. A row is listed even if the party record itself has sources. After duplicate profiles merge, the editor shows 3,980 rows, of which 698 have no source.
+Counted on 21 December 2026 across the five party files, 693 of 4,022 result rows have no `source` link. A row is listed even if the party record itself has sources. After duplicate profiles merge, the editor shows 3,980 rows, of which 691 have no source.
 
-## Conflicts with an official source
+## Corrections from official sources
 
-These rows keep their existing figures and stay unsourced until the difference is resolved. Namibian shares are calculated from the gazetted votes and the total of 1,092,685 valid votes.
+These rows disagreed with an official source and were corrected on 21 December 2026. Namibian shares are calculated from the gazetted votes and the total of 1,092,685 valid votes.
 
-| Party ID | Election date | Catalog | Official source |
+| Party ID | Election date | Before | Now |
 | --- | --- | --- | --- |
 | `na-swapo` | 2024-11-27 | 53.38%, 53 seats | [53.38%, 51 seats](https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf) |
 | `na-lpm` | 2024-11-27 | 5.12%, 5 seats | [5.21%, 5 seats](https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf) |
@@ -17,8 +17,6 @@ These rows keep their existing figures and stay unsourced until the difference i
 | `bt-dpt` | 2023-11-30 | 14.92%, 0 seats | [14.91%, 0 seats](https://www.ecb.bt/wp-content/uploads/2023/12/NAPRPressEng-01122023.pdf) |
 
 ## Rows still missing a source
-
-This list includes the conflicts above.
 
 | Country | Date | Election | Rows | Party IDs |
 | --- | --- | --- | ---: | --- |
@@ -35,7 +33,6 @@ This list includes the conflicts above.
 | BJ | 2026-01-11 | 2026 Beninese parliamentary election | 3 | `bj-upr`, `bj-br`, `bj-ld` |
 | BL | 2022-03-20 | 2022 Saint Barthélemy territorial election | 1 | `bl-sbae` |
 | BL | 2022-03-27 | 2022 Saint Barthélemy territorial election | 2 | `bl-unis`, `bl-sbda` |
-| BT | 2023-11-30 | 2023–24 Bhutanese National Assembly election (Primary) | 1 | `bt-dpt` |
 | BT | 2024-01-09 | 2023–24 Bhutanese National Assembly election | 2 | `bt-pdp`, `bt-btp` |
 | BW | 2024-10-30 | 2024 Botswana general election | 6 | `bw-bcp`, `bw-bdp`, `bw-udc`, `bw-bpf`, `bw-bmd`, `bw-brp` |
 | CD | 2023-12-20 | 2023 Democratic Republic of the Congo general election | 44 | `cd-udps`, `cd-afdc`, `cd-unc`, `cd-ab`, `cd-mlc`, `cd-ensemble`, `cd-palu`, `cd-nouvel-elan`, `cd-lgd`, `cd-aaap`, `cd-atdc`, `cd-ab50`, `cd-aac-alt`, `cd-aacpg`, `cd-a24`, `cd-anb`, `cd-aac`, `cd-code`, `cd-aacrd`, `cd-acpa`, `cd-aada`, `cd-aun`, `cd-2atdc`, `cd-av`, `cd-a3a`, `cd-aaec`, `cd-an`, `cd-amsc`, `cd-atua`, `cd-avancons`, `cd-avca`, `cd-a2r`, `cd-fpau`, `cd-acc`, `cd-a25`, `cd-avk`, `cd-dypro`, `cd-apamlc`, `cd-udps-k`, `cd-arr`, `cd-afcf`, `cd-aedca`, `cd-aadca`, `cd-aaad` |
@@ -101,13 +98,11 @@ This list includes the conflicts above.
 | MM | 2026-01-25 | 2025–26 Myanmar general election | 1 | `mm-usdp` |
 | MN | 2020-06-24 | 2020 Mongolian legislative election | 4 | `mn-mpp`, `mn-dp`, `mn-hun`, `mn-mprp` |
 | MN | 2024-06-28 | 2024 Mongolian parliamentary election | 20 | `mn-mpp`, `mn-dp`, `mn-hun`, `mn-nc`, `mn-iznn`, `mn-trp`, `mn-cmp`, `mn-rep`, `mn-cup`, `mn-ppp`, `mn-gdcup`, `mn-motherland`, `mn-liberte`, `mn-pmgp`, `mn-fmpp`, `mn-mldp`, `mn-upp`, `mn-msdp`, `mn-mcp`, `mn-fip` |
-| MO | 2021-09-12 | 2021 Macanese legislative election | 1 | `mo-synergy` |
 | MQ | 2021-06-27 | 2021 Martinique territorial election | 3 | `mq-ppm`, `mq-mim`, `mq-lme` |
 | MR | 2023-05-13 | 2023 Mauritanian parliamentary election | 22 | `mr-insaf`, `mr-tewassoul`, `mr-udp`, `mr-and`, `mr-islah`, `mr-karama`, `mr-nida`, `mr-rag`, `mr-ajdmr`, `mr-frud`, `mr-hatem`, `mr-hiwar`, `mr-vadila`, `mr-sawab`, `mr-rdp`, `mr-mcc`, `mr-pmf`, `mr-ufp`, `mr-rfd`, `mr-prdr`, `mr-state-justice`, `mr-pud` |
 | MS | 2024-10-24 | 2024 Montserratian general election | 4 | `ms-ua`, `ms-pdm`, `ms-mcap`, `ms-plm` |
 | MW | 2025-09-16 | 2025 Malawian general election | 9 | `mw-dpp`, `mw-udf`, `mw-utm`, `mw-mcp`, `mw-pp`, `mw-pdp`, `mw-fp`, `mw-ndp`, `mw-aford` |
 | MZ | 2024-10-09 | 2024 Mozambican general election | 4 | `mz-renamo`, `mz-mdm`, `mz-podemos`, `mz-frelimo` |
-| NA | 2024-11-27 | 2024 Namibian general election | 5 | `na-swapo`, `na-lpm`, `na-bcp`, `na-swanu`, `na-ndp` |
 | NC | 2022-01-23 | Parliamentary election | 3 | `nc-ubp`, `nc-ctp`, `nc-tdp` |
 | NE | 2020-12-27 | 2020–21 Nigerien general election | 13 | `ne-mpr`, `ne-moden`, `ne-pnds`, `ne-andp`, `ne-mpn`, `ne-mnsd`, `ne-cpr`, `ne-rdr`, `ne-rdp`, `ne-pjp`, `ne-cds`, `ne-rsd`, `ne-udr` |
 | NG | 2023-02-25 | 2023 Nigerian House of Representatives election | 8 | `ng-apc`, `ng-pdp`, `ng-lp`, `ng-nnpp`, `ng-apga`, `ng-sdp`, `ng-adc`, `ng-ypp` |

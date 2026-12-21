@@ -2,9 +2,9 @@
 
 ## Election result sources on 21 December 2026
 
-A recount of the five party files found 4,022 election rows, of which 751 had no result-level source URL. The first batch adds links to 51 rows and leaves 700. After duplicate profiles merge, the editor shows 3,980 rows and 698 without a source. The [gap list](docs/election-source-gaps.md) names every remaining row.
+A recount of the five party files found 4,022 election rows, of which 751 had no result-level source URL. The first batch adds links to 58 rows and leaves 693. After duplicate profiles merge, the editor shows 3,980 rows and 691 without a source. The [gap list](docs/election-source-gaps.md) names every remaining row.
 
-The batch covers Namibia 2024, Sri Lanka 2024, Macau 2021 and 2025, the 2023 Bhutanese primary round, Angola 2022 and Grenada 2018. A row received a link only where its share and seats match the source. Five elections use the election authority or official gazette. Angola uses a press report of the electoral commission's final results, and Grenada uses the observer mission's results table. Seven rows disagree with an official source and are unchanged.
+The batch covers Namibia 2024, Sri Lanka 2024, Macau 2021 and 2025, the 2023 Bhutanese primary round, Angola 2022 and Grenada 2018. A row received a link only where its share and seats match the source. Five elections use the election authority or official gazette. Angola uses a press report of the electoral commission's final results, and Grenada uses the observer mission's results table. Seven rows disagreed with an official source and now carry its figures.
 
 ## Communist organization rosters
 

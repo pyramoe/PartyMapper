@@ -2,7 +2,7 @@
 
 ## 2026-12-21 Election result sources, batch 1
 
-Added result-level sources to 51 election rows without changing any figure. Shares were checked against published percentages or calculated from the published votes. The [gap list](docs/election-source-gaps.md) records 700 remaining rows and seven conflicts with official figures in Namibia, Macau and Bhutan.
+Added result-level sources to 58 election rows and corrected seven of them in Namibia, Macau and Bhutan to the official figures. The Namibian chamber seats for SWAPO and NDP repeated the same errors and were corrected too. Shares were checked against published percentages or calculated from the published votes. The [gap list](docs/election-source-gaps.md) records the corrections and 693 remaining rows.
 
 Several sources confirm only part of a row and were not linked. The Bhutanese general election release and the Senegalese Constitutional Council summary give seats without every vote share. Trinidad and Tobago's 2020 preliminary report gives votes without seats. The Rwandan results PDF needs a visual check because its extracted table does not pair parties with figures reliably.
 
