@@ -8259,14 +8259,7 @@
       "Reformism"
     ],
     "internationalAffiliations": [],
-    "governmentRole": "main-opposition",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "House of Assembly of the British Virgin Islands",
-        "seats": 3,
-        "checkedAt": "2026-12-03"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "results": [
       {
         "election": "2023 British Virgin Islands general election",
@@ -8282,14 +8275,35 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Progressive_Virgin_Islands_Movement"
+      },
+      {
+        "label": "284 Media · PVIM dissolved, 26 March 2025",
+        "url": "https://284media.com/local/2025/03/26/penn-and-skelton-reunite-pvim-dissolved",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "BVI News · member questions the procedure, 28 March 2025",
+        "url": "https://bvinews.com/turnbull-questions-pvim-dissolution",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
-    "quality": "curated",
+    "status": "merged",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
     "qid": "Q117312551",
     "website": "http://www.caribbeanelections.com/knowledge/parties/bv_parties/default.asp",
-    "colorSource": "Wikipedia · Progressive Virgin Islands Movement"
+    "colorSource": "Wikipedia · Progressive Virgin Islands Movement",
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2025-03-26",
+    "historicalEvents": [
+      "Leader Ronnie Skelton and NDP leader Marlon Penn announced on 26 March 2025 that the PVIM had dissolved into the National Democratic Party."
+    ],
+    "formerGovernmentRole": "main-opposition",
+    "successors": [
+      "National Democratic Party"
+    ],
+    "notes": "One member questioned whether the internal dissolution procedure was completed. The three seats won in 2023 remain in the election results. Later party affiliations in the House were not reviewed."
   },
   {
     "id": "vg-ndp",
@@ -12301,12 +12315,32 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Antigua_Caribbean_Liberation_Movement"
+      },
+      {
+        "label": "Wikipedia contributors · 1992 merger (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Antigua_Caribbean_Liberation_Movement",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Encyclopedia.com · Tim Hector and the ACLM",
+        "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/hector-tim",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
-    "quality": "curated",
-    "qid": "Q4774783"
+    "status": "merged",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
+    "qid": "Q4774783",
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "1992",
+    "historicalEvents": [
+      "The movement merged with the Progressive Labour Movement and the United National Democratic Party to form the United Progressive Party in 1992."
+    ],
+    "successors": [
+      "United Progressive Party"
+    ],
+    "notes": "Encyclopedia.com places the end of the ACLM in 1993."
   },
   {
     "id": "kn-sknlp",
@@ -13400,14 +13434,35 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alliance_Party_for_Progress"
+      },
+      {
+        "label": "Barbados Today · Atherley rules himself out, 19 January 2026",
+        "url": "https://barbadostoday.bb/2026/01/19/atherley-rules-himself-out-of-february-11-election/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Barbados Today · UPP joins the PCP coalition, 19 January 2026",
+        "url": "https://barbadostoday.bb/2026/01/19/three-parties-join-under-pcp-banner-to-contest-feb-11-election/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Wikipedia contributors · end of the alliance (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Alliance_Party_for_Progress",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
-    "quality": "curated",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
     "qid": "Q110639838",
     "website": "https://appbarbados.org/",
-    "colorSource": "Wikipedia · Alliance Party for Progress"
+    "colorSource": "Wikipedia · Alliance Party for Progress",
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2026-01",
+    "historicalEvents": [
+      "Joseph Atherley’s PdP withdrew from the February 2026 election while the UPP joined the new People’s Coalition for Progress, ending the alliance."
+    ]
   },
   {
     "id": "bb-sb",

@@ -98,3 +98,21 @@ test('PPDB source claims never override more current data or promote conflicting
   assert.equal(unrelated.qid, 'Q123');
   assert.equal(profiles.find(p => p.id === 'ptCDU').references[0], 'https://en.wikipedia.org/wiki/Unitary_Democratic_Coalition');
 });
+
+test('reviewed PPDB dissolution conflicts are corrected or documented', () => {
+  const doc = fs.readFileSync('docs/ppdb-dissolved-review.md', 'utf8');
+  const [, corrected, open] = doc.split(/^## (?:Corrected records|Still active)$/m);
+  const ids = text => [...text.matchAll(/^\| `([^`]+)`/gm)].map(m => m[1]);
+  assert.equal(ids(corrected).length, 38);
+  for (const id of ids(corrected)) {
+    const party = catalog.lookup(id);
+    assert.ok(['defunct', 'merged', 'inactive'].includes(party.status), id);
+    assert.ok(partyCanBeSelected(party), id);
+    assert.ok(!party.governmentRole && !party.parliamentaryRepresentation?.length, id);
+    assert.ok(party.historicalEvents?.length, id);
+    assert.ok(party.sources.some(s => s.checkedAt === '2026-12-21'), id);
+  }
+  const conflicts = profiles.filter(row => row.status === 'Dissolved' && row.target
+    && catalog.lookup(row.target)?.status === 'active').map(row => row.target);
+  assert.deepEqual(conflicts.sort(), ids(open).sort());
+});

@@ -2096,13 +2096,23 @@
     "regions": [],
     "nativeName": "«Բոլորին դեմ եմ» ժողովրդավարական կուսակցություն",
     "englishName": "Against Everyone Democratic Party",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
     "quality": "source-checked",
     "sources": [
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "Armenian Times · self-dissolution, 26 June 2026",
+        "url": "https://armtimes.com/hy/article/339116",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Iravaban.net · self-dissolution, 26 June 2026",
+        "url": "https://iravaban.net/562429.html",
+        "checkedAt": "2026-12-21"
       }
     ],
     "transliteration": "<<Bolorin dem em>> zhoghovrdavarakan kowsakts`owt`yown",
@@ -2114,7 +2124,13 @@
     "color": "#1A237E",
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2026-06",
+    "historicalEvents": [
+      "Aram Kocharyan announced the party’s self-dissolution after it won no seats in the June 2026 election."
+    ]
   },
   {
     "id": "am-arf",
@@ -6617,8 +6633,8 @@
     "nativeName": "Agora",
     "englishName": "Agora",
     "abbreviation": "Agora",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
     "quality": "source-checked",
     "sources": [
       {
@@ -6628,6 +6644,11 @@
       {
         "url": "https://agora.brussels",
         "label": "Official website"
+      },
+      {
+        "label": "Agora.Brussels · closing statement",
+        "url": "https://en.agora.brussels/post/the-end-2",
+        "checkedAt": "2026-12-21"
       }
     ],
     "qid": "Q64922861",
@@ -6653,6 +6674,12 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election"
       }
+    ],
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2024",
+    "historicalEvents": [
+      "Agora announced its end after the 2024 elections. Its two supporting non-profits were dissolved."
     ]
   },
   {
@@ -10003,8 +10030,8 @@
     "regions": [],
     "nativeName": "Левицата!",
     "englishName": "The Left!",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "merged",
+    "verifiedAt": "2026-12-21",
     "quality": "source-checked",
     "sources": [
       {
@@ -10014,6 +10041,16 @@
       {
         "url": "https://www.levicata.com",
         "label": "Official website"
+      },
+      {
+        "label": "Wikipedia contributors · agreement with the BSP (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/The_Left_(Bulgaria)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "News.bg · broad left agreement, cited by Wikipedia",
+        "url": "https://news.bg/politics/bsp-i-levitsata-se-dogovoriha-za-shiroko-lyavo-obedinenie.html",
+        "checkedAt": "2026-12-21"
       }
     ],
     "transliteration": "Levitsata!",
@@ -10049,6 +10086,15 @@
         "voteShare": 0.52,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Bulgaria"
       }
+    ],
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2024",
+    "historicalEvents": [
+      "The coalition agreed in July 2024 to run with the BSP and was absorbed into the BSP – United Left list for the October 2024 election."
+    ],
+    "successors": [
+      "БСП – Обединена левица"
     ]
   },
   {
@@ -15508,8 +15554,8 @@
     "nativeName": "Piráti a Starostové",
     "englishName": "Pirates and Mayors",
     "abbreviation": "PirSTAN",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
     "quality": "source-checked",
     "sources": [
       {
@@ -15519,6 +15565,16 @@
       {
         "url": "https://www.piratiastarostove.cz/",
         "label": "Official website"
+      },
+      {
+        "label": "Blesk · end of PirSTAN, 11 November 2023",
+        "url": "https://www.blesk.cz/clanek/zpravy-politika/757577/definitivni-konec-pirstan-zaplatili-jsme-velkou-dan-rika-bartos-do-voleb-pujdou-strany-zvlast.html",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Wikipedia contributors · end of the coalition (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Pirates_and_Mayors",
+        "checkedAt": "2026-12-21"
       }
     ],
     "qid": "Q104759380",
@@ -15540,7 +15596,13 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2020-12-14"
+    "founded": "2020-12-14",
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2021",
+    "historicalEvents": [
+      "The coalition was formed for the October 2021 election. Both parties then ruled out another joint list."
+    ]
   },
   {
     "id": "cz-prisaha",
@@ -25040,9 +25102,9 @@
     ],
     "europeanAffiliations": [],
     "website": "https://pativunem.am",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -25060,6 +25122,16 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q107087931?oldid=2554720508",
         "retrievedAt": "2026-12-17T13:42:35.796Z"
+      },
+      {
+        "label": "Wikipedia contributors · end of the alliance (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/I_Have_Honor_Alliance",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Hetq · Homeland Party withdrawal, cited by Wikipedia",
+        "url": "https://hetq.am/en/article/145818",
+        "checkedAt": "2026-12-21"
       }
     ],
     "sourceRecords": [
@@ -25084,15 +25156,14 @@
         "source": "https://en.wikipedia.org/wiki/2021_Armenian_parliamentary_election"
       }
     ],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Assembly",
-        "seats": 7,
-        "checkedAt": "2021-06-20",
-        "url": "https://en.wikipedia.org/wiki/2021_Armenian_parliamentary_election"
-      }
+    "parliamentaryRepresentation": [],
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2022-06-21",
+    "historicalEvents": [
+      "The Homeland Party left on 21 June 2022, which ended its alliance with the Republican Party of Armenia."
     ],
-    "governmentRole": "opposition"
+    "formerGovernmentRole": "opposition"
   },
   {
     "id": "epm-am-ramgavar",
@@ -31459,9 +31530,9 @@
     ],
     "europeanAffiliations": [],
     "website": "https://aliancezacr.cz",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -31474,6 +31545,11 @@
       {
         "url": "https://aliancezacr.cz",
         "label": "Official website"
+      },
+      {
+        "label": "Wikipedia contributors · end of the coalition (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Alliance_for_the_Independence_of_the_Czech_Republic",
+        "checkedAt": "2026-12-21"
       }
     ],
     "sourceRecords": [
@@ -31496,7 +31572,14 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_the_Czech_Republic"
       }
-    ]
+    ],
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2024",
+    "historicalEvents": [
+      "This coalition contested the June 2024 European Parliament election."
+    ],
+    "notes": "Wikipedia and PPDB date the end to 8 June 2024. Neither cites a separate announcement."
   },
   {
     "id": "epm-cz-budoucnost",
@@ -46053,9 +46136,9 @@
       "Pro-Europeanism"
     ],
     "europeanAffiliations": [],
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -46064,6 +46147,16 @@
       {
         "url": "https://en.wikipedia.org/wiki/Democrats_%E2%80%93_Progressive_Centre",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Proto Thema · suspension filing, 17 September 2025",
+        "url": "https://www.protothema.gr/politics/article/1697019/ti-sumvolizei-i-proshorisi-loverdou-sti-nea-dimokratia-to-paraskinio-tis-proseggisis-me-ton-kuriako-mitsotaki",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "SKAI · Loverdos joins New Democracy, 16 September 2025",
+        "url": "https://www.skai.gr/news/politics/andreas-loverdos-prosxorise-sti-nd",
+        "checkedAt": "2026-12-21"
       }
     ],
     "sourceRecords": [
@@ -46076,7 +46169,13 @@
     "formerNames": [],
     "epGroup": "Renew",
     "position": "centre",
-    "contextQid": "Q124742081"
+    "contextQid": "Q124742081",
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2025-09-16",
+    "historicalEvents": [
+      "Andreas Loverdos and other officials joined New Democracy on 16 September 2025. Papers suspending the party’s operation were filed with the Supreme Court the same day."
+    ]
   },
   {
     "id": "epm-gr-dnra",
@@ -47024,9 +47123,9 @@
       "Nationalism"
     ],
     "europeanAffiliations": [],
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -47035,6 +47134,16 @@
       {
         "url": "https://el.wikipedia.org/wiki/%CE%A0%CE%B1%CF%84%CF%81%CE%B9%CF%89%CF%84%CE%B9%CE%BA%CE%AE_%CE%94%CF%8D%CE%BD%CE%B1%CE%BC%CE%B7_%CE%91%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE%CF%82",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Wikipedia contributors · end of activity (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Patriotic_Force_for_Change",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Proto Thema · Bogdanos closes his political office, cited by Wikipedia",
+        "url": "https://www.protothema.gr/politics/article/1443027/bogdanos-kleinei-to-politiko-tou-grafeio-kai-epistrefei-sti-dimosiografia/",
+        "checkedAt": "2026-12-21"
       }
     ],
     "sourceRecords": [
@@ -47050,7 +47159,13 @@
       "https://en.wikipedia.org/wiki/Patriotic_Force_for_Change"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2023-12-05",
+    "historicalEvents": [
+      "The party became inactive when Konstantinos Bogdanos left politics on 5 December 2023."
+    ]
   },
   {
     "id": "epm-gr-spartans",
@@ -54866,9 +54981,9 @@
     ],
     "europeanAffiliations": [],
     "website": "https://ahwamaltin.com/",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -54881,6 +54996,11 @@
       {
         "url": "https://ahwamaltin.com/",
         "label": "Official website"
+      },
+      {
+        "label": "MaltaToday · party folding, 21 September 2026",
+        "url": "https://www.maltatoday.com.mt/news/national/144529/ultraconservative_party_awa_maltin_is_folding_up",
+        "checkedAt": "2026-12-21"
       }
     ],
     "sourceRecords": [
@@ -54899,7 +55019,14 @@
     "formerNames": [
       "Partit Popolari"
     ],
-    "internationalAffiliations": []
+    "internationalAffiliations": [],
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2026",
+    "historicalEvents": [
+      "The party announced its closure in September 2026 and called a committee meeting for 6 October to formalise it."
+    ],
+    "notes": "A report of the 6 October meeting itself was not found."
   },
   {
     "id": "epm-mt-floriana",
@@ -57996,9 +58123,9 @@
     ],
     "europeanAffiliations": [],
     "website": "https://ergue-te.pt",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -58011,6 +58138,16 @@
       {
         "url": "https://ergue-te.pt",
         "label": "Official website"
+      },
+      {
+        "label": "Coimbra Court of Appeal · Diário da República summary, ruling 705/2025",
+        "url": "https://trc.pt/?p=50370",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Diário de Notícias · extinction over unfiled accounts, 12 June 2025",
+        "url": "https://www.dn.pt/pol%C3%ADtica/partido-ergue-te-ser%C3%A1-extinto-por-n%C3%A3o-presta%C3%A7%C3%A3o-de-contas-dire%C3%A7%C3%A3o-fala-em-golpe-fatal",
+        "checkedAt": "2026-12-21"
       }
     ],
     "sourceRecords": [
@@ -58024,7 +58161,13 @@
       "https://en.wikipedia.org/wiki/Ergue-te"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2025",
+    "historicalEvents": [
+      "The Constitutional Court ordered the party’s extinction in ruling 705/2025, published on 19 August 2025, over unfiled accounts."
+    ]
   },
   {
     "id": "epm-pt-mpt",
@@ -69913,9 +70056,9 @@
     ],
     "europeanAffiliations": [],
     "website": "https://slovenskypatriot.sk",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -69928,6 +70071,11 @@
       {
         "url": "https://slovenskypatriot.sk",
         "label": "Official website"
+      },
+      {
+        "label": "Slovak Interior Ministry · party register",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228223",
+        "checkedAt": "2026-12-21"
       }
     ],
     "sourceRecords": [
@@ -69954,7 +70102,14 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Slovakia"
       }
-    ]
+    ],
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2026-02-03",
+    "historicalEvents": [
+      "The party was dissolved and entered liquidation on 3 February 2026."
+    ],
+    "notes": "The register still lists the liquidation as open."
   },
   {
     "id": "epm-sk-pirati",
@@ -69975,9 +70130,9 @@
       "PPEU / European Pirate Party"
     ],
     "website": "https://www.slovenskipirati.sk/",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -69995,6 +70150,11 @@
         "label": "PPEU · ordinary member",
         "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "FirmyPlus · company register entry, August 2026",
+        "url": "https://firmyplus.sk/firma/42233836",
+        "checkedAt": "2026-12-21"
       }
     ],
     "sourceRecords": [
@@ -70020,7 +70180,13 @@
         "source": "https://en.wikipedia.org/wiki/2023_Slovak_parliamentary_election"
       }
     ],
-    "epGroup": "Greens/EFA"
+    "epGroup": "Greens/EFA",
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "historicalEvents": [
+      "The civic association behind the party is recorded as in liquidation."
+    ],
+    "notes": "PPDB reports dissolution by the Interior Ministry on 23 June 2021. The date was not independently confirmed. The European Pirate Party still listed the group in December 2026."
   },
   {
     "id": "epm-sk-smerodina",
@@ -85477,13 +85643,18 @@
     "nativeName": "Πράσινο & Μωβ",
     "englishName": "Prasino & Mov",
     "abbreviation": "P&M",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
     "quality": "source-checked",
     "sources": [
       {
         "url": "https://en.wikipedia.org/wiki/Green_and_Purple",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Wikipedia contributors · end of the alliance (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Prasino%2BMov",
+        "checkedAt": "2026-12-21"
       }
     ],
     "transliteration": "Prasino & Mob",
@@ -85511,7 +85682,13 @@
         "source": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
       }
     ],
-    "contextQid": "Q19922907"
+    "contextQid": "Q19922907",
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2023-07",
+    "historicalEvents": [
+      "Volt Greece and the Party for the Animals left in July 2023, after the alliance won no seats in June."
+    ]
   },
   {
     "id": "gr-party",
@@ -106376,14 +106553,28 @@
       {
         "url": "https://en.wikipedia.org/wiki/People%27s_Party_(Malta)",
         "label": "Wikipedia party reference"
+      },
+      {
+        "label": "Wikipedia contributors · 1921 merger (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Partito_Popolare",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "merged",
+    "verifiedAt": "2026-12-21",
     "quality": "source-checked",
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "1921",
+    "historicalEvents": [
+      "Ignazio Panzavecchia’s party became part of the Maltese Political Union following the 1921 constitution."
+    ],
+    "successors": [
+      "Unione Politica Maltese"
+    ]
   },
   {
     "id": "nl-50",
@@ -118674,8 +118865,8 @@
     "nativeName": "Srbija protiv nasilja",
     "englishName": "Serbia Against Violence",
     "abbreviation": "SPN",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
     "quality": "source-checked",
     "sources": [
       {
@@ -118685,6 +118876,11 @@
       {
         "url": "https://web.archive.org/web/20240223135805/https://www.srbija-protiv-nasilja.rs/",
         "label": "Official website"
+      },
+      {
+        "label": "Vreme · break-up of the coalition, 26 April 2024",
+        "url": "https://vreme.com/vesti/kako-je-srbija-protiv-nasilja-omanula-da-postane-novi-dos/",
+        "checkedAt": "2026-12-21"
       }
     ],
     "qid": "Q123212013",
@@ -118710,7 +118906,13 @@
         "source": "https://en.wikipedia.org/wiki/2023_Serbian_parliamentary_election"
       }
     ],
-    "parliamentaryRepresentation": []
+    "parliamentaryRepresentation": [],
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2024-04",
+    "historicalEvents": [
+      "The coalition split in April 2024 over boycotting the Belgrade election. Part of it ran as Biram borbu."
+    ]
   },
   {
     "id": "rs-spp",
@@ -119077,8 +119279,8 @@
     "nativeName": "Zajedno",
     "englishName": "Together",
     "abbreviation": "Z",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "merged",
+    "verifiedAt": "2026-12-21",
     "quality": "source-checked",
     "sources": [
       {
@@ -119088,6 +119290,16 @@
       {
         "url": "https://web.archive.org/web/20250102120425/https://zajedno-moramo.rs/",
         "label": "Official website"
+      },
+      {
+        "label": "Vreme · unification with the Democratic Party, 24 December 2024",
+        "url": "https://vreme.com/vesti/ujedinjuju-se-demokratska-stranka-i-zajedno/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Wikipedia contributors · December 2024 merger (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Together_(Serbia)",
+        "checkedAt": "2026-12-21"
       }
     ],
     "qid": "Q112341481",
@@ -119107,7 +119319,16 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2022-06-11"
+    "founded": "2022-06-11",
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2024-12-27",
+    "historicalEvents": [
+      "The party merged into the Democratic Party under an agreement signed on 27 December 2024."
+    ],
+    "successors": [
+      "Demokratska stranka"
+    ]
   },
   {
     "id": "rs-zelena",
@@ -120312,8 +120533,8 @@
     "nativeName": "Партия роста",
     "englishName": "Party of Growth",
     "abbreviation": "ROST",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
     "quality": "source-checked",
     "sources": [
       {
@@ -120327,6 +120548,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1513573?oldid=2398937488"
+      },
+      {
+        "label": "RTVI · Supreme Court liquidates the party, 20 November 2025",
+        "url": "https://rtvi.com/news/partiya-rosta-likvidirovana-sudom-po-isku-minyusta-rossii/",
+        "checkedAt": "2026-12-21"
       }
     ],
     "transliteration": "Partiya rosta",
@@ -120369,6 +120595,12 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2021_Russian_legislative_election"
       }
+    ],
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2025-11-20",
+    "historicalEvents": [
+      "The Supreme Court ordered the party’s liquidation on 20 November 2025 at the Justice Ministry’s request."
     ]
   },
   {
@@ -151679,14 +151911,29 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q65307660?oldid=2171593231"
+      },
+      {
+        "label": "A2 News · merger into LZHK, 31 January 2025",
+        "url": "https://a2news.com/english/shqiperia/politike/bindja-demokratike-bashkohet-me-lzhk-topollaj-ofrojme-nje-opo-i1139240",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
-    "quality": "curated",
+    "status": "merged",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
     "qid": "Q65307660",
     "colorSource": "Wikipedia · Democratic Conviction",
-    "position": "centre-right"
+    "position": "centre-right",
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2025",
+    "historicalEvents": [
+      "The party decided to merge into the Movement for National Development (LZHK) in January 2025."
+    ],
+    "successors": [
+      "Lëvizja për Zhvillim Kombëtar"
+    ],
+    "notes": "The January 2025 report described the merger’s legal steps as in their final phase. PPDB dates completion to 4 February 2025."
   },
   {
     "id": "al-djathtas-1912",
@@ -152696,17 +152943,31 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q578350?oldid=2549850890"
+      },
+      {
+        "label": "VOL.AT · CPÖ and Freisinnige unite as CFU, 29 January 2026",
+        "url": "https://www.vol.at/freisinnige-und-cpoe-vereinen-sich-zur-cfu/9955664",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
-    "quality": "curated",
+    "status": "merged",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
     "qid": "Q578350",
     "europeanAffiliations": [
       "ECPP / European Christian Political Party"
     ],
     "notes": "Suspended from ECPM/ECPP (recorded in the 2019 annual report).",
-    "colorSource": "Wikipedia · Christian Party of Austria"
+    "colorSource": "Wikipedia · Christian Party of Austria",
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2026-01",
+    "historicalEvents": [
+      "The party joined Die Freisinnigen to form the Christlich Freisinnige Union (CFU) in January 2026."
+    ],
+    "successors": [
+      "Christlich Freisinnige Union"
+    ]
   },
   {
     "id": "at-unity-list",
@@ -153078,12 +153339,29 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Belarusian_Independence_Bloc"
+      },
+      {
+        "label": "Belarusian Christian Democracy · 2010 presidential campaign history",
+        "url": "https://bchd.info/13509-prezidenckaya-kampaniya-2010-goda.html",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Nashe Mnenie · formation of the bloc in October 2009",
+        "url": "https://nmn.media/articles/2663",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
-    "quality": "curated",
-    "qid": "Q4881941"
+    "status": "defunct",
+    "verifiedAt": "2026-12-21",
+    "quality": "source-checked",
+    "qid": "Q4881941",
+    "preReviewStatus": "active",
+    "manualSelectable": true,
+    "dissolved": "2010",
+    "historicalEvents": [
+      "Talks on a joint presidential candidate failed in July 2010 and left the bloc paralysed. Member parties then backed separate candidates."
+    ],
+    "notes": "No formal dissolution act was found. The end year reflects the failure of the bloc’s joint candidacy."
   },
   {
     "id": "be-liberal-democrats",
