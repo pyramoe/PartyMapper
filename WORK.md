@@ -2813,3 +2813,7 @@ Aligned the five international entries and 20 national sections with their logo 
 ## 18 December 2026 — Regional borders
 
 Rebuilt seven countries using the pinned Natural Earth 50m admin1 and Eurostat NUTS 2024 sources. Run node scripts/build-geography.mjs --complete-regions admin1.tmp.json nuts1.tmp.json nuts2.tmp.json nuts3.tmp.json with the corresponding cached inputs. US mainland and Australian paths retain shared vertices. Schema 4 expands saved selections, styles and national scopes, preserving explicit child picks. All subdivisions is the default, including for maps using the former political default. Selection changes only remains unchanged. Political filtering can be reselected in settings.
+
+## 21 December 2026 — Logo line endings
+
+Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF, so their bytes match their filename and `logo-index.json` hashes again. Artwork and hashes are unchanged. The `-text` rule in `.gitattributes`, added for SVG in bdc7fb9, now covers every file in `data/logos` because Git also treated three PNG files there as text.
