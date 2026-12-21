@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Election result sources on 21 December 2026
+
+A recount of the five party files found 4,022 election rows, of which 751 had no result-level source URL. The first batch adds links to 58 rows and leaves 693. After duplicate profiles merge, the editor shows 3,980 rows and 691 without a source. The [gap list](docs/election-source-gaps.md) names every remaining row.
+
+The batch covers Namibia 2024, Sri Lanka 2024, Macau 2021 and 2025, the 2023 Bhutanese primary round, Angola 2022 and Grenada 2018. A row received a link only where its share and seats match the source. Five elections use the election authority or official gazette. Angola uses a press report of the electoral commission's final results, and Grenada uses the observer mission's results table. Seven rows disagreed with an official source and now carry its figures.
+
 ## Communist organization rosters
 
 The 21 December 2026 import initially added 304 profiles and 836 supplements. Research consolidated six entries and separated the two International Socialist Groups, leaving 299 standalone profiles and 842 supplements. It uses the Organizations, Affiliations and Internationals sheets in the supplied communist-organizations-and-affiliations.xlsx. The catalog retains 1,937 distinct AFF references across 96 international profiles. The 2025 Argentine Fourth International delegation has two organizations on one reference. The Italian party founded in 2014 has no Comintern link. The roster describes its earlier namesake.
@@ -242,7 +248,7 @@ The [catalog report](data/catalog-coverage.json) now lists 7,136 active and 216 
 
 Of the active records, 1,109 lack a verification date and 75 lack a source link before PPDB enrichment. Seven lack both fields (`mh-upp`, `ncl-tc`, `pf-hau-maohi`, `pf-hotuatau`, `pf-tahoe-tatou`, `fr-crpcc`, `es-crv`). Six groups of International Communist Party branches still share identifiers within their respective scopes. They were kept distinct.
 
-Of 3,838 election rows, 750 lack a result-level source URL. Seven election groups received [targeted checks](WORK.md). The remaining rows passed numeric range checks only. Party sources and link syntax do not establish current activity or verify each result.
+On 18 December, 750 of 3,838 election rows lacked a result-level source URL. See the [21 December recount](#election-result-sources-on-21-december-2026). Seven election groups received [targeted checks](WORK.md). The remaining rows passed numeric range checks only. Party sources and link syntax do not establish current activity or verify each result.
 
 ## 2026-12-18 Logo integrity
 
