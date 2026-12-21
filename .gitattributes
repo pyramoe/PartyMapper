@@ -1,2 +1,2 @@
 # Content-addressed artwork must retain the bytes recorded in the logo index.
-data/logos/*.svg -text whitespace=cr-at-eol
+data/logos/* -text whitespace=cr-at-eol
