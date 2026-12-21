@@ -21112,6 +21112,23 @@
       ]
     }
   },
+  "gb-isg-scotland": {
+    "fields": {
+      "organizationType": "Political organization"
+    },
+    "sources": [
+      {
+        "url": "https://www.counterfire.org/article/scotlands-newly-formed-international-socialist-group-founding-statement/",
+        "label": "Counterfire · founding statement of the separate Scottish group, 25 April 2011",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://intfrobel.com/wp-content/uploads/2022/07/breaking-up-the-british-state.pdf#page=7",
+        "label": "Scottish movement history · separate ISG established in 2011",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
   "gb-isl": {
     "fields": {
       "organizationType": "political organization"
@@ -40200,18 +40217,6 @@
       }
     ]
   },
-  "gb-org-962": {
-    "fields": {
-      "organizationType": "Organization / network"
-    },
-    "sources": [
-      {
-        "label": "UCI / Internationalist Communist Union · roster evidence",
-        "url": "https://www.union-communiste.org/en",
-        "checkedAt": "2026-12-21"
-      }
-    ]
-  },
   "gb-org-2854": {
     "fields": {
       "organizationType": "Political current / faction"
@@ -40383,18 +40388,6 @@
   "gb-org-1311": {
     "fields": {
       "organizationType": "Political current / faction"
-    },
-    "sources": [
-      {
-        "label": "Paris Internationalist Meetings · roster evidence",
-        "url": "https://npa-revolutionnaires.org/conference-de-paris-2026/",
-        "checkedAt": "2026-12-21"
-      }
-    ]
-  },
-  "gr-org-1316": {
-    "fields": {
-      "organizationType": "Political organization"
     },
     "sources": [
       {

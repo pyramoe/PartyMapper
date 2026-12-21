@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-21 Activity, archive and artwork review
+
+The 190 uncertain entries and 238 wordmarks overlapped across 251 profiles. Of the 190, 41 now have evidence of recent activity, three have merger or dissolution evidence, one is historical and four resolve to another profile. The remaining 141 are still uncertain. A change of publisher in Mexico did not establish the dissolution of La Marx, bringing the uncertain total to 142.
+
+Preserved 1,937 distinct affiliation references. Matched LANDS Jamaica, the Chinese CPC(ML) and Greek Communist Liberation to existing profiles. Attached the Internationalist Communist Forum pamphlet series to Workers’ Fight. Separated the 2011 Scottish ISG from the 1987–2009 British group and left its IST attribution unconfirmed. Updated four profiles using the [CIRS founding declaration](https://cir-internacional.org/en/a-new-revolutionary-international-is-born/). The Senegalese name still needs confirmation.
+
+Added 37 website or contact links, five Wikipedia records and five Wikidata IDs on standalone profiles. Added 49 sourced artwork replacements including LANDS. Nine are ICL section cards and three use the common ICWP emblem. Removing three other duplicate or publication entries and separating the Scottish profile leaves 187 generated marks. The [gap list](docs/organization-profile-gaps.md) tracks missing fields. The 63 Wayback index hits are leads only. Replay requests were rate-limited. Published archive material such as [Archives Autonomies](https://www.archivesautonomies.org/spip.php?article5803=&lang=fr) is cited separately.
+
 ## 2026-12-21 Native-language roster research
 
 Updated 88 of the original 304 additions. The Persian and French records for ORG-0191 and ORG-0953 now resolve to the existing Iranian and Martinique IDs. Guadeloupe and Martinique retain separate geographic records for Combat ouvrier. Added multilingual Wikipedia links and Wikidata identifiers, national publication dates, contact details, and 34 locally stored artwork updates across the import. The artwork index keeps attribution, rights evidence, hashes and prior versions.

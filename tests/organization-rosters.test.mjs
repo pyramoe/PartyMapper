@@ -75,3 +75,23 @@ test('regional and historical organizations remain separate from successors', ()
   assert.equal(lookup('it-org-3009').dissolved, '2016-06-26');
   assert.ok(!lookup('it-org-3009').internationalAffiliations?.length);
 });
+
+test('roster corrections keep original IDs searchable and separate namesakes', () => {
+  for (const [alias, id] of [
+    ['jm-org-2766', 'jm-lands'], ['cn-org-196', 'cn-cpc-ml'],
+    ['gr-org-1316', 'gr-ka'], ['gb-org-962', 'gb-org-959'],
+  ]) assert.equal(lookup(alias).id, id);
+  assert.equal(lookup('jm-lands').website, 'https://www.jalands.org/');
+  assert.equal(logos['jm-lands'].sha256, logos['jm-org-2766'].sha256);
+  const scotland = lookup('gb-isg-scotland');
+  assert.deepEqual(scotland.regions, ['GB-SCT']);
+  assert.ok(!scotland.internationalAffiliations?.length);
+  assert.ok(!lookup('gb-org-670').regions?.length);
+  assert.ok(parseInt(scotland.founded) > parseInt(lookup('gb-org-670').dissolved));
+  for (const id of ['ar-org-1023', 'py-org-1026', 'us-org-1027', 'cl-mit']) {
+    const party = lookup(id);
+    assert.ok(party.internationalAffiliations.some(a => a.startsWith('CIRS / ')), id);
+    assert.ok(!party.internationalAffiliations.some(a => a.startsWith('CIR / ')), id);
+    assert.ok(party.rosterLinks.some(r => r.international.startsWith('CIR / ')), id);
+  }
+});
