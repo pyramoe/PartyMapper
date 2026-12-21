@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Gibraltar on 21 December 2026
+
+GI now has a land outline for fitted party logos in addition to the selection dot. Artwork can occupy less than a pixel at overview scale. Hover or focus the dot for a readable preview. The map uses the generalized Natural Earth outline documented in [geographic coverage](docs/geography.md). Party records and assignments are unchanged.
+
 ## Logo scaling during navigation on 21 December 2026
 
 Fitted standalone logos use the available land and screen space without a zoom-dependent size cap. Zooming toward an edge can leave less visible land and require a smaller fit to keep the artwork intact. The browser test measures the logo along its own axis so rotation counts correctly. No source artwork or territory data changed in this update.

@@ -182,12 +182,12 @@ function fitProjection(project, frame, window) {
   };
 }
 
-function pathData(rings,project) {
+function pathData(rings,project,format=coordinates) {
   let all = '';
   for (const ring of rings) {
     for (let i=0;i<ring.length;i+=2) {
       const [x,y] = project(ring[i],ring[i+1]);
-      all += (i===0?'M':'L')+coordinates(x)+' '+coordinates(y);
+      all += (i===0?'M':'L')+format(x)+' '+format(y);
     }
     all += 'Z';
   }
@@ -798,9 +798,12 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       }
       group.append(svgNode('title',{},tooltip));
       const regional = Boolean(territory.regional);
+      // On the world map, rounding to hundredths can move a microstate's
+      // coastline across its fitted logo. Keep the land and clip identical.
+      const formatPoint = territory.point ? String : coordinates;
       if (territory.paths?.length) {
         group.append(svgNode('path',{
-          class:'territory-shape',d:pathData(territory.paths,project),fill,
+          class:'territory-shape',d:pathData(territory.paths,project,formatPoint),fill,
           'fill-rule':'evenodd','shape-rendering':'geometricPrecision',
           stroke:regional&&!isInset&&!territory.inset?'none':regional&&!territory.inset?regionBorder:border,
           'stroke-width':clamp(numberOr(regional&&!territory.inset?settings.regionBorderWidth:settings.borderWidth,regional&&!territory.inset?0.65:1),0,8),
@@ -908,7 +911,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
           const clipPaths = markerGroup
             ? markerGroup.members.flatMap(member => member.paths ?? [])
             : (territory.paths ?? []);
-          areaClip.append(svgNode('path', { d: pathData(clipPaths, project), 'fill-rule': 'evenodd' }));
+          areaClip.append(svgNode('path', { d: pathData(clipPaths, project,formatPoint), 'fill-rule': 'evenodd' }));
           defs.append(areaClip);
           const clippedMarker = svgNode('g', { 'clip-path': 'url(#' + areaClipId + ')' });
           clippedMarker.append(marker);

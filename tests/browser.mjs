@@ -279,6 +279,27 @@ try {
           new DOMPoint(box.x+i*box.width,box.y+j*box.height).matrixTransform(transform))));
         results.push({fits,writes,pixels:Math.max(box.width, box.height)*Math.hypot(image.getCTM().a,image.getCTM().b)});
         map.resetView();
+        for (const region of ['world','europe']) {
+          map.render({config:{mode:'national', selections:{GI:party.id}, settings:{...defaults,region}},
+            parties:new Map([[party.id,{...party,country:'GI'}]])});
+          await settleLogoTreatments(map.svg);
+          const land = map.svg.querySelector('[data-geometry-id="GI"] .territory-shape');
+          const mark = map.svg.querySelector('[data-map-label="GI"] image');
+          const dot = map.svg.querySelector('[data-territory="GI"][role="button"] .territory-dot');
+          if (!land || !dot || !mark?.closest('g[clip-path]')) throw new Error('Missing Gibraltar land, dot or fitted logo');
+          const bounds = mark.getBBox();
+          const span = () => bounds.width*Math.hypot(mark.getCTM().a,mark.getCTM().b);
+          map.focusTerritory('GI');
+          map.zoomBy(100);
+          const detail = span();
+          const matrix = land.getCTM().inverse().multiply(mark.getCTM());
+          for (const i of [0,1]) for (const j of [0,1]) {
+            const corner = new DOMPoint(bounds.x+i*bounds.width,bounds.y+j*bounds.height).matrixTransform(matrix);
+            if (!land.isPointInFill(corner)) throw new Error('Gibraltar logo exceeds its '+region+' outline');
+          }
+          map.resetView();
+          if (!(span()>0 && span()<1 && detail>90*span())) throw new Error('Gibraltar logo should shrink with the map');
+        }
       }
       return results;
     } finally { container.remove(); }

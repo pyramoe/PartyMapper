@@ -758,6 +758,7 @@ function buildGeography(raw) {
       window:isTranscontinental ? worldWindow : undefined,
       tolerance:isTranscontinental ? 0.025 : undefined,
     });
+    if (id === 'GI') updateGibraltar(country,admin10Features);
     if (isTranscontinental) {
       country.europePaths = packRings(featureRings(shape), mainlandWindow, 0.015);
       country.europeLabel = centroid(country.europePaths);
@@ -2165,6 +2166,15 @@ function buildGeography(raw) {
   return {version:1,sources,bounds:mainlandWindow,countries,context,contextNA,contextAll};
 }
 
+// The 50m tiny-country layer supplies only a click point for Gibraltar.
+// Keep that point and use the pinned 10m land polygon for the fill and logo clip.
+function updateGibraltar(country,features) {
+  const land = features.find(f => f.properties.adm0_a3 === 'GIB');
+  const paths = packRings(featureRings(land),mainlandWindow,0);
+  if (!paths.length) throw new Error('Missing Gibraltar land polygon in Natural Earth admin1_10m');
+  country.paths = paths;
+}
+
 function updateUK(country,topology) {
   const reader = topologyReader(topology);
   country.paths = packRings(reader(['UK']),mainlandWindow,0);
@@ -2190,6 +2200,15 @@ if (process.argv[2] === '--party-regions') {
   const geography = JSON.parse(await readFile(file, 'utf8'));
   updatePartyRegions(geography.countries, JSON.parse(await readFile(process.argv[3], 'utf8')).features);
   await writeFile(file, JSON.stringify(geography) + '\n');
+  process.exit(0);
+}
+
+if (process.argv[2] === '--gibraltar') {
+  const file = new URL('../data/geography.json',import.meta.url);
+  const geography = JSON.parse(await readFile(file,'utf8'));
+  const admin = JSON.parse(await readFile(process.argv[3],'utf8'));
+  updateGibraltar(geography.countries.find(c => c.id === 'GI'),admin.features);
+  await writeFile(file,JSON.stringify(geography)+'\n');
   process.exit(0);
 }
 

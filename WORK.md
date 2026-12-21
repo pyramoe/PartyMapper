@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-21 Gibraltar logo containment
+
+Added Gibraltar’s land polygon from the pinned Natural Earth 5.1.2 1:10m administrative layer. The cached source matched the pinned download byte for byte. Regenerated only GI’s paths and retained its click point and selection ID. Microstate outlines and their logo clips use full projected precision to avoid rounding across the artwork.
+
+The browser regression checks square and wide logos at overview and maximum zoom in both World and Europe views. The small dot remains available for selection.
+
 ## 2026-12-21 Zoom performance and logo size
 
 Removed the zoom ceiling on fitted logo size. The map reuses the whole-territory fit while it stays in frame and compares the previous placement with new fits when the frame cuts through the artwork. Square marks also use a rectangular fit at overview scale when that gives more room.
