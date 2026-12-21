@@ -2131,7 +2131,7 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Representatives of Grenada', seats: 9, checkedAt: VERIFIED }],
     results: [
       { election: '2022 Grenadian general election', date: '2022-06-23', voteShare: 51.84, seats: 9, source: 'https://en.wikipedia.org/wiki/2022_Grenadian_general_election' },
-      { election: '2018 Grenadian general election', date: '2018-03-13', voteShare: 40.53, seats: 0 },
+      { election: '2018 Grenadian general election', date: '2018-03-13', voteShare: 40.53, seats: 0, source: 'https://aceproject.org/ero-en/regions/americas/GD/grenada-general-elections-final-report-2018/at_download/file' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/National_Democratic_Congress_(Grenada)',
   },
@@ -2143,7 +2143,7 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Representatives of Grenada', seats: 6, checkedAt: VERIFIED }],
     results: [
       { election: '2022 Grenadian general election', date: '2022-06-23', voteShare: 47.76, seats: 6, source: 'https://en.wikipedia.org/wiki/2022_Grenadian_general_election' },
-      { election: '2018 Grenadian general election', date: '2018-03-13', voteShare: 58.91, seats: 15 },
+      { election: '2018 Grenadian general election', date: '2018-03-13', voteShare: 58.91, seats: 15, source: 'https://aceproject.org/ero-en/regions/americas/GD/grenada-general-elections-final-report-2018/at_download/file' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/New_National_Party_(Grenada)',
   },

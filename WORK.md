@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-21 Election result sources, batch 1
+
+Added result-level sources to 58 election rows and corrected seven of them in Namibia, Macau and Bhutan to the official figures. The Namibian chamber seats for SWAPO and NDP repeated the same errors and were corrected too. Shares were checked against published percentages or calculated from the published votes. The [gap list](docs/election-source-gaps.md) records the corrections and 693 remaining rows.
+
+Several sources confirm only part of a row and were not linked. The Bhutanese general election release and the Senegalese Constitutional Council summary give seats without every vote share. Trinidad and Tobago's 2020 preliminary report gives votes without seats. The Rwandan results PDF needs a visual check because its extracted table does not pair parties with figures reliably.
+
 ## 2026-12-21 Parties marked dissolved in PPDB
 
 Checked the 55 records listed as active here and as dissolved in PPDB. Of these, 24 are now defunct, 10 merged and four inactive after deregistration. Blue and White in Israel and PP–DB in Bulgaria stay active because PPDB describes an earlier alliance or a split that did not end the partnership. The other 15 stay uncertain and unchanged. The [review](docs/ppdb-dissolved-review.md) lists every verdict with its sources.
@@ -2821,3 +2827,7 @@ Aligned the five international entries and 20 national sections with their logo 
 ## 18 December 2026 — Regional borders
 
 Rebuilt seven countries using the pinned Natural Earth 50m admin1 and Eurostat NUTS 2024 sources. Run node scripts/build-geography.mjs --complete-regions admin1.tmp.json nuts1.tmp.json nuts2.tmp.json nuts3.tmp.json with the corresponding cached inputs. US mainland and Australian paths retain shared vertices. Schema 4 expands saved selections, styles and national scopes, preserving explicit child picks. All subdivisions is the default, including for maps using the former political default. Selection changes only remains unchanged. Political filtering can be reselected in settings.
+
+## 21 December 2026 — Logo line endings
+
+Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF, so their bytes match their filename and `logo-index.json` hashes again. Artwork and hashes are unchanged. The `-text` rule in `.gitattributes`, added for SVG in bdc7fb9, now covers every file in `data/logos` because Git also treated three PNG files there as text.
