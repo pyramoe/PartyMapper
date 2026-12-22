@@ -113,3 +113,8 @@ test('affiliation labels resolve to registry links and alternative abbreviations
   assert.equal(internationalForLabel('Unknown'), null);
   assert.ok(searchParty({ nativeName: 'X', internationalAffiliations: ['UIT-CI / International Workers\' Unity – Fourth International'] }, 'IWU-FI'));
 });
+
+test('the Solomon Islands green party is one entry', () => {
+  assert.equal(catalog.lookup('sb-sigp').id, 'sb-greens');
+  assert.ok(catalog.lookup('sb-greens').aliases.includes('Solomon Islands Green Party'));
+});

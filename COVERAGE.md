@@ -38,7 +38,6 @@ Sixteen workbook-linked profiles still have only broad ideology labels after rev
 - Still unconfirmed, because the list found is partial: AGF (an undated list of 22 parties, older than the 2024 congress), ILPS (participants of its 6th assembly only), IPA (selected organizations), ALBA Movimientos (92 of a stated 400 or more) and Sovintern (a directory still being filled).
 - Still unconfirmed, because no current official list could be read: ALN (its archived member page names no parties), DUA, APDU, ALF, ICAPP, CAPP, APPI, FFN, FSP (the site refuses automated requests), PPEU, IALP, PEL, Progressive International, the Humanist International and the smaller communist tendencies.
 - ICAPP tags cover parties that took part in its assemblies. It has no published membership roll.
-- Solomon Islands has two green entries, `sb-greens` and `sb-sigp`, while the APGF lists one party. They may be the same party and are kept apart until a source settles it.
 - Short forms were made up where an organization has none, for example "2I", "White Int.", "Resistance Axis", "Paris Meetings" and "Arab CPs".
 - Not added: the World Socialist Party (Ireland) and the Communist League (Iceland), which no longer exist; armed groups listed under the Axis of Resistance that are not parties; and provincial branches and municipal parties under Canada on the Global Greens list.
 
