@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-22 Generic ideology review
+
+A roster profile with any ideology of its own never inherits from its international. This left 83 workbook-linked profiles with only broad labels such as Socialism or Communism, including sections of Trotskyist and Maoist internationals. Socialistiska Nätverket was one of them.
+
+Reviewed all 83 and added more specific labels to 67. Each record states its basis in a source note: the organization's own text, a Wikipedia ideology field, or membership in an international with a defined tendency. Membership evidence describes political lineage and does not show that a former section still holds the same views. Three profiles that inherited only a broad front's label (Ne davimo Beograd, Convergencia Social and Zutik) now have their own.
+
+Socialistiska Nätverket is now Communism, Trotskyism, Marxism and Socialism, with a far-left position. It came from the majority of the Swedish IMT section. Its 2019 strategy document refers to a Marxist analysis, while its own texts do not call the network communist or Trotskyist. The registry now lists its international, TSN, as a Grantite split from the IMT founded in 2010. It was wrongly listed as CWI-derived.
+
+The other 16 keep their broad labels because the evidence is only a conference, a signature, observer status or a self-description as communist. COVERAGE.md lists them. A test now fails if a member or former section of a Trotskyist, Maoist or left-communist international has only generic labels.
+
 ## 2026-12-22 Roster websites, site logos and colors
 
 Checked workbook website leads for workbook-linked parties that had none. Added 13 websites to their roster supplements after confirming that each page title names the organization. Rejected Kenya's lead, which belongs to the Permanent Revolutionary Congress, Nigeria's, which names an IMT section, and Mexico's, which is the current site for a historical profile. The remaining workbook leftovers repeat namesake errors that earlier reviews rejected.

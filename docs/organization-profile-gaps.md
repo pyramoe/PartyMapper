@@ -128,7 +128,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | ES | es-org-1363 | Liga Emancipación | ORG-1363 | uncertain | wikipedia, qid |
 | ES | es-org-169 | Partit dels Comunistes de Catalunya | ORG-0169 | dissolved | — |
 | ES | es-org-3138 | Espacio Alternativo | ORG-3138 | historical | website, wikipedia, qid, artwork |
-| ES | es-org-3139 | Zutik | ORG-3139 | dissolved | position, ideologies |
+| ES | es-org-3139 | Zutik | ORG-3139 | dissolved | position |
 | ES | es-org-533 | Anticapitalistes | ORG-0533 | active | — |
 | ES | es-org-663 | En Lucha | ORG-0663 | dissolved | position, website |
 | ES | es-org-701 | Partido Obrero Socialista Internacionalista | ORG-0701 | active | — |
@@ -257,7 +257,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | PY | py-org-1603 | Partido Movimiento Patriótico Popular | ORG-1603 | uncertain | position, ideologies, website, wikipedia, qid, artwork |
 | PY | py-org-2951 | Partido Paraguay Pyahurã | ORG-2951 | active | position, ideologies, wikipedia, qid |
 | RE | re-org-527 | Mouvement pour une alternative réunionnaise à l'ordre néolibéral | ORG-0527 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
-| RS | rs-org-1508 | Не давимо Београд | ORG-1508 | dissolved | position, ideologies |
+| RS | rs-org-1508 | Не давимо Београд | ORG-1508 | dissolved | position |
 | RU | ru-org-1949 | Ассоциация движений анархистов | ORG-1949 | uncertain | wikipedia, artwork |
 | RU | ru-org-251 | Союз маоистов Урала | ORG-0251 | dissolved | founded, website, wikipedia, qid, artwork |
 | RU | ru-org-2852 | Movement Towards Socialism | ORG-2852 | uncertain | founded, position, website, wikipedia, qid, artwork |

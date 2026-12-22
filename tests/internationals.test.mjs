@@ -74,3 +74,17 @@ test('the merged catalog leaves no roster profile without an ideology', () => {
   const sample = inherited[0];
   assert.ok(searchParty(sample, sample.internationalProfiles[0].category));
 });
+
+test('members of tendency-specific internationals do not keep only a generic ideology', () => {
+  const index = internationalIndex(registry);
+  const generic = /^(socialism|communism|marxism|revolutionary socialism|revolutionary communism|internationalism)$/i;
+  const member = /^(former|historical constituent|founding|constituent|section|member|supporting|sympathizer|directory listing)/i;
+  const missing = [...catalog.parties].filter(([id, party]) => party.id === id && party.ideologies?.length
+    && party.ideologies.every(name => generic.test(name))
+    && (party.rosterLinks ?? []).some(link => member.test(link.role)
+      && ['Trotskyist', 'Maoist', 'Left communist'].includes(index.get(link.international)?.category))).map(([id]) => id);
+  assert.deepEqual(missing, []);
+  const network = catalog.parties.get('se-org-2974');
+  for (const name of ['Communism', 'Trotskyism', 'Marxism']) assert.ok(network.ideologies.includes(name), name);
+  assert.equal(network.position, 'far-left');
+});
