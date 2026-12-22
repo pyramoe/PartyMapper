@@ -317,7 +317,6 @@ const US_NATIONAL = [
     id: 'us-workers-action', country: 'US', nativeName: 'Workers Action', abbreviation: 'WA',
     color: '#B91C1C', founded: '2018', position: 'far-left',
     ideologies: ['Trotskyism', 'Marxism'],
-    internationalAffiliations: ['CRFI / Coordinating Committee for the Refoundation of the Fourth International (2004–2020)'],
   },
   {
     id: 'us-spark', country: 'US', nativeName: 'Spark', abbreviation: 'SPK',
@@ -1810,7 +1809,6 @@ const MX_PARTIES = [
     id: 'mx-ls', country: 'MX', nativeName: 'Liga Socialista', englishName: 'Socialist League (Mexico)',
     abbreviation: 'LS-MX', color: '#C81E1E', founded: '2015', position: 'far-left',
     ideologies: ['Trotskyism', 'Communism', 'Marxism'],
-    internationalAffiliations: ['CRFI / Coordinating Committee for the Refoundation of the Fourth International (2004–2020)'],
   },
   {
     id: 'mx-fpr', country: 'MX', nativeName: 'Frente Popular Revolucionario', englishName: 'Revolutionary Popular Front',

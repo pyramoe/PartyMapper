@@ -59,12 +59,6 @@ test('member lists decide affiliation tags', () => {
     ['OCRFI', ['us-org-1083'], []],
     ['EPIL', ['epm-de-pdv', 'epm-nl-lp', 'es-libertarian-party'], []],
     ['NTP', ['fr-lfi', 'es-podemos', 'pt-be', 'se-v'], []],
-    ['2I / Second International (1889–1914)', ['de-spd', 'us-slp', 'epm-am-sdhp'], ['it-psi', 'lv-lsdsp', 'ca-spc']],
-    ['1I', ['dk-a', 'de-spd'], ['us-slp', 'es-psoe']],
-    ['IWUSP', ['at-spo', 'ch-sp', 'es-psoe', 'ru-jewish-labour-bund'], ['de-spd', 'gb-lab', 'lv-lsdsp', 'lt-lsdp']],
-    ['BI', ['dk-a', 'gb-lab', 'se-s', 'de-spd', 'hu-mszdp', 'am-arf', 'cz-socdem'], ['epm-pl-pps', 'lt-lsdp', 'lv-lsdsp', 'ch-sp']],
-    ['LSI', ['de-spd', 'gb-lab', 'pl-jewish-labour-bund'], ['be-vooruit', 'ro-psd']],
-    ['TSN', ['se-org-2974', 'cy-org-2975', 'pk-org-2976'], []],
     ['SAMAK', ['se-s', 'no-ap', 'dk-gl-s', 'ax-s'], []],
     ['SocDem AP', ['ph-akbayan', 'nz-lab'], []],
     ['WEP', ['de-odp', 'rs-zelena', 'dk-gronne-demokrater', 'al-lgj'], ['al-pgj']],
@@ -93,20 +87,11 @@ test('member lists decide affiliation tags', () => {
     ['GG', ['pg-greens', 'tn-pvp', 'pt-l'], ['gr-kosmos', 'tr-yesiller', 'lv-lzp']],
     ['DiEM25', ['epm-de-mera', 'epm-at-wandel'], ['pl-razem', 'pt-l']],
     ['SOVINTERN', ['ar-mpa', 'np-sscp', 'lr-dna'], []],
-    ['Comintern / Communist International (1919–1943)', ['fr-pcf', 'no-ap', 'cn-ccp'], ['it-pci', 'pl-kpp', 'tr-tkp', 'ie-cpi']],
-    ['AoD', ['us-dem', 'tw-dpp', 'es-pnv'], ['rs-nada']],
-    ['ADDE', ['de-afd', 'se-sd'], ['epm-pl-nn']],
-    ['EUD', ['dk-n', 'se-jl'], ['gb-con', 'ee-ref']],
     ['UNPO', ['bd-pcjss', 'cn-wuc', 'dz-mak', 'ir-bpp', 'ir-dspa', 'ir-sadp', 'pk-gilgit-baltistan-united-movement'], ['pk-bap']],
     ['ICOR', ['gr-koe', 'tr-tikb', 'pa-pcml'], ['bd-cpb', 'tn-watad', 'cl-pcap', 'rs-partija-rada']],
     ['ICAPP', ['am-kp', 'np-rsp', 'sg-psp', 'kr-pp', 'uz-epu', 'iq-hikma', 'il-kadima', 'id-perindo', 'kr-uri', 'jp-dpj', 'cy-famagusta', 'jp-dpfp', 'kg-sdpk'], ['np-rjm', 'mn-mprp', 'kr-saenuri', 'kr-dlp']],
     ['FSP', ['pe-org-1606', 'do-miu', 'dm-dlp', 'do-ptd', 'gt-convergencia'], ['us-gpus', 'br-psb', 'ec-mover']],
     ['ARF', ['am-arf', 'lb-arf'], []],
-    ['L5I', ['gb-wp', 'de-gam'], ['gb-org-2854', 'at-org-893']],
-    ['RIM', ['us-rcp', 'cl-pcr'], ['co-pcc-ml']],
-    ['CRFI', ['ar-po', 'gr-eek'], ['mx-ls', 'nz-cwg', 'kr-bg']],
-    ['ECI', ['gr-kke', 'fi-ktp'], ['nl-ncpn']],
-    ['EACL', ['pt-be', 'dk-enhedslisten'], ['es-m-c-r']],
     ['MB', ['kw-icm'], []],
     ['WAI', ['il-agudat'], []],
     ['Resistance Axis', ['lb-hezbollah', 'ps-hamas', 'iq-badr'], []],
@@ -160,4 +145,17 @@ test('labels of dissolved bodies show that the affiliation has ended', () => {
   for (const id of ['l5i', 'ito', 'rim', 'crfi', 'eci', 'eacl', 'wirfi']) {
     assert.match(registry.find(entry => entry.id === id).rosterLabels[0], /\((\d{4}–\d{4}|until \d{4}|from \d{4}, defunct)\)$/, id);
   }
+});
+
+test('defunct internationals are not affiliations', () => {
+  // Ba'ath is split into national factions that are still parties.
+  const defunct = registry.filter(entry => entry.status !== 'active' && entry.id !== 'baath');
+  const labels = new Set(defunct.flatMap(entry => entry.rosterLabels));
+  const tagged = [...catalog.parties.values(), ...Object.values(rulingList.profiles)].filter(party =>
+    [...(party.internationalAffiliations ?? []), ...(party.europeanAffiliations ?? [])].some(label => labels.has(label)));
+  assert.deepEqual(tagged.map(party => party.id), []);
+  // The registry keeps a defunct body only to describe dated roster evidence.
+  const roster = new Set([...catalog.parties.values()].flatMap(party => (party.rosterLinks ?? []).map(link => link.international)));
+  for (const entry of defunct) assert.ok(entry.rosterLabels.some(label => roster.has(label)), entry.id);
+  for (const id of ['first-international', 'second-international', 'comintern', 'lsi']) assert.ok(!registry.some(entry => entry.id === id), id);
 });

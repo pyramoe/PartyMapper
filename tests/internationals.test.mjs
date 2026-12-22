@@ -17,7 +17,8 @@ const POSITIONS = new Set(['far-left', 'left', 'left to far-left', 'centre-left'
 
 test('every workbook international has a category, tendency and ideologies', () => {
   const workbook = registry.filter(entry => entry.workbookId);
-  assert.equal(workbook.length, 129);
+  // 15 of the 129 workbook bodies are defunct and have no roster evidence.
+  assert.equal(workbook.length, 114);
   assert.equal(new Set(registry.map(entry => entry.id)).size, registry.length);
   assert.equal(new Set(workbook.map(entry => entry.workbookId)).size, workbook.length);
   for (const entry of registry) {

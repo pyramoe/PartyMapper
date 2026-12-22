@@ -1,5 +1,37 @@
 # PartyMapper work log
 
+## 2026-12-22 Defunct internationals removed
+
+At the user's request, defunct internationals are no longer affiliations. This reverses the dated tags added earlier the same day.
+
+- **242 tags removed** for 20 bodies that the registry marks as dissolved or historical, with the supplement rows and source links that existed only for those tags. The parties themselves are unchanged.
+- **24 registry entries removed**: every defunct body without roster evidence, 15 of them from the workbook.
+- **Kept**: the dated roster evidence and the 11 registry entries it refers to, because some organizations take their ideology from them. Profiles still show these as roster roles. The Ba'ath entry also stays, because its national factions are separate parties.
+- The CRFI tags were also removed from `scripts/build-north-america.mjs`, so a rebuild does not restore them.
+
+Removed tags, for reference. The sources are in commit 049ed462.
+
+- LSI / Labour and Socialist International (1923–1940): `am-arf`, `at-spo`, `ch-sp`, `cz-socdem`, `de-spd`, `dk-a`, `epm-pl-pps`, `es-psoe`, `fi-sdp`, `gb-lab`, `lt-lsdp`, `lu-lsap`, `no-ap`, `se-s`, `ar-ps`, `uy-ps`, `hu-mszdp`, `lv-lsdsp`, `pl-jewish-labour-bund`
+- 2I / Second International (1889–1914): `am-arf`, `at-spo`, `ch-sp`, `cz-socdem`, `de-spd`, `dk-a`, `epm-am-sdhp`, `epm-pl-pps`, `es-psoe`, `fi-sdp`, `gb-lab`, `lt-lsdp`, `lu-lsap`, `no-ap`, `se-s`, `us-slp`, `ar-ps`, `hu-mszdp`, `lt-jewish-labour-bund`, `pl-jewish-labour-bund`, `ru-jewish-labour-bund`
+- BI / Berne International (1919–1923): `am-arf`, `cz-socdem`, `de-spd`, `dk-a`, `gb-lab`, `se-s`, `hu-mszdp`
+- Comintern / Communist International (1919–1943): `at-kpo`, `es-pce`, `fr-pcf`, `gr-kke`, `lu-kpl`, `no-ap`, `pt-pcp`, `se-v`, `gb-communist-party-of-ireland`, `us-cpusa`, `ca-communist`, `cr-pvp`, `pa-ppp`, `sv-pcs`, `jp-jcp`, `co-pcc`, `cl-pcch`, `ar-pca`, `pe-pcp`, `uy-pcu`, `br-pcb`, `ec-pce`, `py-pcp`, `ve-pcv`, `ph-pkp1930`, `za-sacp`, `iq-icp`, `lb-lcp`, `cn-ccp`, `mn-mpp`, `vn-cpv`, `lk-cpsl`, `mm-cpb`, `in-cpi`, `lv-communist-party-of-latvia`, `lt-communist-party-of-lithuania`, `dk-dkp`, `no-nkp`
+- IWUSP / International Working Union of Socialist Parties (1921–1923): `at-spo`, `ch-sp`, `es-psoe`, `ru-jewish-labour-bund`
+- L5I / League for the Fifth International (1984–2025): `at-workers-perspective`, `ch-mas`, `de-gam`, `se-workers-power`, `pk-rsm`, `gb-wp`, `ie-org-2850`
+- EACL / European Anti-Capitalist Left (2000–2013): `be-lsp-psl`, `be-sap`, `ch-bfs-mps`, `dk-enhedslisten`, `epm-ch-sol`, `epm-gb-ssp`, `epm-ie-pbp`, `es-anticapitalists`, `es-iu`, `fr-npa-a`, `gb-socialist-party-england-and-wales`, `gb-swp`, `ie-sol`, `it-prc`, `lu-dl`, `pt-be`, `se-sp`, `pl-labour-party`, `gb-respect`, `es-euia`, `tr-sol-parti`, `de-dkp`, `fr-org-3129`, `de-org-3126`, `de-org-3127`, `gr-org-3128`, `gb-org-670`, `es-org-3138`, `es-org-3139`, `ch-org-3137`, `gb-org-3145`, `gb-org-543`
+- ECI / European Communist Initiative (2013–2023): `by-belarusian-communist-party-of-workers`, `gb-ncp`, `ge-sekp`, `gr-kke`, `hr-srp`, `mk-kpm`, `mt-pkm`, `ru-rkrp`, `bg-party-of-the-bulgarian-communists`, `ru-cpsu-2001`, `at-pda`, `fi-ktp`, `fr-pcrf`, `ie-workers-party`, `es-pcte`, `se-skp`, `tr-tkp`, `ua-sku`, `no-nkp`, `pl-kpp`, `rs-nkpj`, `sk-kss`, `fr-prcf`, `es-pcpe`, `hu-munkaspart`, `lv-lsp`, `it-partito-comunista`, `bg-skb`, `lt-slf`, `dk-org-81`, `md-org-2877`
+- ADDE / Alliance for Direct Democracy in Europe (2014–2017): `de-afd`, `epm-cz-svobodni`, `epm-gb-ukip`, `fr-dlf`, `se-sd`, `be-pp`
+- 1I / First International (1864–1876): `de-spd`, `dk-a`
+- EUD / Europeans United for Democracy (2005–2017): `dk-n`, `epm-fr-mrc`, `it-italian-animal-welfare-party`, `se-jl`
+- AoD / Alliance of Democrats (2005–2012): `epm-ad-lda`, `epm-be-mcc`, `epm-fr-modem`, `es-pnv`, `lt-dp`, `us-dem`, `do-prd`, `tw-dpp`, `cl-pdc`, `uy-fa`, `id-pdip`, `sg-sdp`, `mv-mdp`, `my-gerakan`, `ph-lp`, `th-dp`, `za-da`, `iq-kdp`, `eg-dfp`, `sd-liberal`, `hk-dp`, `kh-candlelight`, `lk-lpsl`, `in-inc`, `sn-pds`, `il-kadima`, `sk-ls-hzds`, `es-udc`
+- Cominform / Communist Information Bureau (1947–1956): `fr-pcf`
+- CRFI / Coordinating Committee for the Refoundation of the Fourth International (2004–2020): `gr-eek`, `it-pcl`, `tr-dip`, `us-workers-action`, `ar-po`, `uy-pt`, `br-pco`, `bo-org-2908`, `br-org-2910`, `cl-org-1036`, `fi-org-2911`, `mx-org-2914`, `ps-org-2915`, `ve-org-2919`
+- ITO / International Trotskyist Opposition (until 2025): `it-pcl`
+- IRMC / International Revolutionary Marxist Centre (London Bureau, 1932–1940): `no-ap`, `pl-jewish-labour-bund`
+- RIM / Revolutionary Internationalist Movement (from 1984, defunct): `tr-tkp-ml`, `tr-mkp`, `us-rcp`, `cl-pcr`, `ir-cpi-mlm`, `af-cmpa`, `lk-ccp-maoist`, `np-ncp`, `np-cpn-masal`, `bd-cpbml-dutta`, `bd-pbsp`, `bd-maoist-bolshevik-reorganisation-movement`, `co-org-2889`, `do-org-2891`, `ht-org-2892`, `ir-org-2895`, `it-org-2898`, `pe-org-2902`
+- WIRFI / Workers International to Rebuild the Fourth International (1990–2015): `na-wrp`, `za-org-1240`, `za-org-1098`
+- White Int. / White International: `es-udc`
+- TSN / Towards a New International Tendency / The Socialist Network: `cy-org-2975`, `pk-org-2976`, `se-org-2974`
+
 ## 2026-12-22 Closing the open membership gaps
 
 Worked through the gaps listed in `COVERAGE.md` and added what a source supports: 40 existing parties tagged and 43 parties added, all with PartyMapper wordmarks.
