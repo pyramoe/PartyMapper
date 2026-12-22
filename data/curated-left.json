@@ -71485,22 +71485,6 @@
     ]
   },
   {
-    "id": "affiliation-check-ialp-epm-fr-plib",
-    "country": "FR",
-    "nativeName": "Parti libertarien",
-    "supplementOf": "epm-fr-plib",
-    "supersededAffiliations": [
-      "IALP / International Alliance of Libertarian Parties"
-    ],
-    "sources": [
-      {
-        "label": "International Alliance of Libertarian Parties · member list · listed as a former member",
-        "url": "https://en.wikipedia.org/wiki/International_Alliance_of_Libertarian_Parties",
-        "checkedAt": "2026-12-22"
-      }
-    ]
-  },
-  {
     "id": "affiliation-check-ialp-epm-no-kap",
     "country": "NO",
     "nativeName": "Liberalistene",
@@ -71521,22 +71505,6 @@
     "country": "PL",
     "nativeName": "Nowa Nadzieja",
     "supplementOf": "epm-pl-nn",
-    "supersededAffiliations": [
-      "IALP / International Alliance of Libertarian Parties"
-    ],
-    "sources": [
-      {
-        "label": "International Alliance of Libertarian Parties · member list · listed as a former member",
-        "url": "https://en.wikipedia.org/wiki/International_Alliance_of_Libertarian_Parties",
-        "checkedAt": "2026-12-22"
-      }
-    ]
-  },
-  {
-    "id": "affiliation-check-ialp-es-libertarian-party",
-    "country": "ES",
-    "nativeName": "Partido Libertario",
-    "supplementOf": "es-libertarian-party",
     "supersededAffiliations": [
       "IALP / International Alliance of Libertarian Parties"
     ],
@@ -71601,22 +71569,6 @@
     "country": "CI",
     "nativeName": "Liberté et démocratie pour la République",
     "supplementOf": "ci-lider",
-    "supersededAffiliations": [
-      "IALP / International Alliance of Libertarian Parties"
-    ],
-    "sources": [
-      {
-        "label": "International Alliance of Libertarian Parties · member list · listed as a former member",
-        "url": "https://en.wikipedia.org/wiki/International_Alliance_of_Libertarian_Parties",
-        "checkedAt": "2026-12-22"
-      }
-    ]
-  },
-  {
-    "id": "affiliation-check-ialp-ao-pl-ialp",
-    "country": "AO",
-    "nativeName": "Partido Liberal",
-    "supplementOf": "ao-pl-ialp",
     "supersededAffiliations": [
       "IALP / International Alliance of Libertarian Parties"
     ],
@@ -79326,6 +79278,1289 @@
     ],
     "sourceNotes": [
       "Split and ceased to exist around 2019. The Atambayev wing continued as the Social Democrats (kg-sdk)."
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "affiliation-add-ahln-tn-afek",
+    "country": "TN",
+    "nativeName": "آفاق تونس",
+    "supplementOf": "tn-afek",
+    "internationalAffiliations": [
+      "AHLN / Al Hurriya Liberal Network"
+    ],
+    "sources": [
+      {
+        "label": "Al Hurriyah Liberal Network · official member list",
+        "url": "https://www.alhurriya.org/membership.php",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ahln-lb-fm",
+    "country": "LB",
+    "nativeName": "تيار المستقبل",
+    "supplementOf": "lb-fm",
+    "internationalAffiliations": [
+      "AHLN / Al Hurriya Liberal Network"
+    ],
+    "sources": [
+      {
+        "label": "Al Hurriyah Liberal Network · official member list",
+        "url": "https://www.alhurriya.org/membership.php",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ahln-ma-mp",
+    "country": "MA",
+    "nativeName": "الحركة الشعبية",
+    "supplementOf": "ma-mp",
+    "internationalAffiliations": [
+      "AHLN / Al Hurriya Liberal Network"
+    ],
+    "sources": [
+      {
+        "label": "Al Hurriyah Liberal Network · official member list",
+        "url": "https://www.alhurriya.org/membership.php",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ahln-ma-uc",
+    "country": "MA",
+    "nativeName": "الاتحاد الدستوري",
+    "supplementOf": "ma-uc",
+    "internationalAffiliations": [
+      "AHLN / Al Hurriya Liberal Network"
+    ],
+    "sources": [
+      {
+        "label": "Al Hurriyah Liberal Network · official member list",
+        "url": "https://www.alhurriya.org/membership.php",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ahln-sy-ahrar-lib",
+    "country": "SY",
+    "nativeName": "أحرار – الحزب الليبرالي السوري",
+    "supplementOf": "sy-ahrar-lib",
+    "internationalAffiliations": [
+      "AHLN / Al Hurriya Liberal Network"
+    ],
+    "sources": [
+      {
+        "label": "Al Hurriyah Liberal Network · official member list",
+        "url": "https://www.alhurriya.org/membership.php",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ahln-lb-nb",
+    "country": "LB",
+    "nativeName": "الكتلة الوطنية اللبنانية",
+    "supplementOf": "lb-nb",
+    "internationalAffiliations": [
+      "AHLN / Al Hurriya Liberal Network"
+    ],
+    "sources": [
+      {
+        "label": "Al Hurriyah Liberal Network · official member list",
+        "url": "https://www.alhurriya.org/membership.php",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-flmsa-za-anc",
+    "country": "ZA",
+    "nativeName": "African National Congress",
+    "supplementOf": "za-anc",
+    "internationalAffiliations": [
+      "FLMSA / Former Liberation Movements of Southern Africa"
+    ],
+    "sources": [
+      {
+        "label": "Former Liberation Movements of Southern Africa · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Former_Liberation_Movements_of_Southern_Africa",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-flmsa-bw-bdp",
+    "country": "BW",
+    "nativeName": "Botswana Democratic Party",
+    "supplementOf": "bw-bdp",
+    "internationalAffiliations": [
+      "FLMSA / Former Liberation Movements of Southern Africa"
+    ],
+    "sources": [
+      {
+        "label": "Former Liberation Movements of Southern Africa · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Former_Liberation_Movements_of_Southern_Africa",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-flmsa-tz-ccm",
+    "country": "TZ",
+    "nativeName": "Chama Cha Mapinduzi",
+    "supplementOf": "tz-ccm",
+    "internationalAffiliations": [
+      "FLMSA / Former Liberation Movements of Southern Africa"
+    ],
+    "sources": [
+      {
+        "label": "Former Liberation Movements of Southern Africa · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Former_Liberation_Movements_of_Southern_Africa",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-flmsa-mz-frelimo",
+    "country": "MZ",
+    "nativeName": "Frente de Libertação de Moçambique",
+    "supplementOf": "mz-frelimo",
+    "internationalAffiliations": [
+      "FLMSA / Former Liberation Movements of Southern Africa"
+    ],
+    "sources": [
+      {
+        "label": "Former Liberation Movements of Southern Africa · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Former_Liberation_Movements_of_Southern_Africa",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-flmsa-ao-mpla",
+    "country": "AO",
+    "nativeName": "Movimento Popular de Libertação de Angola",
+    "supplementOf": "ao-mpla",
+    "internationalAffiliations": [
+      "FLMSA / Former Liberation Movements of Southern Africa"
+    ],
+    "sources": [
+      {
+        "label": "Former Liberation Movements of Southern Africa · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Former_Liberation_Movements_of_Southern_Africa",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-flmsa-na-swapo",
+    "country": "NA",
+    "nativeName": "SWAPO",
+    "supplementOf": "na-swapo",
+    "internationalAffiliations": [
+      "FLMSA / Former Liberation Movements of Southern Africa"
+    ],
+    "sources": [
+      {
+        "label": "Former Liberation Movements of Southern Africa · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Former_Liberation_Movements_of_Southern_Africa",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-flmsa-zw-zanupf",
+    "country": "ZW",
+    "nativeName": "Zimbabwe African National Union – Patriotic Front",
+    "supplementOf": "zw-zanupf",
+    "internationalAffiliations": [
+      "FLMSA / Former Liberation Movements of Southern Africa"
+    ],
+    "sources": [
+      {
+        "label": "Former Liberation Movements of Southern Africa · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Former_Liberation_Movements_of_Southern_Africa",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ceegla-epm-cz-budoucnost",
+    "country": "CZ",
+    "nativeName": "Budoucnost",
+    "supplementOf": "epm-cz-budoucnost",
+    "internationalAffiliations": [
+      "CEEGLA / Central-Eastern European Green Left Alliance"
+    ],
+    "sources": [
+      {
+        "label": "Central-Eastern European Green Left Alliance · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Central-Eastern_European_Green_Left_Alliance",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ceegla-epm-hu-szikra",
+    "country": "HU",
+    "nativeName": "Szikra Mozgalom",
+    "supplementOf": "epm-hu-szikra",
+    "internationalAffiliations": [
+      "CEEGLA / Central-Eastern European Green Left Alliance"
+    ],
+    "sources": [
+      {
+        "label": "Central-Eastern European Green Left Alliance · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Central-Eastern_European_Green_Left_Alliance",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ceegla-epm-lt-kartu",
+    "country": "LT",
+    "nativeName": "KArtu. Kairiųjų aljansas",
+    "supplementOf": "epm-lt-kartu",
+    "internationalAffiliations": [
+      "CEEGLA / Central-Eastern European Green Left Alliance"
+    ],
+    "sources": [
+      {
+        "label": "Central-Eastern European Green Left Alliance · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Central-Eastern_European_Green_Left_Alliance",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ceegla-pl-razem",
+    "country": "PL",
+    "nativeName": "Partia Razem",
+    "supplementOf": "pl-razem",
+    "internationalAffiliations": [
+      "CEEGLA / Central-Eastern European Green Left Alliance"
+    ],
+    "sources": [
+      {
+        "label": "Central-Eastern European Green Left Alliance · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Central-Eastern_European_Green_Left_Alliance",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ceegla-epm-ro-demos",
+    "country": "RO",
+    "nativeName": "Partidul Democrației și Solidarității",
+    "supplementOf": "epm-ro-demos",
+    "internationalAffiliations": [
+      "CEEGLA / Central-Eastern European Green Left Alliance"
+    ],
+    "sources": [
+      {
+        "label": "Central-Eastern European Green Left Alliance · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Central-Eastern_European_Green_Left_Alliance",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ceegla-ua-sotsialnyi-rukh",
+    "country": "UA",
+    "nativeName": "Соціальний рух",
+    "supplementOf": "ua-sotsialnyi-rukh",
+    "internationalAffiliations": [
+      "CEEGLA / Central-Eastern European Green Left Alliance"
+    ],
+    "sources": [
+      {
+        "label": "Central-Eastern European Green Left Alliance · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Central-Eastern_European_Green_Left_Alliance",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-ba-ns",
+    "country": "BA",
+    "nativeName": "Naša stranka",
+    "supplementOf": "ba-ns",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-bg-aps",
+    "country": "BG",
+    "nativeName": "Алианс за права и свободи",
+    "supplementOf": "bg-aps",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-bg-pp",
+    "country": "BG",
+    "nativeName": "Продължаваме промяната",
+    "supplementOf": "bg-pp",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-hr-hns",
+    "country": "HR",
+    "nativeName": "Hrvatska narodna stranka",
+    "supplementOf": "hr-hns",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-epm-hr-hsls",
+    "country": "HR",
+    "nativeName": "Hrvatska socijalno-liberalna stranka",
+    "supplementOf": "epm-hr-hsls",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-hr-ids",
+    "country": "HR",
+    "nativeName": "Istarski demokratski sabor",
+    "supplementOf": "hr-ids",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-hr-centar",
+    "country": "HR",
+    "nativeName": "Centar",
+    "supplementOf": "hr-centar",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-xk-pdk",
+    "country": "XK",
+    "nativeName": "Partia Demokratike e Kosovës",
+    "supplementOf": "xk-pdk",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-xk-akr",
+    "country": "XK",
+    "nativeName": "Aleanca Kosova e Re",
+    "supplementOf": "xk-akr",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-epm-md-pl",
+    "country": "MD",
+    "nativeName": "Partidul Liberal",
+    "supplementOf": "epm-md-pl",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-epm-me-lp",
+    "country": "ME",
+    "nativeName": "Либерална партија Црне Горе",
+    "supplementOf": "epm-me-lp",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-epm-mk-ldp",
+    "country": "MK",
+    "nativeName": "Либерално-демократска партија",
+    "supplementOf": "epm-mk-ldp",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-ro-usr",
+    "country": "RO",
+    "nativeName": "Uniunea Salvați România",
+    "supplementOf": "ro-usr",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-epm-rs-psg",
+    "country": "RS",
+    "nativeName": "Покрет слободних грађана",
+    "supplementOf": "epm-rs-psg",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-libseen-si-gs",
+    "country": "SI",
+    "nativeName": "Gibanje Svoboda",
+    "supplementOf": "si-gs",
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-fpp-epm-be-tfa",
+    "country": "BE",
+    "nativeName": "Team Fouad Ahidar",
+    "supplementOf": "epm-be-tfa",
+    "internationalAffiliations": [
+      "FPP / Free Palestine Party"
+    ],
+    "sources": [
+      {
+        "label": "Free Palestine Party · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Free_Palestine_Party",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-fpp-epm-fr-udmf",
+    "country": "FR",
+    "nativeName": "Union des démocrates musulmans français",
+    "supplementOf": "epm-fr-udmf",
+    "internationalAffiliations": [
+      "FPP / Free Palestine Party"
+    ],
+    "sources": [
+      {
+        "label": "Free Palestine Party · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Free_Palestine_Party",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-fpp-epm-de-big",
+    "country": "DE",
+    "nativeName": "Bündnis für Innovation und Gerechtigkeit",
+    "supplementOf": "epm-de-big",
+    "internationalAffiliations": [
+      "FPP / Free Palestine Party"
+    ],
+    "sources": [
+      {
+        "label": "Free Palestine Party · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Free_Palestine_Party",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-fpp-epm-nl-nida",
+    "country": "NL",
+    "nativeName": "Nida",
+    "supplementOf": "epm-nl-nida",
+    "internationalAffiliations": [
+      "FPP / Free Palestine Party"
+    ],
+    "sources": [
+      {
+        "label": "Free Palestine Party · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Free_Palestine_Party",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-fpp-epm-es-pa",
+    "country": "ES",
+    "nativeName": "Partido Andalusí",
+    "supplementOf": "epm-es-pa",
+    "internationalAffiliations": [
+      "FPP / Free Palestine Party"
+    ],
+    "sources": [
+      {
+        "label": "Free Palestine Party · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Free_Palestine_Party",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-fpp-epm-se-nyans",
+    "country": "SE",
+    "nativeName": "Partiet Nyans",
+    "supplementOf": "epm-se-nyans",
+    "internationalAffiliations": [
+      "FPP / Free Palestine Party"
+    ],
+    "sources": [
+      {
+        "label": "Free Palestine Party · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Free_Palestine_Party",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ialp-es-libertarian-party",
+    "country": "ES",
+    "nativeName": "Partido Libertario",
+    "supplementOf": "es-libertarian-party",
+    "internationalAffiliations": [
+      "IALP / International Alliance of Libertarian Parties"
+    ],
+    "sources": [
+      {
+        "label": "International Alliance of Libertarian Parties · official member list",
+        "url": "https://ialp.net/ialp-members/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ialp-ao-pl-ialp",
+    "country": "AO",
+    "nativeName": "Partido Liberal",
+    "supplementOf": "ao-pl-ialp",
+    "internationalAffiliations": [
+      "IALP / International Alliance of Libertarian Parties"
+    ],
+    "sources": [
+      {
+        "label": "International Alliance of Libertarian Parties · member table (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/International_Alliance_of_Libertarian_Parties",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ialp-epm-fr-plib",
+    "country": "FR",
+    "nativeName": "Parti libertarien",
+    "supplementOf": "epm-fr-plib",
+    "internationalAffiliations": [
+      "IALP / International Alliance of Libertarian Parties"
+    ],
+    "sources": [
+      {
+        "label": "International Alliance of Libertarian Parties · member table (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/International_Alliance_of_Libertarian_Parties",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ffn-sy-baath",
+    "country": "SY",
+    "nativeName": "حزب البعث العربي الاشتراكي – قطر سوريا",
+    "supplementOf": "sy-baath",
+    "internationalAffiliations": [
+      "FFN / For the Freedom of Nations!"
+    ],
+    "sources": [
+      {
+        "label": "For the Freedom of Nations! · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/For_the_Freedom_of_Nations!",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-ppi-dk-piratpartiet",
+    "country": "DK",
+    "nativeName": "Piratpartiet Danmark",
+    "supplementOf": "dk-piratpartiet",
+    "internationalAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official list of former members",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppi-at-pirate-party-of-austria",
+    "country": "AT",
+    "nativeName": "Piratenpartei Österreichs",
+    "supplementOf": "at-pirate-party-of-austria",
+    "supersededAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list · listed as a former member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppi-ca-pirate",
+    "country": "CA",
+    "nativeName": "Pirate Party of Canada",
+    "supplementOf": "ca-pirate",
+    "supersededAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list · listed as a former member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppi-epm-fr-pirate",
+    "country": "FR",
+    "nativeName": "Parti pirate (PP)",
+    "supplementOf": "epm-fr-pirate",
+    "supersededAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list · listed as a former member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppi-epm-se-pp",
+    "country": "SE",
+    "nativeName": "Piratpartiet",
+    "supplementOf": "epm-se-pp",
+    "supersededAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list · listed as a former member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppi-gr-pirate-party-of-greece",
+    "country": "GR",
+    "nativeName": "Κόμμα Πειρατών Ελλάδας",
+    "supplementOf": "gr-pirate-party-of-greece",
+    "supersededAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list · listed as a former member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppi-is-p",
+    "country": "IS",
+    "nativeName": "Píratar",
+    "supplementOf": "is-p",
+    "supersededAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list · listed as a former member",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppi-ar-pirata",
+    "country": "AR",
+    "nativeName": "Partido Pirata de Argentina",
+    "supplementOf": "ar-pirata",
+    "supersededAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list · party not listed",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppi-au-fusion",
+    "country": "AU",
+    "nativeName": "Fusion Party",
+    "supplementOf": "au-fusion",
+    "supersededAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list · party not listed",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppi-hu-mkkp",
+    "country": "HU",
+    "nativeName": "Magyar Kétfarkú Kutya Párt",
+    "supplementOf": "hu-mkkp",
+    "supersededAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list · party not listed",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppi-mx-pirate",
+    "country": "MX",
+    "nativeName": "Partido Pirata Mexicano",
+    "supplementOf": "mx-pirate",
+    "supersededAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list · party not listed",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppi-pe-pirata",
+    "country": "PE",
+    "nativeName": "Partido Pirata de Perú",
+    "supplementOf": "pe-pirata",
+    "supersededAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list · party not listed",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppi-tw-pirate",
+    "country": "TW",
+    "nativeName": "台灣海盜黨",
+    "supplementOf": "tw-pirate",
+    "supersededAffiliations": [
+      "PPI / Pirate Parties International"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list · party not listed",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppeu-gr-pirate-party-of-greece",
+    "country": "GR",
+    "nativeName": "Κόμμα Πειρατών Ελλάδας",
+    "supplementOf": "gr-pirate-party-of-greece",
+    "supersededAffiliations": [
+      "PPEU / European Pirate Party"
+    ],
+    "sources": [
+      {
+        "label": "European Pirate Party · official register (28 December 2025) · listed as a former member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu:members",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ialp-epm-be-volksliga",
+    "country": "BE",
+    "nativeName": "VolksLiga Mechelen",
+    "supplementOf": "epm-be-volksliga",
+    "supersededAffiliations": [
+      "IALP / International Alliance of Libertarian Parties"
+    ],
+    "sources": [
+      {
+        "label": "International Alliance of Libertarian Parties · member list · listed as a former member",
+        "url": "https://en.wikipedia.org/wiki/International_Alliance_of_Libertarian_Parties",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "rs-gp",
+    "country": "RS",
+    "regions": [],
+    "nativeName": "Грађанска платформа",
+    "englishName": "Civic Platform",
+    "abbreviation": "GP",
+    "qid": "Q97357344",
+    "founded": "2017-04",
+    "position": "centre",
+    "ideologies": [
+      "Liberalism"
+    ],
+    "status": "unverified",
+    "mapSelectable": true,
+    "distinctOrganization": true,
+    "quality": "needs-review",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Civic_Platform_%28Serbia%29"
+    ],
+    "internationalAffiliations": [
+      "LIBSEEN / Liberal South East European Network"
+    ],
+    "sources": [
+      {
+        "label": "Liberal South East European Network · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_South_East_European_Network",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Civic_Platform_%28Serbia%29",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "sourceNotes": [
+      "Boycotted the 2020 and 2022 elections. No later activity was confirmed."
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "es-partido-pirata",
+    "country": "ES",
+    "regions": [],
+    "nativeName": "Partido Pirata",
+    "englishName": "Pirate Party",
+    "abbreviation": "PIRATA",
+    "qid": "Q1328410",
+    "founded": "2006-12-06",
+    "dissolved": "2022-06-28",
+    "position": "left",
+    "ideologies": [
+      "Pirate politics",
+      "Freedom of information",
+      "Direct democracy"
+    ],
+    "status": "dissolved",
+    "mapSelectable": true,
+    "distinctOrganization": true,
+    "quality": "needs-review",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Pirate_Party_%28Spain%29"
+    ],
+    "internationalAffiliations": [
+      "PPI / Pirate Parties International",
+      "PPEU / European Pirate Party"
+    ],
+    "sources": [
+      {
+        "label": "Pirate Parties International · official member list",
+        "url": "https://pp-international.net/pirate-parties/",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "European Pirate Party · member list (Wikipedia, CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/European_Pirate_Party",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Pirate_Party_%28Spain%29",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "affiliation-check-ppeu-no-pirate-party-of-norway",
+    "country": "NO",
+    "nativeName": "Piratpartiet",
+    "supplementOf": "no-pirate-party-of-norway",
+    "supersededAffiliations": [
+      "PPEU / European Pirate Party"
+    ],
+    "sources": [
+      {
+        "label": "European Pirate Party · official register (28 December 2025) · listed as a former member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu:members",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppeu-pl-pirate-party-of-poland",
+    "country": "PL",
+    "nativeName": "Polska Partia Piratów",
+    "supplementOf": "pl-pirate-party-of-poland",
+    "supersededAffiliations": [
+      "PPEU / European Pirate Party"
+    ],
+    "sources": [
+      {
+        "label": "European Pirate Party · official register (28 December 2025) · listed as a former member",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu:members",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppeu-hu-pirate",
+    "country": "HU",
+    "nativeName": "Magyar Kalózpárt",
+    "supplementOf": "hu-pirate",
+    "supersededAffiliations": [
+      "PPEU / European Pirate Party"
+    ],
+    "sources": [
+      {
+        "label": "European Pirate Party · official register (28 December 2025) · party not listed",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu:members",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppeu-lv-pirate",
+    "country": "LV",
+    "nativeName": "Pirātu partija",
+    "supplementOf": "lv-pirate",
+    "supersededAffiliations": [
+      "PPEU / European Pirate Party"
+    ],
+    "sources": [
+      {
+        "label": "European Pirate Party · official register (28 December 2025) · party not listed",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu:members",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppeu-pt-pirate",
+    "country": "PT",
+    "nativeName": "Partido Pirata Português",
+    "supplementOf": "pt-pirate",
+    "supersededAffiliations": [
+      "PPEU / European Pirate Party"
+    ],
+    "sources": [
+      {
+        "label": "European Pirate Party · official register (28 December 2025) · party not listed",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu:members",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppeu-ua-pirate",
+    "country": "UA",
+    "nativeName": "Українська піратська спільнота",
+    "supplementOf": "ua-pirate",
+    "supersededAffiliations": [
+      "PPEU / European Pirate Party"
+    ],
+    "sources": [
+      {
+        "label": "European Pirate Party · official register (28 December 2025) · party not listed",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu:members",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ppeu-gb-pirate-party",
+    "country": "GB",
+    "nativeName": "Pirate Party",
+    "supplementOf": "gb-pirate-party",
+    "supersededAffiliations": [
+      "PPEU / European Pirate Party"
+    ],
+    "sources": [
+      {
+        "label": "European Pirate Party · official register (28 December 2025) · party not listed",
+        "url": "https://wiki.ppeu.net/doku.php?id=ppeu:members",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ialp-ar-lla",
+    "country": "AR",
+    "nativeName": "La Libertad Avanza",
+    "supplementOf": "ar-lla",
+    "supersededAffiliations": [
+      "IALP / International Alliance of Libertarian Parties"
+    ],
+    "sources": [
+      {
+        "label": "International Alliance of Libertarian Parties · member list · party not listed",
+        "url": "https://en.wikipedia.org/wiki/International_Alliance_of_Libertarian_Parties",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-check-ialp-ge-fpp",
+    "country": "GE",
+    "nativeName": "თავისუფალი ხალხის პარტია",
+    "supplementOf": "ge-fpp",
+    "supersededAffiliations": [
+      "IALP / International Alliance of Libertarian Parties"
+    ],
+    "sources": [
+      {
+        "label": "International Alliance of Libertarian Parties · member list · party not listed",
+        "url": "https://en.wikipedia.org/wiki/International_Alliance_of_Libertarian_Parties",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "ph-inang-mahal",
+    "country": "PH",
+    "regions": [],
+    "nativeName": "Ina na Nagmamahal sa Anak",
+    "englishName": "Inang Mahal",
+    "abbreviation": "Inang Mahal",
+    "dissolved": "2026-10",
+    "aliases": [
+      "Inang Mahal Party-list"
+    ],
+    "ideologies": [
+      "Women’s interests"
+    ],
+    "status": "dissolved",
+    "mapSelectable": true,
+    "distinctOrganization": true,
+    "quality": "needs-review",
+    "internationalAffiliations": [
+      "ICAPP / International Conference of Asian Political Parties"
+    ],
+    "sources": [
+      {
+        "label": "ICAPP · list of participants, 10th General Assembly (2018)",
+        "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Philippine Star · Commission on Elections cancels 50 party-list registrations",
+        "url": "https://www.philstar.com/the-freeman/cebu-news/2026/10/22/2564936/comelec-delists-50-party-list-groups",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "sourceNotes": [
+      "Its party-list registration was cancelled in October 2026."
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "pg-rdp",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "Rural Development Party",
+    "englishName": "Rural Development Party",
+    "abbreviation": "RDP",
+    "qid": "Q7380500",
+    "founded": "2006-11",
+    "ideologies": [
+      "Agrarianism"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Rural_Development_Party"
+    ],
+    "status": "unverified",
+    "mapSelectable": true,
+    "distinctOrganization": true,
+    "quality": "needs-review",
+    "internationalAffiliations": [
+      "ICAPP / International Conference of Asian Political Parties"
+    ],
+    "sources": [
+      {
+        "label": "ICAPP · list of participants, 10th General Assembly (2018)",
+        "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Rural_Development_Party",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "sourceNotes": [
+      "Wikipedia gives 2015 as the end of the party, but its public officer attended the ICAPP assembly in 2018."
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "sb-idp",
+    "country": "SB",
+    "regions": [],
+    "nativeName": "Independent Democratic Party",
+    "englishName": "Independent Democratic Party",
+    "abbreviation": "IDP",
+    "founded": "2010",
+    "status": "unverified",
+    "mapSelectable": true,
+    "distinctOrganization": true,
+    "quality": "needs-review",
+    "internationalAffiliations": [
+      "ICAPP / International Conference of Asian Political Parties"
+    ],
+    "sources": [
+      {
+        "label": "ICAPP · list of speakers, 6th General Assembly (2010)",
+        "url": "http://www.theicapp.org/upload/icapp_new/content/13191676371.pdf",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Wikipedia · 2010 Solomon Islands general election (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2010_Solomon_Islands_general_election",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "sourceNotes": [
+      "Led by Snyder Rini at the 2010 election. No later activity was confirmed."
     ],
     "verifiedAt": "2026-12-22"
   }

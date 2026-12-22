@@ -1,5 +1,16 @@
 # PartyMapper work log
 
+## 2026-12-22 Missing organizations and unread member lists
+
+- **Five organizations added** to the registry, with 41 tags on their listed members: Al Hurriya Liberal Network, Former Liberation Movements of Southern Africa, Central-Eastern European Green Left Alliance, Liberal South East European Network and Free Palestine Party. They came from comparing the registry with Wikipedia's lists and categories of political internationals and European alliances.
+- **PPI** now follows the member page on its own site: 12 tags removed (six former members, six unlisted parties), Denmark's dissolved party tagged and Spain's Partido Pirata added.
+- **PPEU** now follows its register of 28 December 2025: eight tags removed.
+- **IALP**: `es-libertarian-party`, `epm-fr-plib` and `ao-pl-ialp` tagged again. The first is on the IALP's own page, the other two are on Wikipedia's current table. `epm-be-volksliga`, `ar-lla` and `ge-fpp` removed.
+- **ICAPP**: three participants skipped earlier were identified and added: `ph-inang-mahal`, `pg-rdp` and `sb-idp`.
+- **FFN**: the dissolved Syrian Ba'ath Party tagged.
+- **PEL and Progressive International**: compared with the lists on their own sites. No party was missing.
+- **Not added, because defunct internationals are no longer affiliations:** AEN, AENM, EuroNat, MELD, AIDE, MER, EAFD, Five Star Direct Democracy, TEAM, Libertas.eu and CCOMPOSA.
+
 ## 2026-12-22 Defunct internationals removed
 
 At the user's request, defunct internationals are no longer affiliations. This reverses the dated tags added earlier the same day.
