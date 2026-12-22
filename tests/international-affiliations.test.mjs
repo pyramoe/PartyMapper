@@ -15,7 +15,7 @@ const affiliations = id => {
   assert.ok(party, id);
   return [...(party.internationalAffiliations ?? []), ...(party.europeanAffiliations ?? [])];
 };
-const holds = (id, abbreviation) => affiliations(id).some(label => label.startsWith(abbreviation + ' / '));
+const holds = (id, abbreviation) => affiliations(id).some(label => label === abbreviation || label.startsWith(abbreviation + ' / '));
 
 test('requested internationals are registered with a link and at least one party', () => {
   assert.equal(REQUESTED.length, 61);
@@ -58,6 +58,7 @@ test('member lists decide affiliation tags', () => {
     ['OCRFI', ['us-org-1083'], []],
     ['EPIL', ['epm-de-pdv', 'epm-nl-lp', 'es-libertarian-party'], []],
     ['NTP', ['fr-lfi', 'es-podemos', 'pt-be', 'se-v'], []],
+    ['Second International (1889–1914)', ['de-spd', 'us-slp', 'epm-am-sdhp'], ['it-psi', 'lv-lsdsp', 'ca-spc']],
     ['LSI', ['de-spd', 'gb-lab', 'pl-jewish-labour-bund'], ['be-vooruit', 'ro-psd']],
     ['TSN', ['se-org-2974', 'cy-org-2975', 'pk-org-2976'], []],
     ['SAMAK', ['se-s', 'no-ap', 'dk-gl-s', 'ax-s'], []],

@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-22 Second International
+
+Added the Second International as a dissolved international and tagged 21 entries from Wikipedia's table of affiliated organizations, with each party's years in its source note. The Jewish Labour Bund is tagged in its Polish, Lithuanian and Russian entries, because the table lists it for all three. Parties that share a name with an affiliate but were founded after 1914 were left out.
+
 ## 2026-12-22 Labour and Socialist International
 
 Added the Labour and Socialist International as a dissolved international and tagged 19 former members from its Wikipedia member table. The tag carries the years 1923–1940 so that it does not read as a current affiliation, and each source note gives the party's own membership years. Successor parties that are separate organizations were left out.
