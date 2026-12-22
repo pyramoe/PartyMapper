@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-22 Berne International
+
+Added the Berne International (1919–1923), the post-war attempt to restore the Second International, as a dissolved international and tagged seven parties. The Swiss SP was left out because the Swiss delegation at Geneva was the Grütli Union. The Czech National Social Party was an observer.
+
 ## 2026-12-22 Mergers into the Jordanian National Union
 
 Marked the Blessed Land Party and the Jordan Youth Party as dissolved in July 2025, when the election commission approved their merger into the National Union. Their 2024 seats, two and one, are now historical. Sources differ between 16 and 17 July, so only the month is recorded. The National Union keeps its five listed seats: the [Jordan Political Parties Monitor](https://jppm.info/) credits it with three in 2024, so five may already include Blessed Land's two.

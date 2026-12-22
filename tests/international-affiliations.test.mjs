@@ -62,6 +62,7 @@ test('member lists decide affiliation tags', () => {
     ['2I / Second International (1889–1914)', ['de-spd', 'us-slp', 'epm-am-sdhp'], ['it-psi', 'lv-lsdsp', 'ca-spc']],
     ['1I', ['dk-a', 'de-spd'], ['us-slp', 'es-psoe']],
     ['IWUSP', ['at-spo', 'ch-sp', 'es-psoe', 'ru-jewish-labour-bund'], ['de-spd', 'gb-lab', 'lv-lsdsp', 'lt-lsdp']],
+    ['BI', ['dk-a', 'gb-lab', 'se-s', 'de-spd', 'hu-mszdp', 'am-arf', 'cz-socdem'], ['epm-pl-pps', 'lt-lsdp', 'lv-lsdsp', 'ch-sp']],
     ['LSI', ['de-spd', 'gb-lab', 'pl-jewish-labour-bund'], ['be-vooruit', 'ro-psd']],
     ['TSN', ['se-org-2974', 'cy-org-2975', 'pk-org-2976'], []],
     ['SAMAK', ['se-s', 'no-ap', 'dk-gl-s', 'ax-s'], []],
