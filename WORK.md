@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-22 Roster websites, site logos and colors
+
+Checked workbook website leads for workbook-linked parties that had none. Added 13 websites to their roster supplements after confirming that each page title names the organization. Rejected Kenya's lead, which belongs to the Permanent Revolutionary Congress, Nigeria's, which names an IMT section, and Mexico's, which is the current site for a historical profile. The remaining workbook leftovers repeat namesake errors that earlier reviews rejected.
+
+Searched the websites of the 74 workbook-linked parties that still used a generated or initials logo. Visual review kept 11 of the 34 candidates: published marks for République et socialisme, Alternativa Libertaria, Em Luta, Unión Proletaria, Sosyalist Alternatif and CORI-QI; site icons for the ICP, Rede Anticapitalista and Lutte Ouvrière Belgium; and the Le Manifeste and Le pouvoir aux travailleurs mastheads. The other candidates were the parent international's logo, banners, photos, composites, a newspaper cover, a union logo or a generic favicon. Each kept image records its page, its asset URL and the absence of a reuse license.
+
+Gave 19 standalone profiles reference colors from exact English article matches in the 2 December Wikipedia party color snapshot. Each match is listed in data/party-color-sources.json with its prior display swatch. A Wikipedia and Wikidata title search for unlinked profiles was stopped before completion, and no results were applied.
+
 ## 2026-12-22 Argentine territory check
 
 Checked the three Argentine roster profiles that Wikidata had matched to foreign organizations. All three remain in Argentina, and none takes the namesake's Wikidata ID. The Paris conference list gives the Organisation socialiste des Travailleurs and MST–LIS as two separate Argentine delegations. The Speak Out report confirms the MST attended, which rules out a mistranslation and means the Senegalese OST is a different organization. The Partido Socialismo y Libertad website is titled Partido Socialismo y Libertad de Argentina. The CE-IOR roster separates the Argentine Partido de la Causa Obrera from the Brazilian PCO, and its website covers Argentine national politics. A regression test in tests/organization-rosters.test.mjs now protects all three. The Argentine OST still needs its Spanish name and evidence of activity outside the conference.
