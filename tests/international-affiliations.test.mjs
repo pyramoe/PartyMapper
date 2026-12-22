@@ -58,6 +58,7 @@ test('member lists decide affiliation tags', () => {
     ['OCRFI', ['us-org-1083'], []],
     ['EPIL', ['epm-de-pdv', 'epm-nl-lp', 'es-libertarian-party'], []],
     ['NTP', ['fr-lfi', 'es-podemos', 'pt-be', 'se-v'], []],
+    ['LSI', ['de-spd', 'gb-lab', 'pl-jewish-labour-bund'], ['be-vooruit', 'ro-psd']],
     ['TSN', ['se-org-2974', 'cy-org-2975', 'pk-org-2976'], []],
     ['SAMAK', ['se-s', 'no-ap', 'dk-gl-s', 'ax-s'], []],
     ['SocDem AP', ['ph-akbayan', 'nz-lab'], []],

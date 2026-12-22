@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-22 Labour and Socialist International
+
+Added the Labour and Socialist International as a dissolved international and tagged 19 former members from its Wikipedia member table. The tag carries the years 1923–1940 so that it does not read as a current affiliation, and each source note gives the party's own membership years. Successor parties that are separate organizations were left out.
+
 ## 2026-12-22 Logos and websites found at new domains, and newspaper mastheads
 
 Replaced generated artwork on 23 more workbook-linked profiles:
