@@ -76,6 +76,14 @@ test('member lists decide affiliation tags', () => {
     ['ECR', ['it-fdi', 'cz-ods'], ['gb-con', 'es-vox', 'tr-ak-parti']],
     ['PfE', ['fr-rn', 'gp-rn'], ['cz-spd', 'epm-hu-kdnp']],
     ['EGP', ['re-eelv'], ['nl-pvdd', 'ru-za']],
+    ['UPLA', ['ve-conv', 'do-pqdc', 'cu-arc'], ['fr-lr', 'uy-pc', 've-copei', 'gt-valor']],
+    ['ODCA', ['ve-copei', 'gt-todos', 'pa-alianza', 'cl-pdc', 'ni-vhsc'], ['ar-pro', 'co-cd', 'ec-creo', 'tt-unc']],
+    ['RELIAL', ['cl-evopoli', 'br-novo', 'pe-lp'], ['sr-vhp', 'uy-pc', 'mx-panal']],
+    ['COPPPAL', ['ma-usfp', 'km-orange', 've-cambiemos'], ['ve-psuv', 'ni-fsln', 'bo-mas', 'ec-rc']],
+    ['APGF', ['pk-greens', 'jo-jdnp'], ['fj-gpf', 'lk-slga', 'ir-green-exile']],
+    ['GG', ['pg-greens', 'tn-pvp', 'pt-l'], ['gr-kosmos', 'tr-yesiller', 'lv-lzp']],
+    ['DiEM25', ['epm-de-mera', 'epm-at-wandel'], ['pl-razem', 'pt-l']],
+    ['SOVINTERN', ['ar-mpa', 'np-sscp', 'lr-dna'], []],
     ['Resistance Axis', ['lb-hezbollah', 'ps-hamas', 'iq-badr'], []],
   ]) {
     for (const id of members) assert.ok(holds(id, abbreviation), abbreviation + ' ' + id);

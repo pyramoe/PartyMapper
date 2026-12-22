@@ -1,5 +1,14 @@
 # PartyMapper work log
 
+## 2026-12-22 Memberships left unconfirmed by the first pass
+
+Looked for better lists for the organizations whose tags the first pass could not check. UPLA (29 members), ODCA, RELIAL, COPPPAL (72) and the APGF publish member pages, and Sovintern has a directory of 121 entries.
+
+- **Removed 60 tags**: 5 UPLA, 14 ODCA, 10 RELIAL, 7 COPPPAL, 3 APGF, 19 Global Greens and 2 DiEM25 (Razem left in 2022, LIVRE in 2019). Each is an `affiliation-check-…` supplement that cites the list. Primary records are unchanged.
+- **Cited 59 tags** that had no source for the membership, as `affiliation-source-…` supplements: 33 of them Sovintern, the rest ODCA, UPLA, RELIAL, COPPPAL, ALBA, ILPS and DUA.
+- **Added two parties** that were missing: the Scientific Socialist Communist Party, Nepal (`np-sscp`, Sovintern) and Voluntad Humanista Social Cristiana, Nicaragua (`ni-vhsc`, ODCA). Both are unverified and use PartyMapper wordmarks.
+- Partial lists were used only to confirm tags, never to remove them. [COVERAGE.md](COVERAGE.md) names the organizations that remain unconfirmed.
+
 ## 2026-12-22 Logos for 6 of the last 19 leading and governing parties
 
 - Added Chile Grande y Unido and Le Progrès (Réunion) from Wikimedia, the Blessed Land Party and Hiwar (Mauritania) from news reports, the Islamic Association of Physicians of Iran from its website, and Advance PNG from a photograph of its launch banner. The Chilean file is tagged public domain. The Réunion logo is non-free and shows the party's earlier name. The others state no reuse license.
