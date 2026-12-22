@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-23 Affiliations of the new communist parties
+
+- **One tag added**: São Paulo Forum on `ec-pce-2012`. The Fourth International tag on `tn-lgo` now has a source from the International itself, and its founding year (2011) was added.
+- **Notes added** to eight other profiles that have a documented tie short of membership, or none that is current, and to `es-pcpg`, whose affiliation on Wikipedia is not supported by its source.
+- **Sources read**: member or section lists of ICMLPO, the Fourth International, the World Anti-Imperialist Platform, ILPS and IST, participant lists of the international communist meetings and seminar, European Communist Action's Wikipedia article, and the parties' own websites. The remaining gaps are in `COVERAGE.md`.
+
 ## 2026-12-23 Latin American Socialist Coordination
 
 - **CSL**: 10 parties tagged from its official member list; only 2 were tagged before.
