@@ -1,10 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { catalog } from '../scripts/catalog-coverage.mjs';
-import { pickRankedForTerritory, pickMainGovernment } from '../web/autofill.js';
+import { affiliationOptions, pickRankedForTerritory, pickMainGovernment } from '../web/autofill.js';
 
 import { readFileSync } from 'node:fs';
-import { partyIsAvailable } from '../web/parties.js';
+import { applyInternationals } from '../web/internationals.js';
+import { partyCanBeSelected, partyIsAvailable } from '../web/parties.js';
 import { visibleTerritories } from '../web/map.js';
 import { normalizeMap } from '../web/state.js';
 
@@ -65,4 +66,24 @@ test('government follows officeholders before parliamentary strength inside cabi
     assert.ok(old);
     assert.equal(partyIsAvailable(old, { id:old.country, country:old.country }), false);
   }
+});
+
+test('affiliation options are unique, consistently named and sorted by party count', () => {
+  applyInternationals(new Map(), JSON.parse(readFileSync('data/internationals.json', 'utf8')));
+  const selectable = [...new Set(catalog.parties.values())].filter(p => !p.mergedInto && partyCanBeSelected(p));
+  const { options, organizations } = affiliationOptions(selectable);
+  assert.ok(options.length > 100);
+  for (const [index, { name, count }] of options.entries()) {
+    assert.equal(name.replace(/\(.*?\)/g, '').split(' / ').length, 2, name);
+    assert.doesNotMatch(name, /undefined|’|·/);
+    assert.ok(count > 0 && (!index || options[index - 1].count >= count), name);
+  }
+  for (const part of [0, 1]) {
+    const names = options.map(({ name }) => name.split(' / ')[part].toLowerCase());
+    assert.deepEqual(names.filter((name, i) => names.indexOf(name) !== i), []);
+  }
+  const ids = label => organizations.get(label).parties.map(p => p.id);
+  assert.ok(ids('PLP / Progressive Labor Party').includes('mx-progressive-labor-party'));
+  assert.ok(ids('ICT / Internationalist Communist Tendency').includes('gb-cwo'));
+  assert.ok(ids('DiEM25 / Democracy in Europe Movement 2025').includes('epm-at-wandel'));
 });

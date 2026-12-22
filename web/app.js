@@ -1,5 +1,5 @@
 import { enrichFromPpdb, ppdbCandidate } from './ppdb.js';
-import { partySeats, pickMainGovernment, pickRankedForTerritory } from './autofill.js';
+import { affiliationOptions, partySeats, pickMainGovernment, pickRankedForTerritory } from './autofill.js';
 import { EP_COLORS, POSITION_ORDER, positionKey, partyEpGroups, partyFill } from './party-colors.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
 import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
@@ -9,8 +9,8 @@ import { exportMap, buildMapExport, exportJson, importJson, exportSelectedPartie
 import { defaults } from './state.js';
 import { flagIcon } from './flags.js';
 import { coalitionCatalog } from './coalitions.js';
-import { applyInternationals, internationalForLabel } from './internationals.js';
-import { organizationAffiliation, retiredEuropartyAffiliation, transnationalPartyKey, transnationalRecords } from './transnational.js';
+import { applyInternationals } from './internationals.js';
+import { retiredEuropartyAffiliation, transnationalRecords } from './transnational.js';
 
 const $ = id => document.getElementById(id);
 const selectionsHistory = new Map();
@@ -710,59 +710,26 @@ function colorFamilyOf(hex) {
 function populateAutofillAffiliations() {
   const select = $('autofill-affiliation');
   const ideoSelect = $('autofill-ideology');
-  const affCounts = new Map();
+  const parties = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto && partyCanBeSelected(party));
+  const { options, organizations } = affiliationOptions(parties);
   const ideoCounts = new Map();
-  const organizations = new Map();
-  const selectable = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto && partyCanBeSelected(party));
-  // Sharing a map identity across branches does not make a party an affiliation.
-  const worldwide = new Set(selectable.filter(party =>
-    party.country === 'INT' || party.worldwide).map(transnationalPartyKey));
-  for (const party of selectable) {
-    const active = party.status === 'active';
-    const key = transnationalPartyKey(party);
-    const affiliation = organizationAffiliation(key);
-    // Worldwide records defer to local branches, including banned ones.
-    const banned = party.status === 'banned' || party.status === 'banned/exiled';
-    if (worldwide.has(key) || (affiliation && (active || banned || party.autofillMapCoverage === true))) {
-      const value = affiliation ?? 'organization:' + key;
-      const group = organizations.get(value) ?? { name: party.englishName || party.nativeName, parties: [] };
-      group.name = affiliation || party.transnationalName || group.name;
-      group.parties.push(party);
-      organizations.set(value, group);
-    }
-    // Count the same parties that autofill can place, including selectable unverified ones.
-    if (active || (party.mapSelectable && party.status !== 'defunct')) {
-      for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
-        affCounts.set(aff, (affCounts.get(aff) ?? 0) + 1);
-      }
-    }
-    if (!active) continue;
+  for (const party of parties) {
+    if (party.status !== 'active') continue;
     for (const ideo of party.ideologies ?? []) {
       ideoCounts.set(ideo, (ideoCounts.get(ideo) ?? 0) + 1);
     }
   }
   if (select) {
     const previous = select.value;
-    const options = new Map([...affCounts.entries()]
-      .filter(([name, n]) => n >= 2 || (internationalForLabel(name) && internationalForLabel(name).status !== 'dissolved'))
-      .map(([name, n]) => [name, `${name} (${n})`]));
-    const nameCounts = new Map();
-    for (const { name } of organizations.values()) nameCounts.set(name, (nameCounts.get(name) ?? 0) + 1);
-    for (const [value, { name, parties }] of organizations) {
-      const area = nameCounts.get(name) > 1 ? [...new Set(parties.map(party => party.country))].sort().join(', ') : '';
-      options.set(value, area ? `${name} (${area})` : name);
-    }
-    select.replaceChildren(...[...options.entries()]
-      .sort(([, a], [, b]) => sortNames.compare(a, b))
-      .map(([value, label]) => new Option(label, value)));
-    if (options.has(previous)) select.value = previous;
+    select.replaceChildren(...options.map(({ value, name, count }) => new Option(`${name} (${count})`, value)));
+    if (options.some(({ value }) => value === previous)) select.value = previous;
   }
   if (ideoSelect) {
-    const options = [...ideoCounts.entries()]
+    const ideologies = [...ideoCounts.entries()]
       .filter(([, n]) => n >= 4)
       .sort((a, b) => b[1] - a[1] || sortNames.compare(a[0], b[0]))
       .map(([name, n]) => new Option(`${name} (${n})`, name));
-    ideoSelect.replaceChildren(...options);
+    ideoSelect.replaceChildren(...ideologies);
   }
   return organizations;
 }

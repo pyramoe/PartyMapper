@@ -631,8 +631,11 @@ try {
   for (const id of ['sinn-fein', 'aontu', 'ie-sp', 'fr-ps', 'fr-rn', 'uk-labour', 'pnv', 'fpo', 'adalat', 'prtc']) {
     assert.ok(!await query(`#autofill-affiliation option[value="organization:transnational:${id}"]`), id);
   }
-  assert.ok(await query('#autofill-affiliation option[value="MERA25 / DiEM25"]'));
-  assert.ok(await query('#autofill-affiliation option[value="organization:transnational:progressive-labor-party"]'));
+  assert.ok(await query('#autofill-affiliation option[value="DiEM25 / Democracy in Europe Movement 2025"]'));
+  assert.ok(await query('#autofill-affiliation option[value="PLP / Progressive Labor Party"]'));
+  const affiliationCounts = await run(() => [...document.querySelectorAll('#autofill-affiliation option')]
+    .map(option => Number(option.textContent.match(/ \((\d+)\)$/)?.[1])));
+  assert.ok(affiliationCounts.every((count, index) => count > 0 && (!index || affiliationCounts[index - 1] >= count)));
   await change('#autofill-affiliation', 'Volt / Volt Europa');
   await click('#autofill-affiliation-apply');
   const emptyOnly = current(await persisted(saved => current(saved).selections.DE === 'de-volt'));
@@ -695,7 +698,7 @@ try {
 
   await click('#open-autofill');
   await click('#autofill-preview');
-  await change('#autofill-affiliation', 'Ba’ath Party (Iraqi-dominated faction) · listed footprint');
+  await change('#autofill-affiliation', "Ba'ath (IQ) / Arab Socialist Ba'ath Party (Iraqi-dominated faction)");
   await click('#autofill-affiliation-apply');
   const iraqiBaath = current(await persisted(saved => current(saved).selections.EH === 'eh-iraqi-baath'));
   assert.equal(iraqiBaath.selections.IQ, 'iq-iraqi-baath');
@@ -703,7 +706,7 @@ try {
   assert.equal(iraqiBaath.selections.JO, 'jo-jasbp');
   await click('#undo');
   await click('#open-autofill');
-  await change('#autofill-affiliation', 'Ba’ath Party (Syrian-dominated faction) · listed footprint');
+  await change('#autofill-affiliation', "Ba'ath (SY) / Arab Socialist Ba'ath Party (Syrian-dominated faction)");
   await click('#autofill-affiliation-apply');
   const syrianBaath = current(await persisted(saved => current(saved).selections.EH === 'eh-syrian-baath'));
   assert.equal(syrianBaath.selections.SY, undefined);

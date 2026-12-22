@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-22 Affiliation autofill list
+
+- The **By European or international affiliation** list is sorted by party count, largest first, with ties in alphabetical order.
+- Every option reads `ABBR / Name (count)`. Previously some organizations had no count or abbreviation.
+- Organizations with their own worldwide records share one option with their affiliation tag. This removed second entries for the Bolshevik Tendency, the ITC, the Progressive Labor Party and four International Communist Parties. It also lets ICT, IGCL and IP fills use their national sections.
+- MERA25 is part of the DiEM25 option. The general Ba'ath option is gone because its parties are all in the Iraqi- or Syrian-dominated faction options. Party profiles keep their tags.
+- Counts include an organization's own worldwide record where the catalog has one.
+
 ## 2026-12-22 Missing members of internationals
 
 Compared the member sections of every registered organization that has an English Wikipedia article with the catalog, this time looking for members without a tag. Current members of the active bodies were almost all tagged already.

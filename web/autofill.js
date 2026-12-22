@@ -1,3 +1,6 @@
+import { internationalForLabel } from './internationals.js';
+import { organizationAffiliation, transnationalPartyKey } from './transnational.js';
+
 const NON_NATIONAL_CHAMBER = /chamber of senators|senatul|seanad|council of states|federal council|HoP |HoR FBiH|NA RS|PACE:|presidential leadership|kurdistan region|heads of state|grand council of geneva|executive council|town assembly|parliament of (wallonia|galicia|navarre|andalusia)|basque parliament|departmental council|french citizens abroad|commissioners|district presidents|city presidents|gmina|bosniak national council|sicilian assembly|äkims|sámi parliament|powiat|voivodes|assembly of madeira|ministers|vermont house|2016–2020|i=no|municipal|local|councillor|councilor|council led|councils led|city council|city assembl|town council|council seats|county|district council|borough council|parish|regional|\bregions\b|provinc|canton|prefect|parlament.*catal|scottish|senedd|northern ireland|london assembly|european parliament|senate|senat\b|bundesrat|house of lords|upper house|ständerat|eerste kamer|federation council|council of the republic|house of councillors|conseil de|asamblea|cortes de|parlamento de|consiglio regionale|conseil régional|assemblea|mayor|alcalde|burgomaster|kommun|regionfullmäktige|fylkesting|amtsråd|byråd|gemeinderat|stadtrat|bezirk|voivodeship|sejmik|oblast|krai|okrug|governor|juntas generales|zagreb|budapest|prague|sofia|ward|commune|dept|département|departamental|metropolitan|assembly of vojvod|general assembly of|flemish parliament|walloon parliament|brussels parliament|parliament of the french community|parliament of the german-speaking community|state parliament|landtage|landtag seats|landtag of (?!liechtenstein)|corsican|canarian|cabildo|island councils|water board|states-provincial|benelux|pccs and pfccs/i;
 const NATIONAL_LOWER_CHAMBER = /^(?:parliament|national assembly|chamber of deputies|chamber of representatives|congress of deputies|house of commons|house of representatives|national council|general council|grand and general council|supreme council|assembly|sabor|sejm|seimas|saeima|riigikogu|riksdag|folketing|storting|eduskunta|bundestag|tweede kamer|nationalrat|dáil éireann|alþingi|verkhovna rada|state duma|mazhilis|hellenic parliament|assembly of the republic|assembleia da república|camera deputaților|parlamentul|conseil national|lagtinget|løgting|inatsisartut|states assembly|states of guernsey|house of keys|türkiye büyük millet|grand national assembly|landtag)|(?:riksdag|folketing|storting|eduskunta|bundestag|house of commons|national assembly|chamber of deputies|chamber of representatives|congress of deputies|sejm|tweede kamer|house of representatives|nationalrat|national council|dáil éireann|alþingi|seimas|saeima|riigikogu|sabor|verkhovna rada|state duma|mazhilis|hellenic parliament|assembly of the republic|assembleia da república|camera deputaților|parlamentul|grand and general council|landtag of liechtenstein|conseil national|general council|lagtinget|løgting|inatsisartut|states assembly|states of guernsey|house of keys|supreme council|parliament of |assembly of kosovo|türkiye büyük millet|grand national assembly|national parliament|seats in parliament)/i;
 
@@ -95,4 +98,63 @@ export function pickRankedForTerritory(list, territory, rankIndex) {
     return uniqueRank(list, krgSeats, rankIndex) ?? lead;
   }
   return uniqueRank(list, partySeats, rankIndex) ?? lead;
+}
+
+// Every party under this tag belongs to one of the two rival factions listed separately.
+const SPLIT_AFFILIATIONS = new Set(["Ba'ath / Arab Socialist Ba'ath Party"]);
+const optionNames = new Intl.Collator('en', { sensitivity: 'base' });
+
+// Show every option as "ABBR / Name", with a second slash in the name moved into parentheses.
+function optionName(label) {
+  const [abbreviation, name, ...rest] = label.split(' / ');
+  return !rest.length || name.includes('(') ? label : `${abbreviation} / ${name} (${rest.join(' / ')})`;
+}
+
+// One option per affiliation, largest first. An organization with its own records
+// shares the option of its affiliation tag, so a party is listed and counted once.
+export function affiliationOptions(parties) {
+  const tagged = new Map();
+  const organizations = new Map();
+  const add = (groups, value, name, party) => {
+    const group = groups.get(value) ?? { name, parties: new Set() };
+    group.parties.add(party);
+    groups.set(value, group);
+  };
+  // Sharing a map identity across branches does not make a party an affiliation.
+  const worldwide = new Set(parties.filter(party =>
+    party.country === 'INT' || party.worldwide).map(transnationalPartyKey));
+  for (const party of parties) {
+    const active = party.status === 'active';
+    const key = transnationalPartyKey(party);
+    const affiliation = organizationAffiliation(key);
+    // Worldwide records defer to local branches, including banned ones.
+    const banned = party.status === 'banned' || party.status === 'banned/exiled';
+    if (worldwide.has(key) || (affiliation && (active || banned || party.autofillMapCoverage === true))) {
+      const name = party.transnationalName || party.englishName || party.nativeName;
+      add(organizations, affiliation ?? 'organization:' + key,
+        affiliation ?? (party.abbreviation ? `${party.abbreviation} / ${name}` : name), party);
+    }
+    // Count the same parties that autofill can place, including selectable unverified ones.
+    if (active || (party.mapSelectable && party.status !== 'defunct')) {
+      for (const label of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
+        if (!SPLIT_AFFILIATIONS.has(label)) add(tagged, label, label, party);
+      }
+    }
+  }
+  const groups = new Map([...tagged].filter(([label, group]) => {
+    const entry = internationalForLabel(label);
+    return organizations.has(label) || group.parties.size >= 2 || (entry && entry.status !== 'dissolved');
+  }));
+  for (const [value, group] of organizations) {
+    for (const party of tagged.get(value)?.parties ?? []) group.parties.add(party);
+    groups.set(value, group);
+  }
+  const options = [...groups]
+    .map(([value, { name, parties: members }]) => ({ value, name: optionName(name), count: members.size }))
+    .sort((a, b) => b.count - a.count || optionNames.compare(a.name, b.name));
+  return {
+    options,
+    organizations: new Map([...organizations].map(([value, { name, parties: members }]) =>
+      [value, { name: optionName(name), parties: [...members] }])),
+  };
 }
