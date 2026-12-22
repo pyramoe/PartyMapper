@@ -330,6 +330,8 @@ test('Iran shares regional borders, includes Ardabil and encloses Fars without o
     ['Urmia',45.07,37.55,'IR-KR'], ['Khorramabad',48.36,33.49,'IR-LO'],
     ['Shiraz',52.54,29.61,'IR-FA'], ['Gorgan',54.44,36.84,'IR-GO'],
     ['Tehran',51.39,35.69,'IR-0'], ['Qeshm',55.8,26.8,'IR-0'],
+    ['Ahvaz',48.67,31.32,'IR-KZ'], ['Zahedan',60.86,29.5,'IR-SB'],
+    ['Kerman',57.08,30.28,'IR-0'], ['Bushehr',50.98,28.95,'IR-0'],
   ]) assert.deepEqual(iran.regions.filter(r=>contains(r,x,y)).map(r=>r.id),[expected],town);
 });
 

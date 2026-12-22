@@ -1,5 +1,14 @@
 # PartyMapper work log
 
+## 2026-12-22 São Paulo Forum, ICAPP, UNPO and ICOR members
+
+Compared the four organizations with the best lists available: ICOR's own member list, ICAPP's official participant lists for the 8th, 11th, 12th and 13th General Assemblies, and Wikipedia's member tables for the São Paulo Forum and UNPO, whose sites refuse automated requests.
+
+- **ICAPP**: 40 parties tagged, each citing the assembly list that names it. The 13th list is dated 30 October 2026, before the assembly, and names the delegates of three parties as "TBC" (`jo-ncp`, `kr-rkp`, `kr-rp`).
+- **ICOR**: tagged its three inactive members, because its page counts them among its 63 members. This reverses the earlier choice for `gr-koe`. Removed the tag from eight organizations that are not on the list: `bd-cpb`, `in-pcc-cpiml`, `np-pprfn`, `rs-partija-rada`, `cl-pcap`, `pe-pcml-icor`, `ve-ps-gdt` and `tn-watad`.
+- **UNPO**: added two exiled Iranian parties, the Balochistan People's Party (`ir-bpp`) and the Democratic Solidarity Party of Al-Ahwaz (`ir-dspa`). Both are regional, so Iran gained the regions `IR-SB` (Sistan and Baluchestan) and `IR-KZ` (Khuzestan). `scripts/build-geography.mjs` now snaps inland borders to outline points up to 0.35° away, because the outline has few points near Zabol.
+- **São Paulo Forum**: tagged Peru's dissolved Tierra y Libertad. All other catalog parties on the English list already had the tag.
+
 ## 2026-12-22 Members of recently dissolved internationals
 
 Reviewed what the affiliation fields of 6,982 linked party articles list but the catalog does not. That left 242 pairs after setting aside former memberships and tags removed earlier.

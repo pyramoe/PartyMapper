@@ -427,6 +427,8 @@ function iranRegions(features, paths) {
     ['IR-LO', 'Lorestan', ['Lorestan']],
     ['IR-GO', 'Golestan (Turkmensahra)', ['Golestan']],
     ['IR-FA', 'Fars', ['Fars']],
+    ['IR-KZ', 'Khuzestan (Ahwaz)', ['Khuzestan']],
+    ['IR-SB', 'Sistan and Baluchestan', ['Sistan and Baluchestan']],
   ];
   // Keep only province edges shared by two different selection regions.
   const edges = new Map(), borders = new Map();
@@ -477,7 +479,7 @@ function iranRegions(features, paths) {
   const nearest = ([x,y]) => {
     const distances = coast.map(([u,v]) => (x-u)**2+(y-v)**2);
     const distance = Math.min(...distances);
-    if (distance > 0.15**2) throw new Error('Unmatched inland junction in Iran');
+    if (distance > 0.35**2) throw new Error('Unmatched inland junction in Iran');
     return distances.indexOf(distance);
   };
   return groups.map(([id,name],index) => {
@@ -1725,7 +1727,7 @@ function buildGeography(raw) {
     regions: [],
   });
 
-  // Iran (IR) — 6 minimal regions: Rest of Iran (IR-0), Iranian Kurdistan (IR-KR), Iranian Azerbaijan (IR-AZ), Lorestan (IR-LO), Golestan / Turkmensahra (IR-GO), Fars (IR-FA)
+  // Iran (IR) — 8 minimal regions: Rest of Iran (IR-0), Iranian Kurdistan (IR-KR), Iranian Azerbaijan (IR-AZ), Lorestan (IR-LO), Golestan / Turkmensahra (IR-GO), Fars (IR-FA), Khuzestan (IR-KZ), Sistan and Baluchestan (IR-SB)
   const irShape = byCode(raw.countries, 'ISO_A2_EH', 'IR');
   const irPaths = packRings(featureRings(irShape), worldWindow, 0.02);
   countries.push({
