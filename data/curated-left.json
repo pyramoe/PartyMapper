@@ -56454,7 +56454,20 @@
     "aliases": [
       "Bloque de Resistencia y Rebeldía Popular"
     ],
-    "abbreviation": "BRP"
+    "abbreviation": "BRP",
+    "englishName": "Popular Resistance and Rebellion Bloc",
+    "founded": "2021",
+    "color": "#C8102E",
+    "position": "left",
+    "ideologies": [
+      "Anti-authoritarianism",
+      "Socialism",
+      "Anti-imperialism"
+    ],
+    "internationalAffiliations": [
+      "IPA / International Peoples' Assembly",
+      "ALBA / ALBA Movimientos"
+    ]
   },
   {
     "id": "ie-org-1956",
@@ -60430,13 +60443,13 @@
     "country": "AT",
     "nativeName": "Linkswende",
     "supplementOf": "at-left-turn",
-    "supersededAffiliations": [
+    "internationalAffiliations": [
       "IST / International Socialist Tendency"
     ],
     "sources": [
       {
-        "label": "International Socialist Tendency · member list · listed as a former member",
-        "url": "https://en.wikipedia.org/wiki/International_Socialist_Tendency",
+        "label": "International Socialist Tendency · official directory · listed",
+        "url": "https://www.internationalsocialists.org/organisations",
         "checkedAt": "2026-12-22"
       }
     ]
@@ -60446,13 +60459,13 @@
     "country": "NO",
     "nativeName": "Internasjonale Sosialister",
     "supplementOf": "no-is",
-    "supersededAffiliations": [
+    "internationalAffiliations": [
       "IST / International Socialist Tendency"
     ],
     "sources": [
       {
-        "label": "International Socialist Tendency · member list · listed as a former member",
-        "url": "https://en.wikipedia.org/wiki/International_Socialist_Tendency",
+        "label": "International Socialist Tendency · official directory · listed",
+        "url": "https://www.internationalsocialists.org/organisations",
         "checkedAt": "2026-12-22"
       }
     ]
@@ -68719,18 +68732,13 @@
     "country": "BG",
     "nativeName": "Съюз на демократичните сили",
     "supplementOf": "epm-bg-sds",
-    "supersededAffiliations": [
+    "internationalAffiliations": [
       "CDI / Centrist Democrat International"
     ],
     "sources": [
       {
-        "label": "Centrist Democrat International · official site · not on the member list",
+        "label": "Centrist Democrat International · official party map · listed",
         "url": "https://idc-cdi.com/parties/",
-        "checkedAt": "2026-12-22"
-      },
-      {
-        "label": "Centrist Democrat International · Wikipedia · not on the member list",
-        "url": "https://en.wikipedia.org/wiki/Centrist_Democrat_International",
         "checkedAt": "2026-12-22"
       }
     ]
@@ -68929,18 +68937,13 @@
     "country": "NL",
     "nativeName": "Christen-Democratisch Appèl",
     "supplementOf": "nl-cda",
-    "supersededAffiliations": [
+    "internationalAffiliations": [
       "CDI / Centrist Democrat International"
     ],
     "sources": [
       {
-        "label": "Centrist Democrat International · official site · not on the member list",
+        "label": "Centrist Democrat International · official party map · listed",
         "url": "https://idc-cdi.com/parties/",
-        "checkedAt": "2026-12-22"
-      },
-      {
-        "label": "Centrist Democrat International · Wikipedia · not on the member list",
-        "url": "https://en.wikipedia.org/wiki/Centrist_Democrat_International",
         "checkedAt": "2026-12-22"
       }
     ]
@@ -69517,18 +69520,13 @@
     "country": "PE",
     "nativeName": "Partido Demócrata Cristiano",
     "supplementOf": "pe-pdc",
-    "supersededAffiliations": [
+    "internationalAffiliations": [
       "CDI / Centrist Democrat International"
     ],
     "sources": [
       {
-        "label": "Centrist Democrat International · official site · not on the member list",
+        "label": "Centrist Democrat International · official party map · listed",
         "url": "https://idc-cdi.com/parties/",
-        "checkedAt": "2026-12-22"
-      },
-      {
-        "label": "Centrist Democrat International · Wikipedia · not on the member list",
-        "url": "https://en.wikipedia.org/wiki/Centrist_Democrat_International",
         "checkedAt": "2026-12-22"
       }
     ]
@@ -71806,18 +71804,13 @@
     "country": "TR",
     "nativeName": "Yeşil Sol Parti",
     "supplementOf": "tr-ysp",
-    "supersededAffiliations": [
+    "europeanAffiliations": [
       "EGP / European Green Party"
     ],
     "sources": [
       {
-        "label": "European Green Party · official site · listed as a former member",
-        "url": "https://europeangreens.eu/our-member-parties/",
-        "checkedAt": "2026-12-22"
-      },
-      {
-        "label": "European Green Party · Wikipedia · listed as a former member",
-        "url": "https://en.wikipedia.org/wiki/European_Green_Party",
+        "label": "European Green Party · associate member admitted 13 December 2026",
+        "url": "https://europeangreens.eu/news/european-greens-welcome-three-new-parties-into-the-green-family/",
         "checkedAt": "2026-12-22"
       }
     ]
@@ -75395,7 +75388,7 @@
     "id": "affiliation-source-alba-movimientos-sv-brp",
     "country": "SV",
     "nativeName": "Bloque de Resistencia y Rebeldía Popular",
-    "supplementOf": "sv-brp",
+    "supplementOf": "sv-org-2757",
     "internationalAffiliations": [
       "ALBA / ALBA Movimientos"
     ],
@@ -77596,5 +77589,275 @@
         "checkedAt": "2026-12-22"
       }
     ]
+  },
+  {
+    "id": "affiliation-add-cdi-cl-dem",
+    "country": "CL",
+    "nativeName": "Demócratas",
+    "supplementOf": "cl-dem",
+    "internationalAffiliations": [
+      "CDI / Centrist Democrat International"
+    ],
+    "sources": [
+      {
+        "label": "Centrist Democrat International · official party map · listed",
+        "url": "https://idc-cdi.com/parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-cdi-lb-cdu",
+    "country": "LB",
+    "nativeName": "الحزب المسيحي الديمقراطي",
+    "supplementOf": "lb-cdu",
+    "internationalAffiliations": [
+      "CDI / Centrist Democrat International"
+    ],
+    "sources": [
+      {
+        "label": "Centrist Democrat International · official party map · listed",
+        "url": "https://idc-cdi.com/parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-cdi-ni-pc",
+    "country": "NI",
+    "nativeName": "Partido Conservador",
+    "supplementOf": "ni-pc",
+    "internationalAffiliations": [
+      "CDI / Centrist Democrat International"
+    ],
+    "sources": [
+      {
+        "label": "Centrist Democrat International · official party map · listed",
+        "url": "https://idc-cdi.com/parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-socdem-asia-mm-snld",
+    "country": "MM",
+    "nativeName": "ရှမ်းတိုင်းရင်းသားများ ဒီမိုကရေစီအဖွဲ့ချုပ်",
+    "supplementOf": "mm-snld",
+    "internationalAffiliations": [
+      "SocDem AP / Social Democracy Asia-Pacific"
+    ],
+    "sources": [
+      {
+        "label": "Social Democracy Asia-Pacific · official site · listed",
+        "url": "https://www.socdemasiapacific.com/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-socdem-asia-mm-dpns",
+    "country": "MM",
+    "nativeName": "လူ့ဘောင်သစ်ဒီမိုကရက်တစ်ပါတီ",
+    "supplementOf": "mm-dpns",
+    "internationalAffiliations": [
+      "SocDem AP / Social Democracy Asia-Pacific"
+    ],
+    "sources": [
+      {
+        "label": "Social Democracy Asia-Pacific · official site · listed",
+        "url": "https://www.socdemasiapacific.com/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-socdem-asia-th-mfp",
+    "country": "TH",
+    "nativeName": "พรรคก้าวไกล",
+    "supplementOf": "th-mfp",
+    "internationalAffiliations": [
+      "SocDem AP / Social Democracy Asia-Pacific"
+    ],
+    "sources": [
+      {
+        "label": "Social Democracy Asia-Pacific · official site · listed",
+        "url": "https://www.socdemasiapacific.com/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-wfdy-ca-ycl",
+    "country": "CA",
+    "nativeName": "Young Communist League of Canada",
+    "supplementOf": "ca-ycl",
+    "internationalAffiliations": [
+      "WFDY / World Federation of Democratic Youth"
+    ],
+    "sources": [
+      {
+        "label": "Young Communist League of Canada · WFDY membership, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Young_Communist_League_of_Canada",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "it-mlmr",
+    "country": "IT",
+    "regions": [],
+    "nativeName": "Movimento Lega Marxista Rivoluzionaria",
+    "englishName": "Revolutionary Marxist League Movement",
+    "abbreviation": "M-LMR",
+    "aliases": [
+      "Movimiento Liga Marxista Revolucionaria"
+    ],
+    "founded": "2024-05-11",
+    "organizationType": "Political organization / section",
+    "ideologies": [
+      "Trotskyism",
+      "Marxism",
+      "Revolutionary socialism"
+    ],
+    "internationalAffiliations": [
+      "UIT-CI / International Workers' Unity – Fourth International"
+    ],
+    "sources": [
+      {
+        "label": "UIT-CI · founding and admission, 21 May 2024",
+        "url": "https://uit-ci.org/index.php/2024/05/21/italia-se-suma-a-la-uit-ci-m-lrm/",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "UIT-CI · Italian section page, statement of 12 November 2026",
+        "url": "https://uit-ci.org/index.php/category/secciones/it/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "sourceNotes": [
+      "Founded by a tendency that left the Partito Comunista dei Lavoratori. The Italian name is translated back from the Spanish sources."
+    ],
+    "status": "active",
+    "mapSelectable": true,
+    "quality": "needs-review",
+    "distinctOrganization": true,
+    "position": "far-left",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "br-centelhas",
+    "country": "BR",
+    "regions": [],
+    "nativeName": "Centelhas",
+    "englishName": "Centelhas",
+    "aliases": [
+      "Sparks"
+    ],
+    "organizationType": "Political current / faction",
+    "ideologies": [
+      "Trotskyism",
+      "Revolutionary socialism"
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "website": "https://centelhasqi.com/",
+    "sources": [
+      {
+        "label": "Fourth International · official directory · listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "International Viewpoint · PSOL currents that support the Fourth International, 10 March 2026",
+        "url": "https://internationalviewpoint.org/Brazil-s-PSOL-opposes-federation-with-the-governing-PT",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "sourceNotes": [
+      "Current inside PSOL."
+    ],
+    "status": "active",
+    "mapSelectable": true,
+    "quality": "needs-review",
+    "distinctOrganization": true,
+    "position": "far-left",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "br-ecossocialistas",
+    "country": "BR",
+    "regions": [],
+    "nativeName": "Ecossocialistas",
+    "englishName": "Ecosocialists (Brazil)",
+    "organizationType": "Political current / faction",
+    "ideologies": [
+      "Eco-socialism",
+      "Revolutionary socialism"
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "website": "https://www.instagram.com/ecossocialistaspsol/",
+    "sources": [
+      {
+        "label": "Fourth International · official directory · listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "International Viewpoint · PSOL currents that support the Fourth International, 10 March 2026",
+        "url": "https://internationalviewpoint.org/Brazil-s-PSOL-opposes-federation-with-the-governing-PT",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "sourceNotes": [
+      "Current inside PSOL."
+    ],
+    "status": "active",
+    "mapSelectable": true,
+    "quality": "needs-review",
+    "distinctOrganization": true,
+    "position": "far-left",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "pk-jkawp",
+    "country": "PK",
+    "regions": [
+      "PK-JK"
+    ],
+    "nativeName": "Jammu Kashmir Awami Workers' Party",
+    "englishName": "Jammu Kashmir Awami Workers' Party",
+    "abbreviation": "JKAWP",
+    "organizationType": "Political party",
+    "ideologies": [
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "sources": [
+      {
+        "label": "Fourth International · official directory · listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Dawn · statement signed by the party chairman",
+        "url": "https://www.dawn.com/news/1833163",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "sourceNotes": [
+      "Separate from the Awami Workers Party (Pakistan), which the Fourth International does not list. Recent activity is not confirmed."
+    ],
+    "status": "active",
+    "mapSelectable": true,
+    "quality": "needs-review",
+    "distinctOrganization": true,
+    "position": "far-left",
+    "verifiedAt": "2026-12-22"
   }
 ]

@@ -73,11 +73,15 @@ test('member lists decide affiliation tags', () => {
     ['LI', ['ro-usr', 'ni-cxl'], ['il-likud', 'ch-glp', 'al-pal']],
     ['ALDE', ['nl-d66', 'ee-ref'], ['cz-ano', 'ee-kesk']],
     ['IDU', ['gb-con', 'me-pes', 'fj-sodelpa'], ['epm-hu-fidesz', 'cr-prsc', 'in-bjp']],
-    ['CDI', ['ec-creo', 'td-rndt', 'gp-lr'], ['nl-cda', 'pt-cds-pp']],
+    ['CDI', ['ec-creo', 'td-rndt', 'gp-lr', 'nl-cda', 'epm-bg-sds', 'cl-dem', 'lb-cdu'], ['ee-isamaa', 'pt-cds-pp']],
     ['EPP', ['de-cdu', 'pl-ko', 'yt-lr'], ['epm-hu-fidesz', 'tr-ak-parti']],
     ['ECR', ['it-fdi', 'cz-ods'], ['gb-con', 'es-vox', 'tr-ak-parti']],
     ['PfE', ['fr-rn', 'gp-rn'], ['cz-spd', 'epm-hu-kdnp']],
-    ['EGP', ['re-eelv'], ['nl-pvdd', 'ru-za']],
+    ['EGP', ['re-eelv', 'tr-ysp'], ['nl-pvdd', 'ru-za']],
+    ['IST', ['at-left-turn', 'no-is'], ['fr-quefaire', 'se-is']],
+    ['UIT-CI', ['it-mlmr'], ['it-pcl']],
+    ['FI', ['br-centelhas', 'br-ecossocialistas', 'pk-jkawp'], ['pk-awp']],
+    ['SocDem AP', ['mm-snld', 'mm-dpns', 'th-mfp'], []],
     ['UPLA', ['ve-conv', 'do-pqdc', 'cu-arc'], ['fr-lr', 'uy-pc', 've-copei', 'gt-valor']],
     ['ODCA', ['ve-copei', 'gt-todos', 'pa-alianza', 'cl-pdc', 'ni-vhsc'], ['ar-pro', 'co-cd', 'ec-creo', 'tt-unc']],
     ['RELIAL', ['cl-evopoli', 'br-novo', 'pe-lp'], ['sr-vhp', 'uy-pc', 'mx-panal']],
@@ -132,4 +136,10 @@ test('European Parliament groups follow the 2026 changes', () => {
     const party = catalog.lookup(id);
     assert.deepEqual(party.epGroups?.length ? party.epGroups : [party.epGroup], groups, id);
   }
+});
+
+test('the Salvadoran BRP is one entry with both of its memberships', () => {
+  const party = catalog.lookup('sv-brp');
+  assert.equal(party.id, 'sv-org-2757');
+  for (const name of ['IPA / ', 'ALBA / ']) assert.ok(party.internationalAffiliations.some(label => label.startsWith(name)), name);
 });

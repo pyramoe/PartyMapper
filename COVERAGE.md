@@ -41,8 +41,13 @@ Sixteen workbook-linked profiles still have only broad ideology labels after rev
 - Short forms were made up where an organization has none, for example "2I", "White Int.", "Resistance Axis", "Paris Meetings" and "Arab CPs".
 - Not added: the World Socialist Party (Ireland) and the Communist League (Iceland), which no longer exist; armed groups listed under the Axis of Resistance that are not parties; and provincial branches and municipal parties under Canada on the Global Greens list.
 
+- A later pass on the same day read the SI, PA, PES, EDP, LI, IDU, CDI, EPP, ECR, ECPP, EFA, ELA, PEL, Patriots, ESN, COPPPAL, CALD, IST, CWI, RCI, ICT, UIT-CI, IWL-FI, Fourth International and IFA lists directly. The EGP page shows countries only, and the Authority for European Political Parties refuses automated requests.
+
 ### Members that are listed but not in the catalog
 
+- World Ecological Parties lists parties in Canada, the DR Congo (two), Denmark, Albania and Kosovo. Its list dates from 2020, and whether they are still active was not checked.
+- Guatemalan Christian Democracy (CDI) is still on the party map. Its current activity was not checked.
+- Internationalist Standpoint gives contacts in Belgium and Ireland without naming a group.
 - Vlaanderen Identitair (APF): the only evidence found is a 2016 partner notice.
 - White and Red Movement (Poland, PfE group) and Justice and Brotherhood (Romania, ESN group): parties of single MEPs elected on other lists.
 - Most historical members of the Comintern, Cominform, London Bureau, Second International and Labour and Socialist International, which ended before the period the catalog covers.

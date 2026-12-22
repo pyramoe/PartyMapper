@@ -1,5 +1,17 @@
 # PartyMapper work log
 
+## 2026-12-22 Second check of the internationals' members
+
+Read the member lists on the organizations' own sites and compared them with the tags in both directions. Also compared Wikidata membership statements and the affiliation fields of the parties' own Wikipedia articles.
+
+- **Six tags restored** that earlier checks had removed. CDI's party map lists the Dutch CDA, Bulgaria's SDS and Peru's PDC, but keeps the names in script data. The IST directory lists Austria's Linkswende and Norway's Internasjonale Sosialister; the "former affiliate" Left Turn on Wikipedia is the American group. The European Greens admitted the Turkish Green Left Party on 13 December 2026.
+- **Seven tags added**: CDI for Chile's Demócratas, Lebanon's Christian Democratic Union and Nicaragua's Conservative Party; Social Democracy Asia-Pacific for the SNLD, the DPNS and Move Forward, which it still lists although they are dissolved; WFDY for the Young Communist League of Canada.
+- **Four members added to the catalog**: the Movimento Lega Marxista Rivoluzionaria in Italy (UIT-CI), Centelhas and Ecossocialistas in Brazil, and the Jammu Kashmir Awami Workers' Party (all Fourth International).
+- Merged `sv-brp` into `sv-org-2757`. Both were the Salvadoran Bloque de Resistencia y Rebeldía Popular. The old ID still resolves.
+- Que Faire (France) and Internationella Socialister (Sweden) stay untagged although the IST directory lists them: the first site stops in 2015 and the second is a placeholder.
+- Still to review: the comparison with the affiliation fields of 6,982 party articles finished last. It gives several hundred untagged pairs. Many are known removals, former memberships or parliamentary groups, but they have not been checked one by one.
+- Supporting groups of Internationalist Standpoint, meeting participants and joint signatories stay roster evidence, as before.
+
 ## 2026-12-22 Affiliation autofill list
 
 - The **By European or international affiliation** list is sorted by party count, largest first, with ties in alphabetical order.
