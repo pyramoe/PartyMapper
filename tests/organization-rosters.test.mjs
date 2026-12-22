@@ -80,6 +80,8 @@ test('roster corrections keep original IDs searchable and separate namesakes', (
   for (const [alias, id] of [
     ['jm-org-2766', 'jm-lands'], ['cn-org-196', 'cn-cpc-ml'],
     ['gr-org-1316', 'gr-ka'], ['gb-org-962', 'gb-org-959'],
+    ['ba-org-200', 'ba-party-of-labour-of-bosnia-and-herzegovina'],
+    ['bg-org-73', 'bg-party-of-the-bulgarian-communists'],
   ]) assert.equal(lookup(alias).id, id);
   assert.equal(lookup('jm-lands').website, 'https://www.jalands.org/');
   assert.equal(logos['jm-lands'].sha256, logos['jm-org-2766'].sha256);
@@ -94,4 +96,22 @@ test('roster corrections keep original IDs searchable and separate namesakes', (
     assert.ok(!party.internationalAffiliations.some(a => a.startsWith('CIR / ')), id);
     assert.ok(party.rosterLinks.some(r => r.international.startsWith('CIR / ')), id);
   }
+});
+
+test('activity review changes statuses only where dated evidence exists', () => {
+  const review = readFileSync('docs/organization-activity-review.md', 'utf8');
+  const reviewed = [...review.matchAll(/^\| \w\w \| (\S+) \| .*? \| (active|dissolved|historical|merged record|uncertain) \|/gm)];
+  assert.equal(reviewed.length, 142);
+  for (const [, id, status] of reviewed) {
+    if (status === 'merged record') assert.notEqual(lookup(id).id, id);
+    else assert.equal(lookup(id).status, status, id);
+  }
+  for (const id of ['ar-org-1028', 'sv-org-2757', 've-org-2919', 'sz-org-1525']) {
+    assert.equal(lookup(id).status, 'active');
+  }
+  assert.equal(lookup('mx-org-521').dissolved, '2009');
+  assert.equal(lookup('us-org-2865').dissolved, '2002');
+  // Reassigned domains must not be offered as organization websites.
+  assert.match(lookup('ca-org-467').website, /^https:\/\/web\.archive\.org\//);
+  assert.match(lookup('de-org-3126').website, /^https:\/\/web\.archive\.org\//);
 });

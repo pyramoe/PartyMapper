@@ -68,6 +68,7 @@ Cloudflare Pages builds with `npm run build:pages` and serves `dist/`. The bundl
 | [Wikidata](docs/wikidata.md) and [reference sources](docs/references.md) | Optional online acquisition and local caches |
 | [Parliamentary representation](docs/parliament.md) | Chamber counts, election results, and government roles |
 | [PPDB dissolution review](docs/ppdb-dissolved-review.md) | Verdicts on parties that PPDB lists as dissolved |
+| [Communist organization activity review](docs/organization-activity-review.md) | Findings for organizations previously marked uncertain |
 | [Logos](docs/logos.md) | Attribution, local files, SVG sanitization, map treatments, and fallbacks |
 
 ## License
