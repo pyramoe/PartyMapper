@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-22 Argentine territory check
+
+Checked the three Argentine roster profiles that Wikidata had matched to foreign organizations. All three remain in Argentina, and none takes the namesake's Wikidata ID. The Paris conference list gives the Organisation socialiste des Travailleurs and MST–LIS as two separate Argentine delegations. The Speak Out report confirms the MST attended, which rules out a mistranslation and means the Senegalese OST is a different organization. The Partido Socialismo y Libertad website is titled Partido Socialismo y Libertad de Argentina. The CE-IOR roster separates the Argentine Partido de la Causa Obrera from the Brazilian PCO, and its website covers Argentine national politics. A regression test in tests/organization-rosters.test.mjs now protects all three. The Argentine OST still needs its Spanish name and evidence of activity outside the conference.
+
 ## 2026-12-22 International registry and inherited ideology
 
 Added data/internationals.json with one record for each of the 129 internationals in the supplied workbook. Each record has a category, tendency, type, scope, ideologies, political position, founding and dissolution years, status, website, Wikipedia link, Wikidata ID where known, and sources. All 96 roster labels resolve to exactly one record. The categories are Marxist–Leninist (15), Maoist (6), Trotskyist (47), anti-revisionist (3), left communist (15), left socialist (3), multi-tendency revolutionary Marxist (3), Pan-Africanist socialist (3), anti-imperialist front (9), mass or front organization (18), democratic socialist or broad left (5) and anarchist (2).

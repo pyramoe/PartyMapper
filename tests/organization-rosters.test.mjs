@@ -98,6 +98,19 @@ test('roster corrections keep original IDs searchable and separate namesakes', (
   }
 });
 
+test('Argentine roster entries stay separate from foreign Wikidata namesakes', () => {
+  for (const [id, namesake] of [
+    ['ar-org-1338', 'Q3356088'], // Senegalese OST; the Paris list names a separate Argentine delegation
+    ['ar-org-1028', 'Q6064345'], // Venezuelan PSL; pslar.wordpress.com is the Argentine party
+    ['ar-org-1254', 'Q2453216'], // Brazilian PCO; the CE-IOR roster marks the Argentine PCO as distinct
+  ]) {
+    const party = lookup(id);
+    assert.equal(party.country, 'AR', id);
+    assert.notEqual(party.qid, namesake, id);
+  }
+  assert.notEqual(lookup('ar-org-1338').id, lookup('roster-550').id);
+});
+
 test('activity review changes statuses only where dated evidence exists', () => {
   const review = readFileSync('docs/organization-activity-review.md', 'utf8');
   const reviewed = [...review.matchAll(/^\| \w\w \| (\S+) \| .*? \| (active|dissolved|historical|merged record|uncertain) \|/gm)];
