@@ -1,5 +1,20 @@
 # PartyMapper work log
 
+## 2026-12-22 Logos from other Wikipedia editions and archived sites
+
+Searched the remaining workbook-linked profiles that used generated artwork and replaced 16 marks:
+
+- 5 from Wikimedia: RSB and isl from German Wikipedia, KNK from Kurdish Wikipedia, the Communist Party of Kazakhstan from Chinese Wikipedia and FAO from Commons. FAO is public domain. The Kazakh file is fair use only, the KNK file page states no license, and the German files carry the "Logo" tag.
+- 5 from archived organization websites: Radical Socialist, Partido Comunista (LCFI), Pioneer Group, Espacio Alternativo and International Socialists (South Africa). The Espacio Alternativo mark is its Catalan-language version, converted from GIF to PNG. The South African mark was published under the later name Keep Left.
+- 4 from live organization websites: Nuova Egemonia, Unión Comunera, Marxist Alternative for ng-wa, and Octubre Rojo, the current name of ar-org-1015.
+- 2 from the organizations' Telegram and Instagram accounts. The Korean Bolshevik Group account is identified by name only.
+
+Rejected marks include Argentina's PSL for the Spanish Socialismo y Libertad, a courier company that shares the initials of the Inquilabi Communist Sangathan, the Unidad de Izquierda Revolucionaria mark, the Røde Fane emblem for the Danish Committee Red Star, generic hammer and sickle images, campaign posters, flag photos and personal accounts.
+
+The Commons file search by name is now complete for these profiles and found nothing usable. A few Wikipedia language editions were not reached because of rate limits.
+
+Correction: the earlier count of 288 generated marks included two official wordmarks, cy-org-2975 and at-org-893. The count is now 271, which includes ca-partisan-qc, added to the workbook-linked set the same day.
+
 ## 2026-12-22 Leading and governing parties
 
 Checked 976 profiles: the governing choice and the largest groups in every territory, plus all recorded cabinet, support and main-opposition parties. 81 had no sourced logo. Every governing choice and every largest group except one, the Macau Business Interest Union, already had artwork.

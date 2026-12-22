@@ -15,8 +15,8 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 
 | Country | Catalog ID | Name | Workbook | Status | Missing fields |
 | --- | --- | --- | --- | --- | --- |
-| AF | af-org-871 | گرایش مارکسیست‌های انقلابی افغانستان | ORG-0871 | active | founded, position, wikipedia, qid, artwork |
-| AR | ar-org-1015 | Organización Revolucionaria | ORG-1015 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
+| AF | af-org-871 | گرایش مارکسیست‌های انقلابی افغانستان | ORG-0871 | active | founded, position, wikipedia, qid |
+| AR | ar-org-1015 | Organización Revolucionaria | ORG-1015 | uncertain | founded, position, ideologies, website, wikipedia, qid |
 | AR | ar-org-1020 | Liga Obrera Internacionalista | ORG-1020 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | AR | ar-org-1023 | Grupo Obrero Internacional | ORG-1023 | active | founded, wikipedia, qid |
 | AR | ar-org-1028 | Partido Socialismo y Libertad | ORG-1028 | active | founded, position, wikipedia, qid |
@@ -62,7 +62,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | BR | br-org-1055 | Liga Operária Internacionalista | ORG-1055 | active | founded, wikipedia, qid, artwork |
 | BR | br-org-1070 | Partido Operário Revolucionário (Trotskista) | ORG-1070 | uncertain | founded, position, website, wikipedia, qid, artwork |
 | BR | br-org-1088 | Comité por la Refundación de la IV Internacional | ORG-1088 | uncertain | founded, website, wikipedia, qid, artwork |
-| BR | br-org-1122 | Partido Comunista (LCFI) | ORG-1122 | uncertain | wikipedia, qid, artwork |
+| BR | br-org-1122 | Partido Comunista (LCFI) | ORG-1122 | uncertain | wikipedia, qid |
 | BR | br-org-1200 | Socialismo ou Barbárie Brasil | ORG-1200 | active | founded, position, wikipedia, qid |
 | BR | br-org-1245 | O Trabalho | ORG-1245 | active | founded |
 | BR | br-org-1266 | Maoist Communist Committee Brazil | ORG-1266 | uncertain | founded, position, website, wikipedia, qid, artwork |
@@ -108,8 +108,8 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | DE | de-org-1445 | Partei des Demokratischen Sozialismus | ORG-1445 | dissolved | ideologies, website |
 | DE | de-org-252 | Trotz Alledem! | ORG-0252 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | DE | de-org-2861 | Unser Wort | ORG-2861 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
-| DE | de-org-3126 | International Socialist Left | ORG-3126 | dissolved | position, artwork |
-| DE | de-org-3127 | Revolutionary Socialist League | ORG-3127 | dissolved | position, artwork |
+| DE | de-org-3126 | International Socialist Left | ORG-3126 | dissolved | position |
+| DE | de-org-3127 | Revolutionary Socialist League | ORG-3127 | dissolved | position |
 | DE | de-org-472 | Lernen im Kampf | ORG-0472 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | DE | de-org-512 | Vereinigte Sozialistische Partei | ORG-0512 | dissolved | website |
 | DE | de-org-732 | Offensiv | ORG-0995, ORG-0732 | active | founded, ideologies, wikipedia, qid |
@@ -127,7 +127,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | ES | es-org-1346 | La Aurora Organización Marxista | ORG-1346 | active | — |
 | ES | es-org-1363 | Liga Emancipación | ORG-1363 | uncertain | wikipedia, qid |
 | ES | es-org-169 | Partit dels Comunistes de Catalunya | ORG-0169 | dissolved | — |
-| ES | es-org-3138 | Espacio Alternativo | ORG-3138 | historical | website, wikipedia, qid, artwork |
+| ES | es-org-3138 | Espacio Alternativo | ORG-3138 | historical | website, wikipedia, qid |
 | ES | es-org-3139 | Zutik | ORG-3139 | dissolved | position |
 | ES | es-org-533 | Anticapitalistes | ORG-0533 | active | — |
 | ES | es-org-663 | En Lucha | ORG-0663 | dissolved | position, website |
@@ -207,7 +207,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | IT | it-org-736 | Controcorrente | ORG-0736, ORG-1306 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | IT | it-org-737 | Resistenze Internazionali | ORG-0737 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | IT | it-org-818 | Frazione Internazionalista Rivoluzionaria | ORG-0818 | active | wikipedia |
-| IT | it-org-844 | New Hegemony | ORG-0844 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
+| IT | it-org-844 | New Hegemony | ORG-0844 | uncertain | founded, position, ideologies, website, wikipedia, qid |
 | IT | it-org-938 | Lega Trotskista d'Italia | ORG-0938, ORG-0948 | active | — |
 | IT | it-org-94 | Partito dei Comunisti Italiani | ORG-0149, ORG-0094 | dissolved | — |
 | IT | it-org-956 | L'Internazionale | ORG-0956 | active | founded, wikipedia, qid, artwork |
@@ -309,7 +309,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | ZA | za-org-1240 | Workers International to Rebuild the Fourth International | ORG-1240 | uncertain | position, ideologies, artwork |
 | ZA | za-org-1371 | International Communist Workers Party (South Africa) | ORG-1371 | active | founded, wikipedia, qid |
 | ZA | za-org-530 | Workers Organisation for Socialist Action | ORG-0530 | uncertain | position, website |
-| ZA | za-org-662 | International Socialists | ORG-0662 | uncertain | founded, position, website, wikipedia, qid, artwork |
+| ZA | za-org-662 | International Socialists | ORG-0662 | uncertain | founded, position, website, wikipedia, qid |
 | ZA | za-org-941 | Spartacist South Africa | ORG-0941 | active | founded, wikipedia, qid |
 | ZW | zw-org-1052 | Revolutionary Workers Group | ORG-1052 | active | founded, wikipedia, qid, artwork |
 | ZW | zw-org-1093 | Workers International League | ORG-1093 | active | founded, wikipedia, qid, artwork |
