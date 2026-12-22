@@ -7646,10 +7646,24 @@
         "seats": 2
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "2022 Saint Martin territorial election",
+        "url": "https://en.wikipedia.org/wiki/2022_Saint_Martin_territorial_election",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "The Daily Herald · candidate list and former name",
+        "url": "https://www.thedailyherald.sx/islands/generation-hope-we-will-turn-this-shattered-economy-around",
+        "checkedAt": "2026-12-22"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Hope Party"
+    ]
   },
   {
     "id": "mf-alt",
@@ -9271,13 +9285,18 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q2487652?oldid=2488095469"
+      },
+      {
+        "label": "Party Facebook page",
+        "url": "https://www.facebook.com/pnpkorsou",
+        "checkedAt": "2026-12-22"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q2487652",
-    "website": "http://www.pnp.cw",
+    "website": "https://www.facebook.com/pnpkorsou",
     "colorSource": "Wikipedia · National People's Party (Curaçao)"
   },
   {
@@ -10498,8 +10517,8 @@
     "regions": [
       "BQ-SA"
     ],
-    "nativeName": "Party for Equality and Progress",
-    "englishName": "Party for Equality and Progress",
+    "nativeName": "Party for Progress, Equality and Prosperity",
+    "englishName": "Party for Progress, Equality and Prosperity",
     "abbreviation": "PEP",
     "color": "#0284C7",
     "founded": "2023",
@@ -10538,13 +10557,18 @@
       {
         "label": "OAS · final island council results · table 2.2.1",
         "url": "https://www.eerstekamer.nl/overig/20230925/bijlage_20_island_council_and/document"
+      },
+      {
+        "label": "The Daily Herald · Saba election results and full party name, March 2023",
+        "url": "https://thedailyherald.sx/islands/wipm-wins-saba-elections-pep-party-obtains-two-seats",
+        "checkedAt": "2026-12-22"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "aliases": [
-      "Party for Progress, Equality and Prosperity"
+      "Party for Equality and Progress"
     ]
   },
   {
@@ -23031,13 +23055,18 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389803776"
+      },
+      {
+        "label": "Official Facebook page",
+        "url": "https://www.facebook.com/UNEGuatemala",
+        "checkedAt": "2026-12-22"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q1237557",
-    "website": "https://www.une.org.gt",
+    "website": "https://www.facebook.com/UNEGuatemala",
     "registrationCheckedAt": "2026-12-17",
     "colorSource": "Wikipedia · National Unity of Hope"
   },

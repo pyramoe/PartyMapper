@@ -1853,8 +1853,10 @@
     "regions": [],
     "nativeName": "Forward Guernsey",
     "abbreviation": "FG",
-    "englishName": "Guernsey Partnership of Independents",
-    "ideologies": [],
+    "englishName": "Forward Guernsey",
+    "ideologies": [
+      "Social liberalism"
+    ],
     "website": "https://forwardguernsey.org/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -1875,6 +1877,16 @@
       {
         "url": "https://forwardguernsey.org/",
         "label": "Official website"
+      },
+      {
+        "label": "Guernsey Press · party launch, April 2025",
+        "url": "https://guernseypress.com/news/2025/04/11/new-political-party-launched-ahead-of-general-election",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Wikipedia · Future Guernsey ideology and position",
+        "url": "https://en.wikipedia.org/wiki/Future_Guernsey",
+        "checkedAt": "2026-12-22"
       }
     ],
     "representation": {
@@ -1897,7 +1909,10 @@
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "aliases": [],
+    "aliases": [
+      "Guernsey Partnership of Independents",
+      "Future Guernsey"
+    ],
     "formerNames": [],
     "founded": "2025-04-11",
     "parliamentaryRepresentation": [
@@ -1907,7 +1922,9 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Forward_Guernsey"
       }
-    ]
+    ],
+    "position": "centre",
+    "notes": "Forward Guernsey launched on 11 April 2025 and adopted the Future Guernsey manifesto. Its ideology and position are taken from Future Guernsey, the successor of the Guernsey Partnership of Independents."
   },
   {
     "id": "im-green",
@@ -3415,16 +3432,34 @@
     "founded": "2013",
     "position": "centre-left",
     "ideologies": [
+      "Socialism",
       "Social democracy",
-      "Regionalism",
-      "Socialism"
+      "Regionalism"
     ],
     "governmentRole": "government",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Le_Progr%C3%A8s_(R%C3%A9union)",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "HATVP · Patrick Lebreton’s declaration of interests (Progrès 974)",
+        "url": "https://www.hatvp.fr/livraison/dossiers/lebreton-patrick-dim35165-region-04.pdf",
+        "checkedAt": "2026-12-22"
+      }
+    ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Le_Progr%C3%A8s_(R%C3%A9union)"
+    ],
+    "aliases": [
+      "Progrès 974",
+      "Mouvement Le Progrès"
+    ]
   },
   {
     "id": "re-or",
@@ -3457,7 +3492,18 @@
         "source": "https://en.wikipedia.org/wiki/2021_R%C3%A9union_regional_election"
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Africa Elects · Réunion, centre-right",
+        "url": "https://africaelects.com/reunion/",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "2021 Réunion regional election",
+        "url": "https://en.wikipedia.org/wiki/2021_R%C3%A9union_regional_election",
+        "checkedAt": "2026-12-22"
+      }
+    ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",

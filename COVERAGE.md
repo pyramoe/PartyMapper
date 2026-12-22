@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Leading and governing parties on 22 December 2026
+
+The review of 976 leading, governing and main-opposition profiles leaves 69 without a verified logo. They are mostly minor cabinet partners in Iraq, Papua New Guinea, Jordan and Thailand. The [gap list](docs/leading-party-gaps.md) names them. The only largest group without one is the Macau Business Interest Union. Nonpartisan cabinets, royal houses and military authorities have no party ideology or position, so those fields stay empty. 209 of the profiles have no website and 81 no Wikidata ID. Government roles were not independently rechecked.
+
 ## Election result sources on 21 December 2026
 
 A recount of the five party files found 4,022 election rows, of which 751 had no result-level source URL. The first batch adds links to 58 rows and leaves 693. After duplicate profiles merge, the editor shows 3,980 rows and 691 without a source. The [gap list](docs/election-source-gaps.md) names every remaining row.
@@ -382,7 +386,7 @@ The editor uses the bundled flag artwork where available and shows territory cod
 
 All 251 lead governing records have artwork. Institutional markers use documented arms, seals or territorial emblems. Jordan’s Hashemites use the [coat of arms described by the Royal Hashemite Court](https://rhc.jo/en/coat-of-arms), with a [public-domain vector](https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Jordan.svg). Institutional emblems stay upright in their original colors by default and are excluded from the party logo quiz. User-selected artwork takes priority.
 
-Three leads use their jurisdiction’s arms as a government marker while party artwork remains unverified. These are Les Loyalistes in New Caledonia, Unis pour Saint-Barthélemy and the Progressive Labour Party in Sint Eustatius. The arms identify the jurisdiction only. Seven other nonpartisan records use the state emblems already bundled for their royal houses.
+One lead, Unis pour Saint-Barthélemy, uses its jurisdiction’s arms as a government marker while party artwork remains unverified. The arms identify the jurisdiction only. Les Loyalistes and the Progressive Labour Party in Sint Eustatius have used their own marks since 22 December 2026. Seven other nonpartisan records use the state emblems already bundled for their royal houses.
 
 Apna Dal (Soneylal) and NISHAD use their [cup and saucer](https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Cup_and_Saucer.jpg) and [thali](https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Thali.jpg) ballot symbols. The new files include Lebanese Forces, Reform Jersey, Manx Labour, GPC, [Parti Bangsa Malaysia](https://www.partibangsamalaysia.com/), [MCI-PS](https://fr.wikipedia.org/wiki/Fichier:MCI-PS_Logo.jpg), Pheu Chart Thai and [Kla Tham](https://commons.wikimedia.org/wiki/File:KlaTham_Party.png). Some source files are marked fair use or have disputed or unconfirmed rights. 49 coalition partners still lack verified artwork. Attribution, license, checksums and prior artwork are preserved in the logo index.
 

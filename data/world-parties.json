@@ -56258,8 +56258,14 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389021025"
+      },
+      {
+        "label": "Official website",
+        "url": "https://alrshad.net/ar",
+        "checkedAt": "2026-12-22"
       }
-    ]
+    ],
+    "website": "https://alrshad.net/ar"
   },
   {
     "id": "ye-nasbp",
@@ -67644,7 +67650,6 @@
     "secondaryColors": [],
     "regions": [],
     "qid": "Q4115922",
-    "website": "http://www.forsyria.org/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Movement_for_Justice_and_Development_in_Syria"
     ],
@@ -67657,7 +67662,7 @@
         "url": "https://en.wikipedia.org/wiki/Movement_for_Justice_and_Development_in_Syria"
       },
       {
-        "label": "Official website",
+        "label": "Former official website · the domain now shows an unrelated blank blog, checked 22 December 2026",
         "url": "http://www.forsyria.org/"
       },
       {
@@ -144853,11 +144858,17 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Congress_(Lesotho)",
         "checkedAt": "2026-12-15T13:05:36.758Z"
+      },
+      {
+        "label": "Party Facebook page",
+        "url": "https://www.facebook.com/democraticcongress",
+        "checkedAt": "2026-12-22"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T13:05:36.758Z",
-    "quality": "verified"
+    "quality": "verified",
+    "website": "https://www.facebook.com/democraticcongress"
   },
   {
     "id": "ls-ad",
@@ -175364,22 +175375,23 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Rally_for_the_Fatherland_and_Modernity",
         "checkedAt": "2026-12-15T18:00:05.708Z"
+      },
+      {
+        "label": "Gabonreview · RPM joins the UDB, 27 November 2026",
+        "url": "https://www.gabonreview.com/gabon-le-rpm-dalexandre-barro-chambrier-rallie-ludb/",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Gabon Media Time · RPM approves its absorption by the UDB, 26 November 2026",
+        "url": "https://gabonmediatime.com/gabon-le-rpm-enterine-sa-fusion-absorption-au-sein-de-ludb/",
+        "checkedAt": "2026-12-22"
       }
     ],
-    "status": "active",
+    "status": "dissolved",
     "verifiedAt": "2026-12-15T18:00:05.708Z",
     "quality": "verified",
     "founded": "2016",
     "qid": "Q137654786",
-    "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Assembly",
-        "seats": 3,
-        "totalSeats": 145,
-        "year": 2025
-      }
-    ],
     "results": [
       {
         "election": "2025 Gabonese parliamentary election",
@@ -175389,7 +175401,17 @@
         "totalSeats": 145
       }
     ],
-    "colorSource": "Wikipedia · Rally for the Fatherland and Modernity"
+    "colorSource": "Wikipedia · Rally for the Fatherland and Modernity",
+    "dissolved": "2026-11-26",
+    "historicalRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 3,
+        "totalSeats": 145,
+        "year": 2025
+      }
+    ],
+    "notes": "The extraordinary congress of 26 November 2026 approved the party’s absorption by the Democratic Union of Builders. The three seats won in 2025 are kept as historical."
   },
   {
     "id": "ga-un",
@@ -204580,7 +204602,16 @@
         "label": "IPU · Chilean electoral coalitions",
         "url": "https://data.ipu.org/parliament/CL/CL-LC01/election/CL-LC01-E20251116/",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Emol · Chile Vamos and Demócratas register the pact, August 2025",
+        "url": "https://www.emol.com/noticias/Nacional/2025/08/16/1175139/asi-quedaron-los-pactos-elecciones.html",
+        "checkedAt": "2026-12-22"
       }
+    ],
+    "founded": "2025-08-16",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Chile_Grande_y_Unido"
     ]
   },
   {

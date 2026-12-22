@@ -2781,6 +2781,16 @@
       {
         "url": "https://elect.am/en/parliamentary/2026",
         "label": "National Assembly 2026 Election (elect.am)"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Strong_Armenia",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Official website",
+        "url": "https://strongarmenia.am/",
+        "checkedAt": "2026-12-22"
       }
     ],
     "representation": {
@@ -2798,7 +2808,9 @@
     "transliteration": "Owzeg Hayastan dasink'",
     "aliases": [],
     "color": "#E65100",
-    "ideologies": [],
+    "ideologies": [
+      "Conservatism"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
@@ -2813,7 +2825,8 @@
     "aliasIds": [
       "epm-am-strong"
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "position": "big tent"
   },
   {
     "id": "at-dna",
@@ -14145,16 +14158,34 @@
       {
         "url": "https://doi.org/10.1017/S2047884400703570",
         "label": "European Journal of Political Research political data report"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Party_(Northern_Cyprus)",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "T-VINE · party history and leadership, 2019",
+        "url": "https://t-vine.com/serdar-denktas-hands-over-reigns-of-democratic-party-after-23-years-in-charge",
+        "checkedAt": "2026-12-22"
       }
     ],
     "color": "#E5382B",
-    "ideologies": [],
+    "ideologies": [
+      "Conservatism",
+      "Turkish Cypriot nationalism"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
     "governmentRole": "government",
-    "qid": "Q1185950"
+    "qid": "Q1185950",
+    "founded": "1992-07-30",
+    "position": "centre-right",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democratic_Party_(Northern_Cyprus)"
+    ]
   },
   {
     "id": "cy-nc-tdp",
@@ -105857,7 +105888,11 @@
       "Black",
       "Orange"
     ],
-    "ideologies": [],
+    "ideologies": [
+      "Conservatism",
+      "National conservatism",
+      "Nationalism"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
@@ -105887,7 +105922,9 @@
       }
     ],
     "founded": "1998",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "position": "right",
+    "notes": "Position and ideologies are those of VMRO-DPMNE, which leads the coalition. Smaller members differ."
   },
   {
     "id": "mk-znam",

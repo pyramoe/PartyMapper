@@ -1,5 +1,17 @@
 # PartyMapper work log
 
+## 2026-12-22 Leading and governing parties
+
+Checked 976 profiles: the governing choice and the largest groups in every territory, plus all recorded cabinet, support and main-opposition parties. 81 had no sourced logo. Every governing choice and every largest group except one, the Macau Business Interest Union, already had artwork.
+
+- Added 17 logos. 14 replace initials: UNE (Guatemala), Citizens Coalition for Change, Democratic Congress (Lesotho), PNP (Curaçao), Saint-Barth d'Abord, Party for Progress, Solomon Islands United Party, Melanesian Alliance, Fivoi, Ruam Jai Thai, Al-Rashad, the Arab Project, Azm and Namaa. The PLP of Sint Eustatius and Les Loyalistes now use their own marks in place of territorial arms, and the Strong Armenia Alliance replaces a PartyMapper wordmark. 15 are Facebook profile images and two come from official websites. None states a reuse license. Each evidence field says how the account was identified. The Fivoi image is cropped at the right edge.
+- Gabon's RPM approved its absorption by the governing UDB on 26 November 2026. It is now dissolved and its three seats are historical. The UDB seat count is unchanged because no source gives a new total.
+- Corrected the name of Saba's PEP to Party for Progress, Equality and Prosperity, and the English name of Forward Guernsey, which carried its predecessor's name.
+- Added ideology and position for Strong Armenia, Forward Guernsey, Your Macedonia and the Northern Cypriot Democratic Party, with a founding date for the last. Added sources for Le Progrès, Objectif Réunion, Generation Hope and Chile Grande y Unido.
+- Replaced the offline websites of UNE and the PNP with their Facebook pages and added sites for the Democratic Congress and Al-Rashad. Removed forsyria.org, which now shows a blank blog.
+
+Rejected the M21 image (a list number), Al-Hikma's logo for the wider Alliance of Nation State Forces, a stock flag for Tayo and several namesakes. Wikimedia rate limits stopped its search partway, and the Internet Archive was offline. Wikipedia lists logo files for the Democratic Congress and the CCC, and the Catalan article lists one for Rwanda's Liberal Party. The Rwandan file was not retrieved. The remaining gaps are in [docs/leading-party-gaps.md](docs/leading-party-gaps.md).
+
 ## 2026-12-22 Registry records for every affiliation
 
 Parties carried 103 affiliation labels, such as SI, IDU and Global Greens, with no registry record. TSN and other small internationals had a record but no tagged party, so neither profiles nor autofill showed them.
