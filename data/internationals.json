@@ -173,9 +173,10 @@
  {
   "id": "fi-usfi",
   "workbookId": "5",
-  "name": "Fourth International (reunified)",
+  "name": "Fourth International",
   "abbreviation": "FI",
   "aliases": [
+   "Fourth International (reunified)",
    "USFI",
    "United Secretariat of the Fourth International"
   ],
@@ -260,9 +261,10 @@
  {
   "id": "cipoml",
   "workbookId": "7",
-  "name": "International Conference of Marxist–Leninist Parties and Organizations (Unity & Struggle)",
+  "name": "International Conference of Marxist–Leninist Parties and Organizations",
   "abbreviation": "ICMLPO",
   "aliases": [
+   "International Conference of Marxist–Leninist Parties and Organizations (Unity & Struggle)",
    "CIPOML",
    "Unity & Struggle"
   ],
@@ -343,9 +345,10 @@
  {
   "id": "iwl-fi",
   "workbookId": "9",
-  "name": "International Workers' League – Fourth International",
+  "name": "International Workers League – Fourth International",
   "abbreviation": "IWL-FI",
   "aliases": [
+   "International Workers' League – Fourth International",
    "LIT-CI",
    "Liga Internacional de los Trabajadores – Cuarta Internacional"
   ],
@@ -501,8 +504,9 @@
   "id": "ucp-cpsu",
   "workbookId": "13",
   "name": "Union of Communist Parties – Communist Party of the Soviet Union",
-  "abbreviation": "UCP–CPSU",
+  "abbreviation": "UCP-CPSU",
   "aliases": [
+   "UCP–CPSU",
    "СКП–КПСС"
   ],
   "category": "Marxist–Leninist",
@@ -584,7 +588,7 @@
   "id": "icl-maoist",
   "workbookId": "15",
   "name": "International Communist League (Maoist)",
-  "abbreviation": "ICL",
+  "abbreviation": "ICL-M",
   "aliases": [
    "ICL"
   ],
@@ -1088,12 +1092,13 @@
  {
   "id": "cir",
   "workbookId": "29",
-  "name": "International Committee for Reconstruction",
-  "abbreviation": "CIR",
+  "name": "International Committee for a Socialist Revolution",
+  "abbreviation": "CIRS",
   "aliases": [
+   "International Committee for Reconstruction",
+   "CIR",
    "IRC",
-   "International Committee for the Reconstruction of the IWL of Nahuel Moreno",
-   "CIRS"
+   "International Committee for the Reconstruction of the IWL of Nahuel Moreno"
   ],
   "category": "Trotskyist",
   "tendency": "Morenoist (LIT-CI reconstruction)",
@@ -1112,7 +1117,6 @@
   "inheritIdeologies": true,
   "namedOrganizations": 5,
   "rosterLabels": [
-   "CIR / International Committee for Reconstruction",
    "CIRS / International Committee for a Socialist Revolution"
   ],
   "sources": [
@@ -1443,9 +1447,9 @@
   "id": "icfi-wrp",
   "workbookId": "39",
   "name": "International Committee of the Fourth International (News Line)",
-  "abbreviation": "ICFI (WRP)",
+  "abbreviation": "ICFI-WRP",
   "aliases": [
-   "ICFI-WRP"
+   "ICFI (WRP)"
   ],
   "category": "Trotskyist",
   "tendency": "Healyite",
@@ -1758,9 +1762,9 @@
   "id": "icp-programma",
   "workbookId": "48",
   "name": "International Communist Party (Il Programma Comunista)",
-  "abbreviation": "ICP",
+  "abbreviation": "ICP-PC",
   "aliases": [
-   "ICP-PC"
+   "ICP"
   ],
   "category": "Left communist",
   "tendency": "Bordigist",
@@ -1792,10 +1796,11 @@
  {
   "id": "icp-proletaire",
   "workbookId": "49",
-  "name": "International Communist Party (Le Prolétaire / Il Comunista)",
-  "abbreviation": "ICP",
+  "name": "International Communist Party (Il Comunista / Le Prolétaire)",
+  "abbreviation": "ICP-LP",
   "aliases": [
-   "ICP-LP"
+   "International Communist Party (Le Prolétaire / Il Comunista)",
+   "ICP"
   ],
   "category": "Left communist",
   "tendency": "Bordigist",
@@ -1827,9 +1832,9 @@
   "id": "icp-el-comunista",
   "workbookId": "50",
   "name": "International Communist Party (El Comunista)",
-  "abbreviation": "ICP",
+  "abbreviation": "ICP-EC",
   "aliases": [
-   "ICP-EC"
+   "ICP"
   ],
   "category": "Left communist",
   "tendency": "Bordigist",
@@ -1861,9 +1866,9 @@
   "id": "icp-partito",
   "workbookId": "51",
   "name": "International Communist Party (Il Partito Comunista)",
-  "abbreviation": "ICP",
+  "abbreviation": "ICP-IPC",
   "aliases": [
-   "ICP-IPC"
+   "ICP"
   ],
   "category": "Left communist",
   "tendency": "Bordigist",
@@ -1894,10 +1899,11 @@
  {
   "id": "icp-icp-org",
   "workbookId": "52",
-  "name": "International Communist Party (international-communist-party.org)",
-  "abbreviation": "ICP",
+  "name": "International Communist Party (Il Partito Comunista Internazionale)",
+  "abbreviation": "ICP-IPCI",
   "aliases": [
-   "ICP-IPCI",
+   "International Communist Party (international-communist-party.org)",
+   "ICP",
    "Il Partito Comunista Internazionale"
   ],
   "category": "Left communist",
@@ -1929,7 +1935,7 @@
  {
   "id": "sovintern",
   "workbookId": "53",
-  "name": "International Socialist Network SOVINTERN",
+  "name": "International Socialist Network",
   "abbreviation": "SOVINTERN",
   "category": "Anti-imperialist front",
   "tendency": "Broad socialist and anti-imperialist network initiated by A Just Russia",
@@ -1964,6 +1970,9 @@
     "label": "Workbook register source",
     "url": "https://en.wikipedia.org/wiki/Sovintern"
    }
+  ],
+  "aliases": [
+   "International Socialist Network SOVINTERN"
   ]
  },
  {
@@ -2222,7 +2231,7 @@
   "id": "fi-lv",
   "workbookId": "61",
   "name": "Fourth International (La Vérité)",
-  "abbreviation": "FI (La Vérité)",
+  "abbreviation": "FI-LV",
   "category": "Trotskyist",
   "tendency": "Lambertist",
   "type": "Centralized international",
@@ -2254,6 +2263,9 @@
     "label": "Workbook register source",
     "url": "https://www.cermtri.com/index.php/system/files/Adherents/100-706.pdf"
    }
+  ],
+  "aliases": [
+   "FI (La Vérité)"
   ]
  },
  {
@@ -2330,7 +2342,7 @@
   "id": "arab-cp",
   "workbookId": "64",
   "name": "Arab Communist Parties meeting",
-  "abbreviation": null,
+  "abbreviation": "Arab CPs",
   "category": "Marxist–Leninist",
   "tendency": "Regional communist coordination",
   "type": "Regional meeting",
@@ -2349,7 +2361,7 @@
   "inheritIdeologies": true,
   "namedOrganizations": 10,
   "rosterLabels": [
-   "Arab Communist Parties meeting / coordination"
+   "Arab CPs / Arab Communist Parties meeting"
   ],
   "sources": [
    {
@@ -2366,7 +2378,7 @@
   "id": "me-cwp",
   "workbookId": "65",
   "name": "Communist and Workers' Parties of the Middle East, Eastern Mediterranean and Persian Gulf",
-  "abbreviation": null,
+  "abbreviation": "Middle East CWPs",
   "category": "Marxist–Leninist",
   "tendency": "Regional communist coordination",
   "type": "Regional meeting",
@@ -2385,7 +2397,7 @@
   "inheritIdeologies": true,
   "namedOrganizations": 11,
   "rosterLabels": [
-   "Communist and Workers' Parties of the Middle East, Eastern Mediterranean and Persian Gulf"
+   "Middle East CWPs / Communist and Workers' Parties of the Middle East, Eastern Mediterranean and Persian Gulf"
   ],
   "sources": [
    {
@@ -2398,7 +2410,7 @@
   "id": "sa-cuba-cp",
   "workbookId": "66",
   "name": "Communist Parties of South America + Cuba",
-  "abbreviation": null,
+  "abbreviation": "South America CPs",
   "category": "Marxist–Leninist",
   "tendency": "Regional communist coordination",
   "type": "Regional meeting",
@@ -2417,7 +2429,7 @@
   "inheritIdeologies": true,
   "namedOrganizations": 11,
   "rosterLabels": [
-   "Communist Parties of South America + Cuba"
+   "South America CPs / Communist Parties of South America + Cuba"
   ],
   "sources": [
    {
@@ -2430,7 +2442,7 @@
   "id": "pan-african-left",
   "workbookId": "67",
   "name": "Pan-African multilateral meeting of political parties of the left",
-  "abbreviation": null,
+  "abbreviation": "Pan-African Left",
   "category": "Pan-Africanist socialist",
   "tendency": "Regional left-party meeting",
   "type": "Regional meeting",
@@ -2449,7 +2461,7 @@
   "inheritIdeologies": true,
   "namedOrganizations": 9,
   "rosterLabels": [
-   "Pan-African multilateral meeting of political parties of the left"
+   "Pan-African Left / Pan-African multilateral meeting of political parties of the left"
   ],
   "sources": [
    {
@@ -2462,7 +2474,7 @@
   "id": "paris-meetings",
   "workbookId": "68",
   "name": "Paris Internationalist Meetings",
-  "abbreviation": null,
+  "abbreviation": "Paris Meetings",
   "category": "Revolutionary Marxist (multi-tendency)",
   "tendency": "Revolutionary Marxist conference",
   "type": "Conference",
@@ -2480,7 +2492,7 @@
   "inheritIdeologies": true,
   "namedOrganizations": 51,
   "rosterLabels": [
-   "Paris Internationalist Meetings"
+   "Paris Meetings / Paris Internationalist Meetings"
   ],
   "sources": [
    {
@@ -2497,7 +2509,7 @@
   "id": "npa-r-current",
   "workbookId": "69",
   "name": "International current associated with NPA-Révolutionnaires",
-  "abbreviation": null,
+  "abbreviation": "NPA-R current",
   "category": "Trotskyist",
   "tendency": "Current in formation",
   "type": "Current",
@@ -2515,13 +2527,16 @@
   "inheritIdeologies": true,
   "namedOrganizations": 5,
   "rosterLabels": [
-   "Emerging international current associated with NPA-Révolutionnaires"
+   "NPA-R current / International current associated with NPA-Révolutionnaires"
   ],
   "sources": [
    {
     "label": "Workbook register source",
     "url": "https://npa-revolutionnaires.org/wp-content/uploads/2026/05/58_revo.pdf#page=14"
    }
+  ],
+  "aliases": [
+   "Emerging international current associated with NPA-Révolutionnaires"
   ]
  },
  {
@@ -2593,8 +2608,8 @@
  {
   "id": "emancipation",
   "workbookId": "72",
-  "name": "Emancipation",
-  "abbreviation": null,
+  "name": "Emancipación",
+  "abbreviation": "Emancipation",
   "category": "Left communist",
   "tendency": "Communist left (FOR tradition)",
   "type": "Organization",
@@ -2737,7 +2752,7 @@
   "id": "aaprp-gc",
   "workbookId": "76",
   "name": "All-African People's Revolutionary Party (GC)",
-  "abbreviation": "PRPAG",
+  "abbreviation": "A-APRP (GC)",
   "category": "Pan-Africanist socialist",
   "tendency": "Nkrumaist",
   "type": "Pan-African party",
@@ -2756,7 +2771,7 @@
   "inheritIdeologies": true,
   "namedOrganizations": 6,
   "rosterLabels": [
-   "PRPAG / All-African People's Revolutionary Party"
+   "A-APRP (GC) / All-African People's Revolutionary Party (GC)"
   ],
   "sources": [
    {
@@ -2771,6 +2786,10 @@
     "label": "Workbook register source",
     "url": "https://www.a-aprp-gc.org/party-3/party-structures/our-chapters"
    }
+  ],
+  "aliases": [
+   "All-African People's Revolutionary Party (GC)",
+   "PRPAG"
   ]
  },
  {
@@ -3071,9 +3090,10 @@
  {
   "id": "ail",
   "workbookId": "A7",
-  "name": "International Antiimperialist League",
+  "name": "International Anti-Imperialist League",
   "abbreviation": "AIL",
   "aliases": [
+   "International Antiimperialist League",
    "IAIL",
    "Anti-Imperialist League"
   ],
@@ -3139,10 +3159,10 @@
  {
   "id": "anarkismo",
   "workbookId": "A9",
-  "name": "Anarkismo network",
-  "abbreviation": null,
+  "name": "Anarkismo Network",
+  "abbreviation": "Anarkismo",
   "aliases": [
-   "Anarkismo Network"
+   "Anarkismo network"
   ],
   "category": "Anarchist",
   "tendency": "Platformist / especifista",
@@ -3193,7 +3213,9 @@
   "qid": "Q27396",
   "inheritIdeologies": false,
   "namedOrganizations": 249,
-  "rosterLabels": [],
+  "rosterLabels": [
+   "WFDY / World Federation of Democratic Youth"
+  ],
   "sources": [
    {
     "label": "Workbook register source",
@@ -3342,7 +3364,7 @@
  {
   "id": "ngl",
   "workbookId": "A15",
-  "name": "Nordic Green Left Alliance",
+  "name": "Nordic Green Left",
   "abbreviation": "NGL",
   "category": "Democratic socialist / broad left",
   "tendency": "Nordic left",
@@ -3370,6 +3392,9 @@
     "label": "Workbook register source",
     "url": "https://nordicgreenleft.com/en/info-3/"
    }
+  ],
+  "aliases": [
+   "Nordic Green Left Alliance"
   ]
  },
  {
@@ -3673,7 +3698,7 @@
   "id": "alba-movimientos",
   "workbookId": "A25",
   "name": "ALBA Movimientos",
-  "abbreviation": null,
+  "abbreviation": "ALBA",
   "category": "Anti-imperialist front",
   "tendency": "Latin American popular movements",
   "type": "Movement network",
@@ -3950,8 +3975,8 @@
  {
   "id": "icmlpo-newsletter",
   "workbookId": "B7",
-  "name": "International Conference of Marxist–Leninist Parties and Organizations (International Newsletter)",
-  "abbreviation": "ICMLPO",
+  "name": "International Conference of Marxist-Leninist Parties and Organizations (International Newsletter)",
+  "abbreviation": "ICMLPO-N",
   "category": "Maoist",
   "tendency": "Mao Zedong Thought",
   "type": "Party conference",
@@ -3985,6 +4010,10 @@
     "label": "Workbook register source",
     "url": "https://api.pageplace.de/preview/DT0400.9783880215429_A35463751/preview-9783880215429_A35463751.pdf#page=16"
    }
+  ],
+  "aliases": [
+   "International Conference of Marxist–Leninist Parties and Organizations (International Newsletter)",
+   "ICMLPO"
   ]
  },
  {
@@ -4030,7 +4059,7 @@
   "id": "balkan-meeting",
   "workbookId": "B9",
   "name": "Balkan Meeting of Communist and Workers' Parties",
-  "abbreviation": null,
+  "abbreviation": "Balkan Meeting",
   "category": "Marxist–Leninist",
   "tendency": "Regional communist coordination",
   "type": "Regional meeting",
@@ -4048,7 +4077,7 @@
   "inheritIdeologies": true,
   "namedOrganizations": 11,
   "rosterLabels": [
-   "Balkan Meeting of Communist and Workers' Parties"
+   "Balkan Meeting / Balkan Meeting of Communist and Workers' Parties"
   ],
   "sources": [
    {
@@ -4085,7 +4114,7 @@
   "inheritIdeologies": true,
   "namedOrganizations": 86,
   "rosterLabels": [
-   "Communist International (1919–1943)"
+   "Comintern / Communist International"
   ],
   "sources": [
    {
@@ -4381,8 +4410,7 @@
   "inheritIdeologies": true,
   "namedOrganizations": 33,
   "rosterLabels": [
-   "EACL / European Anti-Capitalist Left",
-   "European Anti-Capitalist Left"
+   "EACL / European Anti-Capitalist Left"
   ],
   "sources": [
    {
@@ -4602,12 +4630,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "SI / Socialist International",
-   "Socialist International (1989–2011)",
-   "Socialist International (1992–2011)",
-   "Socialist International",
-   "Socialist International (observer member)",
-   "Socialist International (2003–2011)"
+   "SI / Socialist International"
   ],
   "sources": [
    {
@@ -4643,9 +4666,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "PA / Progressive Alliance",
-   "Progressive Alliance",
-   "Progressive Alliance (2018–2020; guest)"
+   "PA / Progressive Alliance"
   ],
   "sources": [
    {
@@ -4681,8 +4702,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "PES / Party of European Socialists",
-   "Party of European Socialists (associate member)"
+   "PES / Party of European Socialists"
   ],
   "sources": [
    {
@@ -4816,11 +4836,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "LI / Liberal International",
-   "Liberal International",
-   "Liberal International (CDC)",
-   "Liberal International (2001–2009)",
-   "Liberal International (observer)"
+   "LI / Liberal International"
   ],
   "sources": [
    {
@@ -4836,7 +4852,7 @@
  {
   "id": "alde",
   "workbookId": null,
-  "name": "Alliance of Liberals and Democrats for Europe Party",
+  "name": "Alliance of Liberals and Democrats for Europe",
   "abbreviation": "ALDE",
   "category": "Liberal",
   "tendency": "Liberal",
@@ -4856,13 +4872,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "ALDE / Alliance of Liberals and Democrats for Europe",
-   "Alliance of Liberals and Democrats for Europe",
-   "European Liberal Democrat and Reform Party",
-   "Alliance of Liberals and Democrats for Europe Party",
-   "ALDE Party (CDC)",
-   "Alliance of Liberals and Democrats for Europe (until 2018)",
-   "ELDR"
+   "ALDE / Alliance of Liberals and Democrats for Europe"
   ],
   "sources": [
    {
@@ -4873,6 +4883,11 @@
     "label": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Q25079"
    }
+  ],
+  "aliases": [
+   "Alliance of Liberals and Democrats for Europe Party",
+   "European Liberal Democrat and Reform Party",
+   "ELDR"
   ]
  },
  {
@@ -4898,8 +4913,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "EDP / European Democratic Party",
-   "European Democratic Party (2009–2014)"
+   "EDP / European Democratic Party"
   ],
   "sources": [
    {
@@ -5074,7 +5088,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "Alliance of Democrats"
+   "AoD / Alliance of Democrats"
   ],
   "sources": [
    {
@@ -5109,7 +5123,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "International Federation of Liberal Youth"
+   "IFLRY / International Federation of Liberal Youth"
   ],
   "sources": [
    {
@@ -5145,7 +5159,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "European Liberal Youth"
+   "LYMEC / European Liberal Youth"
   ],
   "sources": [
    {
@@ -5181,8 +5195,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "IDU / International Democracy Union",
-   "International Democrat Union"
+   "IDU / International Democracy Union"
   ],
   "sources": [
    {
@@ -5193,6 +5206,9 @@
     "label": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Q862603"
    }
+  ],
+  "aliases": [
+   "International Democrat Union"
   ]
  },
  {
@@ -5218,9 +5234,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "CDI / Centrist Democrat International",
-   "Centrist Democrat International",
-   "Centrist Democrat International (UDC)"
+   "CDI / Centrist Democrat International"
   ],
   "sources": [
    {
@@ -5257,11 +5271,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "EPP / European People's Party",
-   "European People's Party",
-   "EPP (UDC)",
-   "European People's Party (2004–2009)",
-   "European People's Party (associate)"
+   "EPP / European People's Party"
   ],
   "sources": [
    {
@@ -5277,7 +5287,7 @@
  {
   "id": "ecr-party",
   "workbookId": null,
-  "name": "European Conservatives and Reformists Party",
+  "name": "European Conservatives and Reformists",
   "abbreviation": "ECR",
   "category": "Conservative / Christian democratic",
   "tendency": "Conservative and soft Eurosceptic",
@@ -5297,10 +5307,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "ECR / European Conservatives and Reformists",
-   "European Conservatives and Reformists Party (regional partner, until 2022)",
-   "Alliance of European Conservatives and Reformists (from 2009)",
-   "European Conservatives and Reformists Party (until 2022)"
+   "ECR / European Conservatives and Reformists"
   ],
   "sources": [
    {
@@ -5311,6 +5318,9 @@
     "label": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Q1577483"
    }
+  ],
+  "aliases": [
+   "European Conservatives and Reformists Party"
   ]
  },
  {
@@ -5735,7 +5745,7 @@
  {
   "id": "fpva",
   "workbookId": null,
-  "name": "Federation of the Green Parties of the Americas",
+  "name": "Federation of Green Parties of the Americas",
   "abbreviation": "FPVA",
   "category": "Green",
   "tendency": "Green",
@@ -5765,6 +5775,9 @@
     "label": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Q2400046"
    }
+  ],
+  "aliases": [
+   "Federation of the Green Parties of the Americas"
   ]
  },
  {
@@ -5967,8 +5980,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "EFA / European Free Alliance",
-   "European Free Alliance"
+   "EFA / European Free Alliance"
   ],
   "sources": [
    {
@@ -5984,7 +5996,7 @@
  {
   "id": "patriots-eu",
   "workbookId": null,
-  "name": "Patriots.eu / Patriots for Europe",
+  "name": "Patriots for Europe",
   "abbreviation": "PfE",
   "category": "Far-right / nationalist",
   "tendency": "National conservative and Eurosceptic",
@@ -6016,6 +6028,9 @@
     "label": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Q18907386"
    }
+  ],
+  "aliases": [
+   "Patriots.eu / Patriots for Europe"
   ]
  },
  {
@@ -6090,7 +6105,7 @@
   "id": "the-movement",
   "workbookId": null,
   "name": "The Movement",
-  "abbreviation": "The Movement",
+  "abbreviation": "Movement",
   "category": "Far-right / nationalist",
   "tendency": "Right-wing populist",
   "type": "International network",
@@ -6108,7 +6123,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "The Movement"
+   "Movement / The Movement"
   ],
   "sources": [
    {
@@ -6144,7 +6159,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "Alliance for Direct Democracy in Europe (2014–2016)"
+   "ADDE / Alliance for Direct Democracy in Europe"
   ],
   "sources": [
    {
@@ -6160,7 +6175,7 @@
  {
   "id": "eudemocrats",
   "workbookId": null,
-  "name": "Europeans United for Democracy (EUDemocrats)",
+  "name": "Europeans United for Democracy",
   "abbreviation": "EUD",
   "category": "Regional party forum",
   "tendency": "Eurosceptic",
@@ -6179,7 +6194,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "EUDemocrats"
+   "EUD / Europeans United for Democracy"
   ],
   "sources": [
    {
@@ -6190,6 +6205,10 @@
     "label": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Q1276239"
    }
+  ],
+  "aliases": [
+   "Europeans United for Democracy (EUDemocrats)",
+   "EUDemocrats"
   ]
  },
  {
@@ -6215,8 +6234,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "APF / Alliance for Peace and Freedom",
-   "Alliance for Peace and Freedom"
+   "APF / Alliance for Peace and Freedom"
   ],
   "sources": [
    {
@@ -6268,7 +6286,7 @@
   "id": "white-international",
   "workbookId": null,
   "name": "White International",
-  "abbreviation": null,
+  "abbreviation": "White Int.",
   "category": "Far-right / nationalist",
   "tendency": "Historical anti-communist project",
   "type": "Historical political international",
@@ -6286,7 +6304,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "White International"
+   "White Int. / White International"
   ],
   "sources": [
    {
@@ -6356,8 +6374,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "IEM / International Eurasian Movement",
-   "International Eurasian Movement"
+   "IEM / International Eurasian Movement"
   ],
   "sources": [
    {
@@ -6643,7 +6660,7 @@
  {
   "id": "iwc",
   "workbookId": null,
-  "name": "International Workers Committee Against War and Exploitation, for a Workers’ International",
+  "name": "International Workers Committee Against War and Exploitation",
   "abbreviation": "IWC",
   "category": "Trotskyist",
   "tendency": "Lambertist-initiated",
@@ -6670,6 +6687,9 @@
     "label": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Q139565740"
    }
+  ],
+  "aliases": [
+   "International Workers Committee Against War and Exploitation, for a Workers’ International"
   ]
  },
  {
@@ -6774,7 +6794,7 @@
   "id": "axis-of-resistance",
   "workbookId": null,
   "name": "Axis of Resistance",
-  "abbreviation": null,
+  "abbreviation": "Resistance Axis",
   "category": "Anti-imperialist front",
   "tendency": "Iran-led informal coalition",
   "type": "Informal political and military coalition",
@@ -6793,7 +6813,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "Axis of Resistance"
+   "Resistance Axis / Axis of Resistance"
   ],
   "sources": [
    {
@@ -6864,8 +6884,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "MB / Muslim Brotherhood",
-   "Muslim Brotherhood"
+   "MB / Muslim Brotherhood"
   ],
   "sources": [
    {
@@ -7043,7 +7062,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "World Zionist Organization"
+   "WZO / World Zionist Organization"
   ],
   "sources": [
    {
@@ -7079,8 +7098,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "S&D / Progressive Alliance of Socialists and Democrats",
-   "Progressive Alliance of Socialists and Democrats (Cooperation, until 2014)"
+   "S&D / Progressive Alliance of Socialists and Democrats"
   ],
   "sources": [
    {
@@ -7288,6 +7306,98 @@
   ]
  },
  {
+  "id": "world-agudath-israel",
+  "workbookId": null,
+  "name": "World Agudath Israel",
+  "abbreviation": "WAI",
+  "category": "Transnational party / movement",
+  "tendency": "Haredi Jewish",
+  "type": "Transnational movement",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Haredi interests"
+  ],
+  "position": null,
+  "founded": "1912",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/World_Agudath_Israel",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "WAI / World Agudath Israel"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/World_Agudath_Israel"
+   }
+  ]
+ },
+ {
+  "id": "arf",
+  "workbookId": null,
+  "name": "Armenian Revolutionary Federation",
+  "abbreviation": "ARF",
+  "category": "Transnational party / movement",
+  "tendency": "Armenian diaspora socialist",
+  "type": "Transnational party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Armenian nationalism",
+   "Democratic socialism"
+  ],
+  "position": null,
+  "founded": "1890",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.arfd.info/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Armenian_Revolutionary_Federation",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "ARF / Armenian Revolutionary Federation"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Armenian_Revolutionary_Federation"
+   }
+  ]
+ },
+ {
+  "id": "unpo",
+  "workbookId": null,
+  "name": "Unrepresented Nations and Peoples Organization",
+  "abbreviation": "UNPO",
+  "category": "Regionalist / minority",
+  "tendency": "Unrepresented peoples",
+  "type": "International organization",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Self-determination",
+   "Minority interests"
+  ],
+  "position": null,
+  "founded": "1991",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://unpo.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unrepresented_Nations_and_Peoples_Organization",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "UNPO / Unrepresented Nations and Peoples Organization"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Unrepresented_Nations_and_Peoples_Organization"
+   }
+  ]
+ },
+ {
   "id": "lsi",
   "workbookId": null,
   "name": "Labour and Socialist International",
@@ -7331,8 +7441,9 @@
   "id": "second-international",
   "workbookId": null,
   "name": "Second International",
-  "abbreviation": null,
+  "abbreviation": "2I",
   "aliases": [
+   "Second International (1889–1914)",
    "Socialist International (1889–1914)",
    "Zweite Internationale",
    "Deuxième Internationale"
@@ -7356,7 +7467,7 @@
   "inheritIdeologies": false,
   "namedOrganizations": null,
   "rosterLabels": [
-   "Second International (1889–1914)"
+   "2I / Second International (1889–1914)"
   ],
   "sources": [
    {

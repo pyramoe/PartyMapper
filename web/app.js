@@ -634,7 +634,10 @@ function migrateEuropartySelections(item) {
     if (!affiliation) continue;
     active ??= [...new Set(catalog.parties.values())].filter(party =>
       party.status === 'active' && !party.mergedInto && partyCanBeSelected(party)).sort(comparePartySize);
-    const members = active.filter(party => hasAffiliation(party, affiliation));
+    // Prefer the member parties themselves to an alliance that shares their label.
+    const tagged = active.filter(party => hasAffiliation(party, affiliation));
+    const parties = tagged.filter(party => !party.coalition);
+    const members = parties.length ? parties : tagged;
     const territory = territories.get(id);
     const national = id === territory?.country;
     const replacement = territory && members.find(party =>

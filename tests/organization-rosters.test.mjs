@@ -94,7 +94,7 @@ test('roster corrections keep original IDs searchable and separate namesakes', (
     const party = lookup(id);
     assert.ok(party.internationalAffiliations.some(a => a.startsWith('CIRS / ')), id);
     assert.ok(!party.internationalAffiliations.some(a => a.startsWith('CIR / ')), id);
-    assert.ok(party.rosterLinks.some(r => r.international.startsWith('CIR / ')), id);
+    assert.ok(party.rosterLinks.some(r => r.international.startsWith('CIRS / ')), id);
   }
 });
 

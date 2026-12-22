@@ -6,6 +6,7 @@ import { applyInternationals, internationalForLabel } from '../web/international
 import { searchParty } from '../web/parties.js';
 
 const registry = JSON.parse(readFileSync('data/internationals.json', 'utf8'));
+const rulingList = JSON.parse(readFileSync('data/ruling-list.json', 'utf8'));
 const REQUESTED = `imcwp rci icor wap fi-usfi isl cipoml ist iwl-fi cwi icc uit-ci ucp-cpsu ft-ci icl-maoist isa isp eca rcit icfi
   icl-fi uci cori-ci cpsu-2001 ict irl lfi corep cir crir cerci wsm iltt trci pathfinder fi-posadist ocrfi flti icfi-wrp ibt bt itc
   lcfi cofi nti-ci la-marx isa-r icp-programma icp-proletaire icp-el-comunista icp-partito icp-icp-org pel ela pi fsp ipa ilps ail
@@ -58,16 +59,41 @@ test('member lists decide affiliation tags', () => {
     ['OCRFI', ['us-org-1083'], []],
     ['EPIL', ['epm-de-pdv', 'epm-nl-lp', 'es-libertarian-party'], []],
     ['NTP', ['fr-lfi', 'es-podemos', 'pt-be', 'se-v'], []],
-    ['Second International (1889–1914)', ['de-spd', 'us-slp', 'epm-am-sdhp'], ['it-psi', 'lv-lsdsp', 'ca-spc']],
+    ['2I / Second International (1889–1914)', ['de-spd', 'us-slp', 'epm-am-sdhp'], ['it-psi', 'lv-lsdsp', 'ca-spc']],
     ['LSI', ['de-spd', 'gb-lab', 'pl-jewish-labour-bund'], ['be-vooruit', 'ro-psd']],
     ['TSN', ['se-org-2974', 'cy-org-2975', 'pk-org-2976'], []],
     ['SAMAK', ['se-s', 'no-ap', 'dk-gl-s', 'ax-s'], []],
     ['SocDem AP', ['ph-akbayan', 'nz-lab'], []],
-    ['WEP', ['de-odp'], ['al-pgj']],
+    ['WEP', ['de-odp', 'rs-zelena'], ['al-pgj']],
+    ['SI', ['es-psoe', 'gb-lab', 'gp-ps'], ['de-spd', 'no-ap', 'be-vooruit', 'us-dsa']],
+    ['PES', ['epm-es-psc', 're-ps'], ['sk-smer', 'tr-hdp']],
+    ['LI', ['ro-usr', 'ni-cxl'], ['il-likud', 'ch-glp', 'al-pal']],
+    ['ALDE', ['nl-d66', 'ee-ref'], ['cz-ano', 'ee-kesk']],
+    ['IDU', ['gb-con', 'me-pes', 'fj-sodelpa'], ['epm-hu-fidesz', 'cr-prsc', 'in-bjp']],
+    ['CDI', ['ec-creo', 'td-rndt', 'gp-lr'], ['nl-cda', 'pt-cds-pp']],
+    ['EPP', ['de-cdu', 'pl-ko', 'yt-lr'], ['epm-hu-fidesz', 'tr-ak-parti']],
+    ['ECR', ['it-fdi', 'cz-ods'], ['gb-con', 'es-vox', 'tr-ak-parti']],
+    ['PfE', ['fr-rn', 'gp-rn'], ['cz-spd', 'epm-hu-kdnp']],
+    ['EGP', ['re-eelv'], ['nl-pvdd', 'ru-za']],
+    ['Resistance Axis', ['lb-hezbollah', 'ps-hamas', 'iq-badr'], []],
   ]) {
     for (const id of members) assert.ok(holds(id, abbreviation), abbreviation + ' ' + id);
     for (const id of others) assert.ok(!holds(id, abbreviation), abbreviation + ' ' + id);
   }
+});
+
+test('each organization has one label in the form abbreviation / name', () => {
+  const form = /^\S.* \/ \S/;
+  for (const entry of registry) {
+    assert.ok((entry.rosterLabels ?? []).length <= 1, entry.id);
+    for (const label of entry.rosterLabels ?? []) assert.match(label, form);
+  }
+  const known = new Set(registry.flatMap(entry => entry.rosterLabels ?? []));
+  const used = new Set([...catalog.parties.values(), ...Object.values(rulingList.profiles)].flatMap(party =>
+    [...(party.internationalAffiliations ?? []), ...(party.europeanAffiliations ?? [])]));
+  // A national coalition, not an international.
+  used.delete('CORE / Coalition for Revolution');
+  assert.deepEqual([...used].filter(label => !known.has(label)), []);
 });
 
 test('affiliation labels resolve to registry links and alternative abbreviations', () => {

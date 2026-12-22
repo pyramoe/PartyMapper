@@ -980,7 +980,7 @@ try {
   await run(() => {
     const file = new File([JSON.stringify({ version: 1, map: {
       name: 'Portable map', mode: 'custom',
-      selections: { ES: 'es-pce', 'ES-CT': 'es-cup', DE: 'de-eu-epp', SI: 'si-eu-esn' },
+      selections: { ES: 'es-pce', 'ES-CT': 'es-cup', DE: 'de-eu-epp', IE: 'ie-eu-esn' },
       subdivisions: { ES: true }
     }, parties: [{ id: 'de-eu-epp', nativeName: 'European People’s Party', country: 'DE', status: 'active' }] })],
     'portable.json', { type: 'application/json' });
@@ -994,7 +994,7 @@ try {
   assert.equal(current(restored).selections['ES-CT'], 'es-cup');
   assert.equal(current(restored).selections['DE-BW'], 'de-cdu');
   assert.equal(current(restored).selections['DE-BY'], 'de-csu');
-  assert.equal(current(restored).selections.SI, undefined);
+  assert.equal(current(restored).selections.IE, undefined);
   assert.equal(restored.custom['de-eu-epp'], undefined);
   assert.equal(current(restored).subdivisions.ES, true);
   assert.ok(await query('#map-canvas [data-territory="ES-CT"]'));

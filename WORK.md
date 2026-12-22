@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-22 Memberships of internationals and Europarties
+
+Compared the tags of every registered international with its member list: the organization's own list where it could be read (SI, Progressive Alliance, IDU, CDI, LI, EPP, ECPP, EFA, Patriots, COPPPAL, PPI and others), otherwise its Wikipedia article. The main fault was old or unsupported tags; few members were missing.
+
+- **One label each.** Spelling variants such as the ALDE ones are merged, and every organization now reads "Abbreviation / Name". Former names stay searchable as aliases. Qualifiers such as "observer" or "until 2018" moved to the party notes, and ended memberships were not turned into current ones. World Agudath Israel, the ARF and UNPO gained registry records because parties already carried them.
+- **Removed 581 tags** that a list contradicts, from SI, Progressive Alliance, PES, LI, ALDE, IDU, CDI, EPP, ECR, ECPP, EFA, EGP, EDP, ESN and Patriots, plus parties listed as former members of the IALP, FSP, IST and PEL. Examples: SPD and Labour (NZ) in the SI, Fidesz in the EPP, the UK Conservatives in the ECR. Each removal is an `affiliation-check-…` supplement that cites the list; primary records are unchanged. Removals skip parties marked defunct.
+- **Added missing tags** as `affiliation-add-…` supplements, mostly French overseas branches of PS, LR, RN, LFI and Les Écologistes, and members of the APF and the Axis of Resistance.
+- **Added two parties**: Magyar Szociális Zöld Párt (WEP) and Nation (APF), both with PartyMapper wordmarks. The Canadian provincial Greens stay merged into the Green Party of Canada, as decided earlier.
+- Saved maps that still use a retired Europarty entry now resolve to member parties before alliances. Merging the EPP label had made Germany resolve to CDU/CSU instead of the CDU and the CSU.
+
 ## 2026-12-22 Second International
 
 Added the Second International as a dissolved international and tagged 21 entries from Wikipedia's table of affiliated organizations, with each party's years in its source note. The Jewish Labour Bund is tagged in its Polish, Lithuanian and Russian entries, because the table lists it for all three. Parties that share a name with an affiliate but were founded after 1914 were left out.
