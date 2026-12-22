@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-22 Two-and-a-Half International
+
+Added the International Working Union of Socialist Parties (Vienna or Two-and-a-Half International, 1921–1923) as a dissolved international and tagged the SPÖ, the Swiss SP, PSOE and the Russian entry of the Jewish Labour Bund. Its other members, such as the USPD, SFIO, ILP and Mensheviks, are not in the catalog.
+
 ## 2026-12-22 Memberships left unconfirmed by the first pass
 
 Looked for better lists for the organizations whose tags the first pass could not check. UPLA (29 members), ODCA, RELIAL, COPPPAL (72) and the APGF publish member pages, and Sovintern has a directory of 121 entries.
