@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 2026-12-22 Recently founded organizations
+
+- **Three organizations added** to the registry: African Democratic Alliance for Freedom and Progress (ADAFP, founded February 2026), International Sovereigntist League (Paladins, founded September 2025) and Federal Union of European Nationalities (FUEN). 39 existing parties tagged.
+- **14 parties added**: 12 ADAFP members, `es-fe-jons` and `it-ssk` (Friuli-Venezia Giulia only).
+- **Correction to the previous entry**: the Wikidata comparison did list Paladins, and it could not show ADAFP. A count of every affiliation named in 6,982 Wikipedia party articles was used this time. Apart from the bodies listed in `COVERAGE.md`, the remaining names are dissolved bodies, parliamentary groups and national alliances.
+- **CAPP**: its July 2019 page gives the same party counts as the 2016 list.
+
 ## 2026-12-22 Archived member lists
 
 - **CAPP**: compared with the member list its own site showed in December 2016 (Internet Archive). 46 parties tagged, and three added: `ci-rdr` (unverified), `ke-tna` (merged) and `lr-congress-for-democratic-change`.
