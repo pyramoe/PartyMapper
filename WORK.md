@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-22 Rarely named organizations
+
+- **KCK added** to the registry (Kurdistan Communities Union) and tagged on `ir-pjak` and `sy-pyd`.
+- **Method**: this time names found in only one or two Wikipedia party articles were reviewed, and Wikidata's political internationals and European alliances without an end date. The other names are defunct, national or not party organizations.
+- **Confirmed without changes**: CORI-CI against its own site (5 parties), Asia Pacific Greens against Wikipedia (22) and the Al Hurriya member page.
+
 ## 2026-12-22 Recently founded organizations
 
 - **Three organizations added** to the registry: African Democratic Alliance for Freedom and Progress (ADAFP, founded February 2026), International Sovereigntist League (Paladins, founded September 2025) and Federal Union of European Nationalities (FUEN). 39 existing parties tagged.

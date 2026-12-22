@@ -93,6 +93,7 @@ test('member lists decide affiliation tags', () => {
     ['FSP', ['pe-org-1606', 'do-miu', 'dm-dlp', 'do-ptd', 'gt-convergencia'], ['us-gpus', 'br-psb', 'ec-mover']],
     ['ARF', ['am-arf', 'lb-arf'], []],
     ['ADAFP', ['za-bosa', 'ug-nup', 'et-ezema', 'na-asoli', 'lr-cmc', 'cg-car', 'sn-nel', 'gn-pjdg', 'ss-plp', 'td-upt'], ['tg-car', 'sn-rewmi']],
+    ['KCK', ['ir-pjak', 'sy-pyd'], ['ir-pdki', 'iq-puk']],
     ['Paladins', ['be-nation', 'es-dn', 'es-fe-jons', 'it-new-force', 'epm-fr-nat'], ['de-afd', 'gr-golden-dawn']],
     ['FUEN', ['it-svp', 'it-ssk', 'ro-udmr', 'gr-rainbow', 'epm-be-prodg', 'sk-ma'], ['epm-fr-pb', 'de-ssw', 'ua-party-of-hungarians-of-ukraine-kmksz']],
     ['CAPP', ['zw-mdct', 'mz-renamo', 'ao-unita', 'mg-monima', 'ly-jcp', 'bj-fcbe', 'gn-ufdg', 'ci-rdr', 'ke-tna', 'lr-congress-for-democratic-change'], ['ke-jubilee', 'ci-rhdp', 'lr-cdc', 'ml-adema', 'tg-ufc']],
