@@ -73958,5 +73958,42 @@
     "europeanAffiliations": [
       "APF / Alliance for Peace and Freedom"
     ]
+  },
+  {
+    "id": "affiliation-add-first-international-dk-a",
+    "country": "DK",
+    "nativeName": "Socialdemokratiet",
+    "supplementOf": "dk-a",
+    "internationalAffiliations": [
+      "1I / First International (1864–1876)"
+    ],
+    "sources": [
+      {
+        "label": "First International · founded as its Danish section, 1871",
+        "url": "https://da.wikipedia.org/wiki/Socialdemokratiet",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "affiliation-add-first-international-de-spd",
+    "country": "DE",
+    "nativeName": "Sozialdemokratische Partei Deutschlands",
+    "supplementOf": "de-spd",
+    "internationalAffiliations": [
+      "1I / First International (1864–1876)"
+    ],
+    "sources": [
+      {
+        "label": "First International · predecessor SDAP was its German branch, 1869–1875",
+        "url": "https://de.wikipedia.org/wiki/Sozialdemokratische_Arbeiterpartei_(Deutschland)",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Eisenach programme, 1869",
+        "url": "https://de.wikipedia.org/wiki/Eisenacher_Programm",
+        "checkedAt": "2026-12-22"
+      }
+    ]
   }
 ]

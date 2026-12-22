@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-22 First International
+
+Added the First International as a dissolved international and tagged Socialdemokratiet (founded in 1871 as its Danish section) and the SPD (its predecessor, the SDAP, declared itself the German branch in 1869). The Socialist Labor Party of America was left out: it was formed by a unity congress days after the International disbanded in July 1876. PSOE dates from 1879.
+
 ## 2026-12-22 Memberships of internationals and Europarties
 
 Compared the tags of every registered international with its member list: the organization's own list where it could be read (SI, Progressive Alliance, IDU, CDI, LI, EPP, ECPP, EFA, Patriots, COPPPAL, PPI and others), otherwise its Wikipedia article. The main fault was old or unsupported tags; few members were missing.
