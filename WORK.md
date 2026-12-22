@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-22 EPIL and Now the People
+
+Added registry records for the European Party for Individual Liberty and Now the People, bringing the registry to 205. Tagged three EPIL members (Partei der Vernunft, Libertaire Partij, Partido Libertario) and the eight listed Now the People members. EPIL's site is online but names no members, so its present membership is unconfirmed. Now the People is kept separate from the European Left Alliance, which most of its members founded in 2024.
+
 ## 2026-12-22 Logos from other Wikipedia editions and archived sites
 
 Searched the remaining workbook-linked profiles that used generated artwork and replaced 16 marks:
