@@ -86,6 +86,13 @@ test('member lists decide affiliation tags', () => {
     ['GG', ['pg-greens', 'tn-pvp', 'pt-l'], ['gr-kosmos', 'tr-yesiller', 'lv-lzp']],
     ['DiEM25', ['epm-de-mera', 'epm-at-wandel'], ['pl-razem', 'pt-l']],
     ['SOVINTERN', ['ar-mpa', 'np-sscp', 'lr-dna'], []],
+    ['Comintern / Communist International (1919–1943)', ['fr-pcf', 'no-ap', 'cn-ccp'], ['it-pci', 'pl-kpp', 'tr-tkp', 'ie-cpi']],
+    ['AoD', ['us-dem', 'tw-dpp', 'es-pnv'], ['rs-nada']],
+    ['ADDE', ['de-afd', 'se-sd'], ['epm-pl-nn']],
+    ['EUD', ['dk-n', 'se-jl'], ['gb-con', 'ee-ref']],
+    ['UNPO', ['bd-pcjss', 'cn-wuc', 'dz-mak'], ['pk-bap']],
+    ['ARF', ['am-arf', 'lb-arf'], []],
+    ['WAI', ['il-agudat'], []],
     ['Resistance Axis', ['lb-hezbollah', 'ps-hamas', 'iq-badr'], []],
   ]) {
     for (const id of members) assert.ok(holds(id, abbreviation), abbreviation + ' ' + id);
@@ -117,4 +124,12 @@ test('affiliation labels resolve to registry links and alternative abbreviations
 test('the Solomon Islands green party is one entry', () => {
   assert.equal(catalog.lookup('sb-sigp').id, 'sb-greens');
   assert.ok(catalog.lookup('sb-greens').aliases.includes('Solomon Islands Green Party'));
+});
+
+test('European Parliament groups follow the 2026 changes', () => {
+  for (const [id, groups] of [['nl-bbb', ['ECR']], ['bg-dps', ['ECR']], ['de-pdf', ['Renew']], ['bg-aps', ['Renew']],
+    ['fr-rec', ['ESN']], ['sk-republika', ['ESN']], ['es-junts', ['NI']], ['it-avs', ['The Left', 'Greens/EFA']]]) {
+    const party = catalog.lookup(id);
+    assert.deepEqual(party.epGroups?.length ? party.epGroups : [party.epGroup], groups, id);
+  }
 });

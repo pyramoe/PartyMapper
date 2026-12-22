@@ -8794,6 +8794,11 @@
       {
         "label": "Wikidata (CC0) · founded, Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q130313846?oldid=2514057762"
+      },
+      {
+        "label": "Wikipedia · Renew members of the 10th European Parliament",
+        "url": "https://en.wikipedia.org/wiki/Renew_Europe",
+        "checkedAt": "2026-12-22"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -8823,7 +8828,8 @@
     "aliases": [
       "АПС"
     ],
-    "formerNames": []
+    "formerNames": [],
+    "epGroup": "Renew"
   },
   {
     "id": "bg-bkp",
@@ -9326,6 +9332,11 @@
       {
         "url": "https://www.dps.bg/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikipedia · ECR members of the 10th European Parliament",
+        "url": "https://en.wikipedia.org/wiki/European_Conservatives_and_Reformists_Group",
+        "checkedAt": "2026-12-22"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -9365,7 +9376,7 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "epGroup": "Renew",
+    "epGroup": "ECR",
     "governmentRole": "opposition"
   },
   {
@@ -14984,6 +14995,11 @@
       {
         "url": "https://www.kscm.cz/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikipedia · its only MEP left the party and now sits as an independent",
+        "url": "https://en.wikipedia.org/wiki/Patriots_for_Europe",
+        "checkedAt": "2026-12-22"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -15006,7 +15022,6 @@
     "color": "#C10506",
     "qid": "Q913567",
     "position": "left",
-    "epGroup": "NI",
     "europeanAffiliations": [
       "PEL / Party of the European Left"
     ],
@@ -18376,6 +18391,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q108622345?oldid=2549922936"
+      },
+      {
+        "label": "Wikipedia · Renew members of the 10th European Parliament",
+        "url": "https://en.wikipedia.org/wiki/Renew_Europe",
+        "checkedAt": "2026-12-22"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -18420,7 +18440,7 @@
         "source": "https://en.wikipedia.org/wiki/2025_German_federal_election"
       }
     ],
-    "epGroup": "NI",
+    "epGroup": "Renew",
     "parliamentaryRepresentation": [
       {
         "chamber": "European Parliament",
@@ -32409,6 +32429,11 @@
       {
         "url": "https://stacilo.cz",
         "label": "Official website"
+      },
+      {
+        "label": "Wikipedia · ESN members of the 10th European Parliament",
+        "url": "https://en.wikipedia.org/wiki/Europe_of_Sovereign_Nations_Group",
+        "checkedAt": "2026-12-22"
       }
     ],
     "sourceRecords": [
@@ -32418,7 +32443,7 @@
       }
     ],
     "position": "left",
-    "epGroup": "NI",
+    "epGroup": "ESN",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Sta%C4%8Dilo!"
     ],
@@ -79778,6 +79803,11 @@
       {
         "url": "https://parti-reconquete.fr",
         "label": "Official website"
+      },
+      {
+        "label": "Wikipedia · ESN members of the 10th European Parliament",
+        "url": "https://en.wikipedia.org/wiki/Europe_of_Sovereign_Nations_Group",
+        "checkedAt": "2026-12-22"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -79807,7 +79837,7 @@
       "Nationalism"
     ],
     "position": "right",
-    "epGroup": "ECR",
+    "epGroup": "ESN",
     "europeanAffiliations": [
       "ESN / Europe of Sovereign Nations"
     ],
@@ -80228,6 +80258,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q82892?oldid=2580918963"
+      },
+      {
+        "label": "Wikipedia · Renew members of the 10th European Parliament",
+        "url": "https://en.wikipedia.org/wiki/Renew_Europe",
+        "checkedAt": "2026-12-22"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -80262,7 +80297,8 @@
         "url": "https://en.wikipedia.org/wiki/Union_of_Democrats_and_Independents"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "epGroup": "Renew"
   },
   {
     "id": "fr-upml",
@@ -93106,6 +93142,11 @@
       {
         "url": "https://alleanzaverdisinistra.it",
         "label": "Official website"
+      },
+      {
+        "label": "Wikipedia · Greens/EFA members of the 10th European Parliament",
+        "url": "https://en.wikipedia.org/wiki/Greens–European_Free_Alliance",
+        "checkedAt": "2026-12-22"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -93163,7 +93204,11 @@
         "url": "https://en.wikipedia.org/wiki/Greens_and_Left_Alliance"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "epGroups": [
+      "The Left",
+      "Greens/EFA"
+    ]
   },
   {
     "id": "it-az-iv",
@@ -93429,6 +93474,11 @@
       {
         "label": "Wikidata (CC0) · Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q17509941?oldid=2332227324"
+      },
+      {
+        "label": "Wikipedia · S&D members of the 10th European Parliament",
+        "url": "https://en.wikipedia.org/wiki/Progressive_Alliance_of_Socialists_and_Democrats",
+        "checkedAt": "2026-12-22"
       }
     ],
     "qid": "Q17509941",
@@ -93464,7 +93514,8 @@
         "url": "https://en.wikipedia.org/wiki/Solidary_Democracy"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "epGroup": "S&D"
   },
   {
     "id": "it-europa",
@@ -99071,6 +99122,11 @@
         "label": "ECR · EU member party",
         "url": "https://ecrparty.eu/about-us/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Wikipedia · NI members of the 10th European Parliament",
+        "url": "https://en.wikipedia.org/wiki/Non-attached_members",
+        "checkedAt": "2026-12-22"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -99083,7 +99139,7 @@
       "Nationalism"
     ],
     "position": "right",
-    "epGroup": "ECR",
+    "epGroup": "NI",
     "europeanAffiliations": [
       "ECR / European Conservatives and Reformists"
     ],
@@ -106862,6 +106918,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q101083924?oldid=2568017784"
+      },
+      {
+        "label": "Wikipedia · ECR members of the 10th European Parliament",
+        "url": "https://en.wikipedia.org/wiki/European_Conservatives_and_Reformists_Group",
+        "checkedAt": "2026-12-22"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -106874,7 +106935,7 @@
       "Agrarianism"
     ],
     "position": "centre-right",
-    "epGroup": "EPP",
+    "epGroup": "ECR",
     "website": "https://boerburgerbeweging.nl",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Farmer%E2%80%93Citizen_Movement",
@@ -106929,7 +106990,7 @@
     ],
     "governmentRole": "opposition",
     "epGroups": [
-      "EPP"
+      "ECR"
     ]
   },
   {
@@ -143992,6 +144053,11 @@
       {
         "url": "https://hnutie-republika.sk",
         "label": "Official website"
+      },
+      {
+        "label": "Wikipedia · ESN members of the 10th European Parliament",
+        "url": "https://en.wikipedia.org/wiki/Europe_of_Sovereign_Nations_Group",
+        "checkedAt": "2026-12-22"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -144024,7 +144090,7 @@
       "Populism"
     ],
     "position": "right",
-    "epGroup": "NI",
+    "epGroup": "ESN",
     "website": "https://hnutie-republika.sk",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Republic_(Slovakia)"

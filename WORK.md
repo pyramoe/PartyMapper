@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-22 Missing members of internationals
+
+Compared the member sections of every registered organization that has an English Wikipedia article with the catalog, this time looking for members without a tag. Current members of the active bodies were almost all tagged already.
+
+- **Added 88 tags**: 37 Comintern, 26 Alliance of Democrats, 9 UNPO, 5 ADDE, 4 ARF, 3 EUD, 2 London Bureau, 1 Cominform and 1 World Agudath Israel. Parties founded after a historical body ended are not tagged, even where they carry the name of a former member.
+- The labels of the six dissolved bodies among them now carry years, as the Labour and Socialist International does.
+- **Corrected 12 European Parliament groups**, mostly 2026 changes. BBB and DPS sit with the ECR, the Partei des Fortschritts with Renew, Reconquête, Republika and Stačilo with the ESN, and the Luxembourg ADR is non-attached. APS, UDI and DemoS had no group. Greens and Left Alliance sits in two. KSČM lost its group because its only MEP left the party.
+- Junts stays non-attached. Wikipedia lists it under both Renew and the non-attached members, and press reports from November 2026 say its MEP had not joined Renew.
+- Added the present name of Everybody's Hungary People's Party as an alias.
+
 ## 2026-12-22 Berne International
 
 Added the Berne International (1919–1923), the post-war attempt to restore the Second International, as a dissolved international and tagged seven parties. The Swiss SP was left out because the Swiss delegation at Geneva was the Grütli Union. The Czech National Social Party was an observer.
