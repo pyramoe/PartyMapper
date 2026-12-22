@@ -20,6 +20,6 @@ These 13 have no verified logo and show initials or a generated mark. United for
 | `sy-mjd` | Movement for Justice and Development in Syria | support | – | Old website exists in the Internet Archive, which was limiting requests |
 | `vg-pu` | Progressives United | third-largest or larger | 1 | BVI Beacon describes a logo of nine hands; the page refuses automated access |
 
-## Mergers in Jordan, not yet applied
+## Reported merger in Jordan, not yet applied
 
-The [Jordan Political Parties Monitor](https://jppm.info/%D8%A7%D9%86%D8%AF%D9%85%D8%A7%D8%AC-%D8%AD%D8%B2%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7/) reports that the electoral commission approved the merger of the Blessed Land and Jordan Youth parties into the National Union on 17 July 2025, which legally dissolved both. Search summaries also say Eradah and Taqadum merged as the Mubadara Party; that source has not been read. The catalog still lists all five as active with their 2024 seats.
+Search summaries say Eradah and Taqadum merged as the Mubadara Party. The source has not been read, so both remain active in the catalog.

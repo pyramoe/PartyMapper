@@ -57844,9 +57844,15 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · website, aliases",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038440"
+      },
+      {
+        "label": "Jordan Political Parties Monitor · merger into the National Union, July 2025",
+        "url": "https://jppm.info/%D8%A7%D9%86%D8%AF%D9%85%D8%A7%D8%AC-%D8%AD%D8%B2%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7/",
+        "checkedAt": "2026-12-22"
       }
     ],
-    "website": "https://itehadwatani.com"
+    "website": "https://itehadwatani.com",
+    "notes": "The Blessed Land and Jordan Youth parties merged into this party in July 2025. The seat count has not been adjusted for the merger."
   },
   {
     "id": "jo-azem",
@@ -57910,7 +57916,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2022",
-    "status": "active",
+    "status": "dissolved",
     "position": "centre",
     "ideologies": [
       "Centrism",
@@ -57923,15 +57929,6 @@
     "regions": [],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/List_of_political_parties_in_Jordan"
-    ],
-    "governmentRole": "support",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "House of Representatives",
-        "seats": 2,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/House_of_Representatives_(Jordan)"
-      }
     ],
     "results": [
       {
@@ -57950,8 +57947,27 @@
       {
         "label": "2024 Jordanian general election",
         "url": "https://en.wikipedia.org/wiki/2024_Jordanian_general_election"
+      },
+      {
+        "label": "Jordan Political Parties Monitor · merger into the National Union, July 2025",
+        "url": "https://jppm.info/%D8%A7%D9%86%D8%AF%D9%85%D8%A7%D8%AC-%D8%AD%D8%B2%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7/",
+        "checkedAt": "2026-12-22"
       }
-    ]
+    ],
+    "dissolved": "2025-07",
+    "successors": [
+      "National Union Movement"
+    ],
+    "formerGovernmentRole": "support",
+    "historicalRepresentation": [
+      {
+        "chamber": "House of Representatives",
+        "seats": 2,
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/House_of_Representatives_(Jordan)"
+      }
+    ],
+    "notes": "The Independent Election Commission approved the party’s merger into the Jordanian National Union in July 2025, which dissolved it. The two seats won in 2024 are kept as historical."
   },
   {
     "id": "jo-labor",
@@ -58123,7 +58139,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2022",
-    "status": "active",
+    "status": "dissolved",
     "position": "centre",
     "ideologies": [
       "Youth politics",
@@ -58136,15 +58152,6 @@
     "regions": [],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/2024_Jordanian_general_election"
-    ],
-    "governmentRole": "support",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "House of Representatives",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/House_of_Representatives_(Jordan)"
-      }
     ],
     "results": [
       {
@@ -58162,8 +58169,27 @@
       {
         "label": "2024 Jordanian general election",
         "url": "https://en.wikipedia.org/wiki/2024_Jordanian_general_election"
+      },
+      {
+        "label": "Jordan Political Parties Monitor · merger into the National Union, July 2025",
+        "url": "https://jppm.info/%D8%A7%D9%86%D8%AF%D9%85%D8%A7%D8%AC-%D8%AD%D8%B2%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7/",
+        "checkedAt": "2026-12-22"
       }
-    ]
+    ],
+    "dissolved": "2025-07",
+    "successors": [
+      "National Union Movement"
+    ],
+    "formerGovernmentRole": "support",
+    "historicalRepresentation": [
+      {
+        "chamber": "House of Representatives",
+        "seats": 1,
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/House_of_Representatives_(Jordan)"
+      }
+    ],
+    "notes": "The Independent Election Commission approved the party’s merger into the Jordanian National Union in July 2025, which dissolved it. The seat won in 2024 is kept as historical."
   },
   {
     "id": "jo-jcp",

@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-22 Mergers into the Jordanian National Union
+
+Marked the Blessed Land Party and the Jordan Youth Party as dissolved in July 2025, when the election commission approved their merger into the National Union. Their 2024 seats, two and one, are now historical. Sources differ between 16 and 17 July, so only the month is recorded. The National Union keeps its five listed seats: the [Jordan Political Parties Monitor](https://jppm.info/) credits it with three in 2024, so five may already include Blessed Land's two.
+
 ## 2026-12-22 Two-and-a-Half International
 
 Added the International Working Union of Socialist Parties (Vienna or Two-and-a-Half International, 1921–1923) as a dissolved international and tagged the SPÖ, the Swiss SP, PSOE and the Russian entry of the Jewish Labour Bund. Its other members, such as the USPD, SFIO, ILP and Mensheviks, are not in the catalog.
