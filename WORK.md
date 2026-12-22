@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-22 Registry records for every affiliation
+
+Parties carried 103 affiliation labels, such as SI, IDU and Global Greens, with no registry record. TSN and other small internationals had a record but no tagged party, so neither profiles nor autofill showed them.
+
+- Added 74 registry records, bringing the registry to 203: 67 for bodies that parties were already tagged with, and seven for bodies missing altogether (SAMAK, Social Democracy Asia-Pacific, Coordinación Socialista Latinoamericana, World Ecological Parties, Alliance for Peace and Freedom, World Union of National Socialists, International Workers Committee). Older name variants resolve to the same records.
+- TSN: tagged Socialistiska Nätverket, Αριστερή Πτέρυγα (Socialistiki Ekfrasi) and Revolutionary Struggle. The Swedish group's page names all three as constituents. The registry keeps TSN as historical because its current activity is unverified.
+- Tagged members of eight other registered bodies that had none: SoB, the International Communist Review, IMHO, Lotta Comunista, PLP, A-APRP (GC), Emancipación and WIN. This pass added 51 tags in total, as affiliation-add supplements with their sources.
+- New records never pass an ideology to parties. A test fails if a new affiliation label has no registry record.
+- Autofill lists any registered international that is not dissolved and has a placeable party. Its counts include selectable parties of unverified activity, which autofill already placed.
+
 ## 2026-12-22 Requested internationals: records and affiliations
 
 Checked the 61 registry entries behind the requested list of internationals against their own directories where reachable, then the workbook and its source register (communist-internationals-affiliations.md).

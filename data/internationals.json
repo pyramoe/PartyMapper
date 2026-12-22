@@ -4084,7 +4084,9 @@
   "qid": "Q163931",
   "inheritIdeologies": true,
   "namedOrganizations": 86,
-  "rosterLabels": [],
+  "rosterLabels": [
+   "Communist International (1919–1943)"
+  ],
   "sources": [
    {
     "label": "Workbook register source",
@@ -4379,7 +4381,8 @@
   "inheritIdeologies": true,
   "namedOrganizations": 33,
   "rosterLabels": [
-   "EACL / European Anti-Capitalist Left"
+   "EACL / European Anti-Capitalist Left",
+   "European Anti-Capitalist Left"
   ],
   "sources": [
    {
@@ -4573,6 +4576,2628 @@
    {
     "label": "Workbook register source",
     "url": "https://www.marxists.org/history/usa/pubs/dailyworker/1927/1927-ny/v04-n047-NY-mar-09-1927-DW-LOC.pdf#page=3"
+   }
+  ]
+ },
+ {
+  "id": "si",
+  "workbookId": null,
+  "name": "Socialist International",
+  "abbreviation": "SI",
+  "category": "Social democratic",
+  "tendency": "Social democratic",
+  "type": "Political international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Social democracy",
+   "Democratic socialism"
+  ],
+  "position": "centre-left",
+  "founded": "1951",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.socialistinternational.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Socialist_International",
+  "qid": "Q159454",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "SI / Socialist International",
+   "Socialist International (1989–2011)",
+   "Socialist International (1992–2011)",
+   "Socialist International",
+   "Socialist International (observer member)",
+   "Socialist International (2003–2011)"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Socialist_International"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q159454"
+   }
+  ]
+ },
+ {
+  "id": "progressive-alliance",
+  "workbookId": null,
+  "name": "Progressive Alliance",
+  "abbreviation": "PA",
+  "category": "Social democratic",
+  "tendency": "Social democratic and progressive",
+  "type": "Political international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Social democracy",
+   "Progressivism"
+  ],
+  "position": "centre-left",
+  "founded": "2013",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://progressive-alliance.info/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Progressive_Alliance",
+  "qid": "Q7248622",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "PA / Progressive Alliance",
+   "Progressive Alliance",
+   "Progressive Alliance (2018–2020; guest)"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Progressive_Alliance"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7248622"
+   }
+  ]
+ },
+ {
+  "id": "pes",
+  "workbookId": null,
+  "name": "Party of European Socialists",
+  "abbreviation": "PES",
+  "category": "Social democratic",
+  "tendency": "Social democratic",
+  "type": "European political party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Social democracy",
+   "Pro-Europeanism"
+  ],
+  "position": "centre-left",
+  "founded": "1992",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://pes.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Party_of_European_Socialists",
+  "qid": "Q220945",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "PES / Party of European Socialists",
+   "Party of European Socialists (associate member)"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Party_of_European_Socialists"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q220945"
+   }
+  ]
+ },
+ {
+  "id": "samak",
+  "workbookId": null,
+  "name": "Joint Committee of the Nordic Social Democratic Labour Movement",
+  "abbreviation": "SAMAK",
+  "category": "Social democratic",
+  "tendency": "Nordic labour movement cooperation",
+  "type": "Regional party and trade union alliance",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Social democracy"
+  ],
+  "position": "centre-left",
+  "founded": "1886",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://samak.info/",
+  "wikipedia": "https://en.wikipedia.org/wiki/SAMAK",
+  "qid": "Q2697367",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "SAMAK / Joint Committee of the Nordic Social Democratic Labour Movement"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/SAMAK"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2697367"
+   }
+  ]
+ },
+ {
+  "id": "socdem-asia",
+  "workbookId": null,
+  "name": "Social Democracy Asia-Pacific",
+  "abbreviation": "SocDem AP",
+  "category": "Social democratic",
+  "tendency": "Social democratic and progressive",
+  "type": "Regional party network",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Social democracy",
+   "Progressivism"
+  ],
+  "position": "centre-left",
+  "founded": "2009",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.socdemasiapacific.com/",
+  "wikipedia": null,
+  "qid": "Q122287577",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "SocDem AP / Social Democracy Asia-Pacific"
+  ],
+  "sources": [
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q122287577"
+   }
+  ]
+ },
+ {
+  "id": "csl",
+  "workbookId": null,
+  "name": "Coordinación Socialista Latinoamericana",
+  "abbreviation": "CSL",
+  "category": "Social democratic",
+  "tendency": "Latin American socialist",
+  "type": "Regional party coordination",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Socialism",
+   "Democratic socialism"
+  ],
+  "position": "left",
+  "founded": "1986",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://cslatinoamericana.org/",
+  "wikipedia": null,
+  "qid": "Q116193069",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "CSL / Coordinación Socialista Latinoamericana"
+  ],
+  "sources": [
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q116193069"
+   }
+  ]
+ },
+ {
+  "id": "li",
+  "workbookId": null,
+  "name": "Liberal International",
+  "abbreviation": "LI",
+  "category": "Liberal",
+  "tendency": "Liberal",
+  "type": "Political international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Liberalism"
+  ],
+  "position": null,
+  "founded": "1947",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://liberal-international.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Liberal_International",
+  "qid": "Q212712",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "LI / Liberal International",
+   "Liberal International",
+   "Liberal International (CDC)",
+   "Liberal International (2001–2009)",
+   "Liberal International (observer)"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Liberal_International"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q212712"
+   }
+  ]
+ },
+ {
+  "id": "alde",
+  "workbookId": null,
+  "name": "Alliance of Liberals and Democrats for Europe Party",
+  "abbreviation": "ALDE",
+  "category": "Liberal",
+  "tendency": "Liberal",
+  "type": "European political party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Liberalism",
+   "Pro-Europeanism"
+  ],
+  "position": "centre",
+  "founded": "1976",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.aldeparty.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alliance_of_Liberals_and_Democrats_for_Europe_Party",
+  "qid": "Q25079",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "ALDE / Alliance of Liberals and Democrats for Europe",
+   "Alliance of Liberals and Democrats for Europe",
+   "European Liberal Democrat and Reform Party",
+   "Alliance of Liberals and Democrats for Europe Party",
+   "ALDE Party (CDC)",
+   "Alliance of Liberals and Democrats for Europe (until 2018)",
+   "ELDR"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alliance_of_Liberals_and_Democrats_for_Europe_Party"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q25079"
+   }
+  ]
+ },
+ {
+  "id": "edp",
+  "workbookId": null,
+  "name": "European Democratic Party",
+  "abbreviation": "EDP",
+  "category": "Liberal",
+  "tendency": "Centrist",
+  "type": "European political party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Centrism",
+   "Pro-Europeanism"
+  ],
+  "position": "centre",
+  "founded": "2004",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://democrats.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/European_Democratic_Party",
+  "qid": "Q734792",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "EDP / European Democratic Party",
+   "European Democratic Party (2009–2014)"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/European_Democratic_Party"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q734792"
+   }
+  ]
+ },
+ {
+  "id": "aln",
+  "workbookId": null,
+  "name": "Africa Liberal Network",
+  "abbreviation": "ALN",
+  "category": "Liberal",
+  "tendency": "Liberal",
+  "type": "Regional party network",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Liberalism"
+  ],
+  "position": null,
+  "founded": "2003",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Africa_Liberal_Network",
+  "qid": "Q4689575",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "ALN / Africa Liberal Network"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Africa_Liberal_Network"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4689575"
+   }
+  ]
+ },
+ {
+  "id": "relial",
+  "workbookId": null,
+  "name": "Liberal Network for Latin America",
+  "abbreviation": "RELIAL",
+  "category": "Liberal",
+  "tendency": "Liberal",
+  "type": "Regional network",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Liberalism"
+  ],
+  "position": null,
+  "founded": "2004",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.relial.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Liberal_Network_for_Latin_America",
+  "qid": "Q6119857",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "RELIAL / Liberal Network for Latin America"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Liberal_Network_for_Latin_America"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6119857"
+   }
+  ]
+ },
+ {
+  "id": "alf",
+  "workbookId": null,
+  "name": "Arab Liberal Federation",
+  "abbreviation": "ALF",
+  "category": "Liberal",
+  "tendency": "Liberal",
+  "type": "Regional party alliance",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Liberalism"
+  ],
+  "position": null,
+  "founded": "2008",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Arab_Liberal_Federation",
+  "qid": "Q15056000",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "ALF / Arab Liberal Federation"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Arab_Liberal_Federation"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15056000"
+   }
+  ]
+ },
+ {
+  "id": "cald",
+  "workbookId": null,
+  "name": "Council of Asian Liberals and Democrats",
+  "abbreviation": "CALD",
+  "category": "Liberal",
+  "tendency": "Liberal and democratic",
+  "type": "Regional party alliance",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Liberalism"
+  ],
+  "position": null,
+  "founded": "1993",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://cald.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Council_of_Asian_Liberals_and_Democrats",
+  "qid": "Q2467546",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "CALD / Council of Asian Liberals and Democrats"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Council_of_Asian_Liberals_and_Democrats"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2467546"
+   }
+  ]
+ },
+ {
+  "id": "alliance-of-democrats",
+  "workbookId": null,
+  "name": "Alliance of Democrats",
+  "abbreviation": "AoD",
+  "category": "Liberal",
+  "tendency": "Centrist",
+  "type": "Political international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Centrism"
+  ],
+  "position": "centre",
+  "founded": "2005",
+  "dissolved": "2012",
+  "status": "dissolved",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Alliance_of_Democrats_(political_international)",
+  "qid": "Q60175",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "Alliance of Democrats"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alliance_of_Democrats_(political_international)"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60175"
+   }
+  ]
+ },
+ {
+  "id": "iflry",
+  "workbookId": null,
+  "name": "International Federation of Liberal Youth",
+  "abbreviation": "IFLRY",
+  "category": "Mass / front organization",
+  "tendency": "Liberal youth",
+  "type": "Youth international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Liberalism"
+  ],
+  "position": null,
+  "founded": "1947",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://iflry.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/International_Federation_of_Liberal_Youth",
+  "qid": "Q60267",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "International Federation of Liberal Youth"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/International_Federation_of_Liberal_Youth"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60267"
+   }
+  ]
+ },
+ {
+  "id": "lymec",
+  "workbookId": null,
+  "name": "European Liberal Youth",
+  "abbreviation": "LYMEC",
+  "category": "Mass / front organization",
+  "tendency": "Liberal youth",
+  "type": "European youth organization",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Liberalism",
+   "Pro-Europeanism"
+  ],
+  "position": null,
+  "founded": "1976",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.lymec.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/European_Liberal_Youth",
+  "qid": "Q579926",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "European Liberal Youth"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/European_Liberal_Youth"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q579926"
+   }
+  ]
+ },
+ {
+  "id": "idu",
+  "workbookId": null,
+  "name": "International Democracy Union",
+  "abbreviation": "IDU",
+  "category": "Conservative / Christian democratic",
+  "tendency": "Conservative",
+  "type": "Political international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Conservatism",
+   "Christian democracy"
+  ],
+  "position": null,
+  "founded": "1983",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.idu.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/International_Democracy_Union",
+  "qid": "Q862603",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "IDU / International Democracy Union",
+   "International Democrat Union"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/International_Democracy_Union"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q862603"
+   }
+  ]
+ },
+ {
+  "id": "cdi",
+  "workbookId": null,
+  "name": "Centrist Democrat International",
+  "abbreviation": "CDI",
+  "category": "Conservative / Christian democratic",
+  "tendency": "Christian democratic",
+  "type": "Political international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Christian democracy",
+   "Centrism"
+  ],
+  "position": null,
+  "founded": "1961",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.idc-cdi.com/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Centrist_Democrat_International",
+  "qid": "Q128064",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "CDI / Centrist Democrat International",
+   "Centrist Democrat International",
+   "Centrist Democrat International (UDC)"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Centrist_Democrat_International"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q128064"
+   }
+  ]
+ },
+ {
+  "id": "epp",
+  "workbookId": null,
+  "name": "European People's Party",
+  "abbreviation": "EPP",
+  "category": "Conservative / Christian democratic",
+  "tendency": "Christian democratic and conservative",
+  "type": "European political party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Christian democracy",
+   "Liberal conservatism",
+   "Pro-Europeanism"
+  ],
+  "position": "centre-right",
+  "founded": "1976",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.epp.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/European_People's_Party",
+  "qid": "Q208242",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "EPP / European People's Party",
+   "European People's Party",
+   "EPP (UDC)",
+   "European People's Party (2004–2009)",
+   "European People's Party (associate)"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/European_People's_Party"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q208242"
+   }
+  ]
+ },
+ {
+  "id": "ecr-party",
+  "workbookId": null,
+  "name": "European Conservatives and Reformists Party",
+  "abbreviation": "ECR",
+  "category": "Conservative / Christian democratic",
+  "tendency": "Conservative and soft Eurosceptic",
+  "type": "European political party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Conservatism",
+   "Euroscepticism"
+  ],
+  "position": "right",
+  "founded": "2009",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://ecrparty.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/European_Conservatives_and_Reformists_Party",
+  "qid": "Q1577483",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "ECR / European Conservatives and Reformists",
+   "European Conservatives and Reformists Party (regional partner, until 2022)",
+   "Alliance of European Conservatives and Reformists (from 2009)",
+   "European Conservatives and Reformists Party (until 2022)"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/European_Conservatives_and_Reformists_Party"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1577483"
+   }
+  ]
+ },
+ {
+  "id": "ecpp",
+  "workbookId": null,
+  "name": "European Christian Political Party",
+  "abbreviation": "ECPP",
+  "category": "Conservative / Christian democratic",
+  "tendency": "Christian right",
+  "type": "European political party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Christian right",
+   "Social conservatism"
+  ],
+  "position": "right",
+  "founded": "2002",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://ecpp.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/European_Christian_Political_Party",
+  "qid": "Q1377279",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "ECPP / European Christian Political Party"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/European_Christian_Political_Party"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1377279"
+   }
+  ]
+ },
+ {
+  "id": "odca",
+  "workbookId": null,
+  "name": "Christian Democrat Organization of America",
+  "abbreviation": "ODCA",
+  "category": "Conservative / Christian democratic",
+  "tendency": "Christian democratic",
+  "type": "Regional party organization",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Christian democracy"
+  ],
+  "position": null,
+  "founded": "1947",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Christian_Democrat_Organization_of_America",
+  "qid": "Q2070113",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "ODCA / Christian Democrat Organization of America"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Christian_Democrat_Organization_of_America"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2070113"
+   }
+  ]
+ },
+ {
+  "id": "upla",
+  "workbookId": null,
+  "name": "Union of Latin American Parties",
+  "abbreviation": "UPLA",
+  "category": "Conservative / Christian democratic",
+  "tendency": "Conservative",
+  "type": "Regional party alliance",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Conservatism",
+   "Liberal conservatism"
+  ],
+  "position": null,
+  "founded": "1992",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://upla.net/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Union_of_Latin_American_Parties",
+  "qid": "Q3550182",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "UPLA / Union of Latin American Parties"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Union_of_Latin_American_Parties"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3550182"
+   }
+  ]
+ },
+ {
+  "id": "dua",
+  "workbookId": null,
+  "name": "Democracy Union of Africa",
+  "abbreviation": "DUA",
+  "category": "Conservative / Christian democratic",
+  "tendency": "Conservative",
+  "type": "Regional party alliance",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Conservatism"
+  ],
+  "position": null,
+  "founded": "1997",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Democrat_Union_of_Africa",
+  "qid": "Q5255533",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "DUA / Democracy Union of Africa"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Democrat_Union_of_Africa"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5255533"
+   }
+  ]
+ },
+ {
+  "id": "apdu",
+  "workbookId": null,
+  "name": "Asia Pacific Democracy Union",
+  "abbreviation": "APDU",
+  "category": "Conservative / Christian democratic",
+  "tendency": "Conservative",
+  "type": "Regional party alliance",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Conservatism"
+  ],
+  "position": null,
+  "founded": null,
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Asia_Pacific_Democracy_Union",
+  "qid": "Q2388794",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "APDU / Asia Pacific Democracy Union"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Asia_Pacific_Democracy_Union"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2388794"
+   }
+  ]
+ },
+ {
+  "id": "caribbean-du",
+  "workbookId": null,
+  "name": "Caribbean Democrat Union",
+  "abbreviation": "CDU",
+  "category": "Conservative / Christian democratic",
+  "tendency": "Conservative",
+  "type": "Regional party alliance",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Conservatism"
+  ],
+  "position": null,
+  "founded": null,
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Caribbean_Democrat_Union",
+  "qid": "Q3550243",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "CDU / Caribbean Democrat Union"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Caribbean_Democrat_Union"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3550243"
+   }
+  ]
+ },
+ {
+  "id": "idc-africa",
+  "workbookId": null,
+  "name": "Centrist Democrat International Africa",
+  "abbreviation": "IDC.Africa",
+  "category": "Conservative / Christian democratic",
+  "tendency": "Christian democratic",
+  "type": "Regional section of the CDI",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Christian democracy",
+   "Centrism"
+  ],
+  "position": null,
+  "founded": null,
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": null,
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "IDC.Africa / Centrist Democrat International Africa"
+  ],
+  "sources": [
+   {
+    "label": "CDI · parent organization",
+    "url": "https://www.idc-cdi.com/"
+   }
+  ]
+ },
+ {
+  "id": "wlfd",
+  "workbookId": null,
+  "name": "World League for Freedom and Democracy",
+  "abbreviation": "WLFD",
+  "category": "Conservative / Christian democratic",
+  "tendency": "Anti-communist",
+  "type": "International organization",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Anti-communism"
+  ],
+  "position": null,
+  "founded": null,
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.wlfdroc.org.tw/",
+  "wikipedia": "https://en.wikipedia.org/wiki/World_League_for_Freedom_and_Democracy",
+  "qid": "Q698234",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "WLFD / World League for Freedom and Democracy"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/World_League_for_Freedom_and_Democracy"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q698234"
+   }
+  ]
+ },
+ {
+  "id": "gg",
+  "workbookId": null,
+  "name": "Global Greens",
+  "abbreviation": "GG",
+  "category": "Green",
+  "tendency": "Green",
+  "type": "Political international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Green politics"
+  ],
+  "position": null,
+  "founded": "2001",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://globalgreens.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Global_Greens",
+  "qid": "Q384069",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "GG / Global Greens"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Global_Greens"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q384069"
+   }
+  ]
+ },
+ {
+  "id": "egp",
+  "workbookId": null,
+  "name": "European Green Party",
+  "abbreviation": "EGP",
+  "category": "Green",
+  "tendency": "Green",
+  "type": "European political party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Green politics",
+   "Pro-Europeanism"
+  ],
+  "position": "centre-left",
+  "founded": "2004",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://europeangreens.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/European_Green_Party",
+  "qid": "Q950179",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "EGP / European Green Party"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/European_Green_Party"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q950179"
+   }
+  ]
+ },
+ {
+  "id": "agf",
+  "workbookId": null,
+  "name": "African Greens Federation",
+  "abbreviation": "AGF",
+  "category": "Green",
+  "tendency": "Green",
+  "type": "Regional party federation",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Green politics"
+  ],
+  "position": null,
+  "founded": null,
+  "dissolved": null,
+  "status": "active",
+  "website": "https://africangreens.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Federation_of_Green_Parties_of_Africa",
+  "qid": "Q1291356",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "AGF / African Greens Federation"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Federation_of_Green_Parties_of_Africa"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1291356"
+   }
+  ]
+ },
+ {
+  "id": "apgf",
+  "workbookId": null,
+  "name": "Asia Pacific Greens Federation",
+  "abbreviation": "APGF",
+  "category": "Green",
+  "tendency": "Green",
+  "type": "Regional party federation",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Green politics"
+  ],
+  "position": null,
+  "founded": null,
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.asiapacificgreens.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Asia_Pacific_Greens_Federation",
+  "qid": "Q4806270",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "APGF / Asia Pacific Greens Federation"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Asia_Pacific_Greens_Federation"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4806270"
+   }
+  ]
+ },
+ {
+  "id": "fpva",
+  "workbookId": null,
+  "name": "Federation of the Green Parties of the Americas",
+  "abbreviation": "FPVA",
+  "category": "Green",
+  "tendency": "Green",
+  "type": "Regional party federation",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Green politics"
+  ],
+  "position": null,
+  "founded": "1997",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Federation_of_the_Green_Parties_of_the_Americas",
+  "qid": "Q2400046",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "FPVA / Federation of Green Parties of the Americas"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Federation_of_the_Green_Parties_of_the_Americas"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2400046"
+   }
+  ]
+ },
+ {
+  "id": "wep",
+  "workbookId": null,
+  "name": "World Ecological Parties",
+  "abbreviation": "WEP",
+  "category": "Green",
+  "tendency": "Conservative and centrist ecologist",
+  "type": "Political international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Green conservatism",
+   "Environmentalism"
+  ],
+  "position": null,
+  "founded": "2003",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.w-e-p.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/World_Ecological_Parties",
+  "qid": "Q2593657",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "WEP / World Ecological Parties"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/World_Ecological_Parties"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2593657"
+   }
+  ]
+ },
+ {
+  "id": "apeu",
+  "workbookId": null,
+  "name": "Animal Politics EU",
+  "abbreviation": "APEU",
+  "category": "Green",
+  "tendency": "Animal advocacy",
+  "type": "European party alliance",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Animal rights",
+   "Environmentalism"
+  ],
+  "position": null,
+  "founded": "2014",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Animal_Politics_EU",
+  "qid": "Q22079847",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "APEU / Animal Politics EU"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Animal_Politics_EU"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q22079847"
+   }
+  ]
+ },
+ {
+  "id": "ppi",
+  "workbookId": null,
+  "name": "Pirate Parties International",
+  "abbreviation": "PPI",
+  "category": "Pirate",
+  "tendency": "Pirate",
+  "type": "Political international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Pirate politics"
+  ],
+  "position": null,
+  "founded": "2010",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://pp-international.net/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pirate_Parties_International",
+  "qid": "Q170",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "PPI / Pirate Parties International"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pirate_Parties_International"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q170"
+   }
+  ]
+ },
+ {
+  "id": "ppeu",
+  "workbookId": null,
+  "name": "European Pirate Party",
+  "abbreviation": "PPEU",
+  "category": "Pirate",
+  "tendency": "Pirate",
+  "type": "European party association",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Pirate politics"
+  ],
+  "position": null,
+  "founded": "2014",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/European_Pirate_Party",
+  "qid": "Q15081858",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "PPEU / European Pirate Party"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/European_Pirate_Party"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15081858"
+   }
+  ]
+ },
+ {
+  "id": "ialp",
+  "workbookId": null,
+  "name": "International Alliance of Libertarian Parties",
+  "abbreviation": "IALP",
+  "category": "Libertarian",
+  "tendency": "Libertarian",
+  "type": "Political international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Libertarianism"
+  ],
+  "position": null,
+  "founded": "2015",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/International_Alliance_of_Libertarian_Parties",
+  "qid": "Q24686982",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "IALP / International Alliance of Libertarian Parties"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/International_Alliance_of_Libertarian_Parties"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24686982"
+   }
+  ]
+ },
+ {
+  "id": "efa",
+  "workbookId": null,
+  "name": "European Free Alliance",
+  "abbreviation": "EFA",
+  "category": "Regionalist / minority",
+  "tendency": "Regionalist",
+  "type": "European political party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Regionalism",
+   "Minority interests"
+  ],
+  "position": null,
+  "founded": "1981",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://efaparty.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/European_Free_Alliance",
+  "qid": "Q639383",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "EFA / European Free Alliance",
+   "European Free Alliance"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/European_Free_Alliance"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q639383"
+   }
+  ]
+ },
+ {
+  "id": "patriots-eu",
+  "workbookId": null,
+  "name": "Patriots.eu / Patriots for Europe",
+  "abbreviation": "PfE",
+  "category": "Far-right / nationalist",
+  "tendency": "National conservative and Eurosceptic",
+  "type": "European political party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Right-wing populism",
+   "National conservatism",
+   "Euroscepticism"
+  ],
+  "position": "far-right",
+  "founded": "2014",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://patriots.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patriots.eu",
+  "qid": "Q18907386",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "PfE / Patriots for Europe"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Patriots.eu"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18907386"
+   }
+  ]
+ },
+ {
+  "id": "patriots-network",
+  "workbookId": null,
+  "name": "Patriots Network",
+  "abbreviation": "PN",
+  "category": "Far-right / nationalist",
+  "tendency": "National conservative",
+  "type": "International party network",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Right-wing populism",
+   "National conservatism"
+  ],
+  "position": null,
+  "founded": null,
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": null,
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "PN / Patriots Network"
+  ],
+  "sources": [
+   {
+    "label": "EuropePartyMap party listing",
+    "url": "https://europepartymap.app/parties.js?v=391813f35a66"
+   }
+  ]
+ },
+ {
+  "id": "esn",
+  "workbookId": null,
+  "name": "Europe of Sovereign Nations",
+  "abbreviation": "ESN",
+  "category": "Far-right / nationalist",
+  "tendency": "Hard Eurosceptic nationalist",
+  "type": "European political party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Right-wing populism",
+   "Nationalism",
+   "Euroscepticism"
+  ],
+  "position": "far-right",
+  "founded": "2024",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://esn-party.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Europe_of_Sovereign_Nations_(party)",
+  "qid": "Q130269264",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "ESN / Europe of Sovereign Nations"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Europe_of_Sovereign_Nations_(party)"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q130269264"
+   }
+  ]
+ },
+ {
+  "id": "the-movement",
+  "workbookId": null,
+  "name": "The Movement",
+  "abbreviation": "The Movement",
+  "category": "Far-right / nationalist",
+  "tendency": "Right-wing populist",
+  "type": "International network",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Right-wing populism"
+  ],
+  "position": null,
+  "founded": "2017",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.themovement.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Movement_(right-wing_populist_group)",
+  "qid": "Q56681841",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "The Movement"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Movement_(right-wing_populist_group)"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q56681841"
+   }
+  ]
+ },
+ {
+  "id": "adde",
+  "workbookId": null,
+  "name": "Alliance for Direct Democracy in Europe",
+  "abbreviation": "ADDE",
+  "category": "Far-right / nationalist",
+  "tendency": "Eurosceptic",
+  "type": "European political party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Euroscepticism",
+   "Direct democracy"
+  ],
+  "position": null,
+  "founded": "2014",
+  "dissolved": "2017",
+  "status": "dissolved",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Alliance_for_Direct_Democracy_in_Europe",
+  "qid": "Q18759612",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "Alliance for Direct Democracy in Europe (2014–2016)"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alliance_for_Direct_Democracy_in_Europe"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18759612"
+   }
+  ]
+ },
+ {
+  "id": "eudemocrats",
+  "workbookId": null,
+  "name": "Europeans United for Democracy (EUDemocrats)",
+  "abbreviation": "EUD",
+  "category": "Regional party forum",
+  "tendency": "Eurosceptic",
+  "type": "European political party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Euroscepticism"
+  ],
+  "position": null,
+  "founded": "2005",
+  "dissolved": "2017",
+  "status": "dissolved",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Europeans_United_for_Democracy",
+  "qid": "Q1276239",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "EUDemocrats"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Europeans_United_for_Democracy"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1276239"
+   }
+  ]
+ },
+ {
+  "id": "apf",
+  "workbookId": null,
+  "name": "Alliance for Peace and Freedom",
+  "abbreviation": "APF",
+  "category": "Far-right / nationalist",
+  "tendency": "Neo-fascist and ultranationalist",
+  "type": "European party alliance",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Ultranationalism",
+   "Neo-fascism"
+  ],
+  "position": "far-right",
+  "founded": "2015",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://apfeurope.com/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alliance_for_Peace_and_Freedom",
+  "qid": "Q19834410",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "APF / Alliance for Peace and Freedom",
+   "Alliance for Peace and Freedom"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alliance_for_Peace_and_Freedom"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q19834410"
+   }
+  ]
+ },
+ {
+  "id": "wuns",
+  "workbookId": null,
+  "name": "World Union of National Socialists",
+  "abbreviation": "WUNS",
+  "category": "Far-right / nationalist",
+  "tendency": "Neo-Nazi",
+  "type": "International organization",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Neo-Nazism"
+  ],
+  "position": "far-right",
+  "founded": "1962",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/World_Union_of_National_Socialists",
+  "qid": "Q2053757",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "WUNS / World Union of National Socialists"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/World_Union_of_National_Socialists"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2053757"
+   }
+  ]
+ },
+ {
+  "id": "white-international",
+  "workbookId": null,
+  "name": "White International",
+  "abbreviation": null,
+  "category": "Far-right / nationalist",
+  "tendency": "Historical anti-communist project",
+  "type": "Historical political international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Anti-communism"
+  ],
+  "position": null,
+  "founded": null,
+  "dissolved": null,
+  "status": "historical",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/White_International",
+  "qid": "Q136172189",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "White International"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/White_International"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q136172189"
+   }
+  ]
+ },
+ {
+  "id": "nmr",
+  "workbookId": null,
+  "name": "Nordic Resistance Movement",
+  "abbreviation": "NMR",
+  "category": "Far-right / nationalist",
+  "tendency": "Neo-Nazi",
+  "type": "Transnational movement",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Neo-Nazism"
+  ],
+  "position": "far-right",
+  "founded": "1997",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://nordicresistancemovement.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nordic_Resistance_Movement",
+  "qid": "Q3359231",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "NMR / Nordic Resistance Movement"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nordic_Resistance_Movement"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3359231"
+   }
+  ]
+ },
+ {
+  "id": "iem",
+  "workbookId": null,
+  "name": "International Eurasian Movement",
+  "abbreviation": "IEM",
+  "category": "Far-right / nationalist",
+  "tendency": "Neo-Eurasianist",
+  "type": "International movement",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Neo-Eurasianism"
+  ],
+  "position": null,
+  "founded": "2003",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Eurasia_Movement",
+  "qid": "Q2152544",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "IEM / International Eurasian Movement",
+   "International Eurasian Movement"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eurasia_Movement"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2152544"
+   }
+  ]
+ },
+ {
+  "id": "ffn",
+  "workbookId": null,
+  "name": "For the Freedom of Nations!",
+  "abbreviation": "FFN",
+  "category": "Regional party forum",
+  "tendency": "Anti-Western multipolarity",
+  "type": "International party movement",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Anti-Western sentiment",
+   "Multipolarity"
+  ],
+  "position": null,
+  "founded": "2024",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/For_the_Freedom_of_Nations!",
+  "qid": "Q126935894",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "FFN / For the Freedom of Nations!"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/For_the_Freedom_of_Nations!"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q126935894"
+   }
+  ]
+ },
+ {
+  "id": "icapp",
+  "workbookId": null,
+  "name": "International Conference of Asian Political Parties",
+  "abbreviation": "ICAPP",
+  "category": "Regional party forum",
+  "tendency": "Cross-ideological",
+  "type": "Regional party conference",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Cross-ideological cooperation"
+  ],
+  "position": null,
+  "founded": "2000",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/International_Conference_of_Asian_Political_Parties",
+  "qid": "Q5963265",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "ICAPP / International Conference of Asian Political Parties"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/International_Conference_of_Asian_Political_Parties"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5963265"
+   }
+  ]
+ },
+ {
+  "id": "copppal",
+  "workbookId": null,
+  "name": "Permanent Conference of Political Parties of Latin America and the Caribbean",
+  "abbreviation": "COPPPAL",
+  "category": "Regional party forum",
+  "tendency": "Cross-ideological centre-left and nationalist",
+  "type": "Regional party conference",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Latin American integration",
+   "Anti-imperialism"
+  ],
+  "position": null,
+  "founded": "1979",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.copppal.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/COPPPAL",
+  "qid": "Q1024114",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/COPPPAL"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1024114"
+   }
+  ]
+ },
+ {
+  "id": "capp",
+  "workbookId": null,
+  "name": "Council of African Political Parties",
+  "abbreviation": "CAPP",
+  "category": "Regional party forum",
+  "tendency": "Cross-ideological",
+  "type": "Regional party council",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Cross-ideological cooperation"
+  ],
+  "position": null,
+  "founded": "2013",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": null,
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "CAPP / Council of African Political Parties"
+  ],
+  "sources": [
+   {
+    "label": "Voice of America · founding meeting, Khartoum, 2013",
+    "url": "https://www.voanews.com/a/sudan-african-political-parties-meeting/1650642.html"
+   }
+  ]
+ },
+ {
+  "id": "appi",
+  "workbookId": null,
+  "name": "African Political Parties Initiative",
+  "abbreviation": "APPI",
+  "category": "Regional party forum",
+  "tendency": "Cross-ideological",
+  "type": "Regional party initiative",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Cross-ideological cooperation"
+  ],
+  "position": null,
+  "founded": "2025",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": null,
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "APPI / African Political Parties Initiative"
+  ],
+  "sources": [
+   {
+    "label": "Adom Online · inaugural chair, November 2026",
+    "url": "https://www.adomonline.com/asiedu-nketiah-elected-inaugural-chair-of-african-political-parties-initiative/"
+   }
+  ]
+ },
+ {
+  "id": "diem25",
+  "workbookId": null,
+  "name": "Democracy in Europe Movement 2025",
+  "abbreviation": "DiEM25",
+  "category": "Democratic socialist / broad left",
+  "tendency": "Pan-European left",
+  "type": "Pan-European movement",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Democratic socialism",
+   "Pro-Europeanism"
+  ],
+  "position": "left",
+  "founded": "2016",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://diem25.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Democracy_in_Europe_Movement_2025",
+  "qid": "Q22674451",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "DiEM25 / Democracy in Europe Movement 2025"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Democracy_in_Europe_Movement_2025"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q22674451"
+   }
+  ]
+ },
+ {
+  "id": "humanist-international",
+  "workbookId": null,
+  "name": "International Humanist Party",
+  "abbreviation": "IHP",
+  "category": "Democratic socialist / broad left",
+  "tendency": "New Humanist (Siloist)",
+  "type": "Political international",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Humanism",
+   "Nonviolence"
+  ],
+  "position": "left",
+  "founded": "1989",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://internacionalhumanista.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Humanist_International",
+  "qid": "Q3492245",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "IHP / International Humanist Party"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Humanist_International"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3492245"
+   }
+  ]
+ },
+ {
+  "id": "icoa",
+  "workbookId": null,
+  "name": "International Coordination of Organized Anarchism",
+  "abbreviation": "ICOA",
+  "category": "Anarchist",
+  "tendency": "Especifist and platformist",
+  "type": "International coordination",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Anarchism",
+   "Anarchist communism"
+  ],
+  "position": "far-left",
+  "founded": "2024",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": null,
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "ICOA / International Coordination of Organized Anarchism"
+  ],
+  "sources": [
+   {
+    "label": "Black Rose Anarchist Federation · The Platform at 100",
+    "url": "https://theanarchistlibrary.org/library/black-rose-anarchist-federation-the-platform-at-100-voices-of-organized-anarchists-around-the-g.a4.pdf"
+   }
+  ]
+ },
+ {
+  "id": "iwc",
+  "workbookId": null,
+  "name": "International Workers Committee Against War and Exploitation, for a Workers’ International",
+  "abbreviation": "IWC",
+  "category": "Trotskyist",
+  "tendency": "Lambertist-initiated",
+  "type": "International committee",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Trotskyism",
+   "Workers’ internationalism"
+  ],
+  "position": "far-left",
+  "founded": "2016",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://coi-iwc.org/",
+  "wikipedia": null,
+  "qid": "Q139565740",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "IWC / International Workers Committee Against War and Exploitation"
+  ],
+  "sources": [
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q139565740"
+   }
+  ]
+ },
+ {
+  "id": "wapo",
+  "workbookId": null,
+  "name": "West Africa Peoples' Organisation",
+  "abbreviation": "WAPO",
+  "category": "Anti-imperialist front",
+  "tendency": "Pan-African left",
+  "type": "Regional network",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Pan-Africanism",
+   "Anti-imperialism"
+  ],
+  "position": "left",
+  "founded": "2022",
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": null,
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "WAPO / West Africa Peoples' Organisation"
+  ],
+  "sources": [
+   {
+    "label": "Peoples Dispatch · founding conference, December 2022",
+    "url": "https://peoplesdispatch.org/2022/12/12/kyeretwie-opoku-we-must-unite-our-continent/"
+   }
+  ]
+ },
+ {
+  "id": "pat",
+  "workbookId": null,
+  "name": "Pan Africanism Today",
+  "abbreviation": "PAT",
+  "category": "Anti-imperialist front",
+  "tendency": "Pan-African left",
+  "type": "Regional network",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Pan-Africanism",
+   "Socialism"
+  ],
+  "position": "left",
+  "founded": null,
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": null,
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "PAT / Pan Africanism Today"
+  ],
+  "sources": [
+   {
+    "label": "Zambian Observer · Pan Africanism Today signatories, 2024",
+    "url": "https://zambianobserver.com/pan-africanism-today-secretariat-concerned-over-arrest-of-dr-mmembe/"
+   }
+  ]
+ },
+ {
+  "id": "asi",
+  "workbookId": null,
+  "name": "African Socialist International",
+  "abbreviation": "ASI",
+  "category": "Pan-Africanist socialist",
+  "tendency": "African internationalist (Uhuru)",
+  "type": "International organization",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "African internationalism",
+   "Socialism"
+  ],
+  "position": "far-left",
+  "founded": null,
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/African_Socialist_International",
+  "qid": "Q4689916",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "ASI / African Socialist International"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/African_Socialist_International"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4689916"
+   }
+  ]
+ },
+ {
+  "id": "axis-of-resistance",
+  "workbookId": null,
+  "name": "Axis of Resistance",
+  "abbreviation": null,
+  "category": "Anti-imperialist front",
+  "tendency": "Iran-led informal coalition",
+  "type": "Informal political and military coalition",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Anti-imperialism",
+   "Anti-Zionism"
+  ],
+  "position": null,
+  "founded": null,
+  "dissolved": null,
+  "status": "active",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Axis_of_Resistance",
+  "qid": "Q4830622",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "Axis of Resistance"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Axis_of_Resistance"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4830622"
+   }
+  ]
+ },
+ {
+  "id": "hizb-ut-tahrir",
+  "workbookId": null,
+  "name": "Hizb ut-Tahrir",
+  "abbreviation": "HT",
+  "category": "Transnational party / movement",
+  "tendency": "Pan-Islamist",
+  "type": "Transnational party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Pan-Islamism",
+   "Islamism"
+  ],
+  "position": null,
+  "founded": "1953",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.hizb-ut-tahrir.info/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hizb_ut-Tahrir",
+  "qid": "Q493302",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "HT / Hizb ut-Tahrir"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hizb_ut-Tahrir"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q493302"
+   }
+  ]
+ },
+ {
+  "id": "muslim-brotherhood",
+  "workbookId": null,
+  "name": "Muslim Brotherhood",
+  "abbreviation": "MB",
+  "category": "Transnational party / movement",
+  "tendency": "Islamist",
+  "type": "Transnational movement",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Islamism"
+  ],
+  "position": null,
+  "founded": "1928",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.ikhwanonline.com/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Muslim_Brotherhood",
+  "qid": "Q133207",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "MB / Muslim Brotherhood",
+   "Muslim Brotherhood"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Muslim_Brotherhood"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q133207"
+   }
+  ]
+ },
+ {
+  "id": "baath",
+  "workbookId": null,
+  "name": "Arab Socialist Ba'ath Party",
+  "abbreviation": "Ba'ath",
+  "category": "Transnational party / movement",
+  "tendency": "Ba’athist",
+  "type": "Transnational party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Ba’athism",
+   "Arab nationalism"
+  ],
+  "position": null,
+  "founded": "1947",
+  "dissolved": null,
+  "status": "historical",
+  "website": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Ba'ath_Party",
+  "qid": "Q179933",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "Ba'ath / Arab Socialist Ba'ath Party"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ba'ath_Party"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q179933"
+   }
+  ]
+ },
+ {
+  "id": "volt",
+  "workbookId": null,
+  "name": "Volt Europa",
+  "abbreviation": "Volt",
+  "category": "Transnational party / movement",
+  "tendency": "European federalist",
+  "type": "Transnational party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "European federalism",
+   "Social liberalism"
+  ],
+  "position": "centre",
+  "founded": "2017",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://volteuropa.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Volt_Europa",
+  "qid": "Q55229798",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "Volt / Volt Europa"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Volt_Europa"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55229798"
+   }
+  ]
+ },
+ {
+  "id": "paneuropa",
+  "workbookId": null,
+  "name": "International Paneuropean Union",
+  "abbreviation": "IPU",
+  "category": "Transnational party / movement",
+  "tendency": "Pan-European",
+  "type": "Transnational movement",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Pan-Europeanism"
+  ],
+  "position": null,
+  "founded": "1922",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.international-paneuropean-union.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paneuropean_Union",
+  "qid": "Q603388",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "IPU / International Paneuropean Union"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q603388"
+   }
+  ]
+ },
+ {
+  "id": "ede",
+  "workbookId": null,
+  "name": "Europe–Democracy–Esperanto",
+  "abbreviation": "EDE",
+  "category": "Transnational party / movement",
+  "tendency": "Esperantist and European federalist",
+  "type": "Transnational party",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Esperanto advocacy",
+   "Pro-Europeanism"
+  ],
+  "position": null,
+  "founded": "2003",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://e-d-e.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Europe–Democracy–Esperanto",
+  "qid": "Q708392",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "EDE / Europe–Democracy–Esperanto"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Europe–Democracy–Esperanto"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q708392"
+   }
+  ]
+ },
+ {
+  "id": "wzo",
+  "workbookId": null,
+  "name": "World Zionist Organization",
+  "abbreviation": "WZO",
+  "category": "Transnational party / movement",
+  "tendency": "Zionist",
+  "type": "International organization",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Zionism"
+  ],
+  "position": null,
+  "founded": "1897",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://wzo.org.il/",
+  "wikipedia": "https://en.wikipedia.org/wiki/World_Zionist_Organization",
+  "qid": "Q205386",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "World Zionist Organization"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/World_Zionist_Organization"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q205386"
+   }
+  ]
+ },
+ {
+  "id": "sd-group",
+  "workbookId": null,
+  "name": "Progressive Alliance of Socialists and Democrats",
+  "abbreviation": "S&D",
+  "category": "European Parliament group",
+  "tendency": "Social democratic",
+  "type": "European Parliament group",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Social democracy",
+   "Pro-Europeanism"
+  ],
+  "position": "centre-left",
+  "founded": "2009",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.socialistsanddemocrats.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Progressive_Alliance_of_Socialists_and_Democrats",
+  "qid": "Q507343",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "S&D / Progressive Alliance of Socialists and Democrats",
+   "Progressive Alliance of Socialists and Democrats (Cooperation, until 2014)"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Progressive_Alliance_of_Socialists_and_Democrats"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q507343"
+   }
+  ]
+ },
+ {
+  "id": "greens-efa",
+  "workbookId": null,
+  "name": "Greens–European Free Alliance",
+  "abbreviation": "Greens/EFA",
+  "category": "European Parliament group",
+  "tendency": "Green and regionalist",
+  "type": "European Parliament group",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Green politics",
+   "Regionalism"
+  ],
+  "position": null,
+  "founded": "1999",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://www.greens-efa.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Greens–European_Free_Alliance",
+  "qid": "Q751935",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "Greens/EFA / Greens–European Free Alliance"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Greens–European_Free_Alliance"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q751935"
+   }
+  ]
+ },
+ {
+  "id": "renew",
+  "workbookId": null,
+  "name": "Renew Europe",
+  "abbreviation": "Renew",
+  "category": "European Parliament group",
+  "tendency": "Liberal",
+  "type": "European Parliament group",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Liberalism",
+   "Pro-Europeanism"
+  ],
+  "position": "centre",
+  "founded": "2019",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://reneweuropegroup.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Renew_Europe",
+  "qid": "Q64590185",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "Renew / Renew Europe"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Renew_Europe"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q64590185"
+   }
+  ]
+ },
+ {
+  "id": "gue-ngl",
+  "workbookId": null,
+  "name": "The Left in the European Parliament",
+  "abbreviation": "The Left",
+  "category": "European Parliament group",
+  "tendency": "Left-wing",
+  "type": "European Parliament group",
+  "scope": "Affiliation used by catalog parties",
+  "ideologies": [
+   "Democratic socialism",
+   "Left-wing politics"
+  ],
+  "position": "left to far-left",
+  "founded": "1995",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://left.eu/",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Left_in_the_European_Parliament",
+  "qid": "Q753711",
+  "inheritIdeologies": false,
+  "namedOrganizations": null,
+  "rosterLabels": [
+   "The Left / The Left in the European Parliament"
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Left_in_the_European_Parliament"
+   },
+   {
+    "label": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q753711"
    }
   ]
  }

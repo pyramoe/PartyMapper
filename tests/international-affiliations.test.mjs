@@ -32,6 +32,20 @@ test('requested internationals are registered with a link and at least one party
   }
 });
 
+test('every affiliation label in the catalog has a registry record', () => {
+  applyInternationals(new Map(), registry);
+  // The Coalition for Revolution is a Nigerian coalition, not an international.
+  const national = new Set(['CORE / Coalition for Revolution']);
+  const missing = new Set([...catalog.parties.values()].flatMap(party =>
+    [...(party.internationalAffiliations ?? []), ...(party.europeanAffiliations ?? [])])
+    .filter(label => !national.has(label) && !internationalForLabel(label)));
+  assert.deepEqual([...missing], []);
+  for (const entry of registry.filter(item => !item.workbookId)) {
+    assert.ok(entry.website || entry.wikipedia || entry.sources.length, entry.id);
+    assert.equal(entry.inheritIdeologies, false, entry.id);
+  }
+});
+
 test('member lists decide affiliation tags', () => {
   for (const [abbreviation, members, others] of [
     ['ECA', ['gr-kke', 'tr-tkp', 'de-kp'], ['epm-gr-kkeml', 'tr-socialist-liberation-party', 'de-dkp', 'ch-partito-comunista']],
@@ -42,6 +56,10 @@ test('member lists decide affiliation tags', () => {
     ['IWL-FI', ['ru-poi', 'pk-mehnat-kash-tehreek'], ['us-socialist-core', 'hn-pst']],
     ['ICL-M', ['no-tf', 'tr-tkp-ml'], ['af-cmpa']],
     ['OCRFI', ['us-org-1083'], []],
+    ['TSN', ['se-org-2974', 'cy-org-2975', 'pk-org-2976'], []],
+    ['SAMAK', ['se-s', 'no-ap', 'dk-gl-s', 'ax-s'], []],
+    ['SocDem AP', ['ph-akbayan', 'nz-lab'], []],
+    ['WEP', ['de-odp'], ['al-pgj']],
   ]) {
     for (const id of members) assert.ok(holds(id, abbreviation), abbreviation + ' ' + id);
     for (const id of others) assert.ok(!holds(id, abbreviation), abbreviation + ' ' + id);

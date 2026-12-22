@@ -727,10 +727,13 @@ function populateAutofillAffiliations() {
       group.parties.push(party);
       organizations.set(value, group);
     }
-    if (!active) continue;
-    for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
-      affCounts.set(aff, (affCounts.get(aff) ?? 0) + 1);
+    // Count the same parties that autofill can place, including selectable unverified ones.
+    if (active || (party.mapSelectable && party.status !== 'defunct')) {
+      for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
+        affCounts.set(aff, (affCounts.get(aff) ?? 0) + 1);
+      }
     }
+    if (!active) continue;
     for (const ideo of party.ideologies ?? []) {
       ideoCounts.set(ideo, (ideoCounts.get(ideo) ?? 0) + 1);
     }
@@ -738,7 +741,7 @@ function populateAutofillAffiliations() {
   if (select) {
     const previous = select.value;
     const options = new Map([...affCounts.entries()]
-      .filter(([name, n]) => n >= 2 || internationalForLabel(name)?.status === 'active')
+      .filter(([name, n]) => n >= 2 || (internationalForLabel(name) && internationalForLabel(name).status !== 'dissolved'))
       .map(([name, n]) => [name, `${name} (${n})`]));
     const nameCounts = new Map();
     for (const { name } of organizations.values()) nameCounts.set(name, (nameCounts.get(name) ?? 0) + 1);

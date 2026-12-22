@@ -9,13 +9,17 @@ const registry = JSON.parse(readFileSync('data/internationals.json', 'utf8'));
 const curated = JSON.parse(readFileSync('data/curated-left.json', 'utf8'));
 const CATEGORIES = new Set(['Marxist–Leninist', 'Maoist', 'Anti-revisionist', 'Trotskyist', 'Left communist', 'Left socialist',
   'Revolutionary Marxist (multi-tendency)', 'Democratic socialist / broad left', 'Anti-imperialist front', 'Pan-Africanist socialist',
-  'Anarchist', 'Mass / front organization']);
-const POSITIONS = new Set(['far-left', 'left', 'left to far-left', null]);
+  'Anarchist', 'Mass / front organization',
+  // Categories for the other bodies that catalog parties belong to.
+  'Social democratic', 'Liberal', 'Conservative / Christian democratic', 'Green', 'Regionalist / minority', 'Pirate', 'Libertarian',
+  'Far-right / nationalist', 'Regional party forum', 'European Parliament group', 'Transnational party / movement']);
+const POSITIONS = new Set(['far-left', 'left', 'left to far-left', 'centre-left', 'centre', 'centre-right', 'right', 'far-right', null]);
 
 test('every workbook international has a category, tendency and ideologies', () => {
-  assert.equal(registry.length, 129);
+  const workbook = registry.filter(entry => entry.workbookId);
+  assert.equal(workbook.length, 129);
   assert.equal(new Set(registry.map(entry => entry.id)).size, registry.length);
-  assert.equal(new Set(registry.map(entry => entry.workbookId)).size, registry.length);
+  assert.equal(new Set(workbook.map(entry => entry.workbookId)).size, workbook.length);
   for (const entry of registry) {
     assert.ok(CATEGORIES.has(entry.category), entry.id);
     assert.ok(entry.tendency && entry.type && entry.name, entry.id);
