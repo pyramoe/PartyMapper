@@ -10,7 +10,8 @@
 
 - **CSL**: 10 parties tagged from its official member list; only 2 were tagged before.
 - **APDU**: the Bangladesh Nationalist Party tagged.
-- **Method**: parties linked from the German, French, Spanish, Italian, Portuguese and Russian articles of the registered organizations were compared with the tags. 329 of 429 articles were read; most untagged matches come from navigation menus.
+- **Method**: parties linked from the German, French, Spanish, Italian, Portuguese and Russian articles of the registered organizations were compared with the tags. All 429 articles were read. Matches were sorted by organization and the plausible ones checked in context; most untagged matches come from navigation menus, former members or parliamentary groups.
+- **FUEN**: the National Self-Government of Germans in Hungary (`hu-mnoo`) tagged from the official list.
 
 ## 2026-12-22 Missing communist parties
 

@@ -100,7 +100,7 @@ test('member lists decide affiliation tags', () => {
     ['CSL', ['ar-ps', 'bo-mas', 'br-psb', 'br-pt', 'cl-ps', 'co-ch', 'ec-pse', 'mx-prd', 'pa-prd', 'pe-ps', 'py-prf', 'uy-ps'], ['br-pdt', 've-mas', 'pe-np']],
     ['KCK', ['ir-pjak', 'sy-pyd'], ['ir-pdki', 'iq-puk']],
     ['Paladins', ['be-nation', 'es-dn', 'es-fe-jons', 'it-new-force', 'epm-fr-nat'], ['de-afd', 'gr-golden-dawn']],
-    ['FUEN', ['it-svp', 'it-ssk', 'ro-udmr', 'gr-rainbow', 'epm-be-prodg', 'sk-ma'], ['epm-fr-pb', 'de-ssw', 'ua-party-of-hungarians-of-ukraine-kmksz']],
+    ['FUEN', ['hu-mnoo', 'it-svp', 'it-ssk', 'ro-udmr', 'gr-rainbow', 'epm-be-prodg', 'sk-ma'], ['epm-fr-pb', 'de-ssw', 'ua-party-of-hungarians-of-ukraine-kmksz']],
     ['CAPP', ['zw-mdct', 'mz-renamo', 'ao-unita', 'mg-monima', 'ly-jcp', 'bj-fcbe', 'gn-ufdg', 'ci-rdr', 'ke-tna', 'lr-congress-for-democratic-change'], ['ke-jubilee', 'ci-rhdp', 'lr-cdc', 'ml-adema', 'tg-ufc']],
     ['ALF', ['eg-freedom-egypt', 'eg-congress', 'sd-liberal'], ['eg-free-egypt']],
     ['AHLN', ['jo-num', 'tn-afek', 'lb-fm', 'ma-mp', 'ma-uc', 'sy-ahrar-lib', 'lb-nb'], ['eg-fep']],
