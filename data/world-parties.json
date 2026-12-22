@@ -47539,10 +47539,12 @@
   {
     "id": "th-ppp",
     "country": "TH",
-    "nativeName": "พรรคพลังประชาชน",
+    "nativeName": "พรรครวมพลังประชาชน",
     "englishName": "People's Power Party",
     "abbreviation": "PPP",
-    "aliases": [],
+    "aliases": [
+      "พรรคพลังประชาชน"
+    ],
     "formerNames": [],
     "founded": "2025",
     "status": "active",
@@ -47577,6 +47579,11 @@
       {
         "label": "2026 Thai general election",
         "url": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+      },
+      {
+        "label": "Election Commission of Thailand · party register, code 255",
+        "url": "https://party.ect.go.th/party-info",
+        "checkedAt": "2026-12-22"
       }
     ]
   },

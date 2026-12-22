@@ -4,6 +4,18 @@
 
 Added the Labour and Socialist International as a dissolved international and tagged 19 former members from its Wikipedia member table. The tag carries the years 1923–1940 so that it does not read as a current affiliation, and each source note gives the party's own membership years. Successor parties that are separate organizations were left out.
 
+## 2026-12-22 Logos for 50 more leading and governing parties
+
+Replaced generated marks on 50 of the 69 profiles in the [gap list](docs/leading-party-gaps.md). 19 remain, each with its search result.
+
+- Sources are party profile pages, election registers in Thailand and Macau, the Kurdistan Parliament, party websites and documents, and artwork reproduced by news outlets, universities and Africa Elects. Each record names its source and says when the image was published by a third party. None states a reuse license.
+- Huqooq and Objectif Réunion had transparent backgrounds that hid their dark lettering, so they now sit on white.
+- Cropped: the Jiusan Society, Tayo, Soualiga Action Movement, and three Papua New Guinea emblems taken from Devpolicy's 2021 sheet, which are small.
+- Weaker evidence: the People's First Party (PG) mark comes from a video by an unidentified uploader and differs from the 2021 Devpolicy emblem. The Makatizens United mark is from its 2022 slate. Team Gibbs, Objectif Réunion and Soualiga Action Movement use election artwork.
+- Corrected the Thai name of `th-ppp` to พรรครวมพลังประชาชน, as registered under code 255. The earlier name stays as an alias.
+
+Four sources are cited by image address because the article page could not be opened. Rejected namesakes and wrong marks are listed in the gap list. No Wikimedia requests were made.
+
 ## 2026-12-22 Logos and websites found at new domains, and newspaper mastheads
 
 Replaced generated artwork on 23 more workbook-linked profiles:
