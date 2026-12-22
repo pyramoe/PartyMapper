@@ -1,5 +1,21 @@
 # PartyMapper work log
 
+## 2026-12-22 Logos and websites found at new domains, and newspaper mastheads
+
+Replaced generated artwork on 23 more workbook-linked profiles:
+
+- 13 from organization websites that were missing from the catalog or replaced a directory link: Bultza, Vzdor, MLGS, Risorgere, Akcja Socjalistyczna, SOAL, TMB, the Australian ACF, IST Uruguay, UMLP, PCR Secolul XXI, Que faire and RCIT Britain.
+- The Bolivian PCB-MLM header, the UPML emblem cropped from its site banner, and the American Party of Labor mark from an archived 2018 copy of its earlier site.
+- 7 profiles show the masthead of the organization's own newspaper or magazine, because no separate emblem was found: Il Comunista, Le Prolétaire, Sınıf Mücadelesi, Das Rote Tuch, Lotta di classe, and Kakehashi for both JRCL and NCIW, which publish it jointly. All but Il Comunista are crops, as each record says.
+
+None of these sources states a reuse license.
+
+Set or corrected 18 websites. The Galician PCRG site was added, but its server refused the logo file. The American Party of Labor domain has expired, so its link is now an archived copy.
+
+Correction: Risorgere was rejected in an earlier pass. Its website lists membership of the World Anti-Imperialist Platform, which matches the workbook. The PCR Secolul XXI banner carries the party's full name, unlike the generic emblem rejected before.
+
+Not used: Organizzazione per il partito comunista del proletariato for the Italian Communist Platform, Partija rada for the Bosnian party, the parent logo on the LIS France site, and unrelated sites that share a name or initials. The ALBA, ILPS, WAP, ICOR, CIPOML, IST, UIT, LIT and LIS directories show no member logos.
+
 ## 2026-12-22 EPIL and Now the People
 
 Added registry records for the European Party for Individual Liberty and Now the People, bringing the registry to 205. Tagged three EPIL members (Partei der Vernunft, Libertaire Partij, Partido Libertario) and the eight listed Now the People members. EPIL's site is online but names no members, so its present membership is unconfirmed. Now the People is kept separate from the European Left Alliance, which most of its members founded in 2024.

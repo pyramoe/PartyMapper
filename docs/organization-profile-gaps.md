@@ -24,7 +24,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | AR | ar-org-1054 | Corriente Obrera Revolucionaria | ORG-1054 | active | founded, wikipedia, qid, artwork |
 | AR | ar-org-1069 | Partido Obrero Revolucionario (Posadista) | ORG-1069 | uncertain | founded, position, website, wikipedia, qid, artwork |
 | AR | ar-org-1086 | Liga Obrera Internacionalista–Cuarta Internacional | ORG-1086 | active | founded, wikipedia, qid, artwork |
-| AR | ar-org-1121 | Tendencia Militante Bolchevique | ORG-1121 | uncertain | founded, website, wikipedia, qid, artwork |
+| AR | ar-org-1121 | Tendencia Militante Bolchevique | ORG-1121 | uncertain | founded, wikipedia, qid |
 | AR | ar-org-1130 | La Marx | ORG-1130 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | AR | ar-org-1254 | Partido de la Causa Obrera | ORG-1254 | active | founded, wikipedia, qid |
 | AR | ar-org-1338 | Organisation socialiste des Travailleurs | ORG-1338 | uncertain | founded, position, website, wikipedia, qid, artwork |
@@ -116,7 +116,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | DE | de-org-817 | Revolutionäre Internationalistische Organisation | ORG-0817 | active | — |
 | DE | de-org-837 | Committee Red Flag | ORG-0837 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | DE | de-org-936 | Spartakist-Arbeiterpartei Deutschlands | ORG-0936 | active | — |
-| DE | de-org-954 | Bund Revolutionärer Arbeiter | ORG-0954 | active | founded, wikipedia, artwork |
+| DE | de-org-954 | Bund Revolutionärer Arbeiter | ORG-0954 | active | founded, wikipedia |
 | DK | dk-org-2860 | International Trotskyist Opposition Denmark | ORG-2860 | uncertain | founded, position, website, wikipedia, qid, artwork |
 | DK | dk-org-81 | Kommunistisk Parti i Danmark | ORG-0081, ORG-2871 | dissolved | position |
 | DK | dk-org-843 | Committee Red Star | ORG-0843 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
@@ -169,7 +169,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | GB | gb-org-543 | Socialist Resistance | ORG-3148, ORG-0543 | historical | position |
 | GB | gb-org-544 | International Socialist Movement | ORG-0544 | historical | founded, position, website, wikipedia, qid, artwork |
 | GB | gb-org-670 | International Socialist Group | ORG-3149, ORG-0542 | dissolved | position |
-| GB | gb-org-902 | RCIT Britain | ORG-0902 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
+| GB | gb-org-902 | RCIT Britain | ORG-0902 | uncertain | founded, position, ideologies, wikipedia, qid |
 | GB | gb-org-916 | Socialist Equality Party | ORG-0916 | active | none |
 | GB | gb-org-942 | Spartacist League/Britain | ORG-0942 | active | founded, wikipedia, qid |
 | GB | gb-org-959 | Workers' Fight | ORG-0959 | active | founded, position |
@@ -210,7 +210,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | IT | it-org-844 | New Hegemony | ORG-0844 | uncertain | founded, position, ideologies, website, wikipedia, qid |
 | IT | it-org-938 | Lega Trotskista d'Italia | ORG-0938, ORG-0948 | active | — |
 | IT | it-org-94 | Partito dei Comunisti Italiani | ORG-0149, ORG-0094 | dissolved | — |
-| IT | it-org-956 | L'Internazionale | ORG-0956 | active | founded, wikipedia, qid, artwork |
+| IT | it-org-956 | L'Internazionale | ORG-0956 | active | founded, wikipedia, qid |
 | KE | ke-org-1336 | Permanent Revolutionary Congress | ORG-1336 | active | founded, position, ideologies, wikipedia, qid |
 | KR | kr-org-1273 | Communist Detachment Red Flag | ORG-1273 | uncertain | founded, position, website, wikipedia, qid, artwork |
 | KR | kr-org-1911 | The Revolutionary Committee to Transform Hell Joseon | ORG-1911 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
@@ -279,7 +279,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | TR | tr-org-613 | Türkiye Devrimci Komünist Partisi | ORG-0613 | uncertain | — |
 | TR | tr-org-787 | İşçi Demokrasisi Partisi | ORG-0787 | active | founded, position, ideologies |
 | TR | tr-org-915 | Sosyalist Eşitlik Partisi | ORG-0915 | active | position, wikipedia, qid |
-| TR | tr-org-958 | Sınıf Mücadelesi | ORG-0958 | active | founded, wikipedia, qid, artwork |
+| TR | tr-org-958 | Sınıf Mücadelesi | ORG-0958 | active | founded, wikipedia, qid |
 | UA | ua-org-2863 | Ukrainian Trotskyist Opposition | ORG-2863 | uncertain | founded, position, website, wikipedia, qid, artwork |
 | UA | ua-org-901 | Спалах | ORG-0901 | active | founded, wikipedia, qid |
 | UA | ua-org-981 | Партія робітників і селян України | ORG-0981 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
