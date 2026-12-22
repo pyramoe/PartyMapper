@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-22 Logos for 6 of the last 19 leading and governing parties
+
+- Added Chile Grande y Unido and Le Progrès (Réunion) from Wikimedia, the Blessed Land Party and Hiwar (Mauritania) from news reports, the Islamic Association of Physicians of Iran from its website, and Advance PNG from a photograph of its launch banner. The Chilean file is tagged public domain. The Réunion logo is non-free and shows the party's earlier name. The others state no reuse license.
+- The Advance PNG emblem is a small crop. The Hiwar image was cropped to remove a news agency mark. The Chilean and Iranian logos had transparent backgrounds and now sit on white.
+- Corrected the abbreviation of the Comorian `km-pri` from PRI to PARI, and replaced the Iranian association's website with its current one.
+
+13 parties remain in the [gap list](docs/leading-party-gaps.md), each with what the search found.
+
 ## 2026-12-22 First International
 
 Added the First International as a dissolved international and tagged Socialdemokratiet (founded in 1871 as its Danish section) and the SPD (its predecessor, the SDAP, declared itself the German branch in 1869). The Socialist Labor Party of America was left out: it was formed by a unity congress days after the International disbanded in July 1876. PSOE dates from 1879.

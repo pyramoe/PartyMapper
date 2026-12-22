@@ -2,7 +2,7 @@
 
 ## Leading and governing parties on 22 December 2026
 
-The review of 976 leading, governing and main-opposition profiles leaves 19 without a verified logo. The [gap list](docs/leading-party-gaps.md) names them. Every largest group now has one. Nonpartisan cabinets, royal houses and military authorities have no party ideology or position, so those fields stay empty. 209 of the profiles have no website and 81 no Wikidata ID. Government roles were not independently rechecked.
+The review of 976 leading, governing and main-opposition profiles leaves 13 without a verified logo. The [gap list](docs/leading-party-gaps.md) names them. Every largest group now has one. Nonpartisan cabinets, royal houses and military authorities have no party ideology or position, so those fields stay empty. 209 of the profiles have no website and 81 no Wikidata ID. Government roles were not independently rechecked.
 
 ## Election result sources on 21 December 2026
 
