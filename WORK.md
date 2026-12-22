@@ -1,5 +1,16 @@
 # PartyMapper work log
 
+## 2026-12-22 Closing the open membership gaps
+
+Worked through the gaps listed in `COVERAGE.md` and added what a source supports: 40 existing parties tagged and 43 parties added, all with PartyMapper wordmarks.
+
+- **ICAPP**: compared the participant lists of the 4th, 5th, 7th, 9th and 10th assemblies and the speakers of the 6th. 35 existing parties tagged and 27 added, most of them dissolved, such as the Uri Party, the Democratic Party of Japan and the Liberty Korea Party.
+- **São Paulo Forum**: tagged `mq-cncp`, `do-ppt` and `dm-dlp`. Added the Dominican Workers' Party, Convergence and New Nation Alternative (Guatemala), Partido Patria Libre (Paraguay) and Partido del Pueblo (Peru).
+- **UNPO**: tagged the Gilgit-Baltistan United Movement (admitted in 2024). Added the South Azerbaijan Democratic Party, limited to Iranian Azerbaijan.
+- **European organizations**: tagged the Estonian Left Alliance (ELA). Added Justice and Brotherhood (Romania, ESN), the White and Red Movement (Poland, Patriots) and Vlaanderen Identitair (APF).
+- **Others**: added Guatemalan Christian Democracy (CDI, dissolved 2008) and the six missing World Ecological Parties members. The Democracy Union of Africa's own directory names 18 parties, and all were already tagged.
+- The number of unverified parties outside Egypt that can be picked rises from 7 to 17 in `tests/catalog.test.mjs`.
+
 ## 2026-12-22 São Paulo Forum, ICAPP, UNPO and ICOR members
 
 Compared the four organizations with the best lists available: ICOR's own member list, ICAPP's official participant lists for the 8th, 11th, 12th and 13th General Assemblies, and Wikipedia's member tables for the São Paulo Forum and UNPO, whose sites refuse automated requests.
