@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-22 International registry and inherited ideology
+
+Added data/internationals.json with one record for each of the 129 internationals in the supplied workbook. Each record has a category, tendency, type, scope, ideologies, political position, founding and dissolution years, status, website, Wikipedia link, Wikidata ID where known, and sources. All 96 roster labels resolve to exactly one record. The categories are Marxist–Leninist (15), Maoist (6), Trotskyist (47), anti-revisionist (3), left communist (15), left socialist (3), multi-tendency revolutionary Marxist (3), Pan-Africanist socialist (3), anti-imperialist front (9), mass or front organization (18), democratic socialist or broad left (5) and anarchist (2).
+
+web/internationals.js applies the registry when the catalog is built. A roster profile with no ideology inherits one from its strongest international link. Current section or member roles outrank former, historical or uncertain ones, and specific tendencies outrank broad fronts. Mass and front organizations never pass on ideology. A missing position is inherited only from left or far-left internationals. Across the 1,138 roster profiles, the number with no ideology fell from 79 to 0 and the number with no position fell from 166 to 9. Profiles label inherited values with the source international and show every international category and tendency. Search also matches these categories. The editor keeps inherited values derived instead of saving them as local data. The Pages build ships the registry.
+
+A Wikidata sweep of the 235 standalone roster profiles without an ID found 26 matches in the same country. Of these, 22 were applied with CC0 attribution: 22 Wikidata IDs, Wikipedia links for 15 profiles, 4 websites, 8 founding years and a 2023 end date for the historical Russian Marxist Tendency. The two ambiguous Controcorrente items and the Espacio Alternativo match, which points to its successor Anticapitalistas, were left unchanged. The Rød Valgallianse match lists its successor Rødt’s website, which was not applied. Wikidata logo files were not imported because their rights were not reviewed.
+
+Verified with tests/internationals.test.mjs covering registry validity, label resolution, inheritance precedence and full ideology coverage, the browser workflow for an inherited profile, npm test and npm run test:browser.
+
 ## 2026-12-21 Communist organization activity review
 
 Checked the 142 organizations marked uncertain. PSL in Argentina, BRP in El Salvador, Opción Obrera in Venezuela and the Swaziland United Democratic Front have dated 2026 activity and are now active. Convergencia Socialista in Mexico and the Trotskyist League in the United States are dissolved, and three organizations are historical. ORG-0200 and ORG-0073 now resolve to existing Bosnian and Bulgarian profiles. The other 131 stay uncertain. The [review](docs/organization-activity-review.md) gives the finding for each one.
