@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-22 Archived member lists
+
+- **CAPP**: compared with the member list its own site showed in December 2016 (Internet Archive). 46 parties tagged, and three added: `ci-rdr` (unverified), `ke-tna` (merged) and `lr-congress-for-democratic-change`.
+- **ALF**: the tag moved from `eg-free-egypt` to `eg-freedom-egypt`. The federation's own list (archived November 2017) names the party of Amr Hamzawy.
+- **AHLN**: `jo-num` tagged as the Jordanian observer.
+- **APPI**: all parties of the bureau named in November 2026 were already tagged.
+- **Missing organizations**: parties' memberships in Wikidata were compared with the registry, for organizations with at least two catalog parties. No active one was missing. The rest are dissolved bodies, European Parliament groups, national alliances and other non-party bodies.
+
 ## 2026-12-22 Missing organizations and unread member lists
 
 - **Five organizations added** to the registry, with 41 tags on their listed members: Al Hurriya Liberal Network, Former Liberation Movements of Southern Africa, Central-Eastern European Green Left Alliance, Liberal South East European Network and Free Palestine Party. They came from comparing the registry with Wikipedia's lists and categories of political internationals and European alliances.
