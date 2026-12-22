@@ -1,6 +1,6 @@
 # Communist organization profile gaps
 
-Eight original roster IDs now resolve to existing profiles or their parent organization. The catalog also separates the Scottish International Socialist Group from its Britain-wide namesake. This leaves 297 standalone profiles on 21 December 2026.
+Eight original roster IDs now resolve to existing profiles or their parent organization. The catalog also separates the Scottish International Socialist Group from its Britain-wide namesake. This left 297 standalone profiles on 21 December 2026. The South Korean Hell Joseon committee (ORG-1911, an ILPS observer) was added on 22 December, making 298.
 
 - cn-org-196 → cn-cpc-ml
 - mq-org-953 → mq-co
@@ -11,7 +11,7 @@ Eight original roster IDs now resolve to existing profiles or their parent organ
 - ba-org-200 → ba-party-of-labour-of-bosnia-and-herzegovina
 - bg-org-73 → bg-party-of-the-bulgarian-communists
 
-The 22 December Wikidata pass filled IDs, links and dates for 22 rows. A missing position or ideology may now be inherited from the international registry for display. The final column lists missing fields. Artwork indicates a PartyMapper wordmark. Sourced images include shared emblems, website icons and mastheads. The artwork index records provenance and rights. A website may be a historical address or a section page. Indexed Wayback captures marked unverified do not establish activity. The [activity review](organization-activity-review.md) records what was found for each organization previously marked uncertain.
+The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 rows. A missing position or ideology may now be inherited from the international registry for display. The final column lists missing fields. Artwork indicates a PartyMapper wordmark. Sourced images include shared emblems, website icons and mastheads. The artwork index records provenance and rights. A website may be a historical address or a section page. Indexed Wayback captures marked unverified do not establish activity. The [activity review](organization-activity-review.md) records what was found for each organization previously marked uncertain.
 
 | Country | Catalog ID | Name | Workbook | Status | Missing fields |
 | --- | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ The 22 December Wikidata pass filled IDs, links and dates for 22 rows. A missing
 | BR | br-org-2923 | Partido Pátria Livre | ORG-2923 | dissolved | — |
 | BR | br-org-463 | Ação Popular Socialista | ORG-0463 | active | none |
 | BR | br-org-830 | Communist Party of Brazil (Maoist) | ORG-0830 | uncertain | founded, position, website, wikipedia, qid, artwork |
-| BR | br-org-894 | Corrente Comunista Revolucionária | ORG-0894 | active | founded, wikipedia, qid, artwork |
+| BR | br-org-894 | Corrente Comunista Revolucionária | ORG-0894 | active | founded, artwork |
 | BR | br-org-967 | Voz Operária Socialista | ORG-0967 | active | founded, wikipedia, qid |
 | BY | by-org-1948 | Федерация анархистов Беларуси | ORG-1948 | uncertain | website, wikipedia, qid, artwork |
 | BY | by-org-975 | Republican Committee of the Communist Party of Belarus | ORG-0975 | uncertain | founded, position, website, wikipedia, qid, artwork |
@@ -82,18 +82,18 @@ The 22 December Wikidata pass filled IDs, links and dates for 22 rows. A missing
 | CA | ca-org-934 | Trotskyist League in Quebec and Canada | ORG-0934 | active | founded, wikipedia, qid |
 | CG | cg-org-2958 | Revolutionary Organization from the Congo | ORG-2958 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | CH | ch-org-3137 | Alternative Linke | ORG-3137 | dissolved | position |
-| CH | ch-org-487 | Gauche anticapitaliste | ORG-0487 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
+| CH | ch-org-487 | Gauche anticapitaliste | ORG-0487 | uncertain | founded, position, ideologies, wikipedia, artwork |
 | CH | ch-org-538 | Sozialistische Alternative | ORG-0538 | uncertain | founded, position, website, wikipedia, qid, artwork |
 | CI | ci-org-960 | Union Africaine des Travailleurs Communistes Internationalistes | ORG-0960 | active | founded, artwork |
 | CL | cl-org-1036 | Comité Constructor del Partido Obrero Revolucionario | ORG-1036 | active | founded, position, wikipedia, qid |
 | CL | cl-org-1056 | Corriente Obrera Revolucionaria | ORG-1056 | active | founded, wikipedia, qid, artwork |
 | CL | cl-org-1089 | Partido Obrero Internacionalista–Cuarta Internacional | ORG-1089 | active | founded, wikipedia, qid, artwork |
 | CL | cl-org-1477 | Convergencia Social | ORG-1477 | dissolved | ideologies |
-| CL | cl-org-831 | Red Fraction of the Communist Party of Chile | ORG-0831 | uncertain | founded, position, website, wikipedia, qid, artwork |
+| CL | cl-org-831 | Red Fraction of the Communist Party of Chile | ORG-0831 | uncertain | founded, position, website, artwork |
 | CL | cl-org-968 | La Voz Obrera | ORG-0968 | active | founded, position, ideologies, wikipedia, qid |
 | CN | cn-org-1271 | Yunshuinu Group | ORG-1271 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | CO | co-org-1090 | Grupo Socialista Revolucionario Trotskista Leninista | ORG-1090 | uncertain | founded, website, wikipedia, qid, artwork |
-| CO | co-org-1563 | Unidad Democrática | ORG-1563 | uncertain | position, ideologies, website, artwork |
+| CO | co-org-1563 | Unidad Democrática | ORG-1563 | uncertain | position, ideologies, website |
 | CO | co-org-1570 | Presentes por el Socialismo | ORG-1570 | historical | website, artwork |
 | CO | co-org-1952 | Grupo Anarquista Bifurcación | ORG-1952 | uncertain | founded, wikipedia, qid |
 | CO | co-org-2889 | Grupo Comunista Revolucionario de Colombia | ORG-2889 | active | — |
@@ -146,14 +146,14 @@ The 22 December Wikidata pass filled IDs, links and dates for 22 rows. A missing
 | FR | fr-org-3129 | Ligue communiste révolutionnaire | ORG-0508, ORG-3129 | dissolved | website |
 | FR | fr-org-347 | Association nationale des communistes | ORG-0347 | dissolved | founded, wikipedia, qid, artwork |
 | FR | fr-org-355 | Rassemblement Communiste | ORG-0355 | dissolved | founded, wikipedia, qid |
-| FR | fr-org-509 | Gauche anticapitaliste | ORG-0509 | dissolved | website, artwork |
+| FR | fr-org-509 | Gauche anticapitaliste | ORG-0509 | dissolved | website |
 | FR | fr-org-510 | Gauche unitaire | ORG-0510 | dissolved | position |
 | FR | fr-org-511 | Anticapitalisme & Révolution | ORG-0511 | uncertain | wikipedia, qid |
 | FR | fr-org-653 | Socialisme par en bas | ORG-0653 | historical | founded, position, website, artwork |
 | FR | fr-org-774 | International Fraction of the ICC | ORG-0774 | historical | founded, position, ideologies, website, wikipedia, qid, artwork |
 | FR | fr-org-828 | Groupe Communiste Révolutionnaire Internationaliste | ORG-0828 | uncertain | founded, position, website, wikipedia, qid, artwork |
 | FR | fr-org-836 | Parti communiste maoïste | ORG-0836 | uncertain | — |
-| FR | fr-org-912 | Parti de l'égalité socialiste | ORG-0912 | active | wikipedia, qid, artwork |
+| FR | fr-org-912 | Parti de l'égalité socialiste | ORG-0912 | active | artwork |
 | FR | fr-org-935 | Ligue Trotskyste de France | ORG-0935 | active | founded |
 | FR | fr-org-965 | Fraction L’Étincelle | ORG-0965 | uncertain | — |
 | GB | gb-isg-scotland | International Socialist Group (Scotland) | ORG-0670 | historical | artwork |
@@ -182,7 +182,7 @@ The 22 December Wikidata pass filled IDs, links and dates for 22 rows. A missing
 | GT | gt-org-1592 | Tejiendo Pueblo | ORG-1592 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | HT | ht-org-2892 | Haitian Revolutionary Internationalist Group | ORG-2892 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | HT | ht-org-955 | Organisation des travailleurs révolutionnaires | ORG-0955 | active | founded, website, artwork |
-| IE | ie-org-1956 | Workers Solidarity Movement | ORG-1956 | dissolved | position, qid |
+| IE | ie-org-1956 | Workers Solidarity Movement | ORG-1956 | dissolved | position |
 | IE | ie-org-2850 | Irish Workers Group | ORG-2850 | historical | website, artwork |
 | IE | ie-org-944 | Spartacist Group Ireland | ORG-0944 | uncertain | founded, website, wikipedia, qid, artwork |
 | IL | il-org-735 | תנועת מאבק סוציאליסטי | ORG-1348, ORG-0735, ORG-0861 | active | — |
@@ -213,6 +213,7 @@ The 22 December Wikidata pass filled IDs, links and dates for 22 rows. A missing
 | IT | it-org-956 | L'Internazionale | ORG-0956 | active | founded, wikipedia, qid, artwork |
 | KE | ke-org-1336 | Permanent Revolutionary Congress | ORG-1336 | active | founded, position, ideologies, wikipedia, qid |
 | KR | kr-org-1273 | Communist Detachment Red Flag | ORG-1273 | uncertain | founded, position, website, wikipedia, qid, artwork |
+| KR | kr-org-1911 | The Revolutionary Committee to Transform Hell Joseon | ORG-1911 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | KR | kr-org-531 | Workers' Power | ORG-0531 | historical | founded, position, ideologies, website, wikipedia, qid, artwork |
 | KR | kr-org-900 | 노동자혁명당(준) | ORG-0900 | active | founded, wikipedia, qid |
 | LT | lt-org-106 | Lietuvos socialistų partija | ORG-0106 | dissolved | — |
@@ -239,7 +240,7 @@ The 22 December Wikidata pass filled IDs, links and dates for 22 rows. A missing
 | PA | pa-org-568 | ISL Panamá | ORG-0568 | uncertain | founded, position, ideologies, wikipedia, qid, artwork |
 | PA | pa-org-783 | Propuesta Socialista | ORG-0783 | uncertain | founded, position, wikipedia, qid |
 | PE | pe-org-1091 | Liga Trotskista Internacionalista – Núcleo Obrero Revolucionario | ORG-1091 | uncertain | founded, website, wikipedia, qid, artwork |
-| PE | pe-org-1606 | Tierra y Libertad | ORG-1606 | dissolved | artwork |
+| PE | pe-org-1606 | Tierra y Libertad | ORG-1606 | dissolved | none |
 | PE | pe-org-1610 | Partido Pueblo Unido | ORG-1610 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | PE | pe-org-2902 | Partido Comunista del Perú – Sendero Luminoso | ORG-2902 | uncertain | website |
 | PE | pe-org-784 | Partido de los Trabajadores Uníos | ORG-0784 | uncertain | founded, position, ideologies, wikipedia, qid |
@@ -250,17 +251,17 @@ The 22 December Wikidata pass filled IDs, links and dates for 22 rows. A missing
 | PR | pr-org-1613 | Movimiento Nacionalista Revolucionario | ORG-1613 | uncertain | website, artwork |
 | PR | pr-org-669 | Organización Socialista Internacional | ORG-0669 | dissolved | website, artwork |
 | PS | ps-org-2915 | رابطة العمال الاشتراكية | ORG-2915 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
-| PT | pt-org-742 | Socialismo Revolucionário | ORG-0997, ORG-0742 | uncertain | founded, position, wikipedia, artwork |
+| PT | pt-org-742 | Socialismo Revolucionário | ORG-0997, ORG-0742 | uncertain | founded, position, wikipedia |
 | PY | py-org-1026 | Insurgencia | ORG-1026, ORG-0700 | active | founded, wikipedia, qid, artwork |
 | PY | py-org-1599 | Partido de la Participación Ciudadana | ORG-1599 | active | founded, position, ideologies, website, wikipedia, qid, artwork |
 | PY | py-org-1603 | Partido Movimiento Patriótico Popular | ORG-1603 | uncertain | position, ideologies, website, wikipedia, qid, artwork |
 | PY | py-org-2951 | Partido Paraguay Pyahurã | ORG-2951 | active | position, ideologies, wikipedia, qid |
 | RE | re-org-527 | Mouvement pour une alternative réunionnaise à l'ordre néolibéral | ORG-0527 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | RS | rs-org-1508 | Не давимо Београд | ORG-1508 | dissolved | position, ideologies |
-| RU | ru-org-1949 | Ассоциация движений анархистов | ORG-1949 | uncertain | wikipedia, qid, artwork |
+| RU | ru-org-1949 | Ассоциация движений анархистов | ORG-1949 | uncertain | wikipedia, artwork |
 | RU | ru-org-251 | Союз маоистов Урала | ORG-0251 | dissolved | founded, website, wikipedia, qid, artwork |
 | RU | ru-org-2852 | Movement Towards Socialism | ORG-2852 | uncertain | founded, position, website, wikipedia, qid, artwork |
-| RU | ru-org-327 | Марксистская тенденция | ORG-0327 | historical | position, ideologies, website, artwork |
+| RU | ru-org-327 | Марксистская тенденция | ORG-0327 | historical | position, ideologies, website |
 | RU | ru-org-528 | Социалистическое движение «Вперёд» | ORG-0528 | dissolved | position |
 | RU | ru-org-847 | Committee of Maoists of the Russian Federation | ORG-0847 | uncertain | founded, position, website, wikipedia, qid, artwork |
 | RU | ru-org-899 | Communist Tendency | ORG-0899 | uncertain | founded, position, website, wikipedia, qid, artwork |
@@ -276,7 +277,7 @@ The 22 December Wikidata pass filled IDs, links and dates for 22 rows. A missing
 | TR | tr-org-1303 | İşçilerin Birliği Halkların Kardeşliği Platformu | ORG-1303 | active | founded, position, ideologies, website, wikipedia, qid, artwork |
 | TR | tr-org-138 | Komünist Parti | ORG-0138 | dissolved | — |
 | TR | tr-org-613 | Türkiye Devrimci Komünist Partisi | ORG-0613 | uncertain | — |
-| TR | tr-org-787 | İşçi Demokrasisi Partisi | ORG-0787 | active | founded, position, ideologies, wikipedia, qid |
+| TR | tr-org-787 | İşçi Demokrasisi Partisi | ORG-0787 | active | founded, position, ideologies |
 | TR | tr-org-915 | Sosyalist Eşitlik Partisi | ORG-0915 | active | position, wikipedia, qid |
 | TR | tr-org-958 | Sınıf Mücadelesi | ORG-0958 | active | founded, wikipedia, qid, artwork |
 | UA | ua-org-2863 | Ukrainian Trotskyist Opposition | ORG-2863 | uncertain | founded, position, website, wikipedia, qid, artwork |
@@ -287,7 +288,7 @@ The 22 December Wikidata pass filled IDs, links and dates for 22 rows. A missing
 | US | us-org-1051 | Communist Workers Group | ORG-1051 | active | founded, position, wikipedia, qid, artwork |
 | US | us-org-1083 | Socialist Organizer | ORG-1083 | active | wikipedia |
 | US | us-org-1120 | Revolutionary Workers League | ORG-1120 | uncertain | website, artwork |
-| US | us-org-1125 | League for the Revolutionary Party | ORG-1125 | active | wikipedia, qid |
+| US | us-org-1125 | League for the Revolutionary Party | ORG-1125 | active | none |
 | US | us-org-1134 | International Socialist Alternative–Revolutionary | ORG-1312, ORG-1134 | active | founded, wikipedia, qid |
 | US | us-org-1229 | International Marxist-Humanist Organization | ORG-1229 | active | founded, position, wikipedia, qid |
 | US | us-org-1320 | Marxist Unity Group | ORG-1320 | active | founded, position, wikipedia, qid |
