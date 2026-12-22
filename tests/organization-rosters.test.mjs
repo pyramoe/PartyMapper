@@ -56,7 +56,7 @@ test('roster roles distinguish sections, signatures, inactivity and former names
   assert.equal(lookup('dk-org-81').status, 'dissolved');
   assert.equal(lookup('br-org-830').status, 'uncertain');
   assert.ok(searchParty(lookup('br-org-830'), 'founding signatory'));
-  assert.ok(!lookup('br-org-830').internationalAffiliations?.length);
+  assert.deepEqual(lookup('br-org-830').internationalAffiliations, ['ICL-M / International Communist League (Maoist)']);
   assert.ok(!lookup('gr-koe').internationalAffiliations.some(v => v.startsWith('ICOR / ')));
   assert.ok(lookup('gr-koe').internationalAffiliations.some(v => v.startsWith('ILPS / ')));
   assert.ok(lookup('us-sep').rosterLinks.some(r => r.international.startsWith('ICFI / ') && r.role === 'Section'));

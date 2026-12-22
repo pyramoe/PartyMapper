@@ -7,6 +7,13 @@ const WEAK_ROLE = /historical|former|earlier|inactive|uncertain|continuity uncon
 const BROAD = new Set(['Democratic socialist / broad left', 'Anti-imperialist front', 'Revolutionary Marxist (multi-tendency)']);
 const SINGLE_POSITION = /^(far-left|left|centre-left)$/;
 
+// Loaded registry, used to link and search affiliation labels in profiles.
+let registryIndex = new Map();
+
+export function internationalForLabel(label) {
+  return registryIndex.get(label) ?? null;
+}
+
 export function internationalIndex(list) {
   const byLabel = new Map();
   for (const entry of Array.isArray(list) ? list : []) {
@@ -56,6 +63,7 @@ export function withInternationalProfile(party, byLabel) {
 
 export function applyInternationals(parties, list) {
   const byLabel = internationalIndex(list);
+  registryIndex = byLabel;
   if (!byLabel.size) return parties;
   for (const [id, party] of parties) {
     if (party?.rosterLinks?.length) parties.set(id, withInternationalProfile(party, byLabel));

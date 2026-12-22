@@ -4,6 +4,9 @@
   "workbookId": "1",
   "name": "International Meeting of Communist and Workers' Parties",
   "abbreviation": "IMCWP",
+  "aliases": [
+   "SolidNet"
+  ],
   "category": "Marxist–Leninist",
   "tendency": "Pro-Soviet / orthodox communist",
   "type": "Party conference",
@@ -86,6 +89,11 @@
   "workbookId": "3",
   "name": "Revolutionary Communist International",
   "abbreviation": "RCI",
+  "aliases": [
+   "IMT",
+   "International Marxist Tendency",
+   "CMI"
+  ],
   "category": "Trotskyist",
   "tendency": "Grantite (formerly IMT / CMI)",
   "type": "Centralized international",
@@ -167,6 +175,10 @@
   "workbookId": "5",
   "name": "Fourth International (reunified)",
   "abbreviation": "FI",
+  "aliases": [
+   "USFI",
+   "United Secretariat of the Fourth International"
+  ],
   "category": "Trotskyist",
   "tendency": "Mandelist (USFI)",
   "type": "Centralized international",
@@ -200,7 +212,7 @@
    },
    {
     "label": "Workbook register source",
-    "url": "https://en.wikipedia.org/wiki/Fourth_International_(post-reunification"
+    "url": "https://en.wikipedia.org/wiki/Fourth_International_(post-reunification)"
    }
   ]
  },
@@ -209,6 +221,10 @@
   "workbookId": "6",
   "name": "International Socialist League",
   "abbreviation": "ISL",
+  "aliases": [
+   "LIS",
+   "Liga Internacional Socialista"
+  ],
   "category": "Trotskyist",
   "tendency": "Morenoist",
   "type": "Centralized international",
@@ -246,6 +262,10 @@
   "workbookId": "7",
   "name": "International Conference of Marxist–Leninist Parties and Organizations (Unity & Struggle)",
   "abbreviation": "ICMLPO",
+  "aliases": [
+   "CIPOML",
+   "Unity & Struggle"
+  ],
   "category": "Anti-revisionist",
   "tendency": "Hoxhaist",
   "type": "Party conference",
@@ -298,10 +318,10 @@
    "Third camp socialism"
   ],
   "position": "far-left",
-  "founded": "1950",
+  "founded": "1979",
   "dissolved": null,
   "status": "active",
-  "website": null,
+  "website": "https://www.internationalsocialists.org/",
   "wikipedia": "https://en.wikipedia.org/wiki/International_Socialist_Tendency",
   "qid": "Q1196823",
   "inheritIdeologies": true,
@@ -325,6 +345,10 @@
   "workbookId": "9",
   "name": "International Workers' League – Fourth International",
   "abbreviation": "IWL-FI",
+  "aliases": [
+   "LIT-CI",
+   "Liga Internacional de los Trabajadores – Cuarta Internacional"
+  ],
   "category": "Trotskyist",
   "tendency": "Morenoist",
   "type": "Centralized international",
@@ -389,7 +413,7 @@
    },
    {
     "label": "Workbook register source",
-    "url": "https://en.wikipedia.org/wiki/Committee_for_a_Workers%27_International_(1974%E2%80%932019"
+    "url": "https://en.wikipedia.org/wiki/Committee_for_a_Workers%27_International_(1974%E2%80%932019)"
    }
   ]
  },
@@ -398,6 +422,9 @@
   "workbookId": "11",
   "name": "International Communist Current",
   "abbreviation": "ICC",
+  "aliases": [
+   "CCI"
+  ],
   "category": "Left communist",
   "tendency": "Italian and Dutch-German left",
   "type": "Centralized international",
@@ -435,6 +462,10 @@
   "workbookId": "12",
   "name": "International Workers' Unity – Fourth International",
   "abbreviation": "UIT-CI",
+  "aliases": [
+   "IWU-FI",
+   "Unidad Internacional de Trabajadoras y Trabajadores – Cuarta Internacional"
+  ],
   "category": "Trotskyist",
   "tendency": "Morenoist",
   "type": "Centralized international",
@@ -471,6 +502,9 @@
   "workbookId": "13",
   "name": "Union of Communist Parties – Communist Party of the Soviet Union",
   "abbreviation": "UCP–CPSU",
+  "aliases": [
+   "СКП–КПСС"
+  ],
   "category": "Marxist–Leninist",
   "tendency": "Post-Soviet communist",
   "type": "Union of parties",
@@ -508,6 +542,13 @@
   "workbookId": "14",
   "name": "Permanent Revolution – Current for the Fourth International",
   "abbreviation": "PR-CFI",
+  "aliases": [
+   "CPR-FI",
+   "Current for Permanent Revolution – Fourth International",
+   "TF-FI",
+   "FT-CI",
+   "Trotskyist Fraction – Fourth International"
+  ],
   "category": "Trotskyist",
   "tendency": "Morenoist-derived (formerly FT-CI)",
   "type": "Centralized international",
@@ -517,7 +558,7 @@
    "Revolutionary socialism"
   ],
   "position": "far-left",
-  "founded": "1988",
+  "founded": "1989",
   "dissolved": null,
   "status": "active",
   "website": "https://www.ft-ci.org/",
@@ -532,6 +573,10 @@
    {
     "label": "Workbook register source",
     "url": "https://www.laizquierdadiario.com/Red-Internacional/en/index.html"
+   },
+   {
+    "label": "Wikipedia · list of Trotskyist internationals",
+    "url": "https://en.wikipedia.org/wiki/List_of_Trotskyist_internationals"
    }
   ]
  },
@@ -540,6 +585,9 @@
   "workbookId": "15",
   "name": "International Communist League (Maoist)",
   "abbreviation": "ICL",
+  "aliases": [
+   "ICL"
+  ],
   "category": "Maoist",
   "tendency": "Marxism–Leninism–Maoism, principally Maoism",
   "type": "Centralized international",
@@ -553,7 +601,7 @@
   "founded": "2022",
   "dissolved": null,
   "status": "active",
-  "website": null,
+  "website": "https://ci-ic.org/",
   "wikipedia": null,
   "inheritIdeologies": true,
   "namedOrganizations": 19,
@@ -563,7 +611,7 @@
   "sources": [
    {
     "label": "Workbook register source",
-    "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist"
+    "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)"
    },
    {
     "label": "Workbook register source",
@@ -622,7 +670,7 @@
    "Revolutionary socialism"
   ],
   "position": "far-left",
-  "founded": "2021",
+  "founded": "2022",
   "dissolved": null,
   "status": "active",
   "website": "https://internationaliststandpoint.org/",
@@ -636,6 +684,10 @@
    {
     "label": "Workbook register source",
     "url": "https://www.internationaliststandpoint.org/contact-us/"
+   },
+   {
+    "label": "Wikipedia · list of Trotskyist internationals",
+    "url": "https://en.wikipedia.org/wiki/List_of_Trotskyist_internationals"
    }
   ]
  },
@@ -657,7 +709,7 @@
   "founded": "2023",
   "dissolved": null,
   "status": "active",
-  "website": null,
+  "website": "https://www.eurcomact.org/",
   "wikipedia": "https://en.wikipedia.org/wiki/European_Communist_Action",
   "qid": "Q123785828",
   "inheritIdeologies": true,
@@ -772,7 +824,7 @@
    },
    {
     "label": "Workbook register source",
-    "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Fourth_Internationalist"
+    "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Fourth_Internationalist)"
    }
   ]
  },
@@ -781,6 +833,9 @@
   "workbookId": "22",
   "name": "Internationalist Communist Union",
   "abbreviation": "UCI",
+  "aliases": [
+   "ICU"
+  ],
   "category": "Trotskyist",
   "tendency": "Lutte Ouvrière tradition",
   "type": "Centralized international",
@@ -790,7 +845,7 @@
    "Proletarian internationalism"
   ],
   "position": "far-left",
-  "founded": "1966",
+  "founded": "1976",
   "dissolved": null,
   "status": "active",
   "website": "https://www.union-communiste.org/",
@@ -804,6 +859,10 @@
    {
     "label": "Workbook register source",
     "url": "https://www.union-communiste.org/en"
+   },
+   {
+    "label": "Wikipedia · list of Trotskyist internationals",
+    "url": "https://en.wikipedia.org/wiki/List_of_Trotskyist_internationals"
    }
   ]
  },
@@ -812,6 +871,10 @@
   "workbookId": "23",
   "name": "International Revolutionary Workers' Current – Fourth International",
   "abbreviation": "CORI-CI",
+  "aliases": [
+   "IRWC-FI",
+   "CORI-QI"
+  ],
   "category": "Trotskyist",
   "tendency": "Morenoist-derived",
   "type": "Current",
@@ -821,10 +884,10 @@
    "Revolutionary socialism"
   ],
   "position": "far-left",
-  "founded": null,
+  "founded": "2025",
   "dissolved": null,
   "status": "active",
-  "website": null,
+  "website": "https://corici.org/",
   "wikipedia": null,
   "inheritIdeologies": true,
   "namedOrganizations": 6,
@@ -871,7 +934,7 @@
   "sources": [
    {
     "label": "Workbook register source",
-    "url": "https://en.wikipedia.org/wiki/Communist_Party_of_the_Soviet_Union_(2001"
+    "url": "https://en.wikipedia.org/wiki/Communist_Party_of_the_Soviet_Union_(2001)"
    }
   ]
  },
@@ -880,6 +943,10 @@
   "workbookId": "25",
   "name": "Internationalist Communist Tendency",
   "abbreviation": "ICT",
+  "aliases": [
+   "IBRP",
+   "TCI"
+  ],
   "category": "Left communist",
   "tendency": "Italian left (Damenite)",
   "type": "Tendency",
@@ -928,7 +995,7 @@
   "dissolved": null,
   "status": "active",
   "website": "https://www.izquierdarevolucionaria.net/",
-  "wikipedia": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/Revolutionary_Left_(Spain)",
   "inheritIdeologies": true,
   "namedOrganizations": 11,
   "rosterLabels": [
@@ -937,7 +1004,7 @@
   "sources": [
    {
     "label": "Workbook register source",
-    "url": "https://en.wikipedia.org/wiki/Revolutionary_Left_(Spain"
+    "url": "https://en.wikipedia.org/wiki/Revolutionary_Left_(Spain)"
    },
    {
     "label": "Workbook register source",
@@ -1023,6 +1090,11 @@
   "workbookId": "29",
   "name": "International Committee for Reconstruction",
   "abbreviation": "CIR",
+  "aliases": [
+   "IRC",
+   "International Committee for the Reconstruction of the IWL of Nahuel Moreno",
+   "CIRS"
+  ],
   "category": "Trotskyist",
   "tendency": "Morenoist (LIT-CI reconstruction)",
   "type": "Committee",
@@ -1040,7 +1112,8 @@
   "inheritIdeologies": true,
   "namedOrganizations": 5,
   "rosterLabels": [
-   "CIR / International Committee for Reconstruction"
+   "CIR / International Committee for Reconstruction",
+   "CIRS / International Committee for a Socialist Revolution"
   ],
   "sources": [
    {
@@ -1067,7 +1140,7 @@
    "Socialist feminism"
   ],
   "position": "far-left",
-  "founded": null,
+  "founded": "2013",
   "dissolved": null,
   "status": "active",
   "website": "https://socialism.com/",
@@ -1100,7 +1173,7 @@
   "founded": null,
   "dissolved": null,
   "status": "active",
-  "website": null,
+  "website": "https://por-cerci.org/",
   "wikipedia": null,
   "inheritIdeologies": true,
   "namedOrganizations": 4,
@@ -1187,6 +1260,9 @@
   "workbookId": "34",
   "name": "Tendency for the Reconstruction of the Fourth International",
   "abbreviation": "TRCI",
+  "aliases": [
+   "TRFI"
+  ],
   "category": "Trotskyist",
   "tendency": "Orthodox Trotskyist",
   "type": "Tendency",
@@ -1195,7 +1271,7 @@
    "Trotskyism"
   ],
   "position": "far-left",
-  "founded": null,
+  "founded": "2016",
   "dissolved": null,
   "status": "active",
   "website": "https://trci-web.org/",
@@ -1217,6 +1293,9 @@
   "workbookId": "35",
   "name": "Pathfinder tendency",
   "abbreviation": "Pathfinder",
+  "aliases": [
+   "PT"
+  ],
   "category": "Trotskyist",
   "tendency": "Castroist (ex-Trotskyist, US SWP)",
   "type": "Tendency",
@@ -1282,6 +1361,9 @@
   "workbookId": "37",
   "name": "Organising Committee for the Reconstitution of the Fourth International",
   "abbreviation": "OCRFI",
+  "aliases": [
+   "CORQI"
+  ],
   "category": "Trotskyist",
   "tendency": "Lambertist",
   "type": "Committee",
@@ -1290,10 +1372,10 @@
    "Trotskyism"
   ],
   "position": "far-left",
-  "founded": "1972",
-  "dissolved": "1993",
-  "status": "dissolved",
-  "website": null,
+  "founded": "2016",
+  "dissolved": null,
+  "status": "active",
+  "website": "https://socialistorganizer.org/category/en/working-class-internationalism/ocrfi-fourth-international/",
   "wikipedia": null,
   "inheritIdeologies": true,
   "namedOrganizations": 5,
@@ -1308,6 +1390,10 @@
    {
     "label": "Workbook register source",
     "url": "https://www.marxists.org/history/etol/intl.htm"
+   },
+   {
+    "label": "Wikipedia · list of Trotskyist internationals",
+    "url": "https://en.wikipedia.org/wiki/List_of_Trotskyist_internationals"
    }
   ]
  },
@@ -1316,6 +1402,9 @@
   "workbookId": "38",
   "name": "International Leninist Trotskyist Fraction",
   "abbreviation": "FLTI",
+  "aliases": [
+   "ILTF"
+  ],
   "category": "Trotskyist",
   "tendency": "Orthodox Trotskyist",
   "type": "Fraction",
@@ -1325,10 +1414,10 @@
    "Leninism"
   ],
   "position": "far-left",
-  "founded": null,
+  "founded": "1998",
   "dissolved": null,
   "status": "active",
-  "website": null,
+  "website": "https://flti-ci.org/",
   "wikipedia": null,
   "inheritIdeologies": true,
   "namedOrganizations": 16,
@@ -1343,6 +1432,10 @@
    {
     "label": "Workbook register source",
     "url": "https://flti-ci.org/"
+   },
+   {
+    "label": "Wikipedia · list of Trotskyist internationals",
+    "url": "https://en.wikipedia.org/wiki/List_of_Trotskyist_internationals"
    }
   ]
  },
@@ -1351,6 +1444,9 @@
   "workbookId": "39",
   "name": "International Committee of the Fourth International (News Line)",
   "abbreviation": "ICFI (WRP)",
+  "aliases": [
+   "ICFI-WRP"
+  ],
   "category": "Trotskyist",
   "tendency": "Healyite",
   "type": "Committee",
@@ -1359,10 +1455,10 @@
    "Trotskyism"
   ],
   "position": "far-left",
-  "founded": null,
+  "founded": "1953",
   "dissolved": null,
   "status": "active",
-  "website": null,
+  "website": "https://wrp.org.uk/",
   "wikipedia": null,
   "inheritIdeologies": true,
   "namedOrganizations": 4,
@@ -1373,6 +1469,10 @@
    {
     "label": "Workbook register source",
     "url": "https://wrp.org.uk/about/international/"
+   },
+   {
+    "label": "Wikipedia · list of Trotskyist internationals",
+    "url": "https://en.wikipedia.org/wiki/List_of_Trotskyist_internationals"
    }
   ]
  },
@@ -1427,7 +1527,7 @@
   "founded": "2018",
   "dissolved": null,
   "status": "active",
-  "website": null,
+  "website": "https://bolsheviktendency.org/",
   "wikipedia": null,
   "inheritIdeologies": true,
   "namedOrganizations": 5,
@@ -1446,6 +1546,9 @@
   "workbookId": "42",
   "name": "International Trotskyist Committee for the Political Regeneration of the Fourth International",
   "abbreviation": "ITC",
+  "aliases": [
+   "ITC"
+  ],
   "category": "Trotskyist",
   "tendency": "Orthodox Trotskyist",
   "type": "Committee",
@@ -1454,7 +1557,7 @@
    "Trotskyism"
   ],
   "position": "far-left",
-  "founded": null,
+  "founded": "1984",
   "dissolved": null,
   "status": "active",
   "website": "https://www.itc4.org/",
@@ -1472,6 +1575,10 @@
    {
     "label": "Workbook register source",
     "url": "https://www.marxists.org/history/etol/intl.htm"
+   },
+   {
+    "label": "Wikipedia · list of Trotskyist internationals",
+    "url": "https://en.wikipedia.org/wiki/List_of_Trotskyist_internationals"
    }
   ]
  },
@@ -1491,7 +1598,7 @@
   "founded": null,
   "dissolved": null,
   "status": "active",
-  "website": null,
+  "website": "https://www.consistent-democrats.org/",
   "wikipedia": null,
   "inheritIdeologies": true,
   "namedOrganizations": 4,
@@ -1574,6 +1681,10 @@
   "workbookId": "46",
   "name": "La Marx Internacional",
   "abbreviation": "LM",
+  "aliases": [
+   "LMI",
+   "La Marx International"
+  ],
   "category": "Trotskyist",
   "tendency": "Morenoist-derived",
   "type": "Current",
@@ -1583,10 +1694,10 @@
    "Revolutionary socialism"
   ],
   "position": "far-left",
-  "founded": null,
+  "founded": "2020",
   "dissolved": null,
   "status": "active",
-  "website": "https://lamarxinternacional.org/",
+  "website": "https://www.revolucion.org.es/",
   "wikipedia": null,
   "inheritIdeologies": true,
   "namedOrganizations": 4,
@@ -1621,7 +1732,7 @@
   "founded": "2026",
   "dissolved": null,
   "status": "active",
-  "website": null,
+  "website": "https://isarevolutionary.substack.com/",
   "wikipedia": null,
   "inheritIdeologies": true,
   "namedOrganizations": 3,
@@ -1648,6 +1759,9 @@
   "workbookId": "48",
   "name": "International Communist Party (Il Programma Comunista)",
   "abbreviation": "ICP",
+  "aliases": [
+   "ICP-PC"
+  ],
   "category": "Left communist",
   "tendency": "Bordigist",
   "type": "Single international party",
@@ -1660,7 +1774,7 @@
   "founded": "1943",
   "dissolved": null,
   "status": "active",
-  "website": null,
+  "website": "https://www.internationalcommunistparty.org/",
   "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Party",
   "qid": "Q180435",
   "inheritIdeologies": true,
@@ -1680,6 +1794,9 @@
   "workbookId": "49",
   "name": "International Communist Party (Le Prolétaire / Il Comunista)",
   "abbreviation": "ICP",
+  "aliases": [
+   "ICP-LP"
+  ],
   "category": "Left communist",
   "tendency": "Bordigist",
   "type": "Single international party",
@@ -1693,7 +1810,7 @@
   "dissolved": null,
   "status": "active",
   "website": "https://www.pcint.org/",
-  "wikipedia": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Party",
   "inheritIdeologies": true,
   "namedOrganizations": 5,
   "rosterLabels": [
@@ -1711,6 +1828,9 @@
   "workbookId": "50",
   "name": "International Communist Party (El Comunista)",
   "abbreviation": "ICP",
+  "aliases": [
+   "ICP-EC"
+  ],
   "category": "Left communist",
   "tendency": "Bordigist",
   "type": "Single international party",
@@ -1723,8 +1843,8 @@
   "founded": null,
   "dissolved": null,
   "status": "active",
-  "website": null,
-  "wikipedia": null,
+  "website": "https://www.pcielcomunista.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Party",
   "inheritIdeologies": true,
   "namedOrganizations": 2,
   "rosterLabels": [
@@ -1742,6 +1862,9 @@
   "workbookId": "51",
   "name": "International Communist Party (Il Partito Comunista)",
   "abbreviation": "ICP",
+  "aliases": [
+   "ICP-IPC"
+  ],
   "category": "Left communist",
   "tendency": "Bordigist",
   "type": "Single international party",
@@ -1755,7 +1878,7 @@
   "dissolved": null,
   "status": "active",
   "website": "https://www.intcp.org/",
-  "wikipedia": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Party",
   "inheritIdeologies": true,
   "namedOrganizations": 3,
   "rosterLabels": [
@@ -1773,6 +1896,10 @@
   "workbookId": "52",
   "name": "International Communist Party (international-communist-party.org)",
   "abbreviation": "ICP",
+  "aliases": [
+   "ICP-IPCI",
+   "Il Partito Comunista Internazionale"
+  ],
   "category": "Left communist",
   "tendency": "Bordigist",
   "type": "Single international party",
@@ -1786,7 +1913,7 @@
   "dissolved": null,
   "status": "active",
   "website": "https://www.international-communist-party.org/",
-  "wikipedia": null,
+  "wikipedia": "https://en.wikipedia.org/wiki/International_Communist_Party",
   "inheritIdeologies": true,
   "namedOrganizations": 3,
   "rosterLabels": [
@@ -2117,7 +2244,7 @@
   "sources": [
    {
     "label": "Workbook register source",
-    "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_(lambertiste"
+    "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_(lambertiste)"
    },
    {
     "label": "Workbook register source",
@@ -2771,6 +2898,9 @@
   "workbookId": "A2",
   "name": "European Left Alliance for the People and the Planet",
   "abbreviation": "ELA",
+  "aliases": [
+   "European Left Alliance"
+  ],
   "category": "Democratic socialist / broad left",
   "tendency": "European left party",
   "type": "European political party",
@@ -2784,7 +2914,7 @@
   "founded": "2024",
   "dissolved": null,
   "status": "active",
-  "website": null,
+  "website": "https://leftalliance.eu/",
   "wikipedia": "https://en.wikipedia.org/wiki/European_Left_Alliance_for_the_People_and_the_Planet",
   "qid": "Q130219314",
   "inheritIdeologies": true,
@@ -2837,6 +2967,9 @@
   "workbookId": "A4",
   "name": "São Paulo Forum",
   "abbreviation": "FSP",
+  "aliases": [
+   "Foro de São Paulo"
+  ],
   "category": "Democratic socialist / broad left",
   "tendency": "Latin American left",
   "type": "Conference",
@@ -2870,6 +3003,9 @@
   "workbookId": "A5",
   "name": "International Peoples' Assembly",
   "abbreviation": "IPA",
+  "aliases": [
+   "AIP"
+  ],
   "category": "Anti-imperialist front",
   "tendency": "Popular movements and left parties",
   "type": "Assembly",
@@ -2882,8 +3018,8 @@
   "founded": "2019",
   "dissolved": null,
   "status": "active",
-  "website": "https://www.peoplesassembly.net/",
-  "wikipedia": null,
+  "website": "https://ipa-aip.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/International_Peoples'_Assembly",
   "inheritIdeologies": true,
   "namedOrganizations": 23,
   "rosterLabels": [
@@ -2937,6 +3073,10 @@
   "workbookId": "A7",
   "name": "International Antiimperialist League",
   "abbreviation": "AIL",
+  "aliases": [
+   "IAIL",
+   "Anti-Imperialist League"
+  ],
   "category": "Anti-imperialist front",
   "tendency": "Anti-imperialist league",
   "type": "League",
@@ -2946,7 +3086,7 @@
    "Anti-fascism"
   ],
   "position": "far-left",
-  "founded": "2024",
+  "founded": "2026",
   "dissolved": null,
   "status": "active",
   "website": "https://ail-red.com/",
@@ -3001,6 +3141,9 @@
   "workbookId": "A9",
   "name": "Anarkismo network",
   "abbreviation": null,
+  "aliases": [
+   "Anarkismo Network"
+  ],
   "category": "Anarchist",
   "tendency": "Platformist / especifista",
   "type": "Network",

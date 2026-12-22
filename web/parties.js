@@ -4,6 +4,7 @@ import { sanitizeLogoSVG } from './svg-sanitize.js';
 import { preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoLabel, presentCatalogLogo } from './logo-style.js';
 export { sanitizeLogoSVG } from './svg-sanitize.js';
 import { displayColor } from "./state.js";
+import { internationalForLabel } from './internationals.js';
 
 const OWN_LOGO = /^data:image\/(?:png|jpeg|webp|gif|svg\+xml)[;,]/i;
 
@@ -143,6 +144,8 @@ export function searchParty(party, query, regionNames = {}) {
     ...array(party.internationalAffiliations), ...array(party.europeanAffiliations),
     ...array(party.rosterLinks).map(link => link.international + " " + link.role),
     ...array(party.internationalProfiles).flatMap(entry => [entry.category, entry.tendency]),
+    ...[...array(party.internationalAffiliations), ...array(party.europeanAffiliations)]
+      .flatMap(label => array(internationalForLabel(label)?.aliases)),
     party.organizationType, ...array(party.headquarters), ...array(party.formationPlaces),
     ...array(party.searchTranslations),
     ...array(party.predecessors), ...array(party.successors), ...array(party.splitFrom),
@@ -235,6 +238,14 @@ function button(label, onClick, attrs = {}) {
 function sourceLink(url, label) {
   const safe = webAddress(url);
   return safe ? el("a", { href: safe, target: "_blank", rel: "noreferrer" }, label || safe) : null;
+}
+
+// Affiliation names link to the international's own site, or its article.
+function affiliationLinks(labels) {
+  return labels.flatMap((label, index) => {
+    const entry = internationalForLabel(label);
+    return [index ? "; " : null, sourceLink(entry?.website ?? entry?.wikipedia, label) ?? label];
+  });
 }
 
 function primaryWikipedia(party) {
@@ -580,8 +591,8 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Ideology", array(party.ideologies).length ? array(party.ideologies).join("; ") + inheritedNote(party.ideologiesInheritedFrom) : null);
   add("EP group", epList.length ? epList.join(", ") : null);
   add("Parliamentary role", GOVERNMENT_ROLE_DETAIL[party.governmentRole] ?? null);
-  add("European", euAff.length ? euAff.join("; ") : null);
-  add("International", intlAff.length ? intlAff.join("; ") : null);
+  add("European", affiliationLinks(euAff));
+  add("International", affiliationLinks(intlAff));
   const rosters = new Map();
   for (const { international, role } of array(party.rosterLinks)) {
     if (!rosters.has(international)) rosters.set(international, new Set());

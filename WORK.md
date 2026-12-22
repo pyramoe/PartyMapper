@@ -1,5 +1,18 @@
 # PartyMapper work log
 
+## 2026-12-22 Requested internationals: records and affiliations
+
+Checked the 61 registry entries behind the requested list of internationals against their own directories where reachable, then the workbook and its source register (communist-internationals-affiliations.md).
+
+- Registry: added 14 missing websites and replaced two, added or corrected founding years for 13 entries, closed seven truncated Wikipedia URLs and recorded alternative abbreviations (LIT-CI, IWU-FI, CPR-FI, CIPOML, LIS and others). OCRFI is the committee founded in 2016 and is active. The 1972–1993 body was a different organization.
+- Misattached evidence: the ECA and ECI rows for the KKE were on the KKE (m-l), the ECA row for the TKP was on the Socialist Liberation Party, and the WAP signature of Partisan Québécois was on the Parti Québécois. All now sit on the right profile.
+- Removed 85 tags that the member lists do not support for ECA, ELA, PEL, UIT-CI, IWL-FI, ISL, ISA, ICOR, WAP, PI, ICMLPO, IST, FI, IFA, ISp and PR-CFI. Each removal is an affiliation-check supplement citing the list used. The primary records are unchanged.
+- Added 44 missing tags for founding or listed members of ICL-M, CRIR, CORI-CI, CERCI, OCRFI, NTI-CI, ISA-R, ICFI-WRP, IBT, WAP, UIT-CI, IPA, LCFI, FI, FI-P, La Marx and the IMCWP. The ICL-M tags follow the 2022 founding declaration, which does not show present membership.
+- Added five IWL-FI sections from its site (Ecuador, Mexico, India, Pakistan, Russia) and worldwide records for the Bolshevik Tendency and the ITC, which name no national sections. All seven use PartyMapper wordmarks.
+- Profiles link each registered affiliation to the international's website or article. Autofill offers an active registered international even when it has only one active party. Alternative abbreviations are searchable.
+
+Kept be-pc-wb in the PEL: the EU authority's February 2026 register lists it, although the later statutes do not.
+
 ## 2026-12-22 Logos from member directories, archived sites and mastheads
 
 Searched the 325 workbook-linked profiles that still used generated artwork and replaced 37 marks:

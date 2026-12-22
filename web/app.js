@@ -9,7 +9,7 @@ import { exportMap, buildMapExport, exportJson, importJson, exportSelectedPartie
 import { defaults } from './state.js';
 import { flagIcon } from './flags.js';
 import { coalitionCatalog } from './coalitions.js';
-import { applyInternationals } from './internationals.js';
+import { applyInternationals, internationalForLabel } from './internationals.js';
 import { organizationAffiliation, retiredEuropartyAffiliation, transnationalPartyKey, transnationalRecords } from './transnational.js';
 
 const $ = id => document.getElementById(id);
@@ -738,7 +738,7 @@ function populateAutofillAffiliations() {
   if (select) {
     const previous = select.value;
     const options = new Map([...affCounts.entries()]
-      .filter(([, n]) => n >= 2)
+      .filter(([name, n]) => n >= 2 || internationalForLabel(name)?.status === 'active')
       .map(([name, n]) => [name, `${name} (${n})`]));
     const nameCounts = new Map();
     for (const { name } of organizations.values()) nameCounts.set(name, (nameCounts.get(name) ?? 0) + 1);

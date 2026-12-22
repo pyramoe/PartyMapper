@@ -25631,8 +25631,8 @@
   {
     "id": "roster-883",
     "country": "GR",
-    "nativeName": "Communist Party of Greece (Marxist–Leninist)",
-    "supplementOf": "epm-gr-kkeml",
+    "nativeName": "Κομμουνιστικό Κόμμα Ελλάδας",
+    "supplementOf": "gr-kke",
     "rosterLinks": [
       {
         "organization": "ORG-0883",
@@ -33498,8 +33498,8 @@
   {
     "id": "roster-395",
     "country": "CA",
-    "nativeName": "Parti Québécois",
-    "supplementOf": "ca-qc-pq",
+    "nativeName": "Partisan québécois",
+    "supplementOf": "ca-partisan-qc",
     "rosterLinks": [
       {
         "organization": "ORG-0395",
@@ -38265,8 +38265,8 @@
   {
     "id": "roster-889",
     "country": "TR",
-    "nativeName": "Toplumcu Kurtuluş Partisi",
-    "supplementOf": "tr-socialist-liberation-party",
+    "nativeName": "Türkiye Komünist Partisi",
+    "supplementOf": "tr-tkp",
     "rosterLinks": [
       {
         "organization": "ORG-0889",
@@ -42453,6 +42453,9 @@
         "url": "https://lamarxinternacional.org/",
         "checkedAt": "2026-12-21"
       }
+    ],
+    "internationalAffiliations": [
+      "LM / La Marx Internacional"
     ]
   },
   {
@@ -56764,5 +56767,2349 @@
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Its founding statement places it in the Marxist tradition."
     ]
+  },
+  {
+    "id": "affiliation-check-de-kpd",
+    "country": "DE",
+    "nativeName": "Kommunistische Partei Deutschlands",
+    "supplementOf": "de-kpd",
+    "sources": [
+      {
+        "label": "ECA · official member list · party not listed",
+        "url": "https://www.eurcomact.org/parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ECA / European Communist Action"
+    ]
+  },
+  {
+    "id": "affiliation-check-epm-fr-prc",
+    "country": "FR",
+    "nativeName": "Parti révolutionnaire Communistes",
+    "supplementOf": "epm-fr-prc",
+    "sources": [
+      {
+        "label": "ECA · official member list · party not listed",
+        "url": "https://www.eurcomact.org/parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ECA / European Communist Action"
+    ]
+  },
+  {
+    "id": "affiliation-check-kz-qsq",
+    "country": "KZ",
+    "nativeName": "Қазақстанның социалистік қозғалысы",
+    "supplementOf": "kz-qsq",
+    "sources": [
+      {
+        "label": "ECA · official member list · party not listed",
+        "url": "https://www.eurcomact.org/parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ECA / European Communist Action"
+    ]
+  },
+  {
+    "id": "affiliation-check-de-dkp",
+    "country": "DE",
+    "nativeName": "Deutsche Kommunistische Partei",
+    "supplementOf": "de-dkp",
+    "sources": [
+      {
+        "label": "ECA · official member list · party not listed",
+        "url": "https://www.eurcomact.org/parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ECA / European Communist Action"
+    ]
+  },
+  {
+    "id": "affiliation-check-ch-partito-comunista",
+    "country": "CH",
+    "nativeName": "Partito Comunista",
+    "supplementOf": "ch-partito-comunista",
+    "sources": [
+      {
+        "label": "ECA · official member list · party not listed",
+        "url": "https://www.eurcomact.org/parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ECA / European Communist Action"
+    ]
+  },
+  {
+    "id": "affiliation-check-gb-sf",
+    "country": "GB",
+    "nativeName": "Sinn Féin",
+    "supplementOf": "gb-sf",
+    "sources": [
+      {
+        "label": "ELA · official member list · party not listed",
+        "url": "https://leftalliance.eu/about-us/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ELA / European Left Alliance for the People and the Planet"
+    ]
+  },
+  {
+    "id": "affiliation-check-it-pci",
+    "country": "IT",
+    "nativeName": "Partito Comunista Italiano",
+    "supplementOf": "it-pci",
+    "sources": [
+      {
+        "label": "PEL · official member list · party not listed",
+        "url": "https://www.european-left.org/about-us/statutes/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PEL / Party of the European Left"
+    ]
+  },
+  {
+    "id": "affiliation-check-pt-be",
+    "country": "PT",
+    "nativeName": "Bloco de Esquerda",
+    "supplementOf": "pt-be",
+    "sources": [
+      {
+        "label": "PEL · official member list · party not listed",
+        "url": "https://www.european-left.org/about-us/statutes/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PEL / Party of the European Left"
+    ]
+  },
+  {
+    "id": "affiliation-check-pe-us",
+    "country": "PE",
+    "nativeName": "Uníos en la Lucha",
+    "supplementOf": "pe-us",
+    "sources": [
+      {
+        "label": "UIT-CI · official member list · party not listed",
+        "url": "https://uit-ci.org/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "UIT-CI / International Workers' Unity – Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-bo-mst",
+    "country": "BO",
+    "nativeName": "Movimiento Socialista de los Trabajadores",
+    "supplementOf": "bo-mst",
+    "sources": [
+      {
+        "label": "UIT-CI · official member list · party not listed",
+        "url": "https://uit-ci.org/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "UIT-CI / International Workers' Unity – Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-us-socialist-core",
+    "country": "US",
+    "nativeName": "Socialist Core",
+    "supplementOf": "us-socialist-core",
+    "sources": [
+      {
+        "label": "IWL-FI · official member list · party not listed",
+        "url": "https://litci.org/en/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-mx-lct",
+    "country": "MX",
+    "nativeName": "Liga Comunista de los Trabajadores",
+    "supplementOf": "mx-lct",
+    "sources": [
+      {
+        "label": "IWL-FI · official member list · party not listed",
+        "url": "https://litci.org/en/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-sv-psoca",
+    "country": "SV",
+    "nativeName": "Partido Socialista Centroamericano (El Salvador)",
+    "supplementOf": "sv-psoca",
+    "sources": [
+      {
+        "label": "IWL-FI · official member list · party not listed",
+        "url": "https://litci.org/en/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-pe-pst",
+    "country": "PE",
+    "nativeName": "Partido Socialista de los Trabajadores",
+    "supplementOf": "pe-pst",
+    "sources": [
+      {
+        "label": "IWL-FI · official member list · party not listed",
+        "url": "https://litci.org/en/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-hn-pst",
+    "country": "HN",
+    "nativeName": "Partido Socialista de los Trabajadores",
+    "supplementOf": "hn-pst",
+    "sources": [
+      {
+        "label": "IWL-FI · official member list · party not listed",
+        "url": "https://litci.org/en/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-us-workers-voice",
+    "country": "US",
+    "nativeName": "Workers' Voice",
+    "supplementOf": "us-workers-voice",
+    "sources": [
+      {
+        "label": "ISL · official member list · party not listed",
+        "url": "https://lis-isl.org/en/onda-estamos/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ISL / International Socialist League"
+    ]
+  },
+  {
+    "id": "affiliation-check-mx-pos",
+    "country": "MX",
+    "nativeName": "Movimiento al Socialismo",
+    "supplementOf": "mx-pos",
+    "sources": [
+      {
+        "label": "ISL · official member list · party not listed",
+        "url": "https://lis-isl.org/en/onda-estamos/",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "CRIR · member or founding list",
+        "url": "https://socialism.com/committee-revolutionary-international-regroupment-crir/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ISL / International Socialist League"
+    ],
+    "internationalAffiliations": [
+      "CRIR / Committee for Revolutionary International Regroupment"
+    ]
+  },
+  {
+    "id": "affiliation-check-cr-nps",
+    "country": "CR",
+    "nativeName": "Nuevo Partido Socialista",
+    "supplementOf": "cr-nps",
+    "sources": [
+      {
+        "label": "ISL · official member list · party not listed",
+        "url": "https://lis-isl.org/en/onda-estamos/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ISL / International Socialist League"
+    ]
+  },
+  {
+    "id": "affiliation-check-cl-mst",
+    "country": "CL",
+    "nativeName": "Movimiento Socialista de los Trabajadores",
+    "supplementOf": "cl-mst",
+    "sources": [
+      {
+        "label": "ISL · official member list · party not listed",
+        "url": "https://lis-isl.org/en/onda-estamos/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ISL / International Socialist League"
+    ]
+  },
+  {
+    "id": "affiliation-check-cz-sab",
+    "country": "CZ",
+    "nativeName": "Socialistická alternativa Budoucnost",
+    "supplementOf": "cz-sab",
+    "sources": [
+      {
+        "label": "ISA · official member list · party not listed",
+        "url": "https://internationalsocialist.net/links/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ISA / International Socialist Alternative"
+    ]
+  },
+  {
+    "id": "affiliation-check-fi-sv",
+    "country": "FI",
+    "nativeName": "Sosialistinen Vaihtoehto",
+    "supplementOf": "fi-sv",
+    "sources": [
+      {
+        "label": "ISA · official member list · party not listed",
+        "url": "https://internationalsocialist.net/links/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ISA / International Socialist Alternative"
+    ]
+  },
+  {
+    "id": "affiliation-check-mx-as",
+    "country": "MX",
+    "nativeName": "Alternativa Socialista",
+    "supplementOf": "mx-as",
+    "sources": [
+      {
+        "label": "ISA · official member list · party not listed",
+        "url": "https://internationalsocialist.net/links/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ISA / International Socialist Alternative"
+    ]
+  },
+  {
+    "id": "affiliation-check-nz-sv",
+    "country": "NZ",
+    "nativeName": "Socialist Voice",
+    "supplementOf": "nz-sv",
+    "sources": [
+      {
+        "label": "ISA · official member list · party not listed",
+        "url": "https://internationalsocialist.net/links/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ISA / International Socialist Alternative"
+    ]
+  },
+  {
+    "id": "affiliation-check-bg-bulgarian-workers-party-communists",
+    "country": "BG",
+    "nativeName": "Българска работническа партия (комунисти)",
+    "supplementOf": "bg-bulgarian-workers-party-communists",
+    "sources": [
+      {
+        "label": "ICOR · official member list · party not listed",
+        "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-no-tf",
+    "country": "NO",
+    "nativeName": "Tjen Folket",
+    "supplementOf": "no-tf",
+    "sources": [
+      {
+        "label": "ICOR · official member list · party not listed",
+        "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-tr-tkip",
+    "country": "TR",
+    "nativeName": "Communist Workers Party of Turkey",
+    "supplementOf": "tr-tkip",
+    "sources": [
+      {
+        "label": "ICOR · official member list · party not listed",
+        "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-ir-cpi-comm",
+    "country": "IR",
+    "nativeName": "حزب کمونیست ایران",
+    "supplementOf": "ir-cpi-comm",
+    "sources": [
+      {
+        "label": "ICOR · official member list · party not listed",
+        "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-ma-annahj",
+    "country": "MA",
+    "nativeName": "النهج الديمقراطي",
+    "supplementOf": "ma-annahj",
+    "sources": [
+      {
+        "label": "ICOR · official member list · party not listed",
+        "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-np-uml",
+    "country": "NP",
+    "nativeName": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी-लेनिनवादी)",
+    "supplementOf": "np-uml",
+    "sources": [
+      {
+        "label": "ICOR · official member list · party not listed",
+        "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-np-cpn-rev",
+    "country": "NP",
+    "nativeName": "क्रान्तिकारी कम्युनिस्ट पार्टी, नेपाल",
+    "supplementOf": "np-cpn-rev",
+    "sources": [
+      {
+        "label": "ICOR · official member list · party not listed",
+        "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-pk-pmkp",
+    "country": "PK",
+    "nativeName": "پاکستان مزدور کسان پارٹی",
+    "supplementOf": "pk-pmkp",
+    "sources": [
+      {
+        "label": "ICOR · official member list · party not listed",
+        "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-bd-cpbml-dutta",
+    "country": "BD",
+    "nativeName": "বাংলাদেশের কমিউনিস্ট পার্টি (মার্কসবাদী-লেনিনবাদী) (দত্ত)",
+    "supplementOf": "bd-cpbml-dutta",
+    "sources": [
+      {
+        "label": "ICOR · official member list · party not listed",
+        "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-sz-cps",
+    "country": "SZ",
+    "nativeName": "Communist Party of Swaziland",
+    "supplementOf": "sz-cps",
+    "sources": [
+      {
+        "label": "ICOR · official member list · party not listed",
+        "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-bg-23s",
+    "country": "BG",
+    "nativeName": "Движение „23 септември“",
+    "supplementOf": "bg-23s",
+    "sources": [
+      {
+        "label": "ICOR · official member list · party not listed",
+        "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-bo-pcb-mlm",
+    "country": "BO",
+    "nativeName": "Partido Comunista de Bolivia (Marxista-Leninista-Maoísta)",
+    "supplementOf": "bo-pcb-mlm",
+    "sources": [
+      {
+        "label": "ICOR · official member list · party not listed",
+        "url": "https://icor.info/es/contenido/acerca-de-icor/261012-icor-member-organizations_es.pdf/%40%40download/file",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICOR / International Coordination of Revolutionary Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-gb-wpb",
+    "country": "GB",
+    "nativeName": "Workers Party of Britain",
+    "supplementOf": "gb-wpb",
+    "sources": [
+      {
+        "label": "WAP · official member list · party not listed",
+        "url": "https://wap21.org/?p=6944",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "WAP / World Anti-Imperialist Platform"
+    ]
+  },
+  {
+    "id": "affiliation-check-ar-pca",
+    "country": "AR",
+    "nativeName": "Partido Comunista de la Argentina",
+    "supplementOf": "ar-pca",
+    "sources": [
+      {
+        "label": "WAP · official member list · party not listed",
+        "url": "https://wap21.org/?p=6944",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "WAP / World Anti-Imperialist Platform"
+    ]
+  },
+  {
+    "id": "affiliation-check-bo-pcb",
+    "country": "BO",
+    "nativeName": "Partido Comunista de Bolivia",
+    "supplementOf": "bo-pcb",
+    "sources": [
+      {
+        "label": "WAP · official member list · party not listed",
+        "url": "https://wap21.org/?p=6944",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "WAP / World Anti-Imperialist Platform"
+    ]
+  },
+  {
+    "id": "affiliation-check-ke-cpk",
+    "country": "KE",
+    "nativeName": "Communist Party of Kenya",
+    "supplementOf": "ke-cpk",
+    "sources": [
+      {
+        "label": "WAP · official member list · party not listed",
+        "url": "https://wap21.org/?p=6944",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "WAP / World Anti-Imperialist Platform"
+    ]
+  },
+  {
+    "id": "affiliation-check-us-aaprp",
+    "country": "US",
+    "nativeName": "All-African People's Revolutionary Party",
+    "supplementOf": "us-aaprp",
+    "sources": [
+      {
+        "label": "WAP · official member list · party not listed",
+        "url": "https://wap21.org/?p=6944",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "WAP / World Anti-Imperialist Platform"
+    ]
+  },
+  {
+    "id": "affiliation-check-id-ph",
+    "country": "ID",
+    "nativeName": "Partai Humanis",
+    "supplementOf": "id-ph",
+    "sources": [
+      {
+        "label": "WAP · official member list · party not listed",
+        "url": "https://wap21.org/?p=6944",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "WAP / World Anti-Imperialist Platform"
+    ]
+  },
+  {
+    "id": "affiliation-check-bh-nda",
+    "country": "BH",
+    "nativeName": "التجمع القومي الديمقراطي",
+    "supplementOf": "bh-nda",
+    "sources": [
+      {
+        "label": "WAP · official member list · party not listed",
+        "url": "https://wap21.org/?p=6944",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "WAP / World Anti-Imperialist Platform"
+    ]
+  },
+  {
+    "id": "affiliation-check-epm-de-mera",
+    "country": "DE",
+    "nativeName": "MERA25",
+    "supplementOf": "epm-de-mera",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-gr-m25",
+    "country": "GR",
+    "nativeName": "ΜέΡΑ25",
+    "supplementOf": "gr-m25",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-it-mera25",
+    "country": "IT",
+    "nativeName": "MERA25",
+    "supplementOf": "it-mera25",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-se-mera25",
+    "country": "SE",
+    "nativeName": "MERA25",
+    "supplementOf": "se-mera25",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-nl-mera25",
+    "country": "NL",
+    "nativeName": "MERA25 Nederland",
+    "supplementOf": "nl-mera25",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-pl-razem",
+    "country": "PL",
+    "nativeName": "Partia Razem",
+    "supplementOf": "pl-razem",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-si-gs",
+    "country": "SI",
+    "nativeName": "Gibanje Svoboda",
+    "supplementOf": "si-gs",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-si-sd",
+    "country": "SI",
+    "nativeName": "Socialni demokrati",
+    "supplementOf": "si-sd",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-cz-levice",
+    "country": "CZ",
+    "nativeName": "Levice",
+    "supplementOf": "cz-levice",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-us-wfp",
+    "country": "US",
+    "nativeName": "Working Families Party",
+    "supplementOf": "us-wfp",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-ca-council",
+    "country": "CA",
+    "nativeName": "Council of Canadians",
+    "supplementOf": "ca-council",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-na-lpm",
+    "country": "NA",
+    "nativeName": "Landless People's Movement",
+    "supplementOf": "na-lpm",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-ng-aac",
+    "country": "NG",
+    "nativeName": "African Action Congress",
+    "supplementOf": "ng-aac",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-ng-swl",
+    "country": "NG",
+    "nativeName": "Socialist Workers and Youth League",
+    "supplementOf": "ng-swl",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-ng-tib",
+    "country": "NG",
+    "nativeName": "Take It Back Movement",
+    "supplementOf": "ng-tib",
+    "sources": [
+      {
+        "label": "PI · official member list · party not listed",
+        "url": "https://progressive.international/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "PI / Progressive International"
+    ]
+  },
+  {
+    "id": "affiliation-check-no-ml-communist-platform",
+    "country": "NO",
+    "nativeName": "ML-kommunistisk plattform",
+    "supplementOf": "no-ml-communist-platform",
+    "sources": [
+      {
+        "label": "ICMLPO · official member list · party not listed",
+        "url": "https://cipoml.net/en/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICMLPO / International Conference of Marxist–Leninist Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-bo-pcml",
+    "country": "BO",
+    "nativeName": "Partido Comunista de Bolivia (Marxista-Leninista)",
+    "supplementOf": "bo-pcml",
+    "sources": [
+      {
+        "label": "ICMLPO · official member list · party not listed",
+        "url": "https://cipoml.net/en/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICMLPO / International Conference of Marxist–Leninist Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-tg-pct",
+    "country": "TG",
+    "nativeName": "Parti Communiste du Togo",
+    "supplementOf": "tg-pct",
+    "sources": [
+      {
+        "label": "ICMLPO · official member list · party not listed",
+        "url": "https://cipoml.net/en/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICMLPO / International Conference of Marxist–Leninist Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-uy-rc",
+    "country": "UY",
+    "nativeName": "Reconstrucción Comunista",
+    "supplementOf": "uy-rc",
+    "sources": [
+      {
+        "label": "ICMLPO · official member list · party not listed",
+        "url": "https://cipoml.net/en/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICMLPO / International Conference of Marxist–Leninist Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-de-kpd-rm",
+    "country": "DE",
+    "nativeName": "Kommunistische Partei Deutschlands (Roter Morgen)",
+    "supplementOf": "de-kpd-rm",
+    "sources": [
+      {
+        "label": "ICMLPO · official member list · party not listed",
+        "url": "https://cipoml.net/en/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICMLPO / International Conference of Marxist–Leninist Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-no-kpml",
+    "country": "NO",
+    "nativeName": "Kommunistisk Plattform (marxister-leninister)",
+    "supplementOf": "no-kpml",
+    "sources": [
+      {
+        "label": "ICMLPO · official member list · party not listed",
+        "url": "https://cipoml.net/en/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "ICMLPO / International Conference of Marxist–Leninist Parties and Organizations"
+    ]
+  },
+  {
+    "id": "affiliation-check-eg-rs",
+    "country": "EG",
+    "nativeName": "الاشتراكيون الثوريون",
+    "supplementOf": "eg-rs",
+    "sources": [
+      {
+        "label": "IST · official member list · party not listed",
+        "url": "https://www.internationalsocialists.org/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "IST / International Socialist Tendency"
+    ]
+  },
+  {
+    "id": "affiliation-check-ng-sl",
+    "country": "NG",
+    "nativeName": "Socialist Labour",
+    "supplementOf": "ng-sl",
+    "sources": [
+      {
+        "label": "IST · official member list · party not listed",
+        "url": "https://www.internationalsocialists.org/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "IST / International Socialist Tendency"
+    ]
+  },
+  {
+    "id": "affiliation-check-br-revolutas",
+    "country": "BR",
+    "nativeName": "Revolutas",
+    "supplementOf": "br-revolutas",
+    "sources": [
+      {
+        "label": "IST · official member list · party not listed",
+        "url": "https://www.internationalsocialists.org/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "IST / International Socialist Tendency"
+    ]
+  },
+  {
+    "id": "affiliation-check-sy-rlcs",
+    "country": "SY",
+    "nativeName": "التيار اليساري الثوري",
+    "supplementOf": "sy-rlcs",
+    "sources": [
+      {
+        "label": "IST · official member list · party not listed",
+        "url": "https://www.internationalsocialists.org/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "IST / International Socialist Tendency"
+    ]
+  },
+  {
+    "id": "affiliation-check-de-revolinks",
+    "country": "DE",
+    "nativeName": "Revolutionäre Linke",
+    "supplementOf": "de-revolinks",
+    "sources": [
+      {
+        "label": "IST · official member list · party not listed",
+        "url": "https://www.internationalsocialists.org/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "IST / International Socialist Tendency"
+    ]
+  },
+  {
+    "id": "affiliation-check-lu-dl",
+    "country": "LU",
+    "nativeName": "déi Lénk",
+    "supplementOf": "lu-dl",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-pt-tu",
+    "country": "PT",
+    "nativeName": "Trabalhadores Unidos",
+    "supplementOf": "pt-tu",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-gb-nir-socialist-democracy",
+    "country": "GB",
+    "nativeName": "Socialist Democracy",
+    "supplementOf": "gb-nir-socialist-democracy",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-au-sa",
+    "country": "AU",
+    "nativeName": "Socialist Alliance",
+    "supplementOf": "au-sa",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-kr-platformc",
+    "country": "KR",
+    "nativeName": "플랫폼C",
+    "supplementOf": "kr-platformc",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-ve-marea",
+    "country": "VE",
+    "nativeName": "Marea Socialista",
+    "supplementOf": "ve-marea",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-id-kpo-prp",
+    "country": "ID",
+    "nativeName": "Komite Politik Orang Miskin – Partai Rakyat Pekerja",
+    "supplementOf": "id-kpo-prp",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-za-sopa",
+    "country": "ZA",
+    "nativeName": "Socialist Party of Azania",
+    "supplementOf": "za-sopa",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-sy-rlc",
+    "country": "SY",
+    "nativeName": "تيار اليسار الثوري في سوريا",
+    "supplementOf": "sy-rlc",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-ir-swpi",
+    "country": "IR",
+    "nativeName": "حزب کارگران سوسیالیست ایران",
+    "supplementOf": "ir-swpi",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-hk-rcpc",
+    "country": "HK",
+    "nativeName": "中國革命共產黨",
+    "supplementOf": "hk-rcpc",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-lk-nssp",
+    "country": "LK",
+    "nativeName": "නව සම සමාජ පක්ෂය",
+    "supplementOf": "lk-nssp",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-pk-awp",
+    "country": "PK",
+    "nativeName": "عوامی ورکرز پارٹی",
+    "supplementOf": "pk-awp",
+    "sources": [
+      {
+        "label": "FI · official member list · party not listed",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-cl-falv",
+    "country": "CL",
+    "nativeName": "Federación Anarquista Local de Valdivia",
+    "supplementOf": "cl-falv",
+    "sources": [
+      {
+        "label": "IFA · official member list · party not listed",
+        "url": "https://i-f-a.org/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "IFA / International of Anarchist Federations"
+    ]
+  },
+  {
+    "id": "affiliation-check-at-org-829",
+    "country": "AT",
+    "nativeName": "Committees for the Foundation of the (Maoist) Communist Party of Austria",
+    "supplementOf": "at-org-829",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-br-org-830",
+    "country": "BR",
+    "nativeName": "Communist Party of Brazil (Maoist)",
+    "supplementOf": "br-org-830",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-cl-org-831",
+    "country": "CL",
+    "nativeName": "Red Fraction of the Communist Party of Chile",
+    "supplementOf": "cl-org-831",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-co-org-832",
+    "country": "CO",
+    "nativeName": "Communist Party of Colombia (Red Fraction)",
+    "supplementOf": "co-org-832",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-co-org-833",
+    "country": "CO",
+    "nativeName": "Poder Proletario (Marxist–Leninist–Maoist)",
+    "supplementOf": "co-org-833",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-ec-pcesr",
+    "country": "EC",
+    "nativeName": "Partido Comunista del Ecuador – Sol Rojo",
+    "supplementOf": "ec-pcesr",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-fi-org-835",
+    "country": "FI",
+    "nativeName": "Maoist Committee in Finland",
+    "supplementOf": "fi-org-835",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-fr-org-836",
+    "country": "FR",
+    "nativeName": "Parti communiste maoïste",
+    "supplementOf": "fr-org-836",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-de-org-837",
+    "country": "DE",
+    "nativeName": "Committee Red Flag",
+    "supplementOf": "de-org-837",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-mx-org-838",
+    "country": "MX",
+    "nativeName": "Committee for the Reconstitution of the Communist Party of Mexico",
+    "supplementOf": "mx-org-838",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-es-org-840",
+    "country": "ES",
+    "nativeName": "Maoist Communist Party",
+    "supplementOf": "es-org-840",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-se-communist-association",
+    "country": "SE",
+    "nativeName": "Kommunistiska Föreningen",
+    "supplementOf": "se-communist-association",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-tr-tkp-ml",
+    "country": "TR",
+    "nativeName": "Türkiye Komünist Partisi – Marksist-Leninist",
+    "supplementOf": "tr-tkp-ml",
+    "sources": [
+      {
+        "label": "ICL-M · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICL-M / International Communist League (Maoist)"
+    ]
+  },
+  {
+    "id": "affiliation-check-ar-org-1028",
+    "country": "AR",
+    "nativeName": "Partido Socialismo y Libertad",
+    "supplementOf": "ar-org-1028",
+    "sources": [
+      {
+        "label": "CRIR · member or founding list",
+        "url": "https://socialism.com/committee-revolutionary-international-regroupment-crir/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "CRIR / Committee for Revolutionary International Regroupment"
+    ]
+  },
+  {
+    "id": "affiliation-check-au-fsp",
+    "country": "AU",
+    "nativeName": "Freedom Socialist Party (Australia)",
+    "supplementOf": "au-fsp",
+    "sources": [
+      {
+        "label": "CRIR · member or founding list",
+        "url": "https://socialism.com/committee-revolutionary-international-regroupment-crir/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "CRIR / Committee for Revolutionary International Regroupment"
+    ]
+  },
+  {
+    "id": "affiliation-check-us-fsp",
+    "country": "US",
+    "nativeName": "Freedom Socialist Party",
+    "supplementOf": "us-fsp",
+    "sources": [
+      {
+        "label": "CRIR · member or founding list",
+        "url": "https://socialism.com/committee-revolutionary-international-regroupment-crir/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "CRIR / Committee for Revolutionary International Regroupment"
+    ]
+  },
+  {
+    "id": "affiliation-check-cl-org-968",
+    "country": "CL",
+    "nativeName": "La Voz Obrera",
+    "supplementOf": "cl-org-968",
+    "sources": [
+      {
+        "label": "CORI-CI · member or founding list",
+        "url": "https://corici.org/manifiesto-constitutivo-de-la-corriente-obrera-revolucionaria-internacional-cuarta-internacional/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "CORI-CI / International Revolutionary Workers' Current – Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-cr-pt",
+    "country": "CR",
+    "nativeName": "Partido de los Trabajadores",
+    "supplementOf": "cr-pt",
+    "sources": [
+      {
+        "label": "CORI-CI · member or founding list",
+        "url": "https://corici.org/manifiesto-constitutivo-de-la-corriente-obrera-revolucionaria-internacional-cuarta-internacional/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "CORI-CI / International Revolutionary Workers' Current – Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-sv-org-970",
+    "country": "SV",
+    "nativeName": "Partido de la Clase Trabajadora",
+    "supplementOf": "sv-org-970",
+    "sources": [
+      {
+        "label": "CORI-CI · member or founding list",
+        "url": "https://corici.org/manifiesto-constitutivo-de-la-corriente-obrera-revolucionaria-internacional-cuarta-internacional/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "CORI-CI / International Revolutionary Workers' Current – Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-ar-org-1033",
+    "country": "AR",
+    "nativeName": "Partido Obrero Revolucionario",
+    "supplementOf": "ar-org-1033",
+    "sources": [
+      {
+        "label": "CERCI · member or founding list",
+        "url": "https://por-cerci.org/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "CERCI / Liaison Committee for the Reconstruction of the Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-bo-por",
+    "country": "BO",
+    "nativeName": "Partido Obrero Revolucionario",
+    "supplementOf": "bo-por",
+    "sources": [
+      {
+        "label": "CERCI · member or founding list",
+        "url": "https://por-cerci.org/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "CERCI / Liaison Committee for the Reconstruction of the Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-us-org-1083",
+    "country": "US",
+    "nativeName": "Socialist Organizer",
+    "supplementOf": "us-org-1083",
+    "sources": [
+      {
+        "label": "OCRFI · member or founding list",
+        "url": "https://buildingtheinternational.wordpress.com/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "OCRFI / Organising Committee for the Reconstitution of the Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-epm-fr-pt",
+    "country": "FR",
+    "nativeName": "Parti des travailleurs",
+    "supplementOf": "epm-fr-pt",
+    "sources": [
+      {
+        "label": "OCRFI · member or founding list",
+        "url": "https://buildingtheinternational.wordpress.com/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "OCRFI / Organising Committee for the Reconstitution of the Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-mx-org-1126",
+    "country": "MX",
+    "nativeName": "Núcleo Trotskista Internacionalista–Cuarta Internacional",
+    "supplementOf": "mx-org-1126",
+    "sources": [
+      {
+        "label": "NTI-CI · member or founding list",
+        "url": "https://ntici1938.wordpress.com/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "NTI-CI / Núcleo Trotskista Internacionalista–Cuarta Internacional"
+    ]
+  },
+  {
+    "id": "affiliation-check-us-org-1134",
+    "country": "US",
+    "nativeName": "International Socialist Alternative–Revolutionary",
+    "supplementOf": "us-org-1134",
+    "sources": [
+      {
+        "label": "ISA-R · member or founding list",
+        "url": "https://isarevolutionary.substack.com/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ISA-R / International Socialist Alternative–Revolutionary"
+    ]
+  },
+  {
+    "id": "affiliation-check-gb-wrp",
+    "country": "GB",
+    "nativeName": "Workers Revolutionary Party",
+    "supplementOf": "gb-wrp",
+    "sources": [
+      {
+        "label": "ICFI-WRP · member or founding list",
+        "url": "https://wrp.org.uk/about/international/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "ICFI-WRP / International Committee of the Fourth International (News Line)"
+    ]
+  },
+  {
+    "id": "affiliation-check-gb-org-1311",
+    "country": "GB",
+    "nativeName": "International Bolshevik Tendency",
+    "supplementOf": "gb-org-1311",
+    "sources": [
+      {
+        "label": "IBT · member or founding list",
+        "url": "https://www.bolshevik.org/whoweare.html",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "IBT / International Bolshevik Tendency"
+    ]
+  },
+  {
+    "id": "affiliation-check-bh-wahdawi",
+    "country": "BH",
+    "nativeName": "جمعية التجمع الوطني الديمقراطي الوحدوي",
+    "supplementOf": "bh-wahdawi",
+    "sources": [
+      {
+        "label": "WAP · member or founding list",
+        "url": "https://wap21.org/?p=6944",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "WAP / World Anti-Imperialist Platform"
+    ]
+  },
+  {
+    "id": "affiliation-check-co-org-779",
+    "country": "CO",
+    "nativeName": "Colectivos Unidos",
+    "supplementOf": "co-org-779",
+    "sources": [
+      {
+        "label": "UIT-CI · member or founding list",
+        "url": "https://uit-ci.org/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "UIT-CI / International Workers' Unity – Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-np-us",
+    "country": "NP",
+    "nativeName": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+    "supplementOf": "np-us",
+    "sources": [
+      {
+        "label": "IPA · member or founding list",
+        "url": "https://ipa-aip.org/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "IPA / International Peoples' Assembly"
+    ]
+  },
+  {
+    "id": "affiliation-check-es-cup",
+    "country": "ES",
+    "nativeName": "Candidatura d'Unitat Popular",
+    "supplementOf": "es-cup",
+    "sources": [
+      {
+        "label": "IPA · member or founding list",
+        "url": "https://ipa-aip.org/members/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "IPA / International Peoples' Assembly"
+    ]
+  },
+  {
+    "id": "affiliation-check-ar-org-1121",
+    "country": "AR",
+    "nativeName": "Tendencia Militante Bolchevique",
+    "supplementOf": "ar-org-1121",
+    "sources": [
+      {
+        "label": "LCFI · member or founding list",
+        "url": "https://www.consistent-democrats.org/letter-from-lcfi-to-iclfi-new-spartacists/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "LCFI / Liaison Committee for the Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-bd-cpbml-barua",
+    "country": "BD",
+    "nativeName": "বাংলাদেশের সাম্যবাদী দল (মার্কসবাদী-লেনিনবাদী)",
+    "supplementOf": "bd-cpbml-barua",
+    "sources": [
+      {
+        "label": "FI · member or founding list",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-br-org-463",
+    "country": "BR",
+    "nativeName": "Ação Popular Socialista",
+    "supplementOf": "br-org-463",
+    "sources": [
+      {
+        "label": "FI · member or founding list",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-br-rs",
+    "country": "BR",
+    "nativeName": "Revolução Socialista",
+    "supplementOf": "br-rs",
+    "sources": [
+      {
+        "label": "FI · member or founding list",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-co-org-468",
+    "country": "CO",
+    "nativeName": "Movimiento Ecosocialista",
+    "supplementOf": "co-org-468",
+    "sources": [
+      {
+        "label": "FI · member or founding list",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-ca-org-467",
+    "country": "CA",
+    "nativeName": "New Socialist Group",
+    "supplementOf": "ca-org-467",
+    "sources": [
+      {
+        "label": "FI · member or founding list",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-gr-org-476",
+    "country": "GR",
+    "nativeName": "OKDE–TPT",
+    "supplementOf": "gr-org-476",
+    "sources": [
+      {
+        "label": "FI · member or founding list",
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-ch-schweizerische-kommunistische-partei",
+    "country": "CH",
+    "nativeName": "Schweizerische Kommunistische Partei",
+    "supplementOf": "ch-schweizerische-kommunistische-partei",
+    "sources": [
+      {
+        "label": "IMCWP · member or founding list",
+        "url": "https://www.solidnet.org/links/communist-and-workers-parties/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "IMCWP / International Meeting of Communist and Workers' Parties"
+    ]
+  },
+  {
+    "id": "affiliation-check-ar-org-1069",
+    "country": "AR",
+    "nativeName": "Partido Obrero Revolucionario (Posadista)",
+    "supplementOf": "ar-org-1069",
+    "sources": [
+      {
+        "label": "FI-P · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/Fourth_International%E2%80%93Posadist",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "FI-P / Fourth International–Posadist"
+    ]
+  },
+  {
+    "id": "affiliation-check-uy-org-1071",
+    "country": "UY",
+    "nativeName": "Partido Obrero Revolucionario",
+    "supplementOf": "uy-org-1071",
+    "sources": [
+      {
+        "label": "FI-P · member or founding list",
+        "url": "https://en.wikipedia.org/wiki/Fourth_International%E2%80%93Posadist",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "internationalAffiliations": [
+      "FI-P / Fourth International–Posadist"
+    ]
+  },
+  {
+    "id": "affiliation-check-dk-apk",
+    "country": "DK",
+    "nativeName": "Arbejderpartiet Kommunisterne",
+    "supplementOf": "dk-apk",
+    "supersededAffiliations": [
+      "CIPOML / International Conference of Marxist–Leninist Parties and Organizations"
+    ],
+    "sources": []
+  },
+  {
+    "id": "affiliation-check-ro-mdl",
+    "country": "RO",
+    "nativeName": "Mâna de Lucru",
+    "supplementOf": "ro-mdl",
+    "sources": [
+      {
+        "label": "ISp · supporting groups · party not listed",
+        "url": "https://www.internationaliststandpoint.org/contact-us/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "Internationalist Standpoint"
+    ]
+  },
+  {
+    "id": "affiliation-check-co-mts",
+    "country": "CO",
+    "nativeName": "Movimiento de los Trabajadores Socialistas",
+    "supplementOf": "co-mts",
+    "sources": [
+      {
+        "label": "PR-CFI · constituent organizations · party not listed",
+        "url": "https://www.laizquierdadiario.com/Red-Internacional/en/index.html",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "supersededAffiliations": [
+      "FT-CI / Trotskyist Fraction – Fourth International"
+    ]
+  },
+  {
+    "id": "affiliation-check-af-cmpa",
+    "country": "AF",
+    "nativeName": "حزب کمونیست (مائوئیست) افغانستان",
+    "supplementOf": "af-cmpa",
+    "supersededAffiliations": [
+      "ICL / International Communist League"
+    ],
+    "sources": []
+  },
+  {
+    "id": "affiliation-check-kz-cpk",
+    "country": "KZ",
+    "nativeName": "Қазақстан Коммунистік партиясы",
+    "supplementOf": "kz-cpk",
+    "supersededAffiliations": [
+      "IMCWP"
+    ],
+    "internationalAffiliations": [
+      "IMCWP / International Meeting of Communist and Workers' Parties"
+    ],
+    "sources": []
+  },
+  {
+    "id": "affiliation-check-np-ncp-2018",
+    "country": "NP",
+    "nativeName": "नेपाल कम्युनिष्ट पार्टी",
+    "supplementOf": "np-ncp-2018",
+    "supersededAffiliations": [
+      "IMCWP"
+    ],
+    "internationalAffiliations": [
+      "IMCWP / International Meeting of Communist and Workers' Parties"
+    ],
+    "sources": []
+  },
+  {
+    "id": "affiliation-check-ee-communist-party-of-estonia",
+    "country": "EE",
+    "nativeName": "Eestimaa Kommunistlik Partei",
+    "supplementOf": "ee-communist-party-of-estonia",
+    "supersededAffiliations": [
+      "IMCWP"
+    ],
+    "internationalAffiliations": [
+      "IMCWP / International Meeting of Communist and Workers' Parties"
+    ],
+    "sources": []
+  },
+  {
+    "id": "affiliation-check-pk-lpp",
+    "country": "PK",
+    "nativeName": "لیبر پارٹی پاکستان",
+    "supplementOf": "pk-lpp",
+    "supersededAffiliations": [
+      "Fourth International"
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "sources": []
+  },
+  {
+    "id": "affiliation-check-ru-rsd",
+    "country": "RU",
+    "nativeName": "Российское социалистическое движение",
+    "supplementOf": "ru-rsd",
+    "supersededAffiliations": [
+      "Fourth International"
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "sources": []
+  },
+  {
+    "id": "affiliation-check-us-iso",
+    "country": "US",
+    "nativeName": "International Socialist Organization",
+    "supplementOf": "us-iso",
+    "supersededAffiliations": [
+      "Fourth International (permanent observer)"
+    ],
+    "internationalAffiliations": [
+      "FI / Fourth International"
+    ],
+    "sources": []
+  },
+  {
+    "id": "ec-art",
+    "country": "EC",
+    "regions": [],
+    "nativeName": "ART",
+    "englishName": "ART (IWL-FI Ecuador)",
+    "abbreviation": "ART",
+    "status": "active",
+    "mapSelectable": true,
+    "quality": "needs-review",
+    "distinctOrganization": true,
+    "internationalAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ],
+    "ideologies": [
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "far-left",
+    "website": "https://art-ecuador.blogspot.com/",
+    "sources": [
+      {
+        "label": "IWL-FI · official section list",
+        "url": "https://litci.org/en/",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://art-ecuador.blogspot.com/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "mx-cst-lit",
+    "country": "MX",
+    "regions": [],
+    "nativeName": "CST México",
+    "englishName": "CST (IWL-FI Mexico)",
+    "abbreviation": "CST",
+    "status": "active",
+    "mapSelectable": true,
+    "quality": "needs-review",
+    "distinctOrganization": true,
+    "internationalAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ],
+    "ideologies": [
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "far-left",
+    "website": "https://www.facebook.com/CSTMexicoLIT/",
+    "sources": [
+      {
+        "label": "IWL-FI · official section list",
+        "url": "https://litci.org/en/",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.facebook.com/CSTMexicoLIT/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "in-mazdoor-inqilab",
+    "country": "IN",
+    "regions": [],
+    "nativeName": "Mazdoor Inqilab",
+    "status": "active",
+    "mapSelectable": true,
+    "quality": "needs-review",
+    "distinctOrganization": true,
+    "internationalAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ],
+    "ideologies": [
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "far-left",
+    "website": "https://www.youtube.com/channel/UCv6XSvN0YpUwgzjbHjPk25w",
+    "sources": [
+      {
+        "label": "IWL-FI · official section list",
+        "url": "https://litci.org/en/",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.youtube.com/channel/UCv6XSvN0YpUwgzjbHjPk25w",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "pk-mehnat-kash-tehreek",
+    "country": "PK",
+    "regions": [],
+    "nativeName": "Mehnat Kash Tareek",
+    "status": "active",
+    "mapSelectable": true,
+    "quality": "needs-review",
+    "distinctOrganization": true,
+    "internationalAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ],
+    "ideologies": [
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "far-left",
+    "website": "https://mehnatkashtareek.org/",
+    "sources": [
+      {
+        "label": "IWL-FI · official section list",
+        "url": "https://litci.org/en/",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://mehnatkashtareek.org/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "ru-poi",
+    "country": "RU",
+    "regions": [],
+    "nativeName": "ПОИ",
+    "englishName": "POI (IWL-FI Russia)",
+    "abbreviation": "POI",
+    "status": "active",
+    "mapSelectable": true,
+    "quality": "needs-review",
+    "distinctOrganization": true,
+    "internationalAffiliations": [
+      "IWL-FI / International Workers League – Fourth International"
+    ],
+    "ideologies": [
+      "Trotskyism",
+      "Communism"
+    ],
+    "position": "far-left",
+    "website": "https://mejrp.blogspot.com/",
+    "sources": [
+      {
+        "label": "IWL-FI · official section list",
+        "url": "https://litci.org/en/",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://mejrp.blogspot.com/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "int-bt",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "mapSelectable": true,
+    "nativeName": "Bolshevik Tendency",
+    "abbreviation": "BT",
+    "founded": "2018",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "BT / Bolshevik Tendency"
+    ],
+    "website": "https://bolsheviktendency.org/",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Organization statement",
+        "url": "https://bolsheviktendency.org/who-we-are/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "verifiedAt": "2026-12-22",
+    "quality": "curated",
+    "notes": "Split from the International Bolshevik Tendency in 2018. It names no national sections, so the record is worldwide."
+  },
+  {
+    "id": "int-itc",
+    "country": "INT",
+    "worldwide": true,
+    "distinctOrganization": true,
+    "mapSelectable": true,
+    "nativeName": "International Trotskyist Committee for the Political Regeneration of the Fourth International",
+    "abbreviation": "ITC",
+    "founded": "1984",
+    "status": "active",
+    "governmentRole": "extra-parliamentary",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Communism"
+    ],
+    "internationalAffiliations": [
+      "ITC / International Trotskyist Committee for the Political Regeneration of the Fourth International"
+    ],
+    "website": "https://www.itc4.org/",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Organization statement",
+        "url": "https://www.itc4.org/about-the-itc/",
+        "checkedAt": "2026-12-22"
+      }
+    ],
+    "verifiedAt": "2026-12-22",
+    "quality": "curated",
+    "notes": "The committee says some sections work independently but does not name them, so the record is worldwide."
   }
 ]
