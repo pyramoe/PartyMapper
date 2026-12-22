@@ -260,7 +260,8 @@ test('Belgian communist directory IDs resolve to the two post-2018 organizations
   assert.equal(pcb.qid, 'Q1789010');
   assert.equal(regional.qid, undefined);
   assert.equal(pcb.website, 'https://www.pcb-cpb.com/');
-  assert.equal(regional.website, 'https://communisteswalloniebruxelles.org/');
+  // The live domain is parked, so the profile links an archived copy.
+  assert.equal(regional.website, 'https://web.archive.org/web/20231220164906/https://communisteswalloniebruxelles.org/');
   assert.deepEqual(pcb.europeanAffiliations, []);
   assert.ok(regional.europeanAffiliations.includes('PEL / Party of the European Left'));
   assert.deepEqual(regional.internationalAffiliations, []);

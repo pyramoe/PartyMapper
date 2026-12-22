@@ -1,5 +1,21 @@
 # PartyMapper work log
 
+## 2026-12-22 Logos from member directories, archived sites and mastheads
+
+Searched the 325 workbook-linked profiles that still used generated artwork and replaced 37 marks:
+
+- 16 from the organizations' own pages, their internationals' pages or a news report. Nine of these are the mastheads of ICL section newspapers, which name the publication and not the section.
+- 11 from Facebook and Instagram profile images. These accounts are identified by name and description only. The Costa Rican OSR uses the mark of its publication, La Izquierda Diario Costa Rica.
+- 10 from live websites, a member directory and archived copies of sites that are now offline or changed. The Swiss Communist Party file was over 4 MB and was resized to 800 px.
+
+None states a reuse license, and each record says so.
+
+Two website links now point to archived copies: gauche-anticapitaliste.ch serves an online casino, and communisteswalloniebruxelles.org is a parked domain.
+
+Rejected marks include the Mexican MTS logo for the Korean MTS, the Maoistskaya Liniya channel for the Union of the Maoists of the Urals, Unidad de Izquierda Revolucionaria for Colectivos Unidos, Sicilia Libertaria for the FAS, a publisher's logo for ar-org-1086, a plain red star for ca-org-467, white-on-transparent logos, photos and personal accounts.
+
+The Wikimedia Commons file search is incomplete: 31 of 71 requests failed, mostly from rate limiting. It produced no usable file. No archived copy was found for the sites of mq-grs, mx-fpr, ch-osl, us-rol and si-fao.
+
 ## 2026-12-22 Logos from social media profiles
 
 Searched public social media pages for the 398 workbook-linked profiles that still used generated artwork, without signing in anywhere. Candidate accounts came from links on the organizations' own sites and their internationals' directories, then from likely account names. Web search did not surface usable accounts. Reviewed 138 images for 111 profiles and kept 73, taken from Facebook, Instagram, YouTube and Telegram.
