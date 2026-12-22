@@ -9,6 +9,7 @@ import { exportMap, buildMapExport, exportJson, importJson, exportSelectedPartie
 import { defaults } from './state.js';
 import { flagIcon } from './flags.js';
 import { coalitionCatalog } from './coalitions.js';
+import { applyInternationals } from './internationals.js';
 import { organizationAffiliation, retiredEuropartyAffiliation, transnationalPartyKey, transnationalRecords } from './transnational.js';
 
 const $ = id => document.getElementById(id);
@@ -17,6 +18,7 @@ const territories = new Map();
 const ppdb = new Map();
 let rulingList;
 let europeanProfiles;
+let internationals = [];
 const sortNames = new Intl.Collator('en', { sensitivity: 'base' });
 let geography, store, state, map, partyPanel, catalog, imported, curated, review, logos;
 let activeTerritory = null;
@@ -82,6 +84,7 @@ function rebuildCatalog() {
     const party = merged.parties.get(id);
     if (party) merged.parties.set(id, enrichFromPpdb(party, row, state.overrides[id]));
   }
+  applyInternationals(merged.parties, internationals);
   for (const [alias, id] of merged.aliases) merged.parties.set(alias, merged.parties.get(id));
   state.favorites = [...new Set(state.favorites.map(id => merged.aliases.get(id) ?? id))];
   catalog = merged;
@@ -1950,9 +1953,10 @@ async function start() {
     localData('/data/north-america-parties.json', []), localData('/data/world-parties.json', []),
     localData('/data/transnational-parties.json', []), localData('/data/ppdb.json', []),
     localData('/data/ruling-list.json', null),
-    localData('/data/europe-profiles.json', {}),
+    localData('/data/europe-profiles.json', {}), localData('/data/internationals.json', []),
   ]);
-  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster, research] = values;
+  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster, research, registry] = values;
+  internationals = Array.isArray(registry) ? registry : [];
   europeanProfiles = research;
   rulingList = roster;
   geography = { ...geo, countries: [...geo.countries].sort((a, b) => sortNames.compare(a.name, b.name)) };

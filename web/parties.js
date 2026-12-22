@@ -142,6 +142,7 @@ export function searchParty(party, query, regionNames = {}) {
     ...array(party.founders), ...array(party.historicalEvents),
     ...array(party.internationalAffiliations), ...array(party.europeanAffiliations),
     ...array(party.rosterLinks).map(link => link.international + " " + link.role),
+    ...array(party.internationalProfiles).flatMap(entry => [entry.category, entry.tendency]),
     party.organizationType, ...array(party.headquarters), ...array(party.formationPlaces),
     ...array(party.searchTranslations),
     ...array(party.predecessors), ...array(party.successors), ...array(party.splitFrom),
@@ -574,8 +575,9 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     const { date, detail } = party.restriction;
     add("Restriction history", [date, detail].join(" · "));
   }
-  add("Position", party.position ? titleCase(party.position) : null);
-  add("Ideology", array(party.ideologies).join("; "));
+  const inheritedNote = (from) => from ? " (inherited from " + (from.abbreviation || from.name) + ")" : "";
+  add("Position", party.position ? titleCase(party.position) + inheritedNote(party.positionInheritedFrom) : null);
+  add("Ideology", array(party.ideologies).length ? array(party.ideologies).join("; ") + inheritedNote(party.ideologiesInheritedFrom) : null);
   add("EP group", epList.length ? epList.join(", ") : null);
   add("Parliamentary role", GOVERNMENT_ROLE_DETAIL[party.governmentRole] ?? null);
   add("European", euAff.length ? euAff.join("; ") : null);
@@ -588,6 +590,8 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   for (const [international, roles] of rosters) {
     add("Roster evidence", international + " · " + [...roles].join(", "));
   }
+  add("International categories", array(party.internationalProfiles)
+    .map((entry) => (entry.abbreviation || entry.name) + ": " + entry.category + (entry.tendency ? " · " + entry.tendency : "")).join("; "));
   add("Historical events", array(party.historicalEvents).join("; "));
   if (secColors.length) {
     add("Secondary colours", secColors.map((c) => /^#[0-9a-f]{6}$/i.test(c)
@@ -918,8 +922,10 @@ function buildEditor(party, state, actions, close) {
         founded: string("founded") || null,
         status: draft.status ?? "active",
         verifiedAt: string("verifiedAt") === verificationDay ? draft.verifiedAt ?? null : string("verifiedAt") || null,
-        ideologies: dataArray(string("ideologies")),
-        position: string("position") || null,
+        // Inherited international values stay derived unless the user changes them.
+        ideologies: draft.ideologiesInheritedFrom && string("ideologies") === array(draft.ideologies).join(", ") ? [] : dataArray(string("ideologies")),
+        position: draft.positionInheritedFrom && string("position") === (draft.position ?? "") ? null : string("position") || null,
+        ideologiesInheritedFrom: undefined, positionInheritedFrom: undefined, internationalProfiles: undefined,
         epGroup: string("epGroup") || null,
         europeanAffiliations: dataArray(string("europeanAffiliations")),
         internationalAffiliations: dataArray(string("internationalAffiliations")),
