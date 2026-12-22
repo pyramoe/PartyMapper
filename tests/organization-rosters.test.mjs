@@ -128,3 +128,12 @@ test('activity review changes statuses only where dated evidence exists', () => 
   assert.match(lookup('ca-org-467').website, /^https:\/\/web\.archive\.org\//);
   assert.match(lookup('de-org-3126').website, /^https:\/\/web\.archive\.org\//);
 });
+
+test('roster supplements fill a missing Wikidata ID without overriding a known one', () => {
+  for (const [id, qid] of [['ar-pstu', 'Q19604602'], ['de-marx21', 'Q1348154'], ['th-swt', 'Q6478545'], ['mq-grs', 'Q3117914']]) {
+    assert.equal(lookup(id).qid ?? lookup(id).wikidataId, qid, id);
+  }
+  // Sections that link their international's item keep it; the sweep added no section IDs.
+  assert.equal(lookup('be-icc').wikidataId, 'Q2404988');
+  assert.equal(lookup('be-icc').qid, undefined);
+});

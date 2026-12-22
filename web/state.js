@@ -335,6 +335,8 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}, r
     for (const key of ['website', 'wikipedia', 'founded', 'abbreviation', 'position', 'englishName']) {
       if (!target[key] && extra[key]) target[key] = extra[key];
     }
+    // A roster supplement may name the Wikidata item a primary record lacks.
+    if (extra.qid && !target.qid && !target.wikidataId) target.qid = extra.qid;
     for (const key of ['ideologies', 'europeanAffiliations', 'internationalAffiliations', 'sourceNotes', 'secondaryColors', 'rosterLinks']) {
       if (extra[key]?.length) target[key] = [...new Set([...(target[key] ?? []), ...extra[key]])];
     }

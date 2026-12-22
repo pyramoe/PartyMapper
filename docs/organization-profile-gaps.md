@@ -42,11 +42,11 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | AU | au-org-649 | International Socialist Organisation | ORG-0649 | dissolved | position, artwork |
 | AZ | az-org-974 | Communist Party of Azerbaijan (CPSU 2001 faction) | ORG-0974 | uncertain | founded, position, website, wikipedia, qid, artwork |
 | BD | bd-org-1275 | Lal Morich | ORG-1275 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
-| BE | be-org-1347 | Courant ouvrier révolutionnaire internationaliste | ORG-1347 | uncertain | founded, wikipedia, qid, artwork |
+| BE | be-org-1347 | Courant ouvrier révolutionnaire internationaliste | ORG-1347 | uncertain | founded, wikipedia, qid |
 | BE | be-org-1399 | Internationalist Perspective | ORG-1399 | uncertain | founded, position, ideologies, wikipedia, qid, artwork |
 | BE | be-org-651 | Internationale Socialisten | ORG-0651 | uncertain | founded, position, website, wikipedia, qid, artwork |
 | BE | be-org-683 | Ligue Communiste des Travailleurs | ORG-0683 | active | founded |
-| BE | be-org-951 | Lutte Ouvrière | ORG-0951 | active | founded, artwork |
+| BE | be-org-951 | Lutte Ouvrière | ORG-0951 | active | founded |
 | BG | bg-org-76 | Marxist Platform of the Bulgarian Socialist Party | ORG-0143, ORG-0161, ORG-0076 | historical | founded, position, website, wikipedia, qid, artwork |
 | BH | bh-org-63 | National Democratic Trend | ORG-0063 | historical | founded, position, ideologies, website, wikipedia, qid, artwork |
 | BO | bo-org-1087 | Liga Trotskista Internacional | ORG-1087 | uncertain | founded, website, wikipedia, qid, artwork |
@@ -84,7 +84,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | CH | ch-org-3137 | Alternative Linke | ORG-3137 | dissolved | position |
 | CH | ch-org-487 | Gauche anticapitaliste | ORG-0487 | uncertain | founded, position, ideologies, wikipedia, artwork |
 | CH | ch-org-538 | Sozialistische Alternative | ORG-0538 | uncertain | founded, position, website, wikipedia, qid, artwork |
-| CI | ci-org-960 | Union Africaine des Travailleurs Communistes Internationalistes | ORG-0960 | active | founded, artwork |
+| CI | ci-org-960 | Union Africaine des Travailleurs Communistes Internationalistes | ORG-0960 | active | founded |
 | CL | cl-org-1036 | Comité Constructor del Partido Obrero Revolucionario | ORG-1036 | active | founded, position, wikipedia, qid |
 | CL | cl-org-1056 | Corriente Obrera Revolucionaria | ORG-1056 | active | founded, wikipedia, qid, artwork |
 | CL | cl-org-1089 | Partido Obrero Internacionalista–Cuarta Internacional | ORG-1089 | active | founded, wikipedia, qid, artwork |
@@ -144,7 +144,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | FR | fr-org-1954 | Alternative Libertaire | ORG-1954 | dissolved | — |
 | FR | fr-org-1955 | Coordination des Groupes Anarchistes | ORG-1955 | dissolved | position |
 | FR | fr-org-3129 | Ligue communiste révolutionnaire | ORG-0508, ORG-3129 | dissolved | website |
-| FR | fr-org-347 | Association nationale des communistes | ORG-0347 | dissolved | founded, wikipedia, qid, artwork |
+| FR | fr-org-347 | Association nationale des communistes | ORG-0347 | dissolved | founded, wikipedia, qid |
 | FR | fr-org-355 | Rassemblement Communiste | ORG-0355 | dissolved | founded, wikipedia, qid |
 | FR | fr-org-509 | Gauche anticapitaliste | ORG-0509 | dissolved | website |
 | FR | fr-org-510 | Gauche unitaire | ORG-0510 | dissolved | position |
@@ -159,7 +159,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | GB | gb-isg-scotland | International Socialist Group (Scotland) | ORG-0670 | historical | artwork |
 | GB | gb-org-1123 | Consistent Democrats | ORG-1123 | active | founded, wikipedia, qid |
 | GB | gb-org-1124 | Socialist Fight | ORG-1124 | uncertain | founded, position, wikipedia, qid |
-| GB | gb-org-1238 | Workers International to Rebuild the Fourth International | ORG-1238 | uncertain | founded, position, ideologies, wikipedia, qid, artwork |
+| GB | gb-org-1238 | Workers International to Rebuild the Fourth International | ORG-1238 | uncertain | position, ideologies, artwork |
 | GB | gb-org-1311 | International Bolshevik Tendency | ORG-1311 | active | — |
 | GB | gb-org-1397 | Workers' International Network | ORG-1397 | active | founded, position, ideologies, wikipedia, qid, artwork |
 | GB | gb-org-1451 | Transform | ORG-1451 | dissolved | — |

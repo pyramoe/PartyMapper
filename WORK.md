@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-22 Wikipedia and Wikidata sweep
+
+Reran the title search that was stopped earlier. It covered the 535 workbook-linked parties missing a Wikidata ID or Wikipedia link and returned 201 candidate items. 48 belonged to primary records that already hold a `wikidataId`. Most of the 35 existing-link hits were section records whose Wikipedia link deliberately points to their international, a list of parties or a disambiguation page. Those records were left unchanged.
+
+Applied 22 matches after checking the country, the item type and, where the title alone was ambiguous, the article text. Primary records receive the ID through their roster supplements. Supplements may now fill a missing `qid` in `web/state.js`, but never replace a known `qid` or `wikidataId`. The matches are the PSTU (Argentina), SOAL, the People's Empowerment Party, the Freedom Socialist Party, the Frente Popular Darío Santillán, the PCB (MLM), MES, Marcha Patriótica, the Costa Rican PRT, FAO, marx21, ISO Ghana, the PCP (independent), the Proletarian Party of Peru, Keep Left, Socialist Workers Thailand, Suara Bangsamoro, Workers' Solidarity (South Korea), the KNPB, Sosialistiliitto, WIRFI and the GRS. The matches added 30 Wikipedia language links and 9 founding years. Each record cites its Wikidata item as a CC0 source.
+
+Rejected the 1930s Gauche révolutionnaire, the Pioneer art group, the pre-1948 Bulgarian FAKB, a 2020 Brazilian PDT caucus, a 2022 Peruvian congressional bloc, the Bordigist International Communist Party for Rivoluzione Comunista, and about 100 foreign namesakes. Removed four websites that Wikidata offered for the PSTU, SOAL, the FPDS and Marcha Patriótica. Each was dead, parked or redirected to an unrelated site.
+
 ## 2026-12-22 Generic ideology review
 
 A roster profile with any ideology of its own never inherits from its international. This left 83 workbook-linked profiles with only broad labels such as Socialism or Communism, including sections of Trotskyist and Maoist internationals. Socialistiska Nätverket was one of them.
