@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-23 Latin American Socialist Coordination
+
+- **CSL**: 10 parties tagged from its official member list; only 2 were tagged before.
+- **APDU**: the Bangladesh Nationalist Party tagged.
+- **Method**: parties linked from the German, French, Spanish, Italian, Portuguese and Russian articles of the registered organizations were compared with the tags. 329 of 429 articles were read; most untagged matches come from navigation menus.
+
 ## 2026-12-22 Missing communist parties
 
 - **54 profiles added** in 25 countries, for 52 organizations. Crvena akcija / Crvena inicijativa has one profile each for Croatia and Serbia, and Lasair Dhearg one each for Ireland and Northern Ireland.
