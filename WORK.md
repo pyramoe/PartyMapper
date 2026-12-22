@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-22 Logos from social media profiles
+
+Searched public social media pages for the 398 workbook-linked profiles that still used generated artwork, without signing in anywhere. Candidate accounts came from links on the organizations' own sites and their internationals' directories, then from likely account names. Web search did not surface usable accounts. Reviewed 138 images for 111 profiles and kept 73, taken from Facebook, Instagram, YouTube and Telegram.
+
+The evidence field states how each account was identified. 32 are linked by the organization or its international. The other 41 match on account name and description only, which is weaker evidence. No profile image carries a reuse license, and each record says so. The accounts were not added as websites.
+
+Rejected personal accounts, photos, posters, default avatars and the marks of a parent international. Also rejected accounts whose identity could not be confirmed: an Izquierda Soberanista emblem with Argentine flags for the Chilean profile, Partija rada, Tejiendo Pueblo, Pueblo Unido, Fronte Popolare, Socialist Core, Liga Socialista and Risorgere. The Nigerian RSM candidate was a Pakistani organization, and Socialists for Independence is not confirmed to be the Scottish SIS. The Piattaforma Comunista account now uses another organization name, so its mark was not applied.
+
 ## 2026-12-22 Logos for remaining generated marks
 
 Searched all 411 workbook-linked profiles that still used generated artwork, including primary records, which earlier passes had skipped. The search checked each profile's own Wikidata logo (P154), its Wikipedia infobox and its website. It skipped Wikidata items and articles shared by several records, because those describe an international or a list, and it skipped the 74 websites searched earlier. It returned 50 candidates. 26 came from international roster pages that records use as their website and showed the international's logo, so they were rejected.
