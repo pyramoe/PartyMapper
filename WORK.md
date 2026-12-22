@@ -9,6 +9,13 @@ web/internationals.js applies the registry when the catalog is built. A roster p
 A Wikidata sweep of the 235 standalone roster profiles without an ID found 26 matches in the same country. Of these, 22 were applied with CC0 attribution: 22 Wikidata IDs, Wikipedia links for 15 profiles, 4 websites, 8 founding years and a 2023 end date for the historical Russian Marxist Tendency. The two ambiguous Controcorrente items and the Espacio Alternativo match, which points to its successor Anticapitalistas, were left unchanged. The Rød Valgallianse match lists its successor Rødt’s website, which was not applied. Wikidata logo files were not imported because their rights were not reviewed.
 
 Verified with tests/internationals.test.mjs covering registry validity, label resolution, inheritance precedence and full ideology coverage, the browser workflow for an inherited profile, npm test and npm run test:browser.
+
+## 2026-12-21 Communist organization activity review
+
+Checked the 142 organizations marked uncertain. PSL in Argentina, BRP in El Salvador, Opción Obrera in Venezuela and the Swaziland United Democratic Front have dated 2026 activity and are now active. Convergencia Socialista in Mexico and the Trotskyist League in the United States are dissolved, and three organizations are historical. ORG-0200 and ORG-0073 now resolve to existing Bosnian and Bulgarian profiles. The other 131 stay uncertain. The [review](docs/organization-activity-review.md) gives the finding for each one.
+
+Replaced eight wordmarks with artwork from the organizations' own websites, leaving 177. Four of the eight are publication mastheads or icons. Several websites offered only photographs, the emblem of an international or no artwork, so their wordmarks stay. The Lutte Ouvrière (Belgium), Sınıf Mücadelesi and UATCI addresses did not resolve. Wikimedia Commons search was rate-limited and still needs a pass. The former New Socialist Group and International Socialist Left domains now carry unrelated content, so both profiles link to archived pages.
+
 ## 2026-12-21 Election result sources, batch 1
 
 Added result-level sources to 58 election rows and corrected seven of them in Namibia, Macau and Bhutan to the official figures. The Namibian chamber seats for SWAPO and NDP repeated the same errors and were corrected too. Shares were checked against published percentages or calculated from the published votes. The [gap list](docs/election-source-gaps.md) records the corrections and 693 remaining rows.

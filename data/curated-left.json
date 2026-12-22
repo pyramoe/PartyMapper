@@ -41843,7 +41843,7 @@
     "nativeName": "Swaziland United Democratic Front",
     "organizationType": "Coalition / front",
     "founded": "2008",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -41879,6 +41879,11 @@
         "url": "https://web.archive.org/web/20240716090344/https://sudf.org/",
         "label": "Wayback Machine · indexed capture 2024-07-16 · contents unverified",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://abahlali.org/node/18597/",
+        "label": "SUDF · Activity · statement, 17 February 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "wikipedia": [
@@ -41890,7 +41895,8 @@
     "internationalAffiliations": [
       "PI / Progressive International"
     ],
-    "website": "https://sudf.org/"
+    "website": "https://sudf.org/",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "ar-org-1121",
@@ -42288,6 +42294,11 @@
         "label": "Paris Internationalist Meetings · roster evidence",
         "url": "https://npa-revolutionnaires.org/conference-de-paris-2026/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://speakoutsocialists.org/?p=31740",
+        "label": "Speak Out Socialists · Paris meetings, May 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
@@ -42373,7 +42384,7 @@
     "regions": [],
     "nativeName": "Partido Socialismo y Libertad",
     "organizationType": "Political party",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -42394,14 +42405,15 @@
       },
       {
         "url": "https://pslar.wordpress.com/",
-        "label": "Organization website",
+        "label": "Organization website · Activity · 9 December 2026",
         "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
       "Socialism"
     ],
-    "website": "https://pslar.wordpress.com/"
+    "website": "https://pslar.wordpress.com/",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "ar-org-404",
@@ -42627,6 +42639,11 @@
         "label": "ICL-M / International Communist League (Maoist) · roster evidence",
         "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://redherald.org/2026/12/09/icl-declaration-on-youth-rebellion/",
+        "label": "International Communist League · declaration, December 2026",
+        "checkedAt": "2026-12-21"
       }
     ]
   },
@@ -42805,7 +42822,7 @@
     "regions": [],
     "nativeName": "National Democratic Trend",
     "organizationType": "Political organization",
-    "status": "uncertain",
+    "status": "historical",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -42823,8 +42840,14 @@
         "label": "IMCWP / International Meeting of Communist and Workers' Parties · roster evidence",
         "url": "https://www.solidnet.org/links/communist-and-workers-parties/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.solidnet.org/article/3-IMCWP-Contribution-of-National-Democratic-Trend",
+        "label": "SolidNet · National Democratic Trend, June 2001",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "notes": "Reported in June 2001 that it would form the Society for National Democratic Action."
   },
   {
     "id": "bd-org-1275",
@@ -42974,6 +42997,11 @@
       {
         "url": "https://coriqi.com/",
         "label": "CORI-QI · international site, French edition",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://speakoutsocialists.org/?p=31740",
+        "label": "Speak Out Socialists · Paris meetings, May 2026",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -43385,7 +43413,8 @@
     ],
     "internationalAffiliations": [
       "ICOR / International Coordination of Revolutionary Parties and Organizations"
-    ]
+    ],
+    "supplementOf": "ba-party-of-labour-of-bosnia-and-herzegovina"
   },
   {
     "id": "br-org-463",
@@ -43559,6 +43588,11 @@
       {
         "label": "ICL-M / International Communist League (Maoist) · roster evidence",
         "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://redherald.org/2026/12/09/icl-declaration-on-youth-rebellion/",
+        "label": "International Communist League · declaration, December 2026",
         "checkedAt": "2026-12-21"
       }
     ]
@@ -43869,6 +43903,11 @@
       {
         "label": "L5I / League for the Fifth International · roster evidence",
         "url": "https://workerspower.uk/fifth-international/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/League_for_the_Fifth_International",
+        "label": "Wikipedia · former sections",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -44283,15 +44322,21 @@
         "label": "IMCWP / International Meeting of Communist and Workers' Parties · roster evidence",
         "url": "https://www.solidnet.org/links/communist-and-workers-parties/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Party_of_the_Bulgarian_Communists",
+        "label": "Wikipedia · 1999 founding name and 2006 renaming",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "supplementOf": "bg-party-of-the-bulgarian-communists"
   },
   {
     "id": "bg-org-76",
     "country": "BG",
     "regions": [],
     "nativeName": "Marxist Platform of the Bulgarian Socialist Party",
-    "status": "uncertain",
+    "status": "historical",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -44323,11 +44368,17 @@
         "label": "IMCWP / International Meeting of Communist and Workers' Parties · roster evidence",
         "url": "https://www.solidnet.org/links/communist-and-workers-parties/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Party_of_the_Bulgarian_Communists",
+        "label": "Wikipedia · 2005 accession of the Marxist Platform",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "notes": "Joined the Communist Party \"Georgi Dimitrov\" in 2005."
   },
   {
     "id": "ca-org-1400",
@@ -44446,15 +44497,26 @@
         "url": "https://4th.international/en/north-america/84",
         "label": "Fourth International · supporters work within the NSG",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/International_Socialist_Tendency",
+        "label": "Wikipedia · describes the group as dissolved",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://fourth.international/en/organisations",
+        "label": "Fourth International · directory listing",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "website": "https://www.newsocialist.org/group.html",
+    "website": "https://web.archive.org/web/20081004162559/http://www.newsocialist.org:80/group.html",
     "ideologies": [
       "Socialism",
       "Revolutionary socialism"
     ],
     "abbreviation": "NSG",
-    "position": "far-left"
+    "position": "far-left",
+    "notes": "The former domain now carries unrelated content."
   },
   {
     "id": "ca-org-934",
@@ -44742,6 +44804,11 @@
         "label": "ICL-M / International Communist League (Maoist) · roster evidence",
         "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://redherald.org/2026/12/09/icl-declaration-on-youth-rebellion/",
+        "label": "International Communist League · declaration, December 2026",
+        "checkedAt": "2026-12-21"
       }
     ]
   },
@@ -44870,6 +44937,11 @@
       {
         "label": "ICL-M / International Communist League (Maoist) · roster evidence",
         "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://redherald.org/2026/12/09/icl-declaration-on-youth-rebellion/",
+        "label": "International Communist League · declaration, December 2026",
         "checkedAt": "2026-12-21"
       }
     ]
@@ -45056,6 +45128,11 @@
         "label": "Fourth International directory · organization page",
         "url": "https://www.facebook.com/MovEcosocialistaColombia/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://fourth.international/en/organisations",
+        "label": "Fourth International · directory listing",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
@@ -45089,6 +45166,11 @@
       {
         "label": "ICL-M / International Communist League (Maoist) · roster evidence",
         "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://redherald.org/2026/12/09/icl-declaration-on-youth-rebellion/",
+        "label": "International Communist League · declaration, December 2026",
         "checkedAt": "2026-12-21"
       }
     ]
@@ -45287,6 +45369,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7551616?oldid=2573937096",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/League_for_the_Fifth_International",
+        "label": "Wikipedia · former sections",
+        "checkedAt": "2026-12-21"
       }
     ],
     "wikipedia": [
@@ -45457,8 +45544,14 @@
         "label": "ITO / International Trotskyist Opposition · roster evidence",
         "url": "https://lis-isl.org/en/2025/05/the-confluence-of-the-ito-into-the-isl/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://lis-isl.org/?p=53362",
+        "label": "ISL · ITO congress, 23–25 May 2025",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "notes": "The ITO voted in May 2025 to dissolve into the International Socialist League. The fate of this national group was not reported."
   },
   {
     "id": "do-org-780",
@@ -45536,6 +45629,11 @@
       {
         "label": "RIM / Revolutionary Internationalist Movement · roster evidence",
         "url": "https://www.bannedthought.net/International/RIM/AWTW/1985-1/AWTW-01-DeclarationAdAndMembers.pdf#page=1",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.marxists.org/espanol/tematica/repdom/index.htm",
+        "label": "Marxists Internet Archive · Dominican Republic",
         "checkedAt": "2026-12-21"
       }
     ]
@@ -45707,6 +45805,11 @@
         "label": "ICL-M / International Communist League (Maoist) · roster evidence",
         "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://redherald.org/2026/12/09/icl-declaration-on-youth-rebellion/",
+        "label": "International Communist League · declaration, December 2026",
+        "checkedAt": "2026-12-21"
       }
     ]
   },
@@ -45863,6 +45966,11 @@
         "url": "https://anticapitalisme-et-revolution.blogspot.com/2014/01/le-courant-anticapitalisme-revolution.html",
         "label": "Founding statement · December 2013",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://npa-revolutionnaires.org/wp-content/uploads/2025/02/25-02-03-Declaration-du-congres-1.pdf",
+        "label": "NPA-Révolutionnaires · congress declaration, 2 February 2025",
+        "checkedAt": "2026-12-21"
       }
     ],
     "founded": "2013-12",
@@ -45999,6 +46107,11 @@
       {
         "url": "https://web.archive.org/web/20240102115647/https://www.convergencesrevolutionnaires.org/",
         "label": "Wayback Machine · indexed capture 2024-01-02 · contents unverified",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://npa-revolutionnaires.org/wp-content/uploads/2025/02/25-02-03-Declaration-du-congres-1.pdf",
+        "label": "NPA-Révolutionnaires · congress declaration, 2 February 2025",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -46410,6 +46523,11 @@
       {
         "url": "https://web.archive.org/web/20170518225302/https://www.pcmaoiste.org/nos-publications/notre-programme/4-notre-ideologie-le-marxisme-leninisme-maoisme/",
         "label": "Archived party program · link from Portuguese Wikipedia, replay unverified",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://redherald.org/2026/12/09/icl-declaration-on-youth-rebellion/",
+        "label": "International Communist League · declaration, December 2026",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -46847,6 +46965,11 @@
         "label": "ICL-M / International Communist League (Maoist) · roster evidence",
         "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://redherald.org/2026/12/09/icl-declaration-on-youth-rebellion/",
+        "label": "International Communist League · declaration, December 2026",
+        "checkedAt": "2026-12-21"
       }
     ]
   },
@@ -46907,8 +47030,9 @@
     "ideologies": [
       "Trotskyism"
     ],
-    "website": "http://www.islinke.de/",
-    "founded": "2001"
+    "website": "https://web.archive.org/web/20231121232803/https://www.islinke.de/",
+    "founded": "2001",
+    "notes": "The former domain now carries unrelated content."
   },
   {
     "id": "de-org-1007",
@@ -47398,8 +47522,14 @@
         "label": "ITO / International Trotskyist Opposition · roster evidence",
         "url": "https://lis-isl.org/en/2025/05/the-confluence-of-the-ito-into-the-isl/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://lis-isl.org/?p=53362",
+        "label": "ISL · ITO congress, 23–25 May 2025",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "notes": "The ITO voted in May 2025 to dissolve into the International Socialist League. The fate of this national group was not reported."
   },
   {
     "id": "de-org-512",
@@ -48448,13 +48578,19 @@
         "url": "https://old.iclfi.org/greek/tgg-agreement.pdf#page=7",
         "label": "ICL · historic Irish contact listing",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://leftarchive.ie/organisation/257",
+        "label": "Irish Left Archive · founded in 1990",
+        "checkedAt": "2026-12-21"
       }
     ],
     "abbreviation": "SGI",
     "ideologies": [
       "Trotskyism"
     ],
-    "position": "far-left"
+    "position": "far-left",
+    "notes": "Absent from the current ICL contacts page. The Irish Left Archive gives no end date."
   },
   {
     "id": "il-org-895",
@@ -48624,11 +48760,17 @@
         "label": "ITO / International Trotskyist Opposition · roster evidence",
         "url": "https://lis-isl.org/en/2025/05/the-confluence-of-the-ito-into-the-isl/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Project",
+        "label": "Wikipedia · relation to AMR Proposta",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
       "Marxism"
-    ]
+    ],
+    "notes": "Communist Project largely continued this group. Its leadership left Rifondazione Comunista in June 2006 to launch the PCL. No end date for the association was found."
   },
   {
     "id": "it-org-736",
@@ -48907,8 +49049,14 @@
         "label": "ICL-M / International Communist League (Maoist) · roster evidence",
         "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://nuovaegemonia.com/chi-siamo/",
+        "label": "Nuova Egemonia · self-description",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "notes": "The website has posts up to 19 December 2026, but it presents itself as a blog with a manifesto. No organizational activity was confirmed."
   },
   {
     "id": "it-org-1008",
@@ -49078,7 +49226,7 @@
     "country": "IT",
     "regions": [],
     "nativeName": "Proletarian Communist Organisation",
-    "status": "uncertain",
+    "status": "historical",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -49099,8 +49247,14 @@
         "label": "RIM / Revolutionary Internationalist Movement · roster evidence",
         "url": "https://www.bannedthought.net/International/RIM/AWTW/1985-1/AWTW-01-DeclarationAdAndMembers.pdf#page=1",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.marxists.org/history/erol/italy/italy-history-2.pdf",
+        "label": "Encyclopedia of Anti-Revisionism · Italian RIM affiliates",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "notes": "Merged with two other groups into Rossoperaio by 1991."
   },
   {
     "id": "it-org-737",
@@ -49337,6 +49491,11 @@
       {
         "label": "ICL-M / International Communist League (Maoist) · roster evidence",
         "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://redherald.org/2026/12/09/icl-declaration-on-youth-rebellion/",
+        "label": "International Communist League · declaration, December 2026",
         "checkedAt": "2026-12-21"
       }
     ]
@@ -49622,7 +49781,7 @@
     "regions": [],
     "nativeName": "PRT–Convergencia Socialista",
     "organizationType": "Political organization / section",
-    "status": "uncertain",
+    "status": "dissolved",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -49640,11 +49799,18 @@
         "label": "FI / Fourth International · roster evidence",
         "url": "https://internationalviewpoint.org/-Fourth-International-",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Socialist_Convergence_(Mexico)",
+        "label": "Wikipedia · founding in 1996 and dissolution in 2009",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "founded": "1996",
+    "dissolved": "2009"
   },
   {
     "id": "mx-org-896",
@@ -50212,9 +50378,20 @@
         "url": "https://www.facebook.com/profile.php?id=61587170235398",
         "label": "Panama contact listed by ISL",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://lis-isl.org/?p=58563",
+        "label": "ISL · statement on Panama, October 2025",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://lis-isl.org/?p=54190",
+        "label": "ISL · statement on Panama, June 2025",
+        "checkedAt": "2026-12-21"
       }
     ],
-    "website": "https://www.facebook.com/profile.php?id=61587170235398"
+    "website": "https://www.facebook.com/profile.php?id=61587170235398",
+    "notes": "The international published statements on Panama in June and October 2025. Neither is signed by a Panamanian section."
   },
   {
     "id": "pa-org-783",
@@ -50249,6 +50426,11 @@
       {
         "url": "https://web.archive.org/web/20231204163308/https://uit-ci.org/index.php/2021/12/27/panama-propuesta-socialista/",
         "label": "Wayback Machine · indexed capture 2023-12-04 · contents unverified",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://uit-ci.org/?p=20473",
+        "label": "UIT-CI · statement, December 2024",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -50499,6 +50681,11 @@
       {
         "url": "https://www.flti-ci.org/index_adherentes-28-2-25.html",
         "label": "FLTI · adherent publication archive, February 2025",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://flti-ci.org/peru/2023/julio/suple-TOI-15-07-23.pdf",
+        "label": "FLTI · Peruvian supplement, 13 July 2023",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -51086,6 +51273,11 @@
         "label": "ICL-M / International Communist League (Maoist) · roster evidence",
         "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Maoist)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://redherald.org/2026/12/09/icl-declaration-on-youth-rebellion/",
+        "label": "International Communist League · declaration, December 2026",
+        "checkedAt": "2026-12-21"
       }
     ]
   },
@@ -51486,11 +51678,17 @@
         "label": "IST / International Socialist Tendency · roster evidence",
         "url": "https://www.internationalsocialists.org/organisations",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Keep_Left_(South_Africa)",
+        "label": "Wikipedia · former names of Keep Left",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "notes": "Keep Left was formerly named International Socialists of South Africa. No source connects it with this listing."
   },
   {
     "id": "za-org-941",
@@ -52193,6 +52391,11 @@
         "checkedAt": "2026-12-21"
       },
       {
+        "url": "https://redherald.org/2026/12/09/icl-declaration-on-youth-rebellion/",
+        "label": "International Communist League · declaration, December 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q114081311",
         "checkedAt": "2026-12-22"
@@ -52629,6 +52832,11 @@
         "label": "FI / Fourth International · roster evidence",
         "url": "https://internationalviewpoint.org/-Fourth-International-",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://fourth.international/en/organisations",
+        "label": "Fourth International · directory listing",
+        "checkedAt": "2026-12-21"
       }
     ]
   },
@@ -52654,6 +52862,11 @@
       {
         "label": "FI / Fourth International · roster evidence",
         "url": "https://internationalviewpoint.org/-Fourth-International-",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://fourth.international/en/organisations",
+        "label": "Fourth International · directory listing",
         "checkedAt": "2026-12-21"
       }
     ],
@@ -53231,8 +53444,14 @@
         "label": "ITO / International Trotskyist Opposition · roster evidence",
         "url": "https://lis-isl.org/en/2025/05/the-confluence-of-the-ito-into-the-isl/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://lis-isl.org/?p=53362",
+        "label": "ISL · ITO congress, 23–25 May 2025",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "notes": "The ITO voted in May 2025 to dissolve into the International Socialist League. The fate of this national group was not reported."
   },
   {
     "id": "ua-org-981",
@@ -53261,7 +53480,8 @@
     ],
     "internationalAffiliations": [
       "CPSU / Communist Party of the Soviet Union (2001)"
-    ]
+    ],
+    "notes": "It may match ua-kprs, which was banned in 2015. The identity is unconfirmed, so the records stay separate."
   },
   {
     "id": "gb-org-2864",
@@ -53286,8 +53506,14 @@
         "label": "ITO / International Trotskyist Opposition · roster evidence",
         "url": "https://lis-isl.org/en/2025/05/the-confluence-of-the-ito-into-the-isl/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://lis-isl.org/?p=53362",
+        "label": "ISL · ITO congress, 23–25 May 2025",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "notes": "The ITO voted in May 2025 to dissolve into the International Socialist League. The fate of this national group was not reported."
   },
   {
     "id": "gb-org-1123",
@@ -54411,7 +54637,7 @@
     "regions": [],
     "nativeName": "Trotskyist League",
     "organizationType": "Organization / network",
-    "status": "uncertain",
+    "status": "dissolved",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -54432,8 +54658,16 @@
         "label": "ITO / International Trotskyist Opposition · roster evidence",
         "url": "https://lis-isl.org/en/2025/05/the-confluence-of-the-ito-into-the-isl/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Trotskyist_League_(US).html",
+        "label": "Wikipedia · archived article, 1991–2002",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "founded": "1991",
+    "dissolved": "2002",
+    "notes": "Joined Solidarity in 2002."
   },
   {
     "id": "us-org-2855",
@@ -54458,6 +54692,11 @@
       {
         "label": "L5I / League for the Fifth International · roster evidence",
         "url": "https://workerspower.uk/fifth-international/",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/League_for_the_Fifth_International",
+        "label": "Wikipedia · former sections",
         "checkedAt": "2026-12-21"
       }
     ]
@@ -54654,7 +54893,7 @@
     "regions": [],
     "nativeName": "Opción Obrera",
     "organizationType": "Political organization",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -54675,11 +54914,12 @@
       },
       {
         "url": "https://opcion-obrera.blogspot.com/",
-        "label": "Opción Obrera · historical newspaper archive",
+        "label": "Opción Obrera · Activity · 17 December 2026",
         "checkedAt": "2026-12-21"
       }
     ],
-    "website": "https://opcion-obrera.blogspot.com/"
+    "website": "https://opcion-obrera.blogspot.com/",
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "ci-org-960",
@@ -55232,6 +55472,11 @@
         "label": "Paris Internationalist Meetings · roster evidence",
         "url": "https://npa-revolutionnaires.org/conference-de-paris-2026/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://speakoutsocialists.org/?p=31740",
+        "label": "Speak Out Socialists · Paris meetings, May 2026",
+        "checkedAt": "2026-12-21"
       }
     ],
     "ideologies": [
@@ -55458,7 +55703,7 @@
     "regions": [],
     "nativeName": "Bloque de Resistencia Rebeldía Popular",
     "organizationType": "Political organization",
-    "status": "uncertain",
+    "status": "active",
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
@@ -55476,8 +55721,23 @@
         "label": "ALBA / ALBA Movimientos · roster evidence",
         "url": "https://albamovimientos.net/organica/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://diario.elmundo.sv/politica/brp-dice-que-la-quincena-25-es-una-medida-electoral-y-temporal-que-no-resuelve-el-desempleo",
+        "label": "El Mundo · statement, 16 January 2026",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://diario.elmundo.sv/politica/bloque-de-resistencia-critica-la-gestion-bukele-tras-siete-anos",
+        "label": "El Mundo · statement, 2 June 2026",
+        "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "verifiedAt": "2026-12-21",
+    "aliases": [
+      "Bloque de Resistencia y Rebeldía Popular"
+    ],
+    "abbreviation": "BRP"
   },
   {
     "id": "ie-org-1956",
