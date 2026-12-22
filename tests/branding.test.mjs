@@ -81,7 +81,7 @@ test('placeholder art yields to current initials or a user-selected asset', () =
   const index=read('logo-index');
   assert.match(index['ua-nf'].logoSource, /Popular_Front_Ukraine_logo\.svg$/);
   assert.equal(preferredLogo(index['ua-nf']), index['ua-nf'].logo);
-  for (const id of ['bb-wpb','gd-mbpm','bg-bkp','ht-batay-ouvriye']) assert.equal(preferredLogo(index[id]),null);
+  for (const id of ['bb-wpb','gd-mbpm','af-mloa','ht-batay-ouvriye']) assert.equal(preferredLogo(index[id]),null);
   for (const id of ['tr-devrim-partisi','gr-eam','pf-tavini','kz-amanat','ps-dflp','ch-al-zug','to-dpfi','al-pgj','ru-rmp','eg-karama']) {
     const entry=index[id], bytes=readFileSync('.'+preferredLogo(entry));
     assert.equal(createHash('sha256').update(bytes).digest('hex'),entry.sha256,id);

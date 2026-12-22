@@ -89,7 +89,7 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | CL | cl-org-1056 | Corriente Obrera Revolucionaria | ORG-1056 | active | founded, wikipedia, qid, artwork |
 | CL | cl-org-1089 | Partido Obrero Internacionalista–Cuarta Internacional | ORG-1089 | active | founded, wikipedia, qid, artwork |
 | CL | cl-org-1477 | Convergencia Social | ORG-1477 | dissolved | ideologies |
-| CL | cl-org-831 | Red Fraction of the Communist Party of Chile | ORG-0831 | uncertain | founded, position, website, artwork |
+| CL | cl-org-831 | Red Fraction of the Communist Party of Chile | ORG-0831 | uncertain | founded, position, website |
 | CL | cl-org-968 | La Voz Obrera | ORG-0968 | active | founded, position, ideologies, wikipedia, qid |
 | CN | cn-org-1271 | Yunshuinu Group | ORG-1271 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | CO | co-org-1090 | Grupo Socialista Revolucionario Trotskista Leninista | ORG-1090 | uncertain | founded, website, wikipedia, qid, artwork |

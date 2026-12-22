@@ -8971,19 +8971,32 @@
     "referenceEpGroup": "Renew"
   },
   "bg-bkp": {
-    "logo": null,
-    "evidence": "Initials fallback. Previous image was blank or animated with a blank first frame.",
+    "logo": "/data/logos/3cfb9e22bc75967a8d74a58e1102b006a6cdc73bc18c7ded65974ab868596df2.jpg",
+    "sha256": "3cfb9e22bc75967a8d74a58e1102b006a6cdc73bc18c7ded65974ab868596df2",
+    "format": "jpg",
+    "sanitized": false,
+    "author": "Българска комунистическа партия",
+    "license": "Fair use · en.wikipedia.org file page",
+    "licenseUrl": "https://en.wikipedia.org/wiki/File:Bulgarian_Communist_Party_Modern_Logo.jpg",
+    "logoSource": "https://en.wikipedia.org/wiki/File:Bulgarian_Communist_Party_Modern_Logo.jpg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/en/4/4b/Bulgarian_Communist_Party_Modern_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "evidence": "Wikipedia infobox logo · https://en.wikipedia.org/wiki/Bulgarian_Communist_Party_(modern) · no general reuse license",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
     "previousArtwork": {
-      "logo": "/data/logos/b00618f3ace0753f8652eb90c50e795e1715af8c32d2e3086a377f50e05d8376.jpg",
-      "logoSource": "https://archivek-p.org/",
-      "sha256": "b00618f3ace0753f8652eb90c50e795e1715af8c32d2e3086a377f50e05d8376",
-      "acquiredAt": "2026-12-02T18:15:03.337Z",
-      "evidence": "Official website logo (archivek-p.org)",
-      "format": "jpg",
-      "license": "Official party logo",
-      "licenseUrl": null,
-      "author": null,
-      "logoVariants": []
+      "logo": null,
+      "evidence": "Initials fallback. Previous image was blank or animated with a blank first frame.",
+      "previousArtwork": {
+        "logo": "/data/logos/b00618f3ace0753f8652eb90c50e795e1715af8c32d2e3086a377f50e05d8376.jpg",
+        "logoSource": "https://archivek-p.org/",
+        "sha256": "b00618f3ace0753f8652eb90c50e795e1715af8c32d2e3086a377f50e05d8376",
+        "acquiredAt": "2026-12-02T18:15:03.337Z",
+        "evidence": "Official website logo (archivek-p.org)",
+        "format": "jpg",
+        "license": "Official party logo",
+        "licenseUrl": null,
+        "author": null,
+        "logoVariants": []
+      }
     }
   },
   "bg-bl": {
@@ -11852,11 +11865,24 @@
     "logoVariants": []
   },
   "br-mes": {
-    "file": "logos/br-mes.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/br-mes.svg",
-    "format": "svg"
+    "logo": "/data/logos/9340504bbe1cf797268b5fe7c5d1754fefce8bb95ed04e7da1016b628389d78d.png",
+    "sha256": "9340504bbe1cf797268b5fe7c5d1754fefce8bb95ed04e7da1016b628389d78d",
+    "format": "png",
+    "sanitized": false,
+    "author": "Movimento Esquerda Socialista",
+    "logoSource": "https://movimentorevista.com.br/",
+    "assetUrl": "https://i0.wp.com/movimentorevista.com.br/wp-content/uploads/2025/09/cropped-favico-2.png?fit=192%2C192&#038;ssl=1",
+    "license": "Official site artwork · no reuse license stated",
+    "licenseUrl": "https://movimentorevista.com.br/",
+    "evidence": "Organization website · publication site icon (Revista Movimento)",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
+    "previousArtwork": {
+      "file": "logos/br-mes.svg",
+      "source": "PartyMapper monogram",
+      "verified": false,
+      "logo": "/data/logos/br-mes.svg",
+      "format": "svg"
+    }
   },
   "br-missao": {
     "logo": "/data/logos/3809ea61fd663ef1fd57326f287b4c7332a23a1d09ff22d70357a9500475ef34.svg",
@@ -12536,11 +12562,24 @@
     "format": "svg"
   },
   "br-subverta": {
-    "file": "logos/br-subverta.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/br-subverta.svg",
-    "format": "svg"
+    "logo": "/data/logos/718c20ad1c09053f05d43dab340f1653d413bdf620a79b3252685eac19aa5607.png",
+    "sha256": "718c20ad1c09053f05d43dab340f1653d413bdf620a79b3252685eac19aa5607",
+    "format": "png",
+    "sanitized": false,
+    "author": "Subverta",
+    "logoSource": "https://calucio2011.wordpress.com/",
+    "assetUrl": "https://calucio2011.wordpress.com/wp-content/uploads/2017/04/cropped-c3adcone-da-logo-sem-fundo1.png?w=200",
+    "license": "Official site artwork · no reuse license stated",
+    "licenseUrl": "https://calucio2011.wordpress.com/",
+    "evidence": "Organization website · published mark",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
+    "previousArtwork": {
+      "file": "logos/br-subverta.svg",
+      "source": "PartyMapper monogram",
+      "verified": false,
+      "logo": "/data/logos/br-subverta.svg",
+      "format": "svg"
+    }
   },
   "br-uniao": {
     "logo": "/data/logos/948eca2320785eaeaca209b3222663e82c8b28d0c7a7eb9bcc1f76ebd2c6e5bc.svg",
@@ -14322,16 +14361,29 @@
     "evidence": "Wikipedia infobox artwork"
   },
   "ca-qc-gs": {
-    "logo": "/data/logos/2b10e23580be5cde6a268388e565b3ceccb9a95b7da43af7275e51f3fdab9fd8.svg",
-    "logoSource": null,
-    "sha256": "2b10e23580be5cde6a268388e565b3ceccb9a95b7da43af7275e51f3fdab9fd8",
-    "acquiredAt": "2026-12-07T16:08:40.412Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
-    "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "logo": "/data/logos/44be83872d4f04916cae31853d989171a02fb7a4edcd8f7a902e5c8165aca198.jpg",
+    "sha256": "44be83872d4f04916cae31853d989171a02fb7a4edcd8f7a902e5c8165aca198",
+    "format": "jpg",
+    "sanitized": false,
+    "author": "Gauche socialiste",
+    "logoSource": "https://www.lagauche.ca/",
+    "assetUrl": "https://www.lagauche.ca/local/cache-vignettes/L184xH96/siteon0-5e0fb.jpg?1793374451",
+    "license": "Official site artwork · no reuse license stated",
+    "licenseUrl": "https://www.lagauche.ca/",
+    "evidence": "Organization website · publication masthead (La Gauche)",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
+    "previousArtwork": {
+      "logo": "/data/logos/2b10e23580be5cde6a268388e565b3ceccb9a95b7da43af7275e51f3fdab9fd8.svg",
+      "logoSource": null,
+      "sha256": "2b10e23580be5cde6a268388e565b3ceccb9a95b7da43af7275e51f3fdab9fd8",
+      "acquiredAt": "2026-12-07T16:08:40.412Z",
+      "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper (generated fallback emblem)",
+      "logoVariants": []
+    }
   },
   "ca-qc-klasbatalo": {
     "logo": "/data/logos/020616dbdb3b0bb602eb7374f76c9830ddda77c751ad5fa8fdbc820053f4b5f0.svg",
@@ -59735,29 +59787,55 @@
     "acquiredAt": "2026-12-21T17:37:42.137Z"
   },
   "cl-org-831": {
-    "logo": "/data/logos/d697867cad4e1c9a06bd7dce2da3e43068bda67508d8e344ccd681fe08a9cfda.svg",
-    "sha256": "d697867cad4e1c9a06bd7dce2da3e43068bda67508d8e344ccd681fe08a9cfda",
-    "format": "svg",
-    "sanitized": true,
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#communist-organization-rosters",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-21T17:37:42.229Z"
+    "logo": "/data/logos/3abbb5546404a85dd916676f2911661658a2e6ef646d6a7c3699d05531813506.png",
+    "sha256": "3abbb5546404a85dd916676f2911661658a2e6ef646d6a7c3699d05531813506",
+    "format": "png",
+    "sanitized": false,
+    "author": "Librero2109",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Fracci%C3%B3n_Roja_del_Partido_Comunista_de_Chile.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Fracci%C3%B3n_Roja_del_Partido_Comunista_de_Chile.svg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "evidence": "Wikipedia infobox logo · https://es.wikipedia.org/wiki/Fracci%C3%B3n_Roja_del_Partido_Comunista_de_Chile",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
+    "previousArtwork": {
+      "logo": "/data/logos/d697867cad4e1c9a06bd7dce2da3e43068bda67508d8e344ccd681fe08a9cfda.svg",
+      "sha256": "d697867cad4e1c9a06bd7dce2da3e43068bda67508d8e344ccd681fe08a9cfda",
+      "format": "svg",
+      "sanitized": true,
+      "author": "PartyMapper",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#communist-organization-rosters",
+      "evidence": "Unofficial wordmark by PartyMapper",
+      "acquiredAt": "2026-12-21T17:37:42.229Z"
+    }
   },
   "cl-org-968": {
-    "logo": "/data/logos/1fb61f1911eb7654ab3ecae5320fcc00f04ec7653b9de501c69e4d3124f7905e.png",
-    "sha256": "1fb61f1911eb7654ab3ecae5320fcc00f04ec7653b9de501c69e4d3124f7905e",
+    "logo": "/data/logos/f2eab9f425969f39ccd8f94d644ebf897fed2dc331ca575d4be4a0b231216208.png",
+    "sha256": "f2eab9f425969f39ccd8f94d644ebf897fed2dc331ca575d4be4a0b231216208",
     "format": "png",
     "sanitized": false,
     "author": "La Voz Obrera",
     "logoSource": "https://lavozobrera.cl/",
-    "assetUrl": "https://lavozobrera.cl/wp-content/uploads/2025/11/logo-final-La-Voz-Obrera-01.png",
+    "assetUrl": "https://lavozobrera.cl/wp-content/uploads/2025/11/logo-final-La-Voz-Obrera-04.png",
     "license": "Official site artwork · no reuse license stated",
     "licenseUrl": "https://lavozobrera.cl/",
-    "evidence": "Organization website · wordmark",
-    "acquiredAt": "2026-12-21T17:37:42.181Z"
+    "evidence": "Organization website · publication masthead",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
+    "previousArtwork": {
+      "logo": "/data/logos/1fb61f1911eb7654ab3ecae5320fcc00f04ec7653b9de501c69e4d3124f7905e.png",
+      "sha256": "1fb61f1911eb7654ab3ecae5320fcc00f04ec7653b9de501c69e4d3124f7905e",
+      "format": "png",
+      "sanitized": false,
+      "author": "La Voz Obrera",
+      "logoSource": "https://lavozobrera.cl/",
+      "assetUrl": "https://lavozobrera.cl/wp-content/uploads/2025/11/logo-final-La-Voz-Obrera-01.png",
+      "license": "Official site artwork · no reuse license stated",
+      "licenseUrl": "https://lavozobrera.cl/",
+      "evidence": "Organization website · wordmark",
+      "acquiredAt": "2026-12-21T17:37:42.181Z"
+    }
   },
   "cl-pcap": {
     "logo": "/data/logos/87ba4772d360588ca569874382c48207cc2b785bdbbb68960d2ca89fa45f5702.svg",
@@ -60982,11 +61060,24 @@
     "logoVariants": []
   },
   "co-glvl": {
-    "file": "logos/co-glvl.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/co-glvl.svg",
-    "format": "svg"
+    "logo": "/data/logos/719b75d813ec8b98d2e453de3ff7d6a48d19ea9836ffa82e2618e374ad7ff17f.jpg",
+    "sha256": "719b75d813ec8b98d2e453de3ff7d6a48d19ea9836ffa82e2618e374ad7ff17f",
+    "format": "jpg",
+    "sanitized": false,
+    "author": "Grupo Libertario Vía Libre",
+    "logoSource": "https://grupovialibre.org/",
+    "assetUrl": "https://grupovialibre.org/wp-content/uploads/2017/04/logo_ale2.jpg",
+    "license": "Official site artwork · no reuse license stated",
+    "licenseUrl": "https://grupovialibre.org/",
+    "evidence": "Organization website · published mark",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
+    "previousArtwork": {
+      "file": "logos/co-glvl.svg",
+      "source": "PartyMapper monogram",
+      "verified": false,
+      "logo": "/data/logos/co-glvl.svg",
+      "format": "svg"
+    }
   },
   "co-ja": {
     "url": "/data/logos/f1f7a825ee95cbcae277f78b3f796aea3496eeadfe779bdfb0faad50dddb892e.svg",
@@ -61580,16 +61671,29 @@
     "license": "Wikimedia Commons"
   },
   "cr-nps": {
-    "logo": "/data/logos/565e443262aaa3d5a4eed886642e3e2843304b7eff63afa6a5b66122dc13ae73.svg",
-    "logoSource": null,
-    "sha256": "565e443262aaa3d5a4eed886642e3e2843304b7eff63afa6a5b66122dc13ae73",
-    "acquiredAt": "2026-12-07T16:08:40.412Z",
-    "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+    "logo": "/data/logos/a85e582870787a5bc8a83193063abf5592d0a3fd54283ac2a89588b61ee8554d.svg",
+    "sha256": "a85e582870787a5bc8a83193063abf5592d0a3fd54283ac2a89588b61ee8554d",
     "format": "svg",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "author": "PartyMapper (generated fallback emblem)",
-    "logoVariants": []
+    "sanitized": true,
+    "author": "Roqz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Bandera_Nuevo_Partido_Socialista_Costa_Rica_2022.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Bandera_Nuevo_Partido_Socialista_Costa_Rica_2022.svg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "evidence": "Wikipedia infobox logo · https://es.wikipedia.org/wiki/Nuevo_Partido_Socialista",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
+    "previousArtwork": {
+      "logo": "/data/logos/565e443262aaa3d5a4eed886642e3e2843304b7eff63afa6a5b66122dc13ae73.svg",
+      "logoSource": null,
+      "sha256": "565e443262aaa3d5a4eed886642e3e2843304b7eff63afa6a5b66122dc13ae73",
+      "acquiredAt": "2026-12-07T16:08:40.412Z",
+      "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+      "format": "svg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "PartyMapper (generated fallback emblem)",
+      "logoVariants": []
+    }
   },
   "cr-osr": {
     "logo": "/data/logos/83d9ed21fcece6c0b1ec0eb68af9d7238af42cbec9d189ae71e66e08c212b015.svg",
@@ -66856,9 +66960,22 @@
     "originalUrl": "https://media.aheliux.com/ppg/media/ppg-logo-oficial-emblema-sm.webp"
   },
   "do-fp": {
-    "logo": "/data/logos/afe1dea24595b1b1880391b67d928051e4893f53521337d871af5022214f19d5.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:Fuerza_del_Pueblo_wordmark.svg",
-    "license": "Wikimedia Commons"
+    "logo": "/data/logos/bbba17e4e6455515340b6379f984b354e0742d3bf8d716b618730ce04e6392ee.svg",
+    "sha256": "bbba17e4e6455515340b6379f984b354e0742d3bf8d716b618730ce04e6392ee",
+    "format": "svg",
+    "sanitized": true,
+    "author": "Fuerza del Pueblo",
+    "license": "Fair use · en.wikipedia.org file page",
+    "licenseUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_People%27s_Force.svg",
+    "logoSource": "https://en.wikipedia.org/wiki/File:Logo_of_the_People%27s_Force.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/en/e/e7/Logo_of_the_People%27s_Force.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "evidence": "Wikipedia infobox logo · https://en.wikipedia.org/wiki/People's_Force · no general reuse license",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
+    "previousArtwork": {
+      "logo": "/data/logos/afe1dea24595b1b1880391b67d928051e4893f53521337d871af5022214f19d5.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fuerza_del_Pueblo_wordmark.svg",
+      "license": "Wikimedia Commons"
+    }
   },
   "do-fr": {
     "logo": "/data/logos/91dda8ce8023998ecc10ca388c7d9372c7615c4c4ab73ff29e9c14d102ad5252.svg",
@@ -97313,19 +97430,32 @@
     "assetUrl": "https://lauroraom.es/wp-content/uploads/2025/10/la_aurora-logo-om.svg",
     "license": "Official site artwork · no reuse license stated",
     "licenseUrl": "https://lauroraom.es/",
-    "evidence": "La Aurora · published wordmark, sanitized SVG",
-    "acquiredAt": "2026-12-21T22:38:17.636Z",
+    "evidence": "Organization website · published mark",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
     "previousArtwork": {
-      "logo": "/data/logos/310c5fd11cf9a070ea8870241c51ad9ffa8f6cc49af49d2ad1541251e838c31b.svg",
-      "sha256": "310c5fd11cf9a070ea8870241c51ad9ffa8f6cc49af49d2ad1541251e838c31b",
+      "logo": "/data/logos/2b1b8837efe316934fc2f68b63dd4d6708c9fe5109538c423c49e91b5e834e38.svg",
+      "sha256": "2b1b8837efe316934fc2f68b63dd4d6708c9fe5109538c423c49e91b5e834e38",
       "format": "svg",
       "sanitized": true,
-      "author": "PartyMapper",
-      "license": "CC0 1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#communist-organization-rosters",
-      "evidence": "Unofficial wordmark by PartyMapper",
-      "acquiredAt": "2026-12-21T17:37:42.256Z"
+      "author": "La Aurora Organización Marxista",
+      "logoSource": "https://lauroraom.es/",
+      "assetUrl": "https://lauroraom.es/wp-content/uploads/2025/10/la_aurora-logo-om.svg",
+      "license": "Official site artwork · no reuse license stated",
+      "licenseUrl": "https://lauroraom.es/",
+      "evidence": "La Aurora · published wordmark, sanitized SVG",
+      "acquiredAt": "2026-12-21T22:38:17.636Z",
+      "previousArtwork": {
+        "logo": "/data/logos/310c5fd11cf9a070ea8870241c51ad9ffa8f6cc49af49d2ad1541251e838c31b.svg",
+        "sha256": "310c5fd11cf9a070ea8870241c51ad9ffa8f6cc49af49d2ad1541251e838c31b",
+        "format": "svg",
+        "sanitized": true,
+        "author": "PartyMapper",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#communist-organization-rosters",
+        "evidence": "Unofficial wordmark by PartyMapper",
+        "acquiredAt": "2026-12-21T17:37:42.256Z"
+      }
     }
   },
   "es-org-1363": {
@@ -98114,11 +98244,24 @@
     "evidence": "Wikipedia infobox artwork"
   },
   "es-sortu": {
-    "file": "logos/es-sortu.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/es-sortu.svg",
-    "format": "svg"
+    "logo": "/data/logos/8c19ec4bde179d7a3dbfcc04bf9c4938a5d07c194640053a40c0ea60f86cfcdb.png",
+    "sha256": "8c19ec4bde179d7a3dbfcc04bf9c4938a5d07c194640053a40c0ea60f86cfcdb",
+    "format": "png",
+    "sanitized": false,
+    "author": "Sortu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:SortuLogo.png",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/SortuLogo.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "evidence": "Wikipedia infobox logo · https://es.wikipedia.org/wiki/Sortu",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
+    "previousArtwork": {
+      "file": "logos/es-sortu.svg",
+      "source": "PartyMapper monogram",
+      "verified": false,
+      "logo": "/data/logos/es-sortu.svg",
+      "format": "svg"
+    }
   },
   "es-spanish-alternative": {
     "logo": "/data/logos/529bf454b1e8b6aa1c5e68187434d43140b1fa29ddf62988c95e5518a906d6fd.svg",
@@ -170277,8 +170420,21 @@
     "assetUrl": "https://imhojournal.org/wp-content/uploads/mainlogo-black-735x35.png",
     "license": "Official site artwork · no reuse license stated",
     "licenseUrl": "https://imhojournal.org/",
-    "evidence": "Organization website · wordmark",
-    "acquiredAt": "2026-12-21T17:37:42.184Z"
+    "evidence": "Organization website · publication masthead",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
+    "previousArtwork": {
+      "logo": "/data/logos/f66afdb3bc2b2762856af00143234ffb77a30c44964a88d1f36c677d44e2cbcc.png",
+      "sha256": "f66afdb3bc2b2762856af00143234ffb77a30c44964a88d1f36c677d44e2cbcc",
+      "format": "png",
+      "sanitized": false,
+      "author": "International Marxist-Humanist Organization",
+      "logoSource": "https://imhojournal.org/",
+      "assetUrl": "https://imhojournal.org/wp-content/uploads/mainlogo-black-735x35.png",
+      "license": "Official site artwork · no reuse license stated",
+      "licenseUrl": "https://imhojournal.org/",
+      "evidence": "Organization website · wordmark",
+      "acquiredAt": "2026-12-21T17:37:42.184Z"
+    }
   },
   "us-org-1320": {
     "logo": "/data/logos/f764f470705eb510edf08086326a18dad4f31c6047dd7385afb3d7eec54374f4.png",
@@ -170476,11 +170632,24 @@
     "logoVariants": []
   },
   "us-rr": {
-    "file": "logos/us-rr.svg",
-    "source": "PartyMapper monogram",
-    "verified": false,
-    "logo": "/data/logos/us-rr.svg",
-    "format": "svg"
+    "logo": "/data/logos/dcf2d2233bb4086d6ab09349c5825833e1d611c301ffa3d2cbd0ff76f4f0e4e2.png",
+    "sha256": "dcf2d2233bb4086d6ab09349c5825833e1d611c301ffa3d2cbd0ff76f4f0e4e2",
+    "format": "png",
+    "sanitized": false,
+    "author": "Reform & Revolution",
+    "logoSource": "https://reformandrevolution.org/",
+    "assetUrl": "https://i0.wp.com/reformandrevolution.org/wp-content/uploads/2026/06/cropped-Reform__Revolution_Logo_copy.png?fit=192%2C192&#038;ssl=1",
+    "license": "Official site artwork · no reuse license stated",
+    "licenseUrl": "https://reformandrevolution.org/",
+    "evidence": "Organization website · site icon",
+    "acquiredAt": "2026-12-22T13:10:02.553Z",
+    "previousArtwork": {
+      "file": "logos/us-rr.svg",
+      "source": "PartyMapper monogram",
+      "verified": false,
+      "logo": "/data/logos/us-rr.svg",
+      "format": "svg"
+    }
   },
   "us-sa": {
     "logo": "/data/logos/369018c82355157e702cb6d358e1fd09260f800f178147b79edd791214183ed3.png",

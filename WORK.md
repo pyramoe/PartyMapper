@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-22 Logos for remaining generated marks
+
+Searched all 411 workbook-linked profiles that still used generated artwork, including primary records, which earlier passes had skipped. The search checked each profile's own Wikidata logo (P154), its Wikipedia infobox and its website. It skipped Wikidata items and articles shared by several records, because those describe an international or a list, and it skipped the 74 websites searched earlier. It returned 50 candidates. 26 came from international roster pages that records use as their website and showed the international's logo, so they were rejected.
+
+Visual review kept 13 of the remaining 24. Commons or Wikipedia infobox logos: Sortu, the Nuevo Partido Socialista (Costa Rica), Fuerza del Pueblo, the Bulgarian BKP and the Red Fraction of the Communist Party of Chile. Fuerza del Pueblo and the BKP are non-free English Wikipedia files and are marked as such. Website artwork: Subverta, the Grupo Libertario Vía Libre, Reform & Revolution and La Aurora; mastheads of La Gauche, La Voz Obrera and the International Marxist-Humanist; and the Revista Movimento icon for MES. Rejected a Facebook icon, a Joomla logo, a stock icon, a plain hammer and sickle, two newspaper pages, two white marks that would be invisible on the map, a person’s photograph, the Transnistrian state arms and a betting site icon.
+
+The KNK's domain now hosts an unrelated football betting site, so its website is now the 2018 archive of the KNK's own site. A branding test that sampled bg-bkp as a placeholder now samples af-mloa.
+
 ## 2026-12-22 Wikipedia and Wikidata sweep
 
 Reran the title search that was stopped earlier. It covered the 535 workbook-linked parties missing a Wikidata ID or Wikipedia link and returned 201 candidate items. 48 belonged to primary records that already hold a `wikidataId`. Most of the 35 existing-link hits were section records whose Wikipedia link deliberately points to their international, a list of parties or a disambiguation page. Those records were left unchanged.
