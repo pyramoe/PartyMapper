@@ -1,5 +1,16 @@
 # PartyMapper work log
 
+## 2026-12-22 Members of recently dissolved internationals
+
+Reviewed what the affiliation fields of 6,982 linked party articles list but the catalog does not. That left 242 pairs after setting aside former memberships and tags removed earlier.
+
+- **Seven dissolved bodies had roster evidence but few or no tags.** Their documented members are now tagged, as for the Comintern: EACL, ECI, RIM, CRFI, L5I, ITO and WIRFI. Their labels now show that they have ended.
+- **Other tags added**: the parties that were still members when they dissolved (for example the PDS and Synaspismos in the European Left, and CDC in ALDE), Kuwait's Islamic Constitutional Movement (Muslim Brotherhood), the Houthis and the State of Law Coalition (Axis of Resistance), Green Party Northern Ireland (Global Greens), and the French branches of the PNV (EDP) and ERC (EFA).
+- With the dissolved bodies this is 126 tags.
+- **Removed three CRFI tags** (`mx-ls`, `nz-cwg`, `kr-bg`). None is on the member list and no source supported them.
+- Left untagged: "historical or uncertain" roster connections, EACL observers, RCIT and Permanent Revolution, which split from the L5I, and the Colombian PCC-ML, because RIM's member was its Mao Tsetung Regional Committee.
+- Not added from the party articles: coalitions whose member parties hold the seat, observers and "cooperation", regional branches of a tagged party, and claims that the organization's own list does not support.
+
 ## 2026-12-22 Second check of the internationals' members
 
 Read the member lists on the organizations' own sites and compared them with the tags in both directions. Also compared Wikidata membership statements and the affiliation fields of the parties' own Wikipedia articles.
@@ -9,7 +20,6 @@ Read the member lists on the organizations' own sites and compared them with the
 - **Four members added to the catalog**: the Movimento Lega Marxista Rivoluzionaria in Italy (UIT-CI), Centelhas and Ecossocialistas in Brazil, and the Jammu Kashmir Awami Workers' Party (all Fourth International).
 - Merged `sv-brp` into `sv-org-2757`. Both were the Salvadoran Bloque de Resistencia y Rebeldía Popular. The old ID still resolves.
 - Que Faire (France) and Internationella Socialister (Sweden) stay untagged although the IST directory lists them: the first site stops in 2015 and the second is a placeholder.
-- Still to review: the comparison with the affiliation fields of 6,982 party articles finished last. It gives several hundred untagged pairs. Many are known removals, former memberships or parliamentary groups, but they have not been checked one by one.
 - Supporting groups of Internationalist Standpoint, meeting participants and joint signatories stay roster evidence, as before.
 
 ## 2026-12-22 Affiliation autofill list

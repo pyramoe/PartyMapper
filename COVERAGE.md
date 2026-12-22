@@ -43,6 +43,9 @@ Sixteen workbook-linked profiles still have only broad ideology labels after rev
 
 - A later pass on the same day read the SI, PA, PES, EDP, LI, IDU, CDI, EPP, ECR, ECPP, EFA, ELA, PEL, Patriots, ESN, COPPPAL, CALD, IST, CWI, RCI, ICT, UIT-CI, IWL-FI, Fourth International and IFA lists directly. The EGP page shows countries only, and the Authority for European Political Parties refuses automated requests.
 
+- The Estonian Left Alliance (`ee-vl`) is not tagged with the European Left Alliance. Wikipedia reports a 2026 membership, but the ELA's own page lists eleven other parties.
+- International seminars and conferences, such as the International Communist Seminar and the ICMLPO (International Newsletter), keep their participants as roster evidence without tags.
+
 ### Members that are listed but not in the catalog
 
 - World Ecological Parties lists parties in Canada, the DR Congo (two), Denmark, Albania and Kosovo. Its list dates from 2020, and whether they are still active was not checked.

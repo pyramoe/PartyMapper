@@ -52,7 +52,7 @@ test('sections without their own ideology inherit it from the most specific inte
   const mixed = withInternationalProfile({ id: 'y', rosterLinks: [
     { international: 'PI / Progressive International', role: 'Member' },
     { international: 'FI / Fourth International', role: 'Section' },
-    { international: 'L5I / League for the Fifth International', role: 'Former / historical' },
+    { international: 'L5I / League for the Fifth International (1984–2025)', role: 'Former / historical' },
   ] }, index);
   assert.equal(mixed.ideologiesInheritedFrom.id, 'fi-usfi');
   assert.ok(mixed.ideologies.includes('Trotskyism'));

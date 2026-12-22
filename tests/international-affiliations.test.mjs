@@ -96,6 +96,12 @@ test('member lists decide affiliation tags', () => {
     ['EUD', ['dk-n', 'se-jl'], ['gb-con', 'ee-ref']],
     ['UNPO', ['bd-pcjss', 'cn-wuc', 'dz-mak'], ['pk-bap']],
     ['ARF', ['am-arf', 'lb-arf'], []],
+    ['L5I', ['gb-wp', 'de-gam'], ['gb-org-2854', 'at-org-893']],
+    ['RIM', ['us-rcp', 'cl-pcr'], ['co-pcc-ml']],
+    ['CRFI', ['ar-po', 'gr-eek'], ['mx-ls', 'nz-cwg', 'kr-bg']],
+    ['ECI', ['gr-kke', 'fi-ktp'], ['nl-ncpn']],
+    ['EACL', ['pt-be', 'dk-enhedslisten'], ['es-m-c-r']],
+    ['MB', ['kw-icm'], []],
     ['WAI', ['il-agudat'], []],
     ['Resistance Axis', ['lb-hezbollah', 'ps-hamas', 'iq-badr'], []],
   ]) {
@@ -142,4 +148,10 @@ test('the Salvadoran BRP is one entry with both of its memberships', () => {
   const party = catalog.lookup('sv-brp');
   assert.equal(party.id, 'sv-org-2757');
   for (const name of ['IPA / ', 'ALBA / ']) assert.ok(party.internationalAffiliations.some(label => label.startsWith(name)), name);
+});
+
+test('labels of dissolved bodies show that the affiliation has ended', () => {
+  for (const id of ['l5i', 'ito', 'rim', 'crfi', 'eci', 'eacl', 'wirfi']) {
+    assert.match(registry.find(entry => entry.id === id).rosterLabels[0], /\((\d{4}–\d{4}|until \d{4}|from \d{4}, defunct)\)$/, id);
+  }
 });
