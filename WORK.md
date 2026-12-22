@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-23 The Movement removed
+
+At the user's request, The Movement is treated as a defunct international. Its registry entry and its one tag, on `be-pp`, are removed. The party itself is unchanged.
+
 ## 2026-12-23 Affiliations of the new communist parties
 
 - **One tag added**: São Paulo Forum on `ec-pce-2012`. The Fourth International tag on `tn-lgo` now has a source from the International itself, and its founding year (2011) was added.
