@@ -26,6 +26,19 @@ Dated releases, congress reports and organizational publications support activit
 
 The profile displays roster roles separately from affiliations. A conference appearance, signature, directory listing or supporting faction alone cannot establish continuing membership. The original source column, roster IDs and organization IDs allow review against the supplied workbook. Where labels conflict, check the linked register and the organization's own records. For example, the [ICL contacts](https://iclfi.org/contact/en) identify its sections and the [Fourth International congress report](https://fourth.international/fr/congres-mondiaux/874/676) records changes in 2025. Wikimedia article references retain their source links, Wikidata revisions use CC0 and the workbook itself is outside the distribution.
 
+## Communist parties added on 22 December 2026
+
+54 profiles were added. Their activity rests on the dated source listed first in each profile.
+
+- **Unverified**, because no dated activity from 2025 or 2026 was found: `ar-pl-liberacion`, `bj-pcmlb`, `ec-pce-2012`, `es-cut`, `es-pcpg`, `in-mlpi-red-flag`, `it-pciml`, `ph-mlpp`, `ph-pmlp`, `ph-pmp-manggagawa`, `tn-lgo` and `us-nabpp`. No activity from those years was found for the banned `in-mcpm` either, and for `es-pcer` only the release of its former leader.
+- **Weak activity evidence**: `ro-pcn` (a Facebook post of May 2025), `br-pcml` (reports in the newspaper Inverta) and `in-rspl` and `in-rmpi` (Wikipedia's article on the 2026 Kerala election).
+- **Affiliations**: only `tn-lgo` has one (Fourth International, from Wikipedia). The signatories of the World Anti-Imperialist Platform were read and none of the other parties was found. The member pages of Solidnet and European Communist Action could not be read, so an affiliation there may be missing. `ru-rkp-i` links to the anti-imperialist United Front, but its membership is not confirmed.
+- **No Wikipedia article found**: `br-pcbr`, `es-red-roja`, `fr-pcf-mlm`, `fr-reconstruction-communiste`, `fr-rocml`, `no-rk`, `ru-mlpb`, `ru-rpr` and `us-mcu`.
+- **No website found**, or only one that no longer responds: `bj-pcmlb`, `es-pcer`, `ph-mlpp`, `ph-pmlp`, `ph-pmp-manggagawa`, `ro-pcn`, `tn-lgo`, `us-nabpp` and the Indian parties except `in-cgpi`, `in-cpiml-class-struggle` and `in-rcpi`.
+- **Founding date not confirmed**: `es-movimiento-socialista`, `no-rk`, `tn-lgo` and `us-mcu`.
+- **Not added, no recent activity found**: Organisation communiste de France, Futur rouge, US Marxist–Leninist Organization, Bolivia's FRP (mlm), Workers' Front of Latvia, CPI(ML) Mahadev Mukherjee, Communist Revolutionary League of India, Workers Party of India, United Communist Party of India, Communist Party of Turkey (İşçinin Sesi), Worker-communism Unity Party of Iran, Socialist Party of Aotearoa, Kommunistisk Enhet and the Communist Party of Nepal (2013).
+- **Not added, out of scope**: youth organizations, and regional or provincial branches of parties already in the catalog.
+
 ## Generic roster ideologies on 22 December 2026
 
 Sixteen workbook-linked profiles still have only broad ideology labels after review: ro-pcr-xxi, be-pc-wb, ch-pcg, ar-org-1338, br-org-463, ca-org-467, sv-org-1369, fr-org-347, in-org-1370, it-org-94, np-org-1260, za-org-1371, gb-org-3145, kr-org-1273, br-org-1334 and us-org-1368. Their links are conferences, signatures, observer status or the International Communist Workers Party, which describes itself only as communist. Many of the 67 enriched profiles rely on their international's tendency because no program of their own was found. Their source notes say so.

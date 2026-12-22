@@ -1,5 +1,14 @@
 # PartyMapper work log
 
+## 2026-12-22 Missing communist parties
+
+- **54 profiles added** in 25 countries, for 52 organizations. Crvena akcija / Crvena inicijativa has one profile each for Croatia and Serbia, and Lasair Dhearg one each for Ireland and Northern Ireland.
+- **Status**: 38 are active on dated evidence from 2025 or 2026. Four are banned (`es-pcer`, `in-kcp`, `in-mcpm`, `tr-dkp-communard`). Twelve are unverified because no recent dated activity was found.
+- **Regional scope**: Kerala (`in-cmp`, `in-rspl`), West Bengal (`in-mfb`, `in-cprm`), Manipur (`in-kcp`, `in-mcpm`), Quebec (`ca-qc-pmlq`), Galicia (`es-pcpg`), Andalusia (`es-cut`), Kurdistan Region (`iq-kr-mdpk`) and Northern Ireland (`gb-lasair-dhearg`).
+- **Artwork**: 37 profiles use sourced logos or publication mastheads, and 17 use unofficial PartyMapper wordmarks.
+- **Method**: Wikipedia articles on communist parties without an end date were compared with the catalog, then each candidate was checked against its own website, news reports or election lists.
+- **Gaps and omissions** are listed in `COVERAGE.md`.
+
 ## 2026-12-22 Rarely named organizations
 
 - **KCK added** to the registry (Kurdistan Communities Union) and tagged on `ir-pjak` and `sy-pyd`.
