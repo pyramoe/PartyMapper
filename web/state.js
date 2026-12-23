@@ -287,7 +287,7 @@ const profileFields = new Set([
   'qid', 'aliases', 'englishName', 'abbreviation', 'searchTranslations', 'wikipedia', 'website',
   'organizationType', 'ideologies', 'position', 'founded', 'founders', 'formationPlaces',
   'splitFrom', 'predecessors', 'successors', 'historicalEvents', 'headquarters', 'membership',
-  'relatedTerritories',
+  'relatedTerritories', 'leader', 'leaderAsOf', 'color',
 ]);
 
 // Apply research after resolving aliases, before local edits. A reference item

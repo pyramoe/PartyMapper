@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-23 Missing details of caucuses, wings and member parties
+
+- Filled about 125 leaders, 18 abbreviations, 8 websites, 21 Wikipedia links, 5 Wikidata items, 4 positions and 2 founding dates of linked organizations. Each cites an article revision, Wikidata or a news or party page. Collective leadership is recorded as such. Remaining gaps are in `COVERAGE.md`.
+- 46 unofficial wordmarks were replaced by published logos. `fetch-affiliate-logos.mjs` now treats a wordmark as a stand-in, so a later run can replace it too.
+- `build-affiliates.mjs` erased leaders, founders and headquarters that `enrich-party-details.mjs` had added. It now keeps them (`scripts/keep-details.mjs`) and accepts `leader`, `leaderAsOf`, `wikipedia` and `qid` in a source row.
+- 15 Romanian minority organizations had their Romanian and minority-language names run together. They now show the Romanian name.
+- Researched profiles in `data/europe-profiles.json` can hold a leader and a color.
+
 ## 2026-12-23 Party families fold
 
 - A party with more than five parts shows the first three and a "Show … more" button. Each family opens and closes on its own, "Collapse all" and "Expand all" apply to the whole list and are remembered in the browser, and the picked party always stays visible. The left and right arrow keys close and open a family.

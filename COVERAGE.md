@@ -69,8 +69,13 @@ Every caucus, faction, wing and parliamentary group is a full party record, in t
 - **Inherited values**: a color or position taken from the host party is named in the record's source notes.
 - **Activity**: Momentum, Marx21, La Cámpora and Movimiento Evita have no list of members in parliament. They count as active on dated evidence from 2026, kept in `data/affiliate-sources.json`. The recorded site of Movimiento Evita no longer resolves.
 - **Upper houses**: a party or group with seats only in a national upper house shows them, and sorts after those with a lower-house result and before those with neither.
-- **Logos**: 40 records use an unofficial wordmark because no logo was found.
-- **Not found**: 31 have no website (most are parliamentary groups or informal currents), 21 have no Wikipedia article of their own and 34 have no abbreviation. The founding year is missing for 6 and the position for 10, mostly trade unions and technical groups. They were left empty.
+- **Reviewed**: the figures below cover the 345 organizations recorded before the 18 small Bosnian Croat, Sudanese and Iraqi groups were added on 23 December 2026. Nearly all of those have no Wikipedia article and still lack a leader, website and logo.
+- **Logos**: 32 of the 345 records use an unofficial wordmark because no logo was found. Logos taken from an organization's own site carry no stated reuse license, which `data/logo-index.json` records.
+- **Leaders**: 63 have none. Most are informal currents, or run by a committee whose members no source names. Leaders are left out where the only source is old or contradictory: the FDT and UNTM (Morocco), the Kuwaiti Youth Association, the Liberal Democrats in Northern Ireland, Unitat Catalana and the Union of Poles of Romania.
+- **Websites**: 53 have none. Labor Left has only branch sites, Herrerismo's page says it is under construction, and several recorded domains no longer resolve or now show unrelated content (Barrios de Pie, One Nation Conservatives, Sterk Lokaal Drenthe, the TNLA's old site).
+- **Wikipedia**: 3 have no article (Tribune Group, Pakistan Mazdoor Mahaz, Rumâgna Unida). The caucuses of the DSA and the currents of PSOL and PT link to the article that lists them, so they have no Wikidata item; 22 records lack one.
+- **Other fields**: 55 have no abbreviation in any source. The position is missing for 28, mostly Romania's minority organizations and Moroccan trade unions, which no source places on a left–right scale. The founding date is missing for 11.
+- **Lucha de Clases** (Venezuela) links to the article on its international, whose leader, founding date and Wikidata item are not used for the party.
 
 #### Hierarchies
 

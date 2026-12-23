@@ -12,9 +12,11 @@ const facts = read(cache + 'wikidata.json'), index = read('data/logo-index.json'
 const built = new Map(read('data/affiliates.json').map(row => [row.id, row]));
 const infobox = /\|\s*(?:logo|image|logotipo|Logo|Dateiname|imagen)\s*=\s*(?:\[\[)?(?:File:|Image:|Datei:|Fichier:|Fitxer:)?([^|\]\n{}]+\.(?:svg|png|jpe?g|webp))/i;
 const existing = id => { const party = directory.lookup(id); return party && !party.partOf; };
+// A wordmark drawn by PartyMapper is only a stand-in, so a published logo replaces it.
+const hasLogo = id => index[id]?.logo && index[id].evidence !== 'Unofficial wordmark by PartyMapper';
 const jobs = [];
 for (const row of read('data/affiliate-sources.json')) {
-  if (!built.has(row.id) || existing(row.id) || index[row.id]?.logo || row.logo === 'none') continue;
+  if (!built.has(row.id) || existing(row.id) || hasLogo(row.id) || row.logo === 'none') continue;
   const page = row.article && await readPage(row.article);
   const files = [...new Set([row.logo, facts[page?.qid]?.logo, page && infobox.exec(page.text)?.[1]].filter(Boolean).map(file => file.replace(/^File:/, '').trim()))];
   if (files.length) jobs.push({ id: row.id, files, lang: page?.lang ?? 'en' });

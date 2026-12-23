@@ -13061,6 +13061,11 @@
         "label": "Workers' Party (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388980597",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (es) · Partido Obrero (Argentina)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176343497",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -13073,7 +13078,9 @@
     "colorSource": "Wikipedia · Workers' Party (Argentina)",
     "headquarters": [
       "Buenos Aires"
-    ]
+    ],
+    "leader": "Gabriel Solano (president)",
+    "leaderAsOf": "2026-11-17"
   },
   {
     "id": "ar-is",
@@ -13112,6 +13119,11 @@
         "label": "Socialist Left (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389011364",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (es) · Izquierda Socialista (Argentina)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176285943",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -13127,7 +13139,9 @@
     },
     "splitFrom": [
       "MST"
-    ]
+    ],
+    "leader": "Juan Carlos Giordano (leader)",
+    "leaderAsOf": "2026-11-13"
   },
   {
     "id": "ar-mst",
@@ -13864,12 +13878,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Somos_(political_party)"
+      },
+      {
+        "label": "Wikipedia (es) · Barrios de Pie",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174896405",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "contextQid": "Q17995954"
+    "contextQid": "Q17995954",
+    "leader": "Daniel Menéndez (national coordinator)",
+    "leaderAsOf": "2026-08-17",
+    "qid": "Q5721166",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Barrios_de_Pie"
+    ]
   },
   {
     "id": "ar-rcia",
@@ -16566,6 +16591,11 @@
         "label": "Uruguay Assembly · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388981545",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (es) · Frente Amplio (Uruguay)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176587839",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -16579,7 +16609,9 @@
     ],
     "headquarters": [
       "Montevideo"
-    ]
+    ],
+    "leader": "José Carlos Mahía (leader)",
+    "leaderAsOf": "2026-12-03"
   },
   {
     "id": "uy-ne",
@@ -19971,13 +20003,20 @@
         "label": "Spanish Wikipedia (CC BY-SA 4.0) · website",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176747199",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (en) · People, Equality and Democracy",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035517",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q123573761",
-    "website": "https://movimientopid.com/"
+    "website": "https://movimientopid.com/",
+    "leader": "Arturo Moreno Encalada (president)",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "ec-pse",
@@ -64206,7 +64245,8 @@
     "founders": [
       "Jeswant Singh"
     ],
-    "leaderAsOf": "2026-12-06"
+    "leaderAsOf": "2026-12-06",
+    "website": "http://partypunjabimalaysia.blogspot.com/"
   },
   {
     "id": "my-mupp",
@@ -211712,13 +211752,21 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ta%27ang_National_Liberation_Army",
         "checkedAt": "2026-12-15T18:55:54.730Z"
+      },
+      {
+        "label": "Wikipedia (en) · Ta'ang National Liberation Army",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389021722",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T18:55:54.730Z",
     "quality": "verified",
     "founded": "1992",
-    "qid": "Q21405640"
+    "qid": "Q21405640",
+    "leader": "Tar Aik Bong (chair), Tar Bone Kyaw (secretary-general)",
+    "leaderAsOf": "2026-12-01",
+    "website": "https://taangland.org/"
   },
   {
     "id": "mm-cnf",
@@ -216619,6 +216667,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party_Australia"
+      },
+      {
+        "label": "Wikipedia (en) · Pirate Party Australia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392728191",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q168153",
+        "checkedAt": "2026-12-23"
       }
     ],
     "logoUrl": "/data/logos/64aa04e79dc0f5a0c64d591724db21546b6277c96597b38eb61056154783c791.svg",
@@ -216641,7 +216699,10 @@
     "sourceNotes": [
       "Pirate Parties International",
       "Wikipedia"
-    ]
+    ],
+    "leader": "Miles Whiticker (president)",
+    "leaderAsOf": "2026-12-21",
+    "qid": "Q168153"
   },
   {
     "id": "by-pirate",
@@ -220106,6 +220167,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Momentum_(organisation)"
+      },
+      {
+        "label": "Wikipedia (en) · Momentum (organisation)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389783689",
+        "checkedAt": "2026-12-23"
       }
     ],
     "logoUrl": "/data/logos/a51c907804b6246d454495afd8fe2f69af2a471c28fea65ddd73b55c253c1470.png",
@@ -220130,7 +220196,9 @@
       "Progressive International",
       "Wikipedia"
     ],
-    "qid": "Q22079985"
+    "qid": "Q22079985",
+    "leader": "Sasha Das Gupta, Alex Charilaou (co-chairs)",
+    "leaderAsOf": "2026-12-05"
   },
   {
     "id": "ar-marabunta",
@@ -220220,6 +220288,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Evita_Movement"
+      },
+      {
+        "label": "Wikipedia (es) · Movimiento Evita",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=169630724",
+        "checkedAt": "2026-12-23"
       }
     ],
     "nativeName": "Movimiento Evita",
@@ -220242,7 +220315,9 @@
       "International Peoples' Assembly",
       "Wikipedia"
     ],
-    "qid": "Q30904600"
+    "qid": "Q30904600",
+    "leader": "Emilio Pérsico (secretary-general)",
+    "leaderAsOf": "2025-09-23"
   },
   {
     "id": "ar-nmp",
@@ -221579,7 +221654,13 @@
       "ILPS / International League of Peoples' Struggle"
     ],
     "logoUrl": "/data/logos/64038043d499e0dea2d07cad05f49b807bfaccc4ee6e127ede725ad40b073817.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Wikipedia (en) · Suara Bangsamoro",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389030967",
+        "checkedAt": "2026-12-23"
+      }
+    ],
     "nativeName": "Suara Bangsamoro",
     "reportedStatus": "active",
     "quality": "needs-review",
@@ -221593,7 +221674,8 @@
     ],
     "sourceNotes": [
       "International League of Peoples' Struggle"
-    ]
+    ],
+    "founded": "2002-03-18"
   },
   {
     "id": "ph-milf",
@@ -225365,6 +225447,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Front_of_Followers_of_the_Line_of_the_Imam_and_the_Leader"
+      },
+      {
+        "label": "Wikipedia (fa) · جبهه پیروان خط امام و رهبری",
+        "url": "https://fa.wikipedia.org/w/index.php?oldid=38573655",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q5702329",
+        "checkedAt": "2026-12-23"
       }
     ],
     "logoUrl": "/data/logos/475a5ab52fcca802a51398bff02963c1201a1fe100ac70cf327b03d3e62d0f4e.svg",
@@ -225386,7 +225478,10 @@
     "sourceNotes": [
       "ICAPP",
       "Wikipedia"
-    ]
+    ],
+    "leader": "Mohammad-Reza Bahonar (chair)",
+    "leaderAsOf": "2024-01-04",
+    "qid": "Q5702329"
   },
   {
     "id": "ir-hpi",
@@ -231001,9 +231096,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/La_C%C3%A1mpora"
+      },
+      {
+        "label": "Wikipedia (es) · La Cámpora",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176649778",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "qid": "Q6462157"
+    "qid": "Q6462157",
+    "leader": "Máximo Kirchner (leader), Lucía Cámpora (secretary-general)",
+    "leaderAsOf": "2026-12-08"
   },
   {
     "id": "co-ptc",
@@ -231686,7 +231788,15 @@
     "sourceNotes": [
       "International Socialist Tendency official directory (internationalsocialists.org)"
     ],
-    "sources": []
+    "sources": [
+      {
+        "label": "Wikipedia (de) · Marx21",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=272490683",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "leader": "Collective leadership (elected coordinating circle)",
+    "leaderAsOf": "2026-11-26"
   },
   {
     "id": "de-rl",
@@ -232845,7 +232955,7 @@
     ],
     "position": "centre to centre-left",
     "color": "#EAB308",
-    "website": "https://unitatcatalana.org/",
+    "website": "https://www.unitatcatalana.cat/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Catalan_Unity"
     ],
@@ -232873,8 +232983,14 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Catalan_Unity"
+      },
+      {
+        "label": "Wikidata (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q922179",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "qid": "Q922179"
   },
   {
     "id": "it-oratoscana",
@@ -233060,8 +233176,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Free_Sicilians"
+      },
+      {
+        "label": "Wikipedia (en) · Free Sicilians",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389026714",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q50798356",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "leader": "Carmelo Sardella (president), Ciro Lomonte (secretary)",
+    "leaderAsOf": "2026-12-01",
+    "qid": "Q50798356"
   },
   {
     "id": "es-ea-aragon",
@@ -233134,8 +233263,15 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/M%C3%A9s_per_Menorca"
+      },
+      {
+        "label": "Wikipedia (en) · Més per Menorca",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389024462",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "leader": "Manel Martí (leader)",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "es-psm",

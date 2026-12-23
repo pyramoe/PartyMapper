@@ -8,6 +8,7 @@ import { memberFile } from './member-tables.mjs';
 import { normalizeProfile } from './normalize-catalog.mjs';
 import { TYPES, roleFor } from '../web/affiliations.js';
 import { cache, readPage, readRosters, memberSections, section, entries, rows, linksOf } from './affiliate-lists.mjs';
+import { keepDetails } from './keep-details.mjs';
 
 const read = file => JSON.parse(readFileSync(file, 'utf8'));
 const sources = read('data/affiliate-sources.json');
@@ -203,7 +204,8 @@ for (const row of sources) {
     if (bars.length < 2) problems.push(`${row.id}: no seat row in ${row.seatTable}`);
     else { seats = [['uy:chamber-of-representatives', bars[0]], ['uy:chamber-of-senators', bars[1]]].map(([chamber, count]) => ({ chamber, seats: count, source: oldid(list), asOf: list.fetchedAt })); cite(list, 'Seats by sector · Wikipedia'); }
   }
-  const wikipedia = page ? [wikiUrl(page.lang, page.title), ...Object.entries(fact.sitelinks ?? {}).filter(([lang]) => lang !== page.lang && lang === 'en').map(([lang, title]) => wikiUrl(lang, title))] : undefined;
+  const linked = page ? [wikiUrl(page.lang, page.title), ...Object.entries(fact.sitelinks ?? {}).filter(([lang]) => lang !== page.lang && lang === 'en').map(([lang, title]) => wikiUrl(lang, title))] : [];
+  const wikipedia = [...linked, ...row.wikipedia ?? []];
   if (page && fact.revision) evidence.push({ label: 'Wikidata (CC0)', url: `https://www.wikidata.org/w/index.php?title=${page.qid}&oldid=${fact.revision}`, checkedAt: page.fetchedAt });
   // 'none' records a site that closed or was taken over, so an old link does not return.
   const founded = row.founded ?? dateOf(fact.founded);
@@ -212,7 +214,7 @@ for (const row of sources) {
     sources: evidence,
   }).filter(([, value]) => value !== undefined && value !== '')));
   // Organizations new to the catalog become party records like any other.
-  if (!party) records.push({ row, id, within, evidence, founded, wikipedia, qid: page?.qid, website: safeSite(row.website ?? fact.website) });
+  if (!party) records.push({ row, id, within, evidence, founded, wikipedia, qid: page?.qid ?? row.qid, website: safeSite(row.website ?? fact.website) });
   evidence.push(...row.evidence ?? [], ...row.activity ? [row.activity] : []);
   if (!evidence.length) problems.push(`${row.id}: no evidence`);
   if (within.includes(id)) problems.push(`${row.id}: contains itself`);
@@ -250,19 +252,22 @@ const hostOf = (id, field, seen = new Set()) => {
   for (const host of output.find(row => row.id === id)?.within ?? []) { const value = hostOf(host, field, seen); if (value) return value; }
   return undefined;
 };
+// Details that other scripts add to the built records survive a rebuild. Source rows win.
+const previous = new Map(JSON.parse(readFileSync('data/affiliate-parties.json', 'utf8')).map(record => [record.id, record]));
 const partyRecords = records.map(({ row, id, within, evidence, founded, wikipedia, qid, website }) => {
   const inherited = ['color', 'position', 'ideologies'].filter(field => !row[field]?.length && hostOf(id, field));
   const seats = output.find(item => item.id === id).seats ?? [], hosts = within.map(host => lookup(host)).filter(Boolean);
   const names = within.map(host => lookup(host)?.englishName ?? records.find(record => record.id === host)?.row.name ?? host);
-  return normalizeProfile({
+  return keepDetails(normalizeProfile({
     id, country: row.country, regions: row.regions ?? [], nativeName: row.name, englishName: row.englishName ?? row.name, abbreviation: row.abbreviation, formerNames: row.formerNames,
     color: hostOf(id, 'color') ?? [...chambers.values()].flatMap(chamber => chamber.groups).find(group => group.party === id && group.color)?.color, founded, position: hostOf(id, 'position'), ideologies: hostOf(id, 'ideologies'), internationalAffiliations: row.affiliations ?? [],
     website, wikipedia, qid, status: row.status ?? 'active', organizationType: TYPES[row.kind], partOf: within, distinctOrganization: true,
     ...(roleFor(output.find(item => item.id === id), lookup) && { governmentRole: roleFor(output.find(item => item.id === id), lookup) }),
     ...(seats.length && { parliamentaryRepresentation: seats.map(seat => ({ chamber: chambers.get(seat.chamber).name, seats: seat.seats, checkedAt: seat.asOf, url: seat.source })) }),
     notes: row.note, ...(inherited.length && { sourceNotes: [`No ${inherited.map(field => ({ color: 'colour', position: 'political position', ideologies: 'ideology' })[field]).join(', ').replace(/, ([^,]*)$/, ' or $1')} of its own is documented; shown as for ${names.join(' and ')}.`] }),
+    leader: row.leader, leaderAsOf: row.leaderAsOf,
     sources: evidence, verifiedAt: evidence.map(source => source.checkedAt).sort().at(-1), quality: 'curated',
-  });
+  }), previous.get(id));
 });
 
 if (problems.length) { console.error([...new Set(problems)].join('\n')); process.exitCode = 1; }
