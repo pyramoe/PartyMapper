@@ -3402,3 +3402,12 @@ Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF,
 - **Colombia**: `co-ph` keeps its ID and now describes the Historic Pact party registered on 3 December 2025, not the earlier coalition.
 - **Liberia**: `lr-nudp`, `lr-ldp` and `lr-nrp` had seats from the 2011 election recorded as current. These are now historical.
 - Seats of parties that merged or dissolved moved to `historicalRepresentation`. Successors are in `successors`, because `mergedInto` folds duplicate records together.
+
+## 23 December 2026 — The 20 uncertain parties settled
+
+- Rechecked the 20 records left uncertain by the review above against election results, official party lists and court rulings: 4 active, 6 inactive, 10 defunct. `data/article-dissolution-review.json` has each reason.
+- **Active**: `lk-socialist-party-of-sri-lanka` (no. 71 on the July 2026 Election Commission list), `pg-nsb-bpc` (registered for the 2025 Bougainville election), `gw-pun` (stood in 2019 and 2023), `us-citizens-party-of-the-united-states` (website notice from July 2025).
+- **Official end or deregistration**: `ao-pajoca` (Constitutional Court ruling 102/2009), `ng-unpp` (deregistered 6 December 2012), `pa-pst` (deregistered November 1984).
+- **Inactive** is used where a party has stopped appearing but no source records its end. `ht-verite` is absent from the official Haitian list of 320 parties dated 7 July 2026.
+- `pa-pst` no longer shows IWL-FI membership, because the current Panamanian section is the Liga de Trabajadores hacia el Socialismo. The roster evidence is kept in `data/curated-left.json`.
+- Removed the alias "Nathan Averty" from `ng-unpp`. It is a person's name from Wikidata and `scripts/enrich-catalog-profiles.mjs` could add it again.

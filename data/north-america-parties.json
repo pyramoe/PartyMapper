@@ -20402,15 +20402,24 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389036413",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Provisional Electoral Council · official party list · 7 July 2026",
+        "url": "https://cephaiti.ht/wp-content/uploads/2026/07/NOTE-PP-AGREES-9-JUILLET-2026.pdf",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "uncertain",
+    "status": "inactive",
     "verifiedAt": "2026-12-23",
     "quality": "curated",
     "qid": "Q123925112",
     "formerGovernmentRole": "opposition",
     "colorSource": "Wikipedia · Vérité (political party)",
-    "preReviewStatus": "active"
+    "preReviewStatus": "active",
+    "legalStatus": "Not on the 2026 electoral register",
+    "historicalEvents": [
+      "Split in 2017. Not among the 320 parties on the electoral council's official list of 7 July 2026."
+    ]
   },
   {
     "id": "ht-kid",
@@ -23704,9 +23713,7 @@
       "Marxism",
       "Socialism"
     ],
-    "internationalAffiliations": [
-      "IWL-FI / International Workers League – Fourth International"
-    ],
+    "internationalAffiliations": [],
     "regions": [],
     "sources": [
       {
@@ -23721,9 +23728,14 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1282162169",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "IWL-FI · current sections",
+        "url": "https://en.wikipedia.org/wiki/International_Workers_League_%E2%80%93_Fourth_International",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "uncertain",
+    "status": "defunct",
     "verifiedAt": "2026-12-23",
     "quality": "curated",
     "wikipedia": [
@@ -23731,7 +23743,11 @@
       "https://en.wikipedia.org/wiki/Socialist_Workers_Party_(Panama)"
     ],
     "qid": "Q8034751",
-    "preReviewStatus": "active"
+    "preReviewStatus": "active",
+    "legalStatus": "Deregistered (1984)",
+    "historicalEvents": [
+      "Deregistered in November 1984 and last recorded in 1990. The IWL-FI now lists a different Panamanian section, the Liga de Trabajadores hacia el Socialismo."
+    ]
   },
   {
     "id": "pa-polo",
@@ -29016,15 +29032,19 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390236869"
+      },
+      {
+        "label": "Party website · July 2025 notice",
+        "url": "http://www.votecitizens.org/",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "uncertain",
+    "status": "active",
     "verifiedAt": "2026-12-23",
     "quality": "curated",
     "qid": "Q5122720",
     "colorSource": "Wikipedia · Citizens Party of the United States",
-    "position": "centre-left",
-    "preReviewStatus": "active"
+    "position": "centre-left"
   },
   {
     "id": "us-national-socialist-movement",
