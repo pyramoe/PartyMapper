@@ -6,7 +6,7 @@ import { partySeats, pickMainGovernment, pickRankedForTerritory } from '../web/a
 import { compareMaps } from '../web/compare.js';
 import { interiorLogoPlacement, shareLogoSpace } from '../web/logo-placement.js';
 import { visibleTerritories } from '../web/map.js';
-import { partyIsAvailable } from '../web/parties.js';
+import { partyIsAvailable, searchParty } from '../web/parties.js';
 import { regionalFocus } from '../web/regional.js';
 import { newMap, normalizeMap, isSeparateTerritory, effectiveParty, inheritedParty, mergeCatalog, visibleAssignments } from '../web/state.js';
 
@@ -163,4 +163,16 @@ test('Sámi election records add up to their published chamber sizes', () => {
   assert.equal(seats('NO-SAMI', '2025'), 39);
   assert.equal(seats('SE-SAMI', '2025'), 31);
   assert.equal(seats('SE-SAMI', '2021'), 31);
+});
+
+test('parties in overlapping parliaments name a leader and credit whoever filed the list', () => {
+  const names = new Set(ASSEMBLIES.map(item => item.name));
+  const seated = parties.filter(p => p.parliamentaryRepresentation?.some(seat => names.has(seat.chamber)));
+  const unknown = seated.filter(p => !p.leader && !p.listLeader).map(p => p.id).sort();
+  assert.deepEqual(unknown, []);
+  const list = catalog.lookup('rs-ceska-lista');
+  assert.equal(list.submittedBy, 'Češka beseda Kruščica');
+  assert.ok(searchParty(list, 'Bogosavljevic'));
+  // An association's founding date is not the founding date of its ballot list.
+  assert.equal(list.founded, undefined);
 });

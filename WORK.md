@@ -1,5 +1,14 @@
 # PartyMapper work log
 
+## 2026-12-23 Profiles of the parties in overlapping parliaments
+
+- **Leaders**: all 125 seated parties and lists now name a party leader, a list leader or both. These are separate fields (`leader`, `listLeader`), because a ballot list often has no organization behind it. `leaderAsOf` dates a leader taken from an older source. All are shown in the party details and searchable.
+- **Who filed the list**: `submittedBy` records the association or voters' group behind a Serbian list. The association's founding date is not copied to the list.
+- **Other facts**: headquarters for 41 more records, founders for 15, websites for 13 and founding dates for 7, plus exact founding dates where only the year was known.
+- **Logos**: 12 wordmarks replaced by real artwork. Five are the list's or party's own, one is the association that is itself the record, and six belong to the association that filed the list; the logo index says which.
+- **Sources**: Serbia's party register (9 October 2024) and 2026 filings, Hungary's election office, the National Greek Self-Government's directory, Sweden's 2025 election protocol, Wikipedia and the organizations' own pages.
+- **Gaps** are listed in `COVERAGE.md`.
+
 ## 2026-12-23 Seat charts checked against official and IPU data
 
 - **Checked**: 274 national chambers against IPU Parline. Every last-election date matched except Qatar's. The Houses of Commons and Lords, the Storting, the Sejm, Canada's Commons, Finland's Parliament and the French Senate matched their own published totals.

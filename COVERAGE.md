@@ -120,17 +120,21 @@ The recorded addresses of these 32 parties had expired, were for sale, or now se
 
 **Areas are approximate** unless the layer note says otherwise. Serbian and Hungarian minorities vote wherever they live, so their layers cover the main home area. Where a minority has none, the layer sits symbolically over the capital.
 
-**Logos.** 30 of the 74 new parties and lists have their own logo or registered emblem. These 44 use an unofficial wordmark because image search and the election registers showed no logo that could be tied to them:
+**Logos.** 42 of the 74 new parties and lists have a real logo or registered emblem. These 32 use an unofficial wordmark because the election registers, the organizations' own pages and two rounds of image search showed no logo that could be tied to them:
 
-- **Serbia (39)**: every new list except `rs-lpd`, `rs-partia-demokratike`, `rs-sandzacka-demokratska-partija`, `rs-savez-backih-bunjevaca`, `rs-hrvatska-nacionalna-vizija`, `rs-matica-slovacka` and `rs-vajdasagi-magyar-ujrakezdes`. Most exist only as a ballot name.
-- **Hungary (5)**: `hu-roma-polgarjogi-mozgalom-baz`, `hu-horue`, `hu-krug`, `hu-szegedi-szerb-kozosseg`, `hu-csongradi-ukranok`. The registry holds no emblem for them. A Budapest gallery called KRUG was not used because no link to the association was found.
+- **Serbia (28)**: `rs-ujedinjene-askalije`, `rs-za-napredak-askalija`, `rs-askalije-ali-zajedno`, `rs-nas-glas-nasa-buducnost`, `rs-to-smo-mi`, `rs-demokratska-partija-bugara`, `rs-nek-se-znade`, `rs-egipcani-srbije`, `rs-zajednicka-lista-podunavskih-nemaca`, `rs-amir-kajkus`, `rs-grci-zajedno-rodifcis`, `rs-grci-zajedno-srcem`, `rs-ujedinjeni-grci`, `rs-makedonci-zajedno`, `rs-za-makedonce-pre-svega`, `rs-makedonci-u-srbiji`, `rs-crnogorski-elektori`, `rs-poljska-sloga`, `rs-ujedinjeni-romi`, `rs-rumuni-zajedno`, `rs-na-talasu-promena`, `rs-rusini-zajedno`, `rs-iskreno-za-rusine`, `rs-milovan-curcic`, `rs-slovaci-zajedno`, `rs-senjuk`, `rs-ujedinjeni-ukrajinci`, `rs-ujedinjeni-vlasi`. Most exist only as a ballot name filed by a voters' group.
+- **Hungary (4)**: `hu-roma-polgarjogi-mozgalom-baz`, `hu-horue`, `hu-krug`, `hu-szegedi-szerb-kozosseg`. The registry holds no emblem for them. A Budapest gallery called KRUG was not used because no link to the association was found.
 
 **Colors.** Serbian lists without a published color use one marked `PartyMapper display color`. Hungarian colors come from the election office.
 
-**Facts.** Most of these lists are associations or ballot names that publish no founding date, website or position, so those fields are empty. Hungarian vote shares are recorded for the Roma lists only.
+`in-gnc` and `no-flyttsamelista` also use wordmarks. Emblems of similarly named bodies were rejected: Assam's Garo National Council, a Swedish *Goce Delčev* club, the Kautokeino reindeer herders' association, a Belgrade Serbian-Greek society and the Roma Parliament in Budapest. Six Serbian logos are 600-pixel copies of Facebook images, and the Bulgarian party's is cropped from a photo of its office door.
+
+**Facts.** All 125 seated parties name a leader or list leader. Still missing: founders for 105, position for 77, Wikidata ID for 75, Wikipedia article for 65, headquarters for 62, website for 59 and founding date for 56. Most of these are associations or ballot names that publish none of this, so the fields are empty. Leaders from Serbia's register are as of October 2024, and those of two Swedish Sámi parties as of July 2025. Conflicting founding dates for Syllogos (1950 or 1982) and Češka beseda Beograd (1869 or 1885) were left out. Hungarian vote shares are recorded for the Roma lists only.
 
 **To review**
 
+- Open Vld reportedly renamed itself Anders in January 2026. The record keeps its old name and logo, with Anders as an alias.
+- The register and Wikipedia name different leaders for `rs-alternative-for-changes` and `rs-democratic-party-of-macedonians`. The Wikipedia name is used.
 - The Rabha Hasong results rest on a Wikipedia article flagged as possibly machine-written.
 - The Tiwa council was elected in 2020 and its term has passed. The Garo Hills council was elected in 2021; its seats reflect later defections, and the next election is due on 29 January 2027.
 - Joint Hungarian lists are one record each, with member associations as aliases and one member's registered emblem.

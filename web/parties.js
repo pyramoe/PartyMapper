@@ -148,7 +148,7 @@ export function searchParty(party, query, regionNames = {}) {
     party.coalition && "Coalition",
     party.coalition?.jointList && "Joint election lists",
     ...array(party.jointLists).flatMap(list => [list.nativeName, list.englishName, list.abbreviation]),
-    ...array(party.founders), ...array(party.historicalEvents),
+    ...array(party.founders), party.leader, party.listLeader, party.submittedBy, ...array(party.historicalEvents),
     ...array(party.internationalAffiliations), ...array(party.europeanAffiliations),
     ...array(party.rosterLinks).map(link => link.international + " " + link.role),
     ...array(party.internationalProfiles).flatMap(entry => [entry.category, entry.tendency]),
@@ -584,6 +584,9 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   }
   add("Founded in", array(party.formationPlaces).join(" · "));
   add("Founders", array(party.founders).join(", "));
+  add("Leader", party.leader && [party.leader, party.leaderAsOf && "as of " + party.leaderAsOf].filter(Boolean).join(" · "));
+  add("List leader", party.listLeader);
+  add("List submitted by", party.submittedBy);
   add("Split from", array(party.splitFrom).join(" · "));
   add("Replaced", array(party.predecessors).join(" · "));
   add("Replaced by", array(party.successors).join(" · "));
