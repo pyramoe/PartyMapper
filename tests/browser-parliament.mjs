@@ -26,6 +26,14 @@ await withPage(async ({ call, run, query, errors }) => {
   assert.equal(await count('.seat-figure circle'), 435);
   assert.match(await text('.majority'), /218 seats make a majority/);
 
+  // The European Parliament is listed next to the countries.
+  const country = await run(() => [...document.querySelectorAll('.parliament-body select, #parliament-dialog select')].find(item => [...item.options].some(option => option.value === 'EU'))?.id);
+  assert.ok(country, 'European Union in the country list');
+  await choose('#' + country, 'EU');
+  assert.equal(await count('.seat-figure circle'), 720);
+  await choose('#' + country, 'US');
+  assert.equal(await count('.seat-figure circle'), 435);
+
   // Coalition arithmetic, then an organization highlighted inside its party.
   await click('[data-seat-group="Democratic"] input');
   assert.match(await text('.majority'), /213 of 435 seats.*5 short of a majority/);

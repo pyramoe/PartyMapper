@@ -94,7 +94,7 @@ function buildAffiliations() {
   affiliations = createAffiliations({ ...seatData, parties: catalog.parties.values(), lookup: id => activeParty(id), logos });
   parliament = createParliament($('parliament-dialog'), {
     data: affiliations, showParty,
-    countryName: id => territories.get(id)?.name,
+    countryName: id => id === 'EU' ? 'European Union' : territories.get(id)?.name,
     download(content, filename, type) {
       const link = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([content], { type })), download: filename });
       link.click();

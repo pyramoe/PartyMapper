@@ -340,6 +340,15 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}, r
     const incoming = Object.fromEntries(entries(party).filter(([, value]) => value !== null && value !== undefined));
     const prior = parties.get(existing);
     const merged = { ...prior, ...incoming, id: existing };
+    // A later row without seats or results does not erase the earlier row's.
+    for (const key of ['parliamentaryRepresentation', 'headquarters', 'founders']) {
+      if (prior?.[key]?.length && !incoming[key]?.length) merged[key] = prior[key];
+    }
+    if (prior?.results?.length && Array.isArray(incoming.results)) {
+      const same = new Set(incoming.results.map(row => row.date + '|' + row.scope));
+      const days = new Set(incoming.results.map(row => row.date));
+      merged.results = [...incoming.results, ...prior.results.filter(row => row.scope ? !same.has(row.date + '|' + row.scope) : !days.has(row.date))];
+    }
     for (const key of ['aliases', 'aliasIds', 'formerNames', 'ideologies', 'epGroups', 'europeanAffiliations', 'internationalAffiliations']) {
       if (Array.isArray(prior?.[key]) && Array.isArray(incoming[key])) merged[key] = [...new Set([...prior[key], ...incoming[key]])];
     }

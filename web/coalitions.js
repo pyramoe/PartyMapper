@@ -197,7 +197,6 @@ const lineups = [
   ['hr-hdz-coalition', 'hr-hdz epm-hr-hsls hr-hds hr-hsu hr-hns hr-milan-bandic-365-the-party-of-labour-and hr-hdssb', croatia, 2024, 'list'],
   ['hr-dp-coalition', 'hr-dp hr-pip epm-hr-blok', croatia, 2024, 'list'],
   ['hr-most-hrvatski-suverenisti', 'hr-most hr-hs hr-nezavisna-lista-mladih-stranka', croatia, 2024, 'list'],
-  ['hr-fokus-republika', 'hr-fokus epm-hr-republika', croatia, 2024, 'list'],
   ['hr-ids-coalition', 'hr-ids hr-pgs', wiki('2024_Croatian_parliamentary_election'), 2024, 'list'],
   ['hr-restart-coalition', 'hr-sdp hr-hss epm-hr-glas', wiki('Restart_Coalition'), 2020],
   ['mk-european-front', 'mk-dui mk-people-s-movement-north-macedonia', wiki('European_Front'), 2024, 'list'],

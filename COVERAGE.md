@@ -1,5 +1,15 @@
 # Party data coverage
 
+## Regional legislatures and leaders, 23 December 2026
+
+- **Leaders**: about 3,300 active profiles still have no leader, including roughly 330 of the 1,700 parties with seats. Most have no article, share one, or are led collectively. Leaders come from Wikipedia and can be out of date: for seven parties in Papua New Guinea they disagreed with the electoral commission, whose names were kept.
+- **Headquarters and founders** are empty for about 4,050 and 5,500 active profiles.
+- **Regional charts left out**: Hauts-de-France, Sindh and Punjab (India), because the article's groups do not add up to the chamber. Trento, Friesland, Zug, Rodrigues, Príncipe, Brčko, Aichi and Bougainville have no readable breakdown. Subdivisions of most other countries were not looked for.
+- **Groups without a record**: about 145 groups in seat charts are shown by name only. Most are personal lists in Italian regions and small state parties.
+- **European Parliament**: the chart shows political groups. It does not link them to national parties.
+- **Uncertain**: ten parties whose article gives an end date without describing or citing it, among them the Union of Centrists (GR) and Independents 4 Change (IE). Harmony (LV) voted in November 2026 to begin dissolving and stays active until that is finished.
+- **Government formation**: Spain, Serbia and Northern Cyprus had no new government on this date, so their roles follow the latest election.
+
 ## Ideology gaps, 23 December 2026
 
 - 231 of about 8,760 catalog entries still have no ideology. Most are electoral lists, governments, ruling bodies, or small parties in Chad, Guinea, Guatemala and the Philippines. Checked Wikipedia articles give no ideology for most of those that have one.

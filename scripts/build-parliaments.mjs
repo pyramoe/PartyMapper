@@ -103,7 +103,7 @@ for (const { country, chambers: list } of sources) for (const source of list) {
   }
 }
 // A reviewed correction replaces an article's breakdown, or adds a chamber the articles do not cover.
-const PLACE = ['incoming', 'sits', 'country', 'name', 'level', 'article'];
+const PLACE = ['incoming', 'sits', 'country', 'region', 'name', 'level', 'article'];
 for (const fix of json('data/parliament-corrections.json')) {
   let index = chambers.findIndex(chamber => chamber.id === fix.id);
   const article = chambers[index], base = article ?? chambers.find(chamber => chamber.id === fix.id.replace(/:elected$/, ''));

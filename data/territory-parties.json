@@ -742,6 +742,11 @@
       {
         "url": "https://naleraq.gl",
         "label": "Official website"
+      },
+      {
+        "label": "Folketing · government role",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391317002",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -808,7 +813,7 @@
         "url": "https://en.wikipedia.org/wiki/Naleraq"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "parliamentary-support"
   },
   {
     "id": "gl-inuit-ataqatigiit",
@@ -1188,6 +1193,11 @@
       {
         "url": "https://liberalerna.ax",
         "label": "Official website"
+      },
+      {
+        "label": "Liberals for Åland · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388974785",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -1238,7 +1248,9 @@
         "source": "https://en.wikipedia.org/wiki/2023_%C3%85landic_legislative_election"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "leader": "Katrin Sjögren (chairperson)",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "ax-center",
@@ -1272,6 +1284,11 @@
       {
         "url": "http://www.centern.ax/",
         "label": "Official website"
+      },
+      {
+        "label": "Åland Centre · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388978628",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -1333,7 +1350,9 @@
         "source": "https://en.wikipedia.org/wiki/2023_%C3%85landic_legislative_election"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Annika Hambrudd (chairperson)",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "ax-obunden",
@@ -1371,6 +1390,11 @@
       {
         "url": "http://www.obs.ax/",
         "label": "Official website"
+      },
+      {
+        "label": "Non-aligned Coalition · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388978646",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -1421,7 +1445,12 @@
         "source": "https://en.wikipedia.org/wiki/2023_%C3%85landic_legislative_election"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "leader": "Marcus Måtar (chairperson)",
+    "splitFrom": [
+      "Åland Centre"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "ax-s",
@@ -1454,6 +1483,11 @@
       {
         "url": "https://socialdemokraterna.ax",
         "label": "Official website"
+      },
+      {
+        "label": "Åland Social Democrats · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388978636",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -1495,7 +1529,9 @@
         "source": "https://en.wikipedia.org/wiki/2023_%C3%85landic_legislative_election"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Arsim Zekaj (chair)",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "ax-moderat",
@@ -1532,6 +1568,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q23041556?oldid=2576968760"
+      },
+      {
+        "label": "Moderate Coalition for Åland · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389021982",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -1574,7 +1615,9 @@
         "source": "https://en.wikipedia.org/wiki/2023_%C3%85landic_legislative_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Wille Valve (chairperson)",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "ax-hallbart",
@@ -1607,6 +1650,11 @@
       {
         "url": "http://www.hallbartinitiativ.ax/",
         "label": "Official website"
+      },
+      {
+        "label": "Sustainable Initiative · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391910524",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -1656,7 +1704,9 @@
         "source": "https://en.wikipedia.org/wiki/2023_%C3%85landic_legislative_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Robert Laaksonen, Erica Scott (chairperson)",
+    "leaderAsOf": "2026-12-16"
   },
   {
     "id": "ax-pro",
@@ -1760,6 +1810,11 @@
         "label": "Council of Ministers including Catherine Curtis",
         "url": "https://www.gov.je/News/2026/Pages/FirstCouncilMeeting.aspx",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Reform Jersey · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389018731",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -1795,7 +1850,9 @@
       }
     ],
     "governmentRole": "main-government",
-    "governmentBasis": "largest-cabinet-party"
+    "governmentBasis": "largest-cabinet-party",
+    "leader": "Sam Mézec",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "je-people-first",
@@ -1821,6 +1878,11 @@
       {
         "url": "https://peoplefirstparty.je/",
         "label": "Official website"
+      },
+      {
+        "label": "People First Party (Jersey) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392833585",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -1845,7 +1907,12 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2026"
+    "founded": "2026",
+    "leader": "Nick Le Cornu (chairperson)",
+    "splitFrom": [
+      "Reform Jersey"
+    ],
+    "leaderAsOf": "2026-12-22"
   },
   {
     "id": "gg-forward",
@@ -1883,6 +1950,11 @@
         "label": "Wikipedia · Future Guernsey ideology and position",
         "url": "https://en.wikipedia.org/wiki/Future_Guernsey",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Forward Guernsey · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389030362",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -1920,7 +1992,12 @@
       }
     ],
     "position": "centre",
-    "notes": "Forward Guernsey launched on 11 April 2025 and adopted the Future Guernsey manifesto. Its ideology and position are taken from Future Guernsey, the successor of the Guernsey Partnership of Independents."
+    "notes": "Forward Guernsey launched on 11 April 2025 and adopted the Future Guernsey manifesto. Its ideology and position are taken from Future Guernsey, the successor of the Guernsey Partnership of Independents.",
+    "leader": "Gavin St Pier",
+    "predecessors": [
+      "Future Guernsey"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "im-green",
@@ -1949,6 +2026,11 @@
       {
         "url": "http://www.greenparty.im",
         "label": "Official website"
+      },
+      {
+        "label": "Isle of Man Green Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389027298",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#0B9444",
@@ -1984,7 +2066,9 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2021_Manx_general_election"
       }
-    ]
+    ],
+    "leader": "Lamara Craine",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "im-labour",
@@ -2026,6 +2110,11 @@
         "label": "2026 Manx general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Manx_general_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Manx Labour Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388971823",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#DC241F",
@@ -2078,7 +2167,13 @@
       }
     ],
     "governmentRole": "main-government",
-    "governmentBasis": "largest-cabinet-party"
+    "governmentBasis": "largest-cabinet-party",
+    "leader": "Joney Faragher MHK",
+    "membership": {
+      "count": 45,
+      "date": "2018"
+    },
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "im-liberal-vannin",
@@ -2112,6 +2207,11 @@
         "label": "2026 Manx general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Manx_general_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Liberal Vannin Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388992467",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#FA8000",
@@ -2147,7 +2247,9 @@
     ],
     "sourceNotes": [
       "Lost its only House of Keys seat in September 2026."
-    ]
+    ],
+    "leader": "Lawrie Hooper MHK",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "im-transform",
@@ -2276,6 +2378,11 @@
         "label": "SI · full member party",
         "url": "https://www.socialistinternational.org/about-us/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Gibraltar Socialist Labour Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392078365",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#F5053C",
@@ -2309,7 +2416,12 @@
         "source": "https://en.wikipedia.org/wiki/2023_Gibraltar_general_election"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "leader": "Gemma Arias-Vasquez",
+    "splitFrom": [
+      "Democratic Party for a British Gibraltar"
+    ],
+    "leaderAsOf": "2026-12-17"
   },
   {
     "id": "gi-liberal",
@@ -2340,6 +2452,11 @@
       {
         "url": "http://www.liberal.gi",
         "label": "Official website"
+      },
+      {
+        "label": "Liberal Party of Gibraltar · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388971889",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#EF4135",
@@ -2374,7 +2491,12 @@
         "source": "https://en.wikipedia.org/wiki/2023_Gibraltar_general_election"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Joseph Garcia",
+    "predecessors": [
+      "National Party of Gibraltar"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "gi-gsd",
@@ -2404,6 +2526,11 @@
       {
         "url": "https://gsd.gi",
         "label": "Official website"
+      },
+      {
+        "label": "Gibraltar Social Democrats · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389564429",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#043967",
@@ -2434,7 +2561,15 @@
         "seats": 8,
         "source": "https://en.wikipedia.org/wiki/2023_Gibraltar_general_election"
       }
-    ]
+    ],
+    "leader": "Keith Azopardi MP",
+    "founders": [
+      "Peter Montegriffo"
+    ],
+    "splitFrom": [
+      "Association for the Advancement of Civil Rights"
+    ],
+    "leaderAsOf": "2026-12-04"
   },
   {
     "id": "gi-together",
@@ -2469,6 +2604,11 @@
       {
         "url": "https://togethergibraltar.com/",
         "label": "Official website"
+      },
+      {
+        "label": "Together Gibraltar · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392453038",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#EC6927",
@@ -2481,7 +2621,12 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2018-11-28"
+    "founded": "2018-11-28",
+    "leader": "Nicky Calamaro",
+    "splitFrom": [
+      "Gibraltar Social Democrats"
+    ],
+    "leaderAsOf": "2026-12-19"
   },
   {
     "id": "nc-ubp",
@@ -2564,8 +2709,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/National_Unity_Party_(Northern_Cyprus)"
       }
-    ],
-    "governmentRole": "main-government"
+    ]
   },
   {
     "id": "nc-ctp",
@@ -2661,8 +2805,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Republican_Turkish_Party"
       }
-    ],
-    "governmentRole": "main-opposition"
+    ]
   },
   {
     "id": "nc-dp",
@@ -2693,8 +2836,7 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": [],
-    "governmentRole": "government"
+    "formerNames": []
   },
   {
     "id": "nc-ydp",
@@ -2753,8 +2895,7 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Rebirth_Party_(Northern_Cyprus)"
       }
-    ],
-    "governmentRole": "government"
+    ]
   },
   {
     "id": "nc-by",
@@ -2796,6 +2937,11 @@
         "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Independence Path · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391943329",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -2828,7 +2974,12 @@
         "totalSeats": 50,
         "source": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
       }
-    ]
+    ],
+    "leader": "Umut Ersoy (general secretary)",
+    "headquarters": [
+      "Lefkoşa"
+    ],
+    "leaderAsOf": "2026-12-16"
   },
   {
     "id": "nc-hp",
@@ -2871,6 +3022,11 @@
         "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "People's Party (Northern Cyprus) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391942182",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -2898,7 +3054,12 @@
         "totalSeats": 50,
         "source": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
       }
-    ]
+    ],
+    "leader": "Kudret Özersay (chairperson)",
+    "headquarters": [
+      "North Nicosia"
+    ],
+    "leaderAsOf": "2026-12-16"
   },
   {
     "id": "nc-tdp",
@@ -3104,6 +3265,11 @@
       {
         "url": "http://www.obnovlenie.info/",
         "label": "Official website"
+      },
+      {
+        "label": "Obnovlenie · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389883954",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#00A64F",
@@ -3140,7 +3306,12 @@
         "totalSeats": 33,
         "source": "https://en.wikipedia.org/wiki/Obnovlenie"
       }
-    ]
+    ],
+    "leader": "Galina Antyufeeva (chairperson)",
+    "founders": [
+      "Yevgeny Shevchuk"
+    ],
+    "leaderAsOf": "2026-12-06"
   },
   {
     "id": "gf-peyi-guyane",
@@ -3187,6 +3358,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q100989633?oldid=2343056410",
         "retrievedAt": "2026-12-17T13:43:30.709Z"
+      },
+      {
+        "label": "Péyi Guyane · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389032948",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -3197,7 +3373,9 @@
     "aliases": [
       "Pays Guyane"
     ],
-    "colorSource": "Wikipedia · Péyi Guyane"
+    "colorSource": "Wikipedia · Péyi Guyane",
+    "leader": "Gabriel Serville (president)",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "gf-mdes",
@@ -3223,6 +3401,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Decolonization_and_Social_Emancipation_Movement"
+      },
+      {
+        "label": "Decolonization and Social Emancipation Movement · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389000568",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -3230,7 +3413,12 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q265926",
-    "colorSource": "Wikipedia · Decolonization and Social Emancipation Movement"
+    "colorSource": "Wikipedia · Decolonization and Social Emancipation Movement",
+    "leader": "Fabien Canavy",
+    "headquarters": [
+      "Cayenne"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "gf-psg",
@@ -3260,6 +3448,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3366765?oldid=2549847345"
+      },
+      {
+        "label": "Guianese Socialist Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985792",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -3267,7 +3460,15 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q3366765",
-    "colorSource": "Wikipedia · Guianese Socialist Party"
+    "colorSource": "Wikipedia · Guianese Socialist Party",
+    "leader": "Marie-Josée Lalsie (general secretary)",
+    "founders": [
+      "Justin Catayée"
+    ],
+    "splitFrom": [
+      "SFIO"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "gf-walwari",
@@ -3291,13 +3492,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Walwari"
+      },
+      {
+        "label": "Walwari · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985639",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3091641"
+    "qid": "Q3091641",
+    "leader": "Line Létard (secretary-general)",
+    "founders": [
+      "Christiane Taubira",
+      "Roland Delannon"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "gf-gr",
@@ -3343,13 +3555,29 @@
       {
         "label": "Wikidata (CC0) · founded, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q106899676?oldid=2343056394"
+      },
+      {
+        "label": "Guiana Rally · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031840",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q106899676"
+    "qid": "Q106899676",
+    "leader": "Rodolphe Alexandre",
+    "headquarters": [
+      "Cayenne"
+    ],
+    "founders": [
+      "Rodolphe Alexandre"
+    ],
+    "splitFrom": [
+      "Guianese Socialist Party"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "gf-nfg",
@@ -3486,6 +3714,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q3326782?oldid=2343056908"
+      },
+      {
+        "label": "For Réunion (political party) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389198520",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -3494,7 +3727,22 @@
     "quality": "curated",
     "qid": "Q3326782",
     "colorSource": "Wikipedia · For Réunion (political party)",
-    "website": "https://deepl.com"
+    "website": "https://deepl.com",
+    "leader": "Huguette Bello (president)",
+    "headquarters": [
+      "Saint-Paul"
+    ],
+    "founders": [
+      "Huguette Bello"
+    ],
+    "membership": {
+      "count": 1100,
+      "date": "2023"
+    },
+    "splitFrom": [
+      "Communist Party of Réunion"
+    ],
+    "leaderAsOf": "2026-12-02"
   },
   {
     "id": "re-pcr",
@@ -3520,13 +3768,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_R%C3%A9union"
+      },
+      {
+        "label": "Communist Party of Réunion · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985554",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2054444"
+    "qid": "Q2054444",
+    "leader": "Élie Hoarau",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "re-ps",
@@ -3588,6 +3843,11 @@
         "label": "Wikidata (CC0) · identity",
         "url": "https://www.wikidata.org/wiki/Q112805929?oldid=2492032129",
         "retrievedAt": "2026-12-23T03:49:05.171Z"
+      },
+      {
+        "label": "Le Progrès (Réunion) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034243",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -3601,7 +3861,10 @@
       "Progrès 974",
       "Mouvement Le Progrès"
     ],
-    "qid": "Q112805929"
+    "qid": "Q112805929",
+    "splitFrom": [
+      "Socialist Party"
+    ]
   },
   {
     "id": "re-or",
@@ -3993,13 +4256,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/The_Loyalists_(New_Caledonia)"
+      },
+      {
+        "label": "The Loyalists (New Caledonia) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391130325",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q124809433"
+    "qid": "Q124809433",
+    "predecessors": [
+      "Future with Confidence"
+    ]
   },
   {
     "id": "ncl-rassemblement",
@@ -4031,6 +4302,11 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3226266?oldid=2581538431",
         "retrievedAt": "2026-12-17T13:43:30.711Z"
+      },
+      {
+        "label": "The Rally (New Caledonia) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388982708",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -4043,7 +4319,9 @@
       "Rally–UMP",
       "Rally for Caledonia in the Republic",
       "Rally for Caledonia"
-    ]
+    ],
+    "leader": "Alcide Ponga (president)",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "ncl-ce",
@@ -4089,6 +4367,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q2934607?oldid=2535620058"
+      },
+      {
+        "label": "Caledonia Together · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389005260",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -4096,7 +4379,12 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q2934607",
-    "colorSource": "Wikipedia · Caledonia Together"
+    "colorSource": "Wikipedia · Caledonia Together",
+    "leader": "Philippe Gomès",
+    "headquarters": [
+      "Nouméa"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "ncl-uc",
@@ -4136,6 +4424,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3550048?oldid=2343056680"
+      },
+      {
+        "label": "Caledonian Union · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388982724",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -4143,7 +4436,12 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q3550048",
-    "colorSource": "Wikipedia · Caledonian Union"
+    "colorSource": "Wikipedia · Caledonian Union",
+    "leader": "Daniel Goa",
+    "headquarters": [
+      "Nouméa"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "ncl-palika",
@@ -4182,6 +4480,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3366347?oldid=2433209543"
+      },
+      {
+        "label": "Party of Kanak Liberation · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1312730490",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -4189,7 +4492,12 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q3366347",
-    "colorSource": "Wikipedia · Party of Kanak Liberation"
+    "colorSource": "Wikipedia · Party of Kanak Liberation",
+    "leader": "Paul Néaoutyine",
+    "headquarters": [
+      "Nouméa"
+    ],
+    "leaderAsOf": "2025-09-22"
   },
   {
     "id": "ncl-upm",
@@ -4218,6 +4526,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3550460?oldid=2343056657"
+      },
+      {
+        "label": "Melanesian Progressive Union · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1321993103",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -4225,7 +4538,12 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q3550460",
-    "colorSource": "Wikipedia · Melanesian Progressive Union"
+    "colorSource": "Wikipedia · Melanesian Progressive Union",
+    "leader": "Victor Tutugoro",
+    "headquarters": [
+      "Nouméa"
+    ],
+    "leaderAsOf": "2025-11-13"
   },
   {
     "id": "ncl-eo",
@@ -4299,6 +4617,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded, aliases",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389001000"
+      },
+      {
+        "label": "Labour Party (New Caledonia) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001000",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -4318,7 +4641,12 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1385790638",
         "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "leader": "Marie-Pierre Goyetche",
+    "headquarters": [
+      "Nouméa"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "pf-tavini",
@@ -4362,6 +4690,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/T%C4%81vini_Huira%CA%BBatira"
+      },
+      {
+        "label": "Tāvini Huiraʻatira · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388979907",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -4369,7 +4702,12 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q2746044",
-    "colorSource": "Wikipedia · Tāvini Huiraʻatira"
+    "colorSource": "Wikipedia · Tāvini Huiraʻatira",
+    "leader": "Oscar Temaru (president)",
+    "headquarters": [
+      "Tahiti"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "pf-tapura",
@@ -4418,6 +4756,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q23691290?oldid=2390077077"
+      },
+      {
+        "label": "Tāpura Huiraʻatira · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389025561",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -4426,7 +4769,12 @@
     "quality": "curated",
     "qid": "Q23691290",
     "colorSource": "Wikipedia · Tāpura Huiraʻatira",
-    "website": "https://tapurahuiraatira.org/"
+    "website": "https://tapurahuiraatira.org/",
+    "leader": "Édouard Fritch (president)",
+    "headquarters": [
+      "Tahiti"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "pf-ahip",
@@ -4464,6 +4812,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q110903754?oldid=2343056364",
         "retrievedAt": "2026-12-17T13:41:29.856Z"
+      },
+      {
+        "label": "A here ia Porinetia · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389033178",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -4477,7 +4830,12 @@
     "aliases": [
       "I Love Polynesia"
     ],
-    "colorSource": "Wikipedia · A here ia Porinetia"
+    "colorSource": "Wikipedia · A here ia Porinetia",
+    "leader": "Nicole Sanquer (president)",
+    "splitFrom": [
+      "Tapura Huiraatira"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "pf-amuitahiraa",
@@ -4556,6 +4914,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034953"
+      },
+      {
+        "label": "Ia Ora te Nuna'a · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034953",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -4566,7 +4929,12 @@
     "colorSource": "Wikipedia · Ia Ora te Nuna'a",
     "aliases": [
       "Ia Ora te Nunaʻa"
-    ]
+    ],
+    "leader": "Teva Rohfritsch (president)",
+    "splitFrom": [
+      "Tāpura Huiraʻatira"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "wf-nonpartisan",
@@ -4893,6 +5261,11 @@
         "label": "2026 Guamanian legislative election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guamanian_legislative_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Republican Party of Guam · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390094743",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -4905,7 +5278,15 @@
     ],
     "sourceNotes": [
       "Representation shows the outgoing legislature until the one elected in November 2026 convenes."
-    ]
+    ],
+    "leader": "Juan Carlos Benitez (chairperson)",
+    "headquarters": [
+      "Hagåtña"
+    ],
+    "predecessors": [
+      "Territorial Party"
+    ],
+    "leaderAsOf": "2026-12-07"
   },
   {
     "id": "gu-dem",
@@ -4965,6 +5346,11 @@
         "label": "2026 Guamanian legislative election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guamanian_legislative_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Democratic Party of Guam · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391468801",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -4978,7 +5364,15 @@
     ],
     "sourceNotes": [
       "Representation shows the outgoing legislature until the one elected in November 2026 convenes."
-    ]
+    ],
+    "leader": "Tony Chargualaf (chairperson)",
+    "headquarters": [
+      "Hagåtña"
+    ],
+    "predecessors": [
+      "Popular Party"
+    ],
+    "leaderAsOf": "2026-12-14"
   },
   {
     "id": "mp-ind",
@@ -5066,6 +5460,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Republican_Party_(Northern_Mariana_Islands)"
+      },
+      {
+        "label": "CNMI Republican Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391485019",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -5081,7 +5480,12 @@
         "seats": 4,
         "source": "https://en.wikipedia.org/wiki/2024_Northern_Mariana_Islands_general_election"
       }
-    ]
+    ],
+    "leader": "James Ada (chairperson)",
+    "predecessors": [
+      "Territorial Party"
+    ],
+    "leaderAsOf": "2026-12-14"
   },
   {
     "id": "mp-dem",
@@ -5127,6 +5531,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · website",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391468769"
+      },
+      {
+        "label": "Democratic Party of the Northern Mariana Islands · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391468769",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -5149,7 +5558,15 @@
       "NMI Democratic Party",
       "Democratic Party of the Northern Marianas"
     ],
-    "website": "https://www.nmidems.org"
+    "website": "https://www.nmidems.org",
+    "leader": "Jonathan Cabrera (chairperson)",
+    "headquarters": [
+      "Saipan"
+    ],
+    "predecessors": [
+      "Popular Party"
+    ],
+    "leaderAsOf": "2026-12-14"
   },
   {
     "id": "as-nonpartisan",
@@ -5226,6 +5643,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389518305"
+      },
+      {
+        "label": "Republican Party of American Samoa · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389518305",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -5235,7 +5657,12 @@
     "qid": "Q7314639",
     "aliases": [
       "Vaega Faaupufai Fa'asao o Amerika Sāmoa"
-    ]
+    ],
+    "leader": "Utu Abe Malae (chairperson)",
+    "headquarters": [
+      "Pago Pago"
+    ],
+    "leaderAsOf": "2026-12-04"
   },
   {
     "id": "as-dem",
@@ -5258,13 +5685,26 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/American_Samoa_Democratic_Party"
+      },
+      {
+        "label": "American Samoa Democratic Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391481378",
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q99641809"
+    "qid": "Q99641809",
+    "leader": "Patrick Ti’a Reid (chairperson)",
+    "headquarters": [
+      "Pago Pago"
+    ],
+    "founders": [
+      "A. P. Lutali"
+    ],
+    "leaderAsOf": "2026-12-14"
   },
   {
     "id": "ncl-kanak-and-socialist-national-liberat",
@@ -5292,6 +5732,11 @@
         "label": "2026 New Caledonian legislative election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Kanak and Socialist National Liberation Front · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388982717",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -5331,7 +5776,12 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1385790638",
         "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "leader": "Victor Tutugoro",
+    "headquarters": [
+      "Nouméa"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "ncl-caledonian-people-s-movement",
@@ -5368,6 +5818,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035012",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Caledonian People's Movement · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035012",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -5378,7 +5833,15 @@
       "Caledonian People's Movemen"
     ],
     "colorSource": "Wikipedia · Caledonian People's Movement",
-    "founded": "2013"
+    "founded": "2013",
+    "leader": "Gil Brial",
+    "headquarters": [
+      "Nouméa"
+    ],
+    "splitFrom": [
+      "The Rally"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "ncl-national-rally",
@@ -5465,6 +5928,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034211",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Générations NC · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034211",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -5473,7 +5941,15 @@
     "qid": "Q80196524",
     "colorSource": "Wikipedia · Générations NC",
     "abbreviation": "GNC",
-    "website": "https://generations.nc/"
+    "website": "https://generations.nc/",
+    "leader": "Nicolas Metzdorf (president)",
+    "headquarters": [
+      "Nouméa"
+    ],
+    "splitFrom": [
+      "Caledonia Together"
+    ],
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "ncl-kanak-socialist-liberation",
@@ -5505,6 +5981,11 @@
       },
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391130395",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Kanak Socialist Liberation · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391130395",
         "checkedAt": "2026-12-23"
       }
@@ -5547,7 +6028,18 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1385790638",
         "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "leader": "Basile Citré",
+    "headquarters": [
+      "Maré"
+    ],
+    "founders": [
+      "Nidoïsh Naisseline"
+    ],
+    "splitFrom": [
+      "Party of Kanak Liberation"
+    ],
+    "leaderAsOf": "2026-12-12"
   },
   {
     "id": "ncl-renewed-caledonian-union",
@@ -5581,12 +6073,20 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1313261628",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Renewed Caledonian Union · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1313261628",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3550671"
+    "qid": "Q3550671",
+    "headquarters": [
+      "Nouméa"
+    ]
   },
   {
     "id": "ncl-oceanian-democratic-rally",
@@ -5646,6 +6146,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded, ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034619"
+      },
+      {
+        "label": "Heiura-Les Verts · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034619",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -5653,7 +6158,9 @@
     "quality": "curated",
     "qid": "Q16641494",
     "colorSource": "Wikipedia · Heiura-Les Verts",
-    "founded": "1997"
+    "founded": "1997",
+    "leader": "Jacky Bryant",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "pf-here-ai-a",
@@ -5678,12 +6185,19 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389001606"
+      },
+      {
+        "label": "Here Ai'a · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001606",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3133988"
+    "qid": "Q3133988",
+    "leader": "Gustave Taputu (president)",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "pf-aia-api",

@@ -233,7 +233,7 @@ export const alliances = [
   ['sy-knc', 'sy-kdep', wiki('Kurdish National Council')],
   ['sy-ncc', 'sy-dasu sy-clp', wiki('National Coordination Committee for Democratic Change')],
   ['sy-tevdem', 'sy-pyd', wiki('Movement for a Democratic Society')],
-  ['tr-yeni-yol', 'tr-deva tr-sp tr-gp', wiki('New Path')],
+  ['tr-yeni-yol', 'tr-deva tr-sp', wiki('New Path')],
   ['uy-fa', 'uy-org-1071 uy-pcom', item('Q1066799')],
   ['uy-fa', 'uy-ap', wiki('Broad Front (Uruguay)')],
   ['uy-fa', 'uy-cofa', wiki('Broad Front Confluence')],

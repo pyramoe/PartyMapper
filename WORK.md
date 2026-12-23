@@ -1,5 +1,14 @@
 # PartyMapper work log
 
+## 2026-12-23 Missing regional legislatures, leaders and party origins
+
+- **Seat charts**: added the European Parliament and about 230 regional legislatures (US states, Indian and Malaysian states, Canadian and Australian provinces and states, German Länder, Italian and French regions, Spanish communities and others). The catalog now has 567 charts instead of 337, and each region with one opens its own legislature. `build-parliaments.mjs` dropped the region of corrected chambers, so Quebec, Åland, Corsica, the Canary Islands and Northern Cyprus counted as national. This is fixed.
+- **Party profiles**: `scripts/enrich-party-details.mjs` reads the infobox of the article a record links to and fills empty fields only: about 4,050 leaders, 2,000 headquarters, 1,400 founder lists, 1,080 origins (split from), 450 predecessors and 610 dated membership figures. It skips articles shared by several records, articles about ended parties and names it cannot read with confidence. Each profile cites the article revision. `leaderAsOf` is the date of that revision, which does not prove that the leader was checked then.
+- **Government roles**: `scripts/reconcile-government-roles.mjs` aligned 62 recorded roles with the seat charts, for example in Montenegro, Morocco, North Macedonia, Poland, Malaysia, Japan and Norway. The countries it leaves alone and the reviewed exceptions are listed in the script with reasons.
+- **Ended parties**: reviewed another 50 records whose article gives an end date: 38 had merged or dissolved, 10 are uncertain and 2 stay active. Decisions are in `data/article-dissolution-review.json`. Among them are Civic Platform (PL), Future Party (TR), Amanat (KZ), BC United (CA) and two Nepali parties that formed the Nepali Communist Party.
+- **Duplicate rows**: when two rows describe one party, an empty value in the later row erased the earlier row's seats and results. `mergeCatalog` now keeps them. This restored the 2026 results of the Nepali Communist Party, Izquierda Unida and the Equity Party (MA). The Nepali Communist Party and Solidarity (IE) show their current names again. The Myanmar National Democratic Alliance Army and the India faction of the Jammu and Kashmir National Panthers Party are no longer folded into other records.
+- **Internationals**: founding dates for five regional federations. The Nigerian Coalition for Revolution is no longer listed as an international.
+
 ## 2026-12-23 Gaps in the hierarchies filled
 
 - **Four new alliances**: Chile Vamos, Democratic Socialism (Chile), the Croatian National Assembly (Bosnia and Herzegovina) and Canarian People's Unity.

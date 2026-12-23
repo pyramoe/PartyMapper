@@ -15,6 +15,8 @@ The editor can show chamber membership, election results, and government or oppo
 
 To refresh seats, run `npm run fetch:parliaments`, then `npm run build:parliaments`. To refresh organizations, run `npm run fetch:affiliates`, then `npm run build:affiliates`. Run `npm run fetch:members` first when a member list changed; a page written as `wikidata:POSITION@TERM` is read from Wikidata. The fetch steps need a network connection and cache pages in the git-ignored `data/reference-cache/`; the builds are offline. Edit the reviewed input, never the built files. After a refresh, run `node scripts/build-parliaments.mjs --report`: it names every correction older than its article, so it can be checked again or removed. The builds stop when a heading, host party, named member or reviewed split no longer matches its source. Check a group matched only by abbreviation before accepting it.
 
+Regional legislatures carry a `region` and `level: "regional"`; the European Parliament uses the country code `EU`. After a refresh, `node scripts/reconcile-government-roles.mjs` lists parties whose recorded role disagrees with the side shown in a national chart. Check each one against a current source, then run it with `--write`.
+
 `within` names the parties an organization works in. `relation: alongside` marks one that is independent of them, such as the Democratic Socialists of America. Record a member only when a source names them.
 
 ## Chamber snapshots and supplemental records
