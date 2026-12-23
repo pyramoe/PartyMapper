@@ -6,12 +6,21 @@ Party profiles carry overlapping seat counts where a party and its alliance are 
 
 - **Chambers without a chart**: about 35, mostly appointed, dissolved or non-partisan. `node scripts/build-parliaments.mjs --report` prints each with its reason, along with groups that have no party record.
 - **Alliances**: some sources give only alliance totals, for example in the Chilean Senate.
-- **Member lists**: complete for the US, UK (Commons), Australia, Ireland (Dáil), Spain (Congress) and Brazil (Chamber). France lists 569 of 577 deputies. Germany, Japan and Argentina list only members named by a linked organization.
+- **Member lists**: 163 of 325 chambers in 117 countries and territories have one. Each list was accepted only after its party counts, or for a Wikidata term its number of holders, were compared with the seats in the chart. `data/member-sources.json` names the page for each. The other chambers have no current list that could be read; old terms were rejected.
+- **Partial or loose lists**: the Members tab says when a list names more or fewer people than there are seats. Lists that keep members who left run over, for example in Poland, Austria, Kenya and South Korea. Mexico's deputies, Uganda and Pakistan are incomplete.
+- **Parties missing in a list**: Peru's two chambers, Montenegro, Costa Rica and Angola come from Wikidata, which names every holder but records only some parties.
 - **Organization membership** is recorded only where a published list or article names the member. No source names a member of Congress in a DSA caucus, so none is recorded; the caucuses show their seats on DSA's National Political Committee instead.
 - **Dated lists**: One Nation Conservatives (2020), Common Sense Group (2020) and the Republican Study Committee (May 2025) are limited to people who still hold a seat.
-- **French labels** without a party record stay as text, including Agir, Archipel demain, PLR, PPDG, MDES, Tapura, Tavini and FLNKS. So does Más País in Spain.
-- **Organization profiles**: 34 of the 102 without a party record have no logo, 47 no website and 21 no Wikipedia article of their own.
-- **Wikidata IDs to review**: outside the Americas catalog, about 65 IDs differ from the item of the linked article. Many of those links are redirects or list pages, so they were left unchanged.
+- **Labels without a party record** stay as text, including Agir, Archipel demain, PLR, PPDG, MDES, Tapura, Tavini and FLNKS in France, Más País in Spain, and small provincial lists in Argentina. In the seat charts, parliamentary blocs in Tunisia, Lebanon and Romania have no record either. Appointed, ex officio and mixed groups are not parties and never get one.
+- **Wikidata IDs and article links**: every ID and Wikipedia link in the catalog was checked on 23 December 2026. IDs that pointed to something else were corrected or removed. `data/link-corrections.json` lists 174 links that led to no page or to a disambiguation page, with the replacement where one exists. Profiles left without an article have none on record.
+
+### Linked organizations
+
+Every caucus, faction, wing and parliamentary group is a full party record, in the catalog or in `data/affiliate-parties.json`, and can be picked on the map. It sorts after the party it works in when their results tie, and is labelled with that party. Auto-fill ignores these records except in the affiliation and ideology rules, so a caucus never replaces its party.
+
+- **Inherited values**: a color or position taken from the host party is named in the record's source notes.
+- **Logos**: 40 records use an unofficial wordmark because no logo was found.
+- **Not found**: 39 have no website (most are parliamentary groups or informal currents), 21 have no Wikipedia article of their own and 34 have no abbreviation. The founding year is missing for 11 and the position for 10, mostly trade unions and technical groups. They were left empty.
 
 In the Role and Era colour modes, parties without a recorded government role or founding year appear in their own group. That is a data gap, not evidence that a party is outside parliament.
 

@@ -29,6 +29,7 @@ const runtimeFiles = [
   'ppdb.json',
   'parliaments.json',
   'affiliates.json',
+  'affiliate-parties.json',
   'legislators.json',
 ];
 const versionHash = crypto.createHash('sha256');

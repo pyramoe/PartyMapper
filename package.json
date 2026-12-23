@@ -26,6 +26,7 @@
     "fetch:europe-party-map": "node scripts/fetch-europe-party-map.mjs",
     "fetch:parliaments": "node scripts/fetch-parliaments.mjs",
     "build:parliaments": "node scripts/build-parliaments.mjs",
+    "fetch:members": "node scripts/fetch-members.mjs",
     "fetch:affiliates": "node scripts/fetch-affiliates.mjs && node scripts/fetch-affiliate-logos.mjs",
     "build:affiliates": "node scripts/build-affiliates.mjs",
     "update:logos": "node scripts/logos.mjs"

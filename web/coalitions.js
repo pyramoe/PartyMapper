@@ -101,7 +101,7 @@ const additions = [
   record('my-ldp', 'Parti Liberal Demokratik', 'LDP', sabah, ['MY-12'], null, 'Liberal Democratic Party'),
   record('my-phrs', 'Parti Harapan Rakyat Sabah', 'PHRS', sabah, ['MY-12'], null, "Sabah People’s Hope Party"),
   record('cr-adn', 'Agenda Democrática Nacional', 'ADN', 'https://tse.go.cr/estructuras_agendaDemocraticaNacional.html'),
-  record('es-alternatiba', 'Alternatiba Eraikitzen', 'Alternatiba', 'https://alternatiba.net/', ['ES-PV', 'ES-NC']),
+  record('es-alternatiba', 'Alternatiba Eraikitzen', 'Alternatiba', 'https://alternatiba.net/', ['ES-PV', 'ES-NC'], '#CE010C'),
   record('in-kcj', 'Kerala Congress (Jacob)', 'KC(Jacob)', udf, ['IN-KL']),
   record('in-kdp', 'Kerala Democratic Party', 'KDP', udf, ['IN-KL']),
   record('in-cmp', 'Communist Marxist Party', 'CMP', udf, ['IN-KL']),

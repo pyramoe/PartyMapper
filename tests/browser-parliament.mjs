@@ -51,7 +51,7 @@ await withPage(async ({ call, run, query, errors }) => {
   assert.ok(await count('.organization-tree ul ul .organization-card') > 5);
 
   // Another country, a chamber without member lists, and the party profile.
-  await choose('#parliament-country', 'SE');
+  await choose('#parliament-country', 'PT');
   await click('#parliament-tab-members');
   assert.match(await text('.empty-note'), /no member list/);
   await choose('#parliament-country', 'FR');
@@ -62,6 +62,19 @@ await withPage(async ({ call, run, query, errors }) => {
   await click('#open-search');
   await run(() => { const input = document.querySelector('#command-search'); input.value = 'Republican Study Committee'; input.dispatchEvent(new Event('input', { bubbles: true })); });
   await run(() => document.querySelector('#command-search').dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true, cancelable: true })));
+  await eventually(() => query('.pm-party-row-details'), 'caucus profile opened from search');
+  assert.match(await text('.pm-party-row-details'), /Conservatism/);
+  // A caucus sorts by its seats, below its party, and is picked like any party.
+  await run(() => [...document.querySelectorAll('.pm-party-panel button')].find(item => item.textContent === 'Clear filters' && !item.hidden)?.click());
+  const order = await run(() => [...document.querySelectorAll('[data-party-choice]')].map(row => row.dataset.partyChoice));
+  const inOrder = ['us-dem', 'us-gop', 'us-rsc', 'us-freedom-caucus'].map(id => order.indexOf(id));
+  assert.ok(inOrder.every((at, i) => at >= 0 && (!i || at > inOrder[i - 1])), 'order ' + inOrder + ' ' + order.slice(0, 12));
+  assert.match(await text('[data-party-choice="us-rsc"]'), /Caucus in GOP/);
+  await click('[data-party-choice="us-rsc"]');
+  await eventually(async () => (await text('.pm-party-selection strong')) === 'Republican Study Committee', 'caucus picked');
+  await click('#open-parliament');
+  await click('#parliament-tab-organizations');
+  await clickText('.organization-card button, .organization-card', 'Republican Study Committee');
   assert.equal(await text('.organization-head h3'), 'Republican Study Committee');
   await clickText('.organization-facts .affiliation-chip', 'GOP');
   await clickText('.organization-head button', 'Party profile');

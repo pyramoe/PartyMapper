@@ -987,7 +987,7 @@ export function createPartyPanel(root, actions) {
   root.classList.add("pm-party-panel");
 
   function emptyFilters() {
-    return { query: "", ideology: "", legal: "", affiliation: "", left: false, restrictions: false, defunct: false, jointLists: false, ppdb: false, favorites: false, scope: "", role: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
+    return { query: "", ideology: "", legal: "", affiliation: "", left: false, restrictions: false, defunct: false, jointLists: false, factions: false, ppdb: false, favorites: false, scope: "", role: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
   }
 
   function displayEditor(id) {
@@ -1023,6 +1023,7 @@ export function createPartyPanel(root, actions) {
   function searchMatches(party) {
     if (!searchParty(party, filters.query, state.regionNames)) return false;
     if (filters.jointLists && !party.coalition?.jointList) return false;
+    if (filters.factions && !(party.partOf ?? party.factionOf)) return false;
     if (filters.left && !isCommunistOrSocialist(party)) return false;
     if (filters.restrictions && !hasBanHistory(party)) return false;
     if (filters.defunct && (!defunctStatuses.includes(party.status) || isArchived(party))) return false;
@@ -1068,6 +1069,14 @@ export function createPartyPanel(root, actions) {
     );
   }
 
+  // Says at a glance what kind of organization this is and which party it sits in.
+  function factionLabel(party) {
+    const hosts = party.partOf ?? party.factionOf;
+    if (!hosts) return [];
+    const names = hosts.map((id) => state.parties.find((host) => host.id === id)).filter(Boolean).map((host) => host.abbreviation || host.englishName || host.nativeName);
+    return [[party.organizationType, names.join("/")].filter(Boolean).join(" in ")];
+  }
+
   function refreshList() {
     const eligible = allEligible();
     const ranked = eligible.filter(searchMatches);
@@ -1087,7 +1096,7 @@ export function createPartyPanel(root, actions) {
       const nonLocal = national.filter((entry) => !NON_NATIONAL_CHAMBER.test(String(entry?.chamber ?? "")));
       return nonLocal.length ? Math.max(...nonLocal.map((entry) => Number(entry.seats))) : 0;
     };
-    const latestShare = (party) => {
+    const recordedShare = (party) => {
       const share = latestResult(party, activeTerritory, latestCycleMs)?.voteShare;
       return share == null || !Number.isFinite(Number(share)) ? -1 : Number(share);
     };
@@ -1096,6 +1105,22 @@ export function createPartyPanel(root, actions) {
       if (current > 0) return current;
       const resSeats = latestResult(party, activeTerritory, latestCycleMs)?.seats;
       return resSeats != null && Number.isFinite(Number(resSeats)) && Number(resSeats) > 0 ? Number(resSeats) : 0;
+    };
+    // Parties known only by seats are placed among those with a vote share by the
+    // share that many seats stood for: in the host party for a caucus, else overall.
+    const byId = new Map(eligible.map((party) => [party.id, party]));
+    const perSeat = (parties) => {
+      const known = parties.filter((party) => party && recordedShare(party) >= 0 && latestSeats(party) > 0);
+      return known.reduce((sum, party) => sum + recordedShare(party), 0) / known.reduce((sum, party) => sum + latestSeats(party), 0);
+    };
+    const overall = perSeat(eligible), shares = new Map();
+    const latestShare = (party) => {
+      if (!shares.has(party.id)) {
+        const recorded = recordedShare(party), hosted = recorded < 0 ? perSeat(array(party.partOf).map((id) => byId.get(id))) : NaN;
+        const estimate = latestSeats(party) * (hosted || overall);
+        shares.set(party.id, recorded >= 0 ? recorded : estimate > 0 ? estimate : -1);
+      }
+      return shares.get(party.id);
     };
     const inLatestCycle = (party) => (latestShare(party) >= 0 || latestSeats(party) > 0 || Boolean(latestResult(party, activeTerritory, latestCycleMs))) ? 1 : 0;
     const rulingWithoutBallot = (party) => (!databaseOpen && party.governmentRole === "main-government" && !inLatestCycle(party)) ? 1 : 0;
@@ -1120,6 +1145,8 @@ export function createPartyPanel(root, actions) {
         const seatDiff = latestSeats(b) - latestSeats(a);
         if (seatDiff) return seatDiff;
         if (sb !== sa) return sb - sa;
+        const partDiff = Number(Boolean(a.partOf)) - Number(Boolean(b.partOf));
+        if (partDiff) return partDiff;
         if (!inLatestCycle(a) && !inLatestCycle(b)) {
           const govDiff = govPriority(b) - govPriority(a);
           if (govDiff) return govDiff;
@@ -1152,6 +1179,7 @@ export function createPartyPanel(root, actions) {
       const selectedHere = party.id === selected;
       const description = distinct([
         coalitionLabel(party),
+        ...factionLabel(party),
         party.abbreviation,
         englishSubtitle(party),
         databaseOpen ? party.country : null,
@@ -1319,6 +1347,7 @@ export function createPartyPanel(root, actions) {
       (filters.restrictions || eligible.some(hasBanHistory)) && chip("restrictions", "Ban history"),
       (databaseOpen || eligible.some(party => defunctStatuses.includes(party.status))) && chip("defunct", "Defunct"),
       (filters.jointLists || eligible.some(party => party.coalition?.jointList)) && chip("jointLists", "Joint election lists"),
+      (filters.factions || eligible.some(party => party.partOf ?? party.factionOf)) && chip("factions", "Caucuses & factions"),
       databaseOpen && chip("ppdb", "PPDB"),
       chip("favorites", "Favorites"));
   }

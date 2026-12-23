@@ -1,143 +1,195 @@
 {
- "AM": {
-  "Forward Party": "am-araj"
- },
- "BO": {
-  "Unity": "bo-un"
- },
- "BR": {
-  "UPB": "br-up-federation",
-  "FE Brasil": "br-fe",
-  "Brazil of Hope": "br-fe",
-  "PSDB-Cidadania": "br-psdb-cid",
-  "PSOL-REDE": "br-psol-rede",
-  "FRS": "br-renovacao",
-  "Solidary Renewal": "br-renovacao"
- },
- "CD": {
-  "AFDC-A": "cd-afdc"
- },
- "CO": {
-  "Historic Pact": "co-ph",
-  "Creemos [es]": "co-cren",
-  "La Fuerza [es]": "co-lfp",
-  "MAIS [es]": "co-mais"
- },
- "DJ": {
-  "UPM": "dj-rpp"
- },
- "DK": {
-  "Social Democratic": "dk-jf",
-  "Union": "dk-sb",
-  "Inuit Ataqatigiit": "dk-ia",
-  "Naleraq": "dk-naleraq"
- },
- "ES": {
-  "PSPV-PSOE": "es-psoe",
-  "PSOE–A": "es-psoe",
-  "PSOE-M": "es-psoe",
-  "PSC-PSOE": "es-psoe",
-  "FSA–PSOE": "es-psoe",
-  "PSIB": "es-psoe",
-  "PSN–PSOE": "es-psoe",
-  "PSdeG-PSOE": "es-psoe",
-  "Comuns Sumar": "epm-es-comuns",
-  "Més": "es-mes",
-  "C/Z": "es-contigo"
- },
- "FR": {
-  "UC": "",
-  "SOC": "fr-ps",
-  "SER": "fr-ps",
-  "DR": "fr-lr",
-  "E&S": "fr-le",
-  "GEST": "fr-le",
-  "CRCE-K": "fr-pcf",
-  "GDR": "fr-pcf",
-  "LD": "epm-fr-modem",
-  "RDPI": "epm-fr-ren",
-  "LIRT": "epm-fr-hor",
-  "LIOT": "",
-  "UNT": "",
-  "RDSE": "",
-  "RASNAG": ""
- },
- "IL": {
-  "B'Yachad": "il-together"
- },
- "IN": {
-  "JKAIP": "in-aip"
- },
- "IQ": {
-  "Al-Asas [ar]": "iq-asas",
-  "Turkmen Quota": ""
- },
- "IT": {
-  "PD–IDP": "it-pd",
-  "CdI": "epm-it-ci",
-  "WB": "epm-it-wirbuerger"
- },
- "JO": {
-  "Al-Islah Party": "",
-  "Growth Party": "jo-namaa",
-  "Labor Party": "jo-labor"
- },
- "JP": {
-  "Centrists": "jp-cra",
-  "Association of Patriots": "jp-gjpp",
-  "Okinawa Whirlwind": "jp-okinawa-rev"
- },
- "KE": {
-  "Kenya Kwanza": "ke-kenya-kwanza",
-  "DAP": "ke-dapk",
-  "UDP": "ke-udp"
- },
- "KY": {
-  "Caymanian Community Party": "ky-tccp"
- },
- "LB": {
-  "Strong Republic": "lb-lf",
-  "Loyalty to the Resistance": "lb-hezbollah",
-  "Development and Liberation": "lb-amal",
-  "Strong Lebanon": "lb-fpm",
-  "Democratic Gathering": "lb-psp"
- },
- "LT": {
-  "LVŽKŠS": "lt-lvzs"
- },
- "MA": {
-  "CDS group": "",
-  "PS group": "ma-usfp",
-  "AG": "ma-fgd",
-  "PUD [fr; ar]": "ma-pud"
- },
- "MR": {
-  "Sawab–RAG": "mr-sawab",
-  "People's Forces": "mr-fpc"
- },
- "MY": {
-  "Direct member": "my-grs"
- },
- "PG": {
-  "Advance PNG": "pg-advance",
-  "People's Reform": "pg-prp",
-  "Destiny Party": "pg-destiny"
- },
- "SX": {
-  "N.O.W.": "sx-now"
- },
- "TH": {
-  "Kla Tham": "th-kt",
-  "Pheu Chart Thai": "th-pct",
-  "New Dimension": "th-ndim",
-  "Ruam Jai Thai": "th-rjt",
-  "Thai Sub Thawee": "th-tstw",
-  "People's Power": "th-ppp"
- },
- "TN": {
-  "Voice of the Republic": ""
- },
- "VE": {
-  "GPPSB": "ve-gpp"
- }
+  "AM": {
+    "Forward Party": "am-araj"
+  },
+  "BO": {
+    "Unity": "bo-un"
+  },
+  "BR": {
+    "UPB": "br-up-federation",
+    "FE Brasil": "br-fe",
+    "Brazil of Hope": "br-fe",
+    "PSDB-Cidadania": "br-psdb-cid",
+    "PSOL-REDE": "br-psol-rede",
+    "FRS": "br-renovacao",
+    "Solidary Renewal": "br-renovacao"
+  },
+  "CD": {
+    "AFDC-A": "cd-afdc",
+    "Act and Build": "cd-ab"
+  },
+  "CO": {
+    "Historic Pact": "co-ph",
+    "Creemos [es]": "co-cren",
+    "La Fuerza [es]": "co-lfp",
+    "MAIS [es]": "co-mais",
+    "Reborn Colombia": "co-cren"
+  },
+  "DJ": {
+    "UPM": "dj-rpp"
+  },
+  "DK": {
+    "Social Democratic": "dk-jf",
+    "Union": "dk-sb",
+    "Inuit Ataqatigiit": "dk-ia",
+    "Naleraq": "dk-naleraq"
+  },
+  "ES": {
+    "PSPV-PSOE": "es-psoe",
+    "PSOE–A": "es-psoe",
+    "PSOE-M": "es-psoe",
+    "PSC-PSOE": "es-psoe",
+    "FSA–PSOE": "es-psoe",
+    "PSIB": "es-psoe",
+    "PSN–PSOE": "es-psoe",
+    "PSdeG-PSOE": "es-psoe",
+    "Comuns Sumar": "epm-es-comuns",
+    "Més": "es-mes",
+    "C/Z": "es-contigo",
+    "ERC-EH Bildu": "es-left-for-independence"
+  },
+  "FR": {
+    "UC": "fr-uc-group",
+    "SOC": "fr-ps",
+    "SER": "fr-ps",
+    "DR": "fr-lr",
+    "E&S": "fr-le",
+    "GEST": "fr-le",
+    "CRCE-K": "fr-pcf",
+    "GDR": "fr-pcf",
+    "LD": "epm-fr-modem",
+    "RDPI": "epm-fr-ren",
+    "LIRT": "epm-fr-hor",
+    "LIOT": "fr-liot-group",
+    "UNT": "fr-unt-group",
+    "RDSE": "fr-rdse-group",
+    "RASNAG": ""
+  },
+  "IL": {
+    "B'Yachad": "il-together"
+  },
+  "IN": {
+    "JKAIP": "in-aip"
+  },
+  "IQ": {
+    "Al-Asas [ar]": "iq-asas",
+    "Turkmen Quota": "",
+    "Huqouq Movement": "iq-huqooq"
+  },
+  "IT": {
+    "PD–IDP": "it-pd",
+    "CdI": "epm-it-ci",
+    "WB": "epm-it-wirbuerger",
+    "Aut. (SVP-PATT, CB)": "it-autonomies-group"
+  },
+  "JO": {
+    "Al-Islah Party": "",
+    "Growth Party": "jo-namaa",
+    "Labor Party": "jo-labor"
+  },
+  "JP": {
+    "Centrists": "jp-cra",
+    "Association of Patriots": "jp-gjpp",
+    "Okinawa Whirlwind": "jp-okinawa-rev"
+  },
+  "KE": {
+    "Kenya Kwanza": "ke-kenya-kwanza",
+    "DAP": "ke-dapk",
+    "UDP": "ke-udp"
+  },
+  "KY": {
+    "Caymanian Community Party": "ky-tccp"
+  },
+  "LB": {
+    "Strong Republic": "lb-lf",
+    "Loyalty to the Resistance": "lb-hezbollah",
+    "Development and Liberation": "lb-amal",
+    "Strong Lebanon": "lb-fpm",
+    "Democratic Gathering": "lb-psp",
+    "Forces of Change": "lb-forces-of-change",
+    "Renewal": "lb-renewal-bloc",
+    "Tashnag": "lb-arf"
+  },
+  "LT": {
+    "LVŽKŠS": "lt-lvzs"
+  },
+  "MA": {
+    "CDS group": "",
+    "PS group": "ma-usfp",
+    "AG": "ma-fgd",
+    "PUD [fr; ar]": "ma-pud",
+    "UGTM": "ma-ugtm",
+    "UMT": "ma-umt",
+    "CDT": "ma-cdt",
+    "FDT": "ma-fdt",
+    "UNTM": "ma-untm",
+    "CGEM": "ma-cgem"
+  },
+  "MR": {
+    "Sawab–RAG": "mr-sawab",
+    "People's Forces": "mr-fpc"
+  },
+  "MY": {
+    "Direct member": "my-grs"
+  },
+  "PG": {
+    "Advance PNG": "pg-advance",
+    "People's Reform": "pg-prp",
+    "Destiny Party": "pg-destiny"
+  },
+  "SX": {
+    "N.O.W.": "sx-now"
+  },
+  "TH": {
+    "Kla Tham": "th-kt",
+    "Pheu Chart Thai": "th-pct",
+    "New Dimension": "th-ndim",
+    "Ruam Jai Thai": "th-rjt",
+    "Thai Sub Thawee": "th-tstw",
+    "People's Power": "th-ppp",
+    "PCP": "th-pcc"
+  },
+  "TN": {
+    "Voice of the Republic": ""
+  },
+  "VE": {
+    "GPPSB": "ve-gpp"
+  },
+  "CA": {
+    "Senate Centrist Coalition": "ca-senate-centrist-coalition",
+    "Canadian Senators Group": "ca-senators-group"
+  },
+  "PL": {
+    "DB": "pl-direct-democracy",
+    "NP–C": "pl-new-poland-centre"
+  },
+  "AR": {
+    "United Provinces": "ar-provincias-unidas",
+    "Defendamos Córdoba": "ar-defendamos-cordoba"
+  },
+  "GB": {
+    "Traditional Unionist Voice": "gb-tuv",
+    "Liberal Democrat": "gb-ld",
+    "Democratic Unionist": "gb-dup",
+    "Ulster Unionist": "gb-uup"
+  },
+  "RO": {
+    "National minorities": "epm-ro-gpmn"
+  },
+  "RS": {
+    "Ljudski": "rs-sdp"
+  },
+  "UA": {
+    "ЄС": "ua-yes"
+  },
+  "NZ": {
+    "Opportunity": "nz-top"
+  },
+  "AS": {
+    "Republican": "as-gop",
+    "Democratic": "as-dem"
+  },
+  "CL": {
+    "Ind-PPD": "cl-ppd"
+  }
 }

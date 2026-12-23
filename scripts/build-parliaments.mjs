@@ -61,6 +61,9 @@ for (const { country, chambers: list } of sources) for (const source of list) {
       const loose = compositionOf(part.html, { loose: true }), sum = loose.reduce((all, entry) => all + entry.seats, 0);
       if (sum > total && sum <= stated + 3) entries = loose;
     }
+    // A joint total can count members the article also lists elsewhere. Drop such leftovers when the seats already add up.
+    const exact = entries.filter(entry => !entry.remainder);
+    if (stated && exact.length < entries.length && exact.reduce((sum, entry) => sum + entry.seats, 0) === stated) entries = exact;
     total = 0;
     // Some articles repeat the same seats by faction, then by party. Keep the first complete breakdown.
     if (stated) for (let index = 0; index < entries.length; index++) {

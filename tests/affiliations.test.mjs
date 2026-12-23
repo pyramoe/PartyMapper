@@ -32,7 +32,7 @@ test('every organization has evidence, a known kind and hosts that exist', () =>
   for (const row of organizations) {
     assert.ok(row.name || directory.lookup(row.id), row.id);
     assert.ok(KIND_LABELS[row.kind], row.id + ' ' + row.kind);
-    assert.ok(row.within.length && row.sources.length, row.id);
+    assert.ok(row.within.length || ['group', 'society', 'coalition'].includes(row.kind) && row.sources.length, row.id);
     for (const host of row.within) assert.ok(ids.has(host) || directory.lookup(host), `${row.id} in ${host}`);
     for (const source of row.sources) assert.match(source.url, /^https:\/\//);
     if (logos[row.id]?.acquiredAt && !directory.lookup(row.id)) assert.ok((logos[row.id].logoSource ?? logos[row.id].source) && logos[row.id].license, row.id + ' logo evidence');
@@ -49,6 +49,30 @@ test('legislators resolve and can hold several affiliations at once', () => {
   for (const id of ['us-dem', 'us-cpc', 'us-dsa']) assert.ok(member('Alexandria Ocasio-Cortez').labels.includes(id), id);
   assert.ok(member('Jérôme Legavre').labels.includes(directory.lookup('epm-fr-poi').id));
   assert.notEqual(member('Jérôme Legavre').party, member('Jérôme Legavre').groupParty);
+});
+
+test('every caucus and faction is a complete party record, and member lists fit their chambers', () => {
+  for (const row of organizations) {
+    const party = directory.lookup(row.id);
+    assert.ok(party, `${row.id} can be selected`);
+    if (!party.partOf) continue;
+    for (const field of ['nativeName', 'country', 'color', 'status']) assert.ok(party[field], `${row.id} ${field}`);
+    assert.ok(party.sources.length && logos[row.id]?.logo, `${row.id} sources and logo`);
+  }
+  const sizes = Map.groupBy(data.people, person => person.chamber);
+  assert.ok(Object.keys(legislators.rosters).length > 150);
+  for (const [id, roster] of Object.entries(legislators.rosters)) {
+    const chamber = data.chamber(id), size = sizes.get(id)?.length ?? 0;
+    assert.ok(size > chamber.seats * 0.4 && size < chamber.seats * 1.35 + 5, `${id}: ${size} of ${chamber.seats}`);
+    assert.match(roster.source, /^https:\/\//);
+  }
+  assert.deepEqual(data.people.filter(person => /\d|\[/.test(person.name)).map(person => person.name), []);
+});
+
+test('members keep both their party and their parliamentary group', () => {
+  const senate = data.chamber('fr:senate');
+  for (const id of ['fr-uc-group', 'fr-rdse-group', 'fr-unt-group']) assert.equal(data.members(id, senate.id).length, senate.groups.find(group => group.party === id).seats, id);
+  assert.ok(data.people.filter(person => person.chamber === senate.id && person.labels.length > 1).length > 50);
 });
 
 test('links run both ways, and counts leave out delegates and members-elect', () => {

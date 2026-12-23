@@ -174,12 +174,21 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
     return [list, people.length > view.shown && press(`Show ${Math.min(120, people.length - view.shown)} more`, () => go({ shown: view.shown + 120 }), { className: 'button person-more' })];
   }
 
+  // Says how a list differs from the seats in the chart, when it does.
+  function rosterNote(roster, everyone, chamber) {
+    const seated = everyone.filter(person => !person.nonVoting && !person.takesOffice).length, notes = [];
+    if (roster.partiesIncomplete) notes.push('The source names every holder but records only some parties. ');
+    if (seated > chamber.seats * 1.02) notes.push(`It names ${seated} people for ${chamber.seats} seats, because some who left are still listed. `);
+    else if (seated < chamber.seats * 0.98) notes.push(`It names ${seated} people for ${chamber.seats} seats. `);
+    return notes.join('');
+  }
+
   function membersTab(chamber) {
     const everyone = data.people.filter(person => person.chamber === chamber.id);
     if (!everyone.length) {
-      const covered = [...new Set(data.people.map(person => person.chamber))].map(id => data.chamber(id)).filter(Boolean);
-      return [el('p', { className: 'empty-note' }, 'PartyMapper has no member list for this chamber yet. Lists are available for:'),
-        el('div', { className: 'affiliation-chips' }, covered.map(item => press(`${countryName(item.country)} · ${item.name}`, () => go({ country: item.country, chamber: item.id, shown: 60, query: '', only: '' }))))];
+      const nearby = data.chambersFor(chamber.country).filter(item => data.rosters[item.id]);
+      return [el('p', { className: 'empty-note' }, `PartyMapper has no member list for this chamber yet. ${Object.keys(data.rosters).length} other chambers have one.`),
+        nearby.length > 0 && el('div', { className: 'affiliation-chips' }, nearby.map(item => press(item.name, () => go({ chamber: item.id, shown: 60, query: '', only: '' }))))];
     }
     const roster = data.rosters[chamber.id];
     const labels = new Map();
@@ -198,7 +207,7 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
     const filter = select('Show', [['', 'All members'], ['several', 'Several affiliations'], ...[...labels].sort((a, b) => b[1] - a[1]).map(([id, count]) => [id, `${fullName(id)} (${count})`])], view.only, value => go({ only: value, shown: 60 }));
     update();
     return [el('div', { className: 'parliament-controls' }, el('label', {}, 'Search members', search), filter), status, results,
-      el('p', { className: 'parliament-note' }, roster ? ['Members and parties: ', sourceLink(roster.source, 'Wikipedia'), ` (${roster.checkedAt}). `] : 'Only members named by a listed organization appear here. ',
+      el('p', { className: 'parliament-note' }, roster ? ['Members and parties: ', sourceLink(roster.source, /wikidata/.test(roster.source) ? 'Wikidata' : 'Wikipedia'), ` (${roster.checkedAt}). `, rosterNote(roster, everyone, chamber)] : 'Only members named by a listed organization appear here. ',
         'Organizations are shown only when a published list names the member, so a missing label does not mean a member belongs to none.')];
   }
 
@@ -223,7 +232,7 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
     if (!own.length) return [el('p', { className: 'empty-note' }, 'No caucuses, factions or member organizations are recorded for this country yet.')];
     // Start each tree at a host that is not itself inside another host shown here.
     const hosts = new Set(own.flatMap(row => row.within)), inner = new Set(own.map(row => row.id));
-    const roots = [...hosts].filter(id => data.describe(id) && !inner.has(id));
+    const roots = [...new Set([...hosts, ...own.filter(row => !row.within.length).map(row => row.id)])].filter(id => data.describe(id) && (!inner.has(id) || !data.hosts(id).length));
     return [el('p', { className: 'parliament-note' }, 'Caucuses, factions, wings and allied organizations, under the party or alliance they work in. “Independent ally” marks groups that are separate from the party.'),
       el('ul', { className: 'organization-tree' }, sortBySeats(roots).map(id => organizationCard(id, 0, new Set())))];
   }

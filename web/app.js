@@ -13,7 +13,7 @@ import { exportMap, buildMapExport, exportJson, importJson, exportSelectedPartie
 import { defaults } from './state.js';
 import { flagIcon } from './flags.js';
 import { coalitionCatalog } from './coalitions.js';
-import { applyRepresentation, createAffiliations, KIND_LABELS } from './affiliations.js';
+import { applyRepresentation, createAffiliations } from './affiliations.js';
 import { createParliament } from './parliament.js';
 import { applyInternationals } from './internationals.js';
 import { retiredEuropartyAffiliation, transnationalRecords } from './transnational.js';
@@ -112,6 +112,11 @@ function rebuildCatalog() {
   }
   applyInternationals(merged.parties, internationals);
   applyRepresentation(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.chambers, { ...state.overrides, ...custom });
+  // Organizations the catalog already had get the same caucus or faction label.
+  for (const row of seatData.organizations) {
+    const party = merged.parties.get(merged.aliases.get(row.id) ?? row.id);
+    if (party && !party.partOf && !['party', 'state-party'].includes(row.kind)) merged.parties.set(party.id, { ...party, factionOf: row.within });
+  }
   for (const [alias, id] of merged.aliases) merged.parties.set(alias, merged.parties.get(id));
   state.favorites = [...new Set(state.favorites.map(id => merged.aliases.get(id) ?? id))];
   catalog = merged;
@@ -817,12 +822,15 @@ function autofillOrganization({ name, parties }, chooseFromMatches, only) {
 const paintedLabel = (label, only) => only ? `${label} · ${territories.get(only[0]).name}` : label;
 
 function runAutofill(label, pickBest, options = {}) {
-  if (!options.only && startPaint(label, id => runAutofill(label, pickBest, { emptyOnly: false, only: [id] }))) return;
+  if (!options.only && startPaint(label, id => runAutofill(label, pickBest, { ...options, emptyOnly: false, only: [id] }))) return;
   const emptyOnly = options.emptyOnly ?? ($('autofill-empty-only')?.checked ?? true);
   const current = config();
   const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
   const allActive = [...new Set(catalog.parties.values())].filter(p => partyCanBeSelected(p) && !p.mergedInto && (p.status === 'active' || (p.mapSelectable && p.status !== 'defunct')));
   const assignments = new Map();
+  // A caucus is not its party's rival, so ranking and random rules skip it.
+  // Affiliation and ideology rules look for exactly such groups.
+  const standalone = list => options.withFactions ? list : list.filter(party => !party.partOf);
   const targets = new Set(options.only ?? visible.map(unit => unit.selectionId));
   const eligibleTarget = territory => territory && !assignments.has(territory.id) &&
     !(emptyOnly && existingPick(current, territory));
@@ -840,14 +848,14 @@ function runAutofill(label, pickBest, options = {}) {
       }
       return true;
     });
-    const chosen = pickBest(eligible, territory);
+    const chosen = pickBest(standalone(eligible), territory);
     if (!chosen) continue;
     if (isNational && Array.isArray(chosen.regions) && chosen.regions.length > 0) {
       for (const region of regularRegions) {
         const target = territories.get(region.id);
         if (!eligibleTarget(target)) continue;
         const match = chosen.regions.includes(region.id) ? chosen
-          : pickBest(allActive.filter(p => partyIsAvailable(p, target)), target);
+          : pickBest(allActive.filter(p => (options.withFactions || !p.partOf) && partyIsAvailable(p, target)), target);
         if (match) assignments.set(region.id, [target, match.id]);
       }
     } else {
@@ -1268,7 +1276,6 @@ function searchEverything(text) {
   const parties = searchIndex(searchCache, text, 12);
   const places = rank([...territories.values()], item => [item.name, item.id], 6);
   const flat = item => normalizeSearch(item);
-  const groups = rank(affiliations.organizations.filter(row => !row.party), row => [row.nativeName, row.englishName, row.abbreviation].filter(Boolean), 5);
   const chambers = rank(affiliations.chambers, chamber => [chamber.name, `${territories.get(chamber.country)?.name} parliament`], 3);
   const people = query.length > 2 ? affiliations.people.map(person => ({ item: person, score: flat(person.name) === query ? 3 : flat(person.name).split(' ').some((_, i, words) => words.slice(i).join(' ').startsWith(query)) ? 1 : 0 }))
     .filter(row => row.score).sort((a, b) => b.score - a.score || sortNames.compare(a.item.name, b.item.name)).slice(0, 5) : [];
@@ -1293,10 +1300,6 @@ function searchEverything(text) {
         showToast(`${territories.get(home).name}: ${party.nativeName}`);
       },
     })), parties.length ? Math.max(1, ...partyIndex(parties.slice(0, 1))[0].names.map(name => nameScore(name, query))) : 0],
-    ['Caucuses and organizations', groups.map(({ item }) => ({
-      title: item.nativeName, color: displayColor(item), detail: [item.abbreviation, KIND_LABELS[item.kind], territories.get(item.country)?.name].filter(Boolean).join(' · '),
-      run: () => parliament.open({ country: item.country, tab: 'organizations', organization: item.id }),
-    })), groups[0]?.score ?? 0],
     ['Parliaments', chambers.map(({ item }) => ({
       title: item.name, flag: item.country, detail: `${item.seats} seats · ${territories.get(item.country)?.name ?? item.country}`, run: () => parliament.open({ country: item.country, chamber: item.id }),
     })), (chambers[0]?.score ?? 0) * 0.9],
@@ -2072,14 +2075,14 @@ function bindEvents() {
         autofillOrganization(organization, chooseFromMatches);
         return;
       }
-      runAutofill(aff.split(' / ')[0], list => chooseFromMatches(list.filter(party => hasAffiliation(party, aff))));
+      runAutofill(aff.split(' / ')[0], list => chooseFromMatches(list.filter(party => hasAffiliation(party, aff))), { withFactions: true });
     };
   }
   if ($('autofill-ideology-apply')) {
     $('autofill-ideology-apply').onclick = () => {
       const ideo = $('autofill-ideology').value;
       if (!ideo) return;
-      runAutofill(ideo, list => chooseFromMatches(list.filter(p => (p.ideologies ?? []).includes(ideo))));
+      runAutofill(ideo, list => chooseFromMatches(list.filter(p => (p.ideologies ?? []).includes(ideo))), { withFactions: true });
     };
   }
   if ($('autofill-position-apply')) {
@@ -2281,8 +2284,9 @@ async function start() {
     localData('/data/ruling-list.json', null),
     localData('/data/europe-profiles.json', {}), localData('/data/internationals.json', []),
     localData('/data/parliaments.json', []), localData('/data/affiliates.json', []), localData('/data/legislators.json', {}),
+    localData('/data/affiliate-parties.json', []),
   ]);
-  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster, research, registry, chambers, organizations, legislators] = values;
+  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster, research, registry, chambers, organizations, legislators, affiliateParties] = values;
   seatData = { chambers, organizations, legislators };
   internationals = Array.isArray(registry) ? registry : [];
   europeanProfiles = research;
@@ -2297,6 +2301,7 @@ async function start() {
     ...(Array.isArray(northAmerica) ? northAmerica : northAmerica.parties ?? []),
     ...(Array.isArray(worldParties) ? worldParties : worldParties.parties ?? []),
     ...(Array.isArray(left) ? left : left.parties ?? []),
+    ...affiliateParties,
   ];
   const coalitionRows = coalitionCatalog(imported, curated);
   const reviewedIds = new Map(coalitionRows.flatMap(row => (row.aliasIds ?? []).map(alias => [alias, row.id])));

@@ -18,6 +18,18 @@
 - **Saved maps** (`regionSchema` 5): national and Finnmark picks of those 11 parties move to the layer.
 - **Correction**: removed Høyre's one recorded Sámi Parliament seat. It won none in 2025; the other parties already account for all 39.
 
+## 2026-12-23 Complete organizations, member lists and link check
+
+- **Organizations**: all 170 linked caucuses, factions, wings and parliamentary groups are now full party records that can be picked, filtered (**Caucuses & factions**) and sorted like any party. 19 are new, including the French and Canadian Senate groups and Moroccan unions. New records are built into `data/affiliate-parties.json`.
+- **Sorting**: "Strength" uses one key throughout, so shares, seats and records without results no longer sort in a circle. A party comes before its own factions on a tie.
+- **Member lists**: `data/legislators.json` grew from 3,100 people in 13 chambers to about 25,700 in 163. `npm run fetch:members` caches the pages named in `data/member-sources.json`; `scripts/member-lists.mjs` reads them and the build compares each with the seats. Lists that print both a party and a parliamentary group keep both, so 1,334 people now have more than one affiliation.
+- **Members tab** says when a list is incomplete or still names people who left.
+- **Wikidata IDs**: 29 wrong IDs corrected or removed and three missing ones added, after checking all of them. No party was merged or lost.
+- **Article links**: 174 links to missing or disambiguation pages removed, 26 with a replacement. The list is in `data/link-corrections.json`.
+- **Logos**: logos added for the new groups where one exists, otherwise a wordmark drawn by `scripts/draw-wordmarks.py`.
+- **Tests**: a new check that every organization is a complete record and every member list fits its chamber.
+- **Gaps** are listed in `COVERAGE.md`.
+
 ## 2026-12-23 Parties represented in parliaments, second pass
 
 - **Logos**: seated parties without a logo or emblem fell from 232 to 80. The first pass had relied on text searches; this one used image search and checked every picture against the party's name. 58 unofficial wordmarks from the first pass were replaced and deleted.

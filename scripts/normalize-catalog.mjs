@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
-export const partyFiles = ['parties', 'territory-parties', 'north-america-parties', 'world-parties', 'curated-left'];
+export const partyFiles = ['parties', 'territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'affiliate-parties'];
 const tags = new Map([
   ['Marxism-Leninism', 'Marxism–Leninism'],
   ['Marxism-Leninism-Maoism', 'Marxism–Leninism–Maoism'],

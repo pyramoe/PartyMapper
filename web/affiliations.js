@@ -4,7 +4,7 @@ import { positionKey, POSITION_ORDER } from './party-colors.js';
 
 export const KIND_LABELS = {
   caucus: 'Caucus', faction: 'Faction', tendency: 'Internal tendency', party: 'Party', movement: 'Movement', campaign: 'Campaign group',
-  youth: 'Youth wing', society: 'Affiliated organization', informal: 'Informal group', 'state-party': 'State or regional party', coalition: 'Coalition',
+  youth: 'Youth wing', group: 'Parliamentary group', society: 'Affiliated organization', informal: 'Informal group', 'state-party': 'State or regional party', coalition: 'Coalition',
 };
 export const SIDES = [['government', 'Government'], ['support', 'Supports the government'], ['other', 'Neither side recorded'], ['opposition', 'Opposition'], ['vacant', 'Vacant']];
 

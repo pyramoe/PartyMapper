@@ -18,7 +18,8 @@ test('European research covers the picker without changing selection scope or ac
   const base = mergeCatalog(rows, additions, {}, {}, {}, roster);
   const enriched = mergeCatalog(rows, additions, {}, {}, {}, roster, profiles);
   assert.deepEqual(enriched.aliases, base.aliases);
-  const european = [...base.parties.values()].filter(p => europe.has(p.country));
+  // Linked organizations carry their own evidence instead of a research profile.
+  const european = [...base.parties.values()].filter(p => europe.has(p.country) && !p.partOf);
   assert.deepEqual(Object.keys(profiles).sort(), european.map(p => p.id).sort());
   for (const p of european) {
     const { fields, item, revision } = profiles[p.id];
