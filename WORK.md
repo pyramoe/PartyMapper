@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-23 Complete hierarchies
+
+- **Every level is shown**: the Organizations tab now starts at the topmost alliance, for example Joint List › Hadash › Maki. It used to start at the party, and countries that only had alliances showed nothing. A profile names the whole path under “Part of” or “Works alongside”.
+- **Alliances**: 38 were missing and are now records with their members, among them Italy's centre-right and centre-left, Mexico's Sigamos Haciendo Historia, South Africa's Tripartite Alliance, Taiwan's Pan-Blue and Pan-Green camps and Türkiye's Labour and Freedom Alliance. About 100 that were already in the catalog now list their members, or more of them.
+- **Parties in parties**: 134 state parties, member parties and independent allies are linked to the party they belong to or work with. People Before Profit's Socialist Workers Network now sits in that party, not directly in the joint list.
+- **Ended**: We Continue the Change – Democratic Bulgaria is marked as dissolved on 30 April 2026. An alliance that has ended no longer appears above its former members.
+- **Reviewed by hand** from each organization's Wikipedia article or Wikidata item. Former members, one-off supporters and text about mere relations were left out. The rows and their pages are in `web/alliances.js` and `data/affiliate-sources.json`.
+- **Tests**: `tests/hierarchies.test.mjs` checks for loops, links to other countries, ended hosts and organizations that no tree reaches. The browser checks open the Israeli tree.
+- Remaining gaps are in `COVERAGE.md`.
+
 ## 2026-12-23 Linked organizations checked one by one
 
 - **Checked in the app**: `tests/browser-organizations.mjs` opens every country and finds, picks and checks the order of every linked organization that is not defunct. It runs after the other browser suites because it opens three browsers.

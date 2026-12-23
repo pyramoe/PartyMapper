@@ -42,6 +42,19 @@ Every caucus, faction, wing and parliamentary group is a full party record, in t
 - **Logos**: 40 records use an unofficial wordmark because no logo was found.
 - **Not found**: 31 have no website (most are parliamentary groups or informal currents), 21 have no Wikipedia article of their own and 34 have no abbreviation. The founding year is missing for 6 and the position for 10, mostly trade unions and technical groups. They were left empty.
 
+#### Hierarchies
+
+Every alliance, member party and inner organization has one tree per country, starting at the topmost alliance. The members of an alliance are those its page lists as current, so a list is as complete as that page.
+
+- **Left out as unclear**: Sudan's Revolutionary Front and National Consensus Forces, Algeria's Forces of the Democratic Alternative, the Croatian National Assembly in Bosnia and Herzegovina, Malaysia's Gerakan Tanah Air, Mauritius' Alliance Lepep, Paraguay's Concertación, Puerto Rico's Alianza de País, the Coalition for a Solidary Europe and Albania's Together We Win. Their pages are out of date, or do not say whether the alliance outlived one election.
+- **Chile**: the 2025 pacts are historical in the catalog, so their members are not placed under them. Chile Vamos and Democratic Socialism are not recorded.
+- **Partial**: Iraq's Coordination Framework names 3 of its 12 members, and Congo's Sacred Union 4 of several hundred. Kenya's Ukombozi alliance keeps its press-sourced list, because the article still describes its predecessor Azimio.
+- **Not in the catalog**: small member parties without a record of their own are missing from their alliance.
+- **Not selectable**: Pirate Party Australia, Siciliani Liberi, Venezuela's Lucha de Clases, the Philippines' Suara Bangsamoro and Iran's Front of Followers of the Line of the Imam are linked, but no dated evidence shows that they are active.
+- **Separate seats**: Homat Torat Yisrael belongs to United Torah Judaism but sits as its own Knesset faction, so its 2 seats are not in the alliance's 5.
+- **Duplicate**: Venezuela's Great Patriotic Pole has a second record from the ruling-parties list (`ve-great-patriotic-pole`). The members are on `ve-gpp`.
+- **Logos**: the 38 new alliances use unofficial wordmarks.
+
 In the Role and Era colour modes, parties without a recorded government role or founding year appear in their own group. That is a data gap, not evidence that a party is outside parliament.
 
 ## Parliamentary party coverage 2026-12-23

@@ -1,4 +1,5 @@
 import { applyRulingList } from './ruling-list.js';
+import { linkAlliances } from './coalitions.js';
 import { isAssembly } from './assemblies.js';
 
 export const defaults = Object.freeze({
@@ -381,7 +382,10 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}, r
     target.sources = [...new Map([...(target.sources ?? []), ...(branch.sources ?? [])]
       .map(source => [source?.url ?? source, source])).values()];
   }
-  if (rulingList) applyRulingList({ parties, lookup }, rulingList);
+  if (rulingList) {
+    applyRulingList({ parties, lookup }, rulingList);
+    linkAlliances({ parties, lookup });
+  }
   for (const [id, profile] of Object.entries(profiles)) {
     const party = parties.get(id);
     if (party) applyProfile(party, profile);

@@ -1,3 +1,5 @@
+import { alliances, newAlliances } from './alliances.js';
+
 // Reviewed independently of party imports. Membership is never inferred from names.
 const wiki = title => 'https://en.wikipedia.org/wiki/' + title;
 const brazil = 'https://www.tse.jus.br/partidos/federacoes-registradas-no-tse';
@@ -273,7 +275,9 @@ const aliases = {
 };
 
 export function coalitionCatalog(imported, curated) {
-  const rows = [...imported, ...curated, ...additions];
+  const added = [...additions, ...newAlliances.map(([id, nativeName, abbreviation, englishName, color, founded, url]) =>
+    ({ ...record(id, nativeName, abbreviation || undefined, url, [], color, englishName), verifiedAt: '2026-12-23', ...(founded && { founded }), distinctOrganization: true }))];
+  const rows = [...imported, ...curated, ...added];
   const byId = new Map(rows.map(row => [row.id, row]));
   const patches = [];
   function patch(id, change, url) {
@@ -283,6 +287,8 @@ export function coalitionCatalog(imported, curated) {
       sources: [row.sources?.find(source => source.url === url) ??
         { label: change.coalition ? 'Coalition membership' : 'Member activity', url }] });
   }
+  // The two sides sit as separate groups since the 2026 election.
+  patch('bg-pp-db', { status: 'dissolved', dissolved: '2026-04-30' }, wiki('We_Continue_the_Change_–_Democratic_Bulgaria'));
   patch('my-myppp', { status: 'active', verifiedAt: '2026-12-18' }, bn);
   patch('ve-pvv', { status: 'active', verifiedAt: '2026-12-20' }, venezuelanBallot);
   patch('bg-civil-union-roma', { englishName: 'European Security and Integration',
@@ -290,12 +296,35 @@ export function coalitionCatalog(imported, curated) {
   for (const id of ['in-rjd', 'in-ncpsp', 'in-aitc']) {
     patch(id, { regions: ['IN-KL'] }, id === 'in-aitc' ? udf : ldf);
   }
-  for (const [id, ids, url, year, kind] of lineups) {
-    const members = ids.split(' ');
-    patch(id, { coalition: { members, year, url, jointList: kind === 'list' } }, url);
+  // One alliance can be read from several pages: the first row gives the year and
+  // kind, later ones add members, and every page is kept as a source.
+  const reviewed = new Map();
+  for (const [id, ids, url, year, kind] of [...lineups, ...newAlliances.map(row => [row[0], row[7], row[6]]), ...alliances]) {
+    const known = reviewed.get(id) ?? reviewed.set(id, { members: [], year, url, jointList: kind === 'list', pages: [] }).get(id);
+    known.members.push(...ids.split(' '));
+    known.pages.push(url);
   }
-  return [...additions, ...patches].map(row => aliases[row.id]
+  for (const [id, { pages, ...coalition }] of reviewed) {
+    patch(id, { coalition }, coalition.url);
+    if (byId.has(id)) patches.at(-1).sources.push(...[...new Set(pages.slice(1))].filter(url => url !== coalition.url).map(url => ({ label: 'Coalition membership', url })));
+  }
+  return [...added, ...patches].map(row => aliases[row.id]
     ? { ...row, aliasIds: aliases[row.id] } : row);
+}
+
+// Alliances and members that only the ruling-parties list adds are linked once it has
+// been read. A lineup already on the record stays as it is.
+export function linkAlliances({ parties, lookup }) {
+  const added = new Map();
+  for (const [id, ids, url] of alliances) {
+    const party = lookup(id);
+    if (!party || party.coalition && !added.has(id)) continue;
+    const members = [...added.get(id)?.coalition.members ?? [], ...ids.split(' ')];
+    const sources = [...added.get(id)?.sources ?? party.sources ?? []];
+    if (!sources.some(source => source.url === url)) sources.push({ label: 'Coalition membership', url });
+    added.set(id, { ...party, sources, coalition: { members, url: added.get(id)?.coalition.url ?? url, jointList: false } });
+  }
+  for (const party of added.values()) parties.set(party.id, party);
 }
 
 // A directory label alone must never change map eligibility. Mixed types

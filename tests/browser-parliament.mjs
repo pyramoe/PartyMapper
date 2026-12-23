@@ -50,6 +50,17 @@ await withPage(async ({ call, run, query, errors }) => {
   await click('.organization-back');
   assert.ok(await count('.organization-tree ul ul .organization-card') > 5);
 
+  // A tree starts at the topmost alliance, and a profile names every level above.
+  await choose('#parliament-country', 'IL');
+  const nested = await run(() => [...document.querySelectorAll('.organization-tree > li')].map(function read(item) {
+    return [item.querySelector(':scope > .organization-card strong').textContent, ...[...item.querySelectorAll(':scope > ul > li')].map(read)];
+  }).find(([, ...parts]) => parts.some(part => part.length > 1)));
+  assert.equal(nested.length, 4, JSON.stringify(nested));
+  assert.ok(nested.slice(1).some(part => part.length === 2), JSON.stringify(nested));
+  await run(() => document.querySelector('.organization-tree ul ul .organization-card').click());
+  assert.equal(await run(() => document.querySelectorAll('.organization-facts .host-path .affiliation-chip').length), 2);
+  await click('.organization-back');
+
   // Another country, a chamber without member lists, and the party profile.
   await choose('#parliament-country', 'PT');
   await click('#parliament-tab-members');

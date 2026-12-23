@@ -211,29 +211,33 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
         'Organizations are shown only when a published list names the member, so a missing label does not mean a member belongs to none.')];
   }
 
-  function organizationCard(id, depth, seen) {
+  function organizationCard(id, depth, seen, host) {
     const row = data.describe(id), link = data.organization(id), seats = data.seatsIn(id);
     const kind = row.coalition ? 'Coalition' : KIND_LABELS[link?.kind] ?? 'Party';
-    const detail = [kind, link?.relation === 'alongside' && 'independent ally', seats.length && seats.map(entry => plural(entry.seats, 'seat')).join(' + '), link?.status === 'inactive' && 'inactive'].filter(Boolean).join(' · ');
-    const nested = seen.has(id) || depth > 3 ? [] : data.parts(id).filter(part => data.describe(part));
+    const detail = [kind, host && data.isAlly(id, host) && 'independent ally', seats.length && seats.map(entry => plural(entry.seats, 'seat')).join(' + '), link?.status === 'inactive' && 'inactive'].filter(Boolean).join(' · ');
+    const nested = seen.has(id) || depth > 6 ? [] : data.parts(id).filter(part => data.describe(part) && data.hosts(part).includes(data.describe(id).id ?? id));
     const next = new Set([...seen, id]);
     return el('li', {}, el('button', { type: 'button', className: 'organization-card', onClick: () => openOrganization(id) }, mark({ ...row, id }),
       el('span', {}, el('strong', { dir: 'auto' }, row.nativeName ?? row.name), el('small', {}, [english(row), detail].filter(Boolean).join(' · ')))),
-    nested.length > 0 && el('ul', {}, sortBySeats(nested).map(part => organizationCard(part, depth + 1, next))));
+    nested.length > 0 && el('ul', {}, sortBySeats(nested).map(part => organizationCard(part, depth + 1, next, id))));
   }
   // Independent organizations that work with a party are not part of it.
-  const divide = ids => [ids.filter(id => data.organization(id)?.relation !== 'alongside'), ids.filter(id => data.organization(id)?.relation === 'alongside')].map(sortBySeats);
+  const divide = (ids, host) => [ids.filter(id => !data.isAlly(id, host)), ids.filter(id => data.isAlly(id, host))].map(sortBySeats);
+  // The hosts of an organization, from the topmost alliance down, once for being part of
+  // them and once for working alongside them.
+  function hostRows(id, link) {
+    const paths = data.paths(id).filter(path => path.every(host => data.describe(host)));
+    return [['Part of', false], ['Works alongside', true]].map(([label, ally]) => [label, paths.filter(path => data.isAlly(id, path.at(-1)) === ally)
+      .map(path => el('span', { className: 'host-path' }, path.flatMap((host, i) => i ? [el('span', { 'aria-label': 'which includes' }, ' › '), link(host)] : [link(host)])))]).filter(([, list]) => list.length);
+  }
   const seatTotal = id => data.seatsIn(id).reduce((sum, entry) => sum + entry.seats, 0);
   const sortBySeats = ids => [...ids].sort((a, b) => seatTotal(b) - seatTotal(a) || name(a).localeCompare(name(b)));
 
   function organizationsTab() {
     if (view.organization) return organizationProfile(view.organization);
-    const own = data.organizations.filter(row => row.country === view.country);
-    if (!own.length) return [el('p', { className: 'empty-note' }, 'No caucuses, factions or member organizations are recorded for this country yet.')];
-    // Start each tree at a host that is not itself inside another host shown here.
-    const hosts = new Set(own.flatMap(row => row.within)), inner = new Set(own.map(row => row.id));
-    const roots = [...new Set([...hosts, ...own.filter(row => !row.within.length).map(row => row.id)])].filter(id => data.describe(id) && (!inner.has(id) || !data.hosts(id).length));
-    return [el('p', { className: 'parliament-note' }, 'Caucuses, factions, wings and allied organizations, under the party or alliance they work in. “Independent ally” marks groups that are separate from the party.'),
+    const roots = data.roots(view.country);
+    if (!roots.length) return [el('p', { className: 'empty-note' }, 'No alliances, caucuses, factions or member organizations are recorded for this country yet.')];
+    return [el('p', { className: 'parliament-note' }, 'Alliances with their member parties, and parties with their caucuses, factions, wings and allied organizations. A party in several alliances appears under each. “Independent ally” marks groups that are separate from the party.'),
       el('ul', { className: 'organization-tree' }, sortBySeats(roots).map(id => organizationCard(id, 0, new Set())))];
   }
 
@@ -243,8 +247,8 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
     const add = (label, value) => { if (value && (!Array.isArray(value) || value.filter(Boolean).length)) facts.append(el('dt', {}, label), el('dd', {}, value)); };
     const hosts = data.hosts(id).filter(host => data.describe(host)), parts = data.parts(id).filter(part => data.describe(part)), seats = data.seatsIn(id);
     add('Type', row.coalition ? 'Coalition' : KIND_LABELS[link?.kind] ?? 'Party');
-    add(link?.relation === 'alongside' ? 'Works alongside' : 'Part of', hosts.map(host => chip(host)));
-    const [inside, allies] = divide(parts);
+    for (const [label, list] of hostRows(id, host => chip(host))) add(label, list);
+    const [inside, allies] = divide(parts, id);
     add('Includes', inside.map(part => chip(part, seatTotal(part) || null)));
     add('Works with', allies.map(part => chip(part, seatTotal(part) || null)));
     add('In parliament', seats.map(({ chamber, seats: count }) => el('button', { type: 'button', className: 'affiliation-chip', onClick: () => go({ country: chamber.country, chamber: chamber.id, tab: 'seats', lens: data.organizationsIn(chamber.id).some(item => item.id === id) ? id : '', chosen: new Set() }) }, `${chamber.name}: ${count} of ${chamber.seats}`)));
@@ -305,7 +309,7 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
 
   // Compact entry shown above the party list for the selected territory.
   function card(country, region) {
-    const chamber = data.chambersFor(country, region)[0], count = data.organizations.filter(row => row.country === country).length;
+    const chamber = data.chambersFor(country, region)[0], count = data.linked(country).length;
     if (!chamber || region && chamber.region !== region) return null;
     const button = el('button', { type: 'button', className: 'parliament-card', onClick: () => open({ country, chamber: chamber.id }) }, seatChart(chamber, { data, label: false }),
       el('span', {}, el('strong', {}, chamber.name), el('small', {}, `${plural(chamber.seats, 'seat')} · ${plural(chamber.groups.filter(group => group.party).length, 'party').replace('partys', 'parties')}${count ? ` · ${plural(count, 'organization')}` : ''}`)));
@@ -316,12 +320,12 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
   // Links shown inside a party's own profile.
   function profile(party) {
     const hosts = data.hosts(party.id).filter(id => data.describe(id)), parts = sortBySeats(data.parts(party.id).filter(id => data.describe(id)));
-    const link = data.organization(party.id), people = data.members(party.id).filter(person => person.labels.length > 1);
+    const people = data.members(party.id).filter(person => person.labels.length > 1);
     if (!hosts.length && !parts.length && !people.length) return null;
     const outward = id => el('button', { type: 'button', className: 'affiliation-chip', title: fullName(id), onClick: () => open({ country: party.country, tab: 'organizations', organization: id }) }, el('i', { style: `background:${color(id)}` }), name(id));
     return el('section', { className: 'party-affiliations' }, el('h4', {}, 'Linked organizations'),
-      hosts.length > 0 && el('p', {}, el('span', {}, link?.relation === 'alongside' ? 'Works alongside' : 'Part of'), hosts.map(outward)),
-...divide(parts).map((list, i) => list.length > 0 && el('p', {}, el('span', {}, i ? 'Works with' : 'Includes'), list.slice(0, 14).map(outward), list.length > 14 && el('small', {}, `and ${list.length - 14} more`))),
+      ...hostRows(party.id, outward).map(([label, list]) => el('p', {}, el('span', {}, label), list)),
+      ...divide(parts, party.id).map((list, i) => list.length > 0 && el('p', {}, el('span', {}, i ? 'Works with' : 'Includes'), list.slice(0, 14).map(outward), list.length > 14 && el('small', {}, `and ${list.length - 14} more`))),
       press(people.length ? `See ${plural(people.length, 'legislator')} with several affiliations` : 'Open organization view', () => open({ country: party.country, tab: 'organizations', organization: party.id })));
   }
 

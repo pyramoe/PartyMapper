@@ -20,6 +20,8 @@ export function createAffiliations({ chambers = [], organizations = [], legislat
     });
   }
   const coalitions = new Map();
+  // An alliance that has ended keeps its member list, but nobody is still part of it.
+  const closed = id => /^(dissolved|defunct|merged|historical)$/.test(lookup(id)?.status ?? rows.get(id)?.status ?? '');
   for (const party of new Set(parties)) for (const member of party.coalition?.members ?? []) {
     const id = canonical(member);
     if (id !== party.id) (coalitions.get(id) ?? coalitions.set(id, new Set()).get(id)).add(party.id);
@@ -28,6 +30,17 @@ export function createAffiliations({ chambers = [], organizations = [], legislat
   const nest = (host, id) => (children.get(host) ?? children.set(host, new Set()).get(host)).add(id);
   for (const row of rows.values()) for (const host of row.within) nest(host, row.id);
   for (const [id, hosts] of coalitions) for (const host of hosts) if (!children.get(id)?.has(host)) nest(host, id);
+
+  // Direct hosts. An organization can be part of one and an independent ally of another.
+  const hostsOf = id => [...new Set([...(rows.get(canonical(id))?.within ?? []), ...(coalitions.get(canonical(id)) ?? [])])].filter(host => !closed(host));
+  const isAlly = (id, host) => rows.get(canonical(id))?.relation === 'alongside' && !coalitions.get(canonical(id))?.has(canonical(host));
+  // Every way up from an organization, each from the topmost host down to a direct one:
+  // the Communist Party of Israel gives [[Joint List, Hadash]]. An ally is not inside its
+  // partner, so a way up ends below an alliance of that kind.
+  const pathsTo = (id, seen = [canonical(id)]) => hostsOf(id).filter(host => !seen.includes(host)).flatMap(host => {
+    const above = isAlly(id, host) && seen.length > 1 ? [] : pathsTo(host, [...seen, host]).filter(path => !isAlly(host, path.at(-1)));
+    return above.length ? above.map(path => [...path, host]) : [[host]];
+  });
 
   const people = (legislators.people ?? []).map(person => {
     const party = canonical(person.party), groupParty = canonical(person.groupParty);
@@ -51,7 +64,17 @@ export function createAffiliations({ chambers = [], organizations = [], legislat
     // A party, or an organization that has no party record of its own.
     describe: id => lookup(id) ?? rows.get(id),
     organization: id => rows.get(canonical(id)),
-    hosts: id => [...new Set([...(rows.get(canonical(id))?.within ?? []), ...(coalitions.get(canonical(id)) ?? [])])],
+    hosts: hostsOf,
+    isAlly,
+    paths: id => pathsTo(id),
+    // Everything in a country that has a host or a part, and the ones at the top of each tree.
+    linked(country) {
+      const ids = new Set([...rows.keys(), ...coalitions.keys(), ...children.keys()]);
+      return [...ids].filter(id => (lookup(id) ?? rows.get(id))?.country === country && !closed(id));
+    },
+    roots(country) {
+      return this.linked(country).filter(id => !hostsOf(id).some(host => (lookup(host) ?? rows.get(host))?.country === country));
+    },
     parts: id => [...(children.get(canonical(id)) ?? [])],
     members: (id, chamber) => (members.get(canonical(id)) ?? []).filter(person => !chamber || person.chamber === chamber && sitting(person)),
     seatsIn(id) {
@@ -59,6 +82,13 @@ export function createAffiliations({ chambers = [], organizations = [], legislat
       for (const person of members.get(canonical(id)) ?? []) if (seated(person)) counts.set(person.chamber, (counts.get(person.chamber) ?? 0) + 1);
       for (const { chamber, seats } of rows.get(canonical(id))?.seats ?? []) if (seats) counts.set(chamber, seats);
       for (const chamber of houses.values()) { const seats = chamber.groups.filter(group => group.party === canonical(id)).reduce((sum, group) => sum + group.seats, 0); if (seats) counts.set(chamber.id, seats); }
+      // Seats a party won on a shared list are in its own record, not in the seat chart.
+      const above = new Set(pathsTo(id).flat());
+      for (const entry of lookup(id)?.parliamentaryRepresentation ?? []) for (const chamber of houses.values()) {
+        if (counts.has(chamber.id) || chamber.lapsed || chamber.incoming || chamber.name !== entry.chamber || chamber.country !== lookup(id).country) continue;
+        const shared = chamber.groups.filter(group => above.has(group.party)).reduce((sum, group) => sum + group.seats, 0);
+        if (entry.seats > 0 && entry.seats <= shared) counts.set(chamber.id, entry.seats);
+      }
       return [...counts].map(([chamber, seats]) => ({ chamber: houses.get(chamber), seats })).filter(entry => entry.chamber);
     },
     // How many members of one organization also belong to each other one.

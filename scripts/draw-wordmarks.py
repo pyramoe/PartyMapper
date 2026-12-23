@@ -1,9 +1,9 @@
-"""Draws unofficial CC0 wordmarks for affiliate organizations without a logo.
+"""Draws unofficial CC0 wordmarks for affiliate organizations and alliances without a logo.
 
 Needs fontTools and the DejaVu Sans Condensed Bold font (free license):
     python scripts/draw-wordmarks.py [path/to/DejaVuSansCondensed-Bold.ttf]
 """
-import datetime, hashlib, html, json, sys
+import datetime, hashlib, html, json, subprocess, sys
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
@@ -39,14 +39,18 @@ def draw(name, color):
             f'<rect x="6" y="6" width="500" height="500" rx="56" fill="#fff" stroke="{color}" stroke-width="12"/><path fill="{color}" d="M48 54H464V78H48Z"/>{text}</svg>')
 
 index = json.load(open('data/logo-index.json', encoding='utf8'))
+alliances = json.loads(subprocess.run(['node', '--input-type=module', '-e',
+    "import { newAlliances } from './web/alliances.js'; console.log(JSON.stringify(newAlliances.map(([id, nativeName, , englishName, color]) => ({ id, nativeName, englishName, color }))))"],
+    capture_output=True, check=True, encoding='utf8').stdout)
 count = 0
-for party in json.load(open('data/affiliate-parties.json', encoding='utf8')):
+for party in json.load(open('data/affiliate-parties.json', encoding='utf8')) + alliances:
     if index.get(party['id'], {}).get('logo') and index[party['id']]['evidence'] != 'Unofficial wordmark by PartyMapper': continue
     # Names in a script the font lacks use their Latin form.
     name = next(n for n in (party['nativeName'], party['englishName']) if all(ord(c) in cmap for c in n))
     data = draw(name, party.get('color', '#64748B')).encode()
     sha = hashlib.sha256(data).hexdigest()
     open(f'data/logos/{sha}.svg', 'wb').write(data)
+    if index.get(party['id'], {}).get('sha256') == sha: continue
     index[party['id']] = {
         'logo': f'/data/logos/{sha}.svg', 'sha256': sha, 'format': 'svg', 'sanitized': True,
         'logoSource': 'https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations', 'author': 'PartyMapper',

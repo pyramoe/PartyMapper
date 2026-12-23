@@ -4,15 +4,16 @@ import { partyCanBeSelected, partyIsAvailable, searchParty } from '../web/partie
 import { readFileSync } from 'node:fs';
 import { transnationalRecords } from '../web/transnational.js';
 import { mergeCatalog } from '../web/state.js';
+import { alliances } from '../web/alliances.js';
 import { coalitionCatalog, coalitionLabel } from '../web/coalitions.js';
 const data = name => JSON.parse(readFileSync(new URL('../data/' + name + '.json', import.meta.url)));
 const seed = data('parties');
-const curated = ['territory-parties','north-america-parties','world-parties','curated-left'].flatMap(name => {
+const curated = ['territory-parties','north-america-parties','world-parties','curated-left','affiliate-parties'].flatMap(name => {
   const rows = data(name);
   return rows.parties ?? rows;
 });
 const changes = coalitionCatalog(seed, curated);
-const catalog = mergeCatalog(seed, [...curated, ...transnationalRecords(data('transnational-parties'), [...seed, ...curated]), ...changes], {}, {}, data('logo-index'));
+const catalog = mergeCatalog(seed, [...curated, ...transnationalRecords(data('transnational-parties'), [...seed, ...curated]), ...changes], {}, {}, data('logo-index'), data('ruling-list'));
 const coalitions = [...catalog.parties.values()].filter(party => party.coalition);
 
 test('joint ballots link both ways and general alliances stay distinct', () => {
@@ -52,7 +53,8 @@ test('Israel uses the 2026 ballot including lists below the threshold', () => {
 });
 
 test('coalition links resolve to independently selectable organizations', () => {
-  assert.equal(coalitions.length, changes.filter(row => row.coalition).length);
+  const named = new Set([...changes.filter(row => row.coalition), ...alliances.map(([id]) => ({ id }))].map(row => catalog.lookup(row.id)?.id).filter(Boolean));
+  assert.deepEqual(coalitions.map(party => party.id).sort(), [...named].sort());
   for (const party of coalitions) {
     const { members, url } = party.coalition;
     assert.ok(searchParty(party, 'coalition'));

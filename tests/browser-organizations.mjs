@@ -3,13 +3,22 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { directory } from '../scripts/catalog-coverage.mjs';
+import { partyCanBeSelected } from '../web/parties.js';
 import { withPage } from './browser-harness.mjs';
 
+// Their place in a hierarchy is known, but nothing dated shows they are active, so
+// the picker leaves them out. Add a party here only for that reason.
+const unproven = new Set(['au-pirate', 'it-sl', 'ir-fflil', 've-ldc', 'ph-suara']);
+for (const id of unproven) assert.ok(!partyCanBeSelected(directory.lookup(id)), id + ' can be picked again');
+
 const byCountry = Map.groupBy(JSON.parse(readFileSync('data/affiliates.json', 'utf8')), row => row.country);
-const cases = [...byCountry].map(([country, rows]) => ({ country, parties: rows.filter(row => row.status !== 'inactive').map(row => {
+const cases = [...byCountry].map(([country, rows]) => ({ country, parties: rows.filter(row => row.status !== 'inactive' && !unproven.has(row.id)).map(row => {
   const party = directory.lookup(row.id);
+  // An independent ally and a member of an alliance have their own strength; the
+  // alliance may hold no seats of its own.
+  const free = host => row.relation === 'alongside' || directory.lookup(host)?.coalition && !directory.lookup(host).coalition.jointList;
   return { id: party.id, name: party.nativeName, // A joint group of several parties can hold more seats than each of them.
-    hosts: (row.kind === 'group' && row.within.length > 1 ? [] : row.within).map(id => directory.lookup(id)?.id ?? id) };
+    hosts: (row.kind === 'group' && row.within.length > 1 ? [] : row.within).filter(host => !free(host)).map(id => directory.lookup(id)?.id ?? id) };
 }) }));
 
 // The countries are split over three pages so the check stays short.

@@ -1413,6 +1413,7 @@ dialog::backdrop {
 .party-affiliations h4 { margin-top: 4px; }
 .party-affiliations p { margin: 0 0 8px; }
 .party-affiliations p > span { flex-basis: 100%; color: var(--muted); font-size: 12px; }
+.party-affiliations p > .host-path, .host-path { flex-basis: auto; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; color: inherit; }
 @media (max-width: 600px) {
   .person-row { grid-template-columns: 1fr; }
   .organization-facts { grid-template-columns: 1fr; gap: 2px; }
