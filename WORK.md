@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-23 Spain's new Congress and Senate
+
+- The charts and member lists now show the chambers [constituted on 23 December](https://en.wikipedia.org/w/index.php?oldid=1392981737) instead of the outgoing ones. Congress: PP 133, PSOE 117, Vox 52, ERC 10, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, PNV 3, BNG, Compromís, Coalición Canaria and Podemos 2 each, UPN 1.
+- Groups were not registered yet, so seats are shown by party rather than by the groups the articles expect. Podemos has two deputies, elected on the lists of ERC and Compromís–Front Valencià; which group the first joins was [still open](https://www.publico.es/politica/dos-diputadas-podemos-sopesan-juntas-grupo-mixto-pese-reticencias-erc.html).
+- The 350 deputies come from the English article, with the seven who took over a seat given up before the first sitting. `data/member-sources.json` accepts `partyColumn`, `replaced` and `sitsWith` for this. The reader for the previous Congress is removed.
+- National seats recorded on the PSOE, PSC, PSE, Comuns, Más Madrid and Iniciativa follow the new lists. Eivissa i Formentera al Senat lost its seat and its government role.
+- `fetch-members.mjs` reads `PARTYMAPPER_USER_AGENT`, like the logo script.
+
 ## 2026-12-23 Spanish hierarchies, and one record per organization
 
 - **One record**: every entry of a hierarchy is now the party record itself, in all countries. `createAffiliations` used to copy the name, logo and type of a linked organization, which could differ from the party's. The seat window reads the record, and every organization opens its party profile (except those of the European Parliament). Parts of an organization that appears twice in a chamber are listed the first time only.

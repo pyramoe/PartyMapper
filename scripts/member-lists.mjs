@@ -31,7 +31,7 @@ const headerOf = table => {
 };
 
 // Reads one group of like tables. `party(cell | text)` returns a party id, 'independent' or null.
-function readGroup(tables, party, sitting = false, lead = 0) {
+function readGroup(tables, party, sitting = false, lead = 0, partyTitle) {
   const { header } = tables[0], ended = header.map((title, index) => ENDED.test(title) ? index : -1).filter(index => index >= 0);
   const all = tables.flatMap(({ body, heading }) => body.map(row => ({ row, heading })))
     .filter(({ row }) => !sitting || !row.some(cell => cell && LEFT.test(cell.text)) && !ended.some(index => /\b(19|20)\d\d\b/.test(row[index]?.text ?? '') && !/202[7-9]|203\d|present/.test(row[index].text)));
@@ -43,7 +43,7 @@ function readGroup(tables, party, sitting = false, lead = 0) {
     return { index, title, distinct: new Set(names).size, linked: linked.length, filled: cells.filter(cell => cell.text).length,
       party: cells.filter(cell => party(cell)).length, cells: cells.length };
   });
-  const partyColumns = columns.filter(column => column.party > all.length * 0.5).sort((a, b) => (/part(y|ies)|affiliation|bloc|group|list/i.test(b.title) - /part(y|ies)|affiliation|bloc|group|list/i.test(a.title)) || b.party - a.party);
+  const partyColumns = columns.filter(column => column.party > all.length * 0.5 && (!partyTitle || column.title === partyTitle)).sort((a, b) => (/part(y|ies)|affiliation|bloc|group|list/i.test(b.title) - /part(y|ies)|affiliation|bloc|group|list/i.test(a.title)) || b.party - a.party);
   const people = columns.filter(column => column.party < all.length * 0.3 && (column.distinct > all.length * 0.25 || column.filled > all.length * 0.6 && PERSON.test(column.title)) && !(PLACE.test(column.title) && !PERSON.test(column.title)) && !(NOTE.test(column.title) && !PERSON.test(column.title)));
   const score = column => (PERSON.test(column.title) ? 2 : 0) + (/^(name|member|mp|senator|deputy|representative)s?\b/i.test(column.title) ? 1 : 0) - (PLACE.test(column.title) || NOTE.test(column.title) ? 1.5 : 0) + column.distinct / all.length;
   people.sort((a, b) => score(b) - score(a));
@@ -90,7 +90,8 @@ export function agreement(found, chamber) {
   return shared / Math.max(total, found.length);
 }
 
-export function readMembers(page, chamber, party) {
+// `partyTitle` names the column to read when a list also prints what each member was elected on.
+export function readMembers(page, chamber, party, partyTitle) {
   const kinds = new Map();
   for (const table of page.tables) {
     const { header, body } = table.bullets ? { header: ['Name'], body: table.rows } : headerOf(table);
@@ -101,7 +102,7 @@ export function readMembers(page, chamber, party) {
   const parts = [];
   const consider = (tables, key) => {
     for (const sitting of [false, true]) for (let lead = 0; lead < 6; lead++) {
-      const people = readGroup(tables, party, sitting, lead);
+      const people = readGroup(tables, party, sitting, lead, partyTitle);
       if (!people) break;
       if (!people.length) continue;
       const score = agreement(people, chamber);
@@ -147,4 +148,13 @@ export function partyMatcher(parties) {
       return names.get(fold(text)) ?? names.get(fold(text.replace(/\s*\([^)]*\)$/, ''))) ?? (INDEPENDENT.test(text) ? 'independent' : null);
     };
   };
+}
+
+// Members who gave up the seat, with the one who took it and the party or list
+// the seat was won for: [left, successor, list cell].
+export function replacements(page, [left, successor, list]) {
+  return page.tables.flatMap(table => {
+    const { header, body } = headerOf(table), from = header.indexOf(left), to = header.indexOf(successor), won = header.lastIndexOf(list);
+    return from < 0 || to < 0 ? [] : body.filter(row => row[from]?.links.length && row[to]?.links.length && row[from] !== row[to]).map(row => [row[from].links[0], row[to].links[0], row[won]]);
+  });
 }

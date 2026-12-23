@@ -44,9 +44,8 @@ const AU_HOUSE = 'en:Members of the Australian House of Representatives, 2025–
 const AU_SENATE = 'en:Members of the Australian Senate, 2025–2028';
 const DAIL = 'en:34th Dáil';
 const FR = 'fr:Liste des députés de la XVIIe législature de la Cinquième République';
-const ES = 'es:Anexo:Diputados de la XV legislatura de España';
 const BR = 'pt:Lista de deputados federais do Brasil da 57.ª legislatura';
-export const rosterPages = [HOUSE, SENATE, COMMONS, AU_HOUSE, AU_SENATE, DAIL, FR, ES, BR];
+export const rosterPages = [HOUSE, SENATE, COMMONS, AU_HOUSE, AU_SENATE, DAIL, FR, BR];
 
 const cells = row => {
   const flat = [];
@@ -161,14 +160,6 @@ export async function readRosters() {
     };
     return [{ ...lead(list[at]), seat: [area, number].filter(Boolean).join('-'), party: read(0), group: read(1) }];
   })));
-  const cortes = await readPage(ES);
-  if (cortes) add('es:congress-of-deputies', cortes, entries(cortes.text).flatMap(row => {
-    const list = cells(row), place = list.findIndex(cell => /Circunscripción electoral/.test(cell));
-    if (place < 3 || !lead(list[0])) return [];
-    const person = lead(list[0]) ?? { label: list[0] };
-    const [last, first] = person.label.split(',').map(part => part?.trim());
-    return [{ title: person.title, label: first ? `${first} ${last}` : person.label, seat: lead(list[place])?.label, party: partyLink(list[place - 1]), group: { label: list[2].replace(/\{\{[^{}]*\}\}|<[^>]+>/g, '').split('(hasta')[0].trim() }, left: /^(?!Sustituye)[\s\S]*(?:Sustituid|Renunci|Baja)/i.test(list.at(-1)) }];
-  }));
   const camara = await readPage(BR);
   if (camara) add('br:chamber-of-deputies', camara, [...camara.text.matchAll(/^===\s*\{\{BR-(\w\w)\}\}\s*===$/gm)].flatMap(match => entries(section(camara.text, `{{BR-${match[1]}}}`, match.index) ?? '').flatMap(row => {
     const [person, party] = linksOf(row);

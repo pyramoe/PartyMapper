@@ -5,7 +5,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { listsOf, memberCache, memberFile, tablesOf } from './member-tables.mjs';
 
 mkdirSync(memberCache, { recursive: true });
-const headers = { 'user-agent': 'PartyMapper/1.0 (https://github.com/pyramoe/PartyMapper)' };
+const headers = { 'user-agent': process.env.PARTYMAPPER_USER_AGENT || 'PartyMapper/1.0 (https://github.com/pyramoe/PartyMapper)' };
 const pages = [...new Set(JSON.parse(readFileSync('data/member-sources.json', 'utf8')).map(row => row.page))]
   .filter(page => page && (process.argv.includes('--refresh') || !existsSync(memberFile(page))));
 const failed = [], total = pages.length;

@@ -100,7 +100,10 @@ In the Role and Era colour modes, parties without a recorded government role or 
 
 #### Spain, 23 December 2026
 
-- The Cortes elected on 29 November was constituted on 23 December. The charts still show the outgoing Congress and Senate, with the elected members marked as incoming, until rosters of the new members and groups are published.
+- Both chambers show the Cortes constituted on 23 December. Its parliamentary groups were not registered yet, so the Congress is shown by party and no side is given. Check again after the groups are formed (about 28 December) and after an investiture.
+- Three senators (Idurre Bideguren, José Manuel Rey, Eva Redondo) are listed both as elected and as regional appointees, and one seat is vacant. The chart therefore counts 266 filled seats and the member list names 263 people.
+- The government roles of the PP and Vox in `data/parties.json` date from the election, before any investiture. No new government has been formed.
+- The article does not name the parties inside EH Bildu, so the seats of Sortu, EA and Alternatiba in the new Congress are not confirmed.
 - Left out: the Senate alliance between the PSOE and others (a pact for one chamber), Verdes Equo as a member of the Comuns, the unofficial members of the Broad Front (Foro, Somos Asturies, SPP), and the smaller members of España Vaciada.
 - No source confirmed or denied that Soria ¡Ya! has left España Vaciada.
 

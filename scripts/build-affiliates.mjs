@@ -3,7 +3,7 @@
 // people on a caucus list who no longer hold a seat are left out.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { directory } from './catalog-coverage.mjs';
-import { partyMatcher, readMembers } from './member-lists.mjs';
+import { partyMatcher, readMembers, replacements } from './member-lists.mjs';
 import { memberFile } from './member-tables.mjs';
 import { normalizeProfile } from './normalize-catalog.mjs';
 import { TYPES, roleFor } from '../web/affiliations.js';
@@ -51,8 +51,7 @@ function partyId(country, lang, value) {
   return id ?? null;
 }
 
-const groupParties = { 'LFI-NFP': 'fr-lfi', SOC: 'fr-ps', EcoS: 'fr-le', EPR: 'epm-fr-ren', Dem: 'epm-fr-modem', HOR: 'epm-fr-hor', DR: 'fr-lr', RN: 'fr-rn', UDR: 'epm-fr-udr', GDR: 'fr-pcf',
-  Popular: 'es-pp', Socialista: 'es-psoe', Vox: 'es-vox', 'Plurinacional Sumar': 'es-sumar-alliance', Republicano: 'es-erc', 'Junts per Catalunya': 'es-junts', 'Euskal Herria Bildu': 'es-eh-bildu', 'Vasco (EAJ-PNV)': 'es-pnv' };
+const groupParties = { 'LFI-NFP': 'fr-lfi', SOC: 'fr-ps', EcoS: 'fr-le', EPR: 'epm-fr-ren', Dem: 'epm-fr-modem', HOR: 'epm-fr-hor', DR: 'fr-lr', RN: 'fr-rn', UDR: 'epm-fr-udr', GDR: 'fr-pcf' };
 
 // Match a party record the catalog already has, so an organization is never listed twice.
 const canonical = new Map();
@@ -98,8 +97,18 @@ for (const row of JSON.parse(readFileSync('data/member-sources.json', 'utf8'))) 
   const chamber = chambers.get(row.chamber);
   if (!chamber || rosters[row.chamber]) { problems.push(`${row.chamber}: ${chamber ? 'has two member lists' : 'not in parliaments.json'}`); continue; }
   if (!existsSync(memberFile(row.page))) { problems.push(`${row.chamber}: ${row.page} is not cached; run npm run fetch:members`); continue; }
-  const page = JSON.parse(readFileSync(memberFile(row.page), 'utf8')), read = readMembers(page, chamber, matcher(chamber, labelsOf(chamber.country)));
+  const page = JSON.parse(readFileSync(memberFile(row.page), 'utf8')), read = readMembers(page, chamber, matcher(chamber, labelsOf(chamber.country)), row.partyColumn);
   const found = read.people.filter(person => person.name !== person.label && !/^([A-Z]{2}-\d.*|Incumbent|president|speaker|deputy speaker)\b/i.test(person.name));
+  // A list of those elected still names people who gave up the seat before or after taking it.
+  if (row.replaced) for (const [left, successor, list] of replacements(page, row.replaced)) {
+    const person = found.find(item => item.title ? item.title === left.title : item.name === left.label);
+    if (person) { person.name = successor.label; if (successor.red) delete person.title; else person.title = successor.title;
+      // An independent's successor is known only by the list.
+      const won = !person.party && list && matcher(chamber, labelsOf(chamber.country))(list);
+      if (won && won !== 'independent') { delete person.label; delete person.own; person.party = won; }
+    }
+    else if (!found.some(item => item.title === successor.title || item.name === successor.label)) problems.push(`${row.chamber}: ${left.label} is not listed, so ${successor.label} is missing`);
+  }
   // A Wikidata term can name every holder while recording few parties.
   const counted = row.page.startsWith('wikidata:');
   if (counted && read.score < 0.8) {
@@ -116,6 +125,11 @@ for (const row of JSON.parse(readFileSync('data/member-sources.json', 'utf8'))) 
     name: person.name, country: chamber.country, chamber: row.chamber, seat: person.seat || undefined, ...(person.title && page.lang && { wikipedia: `${page.lang}:${person.title}` }),
     ...memberOf(counted ? { ...person, own: undefined } : person), within: [],
   });
+  // The seat chart may show the list a party's members were elected on.
+  for (const person of people.values()) {
+    const list = person.chamber === row.chamber && row.sitsWith?.[person.party ?? person.partyLabel];
+    if (list) person.groupParty = list;
+  }
 }
 // The same person can appear under different article titles, so names decide
 // within one country when an organization's own list is read.

@@ -156,3 +156,15 @@ test('Spanish organizations sit where their sources put them', () => {
   const balearic = chambers.find(chamber => chamber.region === 'ES-IB');
   assert.ok(balearic.groups.some(group => group.party === 'es-mes-mallorca'));
 });
+
+test('Spain shows the Cortes constituted on 23 December 2026', () => {
+  assert.ok(!chambers.some(chamber => chamber.country === 'ES' && chamber.incoming));
+  const congress = chambers.find(chamber => chamber.id === 'es:congress-of-deputies'), seats = id => congress.groups.find(group => group.party === id)?.seats;
+  assert.deepEqual(['es-pp', 'es-psoe', 'es-vox', 'es-podemos'].map(seats), [133, 117, 52, 2]);
+  const deputies = data.people.filter(person => person.chamber === congress.id);
+  assert.equal(deputies.length, congress.seats);
+  for (const group of congress.groups) assert.equal(deputies.filter(person => data.groupOf(person, congress) === group).length, group.seats, group.name);
+  // Those who gave up the seat are out and their successors are in.
+  const names = deputies.map(person => person.name).join('|');
+  assert.ok(/Montávez/.test(names) && /García Berrio/.test(names) && !/Pedro Sánchez|Urtasun/.test(names));
+});
