@@ -4,7 +4,7 @@ The bundled map provides **worldwide coverage** across **World**, **Europe**, **
 
 ## Current inventory
 
-As of **23 December 2026**, the bundled geography snapshot ([`data/geography.json`](../data/geography.json)) contains **238 country-level entries** and **354 nested region shapes**, including sovereign states, microstates, dependencies, autonomous territories, separate-ballot jurisdictions, and mainland carrier shapes used to connect regional rendering with national selections.
+As of **23 December 2026**, the bundled geography snapshot ([`data/geography.json`](../data/geography.json)) contains **238 country-level entries** and **361 nested region shapes**, including sovereign states, microstates, dependencies, autonomous territories, separate-ballot jurisdictions, and mainland carrier shapes used to connect regional rendering with national selections.
 
 Subdivided countries include:
 - **Europe**: Austria, Belgium, Bosnia and Herzegovina, Cyprus, Denmark, Finland, France, Georgia, Germany, Italy, Moldova, Netherlands, Poland, Portugal, Serbia, Spain, Switzerland, and the United Kingdom. Zug (CH-ZG) is separate for the cantonal Alternative – die Grünen ballot. Existing maps inherit their prior CH-0 pick and style once.
@@ -15,7 +15,7 @@ Subdivided countries include:
 
 Prioritize distinct national legislative candidacies, self-government or independence movements and separate ballots. Merge adjacent units with the same choices. Municipal lists alone do not justify adding boundaries. Default regional lines hide differences limited to lower-priority lists on unfilled areas. Select **All subdivisions** to see those legacy areas.
 
-The UK uses GB-CON for Cornwall with the Isles of Scilly, GB-YKS for Yorkshire, GB-NE for North East England and GB-ENG for the remainder of England. France separates FR-6AE and FR-44 from the remainder of Grand Est and Pays de la Loire. Italy replaces IT-32 with IT-BZ and IT-TN. See [regional evidence and approximations](../COVERAGE.md#regional-parties-and-borders-17-december-2026).
+The UK uses GB-CON for Cornwall with the Isles of Scilly, GB-YKS for Yorkshire, GB-NE for North East England and GB-ENG for the remainder of England. France separates FR-6AE and FR-44 from the remainder of Grand Est and Pays de la Loire. Italy replaces IT-32 with IT-BZ and IT-TN. The Netherlands separates Groningen (NL-GR), Drenthe (NL-DR), Zeeland (NL-ZE) and North Brabant (NL-NB), whose provincial parties belong to Independent Politics Netherlands; existing maps keep the NL-0 pick there. See [regional evidence and approximations](../COVERAGE.md#regional-parties-and-borders-17-december-2026).
 
 ## Geographic modes and territorial conventions
 
@@ -49,5 +49,7 @@ Use a separate-ballot territory instead when the parliament governs its own terr
 - Gibraltar keeps the 1:50 million selection point and uses the public-domain [Natural Earth 5.1.2 1:10 million administrative layer](https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces.geojson) for its land outline (`adm0_a3=GIB`). To refresh just this polygon, run `node scripts/build-geography.mjs --gibraltar <admin1_10m.geojson>` using that source.
 - Eurostat/GISCO NUTS 2024 at 1:20 million supplies European regional shapes (including Belgium, France, Germany, Italy, Poland, Portugal, Spain, and others). The UK uses NUTS 2016 at the same scale. Selected NUTS polygons are dissolved into national outlines so edges align cleanly across geographic modes. © EuroGeographics for the administrative boundaries. [GISCO terms](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units)
 - [geoBoundaries](https://www.geoboundaries.org) supplies two sets for overlapping parliaments: Indian districts (IND ADM2, 2021, Pathways Data from lgdirectory.gov.in, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)) and Spanish municipalities (ESP ADM3, 2018, IGN Spain, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The Indian council layers in `data/geography.json` derive from the ODbL set and stay under that license.
+
+To refresh only the Dutch regions, run `node scripts/build-geography.mjs --dutch-provinces <nuts3.json>`.
 
 Run `node scripts/build-geography.mjs` to retrieve the pinned source versions and write `data/geography.json`. To regenerate offline, pass the path to one JSON object with the downloaded source documents under `countries`, `subunits`, `tiny`, `disputed`, `admin1`, `admin1_10m`, `osm_iq_krg`, `uk2016`, `nuts1`, `nuts2`, and `nuts3`. See [data maintenance](data-maintenance.md) for the party data and verification steps that accompany new map coverage.

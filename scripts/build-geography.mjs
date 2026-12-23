@@ -93,7 +93,8 @@ const regions = {
     BA01:'BIH|Federation of Bosnia and Herzegovina', BA02:'SRP|Republika Srpska', BA03:'BRC|Brčko District',
   },
   NL: {
-    'NL11,NL13,NL21,NL22,NL23,NL32,NL34,NL35,NL36,NL41,NL42':'0|Rest of Netherlands', NL12:'FR|Friesland',
+    'NL21,NL22,NL23,NL32,NL35,NL36,NL42':'0|Rest of Netherlands', NL12:'FR|Friesland',
+    NL11:'GR|Groningen', NL13:'DR|Drenthe', NL34:'ZE|Zeeland', NL41:'NB|North Brabant',
   },
   PL: {
     'PL21,PL41,PL42,PL43,PL51,PL61,PL62,PL63,PL71,PL72,PL81,PL82,PL84,PL91,PL92':'0|Rest of Poland',
@@ -771,7 +772,7 @@ function buildGeography(raw) {
   const nuts3Reader = topologyReader(raw.nuts3);
   const nuts = {
     BE:nuts3Reader, DE:nuts1Reader, ES:nuts2Reader, FR:nuts3Reader, IT:nuts2Reader,
-    AT:nuts2Reader, BA:nuts2Reader, NL:nuts2Reader, PL:nuts2Reader, PT:nuts2Reader,
+    AT:nuts2Reader, BA:nuts2Reader, NL:nuts3Reader, PL:nuts2Reader, PT:nuts2Reader,
     RO:nuts2Reader, RS:nuts2Reader, CH:nuts3Reader, CZ:nuts3Reader, HR:nuts3Reader,
     LV:nuts3Reader, MT:nuts3Reader, NO:nuts3Reader,
   };
@@ -2234,6 +2235,7 @@ function nutsRegions(id, reader) {
       'GB-NE':'GB-ENG', 'GB-YKS':'GB-ENG', 'GB-CON':'GB-ENG',
       'CH-ZG':'CH-0', 'FR-64':'FR-NAQ', 'FR-66':'FR-OCC',
       'FR-44':'FR-PDL', 'FR-6AE':'FR-GES', 'IT-BZ':'IT-32', 'IT-TN':'IT-32',
+      'NL-GR':'NL-0', 'NL-DR':'NL-0', 'NL-ZE':'NL-0', 'NL-NB':'NL-0',
     }[id+'-'+suffix];
     return {id:id+'-'+suffix,name:regionalName,paths,label:centroid(paths),...(previousRegion && { previousRegion })};
   });
@@ -2300,14 +2302,16 @@ if (process.argv[2] === '--complete-regions') {
 }
 
 // Refresh one NUTS country without downloading unrelated world boundaries.
-if (['--swiss-cantons','--regional-update'].includes(process.argv[2])) {
+if (['--swiss-cantons','--dutch-provinces','--regional-update'].includes(process.argv[2])) {
   const file = new URL('../data/geography.json',import.meta.url);
   const geography = JSON.parse(await readFile(file,'utf8'));
-  const targets = process.argv[2] === '--swiss-cantons' ? ['CH'] : ['IT','FR'];
+  const targets = {'--swiss-cantons':['CH'],'--dutch-provinces':['NL']}[process.argv[2]] ?? ['IT','FR'];
   for (const [index,id] of targets.entries()) {
     const reader = topologyReader(JSON.parse(await readFile(process.argv[3+index],'utf8')));
     const country = geography.countries.find(c => c.id === id);
-    if (JSON.stringify(packRings(reader([id]), mainlandWindow, 0)) !== JSON.stringify(country.paths))
+    // NUTS 2 and 3 files start the same outline at different corners.
+    const corners = paths => paths.flatMap(path => path.flatMap((x, i) => i % 2 ? [] : [x + ',' + path[i + 1]])).sort().join(' ');
+    if (corners(packRings(reader([id]), mainlandWindow, 0)) !== corners(country.paths))
       throw new Error(id+' boundary differs from the bundled geography');
     country.regions = nutsRegions(id,reader);
   }

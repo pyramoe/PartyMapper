@@ -200,7 +200,7 @@ const lineups = [
   ['hr-fokus-republika', 'hr-fokus epm-hr-republika', croatia, 2024, 'list'],
   ['hr-ids-coalition', 'hr-ids hr-pgs', wiki('2024_Croatian_parliamentary_election'), 2024, 'list'],
   ['hr-restart-coalition', 'hr-sdp hr-hss epm-hr-glas', wiki('Restart_Coalition'), 2020],
-  ['mk-european-front', 'mk-dui epm-mk-pdsh', wiki('European_Front_(North_Macedonia)'), 2024, 'list'],
+  ['mk-european-front', 'mk-dui mk-people-s-movement-north-macedonia', wiki('European_Front'), 2024, 'list'],
   ['mk-your-macedonia', 'mk-vmro-dpmne epm-mk-spm', wiki('2024_North_Macedonian_parliamentary_election'), 2024, 'list'],
   ['mk-for-a-european-future', 'mk-sdsm epm-mk-ldp epm-mk-nsdp', wiki('2024_North_Macedonian_parliamentary_election'), 2024, 'list'],
   ['au-coalition', 'au-lp au-np au-lnp au-clp', wiki('Coalition_(Australia)')],
@@ -275,8 +275,8 @@ const aliases = {
 };
 
 export function coalitionCatalog(imported, curated) {
-  const added = [...additions, ...newAlliances.map(([id, nativeName, abbreviation, englishName, color, founded, url]) =>
-    ({ ...record(id, nativeName, abbreviation || undefined, url, [], color, englishName), verifiedAt: '2026-12-23', ...(founded && { founded }), distinctOrganization: true }))];
+  const added = [...additions, ...newAlliances.map(([id, nativeName, abbreviation, englishName, color, founded, url, , regions]) =>
+    ({ ...record(id, nativeName, abbreviation || undefined, url, regions, color, englishName), verifiedAt: '2026-12-23', ...(founded && { founded }), distinctOrganization: true }))];
   const rows = [...imported, ...curated, ...added];
   const byId = new Map(rows.map(row => [row.id, row]));
   const patches = [];

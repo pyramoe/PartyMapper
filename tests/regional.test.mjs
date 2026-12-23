@@ -57,6 +57,16 @@ test('political lines use shared edges, retain different picks and protect dispu
   assert.ok(shared(result('picks', picked).boundaries, 'FR-GES', 'FR-BFC'));
 });
 
+test('schema 6 keeps the pick, style and scope of the Dutch provinces that got their own region', () => {
+  const map = normalizeMap({ regionSchema: 5, nationalScopes: { NL: ['NL-0'] }, selections: { 'NL-0': 'nl-d66', 'NL-ZE': 'nl-pvz' }, styles: { 'NL-0': { color: '#112233' } } });
+  assert.deepEqual(map.nationalScopes.NL, ['NL-0', 'NL-GR', 'NL-DR', 'NL-ZE', 'NL-NB']);
+  assert.equal(map.selections['NL-NB'], 'nl-d66');
+  assert.equal(map.selections['NL-ZE'], 'nl-pvz');
+  assert.equal(map.styles['NL-GR'].color, '#112233');
+  delete map.selections['NL-NB'];
+  assert.equal(normalizeMap(map).selections['NL-NB'], undefined);
+});
+
 test('schema 3 expands saved scopes once without replacing explicit styles or selections', () => {
   const map = normalizeMap({ regionSchema: 2, nationalScopes: { IT: ['IT-32'], GB: ['GB-ENG'] },
     selections: { 'IT-32':'old', 'IT-BZ':'new', 'GB-ENG':'green', 'FR-PDL':'breton' },

@@ -7,11 +7,13 @@ import { partyCanBeSelected } from '../web/parties.js';
 import { withPage } from './browser-harness.mjs';
 
 // Their place in a hierarchy is known, but nothing dated shows they are active, so
-// the picker leaves them out. Add a party here only for that reason.
-const unproven = new Set(['au-pirate', 'it-sl', 'ir-fflil', 've-ldc', 'ph-suara']);
+// the picker leaves them out. Rows marked uncertain say so themselves. Add another
+// party here only for that reason.
+const linked = JSON.parse(readFileSync('data/affiliates.json', 'utf8'));
+const unproven = new Set(['au-pirate', 'it-sl', 'ir-fflil', 've-ldc', 'ph-suara', 'fr-uc', 'it-rumagna', 'pk-pmm', ...linked.filter(row => row.status === 'uncertain').map(row => row.id)]);
 for (const id of unproven) assert.ok(!partyCanBeSelected(directory.lookup(id)), id + ' can be picked again');
 
-const byCountry = Map.groupBy(JSON.parse(readFileSync('data/affiliates.json', 'utf8')), row => row.country);
+const byCountry = Map.groupBy(linked, row => row.country);
 const cases = [...byCountry].map(([country, rows]) => ({ country, parties: rows.filter(row => row.status !== 'inactive' && !unproven.has(row.id)).map(row => {
   const party = directory.lookup(row.id);
   // An independent ally and a member of an alliance have their own strength; the

@@ -15,7 +15,7 @@ export const defaults = Object.freeze({
 });
 
 export function newMap(name = 'Untitled map') {
-  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 5 };
+  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 6 };
 }
 
 // These parties were national or Finnmark picks before their parliaments got a layer.
@@ -35,13 +35,25 @@ function migrateAssemblySelections(map) {
       else removeRegionalOverride(map, id, country);
     }
   }
-  map.regionSchema = 5;
+  return splitDutchProvinces(map);
+}
+
+// Four provinces with parties of their own left NL-0 in schema 6 and keep its pick.
+function splitDutchProvinces(map) {
+  const scope = map.nationalScopes?.NL;
+  for (const code of ['NL-GR', 'NL-DR', 'NL-ZE', 'NL-NB']) {
+    if (map.selections['NL-0']) map.selections[code] ??= map.selections['NL-0'];
+    if (map.styles?.['NL-0']) map.styles[code] ??= { ...map.styles['NL-0'] };
+    if (scope?.includes('NL-0') && !scope.includes(code)) scope.push(code);
+  }
+  map.regionSchema = 6;
   return map;
 }
 
 export function migrateRegionSelections(map) {
   const version = Number.isInteger(map.regionSchema) ? map.regionSchema : 0;
-  if (version >= 5) return map;
+  if (version >= 6) return map;
+  if (version === 5) return splitDutchProvinces(map);
   if (version === 4) return migrateAssemblySelections(map);
   // Switch the former default once. Keep maps explicitly limited to selection changes.
   if (map.settings?.regionalLines === 'political') map.settings.regionalLines = 'all';

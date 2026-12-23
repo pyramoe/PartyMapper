@@ -20,6 +20,15 @@ test('a tree starts at the topmost alliance and keeps every level', () => {
   assert.deepEqual(links.paths('ir-ise'), [['ir-iranian-principlists', 'ir-fflil']]);
 });
 
+test('known gaps in the alliances are filled and former members are gone', () => {
+  assert.deepEqual(links.paths('iq-hikma'), [['iq-coordination-framework', 'iq-ansf']]);
+  assert.deepEqual(links.paths('cl-ppd'), [['cl-socialismo-democratico']]);
+  assert.ok(links.hosts('cl-udi').includes('cl-chile-vamos') && links.hosts('ba-hdz-bih').includes('ba-hns'));
+  assert.ok(links.parts('cd-sacred-union-of-the-nation').length > 30);
+  assert.deepEqual(directory.lookup('nl-pvz').regions, ['NL-ZE']);
+  for (const [id, host] of [['es-galician-people-s-front', 'es-bng'], ['epm-es-cxg', 'es-bng'], ['epm-mk-pdsh', 'mk-european-front'], ['mk-dpt', 'mk-european-front'], ['lk-jathika-nidahas-peramuna', 'lk-sb']]) assert.ok(!links.hosts(id).includes(host), id);
+});
+
 test('no organization is inside itself, abroad or in an alliance that has ended', () => {
   for (const id of ids) {
     const own = links.describe(id);

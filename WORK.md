@@ -1,5 +1,14 @@
 # PartyMapper work log
 
+## 2026-12-23 Gaps in the hierarchies filled
+
+- **Four new alliances**: Chile Vamos, Democratic Socialism (Chile), the Croatian National Assembly (Bosnia and Herzegovina) and Canarian People's Unity.
+- **Fuller lists**: Iraq's Coordination Framework now has 9 direct members, with the National Wisdom Movement and Victory under the Alliance of Nation State Forces. Congo's Sacred Union went from 4 to 36. About 20 other alliances gained members that were already in the catalog, among them the New Popular Front, the Democratic Alliance (Portugal) and both camps in Macau.
+- **34 new party records** for member parties that were missing. Those without dated evidence of activity in 2026 are marked `uncertain`: they show in the tree but cannot be picked.
+- **Corrected**: Frente Popular Galega and Compromiso por Galicia are no longer in the Galician Nationalist Bloc; the Democratic Party of Albanians and the Democratic Party of Turks have left the European Front (North Macedonia); the Democratic Left Front and Jathika Nidahas Peramuna have left Sarvajana Balaya (Sri Lanka).
+- **Dutch provinces**: Groningen, Drenthe, Zeeland and North Brabant are separate regions, because each has a party of its own in Independent Politics Netherlands. Saved maps keep their earlier pick there (region schema 6).
+- Remaining gaps are in `COVERAGE.md`.
+
 ## 2026-12-23 Parties missing from the seat charts
 
 - **Papua New Guinea**: Our United Revolution Pati, Nesenel Unity Pati and People’s Transformation Party now have records, as do nine other parties on the registry’s list. Existing records follow the registry (leaders, offices) and the ANU–UPNG member database of 7 December 2026 (seats, government side). 17 parties that are no longer on the registry’s list are `uncertain`, not dissolved.

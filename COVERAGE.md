@@ -65,14 +65,18 @@ Every caucus, faction, wing and parliamentary group is a full party record, in t
 
 Every alliance, member party and inner organization has one tree per country, starting at the topmost alliance. The members of an alliance are those its page lists as current, so a list is as complete as that page.
 
-- **Left out as unclear**: Sudan's Revolutionary Front and National Consensus Forces, Algeria's Forces of the Democratic Alternative, the Croatian National Assembly in Bosnia and Herzegovina, Malaysia's Gerakan Tanah Air, Mauritius' Alliance Lepep, Paraguay's Concertación, Puerto Rico's Alianza de País, the Coalition for a Solidary Europe and Albania's Together We Win. Their pages are out of date, or do not say whether the alliance outlived one election.
-- **Chile**: the 2025 pacts are historical in the catalog, so their members are not placed under them. Chile Vamos and Democratic Socialism are not recorded.
-- **Partial**: Iraq's Coordination Framework names 3 of its 12 members, and Congo's Sacred Union 4 of several hundred. Kenya's Ukombozi alliance keeps its press-sourced list, because the article still describes its predecessor Azimio.
-- **Not in the catalog**: small member parties without a record of their own are missing from their alliance.
-- **Not selectable**: Pirate Party Australia, Siciliani Liberi, Venezuela's Lucha de Clases, the Philippines' Suara Bangsamoro and Iran's Front of Followers of the Line of the Imam are linked, but no dated evidence shows that they are active.
+- **Left out, no evidence that they still operate**: Sudan's National Consensus Forces, Algeria's Forces of the Democratic Alternative, Malaysia's Gerakan Tanah Air (its main party left in January 2023), Paraguay's Concertación and the Coalition for a Solidary Europe (a list for the 2024 European election). Puerto Rico's Alianza de País was said to continue in November 2024; nothing newer was found.
+- **Left out, membership unclear**: Sudan's Revolutionary Front is now made up largely of splinters of the parties in the catalog, which have no records of their own.
+- **Ended or succeeded**: Mauritius' Alliance Lepep ended when the PMSD left in [November 2024](https://www.lemauricien.com/actualites/politique/defaite-aux-elections-generales-le-pmsd-se-separe-de-lalliance-lepep/656870/). Albania's Together We Win became the Alliance for a Great Albania, which is recorded.
+- **Chile**: the 2025 pacts are historical in the catalog, so their members are not placed under them. The coalition that Democratic Socialism, the Christian Democrats and the FRVS [agreed in January 2026](https://www.emol.com/noticias/Nacional/2026/01/23/1189501/socialismo-democratico-dc-oposicion-aparte.html) had no name yet and is not recorded.
+- **Partial**: Congo's Sacred Union names 36 of several hundred signatories; 4AC, AABG, AE, A1, APCF, ARDEV-A, CDER and AAC/PALU could not be matched to a record with certainty. Iraq's Coordination Framework lacks Kata'ib Hezbollah and Kata'ib Sayyid al-Shuhada, which have no records, and names Asa'ib Ahl al-Haq through its bloc Al-Sadiqoun. The Croatian National Assembly lacks seven small parties. Kenya's Ukombozi alliance keeps its press-sourced list, because the article still describes its predecessor Azimio.
+- **Not in the catalog**: small member parties without an article or record of their own are still missing from their alliance.
+- **Not selectable**: a party is linked but cannot be picked when no dated evidence shows that it is active. These are Pirate Party Australia (now a branch of Fusion), Siciliani Liberi, Venezuela's Lucha de Clases, the Philippines' Suara Bangsamoro, Iran's Front of Followers of the Line of the Imam, Unitat Catalana, Rumâgna Unida, Pakistan Mazdoor Mahaz and the new records marked `uncertain` in `data/affiliate-sources.json`.
+- **Approximate area**: Izaugsme is active around Cēsis and is offered in all of Latvia outside Courland.
+- **To review**: Wikipedia describes Italy's People's Union (`epm-it-unpop`) as dissolved in practice since summer 2024; the record is still active.
 - **Separate seats**: Homat Torat Yisrael belongs to United Torah Judaism but sits as its own Knesset faction, so its 2 seats are not in the alliance's 5.
 - **Duplicate**: Venezuela's Great Patriotic Pole has a second record from the ruling-parties list (`ve-great-patriotic-pole`). The members are on `ve-gpp`.
-- **Logos**: the 38 new alliances use unofficial wordmarks.
+- **Logos**: the 42 new alliances and the parties added with them use unofficial wordmarks.
 
 In the Role and Era colour modes, parties without a recorded government role or founding year appear in their own group. That is a data gap, not evidence that a party is outside parliament.
 
@@ -1041,4 +1045,4 @@ All 25 records across the five organizations use publication initials after ICP.
 
 ## Regional coverage, 18 December 2026
 
-357 subdivisions and 57 overlapping parliament layers. US includes all 50 states and DC, Australia has six states and two mainland territories, Germany 16 states, Czechia 14 regions and Spain 17 communities plus Ceuta and Melilla. Metropolitan France retains four finer party areas and Italy retains separate Trentino and South Tyrol. Italian regional parties formerly assigned to the entire north and centre now use Tuscany, Friuli-Venezia Giulia or Emilia-Romagna as applicable. Romagna is approximated by Emilia-Romagna. Two-region countries are unchanged. Other grouped areas including Philippine and Ethiopian regions remain incomplete.
+361 subdivisions and 57 overlapping parliament layers. US includes all 50 states and DC, Australia has six states and two mainland territories, Germany 16 states, Czechia 14 regions and Spain 17 communities plus Ceuta and Melilla. Metropolitan France retains four finer party areas and Italy retains separate Trentino and South Tyrol. Italian regional parties formerly assigned to the entire north and centre now use Tuscany, Friuli-Venezia Giulia or Emilia-Romagna as applicable. Romagna is approximated by Emilia-Romagna. Two-region countries are unchanged. Other grouped areas including Philippine and Ethiopian regions remain incomplete.
