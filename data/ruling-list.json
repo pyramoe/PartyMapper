@@ -562,9 +562,9 @@
       "nativeName": "Innovación Federal",
       "englishName": "Innovación Federal",
       "abbreviation": "IF",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#294593",
       "colorSource": "Wikipedia infobox",
       "qid": "Q124102072",
@@ -580,8 +580,42 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q124102072?oldid=2440533695"
+        },
+        {
+          "label": "2025 Argentine legislative election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Innovaci%C3%B3n_Federal",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Chamber of Deputies of Argentina",
+          "seats": 2,
+          "totalSeats": 257,
+          "year": 2025
+        }
+      ],
+      "results": [
+        {
+          "election": "2025 Argentine legislative election",
+          "date": "2025-10-26",
+          "scope": "national",
+          "seats": 2,
+          "totalSeats": 257,
+          "source": "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z",
+      "ideologies": [
+        "Federalism",
+        "Regionalism"
+      ],
+      "position": "centre-right to right"
     },
     "ar-cc": {
       "listed": [
@@ -1454,9 +1488,9 @@
       "nativeName": "Consejo Indígena Yuqui Bia Recuate",
       "englishName": "Yuqui Bia Recuate Indigenous Council",
       "abbreviation": "CIYBR",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "sources": [
         {
           "label": "Election context",
@@ -1466,7 +1500,27 @@
           "label": "Constituency-Level Elections Archive · party codes",
           "url": "https://electiondataarchive.org/wp-content/uploads/2026/09/clea_20260908_appendix_II.pdf#page=103"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Chamber of Deputies",
+          "seats": 1,
+          "totalSeats": 130,
+          "year": 2025
+        }
+      ],
+      "results": [
+        {
+          "election": "2025 Bolivian general election",
+          "date": "2025-08-17",
+          "scope": "national",
+          "seats": 1,
+          "totalSeats": 130,
+          "source": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+        }
+      ],
+      "color": "#0369A1",
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "ba-snsd": {
       "listed": [
@@ -1660,7 +1714,17 @@
           "label": "Organization website",
           "url": "https://febrasil.org.br/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_Br%C3%A9sil_de_l%27espoir",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
+      ],
+      "ideologies": [
+        "Social democracy",
+        "Democratic socialism",
+        "Green politics"
       ]
     },
     "br-pt": {
@@ -2657,15 +2721,35 @@
       "nativeName": "Actions alliées",
       "englishName": "Allied Actions",
       "abbreviation": "AA",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "sources": [
         {
           "label": "Election context",
           "url": "https://en.wikipedia.org/wiki/2023_Democratic_Republic_of_the_Congo_general_election"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 21,
+          "totalSeats": 500,
+          "year": 2023
+        }
+      ],
+      "results": [
+        {
+          "election": "2023 Democratic Republic of the Congo general election",
+          "date": "2023-12-20",
+          "scope": "national",
+          "seats": 21,
+          "totalSeats": 500,
+          "source": "https://en.wikipedia.org/wiki/2023_Democratic_Republic_of_the_Congo_general_election"
+        }
+      ],
+      "color": "#C2410C",
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "cd-unc": {
       "listed": [
@@ -3220,9 +3304,9 @@
       "nativeName": "Union djiboutienne pour la démocratie et la justice",
       "englishName": "Djibouti Union for Democracy and Justice",
       "abbreviation": "UDJ",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#000000",
       "colorSource": "Wikipedia infobox",
       "qid": "Q5285308",
@@ -3243,8 +3327,38 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q5285308?oldid=2478775504"
+        },
+        {
+          "label": "2023 Djiboutian parliamentary election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023_Djiboutian_parliamentary_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Djibouti_Union_for_Democracy_and_Justice",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 7,
+          "totalSeats": 65,
+          "year": 2023
+        }
+      ],
+      "results": [
+        {
+          "election": "2023 Djiboutian parliamentary election",
+          "date": "2023-02-24",
+          "scope": "national",
+          "seats": 7,
+          "totalSeats": 65,
+          "source": "https://en.wikipedia.org/wiki/2023_Djiboutian_parliamentary_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z",
+      "position": "big tent"
     },
     "dm-dlp": {
       "listed": [
@@ -3343,9 +3457,9 @@
       "nativeName": "Primero la Gente",
       "englishName": "First the People Party (Dominican Republic)",
       "abbreviation": "PPG",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "sources": [
         {
           "label": "Election context",
@@ -3366,7 +3480,27 @@
           "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
         }
       ],
-      "website": "https://ppg.org.do/"
+      "website": "https://ppg.org.do/",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Chamber of Deputies",
+          "seats": 1,
+          "totalSeats": 190,
+          "year": 2024
+        }
+      ],
+      "results": [
+        {
+          "election": "2024 Dominican Republic general election",
+          "date": "2024-05-19",
+          "scope": "national",
+          "seats": 1,
+          "totalSeats": 190,
+          "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        }
+      ],
+      "color": "#7C3AED",
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "do-independent-revolutionary-party": {
       "listed": [
@@ -3377,9 +3511,9 @@
       "nativeName": "Partido Revolucionario Independiente",
       "englishName": "Independent Revolutionary Party",
       "abbreviation": "PRI",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "qid": "Q6017126",
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Independent_Revolutionary_Party"
@@ -3392,8 +3526,33 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q6017126?oldid=1384881281"
+        },
+        {
+          "label": "2024 Dominican Republic general election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Chamber of Deputies",
+          "seats": 1,
+          "totalSeats": 190,
+          "year": 2024
+        }
+      ],
+      "results": [
+        {
+          "election": "2024 Dominican Republic general election",
+          "date": "2024-05-19",
+          "scope": "national",
+          "seats": 1,
+          "totalSeats": 190,
+          "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        }
+      ],
+      "color": "#047857",
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "do-fp": {
       "listed": [
@@ -3894,7 +4053,8 @@
           "seats": 26,
           "source": "https://en.wikipedia.org/wiki/FijiFirst"
         }
-      ]
+      ],
+      "website": "https://fijifirst.com"
     },
     "fi-kok": {
       "listed": [
@@ -6573,8 +6733,14 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q111911688?oldid=2549838379"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kenya_Kwanza",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "position": "big tent"
     },
     "ke-uda": {
       "listed": [
@@ -6629,9 +6795,9 @@
       "nativeName": "United Progressive Alliance",
       "englishName": "United Progressive Alliance (Kenya)",
       "abbreviation": "UPA",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "qid": "Q114344713",
       "aliases": [
         "UPA"
@@ -6657,9 +6823,34 @@
           "label": "Organization website",
           "url": "https://www.upakenya.com/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2022 Kenyan general election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "website": "https://www.upakenya.com/"
+      "website": "https://www.upakenya.com/",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 2,
+          "totalSeats": 349,
+          "year": 2022
+        }
+      ],
+      "results": [
+        {
+          "election": "2022 Kenyan general election",
+          "date": "2022-08-09",
+          "scope": "national",
+          "seats": 2,
+          "totalSeats": 349,
+          "source": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election"
+        }
+      ],
+      "color": "#7C3AED",
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "ke-chama-cha-kazi": {
       "listed": [
@@ -6670,9 +6861,9 @@
       "nativeName": "Chama Cha Kazi",
       "englishName": "Chama Cha Kazi",
       "abbreviation": "CCK",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#3853A4",
       "colorSource": "Wikipedia infobox",
       "qid": "Q114450506",
@@ -6698,9 +6889,33 @@
           "label": "Organization website",
           "url": "https://kazinapesa.ke/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2022 Kenyan general election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "website": "https://kazinapesa.ke/"
+      "website": "https://kazinapesa.ke/",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 1,
+          "totalSeats": 349,
+          "year": 2022
+        }
+      ],
+      "results": [
+        {
+          "election": "2022 Kenyan general election",
+          "date": "2022-08-09",
+          "scope": "national",
+          "seats": 1,
+          "totalSeats": 349,
+          "source": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "ke-dp": {
       "listed": [
@@ -6719,9 +6934,9 @@
       "nativeName": "Grand Dream Development Party",
       "englishName": "Grand Dream Development Party",
       "abbreviation": "GDDP",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#113673",
       "colorSource": "Wikipedia infobox",
       "qid": "Q114433604",
@@ -6746,9 +6961,33 @@
           "label": "Organization website",
           "url": "https://www.gddp.ke/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2022 Kenyan general election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "website": "https://www.gddp.ke/"
+      "website": "https://www.gddp.ke/",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 1,
+          "totalSeats": 349,
+          "year": 2022
+        }
+      ],
+      "results": [
+        {
+          "election": "2022 Kenyan general election",
+          "date": "2022-08-09",
+          "scope": "national",
+          "seats": 1,
+          "totalSeats": 349,
+          "source": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "ke-movement-for-democracy-and-growth": {
       "listed": [
@@ -6759,9 +6998,9 @@
       "nativeName": "Movement for Democracy and Growth",
       "englishName": "Movement for Democracy and Growth",
       "abbreviation": "MDG",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#003F1D",
       "colorSource": "Wikipedia infobox",
       "qid": "Q114397263",
@@ -6786,9 +7025,33 @@
           "label": "Organization website",
           "url": "https://www.mdg.co.ke/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2022 Kenyan general election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "website": "https://www.mdg.co.ke/"
+      "website": "https://www.mdg.co.ke/",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 1,
+          "totalSeats": 349,
+          "year": 2022
+        }
+      ],
+      "results": [
+        {
+          "election": "2022 Kenyan general election",
+          "date": "2022-08-09",
+          "scope": "national",
+          "seats": 1,
+          "totalSeats": 349,
+          "source": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "ke-tua": {
       "listed": [
@@ -6800,6 +7063,14 @@
       ],
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Azimio_la_Umoja"
+      ],
+      "founded": "2022-03-12",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Azimio_la_Umoja",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
+        }
       ]
     },
     "ke-odm": {
@@ -6867,9 +7138,9 @@
       "nativeName": "National Ordinary People Empowerment Union",
       "englishName": "National Ordinary People Empowerment Union",
       "abbreviation": "NOPEU",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#08702D",
       "colorSource": "Wikipedia infobox",
       "qid": "Q114433590",
@@ -6886,9 +7157,33 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q114433590?oldid=2171638063"
+        },
+        {
+          "label": "2022 Kenyan general election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "websiteEvidence": "Reported website"
+      "websiteEvidence": "Reported website",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 1,
+          "totalSeats": 349,
+          "year": 2022
+        }
+      ],
+      "results": [
+        {
+          "election": "2022 Kenyan general election",
+          "date": "2022-08-09",
+          "scope": "national",
+          "seats": 1,
+          "totalSeats": 349,
+          "source": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "ke-napk": {
       "listed": [
@@ -6914,8 +7209,32 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q114344700?oldid=1771683115"
+        },
+        {
+          "label": "2022 Kenyan general election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 1,
+          "totalSeats": 349,
+          "year": 2022
+        }
+      ],
+      "results": [
+        {
+          "election": "2022 Kenyan general election",
+          "date": "2022-08-09",
+          "scope": "national",
+          "seats": 1,
+          "totalSeats": 349,
+          "source": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election"
+        }
+      ],
+      "color": "#4338CA"
     },
     "ki-tkp": {
       "listed": [
@@ -7326,15 +7645,35 @@
       "nativeName": "Osos Lebanon",
       "englishName": "Osos Lebanon",
       "abbreviation": "Osos",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "sources": [
         {
           "label": "Election context",
           "url": "https://en.wikipedia.org/wiki/2022_Lebanese_general_election"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Parliament of Lebanon",
+          "seats": 1,
+          "totalSeats": 128,
+          "year": 2022
+        }
+      ],
+      "results": [
+        {
+          "election": "2022 Lebanese general election",
+          "date": "2022-05-15",
+          "scope": "national",
+          "seats": 1,
+          "totalSeats": 128,
+          "source": "https://en.wikipedia.org/wiki/2022_Lebanese_general_election"
+        }
+      ],
+      "color": "#0F766E",
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "lb-ndp": {
       "listed": [
@@ -8432,9 +8771,9 @@
       "nativeName": "أمل موريتانيا",
       "englishName": "Hope Mauritania",
       "abbreviation": "أم",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#3080B7",
       "colorSource": "Wikipedia infobox",
       "qid": "Q116158308",
@@ -8459,8 +8798,32 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q116158308?oldid=2443743896"
+        },
+        {
+          "label": "2023 Mauritanian parliamentary election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023_Mauritanian_parliamentary_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 7,
+          "totalSeats": 176,
+          "year": 2023
+        }
+      ],
+      "results": [
+        {
+          "election": "2023 Mauritanian parliamentary election",
+          "date": "2023-05-13",
+          "scope": "national",
+          "seats": 7,
+          "totalSeats": 176,
+          "source": "https://en.wikipedia.org/wiki/2023_Mauritanian_parliamentary_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "mr-democratic-alternation-pole": {
       "listed": [
@@ -8471,9 +8834,9 @@
       "nativeName": "قطب التناوب الديمقراطي",
       "englishName": "Democratic Alternation Pole",
       "abbreviation": "DAP",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#EAC553",
       "colorSource": "Wikipedia infobox",
       "qid": "Q122945648",
@@ -8496,8 +8859,32 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q122945648?oldid=2575254937"
+        },
+        {
+          "label": "2023 Mauritanian parliamentary election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023_Mauritanian_parliamentary_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 5,
+          "totalSeats": 176,
+          "year": 2023
+        }
+      ],
+      "results": [
+        {
+          "election": "2023 Mauritanian parliamentary election",
+          "date": "2023-05-13",
+          "scope": "national",
+          "seats": 5,
+          "totalSeats": 176,
+          "source": "https://en.wikipedia.org/wiki/2023_Mauritanian_parliamentary_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "mr-ajdmr": {
       "listed": [
@@ -11554,9 +11941,9 @@
       "nativeName": "Takku Wallu Sénégal",
       "englishName": "Takku Wallu Sénégal",
       "abbreviation": "TWS",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#724F39",
       "colorSource": "Wikipedia infobox",
       "qid": "Q131294669",
@@ -11579,9 +11966,33 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q131294669?oldid=2277536422"
+        },
+        {
+          "label": "2024 Senegalese parliamentary election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "websiteEvidence": "Social page listed by Wikipedia"
+      "websiteEvidence": "Social page listed by Wikipedia",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 16,
+          "totalSeats": 165,
+          "year": 2024
+        }
+      ],
+      "results": [
+        {
+          "election": "2024 Senegalese parliamentary election",
+          "date": "2024-11-17",
+          "scope": "national",
+          "seats": 16,
+          "totalSeats": 165,
+          "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "sn-apr": {
       "listed": [
@@ -11615,9 +12026,9 @@
       "nativeName": "Jàmm ak Njariñ",
       "englishName": "Jàmm ak Njariñ",
       "abbreviation": "JaN",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#005F35",
       "colorSource": "Wikipedia infobox",
       "qid": "Q131290774",
@@ -11640,9 +12051,33 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q131290774?oldid=2277292158"
+        },
+        {
+          "label": "2024 Senegalese parliamentary election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "websiteEvidence": "Social page listed by Wikipedia"
+      "websiteEvidence": "Social page listed by Wikipedia",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 7,
+          "totalSeats": 165,
+          "year": 2024
+        }
+      ],
+      "results": [
+        {
+          "election": "2024 Senegalese parliamentary election",
+          "date": "2024-11-17",
+          "scope": "national",
+          "seats": 7,
+          "totalSeats": 165,
+          "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "sn-new-responsibility": {
       "listed": [
@@ -11681,9 +12116,9 @@
       "nativeName": "Sàmm Sa Kàddu",
       "englishName": "Sàmm Sa Kàddu",
       "abbreviation": "SSK",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#034900",
       "colorSource": "Wikipedia infobox",
       "qid": "Q131319041",
@@ -11704,9 +12139,39 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q131319041?oldid=2279936145"
+        },
+        {
+          "label": "2024 Senegalese parliamentary election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/S%C3%A0mm_Sa_K%C3%A0ddu",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "websiteEvidence": "Social page listed by Wikipedia"
+      "websiteEvidence": "Social page listed by Wikipedia",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 3,
+          "totalSeats": 165,
+          "year": 2024
+        }
+      ],
+      "results": [
+        {
+          "election": "2024 Senegalese parliamentary election",
+          "date": "2024-11-17",
+          "scope": "national",
+          "seats": 3,
+          "totalSeats": 165,
+          "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z",
+      "position": "big tent"
     },
     "sn-manko-taxawu-senegal": {
       "listed": [
@@ -11775,9 +12240,9 @@
       "nativeName": "The March of the Territories / Andu Nawlé",
       "englishName": "The March of the Territories / Andu Nawlé",
       "abbreviation": "LMDT/AN",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#4361CF",
       "colorSource": "Wikipedia infobox",
       "qid": "Q136236131",
@@ -11795,8 +12260,32 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q136236131?oldid=2571995696"
+        },
+        {
+          "label": "2024 Senegalese parliamentary election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 2,
+          "totalSeats": 165,
+          "year": 2024
+        }
+      ],
+      "results": [
+        {
+          "election": "2024 Senegalese parliamentary election",
+          "date": "2024-11-17",
+          "scope": "national",
+          "seats": 2,
+          "totalSeats": 165,
+          "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "rs-serbia-must-not-stop": {
       "listed": [
@@ -11838,8 +12327,14 @@
           "label": "Organization website",
           "url": "https://srbijanesmedastane.org.rs/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/United_Serbia_(2026_coalition)",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "position": "big tent"
     },
     "rs-sns": {
       "listed": [
@@ -16251,9 +16746,9 @@
       "nativeName": "Union nationale pour l'indépendance",
       "englishName": "National Union for Independence",
       "abbreviation": "UNI",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#21202E",
       "colorSource": "Wikipedia infobox",
       "qid": "Q3550394",
@@ -16278,8 +16773,32 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q3550394?oldid=2581645445"
+        },
+        {
+          "label": "2026 New Caledonian legislative election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Congress of New Caledonia",
+          "seats": 6,
+          "totalSeats": 54,
+          "year": 2026
+        }
+      ],
+      "results": [
+        {
+          "election": "2026 New Caledonian legislative election",
+          "date": "2026-06-28",
+          "scope": "regional",
+          "seats": 6,
+          "totalSeats": 54,
+          "source": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "ncl-kanak-socialist-liberation": {
       "listed": [
@@ -16649,9 +17168,9 @@
       "nativeName": "Sa Unió de Formentera",
       "englishName": "Sa Unió de Formentera",
       "abbreviation": "Sa Unió",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#008D8A",
       "colorSource": "Wikidata · P465",
       "qid": "Q118833571",
@@ -16679,8 +17198,32 @@
           "label": "Organization website",
           "url": "https://www.sauniodeformentera.com/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2023 Balearic regional election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023_Balearic_regional_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Parliament of the Balearic Islands",
+          "seats": 1,
+          "totalSeats": 59,
+          "year": 2023
+        }
+      ],
+      "results": [
+        {
+          "election": "2023 Balearic regional election",
+          "date": "2023-05-28",
+          "scope": "regional",
+          "seats": 1,
+          "totalSeats": 59,
+          "source": "https://en.wikipedia.org/wiki/2023_Balearic_regional_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "es-mxme": {
       "listed": [
@@ -16788,9 +17331,9 @@
       "nativeName": "Unión del Pueblo Leonés",
       "englishName": "Leonese People's Union",
       "abbreviation": "UPL",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#B41062",
       "colorSource": "Wikidata · P465",
       "qid": "Q3323345",
@@ -16823,8 +17366,32 @@
           "label": "Organization website",
           "url": "https://www.upl.es/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2026 Castilian-Leonese regional election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Cortes of Castile and León",
+          "seats": 3,
+          "totalSeats": 82,
+          "year": 2026
+        }
+      ],
+      "results": [
+        {
+          "election": "2026 Castilian-Leonese regional election",
+          "date": "2026-03-15",
+          "scope": "regional",
+          "seats": 3,
+          "totalSeats": 82,
+          "source": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "es-soria-ya": {
       "listed": [
@@ -16836,9 +17403,9 @@
       ],
       "nativeName": "Soria ¡Ya!",
       "englishName": "Soria ¡Ya!",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#1D1D1B",
       "colorSource": "Wikidata · P465",
       "qid": "Q23691655",
@@ -16866,8 +17433,32 @@
           "label": "Organization website",
           "url": "https://soriaya.org/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2026 Castilian-Leonese regional election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Cortes of Castile and León",
+          "seats": 3,
+          "totalSeats": 82,
+          "year": 2026
+        }
+      ],
+      "results": [
+        {
+          "election": "2026 Castilian-Leonese regional election",
+          "date": "2026-03-15",
+          "scope": "regional",
+          "seats": 3,
+          "totalSeats": 82,
+          "source": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "es-for-avila": {
       "listed": [
@@ -16880,9 +17471,9 @@
       "nativeName": "Por Ávila",
       "englishName": "For Ávila",
       "abbreviation": "XAV",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#F7D70E",
       "colorSource": "Wikidata · P465",
       "qid": "Q64075351",
@@ -16912,8 +17503,32 @@
           "label": "Organization website",
           "url": "https://poravila.es/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2026 Castilian-Leonese regional election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Cortes of Castile and León",
+          "seats": 1,
+          "totalSeats": 82,
+          "year": 2026
+        }
+      ],
+      "results": [
+        {
+          "election": "2026 Castilian-Leonese regional election",
+          "date": "2026-03-15",
+          "scope": "regional",
+          "seats": 1,
+          "totalSeats": 82,
+          "source": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "epm-es-psc": {
       "listed": [
@@ -16980,9 +17595,9 @@
       ],
       "nativeName": "Comuns Sumar",
       "englishName": "Comuns Sumar",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#E61455",
       "colorSource": "Wikidata · P465",
       "qid": "Q125207815",
@@ -17005,8 +17620,32 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q125207815?oldid=2575595283"
+        },
+        {
+          "label": "2024 Catalan regional election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Catalan_regional_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Parliament of Catalonia",
+          "seats": 6,
+          "totalSeats": 135,
+          "year": 2024
+        }
+      ],
+      "results": [
+        {
+          "election": "2024 Catalan regional election",
+          "date": "2024-05-12",
+          "scope": "regional",
+          "seats": 6,
+          "totalSeats": 135,
+          "source": "https://en.wikipedia.org/wiki/2024_Catalan_regional_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "es-cup": {
       "listed": [
@@ -17029,9 +17668,9 @@
       "nativeName": "Movimiento por la Dignidad y la Ciudadanía",
       "englishName": "Movement for Dignity and Citizenship",
       "abbreviation": "MDyC",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#2D2D2D",
       "colorSource": "Wikidata · P465",
       "qid": "Q25383737",
@@ -17063,8 +17702,32 @@
           "label": "Organization website",
           "url": "https://www.mdycceuta.com/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2023 Ceuta Assembly election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023_Ceuta_Assembly_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Assembly of Ceuta",
+          "seats": 3,
+          "totalSeats": 25,
+          "year": 2023
+        }
+      ],
+      "results": [
+        {
+          "election": "2023 Ceuta Assembly election",
+          "date": "2023-05-28",
+          "scope": "regional",
+          "seats": 3,
+          "totalSeats": 25,
+          "source": "https://en.wikipedia.org/wiki/2023_Ceuta_Assembly_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "es-ceuta-ya": {
       "listed": [
@@ -17077,9 +17740,9 @@
       "nativeName": "Ceuta Ya!",
       "englishName": "Ceuta Ya!",
       "abbreviation": "Ceuta Ya!",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#F6CC46",
       "colorSource": "Wikipedia infobox",
       "qid": "Q116701003",
@@ -17111,8 +17774,32 @@
           "label": "Organization website",
           "url": "https://www.ceutaya.es/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2023 Ceuta Assembly election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023_Ceuta_Assembly_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Assembly of Ceuta",
+          "seats": 2,
+          "totalSeats": 25,
+          "year": 2023
+        }
+      ],
+      "results": [
+        {
+          "election": "2023 Ceuta Assembly election",
+          "date": "2023-05-28",
+          "scope": "regional",
+          "seats": 2,
+          "totalSeats": 25,
+          "source": "https://en.wikipedia.org/wiki/2023_Ceuta_Assembly_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "es-unidas-por-extremadura": {
       "listed": [
@@ -17124,9 +17811,9 @@
       ],
       "nativeName": "Unidas por Extremadura",
       "englishName": "Unidas por Extremadura",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#8C81BB",
       "colorSource": "Wikidata · P465",
       "qid": "Q97164053",
@@ -17157,9 +17844,33 @@
           "label": "Organization website",
           "url": "https://unidasporextremadura.org/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2025 Extremaduran regional election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025_Extremaduran_regional_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "abbreviation": "Unidas"
+      "abbreviation": "Unidas",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Assembly of Extremadura",
+          "seats": 7,
+          "totalSeats": 65,
+          "year": 2025
+        }
+      ],
+      "results": [
+        {
+          "election": "2025 Extremaduran regional election",
+          "date": "2025-12-21",
+          "scope": "regional",
+          "seats": 7,
+          "totalSeats": 65,
+          "source": "https://en.wikipedia.org/wiki/2025_Extremaduran_regional_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "epm-es-do": {
       "listed": [
@@ -17177,9 +17888,9 @@
       "nativeName": "Coalición por Melilla",
       "englishName": "Coalition for Melilla",
       "abbreviation": "CpM",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#298642",
       "colorSource": "Wikidata · P465",
       "qid": "Q5137945",
@@ -17205,9 +17916,33 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q5137945?oldid=2399050598"
+        },
+        {
+          "label": "2023 Melilla Assembly election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023_Melilla_Assembly_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "websiteEvidence": "Reported website"
+      "websiteEvidence": "Reported website",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Assembly of Melilla",
+          "seats": 5,
+          "totalSeats": 25,
+          "year": 2023
+        }
+      ],
+      "results": [
+        {
+          "election": "2023 Melilla Assembly election",
+          "date": "2023-05-28",
+          "scope": "regional",
+          "seats": 5,
+          "totalSeats": 25,
+          "source": "https://en.wikipedia.org/wiki/2023_Melilla_Assembly_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "es-somos-melilla": {
       "listed": [
@@ -17220,9 +17955,9 @@
       "nativeName": "Somos Melilla",
       "englishName": "Somos Melilla",
       "abbreviation": "SML",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#FFD302",
       "colorSource": "Wikipedia infobox",
       "qid": "Q123185244",
@@ -17249,8 +17984,32 @@
           "label": "Organization website",
           "url": "https://www.somosmelilla.es/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2023 Melilla Assembly election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023_Melilla_Assembly_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Assembly of Melilla",
+          "seats": 1,
+          "totalSeats": 25,
+          "year": 2023
+        }
+      ],
+      "results": [
+        {
+          "election": "2023 Melilla Assembly election",
+          "date": "2023-05-28",
+          "scope": "regional",
+          "seats": 1,
+          "totalSeats": 25,
+          "source": "https://en.wikipedia.org/wiki/2023_Melilla_Assembly_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "epm-es-gb": {
       "listed": [
@@ -17304,9 +18063,9 @@
       "nativeName": "Zurekin Nafarroa",
       "englishName": "Contigo Navarra",
       "abbreviation": "Contigo Navarra",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
-      "quality": "needs-review",
+      "quality": "source-checked",
       "color": "#65BC7B",
       "colorSource": "Wikidata · P465",
       "qid": "Q113138142",
@@ -17338,8 +18097,32 @@
           "label": "Organization website",
           "url": "https://contigozurekin.org/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "2023 Navarrese regional election · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023_Navarrese_regional_election",
+          "checkedAt": "2026-12-23T00:00:00.000Z"
         }
-      ]
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Parliament of Navarre",
+          "seats": 3,
+          "totalSeats": 50,
+          "year": 2023
+        }
+      ],
+      "results": [
+        {
+          "election": "2023 Navarrese regional election",
+          "date": "2023-05-28",
+          "scope": "regional",
+          "seats": 3,
+          "totalSeats": 50,
+          "source": "https://en.wikipedia.org/wiki/2023_Navarrese_regional_election"
+        }
+      ],
+      "verifiedAt": "2026-12-23T00:00:00.000Z"
     },
     "es-mes": {
       "listed": [

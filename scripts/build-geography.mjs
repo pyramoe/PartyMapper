@@ -702,6 +702,7 @@ function updatePartyRegions(countries, features) {
     'AR-N': 'Misiones', 'AR-Q': 'Neuquén', 'AR-R': 'Río Negro',
     'AR-T': 'Tucumán', 'AR-W': 'Corrientes', 'AR-J': 'San Juan',
     'AR-Z': 'Santa Cruz', 'AR-V': 'Tierra del Fuego', 'AR-S': 'Santa Fe',
+    'AR-X': 'Córdoba', 'AR-G': 'Santiago del Estero',
   };
   const argentina = countries.find(c => c.id === 'AR');
   argentina.regions = buildGroupedRegions(features.filter(f => f.properties.iso_a2 === 'AR'), [
@@ -719,7 +720,13 @@ function updatePartyRegions(countries, features) {
     { id: 'SO-0', name: 'Rest of Somalia', rest: true },
     { id: 'SO-BR', name: 'Bari and Nugaal', match: f => ['SO-BR', 'SO-NU'].includes(f.properties.iso_3166_2) },
   ], { tolerance: 0.025 });
-  for (const region of [...argentina.regions, ...bolivia.regions, ...somalia.regions]) {
+  // Local parties may only contest elections in Aceh.
+  const indonesia = countries.find(c => c.id === 'ID');
+  indonesia.regions = buildGroupedRegions(features.filter(f => f.properties.iso_a2 === 'ID'), [
+    { id: 'ID-0', name: 'Rest of Indonesia', rest: true },
+    { id: 'ID-AC', name: 'Aceh', match: f => f.properties.iso_3166_2 === 'ID-AC' },
+  ], { tolerance: 0.025 });
+  for (const region of [...argentina.regions, ...bolivia.regions, ...somalia.regions, ...indonesia.regions]) {
     if (!region.paths.length) throw new Error('Empty region ' + region.id);
   }
 }

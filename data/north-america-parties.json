@@ -7521,11 +7521,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2022_Saint_Barth%C3%A9lemy_territorial_election"
+      },
+      {
+        "label": "2022 Saint Barthélemy Territorial Council election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2022_Saint_Barth%C3%A9lemy_Territorial_Council_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Territorial Council",
+        "seats": 13,
+        "totalSeats": 19,
+        "year": 2022
+      }
+    ]
   },
   {
     "id": "mf-rsm",
@@ -8945,7 +8958,8 @@
     "colorSource": "Wikipedia · Aruban Patriotic Party",
     "sourceNotes": [
       "The government table gives PPA one direct seat but shows zero in the total column. The reported seat and the 21-seat total agree with the direct allocation."
-    ]
+    ],
+    "website": "https://www.facebook.com/arubappa"
   },
   {
     "id": "aw-raiz",
@@ -9792,7 +9806,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "qid": "Q101628209"
   },
   {
     "id": "sx-sam",
@@ -9877,7 +9892,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "qid": "Q132180911"
   },
   {
     "id": "sx-usp",
@@ -10213,7 +10229,9 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "website": "https://www.movementu21.com/",
+    "qid": "Q117352649"
   },
   {
     "id": "bq-bo-fsp",
@@ -10567,7 +10585,8 @@
     "quality": "curated",
     "aliases": [
       "Party for Equality and Progress"
-    ]
+    ],
+    "qid": "Q117327942"
   },
   {
     "id": "bq-sa-slp",
@@ -12607,6 +12626,14 @@
     "internationalAffiliations": [],
     "results": [
       {
+        "election": "2022 Nevis Island Assembly election",
+        "date": "2022-12-12",
+        "scope": "regional",
+        "seats": 2,
+        "totalSeats": 5,
+        "source": "https://en.wikipedia.org/wiki/2022_Nevis_Island_Assembly_election"
+      },
+      {
         "election": "2022 Saint Kitts and Nevis general election",
         "date": "2022-08-05",
         "voteShare": 8.38,
@@ -12624,14 +12651,26 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q4115493?oldid=2501944064"
+      },
+      {
+        "label": "2022 Nevis Island Assembly election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2022_Nevis_Island_Assembly_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q4115493",
-    "website": "http://nrpnevis.com/",
-    "colorSource": "Wikipedia · Nevis Reformation Party"
+    "colorSource": "Wikipedia · Nevis Reformation Party",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Nevis Island Assembly",
+        "seats": 2,
+        "totalSeats": 5,
+        "year": 2022
+      }
+    ]
   },
   {
     "id": "kn-mrm",
@@ -12747,6 +12786,12 @@
     "governmentRole": "main-opposition",
     "results": [
       {
+        "election": "2026 Dominican general election",
+        "scope": "national",
+        "seats": 4,
+        "source": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
+      },
+      {
         "election": "2019 Dominican general election",
         "date": "2019-12-06",
         "voteShare": 40.99,
@@ -12760,6 +12805,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_Workers%27_Party_(Dominica)"
+      },
+      {
+        "label": "2026 Dominican general election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Dominican_general_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -12767,7 +12817,14 @@
     "quality": "curated",
     "qid": "Q1253956",
     "website": "http://www.unitedworkersparty.com/",
-    "colorSource": "Wikipedia · United Workers' Party (Dominica)"
+    "colorSource": "Wikipedia · United Workers' Party (Dominica)",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "House of Assembly of Dominica",
+        "seats": 4,
+        "year": 2026
+      }
+    ]
   },
   {
     "id": "dm-tud",
@@ -14185,7 +14242,8 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q133886497",
-    "colorSource": "Wikipedia · Progressive Empowerment Party"
+    "colorSource": "Wikipedia · Progressive Empowerment Party",
+    "website": "https://peptt.com/"
   },
   {
     "id": "tt-cop",
@@ -16289,7 +16347,6 @@
       "UPLA / Union of Latin American Parties",
       "PN / Patriots Network"
     ],
-    "website": "http://www.pqdc.org/",
     "aliases": [
       "PQCD"
     ],
@@ -19272,7 +19329,6 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q106319619",
-    "website": "https://somosrmpa.com/",
     "aliases": [
       "Arrastrados"
     ],
@@ -20867,7 +20923,6 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q1953774",
-    "website": "http://pdcelsalvador.org/",
     "aliases": [
       "Party of Hope"
     ]
@@ -21381,7 +21436,8 @@
     "aliases": [
       "Sandinistas",
       "Sandinist National Liberation Front"
-    ]
+    ],
+    "website": "http://www.lavozdelsandinismo.com/"
   },
   {
     "id": "ni-plc",
@@ -22463,7 +22519,6 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q6036212",
-    "website": "http://www.pinusd.hn",
     "colorSource": "Wikipedia · Innovation and Unity Party"
   },
   {
@@ -23208,7 +23263,8 @@
     ],
     "notes": "Admitted as a full member of COPPPAL at the 43rd Plenary Meeting (2026).",
     "registrationCheckedAt": "2026-12-17",
-    "colorSource": "Wikipedia · Cabal (political party)"
+    "colorSource": "Wikipedia · Cabal (political party)",
+    "website": "http://cabal.digital"
   },
   {
     "id": "gt-viva",
@@ -23605,7 +23661,8 @@
     "aliases": [
       "National Well-being"
     ],
-    "colorSource": "Wikipedia · Bienestar Nacional"
+    "colorSource": "Wikipedia · Bienestar Nacional",
+    "website": "https://bien.gt/"
   },
   {
     "id": "gt-victoria",
@@ -23796,7 +23853,7 @@
       "PPN"
     ],
     "colorSource": "Wikipedia · Nosotros (political party)",
-    "website": "http://nosotrosguatemala.com/"
+    "website": "https://nosotros.gt/"
   },
   {
     "id": "gt-azul",
@@ -23913,7 +23970,8 @@
     "registrationCheckedAt": "2026-12-17",
     "aliases": [
       "Elephant"
-    ]
+    ],
+    "website": "https://comunidadelefante.com/"
   },
   {
     "id": "gt-cambio",
@@ -24032,7 +24090,8 @@
       "FSP / São Paulo Forum"
     ],
     "registrationCheckedAt": "2026-12-17",
-    "colorSource": "Wikipedia · Winaq"
+    "colorSource": "Wikipedia · Winaq",
+    "website": "http://www.winaq.org"
   },
   {
     "id": "gt-urng",
@@ -24049,6 +24108,14 @@
       "Anti-imperialism"
     ],
     "results": [
+      {
+        "election": "2023 Guatemalan general election",
+        "date": "2023-06-25",
+        "scope": "national",
+        "seats": 3,
+        "totalSeats": 160,
+        "source": "https://en.wikipedia.org/wiki/2023_Guatemalan_general_election"
+      },
       {
         "election": "2019 Guatemalan general election",
         "date": "2019-06-16",
@@ -24073,6 +24140,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q430960?oldid=2549848784"
+      },
+      {
+        "label": "2023 Guatemalan general election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2023_Guatemalan_general_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -24084,7 +24156,15 @@
       "FSP / São Paulo Forum",
       "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean"
     ],
-    "registrationCheckedAt": "2026-12-17"
+    "registrationCheckedAt": "2026-12-17",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Congress of the Republic",
+        "seats": 3,
+        "totalSeats": 160,
+        "year": 2023
+      }
+    ]
   },
   {
     "id": "gt-mlp",
@@ -24158,7 +24238,8 @@
       "Movement for the Liberation of the Peoples",
       "MLP Guatemala"
     ],
-    "coverageNote": "Congress results show national-list vote shares and total seats across both tiers. In 2023 the party received 75,777 of 4,172,070 valid national-list votes."
+    "coverageNote": "Congress results show national-list vote shares and total seats across both tiers. In 2023 the party received 75,777 of 4,172,070 valid national-list votes.",
+    "website": "https://www.facebook.com/MLPGt/"
   },
   {
     "id": "gt-phg",
@@ -24423,7 +24504,8 @@
     "europeanAffiliations": [],
     "founders": [
       "Álvaro Arzú"
-    ]
+    ],
+    "website": "http://www.panresponde.com"
   },
   {
     "id": "gt-podemos",
@@ -27446,7 +27528,9 @@
     "aliases": [],
     "formerNames": [],
     "status": "active",
-    "ideologies": [],
+    "ideologies": [
+      "Social democracy"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "color": "#687989",
@@ -27464,6 +27548,11 @@
       {
         "label": "Nation News · opposition senators sworn in",
         "url": "https://nationnews.com/2026/02/20/walters-goodridge-sworn-in-as-opposition-senators/"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Friends_of_Democracy",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -27475,7 +27564,11 @@
         "checkedAt": "2026-12-18",
         "url": "https://en.wikipedia.org/wiki/Senate_of_Barbados"
       }
-    ]
+    ],
+    "website": "https://www.fodbarbados.com/",
+    "qid": "Q138136231",
+    "founded": "2024",
+    "position": "centre-left"
   },
   {
     "id": "gt-frg",

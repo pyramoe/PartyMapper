@@ -4,12 +4,13 @@ The bundled map provides **worldwide coverage** across **World**, **Europe**, **
 
 ## Current inventory
 
-As of **17 December 2026**, the bundled geography snapshot ([`data/geography.json`](../data/geography.json)) contains **238 country-level entries** and **271 nested region shapes**, including sovereign states, microstates, dependencies, autonomous territories, separate-ballot jurisdictions, and mainland carrier shapes used to connect regional rendering with national selections.
+As of **23 December 2026**, the bundled geography snapshot ([`data/geography.json`](../data/geography.json)) contains **238 country-level entries** and **352 nested region shapes**, including sovereign states, microstates, dependencies, autonomous territories, separate-ballot jurisdictions, and mainland carrier shapes used to connect regional rendering with national selections.
 
 Subdivided countries include:
 - **Europe**: Austria, Belgium, Bosnia and Herzegovina, Cyprus, Denmark, Finland, France, Georgia, Germany, Italy, Moldova, Netherlands, Poland, Portugal, Serbia, Spain, Switzerland, and the United Kingdom. Zug (CH-ZG) is separate for the cantonal Alternative – die Grünen ballot. Existing maps inherit their prior CH-0 pick and style once.
-- **Americas**: Canada (13 provinces and territories), Caribbean Netherlands (`BQ-BO`, `BQ-SE`, `BQ-SA`), and the United States (subdivided states + Washington, DC).
+- **Americas**: Argentina (including Córdoba and Santiago del Estero), Canada (13 provinces and territories), Caribbean Netherlands (`BQ-BO`, `BQ-SE`, `BQ-SA`), and the United States (subdivided states + Washington, DC).
 - **Middle East & Oceania**: Iraq (`IQ-KR` Kurdistan Region) and Papua New Guinea (`PG-NSB` Bougainville).
+- **Asia**: Indonesia (`ID-AC` Aceh, where local parties contest elections, and `ID-0` for the rest).
 
 Prioritize distinct national legislative candidacies, self-government or independence movements and separate ballots. Merge adjacent units with the same choices. Municipal lists alone do not justify adding boundaries. Default regional lines hide differences limited to lower-priority lists on unfilled areas. Select **All subdivisions** to see those legacy areas.
 

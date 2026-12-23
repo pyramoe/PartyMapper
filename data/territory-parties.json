@@ -1857,7 +1857,6 @@
     "ideologies": [
       "Social liberalism"
     ],
-    "website": "https://forwardguernsey.org/",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -1873,10 +1872,6 @@
       {
         "url": "https://en.wikipedia.org/wiki/Forward_Guernsey",
         "label": "Wikipedia"
-      },
-      {
-        "url": "https://forwardguernsey.org/",
-        "label": "Official website"
       },
       {
         "label": "Guernsey Press · party launch, April 2025",
@@ -3358,7 +3353,8 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q3326782",
-    "colorSource": "Wikipedia · For Réunion (political party)"
+    "colorSource": "Wikipedia · For Réunion (political party)",
+    "website": "https://deepl.com"
   },
   {
     "id": "re-pcr",
@@ -4349,13 +4345,36 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/%CA%BB%C4%80muitahira%CA%BBa_o_te_N%C5%ABna%CA%BBa_M%C4%81%CA%BBohi"
+      },
+      {
+        "label": "2023 French Polynesian legislative election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2023_French_Polynesian_legislative_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3513932"
+    "qid": "Q3513932",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Assembly of French Polynesia",
+        "seats": 1,
+        "totalSeats": 57,
+        "year": 2023
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 French Polynesian legislative election",
+        "date": "2023-04-30",
+        "scope": "regional",
+        "seats": 1,
+        "totalSeats": 57,
+        "source": "https://en.wikipedia.org/wiki/2023_French_Polynesian_legislative_election"
+      }
+    ]
   },
   {
     "id": "pf-ia-ora",
@@ -4992,7 +5011,8 @@
         "seats": 20,
         "source": "https://en.wikipedia.org/wiki/2024_American_Samoan_general_election"
       }
-    ]
+    ],
+    "website": "https://www.americansamoa.gov/fono"
   },
   {
     "id": "as-gop",
@@ -5078,12 +5098,35 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Kanak_and_Socialist_National_Liberation_Front"
+      },
+      {
+        "label": "2026 New Caledonian legislative election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1723564"
+    "qid": "Q1723564",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Congress of New Caledonia",
+        "seats": 6,
+        "totalSeats": 54,
+        "year": 2026
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 New Caledonian legislative election",
+        "date": "2026-06-28",
+        "scope": "regional",
+        "seats": 6,
+        "totalSeats": 54,
+        "source": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election"
+      }
+    ]
   },
   {
     "id": "ncl-caledonian-people-s-movement",
@@ -5214,13 +5257,36 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Kanak_Socialist_Liberation"
+      },
+      {
+        "label": "2026 New Caledonian legislative election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q3238003",
-    "colorSource": "Wikipedia · Kanak Socialist Liberation"
+    "colorSource": "Wikipedia · Kanak Socialist Liberation",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Congress of New Caledonia",
+        "seats": 3,
+        "totalSeats": 54,
+        "year": 2026
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 New Caledonian legislative election",
+        "date": "2026-06-28",
+        "scope": "regional",
+        "seats": 3,
+        "totalSeats": 54,
+        "source": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election"
+      }
+    ]
   },
   {
     "id": "ncl-renewed-caledonian-union",

@@ -18094,8 +18094,7 @@
         "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_Forum",
         "checkedAt": "2026-12-21"
       }
-    ],
-    "website": "https://mas-ipsp.org/hoy/"
+    ]
   },
   {
     "id": "roster-616",
@@ -82487,9 +82486,33 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Slovene_Union",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "2023 Friuli-Venezia Giulia regional election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2023_Friuli-Venezia_Giulia_regional_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Regional Council of Friuli-Venezia Giulia",
+        "seats": 1,
+        "totalSeats": 49,
+        "year": 2023
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 Friuli-Venezia Giulia regional election",
+        "date": "2023-04-02",
+        "scope": "regional",
+        "seats": 1,
+        "totalSeats": 49,
+        "source": "https://en.wikipedia.org/wiki/2023_Friuli-Venezia_Giulia_regional_election"
+      }
+    ],
+    "color": "#9D174D"
   },
   {
     "id": "affiliation-add-kck-ir-pjak",

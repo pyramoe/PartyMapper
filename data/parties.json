@@ -5533,7 +5533,8 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://hrvatskapetorka.ba"
   },
   {
     "id": "ba-naprijed",
@@ -6635,7 +6636,8 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://sps.ba"
   },
   {
     "id": "be-agora",
@@ -33575,7 +33577,9 @@
     ],
     "founded": "2026",
     "color": "#D94D15",
-    "ideologies": [],
+    "ideologies": [
+      "Regionalism"
+    ],
     "europeanAffiliations": [],
     "website": "https://thueringen-gerecht.de/",
     "status": "active",
@@ -33619,7 +33623,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Th%C3%BCringen.Gerecht"
       }
-    ]
+    ],
+    "position": "left"
   },
   {
     "id": "epm-de-tierschutzhier",
@@ -33694,7 +33699,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Germany"
       }
-    ]
+    ],
+    "position": "single-issue"
   },
   {
     "id": "epm-de-todenhofer",
@@ -35897,6 +35903,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Por_Andaluc%C3%ADa",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "2026 Andalusian regional election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Andalusian_regional_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "sourceRecords": [
@@ -35906,7 +35917,25 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Parliament of Andalusia",
+        "seats": 5,
+        "totalSeats": 109,
+        "year": 2026
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Andalusian regional election",
+        "date": "2026-05-17",
+        "scope": "regional",
+        "seats": 5,
+        "totalSeats": 109,
+        "source": "https://en.wikipedia.org/wiki/2026_Andalusian_regional_election"
+      }
+    ]
   },
   {
     "id": "epm-es-psc",
@@ -45050,6 +45079,11 @@
       {
         "url": "https://archive.girchi.com/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Party_of_The_Free",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "sourceRecords": [
@@ -45086,7 +45120,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_Georgian_parliamentary_election"
       }
-    ]
+    ],
+    "position": "right"
   },
   {
     "id": "epm-ge-glp",
@@ -47915,7 +47950,6 @@
     "europeanAffiliations": [
       "EGP / European Green Party"
     ],
-    "website": "http://www.orah.hr",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -47927,10 +47961,6 @@
       {
         "url": "https://en.wikipedia.org/wiki/Green_Alternative_%E2%80%93_Sustainable_Development_of_Croatia",
         "label": "Wikipedia reference linked by EuropePartyMap"
-      },
-      {
-        "url": "http://www.orah.hr",
-        "label": "Official website"
       }
     ],
     "sourceRecords": [
@@ -50047,6 +50077,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/The_Civic_List_(South_Tyrol)",
         "label": "Wikipedia"
+      },
+      {
+        "label": "2023 Trentino-Alto Adige/Südtirol provincial elections · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2023_Trentino-Alto_Adige/S%C3%BCdtirol_provincial_elections",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "sourceRecords": [
@@ -50060,7 +50095,25 @@
       "https://en.wikipedia.org/wiki/The_Civic_List_(South_Tyrol)"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Provincial Council of Trentino",
+        "seats": 1,
+        "totalSeats": 35,
+        "year": 2023
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 Trentino-Alto Adige/Südtirol provincial elections",
+        "date": "2023-10-22",
+        "scope": "regional",
+        "seats": 1,
+        "totalSeats": 35,
+        "source": "https://en.wikipedia.org/wiki/2023_Trentino-Alto_Adige/S%C3%BCdtirol_provincial_elections"
+      }
+    ]
   },
   {
     "id": "epm-it-dsp",
@@ -50462,6 +50515,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q123367419?oldid=2013395965"
+      },
+      {
+        "label": "2023 Trentino-Alto Adige/Südtirol provincial elections · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2023_Trentino-Alto_Adige/S%C3%BCdtirol_provincial_elections",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "sourceRecords": [
@@ -50476,7 +50534,25 @@
       "https://de.wikipedia.org/wiki/Liste_JWA"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Provincial Council of South Tyrol",
+        "seats": 2,
+        "totalSeats": 35,
+        "year": 2023
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 Trentino-Alto Adige/Südtirol provincial elections",
+        "date": "2023-10-22",
+        "scope": "regional",
+        "seats": 2,
+        "totalSeats": 35,
+        "source": "https://en.wikipedia.org/wiki/2023_Trentino-Alto_Adige/S%C3%BCdtirol_provincial_elections"
+      }
+    ]
   },
   {
     "id": "epm-it-legaaa",
@@ -51061,6 +51137,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q2300128?oldid=2580905316"
+      },
+      {
+        "label": "2023 Trentino-Alto Adige/Südtirol provincial elections · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2023_Trentino-Alto_Adige/S%C3%BCdtirol_provincial_elections",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "sourceRecords": [
@@ -51076,7 +51157,25 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "notes": "Former member of the European Free Alliance (withdrew in October 2024)."
+    "notes": "Former member of the European Free Alliance (withdrew in October 2024).",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Provincial Council of South Tyrol",
+        "seats": 4,
+        "totalSeats": 35,
+        "year": 2023
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 Trentino-Alto Adige/Südtirol provincial elections",
+        "date": "2023-10-22",
+        "scope": "regional",
+        "seats": 4,
+        "totalSeats": 35,
+        "source": "https://en.wikipedia.org/wiki/2023_Trentino-Alto_Adige/S%C3%BCdtirol_provincial_elections"
+      }
+    ]
   },
   {
     "id": "epm-it-teamk",
@@ -51119,6 +51218,11 @@
       {
         "url": "https://www.team-k.eu/",
         "label": "Official website"
+      },
+      {
+        "label": "2023 Trentino-Alto Adige/Südtirol provincial elections · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2023_Trentino-Alto_Adige/S%C3%BCdtirol_provincial_elections",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "sourceRecords": [
@@ -51133,7 +51237,25 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "epGroup": "Renew"
+    "epGroup": "Renew",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Provincial Council of South Tyrol",
+        "seats": 4,
+        "totalSeats": 35,
+        "year": 2023
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 Trentino-Alto Adige/Südtirol provincial elections",
+        "date": "2023-10-22",
+        "scope": "regional",
+        "seats": 4,
+        "totalSeats": 35,
+        "source": "https://en.wikipedia.org/wiki/2023_Trentino-Alto_Adige/S%C3%BCdtirol_provincial_elections"
+      }
+    ]
   },
   {
     "id": "epm-it-tempinuovi",
@@ -51262,7 +51384,6 @@
       "Environmentalism"
     ],
     "europeanAffiliations": [],
-    "website": "https://www.vdaaperta.it/",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -51276,8 +51397,9 @@
         "label": "Wikipedia reference linked by EuropePartyMap"
       },
       {
-        "url": "https://www.vdaaperta.it/",
-        "label": "Official website"
+        "label": "2025 Valdostan regional election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2025_Valdostan_regional_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "sourceRecords": [
@@ -51291,7 +51413,25 @@
       "https://en.wikipedia.org/wiki/Open_Aosta_Valley"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Regional Council of Aosta Valley",
+        "seats": 1,
+        "totalSeats": 35,
+        "year": 2025
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Valdostan regional election",
+        "date": "2025-09-28",
+        "scope": "regional",
+        "seats": 1,
+        "totalSeats": 35,
+        "source": "https://en.wikipedia.org/wiki/2025_Valdostan_regional_election"
+      }
+    ]
   },
   {
     "id": "epm-it-vdafutura",
@@ -51328,6 +51468,11 @@
       {
         "url": "https://www.valledaostafutura.org/",
         "label": "Official website"
+      },
+      {
+        "label": "2025 Valdostan regional election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2025_Valdostan_regional_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "sourceRecords": [
@@ -51341,7 +51486,25 @@
       "https://en.wikipedia.org/wiki/Future_Aosta_Valley"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Regional Council of Aosta Valley",
+        "seats": 1,
+        "totalSeats": 35,
+        "year": 2025
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Valdostan regional election",
+        "date": "2025-09-28",
+        "scope": "regional",
+        "seats": 1,
+        "totalSeats": 35,
+        "source": "https://en.wikipedia.org/wiki/2025_Valdostan_regional_election"
+      }
+    ]
   },
   {
     "id": "epm-it-vita",
@@ -51364,7 +51527,6 @@
       "Anti-5G"
     ],
     "europeanAffiliations": [],
-    "website": "https://www.votalavita.it/",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -51376,10 +51538,6 @@
       {
         "url": "https://en.wikipedia.org/wiki/Vita_(electoral_list)",
         "label": "Wikipedia"
-      },
-      {
-        "url": "https://www.votalavita.it/",
-        "label": "Official website"
       }
     ],
     "sourceRecords": [
@@ -54150,7 +54308,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Party_of_European_Progress"
       }
-    ]
+    ],
+    "founded": "2024-06-24"
   },
   {
     "id": "epm-me-ucg",
@@ -72453,7 +72612,6 @@
       "Nationalism"
     ],
     "europeanAffiliations": [],
-    "website": "http://silnaukraina.com",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "reference-imported",
@@ -72465,10 +72623,6 @@
       {
         "url": "https://en.wikipedia.org/wiki/Strong_Ukraine",
         "label": "Wikipedia reference linked by EuropePartyMap"
-      },
-      {
-        "url": "http://silnaukraina.com",
-        "label": "Official website"
       },
       {
         "label": "Wikidata (CC0) · wikipedia",
@@ -88528,6 +88682,11 @@
         "label": "PEL · member party",
         "url": "https://www.european-left.org/about-us/our-parties/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "2024 Croatian parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -88549,7 +88708,15 @@
     ],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Croatian Parliament",
+        "seats": 1,
+        "totalSeats": 151,
+        "year": 2024
+      }
+    ]
   },
   {
     "id": "hr-rijeke-pravde",
@@ -88813,6 +88980,11 @@
       {
         "url": "http://www.sdss.hr/",
         "label": "Official website"
+      },
+      {
+        "label": "2024 Croatian parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -88850,11 +89022,27 @@
     "formerNames": [],
     "results": [
       {
+        "election": "2024 Croatian parliamentary election",
+        "date": "2024-04-17",
+        "scope": "national",
+        "seats": 3,
+        "totalSeats": 151,
+        "source": "https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election"
+      },
+      {
         "date": "2019-05-26",
         "election": "2019 European Parliament election in Croatia",
         "voteShare": 2.66,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Croatia"
+      }
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Croatian Parliament",
+        "seats": 3,
+        "totalSeats": 151,
+        "year": 2024
       }
     ]
   },
@@ -95788,7 +95976,8 @@
         "url": "https://en.wikipedia.org/wiki/South_calls_North"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "position": "big tent"
   },
   {
     "id": "it-sovereign-and-popular-italy",
@@ -103725,14 +103914,29 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aleksa_and_Dritan_%E2%80%93_Count_Bravely!",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "color": "#33691E",
-    "ideologies": [],
+    "ideologies": [
+      "Anti-corruption",
+      "Populism",
+      "Pro-Europeanism"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2023-05-17",
+    "position": "centre",
+    "qid": "Q119424197",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Aleksa_and_Dritan_%E2%80%93_Count_Bravely!"
+    ]
   },
   {
     "id": "me-bs",
@@ -104778,10 +104982,6 @@
       {
         "url": "https://en.wikipedia.org/wiki/For_the_Future_of_Montenegro",
         "label": "Wikipedia"
-      },
-      {
-        "url": "https://www.zabuducnost.me/",
-        "label": "Official website"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -104792,7 +104992,6 @@
       "Conservatism"
     ],
     "position": "far-left",
-    "website": "https://www.zabuducnost.me/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/For_the_Future_of_Montenegro"
     ],
@@ -106035,7 +106234,8 @@
       }
     ],
     "governmentRole": "opposition",
-    "qid": "Q124415752"
+    "qid": "Q124415752",
+    "website": "https://dvizenjeznam.org.mk/"
   },
   {
     "id": "mt-ad-pd",
@@ -141376,6 +141576,11 @@
     "sources": [
       {
         "url": "https://www.wikidata.org/wiki/Q109923639"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://it.wikipedia.org/wiki/Konkretno",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -141387,7 +141592,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Concretely"
       }
-    ]
+    ],
+    "position": "centre"
   },
   {
     "id": "si-dem",
@@ -148899,14 +149105,9 @@
       {
         "url": "https://en.wikipedia.org/wiki/Right_Sector",
         "label": "Wikipedia party reference"
-      },
-      {
-        "url": "http://pravyysektor.info/",
-        "label": "Official website"
       }
     ],
     "founded": "2013",
-    "website": "http://pravyysektor.info/",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -153253,13 +153454,36 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q12836421?oldid=2555344468"
+      },
+      {
+        "label": "2024 Azerbaijani parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2024_Azerbaijani_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q12836421",
-    "colorSource": "Wikipedia · Azerbaijan Democratic Enlightenment Party"
+    "colorSource": "Wikipedia · Azerbaijan Democratic Enlightenment Party",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 1,
+        "totalSeats": 125,
+        "year": 2024
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Azerbaijani parliamentary election",
+        "date": "2024-09-01",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 125,
+        "source": "https://en.wikipedia.org/wiki/2024_Azerbaijani_parliamentary_election"
+      }
+    ]
   },
   {
     "id": "az-national-revival-movement-party",
@@ -163582,7 +163806,8 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q106371842",
-    "colorSource": "Wikipedia · Romanian Nationhood Party"
+    "colorSource": "Wikipedia · Romanian Nationhood Party",
+    "website": "http://partidulneamulromanesc.ro"
   },
   {
     "id": "ro-romanian-sovereigntist-bloc",
@@ -163910,13 +164135,36 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Albanian_Coalition_of_Pre%C5%A1evo_Valley"
+      },
+      {
+        "label": "2026 Serbian parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q1264944",
-    "colorSource": "Wikipedia · Albanian Coalition of Preševo Valley"
+    "colorSource": "Wikipedia · Albanian Coalition of Preševo Valley",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 2,
+        "totalSeats": 250,
+        "year": 2026
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Serbian parliamentary election",
+        "date": "2026-10-25",
+        "scope": "national",
+        "seats": 2,
+        "totalSeats": 250,
+        "source": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election"
+      }
+    ]
   },
   {
     "id": "rs-bosniak-democratic-union",

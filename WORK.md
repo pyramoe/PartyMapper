@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-23 Parties represented in parliaments
+
+- **92 profiles added** in 22 countries for parties that hold seats in national chambers or autonomous-region legislatures. The largest groups are Chad and Guinea after their latest elections, Philippine and Bangsamoro parties, Senegal, Italian regional lists, Aceh, India and Norway's Sámi Parliament.
+- **Seats and results** recorded for existing profiles that lacked them, from reviewed election articles.
+- **Logos**: 89 seated parties gained a sourced logo. 96 seated parties use an unofficial wordmark.
+- **Empty fields filled** from Wikipedia infoboxes and Wikidata: websites, Wikidata IDs, founding dates, ideologies and positions. Recorded values were not overwritten.
+- **Websites**: about 1,800 addresses were checked. 32 hijacked, expired or for-sale addresses were removed.
+- **Geography**: Córdoba (`AR-X`), Santiago del Estero (`AR-G`) and Aceh (`ID-AC`, with `ID-0` for the rest of Indonesia) are now separate because regional parties hold seats there.
+- **Gaps** are listed in `COVERAGE.md`.
+
 ## 2026-12-23 The Movement removed
 
 At the user's request, The Movement is treated as a defunct international. Its registry entry and its one tag, on `be-pp`, are removed. The party itself is unchanged.
