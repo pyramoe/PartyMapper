@@ -44,6 +44,18 @@ test('no organization is inside itself, abroad or in an alliance that has ended'
   assert.ok(!links.hosts('bg-pp').includes('bg-pp-db') && !links.hosts('cz-ods').includes('cz-spolu'));
 });
 
+test('the remaining gaps in the alliances are filled', () => {
+  assert.deepEqual(links.paths('sd-gslf'), [['sd-tasis', 'sd-srf']]);
+  assert.deepEqual(links.paths('iq-muntasirun'), [['iq-coordination-framework', 'iq-sol']]);
+  assert.ok(links.hosts('iq-huqooq').includes('iq-coordination-framework') && links.hosts('ba-hum').includes('ba-hns'));
+  for (const id of ['cd-atdc', 'cd-aac', 'cd-arr', 'cd-acc', 'cd-afcf', 'cd-ard', 'cd-cdr']) assert.ok(links.hosts(id).includes('cd-sacred-union-of-the-nation'), id);
+  // 2A/TDC and AABG are two groupings; the seat chart means the first.
+  assert.equal(directory.lookup('cd-atdc').abbreviation, '2A/TDC');
+  assert.equal(directory.lookup('cd-2atdc').abbreviation, 'AABG');
+  assert.equal(directory.lookup('ve-great-patriotic-pole').id, 've-gpp');
+  assert.ok(directory.lookup('ve-ldc').formerNames.includes('Lucha de Clases') && directory.lookup('ar-protectora').formerNames.includes('Protectora Fuerza Política'));
+});
+
 test('every linked organization is reachable from a root of its country', () => {
   for (const country of new Set([...ids].map(id => links.describe(id).country))) {
     const reached = new Set();

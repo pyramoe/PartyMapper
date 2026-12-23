@@ -16,6 +16,17 @@
 
 - `me-snp` was recorded as right-wing, conservative and populist. It now has the ideologies of its Wikipedia infobox (revision 1388969816): social democracy, social conservatism, left conservatism and pro-Europeanism, plus the broader socialism and conservatism. Its position is centre-left, which the article gives for economic questions; for social questions it says centre-right.
 
+## 2026-12-23 Remaining gaps in the hierarchies
+
+- **Sudan**: added the Sudan Founding Alliance (Tasis) with the Rapid Support Forces, SPLM-N (al-Hilu) and the Sudan Revolutionary Front, whose seven members include six new records.
+- **Iraq**: Huqooq is in the Coordination Framework, and the new Muntasirun Bloc is inside the State of Law Coalition.
+- **Congo**: seven more groupings are in the Sacred Union. The full French names of the 2023 lists showed that several records carried another grouping's abbreviation: `cd-2atdc` is AABG and `cd-atdc` is 2A/TDC, and the seat chart now links its 21 seats to the latter. IDs are unchanged.
+- **Bosnia and Herzegovina**: nine small parties joined the Croatian National Assembly from its own member list. Six are active according to the coalition list for the 2026 election.
+- **Activity**: 21 parties that could not be picked now have dated evidence from 2026 and can be, among them Siciliani Liberi, Unitat Catalana, Stella Alpina, Alianza Verde and the Kurdistan Socialist Party.
+- **Renamed**: Protectora Fuerza Política is Emprende Mendoza and Lucha de Clases (Venezuela) is Revolución Comunista. The old names stay searchable.
+- **Duplicate**: `ve-great-patriotic-pole` now leads to `ve-gpp`; saved maps with the old ID keep working.
+- What is still open is in `COVERAGE.md`.
+
 ## 2026-12-23 Missing regional legislatures, leaders and party origins
 
 - **Seat charts**: added the European Parliament and about 230 regional legislatures (US states, Indian and Malaysian states, Canadian and Australian provinces and states, German Länder, Italian and French regions, Spanish communities and others). The catalog now has 567 charts instead of 337, and each region with one opens its own legislature. `build-parliaments.mjs` dropped the region of corrected chambers, so Quebec, Åland, Corsica, the Canary Islands and Northern Cyprus counted as national. This is fixed.

@@ -10,7 +10,7 @@ import { withPage } from './browser-harness.mjs';
 // the picker leaves them out. Rows marked uncertain say so themselves. Add another
 // party here only for that reason.
 const linked = JSON.parse(readFileSync('data/affiliates.json', 'utf8'));
-const unproven = new Set(['au-pirate', 'it-sl', 'ir-fflil', 've-ldc', 'ph-suara', 'fr-uc', 'it-rumagna', 'pk-pmm', ...linked.filter(row => row.status === 'uncertain').map(row => row.id)]);
+const unproven = new Set(['au-pirate', 'ph-suara', ...linked.filter(row => row.status === 'uncertain').map(row => row.id)]);
 for (const id of unproven) assert.ok(!partyCanBeSelected(directory.lookup(id)), id + ' can be picked again');
 
 const byCountry = Map.groupBy(linked, row => row.country);

@@ -271,6 +271,7 @@ const aliases = {
   'de-union': ['candidate-bd99b8e486aad325d16a8a20', 'candidate-fe7148c1c244f7c40d0c4cd1'],
   'es-alternatiba': ['candidate-347e9f1ef3e2c1a904f98f78'],
   'es-compromis': ['candidate-feed5e241098441c6f6a5171'],
+  've-gpp': ['ve-great-patriotic-pole'],
 };
 
 export function coalitionCatalog(imported, curated) {
