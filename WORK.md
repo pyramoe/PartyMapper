@@ -5,6 +5,13 @@
 - **2024 election**: Ensemble (`fr-epr`) had 20.04% and 92 seats. The share covered only candidates the Interior Ministry labelled ENS, and 92 was a later group size. With its Horizons (HOR) and UDI labels the alliance won 6,820,446 of 32,057,946 valid first-round votes, 21.28%, in the [Ministry’s final file](https://static.data.gouv.fr/resources/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour/20240710-171459/resultats-definitifs-france-entiere.xlsx), and 159 seats. Renaissance has the joint share and its own 98 seats, as with AD and PSD in Portugal.
 - **Current seats**: ten parties and the seat chart now follow the [Assembly’s own group page](https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif), through `data/parliament-corrections.json`. `fr-epr` counts the alliance’s three groups (EPR 89, Democrats 37, Horizons 35: 161), so it is now the largest French entry ahead of the National Rally (120). The chart still shows the three groups separately.
 - **European Parliament**: Renaissance has 5 members, not 6.
+## 2026-12-23 The party list follows the Organizations tab
+
+- The Organizations tab builds its trees from two sources, alliance member lists and linked organizations. The party list only used the second, so 920 of the 1,528 organizations stood outside their alliance. Both now use the same tree (`linkAlliances` in `web/affiliations.js`). A branch of a party goes below that party before an alliance it also joined.
+- 24 organizations on the tab could not be picked because no dated evidence shows that they are active. They can now be picked by hand, keep their documented status, which the list shows, and are left out by auto-fill.
+- A shortened alliance always shows the member parties that sit in parliament.
+- Parties that have ended are no longer listed as current members of an alliance.
+- `tests/listed-organizations.test.mjs` checks every organization on the tab against the catalog as the app builds it.
 
 ## 2026-12-23 American seat counts checked
 

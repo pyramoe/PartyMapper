@@ -13,7 +13,7 @@ import { exportMap, buildMapExport, exportJson, importJson, exportSelectedPartie
 import { defaults } from './state.js';
 import { flagIcon } from './flags.js';
 import { coalitionCatalog } from './coalitions.js';
-import { linkOrganizations, applyRepresentation, createAffiliations } from './affiliations.js';
+import { linkOrganizations, linkAlliances, applyRepresentation, createAffiliations } from './affiliations.js';
 import { createParliament } from './parliament.js';
 import { applyIdeologies } from './ideologies.js';
 import { applyInternationals } from './internationals.js';
@@ -115,6 +115,7 @@ function rebuildCatalog() {
   applyIdeologies(merged.parties, { ...state.overrides, ...custom });
   applyRepresentation(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.chambers, { ...state.overrides, ...custom });
   linkOrganizations(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.organizations, seatData.chambers, { ...state.overrides, ...custom });
+  linkAlliances(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.organizations, { ...state.overrides, ...custom });
   for (const [alias, id] of merged.aliases) merged.parties.set(alias, merged.parties.get(id));
   state.favorites = [...new Set(state.favorites.map(id => merged.aliases.get(id) ?? id))];
   catalog = merged;

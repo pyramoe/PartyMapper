@@ -966,6 +966,8 @@ function buildEditor(party, state, actions, close) {
 }
 
 
+// The parties an organization works in and the alliances it is a member of.
+const hostsOf = (party) => distinct([...array(party?.hosts), ...array(party?.alliances)]);
 const partyOrder = (a, b) => collator.compare(partyName(a), partyName(b));
 
 /**
@@ -980,9 +982,12 @@ export function nestParties(ranked, lookup = () => undefined, lift = true) {
   const nearestHost = (party) => {
     const seen = new Set([party.id]);
     for (let level = [party]; level.length;) {
-      const ids = distinct(level.flatMap((item) => array(item.hosts))).filter((id) => !seen.has(id));
-      const listed = ids.filter((id) => place.has(id)).map((id) => place.get(id));
-      if (listed.length) return Math.min(...listed);
+      const ids = distinct(level.flatMap(hostsOf)).filter((id) => !seen.has(id));
+      // The party that an organization works in comes before an alliance it also joined.
+      for (const near of [level.flatMap((item) => array(item.hosts)), ids]) {
+        const listed = near.filter((id) => ids.includes(id) && place.has(id)).map((id) => place.get(id));
+        if (listed.length) return Math.min(...listed);
+      }
       for (const id of ids) seen.add(id);
       level = ids.map(lookup).filter(Boolean);
     }
@@ -1166,7 +1171,7 @@ export function createPartyPanel(root, actions) {
     if (filters.query) {
       // Finding a party also offers its parts, folded unless they match themselves.
       const found = new Set(ranked.map((party) => party.id));
-      const insideFound = (party, seen = new Set()) => array(party?.hosts).some((id) => {
+      const insideFound = (party, seen = new Set()) => hostsOf(party).some((id) => {
         if (seen.has(id)) return false;
         seen.add(id);
         return found.has(id) || insideFound(everyone.get(id), seen);
@@ -1283,7 +1288,9 @@ export function createPartyPanel(root, actions) {
     const selected = !databaseOpen && (state.selectedId || state.inheritedId);
     const nested = nestParties(ranked, (id) => everyone.get(id), false);
     const modeOf = (party) => filters.query ? foundFamilies.get(party.id) ?? "matches" : families.get(party.id) ?? allFamilies;
-    const folded = foldFamilies(nested, modeOf, (party, mode) => party.id === selected || party.id === expanded || mode === "matches" && matches.has(party));
+    const folded = foldFamilies(nested, modeOf, (party, mode) => party.id === selected || party.id === expanded || mode === "matches" && matches.has(party)
+      // Shortening an alliance never hides a member party that sits in parliament.
+      || mode === "preview" && !(party.partOf ?? party.factionOf) && latestSeats(party) > 0);
     const hosts = folded.filter((row) => row.inside);
     foldAll.hidden = Boolean(filters.query) || !hosts.length;
     const anyOpen = hosts.some((row) => row.open);

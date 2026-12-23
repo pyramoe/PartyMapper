@@ -32,7 +32,7 @@ export function createAffiliations({ chambers = [], organizations = [], legislat
   for (const [id, hosts] of coalitions) for (const host of hosts) if (!children.get(id)?.has(host)) nest(host, id);
 
   // Direct hosts. An organization can be part of one and an independent ally of another.
-  const hostsOf = id => [...new Set([...(rows.get(canonical(id))?.within ?? []), ...(coalitions.get(canonical(id)) ?? [])])].filter(host => !closed(host));
+  const hostsOf = id => closed(canonical(id)) ? [] : [...new Set([...(rows.get(canonical(id))?.within ?? []), ...(coalitions.get(canonical(id)) ?? [])])].filter(host => !closed(host));
   const isAlly = (id, host) => rows.get(canonical(id))?.relation === 'alongside' && !coalitions.get(canonical(id))?.has(canonical(host));
   // Every way up from an organization, each from the topmost host down to a direct one:
   // the Communist Party of Israel gives [[Joint List, Hadash]]. An ally is not inside its
@@ -67,15 +67,16 @@ export function createAffiliations({ chambers = [], organizations = [], legislat
     hosts: hostsOf,
     isAlly,
     paths: id => pathsTo(id),
-    // Everything in a country that has a host or a part, and the ones at the top of each tree.
+    // Everything in a country (or anywhere) that has a host or a part, and the ones at the top of each tree.
     linked(country) {
       const ids = new Set([...rows.keys(), ...coalitions.keys(), ...children.keys()]);
-      return [...ids].filter(id => (lookup(id) ?? rows.get(id))?.country === country && !closed(id));
+      return [...ids].filter(id => { const row = lookup(id) ?? rows.get(id); return row && (!country || row.country === country) && !closed(id); });
     },
     roots(country) {
       return this.linked(country).filter(id => !hostsOf(id).some(host => (lookup(host) ?? rows.get(host))?.country === country));
     },
-    parts: id => [...(children.get(canonical(id)) ?? [])],
+    // A party that has ended is no longer part of an alliance that goes on.
+    parts: id => [...(children.get(canonical(id)) ?? [])].filter(part => closed(id) || !closed(part)),
     members: (id, chamber) => (members.get(canonical(id)) ?? []).filter(person => !chamber || person.chamber === chamber && sitting(person)),
     seatsIn(id) {
       const counts = new Map();
@@ -234,5 +235,20 @@ export function linkOrganizations(parties, lookup, organizations, chambers, keep
       totals.set(entry.chamber, total);
     }
     if (totals.size) parties.set(id, { ...parties.get(id), parliamentaryRepresentation: [...totals.values()] });
+  }
+}
+
+// The party list shows the same tree as the organization view. `alliances` names the
+// hosts that come from an alliance's member list; `hosts` keeps the parties an
+// organization works in, which also limit its strength. Whatever the view lists can be
+// picked by hand, but its status stays as documented and auto-fill does not use it.
+export function linkAlliances(parties, lookup, organizations, keep = {}) {
+  const links = createAffiliations({ organizations, parties: [...parties.values()], lookup });
+  for (const id of links.linked()) {
+    const party = lookup(id);
+    if (!party) continue;
+    const alliances = links.hosts(id).filter(host => lookup(host) && !links.isAlly(id, host) && !(party.hosts ?? []).includes(host));
+    const pickable = !Object.hasOwn(keep, party.id) && !party.mapSelectable;
+    if (alliances.length || pickable) parties.set(party.id, { ...party, ...(alliances.length && { alliances }), ...(pickable && party.status !== 'active' && { manualSelectable: true }) });
   }
 }

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { linkOrganizations, roleFor } from '../web/affiliations.js';
+import { createAffiliations, linkAlliances, linkOrganizations, roleFor } from '../web/affiliations.js';
+import { nestParties, partyIsAvailable } from '../web/parties.js';
 
 const chambers = [{ id: 'xx:house', name: 'House' }];
 const link = (parties, organizations, keep) => {
@@ -60,4 +61,20 @@ test('upper-house seats are kept apart, for parties and organizations alike', ()
   assert.deepEqual(map.get('host').upperHouse, { chamber: 'Senate', seats: 9 });
   assert.deepEqual(map.get('own').upperHouse, { chamber: 'Senate', seats: 3 });
   assert.deepEqual(map.get('part').upperHouse, { chamber: 'Senate', seats: 4 });
+});
+
+test('the party list follows alliances, and all that the view lists can be picked', () => {
+  const map = new Map([{ id: 'list', status: 'uncertain', coalition: { members: ['a', 'gone'] } }, { id: 'a', status: 'active' }, { id: 'gone', status: 'dissolved' }, { id: 'wing', status: 'unverified' }, { id: 'ally', status: 'active' }, { id: 'mine', status: 'uncertain' }]
+    .map(party => [party.id, { country: 'XX', ...party }]));
+  const rows = [{ id: 'wing', kind: 'faction', within: ['a'] }, { id: 'ally', kind: 'party', within: ['a'], relation: 'alongside' }, { id: 'mine', kind: 'faction', within: ['a'] }];
+  const lookup = id => map.get(id);
+  linkOrganizations(map, lookup, rows, chambers, { mine: {} });
+  linkAlliances(map, lookup, rows, { mine: {} });
+  assert.deepEqual(lookup('a').alliances, ['list']);
+  assert.ok(!lookup('a').hosts?.length && !lookup('wing').alliances && !lookup('ally').alliances);
+  assert.deepEqual(['list', 'wing', 'mine', 'gone'].map(id => partyIsAvailable(lookup(id), { id: 'XX', country: 'XX' })), [true, true, false, false]);
+  assert.equal(lookup('wing').status, 'unverified');
+  assert.ok(!lookup('wing').mapSelectable, 'auto-fill leaves it out');
+  assert.deepEqual(createAffiliations({ organizations: rows, parties: [...map.values()], lookup }).parts('list'), ['a']);
+  assert.deepEqual(nestParties([lookup('wing'), lookup('a'), lookup('list')], lookup).map(row => [row.party.id, row.depth]), [['list', 0], ['a', 1], ['wing', 2]]);
 });
