@@ -1,3 +1,4 @@
+import { isAssembly } from './assemblies.js';
 import { coalitionLabel } from './coalitions.js';
 import { regionalFocus } from './regional.js';
 import { sanitizeLogoSVG } from './svg-sanitize.js';
@@ -173,6 +174,7 @@ export function partyCanBeSelected(party) {
 export function partyIsAvailable(party, territory) {
   if (!partyCanBeSelected(party)) return false;
   const region = String(territory?.id || "").toUpperCase();
+  if (isAssembly(region)) return Boolean(party.regions?.includes(region) || party.assemblies?.includes(region));
   const separate = Array.isArray(territory?.partyCountries) && territory.partyCountries.length > 0;
   const partyCountry = String(party.country || "").toUpperCase();
   const regions = array(party.regions).map((code) => String(code).toUpperCase());

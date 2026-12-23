@@ -1,4 +1,5 @@
 import { readFile, writeFile } from 'node:fs/promises';
+import { ASSEMBLIES } from '../web/assemblies.js';
 
 const countryNames = {
   AL:'Albania', AD:'Andorra', AM:'Armenia', AT:'Austria', AZ:'Azerbaijan', BY:'Belarus',
@@ -739,6 +740,41 @@ function splitPrincipe(country) {
     { id: 'ST-0', name: 'São Tomé', paths: country.paths.filter(ring => ring[1] <= 1), label: [6.61, 0.19], point: true },
     { id: 'ST-P', name: 'Príncipe', paths: country.paths.filter(ring => ring[1] > 1), label: [7.4, 1.61], point: true },
   ];
+}
+
+function pointInPaths([x, y], paths) {
+  let inside = false;
+  for (const ring of paths) for (let i = 0, j = ring.length - 2; i < ring.length; j = i, i += 2) {
+    if ((ring[i + 1] > y) !== (ring[j + 1] > y) &&
+      x < (ring[j] - ring[i]) * (y - ring[i + 1]) / (ring[j + 1] - ring[i + 1]) + ring[i]) inside = !inside;
+  }
+  return inside;
+}
+
+// Layers for parliaments that overlap ordinary territory (web/assemblies.js).
+// Countries keep their own shapes and regions. `uncovered` is the land each one
+// has left outside the layer, where its logo and label go while the layer is filled.
+function updateAssemblies(countries, features) {
+  for (const country of countries) delete country.assemblies;
+  for (const { id, country: countryId, name, areas, note, source } of ASSEMBLIES) {
+    const country = countries.find(c => c.id === countryId);
+    const own = features.filter(f => f.properties.iso_a2 === countryId);
+    const covered = areas.map(code => {
+      const feature = own.find(f => f.properties.iso_3166_2 === code);
+      if (!feature) throw new Error('Missing area ' + code + ' for ' + id);
+      return feature;
+    });
+    const paths = dissolveAdmin1Group(covered);
+    const rest = own.filter(f => !covered.includes(f));
+    const uncovered = {};
+    for (const unit of [country, ...(country.regions ?? [])]) {
+      const within = f => pointInPaths([f.properties.longitude, f.properties.latitude], unit.paths);
+      if (!covered.some(within)) continue;
+      const open = dissolveAdmin1Group(rest.filter(within), { tolerance: 0.02 });
+      uncovered[unit.id] = { paths: open, label: open.length ? centroid(open) : unit.label };
+    }
+    (country.assemblies ??= []).push({ id, name, paths, label: centroid(paths), note, source, uncovered });
+  }
 }
 
 function buildGeography(raw) {
@@ -2170,6 +2206,8 @@ function buildGeography(raw) {
 
   const worldCountryCodes = new Set(['AU', 'NZ', 'JP', 'KR', 'TW', 'CO', 'CL', 'AR', 'PE', 'UY', 'BR', 'EC', 'PY', 'BO', 'GY', 'SR', 'VE', 'PG', 'ID', 'FJ', 'SB', 'VU', 'WS', 'KI', 'TO', 'CK', 'MH', 'NR', 'FM', 'PW', 'TV', 'NU', 'TK', 'NF', 'SG', 'TL', 'SA', 'AE', 'OM', 'KW', 'QA', 'BH', 'MU', 'KM', 'MV', 'CV', 'BN', 'ST', 'SC', 'MY', 'PH', 'TH', 'ZA', 'IL', 'YE', 'JO', 'PS', 'IQ', 'LB', 'SY', 'EG', 'IR', 'UZ', 'KG', 'TJ', 'TM', 'MA', 'EH', 'DZ', 'TN', 'LY', 'SD', 'MR', 'CN', 'KP', 'MN', 'HK', 'MO', 'VN', 'LA', 'KH', 'AF', 'MM', 'NP', 'BT', 'LK', 'PK', 'BD', 'IN', 'GM', 'SN', 'ML', 'BF', 'NE', 'TD', 'SS', 'BW', 'LS', 'NA', 'SZ', 'ZW', 'ZM', 'AO', 'MW', 'MZ', 'MG', 'ER', 'DJ', 'SO', 'ET', 'NG', 'GH', 'TG', 'BJ', 'KE', 'TZ', 'UG', 'RW', 'BI', 'CD', 'CI', 'CM', 'GN', 'SL', 'LR', 'CF', 'CG', 'GQ', 'GA', 'GW']);
 
+  updateAssemblies(countries, admin10Features);
+
   const context = raw.countries.features.filter(({properties:p})=>
     !countryNames[p.ISO_A2_EH]&&!['AX','FO','GL'].includes(p.ISO_A2_EH)&&p.ADM0_A3!=='CYN')
     .map(feature=>packRings(featureRings(feature))).filter(paths=>paths.length)
@@ -2217,7 +2255,9 @@ function nutsRegions(id, reader) {
 if (process.argv[2] === '--party-regions') {
   const file = new URL('../data/geography.json', import.meta.url);
   const geography = JSON.parse(await readFile(file, 'utf8'));
-  updatePartyRegions(geography.countries, JSON.parse(await readFile(process.argv[3], 'utf8')).features);
+  const { features } = JSON.parse(await readFile(process.argv[3], 'utf8'));
+  updatePartyRegions(geography.countries, features);
+  updateAssemblies(geography.countries, features);
   await writeFile(file, JSON.stringify(geography) + '\n');
   process.exit(0);
 }

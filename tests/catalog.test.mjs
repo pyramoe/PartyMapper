@@ -69,12 +69,12 @@ test('normalization preserves evidence, date precision and mixed positions', () 
 
 test('all bundled IDs resolve and regional codes exist under the correct parent', () => {
   const geo = JSON.parse(readFileSync('data/geography.json', 'utf8'));
-  const countryRegions = new Map(geo.countries.map(c => [c.id, new Set(c.regions?.map(r => r.id))]));
+  const countryRegions = new Map(geo.countries.map(c => [c.id, new Set([...(c.regions ?? []), ...(c.assemblies ?? [])].map(r => r.id))]));
   for (const row of rows) {
     assert.ok(row.nativeName?.trim(), row.id);
     assert.ok(catalog.lookup(row.id), row.id);
     assert.equal(row.ideology, undefined, row.id);
-    for (const code of row.regions ?? []) assert.ok(countryRegions.get(row.country)?.has(code), row.id + ' ' + code);
+    for (const code of [...(row.regions ?? []), ...(row.assemblies ?? [])]) assert.ok(countryRegions.get(row.country)?.has(code), row.id + ' ' + code);
     if (row.supplementOf) assert.equal(catalog.lookup(row.id), catalog.lookup(row.supplementOf), row.id);
   }
   assert.deepEqual(report, JSON.parse(readFileSync('data/catalog-coverage.json', 'utf8')), 'Refresh with node scripts/catalog-coverage.mjs');

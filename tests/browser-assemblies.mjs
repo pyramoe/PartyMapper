@@ -1,0 +1,82 @@
+// Browser checks for parliaments drawn as a layer over ordinary territory.
+import assert from 'node:assert/strict';
+import { writeFile } from 'node:fs/promises';
+import { eventually, withPage } from './browser-harness.mjs';
+
+await withPage(async ({ call, run, query, errors }) => {
+  const click = selector => run(selector => {
+    const target = document.querySelector(selector);
+    if (!target) throw new Error('Missing ' + selector);
+    target.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+  }, selector);
+  const choose = id => run(id => {
+    const picker = document.querySelector('#region-picker');
+    picker.value = id;
+    picker.dispatchEvent(new Event('change', { bubbles: true }));
+  }, id);
+  const saved = (check, description) => eventually(async () => check(await run(async () => {
+    const { openWorkspace } = await import('/web/state.js');
+    const { state } = await openWorkspace();
+    return state.maps.find(item => item.id === state.activeId);
+  })), description);
+  // SHOTS=<prefix> keeps screenshots for a visual check.
+  const shot = async name => {
+    if (!process.env.SHOTS) return;
+    await new Promise(resolve => setTimeout(resolve, 900));
+    const { data } = await call('Page.captureScreenshot', { format: 'png' });
+    await writeFile(process.env.SHOTS + name + '.png', Buffer.from(data, 'base64'));
+  };
+  const layer = '#map-canvas [data-geometry-id="SE-SAMI"]';
+
+  await click('[data-region-choice="europe"]');
+  await click('[data-territory="SE"]');
+  assert.ok(await query('[data-party-choice="se-s"]'));
+  assert.ok(!await query('[data-party-choice="se-samelandspartiet"]'), 'Sámi parties are not national Swedish parties.');
+  await click('[data-party-choice="se-s"]');
+  await saved(map => map.selections.SE === 'se-s', 'national pick');
+  assert.ok(!await query(layer), 'The layer is off by default.');
+
+  // The layer is reached from its country, previewed, and shown by the first pick.
+  await choose('SE-SAMI');
+  assert.equal(await run(() => document.querySelector('#territory-kind').textContent), 'Overlapping parliament');
+  assert.ok(await query('[data-preview="SE-SAMI"]'));
+  assert.ok(!await query('[data-party-choice="se-s"]'));
+  await click('[data-party-choice="se-jakt-och-fiskesamerna"]');
+  await saved(map => map.selections.SE === 'se-s' && map.selections['SE-SAMI'] === 'se-jakt-och-fiskesamerna' && map.settings.assemblies, 'layer pick');
+  assert.ok(await query(layer + '[data-party="se-jakt-och-fiskesamerna"]'));
+  assert.ok(await query('#map-canvas [data-geometry-id="SE"][data-party="se-s"]'));
+  assert.ok(await query('[data-map-label="SE"]') && await query('[data-map-label="SE-SAMI"]'), 'Both logos stay visible.');
+
+  // Norway: a nationwide party can hold the layer, and Finnmark keeps its own ballot.
+  await click('[data-territory="NO"]');
+  await choose('NO-SAMI');
+  assert.ok(await query('[data-party-choice="no-ap"]') && await query('[data-party-choice="no-nkf"]'));
+  await click('[data-party-choice="no-nsr"]');
+  await saved(map => map.selections['NO-SAMI'] === 'no-nsr' && !map.selections.NO, 'Norwegian layer pick');
+  await choose('NO-56');
+  assert.ok(!await query('[data-party-choice="no-nsr"]'));
+  await click('[data-territory="NO"]');
+  await click('[data-party-choice="no-ap"]');
+  await shot('europe');
+  await click('[data-mode-choice="regional"]');
+  await shot('regional');
+  await click('[data-mode-choice="national"]');
+
+  // Exports carry the layer; hiding it keeps the picks.
+  const exported = () => run(async () => {
+    const { buildMapExport } = await import('/web/export.js');
+    return (await (await buildMapExport(document.querySelector('#map-canvas svg'), { format: 'svg', width: 800, height: 600 })).text()).includes('SE-SAMI');
+  });
+  assert.ok(await exported());
+  await click('#assemblies');
+  await saved(map => !map.settings.assemblies && map.selections['SE-SAMI'] && map.selections['NO-SAMI'], 'hidden layer');
+  assert.ok(!await query(layer));
+  assert.ok(!await exported());
+  await click('#assemblies');
+  await run(() => { for (const id of ['SE-SAMI', 'NO-SAMI']) document.querySelector(`#map-canvas [data-geometry-id="${id}"]`).dispatchEvent(new MouseEvent('click', { bubbles: true })); });
+  assert.match(await run(() => document.querySelector('#territory-name').textContent), /Norway/);
+  await click('[data-region-choice="world"]');
+  await shot('world');
+  assert.deepEqual(errors, []);
+  console.log('Overlapping parliament layers passed.');
+});

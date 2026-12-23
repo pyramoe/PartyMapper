@@ -20,6 +20,12 @@ export function compareMaps(current, other, countries, resolve = id => id) {
       cells = [{ ...(cells[0] ?? cell(country)), id: country.id, name: country.name }];
     }
     cells.push(...areas.filter(isSeparateTerritory).map(cell));
+    // A hidden layer shows nothing, so its saved pick is not a difference.
+    for (const item of country.assemblies ?? []) {
+      const pick = map => map.settings?.assemblies ? resolve(map.selections[item.id]) ?? null : null;
+      if (!current.settings?.assemblies && !other.settings?.assemblies) continue;
+      cells.push({ id: item.id, name: item.name, countryId: country.id, countryName: country.name, current: pick(current), other: pick(other) });
+    }
     for (const item of cells) {
       if (item.current !== item.other) {
         rows.push({ ...item, status: !item.current ? 'missing' : !item.other ? 'extra' : 'changed' });

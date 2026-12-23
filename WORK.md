@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-23 Overlapping parliaments
+
+- **Layer**: a parliament that represents a people or community, not a region, is now an optional layer over its country. It has its own pick, never changes the national or regional pick beneath it, and is off by default (**Show overlapping parliaments**). The first pick in it turns the layer on. Hiding it keeps the pick.
+- **Definitions** live in `web/assemblies.js`, shared by the app and `scripts/build-geography.mjs`. `docs/geography.md` explains how to add one.
+- **Sámi Parliaments**: `SE-SAMI` and `NO-SAMI`. The seven Swedish parties are no longer listed as nationwide, and the four Norwegian ones moved from Finnmark (`NO-56`), which stays separate for Pasientfokus. Five nationwide Norwegian parties that stood in 2025 can also be picked there through a new `assemblies` field.
+- **Saved maps** (`regionSchema` 5): national and Finnmark picks of those 11 parties move to the layer.
+- **Correction**: removed Høyre's one recorded Sámi Parliament seat. It won none in 2025; the other parties already account for all 39.
+
 ## 2026-12-23 Parties represented in parliaments, second pass
 
 - **Logos**: seated parties without a logo or emblem fell from 232 to 80. The first pass had relied on text searches; this one used image search and checked every picture against the party's name. 58 unofficial wordmarks from the first pass were replaced and deleted.

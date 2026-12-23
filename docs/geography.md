@@ -28,6 +28,18 @@ The UK uses GB-CON for Cornwall with the Isles of Scilly, GB-YKS for Yorkshire, 
 
 Boundaries are generalized and reflect the source datasets and editor conventions. They carry no position on diplomatic recognition and do not describe current military control.
 
+## Overlapping parliaments
+
+Some parliaments represent a people or community inside a country, not one of its regions. They are optional layers, off by default, drawn in stripes so the national or regional pick beneath stays visible. A layer never inherits a party, never changes ordinary picks and does not count as a region. Current layers are the Sámi Parliaments of Sweden (`SE-SAMI`) and Norway (`NO-SAMI`), drawn over whole northern counties as an approximation of Sápmi.
+
+To add another:
+
+1. Add an entry to `web/assemblies.js` with its ID, country, name, ISO 3166-2 `areas`, note and source.
+2. Run `node scripts/build-geography.mjs --party-regions <admin1_10m.json>` with the Natural Earth 1:10 million file.
+3. Give its own parties `regions: ["<ID>"]`. A nationwide party that also contests it keeps its scope and gets `assemblies: ["<ID>"]`.
+
+Use a separate-ballot territory instead when the parliament governs its own territory, such as Åland.
+
 ## Sources and regeneration
 
 - Natural Earth 1:50 million release 5.1.2 supplies global national outlines, subunits, disputed-area inputs, microstate locations, and administrative boundaries. [Natural Earth terms](https://www.naturalearthdata.com/about/terms-of-use/)

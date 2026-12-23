@@ -1,5 +1,6 @@
 import { partyFill, colourCategory } from './party-colors.js';
 import { defaults, displayColor, inheritedParty, isSeparateTerritory, isLatinAmericaCountry } from './state.js';
+import { isAssembly } from './assemblies.js';
 import { regionalSignatures } from './regional.js';
 import { partyCanBeSelected } from './parties.js';
 import { regionBoundaries, crossBorderBoundaries } from './region-boundaries.js';
@@ -112,6 +113,10 @@ export function visibleTerritories(geography, config) {
     const dk = geography.countries.find(c => c.id === 'DK');
     const gl = dk?.regions?.find(r => r.id === 'DK-GL');
     if (gl) result.push({ ...gl, ...assignment(gl, dk, config), country: dk, regional: false });
+  }
+  // Overlapping parliaments come last so they are drawn over ordinary territory.
+  if (config?.settings?.assemblies) for (const country of countries) {
+    for (const item of country.assemblies ?? []) result.push({ ...item, ...assignment(item, country, config), country, regional: false });
   }
   return result;
 }
@@ -307,6 +312,21 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
     }
   })());
   return true;
+}
+
+// Stripes let the national or regional pick beneath show through. Their size
+// follows the area, so they look the same in every projection and view.
+function assemblyFill(defs,id,unit,project,fill,ink) {
+  const points = unit.paths.flatMap(ring => Array.from({length:ring.length/2},(_,i)=>project(ring[i*2],ring[i*2+1])));
+  const spread = axis => {
+    const values = points.map(point => point[axis]);
+    return Math.max(...values)-Math.min(...values);
+  };
+  const size = coordinates(Math.max(0.2,Math.hypot(spread(0),spread(1))/45));
+  const pattern = svgNode('pattern',{id:id+'-stripes',width:size,height:size,patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'});
+  pattern.append(svgNode('rect',{width:fill?size*0.8:size*0.18,height:size,fill:fill??ink,'fill-opacity':fill?1:0.55}));
+  defs.append(pattern);
+  return 'url(#'+id+'-stripes)';
 }
 
 function affiliationLabel(party) {
@@ -723,7 +743,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         'stroke-linejoin':'round','vector-effect':'non-scaling-stroke',
       }));
     }
-    const crossBorder = crossBorderBoundaries(selected, {
+    const crossBorder = crossBorderBoundaries(selected.filter(unit => !isAssembly(unit)), {
       activeId,
       partyKey: resolvePartyKey,
       fillOf: fillForUnit,
@@ -746,6 +766,10 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       }));
     }
     const pointLayer = svgNode('g');
+    const assemblyLayer = svgNode('g');
+    // Labels beneath a filled parliament layer move to the part of the territory it leaves open.
+    const uncovered = new Map(selected.filter(unit => isAssembly(unit) && (unit.partyId || unit.color))
+      .flatMap(unit => Object.entries(unit.uncovered ?? {})));
     const markers = svgNode('g',{'pointer-events':'none','aria-hidden':'true'});
     const fixed = svgNode('g');
     labels = [];
@@ -755,7 +779,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       wrapWorldWidth = Math.abs(mapProject(180, 0)[0] - mapProject(-180, 0)[0]);
       const worldTileId = token + '-world-tile';
       const worldTile = svgNode('g', { id: worldTileId });
-      worldTile.append(contextLayer, land, regionJoins, countryLines, crossBorderJoins, pointLayer, markers);
+      worldTile.append(contextLayer, land, regionJoins, countryLines, crossBorderJoins, pointLayer, assemblyLayer, markers);
       for (const offset of [-wrapWorldWidth,wrapWorldWidth]) {
         const node = svgNode('use', { href: '#' + worldTileId, x: coordinates(offset), 'pointer-events': 'none', 'aria-hidden': 'true' });
         worldCopies.push({node,left:mapProject(-180,0)[0]+offset,right:mapProject(180,0)[0]+offset});
@@ -764,7 +788,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       cameraLayer.append(worldTile);
     } else {
       wrapWorldWidth = 0;
-      cameraLayer.append(contextLayer,land,regionJoins,countryLines,crossBorderJoins,pointLayer,markers);
+      cameraLayer.append(contextLayer,land,regionJoins,countryLines,crossBorderJoins,pointLayer,assemblyLayer,markers);
     }
     clipped.append(cameraLayer,fixed);
     svg.append(clipped);
@@ -775,7 +799,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const isInset = Boolean(insetSpec);
       const project = projectFor(territory);
       const fill = colorOr(territory.color,party ? partyFill(party, settings) : neutral);
-      const [x,y] = project(...territory.label);
+      const overlay = isAssembly(territory);
+      const [x,y] = project(...(uncovered.get(territory.id)?.label ?? territory.label));
       const selectionLabel = territory.customLabel || undefined;
       const title = selectionLabel ?? (territory.selectionId === territory.country.id ? territory.country.name : territory.name);
       const partyLabel = party?.nativeName ?? party?.name ?? party?.abbreviation;
@@ -803,11 +828,11 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const formatPoint = territory.point ? String : coordinates;
       if (territory.paths?.length) {
         group.append(svgNode('path',{
-          class:'territory-shape',d:pathData(territory.paths,project,formatPoint),fill,
+          class:'territory-shape',d:pathData(territory.paths,project,formatPoint),fill:overlay?assemblyFill(defs,token+'-'+territory.id,territory,project,party||territory.color?fill:null,ink):fill,
           'fill-rule':'evenodd','shape-rendering':'geometricPrecision',
           stroke:regional&&!isInset&&!territory.inset?'none':regional&&!territory.inset?regionBorder:border,
           'stroke-width':clamp(numberOr(regional&&!territory.inset?settings.regionBorderWidth:settings.borderWidth,regional&&!territory.inset?0.65:1),0,8),
-          'stroke-dasharray':territory.disputed?'3 2':undefined,
+          'stroke-dasharray':overlay?'5 3':territory.disputed?'3 2':undefined,
           'stroke-linejoin':'round','vector-effect':'non-scaling-stroke',
         }));
       }
@@ -824,10 +849,16 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
           font,size:Math.min(10.5,insetSpec.frame.h/6.8),fill:ink,weight:650,
         }));
       }
-      (isInset ? fixed : land).append(group);
+      (isInset ? fixed : overlay ? assemblyLayer : land).append(group);
 
       if (territory.hideMarker || hiddenRegionalMarkers.has(territory.id)) continue;
-      const markerGroup = !isInset ? regionalMarkerGroups.get(territory.id) : null;
+      const logoGroup = !isInset ? regionalMarkerGroups.get(territory.id) : null;
+      const logoUnits = logoGroup?.members ?? [territory];
+      const partlyCovered = logoUnits.some(unit => uncovered.has(unit.id));
+      const markerGroup = partlyCovered ? null : logoGroup;
+      const logoPaths = logoUnits.flatMap(unit => uncovered.get(unit.id)?.paths ?? unit.paths ?? []);
+      if (partlyCovered && !logoPaths.length) continue;
+      const logoKey = logoUnits.map(unit => unit.id).sort().join(',') + (partlyCovered ? '|uncovered' : '');
       const hasPaths = Boolean(territory.paths?.length);
       const adaptive=Boolean(party&&settings.logos&&settings.fitLogos!==false&&hasPaths&&(localLogo(preferredLogo(party))||settings.abbreviations));
       let mx=x,my=y,logoSize=settings.logoSize,boundary;
@@ -851,9 +882,9 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         boundary = placement.boundary;
         if (adaptive) logoSize = fitSize(placement.radius);
       } else if(adaptive) {
-        const key=[territory.id,regionView,settings.projection,frame.x,frame.y,frame.w,frame.h].join('|');
+        const key=[logoKey,regionView,settings.projection,frame.x,frame.y,frame.w,frame.h].join('|');
         if(!logoPlacements.has(key)) {
-          const rings=(territory.paths??[]).map(ring=>Array.from({length:ring.length/2},(_,index)=>project(ring[index*2],ring[index*2+1])));
+          const rings=logoPaths.map(ring=>Array.from({length:ring.length/2},(_,index)=>project(ring[index*2],ring[index*2+1])));
           logoPlacements.set(key,{...interiorLogoPlacement(rings,[x,y]),boundary:logoBoundary(rings)});
         }
         const placement=logoPlacements.get(key);mx=placement.x;my=placement.y;
@@ -908,10 +939,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         if (adaptive && logo && !abbreviation && !showTitle) {
           const areaClipId = token + '-area-clip-' + logoCounter;
           const areaClip = svgNode('clipPath', { id: areaClipId });
-          const clipPaths = markerGroup
-            ? markerGroup.members.flatMap(member => member.paths ?? [])
-            : (territory.paths ?? []);
-          areaClip.append(svgNode('path', { d: pathData(clipPaths, project,formatPoint), 'fill-rule': 'evenodd' }));
+          areaClip.append(svgNode('path', { d: pathData(logoPaths, project,formatPoint), 'fill-rule': 'evenodd' }));
           defs.append(areaClip);
           const clippedMarker = svgNode('g', { 'clip-path': 'url(#' + areaClipId + ')' });
           clippedMarker.append(marker);
@@ -937,14 +965,13 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         const logoOpts = party?.logoSettings ?? {};
         if (logoImage && !logoImage.hasAttribute('data-upright') && !party.solidFlagAspect && !logoOpts.crop && !logoOpts.x && !logoOpts.y) {
           const rawHref = logoImage.getAttribute('href');
-          const idKey = markerGroup ? markerGroup.members.map(m => m.id).sort().join(',') : territory.id;
           trackLogoTreatment(svg, logoAspectRatio(rawHref).then(aspect => {
             if (!svg.contains(marker) || !marker.contains(logoImage) || !Number.isFinite(aspect) || (aspect >= 0.78 && aspect <= 1.28)) return;
-            const oKey = ['oriented', idKey, Math.round(aspect * 20), settings.projection, frame.x, frame.y, frame.w, frame.h].join('|');
+            const oKey = ['oriented', logoKey, Math.round(aspect * 20), settings.projection, frame.x, frame.y, frame.w, frame.h].join('|');
             if (!logoPlacements.has(oKey)) {
               const mRings = markerGroup
                 ? markerGroup.members.map(m => (m.paths ?? []).map(ring => Array.from({length:ring.length/2},(_,idx)=>project(ring[idx*2],ring[idx*2+1]))))
-                : [(territory.paths ?? []).map(ring => Array.from({length:ring.length/2},(_,idx)=>project(ring[idx*2],ring[idx*2+1])))];
+                : [logoPaths.map(ring => Array.from({length:ring.length/2},(_,idx)=>project(ring[idx*2],ring[idx*2+1])))];
               const oSegs = markerGroup ? markerGroup.outerEdges.map(({from, to}) => [...project(...from), ...project(...to)]) : null;
               logoPlacements.set(oKey, interiorOrientedPlacement(mRings, oSegs, aspect, [mx, my]));
             }
@@ -984,6 +1011,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
             'data-territory': region.id, role: 'button', tabindex: 0, 'aria-label': region.name,
           } : { 'pointer-events': 'none', 'aria-hidden': true }),
         });
+        if (isAssembly(region)) path.setAttribute('data-preview', region.id);
         overlay.append(path);
       }
       cameraLayer.append(overlay);
@@ -1179,7 +1207,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
 
   function focusTerritory(id) {
     if (!id || !cameraLayer) return false;
-    const node = cameraLayer.querySelector('[data-territory="' + CSS.escape(id) + '"]');
+    const node = cameraLayer.querySelector(['territory', 'preview'].map(name => '[data-' + name + '="' + CSS.escape(id) + '"]').join());
     if (!node || typeof node.getBBox !== 'function') return false;
     const box = node.getBBox();
     if (!Number.isFinite(box.width) || !Number.isFinite(box.height)) return false;

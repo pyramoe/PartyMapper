@@ -56747,6 +56747,11 @@
       {
         "label": "Wikidata aliases (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q97193815?oldid=2541893835"
+      },
+      {
+        "label": "2025 Norwegian Sámi parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "sourceRecords": [
@@ -56787,6 +56792,9 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election"
       }
+    ],
+    "assemblies": [
+      "NO-SAMI"
     ]
   },
   {
@@ -111016,6 +111024,11 @@
         "label": "PES · party directory",
         "url": "https://pes.eu/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "2025 Norwegian Sámi parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -111164,13 +111177,18 @@
         "url": "https://en.wikipedia.org/wiki/Labour_Party_(Norway)"
       },
       {
-        "chamber": "Sámi Parliament",
+        "chamber": "Sámi Parliament of Norway",
         "seats": 4,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Labour_Party_(Norway)"
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "totalSeats": 39,
+        "year": 2025
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "assemblies": [
+      "NO-SAMI"
+    ]
   },
   {
     "id": "no-counterpower",
@@ -111268,6 +111286,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q485665?oldid=2584016812"
+      },
+      {
+        "label": "2025 Norwegian Sámi parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -111385,7 +111408,10 @@
         "url": "https://en.wikipedia.org/wiki/Progress_Party_(Norway)"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "assemblies": [
+      "NO-SAMI"
+    ]
   },
   {
     "id": "no-h",
@@ -111453,6 +111479,11 @@
         "label": "IDU · full member",
         "url": "https://idu.org/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "2025 Norwegian Sámi parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -111552,16 +111583,13 @@
         "seats": 1717,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Conservative_Party_(Norway)"
-      },
-      {
-        "chamber": "Sámi Parliament",
-        "seats": 1,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Conservative_Party_(Norway)"
       }
     ],
     "governmentRole": "opposition",
-    "notes": "EPP · associated member party."
+    "notes": "EPP · associated member party.",
+    "assemblies": [
+      "NO-SAMI"
+    ]
   },
   {
     "id": "no-international-league",
@@ -112474,6 +112502,11 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q493685?oldid=2539680914"
+      },
+      {
+        "label": "2025 Norwegian Sámi parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -112580,7 +112613,10 @@
         "url": "https://en.wikipedia.org/wiki/Centre_Party_(Norway)"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "assemblies": [
+      "NO-SAMI"
+    ]
   },
   {
     "id": "no-sv",

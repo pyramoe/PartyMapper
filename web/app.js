@@ -2,6 +2,7 @@ import { enrichFromPpdb, ppdbCandidate } from './ppdb.js';
 import { affiliationOptions, partySeats, pickMainGovernment, pickRankedForTerritory } from './autofill.js';
 import { colourCategories, colourCategory, foundedYear, positionKey, partyEpGroups, partyFill } from './party-colors.js';
 import { compareMaps } from './compare.js';
+import { isAssembly } from './assemblies.js';
 import { nameScore, partyIndex, searchIndex } from './party-search.js';
 import { BACKUP_KIND, createBackup, restoreBackup } from './backup.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
@@ -40,6 +41,7 @@ const countryFor = item => territories.get(item.country);
 const activeParty = id => catalog.lookup(id);
 const isRegion = item => Boolean(item && item.id !== item.country && !isSeparateTerritory(item));
 const selectableRegions = country => (country?.regions ?? []).filter(region => !region.selectionId || region.selectionId === region.id || isSeparateTerritory(region));
+const overlappingAssemblies = country => country?.assemblies ?? [];
 const regularRegions = country => selectableRegions(country).filter(region => !isSeparateTerritory(region));
 
 function explicitPartyId(current, item) {
@@ -53,6 +55,7 @@ function assignParty(territory, party) {
   updateMap(item => {
     if (isSeparateTerritory(territory)) {
       item.selections[territory.id] = party.id;
+      if (isAssembly(territory)) item.settings.assemblies = true;
     } else if (isRegion(territory)) {
       assignRegionalParty(item, territory.country, [territory.id], party.id);
     } else if (party.regions?.length) {
@@ -214,6 +217,9 @@ function refreshTerritories() {
     for (const separate of separateRegions) {
       if (matchesName(separate) && eligible(separate)) addRow(separate, false);
     }
+    for (const assembly of overlappingAssemblies(country)) {
+      if ((current.settings.assemblies || query) && matchesName(assembly) && eligible(assembly)) addRow(assembly, true);
+    }
   }
   const count = fragment.querySelectorAll('[data-match]').length;
   $('territory-count').textContent = query || unpickedOnly ? count + (count === 1 ? ' result' : ' results') : count;
@@ -311,7 +317,7 @@ function openTerritory(id) {
 }
 
 function renderScopeNavigation(item, parent, current) {
-  const areas = selectableRegions(parent);
+  const areas = [...selectableRegions(parent), ...overlappingAssemblies(parent)];
   const show = !databaseMode && item && areas.length > 0 &&
     (!isSeparateTerritory(item) || regionCountries(current).some(country => country.id === parent.id));
   $('selection-scope').hidden = !show;
@@ -321,17 +327,19 @@ function renderScopeNavigation(item, parent, current) {
   national.setAttribute('aria-pressed', String(item.id === parent.id));
   national.setAttribute('aria-label', `National selection for ${parent.name}`);
   const picker = $('region-picker');
-  picker.replaceChildren(new Option(`Choose a region (${areas.length})`, ''));
+  picker.replaceChildren(new Option(regularRegions(parent).length ? `Choose a region (${areas.length})` : `Choose another ballot (${areas.length})`, ''));
   picker.options[0].disabled = true;
-  for (const [label, separate] of [['Regions', false], ['Separate ballots', true]]) {
+  for (const [label, matches] of [['Regions', region => !isSeparateTerritory(region)],
+    ['Separate ballots', region => isSeparateTerritory(region) && !isAssembly(region)], ['Overlapping parliaments', isAssembly]]) {
     const group = document.createElement('optgroup');
     group.label = label;
-    for (const region of areas.filter(region => isSeparateTerritory(region) === separate).sort((a, b) => sortNames.compare(a.name, b.name))) {
+    for (const region of areas.filter(matches).sort((a, b) => sortNames.compare(a.name, b.name))) {
       const unit = territories.get(region.id);
+      const separate = isSeparateTerritory(region);
       const own = activeParty(explicitPartyId(current, unit));
       const effective = separate ? own : activeParty(effectiveParty(current, region.id, parent.id));
       const party = own ?? effective;
-      const visible = separate || subdivided(current, parent.id) || current.nationalScopes?.[parent.id]?.includes(region.id);
+      const visible = isAssembly(region) ? current.settings.assemblies : separate || subdivided(current, parent.id) || current.nationalScopes?.[parent.id]?.includes(region.id);
       const status = party ? (party.abbreviation || party.nativeName) + (own ? (visible ? '' : ' · saved') : ' · inherited') : 'Unpicked';
       group.append(new Option(`${region.name} — ${status}`, region.id));
     }
@@ -343,6 +351,7 @@ function renderScopeNavigation(item, parent, current) {
   const help = item.id === parent.id && regularRegions(parent).length
     ? 'National picks fill unpicked regions. Search by region name or code to find regional parties.'
     : hiddenOverride ? 'Pick a party to show this region individually on the map.'
+      : isAssembly(item) ? `${item.note} ${current.settings.assemblies ? 'The national pick stays in place beneath it.' : 'Pick a party to show this parliament on the map.'}`
       : isSeparateTerritory(item) ? 'This territory has its own party selection.' : '';
   hint.textContent = help;
   hint.hidden = !help;
@@ -359,7 +368,7 @@ function renderPanel() {
   const expanded = item && subdivided(current, item.country);
   const visibleRegion = regional && (expanded || scopedList.includes(item.id));
   $('territory-name').textContent = databaseMode ? 'Party database' : item?.name || 'Choose a territory';
-  $('territory-kind').textContent = databaseMode ? 'Catalog' : isSeparate ? 'Separate ballot' : regional ? 'Regional selection' : item ? 'National selection' : 'Selection';
+  $('territory-kind').textContent = databaseMode ? 'Catalog' : isAssembly(item) ? 'Overlapping parliament' : isSeparate ? 'Separate ballot' : regional ? 'Regional selection' : item ? 'National selection' : 'Selection';
   renderScopeNavigation(item, parent, current);
   $('country-mode-label').hidden = databaseMode || isSeparate || !hasRegularRegions;
   $('country-mode').checked = Boolean(parent && subdivided(current, parent.id));
@@ -380,7 +389,7 @@ function renderPanel() {
   }
   const relatedParty = unique.find(party => party.country === 'SE' && party.nativeName?.toLowerCase() === 'kommunistiska partiet');
   const panelTerritory = databaseMode ? null : item;
-  const regionNames = Object.fromEntries(geography.countries.flatMap(country => (country.regions ?? []).map(region => [region.id, region.name])));
+  const regionNames = Object.fromEntries(geography.countries.flatMap(country => [...(country.regions ?? []), ...overlappingAssemblies(country)].map(region => [region.id, region.name])));
   const explicitSelected = item && explicitPartyId(current, item);
   const regionalPicks = item && item.id === item.country
     ? (expanded ? regularRegions(item).map(region => region.id) : scopedList).flatMap(regionId => {
@@ -1142,6 +1151,7 @@ function render(redrawPanel = true, pickingRegion = false) {
     btn.setAttribute('aria-pressed', String(btn.dataset.colourChoice === colourMode));
   }
   $('consolidate').checked = current.settings.consolidate;
+  $('assemblies').checked = current.settings.assemblies;
   $('consolidate').disabled = current.mode === 'national';
   $('undo').disabled = !history().undo.length;
   $('redo').disabled = !history().redo.length;
@@ -1163,6 +1173,7 @@ function render(redrawPanel = true, pickingRegion = false) {
   picker.setAttribute('aria-pressed', String(pickingRegion));
   picker.textContent = pickingRegion ? 'Cancel region pick' : 'Pick a region on the map';
   const regionPreview = pickingRegion ? regions : regions.filter(region => region.id === activeTerritory);
+  if (isAssembly(selected) && !databaseMode && !current.settings.assemblies && regionCountries(current).some(country => country.id === selected.country)) regionPreview.push(selected);
   $('map-hover-pill').hidden = true;
   const highlighted = spotlight && new Set(visibleTerritories(geography, current)
     .filter(unit => spotlight.test(unit, activeParty(unit.partyId))).map(unit => unit.id));
@@ -1898,6 +1909,7 @@ function bindEvents() {
       item.subdivisions[country] = event.target.checked;
     });
   };
+  $('assemblies').onchange = event => updateMap(item => { item.settings.assemblies = event.target.checked; });
   $('consolidate').onchange = event => updateMap(item => { item.settings.consolidate = event.target.checked; });
   $('mode').onchange = event => updateMap(item => { item.mode = event.target.value; });
   $('maps').onchange = event => switchMap(event.target.value);
@@ -2298,7 +2310,7 @@ async function start() {
   }
   for (const country of geography.countries) {
     territories.set(country.id, { ...country, country: country.id });
-    for (const region of country.regions ?? []) territories.set(region.id, { ...region, country: country.id });
+    for (const region of [...(country.regions ?? []), ...overlappingAssemblies(country)]) territories.set(region.id, { ...region, country: country.id });
   }
   rebuildCatalog();
   const mapsMigrated = state.maps.map(migrateEuropartySelections).some(Boolean);

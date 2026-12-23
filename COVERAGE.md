@@ -78,6 +78,7 @@ The recorded addresses of these 32 parties had expired, were for sale, or now se
 - `rs-ak` and `rs-albanian-coalition-of-presevo-valley` described the same 2026 list, so its two seats were counted twice. They are now recorded on the second profile only.
 - Rodrigues seats are recorded on the two 2022 electoral alliances, because the sources do not divide them between member parties.
 - Príncipe's 2026 figures are the electoral commission's provisional results.
+- The Sámi Parliament layers cover whole northern counties. This is an approximation: Sápmi has no official boundary, also reaches parts of counties further south, and Sámi voters are registered nationwide. Finland has no layer because its Sámi Parliament elects individuals. No other seated parliament of this kind was found in the catalog.
 - Bougainville's 2025 seat totals by party were not found. The Finnish Sámi Parliament and Puntland elect individuals or clan delegates rather than parties.
 
 ## Leading and governing parties on 22 December 2026
@@ -940,4 +941,4 @@ All 25 records across the five organizations use publication initials after ICP.
 
 ## Regional coverage, 18 December 2026
 
-354 subdivisions. US includes all 50 states and DC, Australia has six states and two mainland territories, Germany 16 states, Czechia 14 regions and Spain 17 communities plus Ceuta and Melilla. Metropolitan France retains four finer party areas and Italy retains separate Trentino and South Tyrol. Italian regional parties formerly assigned to the entire north and centre now use Tuscany, Friuli-Venezia Giulia or Emilia-Romagna as applicable. Romagna is approximated by Emilia-Romagna. Two-region countries are unchanged. Other grouped areas including Philippine and Ethiopian regions remain incomplete.
+354 subdivisions and two overlapping parliament layers. US includes all 50 states and DC, Australia has six states and two mainland territories, Germany 16 states, Czechia 14 regions and Spain 17 communities plus Ceuta and Melilla. Metropolitan France retains four finer party areas and Italy retains separate Trentino and South Tyrol. Italian regional parties formerly assigned to the entire north and centre now use Tuscany, Friuli-Venezia Giulia or Emilia-Romagna as applicable. Romagna is approximated by Emilia-Romagna. Two-region countries are unchanged. Other grouped areas including Philippine and Ethiopian regions remain incomplete.

@@ -1,10 +1,11 @@
 import { applyRulingList } from './ruling-list.js';
+import { isAssembly } from './assemblies.js';
 
 export const defaults = Object.freeze({
   regionalLines: 'all', consolidate: false, background: '#10192b', sea: '#10192b', neutral: '#394f6b',
   border: '#91a7c2', borderWidth: 1, regionBorder: '#7089a7', regionBorderWidth: 0.7,
   logos: true, logoSize: 24, abbreviations: true, countryLabels: false,
-  declutter: true,
+  declutter: true, assemblies: false,
   fitLogos: true, logoAbbreviations: false,
   colourMode: 'party',
   legend: false, legendPlacement: 'right', legendGroup: 'country', legendCountryStyle: 'flag-code',
@@ -13,12 +14,34 @@ export const defaults = Object.freeze({
 });
 
 export function newMap(name = 'Untitled map') {
-  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 4 };
+  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 5 };
+}
+
+// These parties were national or Finnmark picks before their parliaments got a layer.
+const assemblyParties = {
+  'SE-SAMI': ['se-jakt-och-fiskesamerna', 'se-samelandspartiet', 'se-guovssonasti', 'se-vuovdega', 'se-landspartiet-svenska-samer', 'se-samerna', 'se-min-geaidnu'],
+  'NO-SAMI': ['no-nsr', 'no-nkf', 'no-samealbmot', 'no-flyttsamelista'],
+};
+
+function migrateAssemblySelections(map) {
+  for (const [assembly, parties] of Object.entries(assemblyParties)) {
+    const country = assembly.slice(0, 2);
+    for (const [id, party] of Object.entries(map.selections)) {
+      if (id === assembly || id.split('-')[0] !== country || !parties.includes(party)) continue;
+      map.selections[assembly] ??= party;
+      (map.settings ??= {}).assemblies = true;
+      if (id === country) delete map.selections[id];
+      else removeRegionalOverride(map, id, country);
+    }
+  }
+  map.regionSchema = 5;
+  return map;
 }
 
 export function migrateRegionSelections(map) {
   const version = Number.isInteger(map.regionSchema) ? map.regionSchema : 0;
-  if (version >= 4) return map;
+  if (version >= 5) return map;
+  if (version === 4) return migrateAssemblySelections(map);
   // Switch the former default once. Keep maps explicitly limited to selection changes.
   if (map.settings?.regionalLines === 'political') map.settings.regionalLines = 'all';
   const splits = [];
@@ -53,8 +76,7 @@ export function migrateRegionSelections(map) {
     const country = id.slice(0, 2);
     if (map.nationalScopes?.[country]) map.nationalScopes[country] = map.nationalScopes[country].filter(code => code !== id);
   }
-  map.regionSchema = 4;
-  return map;
+  return migrateAssemblySelections(map);
 }
 
 const territoryCode = /^[A-Z0-9]{2,3}(?:-[A-Z0-9]{1,6})?$/;
@@ -143,6 +165,7 @@ export const SEPARATE_TERRITORIES = new Set(['DK-FO', 'DK-GL', 'FI-AX', 'CY-NC',
 
 export function isSeparateTerritory(regionOrId) {
   if (!regionOrId) return false;
+  if (isAssembly(regionOrId)) return true;
   if (typeof regionOrId === 'string') return SEPARATE_TERRITORIES.has(regionOrId);
   return Boolean(regionOrId.partyCountries?.length || SEPARATE_TERRITORIES.has(regionOrId.id));
 }
@@ -226,6 +249,9 @@ export function visibleAssignments(config, geography) {
       if (!isSubdivided && !scoped?.includes(region.id) && !isSeparateTerritory(region)) continue;
       const party = config.selections[region.id];
       if (party) selected.add(party);
+    }
+    if (config.settings?.assemblies) for (const { id } of country.assemblies ?? []) {
+      if (config.selections[id]) selected.add(config.selections[id]);
     }
   }
   return selected;
