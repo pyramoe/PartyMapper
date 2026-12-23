@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { directory } from '../scripts/catalog-coverage.mjs';
+import { partySeats } from '../web/autofill.js';
 
 const read = name => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'));
 const chamber = id => read('parliaments').find(row => row.id === id);
@@ -29,4 +30,20 @@ test('reviewed chambers link their groups to the right parties', () => {
   const house = chamber('ph:house-of-representatives').groups;
   assert.equal(house.reduce((sum, group) => sum + group.seats, 0), 318);
   assert.deepEqual(house.filter(group => !group.party).map(group => group.name), ['Independent']);
+});
+
+test('American charts show sitting members and keep state seats out of Congress', () => {
+  const seats = (id, party) => chamber(id).groups.filter(group => group.party === party).reduce((sum, group) => sum + group.seats, 0);
+  const vermont = 'us:us-vt:vermont-house-of-representatives', alaska = 'us:us-ak:alaska-house-of-representatives';
+  assert.equal(seats(vermont, 'us-vt-vpp'), 3);
+  assert.equal(seats(vermont + ':elected', 'us-vt-vpp'), 7);
+  assert.equal(chamber(vermont + ':elected').incoming, true);
+  assert.equal(seats(alaska, 'us-gop'), 21);
+  for (const id of [vermont, vermont + ':elected']) assert.equal(chamber(id).seats, 150);
+  assert.equal(chamber(alaska).seats, 40);
+  for (const id of ['us-gop', 'us-dem']) {
+    assert.equal(directory.lookup(id).parliamentaryRepresentation[0].seats, seats('us:house-of-representatives', id), id);
+    assert.equal(directory.lookup(id).results[0].seats, seats('us:house-of-representatives:elected', id), id);
+  }
+  assert.equal(partySeats(directory.lookup('us-vt-vpp')), 0);
 });

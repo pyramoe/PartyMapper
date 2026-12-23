@@ -6,6 +6,15 @@
 - **Current seats**: ten parties and the seat chart now follow the [Assembly’s own group page](https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif), through `data/parliament-corrections.json`. `fr-epr` counts the alliance’s three groups (EPR 89, Democrats 37, Horizons 35: 161), so it is now the largest French entry ahead of the National Rally (120). The chart still shows the three groups separately.
 - **European Parliament**: Renaissance has 5 members, not 6.
 
+## 2026-12-23 American seat counts checked
+
+- **Vermont Progressive Party** holds no seat in Congress. Its seats are in the Vermont legislature: three in the House (four were elected in 2024) and one in the Senate. The party list showed them as plain "4 seats"; a count that rests on a regional election now reads "regional seats".
+- **Vermont House**: the article already shows the members elected in November. The chart now has the sitting House (87 Democrats, 56 Republicans, 4 independents, 3 Progressives) and, separately, the one that meets on 6 January 2027.
+- **Alaska House**: the chart counted the coalition's heading as a group and left out all 21 Republicans. Two sit in the coalition and 19 in the minority.
+- **US House**: 217 Republicans, 213 Democrats, one independent and four vacancies after Lauren Boebert's resignation on 21 December. The final 2026 result is 260 to 175; the records still had 259 to 173.
+- **Caucuses**: the Equality Caucus (187, was 155) and CAPAC (73, was 67) left out their chairs and other officers, who are listed under separate headings.
+- The other state charts were compared with the before and after figures in Wikipedia's article on the 2026 state legislative elections. New members are shown only where the term has begun. Remaining differences are vacancies and changes of party.
+
 ## 2026-12-23 Missing details of caucuses, wings and member parties
 
 - Filled about 125 leaders, 18 abbreviations, 8 websites, 21 Wikipedia links, 5 Wikidata items, 4 positions and 2 founding dates of linked organizations. Each cites an article revision, Wikidata or a news or party page. Collective leadership is recorded as such. Remaining gaps are in `COVERAGE.md`.

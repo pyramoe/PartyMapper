@@ -47,10 +47,10 @@ const US_NATIONAL = [
     internationalAffiliations: ['IDU / International Democracy Union'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [
-      { chamber: 'United States House of Representatives', seats: 218, checkedAt: '2026-12-17', url: 'https://clerk.house.gov/Members/ViewMemberList' },
+      { chamber: 'United States House of Representatives', seats: 217, checkedAt: '2026-12-23', url: 'https://en.wikipedia.org/w/index.php?oldid=1392876970' },
     ],
     results: [
-      { election: '2026 United States House of Representatives elections', date: '2026-11-03', voteShare: 42.1, seats: 173, source: 'https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections' },
+      { election: '2026 United States House of Representatives elections', date: '2026-11-03', voteShare: 42.1, seats: 175, source: 'https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections' },
       { election: '2024 United States House of Representatives elections', date: '2024-11-05', voteShare: 49.8, seats: 220, source: 'https://en.wikipedia.org/wiki/2024_United_States_House_of_Representatives_elections' },
     ],
     website: 'https://www.gop.com/', wikipedia: 'https://en.wikipedia.org/wiki/Republican_Party_(United_States)', qid: 'Q29468',
@@ -62,10 +62,10 @@ const US_NATIONAL = [
     internationalAffiliations: ['PA / Progressive Alliance'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [
-      { chamber: 'United States House of Representatives', seats: 213, checkedAt: '2026-12-17', url: 'https://clerk.house.gov/Members/ViewMemberList' },
+      { chamber: 'United States House of Representatives', seats: 213, checkedAt: '2026-12-23', url: 'https://en.wikipedia.org/w/index.php?oldid=1392876970' },
     ],
     results: [
-      { election: '2026 United States House of Representatives elections', date: '2026-11-03', voteShare: 56.3, seats: 259, source: 'https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections' },
+      { election: '2026 United States House of Representatives elections', date: '2026-11-03', voteShare: 56.3, seats: 260, source: 'https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections' },
       { election: '2024 United States House of Representatives elections', date: '2024-11-05', voteShare: 47.2, seats: 215, source: 'https://en.wikipedia.org/wiki/2024_United_States_House_of_Representatives_elections' },
     ],
     website: 'https://democrats.org/', wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Party_(United_States)', qid: 'Q29552',
@@ -839,7 +839,7 @@ const US_STATE_PARTIES = [
   { id: 'us-ut-uup', country: 'US', regions: ['US-UT'], nativeName: 'United Utah Party', abbreviation: 'UUP', color: '#7C3AED', founded: '2017', position: 'centre', ideologies: ['Centrism', 'Electoral reform'], website: 'https://www.unitedutah.org/', wikipedia: 'https://en.wikipedia.org/wiki/United_Utah_Party' },
   { id: 'us-ut-iap', country: 'US', regions: ['US-UT'], nativeName: 'Independent American Party of Utah', abbreviation: 'IAPU', color: '#6B21A8', founded: '1993', position: 'right', ideologies: ['Paleoconservatism', 'Constitutionalism'], wikipedia: 'https://en.wikipedia.org/wiki/Independent_American_Party' },
   // Vermont
-  { id: 'us-vt-vpp', country: 'US', regions: ['US-VT'], nativeName: 'Vermont Progressive Party', abbreviation: 'VPP', color: '#C62828', founded: '1999', position: 'left', ideologies: ['Progressivism', 'Democratic socialism', 'Social democracy'], parliamentaryRepresentation: [{ chamber: 'Vermont House of Representatives', seats: 4, checkedAt: VERIFIED }, { chamber: 'Vermont Senate', seats: 1, checkedAt: VERIFIED }], website: 'https://www.progressiveparty.org/', wikipedia: 'https://en.wikipedia.org/wiki/Vermont_Progressive_Party', qid: 'Q2120957' },
+  { id: 'us-vt-vpp', country: 'US', regions: ['US-VT'], nativeName: 'Vermont Progressive Party', abbreviation: 'VPP', color: '#C62828', founded: '1999', position: 'left', ideologies: ['Progressivism', 'Democratic socialism', 'Social democracy'], parliamentaryRepresentation: [{ chamber: 'Vermont House of Representatives', seats: 3, checkedAt: '2026-12-23', url: 'https://en.wikipedia.org/w/index.php?oldid=1392910847' }, { chamber: 'Vermont Senate', seats: 1, checkedAt: '2026-12-23', url: 'https://en.wikipedia.org/w/index.php?oldid=1389156044' }], website: 'https://www.progressiveparty.org/', wikipedia: 'https://en.wikipedia.org/wiki/Vermont_Progressive_Party', qid: 'Q2120957' },
   { id: 'us-vt-lu', country: 'US', regions: ['US-VT'], nativeName: 'Green Mountain Peace and Justice Party', abbreviation: 'GMPJP', formerNames: ['Liberty Union Party'], color: '#15803D', founded: '1970', position: 'far-left', ideologies: ['Democratic socialism', 'Pacifism'], wikipedia: 'https://en.wikipedia.org/wiki/Green_Mountain_Peace_and_Justice_Party' },
   // West Virginia
   { id: 'us-wv-mp', country: 'US', regions: ['US-WV'], nativeName: 'Mountain Party', abbreviation: 'MP-WV', color: '#17AA5C', founded: '2000', position: 'left', ideologies: ['Green politics', 'Populism', 'Progressivism'], website: 'https://www.mountainpartywv.net/', wikipedia: 'https://en.wikipedia.org/wiki/Mountain_Party' },
