@@ -220,6 +220,12 @@
   padding: .1rem;
 }
 .pm-party-results > li + li { margin-top: .3rem; }
+/* A caucus, wing or member party sits inset below the party it is part of. */
+.pm-party-results > li.is-part {
+  margin-inline-start: calc(var(--depth, 1) * 1.1rem - .3rem);
+  padding-inline-start: .3rem;
+  border-inline-start: 2px solid var(--line-strong, var(--line, #364454));
+}
 .pm-party-row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) max-content;

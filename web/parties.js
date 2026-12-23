@@ -968,6 +968,44 @@ function buildEditor(party, state, actions, close) {
 
 const partyOrder = (a, b) => collator.compare(partyName(a), partyName(b));
 
+/**
+ * Put every part right below the party it belongs to, keeping the given order among
+ * siblings. A part of several parties goes below the best placed one, and a part whose
+ * host is not listed goes below the next host up. With `lift`, a family stands where its
+ * best placed member would, so a strong party is not buried under a weak alliance.
+ */
+export function nestParties(ranked, lookup = () => undefined, lift = true) {
+  const place = new Map();
+  ranked.forEach((party, index) => { if (!place.has(party.id)) place.set(party.id, index); });
+  const nearestHost = (party) => {
+    const seen = new Set([party.id]);
+    for (let level = [party]; level.length;) {
+      const ids = distinct(level.flatMap((item) => array(item.hosts))).filter((id) => !seen.has(id));
+      const listed = ids.filter((id) => place.has(id)).map((id) => place.get(id));
+      if (listed.length) return Math.min(...listed);
+      for (const id of ids) seen.add(id);
+      level = ids.map(lookup).filter(Boolean);
+    }
+    return undefined;
+  };
+  const parents = [], children = ranked.map(() => []), roots = [];
+  ranked.forEach((party, index) => {
+    const host = nearestHost(party);
+    let above = host;
+    while (above !== undefined && above !== index) above = parents[above];
+    // Two records that name each other as host cannot both be nested.
+    if (host === undefined || above === index) roots.push(index);
+    else {
+      parents[index] = host;
+      children[host].push(index);
+    }
+  });
+  const best = (index) => lift ? Math.min(index, ...children[index].map(best)) : index;
+  const walk = (indexes, depth) => indexes.map((index) => [best(index), index]).sort((a, b) => a[0] - b[0])
+    .flatMap(([, index]) => [{ party: ranked[index], depth }, ...walk(children[index], depth + 1)]);
+  return walk(roots, 0);
+}
+
 /** Attach the selector and database editor to one persistent DOM mount point. */
 export function createPartyPanel(root, actions) {
   let state = null;
@@ -1183,7 +1221,9 @@ export function createPartyPanel(root, actions) {
       return;
     }
     const selected = !databaseOpen && (state.selectedId || state.inheritedId);
-    const rows = ranked.slice(0, visibleLimit).map((party) => {
+    const everyone = new Map(state.parties.map((party) => [party.id, party]));
+    const nested = nestParties(ranked, (id) => everyone.get(id), filters.sort !== "name");
+    const rows = nested.slice(0, visibleLimit).map(({ party, depth }) => {
       const favorite = state.favorites.includes(party.id);
       const result = latestResult(party, activeTerritory, latestCycleMs);
       const selectedHere = party.id === selected;
@@ -1294,7 +1334,7 @@ export function createPartyPanel(root, actions) {
           isArchived(party) && actions.restore && button("Restore party", () => run(actions.restore, party.id)),
         ),
       );
-      return el("li", {}, row);
+      return el("li", depth ? { className: "is-part", data: { depth }, style: "--depth:" + Math.min(depth, 3) } : {}, row);
     });
     const more = ranked.length > visibleLimit && button("Show more parties", () => {
       const previousLimit = visibleLimit;

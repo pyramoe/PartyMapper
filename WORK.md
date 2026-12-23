@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 2026-12-23 Parts listed under their party
+
+- The party list now puts every caucus, faction, wing and member party right below the party it is part of, inset with a line, at every level and in every sort order. A part of several parties is listed once, below the best placed of them. If its party is filtered out, it goes below the next one up, or stands alone.
+- A family is placed by its strongest member, except when sorting by name. Independent allies, such as the DSA beside the Democrats, stay at the top level.
+
 ## 2026-12-23 Missing regional legislatures, leaders and party origins
 
 - **Seat charts**: added the European Parliament and about 230 regional legislatures (US states, Indian and Malaysian states, Canadian and Australian provinces and states, German Länder, Italian and French regions, Spanish communities and others). The catalog now has 567 charts instead of 337, and each region with one opens its own legislature. `build-parliaments.mjs` dropped the region of corrected chambers, so Quebec, Åland, Corsica, the Canary Islands and Northern Cyprus counted as national. This is fixed.

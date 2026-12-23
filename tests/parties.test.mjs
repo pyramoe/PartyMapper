@@ -1,7 +1,29 @@
 import { readFileSync } from 'node:fs';
 import assert from "node:assert/strict";
 import test from "node:test";
-import { isCommunistOrSocialist, normalizeSearch, partyIsAvailable, sanitizeLogo, searchParty } from "../web/parties.js";
+import { isCommunistOrSocialist, nestParties, normalizeSearch, partyIsAvailable, sanitizeLogo, searchParty } from "../web/parties.js";
+
+const nested = (...args) => nestParties(...args).map(({ party, depth }) => "-".repeat(depth) + party.id).join(" ");
+
+test("lists every part right below its party, in the given order", () => {
+  const dem = { id: "dem" }, gop = { id: "gop" }, dsa = { id: "dsa", hosts: [] };
+  const mug = { id: "mug", hosts: ["dsa"] }, wing = { id: "wing", hosts: ["mug"] }, star = { id: "star", hosts: ["dsa"] };
+  const both = { id: "both", hosts: ["gop", "dem"] };
+  assert.equal(nested([dem, both, gop, star, dsa, wing, mug], undefined, false), "dem -both gop dsa -star -mug --wing");
+});
+
+test("a family stands where its strongest member would, unless sorted by name", () => {
+  const list = [{ id: "part", hosts: ["alliance"] }, { id: "rival" }, { id: "alliance" }];
+  assert.equal(nested(list), "alliance -part rival");
+  assert.equal(nested(list, undefined, false), "rival alliance -part");
+});
+
+test("a part goes below the nearest listed host, and loops do not lose parties", () => {
+  const hidden = { id: "hidden", hosts: ["top"] };
+  assert.equal(nested([{ id: "top" }, { id: "x" }, { id: "part", hosts: ["hidden"] }], (id) => id === "hidden" ? hidden : undefined), "top -part x");
+  assert.equal(nested([{ id: "part", hosts: ["gone"] }]), "part");
+  assert.equal(nested([{ id: "a", hosts: ["b"] }, { id: "b", hosts: ["a"] }]), "b -a");
+});
 
 test("searches native names, abbreviations, aliases, and former names", () => {
   const party = {

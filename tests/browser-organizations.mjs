@@ -35,7 +35,7 @@ await Promise.all(shards.map(cases => withPage(async ({ run, errors }) => {
       input.dispatchEvent(new Event('input', { bubbles: true }));
       await wait();
     };
-    const times = {}, missing = [], unpicked = [], orders = {};
+    const times = {}, missing = [], unpicked = [], orders = {}, depths = {};
     for (const { country, parties } of cases) {
       times[country] = -performance.now();
       document.querySelector(`#territory-list [data-territory="${country}"]`).click();
@@ -44,6 +44,7 @@ await Promise.all(shards.map(cases => withPage(async ({ run, errors }) => {
       if (all && !all.checked) { all.click(); await wait(); }
       for (let more; (more = [...document.querySelectorAll('.pm-party-panel button')].find(button => /^Show .*more|^Load more/i.test(button.textContent) && !button.hidden));) { more.click(); await wait(); }
       orders[country] = rows().map(row => row.dataset.partyChoice);
+      depths[country] = rows().map(row => Number(row.closest('li').dataset.depth ?? 0));
       for (const { id, name } of parties) {
         await search(name);
         const row = rows().find(item => item.dataset.partyChoice === id);
@@ -58,16 +59,23 @@ await Promise.all(shards.map(cases => withPage(async ({ run, errors }) => {
       await search('');
       times[country] += performance.now();
     }
-    return { times, missing, unpicked, orders };
+    return { times, missing, unpicked, orders, depths };
   }, cases);
   if (process.env.TIMES) console.log(report.times);
-  const misplaced = cases.flatMap(({ country, parties }) => parties.flatMap(({ id, hosts }) => hosts.filter(host => parties.every(part => part.id !== host) && report.orders[country].includes(host) && report.orders[country].includes(id)
-    && report.orders[country].indexOf(id) < report.orders[country].indexOf(host)).map(host => `${id} above ${host}`)));
+  // A part is listed under the closest row above it that is one level less inset.
+  const listedUnder = (country, id) => {
+    const order = report.orders[country], depths = report.depths[country], at = order.indexOf(id);
+    return order.slice(0, at).findLast((_, index) => depths[index] < depths[at]);
+  };
+  const misplaced = cases.flatMap(({ country, parties }) => parties.filter(({ id }) => report.orders[country].includes(id)).flatMap(({ id, hosts }) => {
+    const listed = hosts.filter(host => report.orders[country].includes(host));
+    return listed.length && !listed.includes(listedUnder(country, id)) ? [`${id} under ${listedUnder(country, id)}, not ${listed}`] : [];
+  }));
   assert.deepEqual(report.missing, []);
   assert.deepEqual(report.unpicked, []);
   assert.deepEqual(misplaced, []);
-  // One scale across parties, then upper-house groups, then those without seats.
-  for (const [country, ids] of Object.entries({ US: ['us-gop', 'us-equality-caucus', 'us-rsc', 'us-ndc', 'us-dsa', 'us-main-street-partnership'], CA: ['ca-ppc', 'ca-senate-centrist-coalition', 'ca-senators-group', 'ca-communist'], PT: ['pt-cdu', 'pt-pcp', 'pt-be'] })) {
+  // Families by their strongest member, then upper-house groups, then those without seats.
+  for (const [country, ids] of Object.entries({ US: ['us-gop', 'us-rsc', 'us-main-street-partnership', 'us-dsa', 'us-dsa-mug'], CA: ['ca-ppc', 'ca-senate-centrist-coalition', 'ca-senators-group', 'ca-communist'], PT: ['pt-cdu', 'pt-pcp', 'pt-be'] })) {
     const order = report.orders[country];
     if (order) assert.deepEqual([...ids].sort((a, b) => order.indexOf(a) - order.indexOf(b)), ids);
   }
