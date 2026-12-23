@@ -305,7 +305,7 @@ try {
   assert.ok(await query('#map-canvas [data-territory="BZ"][data-party="bz-pup"]'));
   await click('#map-canvas [data-territory="DE"]');
   await click('[data-party-detail="de-org-732"]');
-  assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /Trotskyism; Revolutionary socialism \(inherited from IRL\)/);
+  assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /Trotskyism; Revolutionary socialism; Communism; Marxism; Socialism \(inherited from IRL\)/);
   assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /IRL: Trotskyist · CWI-derived/);
   assert.ok(await run(() => !document.querySelector('#map-canvas svg [aria-label="Map legend"]')), 'Legend should be off by default.');
   await click('#open-settings');

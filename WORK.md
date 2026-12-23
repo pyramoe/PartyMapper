@@ -10,6 +10,16 @@
 - **Tests**: `tests/hierarchies.test.mjs` checks for loops, links to other countries, ended hosts and organizations that no tree reaches. The browser checks open the Israeli tree.
 - Remaining gaps are in `COVERAGE.md`.
 
+## 2026-12-23 Ideology hierarchy
+
+- **One hierarchy**: `web/ideologies.js` holds every parent, synonym and family rule. `completeIdeologies` adds all broader labels after the recorded ones. `normalizeProfile` applies it to stored data, including caucuses and factions, and `applyIdeologies` applies it to PPDB labels and inherited ideologies when the app builds its catalog. Ideologies the user edited stay as entered. It replaces `scripts/normalize-ideologies.mjs`, which skipped `curated-left`, `affiliate-parties` and `transnational-parties`.
+- **Example**: DSA's Red Star is now Marxism–Leninism, Communism, Marxism and Socialism.
+- **New links** include Marxism → Socialism, Maoism and Hoxhaism → Marxism–Leninism, Council communism and Bordigism → Left communism, Fascism → Ultranationalism, Neo-Nazism → Nazism, National conservatism → Nationalism, Irish republicanism → Irish nationalism, Ba'athism → Pan-Arabism and Arab socialism, and Salafism → Sunni Islamism.
+- **Removed links**: Economic liberalism no longer implies Liberalism, nor Civil libertarianism Libertarianism. An economic programme or a civil-liberties position does not make a party liberal or libertarian, and the rule had labelled AfD, Vox and the US Republicans as liberal. The label was removed only where history shows the old rule added it, or where it followed Economic liberalism on a right-of-centre party with conservative, nationalist, religious or similar labels. Left conservatism no longer implies Conservatism, and National Bolshevism no longer implies Communism.
+- **Deliberately separate**: Trotskyism and Marxism–Leninism do not add Leninism. Eco-socialism does not add Green politics.
+- **Corrected profiles**: ideologies were added or corrected on 62 records, 35 of them from Wikipedia infoboxes cited by revision. EEK, OKDE and Pakistan's RCP lose a wrong Marxism–Leninism label, and EEK moves from far-right to far-left. The rest rely on the party name, its host party or its international.
+- `tests/ideologies.test.mjs` fails if a stored profile lacks a broader label or the hierarchy has a cycle.
+
 ## 2026-12-23 Linked organizations checked one by one
 
 - **Checked in the app**: `tests/browser-organizations.mjs` opens every country and finds, picks and checks the order of every linked organization that is not defunct. It runs after the other browser suites because it opens three browsers.

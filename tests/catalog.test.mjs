@@ -60,7 +60,7 @@ test('normalization preserves evidence, date precision and mixed positions', () 
   });
   assert.deepEqual(p, {
     founded: '1985', position: 'centre-left to left-wing', status: 'unverified',
-    wikipedia: [en, fr], sources: [source, { url: en }], ideologies: ['Marxism–Leninism'],
+    wikipedia: [en, fr], sources: [source, { url: en }], ideologies: ['Marxism–Leninism', 'Communism', 'Marxism', 'Socialism'],
   });
   assert.deepEqual(normalizeProfile({ wikipedia: source.url, sources: [source] }), { sources: [source] });
   assert.deepEqual(normalizeProfile({ website: 'https://example.org/file.pdf' }),

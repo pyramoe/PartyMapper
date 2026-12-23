@@ -1,4 +1,5 @@
 import { readFileSync, writeFileSync } from 'node:fs';
+import { completeIdeologies } from '../web/ideologies.js';
 
 export const partyFiles = ['parties', 'territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'affiliate-parties'];
 const tags = new Map([
@@ -26,7 +27,7 @@ export function normalizeProfile(row) {
   if (p.color && /^#[\da-f]{6}$/i.test(p.color)) p.color = p.color.toUpperCase();
   if (p.secondaryColors) p.secondaryColors = unique(p.secondaryColors.map(value =>
     /^#[\da-f]{6}$/i.test(value) ? value.toUpperCase() : value.replace(/^(red|blue|white|yellow)$/, s => s[0].toUpperCase() + s.slice(1))));
-  if (p.ideologies) p.ideologies = unique(p.ideologies.map(tag => tags.get(tag) ?? tag));
+  if (p.ideologies) p.ideologies = completeIdeologies(p.ideologies);
   // A later row can override the display name during catalog merging.
   if (p.aliases) p.aliases = unique(p.aliases);
   if (p.sources) p.sources = p.sources.map(source => typeof source === 'string' ? { url: source } : source);

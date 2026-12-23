@@ -15,6 +15,7 @@ import { flagIcon } from './flags.js';
 import { coalitionCatalog } from './coalitions.js';
 import { linkOrganizations, applyRepresentation, createAffiliations } from './affiliations.js';
 import { createParliament } from './parliament.js';
+import { applyIdeologies } from './ideologies.js';
 import { applyInternationals } from './internationals.js';
 import { retiredEuropartyAffiliation, transnationalRecords } from './transnational.js';
 
@@ -111,6 +112,7 @@ function rebuildCatalog() {
     if (party) merged.parties.set(id, enrichFromPpdb(party, row, state.overrides[id]));
   }
   applyInternationals(merged.parties, internationals);
+  applyIdeologies(merged.parties, { ...state.overrides, ...custom });
   applyRepresentation(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.chambers, { ...state.overrides, ...custom });
   linkOrganizations(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.organizations, seatData.chambers, { ...state.overrides, ...custom });
   for (const [alias, id] of merged.aliases) merged.parties.set(alias, merged.parties.get(id));

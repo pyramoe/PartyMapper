@@ -1,5 +1,12 @@
 # Party data coverage
 
+## Ideology gaps, 23 December 2026
+
+- 231 of about 8,760 catalog entries still have no ideology. Most are electoral lists, governments, ruling bodies, or small parties in Chad, Guinea, Guatemala and the Philippines. Checked Wikipedia articles give no ideology for most of those that have one.
+- `gr-eko` keeps both Trotskyism and Marxism–Leninism, as does `co-org-1570`, because no source checked settles it.
+- `me-snp` is recorded as right-wing and conservative, while its Wikipedia infobox says social democracy and left-conservatism. Not changed.
+- Several Fourth International sections, such as `us-tempest`, `lb-sf` and `ph-rpm-m`, are not labelled Trotskyist because membership alone does not show it.
+
 ## Profile and separate-ballot gaps, 23 December 2026
 
 Empty fields among the 7,665 active profiles: results 4,624, website 2,986, Wikidata ID 1,656, Wikipedia article 1,095, founding date 1,019, position 706, abbreviation 634, ideology 326. Where a linked article has the information in a readable form it has now been used; most of the rest have no article of their own.
