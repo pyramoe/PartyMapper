@@ -91,7 +91,7 @@ async function localData(path, fallback) {
 }
 
 function buildAffiliations() {
-  affiliations = createAffiliations({ ...seatData, parties: catalog.parties.values(), lookup: id => activeParty(id), logos });
+  affiliations = createAffiliations({ ...seatData, parties: catalog.parties.values(), lookup: id => activeParty(id) });
   parliament = createParliament($('parliament-dialog'), {
     data: affiliations, showParty,
     countryName: id => id === 'EU' ? 'European Union' : territories.get(id)?.name,

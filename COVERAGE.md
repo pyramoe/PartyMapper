@@ -98,6 +98,12 @@ Every alliance, member party and inner organization has one tree per country, st
 
 In the Role and Era colour modes, parties without a recorded government role or founding year appear in their own group. That is a data gap, not evidence that a party is outside parliament.
 
+#### Spain, 23 December 2026
+
+- The Cortes elected on 29 November was constituted on 23 December. The charts still show the outgoing Congress and Senate, with the elected members marked as incoming, until rosters of the new members and groups are published.
+- Left out: the Senate alliance between the PSOE and others (a pact for one chamber), Verdes Equo as a member of the Comuns, the unofficial members of the Broad Front (Foro, Somos Asturies, SPP), and the smaller members of España Vaciada.
+- No source confirmed or denied that Soria ¡Ya! has left España Vaciada.
+
 ## Parliamentary party coverage 2026-12-23
 
 This review covers parties with seats in a national chamber, or in the legislature of an autonomous, devolved or dependent territory. Federal states and German Länder are outside it. Lapsed, suspended or dissolved chambers (Mali, Niger, Burkina Faso, Haiti, Sudan, Libya, Yemen and Kuwait) do not count as current representation.
@@ -150,6 +156,8 @@ The registers of Liberia, Myanmar and the Philippines block automated reading an
 ### Websites removed
 
 The recorded addresses of these 32 parties had expired, were for sale, or now served gambling, loan, pornographic or other unrelated pages: `epm-it-vdaaperta`, `epm-ua-strong`, `me-zbcg`, `ua-ps`, `do-pqdc`, `pa-rm`, `hn-pinu`, `bo-un`, `bo-mas`, `bo-pdc`, `sv-pdc`, `gg-forward`, `ve-unt`, `th-ndp`, `lk-jathika-nidahas-peramuna`, `pk-anp`, `bd-gsa`, `in-jds`, `ss-splm`, `na-rp`, `xs-waddani`, `xs-ucid`, `cm-sdf`, `ge-os-ppso`, `bt-btp`, `epm-hr-orah`, `epm-it-vita`, `iq-kjg`, `sy-sta`, `ir-cca`, `kn-nrp`, `gt-nosotros`. The links, including ten "Official website" source links, were removed. `gt-nosotros` has a new address. A site that merely timed out was kept.
+
+Removed later for the same reason: `pl-td`, `ru-rost` and `cy-birlesik-kibris-partisi`.
 
 ### To review
 

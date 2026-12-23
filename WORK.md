@@ -1,5 +1,16 @@
 # PartyMapper work log
 
+## 2026-12-23 Spanish hierarchies, and one record per organization
+
+- **One record**: every entry of a hierarchy is now the party record itself, in all countries. `createAffiliations` used to copy the name, logo and type of a linked organization, which could differ from the party's. The seat window reads the record, and every organization opens its party profile (except those of the European Parliament). Parts of an organization that appears twice in a chamber are listed the first time only.
+- **Logo of the PCE**: `es-pce` had the star of the European Left. The import of 2 December took the first "logo" image on pce.es, which was the badge of that European party. A review of all 258 logos taken from party websites found 17 more wrong ones (web hosts, gambling sites, a government coat of arms, photos and other organizations' emblems). Fifteen records now have the logo from their Wikipedia or Commons page and three have a drawn wordmark: `es-union-regionalista-de-castilla-y-leon`, `it-sinistra-comunista-internazionale` and `rs-komunisti-srbije`.
+- **Links that were duplicated**: Barcelona en Comú is only in the Comuns, CUT only in United Left, and the Australian LNP and CLP are under the Liberals and Nationals. Canarian People’s Unity now includes Verdes Equo.
+- **Links that were outdated**: Sumar's member list gave way to the Broad Front (Frente Amplio), and the Canarian Nationalist Party left the Canarian Coalition in 2023. AHI is the Coalition's ally, not its member.
+- **Allies, not members**: Podemos and EUiA beside ERC, UPN beside the PP, and the Valencian Front beside the Broad Front.
+- **Added**: United Left Catalonia (`es-eucat`), in United Left and the Comuns, and Lucha Internacionalista's place in the CUP.
+- **Balearic Parliament**: the four "Més" seats belong to Més per Mallorca, not to the older Més–Compromís list.
+- Geroa Bai, Compromís and EH Bildu are standing coalitions, no longer labelled as joint lists. `epm-es-porand` has its Spanish name, Por Andalucía.
+
 ## 2026-12-23 French Assembly and Ensemble figures
 
 - **2024 election**: Ensemble (`fr-epr`) had 20.04% and 92 seats. The share covered only candidates the Interior Ministry labelled ENS, and 92 was a later group size. With its Horizons (HOR) and UDI labels the alliance won 6,820,446 of 32,057,946 valid first-round votes, 21.28%, in the [Ministry’s final file](https://static.data.gouv.fr/resources/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour/20240710-171459/resultats-definitifs-france-entiere.xlsx), and 159 seats. Renaissance has the joint share and its own 98 seats, as with AD and PSD in Portugal.

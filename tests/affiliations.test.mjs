@@ -2,11 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { directory } from '../scripts/catalog-coverage.mjs';
-import { applyRepresentation, createAffiliations, KIND_LABELS, majorityOf, orderGroups, seatPositions } from '../web/affiliations.js';
+import { applyRepresentation, createAffiliations, TYPES, majorityOf, orderGroups, seatPositions } from '../web/affiliations.js';
 
 const json = file => JSON.parse(readFileSync(new URL('../data/' + file, import.meta.url), 'utf8'));
 const chambers = json('parliaments.json'), organizations = json('affiliates.json'), legislators = json('legislators.json'), logos = json('logo-index.json');
-const data = createAffiliations({ chambers, organizations, legislators, logos, parties: directory.parties.values(), lookup: id => directory.lookup(id) });
+const data = createAffiliations({ chambers, organizations, legislators, parties: directory.parties.values(), lookup: id => directory.lookup(id) });
 const corrections = new Map(json('parliament-corrections.json').map(row => [row.id, row]));
 const today = new Date().toISOString().slice(0, 10);
 
@@ -42,7 +42,7 @@ test('every organization has evidence, a known kind and hosts that exist', () =>
   assert.equal(ids.size, organizations.length);
   for (const row of organizations) {
     assert.ok(row.name || directory.lookup(row.id), row.id);
-    assert.ok(KIND_LABELS[row.kind], row.id + ' ' + row.kind);
+    assert.ok(TYPES[row.kind], row.id + ' ' + row.kind);
     assert.ok(row.within.length || ['group', 'society', 'coalition'].includes(row.kind) && row.sources.length, row.id);
     for (const host of row.within) assert.ok(ids.has(host) || directory.lookup(host), `${row.id} in ${host}`);
     for (const source of row.sources) assert.match(source.url, /^https:\/\//);
@@ -124,4 +124,35 @@ test('held seats correct outdated activity and role labels, but not closed recor
   assert.deepEqual([...parties.values()].map(party => party.status), ['active', 'dissolved', 'uncertain', 'active']);
   assert.equal(parties.get('d').governmentRole, 'opposition');
   assert.equal(parties.get('a').sources.length, 1);
+});
+
+// A hierarchy is a tree of party records: a second name, logo or type of its own would drift from the record.
+test('every entry of a hierarchy is the party record itself, in every country', () => {
+  for (const chamber of chambers) {
+    for (const group of chamber.groups) if (group.party) assert.equal(data.describe(group.party), directory.lookup(group.party), group.party);
+  }
+  for (const row of organizations) {
+    assert.ok(directory.lookup(row.id), `${row.id} has a party record`);
+    assert.equal(data.describe(row.id), directory.lookup(row.id), row.id);
+    for (const host of row.within) assert.ok(data.describe(host), `${row.id} in ${host}`);
+  }
+});
+
+test('an organization carries its own logo, not that of an organization it belongs to', () => {
+  const european = directory.lookup('epm-eu-pel') ?? [...directory.parties.values()].find(party => /European Left/.test(party.englishName) && party.country === 'EU');
+  assert.match(logos['es-pce'].logoSource, /Pce_2014/);
+  if (european && logos[european.id]) assert.notEqual(logos['es-pce'].sha256, logos[european.id].sha256);
+});
+
+test('Spanish organizations sit where their sources put them', () => {
+  const row = id => organizations.find(item => item.id === id);
+  assert.deepEqual(row('es-barcelona-en-comu').within, ['epm-es-comuns']);
+  assert.deepEqual(row('es-eucat').within, ['es-iu', 'epm-es-comuns']);
+  assert.equal(row('epm-es-pnc'), undefined, 'PNC left the Canarian Coalition in 2023');
+  for (const [id, host] of [['epm-es-ahi', 'es-cc'], ['es-upn', 'es-pp'], ['es-podemos', 'es-erc'], ['es-euia', 'es-erc'], ['es-fv', 'es-fa']]) {
+    assert.equal(row(id).relation, 'alongside', id);
+    assert.ok(row(id).within.includes(host), id);
+  }
+  const balearic = chambers.find(chamber => chamber.region === 'ES-IB');
+  assert.ok(balearic.groups.some(group => group.party === 'es-mes-mallorca'));
 });

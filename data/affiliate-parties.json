@@ -6989,8 +6989,7 @@
     "status": "active",
     "organizationType": "Party",
     "partOf": [
-      "es-comuns-sumar",
-      "es-fa"
+      "epm-es-comuns"
     ],
     "distinctOrganization": true,
     "leader": "Ada Colau (spokesperson)",
@@ -7112,6 +7111,64 @@
       {
         "label": "Wikipedia (gl) · Abrente-Esquerda Democrática Galega",
         "url": "https://gl.wikipedia.org/w/index.php?oldid=7410093",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "verifiedAt": "2026-12-23",
+    "quality": "curated"
+  },
+  {
+    "id": "es-eucat",
+    "country": "ES",
+    "regions": [
+      "ES-CT"
+    ],
+    "nativeName": "Esquerra Unida Catalunya",
+    "englishName": "United Left Catalonia",
+    "abbreviation": "EUCat",
+    "color": "#732021",
+    "founded": "2019-07-03",
+    "position": "left",
+    "ideologies": [
+      "Socialism",
+      "Democratic socialism",
+      "Social democracy",
+      "Communism",
+      "Eco-socialism",
+      "Feminism",
+      "Anti-imperialism",
+      "Anti-fascism",
+      "Republicanism",
+      "Green politics",
+      "Environmentalism"
+    ],
+    "internationalAffiliations": [],
+    "website": "https://esquerraunida.cat/",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/United_Left_Catalonia"
+    ],
+    "qid": "Q73585938",
+    "status": "active",
+    "organizationType": "State or regional party",
+    "partOf": [
+      "es-iu",
+      "epm-es-comuns"
+    ],
+    "distinctOrganization": true,
+    "sourceNotes": [
+      "No colour or ideology of its own is documented; shown as for United Left and Catalonia in Common."
+    ],
+    "leader": "Eduard Navarro (national coordinator)",
+    "leaderAsOf": "2024-10-19",
+    "sources": [
+      {
+        "label": "Wikipedia (es) · Esquerra Unida Catalunya",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=172579371",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (en) · Catalunya en Comú",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389025349",
         "checkedAt": "2026-12-23"
       }
     ],

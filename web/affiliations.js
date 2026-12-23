@@ -2,22 +2,14 @@
 // people who sit in parliament under more than one of those labels.
 import { positionKey, POSITION_ORDER } from './party-colors.js';
 
-export const KIND_LABELS = {
-  caucus: 'Caucus', faction: 'Faction', tendency: 'Internal tendency', party: 'Party', movement: 'Movement', campaign: 'Campaign group',
-  youth: 'Youth wing', group: 'Parliamentary group', society: 'Affiliated organization', informal: 'Informal group', 'state-party': 'State or regional party', coalition: 'Coalition',
-};
 export const SIDES = [['government', 'Government'], ['support', 'Supports the government'], ['other', 'Neither side recorded'], ['opposition', 'Opposition'], ['vacant', 'Vacant']];
 
-export function createAffiliations({ chambers = [], organizations = [], legislators = {}, parties, lookup, logos = {} }) {
+export function createAffiliations({ chambers = [], organizations = [], legislators = {}, parties, lookup }) {
   const canonical = id => (id && lookup(id)?.id) ?? id;
   const rows = new Map();
   for (const row of organizations) {
-    const id = canonical(row.id), party = lookup(row.id);
-    const logo = logos[row.id];
-    rows.set(id, {
-      ...row, ...(logo && { ...logo }), id, party, within: [...new Set(row.within.map(canonical))].filter(host => host !== id),
-      nativeName: party?.nativeName ?? row.name, englishName: party?.englishName ?? row.englishName ?? row.name, abbreviation: party?.abbreviation ?? row.abbreviation,
-    });
+    const id = canonical(row.id);
+    rows.set(id, { ...row, id, within: [...new Set(row.within.map(canonical))].filter(host => host !== id) });
   }
   const coalitions = new Map();
   // An alliance that has ended keeps its member list, but nobody is still part of it.
@@ -61,8 +53,9 @@ export function createAffiliations({ chambers = [], organizations = [], legislat
       const own = [...houses.values()].filter(chamber => chamber.country === country);
       return own.sort((a, b) => (b.region === region && Boolean(region)) - (a.region === region && Boolean(region)) || Boolean(a.region) - Boolean(b.region) || Boolean(a.incoming) - Boolean(b.incoming));
     },
-    // A party, or an organization that has no party record of its own.
-    describe: id => lookup(id) ?? rows.get(id),
+    // Every organization is a party record: its name, logo, color and type are shown
+    // from there alone. The link only says where it belongs and what documents that.
+    describe: id => lookup(id),
     organization: id => rows.get(canonical(id)),
     hosts: hostsOf,
     isAlly,
@@ -195,7 +188,7 @@ export function linkOrganizations(parties, lookup, organizations, chambers, keep
     const next = { ...party, hosts: row.relation === 'alongside' ? [] : hosts };
     if (!party.partOf && !['party', 'state-party'].includes(row.kind)) next.factionOf = hosts;
     if (!party.partOf && !Object.hasOwn(keep, party.id)) {
-      next.organizationType ??= TYPES[row.kind];
+      next.organizationType = TYPES[row.kind];
       const seats = (row.seats ?? []).filter(entry => houses.has(entry.chamber)).map(entry => ({ chamber: houses.get(entry.chamber).name, seats: entry.seats, checkedAt: entry.asOf, url: entry.source }));
       const recorded = party.parliamentaryRepresentation ?? [];
       const national = recorded.some(entry => entry.seats > 0 && !/regional|local|municipal|provincial|european/i.test(entry.chamber ?? ''));
