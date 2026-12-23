@@ -11,11 +11,32 @@ export const POSITION_ORDER = [
   ['far-right','Far-right','#1E293B'], ['syncretic','Syncretic','#8B5CF6'],
   ['big tent','Big tent','#0F766E'], ['unclassified','Unclassified','#94A3B8'],
 ];
-const positions = new Map(POSITION_ORDER.map(row => [row[0], row]));
+export const ROLE_ORDER = [
+  ['main-government','Main government','#15803D'], ['government','In government','#4ADE80'],
+  ['support','Supports government','#2DD4BF'], ['main-opposition','Main opposition','#C2410C'],
+  ['opposition','In opposition','#FBBF24'], ['extra','Outside parliament','#64748B'],
+  ['unrecorded','No role recorded','#94A3B8'],
+];
+// Upper bounds are inclusive. The palette runs from the oldest parties to the newest.
+export const ERA_ORDER = [
+  ['1917','Before 1918','#5B2A86',1917], ['1944','1918–1944','#46519E',1944],
+  ['1969','1945–1969','#2F7D9C',1969], ['1988','1970–1988','#22A884',1988],
+  ['1999','1989–1999','#6FCF57',1999], ['2009','2000–2009','#C5E021',2009],
+  ['2010','2010 or later','#FDE725',Infinity], ['unknown','Date unknown','#94A3B8'],
+];
+const roleAliases = {
+  'junior-government':'government', 'parliamentary-support':'support',
+  'extra-parliamentary':'extra', extraparliamentary:'extra',
+};
+const orders = {
+  ep: Object.entries(EP_COLORS).map(([label, color]) => [label, label, color]),
+  spectrum: POSITION_ORDER, role: ROLE_ORDER, era: ERA_ORDER,
+};
+const tables = Object.fromEntries(Object.entries(orders).map(([mode, rows]) => [mode, new Map(rows.map(row => [row[0], row]))]));
 
 export function positionKey(value) {
   const key = String(value ?? '').toLowerCase().trim().replace(/^(left|right)-wing$/, '$1');
-  return positions.has(key) ? key : 'unclassified';
+  return tables.spectrum.has(key) ? key : 'unclassified';
 }
 
 export function partyEpGroups(party) {
@@ -26,10 +47,35 @@ export function partyEpGroups(party) {
 }
 
 export const epGroup = party => partyEpGroups(party)[0] ?? 'Unaffiliated';
-export const spectrumGroup = party => positions.get(positionKey(party.position))[1];
+
+export const spectrumGroup = party => category(tables.spectrum.get(positionKey(party.position))).label;
+
+export function roleKey(value) {
+  const key = roleAliases[value] ?? value;
+  return tables.role.has(key) ? key : 'unrecorded';
+}
+
+export function foundedYear(party) {
+  const match = String(party?.founded || '').match(/\b(1[789]\d{2}|20\d{2})\b/);
+  return match ? Number(match[1]) : null;
+}
+
+export function eraKey(party) {
+  const year = foundedYear(party);
+  return year === null ? 'unknown' : ERA_ORDER.find(row => year <= row[3])[0];
+}
+
+const category = ([key, label, color]) => ({ key, label, color });
+const categoryKeys = {
+  ep: epGroup, spectrum: party => positionKey(party.position),
+  role: party => roleKey(party.governmentRole), era: eraKey,
+};
+
+// The categories of a thematic color mode, in display order. Party mode has none.
+export const colourCategories = mode => (orders[mode] ?? []).map(category);
+export const colourCategory = (party, mode) =>
+  categoryKeys[mode] ? category(tables[mode].get(categoryKeys[mode](party))) : null;
 
 export function partyFill(party, settings) {
-  if (settings.colourMode === 'ep') return EP_COLORS[epGroup(party)];
-  if (settings.colourMode === 'spectrum') return positions.get(positionKey(party.position))[2];
-  return displayColor(party);
+  return colourCategory(party, settings.colourMode)?.color ?? displayColor(party);
 }

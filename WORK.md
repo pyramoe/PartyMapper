@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-23 Interface refresh and new map tools
+
+- **Interface**: refreshed light and dark themes, wider party panel, larger logos, vote or seat share shown first, and party filters collapsed behind **Sort & filter**.
+- **Search**: Ctrl+K finds territories, parties and actions.
+- **Colour modes**: government role and founding era added. A colour key counts each group and highlights it. A party without a recorded role is shown as such, not as extra-parliamentary. Highlights are screen-only.
+- **Filling**: four ready-made maps, and a paint mode that applies an auto-fill rule only where the user clicks.
+- **Comparison and backup**: compare two saved maps, back up every map and custom party to one file, and import by drag and drop. Restoring only adds maps.
+- **Tests**: unit tests for comparison, backup and party search. The browser checks are split into four suites that run at the same time; the existing checks were moved, not dropped.
+- **Omitted**: a parliament seat chart, because recorded seats overlap between parties and alliances (France totals 655, Poland 584).
+
 ## 2026-12-23 Parties represented in parliaments
 
 - **92 profiles added** in 22 countries for parties that hold seats in national chambers or autonomous-region legislatures. The largest groups are Chad and Guinea after their latest elections, Philippine and Bangsamoro parties, Senegal, Italian regional lists, Aceh, India and Norway's Sámi Parliament.

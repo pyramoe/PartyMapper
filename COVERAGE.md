@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Seat totals and missing roles
+
+Recorded seats overlap where a party and its alliance both carry a count: on 23 December 2026 the French profiles total 655 seats and the Polish ones 584. Seat counts therefore cannot be summed into a chamber composition. In the Role and Era colour modes, parties without a recorded government role or founding year appear in their own group. That group is a data gap, not evidence that a party is outside parliament.
+
 ## Parliamentary party coverage 2026-12-23
 
 This review covers parties with seats in a national chamber, or in the legislature of an autonomous, devolved or dependent territory. Federal states and German Länder are outside it. Lapsed, suspended or dissolved chambers (Mali, Niger, Burkina Faso, Haiti, Sudan, Libya, Yemen and Kuwait) do not count as current representation.

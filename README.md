@@ -19,6 +19,8 @@ On phones and smaller tablets, use **Map**, **Territories**, and **Parties** to 
 
 On a blank map, **Preview auto-fill** turns on review before you choose a rule. **Clear map** asks for confirmation because it removes picks and territory styles in every region of the current map. Use **Undo** to reverse it.
 
+Press **Ctrl+K** (or choose the search box at the top) to jump to a country, region, party or action.
+
 1. Pick **World**, **Europe**, **North America**, or **Latin America**. Use **Map detail** to show countries, all supported subdivisions, or subdivisions for individual countries.
 2. Click the map or search for a country or region. In National mode, select a country and click **Pick a region on the map**, then click an outlined region and choose its party. You can also use the region dropdown. Click **National** to return to the country's default. Removing a regional override restores the national pick. Separate ballots have their own selections. Search the party list by name or abbreviation, or filter by ideology, affiliation, position, or role.
 3. Use **Auto-fill** to populate territories worldwide by largest party, runner-up, government or opposition role, EP group, international affiliation, ideology, political position, or color family. **Stats** summarizes the current map, and **Logo quiz** tests recognition of party emblems.
@@ -29,9 +31,17 @@ In **Find a territory**, type a name or code such as `ES-CT`. Press Enter to ope
 
 In **Auto-fill**, **Governing group** includes nonparty authorities and factions. **Largest party or group** uses parliamentary seats where meaningful and otherwise falls back to the governing group. See [coverage and exceptions](COVERAGE.md). To preview the result, check **Review changes before applying** to see each proposed selection. **Back** discards the preview. **Apply changes** keeps the displayed choices, including random picks. Undo reverses the whole fill in one step.
 
+To start quickly, choose **Who governs**, **Largest parties**, **Main opposition** or **Oldest parties** under **Start with a ready-made map**. They fill only empty territories. To apply a rule one territory at a time, check **Paint: apply only where I click** in **Auto-fill**, choose the rule, then click the map. Press Escape to stop.
+
+Colour the map by **Party**, **EP group**, **Spectrum**, government **Role** or founding **Era**. Except in Party mode, a key shows how many territories fall in each group. Click a group to highlight it on screen; highlights are never exported. Right-click a territory to highlight every area held by its party.
+
+**Compare** lists the differences between this map and another saved map. You can copy the other map's picks into your empty territories or highlight the differences.
+
 Named maps, custom parties, and party overrides are saved in IndexedDB for the browser profile and site address you use. The hosted version requires no account. **Copy map link** shares the map configuration on the current site address. Use map JSON to transfer maps with custom party records or between the hosted site and your local copy.
 
 If saving fails, use **Retry save** in the footer. For a backup of the current map, choose **Export map → Save map JSON** before closing the tab. After deleting a map, use **Restore** under Saved maps to recover it and its undo history. Only the most recent deletion can be restored, and only until the tab closes or reloads.
+
+**Export map** can also back up all saved maps and custom parties to one file. Import a map or a backup by dropping the file on the window. Restoring a backup adds its maps and never replaces the ones you have.
 
 Choose **Export map → Territories CSV** for a row per area in the current map region and detail level. The file includes unpicked territories and retains unknown party IDs as `unresolved`. The two selected-party downloads list unique known parties across the entire saved map.
 
@@ -54,7 +64,7 @@ npm run test:browser
 npm run build:pages
 ```
 
-The browser suite uses Chromium and checks the editor workflow with remote requests blocked. Set `PARTYMAPPER_BROWSER` if Chromium is installed at a custom path. In restricted environments, set the test-only `PARTYMAPPER_TEST_NO_SANDBOX=1` if Chromium stalls during startup.
+`npm run test:browser` runs four independent suites at the same time. It uses Chromium and checks the editor workflow with remote requests blocked. Set `PARTYMAPPER_BROWSER` if Chromium is installed at a custom path. In restricted environments, set the test-only `PARTYMAPPER_TEST_NO_SANDBOX=1` if Chromium stalls during startup.
 
 Cloudflare Pages builds with `npm run build:pages` and serves `dist/`. The bundle includes the frontend, runtime catalogs, referenced logos, and static response headers. Verified repository changes are pushed to GitHub's `main` branch for deployment.
 

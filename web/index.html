@@ -26,6 +26,7 @@
 <body>
   <header class="topbar">
     <a class="brand" href="/" aria-label="PartyMapper home"><img src="/web/mark.svg" alt=""><span>PartyMapper</span></a>
+    <button id="open-search" class="search-trigger" aria-haspopup="dialog" title="Search everything (Ctrl+K)"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0m-2 5 6 6"/></svg><span>Search countries, parties and actions</span><kbd>Ctrl K</kbd></button>
     <div class="top-actions">
       <button id="more-tools" class="button" aria-expanded="false" aria-controls="editor-tools">More ▾</button>
       <div id="editor-tools">
@@ -51,14 +52,14 @@
         <button id="restore-map" class="link-button" hidden></button>
       </div>
       <div class="nav-geography">
-        <label class="field-label">Map region</label>
+        <p class="field-label">Map region</p>
         <div class="segmented" role="group" aria-label="Map region" id="region-segmented">
           <button type="button" data-region-choice="world" aria-pressed="true">World</button>
           <button type="button" data-region-choice="europe" aria-pressed="false">Europe</button>
           <button type="button" data-region-choice="north-america" aria-pressed="false">North America</button>
           <button type="button" data-region-choice="latin-america" aria-pressed="false">Latin America</button>
         </div>
-        <label for="mode" class="field-label">Map detail</label>
+        <p class="field-label">Map detail</p>
         <div class="segmented" role="group" aria-label="Map detail" id="mode-segmented">
           <button type="button" data-mode-choice="national" aria-pressed="true" title="Country boundaries and individually picked regions">National</button>
           <button type="button" data-mode-choice="regional" aria-pressed="false" title="Regional boundaries for every country">Regional</button>
@@ -84,9 +85,10 @@
         <div class="canvas-heading"><p class="field-label">Map editor</p><h1 id="map-name">Untitled map</h1></div>
         <button id="find-on-map" aria-controls="navigator" aria-expanded="false" class="link-button">Find a territory</button>
         <div class="history">
-
           <button id="open-autofill" class="button" title="Auto-fill territories worldwide by largest party, government role, EP group, affiliation, or position"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3 12 10 19 12 12 14 10 21 8 14 1 12 8 10ZM19 2v6m-3-3h6"/></svg>Auto-fill</button>
           <button id="open-stats" class="button" title="View map breakdown by EP group, position, and ideology"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20v-7m7 7V4m7 16V9"/></svg>Stats</button>
+          <button id="open-compare" class="button" title="See what differs between this map and another saved map"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4H4v16h5M15 4h5v16h-5M12 2v20"/></svg>Compare</button>
+          <span class="toolbar-divider" aria-hidden="true"></span>
           <button id="undo" class="button icon-button" title="Undo (Ctrl+Z)" aria-label="Undo"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5 3 10l5 5M3 10h11q7 0 7 9"/></svg></button>
           <button id="redo" class="button icon-button" title="Redo (Ctrl+Shift+Z)" aria-label="Redo"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M16 5l5 5-5 5m5-5H10q-7 0-7 9"/></svg></button>
           <button id="reset" class="button" title="Clear all territory selections and styles"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3m-10 0 1 15h12l1-15m-9 4v7m4-7v7"/></svg>Clear map</button>
@@ -98,8 +100,12 @@
             <button type="button" data-colour-choice="party" aria-pressed="true" title="Color territories by party">Party</button>
             <button type="button" data-colour-choice="ep" aria-pressed="false" title="Color territories by European Parliament group">EP group</button>
             <button type="button" data-colour-choice="spectrum" aria-pressed="false" title="Color territories by political spectrum (Far-left to Far-right)">Spectrum</button>
+            <button type="button" data-colour-choice="role" aria-pressed="false" title="Color territories by role in government or opposition">Role</button>
+            <button type="button" data-colour-choice="era" aria-pressed="false" title="Color territories by the year the party was founded">Era</button>
           </div>
         <button id="expand-map" class="button icon-button" aria-label="Expand map" aria-pressed="false" title="Expand map"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7-7 7M10 21H3v-7m0 7 7-7"/></svg></button>
+        <div id="map-status" class="map-status" role="status" hidden><span></span><button id="map-status-close" class="button icon-button" aria-label="Stop" title="Stop (Esc)">×</button></div>
+        <div id="colour-key" class="colour-key" role="group" aria-label="Color key" hidden></div>
         <div id="map-hover-pill" class="map-hover-pill" hidden aria-hidden="true"><span class="hover-dot"></span><span class="hover-name"></span><span class="hover-party"></span></div>
         <div class="zoom" aria-label="Zoom controls">
           <button id="zoom-in" aria-label="Zoom in" title="Zoom in (+)">+</button>
@@ -110,7 +116,7 @@
       <footer class="canvas-footer">
         <span class="footer-progress"><span id="selection-count"></span><span class="progress-track" aria-hidden="true"><span id="progress-fill" class="progress-fill"></span></span></span>
         <button id="next-unpicked" class="link-button" disabled>Next unpicked →</button>
-        <span class="kbd-hints" aria-hidden="true"><kbd>/</kbd> search · <kbd>N</kbd> next · <kbd>R</kbd> random · <kbd>Del</kbd> clear</span>
+        <span class="kbd-hints" aria-hidden="true"><kbd>Ctrl K</kbd> search · <kbd>N</kbd> next · <kbd>R</kbd> random · <kbd>Del</kbd> clear</span>
         <span class="touch-hints" aria-hidden="true">Pinch to zoom · Drag to pan · Double-tap to zoom</span>
         <span class="footer-credit">Made by Moaaz Saadsson © 2026 · <a href="https://github.com/pyramoe/PartyMapper" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://github.com/pyramoe/PartyMapper/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0</a></span>
         <span id="save-status" role="status">Loading local data…</span>
@@ -124,18 +130,30 @@
           <select id="region-picker" aria-label="Choose a region"></select>
         </div>
         <p id="selection-scope-hint" class="selection-scope-hint" hidden></p>
-        <button type="button" class="link-button" id="pick-region" aria-pressed="false" hidden>Pick a region on the map</button>
-        <label id="country-mode-label" class="check compact" hidden><input type="checkbox" id="country-mode"> Show all regions on the map</label>
+        <div class="scope-tools">
+          <button type="button" class="link-button" id="pick-region" aria-pressed="false" hidden>Pick a region on the map</button>
+          <label id="country-mode-label" class="check compact" hidden><input type="checkbox" id="country-mode"> Show all regions</label>
+        </div>
       </div>
       <div id="start-guide" hidden>
         <p>Select a territory on the map or search by name, then pick a party to color it.</p>
         <button id="start-search" class="button primary"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0m-2 5 6 6"/></svg>Find a territory</button>
         <section>
+          <h3>Start with a ready-made map</h3>
+          <div class="starter-grid">
+            <button type="button" class="button" data-starter="governing">Who governs</button>
+            <button type="button" class="button" data-starter="largest">Largest parties</button>
+            <button type="button" class="button" data-starter="opposition">Main opposition</button>
+            <button type="button" class="button" data-starter="oldest">Oldest parties</button>
+          </div>
+          <p>Fills empty territories in the current view. You can undo it.</p>
+        </section>
+        <section>
           <h3>Quick actions</h3>
           <button id="start-fill" class="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3 12 10 19 12 12 14 10 21 8 14 1 12 8 10ZM19 2v6m-3-3h6"/></svg>Preview auto-fill</button>
           <p>Review suggested parties for several territories at once.</p>
           <button id="start-import" class="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M3 15v5h18v-5"/></svg>Import a map</button>
-          <p>Open a saved JSON file as a new map.</p>
+          <p>Open a saved JSON file, or drop one anywhere on this page.</p>
         </section>
       </div>
       <div id="party-panel"><p class="empty-note">Loading parties…</p></div>
@@ -149,15 +167,19 @@
       <p>Tap the map or search Territories by name or code. Use Map region to focus on part of the world. Changing the view keeps your picks.</p>
       <h3>Pick a party</h3>
       <p>A national pick fills regions without a pick of their own. Choose a region to give it a different party. Remove its override to use the national pick again.</p>
+      <h3>Fill, paint and highlight</h3>
+      <p>Auto-fill applies a rule, such as the governing party, to every territory in view. Turn on “Paint” there to apply the rule only to the territories you click. To highlight part of the map, click a category in the color key or an entry in Stats. Highlights never appear in exports.</p>
       <h3>Save and share</h3>
-      <p>Maps save in this browser on this device. Use Export map → Save map JSON to back up an editable copy with custom parties. A copied link only includes the map configuration.</p>
+      <p>Maps save in this browser on this device. Export map has two kinds of backup: “Save map JSON” for one map with its custom parties, and “Back up all maps” for everything, including your party edits. A copied link only includes the map configuration.</p>
       <h3>Keyboard shortcuts</h3>
       <dl class="shortcuts">
+        <dt>Ctrl / ⌘ + K</dt><dd>Search countries, parties, saved maps and actions</dd>
         <dt>/</dt><dd>Search parties or territories</dd>
         <dt>N</dt><dd>Next unpicked territory</dd>
         <dt>R</dt><dd>Pick a random party</dd>
         <dt>+ / − / 0</dt><dd>Zoom in, zoom out or fit map</dd>
         <dt>Ctrl / ⌘ + Z</dt><dd>Undo · add Shift to redo</dd>
+        <dt>Esc</dt><dd>Stop painting or clear a highlight</dd>
         <dt>?</dt><dd>Open this guide</dd>
       </dl>
       <p>Made with Natural Earth · © EuroGeographics for the administrative boundaries</p>
@@ -185,7 +207,9 @@
       <section class="export-other">
         <h3>Editable map</h3>
         <button id="download-map" class="button">Save map JSON</button>
-        <button id="import-map" class="button">Import map JSON</button>
+        <button id="import-map" class="button">Import JSON</button>
+        <button id="backup-all" class="button">Back up all maps</button>
+        <p>A backup holds every saved map, favorite, custom party and party edit. Importing one adds to this workspace and replaces nothing.</p>
       </section>
       <section class="export-other">
         <h3>Data</h3>
@@ -216,6 +240,24 @@
     <div class="dialog-header"><h2 id="stats-title">Map breakdown</h2><div class="dialog-header-actions"><button id="copy-stats" class="button">Copy summary</button><button class="button icon-button" data-close aria-label="Close stats">×</button></div></div>
     <div id="stats-body" class="dialog-body stats-body"></div>
   </dialog>
+  <dialog id="compare-dialog" aria-labelledby="compare-title">
+    <div class="dialog-header"><h2 id="compare-title">Compare maps</h2><button class="button icon-button" data-close aria-label="Close comparison">×</button></div>
+    <div class="dialog-body">
+      <label>Compare this map with<select id="compare-map"></select></label>
+      <p id="compare-summary" role="status"></p>
+      <div id="compare-rows" class="compare-rows" tabindex="0" role="region" aria-label="Differences"></div>
+      <div class="dialog-actions">
+        <button id="compare-fill" class="button" title="Copy the other map's picks into territories that are empty here">Fill my empty territories</button>
+        <button id="compare-show" class="button primary">Highlight on map</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="search-dialog" aria-label="Search everything">
+    <div class="command-field"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0m-2 5 6 6"/></svg><input id="command-search" type="search" role="combobox" aria-expanded="true" aria-controls="command-results" aria-autocomplete="list" aria-label="Search countries, parties, maps and actions" placeholder="Try “Bavaria”, “SPD” or “export”" autocomplete="off"></div>
+    <div id="command-results" class="command-results" role="listbox" aria-label="Results"></div>
+    <p class="command-help"><kbd>↑</kbd> <kbd>↓</kbd> choose · <kbd>Enter</kbd> open · <kbd>Ctrl Enter</kbd> pick the party on the map</p>
+  </dialog>
+  <div id="drop-hint" class="drop-hint" hidden>Drop a PartyMapper JSON file to import it</div>
   <dialog id="fill-review" aria-labelledby="fill-title">
     <div class="dialog-header"><h2 id="fill-title">Review auto-fill</h2><button class="button icon-button" data-close aria-label="Close preview">×</button></div>
     <div class="dialog-body">
@@ -235,6 +277,7 @@
         <label class="check"><input type="checkbox" id="autofill-empty-only" checked> Only fill unselected territories</label>
         <label class="check"><input type="checkbox" id="autofill-random-tie"> Pick randomly among matches</label>
         <label class="check"><input type="checkbox" id="autofill-preview"> Review changes before applying</label>
+        <label class="check"><input type="checkbox" id="autofill-paint"> Paint: apply only where I click</label>
       </div>
       <div id="fill-feedback" role="status"></div>
       <div class="autofill-group">

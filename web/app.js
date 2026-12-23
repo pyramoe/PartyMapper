@@ -1,6 +1,9 @@
 import { enrichFromPpdb, ppdbCandidate } from './ppdb.js';
 import { affiliationOptions, partySeats, pickMainGovernment, pickRankedForTerritory } from './autofill.js';
-import { EP_COLORS, POSITION_ORDER, positionKey, partyEpGroups, partyFill } from './party-colors.js';
+import { colourCategories, colourCategory, foundedYear, positionKey, partyEpGroups, partyFill } from './party-colors.js';
+import { compareMaps } from './compare.js';
+import { nameScore, partyIndex, searchIndex } from './party-search.js';
+import { BACKUP_KIND, createBackup, restoreBackup } from './backup.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
 import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, localLogo, visibleTerritories } from './map.js';
@@ -25,6 +28,10 @@ let activeTerritory = null;
 let databaseMode = false;
 let saveNumber = 0;
 let lastDeleted = null;
+let searchCache = null;
+let spotlight = null; // { key, label, test(unit, party) }: dims the rest of the map on screen
+let paint = null; // { label, apply(id) }: an auto-fill rule applied by clicking
+let mapsToCompare = null;
 const config = () => state.maps.find(item => item.id === state.activeId);
 const countryFor = item => territories.get(item.country);
 const activeParty = id => catalog.lookup(id);
@@ -88,6 +95,7 @@ function rebuildCatalog() {
   for (const [alias, id] of merged.aliases) merged.parties.set(alias, merged.parties.get(id));
   state.favorites = [...new Set(state.favorites.map(id => merged.aliases.get(id) ?? id))];
   catalog = merged;
+  searchCache = null;
 }
 
 function regionCountries(current) {
@@ -389,210 +397,149 @@ function showToast(message) {
   }, 2400);
 }
 
+function mapTally() {
+  const visible = visibleTerritories(geography, config()).filter(unit => !unit.hideMarker);
+  const picked = visible.flatMap(unit => {
+    const party = activeParty(unit.partyId);
+    return party ? [{ unit, party }] : [];
+  });
+  const count = values => {
+    const totals = new Map();
+    for (const { party } of picked) for (const value of new Set(values(party))) totals.set(value, (totals.get(value) ?? 0) + 1);
+    return totals;
+  };
+  // A party in two EP groups counts in both.
+  const keys = mode => party => mode === 'ep' && partyEpGroups(party).length
+    ? partyEpGroups(party) : [colourCategory(party, mode).key];
+  return {
+    visible, picked, unique: new Set(picked.map(({ party }) => party.id)).size,
+    percent: visible.length ? Math.round(picked.length / visible.length * 100) : 0,
+    ideologies: count(party => party.ideologies ?? []),
+    affiliations: count(affiliationsOf),
+    categories(mode) {
+      const totals = count(keys(mode));
+      return colourCategories(mode).filter(({ key }) => totals.has(key)).map(item => ({
+        ...item, count: totals.get(item.key),
+        spotlight: { key: mode + ':' + item.key, label: item.label, test: (unit, party) => Boolean(party) && keys(mode)(party).includes(item.key) },
+      }));
+    },
+  };
+}
+
+const affiliationsOf = party => [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])];
+const affiliationSpotlight = label => ({
+  key: 'affiliation:' + label, label: label.split(' / ')[0],
+  test: (unit, party) => Boolean(party) && affiliationsOf(party).includes(label),
+});
+const node = (tag, className, text) => Object.assign(document.createElement(tag), { className, ...(text != null && { textContent: text }) });
+
+function setSpotlight(next) {
+  spotlight = next && next.key === spotlight?.key ? null : next;
+  render(false);
+}
+
 function renderStats() {
   const body = $('stats-body');
-  if (!body) return;
-  const current = config();
-  const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
-  const picked = visible.filter(unit => activeParty(unit.partyId));
-  const uniqueParties = new Set(picked.map(u => activeParty(u.partyId).id));
-  const epCounts = new Map();
-  const posCounts = new Map();
-  const govCounts = new Map();
-  const ideoCounts = new Map();
-  const affCounts = new Map();
-  const GOV_ORDER = [
-    ['main-government', 'Main government', '#16A34A'],
-    ['government', 'In government', '#4ADE80'],
-    ['main-opposition', 'Main opposition', '#F59E0B'],
-    ['opposition', 'In opposition', '#FBBF24'],
-    ['extra', 'Extra-parliamentary', '#94A3B8'],
-  ];
-  for (const unit of picked) {
-    const party = activeParty(unit.partyId);
-    const groups = partyEpGroups(party);
-    for (const ep of (groups.length ? groups : ['Unaffiliated'])) {
-      epCounts.set(ep, (epCounts.get(ep) ?? 0) + 1);
-    }
-    const roleKey = GOV_ORDER.some(([k]) => k === party.governmentRole) ? party.governmentRole : 'extra';
-    govCounts.set(roleKey, (govCounts.get(roleKey) ?? 0) + 1);
-    const posKey = positionKey(party.position);
-    posCounts.set(posKey, (posCounts.get(posKey) ?? 0) + 1);
-    for (const ideo of party.ideologies ?? []) ideoCounts.set(ideo, (ideoCounts.get(ideo) ?? 0) + 1);
-    for (const aff of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
-      affCounts.set(aff, (affCounts.get(aff) ?? 0) + 1);
-    }
-  }
+  const tally = mapTally();
+  const { visible, picked } = tally;
   body.replaceChildren();
-  const kpi = document.createElement('div');
-  kpi.className = 'stats-kpis';
-  const pct = visible.length ? Math.round((picked.length / visible.length) * 100) : 0;
-  for (const [val, label] of [
-    [`${picked.length} / ${visible.length}`, `Territories (${pct}%)`],
-    [String(uniqueParties.size), 'Unique parties'],
-    [String([...epCounts.keys()].filter(k => k !== 'Unaffiliated').length), 'EP groups']
+  const kpi = node('div', 'stats-kpis');
+  const roles = tally.categories('role');
+  const governing = roles.filter(({ key }) => ['main-government', 'government'].includes(key)).reduce((sum, item) => sum + item.count, 0);
+  for (const [value, label] of [
+    [`${picked.length} / ${visible.length}`, `Territories (${tally.percent}%)`],
+    [String(tally.unique), 'Unique parties'],
+    [String(governing), 'Shown under a governing party'],
   ]) {
-    const card = document.createElement('div');
-    card.className = 'stats-kpi';
-    const strong = document.createElement('strong');
-    strong.textContent = val;
-    const span = document.createElement('span');
-    span.textContent = label;
-    card.append(strong, span);
+    const card = node('div', 'stats-kpi');
+    card.append(node('strong', '', value), node('span', '', label));
     kpi.append(card);
   }
   body.append(kpi);
-
   if (!picked.length) {
-    const empty = document.createElement('p');
-    empty.className = 'empty-note';
-    empty.textContent = 'Pick parties on the map to see a live breakdown by European Parliament group, political spectrum, and ideology.';
-    body.append(empty);
+    body.append(node('p', 'empty-note', 'Pick parties on the map to see a breakdown by political spectrum, government role, ideology and affiliation.'));
     return;
   }
-
-  const addBarSection = (title, items) => {
-    const sec = document.createElement('section');
-    sec.className = 'stats-section';
-    const h3 = document.createElement('h3');
-    h3.textContent = title;
-    sec.append(h3);
-    const bar = document.createElement('div');
-    bar.className = 'stats-stacked-bar';
-    const legend = document.createElement('div');
-    legend.className = 'stats-legend';
-    const total = items.reduce((sum, item) => sum + item.count, 0) || 1;
-    for (const { label, count, color } of items) {
-      const seg = document.createElement('span');
-      seg.style.width = ((count / total) * 100).toFixed(2) + '%';
-      seg.style.backgroundColor = color;
-      seg.title = `${label}: ${count}`;
-      bar.append(seg);
-      const row = document.createElement('span');
-      row.className = 'stats-legend-item';
-      const dot = document.createElement('i');
-      dot.style.backgroundColor = color;
-      row.append(dot, `${label} `, Object.assign(document.createElement('b'), { textContent: String(count) }));
-      legend.append(row);
-    }
-    sec.append(bar, legend);
-    body.append(sec);
+  body.append(node('p', 'stats-hint', 'Click an entry to highlight it on the map.'));
+  const highlight = (button, target) => {
+    button.type = 'button';
+    button.setAttribute('aria-pressed', String(spotlight?.key === target.key));
+    button.onclick = () => { $('stats-dialog').close(); setSpotlight(target); };
   };
+  const section = title => {
+    const element = node('section', 'stats-section');
+    element.append(node('h3', '', title));
+    body.append(element);
+    return element;
+  };
+  const addBars = (title, items) => {
+    const bar = node('div', 'stats-stacked-bar');
+    const legend = node('div', 'stats-legend');
+    const total = items.reduce((sum, item) => sum + item.count, 0);
+    for (const { label, count, color, spotlight: target } of items) {
+      const segment = node('span');
+      segment.style.width = (count / total * 100).toFixed(2) + '%';
+      segment.style.backgroundColor = color;
+      segment.title = `${label}: ${count}`;
+      bar.append(segment);
+      const button = node('button', 'stats-legend-item');
+      const dot = node('i');
+      dot.style.backgroundColor = color;
+      button.append(dot, `${label} `, node('b', '', String(count)));
+      highlight(button, target);
+      legend.append(button);
+    }
+    section(title).append(bar, legend);
+  };
+  addBars('Political spectrum', tally.categories('spectrum'));
 
-  const epItems = [...epCounts.entries()]
-    .sort((a, b) => (a[0] === 'Unaffiliated') - (b[0] === 'Unaffiliated') || b[1] - a[1])
-    .map(([label, count]) => ({ label, count, color: EP_COLORS[label] ?? '#94A3B8' }));
-  addBarSection('European Parliament groups', epItems);
-
-  const posItems = POSITION_ORDER
-    .filter(([k]) => posCounts.has(k))
-    .map(([k, label, color]) => ({ label, count: posCounts.get(k), color }));
-  addBarSection('Political spectrum', posItems);
-
-  const govItems = GOV_ORDER
-    .filter(([k]) => govCounts.has(k))
-    .map(([k, label, color]) => ({ label, count: govCounts.get(k), color }));
-  addBarSection('Government vs. opposition', govItems);
-
-  // Political Tilt Meter
-  const scoreMap = { 'far-left': -3, left: -2, 'centre-left': -1, centre: 0, 'centre-right': 1, right: 2, 'far-right': 3 };
-  const scored = picked.map(u => scoreMap[positionKey(activeParty(u.partyId)?.position)]).filter(v => v !== undefined);
-  if (scored.length >= 2) {
-    const avg = scored.reduce((a, b) => a + b, 0) / scored.length;
-    const variance = scored.reduce((a, b) => a + (b - avg) ** 2, 0) / scored.length;
-    const tiltPct = Math.max(2, Math.min(98, ((avg + 3) / 6) * 100));
-    const vibe = variance > 3.2 ? 'Polarized Continent'
-      : avg <= -2.1 ? 'Revolutionary Red Europe'
-      : avg <= -1.2 ? 'Left-Wing Europe'
-      : avg <= -0.35 ? 'Social Democratic Heartland'
-      : avg <= 0.35 ? 'Centrist Coalition'
-      : avg <= 1.2 ? 'Centre-Right Europe'
-      : avg <= 2.1 ? 'Conservative Europe'
-      : 'Hard-Right Europe';
-    const sec = document.createElement('section');
-    sec.className = 'stats-section';
-    const h3 = document.createElement('h3');
-    h3.textContent = 'European political tilt';
-    const meter = document.createElement('div');
-    meter.className = 'tilt-meter';
-    const track = document.createElement('div');
-    track.className = 'tilt-track';
-    const needle = document.createElement('span');
-    needle.className = 'tilt-needle';
-    needle.style.left = tiltPct.toFixed(1) + '%';
+  const scale = { 'far-left': -3, left: -2, 'centre-left': -1, centre: 0, 'centre-right': 1, right: 2, 'far-right': 3 };
+  const scores = picked.map(({ party }) => scale[positionKey(party.position)]).filter(score => score !== undefined);
+  if (scores.length >= 2) {
+    const average = scores.reduce((a, b) => a + b, 0) / scores.length;
+    const nearest = Object.keys(scale).find(key => scale[key] === Math.round(average));
+    const meter = node('div', 'tilt-meter');
+    const track = node('div', 'tilt-track');
+    const needle = node('span', 'tilt-needle');
+    needle.style.left = Math.max(2, Math.min(98, (average + 3) / 6 * 100)).toFixed(1) + '%';
     track.append(needle);
-    const caption = document.createElement('div');
-    caption.className = 'tilt-caption';
-    const strong = document.createElement('strong');
-    strong.textContent = vibe;
-    const ends = document.createElement('span');
-    ends.textContent = `Avg: ${avg > 0 ? '+' : ''}${avg.toFixed(2)} (−3 Far-left · +3 Far-right)`;
-    caption.append(strong, ends);
+    const caption = node('div', 'tilt-caption');
+    caption.append(node('strong', '', colourCategories('spectrum').find(({ key }) => key === nearest).label),
+      node('span', '', `${average > 0 ? '+' : ''}${average.toFixed(2)} from −3 (far-left) to +3 (far-right) · ${scores.length} rated`));
     meter.append(track, caption);
-    sec.append(h3, meter);
-    body.append(sec);
+    section('Average position').append(meter);
   }
 
-  const addChipSection = (title, map) => {
-    const top = [...map.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10);
+  addBars('Government and opposition', roles);
+  const groups = tally.categories('ep');
+  if (groups.some(({ key }) => key !== 'Unaffiliated')) addBars('European Parliament groups', groups);
+  addBars('Party founded', tally.categories('era'));
+
+  const addChips = (title, totals, target) => {
+    const top = [...totals].sort((a, b) => b[1] - a[1] || sortNames.compare(a[0], b[0])).slice(0, 10);
     if (!top.length) return;
-    const sec = document.createElement('section');
-    sec.className = 'stats-section';
-    const h3 = document.createElement('h3');
-    h3.textContent = title;
-    const chips = document.createElement('div');
-    chips.className = 'stats-chips';
+    const chips = node('div', 'stats-chips');
     for (const [label, count] of top) {
-      const chip = document.createElement('span');
-      chip.className = 'stats-chip';
-      chip.textContent = `${label} · ${count}`;
+      const chip = node('button', 'stats-chip', `${label} · ${count}`);
+      highlight(chip, target(label));
       chips.append(chip);
     }
-    sec.append(h3, chips);
-    body.append(sec);
+    section(title).append(chips);
   };
-  addChipSection('Top ideologies', ideoCounts);
-  addChipSection('European & international affiliations', affCounts);
+  addChips('Top ideologies', tally.ideologies, label => ({
+    key: 'ideology:' + label, label, test: (unit, party) => Boolean(party?.ideologies?.includes(label)),
+  }));
+  addChips('Top affiliations', tally.affiliations, affiliationSpotlight);
 }
 
 function buildStatsSummaryText() {
-  const current = config();
-  const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
-  const picked = visible.filter(unit => activeParty(unit.partyId));
-  const pct = visible.length ? Math.round((picked.length / visible.length) * 100) : 0;
-  const epCounts = new Map();
-  const posCounts = new Map();
-  const govCounts = new Map();
-  const govLabels = {
-    'main-government': 'Main government',
-    government: 'In government',
-    'main-opposition': 'Main opposition',
-    opposition: 'In opposition',
-  };
-  for (const unit of picked) {
-    const party = activeParty(unit.partyId);
-    const groups = partyEpGroups(party);
-    for (const ep of (groups.length ? groups : ['Unaffiliated'])) {
-      epCounts.set(ep, (epCounts.get(ep) ?? 0) + 1);
-    }
-    const posRaw = positionKey(party.position);
-    const posEntry = POSITION_ORDER.find(([k]) => k === posRaw) ?? POSITION_ORDER.at(-1);
-    posCounts.set(posEntry[1], (posCounts.get(posEntry[1]) ?? 0) + 1);
-    const govLabel = govLabels[party.governmentRole] ?? 'Extra-parliamentary';
-    govCounts.set(govLabel, (govCounts.get(govLabel) ?? 0) + 1);
+  const tally = mapTally();
+  const lines = [`${config().name} — PartyMapper (${tally.picked.length}/${tally.visible.length} territories, ${tally.percent}%)`];
+  for (const [title, mode] of [['Political spectrum', 'spectrum'], ['Government and opposition', 'role'], ['European Parliament groups', 'ep'], ['Party founded', 'era']]) {
+    const items = tally.categories(mode);
+    if (!items.length || (mode === 'ep' && items.every(({ key }) => key === 'Unaffiliated'))) continue;
+    lines.push('', title + ':', ...items.map(({ label, count }) => `- ${label}: ${count}`));
   }
-  const lines = [
-    `${current.name} — PartyMapper (${picked.length}/${visible.length} territories, ${pct}%)`,
-    '',
-    'EP Groups:',
-    ...[...epCounts.entries()].sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v}`),
-    '',
-    'Political Spectrum:',
-    ...[...posCounts.entries()].sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v}`),
-    '',
-    'Government vs. Opposition:',
-    ...[...govCounts.entries()].sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v}`),
-  ];
   return lines.join('\n');
 }
 
@@ -679,11 +626,6 @@ function partyEpSeats(party) {
   return ep ? ep.seats : 0;
 }
 
-function foundedYear(party) {
-  const m = String(party?.founded || '').match(/\b(1[789]\d{2}|20\d{2})\b/);
-  return m ? Number(m[1]) : null;
-}
-
 function colorFamilyOf(hex) {
   if (!/^#[0-9a-f]{6}$/i.test(hex || '')) return null;
   const r = parseInt(hex.slice(1, 3), 16) / 255;
@@ -738,6 +680,28 @@ function existingPick(current, territory) {
   return explicitPartyId(current, territory) || effectiveParty(current, territory.id, territory.country);
 }
 
+function applyPick(item, territory, partyId) {
+  const { id, country } = territory;
+  if (isSeparateTerritory(territory)) item.selections[id] = partyId;
+  else if (id === country) assignNationalParty(item, country, partyId);
+  else assignRegionalParty(item, country, [id], partyId);
+}
+
+// With Paint on, choosing a rule keeps it ready for map clicks instead of filling the map.
+function startPaint(label, apply) {
+  if (!$('autofill-dialog').open || !$('autofill-paint').checked) return false;
+  $('autofill-dialog').close();
+  paint = { label, apply };
+  setExpanded(false);
+  render(false);
+  return true;
+}
+
+function selectOnMap(id) {
+  if (paint && territories.has(id)) paint.apply(id);
+  else openTerritory(id);
+}
+
 function completeAutofill(label, emptyOnly, assignments) {
   const current = config();
   const changes = [...assignments.values()].filter(([territory, id]) =>
@@ -757,12 +721,7 @@ function completeAutofill(label, emptyOnly, assignments) {
   const apply = () => {
     if (config() !== current) return showToast('Map changed. Run auto-fill again.');
     updateMap(item => {
-      for (const [territory, partyId] of changes) {
-        const { id, country } = territory;
-        if (isSeparateTerritory(territory)) item.selections[id] = partyId;
-        else if (id === country) assignNationalParty(item, country, partyId);
-        else assignRegionalParty(item, country, [id], partyId);
-      }
+      for (const [territory, partyId] of changes) applyPick(item, territory, partyId);
     });
     dialog.close();
     showToast(`Updated ${count} (${label}) — Ctrl+Z to undo`);
@@ -794,9 +753,10 @@ function completeAutofill(label, emptyOnly, assignments) {
   };
 }
 
-function autofillOrganization({ name, parties }, chooseFromMatches) {
+function autofillOrganization({ name, parties }, chooseFromMatches, only) {
+  if (!only && startPaint(name, id => autofillOrganization({ name, parties }, chooseFromMatches, [id]))) return;
   const current = config();
-  const emptyOnly = $('autofill-empty-only').checked;
+  const emptyOnly = !only && $('autofill-empty-only').checked;
   const assignments = new Map();
   const considered = new Set();
   const pick = territory => {
@@ -811,7 +771,7 @@ function autofillOrganization({ name, parties }, chooseFromMatches) {
     if (chosen) assignments.set(id, [territory, chosen.id]);
     return Boolean(chosen);
   };
-  const targets = new Set(visibleTerritories(geography, current).filter(unit => !unit.hideMarker).map(unit => unit.selectionId));
+  const targets = new Set(only ?? visibleTerritories(geography, current).filter(unit => !unit.hideMarker).map(unit => unit.selectionId));
   for (const id of targets) {
     const territory = territories.get(id);
     if (!territory) continue;
@@ -819,16 +779,19 @@ function autofillOrganization({ name, parties }, chooseFromMatches) {
     if (!(regions.length && subdivided(current, id)) && pick(territory)) continue;
     for (const region of regions) pick(territories.get(region.id));
   }
-  completeAutofill(name, emptyOnly, assignments);
+  completeAutofill(paintedLabel(name, only), emptyOnly, assignments);
 }
 
+const paintedLabel = (label, only) => only ? `${label} · ${territories.get(only[0]).name}` : label;
+
 function runAutofill(label, pickBest, options = {}) {
+  if (!options.only && startPaint(label, id => runAutofill(label, pickBest, { emptyOnly: false, only: [id] }))) return;
   const emptyOnly = options.emptyOnly ?? ($('autofill-empty-only')?.checked ?? true);
   const current = config();
   const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
   const allActive = [...new Set(catalog.parties.values())].filter(p => partyCanBeSelected(p) && !p.mergedInto && (p.status === 'active' || (p.mapSelectable && p.status !== 'defunct')));
   const assignments = new Map();
-  const targets = new Set(visible.map(unit => unit.selectionId));
+  const targets = new Set(options.only ?? visible.map(unit => unit.selectionId));
   const eligibleTarget = territory => territory && !assignments.has(territory.id) &&
     !(emptyOnly && existingPick(current, territory));
   for (const targetId of targets) {
@@ -859,7 +822,7 @@ function runAutofill(label, pickBest, options = {}) {
       assignments.set(targetId, [territory, chosen.id]);
     }
   }
-  completeAutofill(label, emptyOnly, assignments);
+  completeAutofill(paintedLabel(label, options.only), emptyOnly, assignments);
 }
 
 function pickRandomPartyForActive() {
@@ -1110,6 +1073,11 @@ function openContextMenu(event, id) {
         { emptyOnly: false },
       ));
     }
+    const affiliation = affiliationsOf(party)[0];
+    if (affiliation) {
+      const target = affiliationSpotlight(affiliation);
+      addAction(`Highlight ${target.label} parties`, () => { spotlight = null; setSpotlight(target); });
+    }
     const pos = String(party.position || '').trim();
     if (pos) {
       const posLabel = pos.replace(/^./u, c => c.toUpperCase());
@@ -1175,9 +1143,276 @@ function render(redrawPanel = true, pickingRegion = false) {
   picker.textContent = pickingRegion ? 'Cancel region pick' : 'Pick a region on the map';
   const regionPreview = pickingRegion ? regions : regions.filter(region => region.id === activeTerritory);
   $('map-hover-pill').hidden = true;
+  const highlighted = spotlight && new Set(visibleTerritories(geography, current)
+    .filter(unit => spotlight.test(unit, activeParty(unit.partyId))).map(unit => unit.id));
+  renderColourKey(current);
+  renderMapStatus(highlighted ? visible.filter(unit => highlighted.has(unit.id)).length : 0);
   map.render({ config: current, parties: catalog.parties, activeId: regionPreview.length ? activeTerritory : mapActiveId,
-    regionPreview, pickingRegion });
+    regionPreview, pickingRegion, spotlight: highlighted });
   if (redrawPanel) renderPanel();
+}
+
+function renderColourKey(current) {
+  const key = $('colour-key');
+  const mode = current.settings.colourMode ?? 'party';
+  const items = mode === 'party' || current.settings.legend ? [] : mapTally().categories(mode);
+  key.hidden = !items.length;
+  const focused = key.contains(document.activeElement) && document.activeElement.dataset.key;
+  key.replaceChildren(...items.map(({ label, count, color, spotlight: target }) => {
+    const button = node('button', '');
+    const swatch = node('i');
+    swatch.style.backgroundColor = color;
+    button.type = 'button';
+    button.dataset.key = target.key;
+    button.title = `Highlight ${label}`;
+    button.setAttribute('aria-pressed', String(spotlight?.key === target.key));
+    button.append(swatch, label, node('b', '', String(count)));
+    button.onclick = () => setSpotlight(target);
+    return button;
+  }));
+  if (focused) key.querySelector(`[data-key="${CSS.escape(focused)}"]`)?.focus();
+}
+
+function renderMapStatus(count) {
+  $('map-status').hidden = !paint && !spotlight;
+  $('map-canvas').classList.toggle('painting', Boolean(paint));
+  $('map-status').firstElementChild.textContent = paint ? `Painting: ${paint.label}. Click a territory.`
+    : spotlight ? `${spotlight.label} · ${count} ${count === 1 ? 'territory' : 'territories'}` : '';
+}
+
+function stopMapMode() {
+  if (!paint && !spotlight) return false;
+  if (paint) paint = null;
+  else spotlight = null;
+  render(false);
+  return true;
+}
+
+// ---------- Search everything ----------
+
+const mapActions = [
+  ['Auto-fill map', 'open-autofill'], ['Show stats', 'open-stats'], ['Compare with another map', 'open-compare'],
+  ['Export map', 'open-export'], ['Map settings', 'open-settings'], ['New map', 'new-map'], ['Duplicate map', 'duplicate-map'],
+  ['Rename map', 'rename-map'], ['Next unpicked territory', 'next-unpicked'], ['Party database', 'open-db'],
+  ['Copy map link', 'copy-map-link'], ['Back up all maps', 'backup-all'], ['Fit map to window', 'reset-view'],
+  ['Switch light or dark theme', 'theme'], ['Logo quiz', 'open-quiz'], ['Help and shortcuts', 'open-help'],
+].map(([title, id]) => ({ title, detail: 'Action', run: () => $(id).click(), available: () => !$(id).disabled }));
+
+function buttonActions(attribute, prefix) {
+  return [...document.querySelectorAll(`[${attribute}]`)].map(button => ({
+    title: prefix + button.textContent.trim(), detail: 'View', run: () => button.click(), available: () => true,
+  }));
+}
+
+function homeTerritory(party) {
+  const available = id => id && territories.has(id) && partyIsAvailable(party, territories.get(id));
+  if (available(activeTerritory)) return activeTerritory;
+  const home = territoryIdForParty(party);
+  return available(home) ? home : null;
+}
+
+function showParty(party) {
+  const home = homeTerritory(party);
+  if (home) openTerritory(home);
+  else {
+    databaseMode = true;
+    toggleFinder(false);
+    render();
+  }
+  partyPanel.reveal(party);
+}
+
+function searchEverything(text) {
+  const query = normalizeSearch(text);
+  const actions = [...mapActions, ...buttonActions('data-region-choice', 'Show region: '), ...buttonActions('data-colour-choice', 'Color by: ')]
+    .filter(action => action.available());
+  if (!query) return [['Actions', actions.slice(0, 8)]];
+  const rank = (items, names, limit) => items.map(item => ({ item, score: Math.max(...names(item).map(name => nameScore(normalizeSearch(name), query))) }))
+    .filter(({ score }) => score).sort((a, b) => b.score - a.score || sortNames.compare(names(a.item)[0], names(b.item)[0]))
+    .slice(0, limit);
+  searchCache ??= partyIndex([...new Set(catalog.parties.values())].filter(party => !party.mergedInto));
+  const parties = searchIndex(searchCache, text, 12);
+  const places = rank([...territories.values()], item => [item.name, item.id], 6);
+  const maps = rank(state.maps.filter(item => item.id !== state.activeId), item => [item.name], 4);
+  const found = rank(actions, action => [action.title], 5);
+  return [
+    ['Countries and regions', places.map(({ item }) => ({
+      title: item.name, detail: item.id === item.country ? item.id : `${item.id} · ${countryFor(item)?.name ?? item.country}`, flag: item.country,
+      run() { openTerritory(item.id); if (!item.inset) map.focusTerritory(item.id); },
+    })), places[0]?.score ?? 0],
+    ['Parties', parties.map(party => ({
+      title: party.nativeName, color: displayColor(party),
+      detail: [party.abbreviation, party.englishName !== party.nativeName && party.englishName, territoryNameForParty(party),
+        party.status !== 'active' && party.status].filter(Boolean).join(' · '),
+      run: () => showParty(party),
+      pick() {
+        const home = homeTerritory(party);
+        if (!home) return showToast('This party can’t be picked on the map.');
+        openTerritory(home);
+        assignParty(territories.get(home), party);
+        map.focusTerritory(home);
+        showToast(`${territories.get(home).name}: ${party.nativeName}`);
+      },
+    })), parties.length ? Math.max(1, ...partyIndex(parties.slice(0, 1))[0].names.map(name => nameScore(name, query))) : 0],
+    ['Saved maps', maps.map(({ item }) => ({ title: item.name, detail: 'Saved map', run: () => switchMap(item.id) })), maps[0]?.score ?? 0],
+    ['Actions', found.map(({ item }) => item), found[0]?.score ?? 0],
+  ].filter(([, items]) => items.length).sort((a, b) => b[2] - a[2]);
+}
+
+function bindSearch() {
+  const dialog = $('search-dialog'), input = $('command-search'), list = $('command-results');
+  let items = [], active = 0;
+  const choose = index => {
+    active = index;
+    list.querySelectorAll('[role=option]').forEach((option, i) => {
+      option.setAttribute('aria-selected', String(i === active));
+      if (i === active) option.scrollIntoView({ block: 'nearest' });
+    });
+    if (items.length) input.setAttribute('aria-activedescendant', 'command-' + active);
+    else input.removeAttribute('aria-activedescendant');
+  };
+  const run = (item, pick) => {
+    if (!item) return;
+    dialog.close();
+    (pick && item.pick ? item.pick : item.run)();
+  };
+  const refresh = () => {
+    items = [];
+    const fragment = document.createDocumentFragment();
+    for (const [title, rows] of searchEverything(input.value)) {
+      const group = node('div', 'command-group');
+      group.setAttribute('role', 'group');
+      group.setAttribute('aria-label', title);
+      group.append(node('p', 'field-label', title));
+      for (const item of rows) {
+        const option = node('div', 'command-option');
+        option.id = 'command-' + items.length;
+        option.setAttribute('role', 'option');
+        const flag = item.flag && flagIcon(item.flag, 0, 0, 21, 14);
+        if (flag) option.append(flag);
+        else if (item.color) {
+          const dot = node('i');
+          dot.style.backgroundColor = item.color;
+          option.append(dot);
+        }
+        option.append(Object.assign(node('strong', '', item.title), { dir: 'auto' }), node('small', '', item.detail));
+        const index = items.push(item) - 1;
+        option.onpointermove = () => { if (active !== index) choose(index); };
+        option.onclick = event => run(item, event.ctrlKey || event.metaKey);
+        group.append(option);
+      }
+      fragment.append(group);
+    }
+    if (!items.length) fragment.append(node('p', 'empty-note', 'No matches. Try a shorter name, an abbreviation or a country code.'));
+    list.replaceChildren(fragment);
+    list.scrollTop = 0;
+    choose(0);
+  };
+  input.oninput = refresh;
+  dialog.onclick = event => { if (event.target === dialog) dialog.close(); };
+  input.onkeydown = event => {
+    if (event.isComposing) return;
+    if (event.key === 'Enter') run(items[active], event.ctrlKey || event.metaKey);
+    else if (event.key === 'ArrowDown' && items.length) choose((active + 1) % items.length);
+    else if (event.key === 'ArrowUp' && items.length) choose((active - 1 + items.length) % items.length);
+    else return;
+    event.preventDefault();
+  };
+  const open = () => {
+    input.value = '';
+    refresh();
+    dialog.showModal();
+    input.focus();
+  };
+  $('open-search').onclick = open;
+  document.addEventListener('keydown', event => {
+    if (!(event.ctrlKey || event.metaKey) || event.altKey || event.shiftKey || event.key.toLowerCase() !== 'k') return;
+    event.preventDefault();
+    if (dialog.open) dialog.close();
+    else if (!document.querySelector('dialog[open]')) open();
+  });
+}
+
+// ---------- Compare maps ----------
+
+function renderComparison() {
+  const other = state.maps.find(item => item.id === $('compare-map').value);
+  const { rows, same } = compareMaps(config(), other, regionCountries(config()), id => activeParty(id)?.id ?? id);
+  mapsToCompare = { rows, other };
+  const missing = rows.filter(row => row.status === 'missing');
+  $('compare-summary').textContent = rows.length
+    ? `${rows.length} ${rows.length === 1 ? 'difference' : 'differences'} · ${same} matching ${same === 1 ? 'pick' : 'picks'}`
+    : same ? `No differences in this view. All ${same} picks match.` : 'Neither map has picks in this view.';
+  $('compare-show').disabled = !rows.length;
+  $('compare-fill').disabled = !missing.length;
+  const label = id => {
+    const party = id && activeParty(id);
+    const element = node('span', 'compare-pick' + (id ? '' : ' empty'), id ? party?.abbreviation || party?.nativeName || id : 'Unpicked');
+    if (party) {
+      const dot = node('i');
+      dot.style.backgroundColor = displayColor(party);
+      element.title = party.nativeName;
+      element.prepend(dot);
+    }
+    return element;
+  };
+  $('compare-rows').replaceChildren(...rows.map(row => {
+    const line = node('div', 'compare-row');
+    line.dataset.compare = row.id;
+    const name = node('button', 'link-button', row.id === row.countryId || !row.countryName ? row.name : `${row.name}, ${row.countryName}`);
+    name.type = 'button';
+    name.onclick = () => { $('compare-dialog').close(); openTerritory(row.id); };
+    const picks = node('span', 'compare-picks');
+    picks.append(label(row.current), '→', label(row.other));
+    line.append(name, picks);
+    if (row.other) {
+      const copy = node('button', 'button', 'Copy');
+      copy.type = 'button';
+      copy.title = `Use the pick from “${other.name}” here`;
+      copy.onclick = () => { copyPicks([row]); };
+      line.append(copy);
+    }
+    return line;
+  }));
+}
+
+function copyPicks(rows) {
+  updateMap(item => {
+    for (const row of rows) {
+      const territory = territories.get(row.id);
+      if (row.id === territory.country) {
+        // The whole country shows one party in the other map, so drop regional picks here.
+        for (const region of regularRegions(territory)) delete item.selections[region.id];
+        if (item.nationalScopes) delete item.nationalScopes[row.id];
+      }
+      applyPick(item, territory, row.other);
+    }
+  });
+  renderComparison();
+  showToast(`Copied ${rows.length} ${rows.length === 1 ? 'pick' : 'picks'}. Use Undo to reverse it.`);
+}
+
+function bindCompare() {
+  $('open-compare').onclick = () => {
+    const others = state.maps.filter(item => item.id !== state.activeId);
+    if (!others.length) return showToast('Save a second map to compare, for example with Duplicate.');
+    const previous = $('compare-map').value;
+    $('compare-map').replaceChildren(...others.map(item => new Option(item.name, item.id)));
+    if (others.some(item => item.id === previous)) $('compare-map').value = previous;
+    renderComparison();
+    $('compare-dialog').showModal();
+  };
+  $('compare-map').onchange = renderComparison;
+  $('compare-fill').onclick = () => copyPicks(mapsToCompare.rows.filter(row => row.status === 'missing'));
+  $('compare-show').onclick = () => {
+    const ids = new Set(mapsToCompare.rows.map(row => row.id));
+    $('compare-dialog').close();
+    spotlight = null;
+    setSpotlight({
+      key: 'compare', label: `Differs from “${mapsToCompare.other.name}”`,
+      test: unit => ids.has(unit.id) || (!isSeparateTerritory(unit) && ids.has(unit.country.id)),
+    });
+  };
 }
 
 function switchMap(id) {
@@ -1185,6 +1420,7 @@ function switchMap(id) {
   state.activeId = id;
   activeTerritory = null;
   databaseMode = false;
+  spotlight = paint = null;
   toggleFinder(false);
   map.setView(config().view);
   persist();
@@ -1247,7 +1483,7 @@ const fields = [
     ['title', 'Map title', 'text'], ['subtitle', 'Map subtitle', 'text'],
     ['background', 'Canvas color', 'color'], ['sea', 'Sea color', 'color'],
     ['neutral', 'Unselected territory', 'color'], ['border', 'Country border', 'color'],
-    ['colourMode', 'Territory colors', { party: 'Party colors', ep: 'European Parliament groups', spectrum: 'Political spectrum' }],
+    ['colourMode', 'Territory colors', { party: 'Party colors', ep: 'European Parliament groups', spectrum: 'Political spectrum', role: 'Government role', era: 'Year founded' }],
     ['regionalLines', 'Regional borders', { political: 'National contests & self-rule', all: 'All subdivisions', picks: 'Selection changes only' }],
     ['regionBorder', 'Regional border', 'color'], ['borderWidth', 'Country border width', 'number', 0, 6, 0.1],
     ['regionBorderWidth', 'Regional border width', 'number', 0, 6, 0.1],
@@ -1478,7 +1714,7 @@ function bindEvents() {
     btn.onclick = () => updateMap(item => { item.mode = btn.dataset.modeChoice; });
   }
   for (const btn of document.querySelectorAll('[data-colour-choice]')) {
-    btn.onclick = () => updateMap(item => { item.settings.colourMode = btn.dataset.colourChoice; }, false);
+    btn.onclick = () => { spotlight = null; updateMap(item => { item.settings.colourMode = btn.dataset.colourChoice; }, false); };
   }
   const hoverPill = $('map-hover-pill');
   if (hoverPill) {
@@ -1486,11 +1722,20 @@ function bindEvents() {
     const hoverName = hoverPill.querySelector('.hover-name');
     const hoverParty = hoverPill.querySelector('.hover-party');
     let lastTarget, previewTimer;
+    const placePreview = event => {
+      const stage = hoverPill.parentElement.getBoundingClientRect();
+      const box = event.type === 'focusin' ? event.target.getBoundingClientRect() : null;
+      const x = (box ? box.left + box.width / 2 : event.clientX) - stage.left;
+      const y = (box ? box.top + box.height / 2 : event.clientY) - stage.top;
+      const left = x + 16 + hoverPill.offsetWidth > stage.width ? x - 16 - hoverPill.offsetWidth : x + 16;
+      const top = y + 16 + hoverPill.offsetHeight > stage.height ? y - 16 - hoverPill.offsetHeight : y + 16;
+      hoverPill.style.translate = `${Math.max(8, Math.min(left, stage.width - hoverPill.offsetWidth - 8))}px ${Math.max(8, top)}px`;
+    };
     const showPreview = event => {
       if (event.pointerType === 'touch' || event.buttons) return;
       const target = event.target.closest?.('[data-territory]');
       if (!target) { hoverPill.hidden = true; return; }
-      if (target === lastTarget && !hoverPill.hidden) return;
+      if (target === lastTarget && !hoverPill.hidden) return placePreview(event);
       clearTimeout(previewTimer);
       lastTarget = target;
       const id = target.dataset.territory;
@@ -1519,9 +1764,10 @@ function bindEvents() {
         const suffix = [party.abbreviation && party.abbreviation !== label ? `(${party.abbreviation})` : '', groups.length ? `[${groups.join(' / ')}]` : ''].filter(Boolean).join(' ');
         hoverParty.textContent = '· ' + label + (suffix ? ' ' + suffix : '');
       } else {
-        hoverParty.textContent = '· Click to pick';
+        hoverParty.textContent = paint ? '· Click to paint' : '· Click to pick';
       }
       hoverPill.hidden = false;
+      placePreview(event);
       if (source) {
         if (event.type === 'focusin') loadPreview();
         else previewTimer = setTimeout(loadPreview, 100);
@@ -1539,6 +1785,7 @@ function bindEvents() {
     openContextMenu(event, target.dataset.territory);
   });
   $('map-canvas').addEventListener('dblclick', event => {
+    if (paint) return;
     const target = event.target.closest?.('[data-territory]');
     if (!target) return;
     const id = target.dataset.territory;
@@ -1587,6 +1834,7 @@ function bindEvents() {
       pickRandomPartyForActive();
     } else if (event.key === 'Escape') {
       closeContextMenu();
+      if (stopMapMode()) return;
       if ($('pick-region').getAttribute('aria-pressed') === 'true') render();
       else if (databaseMode) { databaseMode = false; render(); }
       else if (activeTerritory) { activeTerritory = null; render(); }
@@ -1701,6 +1949,19 @@ function bindEvents() {
     if ($('autofill-random-tie')?.checked) return list[Math.floor(Math.random() * list.length)];
     return [...list].sort(comparePartySize)[0];
   };
+  const pickMainOpposition = list => {
+    for (const role of ['main-opposition', 'opposition']) {
+      const matches = list.filter(party => party.governmentRole === role).sort(comparePartySize);
+      if (matches.length) return matches[0];
+    }
+    return null;
+  };
+  const pickOldest = list => {
+    const dated = list.filter(party => foundedYear(party) !== null);
+    if (!dated.length) return chooseFromMatches(list);
+    const first = Math.min(...dated.map(foundedYear));
+    return chooseFromMatches(dated.filter(party => foundedYear(party) === first));
+  };
   if ($('autofill-largest')) {
     $('autofill-largest').onclick = () => runAutofill('Largest party or ruling group', (list, territory) => pickRankedForTerritory(list, territory, 0));
   }
@@ -1714,23 +1975,10 @@ function bindEvents() {
     $('autofill-main-gov').onclick = () => runAutofill('Governing group', pickMainGovernment);
   }
   if ($('autofill-main-opp')) {
-    $('autofill-main-opp').onclick = () => runAutofill('Main opposition party', (list, territory) => {
-      if (!list.length) return null;
-      const main = list.filter(p => p.governmentRole === 'main-opposition').sort(comparePartySize);
-      if (main.length) return main[0];
-      const opp = list.filter(p => p.governmentRole === 'opposition').sort(comparePartySize);
-      if (opp.length) return opp[0];
-      return null;
-    });
+    $('autofill-main-opp').onclick = () => runAutofill('Main opposition party', pickMainOpposition);
   }
   if ($('autofill-oldest')) {
-    $('autofill-oldest').onclick = () => runAutofill('Oldest party', list => {
-      if (!list.length) return null;
-      const dated = list.filter(p => foundedYear(p) !== null);
-      if (!dated.length) return chooseFromMatches(list);
-      const minYear = Math.min(...dated.map(foundedYear));
-      return chooseFromMatches(dated.filter(p => foundedYear(p) === minYear));
-    });
+    $('autofill-oldest').onclick = () => runAutofill('Oldest party', pickOldest);
   }
   if ($('autofill-newest')) {
     $('autofill-newest').onclick = () => runAutofill('Newest party', list => {
@@ -1791,6 +2039,17 @@ function bindEvents() {
       runAutofill(`Color: ${fam}`, list => chooseFromMatches(list.filter(p => colorFamilyOf(p.color) === fam)));
     };
   }
+  for (const button of document.querySelectorAll('[data-starter]')) {
+    button.onclick = () => runAutofill(button.textContent, {
+      governing: pickMainGovernment,
+      largest: (list, territory) => pickRankedForTerritory(list, territory, 0),
+      opposition: pickMainOpposition,
+      oldest: pickOldest,
+    }[button.dataset.starter], { emptyOnly: true });
+  }
+  bindSearch();
+  bindCompare();
+  $('map-status-close').onclick = stopMapMode;
   $('undo').onclick = () => traverseHistory('undo');
   $('redo').onclick = () => traverseHistory('redo');
   $('reset').onclick = () => confirmMap({
@@ -1894,12 +2153,47 @@ function bindEvents() {
   $('download-csv').onclick = () => exportSelectedParties(selectedRecords(), 'csv');
   $('download-parties').onclick = () => exportSelectedParties(selectedRecords(), 'json');
   $('import-map').onclick = () => $('import-file').click();
-  $('import-file').onchange = async event => {
+  $('import-file').onchange = event => {
     const file = event.target.files[0];
     event.target.value = '';
-    if (!file) return;
-    try {
-      const payload = await importJson(file);
+    if (file) importFile(file);
+  };
+  $('backup-all').onclick = () => {
+    exportJson(createBackup(state), 'partymapper-backup-' + new Date().toISOString().slice(0, 10));
+    showToast(`Backed up ${state.maps.length} ${state.maps.length === 1 ? 'map' : 'maps'}`);
+  };
+  // Images dropped on a logo field keep the browser's own behavior.
+  const droppedFile = event => [...(event.dataTransfer?.items ?? [])].some(item => item.kind === 'file' && !item.type.startsWith('image/'));
+  window.addEventListener('dragover', event => {
+    if (!droppedFile(event)) return;
+    event.preventDefault();
+    $('drop-hint').hidden = false;
+  });
+  window.addEventListener('dragleave', event => { if (!event.relatedTarget) $('drop-hint').hidden = true; });
+  window.addEventListener('drop', event => {
+    $('drop-hint').hidden = true;
+    if (!droppedFile(event)) return;
+    event.preventDefault();
+    importFile(event.dataTransfer.files[0]);
+  });
+}
+
+async function importFile(file) {
+  try {
+    const payload = await importJson(file);
+    if (payload.kind === BACKUP_KIND) {
+      const first = state.maps.length;
+      let ready = false;
+      const added = restoreBackup(state, payload, item => {
+        if (!ready) rebuildCatalog();
+        ready = true;
+        migrateEuropartySelections(item);
+      });
+      rebuildCatalog();
+      switchMap(state.maps[first]?.id ?? state.activeId);
+      showToast(`Added ${added.maps} ${added.maps === 1 ? 'map' : 'maps'}, ${added.parties} custom parties and ${added.edits} party edits` +
+        (added.skipped ? `. ${added.skipped} already here.` : ''));
+    } else {
       if (payload.version !== undefined && payload.version !== 1) throw new Error('This map version is unsupported.');
       const item = normalizeMap(payload.map ?? payload);
       if (Array.isArray(payload.parties)) {
@@ -1913,9 +2207,13 @@ function bindEvents() {
       migrateEuropartySelections(item);
       state.maps.push(item);
       switchMap(item.id);
-      $('export-dialog').close();
-    } catch (error) { $('export-status').textContent = error.message; }
-  };
+      showToast(`Imported “${item.name}”`);
+    }
+    $('export-dialog').close();
+  } catch (error) {
+    $('export-status').textContent = error.message;
+    if (!$('export-dialog').open) showToast('Could not import the file. ' + error.message);
+  }
 }
 
 async function start() {
@@ -1961,7 +2259,7 @@ async function start() {
   }
   rebuildCatalog();
   const mapsMigrated = state.maps.map(migrateEuropartySelections).some(Boolean);
-  map = createMap($('map-canvas'), { geography, onSelect: openTerritory, onViewChange(view) {
+  map = createMap($('map-canvas'), { geography, onSelect: selectOnMap, onViewChange(view) {
     config().view = view;
     persist();
   } });

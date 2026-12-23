@@ -1,4 +1,4 @@
-import { partyFill, epGroup, spectrumGroup } from './party-colors.js';
+import { partyFill, colourCategory } from './party-colors.js';
 import { defaults, displayColor, inheritedParty, isSeparateTerritory, isLatinAmericaCountry } from './state.js';
 import { regionalSignatures } from './regional.js';
 import { partyCanBeSelected } from './parties.js';
@@ -331,9 +331,9 @@ function legendRows(territories,parties,settings) {
       selected.set(key,{
         country:countryName, code, territoryId: separate ? territory.id : territory.country.id, colors:fill,
         label:names[0] ?? party.id, fullName:party.nativeName ?? party.name ?? names[0] ?? party.id,
-        group:settings.colourMode==='ep' ? epGroup(party) : settings.colourMode==='spectrum' ? spectrumGroup(party) : settings.legendGroup==='ideology' ? party.ideologies?.[0] ?? 'Unclassified'
+        group:colourCategory(party,settings.colourMode)?.label ?? (settings.legendGroup==='ideology' ? party.ideologies?.[0] ?? 'Unclassified'
           : settings.legendGroup==='affiliation' ? affiliationLabel(party)
-            : countryName,
+            : countryName),
       });
     }
   }
@@ -994,6 +994,14 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       if (!marker.key) continue; // Interactive microstate dots are never culled.
       const box = marker.node.getBBox();
       marker.bounds = {x:box.x,y:box.y,width:box.width,height:box.height};
+    }
+    // Dim everything outside the spotlight on screen only. Exports carry no
+    // styles for these attributes, so they always show the whole map.
+    if (args.spotlight) {
+      for (const node of svg.querySelectorAll('[data-geometry-id],[data-map-label]')) {
+        node.toggleAttribute('data-dimmed',!args.spotlight.has(node.dataset.geometryId ?? node.dataset.mapLabel));
+      }
+      for (const layer of [regionJoins,countryLines,crossBorderJoins]) layer.setAttribute('data-dimmed','');
     }
     adjustView(view);
     return svg;

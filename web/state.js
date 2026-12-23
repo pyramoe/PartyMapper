@@ -116,7 +116,7 @@ export function normalizeMap(raw, fallbackName = 'Imported map') {
     font: ['system-ui', 'Georgia', 'Arial', 'Verdana'],
     projection: ['lambert', 'equirectangular'],
     region: ['world', 'transatlantic', 'europe', 'north-america', 'latin-america'],
-    colourMode: ['party', 'ep', 'spectrum'],
+    colourMode: ['party', 'ep', 'spectrum', 'role', 'era'],
   };
   const bounds = { width: [120, 8192], height: [120, 8192], borderWidth: [0, 6], regionBorderWidth: [0, 6], logoSize: [6, 90], fontSize: [8, 40] };
   for (const [key, value] of entries(raw.settings)) {

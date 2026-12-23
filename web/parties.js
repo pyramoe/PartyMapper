@@ -970,6 +970,7 @@ export function createPartyPanel(root, actions) {
   let clearFilters;
   let filterToggle;
   let filtersOpen = false;
+  let filtersOpenOnMap = false;
   let status;
   let visibleLimit = 90;
   const recentUsage = new Map();
@@ -1123,7 +1124,8 @@ export function createPartyPanel(root, actions) {
       return partyOrder(a, b);
     });
     count.textContent = ranked.length === 1 ? "1 party" : ranked.length + " parties";
-    const filterCount = Object.entries(filters).filter(([key, value]) => !["sort", "query"].includes(key) && value).length;
+    const filterCount = Object.entries(filters).filter(([key, value]) =>
+      !["sort", "query"].includes(key) && !(key === "databaseCountry" && !databaseOpen) && value).length;
     const filtered = Boolean(filterCount || filters.query);
     filterToggle.textContent = filterCount ? `Filters (${filterCount})` : "Sort & filter";
     clearFilters.hidden = !filtered;
@@ -1186,8 +1188,8 @@ export function createPartyPanel(root, actions) {
       else if (!regionRule && hasRecordedRepresentation(party)) tags.push(el("span", { className: "pm-party-tag" }, "Seats recorded"));
       const vote = voteLabel(result);
       const curSeats = latestSeats(party);
-      if (vote) tags.push(el("span", { className: "pm-party-tag", title: [result.election, result.date].filter(Boolean).join(" · ") }, vote));
-      else if (curSeats > 0) tags.push(el("span", { className: "pm-party-tag", title: [result?.election, result?.date].filter(Boolean).join(" · ") || "Current parliament" }, `${curSeats} ${curSeats === 1 ? "seat" : "seats"}`));
+      if (vote) tags.unshift(el("span", { className: "pm-party-tag is-result", title: [result.election, result.date].filter(Boolean).join(" · ") }, vote));
+      else if (curSeats > 0) tags.unshift(el("span", { className: "pm-party-tag is-result", title: [result?.election, result?.date].filter(Boolean).join(" · ") || "Current parliament" }, `${curSeats} ${curSeats === 1 ? "seat" : "seats"}`));
       if (contacts?.get(party.id)) tags.push(el("span", { className: "pm-party-tag" }, contacts.get(party.id)));
       const nationalView = !databaseOpen && state.territory && state.territory.id === state.territory.country;
       const choose = el("button", {
@@ -1318,7 +1320,10 @@ export function createPartyPanel(root, actions) {
       if (typeof next.database === "boolean") databaseOpen = next.database;
       state = { parties: [], favorites: [], ...next };
       if (changed || databaseChanged || filters.query == null) {
-        filtersOpen = false;
+        if (databaseChanged) {
+          if (databaseOpen) filtersOpenOnMap = filtersOpen;
+          filtersOpen = databaseOpen || filtersOpenOnMap;
+        }
         filters = emptyFilters();
         visibleLimit = 90;
         expanded = null;
@@ -1349,12 +1354,12 @@ export function createPartyPanel(root, actions) {
       render();
       if (databaseOpen) search?.focus();
     });
-    const add = actions.upsert && (territory || databaseOpen) ? button("Add party", () => displayEditor(), { className: "pm-party-button pm-party-primary" }) : null;
+    const add = actions.upsert && (territory || databaseOpen) ? button("Add party", () => displayEditor(), { className: "pm-party-button pm-party-add" }) : null;
     const sharedHeading = typeof actions.closeDatabase === "function" || typeof actions.openDatabase === "function";
     const navigation = !sharedHeading || databaseOpen ? viewSwitch : null;
-    const heading = !sharedHeading || navigation || add ? el("div", { className: "pm-party-heading" },
+    const heading = !sharedHeading || navigation ? el("div", { className: "pm-party-heading" },
       sharedHeading ? null : el("h2", {}, label),
-      el("div", { className: "pm-party-heading-actions" }, navigation, add),
+      el("div", { className: "pm-party-heading-actions" }, navigation, !sharedHeading && add),
     ) : document.createDocumentFragment();
     status = el("p", { className: "pm-party-issue", role: "alert", hidden: true });
     if (!territory && !databaseOpen) {
@@ -1403,8 +1408,9 @@ export function createPartyPanel(root, actions) {
     filterToggle = button("Sort & filter", () => {
       filtersOpen = !filtersOpen;
       filterToggle.setAttribute("aria-expanded", String(filtersOpen));
-    }, { className: "pm-party-button pm-filter-toggle", "aria-expanded": String(filtersOpen) });
-    const resultsHeader = el("div", { className: "pm-results-header" }, count, clearFilters);
+      filterGroup.hidden = !filtersOpen;
+    }, { className: "pm-party-button pm-filter-toggle", "aria-expanded": String(filtersOpen), "aria-controls": "pm-party-filters" });
+    const resultsHeader = el("div", { className: "pm-results-header" }, count, clearFilters, sharedHeading && add);
     tools = el("div", {});
     refreshTools();
     const selected = state.parties.find((party) => party.id === (state.selectedId || state.inheritedId));
@@ -1448,8 +1454,9 @@ export function createPartyPanel(root, actions) {
         ))),
       );
     })();
-    const filterGroup = el("div", { className: "pm-filter-group" }, chips(), tools);
-    root.replaceChildren(heading, banner || document.createDocumentFragment(), regionalSummary || document.createDocumentFragment(), status, search, filterToggle, filterGroup, resultsHeader, list);
+    const filterGroup = el("div", { className: "pm-filter-group", id: "pm-party-filters", hidden: !filtersOpen }, chips(), tools);
+    root.replaceChildren(heading, banner || document.createDocumentFragment(), regionalSummary || document.createDocumentFragment(), status,
+      el("div", { className: "pm-search-row" }, search, filterToggle), filterGroup, resultsHeader, list);
     refreshList();
     if (scrollTop) list.scrollTop = scrollTop;
     if (oldSearchRange) {
@@ -1458,7 +1465,20 @@ export function createPartyPanel(root, actions) {
     }
   }
 
-  return { render };
+  /** Show one record and its details, such as a search result from outside the panel. */
+  function reveal(party) {
+    if (!state || (!databaseOpen && !state.territory)) return;
+    editor = null;
+    filters = { ...emptyFilters(), query: partyName(party), databaseCountry: databaseOpen ? party.country : "" };
+    visibleLimit = 90;
+    expanded = party.id;
+    render();
+    const row = [...list.querySelectorAll("[data-party-choice]")].find((item) => item.dataset.partyChoice === party.id);
+    row?.focus({ preventScroll: true });
+    row?.scrollIntoView({ block: "nearest" });
+  }
+
+  return { render, reveal };
 }
 
 
