@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import assert from "node:assert/strict";
 import test from "node:test";
 import { isCommunistOrSocialist, normalizeSearch, partyIsAvailable, sanitizeLogo, searchParty } from "../web/parties.js";
@@ -58,3 +59,10 @@ test("validates imported local logo and inline raster paths", () => {
   assert.throws(() => sanitizeLogo("https://example.test/party.svg"));
 });
 
+
+test('Open Vld is listed under its current name and still found by its old one', () => {
+  const read = name => JSON.parse(readFileSync(new URL(`../data/${name}.json`, import.meta.url), 'utf8'));
+  const party = read('parties').find(p => p.id === 'be-open-vld');
+  assert.equal(party.nativeName, 'Anders');
+  for (const query of ['Anders', 'Open Vld', 'Open Vlaamse Liberalen']) assert.ok(searchParty(party, query), query);
+});

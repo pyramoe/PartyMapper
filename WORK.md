@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 2026-12-23 Open Vld renamed to Anders
+
+- `be-open-vld` is now shown as Anders, the name adopted on 19 January 2026. The ID is unchanged, and the old names still find it in search.
+- **Logo**: the stored artwork was already the Anders logo. It now comes from anders.be, with its source and license recorded.
+
 ## 2026-12-23 Profiles of the parties in overlapping parliaments
 
 - **Leaders**: all 125 seated parties and lists now name a party leader, a list leader or both. These are separate fields (`leader`, `listLeader`), because a ballot list often has no organization behind it. `leaderAsOf` dates a leader taken from an older source. All are shown in the party details and searchable.
