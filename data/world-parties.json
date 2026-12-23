@@ -637,7 +637,17 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q22079682"
+    "qid": "Q22079682",
+    "results": [
+      {
+        "election": "2025 Australian federal election · Senate",
+        "date": "2025-05-03",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 40,
+        "source": "https://en.wikipedia.org/wiki/Jacqui_Lambie_Network"
+      }
+    ]
   },
   {
     "id": "au-top",
@@ -24619,7 +24629,17 @@
     ],
     "qid": "Q15130081",
     "internationalAffiliations": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2022 Australian federal election · Senate",
+        "date": "2022-05-21",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 40,
+        "voteShare": 3.48,
+        "source": "https://en.wikipedia.org/wiki/United_Australia_Party_(2013)"
+      }
+    ],
     "regions": [],
     "sources": [
       {
@@ -26952,12 +26972,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/New_Generation_Party_(Papua_New_Guinea)"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/pngnewgenerationparty/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-08",
     "quality": "curated",
-    "colorSource": "Wikipedia · New Generation Party (Papua New Guinea)"
+    "colorSource": "Wikipedia · New Generation Party (Papua New Guinea)",
+    "website": "https://www.facebook.com/pngnewgenerationparty/"
   },
   {
     "id": "pg-odp",
@@ -27219,11 +27245,17 @@
       {
         "label": "2022 PNG general election (Wikipedia)",
         "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/p/Peoples-Reform-Party-100080665172646/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-08",
-    "quality": "curated"
+    "quality": "curated",
+    "website": "https://www.facebook.com/p/Peoples-Reform-Party-100080665172646/"
   },
   {
     "id": "pg-destiny",
@@ -32537,6 +32569,11 @@
         "label": "2025 Vanuatuan general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/VanuatuProgressiveDevelopmentParty/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "results": [
@@ -32548,7 +32585,8 @@
         "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
     ],
-    "colorSource": "Wikipedia · Vanuatu Progressive Development Party"
+    "colorSource": "Wikipedia · Vanuatu Progressive Development Party",
+    "website": "https://www.facebook.com/VanuatuProgressiveDevelopmentParty/"
   },
   {
     "id": "vu-ncm",
@@ -39335,6 +39373,14 @@
         "seats": 2,
         "checkedAt": "2026-12-08",
         "url": "https://en.wikipedia.org/wiki/2024_Mauritian_general_election"
+      },
+      {
+        "chamber": "Rodrigues Regional Assembly",
+        "seats": 8,
+        "totalSeats": 17,
+        "year": 2022,
+        "checkedAt": "2026-12-23T00:00:00.000Z",
+        "url": "https://en.wikipedia.org/wiki/2022_Rodrigues_Regional_Assembly_election"
       }
     ],
     "results": [
@@ -39344,6 +39390,15 @@
         "voteShare": 0.97,
         "seats": 2,
         "source": "https://en.wikipedia.org/wiki/2024_Mauritian_general_election"
+      },
+      {
+        "election": "2022 Rodrigues Regional Assembly election",
+        "date": "2022-02-27",
+        "scope": "regional",
+        "voteShare": 46.22,
+        "seats": 8,
+        "totalSeats": 17,
+        "source": "https://en.wikipedia.org/wiki/2022_Rodrigues_Regional_Assembly_election"
       }
     ],
     "sources": [
@@ -39354,6 +39409,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q7357462?oldid=2379203417"
+      },
+      {
+        "label": "2022 Rodrigues Regional Assembly election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2022_Rodrigues_Regional_Assembly_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "colorSource": "Wikipedia · Rodrigues People's Organisation"
@@ -61257,8 +61317,14 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q18161820?oldid=2478965002"
+      },
+      {
+        "label": "Official website",
+        "url": "https://alsadiqon.iq/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
-    ]
+    ],
+    "website": "https://alsadiqon.iq/"
   },
   {
     "id": "iq-badr",
@@ -62527,9 +62593,15 @@
       {
         "label": "2025 Iraqi parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/yazidi.cause.alliance/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "qid": "Q141303457"
+    "qid": "Q141303457",
+    "website": "https://www.facebook.com/yazidi.cause.alliance/"
   },
   {
     "id": "iq-arab-project",
@@ -65871,8 +65943,14 @@
       {
         "label": "2022 Lebanese general election",
         "url": "https://en.wikipedia.org/wiki/2022_Lebanese_general_election"
+      },
+      {
+        "label": "Official website",
+        "url": "https://alrayahalwatani.org/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
-    ]
+    ],
+    "website": "https://alrayahalwatani.org/"
   },
   {
     "id": "lb-nlp",
@@ -71483,7 +71561,16 @@
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Lebanon"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2022 Lebanese general election",
+        "date": "2022-05-15",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 128,
+        "source": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Lebanon"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (List of political parties)",
@@ -71522,7 +71609,16 @@
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Lebanon"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2022 Lebanese general election",
+        "date": "2022-05-15",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 128,
+        "source": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Lebanon"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (List of political parties)",
@@ -80506,8 +80602,14 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1817687?oldid=2558771490"
+      },
+      {
+        "label": "Official website",
+        "url": "https://rohaniatmobarez.ir/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
-    ]
+    ],
+    "website": "https://rohaniatmobarez.ir/"
   },
   {
     "id": "ir-icp-motalefeh",
@@ -108155,7 +108257,17 @@
         "year": 2024
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2024 Cambodian Senate election",
+        "date": "2024-02-25",
+        "scope": "national",
+        "seats": 3,
+        "totalSeats": 62,
+        "voteShare": 11.01,
+        "source": "https://en.wikipedia.org/wiki/Khmer_Will_Party"
+      }
+    ],
     "country": "KH",
     "regions": [],
     "wikipedia": [
@@ -115484,7 +115596,16 @@
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 8,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Shan_Nationalities_Democratic_Party"
     ],
@@ -115543,7 +115664,16 @@
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 7,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Pa-O_National_Organization"
     ],
@@ -115669,7 +115799,16 @@
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 10,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "website": "https://monunityparty.org/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Mon_Unity_Party",
@@ -115739,7 +115878,16 @@
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 2,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "wikipedia": [
       "https://my.wikipedia.org/wiki/%E1%80%80%E1%80%81%E1%80%BB%E1%80%84%E1%80%BA%E1%80%95%E1%80%BC%E1%80%8A%E1%80%BA%E1%80%94%E1%80%9A%E1%80%BA%E1%80%95%E1%80%BC%E1%80%8A%E1%80%BA%E1%80%9E%E1%80%B0%E1%80%B7%E1%80%95%E1%80%AB%E1%80%90%E1%80%AE"
     ],
@@ -115963,7 +116111,16 @@
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 20,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/National_Unity_Party_(Myanmar)",
       "https://my.wikipedia.org/wiki/%E1%80%90%E1%80%AD%E1%80%AF%E1%80%84%E1%80%BA%E1%80%B8%E1%80%9B%E1%80%84%E1%80%BA%E1%80%B8%E1%80%9E%E1%80%AC%E1%80%B8%E1%80%85%E1%80%8A%E1%80%BA%E1%80%B8%E1%80%9C%E1%80%AF%E1%80%B6%E1%80%B8%E1%80%8A%E1%80%AE%E1%80%8A%E1%80%BD%E1%80%90%E1%80%BA%E1%80%9B%E1%80%B1%E1%80%B8%E1%80%95%E1%80%AB%E1%80%90%E1%80%AE"
@@ -116022,7 +116179,16 @@
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/People%27s_Pioneer_Party",
       "https://my.wikipedia.org/wiki/%E1%80%95%E1%80%BC%E1%80%8A%E1%80%BA%E1%80%9E%E1%80%B0%E1%80%B7%E1%80%9B%E1%80%BE%E1%80%B1%E1%80%B7%E1%80%86%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%95%E1%80%AB%E1%80%90%E1%80%AE"
@@ -116077,7 +116243,16 @@
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 5,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/People%27s_Party_(Myanmar)",
       "https://my.wikipedia.org/wiki/%E1%80%95%E1%80%BC%E1%80%8A%E1%80%BA%E1%80%9E%E1%80%B0%E1%80%B7%E1%80%95%E1%80%AB%E1%80%90%E1%80%AE"
@@ -116289,7 +116464,16 @@
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "wikipedia": [
       "https://my.wikipedia.org/wiki/%E1%80%9D_%E1%80%A1%E1%80%99%E1%80%BB%E1%80%AD%E1%80%AF%E1%80%B8%E1%80%9E%E1%80%AC%E1%80%B8%E1%80%95%E1%80%AB%E1%80%90%E1%80%AE"
     ],
@@ -120235,7 +120419,16 @@
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "country": "MM",
     "regions": [],
     "wikipedia": [
@@ -120289,7 +120482,16 @@
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 3,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "website": "https://afp.politics.blog",
     "country": "MM",
     "regions": [],
@@ -120343,7 +120545,16 @@
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
       }
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "country": "MM",
     "regions": [],
     "wikipedia": [
@@ -124759,13 +124970,19 @@
         "label": "2026 Azad Kashmiri general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://jkadb.org/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14T16:59:09.387Z",
     "quality": "verified",
     "qid": "Q141304818",
-    "colorSource": "Wikipedia · Jammu and Kashmir Awami Dast-o-Bazu"
+    "colorSource": "Wikipedia · Jammu and Kashmir Awami Dast-o-Bazu",
+    "website": "https://jkadb.org/"
   },
   {
     "id": "pk-allah-o-akbar-tehreek",
@@ -126088,6 +126305,11 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q58174602?oldid=2495453971",
         "retrievedAt": "2026-12-17T13:44:13.472Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://ganosamhati.com/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -126097,7 +126319,8 @@
     "aliases": [
       "Ganosanghati Andolon"
     ],
-    "colorSource": "Wikipedia · Ganosanhati Andolan"
+    "colorSource": "Wikipedia · Ganosanhati Andolan",
+    "website": "https://ganosamhati.com/"
   },
   {
     "id": "bd-bjp",
@@ -132398,13 +132621,19 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1601619?oldid=2545481363"
+      },
+      {
+        "label": "Official website",
+        "url": "https://jds.ind.in/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14T17:43:39.491Z",
     "quality": "verified",
     "qid": "Q1601619",
-    "colorSource": "Wikipedia · Janata Dal (Secular)"
+    "colorSource": "Wikipedia · Janata Dal (Secular)",
+    "website": "https://jds.ind.in/"
   },
   {
     "id": "in-krs",
@@ -141664,6 +141893,11 @@
         "label": "2024 Chadian parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/UnionRenouveauDemoncration",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -141688,7 +141922,8 @@
         "totalSeats": 188,
         "source": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/UnionRenouveauDemoncration"
   },
   {
     "id": "td-undr",
@@ -141863,6 +142098,11 @@
         "label": "2024 Chadian parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/100045573917372/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -141885,7 +142125,8 @@
         "totalSeats": 188,
         "source": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/100045573917372/"
   },
   {
     "id": "td-uec",
@@ -142000,6 +142241,11 @@
         "label": "2024 Chadian parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/partipret/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -142024,7 +142270,8 @@
         "totalSeats": 188,
         "source": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/partipret/"
   },
   {
     "id": "td-pdt",
@@ -142053,6 +142300,11 @@
         "label": "2024 Chadian parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/100067639759853/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -142077,7 +142329,8 @@
         "totalSeats": 188,
         "source": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/100067639759853/"
   },
   {
     "id": "ss-ssoa",
@@ -150789,11 +151042,17 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Development_Party_(Malawi)",
         "checkedAt": "2026-12-15T13:19:11.202Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/61566549846771/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T13:19:11.202Z",
-    "quality": "verified"
+    "quality": "verified",
+    "website": "https://www.facebook.com/61566549846771/"
   },
   {
     "id": "mw-ppm",
@@ -166713,6 +166972,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Democratic_Republic_of_the_Congo",
         "checkedAt": "2026-12-15T14:45:10.645Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/p/Nouvel-Élan-Officiel-100064720210152/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -166734,7 +166998,8 @@
         "seats": 3,
         "totalSeats": 500
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/p/Nouvel-Élan-Officiel-100064720210152/"
   },
   {
     "id": "cd-lgd",
@@ -168206,11 +168471,17 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Democratic_Republic_of_the_Congo",
         "checkedAt": "2026-12-15T14:49:17.264Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://avancons.org/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15T14:49:17.264Z",
-    "quality": "verified"
+    "quality": "verified",
+    "website": "https://avancons.org/"
   },
   {
     "id": "cd-avca",
@@ -170910,6 +171181,11 @@
         "label": "2026 Guinean parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guinean_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/p/Parti-UDG-100032847986105/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -170933,7 +171209,8 @@
         "totalSeats": 147,
         "source": "https://en.wikipedia.org/wiki/2026_Guinean_parliamentary_election"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/p/Parti-UDG-100032847986105/"
   },
   {
     "id": "gn-pedn",
@@ -173680,6 +173957,11 @@
         "label": "2026 Guinean parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guinean_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/people/Rassemblement-pour-une-Guinée-Prospère-RGP-Officiel/61583467814627/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -173703,7 +173985,8 @@
         "totalSeats": 147,
         "source": "https://en.wikipedia.org/wiki/2026_Guinean_parliamentary_election"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/people/Rassemblement-pour-une-Guinée-Prospère-RGP-Officiel/61583467814627/"
   },
   {
     "id": "sl-gap",
@@ -176577,6 +176860,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gabonese_Social_Democrats",
         "checkedAt": "2026-12-15T18:00:05.708Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/SociauxDemocratesGabonais/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -176600,7 +176888,8 @@
         "seats": 2,
         "totalSeats": 145
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/SociauxDemocratesGabonais/"
   },
   {
     "id": "ga-upr",
@@ -176670,6 +176959,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389040586"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/people/Front-Démocratique-Socialiste/61581030630616/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -176693,7 +176987,8 @@
         "totalSeats": 145
       }
     ],
-    "founded": "2025"
+    "founded": "2025",
+    "website": "https://www.facebook.com/people/Front-Démocratique-Socialiste/61581030630616/"
   },
   {
     "id": "ga-psd",
@@ -176808,6 +177103,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Bloc",
         "checkedAt": "2026-12-15T18:00:05.708Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/bdcgabonais/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -176830,7 +177130,8 @@
         "seats": 1,
         "totalSeats": 145
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/bdcgabonais/"
   },
   {
     "id": "ga-ld",
@@ -207245,6 +207546,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founding year",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041386"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/asensopinoyparty",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -207257,7 +207563,8 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392031510"
       }
     ],
-    "qid": "Q141285013"
+    "qid": "Q141285013",
+    "website": "https://www.facebook.com/asensopinoyparty"
   },
   {
     "id": "ph-list-bh",
@@ -207848,6 +208155,11 @@
       {
         "label": "2025 party-list results · vote totals and seat allocation (Wikipedia, CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/kapusopmpartylist/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -207859,7 +208171,8 @@
         "checkedAt": "2026-12-18",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392031510"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/kapusopmpartylist/"
   },
   {
     "id": "ph-list-km-ngayon-na",
@@ -207898,6 +208211,11 @@
       {
         "label": "2025 party-list results · vote totals and seat allocation (Wikipedia, CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/KMNgayonNaOfficial",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -207910,7 +208228,8 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392031510"
       }
     ],
-    "qid": "Q115347814"
+    "qid": "Q115347814",
+    "website": "https://www.facebook.com/KMNgayonNaOfficial"
   },
   {
     "id": "ph-list-kusug-tausug",
@@ -208452,6 +208771,11 @@
       {
         "label": "2025 party-list results · vote totals and seat allocation (Wikipedia, CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/92OneCoopPartylist/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -208463,7 +208787,8 @@
         "checkedAt": "2026-12-18",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392031510"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/92OneCoopPartylist/"
   },
   {
     "id": "ph-list-philreca",
@@ -208990,6 +209315,11 @@
       {
         "label": "2025 party-list results · vote totals and seat allocation (Wikipedia, CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/swertepartylistofficial/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -209001,7 +209331,8 @@
         "checkedAt": "2026-12-18",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392031510"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/swertepartylistofficial/"
   },
   {
     "id": "ph-list-tgp",
@@ -209382,7 +209713,16 @@
     "color": "#687989",
     "secondaryColors": [],
     "regions": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 5,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (CC BY-SA 4.0) · Pyithu Hluttaw",
@@ -209431,7 +209771,16 @@
     "color": "#687989",
     "secondaryColors": [],
     "regions": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 2,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (CC BY-SA 4.0) · Pyithu Hluttaw",
@@ -209480,7 +209829,16 @@
     "color": "#687989",
     "secondaryColors": [],
     "regions": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 4,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (CC BY-SA 4.0) · Pyithu Hluttaw",
@@ -209529,7 +209887,16 @@
     "color": "#687989",
     "secondaryColors": [],
     "regions": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (CC BY-SA 4.0) · Pyithu Hluttaw",
@@ -209568,7 +209935,16 @@
     "color": "#687989",
     "secondaryColors": [],
     "regions": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (CC BY-SA 4.0) · Pyithu Hluttaw",
@@ -209577,6 +209953,11 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2025–26 election by chamber",
         "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/shannisolidarityparty/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -209588,7 +209969,8 @@
         "checkedAt": "2026-12-18",
         "url": "https://en.wikipedia.org/wiki/Pyithu_Hluttaw"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/shannisolidarityparty/"
   },
   {
     "id": "mm-rnp",
@@ -209607,7 +209989,16 @@
     "color": "#687989",
     "secondaryColors": [],
     "regions": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 2,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (CC BY-SA 4.0) · Pyithu Hluttaw",
@@ -209620,6 +210011,11 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · Amyotha Hluttaw",
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/p/Rakhine-Nationalities-Party-61582477010417/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -209637,7 +210033,8 @@
         "checkedAt": "2026-12-18",
         "url": "https://en.wikipedia.org/wiki/Amyotha_Hluttaw"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/p/Rakhine-Nationalities-Party-61582477010417/"
   },
   {
     "id": "mm-nidp",
@@ -209654,7 +210051,16 @@
     "color": "#687989",
     "secondaryColors": [],
     "regions": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (CC BY-SA 4.0) · Amyotha Hluttaw",
@@ -209693,7 +210099,16 @@
     "color": "#687989",
     "secondaryColors": [],
     "regions": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (CC BY-SA 4.0) · Amyotha Hluttaw",
@@ -209732,7 +210147,16 @@
     "color": "#687989",
     "secondaryColors": [],
     "regions": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 1,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (CC BY-SA 4.0) · Amyotha Hluttaw",
@@ -209771,7 +210195,16 @@
     "color": "#687989",
     "secondaryColors": [],
     "regions": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2025–26 Myanmar general election",
+        "date": "2026-01-25",
+        "scope": "national",
+        "seats": 3,
+        "totalSeats": 664,
+        "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (CC BY-SA 4.0) · Amyotha Hluttaw",
@@ -219723,8 +220156,20 @@
         "label": "2025 Argentine legislative election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/profile.php/?id=61578077113172",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Europe Elects · country pages dataset",
+        "url": "https://europe-elects.github.io/country-pages/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/profile.php/?id=61578077113172",
+    "founded": "2025"
   },
   {
     "id": "ar-frente-civico-santiago",
@@ -220025,8 +220470,14 @@
         "label": "2026 Ethiopian general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/Somfedper/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/Somfedper/"
   },
   {
     "id": "et-wpdm",
@@ -220304,8 +220755,14 @@
         "label": "Wikipedia",
         "url": "https://te.wikipedia.org/wiki/%E0%B0%B9%E0%B0%AE%E0%B1%8D%E0%B0%B0%E0%B1%8B_%E0%B0%AA%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%9F%E0%B1%80",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/p/Indian-Gorkha-Janshakti-Front-61571934976011/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/p/Indian-Gorkha-Janshakti-Front-61571934976011/"
   },
   {
     "id": "in-bgpm",
@@ -220369,8 +220826,14 @@
         "label": "Wikipedia",
         "url": "https://te.wikipedia.org/wiki/%E0%B0%AD%E0%B0%BE%E0%B0%B0%E0%B0%A4%E0%B1%80%E0%B0%AF_%E0%B0%97%E0%B1%82%E0%B0%B0%E0%B1%8D%E0%B0%96%E0%B0%BE_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%9C%E0%B0%BE%E0%B0%A4%E0%B0%BE%E0%B0%82%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%BF%E0%B0%95%E0%B1%8D_%E0%B0%AE%E0%B1%8B%E0%B0%B0%E0%B1%8D%E0%B0%9A%E0%B0%BE",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/bgpm2021/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/bgpm2021/"
   },
   {
     "id": "in-gnc",
@@ -220775,6 +221238,16 @@
         "label": "Wikipedia",
         "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%9E%D7%AA_%D7%AA%D7%95%D7%A8%D7%AA_%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Israeli legislative election",
+        "date": "2026-10-27",
+        "scope": "national",
+        "seats": 2,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/wiki/Homat_Torat_Yisrael"
       }
     ]
   },
@@ -221770,7 +222243,17 @@
         "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "website": "https://facebook.com/positivesynergy2013"
+    "website": "https://facebook.com/positivesynergy2013",
+    "results": [
+      {
+        "election": "2025 Hong Kong legislative election",
+        "date": "2025-12-07",
+        "scope": "regional",
+        "seats": 1,
+        "totalSeats": 90,
+        "source": "https://en.wikipedia.org/wiki/Positive_Synergy"
+      }
+    ]
   },
   {
     "id": "ba-rps",
@@ -221808,8 +222291,14 @@
         "label": "2026 Republika Srpska general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Republika_Srpska_general_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.rssrpske.ba/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
-    ]
+    ],
+    "website": "https://www.rssrpske.ba/"
   },
   {
     "id": "ba-crvene-linije",
@@ -221994,6 +222483,17 @@
         "url": "https://en.wikipedia.org/wiki/Sardinia_20Twenty",
         "checkedAt": "2026-12-23T00:00:00.000Z"
       }
+    ],
+    "results": [
+      {
+        "election": "2024 Sardinian regional election",
+        "date": "2024-02-25",
+        "scope": "regional",
+        "seats": 3,
+        "totalSeats": 60,
+        "voteShare": 5.5,
+        "source": "https://en.wikipedia.org/wiki/Sardinia_20Twenty"
+      }
     ]
   },
   {
@@ -222096,6 +222596,17 @@
         "label": "Wikipedia",
         "url": "https://cs.wikipedia.org/wiki/K%C5%99es%C5%A5ansk%C3%A1_demokracie_Sic%C3%ADlie",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ],
+    "results": [
+      {
+        "election": "2022 Sicilian regional election",
+        "date": "2022-09-25",
+        "scope": "regional",
+        "seats": 5,
+        "totalSeats": 70,
+        "voteShare": 6.5,
+        "source": "https://en.wikipedia.org/wiki/Christian_Democracy_Sicily"
       }
     ]
   },
@@ -222216,8 +222727,14 @@
         "label": "2023 Friuli-Venezia Giulia regional election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2023_Friuli-Venezia_Giulia_regional_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.listafedriga.it/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
-    ]
+    ],
+    "website": "https://www.listafedriga.it/"
   },
   {
     "id": "it-onda",
@@ -222762,9 +223279,15 @@
         "label": "2024 Chadian parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://partimur.org/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "regions": []
+    "regions": [],
+    "website": "https://partimur.org/"
   },
   {
     "id": "td-udt",
@@ -222875,9 +223398,15 @@
         "label": "2024 Chadian parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/partipolitiqueard/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "regions": []
+    "regions": [],
+    "website": "https://www.facebook.com/partipolitiqueard/"
   },
   {
     "id": "td-pdsa",
@@ -222913,9 +223442,15 @@
         "label": "2024 Chadian parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/partipdsa/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "regions": []
+    "regions": [],
+    "website": "https://www.facebook.com/partipdsa/"
   },
   {
     "id": "td-mdst",
@@ -222989,9 +223524,15 @@
         "label": "2024 Chadian parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/p/Cadre-dAction-Populaire-pour-la-Solidarité-et-lUnité-de-la-République-100067822501839/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "regions": []
+    "regions": [],
+    "website": "https://www.facebook.com/p/Cadre-dAction-Populaire-pour-la-Solidarité-et-lUnité-de-la-République-100067822501839/"
   },
   {
     "id": "td-mnct",
@@ -223027,9 +223568,15 @@
         "label": "2024 Chadian parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/profile.php/?id=61553087461631",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "regions": []
+    "regions": [],
+    "website": "https://www.facebook.com/profile.php/?id=61553087461631"
   },
   {
     "id": "td-al-nassour",
@@ -223139,10 +223686,16 @@
         "label": "2024 Chadian parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Chadian_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/p/PARTI-Action-Socialiste-Tchadienne-pour-le-Renouveau-ASTRE-61552516442118/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "regions": [],
-    "qid": "Q106509870"
+    "qid": "Q106509870",
+    "website": "https://www.facebook.com/p/PARTI-Action-Socialiste-Tchadienne-pour-le-Renouveau-ASTRE-61552516442118/"
   },
   {
     "id": "td-ufd",
@@ -223401,9 +223954,15 @@
         "label": "2026 Guinean parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guinean_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/p/Union-pour-un-Mouvement-Populaire-100066758827125/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "regions": []
+    "regions": [],
+    "website": "https://www.facebook.com/p/Union-pour-un-Mouvement-Populaire-100066758827125/"
   },
   {
     "id": "gn-nouveau-depart",
@@ -223476,9 +224035,15 @@
         "label": "2026 Guinean parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guinean_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.rgtguinee.com/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "regions": []
+    "regions": [],
+    "website": "https://www.rgtguinee.com/"
   },
   {
     "id": "gn-fidel",
@@ -223553,9 +224118,15 @@
         "label": "2026 Guinean parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guinean_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/people/Union-pour-la-D%C3%A9mocratie-et-le-D%C3%A9veloppement-UDD/100068858484557/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "regions": []
+    "regions": [],
+    "website": "https://www.facebook.com/people/Union-pour-la-D%C3%A9mocratie-et-le-D%C3%A9veloppement-UDD/100068858484557/"
   },
   {
     "id": "gn-agn",
@@ -223629,9 +224200,17 @@
         "label": "2026 Guinean parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guinean_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Europe Elects · country pages dataset",
+        "url": "https://europe-elects.github.io/country-pages/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "regions": []
+    "regions": [],
+    "ideologies": [
+      "Social liberalism"
+    ]
   },
   {
     "id": "gn-pact",
@@ -223667,9 +224246,20 @@
         "label": "2026 Guinean parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guinean_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Europe Elects · country pages dataset",
+        "url": "https://europe-elects.github.io/country-pages/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "regions": []
+    "regions": [],
+    "position": "left",
+    "ideologies": [
+      "Progressivism",
+      "Feminism",
+      "Democratic socialism"
+    ]
   },
   {
     "id": "gn-rga",
@@ -223705,9 +224295,15 @@
         "label": "2026 Guinean parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guinean_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://rga-guinee.org/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "regions": []
+    "regions": [],
+    "website": "https://rga-guinee.org/"
   },
   {
     "id": "gn-rdn",
@@ -223791,9 +224387,15 @@
         "label": "2026 Guinean parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guinean_parliamentary_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://arpguinee.fr/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
-    "regions": []
+    "regions": [],
+    "website": "https://arpguinee.fr/"
   },
   {
     "id": "gn-osons",
@@ -223830,5 +224432,576 @@
       }
     ],
     "regions": []
+  },
+  {
+    "id": "se-jakt-och-fiskesamerna",
+    "country": "SE",
+    "nativeName": "Jakt- och Fiskesamerna",
+    "englishName": "Hunting and Fishing Sámi",
+    "abbreviation": "JF",
+    "color": "#2E7D32",
+    "founded": "1993",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "website": "https://www.jaktochfiskesamerna.se/",
+    "wikipedia": [
+      "https://sv.wikipedia.org/wiki/Jakt-_och_fiskesamerna"
+    ],
+    "qid": "Q10539332",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Sámi Parliament of Sweden",
+        "seats": 12,
+        "totalSeats": 31,
+        "year": 2025
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Swedish Sámi Parliament election (re-run)",
+        "date": "2025-10-05",
+        "scope": "regional",
+        "voteShare": 38.52,
+        "seats": 12,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "quality": "source-checked",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Omvalet till Sametinget i Sverige 2025 · Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Jakt-_och_fiskesamerna",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "se-samelandspartiet",
+    "country": "SE",
+    "nativeName": "Samelandspartiet / Sámiid Riikkabellodat",
+    "englishName": "Sámiland Party",
+    "aliases": [
+      "Samelandspartiet",
+      "Sámiid Riikkabellodat"
+    ],
+    "color": "#C62828",
+    "founded": "1993",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "website": "https://www.samelandspartiet.se/",
+    "wikipedia": [
+      "https://sv.wikipedia.org/wiki/Samelandspartiet/S%C3%A1miid_Riikkabellodat"
+    ],
+    "qid": "Q10660869",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Sámi Parliament of Sweden",
+        "seats": 7,
+        "totalSeats": 31,
+        "year": 2025
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Swedish Sámi Parliament election (re-run)",
+        "date": "2025-10-05",
+        "scope": "regional",
+        "voteShare": 24.29,
+        "seats": 7,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "quality": "source-checked",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Omvalet till Sametinget i Sverige 2025 · Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Samelandspartiet/S%C3%A1miid_Riikkabellodat",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "se-guovssonasti",
+    "country": "SE",
+    "nativeName": "Guovssonásti",
+    "englishName": "Guovssonásti (Morning Star)",
+    "color": "#1565C0",
+    "founded": "2005",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "website": "https://guovssonasti.se/",
+    "wikipedia": [
+      "https://sv.wikipedia.org/wiki/Guovsson%C3%A1sti"
+    ],
+    "qid": "Q10511003",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Sámi Parliament of Sweden",
+        "seats": 6,
+        "totalSeats": 31,
+        "year": 2025
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Swedish Sámi Parliament election (re-run)",
+        "date": "2025-10-05",
+        "scope": "regional",
+        "voteShare": 18.11,
+        "seats": 6,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "quality": "source-checked",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Omvalet till Sametinget i Sverige 2025 · Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Guovsson%C3%A1sti",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "se-vuovdega",
+    "country": "SE",
+    "nativeName": "Vuovdega – Skogssamerna",
+    "englishName": "Forest Sámi",
+    "aliases": [
+      "Skogssamerna",
+      "Sametingspartiet Skogssamerna"
+    ],
+    "color": "#558B2F",
+    "founded": "1993",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "website": "https://vuovdega.se/",
+    "wikipedia": [
+      "https://sv.wikipedia.org/wiki/Vuovdega"
+    ],
+    "qid": "Q10717074",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Sámi Parliament of Sweden",
+        "seats": 2,
+        "totalSeats": 31,
+        "year": 2025
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Swedish Sámi Parliament election (re-run)",
+        "date": "2025-10-05",
+        "scope": "regional",
+        "voteShare": 6.49,
+        "seats": 2,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "quality": "source-checked",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Omvalet till Sametinget i Sverige 2025 · Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Vuovdega",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "se-landspartiet-svenska-samer",
+    "country": "SE",
+    "nativeName": "Landspartiet Svenska Samer",
+    "englishName": "National Party of Swedish Sámi",
+    "abbreviation": "LPSS",
+    "aliases": [
+      "LSS"
+    ],
+    "color": "#F9A825",
+    "founded": "2001",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "website": "http://landspartietsvenskasamer.com/wp/",
+    "wikipedia": [
+      "https://sv.wikipedia.org/wiki/Landspartiet_Svenska_Samer"
+    ],
+    "qid": "Q10553971",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Sámi Parliament of Sweden",
+        "seats": 2,
+        "totalSeats": 31,
+        "year": 2025
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Swedish Sámi Parliament election (re-run)",
+        "date": "2025-10-05",
+        "scope": "regional",
+        "voteShare": 5.78,
+        "seats": 2,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "quality": "source-checked",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Omvalet till Sametinget i Sverige 2025 · Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Landspartiet_Svenska_Samer",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "se-samerna",
+    "country": "SE",
+    "nativeName": "Partiet Samerna",
+    "englishName": "The Sámi Party",
+    "aliases": [
+      "Samerna",
+      "Sámit"
+    ],
+    "color": "#EF6C00",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "website": "http://samerna.se/",
+    "wikipedia": [
+      "https://sv.wikipedia.org/wiki/Samerna_(politiskt_parti)"
+    ],
+    "qid": "Q10660874",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Sámi Parliament of Sweden",
+        "seats": 1,
+        "totalSeats": 31,
+        "year": 2025
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Swedish Sámi Parliament election (re-run)",
+        "date": "2025-10-05",
+        "scope": "regional",
+        "voteShare": 3.66,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "quality": "source-checked",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Omvalet till Sametinget i Sverige 2025 · Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Samerna_(politiskt_parti)",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "se-min-geaidnu",
+    "country": "SE",
+    "nativeName": "Min Geaidnu",
+    "englishName": "Our Way",
+    "aliases": [
+      "Mijá Gäjnno",
+      "Mijjen Geajnoe"
+    ],
+    "color": "#6A1B9A",
+    "founded": "1993",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "website": "https://www.mingeaid.nu/",
+    "wikipedia": [
+      "https://sv.wikipedia.org/wiki/Min_Geaidnu"
+    ],
+    "qid": "Q10585583",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Sámi Parliament of Sweden",
+        "seats": 1,
+        "totalSeats": 31,
+        "year": 2025
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Swedish Sámi Parliament election (re-run)",
+        "date": "2025-10-05",
+        "scope": "regional",
+        "voteShare": 3.14,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "quality": "source-checked",
+    "regions": [],
+    "sources": [
+      {
+        "label": "Omvalet till Sametinget i Sverige 2025 · Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Min_Geaidnu",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "st-umpp",
+    "country": "ST",
+    "nativeName": "União para a Mudança e Progresso do Príncipe",
+    "englishName": "Union for Change and Progress of Príncipe",
+    "abbreviation": "UMPP",
+    "color": "#B8960C",
+    "ideologies": [
+      "Regionalism"
+    ],
+    "website": "https://www.facebook.com/profile.php?id=100067473732041",
+    "regions": [
+      "ST-P"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Regional Assembly of Príncipe",
+        "seats": 6,
+        "totalSeats": 9,
+        "year": 2026
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Príncipe regional election",
+        "date": "2026-09-27",
+        "scope": "regional",
+        "votes": 1811,
+        "seats": 6,
+        "totalSeats": 9,
+        "source": "https://rstp.st/2026/09/29/eleicoes26-umpp-volta-a-vencer-eleicoes-na-regiao-autonoma-do-principe-com-maioria-qualificada/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "RSTP · provisional National Electoral Commission results",
+        "url": "https://rstp.st/2026/09/29/eleicoes26-umpp-volta-a-vencer-eleicoes-na-regiao-autonoma-do-principe-com-maioria-qualificada/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Téla Nón",
+        "url": "https://www.telanon.info/politica/2026/09/25/54398/eleicoes-regionais-renhidas-na-ilha-do-principe/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "st-mvdp",
+    "country": "ST",
+    "nativeName": "Movimento Verde para o Desenvolvimento do Príncipe",
+    "englishName": "Green Movement for the Development of Príncipe",
+    "abbreviation": "MVDP",
+    "color": "#3E9B4F",
+    "ideologies": [
+      "Regionalism"
+    ],
+    "regions": [
+      "ST-P"
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Regional Assembly of Príncipe",
+        "seats": 3,
+        "totalSeats": 9,
+        "year": 2026
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Príncipe regional election",
+        "date": "2026-09-27",
+        "scope": "regional",
+        "votes": 1031,
+        "seats": 3,
+        "totalSeats": 9,
+        "source": "https://rstp.st/2026/09/29/eleicoes26-umpp-volta-a-vencer-eleicoes-na-regiao-autonoma-do-principe-com-maioria-qualificada/"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "RSTP · provisional National Electoral Commission results",
+        "url": "https://rstp.st/2026/09/29/eleicoes26-umpp-volta-a-vencer-eleicoes-na-regiao-autonoma-do-principe-com-maioria-qualificada/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Téla Nón",
+        "url": "https://www.telanon.info/politica/2026/09/25/54398/eleicoes-regionais-renhidas-na-ilha-do-principe/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "mu-alliance-rodriguais",
+    "country": "MU",
+    "nativeName": "Alliance Rodriguais (FPR–PMSD Rodrigues)",
+    "englishName": "Rodrigues Alliance",
+    "color": "#E11B22",
+    "ideologies": [
+      "Regionalism"
+    ],
+    "regions": [
+      "MU-RO"
+    ],
+    "organizationType": "electoral alliance",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Rodrigues Regional Assembly",
+        "seats": 5,
+        "totalSeats": 17,
+        "year": 2022
+      }
+    ],
+    "results": [
+      {
+        "election": "2022 Rodrigues Regional Assembly election",
+        "date": "2022-02-27",
+        "scope": "regional",
+        "voteShare": 26.23,
+        "seats": 5,
+        "totalSeats": 17,
+        "source": "https://en.wikipedia.org/wiki/2022_Rodrigues_Regional_Assembly_election"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "2022 Rodrigues Regional Assembly election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2022_Rodrigues_Regional_Assembly_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Le Défi Media · elected members and alliance composition",
+        "url": "https://defimedia.info/rodrigues-voici-les-dix-sept-membres-de-lassemblee-regionale",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "mu-upr-mir-mmr",
+    "country": "MU",
+    "nativeName": "Union du Peuple de Rodrigues – MIR – MMR",
+    "englishName": "UPR–MIR–MMR alliance",
+    "abbreviation": "UPR",
+    "color": "#E6007E",
+    "ideologies": [
+      "Regionalism"
+    ],
+    "regions": [
+      "MU-RO"
+    ],
+    "organizationType": "electoral alliance",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Rodrigues Regional Assembly",
+        "seats": 4,
+        "totalSeats": 17,
+        "year": 2022
+      }
+    ],
+    "results": [
+      {
+        "election": "2022 Rodrigues Regional Assembly election",
+        "date": "2022-02-27",
+        "scope": "regional",
+        "voteShare": 25.38,
+        "seats": 4,
+        "totalSeats": 17,
+        "source": "https://en.wikipedia.org/wiki/2022_Rodrigues_Regional_Assembly_election"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "2022 Rodrigues Regional Assembly election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2022_Rodrigues_Regional_Assembly_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Le Défi Media · elected members and alliance composition",
+        "url": "https://defimedia.info/rodrigues-voici-les-dix-sept-membres-de-lassemblee-regionale",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      }
+    ]
   }
 ]

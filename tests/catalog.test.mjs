@@ -274,3 +274,20 @@ test('Belgian communist directory IDs resolve to the two post-2018 organizations
   const ppdb = JSON.parse(readFileSync('data/ppdb.json', 'utf8'));
   assert.equal(ppdb.find(row => row.id === 'bePCBCPB').target, pcb.id);
 });
+
+test('regional and Sámi assemblies keep their parties in scope and count each list once', () => {
+  const seats = (id, chamber) => catalog.lookup(id).parliamentaryRepresentation.find(r => r.chamber === chamber)?.seats;
+  const total = chamber => [...catalog.parties.values()].reduce((sum, p) =>
+    sum + (p.parliamentaryRepresentation ?? []).filter(r => r.chamber === chamber).reduce((n, r) => n + r.seats, 0), 0);
+  assert.equal(total('Sámi Parliament of Sweden'), 31);
+  assert.equal(total('Regional Assembly of Príncipe'), 9);
+  assert.equal(total('Rodrigues Regional Assembly'), 17);
+  assert.equal(seats('md-psrm', "People's Assembly of Gagauzia"), 8);
+  for (const id of ['st-umpp', 'st-mvdp']) {
+    assert.ok(partyIsAvailable(catalog.lookup(id), { country: 'ST', id: 'ST-P' }), id);
+    assert.ok(!partyIsAvailable(catalog.lookup(id), { country: 'ST', id: 'ST-0' }), id);
+  }
+  // Both profiles describe the 2026 Preševo Valley list, so only one carries its seats.
+  assert.ok(!catalog.lookup('rs-ak').parliamentaryRepresentation?.length);
+  assert.equal(catalog.lookup('rs-albanian-coalition-of-presevo-valley').parliamentaryRepresentation[0].seats, 2);
+});

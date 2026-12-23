@@ -19,67 +19,50 @@ In the Role and Era colour modes, parties without a recorded government role or 
 
 This review covers parties with seats in a national chamber, or in the legislature of an autonomous, devolved or dependent territory. Federal states and German Länder are outside it. Lapsed, suspended or dissolved chambers (Mali, Niger, Burkina Faso, Haiti, Sudan, Libya, Yemen and Kuwait) do not count as current representation.
 
-- **Result**: 2199 active profiles have recorded seats, up from 2,003. 1967 have a sourced logo or emblem, 89 of them new. 232 do not.
+- **Result**: 2209 active profiles have recorded seats. 2129 have a sourced logo or emblem, 80 do not.
 - **Seats** come from Wikipedia's election and legislature articles, and each row was read before use. Mongolian candidate counts, Rwandan and Bulgarian coalition totals and Zambian, Peruvian and Taiwanese rows were not applied.
 - **Status**: 30 uncertain profiles and `it-ppa` became active because they hold seats in a current chamber.
-- **Empty fields among the 2199**: website 547, results 354, Wikidata ID 204, position 160, founding date 128, Wikipedia article 93, ideology 89, abbreviation 46. Most are Philippine party lists, Myanmar ethnic parties, DR Congo groupings, and Chadian and Guinean parties for which no source states them. They were left empty.
+- **Empty fields among the 2209**: website 498, results 186, Wikidata ID 208, position 170, founding date 131, Wikipedia article 97, ideology 86, abbreviation 52. Most are Philippine party lists, Myanmar ethnic parties, DR Congo groupings, and Chadian and Guinean parties for which no source states them. They were left empty.
+- **Results from joint lists**: where a party won its seats on a joint list, only its seats are recorded and the list's vote share is left out. Parties whose seats come from later defections have no result.
+- **Logo copies**: some emblems come from the Bing image index's copy of a public party page, because the page itself does not serve the file. The record says so and links to the page.
 
 ### No logo found
 
-These 232 profiles show an unofficial PartyMapper wordmark (96) or the editor's initials (136). Election registers, party websites, Wikipedia and Wikidata were checked. The Commons file search was overloaded and finished for only part of the list, so a Commons file may exist for some.
+These 80 profiles show an unofficial wordmark or the editor's initials. An earlier version of this list named 232 parties. That was too many, because text searches had been used where an image search was needed. Each remaining party was searched for by name in an image index, most of them two or three times, and in the Africa Elects and Oceania Elects pages and the election registers that could be read.
 
-- **AR**: `ar-por-san-juan`, `ar-la-neuquinidad`
-- **BA**: `ba-rps`
-- **BL**: `bl-sbae`
-- **BO**: `bo-yuqui-bia-recuate-indigenous-council`
-- **CD**: `cd-allied-actions`, `cd-ab`, `cd-palu`, `cd-nouvel-elan`, `cd-aaap`, `cd-atdc`, `cd-ab50`, `cd-aac-alt`, `cd-aacpg`, `cd-a24`, `cd-anb`, `cd-aac`, `cd-code`, `cd-aacrd`, `cd-acpa`, `cd-aada`, `cd-aun`, `cd-2atdc`, `cd-av`, `cd-a3a`, `cd-aaec`, `cd-an`, `cd-amsc`, `cd-atua`, `cd-avancons`, `cd-avca`, `cd-a2r`, `cd-fpau`, `cd-acc`, `cd-a25`, `cd-avk`, `cd-apamlc`, `cd-arr`, `cd-afcf`, `cd-aedca`, `cd-aadca`, `cd-aaad`, `cd-ard`, `cd-art`, `cd-cdr`, `cd-cfc`, `cd-msl`
-- **CF**: `cf-mouni`, `cf-ce`, `cf-pgd`, `cf-unader`
-- **CG**: `cg-udlc`, `cg-lcem`, `cg-prl`, `cg-drd`, `cg-urdc`, `cg-rc`, `cg-mdp`, `cg-apc`, `cg-cpr`
+- **CD**: `cd-ab`, `cd-atdc`, `cd-aac-alt`, `cd-a24`, `cd-anb`, `cd-aac`, `cd-aacrd`, `cd-aada`, `cd-2atdc`, `cd-av`, `cd-a3a`, `cd-an`, `cd-amsc`, `cd-atua`, `cd-acc`, `cd-a25`, `cd-avk`, `cd-apamlc`, `cd-arr`, `cd-afcf`, `cd-art`, `cd-cfc`, `cd-allied-actions`
+- **CG**: `cg-urdc`, `cg-rc`, `cg-mdp`, `cg-cpr`, `cg-udlc`
 - **CI**: `ci-unpr`, `ci-buffle`
 - **CM**: `cm-mdr`
-- **DO**: `do-independent-revolutionary-party`
-- **ES**: `es-movement-for-dignity-and-citizenship`
-- **ET**: `et-pec`, `et-sfp`, `et-wpdm`
-- **GA**: `ga-sdg`, `ga-upr`, `ga-fds`, `ga-bdc`
+- **ET**: `et-pec`, `et-wpdm`
 - **GM**: `gm-nrp`
-- **GN**: `gn-ump`, `gn-nouveau-depart`, `gn-rgt`, `gn-fidel`, `gn-udd`, `gn-agn`, `gn-fan`, `gn-pact`, `gn-rga`, `gn-rdn`, `gn-arp`, `gn-osons`, `gn-udg`, `gn-adcboc`, `gn-rrd`, `gn-ngr`, `gn-rgp`
-- **GT**: `gt-elefante`
+- **GN**: `gn-adcboc`, `gn-nouveau-depart`, `gn-rgt`, `gn-osons`
 - **IE**: `epm-ie-wua`
 - **IL**: `il-homat-torat-yisrael`
-- **IN**: `in-igjf`, `in-bgpm`, `in-gnc`
-- **IQ**: `iq-uitf`, `iq-sumeriyoon`, `iq-faw-zakho`, `iq-kirkuk-arab`, `iq-yazidi`, `iq-saladin-unified`, `iq-diyala-first`, `iq-national-identity`, `iq-idraak`
-- **IT**: `it-open-fvg`, `it-fedriga-presidente`, `it-onda`, `it-ssk`
-- **JO**: `jo-labor`, `jo-jcdp`
-- **KG**: `kg-alatoo`, `kg-adilet`
+- **IN**: `in-gnc`
+- **IQ**: `iq-saladin-unified`, `iq-diyala-first`, `iq-uitf`
+- **KG**: `kg-alatoo`
 - **KM**: `km-pri`
-- **KN**: `kn-nrp`
-- **LB**: `lb-osos-lebanon`, `lb-mada`, `lb-khatt-ahmar`, `lb-relebanon`, `lb-watani`
-- **LR**: `lr-nrp`, `lr-ldp`, `lr-pup`, `lr-alp`, `lr-linu`, `lr-lrp`, `lr-mpc`, `lr-ndc`, `lr-volt`
-- **LS**: `ls-bnp`
-- **ME**: `me-albanian-forum`, `me-snp-demos`
-- **MG**: `mg-mmm`, `mg-gjmp`
-- **MM**: `mm-nnp`, `mm-dndp`, `mm-karen-ndp`, `mm-inlp`, `mm-ssp`, `mm-rnp`, `mm-nidp`, `mm-pnup`, `mm-kayin-spp`, `mm-znp`, `mm-kspp`, `mm-wnp`
-- **MO**: `mo-omcy`, `mo-ecsua`, `mo-cccae`, `mo-apsse`
-- **MR**: `mr-pmm`, `mr-democratic-alternation-pole`, `mr-frud`, `mr-rdp`, `mr-mcc`, `mr-pmf`, `mr-state-justice`
-- **MW**: `mw-pdp`, `mw-fp`, `mw-ndp`
+- **LB**: `lb-mada`, `lb-khatt-ahmar`
+- **LR**: `lr-nrp`, `lr-ldp`
+- **ME**: `me-snp-demos`
+- **MG**: `mg-gjmp`
+- **MM**: `mm-nnp`, `mm-dndp`, `mm-kayin-spp`
+- **MO**: `mo-apsse`
+- **MR**: `mr-state-justice`, `mr-pmm`, `mr-democratic-alternation-pole`
+- **MW**: `mw-fp`
 - **NCL**: `ncl-kanak-socialist-liberation`
 - **NO**: `no-flyttsamelista`
-- **NP**: `np-ssp`
-- **PG**: `pg-ngp`, `pg-odp`, `pg-prp`
-- **PH**: `ph-list-alona`, `ph-list-asenso-pinoy`, `ph-list-kamalayan`, `ph-list-kamanggagawa`, `ph-list-kapuso-pm`, `ph-list-km-ngayon-na`, `ph-list-one-coop`, `ph-list-pinoy-workers`, `ph-list-sss-gsis-pensyonado`, `ph-list-swerte`, `ph-navoteno`
-- **RS**: `rs-ak`, `rs-sdp`, `rs-albanian-coalition-of-presevo-valley`
-- **SB**: `sb-pfp`, `sb-kadere`, `sb-sipra`, `sb-u4c`, `sb-dap`, `sb-pap`
-- **SI**: `si-nsf`
-- **SN**: `sn-farlu`, `sn-jel-linu-moom`, `sn-kiraay`, `sn-senegaal-kese`, `sn-sopi`, `sn-and-ci-koolute`, `sn-and-beesal`, `sn-the-march-of-the-territories-andu-nawle`
+- **PG**: `pg-odp`
+- **PH**: `ph-navoteno`
+- **RS**: `rs-albanian-coalition-of-presevo-valley`
 - **SX**: `sx-now`
-- **SY**: `sy-mjd`
-- **TD**: `td-pcs`, `td-mptr`, `td-reformist-party`, `td-mur`, `td-udt`, `td-and`, `td-ardd`, `td-pdsa`, `td-mdst`, `td-cap-sur`, `td-mnct`, `td-al-nassour`, `td-ufdr`, `td-astr`, `td-ufd`, `td-merci`, `td-new-day`, `td-pds`, `td-fpl`, `td-ard`, `td-urd`, `td-viva-rndp`, `td-ctdd`, `td-al-wassat`, `td-prct`, `td-pdt`, `td-party-for-integral-democracy-and-indepen`, `td-national-democratic-and-social-conventio`
-- **TG**: `tg-fdr`
-- **TH**: `th-thai-subthawee`
-- **VU**: `vu-laverwo`, `vu-vpdp`, `vu-ncm`, `vu-namarakieana`
-- **XK**: `xk-ashkali-sdp`
+- **TD**: `td-party-for-integral-democracy-and-indepen`, `td-national-democratic-and-social-conventio`, `td-mptr`, `td-udt`, `td-and`, `td-mdst`, `td-ufdr`, `td-ufd`, `td-merci`, `td-pds`, `td-fpl`, `td-ard`
+- **VU**: `vu-laverwo`, `vu-ncm`
 
-Rejected as not the party's logo: the Zimbabwean Coalition of Democrats file for `cd-code`, a French group's site for `cg-rc`, and member logos for `br-psol-rede` and `br-psdb-cid`.
+Rejected as not the party's logo: a Wolaita National Movement image for `et-wpdm`, an Iraqi party's for `mr-pmm`, a French party's for `cg-rc`, a differently named party's for `kg-alatoo`, a candidate poster for `epm-ie-wua`, an election commission placeholder for `gm-nrp`, and member logos for `br-psol-rede` and `br-psdb-cid`. `cd-acpa`, `mu-alliance-rodriguais` and `mu-upr-mir-mmr` show their lead party's emblem.
+
+The registers of Liberia, Myanmar and the Philippines block automated reading and were not opened.
 
 ### Websites removed
 
@@ -92,7 +75,10 @@ The recorded addresses of these 32 parties had expired, were for sale, or now se
 - `td-udt` shares its name with a party dissolved in 1960 and is not linked to that party's article.
 - `iq-uitf` won two seats as a joint list. `iq-itf` keeps its own profile.
 - The current compositions checked do not show `pk-ajkmc`, `pk-bnf-naji`, `es-gxf`, `it-fortza-paris`, `it-progetto-fvg`, `it-autonomia-responsabile` or `in-jkanc` with seats, so they were not added.
-- Not scanned: Rodrigues, Tobago, Príncipe, Gagauzia, Abkhazia, South Ossetia, Somaliland, Puntland and the Swedish and Finnish Sámi Parliaments.
+- `rs-ak` and `rs-albanian-coalition-of-presevo-valley` described the same 2026 list, so its two seats were counted twice. They are now recorded on the second profile only.
+- Rodrigues seats are recorded on the two 2022 electoral alliances, because the sources do not divide them between member parties.
+- Príncipe's 2026 figures are the electoral commission's provisional results.
+- Bougainville's 2025 seat totals by party were not found. The Finnish Sámi Parliament and Puntland elect individuals or clan delegates rather than parties.
 
 ## Leading and governing parties on 22 December 2026
 
@@ -954,4 +940,4 @@ All 25 records across the five organizations use publication initials after ICP.
 
 ## Regional coverage, 18 December 2026
 
-352 subdivisions. US includes all 50 states and DC, Australia has six states and two mainland territories, Germany 16 states, Czechia 14 regions and Spain 17 communities plus Ceuta and Melilla. Metropolitan France retains four finer party areas and Italy retains separate Trentino and South Tyrol. Italian regional parties formerly assigned to the entire north and centre now use Tuscany, Friuli-Venezia Giulia or Emilia-Romagna as applicable. Romagna is approximated by Emilia-Romagna. Two-region countries are unchanged. Other grouped areas including Philippine and Ethiopian regions remain incomplete.
+354 subdivisions. US includes all 50 states and DC, Australia has six states and two mainland territories, Germany 16 states, Czechia 14 regions and Spain 17 communities plus Ceuta and Melilla. Metropolitan France retains four finer party areas and Italy retains separate Trentino and South Tyrol. Italian regional parties formerly assigned to the entire north and centre now use Tuscany, Friuli-Venezia Giulia or Emilia-Romagna as applicable. Romagna is approximated by Emilia-Romagna. Two-region countries are unchanged. Other grouped areas including Philippine and Ethiopian regions remain incomplete.

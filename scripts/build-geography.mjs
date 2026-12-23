@@ -726,9 +726,19 @@ function updatePartyRegions(countries, features) {
     { id: 'ID-0', name: 'Rest of Indonesia', rest: true },
     { id: 'ID-AC', name: 'Aceh', match: f => f.properties.iso_3166_2 === 'ID-AC' },
   ], { tolerance: 0.025 });
-  for (const region of [...argentina.regions, ...bolivia.regions, ...somalia.regions, ...indonesia.regions]) {
+  const saoTome = countries.find(c => c.id === 'ST');
+  splitPrincipe(saoTome);
+  for (const region of [...argentina.regions, ...bolivia.regions, ...somalia.regions, ...indonesia.regions, ...saoTome.regions]) {
     if (!region.paths.length) throw new Error('Empty region ' + region.id);
   }
+}
+
+// Only Príncipe has a regional assembly. Its island lies north of 1° N.
+function splitPrincipe(country) {
+  country.regions = [
+    { id: 'ST-0', name: 'São Tomé', paths: country.paths.filter(ring => ring[1] <= 1), label: [6.61, 0.19], point: true },
+    { id: 'ST-P', name: 'Príncipe', paths: country.paths.filter(ring => ring[1] > 1), label: [7.4, 1.61], point: true },
+  ];
 }
 
 function buildGeography(raw) {

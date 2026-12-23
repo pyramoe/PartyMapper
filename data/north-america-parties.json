@@ -6247,7 +6247,17 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "results": [
+      {
+        "election": "2024 Vermont House of Representatives election",
+        "date": "2024-11-05",
+        "scope": "regional",
+        "seats": 4,
+        "totalSeats": 150,
+        "source": "https://en.wikipedia.org/wiki/Vermont_Progressive_Party"
+      }
+    ]
   },
   {
     "id": "us-vt-lu",
@@ -7525,6 +7535,11 @@
         "label": "2022 Saint Barthélemy Territorial Council election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2022_Saint_Barth%C3%A9lemy_Territorial_Council_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/saintbarthactionequilibre/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -7537,7 +7552,8 @@
         "totalSeats": 19,
         "year": 2022
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/saintbarthactionequilibre/"
   },
   {
     "id": "mf-rsm",
@@ -12655,6 +12671,11 @@
         "label": "2022 Nevis Island Assembly election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2022_Nevis_Island_Assembly_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.facebook.com/NRPOfficial",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
@@ -12669,7 +12690,8 @@
         "totalSeats": 5,
         "year": 2022
       }
-    ]
+    ],
+    "website": "https://www.facebook.com/NRPOfficial"
   },
   {
     "id": "kn-mrm",

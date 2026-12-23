@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-23 Parties represented in parliaments, second pass
+
+- **Logos**: seated parties without a logo or emblem fell from 232 to 80. The first pass had relied on text searches; this one used image search and checked every picture against the party's name. 58 unofficial wordmarks from the first pass were replaced and deleted.
+- **Results**: 169 parties gained their latest result.
+- **Websites**: 53 live party websites or official pages added.
+- **New assemblies**: the seven parties in the Sámi Parliament of Sweden, both parties in Príncipe's Regional Assembly and the two opposition alliances in Rodrigues. Gagauzia and Rodrigues seats were added to existing parties.
+- **Geography**: Príncipe (`ST-P`, with `ST-0` for São Tomé) is separate because regional parties hold its seats. Rebuilt with `node scripts/build-geography.mjs --party-regions`.
+- **Correction**: the 2026 Preševo Valley list is no longer counted twice in Serbia.
+- **Gaps** are listed in `COVERAGE.md`.
+
 ## 2026-12-23 Parliament window and linked organizations
 
 - **Seat charts**: `data/parliaments.json` holds 324 chambers in 213 countries and territories. Each seat is counted once and each chamber links to the Wikipedia revision it came from. The older per-party seat records overlap and stay as separate evidence.
