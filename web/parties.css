@@ -197,7 +197,7 @@
   .pm-party-panel .pm-party-icon { min-width: 36px; min-height: 36px; }
   .pm-party-panel .pm-party-chip { min-height: 36px; }
 }
-.pm-results-header .pm-clear-filters { color: var(--accent); font-size: 13px; }
+.pm-results-header :is(.pm-clear-filters, .pm-fold-all) { color: var(--accent); font-size: 13px; }
 .pm-party-count,
 .pm-party-empty {
   margin: .65rem 0 .45rem;
@@ -225,6 +225,22 @@
   margin-inline-start: calc(var(--depth, 1) * 1.1rem - .3rem);
   padding-inline-start: .3rem;
   border-inline-start: 2px solid var(--line-strong, var(--line, #364454));
+}
+.pm-party-panel .pm-family-toggle {
+  display: block;
+  min-height: 26px;
+  margin-inline-start: 3.6rem;
+  padding: .1rem .45rem;
+  border: 0;
+  border-radius: .4rem;
+  background: none;
+  color: var(--accent, #8ee4c5);
+  font-size: 12px;
+  text-align: start;
+}
+.pm-party-panel .pm-family-toggle:hover { background: var(--hover, #273744); }
+@media (max-width: 860px), (max-width: 1100px) and (max-height: 500px) {
+  .pm-party-panel .pm-family-toggle { min-height: 36px; }
 }
 .pm-party-row {
   display: grid;

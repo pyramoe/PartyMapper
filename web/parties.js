@@ -1006,6 +1006,35 @@ export function nestParties(ranked, lookup = () => undefined, lift = true) {
   return walk(roots, 0);
 }
 
+const PREVIEW_PARTS = 3, SMALL_FAMILY = 5;
+
+/**
+ * Fold the families of a nested list. `modeOf(party)` is "full", "closed", "matches"
+ * (only the parts that `keep` asks for) or "preview", which shortens long families.
+ * `keep(party, mode)` names parts that stay visible in a folded family. Returns the rows
+ * to draw: parties, and a `more` row where a family is cut short.
+ */
+export function foldFamilies(nested, modeOf, keep = () => false) {
+  const roots = [], path = [];
+  for (const { party, depth } of nested) {
+    const node = { party, depth, parts: [] };
+    (depth ? path[depth - 1].parts : roots).push(node);
+    path[depth] = node;
+    path.length = depth + 1;
+  }
+  const size = (nodes) => nodes.reduce((sum, node) => sum + 1 + size(node.parts), 0);
+  const kept = (node, mode) => keep(node.party, mode) || node.parts.some((part) => kept(part, mode));
+  const draw = (node) => {
+    const { party, depth, parts } = node, mode = parts.length ? modeOf(party) : "full";
+    const all = mode === "full" || mode === "preview" && parts.length <= SMALL_FAMILY;
+    const shown = parts.filter((part, index) => all || mode === "preview" && index < PREVIEW_PARTS || kept(part, mode));
+    const hidden = size(parts.filter((part) => !shown.includes(part)));
+    const open = mode !== "closed" && shown.length > 0;
+    return [{ party, depth, inside: size(parts), open }, ...shown.flatMap(draw), ...(open && hidden ? [{ more: hidden, party, depth: depth + 1 }] : [])];
+  };
+  return roots.flatMap(draw);
+}
+
 /** Attach the selector and database editor to one persistent DOM mount point. */
 export function createPartyPanel(root, actions) {
   let state = null;
@@ -1023,6 +1052,14 @@ export function createPartyPanel(root, actions) {
   let filtersOpenOnMap = false;
   let status;
   let visibleLimit = 90;
+  // Which families are folded: by hand while browsing, by hand in this search, and all others.
+  const families = new Map(), foundFamilies = new Map();
+  let allFamilies = "preview", foldAll;
+  let fullOrder = null;
+  try {
+    const saved = localStorage.getItem("partymapper-families");
+    if (["closed", "full"].includes(saved)) allFamilies = saved;
+  } catch { /* storage is optional */ }
   const recentUsage = new Map();
 
   root.classList.add("pm-party-panel");
@@ -1062,8 +1099,8 @@ export function createPartyPanel(root, actions) {
   }
 
   const role = (party) => roleIn(party, databaseOpen ? null : state.territory);
-  function searchMatches(party) {
-    if (!searchParty(party, filters.query, state.regionNames)) return false;
+  const searchMatches = (party) => searchParty(party, filters.query, state.regionNames) && passesFilters(party);
+  function passesFilters(party) {
     if (filters.jointLists && !party.coalition?.jointList) return false;
     if (filters.factions && !(party.partOf ?? party.factionOf)) return false;
     if (filters.left && !isCommunistOrSocialist(party)) return false;
@@ -1116,12 +1153,26 @@ export function createPartyPanel(root, actions) {
     const hosts = party.partOf ?? party.factionOf;
     if (!hosts) return [];
     const names = hosts.map((id) => state.parties.find((host) => host.id === id)).filter(Boolean).map((host) => host.abbreviation || host.englishName || host.nativeName);
-    return [[party.organizationType, names.join("/")].filter(Boolean).join(" in ")];
+    // An independent ally works with a party without being part of it.
+    const ally = Array.isArray(party.hosts) && !party.hosts.length;
+    return [[party.organizationType, names.join("/")].filter(Boolean).join(ally ? " allied with " : " in ")];
   }
 
   function refreshList() {
     const eligible = allEligible();
+    const everyone = new Map(state.parties.map((party) => [party.id, party]));
     const ranked = eligible.filter(searchMatches);
+    const matches = new Set(ranked);
+    if (filters.query) {
+      // Finding a party also offers its parts, folded unless they match themselves.
+      const found = new Set(ranked.map((party) => party.id));
+      const insideFound = (party, seen = new Set()) => array(party?.hosts).some((id) => {
+        if (seen.has(id)) return false;
+        seen.add(id);
+        return found.has(id) || insideFound(everyone.get(id), seen);
+      });
+      ranked.push(...eligible.filter((party) => !matches.has(party) && insideFound(party) && passesFilters(party)));
+    }
     const activeTerritory = databaseOpen ? null : state.territory;
     const regionRule = parliamentRule(activeTerritory);
     const latestCycleMs = activeTerritory ? latestTerritoryCycleMs(eligible, activeTerritory) : NaN;
@@ -1170,8 +1221,8 @@ export function createPartyPanel(root, actions) {
     const rulingWithoutBallot = (party) => (!databaseOpen && role(party) === "main-government" && !inLatestCycle(party)) ? 1 : 0;
     const govPriority = (party) => role(party) === "main-government" ? 2 : role(party) === "government" ? 1 : 0;
     const quality = (party) => (state.usage?.[party.id] ?? 0) + (recentUsage.get(party.id) ?? 0);
-    const contacts = filters.sort === "contact" ? new Map(ranked.map((party) => [party.id, latestContact(party, state.parties, state.relatedTo)?.date ?? ""])) : null;
-    ranked.sort((a, b) => {
+    const contacts = filters.sort === "contact" ? new Map(eligible.map((party) => [party.id, latestContact(party, state.parties, state.relatedTo)?.date ?? ""])) : null;
+    const compare = (a, b) => {
       if (filters.sort === "strength") {
         // In autocracies, absolute monarchies, or non-parliamentary regimes where the ruling movement/family
         // holds power without parliamentary election results (e.g. Taliban in AF, HTS in SY, Polisario in EH),
@@ -1207,13 +1258,22 @@ export function createPartyPanel(root, actions) {
       if (filters.sort === "frequent") return quality(b) - quality(a) || partyOrder(a, b);
       if (contacts) return contacts.get(b.id).localeCompare(contacts.get(a.id)) || partyOrder(a, b);
       return partyOrder(a, b);
-    });
-    count.textContent = ranked.length === 1 ? "1 party" : ranked.length + " parties";
+    };
+    // Filters never move a party: a part whose own party is filtered out keeps the
+    // place that its family has in the whole list.
+    const orderKey = [databaseOpen, filters.databaseCountry, filters.sort, filters.scope].join();
+    if (fullOrder?.state !== state || fullOrder.key !== orderKey) {
+      const whole = nestParties([...eligible].sort(compare), (id) => everyone.get(id), filters.sort !== "name");
+      fullOrder = { state, key: orderKey, spots: new Map(whole.map(({ party }, index) => [party, index])) };
+    }
+    ranked.sort((a, b) => fullOrder.spots.get(a) - fullOrder.spots.get(b));
+    count.textContent = matches.size === 1 ? "1 party" : matches.size + " parties";
     const filterCount = Object.entries(filters).filter(([key, value]) =>
       !["sort", "query"].includes(key) && !(key === "databaseCountry" && !databaseOpen) && value).length;
     const filtered = Boolean(filterCount || filters.query);
     filterToggle.textContent = filterCount ? `Filters (${filterCount})` : "Sort & filter";
     clearFilters.hidden = !filtered;
+    foldAll.hidden = true;
     if (!ranked.length) {
       list.replaceChildren(el("p", { className: "pm-party-empty" }, filtered
         ? "No matches. Try a shorter name or clear the filters."
@@ -1221,9 +1281,25 @@ export function createPartyPanel(root, actions) {
       return;
     }
     const selected = !databaseOpen && (state.selectedId || state.inheritedId);
-    const everyone = new Map(state.parties.map((party) => [party.id, party]));
-    const nested = nestParties(ranked, (id) => everyone.get(id), filters.sort !== "name");
-    const rows = nested.slice(0, visibleLimit).map(({ party, depth }) => {
+    const nested = nestParties(ranked, (id) => everyone.get(id), false);
+    const modeOf = (party) => filters.query ? foundFamilies.get(party.id) ?? "matches" : families.get(party.id) ?? allFamilies;
+    const folded = foldFamilies(nested, modeOf, (party, mode) => party.id === selected || party.id === expanded || mode === "matches" && matches.has(party));
+    const hosts = folded.filter((row) => row.inside);
+    foldAll.hidden = Boolean(filters.query) || !hosts.length;
+    const anyOpen = hosts.some((row) => row.open);
+    foldAll.textContent = anyOpen ? "Collapse all" : "Expand all";
+    foldAll.title = anyOpen ? "Show only the parties themselves" : "Show every caucus, wing and member party";
+    foldAll.dataset.fold = anyOpen ? "closed" : "full";
+    const inset = (depth) => depth ? { className: "is-part", data: { depth }, style: "--depth:" + Math.min(depth, 3) } : {};
+    const rows = folded.slice(0, visibleLimit).map(({ party, depth, inside, open, more }) => {
+      if (more) {
+        const host = party.abbreviation || partyName(party);
+        return el("li", inset(depth), button(`Show ${more} more in ${host}`, () => {
+          const before = new Set([...list.querySelectorAll(".pm-party-choice")].map((item) => item.dataset.partyChoice));
+          setFamily(party.id, "full");
+          visibleChoices().find((item) => !before.has(item.dataset.partyChoice))?.focus();
+        }, { className: "pm-family-toggle", data: { familyMore: party.id } }));
+      }
       const favorite = state.favorites.includes(party.id);
       const result = latestResult(party, activeTerritory, latestCycleMs);
       const selectedHere = party.id === selected;
@@ -1334,15 +1410,28 @@ export function createPartyPanel(root, actions) {
           isArchived(party) && actions.restore && button("Restore party", () => run(actions.restore, party.id)),
         ),
       );
-      return el("li", depth ? { className: "is-part", data: { depth }, style: "--depth:" + Math.min(depth, 3) } : {}, row);
+      const toggle = inside > 0 && button(`${open ? "▾" : "▸"} ${inside} ${inside === 1 ? "group" : "groups"} inside`, () => {
+        setFamily(party.id, open ? "closed" : "full");
+        [...list.querySelectorAll("[data-family]")].find((item) => item.dataset.family === party.id)?.focus({ preventScroll: true });
+      }, { className: "pm-family-toggle", "aria-expanded": String(open), "aria-label": `${inside} ${inside === 1 ? "group" : "groups"} inside ${partyName(party)}`, data: { family: party.id } });
+      return el("li", inset(depth), row, toggle);
     });
-    const more = ranked.length > visibleLimit && button("Show more parties", () => {
-      const previousLimit = visibleLimit;
+    const more = folded.length > visibleLimit && button("Show more parties", () => {
+      const shown = visibleChoices().length;
       visibleLimit += 90;
       refreshList();
-      list.querySelectorAll(".pm-party-choice")[previousLimit]?.focus();
+      visibleChoices()[shown]?.focus();
     }, { className: "pm-party-button pm-party-more" });
     list.replaceChildren(el("ol", { className: "pm-party-results" }, rows), more || document.createDocumentFragment());
+  }
+
+  function setFamily(id, mode) {
+    (filters.query ? foundFamilies : families).set(id, mode);
+    refreshList();
+  }
+
+  function visibleChoices() {
+    return [...list.querySelectorAll(".pm-party-choice")];
   }
 
   function chips() {
@@ -1463,13 +1552,11 @@ export function createPartyPanel(root, actions) {
     search = el("input", { type: "search", placeholder: "Search parties", "aria-label": "Search parties", value: filters.query, autocomplete: "off" });
     search.addEventListener("input", () => {
       filters.query = search.value;
+      foundFamilies.clear();
       list.scrollTop = 0;
       visibleLimit = 90;
       refreshList();
     });
-    function visibleChoices() {
-      return [...list.querySelectorAll(".pm-party-choice")];
-    }
     search.addEventListener("keydown", (event) => {
       if (event.key === "ArrowDown" || event.key === "Enter") {
         event.preventDefault();
@@ -1478,6 +1565,23 @@ export function createPartyPanel(root, actions) {
     });
     list = el("div", { className: "pm-party-list" });
     list.addEventListener("keydown", (event) => {
+      // Right opens the family of the focused party. Left closes it, or goes up to its party.
+      if (["ArrowLeft", "ArrowRight"].includes(event.key) && event.target.matches(".pm-party-choice")) {
+        const row = event.target.closest("li"), id = event.target.dataset.partyChoice;
+        const toggle = row.querySelector("[data-family]"), open = toggle?.getAttribute("aria-expanded") === "true";
+        const focus = (item) => visibleChoices().find((choice) => choice.dataset.partyChoice === item)?.focus();
+        if (event.key === "ArrowRight" ? toggle : open) {
+          event.preventDefault();
+          setFamily(id, event.key === "ArrowRight" ? "full" : "closed");
+          focus(id);
+        } else if (event.key === "ArrowLeft" && row.dataset.depth) {
+          event.preventDefault();
+          let host = row;
+          do host = host.previousElementSibling; while (host && Number(host.dataset.depth ?? 0) >= Number(row.dataset.depth));
+          host?.querySelector(".pm-party-choice")?.focus();
+        }
+        return;
+      }
       if (!["ArrowDown", "ArrowUp", "Home", "End"].includes(event.key)) return;
       const choices = visibleChoices();
       const index = choices.indexOf(event.target);
@@ -1496,12 +1600,19 @@ export function createPartyPanel(root, actions) {
       render();
       search.focus();
     }, { className: "link-button pm-clear-filters" });
+    foldAll = button("Collapse all", () => {
+      allFamilies = foldAll.dataset.fold;
+      families.clear();
+      try { localStorage.setItem("partymapper-families", allFamilies); } catch { /* storage is optional */ }
+      visibleLimit = 90;
+      refreshList();
+    }, { className: "link-button pm-fold-all", hidden: true });
     filterToggle = button("Sort & filter", () => {
       filtersOpen = !filtersOpen;
       filterToggle.setAttribute("aria-expanded", String(filtersOpen));
       filterGroup.hidden = !filtersOpen;
     }, { className: "pm-party-button pm-filter-toggle", "aria-expanded": String(filtersOpen), "aria-controls": "pm-party-filters" });
-    const resultsHeader = el("div", { className: "pm-results-header" }, count, clearFilters, sharedHeading && add);
+    const resultsHeader = el("div", { className: "pm-results-header" }, count, foldAll, clearFilters, sharedHeading && add);
     tools = el("div", {});
     refreshTools();
     const selected = state.parties.find((party) => party.id === (state.selectedId || state.inheritedId));
@@ -1561,6 +1672,7 @@ export function createPartyPanel(root, actions) {
     if (!state || (!databaseOpen && !state.territory)) return;
     editor = null;
     filters = { ...emptyFilters(), query: partyName(party), databaseCountry: databaseOpen ? party.country : "" };
+    foundFamilies.clear();
     visibleLimit = 90;
     expanded = party.id;
     render();

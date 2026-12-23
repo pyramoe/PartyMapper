@@ -245,6 +245,7 @@ try {
   for (const id of ['epm-gb-slab', 'epm-gb-wlab', 'epm-gb-lpni', 'gb-labour-co-operative']) {
     assert.ok(!await query(`[data-party-choice="${id}"]`));
   }
+  await click('[data-family-more="gb-lab"]');
   assert.ok(await query('[data-party-choice="epm-gb-coop"]'));
   const partyScroll = await run(() => {
     const list = document.querySelector('.pm-party-list');

@@ -26,6 +26,53 @@ await withPage(async ({ call, run, query, errors }) => {
     return check(state.map, state) && state;
   }, description);
 
+  // Party families fold by button, for the whole list and by keyboard.
+  const choice = id => query('[data-party-choice="' + id + '"]');
+  const find = value => run(value => {
+    const input = document.querySelector('.pm-party-panel input[type=search]');
+    input.value = value;
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+  }, value);
+  await click('#territory-list [data-territory="US"]');
+  await eventually(() => choice('us-dsa'), 'the US party list');
+  assert.match(await text('[data-party-choice="us-dsa"]'), /Movement allied with DEM/);
+  assert.ok(await choice('us-dsa-bread-and-roses') && !await choice('us-dsa-springs'), 'a long family is cut short');
+  await click('[data-family-more="us-dsa"]');
+  assert.ok(await choice('us-dsa-springs'));
+  await click('[data-family="us-dsa"]');
+  assert.ok(!await choice('us-dsa-bread-and-roses'));
+  assert.equal(await run(() => document.activeElement.dataset.family), 'us-dsa');
+  await run(() => document.querySelector('[data-party-choice="us-dsa"]').focus());
+  await key('ArrowRight');
+  await run(() => document.querySelector('[data-party-choice="us-dsa-springs"]').focus());
+  await key('ArrowLeft');
+  assert.equal(await run(() => document.activeElement.dataset.partyChoice), 'us-dsa');
+  await click('.pm-fold-all');
+  assert.ok(!await query('.pm-party-results .is-part'), 'every family is closed');
+  await click('.pm-fold-all');
+  assert.ok(await choice('us-dsa-springs') && await choice('us-nd-demnpl'), 'every family is open');
+  // A search for a party offers its parts, and a search for a part shows just that part.
+  await find('Democratic Socialists of America');
+  assert.ok(await choice('us-dsa') && !await choice('us-dsa-springs'));
+  assert.ok(await choice('us-ydsa'), 'a part that matches as well is shown');
+  await click('[data-family-more="us-dsa"]');
+  assert.ok(await choice('us-dsa-springs'));
+  await find('Bread & Roses');
+  assert.ok(await choice('us-dsa-bread-and-roses') && !await choice('us-dsa-springs'));
+  await find('');
+  // With the DSA filtered out, its caucus keeps the DSA's place instead of its own low rank.
+  const ideology = value => run(value => {
+    const select = document.querySelector('.pm-party-panel [name=ideology]');
+    select.value = value;
+    select.dispatchEvent(new Event('change', { bubbles: true }));
+    return [...document.querySelectorAll('[data-party-choice]')].map(row => row.dataset.partyChoice);
+  }, value);
+  const leninists = await ideology('Marxism–Leninism');
+  assert.equal(leninists[0], 'us-dsa-red-star');
+  assert.ok(leninists.includes('us-cpusa') && !leninists.includes('us-dsa'));
+  await ideology('');
+  await run(() => localStorage.removeItem('partymapper-families'));
+
   // Search opens a party in its own country, and Ctrl+Enter picks it.
   await key('k', { ctrlKey: true });
   assert.ok(await query('#search-dialog[open]'));

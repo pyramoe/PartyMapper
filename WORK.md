@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 2026-12-23 Party families fold
+
+- A party with more than five parts shows the first three and a "Show … more" button. Each family opens and closes on its own, "Collapse all" and "Expand all" apply to the whole list and are remembered in the browser, and the picked party always stays visible. The left and right arrow keys close and open a family.
+- Searching for a party also offers its parts, folded unless they match too. The count covers matches only.
+- Filters no longer move a party. When its own party is filtered out, a caucus keeps the place of its family: with Marxism–Leninism in the United States, Red Star stands where the DSA would, at the top.
+- Independent allies are now labelled "allied with" a party instead of "in" it.
+
 ## 2026-12-23 Parts listed under their party
 
 - The party list now puts every caucus, faction, wing and member party right below the party it is part of, inset with a line, at every level and in every sort order. A part of several parties is listed once, below the best placed of them. If its party is filtered out, it goes below the next one up, or stands alone.
