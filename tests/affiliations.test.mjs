@@ -1,0 +1,92 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { directory } from '../scripts/catalog-coverage.mjs';
+import { applyRepresentation, createAffiliations, KIND_LABELS, majorityOf, orderGroups, seatPositions } from '../web/affiliations.js';
+
+const json = file => JSON.parse(readFileSync(new URL('../data/' + file, import.meta.url), 'utf8'));
+const chambers = json('parliaments.json'), organizations = json('affiliates.json'), legislators = json('legislators.json'), logos = json('logo-index.json');
+const data = createAffiliations({ chambers, organizations, legislators, logos, parties: directory.parties.values(), lookup: id => directory.lookup(id) });
+const today = new Date().toISOString().slice(0, 10);
+
+test('every chamber adds up, names its revision and uses known parties', () => {
+  assert.equal(new Set(chambers.map(chamber => chamber.id)).size, chambers.length);
+  for (const chamber of chambers) {
+    assert.equal(chamber.groups.reduce((sum, group) => sum + group.seats, 0), chamber.seats, chamber.id);
+    assert.match(chamber.source, /^https:\/\/en\.wikipedia\.org\/w\/index\.php\?oldid=\d+$/);
+    assert.ok(chamber.checkedAt <= today);
+    for (const group of chamber.groups) {
+      assert.ok(Number.isInteger(group.seats) && group.seats > 0, chamber.id + ' ' + group.name);
+      if (group.party) assert.ok(directory.lookup(group.party), group.party);
+    }
+  }
+  const seats = id => chambers.find(chamber => chamber.id === id)?.seats;
+  assert.deepEqual(['us:house-of-representatives', 'us:senate', 'gb:house-of-commons', 'fr:national-assembly', 'de:bundestag', 'au:house-of-representatives'].map(seats), [435, 100, 650, 577, 630, 150]);
+  // An abbreviation once matched the Senate's centrists to a Catalan regional party.
+  assert.ok(!chambers.find(chamber => chamber.id === 'fr:senate').groups.some(group => group.party === 'fr-uc'));
+});
+
+test('every organization has evidence, a known kind and hosts that exist', () => {
+  const ids = new Set(organizations.map(row => row.id));
+  assert.equal(ids.size, organizations.length);
+  for (const row of organizations) {
+    assert.ok(row.name || directory.lookup(row.id), row.id);
+    assert.ok(KIND_LABELS[row.kind], row.id + ' ' + row.kind);
+    assert.ok(row.within.length && row.sources.length, row.id);
+    for (const host of row.within) assert.ok(ids.has(host) || directory.lookup(host), `${row.id} in ${host}`);
+    for (const source of row.sources) assert.match(source.url, /^https:\/\//);
+    if (logos[row.id]?.acquiredAt && !directory.lookup(row.id)) assert.ok((logos[row.id].logoSource ?? logos[row.id].source) && logos[row.id].license, row.id + ' logo evidence');
+  }
+});
+
+test('legislators resolve and can hold several affiliations at once', () => {
+  const houses = new Set(chambers.map(chamber => chamber.id));
+  for (const person of data.people) {
+    assert.ok(houses.has(person.chamber), person.chamber);
+    for (const id of person.labels) assert.ok(data.describe(id), `${person.name}: ${id}`);
+  }
+  const member = name => data.people.find(person => person.name === name);
+  for (const id of ['us-dem', 'us-cpc', 'us-dsa']) assert.ok(member('Alexandria Ocasio-Cortez').labels.includes(id), id);
+  assert.ok(member('Jérôme Legavre').labels.includes(directory.lookup('epm-fr-poi').id));
+  assert.notEqual(member('Jérôme Legavre').party, member('Jérôme Legavre').groupParty);
+});
+
+test('links run both ways, and counts leave out delegates and members-elect', () => {
+  assert.ok(data.hosts('us-dsa').includes('us-dem'));
+  assert.ok(data.parts('us-dem').includes('us-dsa') && data.parts('us-dsa').length > 5);
+  assert.equal(data.seatsIn('us-dsa').find(entry => entry.chamber.id === 'us:house-of-representatives').seats, 2);
+  assert.ok(data.members('us-dsa').some(person => person.takesOffice > '2026'));
+  const house = data.chamber('us:house-of-representatives');
+  for (const party of ['us-gop', 'us-dem']) assert.equal(data.seatsIn(party).find(entry => entry.chamber === house).seats, house.groups.find(group => group.party === party).seats);
+  for (const { id, count } of data.organizationsIn(house.id)) assert.equal(count, data.members(id, house.id).filter(person => !person.nonVoting).length);
+  for (const { share } of data.overlaps('us-dsa')) assert.ok(share > 0 && share <= 1);
+});
+
+test('the half-circle has one separate place per seat, filled from left to right', () => {
+  for (const total of [1, 2, 9, 15, 100, 435, 650, 2980]) {
+    const { seats, radius } = seatPositions(total);
+    assert.equal(seats.length, total);
+    assert.ok(seats.every((seat, index) => !index || seat.angle <= seats[index - 1].angle + 1e-9));
+    if (total > 700) continue;
+    for (let a = 0; a < total; a++) for (let b = a + 1; b < total; b++) assert.ok(Math.hypot(seats[a].x - seats[b].x, seats[a].y - seats[b].y) > radius * 1.99, `${total}: ${a} and ${b} overlap`);
+  }
+  assert.deepEqual(seatPositions(0).seats, []);
+  assert.deepEqual([99, 100, 435].map(majorityOf), [50, 51, 218]);
+});
+
+test('groups run from left to right with vacancies last', () => {
+  const positions = { l: 'left', r: 'right', c: 'centre' };
+  const groups = [{ name: 'V', seats: 2, side: 'vacant' }, { name: 'R', party: 'r', seats: 5, side: 'government' }, { name: '?', seats: 1 }, { name: 'L', party: 'l', seats: 3, side: 'opposition' }];
+  const describe = id => ({ position: positions[id] });
+  assert.deepEqual(orderGroups(groups, describe).map(group => group.name), ['L', '?', 'R', 'V']);
+  assert.equal(orderGroups(groups, describe, 'side')[0].name, 'R');
+});
+
+test('held seats correct outdated activity and role labels, but not closed records or personal edits', () => {
+  const parties = new Map([['a', 'uncertain'], ['b', 'dissolved'], ['c', 'uncertain'], ['d', 'active']].map(([id, status]) => [id, { id, status, governmentRole: id === 'd' ? 'extraparliamentary' : undefined }]));
+  const house = { name: 'House', source: 'https://example.org', checkedAt: today, groups: ['a', 'b', 'c', 'd'].map(party => ({ name: party, party, seats: 1, side: 'opposition' })) };
+  assert.deepEqual(applyRepresentation(parties, id => parties.get(id), [house, { ...house, lapsed: 'Old' }], { c: {} }), ['a', 'd']);
+  assert.deepEqual([...parties.values()].map(party => party.status), ['active', 'dissolved', 'uncertain', 'active']);
+  assert.equal(parties.get('d').governmentRole, 'opposition');
+  assert.equal(parties.get('a').sources.length, 1);
+});

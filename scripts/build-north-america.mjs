@@ -75,7 +75,7 @@ const US_NATIONAL = [
     color: '#FED105', founded: '1971', position: 'centre-right',
     ideologies: ['Libertarianism', 'Classical liberalism', 'Laissez-faire'],
     results: [{ election: '2024 United States House of Representatives elections', date: '2024-11-05', voteShare: 0.62, seats: 0, source: 'https://en.wikipedia.org/wiki/2024_United_States_House_of_Representatives_elections' }],
-    website: 'https://www.lp.org/', wikipedia: 'https://en.wikipedia.org/wiki/Libertarian_Party_(United_States)', qid: 'Q279329',
+    website: 'https://www.lp.org/', wikipedia: 'https://en.wikipedia.org/wiki/Libertarian_Party_(United_States)', qid: 'Q558334',
   },
   {
     id: 'us-gpus', country: 'US', nativeName: 'Green Party of the United States', abbreviation: 'GPUS',
@@ -97,7 +97,7 @@ const US_NATIONAL = [
     color: '#F59E0B', founded: '1998', position: 'left',
     ideologies: ['Progressivism', 'Social democracy', 'Democratic socialism', 'Labourism'],
     internationalAffiliations: ['PI / Progressive International'],
-    website: 'https://workingfamilies.org/', wikipedia: 'https://en.wikipedia.org/wiki/Working_Families_Party', qid: 'Q8034901',
+    website: 'https://workingfamilies.org/', wikipedia: 'https://en.wikipedia.org/wiki/Working_Families_Party', qid: 'Q2741156',
   },
   {
     id: 'us-dsa', country: 'US', nativeName: 'Democratic Socialists of America', abbreviation: 'DSA',
@@ -105,27 +105,27 @@ const US_NATIONAL = [
     ideologies: ['Democratic socialism', 'Socialism', 'Anti-capitalism', 'Eco-socialism'],
     internationalAffiliations: ['PI / Progressive International'],
     parliamentaryRepresentation: [
-      { chamber: 'United States House of Representatives', seats: 8, checkedAt: '2026-12-03', url: 'https://en.wikipedia.org/wiki/Democratic_Socialists_of_America' },
+      { chamber: 'United States House of Representatives', seats: 2, checkedAt: '2026-12-03', url: 'https://en.wikipedia.org/wiki/Democratic_Socialists_of_America' },
     ],
-    website: 'https://www.dsausa.org/', wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Socialists_of_America', qid: 'Q3488635',
+    website: 'https://www.dsausa.org/', wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Socialists_of_America', qid: 'Q164182',
   },
   {
     id: 'us-fwd', country: 'US', nativeName: 'Forward Party', abbreviation: 'FWD',
     color: '#5E2CA5', founded: '2022', position: 'centre',
     ideologies: ['Centrism', 'Populism', 'Electoral reform'],
-    website: 'https://www.forwardparty.com/', wikipedia: 'https://en.wikipedia.org/wiki/Forward_Party_(United_States)', qid: 'Q108806205',
+    website: 'https://www.forwardparty.com/', wikipedia: 'https://en.wikipedia.org/wiki/Forward_Party_(United_States)', qid: 'Q108816586',
   },
   {
     id: 'us-psl', country: 'US', nativeName: 'Party for Socialism and Liberation', abbreviation: 'PSL',
     color: '#C8102E', founded: '2004', position: 'far-left',
     ideologies: ['Communism', 'Marxism–Leninism', 'Anti-imperialism'],
-    website: 'https://pslweb.org/', wikipedia: 'https://en.wikipedia.org/wiki/Party_for_Socialism_and_Liberation', qid: 'Q7140844',
+    website: 'https://pslweb.org/', wikipedia: 'https://en.wikipedia.org/wiki/Party_for_Socialism_and_Liberation', qid: 'Q4026915',
   },
   {
     id: 'us-asp', country: 'US', nativeName: 'American Solidarity Party', abbreviation: 'ASP',
     color: '#F37021', founded: '2011', position: 'syncretic',
     ideologies: ['Christian democracy', 'Distributism', 'Social conservatism', 'Communitarianism'],
-    website: 'https://www.solidarity-party.org/', wikipedia: 'https://en.wikipedia.org/wiki/American_Solidarity_Party', qid: 'Q25054116',
+    website: 'https://www.solidarity-party.org/', wikipedia: 'https://en.wikipedia.org/wiki/American_Solidarity_Party', qid: 'Q24263796',
   },
   {
     id: 'us-nolabels', country: 'US', nativeName: 'No Labels', abbreviation: 'NL',
@@ -137,7 +137,7 @@ const US_NATIONAL = [
     id: 'us-reform', country: 'US', nativeName: 'Reform Party of the United States', abbreviation: 'RPUSA',
     aliases: ['Reform Party'], color: '#6A287E', founded: '1995', position: 'centre',
     ideologies: ['Centrism', 'Populism', 'Fiscal conservatism', 'Protectionism'],
-    website: 'https://reformparty.org/', wikipedia: 'https://en.wikipedia.org/wiki/Reform_Party_of_the_United_States_of_America', qid: 'Q1414138',
+    website: 'https://reformparty.org/', wikipedia: 'https://en.wikipedia.org/wiki/Reform_Party_of_the_United_States_of_America', qid: 'Q1893430',
   },
   {
     id: 'us-alliance', country: 'US', nativeName: 'Alliance Party', abbreviation: 'AP',
@@ -150,33 +150,33 @@ const US_NATIONAL = [
     color: '#D91E2A', founded: '1986', position: 'far-left',
     ideologies: ['Trotskyism', 'Socialism', 'Marxism'],
     internationalAffiliations: ['ISA / International Socialist Alternative'],
-    website: 'https://www.socialistalternative.org/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Alternative_(United_States)', qid: 'Q7551428',
+    website: 'https://www.socialistalternative.org/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Alternative_(United_States)', qid: 'Q289193',
   },
   {
     id: 'us-cpusa', country: 'US', nativeName: 'Communist Party USA', abbreviation: 'CPUSA',
     color: '#CC0000', founded: '1919', position: 'far-left',
     ideologies: ['Communism', 'Marxism–Leninism'],
     internationalAffiliations: ["IMCWP / International Meeting of Communist and Workers' Parties"],
-    website: 'https://www.cpusa.org/', wikipedia: 'https://en.wikipedia.org/wiki/Communist_Party_USA', qid: 'Q623139',
+    website: 'https://www.cpusa.org/', wikipedia: 'https://en.wikipedia.org/wiki/Communist_Party_USA', qid: 'Q308714',
   },
   {
     id: 'us-spusa', country: 'US', nativeName: 'Socialist Party USA', abbreviation: 'SPUSA',
     color: '#CD3700', founded: '1973', position: 'left',
     ideologies: ['Democratic socialism', 'Socialist feminism', 'Anti-capitalism'],
-    website: 'https://www.socialistpartyusa.net/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Party_USA', qid: 'Q1856485',
+    website: 'https://www.socialistpartyusa.net/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Party_USA', qid: 'Q581259',
   },
   {
     id: 'us-sep', country: 'US', nativeName: 'Socialist Equality Party', abbreviation: 'SEP',
     color: '#B91C1C', founded: '1966', position: 'far-left',
     ideologies: ['Trotskyism', 'Communism', 'Orthodox Marxism'],
     internationalAffiliations: ['ICFI / International Committee of the Fourth International'],
-    website: 'https://www.socialism.com/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Equality_Party_(United_States)', qid: 'Q2297051',
+    website: 'https://www.socialism.com/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Equality_Party_(United_States)', qid: 'Q356944',
   },
   {
     id: 'us-swp', country: 'US', nativeName: 'Socialist Workers Party', abbreviation: 'SWP',
     color: '#AA0000', founded: '1938', position: 'far-left',
     ideologies: ['Communism', 'Castroism', 'Trotskyism'],
-    website: 'https://themilitant.com/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Workers_Party_(United_States)', qid: 'Q1756503',
+    website: 'https://themilitant.com/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Workers_Party_(United_States)', qid: 'Q581177',
   },
   {
     id: 'us-wwp', country: 'US', nativeName: 'Workers World Party', abbreviation: 'WWP',
@@ -194,7 +194,7 @@ const US_NATIONAL = [
     id: 'us-rcp', country: 'US', nativeName: 'Revolutionary Communist Party, USA', abbreviation: 'RCP',
     aliases: ['Revcom'], color: '#B71C1C', founded: '1975', position: 'far-left',
     ideologies: ['Communism', 'Maoism'],
-    website: 'https://revcom.us/', wikipedia: 'https://en.wikipedia.org/wiki/Revolutionary_Communist_Party,_USA', qid: 'Q2146960',
+    website: 'https://revcom.us/', wikipedia: 'https://en.wikipedia.org/wiki/Revolutionary_Communist_Party,_USA', qid: 'Q3181825',
   },
   {
     id: 'us-acp', country: 'US', nativeName: 'American Communist Party', abbreviation: 'ACP',
@@ -207,7 +207,7 @@ const US_NATIONAL = [
     color: '#111827', founded: '2006', position: 'syncretic',
     ideologies: ['Pirate politics', 'Civil libertarianism', 'Direct democracy'],
     internationalAffiliations: ['PPI / Pirate Parties International'],
-    website: 'https://uspirates.org/', wikipedia: 'https://en.wikipedia.org/wiki/United_States_Pirate_Party', qid: 'Q618171',
+    website: 'https://uspirates.org/', wikipedia: 'https://en.wikipedia.org/wiki/United_States_Pirate_Party', qid: 'Q50571',
   },
   {
     id: 'us-prohibition', country: 'US', nativeName: 'Prohibition Party', abbreviation: 'PRO',
@@ -234,7 +234,7 @@ const US_NATIONAL = [
     color: '#B91C1C', founded: '1986', position: 'far-left',
     ideologies: ['Socialism', 'Trotskyism', 'Socialist feminism', 'Anti-capitalism'],
     internationalAffiliations: ['FI / Fourth International'],
-    website: 'https://solidarity-us.org/', wikipedia: 'https://en.wikipedia.org/wiki/Solidarity_(United_States)', qid: 'Q7558059',
+    website: 'https://solidarity-us.org/', wikipedia: 'https://en.wikipedia.org/wiki/Solidarity_(United_States)', qid: 'Q7557978',
   },
   {
     id: 'us-apl', country: 'US', nativeName: 'American Party of Labor', abbreviation: 'APL',
@@ -269,7 +269,7 @@ const US_NATIONAL = [
     color: '#FACC15', founded: '2017', position: 'left',
     ideologies: ['Green politics', 'Progressivism', 'Climate justice'],
     internationalAffiliations: ['PI / Progressive International'],
-    website: 'https://www.sunrisemovement.org/', wikipedia: 'https://en.wikipedia.org/wiki/Sunrise_Movement', qid: 'Q60519611',
+    website: 'https://www.sunrisemovement.org/', wikipedia: 'https://en.wikipedia.org/wiki/Sunrise_Movement', qid: 'Q60709546',
   },
   {
     id: 'us-isg', country: 'US', nativeName: 'Independent Socialist Group', abbreviation: 'ISG',
@@ -311,7 +311,7 @@ const US_NATIONAL = [
     color: '#DC241F', founded: '1916', position: 'far-left',
     ideologies: ['Impossibilism', 'Classical Marxism', 'Socialism'],
     internationalAffiliations: ['WSM / World Socialist Movement'],
-    website: 'https://www.wspus.org/', wikipedia: 'https://en.wikipedia.org/wiki/World_Socialist_Party_of_the_United_States', qid: 'Q8036222',
+    website: 'https://www.wspus.org/', wikipedia: 'https://en.wikipedia.org/wiki/World_Socialist_Party_of_the_United_States', qid: 'Q8036232',
   },
   {
     id: 'us-workers-action', country: 'US', nativeName: 'Workers Action', abbreviation: 'WA',
@@ -396,7 +396,7 @@ const CA_NATIONAL = [
       { election: '2025 Canadian federal election', date: '2025-04-28', voteShare: 41.31, seats: 144, source: 'https://en.wikipedia.org/wiki/2025_Canadian_federal_election' },
       { election: '2021 Canadian federal election', date: '2021-09-20', voteShare: 33.74, seats: 119, source: 'https://en.wikipedia.org/wiki/2021_Canadian_federal_election' },
     ],
-    website: 'https://www.conservative.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Conservative_Party_of_Canada', qid: 'Q1127411',
+    website: 'https://www.conservative.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Conservative_Party_of_Canada', qid: 'Q488523',
   },
   {
     id: 'ca-bq', country: 'CA', regions: ['CA-QC'], nativeName: 'Bloc Québécois', abbreviation: 'BQ',
@@ -410,7 +410,7 @@ const CA_NATIONAL = [
       { election: '2025 Canadian federal election', date: '2025-04-28', voteShare: 6.29, seats: 22, source: 'https://en.wikipedia.org/wiki/2025_Canadian_federal_election' },
       { election: '2021 Canadian federal election', date: '2021-09-20', voteShare: 7.64, seats: 32, source: 'https://en.wikipedia.org/wiki/2021_Canadian_federal_election' },
     ],
-    website: 'https://www.blocquebecois.org/', wikipedia: 'https://en.wikipedia.org/wiki/Bloc_Qu%C3%A9b%C3%A9cois', qid: 'Q884692',
+    website: 'https://www.blocquebecois.org/', wikipedia: 'https://en.wikipedia.org/wiki/Bloc_Qu%C3%A9b%C3%A9cois', qid: 'Q735105',
   },
   {
     id: 'ca-ndp', country: 'CA', nativeName: 'New Democratic Party', abbreviation: 'NDP',
@@ -440,7 +440,7 @@ const CA_NATIONAL = [
       { election: '2025 Canadian federal election', date: '2025-04-28', voteShare: 1.22, seats: 1, source: 'https://en.wikipedia.org/wiki/2025_Canadian_federal_election' },
       { election: '2021 Canadian federal election', date: '2021-09-20', voteShare: 2.33, seats: 2, source: 'https://en.wikipedia.org/wiki/2021_Canadian_federal_election' },
     ],
-    website: 'https://www.greenparty.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Green_Party_of_Canada', qid: 'Q1155551',
+    website: 'https://www.greenparty.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Green_Party_of_Canada', qid: 'Q691730',
   },
   {
     id: 'ca-ppc', country: 'CA', nativeName: "People's Party of Canada", abbreviation: 'PPC',
@@ -469,25 +469,25 @@ const CA_NATIONAL = [
     id: 'ca-mlpc', country: 'CA', nativeName: 'Marxist–Leninist Party of Canada', abbreviation: 'CPC-ML',
     aliases: ['Communist Party of Canada (Marxist-Leninist)', 'Parti marxiste-léniniste du Canada', 'CPC(M-L)', 'MLPC'], color: '#A50021', founded: '1970',
     position: 'far-left', ideologies: ['Communism', 'Marxism–Leninism', 'Anti-revisionism'],
-    website: 'https://cpcml.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Marxist%E2%80%93Leninist_Party_of_Canada', qid: 'Q1780515',
+    website: 'https://cpcml.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Marxist%E2%80%93Leninist_Party_of_Canada', qid: 'Q2344321',
   },
   {
     id: 'ca-libertarian', country: 'CA', nativeName: 'Libertarian Party of Canada', abbreviation: 'LPC-LIB',
     aliases: ['Parti libertarien du Canada'], color: '#F5C400', founded: '1973',
     position: 'centre-right', ideologies: ['Libertarianism', 'Classical liberalism'],
-    website: 'https://www.libertarian.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Libertarian_Party_of_Canada', qid: 'Q1823015',
+    website: 'https://www.libertarian.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Libertarian_Party_of_Canada', qid: 'Q3366481',
   },
   {
     id: 'ca-rhino', country: 'CA', nativeName: 'Rhinoceros Party', abbreviation: 'RHINO',
     aliases: ['Parti Rhinocéros'], color: '#D97706', founded: '2006',
     position: 'syncretic', ideologies: ['Political satire'],
-    website: 'https://www.partyrhino.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Rhinoceros_Party', qid: 'Q3366647',
+    website: 'https://www.partyrhino.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Rhinoceros_Party', qid: 'Q3024104',
   },
   {
     id: 'ca-appc', country: 'CA', nativeName: 'Animal Protection Party of Canada', abbreviation: 'APPC',
     aliases: ['Parti pour la protection des animaux du Canada'], color: '#10B981', founded: '2005',
     position: 'centre-left', ideologies: ['Animal rights', 'Environmentalism'],
-    website: 'https://www.animalprotectionparty.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Animal_Protection_Party_of_Canada', qid: 'Q4764917',
+    website: 'https://www.animalprotectionparty.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Animal_Protection_Party_of_Canada', qid: 'Q2849999',
   },
   {
     id: 'ca-cfp', country: 'CA', nativeName: 'Canadian Future Party', abbreviation: 'CFP',
@@ -511,14 +511,14 @@ const CA_NATIONAL = [
     id: 'ca-marijuana', country: 'CA', nativeName: 'Marijuana Party', abbreviation: 'MP',
     aliases: ['Parti Marijuana'], color: '#16A34A', founded: '2000',
     position: 'syncretic', ideologies: ['Cannabis legalization'],
-    wikipedia: 'https://en.wikipedia.org/wiki/Marijuana_Party_(Canada)', qid: 'Q1897553',
+    wikipedia: 'https://en.wikipedia.org/wiki/Marijuana_Party_(Canada)', qid: 'Q512498',
   },
   {
     id: 'ca-pirate', country: 'CA', nativeName: 'Pirate Party of Canada', abbreviation: 'PPCA',
     aliases: ['Parti pirate du Canada'], color: '#111827', founded: '2009',
     position: 'syncretic', ideologies: ['Pirate politics', 'Civil libertarianism'],
     internationalAffiliations: ['PPI / Pirate Parties International'],
-    wikipedia: 'https://en.wikipedia.org/wiki/Pirate_Party_of_Canada', qid: 'Q1354840',
+    wikipedia: 'https://en.wikipedia.org/wiki/Pirate_Party_of_Canada', qid: 'Q50572',
   },
   {
     id: 'ca-rcp', country: 'CA', nativeName: 'Revolutionary Communist Party', abbreviation: 'RCP-CA',
@@ -560,14 +560,14 @@ const CA_NATIONAL = [
     color: '#DC241F', founded: '1931', position: 'far-left',
     ideologies: ['Impossibilism', 'Classical Marxism', 'Socialism'],
     internationalAffiliations: ['WSM / World Socialist Movement'],
-    website: 'https://www.worldsocialism.org/canada/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Party_of_Canada_(WSM)', qid: 'Q7551672',
+    website: 'https://www.worldsocialism.org/canada/', wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Party_of_Canada_(WSM)', qid: 'Q17093118',
   },
   {
     id: 'ca-council', country: 'CA', nativeName: 'Council of Canadians', abbreviation: 'CoC',
     aliases: ['Le Conseil des Canadiens'], color: '#0369A1', founded: '1985',
     position: 'left', ideologies: ['Progressivism', 'Social justice', 'Environmentalism'],
     internationalAffiliations: ['PI / Progressive International'],
-    website: 'https://canadians.org/', wikipedia: 'https://en.wikipedia.org/wiki/Council_of_Canadians', qid: 'Q370804',
+    website: 'https://canadians.org/', wikipedia: 'https://en.wikipedia.org/wiki/Council_of_Canadians', qid: 'Q2993810',
   },
   {
     id: 'ca-ssn', country: 'CA', nativeName: 'Spring Socialist Network', abbreviation: 'SSN',
@@ -628,7 +628,7 @@ const PR_PARTIES = [
       { chamber: 'Senate of Puerto Rico', seats: 2, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Puerto_Rican_general_election' },
     ],
     results: [{ election: '2024 Puerto Rican general election', date: '2024-11-05', voteShare: 30.77, seats: 3, source: 'https://en.wikipedia.org/wiki/2024_Puerto_Rican_general_election' }],
-    website: 'https://www.independencia.net/', wikipedia: 'https://en.wikipedia.org/wiki/Puerto_Rican_Independence_Party', qid: 'Q1145781',
+    website: 'https://www.independencia.net/', wikipedia: 'https://en.wikipedia.org/wiki/Puerto_Rican_Independence_Party', qid: 'Q19683',
   },
   {
     id: 'pr-ppd', country: 'PR', nativeName: 'Partido Popular Democrático', englishName: 'Popular Democratic Party',
@@ -652,31 +652,31 @@ const PR_PARTIES = [
       { chamber: 'Senate of Puerto Rico', seats: 1, checkedAt: VERIFIED, url: 'https://en.wikipedia.org/wiki/2024_Puerto_Rican_general_election' },
     ],
     results: [{ election: '2024 Puerto Rican general election', date: '2024-11-05', voteShare: 6.42, seats: 1, source: 'https://en.wikipedia.org/wiki/2024_Puerto_Rican_general_election' }],
-    website: 'https://www.proyectodignidad.org/', wikipedia: 'https://en.wikipedia.org/wiki/Proyecto_Dignidad', qid: 'Q85876642',
+    website: 'https://www.proyectodignidad.org/', wikipedia: 'https://en.wikipedia.org/wiki/Proyecto_Dignidad', qid: 'Q97356249',
   },
   {
     id: 'pr-mvc', country: 'PR', nativeName: 'Movimiento Victoria Ciudadana', englishName: "Citizens' Victory Movement",
     abbreviation: 'MVC', color: '#E8B800', founded: '2019', position: 'left',
     ideologies: ['Progressivism', 'Anti-corruption', 'Democratic socialism', 'Anti-colonialism'],
-    website: 'https://www.mvcpr.org/', wikipedia: 'https://en.wikipedia.org/wiki/Movimiento_Victoria_Ciudadana', qid: 'Q85875231',
+    website: 'https://www.mvcpr.org/', wikipedia: 'https://en.wikipedia.org/wiki/Movimiento_Victoria_Ciudadana', qid: 'Q85786787',
   },
   {
     id: 'pr-ppt', country: 'PR', nativeName: 'Partido del Pueblo Trabajador', englishName: "Working People's Party",
     abbreviation: 'PPT', color: '#7E22CE', founded: '2010', position: 'left',
     ideologies: ['Socialism', 'Progressivism', 'Labourism'],
-    wikipedia: 'https://en.wikipedia.org/wiki/Working_People%27s_Party_of_Puerto_Rico', qid: 'Q8034926',
+    wikipedia: 'https://en.wikipedia.org/wiki/Working_People%27s_Party_of_Puerto_Rico', qid: 'Q3847555',
   },
   {
     id: 'pr-mst', country: 'PR', nativeName: 'Movimiento Socialista de Trabajadores', englishName: "Socialist Workers' Movement",
     abbreviation: 'MST', color: '#B91C1C', founded: '1982', position: 'far-left',
     ideologies: ['Socialism', 'Puerto Rican independence', 'Marxism'],
-    wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Workers_Movement_(Puerto_Rico)', qid: 'Q7551756',
+    wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Workers_Movement_(Puerto_Rico)', qid: 'Q8034750',
   },
   {
     id: 'pr-minh', country: 'PR', nativeName: 'Movimiento Independentista Nacional Hostosiano', englishName: 'Hostosian National Independence Movement',
     abbreviation: 'MINH', color: '#15803D', founded: '2004', position: 'left',
     ideologies: ['Puerto Rican independence', 'Left-wing nationalism'],
-    wikipedia: 'https://en.wikipedia.org/wiki/Hostosian_National_Independence_Movement', qid: 'Q5909645',
+    wikipedia: 'https://en.wikipedia.org/wiki/Hostosian_National_Independence_Movement', qid: 'Q5909482',
   },
   {
     id: 'pr-pcpr', country: 'PR', nativeName: 'Partido Comunista de Puerto Rico', englishName: 'Communist Party of Puerto Rico',
@@ -703,7 +703,7 @@ const PR_PARTIES = [
 // ============================================================================
 const CA_PROVINCIAL = [
   // --- ALBERTA (CA-AB) ---
-  { id: 'ca-ab-ucp', country: 'CA', regions: ['CA-AB'], nativeName: 'United Conservative Party', abbreviation: 'UCP', color: '#0C4A6E', founded: '2017', position: 'right', ideologies: ['Conservatism', 'Economic liberalism', 'Social conservatism'], website: 'https://www.unitedconservative.ca/', wikipedia: 'https://en.wikipedia.org/wiki/United_Conservative_Party', qid: 'Q33199562' },
+  { id: 'ca-ab-ucp', country: 'CA', regions: ['CA-AB'], nativeName: 'United Conservative Party', abbreviation: 'UCP', color: '#0C4A6E', founded: '2017', position: 'right', ideologies: ['Conservatism', 'Economic liberalism', 'Social conservatism'], website: 'https://www.unitedconservative.ca/', wikipedia: 'https://en.wikipedia.org/wiki/United_Conservative_Party', qid: 'Q34930858' },
   { id: 'ca-ab-ap', country: 'CA', regions: ['CA-AB'], nativeName: 'Alberta Party', abbreviation: 'AP', color: '#0095D9', founded: '1985', position: 'centre', ideologies: ['Centrism', 'Social liberalism'], wikipedia: 'https://en.wikipedia.org/wiki/Alberta_Party' },
   { id: 'ca-ab-ipa', country: 'CA', regions: ['CA-AB'], nativeName: 'Independence Party of Alberta', abbreviation: 'IPA', color: '#1E3A8A', founded: '2019', position: 'right', ideologies: ['Alberta separatism', 'Right-wing populism'], wikipedia: 'https://en.wikipedia.org/wiki/Independence_Party_of_Alberta' },
   { id: 'ca-ab-wlc', country: 'CA', regions: ['CA-AB'], nativeName: 'Wildrose Loyalty Coalition', abbreviation: 'WLC', color: '#166534', founded: '2023', position: 'right', ideologies: ['Conservatism', 'Alberta separatism'], wikipedia: 'https://en.wikipedia.org/wiki/Wildrose_Loyalty_Coalition' },
@@ -742,8 +742,8 @@ const CA_PROVINCIAL = [
   { id: 'ca-pe-island', country: 'CA', regions: ['CA-PE'], nativeName: 'Island Party of Prince Edward Island', abbreviation: 'IP', color: '#0369A1', founded: '2022', position: 'right', ideologies: ['Populism'] },
 
   // --- QUEBEC (CA-QC) ---
-  { id: 'ca-qc-caq', country: 'CA', regions: ['CA-QC'], nativeName: 'Coalition Avenir Québec', abbreviation: 'CAQ', color: '#00A6E2', founded: '2011', position: 'centre-right', ideologies: ['Quebec nationalism', 'Autonomism', 'Conservatism'], website: 'https://coalitionavenirquebec.org/', wikipedia: 'https://en.wikipedia.org/wiki/Coalition_Avenir_Qu%C3%A9bec', qid: 'Q1104215' },
-  { id: 'ca-qc-plq', country: 'CA', regions: ['CA-QC'], nativeName: 'Parti libéral du Québec', englishName: 'Quebec Liberal Party', abbreviation: 'PLQ', color: '#ED1B2E', founded: '1867', position: 'centre', ideologies: ['Federalism', 'Liberalism'], website: 'https://plq.org/', wikipedia: 'https://en.wikipedia.org/wiki/Quebec_Liberal_Party', qid: 'Q1135886' },
+  { id: 'ca-qc-caq', country: 'CA', regions: ['CA-QC'], nativeName: 'Coalition Avenir Québec', abbreviation: 'CAQ', color: '#00A6E2', founded: '2011', position: 'centre-right', ideologies: ['Quebec nationalism', 'Autonomism', 'Conservatism'], website: 'https://coalitionavenirquebec.org/', wikipedia: 'https://en.wikipedia.org/wiki/Coalition_Avenir_Qu%C3%A9bec', qid: 'Q2348226' },
+  { id: 'ca-qc-plq', country: 'CA', regions: ['CA-QC'], nativeName: 'Parti libéral du Québec', englishName: 'Quebec Liberal Party', abbreviation: 'PLQ', color: '#ED1B2E', founded: '1867', position: 'centre', ideologies: ['Federalism', 'Liberalism'], website: 'https://plq.org/', wikipedia: 'https://en.wikipedia.org/wiki/Quebec_Liberal_Party', qid: 'Q1631384' },
   { id: 'ca-qc-qs', country: 'CA', regions: ['CA-QC'], nativeName: 'Québec solidaire', abbreviation: 'QS', color: '#FF5605', founded: '2006', position: 'left', ideologies: ['Democratic socialism', 'Quebec sovereignty', 'Eco-socialism', 'Feminism'], website: 'https://quebecsolidaire.net/', wikipedia: 'https://en.wikipedia.org/wiki/Qu%C3%A9bec_solidaire', qid: 'Q1577807' },
   { id: 'ca-qc-pq', country: 'CA', regions: ['CA-QC'], nativeName: 'Parti Québécois', abbreviation: 'PQ', color: '#004C9D', founded: '1968', position: 'centre-left', ideologies: ['Quebec sovereignty', 'Quebec nationalism', 'Social democracy'], website: 'https://pq.org/', wikipedia: 'https://en.wikipedia.org/wiki/Parti_Qu%C3%A9b%C3%A9cois', qid: 'Q951197' },
   { id: 'ca-qc-canadian', country: 'CA', regions: ['CA-QC'], nativeName: 'Canadian Party of Quebec', abbreviation: 'CaPQ', color: '#DC2626', founded: '2022', position: 'centre', ideologies: ['Federalism', 'Minority rights'], wikipedia: 'https://en.wikipedia.org/wiki/Canadian_Party_of_Quebec' },
@@ -754,7 +754,7 @@ const CA_PROVINCIAL = [
   { id: 'ca-qc-un', country: 'CA', regions: ['CA-QC'], nativeName: 'Union Nationale', abbreviation: 'UN', color: '#1E3A8A', founded: '2020', position: 'right', ideologies: ['Quebec nationalism', 'Conservatism'] },
 
   // --- SASKATCHEWAN (CA-SK) ---
-  { id: 'ca-sk-sask', country: 'CA', regions: ['CA-SK'], nativeName: 'Saskatchewan Party', abbreviation: 'SKP', color: '#006837', founded: '1997', position: 'centre-right', ideologies: ['Conservatism', 'Economic liberalism'], website: 'https://www.saskparty.com/', wikipedia: 'https://en.wikipedia.org/wiki/Saskatchewan_Party', qid: 'Q2146936' },
+  { id: 'ca-sk-sask', country: 'CA', regions: ['CA-SK'], nativeName: 'Saskatchewan Party', abbreviation: 'SKP', color: '#006837', founded: '1997', position: 'centre-right', ideologies: ['Conservatism', 'Economic liberalism'], website: 'https://www.saskparty.com/', wikipedia: 'https://en.wikipedia.org/wiki/Saskatchewan_Party', qid: 'Q2225652' },
   { id: 'ca-sk-united', country: 'CA', regions: ['CA-SK'], nativeName: 'Saskatchewan United Party', abbreviation: 'SUP', color: '#0F766E', founded: '2022', position: 'right', ideologies: ['Right-wing populism', 'Social conservatism'], wikipedia: 'https://en.wikipedia.org/wiki/Saskatchewan_United_Party' },
   { id: 'ca-sk-buffalo', country: 'CA', regions: ['CA-SK'], nativeName: 'Buffalo Party of Saskatchewan', abbreviation: 'BPS', color: '#92400E', founded: '2020', position: 'right', ideologies: ['Western alienation', 'Right-wing populism'], wikipedia: 'https://en.wikipedia.org/wiki/Buffalo_Party_of_Saskatchewan' },
   { id: 'ca-sk-progress', country: 'CA', regions: ['CA-SK'], nativeName: 'Saskatchewan Progress Party', abbreviation: 'SPP', formerNames: ['Saskatchewan Liberal Party'], color: '#D71920', founded: '1905', position: 'centre', ideologies: ['Liberalism'], wikipedia: 'https://en.wikipedia.org/wiki/Saskatchewan_Progress_Party' },
@@ -774,7 +774,7 @@ const CA_PROVINCIAL = [
 // ============================================================================
 const US_STATE_PARTIES = [
   // Alaska
-  { id: 'us-ak-aip', country: 'US', regions: ['US-AK'], nativeName: 'Alaskan Independence Party', abbreviation: 'AIP', color: '#0369A1', founded: '1978', position: 'right', ideologies: ['Alaskan nationalism', 'Libertarian conservatism'], website: 'https://www.akip.org/', wikipedia: 'https://en.wikipedia.org/wiki/Alaskan_Independence_Party', qid: 'Q1434625' },
+  { id: 'us-ak-aip', country: 'US', regions: ['US-AK'], nativeName: 'Alaskan Independence Party', abbreviation: 'AIP', color: '#0369A1', founded: '1978', position: 'right', ideologies: ['Alaskan nationalism', 'Libertarian conservatism'], website: 'https://www.akip.org/', wikipedia: 'https://en.wikipedia.org/wiki/Alaskan_Independence_Party', qid: 'Q1515182' },
   // California
   { id: 'us-ca-aip', country: 'US', regions: ['US-CA'], nativeName: 'American Independent Party', abbreviation: 'AIP-CA', color: '#6D28D9', founded: '1967', position: 'far-right', ideologies: ['Paleoconservatism', 'Social conservatism'], website: 'https://www.aipca.org/', wikipedia: 'https://en.wikipedia.org/wiki/American_Independent_Party', qid: 'Q465067' },
   { id: 'us-ca-pfp', country: 'US', regions: ['US-CA'], nativeName: 'Peace and Freedom Party', abbreviation: 'PFP', color: '#DC2626', founded: '1967', position: 'far-left', ideologies: ['Socialism', 'Eco-socialism', 'Feminism'], website: 'https://www.peaceandfreedom.org/', wikipedia: 'https://en.wikipedia.org/wiki/Peace_and_Freedom_Party', qid: 'Q2586675' },
@@ -807,7 +807,7 @@ const US_STATE_PARTIES = [
   { id: 'us-mi-wcp', country: 'US', regions: ['US-MI'], nativeName: 'Working Class Party', abbreviation: 'WCP', color: '#B91C1C', founded: '2016', position: 'far-left', ideologies: ['Socialism', 'Labourism'], website: 'https://www.workingclassfight.com/', wikipedia: 'https://en.wikipedia.org/wiki/Working_Class_Party_(United_States)' },
   { id: 'us-mi-ustp', country: 'US', regions: ['US-MI'], nativeName: 'U.S. Taxpayers Party of Michigan', abbreviation: 'USTPM', color: '#7E22CE', founded: '1992', position: 'far-right', ideologies: ['Paleoconservatism', 'Christian right'] },
   // Minnesota
-  { id: 'us-mn-dfl', country: 'US', regions: ['US-MN'], nativeName: 'Minnesota Democratic–Farmer–Labor Party', abbreviation: 'DFL', color: '#0015BC', founded: '1944', position: 'centre-left', ideologies: ['Modern liberalism', 'Social liberalism', 'Agrarianism'], website: 'https://dfl.org/', wikipedia: 'https://en.wikipedia.org/wiki/Minnesota_Democratic%E2%80%93Farmer%E2%80%93Labor_Party', qid: 'Q1474623' },
+  { id: 'us-mn-dfl', country: 'US', regions: ['US-MN'], nativeName: 'Minnesota Democratic–Farmer–Labor Party', abbreviation: 'DFL', color: '#0015BC', founded: '1944', position: 'centre-left', ideologies: ['Modern liberalism', 'Social liberalism', 'Agrarianism'], website: 'https://dfl.org/', wikipedia: 'https://en.wikipedia.org/wiki/Minnesota_Democratic%E2%80%93Farmer%E2%80%93Labor_Party', qid: 'Q1937395' },
   { id: 'us-mn-ip', country: 'US', regions: ['US-MN'], nativeName: 'Independence-Alliance Party of Minnesota', abbreviation: 'IPM', color: '#7C3AED', founded: '1992', position: 'centre', ideologies: ['Centrism', 'Populism'], wikipedia: 'https://en.wikipedia.org/wiki/Independence_Party_of_Minnesota' },
   { id: 'us-mn-lmn', country: 'US', regions: ['US-MN', 'US-NE', 'US-IA', 'US-NJ'], nativeName: 'Legal Marijuana Now Party', abbreviation: 'LMN', color: '#16A34A', founded: '1998', position: 'centre-left', ideologies: ['Cannabis legalization'], wikipedia: 'https://en.wikipedia.org/wiki/Legal_Marijuana_Now_Party' },
   { id: 'us-mn-glc', country: 'US', regions: ['US-MN'], nativeName: 'Grassroots–Legalize Cannabis Party', abbreviation: 'GLC', color: '#22C55E', founded: '2014', position: 'centre-left', ideologies: ['Cannabis legalization'], wikipedia: 'https://en.wikipedia.org/wiki/Grassroots%E2%80%93Legalize_Cannabis_Party' },
@@ -818,10 +818,10 @@ const US_STATE_PARTIES = [
   // New Jersey
   { id: 'us-nj-mod', country: 'US', regions: ['US-NJ'], nativeName: 'Moderate Party of New Jersey', abbreviation: 'MPNJ', color: '#0284C7', founded: '2022', position: 'centre', ideologies: ['Centrism'], wikipedia: 'https://en.wikipedia.org/wiki/Moderate_Party_(New_Jersey)' },
   // New York
-  { id: 'us-ny-con', country: 'US', regions: ['US-NY'], nativeName: 'Conservative Party of New York State', abbreviation: 'CPNYS', color: '#B91C1C', founded: '1962', position: 'right', ideologies: ['Conservatism', 'Social conservatism', 'Fiscal conservatism'], website: 'https://www.cpnys.org/', wikipedia: 'https://en.wikipedia.org/wiki/Conservative_Party_of_New_York_State', qid: 'Q5163051' },
+  { id: 'us-ny-con', country: 'US', regions: ['US-NY'], nativeName: 'Conservative Party of New York State', abbreviation: 'CPNYS', color: '#B91C1C', founded: '1962', position: 'right', ideologies: ['Conservatism', 'Social conservatism', 'Fiscal conservatism'], website: 'https://www.cpnys.org/', wikipedia: 'https://en.wikipedia.org/wiki/Conservative_Party_of_New_York_State', qid: 'Q5163079' },
   { id: 'us-ny-ind', country: 'US', regions: ['US-NY'], nativeName: 'Independence Party of New York', abbreviation: 'IPNY', color: '#7C3AED', founded: '1991', position: 'centre', ideologies: ['Centrism', 'Populism'], wikipedia: 'https://en.wikipedia.org/wiki/Independence_Party_of_New_York' },
   // North Dakota
-  { id: 'us-nd-demnpl', country: 'US', regions: ['US-ND'], nativeName: 'North Dakota Democratic–Nonpartisan League Party', abbreviation: 'Dem-NPL', color: '#0015BC', founded: '1956', position: 'centre-left', ideologies: ['Modern liberalism', 'Agrarianism'], website: 'https://demnpl.com/', wikipedia: 'https://en.wikipedia.org/wiki/North_Dakota_Democratic%E2%80%93Nonpartisan_League_Party', qid: 'Q7055066' },
+  { id: 'us-nd-demnpl', country: 'US', regions: ['US-ND'], nativeName: 'North Dakota Democratic–Nonpartisan League Party', abbreviation: 'Dem-NPL', color: '#0015BC', founded: '1956', position: 'centre-left', ideologies: ['Modern liberalism', 'Agrarianism'], website: 'https://demnpl.com/', wikipedia: 'https://en.wikipedia.org/wiki/North_Dakota_Democratic%E2%80%93Nonpartisan_League_Party', qid: 'Q7055001' },
   // Oregon
   { id: 'us-or-ipo', country: 'US', regions: ['US-OR'], nativeName: 'Independent Party of Oregon', abbreviation: 'IPO', color: '#475569', founded: '2007', position: 'centre', ideologies: ['Centrism', 'Populism'], website: 'https://www.indparty.com/', wikipedia: 'https://en.wikipedia.org/wiki/Independent_Party_of_Oregon' },
   { id: 'us-or-pgp', country: 'US', regions: ['US-OR'], nativeName: 'Pacific Green Party', abbreviation: 'PGP', color: '#17AA5C', founded: '1992', position: 'left', ideologies: ['Green politics', 'Progressivism'], website: 'https://www.pacificgreens.org/', wikipedia: 'https://en.wikipedia.org/wiki/Pacific_Green_Party' },
@@ -839,7 +839,7 @@ const US_STATE_PARTIES = [
   { id: 'us-ut-uup', country: 'US', regions: ['US-UT'], nativeName: 'United Utah Party', abbreviation: 'UUP', color: '#7C3AED', founded: '2017', position: 'centre', ideologies: ['Centrism', 'Electoral reform'], website: 'https://www.unitedutah.org/', wikipedia: 'https://en.wikipedia.org/wiki/United_Utah_Party' },
   { id: 'us-ut-iap', country: 'US', regions: ['US-UT'], nativeName: 'Independent American Party of Utah', abbreviation: 'IAPU', color: '#6B21A8', founded: '1993', position: 'right', ideologies: ['Paleoconservatism', 'Constitutionalism'], wikipedia: 'https://en.wikipedia.org/wiki/Independent_American_Party' },
   // Vermont
-  { id: 'us-vt-vpp', country: 'US', regions: ['US-VT'], nativeName: 'Vermont Progressive Party', abbreviation: 'VPP', color: '#C62828', founded: '1999', position: 'left', ideologies: ['Progressivism', 'Democratic socialism', 'Social democracy'], parliamentaryRepresentation: [{ chamber: 'Vermont House of Representatives', seats: 4, checkedAt: VERIFIED }, { chamber: 'Vermont Senate', seats: 1, checkedAt: VERIFIED }], website: 'https://www.progressiveparty.org/', wikipedia: 'https://en.wikipedia.org/wiki/Vermont_Progressive_Party', qid: 'Q2517134' },
+  { id: 'us-vt-vpp', country: 'US', regions: ['US-VT'], nativeName: 'Vermont Progressive Party', abbreviation: 'VPP', color: '#C62828', founded: '1999', position: 'left', ideologies: ['Progressivism', 'Democratic socialism', 'Social democracy'], parliamentaryRepresentation: [{ chamber: 'Vermont House of Representatives', seats: 4, checkedAt: VERIFIED }, { chamber: 'Vermont Senate', seats: 1, checkedAt: VERIFIED }], website: 'https://www.progressiveparty.org/', wikipedia: 'https://en.wikipedia.org/wiki/Vermont_Progressive_Party', qid: 'Q2120957' },
   { id: 'us-vt-lu', country: 'US', regions: ['US-VT'], nativeName: 'Green Mountain Peace and Justice Party', abbreviation: 'GMPJP', formerNames: ['Liberty Union Party'], color: '#15803D', founded: '1970', position: 'far-left', ideologies: ['Democratic socialism', 'Pacifism'], wikipedia: 'https://en.wikipedia.org/wiki/Green_Mountain_Peace_and_Justice_Party' },
   // West Virginia
   { id: 'us-wv-mp', country: 'US', regions: ['US-WV'], nativeName: 'Mountain Party', abbreviation: 'MP-WV', color: '#17AA5C', founded: '2000', position: 'left', ideologies: ['Green politics', 'Populism', 'Progressivism'], website: 'https://www.mountainpartywv.net/', wikipedia: 'https://en.wikipedia.org/wiki/Mountain_Party' },
@@ -1553,7 +1553,7 @@ const MX_PARTIES = [
       { election: '2024 Mexican legislative election', date: '2024-06-02', voteShare: 42.49, seats: 257, source: 'https://en.wikipedia.org/wiki/2024_Mexican_general_election' },
       { election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 34.10, seats: 198, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' },
     ],
-    website: 'https://morena.org/', wikipedia: 'https://en.wikipedia.org/wiki/Morena_(political_party)', qid: 'Q16609299',
+    website: 'https://morena.org/', wikipedia: 'https://en.wikipedia.org/wiki/Morena_(political_party)', qid: 'Q15717618',
   },
   {
     id: 'mx-pan', country: 'MX', nativeName: 'Partido Acción Nacional', englishName: 'National Action Party',
@@ -1600,7 +1600,7 @@ const MX_PARTIES = [
       { election: '2024 Mexican legislative election', date: '2024-06-02', voteShare: 5.69, seats: 47, source: 'https://en.wikipedia.org/wiki/2024_Mexican_general_election' },
       { election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 3.25, seats: 37, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' },
     ],
-    website: 'https://partidodeltrabajo.org.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Labor_Party_(Mexico)', qid: 'Q1548224',
+    website: 'https://partidodeltrabajo.org.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Labor_Party_(Mexico)', qid: 'Q540320',
   },
   {
     id: 'mx-pri', country: 'MX', nativeName: 'Partido Revolucionario Institucional', englishName: 'Institutional Revolutionary Party',
@@ -1616,7 +1616,7 @@ const MX_PARTIES = [
       { election: '2024 Mexican legislative election', date: '2024-06-02', voteShare: 11.57, seats: 36, source: 'https://en.wikipedia.org/wiki/2024_Mexican_general_election' },
       { election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 17.73, seats: 70, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' },
     ],
-    website: 'https://pri.org.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Institutional_Revolutionary_Party', qid: 'Q682520',
+    website: 'https://pri.org.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Institutional_Revolutionary_Party', qid: 'Q682969',
   },
   {
     id: 'mx-mc', country: 'MX', nativeName: 'Movimiento Ciudadano', englishName: "Citizens' Movement",
@@ -1632,7 +1632,7 @@ const MX_PARTIES = [
       { election: '2024 Mexican legislative election', date: '2024-06-02', voteShare: 11.35, seats: 27, source: 'https://en.wikipedia.org/wiki/2024_Mexican_general_election' },
       { election: '2021 Mexican legislative election', date: '2021-06-06', voteShare: 7.02, seats: 23, source: 'https://en.wikipedia.org/wiki/2021_Mexican_legislative_election' },
     ],
-    website: 'https://movimientociudadano.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Citizens%27_Movement_(Mexico)', qid: 'Q2161433',
+    website: 'https://movimientociudadano.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Citizens%27_Movement_(Mexico)', qid: 'Q10920094',
   },
   {
     id: 'mx-prd', country: 'MX', nativeName: 'Partido de la Revolución Democrática', englishName: 'Party of the Democratic Revolution',
@@ -1672,7 +1672,7 @@ const MX_PARTIES = [
     id: 'mx-panal', country: 'MX', nativeName: 'Nueva Alianza', englishName: 'New Alliance Party',
     abbreviation: 'PANAL', color: '#00A8B5', founded: '2005', position: 'centre',
     ideologies: ['Liberalism', 'Centrism', 'Social liberalism'],
-    wikipedia: 'https://en.wikipedia.org/wiki/New_Alliance_Party_(Mexico)', qid: 'Q1465836',
+    wikipedia: 'https://en.wikipedia.org/wiki/New_Alliance_Party_(Mexico)', qid: 'Q2080372',
   },
   {
     id: 'mx-somos', country: 'MX', nativeName: 'Somos México', aliases: ['Somos MX', 'Frente Cívico Nacional'], abbreviation: 'SMX',
@@ -1720,7 +1720,7 @@ const MX_PARTIES = [
     id: 'mx-uns', country: 'MX', nativeName: 'Unión Nacional Sinarquista', englishName: 'National Synarchist Union', abbreviation: 'UNS',
     color: '#991B1B', founded: '1937', position: 'far-right',
     ideologies: ['Christian right', 'National conservatism', 'Social conservatism'],
-    wikipedia: 'https://en.wikipedia.org/wiki/National_Synarchist_Union', qid: 'Q1967780',
+    wikipedia: 'https://en.wikipedia.org/wiki/National_Synarchist_Union', qid: 'Q3236662',
   },
 
   // --- SOCIALIST, COMMUNIST & INTERNATIONAL AFFILIATE PARTIES (20) ---
@@ -1749,7 +1749,7 @@ const MX_PARTIES = [
     id: 'mx-pps', country: 'MX', nativeName: 'Partido Popular Socialista', englishName: 'Popular Socialist Party',
     abbreviation: 'PPS', color: '#D91E2A', founded: '1948', position: 'left',
     ideologies: ['Socialism', 'Marxism', 'Left-wing nationalism'],
-    wikipedia: 'https://en.wikipedia.org/wiki/Popular_Socialist_Party_(Mexico)', qid: 'Q1465845',
+    wikipedia: 'https://en.wikipedia.org/wiki/Popular_Socialist_Party_(Mexico)', qid: 'Q753446',
   },
   {
     id: 'mx-ocr', country: 'MX', nativeName: 'Organización Comunista Revolucionaria', englishName: 'Revolutionary Communist Organization',
@@ -1770,7 +1770,7 @@ const MX_PARTIES = [
     abbreviation: 'PRT', color: '#C8102E', founded: '1976', position: 'far-left',
     ideologies: ['Trotskyism', 'Communism', 'Marxism', 'Eco-socialism'],
     internationalAffiliations: ['FI / Fourth International'],
-    website: 'https://prt.org.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Revolutionary_Workers%27_Party_(Mexico)', qid: 'Q2146972',
+    website: 'https://prt.org.mx/', wikipedia: 'https://en.wikipedia.org/wiki/Revolutionary_Workers%27_Party_(Mexico)', qid: 'Q3227945',
   },
   {
     id: 'mx-pos', country: 'MX', nativeName: 'Movimiento al Socialismo', formerNames: ['Partido Obrero Socialista'],

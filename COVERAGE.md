@@ -1,8 +1,19 @@
 # Party data coverage
 
-## Seat totals and missing roles
+## Seat charts, organizations and missing roles
 
-Recorded seats overlap where a party and its alliance both carry a count: on 23 December 2026 the French profiles total 655 seats and the Polish ones 584. Seat counts therefore cannot be summed into a chamber composition. In the Role and Era colour modes, parties without a recorded government role or founding year appear in their own group. That group is a data gap, not evidence that a party is outside parliament.
+Party profiles carry overlapping seat counts where a party and its alliance are both listed, so they are never summed. Seat charts use `data/parliaments.json` instead, checked on 23 December 2026.
+
+- **Chambers without a chart**: about 35, mostly appointed, dissolved or non-partisan. `node scripts/build-parliaments.mjs --report` prints each with its reason, along with groups that have no party record.
+- **Alliances**: some sources give only alliance totals, for example in the Chilean Senate.
+- **Member lists**: complete for the US, UK (Commons), Australia, Ireland (Dáil), Spain (Congress) and Brazil (Chamber). France lists 569 of 577 deputies. Germany, Japan and Argentina list only members named by a linked organization.
+- **Organization membership** is recorded only where a published list or article names the member. No source names a member of Congress in a DSA caucus, so none is recorded; the caucuses show their seats on DSA's National Political Committee instead.
+- **Dated lists**: One Nation Conservatives (2020), Common Sense Group (2020) and the Republican Study Committee (May 2025) are limited to people who still hold a seat.
+- **French labels** without a party record stay as text, including Agir, Archipel demain, PLR, PPDG, MDES, Tapura, Tavini and FLNKS. So does Más País in Spain.
+- **Organization profiles**: 34 of the 102 without a party record have no logo, 47 no website and 21 no Wikipedia article of their own.
+- **Wikidata IDs to review**: outside the Americas catalog, about 65 IDs differ from the item of the linked article. Many of those links are redirects or list pages, so they were left unchanged.
+
+In the Role and Era colour modes, parties without a recorded government role or founding year appear in their own group. That is a data gap, not evidence that a party is outside parliament.
 
 ## Parliamentary party coverage 2026-12-23
 

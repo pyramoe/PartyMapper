@@ -217,7 +217,7 @@ function latestContact(party, parties, subject) {
     }).sort(byNewest)[0] ?? null;
 }
 
-function el(tag, props = {}, ...children) {
+export function el(tag, props = {}, ...children) {
   const element = document.createElement(tag);
   for (const [key, value] of Object.entries(props)) {
     if (value == null || value === false) continue;
@@ -235,7 +235,7 @@ function button(label, onClick, attrs = {}) {
   return el("button", { type: "button", className: "pm-party-button", onClick, ...attrs }, label);
 }
 
-function sourceLink(url, label) {
+export function sourceLink(url, label) {
   const safe = webAddress(url);
   return safe ? el("a", { href: safe, target: "_blank", rel: "noreferrer" }, label || safe) : null;
 }
@@ -292,7 +292,7 @@ function globeIcon() {
   return svg;
 }
 
-function partyMark(party) {
+export function partyMark(party) {
   const source = logoFor(party);
   const abbreviation = logoLabel(party);
   const settings = party.logoSettings ?? {};
@@ -1239,6 +1239,7 @@ export function createPartyPanel(root, actions) {
           showDetails,
         ),
         show && el("div", { className: "pm-party-row-details" },
+          actions.affiliations?.(party),
           showPartyDetails(party, state.parties, state.relatedTo, state.regionNames),
           button(isArchived(party) ? "View archived record" : "Edit party", () => displayEditor(party.id)),
           isArchived(party) && actions.restore && button("Restore party", () => run(actions.restore, party.id)),

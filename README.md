@@ -37,6 +37,8 @@ Colour the map by **Party**, **EP group**, **Spectrum**, government **Role** or 
 
 **Compare** lists the differences between this map and another saved map. You can copy the other map's picks into your empty territories or highlight the differences.
 
+**Parliament** opens the legislature of the selected territory. **Seats** charts every seat and adds up a coalition against the majority. **Members** lists each person's party, parliamentary group and caucuses. **Organizations** shows the caucuses, factions and allied groups linked to each party. Member lists cover a limited set of chambers; see [coverage](COVERAGE.md).
+
 Named maps, custom parties, and party overrides are saved in IndexedDB for the browser profile and site address you use. The hosted version requires no account. **Copy map link** shares the map configuration on the current site address. Use map JSON to transfer maps with custom party records or between the hosted site and your local copy.
 
 If saving fails, use **Retry save** in the footer. For a backup of the current map, choose **Export map → Save map JSON** before closing the tab. After deleting a map, use **Restore** under Saved maps to recover it and its undo history. Only the most recent deletion can be restored, and only until the tab closes or reloads.
@@ -64,7 +66,7 @@ npm run test:browser
 npm run build:pages
 ```
 
-`npm run test:browser` runs four independent suites at the same time. It uses Chromium and checks the editor workflow with remote requests blocked. Set `PARTYMAPPER_BROWSER` if Chromium is installed at a custom path. In restricted environments, set the test-only `PARTYMAPPER_TEST_NO_SANDBOX=1` if Chromium stalls during startup.
+`npm run test:browser` runs five independent suites at the same time. It uses Chromium and checks the editor workflow with remote requests blocked. Set `PARTYMAPPER_BROWSER` if Chromium is installed at a custom path. In restricted environments, set the test-only `PARTYMAPPER_TEST_NO_SANDBOX=1` if Chromium stalls during startup.
 
 Cloudflare Pages builds with `npm run build:pages` and serves `dist/`. The bundle includes the frontend, runtime catalogs, referenced logos, and static response headers. Verified repository changes are pushed to GitHub's `main` branch for deployment.
 

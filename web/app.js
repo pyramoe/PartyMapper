@@ -12,6 +12,8 @@ import { exportMap, buildMapExport, exportJson, importJson, exportSelectedPartie
 import { defaults } from './state.js';
 import { flagIcon } from './flags.js';
 import { coalitionCatalog } from './coalitions.js';
+import { applyRepresentation, createAffiliations, KIND_LABELS } from './affiliations.js';
+import { createParliament } from './parliament.js';
 import { applyInternationals } from './internationals.js';
 import { retiredEuropartyAffiliation, transnationalRecords } from './transnational.js';
 
@@ -32,6 +34,7 @@ let searchCache = null;
 let spotlight = null; // { key, label, test(unit, party) }: dims the rest of the map on screen
 let paint = null; // { label, apply(id) }: an auto-fill rule applied by clicking
 let mapsToCompare = null;
+let affiliations = null, parliament = null, seatData = null;
 const config = () => state.maps.find(item => item.id === state.activeId);
 const countryFor = item => territories.get(item.country);
 const activeParty = id => catalog.lookup(id);
@@ -83,6 +86,19 @@ async function localData(path, fallback) {
   return response.json();
 }
 
+function buildAffiliations() {
+  affiliations = createAffiliations({ ...seatData, parties: catalog.parties.values(), lookup: id => activeParty(id), logos });
+  parliament = createParliament($('parliament-dialog'), {
+    data: affiliations, showParty,
+    countryName: id => territories.get(id)?.name,
+    download(content, filename, type) {
+      const link = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([content], { type })), download: filename });
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+    },
+  });
+}
+
 function rebuildCatalog() {
   const resolvedReview = review.filter(party => party.mergedInto || Object.hasOwn(state.overrides, party.id));
   const custom = Object.fromEntries(Object.entries(state.custom ?? {}).filter(([id]) => !retiredEuropartyAffiliation(id)));
@@ -92,10 +108,12 @@ function rebuildCatalog() {
     if (party) merged.parties.set(id, enrichFromPpdb(party, row, state.overrides[id]));
   }
   applyInternationals(merged.parties, internationals);
+  applyRepresentation(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.chambers, { ...state.overrides, ...custom });
   for (const [alias, id] of merged.aliases) merged.parties.set(alias, merged.parties.get(id));
   state.favorites = [...new Set(state.favorites.map(id => merged.aliases.get(id) ?? id))];
   catalog = merged;
   searchCache = null;
+  buildAffiliations();
 }
 
 function regionCountries(current) {
@@ -350,6 +368,9 @@ function renderPanel() {
   const starting = !databaseMode && !item;
   $('start-guide').hidden = !starting;
   $('party-panel').hidden = starting;
+  const seatsHere = !databaseMode && item && parliament.card(item.country, regional || isSeparate ? item.id : undefined);
+  $('parliament-card').hidden = !seatsHere;
+  $('parliament-card').replaceChildren(...(seatsHere ? [seatsHere] : []));
   const unique = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto || databaseMode);
   if (databaseMode) unique.push(...review.filter(party => !activeParty(party.id))
     .map(party => enrichFromPpdb({ ...party, ...(logos[party.id] ?? {}) }, ppdb.get(party.id))));
@@ -1191,7 +1212,7 @@ function stopMapMode() {
 // ---------- Search everything ----------
 
 const mapActions = [
-  ['Auto-fill map', 'open-autofill'], ['Show stats', 'open-stats'], ['Compare with another map', 'open-compare'],
+  ['Auto-fill map', 'open-autofill'], ['Show stats', 'open-stats'], ['Compare with another map', 'open-compare'], ['Parliament seats, members and caucuses', 'open-parliament'],
   ['Export map', 'open-export'], ['Map settings', 'open-settings'], ['New map', 'new-map'], ['Duplicate map', 'duplicate-map'],
   ['Rename map', 'rename-map'], ['Next unpicked territory', 'next-unpicked'], ['Party database', 'open-db'],
   ['Copy map link', 'copy-map-link'], ['Back up all maps', 'backup-all'], ['Fit map to window', 'reset-view'],
@@ -1233,6 +1254,11 @@ function searchEverything(text) {
   searchCache ??= partyIndex([...new Set(catalog.parties.values())].filter(party => !party.mergedInto));
   const parties = searchIndex(searchCache, text, 12);
   const places = rank([...territories.values()], item => [item.name, item.id], 6);
+  const flat = item => normalizeSearch(item);
+  const groups = rank(affiliations.organizations.filter(row => !row.party), row => [row.nativeName, row.englishName, row.abbreviation].filter(Boolean), 5);
+  const chambers = rank(affiliations.chambers, chamber => [chamber.name, `${territories.get(chamber.country)?.name} parliament`], 3);
+  const people = query.length > 2 ? affiliations.people.map(person => ({ item: person, score: flat(person.name) === query ? 3 : flat(person.name).split(' ').some((_, i, words) => words.slice(i).join(' ').startsWith(query)) ? 1 : 0 }))
+    .filter(row => row.score).sort((a, b) => b.score - a.score || sortNames.compare(a.item.name, b.item.name)).slice(0, 5) : [];
   const maps = rank(state.maps.filter(item => item.id !== state.activeId), item => [item.name], 4);
   const found = rank(actions, action => [action.title], 5);
   return [
@@ -1254,6 +1280,17 @@ function searchEverything(text) {
         showToast(`${territories.get(home).name}: ${party.nativeName}`);
       },
     })), parties.length ? Math.max(1, ...partyIndex(parties.slice(0, 1))[0].names.map(name => nameScore(name, query))) : 0],
+    ['Caucuses and organizations', groups.map(({ item }) => ({
+      title: item.nativeName, color: displayColor(item), detail: [item.abbreviation, KIND_LABELS[item.kind], territories.get(item.country)?.name].filter(Boolean).join(' · '),
+      run: () => parliament.open({ country: item.country, tab: 'organizations', organization: item.id }),
+    })), groups[0]?.score ?? 0],
+    ['Parliaments', chambers.map(({ item }) => ({
+      title: item.name, flag: item.country, detail: `${item.seats} seats · ${territories.get(item.country)?.name ?? item.country}`, run: () => parliament.open({ country: item.country, chamber: item.id }),
+    })), (chambers[0]?.score ?? 0) * 0.9],
+    ['Legislators', people.map(({ item }) => ({
+      title: item.name, flag: item.country, detail: [...item.labels.map(id => affiliations.describe(id)?.abbreviation || affiliations.describe(id)?.nativeName).slice(0, 4), item.seat].filter(Boolean).join(' · '),
+      run: () => parliament.open({ country: item.country, chamber: item.chamber, tab: 'members', query: item.name }),
+    })), people.length ? people[0].score / 4 : 0],
     ['Saved maps', maps.map(({ item }) => ({ title: item.name, detail: 'Saved map', run: () => switchMap(item.id) })), maps[0]?.score ?? 0],
     ['Actions', found.map(({ item }) => item), found[0]?.score ?? 0],
   ].filter(([, items]) => items.length).sort((a, b) => b[2] - a[2]);
@@ -1393,6 +1430,10 @@ function copyPicks(rows) {
 }
 
 function bindCompare() {
+  $('open-parliament').onclick = () => {
+    const item = territories.get(activeTerritory);
+    parliament.open({ country: item?.country ?? 'US', chamber: item && affiliations.chambersFor(item.country, item.id)[0]?.id });
+  };
   $('open-compare').onclick = () => {
     const others = state.maps.filter(item => item.id !== state.activeId);
     if (!others.length) return showToast('Save a second map to compare, for example with Duplicate.');
@@ -2225,8 +2266,10 @@ async function start() {
     localData('/data/transnational-parties.json', []), localData('/data/ppdb.json', []),
     localData('/data/ruling-list.json', null),
     localData('/data/europe-profiles.json', {}), localData('/data/internationals.json', []),
+    localData('/data/parliaments.json', []), localData('/data/affiliates.json', []), localData('/data/legislators.json', {}),
   ]);
-  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster, research, registry] = values;
+  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster, research, registry, chambers, organizations, legislators] = values;
+  seatData = { chambers, organizations, legislators };
   internationals = Array.isArray(registry) ? registry : [];
   europeanProfiles = research;
   rulingList = roster;
@@ -2275,6 +2318,7 @@ async function start() {
       persist();
       renderPanel();
     },
+    affiliations: party => parliament.profile(party),
     upsert: editParty,
     archive(id) { const party = activeParty(id); if (party) editParty({ ...party, archived: true, previousStatus: party.status, status: 'inactive' }); },
     restore(id) { const party = activeParty(id); if (party) editParty({ ...party, archived: false, status: party.previousStatus ?? 'active', mergedInto: null }); },

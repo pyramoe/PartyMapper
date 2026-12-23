@@ -19,7 +19,7 @@ const active = entries.filter(p => p.status === 'active');
 const missing = filter => active.filter(filter).map(p => p.id).sort();
 // Measure the artwork actually displayed, including shared party logos and PPDB.
 const artwork = mergeCatalog(rows, additions, {}, {}, read('logo-index'), null, europeanProfiles);
-const directory = mergeCatalog(rows, [...additions, ...coalitionCatalog(rows, [])], {}, {}, read('logo-index'), roster, europeanProfiles);
+export const directory = mergeCatalog(rows, [...additions, ...coalitionCatalog(rows, [])], {}, {}, read('logo-index'), roster, europeanProfiles);
 const profiles = new Map(read('ppdb').map(row => [row.target, row]));
 const missingArtwork = entries.filter(p =>
   !preferredLogo(enrichFromPpdb(artwork.lookup(p.id), profiles.get(p.id))));

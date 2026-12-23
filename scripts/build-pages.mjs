@@ -27,6 +27,9 @@ const runtimeFiles = [
   'logo-index.json',
   'review.json',
   'ppdb.json',
+  'parliaments.json',
+  'affiliates.json',
+  'legislators.json',
 ];
 const versionHash = crypto.createHash('sha256');
 for (const file of runtimeFiles) {

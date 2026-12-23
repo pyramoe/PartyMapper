@@ -2,6 +2,19 @@
 
 The editor can show chamber membership, election results, and government or opposition roles where the catalog contains them. Use the chamber name, election date, and source when interpreting a figure. Election-day seat totals and later parliamentary membership may differ, and a government role covers a specific political context.
 
+## Seat charts, organizations and legislators
+
+| File | Role |
+| --- | --- |
+| `data/parliament-sources.json`, `data/parliament-matches.json` | Reviewed input: the article for each chamber, manual party matches and reviewed splits |
+| `data/parliaments.json` | Built seat breakdowns, one count per seat |
+| `data/affiliate-sources.json` | Reviewed input: each organization, its host parties and its member lists |
+| `data/affiliates.json`, `data/legislators.json` | Built organizations and legislators |
+
+To refresh seats, run `npm run fetch:parliaments`, then `npm run build:parliaments`. To refresh organizations, run `npm run fetch:affiliates`, then `npm run build:affiliates`. The fetch steps need a network connection and cache pages in the git-ignored `data/reference-cache/`; the builds are offline. Edit the reviewed input, never the built files. The builds stop when a heading, host party, named member or reviewed split no longer matches its source. Check a group matched only by abbreviation before accepting it.
+
+`within` names the parties an organization works in. `relation: alongside` marks one that is independent of them, such as the Democratic Socialists of America. Record a member only when a source names them.
+
 ## Chamber snapshots and supplemental records
 
 The [local roster snapshot](../data/parliament-rosters.json) records the source’s seat or parliamentary-group count, the date checked, and the catalog party ID. Both houses are tracked where a reliable breakdown was available. Unaffiliated members, presiding officers and mixed groups may be recorded for reconciliation without creating a selectable party. Notes identify group counts and party-identity decisions. Great Britain’s Your Party keeps its existing catalog and logo ID, with territorial eligibility corrected from the party’s own branch information.

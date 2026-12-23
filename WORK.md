@@ -1,5 +1,17 @@
 # PartyMapper work log
 
+## 2026-12-23 Parliament window and linked organizations
+
+- **Seat charts**: `data/parliaments.json` holds 324 chambers in 213 countries and territories. Each seat is counted once and each chamber links to the Wikipedia revision it came from. The older per-party seat records overlap and stay as separate evidence.
+- **Organizations**: `data/affiliates.json` links 151 caucuses, factions, wings and allied organizations in 21 countries to the parties they work in. 102 of them have no party record and are not selectable on the map.
+- **Legislators**: `data/legislators.json` lists 3,100 members of 13 chambers with their party, parliamentary group and organizations. 936 have more than one affiliation.
+- **Parliament window**: seats with coalition arithmetic and an SVG download, a searchable member list, and an organization tree with profiles. It opens from the toolbar, a card for the selected territory, search and party profiles.
+- **Wrong matches fixed**: the French Senate's Centrist Union was matched to Unitat Catalana by abbreviation. South Africa's Progressive Caucus is split into its four member parties.
+- **Outdated labels**: a party listed in a sitting chamber is no longer shown as extra-parliamentary or of uncertain activity. Dissolved, merged and inactive records and personal edits are unchanged. The rule is `applyRepresentation` in `web/affiliations.js`.
+- **Wikidata IDs**: 54 wrong IDs in the Americas catalog were corrected against the item of each party's own Wikipedia article, in the data and in its builder. The one on `us-wsb` was removed because it belongs to Socialist Alternative.
+- **DSA**: the recorded House seats are now 2, the sitting members. The earlier figure of 8 included six representatives-elect who take office on 3 January 2027.
+- **Tests**: seven unit tests and a fifth browser suite.
+
 ## 2026-12-23 Interface refresh and new map tools
 
 - **Interface**: refreshed light and dark themes, wider party panel, larger logos, vote or seat share shown first, and party filters collapsed behind **Sort & filter**.
@@ -8,7 +20,7 @@
 - **Filling**: four ready-made maps, and a paint mode that applies an auto-fill rule only where the user clicks.
 - **Comparison and backup**: compare two saved maps, back up every map and custom party to one file, and import by drag and drop. Restoring only adds maps.
 - **Tests**: unit tests for comparison, backup and party search. The browser checks are split into four suites that run at the same time; the existing checks were moved, not dropped.
-- **Omitted**: a parliament seat chart, because recorded seats overlap between parties and alliances (France totals 655, Poland 584).
+- **Omitted**: a parliament seat chart, because recorded seats overlapped. It was added later the same day from separate chamber data.
 
 ## 2026-12-23 Parties represented in parliaments
 

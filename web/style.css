@@ -1345,3 +1345,83 @@ dialog::backdrop {
 .map-canvas:has(.map-key:not([hidden])) { touch-action: auto; }
 .map-canvas:has(.map-key[data-placement=left]:not([hidden], .collapsed)) ~ .zoom { left: auto; right: 12px; }
 .map-canvas:has(.map-key[data-placement=bottom]:not([hidden], .collapsed)) ~ .zoom { bottom: calc(var(--legend-bottom) + 10px); }
+
+/* Parliament: seats, members and organizations */
+#parliament-dialog { max-width: min(95vw, 760px); height: min(88dvh, 900px); overflow: hidden; }
+#parliament-dialog[open] { display: flex; flex-direction: column; }
+#parliament-dialog .dialog-header { position: static; }
+.parliament-body { flex: 1; min-height: 0; overflow: auto; }
+.parliament-body > .segmented { margin: 12px 0 16px; }
+.parliament-body > .segmented button { flex: 1; }
+.parliament-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+.parliament-controls select, .parliament-controls input { width: 100%; min-width: 0; }
+.seat-figure { position: relative; max-width: 620px; margin: 14px auto 6px; padding-bottom: 20px; }
+.seat-chart { display: block; width: 100%; height: auto; color: var(--text); overflow: visible; }
+.seat-figure [data-group] { cursor: pointer; }
+.seat-figure [data-group]:hover circle { stroke: var(--text); stroke-width: 0.006; }
+.seat-hover { position: absolute; inset: auto 0 0; min-height: 18px; margin: 0; text-align: center; font-size: 13px; font-weight: 620; }
+.majority { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; min-height: 48px; padding: 8px 12px; border-radius: var(--radius-md); background: var(--hover); font-size: 13px; }
+.majority > span:not(.majority-track) { color: var(--muted); }
+.majority .button { min-height: 30px; margin-left: auto; padding: 3px 10px; font-size: 12px; }
+.majority-track { position: relative; flex: 1 1 120px; height: 8px; border-radius: 4px; background: var(--line-strong); }
+.majority-track > span { display: block; height: 100%; border-radius: 4px; background: var(--accent-fill); }
+.majority-track > i { position: absolute; top: -4px; width: 2px; height: 16px; background: var(--text); }
+.seat-table { width: 100%; margin-top: 12px; border-collapse: collapse; font-size: 13px; }
+.seat-table th, .seat-table td { padding: 7px 6px; border-top: 1px solid var(--line); text-align: left; vertical-align: middle; }
+.seat-table thead th { border-top: 0; color: var(--muted); font-size: 12px; font-weight: 600; }
+.seat-table td:nth-last-child(-n+2), .seat-table thead th:nth-last-child(-n+2) { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.seat-table tbody td:first-child, .seat-table tbody td:nth-child(2) { width: 22px; }
+.seat-table tbody th { font-weight: 600; }
+.seat-table th .link-button { padding: 0; color: var(--text); font: inherit; text-align: left; overflow-wrap: anywhere; }
+.seat-table small, .person-row small, .organization-card small, .parliament-card small { display: block; color: var(--muted); font-size: 12px; font-weight: 400; }
+.seat-table .side-row th { padding-top: 14px; color: var(--muted); font-size: 12px; }
+.seat-dot { display: block; width: 12px; height: 12px; border-radius: 50%; box-shadow: inset 0 0 0 1px #0003; }
+.parliament-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; color: var(--muted); font-size: 12px; }
+.parliament-note, .parliament-count { margin: 10px 0; color: var(--muted); font-size: 12.5px; line-height: 1.5; }
+.person-list, .organization-tree, .organization-tree ul, .overlap-list { margin: 0; padding: 0; list-style: none; }
+.person-row { display: grid; grid-template-columns: minmax(150px, 2fr) 3fr; align-items: center; gap: 8px 14px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 13px; }
+.person-row a { color: var(--text); font-weight: 620; }
+.person-more { margin-top: 10px; }
+.affiliation-chips, .organization-facts dd, .party-affiliations p { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.affiliation-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 26px; max-width: 100%; padding: 2px 10px; border: 1px solid var(--line-strong); border-radius: 13px; background: var(--surface); color: var(--text); font-size: 12px; text-align: left; cursor: pointer; }
+.affiliation-chip:hover { background: var(--hover); border-color: var(--accent); }
+.affiliation-chip i { flex: none; width: 9px; height: 9px; border-radius: 50%; box-shadow: inset 0 0 0 1px #0003; }
+.organization-tree ul { margin-left: 21px; padding-left: 13px; border-left: 2px solid var(--line); }
+.organization-card { display: flex; align-items: center; gap: 11px; width: 100%; padding: 7px 8px; border: 0; border-radius: var(--radius-sm); background: none; color: var(--text); text-align: left; cursor: pointer; }
+.organization-card:hover { background: var(--hover); }
+.organization-card > span:last-child { min-width: 0; }
+.organization-card strong { font-size: 13.5px; font-weight: 620; }
+.organization-tree > li + li { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.organization-head { display: flex; align-items: center; gap: 13px; margin: 10px 0 14px; }
+.organization-head > div { flex: 1; min-width: 0; }
+.organization-head h3 { margin: 0; font-size: 17px; }
+.organization-head p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
+.organization-facts { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 8px 12px; margin: 0; font-size: 13px; }
+.organization-facts dt { padding-top: 3px; color: var(--muted); }
+.organization-facts dd { margin: 0; min-height: 24px; white-space: pre-wrap; }
+.parliament-body h4, .party-affiliations h4 { margin: 20px 0 8px; font-size: 14px; }
+.overlap-list li { display: grid; grid-template-columns: minmax(110px, 1fr) 2fr 70px; align-items: center; gap: 10px; min-height: 32px; }
+.overlap-list .affiliation-chip { justify-self: start; }
+.overlap-list small { color: var(--muted); font-size: 12px; text-align: right; }
+.overlap-bar { height: 8px; border-radius: 4px; background: var(--hover); }
+.overlap-bar span { display: block; height: 100%; border-radius: 4px; background: var(--accent-fill); }
+.parliament-card { display: flex; align-items: center; gap: 13px; width: 100%; margin-bottom: 10px; padding: 9px 12px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); color: var(--text); text-align: left; cursor: pointer; }
+.parliament-card:hover { border-color: var(--accent); }
+.parliament-card .seat-chart { flex: none; width: 74px; }
+.parliament-card strong { font-size: 13.5px; }
+.party-affiliations { margin: 4px 0 12px; font-size: 13px; }
+.party-affiliations h4 { margin-top: 4px; }
+.party-affiliations p { margin: 0 0 8px; }
+.party-affiliations p > span { flex-basis: 100%; color: var(--muted); font-size: 12px; }
+@media (max-width: 600px) {
+  .person-row { grid-template-columns: 1fr; }
+  .organization-facts { grid-template-columns: 1fr; gap: 2px; }
+  .organization-facts dd { margin-bottom: 8px; }
+  .organization-tree ul { margin-left: 9px; padding-left: 8px; }
+  .organization-head { flex-wrap: wrap; }
+  #parliament-dialog { height: 100dvh; max-height: 100dvh; max-width: 100vw; margin: 0; border-radius: 0; }
+}
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+#parliament-card { padding: 12px 16px 0; }
+#parliament-card .parliament-card { margin: 0; }
+[data-theme=dark] .seat-chart circle:not([fill=none]) { stroke: #ffffff70; stroke-width: 0.0035; }
