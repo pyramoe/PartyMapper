@@ -6,6 +6,7 @@ import { directory } from './catalog-coverage.mjs';
 import { partyMatcher, readMembers } from './member-lists.mjs';
 import { memberFile } from './member-tables.mjs';
 import { normalizeProfile } from './normalize-catalog.mjs';
+import { TYPES, roleFor } from '../web/affiliations.js';
 import { cache, readPage, readRosters, memberSections, section, entries, rows, linksOf } from './affiliate-lists.mjs';
 
 const read = file => JSON.parse(readFileSync(file, 'utf8'));
@@ -207,12 +208,12 @@ for (const row of sources) {
   // 'none' records a site that closed or was taken over, so an old link does not return.
   const founded = row.founded ?? dateOf(fact.founded);
   output.push(Object.fromEntries(Object.entries({
-    id, country: row.country, kind: row.kind, within, relation: row.relation, status: row.status ?? 'active', note: row.note, roster, seats, bodySeats: row.bodySeats,
+    id, country: row.country, kind: row.kind, within, relation: row.relation, status: row.status ?? 'active', note: row.note, roster, seats, bodySeats: row.bodySeats, activity: row.activity,
     sources: evidence,
   }).filter(([, value]) => value !== undefined && value !== '')));
   // Organizations new to the catalog become party records like any other.
   if (!party) records.push({ row, id, within, evidence, founded, wikipedia, qid: page?.qid, website: safeSite(row.website ?? fact.website) });
-  evidence.push(...row.evidence ?? []);
+  evidence.push(...row.evidence ?? [], ...row.activity ? [row.activity] : []);
   if (!evidence.length) problems.push(`${row.id}: no evidence`);
   if (within.includes(id)) problems.push(`${row.id}: contains itself`);
 }
@@ -228,11 +229,17 @@ const list = [...people.values()].map(({ within, ...person }) => {
 for (const person of list) if (!person.organizations?.length) delete person.organizations;
 
 // Seats follow from the named members, so they always agree with the lists.
-const roleOf = { 'main-government': 'government', 'main-opposition': 'opposition' };
 for (const row of output) {
   const counts = new Map((row.seats ?? []).map(seat => [seat.chamber, seat.seats]));
   for (const person of list) if (!person.takesOffice && !person.nonVoting && [person.party, person.groupParty, ...(person.organizations ?? [])].includes(row.id)) counts.set(person.chamber, row.seats ? counts.get(person.chamber) ?? 0 : (counts.get(person.chamber) ?? 0) + 1);
-  const seats = [...counts].filter(([, count]) => count).map(([chamber, count]) => ({ chamber, seats: count, source: row.seats?.find(seat => seat.chamber === chamber)?.source ?? row.roster?.source ?? rosters[chamber]?.source, asOf: row.seats?.find(seat => seat.chamber === chamber)?.asOf ?? row.roster?.asOf ?? rosters[chamber]?.checkedAt }));
+  // A group the seat chart lists has exactly the seats of the chart.
+  for (const chamber of chambers.values()) {
+    const held = chamber.lapsed || chamber.incoming ? [] : chamber.groups.filter(group => group.party === row.id);
+    if (!held.length) continue;
+    counts.set(chamber.id, held.reduce((sum, group) => sum + group.seats, 0));
+    if (!chamber.region) row.side ??= held[0].side;
+  }
+  const seats = [...counts].filter(([, count]) => count).map(([chamber, count]) => ({ chamber, seats: count, source: row.seats?.find(seat => seat.chamber === chamber)?.source ?? row.roster?.source ?? rosters[chamber]?.source ?? chambers.get(chamber).source, asOf: row.seats?.find(seat => seat.chamber === chamber)?.asOf ?? row.roster?.asOf ?? rosters[chamber]?.checkedAt ?? chambers.get(chamber).checkedAt }));
   if (seats.length && !chambers.get(seats[0].chamber).incoming) row.seats = seats;
 }
 const hostOf = (id, field, seen = new Set()) => {
@@ -243,7 +250,6 @@ const hostOf = (id, field, seen = new Set()) => {
   for (const host of output.find(row => row.id === id)?.within ?? []) { const value = hostOf(host, field, seen); if (value) return value; }
   return undefined;
 };
-const TYPES = { caucus: 'Caucus', faction: 'Faction', tendency: 'Internal tendency', party: 'Party', movement: 'Movement', campaign: 'Campaign group', youth: 'Youth wing', society: 'Affiliated organization', informal: 'Informal group', group: 'Parliamentary group', 'state-party': 'State or regional party' };
 const partyRecords = records.map(({ row, id, within, evidence, founded, wikipedia, qid, website }) => {
   const inherited = ['color', 'position', 'ideologies'].filter(field => !row[field]?.length && hostOf(id, field));
   const seats = output.find(item => item.id === id).seats ?? [], hosts = within.map(host => lookup(host)).filter(Boolean);
@@ -252,7 +258,7 @@ const partyRecords = records.map(({ row, id, within, evidence, founded, wikipedi
     id, country: row.country, regions: row.regions ?? [], nativeName: row.name, englishName: row.englishName ?? row.name, abbreviation: row.abbreviation, formerNames: row.formerNames,
     color: hostOf(id, 'color') ?? [...chambers.values()].flatMap(chamber => chamber.groups).find(group => group.party === id && group.color)?.color, founded, position: hostOf(id, 'position'), ideologies: hostOf(id, 'ideologies'), internationalAffiliations: row.affiliations ?? [],
     website, wikipedia, qid, status: row.status ?? 'active', organizationType: TYPES[row.kind], partOf: within, distinctOrganization: true,
-    ...(seats.length && row.relation !== 'alongside' && hosts[0]?.governmentRole && hosts.length === 1 && { governmentRole: roleOf[hosts[0].governmentRole] ?? hosts[0].governmentRole }),
+    ...(roleFor(output.find(item => item.id === id), lookup) && { governmentRole: roleFor(output.find(item => item.id === id), lookup) }),
     ...(seats.length && { parliamentaryRepresentation: seats.map(seat => ({ chamber: chambers.get(seat.chamber).name, seats: seat.seats, checkedAt: seat.asOf, url: seat.source })) }),
     notes: row.note, ...(inherited.length && { sourceNotes: [`No ${inherited.map(field => ({ color: 'colour', position: 'political position', ideologies: 'ideology' })[field]).join(', ').replace(/, ([^,]*)$/, ' or $1')} of its own is documented; shown as for ${names.join(' and ')}.`] }),
     sources: evidence, verifiedAt: evidence.map(source => source.checkedAt).sort().at(-1), quality: 'curated',

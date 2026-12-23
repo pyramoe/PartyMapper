@@ -1111,18 +1111,20 @@ export function createPartyPanel(root, actions) {
       return resSeats != null && Number.isFinite(Number(resSeats)) && Number(resSeats) > 0 ? Number(resSeats) : 0;
     };
     // Parties known only by seats are placed among those with a vote share by the
-    // share that many seats stood for: in the host party for a caucus, else overall.
+    // share that many seats stood for in this country.
     const byId = new Map(eligible.map((party) => [party.id, party]));
-    const perSeat = (parties) => {
-      const known = parties.filter((party) => party && recordedShare(party) >= 0 && latestSeats(party) > 0);
-      return known.reduce((sum, party) => sum + recordedShare(party), 0) / known.reduce((sum, party) => sum + latestSeats(party), 0);
-    };
-    const overall = perSeat(eligible), shares = new Map();
+    const known = eligible.filter((party) => recordedShare(party) >= 0 && latestSeats(party) > 0);
+    const perSeat = known.reduce((sum, party) => sum + recordedShare(party), 0) / known.reduce((sum, party) => sum + latestSeats(party), 0);
+    const shares = new Map(), nationwide = databaseOpen || state.territory?.id === state.territory?.country;
+    const upperSeats = (party) => nationwide && !regionRule && !latestSeats(party) ? party.upperHouse?.seats ?? 0 : 0;
     const latestShare = (party) => {
       if (!shares.has(party.id)) {
-        const recorded = recordedShare(party), hosted = recorded < 0 ? perSeat(array(party.partOf).map((id) => byId.get(id))) : NaN;
-        const estimate = latestSeats(party) * (hosted || overall);
-        shares.set(party.id, recorded >= 0 ? recorded : estimate > 0 ? estimate : -1);
+        const recorded = recordedShare(party), estimate = latestSeats(party) * perSeat, own = recorded >= 0 ? recorded : estimate > 0 ? estimate : -1;
+        shares.set(party.id, own);
+        // Countrywide, a part is never stronger than the party or list it stands in; in
+        // its own region its result there counts as it is.
+        const above = nationwide ? array(party.hosts).map((id) => byId.get(id)).filter(Boolean).map(latestShare).filter((share) => share >= 0) : [];
+        if (above.length) shares.set(party.id, Math.min(own, Math.max(...above)));
       }
       return shares.get(party.id);
     };
@@ -1144,12 +1146,16 @@ export function createPartyPanel(root, actions) {
         }
         const cycleDiff = inLatestCycle(b) - inLatestCycle(a);
         if (cycleDiff) return cycleDiff;
+        if (!inLatestCycle(a)) {
+          const upperDiff = upperSeats(b) - upperSeats(a);
+          if (upperDiff) return upperDiff;
+        }
         const sa = latestShare(a), sb = latestShare(b);
         if (sa >= 0 && sb >= 0 && sb !== sa) return sb - sa;
         const seatDiff = latestSeats(b) - latestSeats(a);
         if (seatDiff) return seatDiff;
         if (sb !== sa) return sb - sa;
-        const partDiff = Number(Boolean(a.partOf)) - Number(Boolean(b.partOf));
+        const partDiff = Number(Boolean(a.hosts?.length)) - Number(Boolean(b.hosts?.length));
         if (partDiff) return partDiff;
         if (!inLatestCycle(a) && !inLatestCycle(b)) {
           const govDiff = govPriority(b) - govPriority(a);
@@ -1232,6 +1238,7 @@ export function createPartyPanel(root, actions) {
       const curSeats = latestSeats(party);
       if (vote) tags.unshift(el("span", { className: "pm-party-tag is-result", title: [result.election, result.date].filter(Boolean).join(" · ") }, vote));
       else if (curSeats > 0) tags.unshift(el("span", { className: "pm-party-tag is-result", title: [result?.election, result?.date].filter(Boolean).join(" · ") || "Current parliament" }, `${curSeats} ${curSeats === 1 ? "seat" : "seats"}`));
+      else if (upperSeats(party) > 0) tags.unshift(el("span", { className: "pm-party-tag is-result", title: party.upperHouse.chamber }, `${party.upperHouse.seats} upper-house ${party.upperHouse.seats === 1 ? "seat" : "seats"}`));
       if (contacts?.get(party.id)) tags.push(el("span", { className: "pm-party-tag" }, contacts.get(party.id)));
       const nationalView = !databaseOpen && state.territory && state.territory.id === state.territory.country;
       const choose = el("button", {

@@ -13,7 +13,7 @@ import { exportMap, buildMapExport, exportJson, importJson, exportSelectedPartie
 import { defaults } from './state.js';
 import { flagIcon } from './flags.js';
 import { coalitionCatalog } from './coalitions.js';
-import { applyRepresentation, createAffiliations } from './affiliations.js';
+import { linkOrganizations, applyRepresentation, createAffiliations } from './affiliations.js';
 import { createParliament } from './parliament.js';
 import { applyInternationals } from './internationals.js';
 import { retiredEuropartyAffiliation, transnationalRecords } from './transnational.js';
@@ -112,11 +112,7 @@ function rebuildCatalog() {
   }
   applyInternationals(merged.parties, internationals);
   applyRepresentation(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.chambers, { ...state.overrides, ...custom });
-  // Organizations the catalog already had get the same caucus or faction label.
-  for (const row of seatData.organizations) {
-    const party = merged.parties.get(merged.aliases.get(row.id) ?? row.id);
-    if (party && !party.partOf && !['party', 'state-party'].includes(row.kind)) merged.parties.set(party.id, { ...party, factionOf: row.within });
-  }
+  linkOrganizations(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.organizations, seatData.chambers, { ...state.overrides, ...custom });
   for (const [alias, id] of merged.aliases) merged.parties.set(alias, merged.parties.get(id));
   state.favorites = [...new Set(state.favorites.map(id => merged.aliases.get(id) ?? id))];
   catalog = merged;

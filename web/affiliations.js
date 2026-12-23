@@ -140,3 +140,69 @@ export function applyRepresentation(parties, lookup, chambers, keep = {}) {
   }
   return changed;
 }
+
+// The role of an organization that holds seats: the side the seat chart gives it,
+// else that of the one party it works in. An independent ally has no such role.
+export const TYPES = { caucus: 'Caucus', faction: 'Faction', tendency: 'Internal tendency', party: 'Party', movement: 'Movement', campaign: 'Campaign group', youth: 'Youth wing', society: 'Affiliated organization', informal: 'Informal group', group: 'Parliamentary group', 'state-party': 'State or regional party' };
+const PART_ROLES = { 'main-government': 'government', 'junior-government': 'government', 'main-opposition': 'opposition' };
+export function roleFor(row, lookup) {
+  if (!row?.seats?.length) return undefined;
+  if (row.side) return PLAIN_ROLES[row.side];
+  const role = row.relation !== 'alongside' && row.within.length === 1 && lookup(row.within[0])?.governmentRole;
+  return role && !/^extra/.test(role) ? PART_ROLES[role] ?? role : undefined;
+}
+
+// Gives organizations that already had a party record what the generated ones carry:
+// the parties they work in, their seats and, when none is recorded, a role.
+export function linkOrganizations(parties, lookup, organizations, chambers, keep = {}) {
+  const houses = new Map(chambers.map(chamber => [chamber.id, chamber]));
+  for (const row of organizations) {
+    const party = lookup(row.id);
+    if (!party) continue;
+    const hosts = row.within.map(id => lookup(id)?.id ?? id);
+    // An independent ally is not measured by the party it works with.
+    const next = { ...party, hosts: row.relation === 'alongside' ? [] : hosts };
+    if (!party.partOf && !['party', 'state-party'].includes(row.kind)) next.factionOf = hosts;
+    if (!party.partOf && !Object.hasOwn(keep, party.id)) {
+      next.organizationType ??= TYPES[row.kind];
+      const seats = (row.seats ?? []).filter(entry => houses.has(entry.chamber)).map(entry => ({ chamber: houses.get(entry.chamber).name, seats: entry.seats, checkedAt: entry.asOf, url: entry.source }));
+      const recorded = party.parliamentaryRepresentation ?? [];
+      const national = recorded.some(entry => entry.seats > 0 && !/regional|local|municipal|provincial|european/i.test(entry.chamber ?? ''));
+      if (seats.length && !national) next.parliamentaryRepresentation = [...recorded, ...seats];
+      // Sitting members or dated evidence show that it is active; a missing end date does not.
+      if ((seats.length || row.activity) && ['uncertain', 'unverified', 'extra-parliamentary', 'parliamentary'].includes(party.status)) {
+        next.status = 'active';
+        next.verifiedAt = row.activity?.checkedAt ?? seats[0].checkedAt;
+        if (row.activity) next.sources = [...party.sources ?? [], row.activity];
+      }
+      const role = roleFor(row, lookup);
+      if (role && (!party.governmentRole || /^extra/.test(party.governmentRole))) next.governmentRole = role;
+    }
+    parties.set(party.id, next);
+  }
+  // National upper-house seats count for parties and organizations that hold no others.
+  const uppers = new Map(chambers.filter(chamber => chamber.level === 'upper' && !chamber.region).map(chamber => [chamber.country + chamber.name, chamber.id]));
+  const held = [...chambers.flatMap(chamber => (chamber.groups ?? []).map(group => [group.party, chamber.id, group.seats])),
+    ...organizations.flatMap(row => (row.seats ?? []).map(entry => [row.id, entry.chamber, entry.seats])),
+    ...[...parties.values()].flatMap(party => (party.parliamentaryRepresentation ?? []).map(entry => [party.id, uppers.get(party.country + entry.chamber), Number(entry.seats)]))];
+  for (const [id, at, seats] of held) {
+    const chamber = houses.get(at), party = id && lookup(id);
+    if (!party || chamber?.level !== 'upper' || chamber.region || chamber.lapsed || chamber.incoming || !(seats > (party.upperHouse?.seats ?? 0))) continue;
+    parties.set(party.id, { ...party, upperHouse: { chamber: chamber.name, seats } });
+  }
+  // A joint list without seats of its own holds those of its member parties.
+  const lists = new Map();
+  for (const row of organizations) for (const id of row.within) {
+    const list = lookup(id);
+    if (list?.coalition?.jointList && !list.parliamentaryRepresentation?.length && !Object.hasOwn(keep, list.id)) lists.set(list.id, [...lists.get(list.id) ?? [], ...row.seats ?? []]);
+  }
+  for (const [id, entries] of lists) {
+    const totals = new Map();
+    for (const entry of entries) if (houses.has(entry.chamber)) {
+      const total = totals.get(entry.chamber) ?? { chamber: houses.get(entry.chamber).name, seats: 0, checkedAt: entry.asOf, url: entry.source };
+      total.seats += entry.seats;
+      totals.set(entry.chamber, total);
+    }
+    if (totals.size) parties.set(id, { ...parties.get(id), parliamentaryRepresentation: [...totals.values()] });
+  }
+}

@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-23 Linked organizations checked one by one
+
+- **Checked in the app**: `tests/browser-organizations.mjs` opens every country and finds, picks and checks the order of every linked organization that is not defunct. It runs after the other browser suites because it opens three browsers.
+- **Selectable**: Momentum, Marx21, La Cámpora and Movimiento Evita were missing from the picker. Only sitting members or dated evidence make an unverified organization active.
+- **Same data as other parties**: organizations that were already in the catalog now get their seats, role, type and host parties from the same source as the new ones (`linkOrganizations` in `web/affiliations.js`). Groups known only from a seat chart get those seats.
+- **Sorting**: everything known only by seats uses one scale per country, so 147 seats rank above 113 whatever the party. Countrywide, a part never ranks above its party or list. A joint list without seats of its own holds those of its members.
+- **Upper houses**: seats held only in a national upper house are now shown and ranked, for ordinary parties too.
+- **Details filled**: websites for eight organizations, founding dates for five, and the correct name of the Senate group Union nationale pour les territoires.
+- Remaining gaps are in `COVERAGE.md`.
+
 ## 2026-12-23 Open Vld renamed to Anders
 
 - `be-open-vld` is now shown as Anders, the name adopted on 19 January 2026. The ID is unchanged, and the old names still find it in search.

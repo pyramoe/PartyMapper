@@ -1,0 +1,65 @@
+// Every caucus, faction, wing and parliamentary group is listed, picked and
+// sorted like any other party of its country.
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { directory } from '../scripts/catalog-coverage.mjs';
+import { withPage } from './browser-harness.mjs';
+
+const byCountry = Map.groupBy(JSON.parse(readFileSync('data/affiliates.json', 'utf8')), row => row.country);
+const cases = [...byCountry].map(([country, rows]) => ({ country, parties: rows.filter(row => row.status !== 'inactive').map(row => {
+  const party = directory.lookup(row.id);
+  return { id: party.id, name: party.nativeName, // A joint group of several parties can hold more seats than each of them.
+    hosts: (row.kind === 'group' && row.within.length > 1 ? [] : row.within).map(id => directory.lookup(id)?.id ?? id) };
+}) }));
+
+// The countries are split over three pages so the check stays short.
+const shards = [0, 1, 2].map(at => cases.filter((_, index) => index % 3 === at));
+await Promise.all(shards.map(cases => withPage(async ({ run, errors }) => {
+  const report = await run(async cases => {
+    const wait = () => new Promise(resolve => setTimeout(resolve, 0));
+    const rows = () => [...document.querySelectorAll('[data-party-choice]')];
+    const search = async value => {
+      const input = document.querySelector('.pm-party-panel input[type="search"]');
+      input.value = value;
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      await wait();
+    };
+    const times = {}, missing = [], unpicked = [], orders = {};
+    for (const { country, parties } of cases) {
+      times[country] = -performance.now();
+      document.querySelector(`#territory-list [data-territory="${country}"]`).click();
+      await wait();
+      const all = [...document.querySelectorAll('.pm-party-panel input[type="checkbox"], #party-panel input[type="checkbox"]')].find(box => /Show all regions/.test(box.closest('label')?.textContent ?? ''));
+      if (all && !all.checked) { all.click(); await wait(); }
+      for (let more; (more = [...document.querySelectorAll('.pm-party-panel button')].find(button => /^Show .*more|^Load more/i.test(button.textContent) && !button.hidden));) { more.click(); await wait(); }
+      orders[country] = rows().map(row => row.dataset.partyChoice);
+      for (const { id, name } of parties) {
+        await search(name);
+        const row = rows().find(item => item.dataset.partyChoice === id);
+        if (!row) { missing.push(`${id} (${name})`); await search(''); continue; }
+        row.click();
+        await wait();
+        // A regional organization colours only its own regions, listed as overrides.
+        const picked = document.querySelector('.pm-party-selection strong')?.textContent;
+        const overrides = [...document.querySelectorAll('[data-open-region-pick]')].map(item => item.textContent);
+        if (picked !== name && !overrides.some(text => text.endsWith(': ' + name))) unpicked.push(`${id}: ${picked}`);
+      }
+      await search('');
+      times[country] += performance.now();
+    }
+    return { times, missing, unpicked, orders };
+  }, cases);
+  if (process.env.TIMES) console.log(report.times);
+  const misplaced = cases.flatMap(({ country, parties }) => parties.flatMap(({ id, hosts }) => hosts.filter(host => parties.every(part => part.id !== host) && report.orders[country].includes(host) && report.orders[country].includes(id)
+    && report.orders[country].indexOf(id) < report.orders[country].indexOf(host)).map(host => `${id} above ${host}`)));
+  assert.deepEqual(report.missing, []);
+  assert.deepEqual(report.unpicked, []);
+  assert.deepEqual(misplaced, []);
+  // One scale across parties, then upper-house groups, then those without seats.
+  for (const [country, ids] of Object.entries({ US: ['us-gop', 'us-equality-caucus', 'us-rsc', 'us-ndc', 'us-dsa', 'us-main-street-partnership'], CA: ['ca-ppc', 'ca-senate-centrist-coalition', 'ca-senators-group', 'ca-communist'], PT: ['pt-cdu', 'pt-pcp', 'pt-be'] })) {
+    const order = report.orders[country];
+    if (order) assert.deepEqual([...ids].sort((a, b) => order.indexOf(a) - order.indexOf(b)), ids);
+  }
+  assert.deepEqual(errors, []);
+})));
+console.log('Every linked organization is listed, picked and sorted.');

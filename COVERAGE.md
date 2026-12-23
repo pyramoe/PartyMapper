@@ -33,11 +33,13 @@ Party profiles carry overlapping seat counts where a party and its alliance are 
 
 ### Linked organizations
 
-Every caucus, faction, wing and parliamentary group is a full party record, in the catalog or in `data/affiliate-parties.json`, and can be picked on the map. It sorts after the party it works in when their results tie, and is labelled with that party. Auto-fill ignores these records except in the affiliation and ideology rules, so a caucus never replaces its party.
+Every caucus, faction, wing and parliamentary group is a full party record, in the catalog or in `data/affiliate-parties.json`, and can be picked on the map. It never sorts above the party or list it works in, and is labelled with that party. A joint group of several parties can sort above each of them. Auto-fill ignores these records except in the affiliation and ideology rules, so a caucus never replaces its party.
 
 - **Inherited values**: a color or position taken from the host party is named in the record's source notes.
+- **Activity**: Momentum, Marx21, La Cámpora and Movimiento Evita have no list of members in parliament. They count as active on dated evidence from 2026, kept in `data/affiliate-sources.json`. The recorded site of Movimiento Evita no longer resolves.
+- **Upper houses**: a party or group with seats only in a national upper house shows them, and sorts after those with a lower-house result and before those with neither.
 - **Logos**: 40 records use an unofficial wordmark because no logo was found.
-- **Not found**: 39 have no website (most are parliamentary groups or informal currents), 21 have no Wikipedia article of their own and 34 have no abbreviation. The founding year is missing for 11 and the position for 10, mostly trade unions and technical groups. They were left empty.
+- **Not found**: 31 have no website (most are parliamentary groups or informal currents), 21 have no Wikipedia article of their own and 34 have no abbreviation. The founding year is missing for 6 and the position for 10, mostly trade unions and technical groups. They were left empty.
 
 In the Role and Era colour modes, parties without a recorded government role or founding year appear in their own group. That is a data gap, not evidence that a party is outside parliament.
 
