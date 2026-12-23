@@ -1,5 +1,14 @@
 # PartyMapper work log
 
+## 2026-12-23 Seat charts checked against official and IPU data
+
+- **Checked**: 274 national chambers against IPU Parline. Every last-election date matched except Qatar's. The Houses of Commons and Lords, the Storting, the Sejm, Canada's Commons, Finland's Parliament and the French Senate matched their own published totals.
+- **Reader fixed**: colored section headings are no longer read as groups, so supporters and opposition groups are on the right side in Denmark, Ukraine, the Philippines and Argentina. Uncolored lines now count, which filled gaps in Malaysia, Hong Kong, Pakistan, Brazil, Argentina, Japan, Slovenia and Northern Cyprus. Kenya no longer counts three seats twice.
+- **Reviewed corrections**: `data/parliament-corrections.json` replaces or adds 27 chambers, each with its source and the reason. Seats in Romania, Brazil and Argentina's Senate come from the parliaments themselves. Iraq now lists every bloc.
+- **Added**: Guinea, the Central African Republic, Guadeloupe, Réunion, Mayotte, Saint Pierre and Miquelon, Saint Barthélemy, Saint Martin, Micronesia and both houses of Palau, plus the newly elected US House, US Senate and Spanish Senate.
+- **Party links fixed**: Colombia's Creemos and the Democratic Republic of the Congo's AA/C pointed to other parties.
+- `data/parliaments.json` now holds 338 chambers in 223 countries and territories. Gaps are in `COVERAGE.md`.
+
 ## 2026-12-23 More overlapping parliaments
 
 - **55 layers added**, 57 in all: Serbia's 23 national minority councils, Hungary's 13 national minority self-governments, 14 autonomous councils in India, three Belgian community assemblies, the General Council of Aran and the Swedish Assembly of Finland.

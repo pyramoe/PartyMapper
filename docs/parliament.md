@@ -7,12 +7,13 @@ The editor can show chamber membership, election results, and government or oppo
 | File | Role |
 | --- | --- |
 | `data/parliament-sources.json`, `data/parliament-matches.json` | Reviewed input: the article for each chamber, manual party matches and reviewed splits |
+| `data/parliament-corrections.json` | Reviewed input: seat breakdowns that replace an article or add a chamber, each with its source and reason |
 | `data/parliaments.json` | Built seat breakdowns, one count per seat |
 | `data/affiliate-sources.json` | Reviewed input: each organization, its host parties and its member lists |
 | `data/member-sources.json` | Reviewed input: the member list used for each chamber |
 | `data/affiliates.json`, `data/affiliate-parties.json`, `data/legislators.json` | Built organizations, their party records and legislators |
 
-To refresh seats, run `npm run fetch:parliaments`, then `npm run build:parliaments`. To refresh organizations, run `npm run fetch:affiliates`, then `npm run build:affiliates`. Run `npm run fetch:members` first when a member list changed; a page written as `wikidata:POSITION@TERM` is read from Wikidata. The fetch steps need a network connection and cache pages in the git-ignored `data/reference-cache/`; the builds are offline. Edit the reviewed input, never the built files. The builds stop when a heading, host party, named member or reviewed split no longer matches its source. Check a group matched only by abbreviation before accepting it.
+To refresh seats, run `npm run fetch:parliaments`, then `npm run build:parliaments`. To refresh organizations, run `npm run fetch:affiliates`, then `npm run build:affiliates`. Run `npm run fetch:members` first when a member list changed; a page written as `wikidata:POSITION@TERM` is read from Wikidata. The fetch steps need a network connection and cache pages in the git-ignored `data/reference-cache/`; the builds are offline. Edit the reviewed input, never the built files. After a refresh, run `node scripts/build-parliaments.mjs --report`: it names every correction older than its article, so it can be checked again or removed. The builds stop when a heading, host party, named member or reviewed split no longer matches its source. Check a group matched only by abbreviation before accepting it.
 
 `within` names the parties an organization works in. `relation: alongside` marks one that is independent of them, such as the Democratic Socialists of America. Record a member only when a source names them.
 

@@ -144,7 +144,7 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
       el('table', { className: 'seat-table' }, el('caption', { className: 'visually-hidden' }, `Seats in ${chamber.name}`),
         el('thead', {}, el('tr', {}, el('th', { colspan: 3, scope: 'col' }, 'Group'), el('th', { scope: 'col' }, 'Seats'), el('th', { scope: 'col' }, 'Share'))), el('tbody', {}, rows)),
       el('div', { className: 'parliament-foot' },
-        el('p', {}, chamber.incoming && 'Newly elected, not yet sitting. ', chamber.lapsed && `${chamber.lapsed} `, `Checked ${chamber.checkedAt} · `, sourceLink(chamber.source, 'Source: Wikipedia'), chamber.article && [' · ', sourceLink(chamber.article, 'Article')]),
+        el('p', {}, chamber.incoming && 'Newly elected, not yet sitting. ', chamber.lapsed && `${chamber.lapsed} `, `Checked ${chamber.checkedAt} · `, sourceLink(chamber.source, `Source: ${chamber.sourceName ?? 'Wikipedia'}`), chamber.article && [' · ', sourceLink(chamber.article, 'Article')], chamber.note && ` · ${chamber.note}`),
         press('Download chart (SVG)', () => {
           const copy = seatChart(chamber, { data, arrange: view.arrange, strong });
           copy.setAttribute('xmlns', SVG); copy.setAttribute('width', '1200'); copy.setAttribute('font-family', 'system-ui, sans-serif'); copy.setAttribute('color', '#17253e');

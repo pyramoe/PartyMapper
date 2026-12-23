@@ -7,19 +7,27 @@ import { applyRepresentation, createAffiliations, KIND_LABELS, majorityOf, order
 const json = file => JSON.parse(readFileSync(new URL('../data/' + file, import.meta.url), 'utf8'));
 const chambers = json('parliaments.json'), organizations = json('affiliates.json'), legislators = json('legislators.json'), logos = json('logo-index.json');
 const data = createAffiliations({ chambers, organizations, legislators, logos, parties: directory.parties.values(), lookup: id => directory.lookup(id) });
+const corrections = new Map(json('parliament-corrections.json').map(row => [row.id, row]));
 const today = new Date().toISOString().slice(0, 10);
 
 test('every chamber adds up, names its revision and uses known parties', () => {
   assert.equal(new Set(chambers.map(chamber => chamber.id)).size, chambers.length);
   for (const chamber of chambers) {
     assert.equal(chamber.groups.reduce((sum, group) => sum + group.seats, 0), chamber.seats, chamber.id);
-    assert.match(chamber.source, /^https:\/\/en\.wikipedia\.org\/w\/index\.php\?oldid=\d+$/);
+    // A reviewed correction names its own source and says what it corrects.
+    if (corrections.has(chamber.id)) assert.ok(/^https:\/\//.test(chamber.source) && chamber.sourceName && chamber.note, chamber.id);
+    else assert.match(chamber.source, /^https:\/\/en\.wikipedia\.org\/w\/index\.php\?oldid=\d+$/);
+    assert.ok(['single', 'lower', 'upper', 'regional'].includes(chamber.level), chamber.id);
     assert.ok(chamber.checkedAt <= today);
     for (const group of chamber.groups) {
       assert.ok(Number.isInteger(group.seats) && group.seats > 0, chamber.id + ' ' + group.name);
       if (group.party) assert.ok(directory.lookup(group.party), group.party);
     }
   }
+  for (const fix of corrections.values()) assert.deepEqual(chambers.find(chamber => chamber.id === fix.id)?.groups.map(group => [group.name, group.seats, group.side]), fix.groups.map(group => group.slice(0, 3)), fix.id);
+  // Colored section headings once left supporters and opposition groups on the wrong side.
+  const side = (id, name) => chambers.find(chamber => chamber.id === id).groups.find(group => group.name === name)?.side;
+  assert.deepEqual([side('id:people-s-representative-council', 'PDI-P'), side('dk:folketing', 'Red–Green Alliance'), side('dk:folketing', 'Venstre')], ['other', 'support', 'opposition']);
   const seats = id => chambers.find(chamber => chamber.id === id)?.seats;
   assert.deepEqual(['us:house-of-representatives', 'us:senate', 'gb:house-of-commons', 'fr:national-assembly', 'de:bundestag', 'au:house-of-representatives'].map(seats), [435, 100, 650, 577, 630, 150]);
   // An abbreviation once matched the Senate's centrists to a Catalan regional party.
