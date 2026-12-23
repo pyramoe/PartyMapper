@@ -26433,9 +26433,10 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Parliament of Papua New Guinea",
-        "seats": 58,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "seats": 49,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -26472,10 +26473,20 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388969269"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "aliases": [
       "Papua and Niugini Union Pati",
@@ -26483,7 +26494,9 @@
       "Papua & Niugini Union Pati",
       "Papua na Niugini Yunion Pati"
     ],
-    "colorSource": "Wikipedia · Pangu Pati"
+    "colorSource": "Wikipedia · Pangu Pati",
+    "leader": "James Marape",
+    "headquarters": "Mutual Rumana Haus, Waigani Drive, Port Moresby"
   },
   {
     "id": "pg-pnc",
@@ -26502,9 +26515,10 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Parliament of Papua New Guinea",
-        "seats": 14,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "seats": 8,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -26539,13 +26553,24 @@
         "label": "Wikidata (CC0) · website",
         "url": "https://www.wikidata.org/wiki/Q24708?oldid=2583362567",
         "retrievedAt": "2026-12-17T13:41:40.172Z"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "website": "http://pncpng.com/",
-    "colorSource": "Wikipedia · People's National Congress (Papua New Guinea)"
+    "colorSource": "Wikipedia · People's National Congress (Papua New Guinea)",
+    "leader": "Peter O’Neill"
   },
   {
     "id": "pg-urp",
@@ -26565,9 +26590,10 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Parliament of Papua New Guinea",
-        "seats": 12,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "seats": 11,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -26602,15 +26628,26 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q7889106?oldid=2004110453",
         "retrievedAt": "2026-12-17T13:41:40.173Z"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "aliases": [
       "United Resource Party"
     ],
-    "colorSource": "Wikipedia · United Resources Party"
+    "colorSource": "Wikipedia · United Resources Party",
+    "leader": "William Duma"
   },
   {
     "id": "pg-nap",
@@ -26628,9 +26665,10 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Parliament of Papua New Guinea",
-        "seats": 4,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "seats": 2,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -26656,15 +26694,27 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Alliance_Party"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "contextQid": "Q6970288",
     "sourceNotes": [
       "The linked article is a background reference and does not identify this party."
-    ]
+    ],
+    "leader": "Walter Schnaubelt",
+    "headquarters": "Gordons Haus Kapisit, Kennedy Road, Port Moresby"
   },
   {
     "id": "pg-pp",
@@ -26678,13 +26728,14 @@
       "Big tent",
       "Regionalism"
     ],
-    "governmentRole": "government",
+    "governmentRole": "opposition",
     "parliamentaryRepresentation": [
       {
         "chamber": "National Parliament of Papua New Guinea",
-        "seats": 4,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "seats": 2,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -26718,13 +26769,25 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · website",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389000178"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "colorSource": "Wikipedia · People's Party (Papua New Guinea)",
-    "website": "https://www.peoplespartypng.com/"
+    "website": "https://www.peoplespartypng.com/",
+    "leader": "Lino Tom",
+    "headquarters": "GP Haus, Hohola, Port Moresby"
   },
   {
     "id": "pg-sdp",
@@ -26742,9 +26805,10 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Parliament of Papua New Guinea",
-        "seats": 4,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "seats": 6,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -26774,12 +26838,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(Papua_New_Guinea)"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "colorSource": "Wikipedia · Social Democratic Party (Papua New Guinea)"
+    "colorSource": "Wikipedia · Social Democratic Party (Papua New Guinea)",
+    "leader": "Powes Parkop"
   },
   {
     "id": "pg-pfp",
@@ -26793,15 +26868,7 @@
       "Populism",
       "Big tent"
     ],
-    "governmentRole": "government",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Parliament of Papua New Guinea",
-        "seats": 4,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "results": [
       {
         "election": "2022 Papua New Guinean general election",
@@ -26826,14 +26893,28 @@
         "label": "Wikidata (CC0) · website, aliases",
         "url": "https://www.wikidata.org/wiki/Q7197460?oldid=2288326572",
         "retrievedAt": "2026-12-17T13:41:40.174Z"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "website": "https://peoplefirstpati.com/",
     "aliases": [
       "Pipol First Party"
+    ],
+    "leader": "Ramsey Pariwa",
+    "sourceNotes": [
+      "The registry still names Ramsey Pariwa as leader. The MP database of 7 December 2026 lists the same member under Nesenel Unity Pati."
     ]
   },
   {
@@ -26850,13 +26931,14 @@
       "Conservatism",
       "Nationalism"
     ],
-    "governmentRole": "opposition",
+    "governmentRole": "government",
     "parliamentaryRepresentation": [
       {
         "chamber": "National Parliament of Papua New Guinea",
-        "seats": 3,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "seats": 1,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -26891,14 +26973,25 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q7133171?oldid=2017759703",
         "retrievedAt": "2026-12-17T13:41:40.174Z"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "aliases": [
       "PNG party"
-    ]
+    ],
+    "leader": "Belden Namah"
   },
   {
     "id": "pg-ulp",
@@ -26917,9 +27010,10 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Parliament of Papua New Guinea",
-        "seats": 3,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "seats": 1,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -26941,11 +27035,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_Labour_Party_(Papua_New_Guinea)"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
-    "quality": "curated"
+    "verifiedAt": "2026-12-23",
+    "quality": "curated",
+    "leader": "Sam Basil Jr"
   },
   {
     "id": "pg-np",
@@ -26963,9 +27068,10 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Parliament of Papua New Guinea",
-        "seats": 3,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "seats": 1,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -26993,12 +27099,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Party_(Papua_New_Guinea)"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "colorSource": "Wikipedia · National Party (Papua New Guinea)"
+    "colorSource": "Wikipedia · National Party (Papua New Guinea)",
+    "leader": "Kerenga Kua",
+    "headquarters": "Kundiawa"
   },
   {
     "id": "pg-advance",
@@ -27012,15 +27130,7 @@
       "Big tent",
       "Developmentalism"
     ],
-    "governmentRole": "government",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Parliament of Papua New Guinea",
-        "seats": 2,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "results": [
       {
         "election": "2022 Papua New Guinean general election",
@@ -27036,12 +27146,25 @@
       {
         "label": "2022 PNG general election (Wikipedia)",
         "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-08",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "qid": "Q113653879"
+    "qid": "Q113653879",
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ]
   },
   {
     "id": "pg-liberal",
@@ -27054,15 +27177,7 @@
     "ideologies": [
       "Liberalism"
     ],
-    "governmentRole": "government",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Parliament of Papua New Guinea",
-        "seats": 2,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "results": [
       {
         "election": "2022 Papua New Guinean general election",
@@ -27078,11 +27193,25 @@
       {
         "label": "2022 PNG general election (Wikipedia)",
         "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
-    "quality": "curated"
+    "verifiedAt": "2026-12-23",
+    "quality": "curated",
+    "leader": "John Pundari",
+    "sourceNotes": [
+      "The registry names John Pundari as leader. The MP database of 7 December 2026 lists the same member under Our United Revolution Pati."
+    ]
   },
   {
     "id": "pg-allegiance",
@@ -27101,8 +27230,9 @@
       {
         "chamber": "National Parliament of Papua New Guinea",
         "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -27124,12 +27254,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Allegiance_Party_(Papua_New_Guinea)"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "colorSource": "Wikipedia · Allegiance Party (Papua New Guinea)"
+    "colorSource": "Wikipedia · Allegiance Party (Papua New Guinea)",
+    "leader": "Brian Kramer",
+    "website": "https://www.pngallegianceparty.org"
   },
   {
     "id": "pg-greens",
@@ -27147,15 +27289,7 @@
       "GG / Global Greens",
       "APGF / Asia Pacific Greens Federation"
     ],
-    "governmentRole": "government",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Parliament of Papua New Guinea",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "results": [
       {
         "election": "2022 Papua New Guinean general election",
@@ -27184,10 +27318,20 @@
         "label": "APGF · full member party",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1383363988",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "website": "http://www.pnggreensparty.org.pg/"
   },
@@ -27204,13 +27348,14 @@
       "Regionalism",
       "Socialism"
     ],
-    "governmentRole": "government",
+    "governmentRole": "opposition",
     "parliamentaryRepresentation": [
       {
         "chamber": "National Parliament of Papua New Guinea",
         "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -27243,15 +27388,26 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q6811223?oldid=2004112324",
         "retrievedAt": "2026-12-17T13:41:40.176Z"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "aliases": [
       "Melanesian Alliance"
     ],
-    "colorSource": "Wikipedia · Melanesian Alliance Party"
+    "colorSource": "Wikipedia · Melanesian Alliance Party",
+    "leader": "Joseph Yopyyopy"
   },
   {
     "id": "pg-ngp",
@@ -27265,15 +27421,7 @@
       "Reformism",
       "Centrism"
     ],
-    "governmentRole": "opposition",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Parliament of Papua New Guinea",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "results": [
       {
         "election": "2022 Papua New Guinean general election",
@@ -27298,10 +27446,20 @@
         "label": "Official website",
         "url": "https://www.facebook.com/pngnewgenerationparty/",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "colorSource": "Wikipedia · New Generation Party (Papua New Guinea)",
     "website": "https://www.facebook.com/pngnewgenerationparty/"
@@ -27323,8 +27481,9 @@
       {
         "chamber": "National Parliament of Papua New Guinea",
         "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -27352,12 +27511,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Our_Development_Party"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "colorSource": "Wikipedia · Our Development Party"
+    "colorSource": "Wikipedia · Our Development Party",
+    "leader": "Puka Temu"
   },
   {
     "id": "pg-plp",
@@ -27372,15 +27542,7 @@
       "Social democracy",
       "Socialism"
     ],
-    "governmentRole": "government",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Parliament of Papua New Guinea",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "results": [
       {
         "election": "2022 Papua New Guinean general election",
@@ -27406,10 +27568,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Labour_Party_(Papua_New_Guinea)"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "colorSource": "Wikipedia · People's Labour Party (Papua New Guinea)"
   },
@@ -27430,8 +27602,9 @@
       {
         "chamber": "National Parliament of Papua New Guinea",
         "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -27464,15 +27637,26 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q28223782?oldid=2004111649",
         "retrievedAt": "2026-12-17T13:41:40.177Z"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "aliases": [
       "People’s Movement For Change Party"
     ],
-    "colorSource": "Wikipedia · People's Movement for Change"
+    "colorSource": "Wikipedia · People's Movement for Change",
+    "leader": "Gary Juffa"
   },
   {
     "id": "pg-ppp",
@@ -27490,9 +27674,10 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Parliament of Papua New Guinea",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "seats": 2,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -27522,12 +27707,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Progress_Party"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "colorSource": "Wikipedia · People's Progress Party"
+    "colorSource": "Wikipedia · People's Progress Party",
+    "leader": "Douglas Tomuriesa"
   },
   {
     "id": "pg-prp",
@@ -27545,9 +27741,10 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "National Parliament of Papua New Guinea",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+        "seats": 2,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
       }
     ],
     "results": [
@@ -27570,12 +27767,24 @@
         "label": "Official website",
         "url": "https://www.facebook.com/p/Peoples-Reform-Party-100080665172646/",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "website": "https://www.facebook.com/p/Peoples-Reform-Party-100080665172646/"
+    "website": "https://www.facebook.com/p/Peoples-Reform-Party-100080665172646/",
+    "leader": "Allan Bird",
+    "headquarters": "Level 1, Handy Centre, Boroko, Port Moresby"
   },
   {
     "id": "pg-destiny",
@@ -27589,15 +27798,7 @@
       "Christian democracy",
       "Conservatism"
     ],
-    "governmentRole": "government",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Parliament of Papua New Guinea",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "results": [
       {
         "election": "2022 Papua New Guinean general election",
@@ -27613,11 +27814,25 @@
       {
         "label": "2022 PNG general election (Wikipedia)",
         "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
-    "quality": "curated"
+    "verifiedAt": "2026-12-23",
+    "quality": "curated",
+    "leader": "Marsh Narewec",
+    "sourceNotes": [
+      "The registry names Marsh Narewec as leader. The MP database of 7 December 2026 lists the same member under Our United Revolution Pati."
+    ]
   },
   {
     "id": "pg-the",
@@ -27631,15 +27846,7 @@
       "Christian democracy",
       "Conservatism"
     ],
-    "governmentRole": "government",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Parliament of Papua New Guinea",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "results": [
       {
         "election": "2022 Papua New Guinean general election",
@@ -27670,10 +27877,20 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q7844512?oldid=2004112153",
         "retrievedAt": "2026-12-17T13:41:40.178Z"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "aliases": [
       "THE party"
@@ -27712,10 +27929,15 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Democratic_Movement"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "colorSource": "Wikipedia · People's Democratic Movement"
   },
@@ -27751,12 +27973,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_Party_(Papua_New_Guinea)"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "colorSource": "Wikipedia · United Party (Papua New Guinea)"
+    "colorSource": "Wikipedia · United Party (Papua New Guinea)",
+    "headquarters": "Kuni Street, Hohola, Port Moresby"
   },
   {
     "id": "pg-onenation",
@@ -27791,12 +28019,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/PNG_One_Nation_Party"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-08",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "colorSource": "Wikipedia · PNG One Nation Party"
+    "colorSource": "Wikipedia · PNG One Nation Party",
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ]
   },
   {
     "id": "pg-cdp",
@@ -27829,10 +28065,15 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Party_(Papua_New_Guinea)"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "colorSource": "Wikipedia · Christian Democratic Party (Papua New Guinea)"
   },
@@ -27867,12 +28108,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Coalition_for_Reform_Party"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-08",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "colorSource": "Wikipedia · Coalition for Reform Party"
+    "colorSource": "Wikipedia · Coalition for Reform Party",
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ]
   },
   {
     "id": "pg-country",
@@ -27911,10 +28160,15 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q7119835?oldid=1384931707",
         "retrievedAt": "2026-12-17T13:41:40.180Z"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "aliases": [
       "Papua New Guinea Country Party"
@@ -27946,11 +28200,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Action_Party_(Papua_New_Guinea)"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
-    "quality": "curated"
+    "verifiedAt": "2026-12-23",
+    "quality": "curated",
+    "headquarters": "Section 11, Lot 1, Correction Drive, Lae"
   },
   {
     "id": "pg-mlp",
@@ -27969,7 +28229,15 @@
     ],
     "qid": "Q6811226",
     "internationalAffiliations": [],
-    "parliamentaryRepresentation": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Parliament of Papua New Guinea",
+        "seats": 1,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
+      }
+    ],
     "results": [
       {
         "election": "2017 Papua New Guinean general election",
@@ -27992,12 +28260,25 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Melanesian_Liberal_Party"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "colorSource": "Wikipedia · Melanesian Liberal Party"
+    "colorSource": "Wikipedia · Melanesian Liberal Party",
+    "governmentRole": "government",
+    "leader": "Allan Marat",
+    "headquarters": "Section 64, Lot 9, Rabaul"
   },
   {
     "id": "pg-star",
@@ -28023,11 +28304,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Star_Alliance_Party"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-08",
-    "quality": "curated"
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
+    "quality": "curated",
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ]
   },
   {
     "id": "pg-socialist",
@@ -28057,11 +28346,19 @@
       {
         "label": "2022 PNG general election (Wikipedia)",
         "url": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-08",
-    "quality": "curated"
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
+    "quality": "curated",
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ]
   },
   {
     "id": "id-pdip",
@@ -30473,7 +30770,7 @@
     "abbreviation": "GRUF",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Populism",
@@ -30490,8 +30787,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-mapai",
@@ -30501,7 +30807,7 @@
     "abbreviation": "MLP",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "position": "centre-right",
     "ideologies": [
       "Christian democracy"
@@ -30517,8 +30823,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-model",
@@ -30545,8 +30860,14 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-ncp",
@@ -30556,7 +30877,7 @@
     "abbreviation": "NCP",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "position": "right",
     "ideologies": [
       "Conservatism",
@@ -30574,8 +30895,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-nip",
@@ -30585,7 +30915,7 @@
     "abbreviation": "NIP",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Nationalism",
@@ -30602,8 +30932,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-pkp",
@@ -30613,7 +30952,7 @@
     "abbreviation": "PKP",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "position": "centre-right",
     "ideologies": [
       "Christian democracy"
@@ -30629,8 +30968,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-freedom",
@@ -30657,8 +31005,14 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-prap",
@@ -30668,7 +31022,7 @@
     "abbreviation": "PRAP",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Resource nationalism",
@@ -30687,8 +31041,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-puap",
@@ -30722,8 +31085,16 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_United_Assembly",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "leader": "Paul Tiensten",
+    "headquarters": "Section 146, Lot 21, 8 Mile, Port Moresby",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-first",
@@ -30733,7 +31104,7 @@
     "abbreviation": "PNGFP",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Nationalism",
@@ -30750,8 +31121,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-hrp",
@@ -30761,7 +31141,7 @@
     "abbreviation": "PNGHRP",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Human rights",
@@ -30779,8 +31159,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-youths",
@@ -30807,8 +31196,14 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-republican",
@@ -30818,7 +31213,7 @@
     "abbreviation": "RP",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "position": "centre-right",
     "ideologies": [
       "Republicanism",
@@ -30835,8 +31230,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-som",
@@ -30846,7 +31250,7 @@
     "abbreviation": "SOM",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Big tent"
@@ -30862,8 +31266,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-trust",
@@ -30873,7 +31286,7 @@
     "abbreviation": "TPNGP",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Anti-corruption",
@@ -30890,8 +31303,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "pg-wings",
@@ -30901,7 +31323,7 @@
     "abbreviation": "WINGS",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "position": "centre-right",
     "ideologies": [
       "Christian democracy"
@@ -30917,8 +31339,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Papua_New_Guinea",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "sourceNotes": [
+      "Not on the registry’s list of 44 registered parties when checked on 23 December 2026. No dissolution date was found."
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "fj-pa",
@@ -236042,5 +236473,1012 @@
       }
     ],
     "color": "#0F766E"
+  },
+  {
+    "id": "pg-our",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "Our United Revolution Pati",
+    "englishName": "Our United Revolution Party",
+    "abbreviation": "OUR",
+    "aliases": [
+      "Our Pati",
+      "Our Party"
+    ],
+    "formerNames": [],
+    "color": "#1E3A8A",
+    "founded": "2024",
+    "ideologies": [
+      "Anti-corruption",
+      "Reformism"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Parliament of Papua New Guinea",
+        "seats": 15,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
+      }
+    ],
+    "leader": "Rainbo Paita",
+    "headquarters": "Section 512, Lot 13, Gerehu, Port Moresby",
+    "sourceNotes": [
+      "Registry no. IPPC 73. Founded by members who left Pangu Pati in 2024. No emblem, working website or Wikipedia article was found. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "The National · Paita forms new party",
+        "url": "https://www.thenational.com.pg/paita-forms-new-party/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "PNG Sun · party joins the coalition, 18 November 2024",
+        "url": "https://www.thepngsun.com/pm-marape-welcomes-our-pati-into-coalition-govt/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "OnePNG · party announced",
+        "url": "https://www.onepng.com/2024/11/png-politics-rainbo-paita-announces-our.html",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "pg-nup",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "Nesenel Unity Pati",
+    "englishName": "National Unity Party",
+    "abbreviation": "NUP",
+    "aliases": [
+      "Nesinel Unity Pati"
+    ],
+    "formerNames": [],
+    "color": "#B45309",
+    "founded": "2026",
+    "ideologies": [
+      "Economic nationalism",
+      "Economic liberalism",
+      "Nationalism"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Parliament of Papua New Guinea",
+        "seats": 2,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
+      }
+    ],
+    "leader": "Richard Maru",
+    "headquarters": "Level 3, Kina Haus, Port Moresby",
+    "sourceNotes": [
+      "Registry no. IPPC 51, spelled “Nesinel Unity Pati” there. No emblem, website or Wikipedia article was found. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "The National · registrar’s party list, 25 August 2026",
+        "url": "https://www.thenational.com.pg/registrar-to-strictly-regulate-political-parties-behaviour/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "The National · Maru on resource policy",
+        "url": "https://www.thenational.com.pg/maru-pledges-end-to-resource-curse/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "The National · memorandum with PNG Party",
+        "url": "https://www.thenational.com.pg/maru-namah-joining-forces/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "pg-ptp",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "People’s Transformation Party",
+    "englishName": "People’s Transformation Party",
+    "abbreviation": "PTP",
+    "aliases": [
+      "People's Transformation Party"
+    ],
+    "formerNames": [],
+    "color": "#7E22CE",
+    "founded": "2025-05",
+    "ideologies": [
+      "Human development",
+      "Social conservatism",
+      "Conservatism"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Parliament of Papua New Guinea",
+        "seats": 1,
+        "totalSeats": 118,
+        "checkedAt": "2026-12-23",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv"
+      }
+    ],
+    "leader": "Kessy Sawang",
+    "headquarters": "Section 1, Lot 37, 5th Street, Lae",
+    "sourceNotes": [
+      "Registry no. IPPC 93. The website listed by the registry does not respond. No emblem or party article was found. Ideologies summarize the seven published policies. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "PNG MP Database · members on 7 December 2026",
+        "url": "https://pngmps.devpolicy.org/wp-content/uploads/2026/12/PNG-MP-database-07-12-2026-11th-Parlt.csv",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "NBC PNG · Kessy Sawang leads a new party, 9 May 2025",
+        "url": "https://www.nbc.com.pg/post/20604/kessy-sawang-leads-a-new-political-party",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "The National · party endorses two candidates",
+        "url": "https://www.thenational.com.pg/woman-mp-forms-political-party-endorses-two-candidates/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia · leader Kessy Sawang",
+        "url": "https://en.wikipedia.org/wiki/Kessy_Sawang",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "pg-pngyep",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "Papua New Guinea Youth Empowerment Party",
+    "englishName": "Papua New Guinea Youth Empowerment Party",
+    "abbreviation": "PNGYEP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#0D9488",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "leader": "William Hagahuno",
+    "headquarters": "Boroko, Port Moresby",
+    "sourceNotes": [
+      "Registry no. IPPC 88. The registry gives no program, founding date or emblem. The map color is a PartyMapper choice. The registry names this MP as party leader. The MP database of 7 December 2026 lists the same member under United Resources Party."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "pg-apngp",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "Adore Papua New Guinea Party",
+    "englishName": "Adore Papua New Guinea Party",
+    "abbreviation": "APNGP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#A21CAF",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "headquarters": "Boroko, Port Moresby",
+    "sourceNotes": [
+      "Registry no. IPPC 85. The registry gives no program, founding date or emblem. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "pg-pngldp",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "Papua New Guinea Liberal Democratic Party",
+    "englishName": "Papua New Guinea Liberal Democratic Party",
+    "abbreviation": "PNGLDP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#CA8A04",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "headquarters": "Section 36, Allotment 1, Hohola, Port Moresby",
+    "sourceNotes": [
+      "Registry no. IPPC 86. The registry gives no program, founding date or emblem. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "pg-pep",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "People’s Empowerment Party",
+    "englishName": "People’s Empowerment Party",
+    "abbreviation": "PEP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#BE123C",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "headquarters": "Boroko, Port Moresby",
+    "sourceNotes": [
+      "Registry no. IPPC 87. The registry gives no program, founding date or emblem. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "pg-pngpp",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "PNG Prosperity Party",
+    "englishName": "PNG Prosperity Party",
+    "abbreviation": "PNGPP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#15803D",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "headquarters": "Copytek Haus, Kennedy Road, Gordons, Port Moresby",
+    "sourceNotes": [
+      "Registry no. IPPC 90. The registry gives no program, founding date or emblem. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "pg-ilp",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "Indigenous Liberation Party",
+    "englishName": "Indigenous Liberation Party",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#9A3412",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "headquarters": "Port Moresby",
+    "sourceNotes": [
+      "Registry no. IPPC 91. The registry gives no program, founding date or emblem. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "pg-lna",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "League for National Advancement Party",
+    "englishName": "League for National Advancement Party",
+    "abbreviation": "LNA",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#1D4ED8",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "headquarters": "Section 171, Lot 6, Boroko, Port Moresby",
+    "sourceNotes": [
+      "Registry no. IPPC 94. The registry gives no program, founding date or emblem. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "pg-gnp",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "Great Nation Party",
+    "englishName": "Great Nation Party",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#4D7C0F",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "headquarters": "Boroko, Port Moresby",
+    "sourceNotes": [
+      "Registry no. IPPC 97. The registry gives no program, founding date or emblem. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "pg-ndp",
+    "country": "PG",
+    "regions": [],
+    "nativeName": "National Development Party",
+    "englishName": "National Development Party",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#0369A1",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "headquarters": "Jackson Road, 7 Mile, Port Moresby",
+    "sourceNotes": [
+      "Registry no. IPPC 99. The registry gives no program, founding date or emblem. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Registry of Political Parties (IPPCC) · party list",
+        "url": "https://www.ippcc.gov.pg/political-parties/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "mu-fmp",
+    "country": "MU",
+    "regions": [],
+    "nativeName": "Fron Militan Progresis",
+    "englishName": "Progressive Militant Front",
+    "abbreviation": "FMP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#000000",
+    "founded": "2026-05-09",
+    "ideologies": [
+      "Social justice"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "main-opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 4,
+        "totalSeats": 66,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381414108"
+      }
+    ],
+    "leader": "Paul Bérenger",
+    "sourceNotes": [
+      "Split from the Mauritian Militant Movement. The party has proposed a star as its electoral symbol. No reusable emblem was found."
+    ],
+    "colorSource": "Wikipedia · National Assembly (Mauritius)",
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Wikipedia · 8th National Assembly of Mauritius",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381414108",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Le Mauricien · founding congress, 10 May 2026",
+        "url": "https://www.lemauricien.com/actualites/politique/fron-militan-progresis-paul-berenger-relance-le-combat-politique-avec-un-nouveau-parti/706879/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "jo-islah",
+    "country": "JO",
+    "regions": [],
+    "nativeName": "حزب الإصلاح",
+    "englishName": "Al-Islah Party",
+    "abbreviation": "Islah",
+    "aliases": [
+      "Reform Party"
+    ],
+    "formerNames": [],
+    "founded": "2023-01-28",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "House of Representatives",
+        "seats": 7,
+        "totalSeats": 138,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/House_of_Representatives_(Jordan)"
+      }
+    ],
+    "leader": "Husam Khasawneh",
+    "headquarters": "Tla’ Al-Ali, Amman",
+    "sourceNotes": [
+      "The date is the founding conference in the election commission’s register. The Arabic Wikipedia article on a Jordanian Reform Party founded in 2012 was not linked, because nothing confirms it is the same party."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Independent Election Commission · party register",
+        "url": "https://iec.jo/node/30527",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Petra · Husam Khasawneh elected secretary-general, 23 May 2026",
+        "url": "https://petra.gov.jo/ar/news/%D8%AD%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D8%AE%D8%B5%D8%A7%D9%88%D9%86%D8%A9-%D8%A3%D9%85%D9%8A%D9%86%D8%A7-%D8%B9%D8%A7%D9%85%D8%A7-%D9%84%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "mg-kol",
+    "country": "MG",
+    "regions": [],
+    "nativeName": "Kôlektifa an'ny Malagasy",
+    "englishName": "Collective of the Malagasy",
+    "abbreviation": "KOL",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#105F9F",
+    "founded": "2024-02-13",
+    "ideologies": [
+      "Anti-corruption"
+    ],
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 1,
+        "totalSeats": 163,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/National_Assembly_(Madagascar)"
+      }
+    ],
+    "organizationType": "Electoral coalition",
+    "results": [
+      {
+        "election": "2024 Malagasy parliamentary election",
+        "date": "2024-05-29",
+        "seats": 1,
+        "source": "https://fr.wikipedia.org/w/index.php?oldid=240941572"
+      }
+    ],
+    "sourceNotes": [
+      "Platform of parties, including Malagasy Miara-Miainga and Malagasy Tonga Saina, led collectively."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "French Wikipedia · Firaisankina",
+        "url": "https://fr.wikipedia.org/wiki/Firaisankina",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "French Wikipedia · 2024 legislative election",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240941572",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Midi Madagasikara · call to vote for the opposition",
+        "url": "https://midi-madagasikara.mg/kolekitifa-anny-malagasy-appel-a-voter-pour-les-candidats-de-lopposition-aux-legislatives/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "co-pdc",
+    "country": "CO",
+    "regions": [],
+    "nativeName": "Partido Demócrata Colombiano",
+    "englishName": "Colombian Democratic Party",
+    "abbreviation": "PDC",
+    "aliases": [
+      "Democratic Party",
+      "Demócratas"
+    ],
+    "formerNames": [],
+    "color": "#062D78",
+    "founded": "2022-05-10",
+    "position": "centre to centre-left",
+    "ideologies": [
+      "Green politics",
+      "Afro-Colombian rights",
+      "Progressivism",
+      "Social liberalism",
+      "Social democracy",
+      "Environmentalism",
+      "Liberalism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Representatives of Colombia",
+        "seats": 3,
+        "totalSeats": 183,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Chamber_of_Representatives_of_Colombia"
+      },
+      {
+        "chamber": "Senate of Colombia",
+        "seats": 1,
+        "totalSeats": 103,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389653567"
+      }
+    ],
+    "leader": "Pedro Adán Torres Pérez",
+    "headquarters": "San Basilio de Palenque",
+    "website": "https://partido-democratacolombiano.com/",
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Partido_Dem%C3%B3crata_Colombiano"
+    ],
+    "qid": "Q137570940",
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Spanish Wikipedia",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175667094",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Official website",
+        "url": "https://partido-democratacolombiano.com/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "bo-bia-yuqui",
+    "country": "BO",
+    "regions": [
+      "BO-C"
+    ],
+    "nativeName": "Consejo Indígena Yuqui Bia Recuate",
+    "englishName": "Yuqui Bia Recuate Indigenous Council",
+    "abbreviation": "Bia-Yuqui",
+    "aliases": [
+      "Bia Yuqui",
+      "CIYBR"
+    ],
+    "formerNames": [],
+    "color": "#4CBB17",
+    "ideologies": [
+      "Indigenism"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies",
+        "seats": 1,
+        "totalSeats": 130,
+        "checkedAt": "2026-12-23",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=173476046"
+      }
+    ],
+    "wikipedia": [
+      "https://es.wikipedia.org/wiki/Bia_Yuqui"
+    ],
+    "qid": "Q136091870",
+    "organizationType": "Indigenous organization",
+    "results": [
+      {
+        "election": "2025 Bolivian general election · Cochabamba special constituency",
+        "date": "2025-08-17",
+        "voteShare": 38.33,
+        "seats": 1,
+        "scope": "regional",
+        "source": "https://es.wikipedia.org/w/index.php?oldid=173476046"
+      }
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Spanish Wikipedia",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=173476046",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "El Deber · indigenous organization wins a seat",
+        "url": "https://eldeber.com.bo/pais/por-primera-vez-una-organizacion-indigena-gana-un-diputado-sin-un-partido-politico-destaca-el-tse_527428",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ar-elijo-catamarca",
+    "country": "AR",
+    "regions": [
+      "AR-K"
+    ],
+    "nativeName": "Elijo Catamarca",
+    "englishName": "I Choose Catamarca",
+    "abbreviation": "EC",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#7C3AED",
+    "founded": "2025-12",
+    "ideologies": [
+      "Peronism",
+      "Federalism"
+    ],
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of the Nation",
+        "seats": 3,
+        "totalSeats": 257,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.diputados.gov.ar/diputados/"
+      }
+    ],
+    "organizationType": "Parliamentary group",
+    "leader": "Sebastián Nóblega",
+    "sourceNotes": [
+      "Bloc of deputies aligned with Governor Raúl Jalil. No emblem or website was found. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Chamber of Deputies · members by bloc",
+        "url": "https://www.diputados.gov.ar/diputados/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "La Prensa · deputies leave Unión por la Patria",
+        "url": "https://www.laprensa.com.ar/Diputados-de-Catamarca-rompieron-con-el-bloque-de-Union-por-la-Patria-566721.note.aspx",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ar-primero-los-saltenos",
+    "country": "AR",
+    "regions": [
+      "AR-A"
+    ],
+    "nativeName": "Primero los Salteños",
+    "englishName": "Salta People First",
+    "abbreviation": "PLS",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#9F1239",
+    "founded": "2025",
+    "ideologies": [
+      "Federalism",
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Honorable Senate of the Nation",
+        "seats": 1,
+        "totalSeats": 72,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.senado.gob.ar/senadores/listados/agrupados-por-bloques"
+      }
+    ],
+    "organizationType": "Electoral coalition",
+    "leader": "Gustavo Sáenz",
+    "sourceNotes": [
+      "Its elected deputy now sits with Argentina Federal. No published emblem could be verified. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Argentine Senate · members by bloc",
+        "url": "https://www.senado.gob.ar/senadores/listados/agrupados-por-bloques",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Infobae · 2025 result in Salta",
+        "url": "https://www.infobae.com/politica/2025/10/27/gustavo-saenz-celebro-la-eleccion-que-hizo-su-espacio-en-salta-los-saltenos-tenemos-voz-propia/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ar-despierta-chubut",
+    "country": "AR",
+    "regions": [
+      "AR-U"
+    ],
+    "nativeName": "Despierta Chubut",
+    "englishName": "Wake Up Chubut",
+    "abbreviation": "DCh",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#0891B2",
+    "founded": "2025",
+    "ideologies": [
+      "Federalism",
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Honorable Senate of the Nation",
+        "seats": 1,
+        "totalSeats": 72,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.senado.gob.ar/senadores/listados/agrupados-por-bloques"
+      }
+    ],
+    "organizationType": "Electoral coalition",
+    "leader": "Ignacio Torres",
+    "sourceNotes": [
+      "Provincial front of the UCR, PRO and PACH. No published emblem could be verified. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Argentine Senate · members by bloc",
+        "url": "https://www.senado.gob.ar/senadores/listados/agrupados-por-bloques",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "El Patagónico · front launched",
+        "url": "https://www.elpatagonico.com/torres-lanzo-el-frente-despierta-chubut-n6164216",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Jornada · Terenzi on the bloc",
+        "url": "https://www.diariojornada.com.ar/395365/politica/terenzi_marca_agenda_y_limites_no_todo_se_puede_acompanar",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ar-conviccion-federal",
+    "country": "AR",
+    "regions": [],
+    "nativeName": "Convicción Federal",
+    "englishName": "Federal Conviction",
+    "abbreviation": "CF",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#475569",
+    "founded": "2025-03",
+    "ideologies": [
+      "Federal Peronism",
+      "Federalism",
+      "Peronism"
+    ],
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Honorable Senate of the Nation",
+        "seats": 3,
+        "totalSeats": 72,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.senado.gob.ar/senadores/listados/agrupados-por-bloques"
+      }
+    ],
+    "organizationType": "Parliamentary group",
+    "leader": "Carolina Moisés",
+    "sourceNotes": [
+      "No emblem or website was found. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Argentine Senate · members by bloc",
+        "url": "https://www.senado.gob.ar/senadores/listados/agrupados-por-bloques",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Infobae · bloc formed, 19 March 2025",
+        "url": "https://www.infobae.com/politica/2025/03/19/rebelion-contra-cristina-kirchner-en-el-senado-cuatro-miembros-de-union-por-la-patria-armaron-un-bloque-propio/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Infobae · split from the Peronist group, 23 February 2026",
+        "url": "https://www.infobae.com/politica/2026/02/23/tres-senadores-se-fueron-del-interbloque-peronista-y-el-pj-quedo-con-la-menor-representacion-desde-1983/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ar-encuentro-federal",
+    "country": "AR",
+    "regions": [],
+    "nativeName": "Encuentro Federal",
+    "englishName": "Federal Encounter",
+    "abbreviation": "EF",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#0F766E",
+    "ideologies": [
+      "Federalism"
+    ],
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of the Nation",
+        "seats": 2,
+        "totalSeats": 257,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.diputados.gov.ar/diputados/"
+      }
+    ],
+    "organizationType": "Parliamentary group",
+    "leader": "Miguel Ángel Pichetto",
+    "sourceNotes": [
+      "No emblem or website was found. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Chamber of Deputies · members by bloc",
+        "url": "https://www.diputados.gov.ar/diputados/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Ámbito · blocs after the 2025 election",
+        "url": "https://www.ambito.com/politica/radiografia-los-bloques-diputados-como-quedaron-y-quienes-son-sus-referentes-n6220476",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ar-argentina-federal",
+    "country": "AR",
+    "regions": [],
+    "nativeName": "Argentina Federal",
+    "englishName": "Federal Argentina",
+    "abbreviation": "AF",
+    "aliases": [],
+    "formerNames": [
+      "Innovación Federal",
+      "País Federal"
+    ],
+    "color": "#1E40AF",
+    "founded": "2026-08-26",
+    "ideologies": [
+      "Federalism"
+    ],
+    "internationalAffiliations": [],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies of the Nation",
+        "seats": 9,
+        "totalSeats": 257,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.diputados.gov.ar/diputados/"
+      }
+    ],
+    "organizationType": "Parliamentary group",
+    "leader": "Oscar Herrera Ahuad",
+    "sourceNotes": [
+      "Replaced the Innovación Federal bloc. No emblem or website was found. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Chamber of Deputies · members by bloc",
+        "url": "https://www.diputados.gov.ar/diputados/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Primera Edición · bloc of nine deputies presented",
+        "url": "https://www.primeraedicion.com.ar/nota/101135403/argentina-federal-diputados-herrera-ahuad-misiones/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Cadena Global · 26 August 2026",
+        "url": "https://cadenaglobal.com.ar/2026/08/26/constituyen-argentina-federal-en-diputados/",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   }
 ]

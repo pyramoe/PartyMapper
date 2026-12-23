@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-23 Parties missing from the seat charts
+
+- **Papua New Guinea**: Our United Revolution Pati, Nesenel Unity Pati and People’s Transformation Party now have records, as do nine other parties on the registry’s list. Existing records follow the registry (leaders, offices) and the ANU–UPNG member database of 7 December 2026 (seats, government side). 17 parties that are no longer on the registry’s list are `uncertain`, not dissolved.
+- **New records elsewhere**: Vooruit CVN (NL), Albanian League (MK), New Era (AM), Uniti per Todde and Un’Altra Strada (regional councils), Eivissa i Formentera al Senat (ES), United for Romania, Fron Militan Progresis (MU), Al-Islah (JO), Kôlektifa an’ny Malagasy (MG), Partido Demócrata Colombiano, Bia-Yuqui (BO), Union pour la démocratie (MF) and six Argentine fronts and blocs.
+- **Seats corrected**: the Dutch lower house (two members moved to Keijzer’s party), the Argentine lower house (Argentina Federal replaced two blocs), the Philippine lower house (each party-list on its own instead of one total) and Morocco (the PPS group was linked to the USFP; both joint groups are now shown by party). Two blocs in Lebanon and one in Tunisia are shown by member party.
+- **Two parties called KSPP** in Myanmar’s upper house are now told apart.
+- **Map**: Salta, Catamarca and Chubut are separate regions of Argentina, for their provincial fronts.
+- **Logos**: four real emblems. The other new records use an unofficial wordmark, because no emblem was found. `scripts/draw-wordmarks.py` can now draw them for chosen IDs, and no longer draws Arabic or Hebrew names with unjoined or reversed letters.
+- Remaining gaps are in `COVERAGE.md`.
+
 ## 2026-12-23 Complete hierarchies
 
 - **Every level is shown**: the Organizations tab now starts at the topmost alliance, for example Joint List › Hadash › Maki. It used to start at the party, and countries that only had alliances showed nothing. A profile names the whole path under “Part of” or “Works alongside”.

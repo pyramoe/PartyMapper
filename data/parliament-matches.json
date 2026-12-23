@@ -1,9 +1,20 @@
 {
   "AM": {
-    "Forward Party": "am-araj"
+    "Forward Party": "am-araj",
+    "New Age": "am-new-era"
+  },
+  "AR": {
+    "United Provinces": "ar-provincias-unidas",
+    "Defendamos Córdoba": "ar-defendamos-cordoba",
+    "Encuentro Federal": "ar-encuentro-federal"
+  },
+  "AS": {
+    "Republican": "as-gop",
+    "Democratic": "as-dem"
   },
   "BO": {
-    "Unity": "bo-un"
+    "Unity": "bo-un",
+    "Bia Yuqui [es]": "bo-bia-yuqui"
   },
   "BR": {
     "UPB": "br-up-federation",
@@ -14,17 +25,27 @@
     "FRS": "br-renovacao",
     "Solidary Renewal": "br-renovacao"
   },
+  "CA": {
+    "Senate Centrist Coalition": "ca-senate-centrist-coalition",
+    "Canadian Senators Group": "ca-senators-group"
+  },
   "CD": {
     "AA/C": "cd-aac",
     "AFDC-A": "cd-afdc",
     "Act and Build": "cd-ab"
+  },
+  "CL": {
+    "Ind-PPD": "cl-ppd"
   },
   "CO": {
     "Historic Pact": "co-ph",
     "Creemos [es]": "co-creemos",
     "La Fuerza [es]": "co-lfp",
     "MAIS [es]": "co-mais",
-    "Reborn Colombia": "co-cren"
+    "Reborn Colombia": "co-cren",
+    "Democratic Party": "co-pdc",
+    "Reborn Colombia [es]": "co-cren",
+    "Democratic [es]": "co-pdc"
   },
   "DJ": {
     "UPM": "dj-rpp"
@@ -66,6 +87,15 @@
     "RDSE": "fr-rdse-group",
     "RASNAG": ""
   },
+  "GB": {
+    "Traditional Unionist Voice": "gb-tuv",
+    "Liberal Democrat": "gb-ld",
+    "Democratic Unionist": "gb-dup",
+    "Ulster Unionist": "gb-uup"
+  },
+  "IE": {
+    "Independent Ireland": "ie-ii"
+  },
   "IL": {
     "B'Yachad": "il-together"
   },
@@ -81,10 +111,11 @@
     "PD–IDP": "it-pd",
     "CdI": "epm-it-ci",
     "WB": "epm-it-wirbuerger",
-    "Aut. (SVP-PATT, CB)": "it-autonomies-group"
+    "Aut. (SVP-PATT, CB)": "it-autonomies-group",
+    "UpT": "it-uniti-per-todde"
   },
   "JO": {
-    "Al-Islah Party": "",
+    "Al-Islah Party": "jo-islah",
     "Growth Party": "jo-namaa",
     "Labor Party": "jo-labor"
   },
@@ -115,8 +146,6 @@
     "LVŽKŠS": "lt-lvzs"
   },
   "MA": {
-    "CDS group": "",
-    "PS group": "ma-usfp",
     "AG": "ma-fgd",
     "PUD [fr; ar]": "ma-pud",
     "UGTM": "ma-ugtm",
@@ -126,17 +155,44 @@
     "UNTM": "ma-untm",
     "CGEM": "ma-cgem"
   },
+  "MG": {
+    "KOL": "mg-kol",
+    "GYMP": "mg-gjmp"
+  },
+  "MM": {
+    "KNDP": "mm-karen-ndp",
+    "KSPP": "mm-kspp"
+  },
   "MR": {
     "Sawab–RAG": "mr-sawab",
     "People's Forces": "mr-fpc"
   },
+  "MU": {
+    "FMP": "mu-fmp"
+  },
   "MY": {
     "Direct member": "my-grs"
+  },
+  "NZ": {
+    "Opportunity": "nz-top"
   },
   "PG": {
     "Advance PNG": "pg-advance",
     "People's Reform": "pg-prp",
     "Destiny Party": "pg-destiny"
+  },
+  "PL": {
+    "DB": "pl-direct-democracy",
+    "NP–C": "pl-new-poland-centre"
+  },
+  "RO": {
+    "National minorities": "epm-ro-gpmn"
+  },
+  "RS": {
+    "Ljudski": "rs-sdp"
+  },
+  "SS": {
+    "Former detainees": "ss-splm-fd"
   },
   "SX": {
     "N.O.W.": "sx-now"
@@ -153,44 +209,10 @@
   "TN": {
     "Voice of the Republic": ""
   },
-  "VE": {
-    "GPPSB": "ve-gpp"
-  },
-  "CA": {
-    "Senate Centrist Coalition": "ca-senate-centrist-coalition",
-    "Canadian Senators Group": "ca-senators-group"
-  },
-  "PL": {
-    "DB": "pl-direct-democracy",
-    "NP–C": "pl-new-poland-centre"
-  },
-  "AR": {
-    "United Provinces": "ar-provincias-unidas",
-    "Defendamos Córdoba": "ar-defendamos-cordoba"
-  },
-  "GB": {
-    "Traditional Unionist Voice": "gb-tuv",
-    "Liberal Democrat": "gb-ld",
-    "Democratic Unionist": "gb-dup",
-    "Ulster Unionist": "gb-uup"
-  },
-  "RO": {
-    "National minorities": "epm-ro-gpmn"
-  },
-  "RS": {
-    "Ljudski": "rs-sdp"
-  },
   "UA": {
     "ЄС": "ua-yes"
   },
-  "NZ": {
-    "Opportunity": "nz-top"
-  },
-  "AS": {
-    "Republican": "as-gop",
-    "Democratic": "as-dem"
-  },
-  "CL": {
-    "Ind-PPD": "cl-ppd"
+  "VE": {
+    "GPPSB": "ve-gpp"
   }
 }

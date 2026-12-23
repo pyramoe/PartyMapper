@@ -34,10 +34,22 @@ Party profiles carry overlapping seat counts where a party and its alliance are 
 - **Dated lists**: One Nation Conservatives (2020), Common Sense Group (2020) and the Republican Study Committee (May 2025) are limited to people who still hold a seat.
 - **Seats that rest on inference**: every chart now adds up. Montenegro’s 81st seat is shown as vacant because the parliament’s roster has 80 members and closed one term on 8 December 2026. Ethiopia’s 61 vacant seats are those without a declared winner in June 2026. IPU Parline has since counted 496 members, 10 more than the published results, without naming their parties.
 - **Checked only against Wikipedia**: most day-to-day changes such as defections and vacancies, and these regional chambers, whose own sites were unreachable or give no counts: Catalonia, the Basque Country, Galicia, Navarre, Valencia, the Balearic Islands, Madrid, Asturias, Sardinia, South Tyrol (both only the list of groups matched), Aosta Valley, Madeira, Greenland, the Faroe Islands, Abkhazia (Russian Wikipedia counts one more independent and one fewer Amtsakhara member), South Ossetia, Transnistria, Wales, Ontario, British Columbia (its site still shows the house dissolved in September 2026) and Kurdistan. Most of the others show the same seats in a second language edition of Wikipedia. The French overseas councils follow French Wikipedia. Ukraine’s factions are as of 25 November 2026 and Nigeria’s smaller parties as of May 2026.
-- **Papua New Guinea**: Our Party (15 seats), the National Unity Party (2) and the source’s “PTP” (1) have no party record yet.
+- **Papua New Guinea**: the registry still names three MPs as leaders of parties that the member database of 7 December 2026 lists elsewhere (Destiny, Liberal and People First), and one of the new Youth Empowerment Party. The seats follow the database.
 - **No seat chart**: chambers that are dissolved, appointed or have no published party breakdown, such as those of Haiti, Mali, Burkina Faso, Niger, Kuwait and Afghanistan, and the senates of Rwanda, Gabon, Lesotho and Uzbekistan.
-- **Labels without a party record** stay as text, including Agir, Archipel demain, PLR, PPDG, MDES, Tapura, Tavini and FLNKS in France, Más País in Spain, and small provincial lists in Argentina. In the seat charts, parliamentary blocs in Tunisia, Lebanon and Romania have no record either. Appointed, ex officio and mixed groups are not parties and never get one.
+- **Labels without a party record** stay as text, including Agir, Archipel demain, PLR, PPDG, MDES, Tapura, Tavini and FLNKS in France, Más País in Spain, and small provincial lists in Argentina. In the seat charts, five Tunisian blocs, two Lebanese ones, two groups in the Central African Republic and four single-member Argentine blocs have no record either, because no source describes them beyond a name and a seat count. Appointed, ex officio and mixed groups are not parties and never get one.
 - **Wikidata IDs and article links**: every ID and Wikipedia link in the catalog was checked on 23 December 2026. IDs that pointed to something else were corrected or removed. `data/link-corrections.json` lists 174 links that led to no page or to a disambiguation page, with the replacement where one exists. Profiles left without an article have none on record.
+
+### Parties added from the seat charts
+
+31 records were added on 23 December 2026. What could not be found:
+
+- **Emblem** (unofficial wordmark instead): all of them except Vooruit CVN, the Albanian League, Partido Demócrata Colombiano and Bia-Yuqui.
+- **Wikipedia article**: only Vooruit CVN, Partido Demócrata Colombiano, Bia-Yuqui, Eivissa i Formentera al Senat and Union pour la démocratie have one.
+- **Website**: only Vooruit CVN, Partido Demócrata Colombiano and Union pour la démocratie have a known one, and the last did not respond.
+- **International affiliation**: no source names one for any of them.
+- **Position or ideology**: missing for the nine smaller parties of Papua New Guinea, New Era, Al-Islah and United for Romania. Position is also missing for most of the others.
+- **Identity**: Al-Islah (Jordan) may or may not continue the Reform Party founded in 2012, so that article is not linked.
+- **Saint Barthélemy**: the 13 seats of the joint list Union–Équilibre are linked to Unis pour Saint-Barthélemy, because no source splits them.
 
 ### Linked organizations
 
@@ -1029,4 +1041,4 @@ All 25 records across the five organizations use publication initials after ICP.
 
 ## Regional coverage, 18 December 2026
 
-354 subdivisions and 57 overlapping parliament layers. US includes all 50 states and DC, Australia has six states and two mainland territories, Germany 16 states, Czechia 14 regions and Spain 17 communities plus Ceuta and Melilla. Metropolitan France retains four finer party areas and Italy retains separate Trentino and South Tyrol. Italian regional parties formerly assigned to the entire north and centre now use Tuscany, Friuli-Venezia Giulia or Emilia-Romagna as applicable. Romagna is approximated by Emilia-Romagna. Two-region countries are unchanged. Other grouped areas including Philippine and Ethiopian regions remain incomplete.
+357 subdivisions and 57 overlapping parliament layers. US includes all 50 states and DC, Australia has six states and two mainland territories, Germany 16 states, Czechia 14 regions and Spain 17 communities plus Ceuta and Melilla. Metropolitan France retains four finer party areas and Italy retains separate Trentino and South Tyrol. Italian regional parties formerly assigned to the entire north and centre now use Tuscany, Friuli-Venezia Giulia or Emilia-Romagna as applicable. Romagna is approximated by Emilia-Romagna. Two-region countries are unchanged. Other grouped areas including Philippine and Ethiopian regions remain incomplete.

@@ -704,6 +704,7 @@ function updatePartyRegions(countries, features) {
     'AR-T': 'Tucumán', 'AR-W': 'Corrientes', 'AR-J': 'San Juan',
     'AR-Z': 'Santa Cruz', 'AR-V': 'Tierra del Fuego', 'AR-S': 'Santa Fe',
     'AR-X': 'Córdoba', 'AR-G': 'Santiago del Estero',
+    'AR-A': 'Salta', 'AR-K': 'Catamarca', 'AR-U': 'Chubut',
   };
   const argentina = countries.find(c => c.id === 'AR');
   argentina.regions = buildGroupedRegions(features.filter(f => f.properties.iso_a2 === 'AR'), [

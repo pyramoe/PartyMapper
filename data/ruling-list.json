@@ -562,7 +562,7 @@
       "nativeName": "Innovación Federal",
       "englishName": "Innovación Federal",
       "abbreviation": "IF",
-      "status": "active",
+      "status": "uncertain",
       "mapSelectable": true,
       "quality": "source-checked",
       "color": "#294593",
@@ -590,16 +590,14 @@
           "label": "Wikipedia",
           "url": "https://es.wikipedia.org/wiki/Innovaci%C3%B3n_Federal",
           "checkedAt": "2026-12-23T00:00:00.000Z"
-        }
-      ],
-      "parliamentaryRepresentation": [
+        },
         {
-          "chamber": "Chamber of Deputies of Argentina",
-          "seats": 2,
-          "totalSeats": 257,
-          "year": 2025
+          "label": "Primera Edición · Argentina Federal replaces the bloc",
+          "url": "https://www.primeraedicion.com.ar/nota/101135403/argentina-federal-diputados-herrera-ahuad-misiones/",
+          "checkedAt": "2026-12-23"
         }
       ],
+      "parliamentaryRepresentation": [],
       "results": [
         {
           "election": "2025 Argentine legislative election",
@@ -615,7 +613,10 @@
         "Federalism",
         "Regionalism"
       ],
-      "position": "centre-right to right"
+      "position": "centre-right to right",
+      "sourceNotes": [
+        "Its deputies formed the Argentina Federal bloc with País Federal on 26 August 2026."
+      ]
     },
     "ar-cc": {
       "listed": [

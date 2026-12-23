@@ -11575,6 +11575,11 @@
       {
         "url": "https://www.denederlandsealliantie.nl",
         "label": "Official website"
+      },
+      {
+        "label": "Tweede Kamer open data · groups",
+        "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Fractie",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -11598,18 +11603,19 @@
       {
         "chamberId": "NL-LC01",
         "chamber": "Tweede Kamer",
-        "seats": 7,
-        "checkedAt": "2026-12-02",
+        "seats": 5,
+        "checkedAt": "2026-12-23",
         "url": "https://www.tweedekamer.nl/kamerleden_en_commissies/fracties"
       },
       {
         "chamber": "House of Representatives",
-        "seats": 7,
-        "checkedAt": "2026-12-02",
+        "seats": 5,
+        "checkedAt": "2026-12-23",
         "url": "https://en.wikipedia.org/wiki/Markuszower_Group"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Gidi Markuszower"
   },
   {
     "country": "CH",
@@ -176183,5 +176189,376 @@
         "url": "https://wiki.pp-international.net/wiki/index.php?title=Pirate_Party_of_Denmark"
       }
     ]
+  },
+  {
+    "id": "mk-lsh",
+    "country": "MK",
+    "regions": [],
+    "nativeName": "Lidhja Shqiptare",
+    "englishName": "Albanian League",
+    "abbreviation": "LSh",
+    "aliases": [
+      "Албанска лига"
+    ],
+    "formerNames": [],
+    "color": "#D31F28",
+    "founded": "2026-03",
+    "ideologies": [
+      "Albanian minority interests"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Assembly",
+        "seats": 3,
+        "totalSeats": 120,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.sobranie.mk/pratenici-vo-parlament.nspx?structureId=5e00dbd6-ca3c-4d97-b748-f792b2fa3473"
+      }
+    ],
+    "leader": "Ziadin Sela",
+    "headquarters": "Tetovo",
+    "sourceNotes": [
+      "Formed by the wing of the Alliance for Albanians led by Ziadin Sela. No party article or website was found."
+    ],
+    "colorSource": "Wikipedia · Assembly of North Macedonia",
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Portalb · Sela announces the party, 25 March 2026",
+        "url": "https://portalb.mk/ziadin-sela-kam-krijuar-parti-te-re-politike-quhet-lidhja-shqiptare/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Tetova Sot · congress of 31 May 2026",
+        "url": "https://tetovasot.com/2026/05/lidhja-shqiptare-mban-kongresin-v-ne-tetove-partia-e-re-e-ziadin-seles-nis-fazen-e-re-politike/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia · Alliance for Albanians",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391178966",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "nl-vooruit-cvn",
+    "country": "NL",
+    "regions": [],
+    "nativeName": "Vooruit Conservatief Vrij Nederland",
+    "englishName": "Forward Conservative Free Netherlands",
+    "abbreviation": "CVN",
+    "aliases": [
+      "Vooruit CVN",
+      "VooruitCVN",
+      "Groep Keijzer",
+      "Keijzer Group"
+    ],
+    "formerNames": [],
+    "color": "#007674",
+    "founded": "2026-12-07",
+    "position": "right",
+    "ideologies": [
+      "Social conservatism",
+      "Conservatism"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "House of Representatives",
+        "seats": 3,
+        "totalSeats": 150,
+        "checkedAt": "2026-12-23",
+        "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Fractie"
+      }
+    ],
+    "leader": "Mona Keijzer",
+    "website": "https://www.vooruitcvn.nl/",
+    "wikipedia": [
+      "https://nl.wikipedia.org/wiki/Vooruit_CVN"
+    ],
+    "qid": "Q142407313",
+    "colorSource": "Dutch Wikipedia · Vooruit CVN",
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Tweede Kamer open data · groups",
+        "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Fractie",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dutch Wikipedia",
+        "url": "https://nl.wikipedia.org/w/index.php?oldid=72433407",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.vooruitcvn.nl/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Hart van Nederland · two members join, 20 December 2026",
+        "url": "https://www.hartvannederland.nl/politiek/beleid/artikelen/twee-kamerleden-groep-markuszower-naar-nieuwe-partij-mona-keijzer",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "am-new-era",
+    "country": "AM",
+    "regions": [],
+    "nativeName": "Նոր դարաշրջան կուսակցություն",
+    "englishName": "New Era Party",
+    "abbreviation": "NE",
+    "aliases": [
+      "New Age"
+    ],
+    "formerNames": [],
+    "color": "#E5315B",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly of Armenia",
+        "seats": 1,
+        "totalSeats": 105,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391301154"
+      }
+    ],
+    "leader": "Harutyun Harutyunyan",
+    "sourceNotes": [
+      "Ran in 2026 within the Strong Armenia alliance. No program, emblem, website or party article was found. The color is the one of Strong Armenia."
+    ],
+    "colorSource": "Wikipedia · National Assembly (Armenia)",
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Wikipedia · National Assembly (Armenia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391301154",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Factor · alliance of Strong Armenia with New Era and United Armenians",
+        "url": "https://factor.am/1001179.html",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "ArmInfo · party to run in the election",
+        "url": "https://arminfo.info/full_news.php?id=99651&lang=3",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "it-uniti-per-todde",
+    "country": "IT",
+    "regions": [
+      "IT-88"
+    ],
+    "nativeName": "Uniti per Todde",
+    "englishName": "United for Todde",
+    "abbreviation": "UpT",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#277D9B",
+    "founded": "2024",
+    "ideologies": [
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Regional Council of Sardinia",
+        "seats": 4,
+        "totalSeats": 60,
+        "checkedAt": "2026-12-23",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=153630213"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Sardinian regional election",
+        "date": "2024-02-25",
+        "seats": 3,
+        "totalSeats": 60,
+        "scope": "regional",
+        "source": "https://it.wikipedia.org/w/index.php?oldid=153630213"
+      }
+    ],
+    "sourceNotes": [
+      "Civic list supporting President Alessandra Todde. It sits as one group with Cantiere Riformista. No website or article of its own was found."
+    ],
+    "colorSource": "Italian Wikipedia · Regional Council of Sardinia",
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Italian Wikipedia · Regional Council of Sardinia",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=153630213",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Italian Wikipedia · 2024 regional election",
+        "url": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2024",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "fr-un-altra-strada",
+    "country": "FR",
+    "regions": [
+      "FR-COR"
+    ],
+    "nativeName": "Un’Altra Strada",
+    "englishName": "Another Path",
+    "abbreviation": "UAS",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#B45309",
+    "founded": "2025-06-26",
+    "ideologies": [
+      "Regionalism"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Corsican Assembly",
+        "seats": 2,
+        "totalSeats": 63,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.isula.corsica/assemblea/Les-63-conseillers-a-l-Assemblee-de-Corse_a726.html"
+      }
+    ],
+    "leader": "Pierre Ghionga",
+    "sourceNotes": [
+      "No emblem or website was found. The map color is a PartyMapper choice."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Corse Net Infos · group founded, 26 June 2025",
+        "url": "https://www.corsenetinfos.corsica/Assemblee-de-Corse-Charlotte-Terrighi-quitte-Un-Soffiu-Novu-et-rejoint-Pierre-Ghionga_a85356.html",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Corsican Assembly · members",
+        "url": "https://www.isula.corsica/assemblea/Les-63-conseillers-a-l-Assemblee-de-Corse_a726.html",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "es-eifs",
+    "country": "ES",
+    "regions": [
+      "ES-IB"
+    ],
+    "nativeName": "Eivissa i Formentera al Senat",
+    "englishName": "Ibiza and Formentera in the Senate",
+    "abbreviation": "EiFS",
+    "aliases": [
+      "Agrupació d'electors Eivissa i Formentera al Senat"
+    ],
+    "formerNames": [],
+    "color": "#EF4B91",
+    "founded": "1996",
+    "position": "centre-left to left-wing",
+    "ideologies": [
+      "Progressivism"
+    ],
+    "internationalAffiliations": [],
+    "governmentRole": "government",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Senate",
+        "seats": 1,
+        "totalSeats": 266,
+        "checkedAt": "2026-12-23",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176596344"
+      }
+    ],
+    "wikipedia": [
+      "https://ca.wikipedia.org/wiki/Agrupaci%C3%B3_d'electors_Eivissa_i_Formentera_al_Senat"
+    ],
+    "qid": "Q65203575",
+    "sourceNotes": [
+      "Joint Senate candidacy of left-wing parties. The name was first used by the 1996 group of electors."
+    ],
+    "colorSource": "Wikipedia · Senate of Spain",
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Catalan Wikipedia",
+        "url": "https://ca.wikipedia.org/w/index.php?oldid=39204959",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Spanish Wikipedia · Senate groups",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176596344",
+        "checkedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ro-upr",
+    "country": "RO",
+    "regions": [],
+    "nativeName": "Uniți pentru România",
+    "englishName": "United for Romania",
+    "abbreviation": "UPR",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#3CD1BB",
+    "founded": "2026-02-02",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Chamber of Deputies",
+        "seats": 15,
+        "totalSeats": 330,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.gp?leg=2024&cam=2&idl=1"
+      }
+    ],
+    "leader": "Răzvan Chiriță",
+    "sourceNotes": [
+      "Deputies elected for POT who broke with its leadership, joined by others. No emblem or website was found."
+    ],
+    "status": "active",
+    "verifiedAt": "2026-12-23",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "label": "Agerpres · group announced, 2 February 2026",
+        "url": "https://agerpres.ro/viata-parlamentara/2026/02/02/camera-deputatilor-razvan-chirita-anunta-infiintarea-grupului-parlamentar-uniti-pentru-romania--1524225",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Bursa · group renamed, 11 May 2026",
+        "url": "https://www.bursa.ro/grupul-deputatilor-pot-isi-schimba-numele-in-8222uniti-pentru-romania8221-62070953",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "colorSource": "Wikipedia · Chamber of Deputies (Romania)"
   }
 ]

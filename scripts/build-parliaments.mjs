@@ -77,12 +77,12 @@ for (const { country, chambers: list } of sources) for (const source of list) {
       continue;
     }
     if (missing > 0) entries.push({ name: 'Not listed in the source', color: '#94a3b8', seats: missing, side: 'other' });
-    // A reviewed split replaces an alliance's combined figure with its member parties.
+    // A reviewed split replaces an alliance's combined figure with its member parties. A null ID means independents.
     entries = entries.flatMap(entry => {
       const members = source.split?.[entry.name];
       if (!members) return [entry];
       if (members.reduce((sum, [, count]) => sum + count, 0) !== entry.seats) throw Error(`${source.page}: the split of ${entry.name} no longer adds up to ${entry.seats}`);
-      return members.map(([id, count]) => { const party = catalog.lookup(id); if (!party) throw Error('Unknown party ' + id); return { ...entry, name: party.abbreviation || party.nativeName, id: party.id, page: null, color: null, seats: count, alliance: entry.name }; });
+      return members.map(([id, count]) => { if (!id) return { ...entry, name: 'Independent', page: null, color: null, seats: count, alliance: entry.name }; const party = catalog.lookup(id); if (!party) throw Error('Unknown party ' + id); return { ...entry, name: party.abbreviation || party.nativeName, id: party.id, page: null, color: null, seats: count, alliance: entry.name }; });
     });
     const seats = entries.map(entry => {
       const party = entry.id ?? matchParty(country, source.region, entry);
