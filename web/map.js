@@ -185,10 +185,10 @@ function fitProjection(project, frame, window) {
   const scale = Math.min(frame.w/(maxX-minX),frame.h/(maxY-minY));
   const x = frame.x+(frame.w-(maxX-minX)*scale)/2-minX*scale;
   const y = frame.y+(frame.h-(maxY-minY)*scale)/2-minY*scale;
-  return (lon,lat) => {
+  return Object.assign((lon,lat) => {
     const point = project(lon,lat);
     return [point[0]*scale+x,point[1]*scale+y];
-  };
+  }, { fit: { scale, x, y } });
 }
 
 function pathData(rings,project,format=coordinates) {
@@ -462,7 +462,10 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   let frame = {x:0,y:0,w:VIEW_WIDTH,h:630};
   let view = {zoom:1,x:0,y:0};
   let cameraLayer;
-  let wrapWorldWidth = 0;
+  let wrapWorldWidth = 0, mapFit = null;
+  // The place in the middle of the map, in projected units that do not depend on its size.
+  const middle = () => [frame.x + frame.w / 2, frame.y + frame.h / 2];
+  const centeredPlace = () => middle().map((center, i) => ((center - (i ? view.y : view.x)) / view.zoom - (i ? mapFit.y : mapFit.x)) / mapFit.scale);
   let worldCopies = [];
   let labels = [];
   let avoidLabelOverlap = true;
@@ -635,6 +638,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const {placement,size} = layoutLegend(rows,settings,boxW || width,boxH || height,header*scale);
     const legendSize = size / scale;
     const bottom = placement === 'bottom';
+    const mapKind = [settings.region ?? 'world',settings.projection].join('|');
+    const previous = mapFit?.kind === mapKind ? { frame, place: centeredPlace() } : null;
     frame = {
       x:placement==='left'?legendSize:0,
       y:header,
@@ -678,6 +683,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         : isLatAm
           ? fitProjection(isEqui ? equirectangularLatAm : millerAll, mapFrame, [-118, -56, -34, 33])
           : fitProjection(isEqui ? equirectangularAll : millerAll, mapFrame, [-180, -56, 180, 84]);
+
+    mapFit = {...mapProject.fit, kind: mapKind};
 
     // Only Greenland uses an inset box, and only in Europe-only view (in All view it sits in its true position).
     const euInsetSize = Math.min(frame.w * 0.133, frame.h * 0.19);
@@ -1063,7 +1070,13 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       }
       for (const layer of [regionJoins,countryLines,crossBorderJoins]) layer.setAttribute('data-dimmed','');
     }
-    adjustView(view);
+    if (previous && ['x','y','w','h'].some(side => frame[side] !== previous.frame[side])) {
+      // Keep that place in the middle when the map changes size.
+      const {zoom} = view;
+      const [x,y] = middle().map((center, i) => center - zoom * (previous.place[i] * mapFit.scale + (i ? mapFit.y : mapFit.x)));
+      adjustView({zoom,x,y});
+      onViewChange?.({...view});
+    } else adjustView(view);
     return svg;
   }
 

@@ -302,12 +302,13 @@ function traverseHistory(direction) {
   render();
 }
 
-const compactScreen = matchMedia('(max-width: 860px)');
+const compactScreen = matchMedia('(max-width: 860px), (max-width: 1100px) and (max-height: 500px)');
 function toggleFinder(open) {
   const button = $('find-on-map');
   button.setAttribute('aria-expanded', String(open));
   button.textContent = open ? 'Back to parties' : 'Find a territory';
   document.querySelector('.workspace').classList.toggle('finding', open);
+  if (open) setExpanded(false);
   if (open && compactScreen.matches) $('navigator').scrollTop = 0;
 }
 
@@ -319,6 +320,12 @@ function openTerritory(id) {
   toggleFinder(false);
   render();
   if (compactScreen.matches) document.querySelector('.inspector').scrollTop = 0;
+}
+
+// Small screens show the world too small to spot a country picked from a list.
+function openListed(id) {
+  openTerritory(id);
+  if (compactScreen.matches && !territories.get(id)?.inset) map.focusTerritory(id);
 }
 
 function renderScopeNavigation(item, parent, current) {
@@ -1714,11 +1721,11 @@ function bindEvents() {
   window.addEventListener('hashchange', readMapLink);
   $('next-unpicked').onclick = () => {
     const id = nextUnpicked(config());
-    if (id) openTerritory(id);
+    if (id) openListed(id);
   };
   $('territory-list').addEventListener('click', event => {
     const button = event.target.closest('[data-territory]');
-    if (button) openTerritory(button.dataset.territory);
+    if (button) openListed(button.dataset.territory);
   });
   const search = $('territory-search');
   const list = $('territory-list');
@@ -1732,7 +1739,7 @@ function bindEvents() {
     if (!match) return;
     event.preventDefault();
     if (event.key === 'Enter') {
-      openTerritory(match.dataset.territory);
+      openListed(match.dataset.territory);
       if (!compactScreen.matches) list.querySelector('[aria-current]')?.focus();
     } else match.focus();
   });

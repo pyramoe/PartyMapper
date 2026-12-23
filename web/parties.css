@@ -189,9 +189,12 @@
 .pm-results-header { display: flex; align-items: center; gap: .7rem; padding-block: .45rem; }
 .pm-results-header .pm-party-count { margin: 0; }
 .pm-party-panel .pm-party-add { margin-inline-start: auto; border-color: transparent; background: none; color: var(--accent); }
-@media (max-width: 860px) {
+@media (max-width: 860px), (max-width: 1100px) and (max-height: 500px) {
+  .pm-party-panel :is(input:not([type=checkbox], [type=color]), select, textarea) { font-size: 16px !important; }
   .pm-party-panel .pm-filter-toggle { min-height: 40px; }
-  .pm-party-panel .pm-party-icon { min-width: 31px; min-height: 36px; }
+  .pm-party-panel .pm-party-button { min-height: 36px; }
+  .pm-regional-picks-head { min-height: 24px; align-items: center; }
+  .pm-party-panel .pm-party-icon { min-width: 36px; min-height: 36px; }
   .pm-party-panel .pm-party-chip { min-height: 36px; }
 }
 .pm-results-header .pm-clear-filters { color: var(--accent); font-size: 13px; }

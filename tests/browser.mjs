@@ -147,13 +147,41 @@ try {
   assert.ok(await run(() => !document.querySelector('#map-canvas svg').textContent.includes('EuroGeographics')));
   await call('Emulation.setDeviceMetricsOverride', { width: 844, height: 390, deviceScaleFactor: 1, mobile: true });
   assert.ok(await splitVisible());
-  await resize(390);
+  for (const [width, height] of [[915, 412], [390, 844]]) {
+    await call('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: true });
+    assert.ok(await splitVisible(), 'Phone layout at ' + width);
+    assert.ok(await run(() => document.querySelector('#colour-segmented').getBoundingClientRect().bottom <=
+      document.querySelector('#map-canvas').getBoundingClientRect().top), 'Color modes stay off the map');
+    await click('#expand-map');
+    assert.ok(await run(() => document.querySelector('#map-canvas').offsetHeight > innerHeight / 2 && !document.querySelector('.inspector').offsetWidth));
+    await click('#find-on-map');
+    assert.ok(await query('.workspace.finding:not(.expanded)'));
+    await click('#find-on-map');
+  }
+  for (const [button, dialog] of [['#open-autofill', '#autofill-dialog'], ['#open-stats', '#stats-dialog'], ['#open-quiz', '#quiz-dialog'], ['#open-search', '#search-dialog']]) {
+    await click(button);
+    assert.equal(await run(id => document.querySelector(id).offsetWidth, dialog), 390, dialog + ' fills the phone');
+    assert.ok(await run(id => document.querySelector(id + ' [data-close]').offsetWidth >= 36, dialog));
+    await click(dialog + ' [data-close]');
+  }
   await click('#start-search');
   assert.ok(await run(() => document.querySelector('#territory-search').offsetWidth && document.querySelector('#map-canvas').offsetWidth));
   await change('#territory-search', 'Spain', 'input');
   await captureLayout('finder');
   await click('#territory-list [data-territory="ES"]');
   assert.ok(await splitVisible());
+  await persisted(data => current(data).view.zoom > 1);
+  const spainOffset = () => run(() => {
+    const spain = document.querySelector('#map-canvas [data-territory="ES"]').getBoundingClientRect();
+    const map = document.querySelector('#map-canvas').getBoundingClientRect();
+    return Math.hypot(spain.x + spain.width / 2 - map.x - map.width / 2, spain.y + spain.height / 2 - map.y - map.height / 2);
+  });
+  await eventually(async () => await spainOffset() < 12, 'Spain in the middle');
+  await click('#expand-map');
+  await eventually(async () => await run(() => document.querySelector('#map-canvas').offsetHeight > innerHeight / 2) && await spainOffset() < 40, 'Spain in the middle of the expanded map');
+  await click('#expand-map');
+  await eventually(async () => await run(() => document.querySelector('#map-canvas').offsetHeight < innerHeight / 2) && await spainOffset() < 12, 'Spain in the middle again');
+  await click('#reset-view');
   await click('.pm-filter-toggle');
   assert.ok(await run(() => document.querySelector('.pm-party-options').offsetWidth > 0));
   await click('.pm-filter-toggle');

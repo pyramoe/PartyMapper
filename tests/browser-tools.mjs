@@ -143,7 +143,7 @@ await withPage(async ({ call, run, query, errors }) => {
     ['#colour-segmented', '#colour-key', '#open-search'].every(id => {
       const box = document.querySelector(id).getBoundingClientRect();
       return box.width > 0 && box.left >= 0 && box.right <= innerWidth;
-    })));
+    }) && document.querySelector('.zoom').getBoundingClientRect().bottom <= document.querySelector('#colour-key').getBoundingClientRect().top));
   assert.deepEqual(errors, []);
   console.log('Search, highlight, paint, comparison and backup passed.');
 });

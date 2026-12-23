@@ -10,6 +10,17 @@
 - **Logos**: four real emblems. The other new records use an unofficial wordmark, because no emblem was found. `scripts/draw-wordmarks.py` can now draw them for chosen IDs, and no longer draws Arabic or Hebrew names with unjoined or reversed letters.
 - Remaining gaps are in `COVERAGE.md`.
 
+## 2026-12-23 Phone layout
+
+- **Map no longer covered**: on small screens the color modes and the color key have their own rows. The credit line is only in Help there.
+- **Phones held sideways**: screens up to 1100 px wide and 500 px high get the phone layout. Larger phones used to get the three-column desktop layout.
+- **Expand map** now works on phones. Finding a territory or picking one brings the panel back.
+- **Finding a territory** in the list, or with Next unpicked, zooms to it on small screens.
+- **Resizing** the map, by expanding it, turning the phone or showing the color key, keeps the same place in the middle.
+- **Dialogs**: Auto-fill, Stats and the logo quiz fill the width of the phone, search has a close button, and settings and export use two columns.
+- **Touch**: small buttons are larger, the theme button has a label, and party fields use 16 px text so iOS does not zoom in on them.
+- Checked in Chromium at phone sizes only. Safari on a real iPhone is untested.
+
 ## 2026-12-23 Complete hierarchies
 
 - **Every level is shown**: the Organizations tab now starts at the topmost alliance, for example Joint List › Hadash › Maki. It used to start at the party, and countries that only had alliances showed nothing. A profile names the whole path under “Part of” or “Works alongside”.
