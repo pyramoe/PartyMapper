@@ -14,7 +14,7 @@
 
 - 231 of about 8,760 catalog entries still have no ideology. Most are electoral lists, governments, ruling bodies, or small parties in Chad, Guinea, Guatemala and the Philippines. Checked Wikipedia articles give no ideology for most of those that have one.
 - `gr-eko` keeps both Trotskyism and Marxism–Leninism, as does `co-org-1570`, because no source checked settles it.
-- `me-snp` is recorded as right-wing and conservative, while its Wikipedia infobox says social democracy and left-conservatism. Not changed.
+- `me-snp` is recorded as centre-left. Its Wikipedia infobox says centre-left on economic and centre-right on social questions, and a record holds only one position.
 - Several Fourth International sections, such as `us-tempest`, `lb-sf` and `ph-rpm-m`, are not labelled Trotskyist because membership alone does not show it.
 
 ## Profile and separate-ballot gaps, 23 December 2026
