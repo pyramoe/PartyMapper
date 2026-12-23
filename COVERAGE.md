@@ -136,7 +136,7 @@ The recorded addresses of these 32 parties had expired, were for sale, or now se
 
 **To review**
 
-- `be-open-vld` keeps its ID after the 19 January 2026 rename to Anders. Its map color is still the former Open Vld blue.
+- `be-open-vld` keeps its ID after the 19 January 2026 rename to Anders.
 - The register and Wikipedia name different leaders for `rs-alternative-for-changes` and `rs-democratic-party-of-macedonians`. The Wikipedia name is used.
 - The Rabha Hasong results rest on a Wikipedia article flagged as possibly machine-written.
 - The Tiwa council was elected in 2020 and its term has passed. The Garo Hills council was elected in 2021; its seats reflect later defections, and the next election is due on 29 January 2027.

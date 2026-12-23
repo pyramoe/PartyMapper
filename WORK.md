@@ -4,6 +4,7 @@
 
 - `be-open-vld` is now shown as Anders, the name adopted on 19 January 2026. The ID is unchanged, and the old names still find it in search.
 - **Logo**: the stored artwork was already the Anders logo. It now comes from anders.be, with its source and license recorded.
+- **Color**: the map color is now the violet-blue of the new logo (`#3F38FF`). The former blue is kept as a secondary color.
 
 ## 2026-12-23 Profiles of the parties in overlapping parliaments
 
