@@ -2,7 +2,7 @@ import { enrichFromPpdb, ppdbCandidate } from './ppdb.js';
 import { affiliationOptions, partySeats, pickMainGovernment, pickRankedForTerritory } from './autofill.js';
 import { colourCategories, colourCategory, foundedYear, positionKey, partyEpGroups, partyFill } from './party-colors.js';
 import { compareMaps } from './compare.js';
-import { isAssembly } from './assemblies.js';
+import { assemblyOf, isAssembly } from './assemblies.js';
 import { nameScore, partyIndex, searchIndex } from './party-search.js';
 import { BACKUP_KIND, createBackup, restoreBackup } from './backup.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
@@ -218,7 +218,9 @@ function refreshTerritories() {
       if (matchesName(separate) && eligible(separate)) addRow(separate, false);
     }
     for (const assembly of overlappingAssemblies(country)) {
-      if ((current.settings.assemblies || query) && matchesName(assembly) && eligible(assembly)) addRow(assembly, true);
+      // Parliaments that share land are listed once picked, or while their country is open.
+      const listed = query || current.settings.assemblies && (!assembly.overlaps || current.selections[assembly.id] || territories.get(activeTerritory)?.country === country.id);
+      if (listed && matchesName(assembly) && eligible(assembly)) addRow(assembly, true);
     }
   }
   const count = fragment.querySelectorAll('[data-match]').length;
@@ -579,7 +581,7 @@ const REGIONAL_EP_FALLBACK = {
 
 function partyVoteShare(party) {
   const results = Array.isArray(party?.results) ? party.results : [];
-  const valid = [...results].filter(r => r && Number.isFinite(Number(r.voteShare))).sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+  const valid = [...results].filter(r => r && !assemblyOf(r) && Number.isFinite(Number(r.voteShare))).sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
   const natParl = valid.find(r => !/european parliament|\bpresidential\b/i.test(String(r.election || '')));
   const nat = valid.find(r => !/european parliament/i.test(String(r.election || '')));
   const pick = natParl ?? nat ?? valid[0];
@@ -1173,7 +1175,7 @@ function render(redrawPanel = true, pickingRegion = false) {
   picker.setAttribute('aria-pressed', String(pickingRegion));
   picker.textContent = pickingRegion ? 'Cancel region pick' : 'Pick a region on the map';
   const regionPreview = pickingRegion ? regions : regions.filter(region => region.id === activeTerritory);
-  if (isAssembly(selected) && !databaseMode && !current.settings.assemblies && regionCountries(current).some(country => country.id === selected.country)) regionPreview.push(selected);
+  if (isAssembly(selected) && !databaseMode && !visible.some(unit => unit.id === selected.id) && regionCountries(current).some(country => country.id === selected.country)) regionPreview.push(selected);
   $('map-hover-pill').hidden = true;
   const highlighted = spotlight && new Set(visibleTerritories(geography, current)
     .filter(unit => spotlight.test(unit, activeParty(unit.partyId))).map(unit => unit.id));

@@ -13,31 +13,37 @@ function segmentDistance(x,y,ax,ay,bx,by) {
   const dx=bx-ax,dy=by-ay,t=Math.max(0,Math.min(1,((x-ax)*dx+(y-ay)*dy)/(dx*dx+dy*dy||1)));
   return Math.hypot(x-ax-t*dx,y-ay-t*dy);
 }
-function clearance(x,y,rings) {
+// `holes` are ring sets the logo must avoid, such as a filled layer or another logo's share.
+function clearance(x,y,rings,holes=[]) {
   let inside=false, nearest=Infinity;
   for(const ring of rings)for(let i=0,j=ring.length-1;i<ring.length;j=i++) {
     const [ax,ay]=ring[j],[bx,by]=ring[i];
     if((ay>y)!==(by>y)&&x<(bx-ax)*(y-ay)/(by-ay)+ax)inside=!inside;
     nearest=Math.min(nearest,segmentDistance(x,y,ax,ay,bx,by));
   }
+  for(const hole of holes) {
+    const gap=clearance(x,y,hole);
+    if(gap>0)inside=false;
+    nearest=Math.min(nearest,Math.abs(gap));
+  }
   return inside?nearest:-nearest;
 }
 
 /** Independent bounded grid search for a roomy point on the principal landmass. */
-export function interiorLogoPlacement(rings,fallback) {
+export function interiorLogoPlacement(rings,fallback,holes=[]) {
   const valid=rings.filter(ring=>ring.length>=3);
   const main=[...valid].sort((a,b)=>area(b)-area(a))[0];
   if(!main)return {x:fallback[0],y:fallback[1],radius:4};
   const xs=main.map(point=>point[0]),ys=main.map(point=>point[1]);
   let left=Math.min(...xs),right=Math.max(...xs),top=Math.min(...ys),bottom=Math.max(...ys);
   const center=[(left+right)/2,(top+bottom)/2];
-  let best={x:center[0],y:center[1],radius:Math.max(0,clearance(...center,valid))};
+  let best={x:center[0],y:center[1],radius:Math.max(0,clearance(...center,valid,holes))};
   let score=-Infinity;
   for(let pass=0;pass<4;pass++) {
     const sx=(right-left)/12,sy=(bottom-top)/12;
     if(!sx||!sy)break;
     for(let i=0;i<=12;i++)for(let j=0;j<=12;j++) {
-      const x=left+i*sx,y=top+j*sy,distance=clearance(x,y,valid);
+      const x=left+i*sx,y=top+j*sy,distance=clearance(x,y,valid,holes);
       if(distance<=0)continue;
       const value=distance-Math.hypot(x-center[0],y-center[1])*0.15;
       if(value>score){best={x,y,radius:distance};score=value;}
@@ -102,7 +108,8 @@ function ringsToSegments(rings) {
 
 // Keep the projected boundary with the cached whole-country placement. Merged
 // regions supply only their exterior edges so a logo can straddle internal seams.
-export function logoBoundary(rings, segments = ringsToSegments(rings)) {
+// Edges of the nth hole carry n as a fifth value; there can be at most 31.
+export function logoBoundary(rings, segments = ringsToSegments(rings), holes = []) {
   let left = Infinity, right = -Infinity, top = Infinity, bottom = -Infinity;
   for (const [ax,ay,bx,by] of segments) {
     left = Math.min(left,ax,bx);
@@ -110,7 +117,8 @@ export function logoBoundary(rings, segments = ringsToSegments(rings)) {
     top = Math.min(top,ay,by);
     bottom = Math.max(bottom,ay,by);
   }
-  return {left,right,top,bottom,segments};
+  const avoid = holes.flatMap((hole, index) => ringsToSegments(hole).map(segment => [...segment, index + 1]));
+  return {left,right,top,bottom,segments:avoid.length ? [...segments, ...avoid] : segments};
 }
 
 /** Search for a large fixed-aspect rectangle within both the boundary and the camera. */
@@ -128,12 +136,13 @@ export function visibleLogoPlacement(boundary, viewport, aspect, rotate = false,
     function consider(x,y) {
       let radius = Math.min((x-left)/ratio,(right-x)/ratio,y-top,bottom-y);
       if (radius <= 0 || radius < bestRadius) return;
-      let inside = false;
+      // One bit per ring set: a valid point is inside the territory and no hole.
+      let inside = 0;
       for (let i=0; i<edges.length; i++) {
         const edge = edges[i];
         const ax=edge[0], ay=edge[1], bx=edge[2], by=edge[3];
         const dx=bx-ax, dy=by-ay;
-        if ((ay>y)!==(by>y) && x < ax+(y-ay)*dx/dy) inside = !inside;
+        if ((ay>y)!==(by>y) && x < ax+(y-ay)*dx/dy) inside ^= 1<<(edge[4]||0);
         if (Math.min(ax,bx) >= x+radius*ratio || Math.max(ax,bx) <= x-radius*ratio ||
             Math.min(ay,by) >= y+radius || Math.max(ay,by) <= y-radius) continue;
         // Separating axes for the rectangle and segment: x, y and the edge normal.
@@ -145,7 +154,7 @@ export function visibleLogoPlacement(boundary, viewport, aspect, rotate = false,
         radius = Math.min(radius,distance);
         if (radius <= 0 || radius < bestRadius) return;
       }
-      if (!inside) return;
+      if (inside !== 1) return;
       const offset = (x-midX)**2+(y-midY)**2;
       if (radius === bestRadius && offset >= nearest) return;
       bestRadius = radius;
@@ -199,16 +208,16 @@ export function visibleLogoPlacement(boundary, viewport, aspect, rotate = false,
  * inside a territory or merged group polygon, rotating only when rotation yields
  * a meaningfully larger fit (>= 18% larger linear scale than upright 0°).
  */
-export function interiorOrientedPlacement(memberRings, outerSegments, aspect, fallback) {
+export function interiorOrientedPlacement(memberRings, outerSegments, aspect, fallback, holes = []) {
   const validMembers = memberRings
     .map(rings => rings.filter(ring => ring.length >= 3))
     .filter(rings => rings.length);
   const safeAspect = Number.isFinite(aspect) && aspect > 0.1 && aspect < 10 ? aspect : 1;
   if (!validMembers.length) return { x: fallback[0], y: fallback[1], width: 8, height: 8, angle: 0 };
-  const segments = outerSegments?.length ? outerSegments : validMembers.flatMap(rings => ringsToSegments(rings));
+  const segments = [...(outerSegments?.length ? outerSegments : validMembers.flatMap(rings => ringsToSegments(rings))), ...holes.flatMap(ringsToSegments)];
   if (!segments.length) return { x: fallback[0], y: fallback[1], width: 8, height: 8, angle: 0 };
 
-  const inside = (x, y) => validMembers.some(rings => pointInRings(x, y, rings));
+  const inside = (x, y) => validMembers.some(rings => pointInRings(x, y, rings)) && !holes.some(rings => pointInRings(x, y, rings));
   const mainPoints = validMembers.flatMap(rings => [...rings].sort((a, b) => area(b) - area(a))[0]);
   let left = Infinity, right = -Infinity, top = Infinity, bottom = -Infinity;
   for (const [x, y] of mainPoints) {
@@ -254,7 +263,7 @@ export function interiorOrientedPlacement(memberRings, outerSegments, aspect, fa
 
   // Build candidate interior centers (pole of inaccessibility + 7x7 interior grid)
   const base = validMembers.length === 1
-    ? interiorLogoPlacement(validMembers[0], fallback)
+    ? interiorLogoPlacement(validMembers[0], fallback, holes)
     : interiorGroupPlacement(validMembers, segments, fallback);
   const centers = [];
   if (inside(base.x, base.y)) centers.push([base.x, base.y]);
@@ -310,4 +319,55 @@ export function interiorOrientedPlacement(memberRings, outerSegments, aspect, fa
     height: finalH,
     angle: chosen.angle,
   };
+}
+
+/**
+ * Shares out space between logos that would otherwise sit on top of each other:
+ * filled layers and the territories beneath them. Units are {id, rings, label, size, layer}.
+ * Returns id -> {x, y, holes}. A territory keeps the land its layers leave open; when they
+ * leave too little, it competes with them. Competitors are split along straight lines
+ * between their starting points, so logos stay apart when they are refitted or zoomed.
+ */
+export function shareLogoSpace(units) {
+  const box = ({ rings }) => {
+    const xs = rings.flatMap(ring => ring.map(point => point[0])), ys = rings.flatMap(ring => ring.map(point => point[1]));
+    return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
+  };
+  const boxes = new Map(units.map(unit => [unit.id, box(unit)]));
+  const near = (a, b) => {
+    const [al, at, ar, ab] = boxes.get(a.id), [bl, bt, br, bb] = boxes.get(b.id);
+    return al < br && bl < ar && at < bb && bt < ab;
+  };
+  const layers = units.filter(unit => unit.layer).sort((a, b) => a.size - b.size);
+  const result = new Map(), rivals = [...layers];
+  for (const unit of units.filter(unit => !unit.layer)) {
+    const holes = layers.filter(layer => near(layer, unit)).map(layer => layer.rings);
+    if (!holes.length) continue;
+    const open = interiorLogoPlacement(unit.rings, unit.label, holes), full = interiorLogoPlacement(unit.rings, unit.label);
+    if (clearance(open.x, open.y, unit.rings, holes) > full.radius * 0.3) result.set(unit.id, { x: open.x, y: open.y, holes });
+    else rivals.push(unit);
+  }
+  const seeds = [];
+  for (const unit of rivals) {
+    const taken = seeds.filter(seed => near(seed.unit, unit)).map(({ x, y, radius }) =>
+      [[[x - radius, y - radius], [x + radius, y - radius], [x + radius, y + radius], [x - radius, y + radius]]]);
+    const { x, y, radius } = interiorLogoPlacement(unit.rings, unit.label, taken);
+    // Leave room for the layers still to come on the same land.
+    const later = rivals.slice(rivals.indexOf(unit) + 1).filter(other => near(other, unit)).length;
+    seeds.push({ unit, x, y, radius: radius / Math.sqrt(1 + later) });
+  }
+  for (const seed of seeds) {
+    const holes = [];
+    for (const other of seeds) {
+      const dx = other.x - seed.x, dy = other.y - seed.y, distance = Math.hypot(dx, dy);
+      if (other === seed || !distance || !near(seed.unit, other.unit)) continue;
+      const at = distance * seed.radius / (seed.radius + other.radius), nx = dx / distance, ny = dy / distance;
+      const [left, top, right, bottom] = boxes.get(seed.unit.id), far = Math.hypot(right - left, bottom - top) * 2 + distance;
+      const cx = seed.x + nx * at, cy = seed.y + ny * at;
+      holes.push([[[cx - ny * far, cy + nx * far], [cx + ny * far, cy - nx * far],
+        [cx + ny * far + nx * far, cy - nx * far + ny * far], [cx - ny * far + nx * far, cy + nx * far + ny * far]]]);
+    }
+    result.set(seed.unit.id, { x: seed.x, y: seed.y, holes });
+  }
+  return result;
 }

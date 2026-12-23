@@ -7,7 +7,7 @@ import { regionBoundaries, crossBorderBoundaries } from './region-boundaries.js'
 import { transnationalPartyKey } from './transnational.js';
 import { placeLabels } from './label-layout.js';
 import { preferredLogo, logoBackground, logoBackgroundMode, logoLabel, logoPresentation, trackLogoTreatment, logoAspectRatio, contrastingInk } from './logo-style.js';
-import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement, logoBoundary, visibleLogoPlacement } from './logo-placement.js';
+import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement, logoBoundary, shareLogoSpace, visibleLogoPlacement } from './logo-placement.js';
 
 import { createLegend, legendLabel } from './legend.js';
 import { flagIcon } from './flags.js';
@@ -116,7 +116,11 @@ export function visibleTerritories(geography, config) {
   }
   // Overlapping parliaments come last so they are drawn over ordinary territory.
   if (config?.settings?.assemblies) for (const country of countries) {
-    for (const item of country.assemblies ?? []) result.push({ ...item, ...assignment(item, country, config), country, regional: false });
+    for (const item of country.assemblies ?? []) {
+      const unit = { ...item, ...assignment(item, country, config), country, regional: false };
+      // Empty outlines would pile up where parliaments share land, so those appear once picked.
+      if (unit.partyId || unit.color || !item.overlaps) result.push(unit);
+    }
   }
   return result;
 }
@@ -314,17 +318,28 @@ function addPartyLogo(group,party,settings,id,root,territoryFill,onError) {
   return true;
 }
 
-// Stripes let the national or regional pick beneath show through. Their size
-// follows the area, so they look the same in every projection and view.
-function assemblyFill(defs,id,unit,project,fill,ink) {
-  const points = unit.paths.flatMap(ring => Array.from({length:ring.length/2},(_,i)=>project(ring[i*2],ring[i*2+1])));
+const projectRings = (paths,project) => paths.map(ring => Array.from({length:ring.length/2},(_,i)=>project(ring[i*2],ring[i*2+1])));
+const extent = rings => {
   const spread = axis => {
-    const values = points.map(point => point[axis]);
+    const values = rings.flatMap(ring => ring.map(point => point[axis]));
     return Math.max(...values)-Math.min(...values);
   };
-  const size = coordinates(Math.max(0.2,Math.hypot(spread(0),spread(1))/45));
-  const pattern = svgNode('pattern',{id:id+'-stripes',width:size,height:size,patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'});
-  pattern.append(svgNode('rect',{width:fill?size*0.8:size*0.18,height:size,fill:fill??ink,'fill-opacity':fill?1:0.55}));
+  return Math.hypot(spread(0),spread(1));
+};
+
+// Filled layers that share land, in a fixed order, so each can take its own stripe.
+function layerGroup(unit,filled) {
+  const group = new Set([unit]);
+  for (const member of group) for (const other of filled) if (member.overlaps?.includes(other.id)) group.add(other);
+  return [...group].sort((a,b) => a.id < b.id ? -1 : 1);
+}
+
+// Stripes let the national or regional pick beneath show through. Their size
+// follows the area, so they look the same in every projection and view.
+// Layers on the same land take turns: `slot` of `slots`.
+function assemblyFill(defs,id,size,slot,slots,fill,ink) {
+  const pattern = svgNode('pattern',{id:id+'-stripes',width:size*slots,height:size,patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'});
+  pattern.append(svgNode('rect',{x:size*slot,width:fill?size*0.8:size*0.18,height:size,fill:fill??ink,'fill-opacity':fill?1:0.55}));
   defs.append(pattern);
   return 'url(#'+id+'-stripes)';
 }
@@ -767,9 +782,19 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     }
     const pointLayer = svgNode('g');
     const assemblyLayer = svgNode('g');
-    // Labels beneath a filled parliament layer move to the part of the territory it leaves open.
-    const uncovered = new Map(selected.filter(unit => isAssembly(unit) && (unit.partyId || unit.color))
-      .flatMap(unit => Object.entries(unit.uncovered ?? {})));
+    // Filled parliament layers and the territories beneath them share the space for logos.
+    const filledLayers = selected.filter(unit => isAssembly(unit) && (unit.partyId || unit.color));
+    const shared = new Map();
+    for (const country of new Set(filledLayers.map(unit => unit.country))) {
+      const units = selected.filter(unit => unit.country.id === country.id && unit.paths?.length && !unit.point && !unit.inset &&
+        (!isAssembly(unit) || filledLayers.includes(unit)));
+      const key = ['shared',units.map(unit => unit.id).join(),regionView,settings.projection,frame.x,frame.y,frame.w,frame.h].join('|');
+      if (!logoPlacements.has(key)) logoPlacements.set(key,shareLogoSpace(units.map(unit => {
+        const rings = projectRings(unit.paths,mapProject);
+        return { id:unit.id, rings, label:mapProject(...unit.label), size:extent(rings), layer:isAssembly(unit) };
+      })));
+      for (const [id,place] of logoPlacements.get(key)) if (place.holes.length) shared.set(id,{...place,key});
+    }
     const markers = svgNode('g',{'pointer-events':'none','aria-hidden':'true'});
     const fixed = svgNode('g');
     labels = [];
@@ -800,7 +825,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const project = projectFor(territory);
       const fill = colorOr(territory.color,party ? partyFill(party, settings) : neutral);
       const overlay = isAssembly(territory);
-      const [x,y] = project(...(uncovered.get(territory.id)?.label ?? territory.label));
+      const spot = shared.get(territory.id);
+      const [x,y] = spot ? [spot.x,spot.y] : project(...territory.label);
       const selectionLabel = territory.customLabel || undefined;
       const title = selectionLabel ?? (territory.selectionId === territory.country.id ? territory.country.name : territory.name);
       const partyLabel = party?.nativeName ?? party?.name ?? party?.abbreviation;
@@ -826,9 +852,15 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       // On the world map, rounding to hundredths can move a microstate's
       // coastline across its fitted logo. Keep the land and clip identical.
       const formatPoint = territory.point ? String : coordinates;
+      let layerFill;
+      if (overlay) {
+        const members = party || territory.color ? layerGroup(territory,filledLayers) : [territory];
+        const size = Math.max(0.2,Math.max(...members.map(unit => extent(projectRings(unit.paths,project))))/45);
+        layerFill = assemblyFill(defs,token+'-'+territory.id,size,members.indexOf(territory),members.length,party||territory.color?fill:null,ink);
+      }
       if (territory.paths?.length) {
         group.append(svgNode('path',{
-          class:'territory-shape',d:pathData(territory.paths,project,formatPoint),fill:overlay?assemblyFill(defs,token+'-'+territory.id,territory,project,party||territory.color?fill:null,ink):fill,
+          class:'territory-shape',d:pathData(territory.paths,project,formatPoint),fill:layerFill??fill,
           'fill-rule':'evenodd','shape-rendering':'geometricPrecision',
           stroke:regional&&!isInset&&!territory.inset?'none':regional&&!territory.inset?regionBorder:border,
           'stroke-width':clamp(numberOr(regional&&!territory.inset?settings.regionBorderWidth:settings.borderWidth,regional&&!territory.inset?0.65:1),0,8),
@@ -854,11 +886,11 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       if (territory.hideMarker || hiddenRegionalMarkers.has(territory.id)) continue;
       const logoGroup = !isInset ? regionalMarkerGroups.get(territory.id) : null;
       const logoUnits = logoGroup?.members ?? [territory];
-      const partlyCovered = logoUnits.some(unit => uncovered.has(unit.id));
-      const markerGroup = partlyCovered ? null : logoGroup;
-      const logoPaths = logoUnits.flatMap(unit => uncovered.get(unit.id)?.paths ?? unit.paths ?? []);
-      if (partlyCovered && !logoPaths.length) continue;
-      const logoKey = logoUnits.map(unit => unit.id).sort().join(',') + (partlyCovered ? '|uncovered' : '');
+      const spots = logoUnits.map(unit => shared.get(unit.id)).filter(Boolean);
+      const markerGroup = spots.length ? null : logoGroup;
+      const logoPaths = logoUnits.flatMap(unit => unit.paths ?? []);
+      const holes = [...new Map(spots.flatMap(place => place.holes).map(hole => [JSON.stringify(hole),hole])).values()].slice(0,31);
+      const logoKey = logoUnits.map(unit => unit.id).sort().join(',') + (spots.length ? spots[0].key : '');
       const hasPaths = Boolean(territory.paths?.length);
       const adaptive=Boolean(party&&settings.logos&&settings.fitLogos!==false&&hasPaths&&(localLogo(preferredLogo(party))||settings.abbreviations));
       let mx=x,my=y,logoSize=settings.logoSize,boundary;
@@ -885,7 +917,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         const key=[logoKey,regionView,settings.projection,frame.x,frame.y,frame.w,frame.h].join('|');
         if(!logoPlacements.has(key)) {
           const rings=logoPaths.map(ring=>Array.from({length:ring.length/2},(_,index)=>project(ring[index*2],ring[index*2+1])));
-          logoPlacements.set(key,{...interiorLogoPlacement(rings,[x,y]),boundary:logoBoundary(rings)});
+          logoPlacements.set(key,{...interiorLogoPlacement(rings,[x,y],holes),boundary:logoBoundary(rings,undefined,holes)});
         }
         const placement=logoPlacements.get(key);mx=placement.x;my=placement.y;
         logoSize = fitSize(placement.radius);
@@ -973,7 +1005,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
                 ? markerGroup.members.map(m => (m.paths ?? []).map(ring => Array.from({length:ring.length/2},(_,idx)=>project(ring[idx*2],ring[idx*2+1]))))
                 : [logoPaths.map(ring => Array.from({length:ring.length/2},(_,idx)=>project(ring[idx*2],ring[idx*2+1])))];
               const oSegs = markerGroup ? markerGroup.outerEdges.map(({from, to}) => [...project(...from), ...project(...to)]) : null;
-              logoPlacements.set(oKey, interiorOrientedPlacement(mRings, oSegs, aspect, [mx, my]));
+              logoPlacements.set(oKey, interiorOrientedPlacement(mRings, oSegs, aspect, [mx, my], holes));
             }
             const oriented = logoPlacements.get(oKey);
             if (!oriented || oriented.width <= 0 || oriented.height <= 0) return;

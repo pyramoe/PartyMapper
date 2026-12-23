@@ -30,13 +30,16 @@ Boundaries are generalized and reflect the source datasets and editor convention
 
 ## Overlapping parliaments
 
-Some parliaments represent a people or community inside a country, not one of its regions. They are optional layers, off by default, drawn in stripes so the national or regional pick beneath stays visible. A layer never inherits a party, never changes ordinary picks and does not count as a region. Current layers are the Sámi Parliaments of Sweden (`SE-SAMI`) and Norway (`NO-SAMI`), drawn over whole northern counties as an approximation of Sápmi.
+Some parliaments represent a people or community inside a country, not one of its regions. They are optional layers, off by default, drawn in stripes so the national or regional pick beneath stays visible. A layer never inherits a party, never changes ordinary picks and does not count as a region. There are 57 layers in Belgium, Finland, Hungary, India, Norway, Serbia, Spain and Sweden; `web/assemblies.js` defines them and [COVERAGE.md](../COVERAGE.md#overlapping-parliaments-23-december-2026) lists results and gaps. Most areas are approximations, explained in each layer's note.
+
+Layers may share land. The build records which ones do in `overlaps`; those are drawn only once picked, in alternating stripes, so empty outlines never pile up.
 
 To add another:
 
-1. Add an entry to `web/assemblies.js` with its ID, country, name, ISO 3166-2 `areas`, note and source.
-2. Run `node scripts/build-geography.mjs --party-regions <admin1_10m.json>` with the Natural Earth 1:10 million file.
+1. Add an entry to `web/assemblies.js` with its ID, country, name, `areas`, note and source. An area is an ISO 3166-2 code, a region ID of the country, or `<ISO3>:<name>` for a geoBoundaries unit.
+2. Run `node scripts/build-geography.mjs --party-regions <admin1_10m.json> <IND_ADM2.json> <ESP_ADM3.json>` with the Natural Earth 1:10 million file and the geoBoundaries files listed below.
 3. Give its own parties `regions: ["<ID>"]`. A nationwide party that also contests it keeps its scope and gets `assemblies: ["<ID>"]`.
+4. Record seats with `chamber` equal to the layer name, and results with `assembly: "<ID>"`, so they stay apart from national ones.
 
 Use a separate-ballot territory instead when the parliament governs its own territory, such as Åland.
 
@@ -45,5 +48,6 @@ Use a separate-ballot territory instead when the parliament governs its own terr
 - Natural Earth 1:50 million release 5.1.2 supplies global national outlines, subunits, disputed-area inputs, microstate locations, and administrative boundaries. [Natural Earth terms](https://www.naturalearthdata.com/about/terms-of-use/)
 - Gibraltar keeps the 1:50 million selection point and uses the public-domain [Natural Earth 5.1.2 1:10 million administrative layer](https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces.geojson) for its land outline (`adm0_a3=GIB`). To refresh just this polygon, run `node scripts/build-geography.mjs --gibraltar <admin1_10m.geojson>` using that source.
 - Eurostat/GISCO NUTS 2024 at 1:20 million supplies European regional shapes (including Belgium, France, Germany, Italy, Poland, Portugal, Spain, and others). The UK uses NUTS 2016 at the same scale. Selected NUTS polygons are dissolved into national outlines so edges align cleanly across geographic modes. © EuroGeographics for the administrative boundaries. [GISCO terms](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units)
+- [geoBoundaries](https://www.geoboundaries.org) supplies two sets for overlapping parliaments: Indian districts (IND ADM2, 2021, Pathways Data from lgdirectory.gov.in, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)) and Spanish municipalities (ESP ADM3, 2018, IGN Spain, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The Indian council layers in `data/geography.json` derive from the ODbL set and stay under that license.
 
 Run `node scripts/build-geography.mjs` to retrieve the pinned source versions and write `data/geography.json`. To regenerate offline, pass the path to one JSON object with the downloaded source documents under `countries`, `subunits`, `tiny`, `disputed`, `admin1`, `admin1_10m`, `osm_iq_krg`, `uk2016`, `nuts1`, `nuts2`, and `nuts3`. See [data maintenance](data-maintenance.md) for the party data and verification steps that accompany new map coverage.

@@ -281,18 +281,6 @@
         "url": "https://en.wikipedia.org/wiki/Workers'_Party_of_Belgium"
       },
       {
-        "chamber": "Brussels Parliament",
-        "seats": 15,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Workers'_Party_of_Belgium"
-      },
-      {
-        "chamber": "Parliament of the French Community",
-        "seats": 12,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Workers'_Party_of_Belgium"
-      },
-      {
         "chamber": "Benelux Parliament",
         "seats": 2,
         "checkedAt": "2026-12-02",
@@ -303,6 +291,30 @@
         "seats": 2,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Parliament of the French Community of Belgium",
+        "seats": 12,
+        "totalSeats": 94,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_French_Community"
+      },
+      {
+        "chamber": "Brussels Parliament",
+        "seats": 15,
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "French-speaking Brussels Parliament",
+        "seats": 15,
+        "totalSeats": 72,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
     "governmentRole": "opposition"
@@ -3186,10 +3198,11 @@
     "epGroup": "The Left",
     "parliamentaryRepresentation": [
       {
+        "chamberId": "FI-LC01",
         "chamber": "Eduskunta",
         "seats": 11,
-        "checkedAt": "2023-04-02",
-        "url": "https://en.wikipedia.org/wiki/Left_Alliance_(Finland)"
+        "checkedAt": "2026-12-02",
+        "url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups"
       },
       {
         "chamber": "Municipalities",
@@ -3202,6 +3215,14 @@
         "seats": 3,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Swedish Assembly of Finland",
+        "seats": 1,
+        "totalSeats": 75,
+        "year": 2025,
+        "checkedAt": "2026-12-23",
+        "url": "https://folktinget.fi/fortroendevalda/"
       }
     ],
     "governmentRole": "opposition"

@@ -6852,6 +6852,11 @@
         "label": "EPP · ordinary member party",
         "url": "https://www.epp.eu/parties-and-partners",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Council of the Flemish Community Commission · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -6890,20 +6895,8 @@
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_and_Flemish"
       },
       {
-        "chamber": "Brussels Parliament, Flemish seats",
-        "seats": 1,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Christian_Democratic_and_Flemish"
-      },
-      {
         "chamber": "Flemish Provincial Councils",
         "seats": 40,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Christian_Democratic_and_Flemish"
-      },
-      {
-        "chamber": "Brussels Parliament Flemish seats",
-        "seats": 1,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_and_Flemish"
       },
@@ -6918,9 +6911,28 @@
         "seats": 2,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Brussels Parliament",
+        "seats": 1,
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "Council of the Flemish Community Commission",
+        "seats": 1,
+        "totalSeats": 17,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "assemblies": [
+      "BE-VGC"
+    ]
   },
   {
     "id": "be-csp",
@@ -7079,6 +7091,11 @@
       {
         "url": "https://defi.eu",
         "label": "Official website"
+      },
+      {
+        "label": "French-speaking Brussels Parliament · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -7127,19 +7144,26 @@
         "url": "https://www.atlaselections.com/explore/countries/belgium/elections"
       },
       {
-        "chamber": "Brussels Parliament, (French-speaking seats)",
+        "chamber": "Brussels Parliament",
         "seats": 4,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/DéFI"
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       },
       {
-        "chamber": "Brussels Parliament (French-speaking seats)",
+        "chamber": "French-speaking Brussels Parliament",
         "seats": 4,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/DéFI"
+        "totalSeats": 72,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "assemblies": [
+      "BE-COCOF"
+    ]
   },
   {
     "id": "be-ecolo",
@@ -7196,6 +7220,16 @@
       {
         "url": "https://ecolo.be",
         "label": "Official website"
+      },
+      {
+        "label": "Parliament of the French Community of Belgium · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_French_Community",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "French-speaking Brussels Parliament · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -7228,26 +7262,8 @@
         "url": "https://en.wikipedia.org/wiki/Ecolo"
       },
       {
-        "chamber": "Parliament of the French Community",
-        "seats": 16,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Ecolo"
-      },
-      {
-        "chamber": "Brussels Parliament, (French-speaking seats)",
-        "seats": 15,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Ecolo"
-      },
-      {
         "chamber": "Parliament of the German-speaking Community",
         "seats": 3,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Ecolo"
-      },
-      {
-        "chamber": "Brussels Parliament (French-speaking seats)",
-        "seats": 15,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Ecolo"
       },
@@ -7256,9 +7272,37 @@
         "seats": 1,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Parliament of the French Community of Belgium",
+        "seats": 7,
+        "totalSeats": 94,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_French_Community"
+      },
+      {
+        "chamber": "Brussels Parliament",
+        "seats": 7,
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "French-speaking Brussels Parliament",
+        "seats": 7,
+        "totalSeats": 72,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "assemblies": [
+      "BE-FWB",
+      "BE-COCOF"
+    ]
   },
   {
     "id": "be-groen",
@@ -7328,6 +7372,11 @@
       {
         "url": "https://groen.be",
         "label": "Official website"
+      },
+      {
+        "label": "Council of the Flemish Community Commission · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -7368,12 +7417,6 @@
         "url": "https://en.wikipedia.org/wiki/Groen_(political_party)"
       },
       {
-        "chamber": "Brussels Parliament",
-        "seats": 4,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Groen_(political_party)"
-      },
-      {
         "chamber": "Flemish Provincial Councils",
         "seats": 13,
         "checkedAt": "2026-12-02",
@@ -7390,9 +7433,28 @@
         "seats": 1,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Brussels Parliament",
+        "seats": 4,
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "Council of the Flemish Community Commission",
+        "seats": 4,
+        "totalSeats": 17,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "assemblies": [
+      "BE-VGC"
+    ]
   },
   {
     "id": "be-ldd",
@@ -7493,6 +7555,16 @@
       {
         "url": "https://lesengages.be",
         "label": "Official website"
+      },
+      {
+        "label": "Parliament of the French Community of Belgium · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_French_Community",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "French-speaking Brussels Parliament · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -7535,31 +7607,41 @@
         "url": "https://en.wikipedia.org/wiki/Les_Engagés"
       },
       {
-        "chamber": "Parliament of the French Community",
-        "seats": 19,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Les_Engagés"
-      },
-      {
-        "chamber": "Brussels Parliament, (French-speaking seats)",
-        "seats": 8,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Les_Engagés"
-      },
-      {
-        "chamber": "Brussels Parliament (French-speaking seats)",
-        "seats": 8,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Les_Engagés"
-      },
-      {
         "chamber": "European Parliament",
         "seats": 1,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Parliament of the French Community of Belgium",
+        "seats": 19,
+        "totalSeats": 94,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_French_Community"
+      },
+      {
+        "chamber": "Brussels Parliament",
+        "seats": 8,
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "French-speaking Brussels Parliament",
+        "seats": 8,
+        "totalSeats": 72,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "assemblies": [
+      "BE-FWB",
+      "BE-COCOF"
+    ]
   },
   {
     "id": "be-lsp-psl",
@@ -7671,6 +7753,16 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q533384?oldid=2555953686"
+      },
+      {
+        "label": "Parliament of the French Community of Belgium · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_French_Community",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "French-speaking Brussels Parliament · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -7716,26 +7808,8 @@
         "url": "https://en.wikipedia.org/wiki/Reformist_Movement"
       },
       {
-        "chamber": "Parliament of the French Community",
-        "seats": 32,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Reformist_Movement"
-      },
-      {
         "chamber": "Parliament of the German-speaking Community",
         "seats": 3,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Reformist_Movement"
-      },
-      {
-        "chamber": "Brussels Parliament, (French-speaking seats)",
-        "seats": 18,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Reformist_Movement"
-      },
-      {
-        "chamber": "Brussels Parliament (French-speaking seats)",
-        "seats": 18,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Reformist_Movement"
       },
@@ -7750,9 +7824,37 @@
         "seats": 3,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Parliament of the French Community of Belgium",
+        "seats": 31,
+        "totalSeats": 94,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_French_Community"
+      },
+      {
+        "chamber": "Brussels Parliament",
+        "seats": 20,
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "French-speaking Brussels Parliament",
+        "seats": 20,
+        "totalSeats": 72,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "assemblies": [
+      "BE-FWB",
+      "BE-COCOF"
+    ]
   },
   {
     "id": "be-n-va",
@@ -7831,6 +7933,11 @@
         "label": "IDU · full member",
         "url": "https://idu.org/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Council of the Flemish Community Commission · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -7878,12 +7985,6 @@
         "url": "https://en.wikipedia.org/wiki/New_Flemish_Alliance"
       },
       {
-        "chamber": "Brussels Parliament",
-        "seats": 2,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/New_Flemish_Alliance"
-      },
-      {
         "chamber": "Flemish Provincial Councils",
         "seats": 48,
         "checkedAt": "2026-12-02",
@@ -7900,11 +8001,30 @@
         "seats": 3,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Brussels Parliament",
+        "seats": 2,
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "Council of the Flemish Community Commission",
+        "seats": 2,
+        "totalSeats": 17,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
     "governmentRole": "main-government",
     "epGroups": [
       "ECR"
+    ],
+    "assemblies": [
+      "BE-VGC"
     ]
   },
   {
@@ -8009,6 +8129,11 @@
       {
         "url": "https://openvld.be",
         "label": "Official website"
+      },
+      {
+        "label": "Council of the Flemish Community Commission · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -8051,12 +8176,6 @@
         "url": "https://en.wikipedia.org/wiki/Open_Flemish_Liberals_and_Democrats"
       },
       {
-        "chamber": "Brussels Parliament",
-        "seats": 2,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Open_Flemish_Liberals_and_Democrats"
-      },
-      {
         "chamber": "Flemish Provincial Councils",
         "seats": 13,
         "checkedAt": "2026-12-02",
@@ -8073,7 +8192,26 @@
         "seats": 1,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Brussels Parliament",
+        "seats": 2,
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "Council of the Flemish Community Commission",
+        "seats": 2,
+        "totalSeats": 17,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
+    ],
+    "assemblies": [
+      "BE-VGC"
     ]
   },
   {
@@ -8155,6 +8293,16 @@
         "label": "PES · party directory",
         "url": "https://pes.eu/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Parliament of the French Community of Belgium · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_French_Community",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "French-speaking Brussels Parliament · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -8191,6 +8339,30 @@
         "seats": 2,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Parliament of the French Community of Belgium",
+        "seats": 24,
+        "totalSeats": 94,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_French_Community"
+      },
+      {
+        "chamber": "Brussels Parliament",
+        "seats": 18,
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "French-speaking Brussels Parliament",
+        "seats": 18,
+        "totalSeats": 72,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
     "qid": "Q645787",
@@ -8204,6 +8376,10 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Socialist_Party_(Belgium)",
       "https://vls.wikipedia.org/wiki/Parti_Socialiste"
+    ],
+    "assemblies": [
+      "BE-FWB",
+      "BE-COCOF"
     ]
   },
   {
@@ -8267,6 +8443,16 @@
         "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389756186",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Parliament of the French Community of Belgium · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_French_Community",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "French-speaking Brussels Parliament · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -8344,18 +8530,6 @@
         "url": "https://en.wikipedia.org/wiki/Workers'_Party_of_Belgium"
       },
       {
-        "chamber": "Brussels Parliament",
-        "seats": 15,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Workers'_Party_of_Belgium"
-      },
-      {
-        "chamber": "Parliament of the French Community",
-        "seats": 12,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Workers'_Party_of_Belgium"
-      },
-      {
         "chamber": "Benelux Parliament",
         "seats": 2,
         "checkedAt": "2026-12-02",
@@ -8366,12 +8540,40 @@
         "seats": 2,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Parliament of the French Community of Belgium",
+        "seats": 12,
+        "totalSeats": 94,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_French_Community"
+      },
+      {
+        "chamber": "Brussels Parliament",
+        "seats": 15,
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "French-speaking Brussels Parliament",
+        "seats": 15,
+        "totalSeats": 72,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
     "governmentRole": "opposition",
     "notes": "The Workers’ Party of Belgium organized the International Communist Seminar in Brussels. Ludo Martens launched the conference in 1992.",
     "historicalEvents": [
       "International Communist Seminar (ICS) · organizer"
+    ],
+    "assemblies": [
+      "BE-FWB",
+      "BE-COCOF"
     ]
   },
   {
@@ -8524,6 +8726,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q682990?oldid=2575790565"
+      },
+      {
+        "label": "Council of the Flemish Community Commission · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -8572,12 +8779,6 @@
         "url": "https://en.wikipedia.org/wiki/Vlaams_Belang"
       },
       {
-        "chamber": "Brussels Parliament",
-        "seats": 2,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Vlaams_Belang"
-      },
-      {
         "chamber": "Flemish Provincial Councils",
         "seats": 33,
         "checkedAt": "2026-12-02",
@@ -8594,9 +8795,28 @@
         "seats": 3,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Brussels Parliament",
+        "seats": 1,
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "Council of the Flemish Community Commission",
+        "seats": 1,
+        "totalSeats": 17,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "assemblies": [
+      "BE-VGC"
+    ]
   },
   {
     "id": "be-vooruit",
@@ -8681,6 +8901,11 @@
         "label": "PES · party directory",
         "url": "https://pes.eu/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Council of the Flemish Community Commission · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -8730,20 +8955,8 @@
         "url": "https://en.wikipedia.org/wiki/Vooruit_(political_party)"
       },
       {
-        "chamber": "Brussels Parliament, (Flemish seats)",
-        "seats": 2,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Vooruit_(political_party)"
-      },
-      {
         "chamber": "Flemish Provincial Councils",
         "seats": 18,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Vooruit_(political_party)"
-      },
-      {
-        "chamber": "Brussels Parliament (Flemish seats)",
-        "seats": 2,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Vooruit_(political_party)"
       },
@@ -8752,9 +8965,28 @@
         "seats": 2,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Brussels Parliament",
+        "seats": 2,
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "Council of the Flemish Community Commission",
+        "seats": 2,
+        "totalSeats": 17,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "assemblies": [
+      "BE-VGC"
+    ]
   },
   {
     "id": "bg-abv",
@@ -29354,7 +29586,8 @@
     "id": "epm-be-tfa",
     "country": "BE",
     "regions": [
-      "BE-VLG"
+      "BE-VLG",
+      "BE-BRU"
     ],
     "nativeName": "Team Fouad Ahidar",
     "englishName": "Team Fouad Ahidar",
@@ -29385,6 +29618,11 @@
       {
         "url": "https://fouadahidar.com/",
         "label": "Official website"
+      },
+      {
+        "label": "Council of the Flemish Community Commission · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "sourceRecords": [
@@ -29409,8 +29647,18 @@
       {
         "chamber": "Brussels Parliament",
         "seats": 3,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Team_Fouad_Ahidar"
+        "totalSeats": 89,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
+      },
+      {
+        "chamber": "Council of the Flemish Community Commission",
+        "seats": 3,
+        "totalSeats": 17,
+        "year": 2024,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region"
       }
     ],
     "results": [
@@ -29421,6 +29669,9 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election"
       }
+    ],
+    "assemblies": [
+      "BE-VGC"
     ]
   },
   {
@@ -61376,12 +61627,6 @@
         "seats": 2,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Serbia"
-      },
-      {
-        "chamber": "Bosniak National Council",
-        "seats": 12,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Serbia"
       }
     ],
     "governmentRole": "opposition"
@@ -78045,6 +78290,11 @@
         "label": "EPP · ordinary member party",
         "url": "https://www.epp.eu/parties-and-partners",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Swedish Assembly of Finland · official site",
+        "url": "https://folktinget.fi/fortroendevalda/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -78148,10 +78398,21 @@
         "seats": 299,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Christian_Democrats_(Finland)"
+      },
+      {
+        "chamber": "Swedish Assembly of Finland",
+        "seats": 3,
+        "totalSeats": 75,
+        "year": 2025,
+        "checkedAt": "2026-12-23",
+        "url": "https://folktinget.fi/fortroendevalda/"
       }
     ],
     "epGroup": "EPP",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "assemblies": [
+      "FI-SWE"
+    ]
   },
   {
     "id": "fi-kesk",
@@ -78443,6 +78704,11 @@
         "label": "IDU · full member",
         "url": "https://idu.org/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Swedish Assembly of Finland · official site",
+        "url": "https://folktinget.fi/fortroendevalda/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -78559,9 +78825,20 @@
         "seats": 4,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Swedish Assembly of Finland",
+        "seats": 14,
+        "totalSeats": 75,
+        "year": 2025,
+        "checkedAt": "2026-12-23",
+        "url": "https://folktinget.fi/fortroendevalda/"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "assemblies": [
+      "FI-SWE"
+    ]
   },
   {
     "id": "fi-liik",
@@ -79008,6 +79285,11 @@
         "label": "PES · party directory",
         "url": "https://pes.eu/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Swedish Assembly of Finland · official site",
+        "url": "https://folktinget.fi/fortroendevalda/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -79136,9 +79418,20 @@
         "seats": 2,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Swedish Assembly of Finland",
+        "seats": 16,
+        "totalSeats": 75,
+        "year": 2025,
+        "checkedAt": "2026-12-23",
+        "url": "https://folktinget.fi/fortroendevalda/"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "assemblies": [
+      "FI-SWE"
+    ]
   },
   {
     "id": "fi-sfp",
@@ -79206,6 +79499,11 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q845537?oldid=2557604511"
+      },
+      {
+        "label": "Swedish Assembly of Finland · official site",
+        "url": "https://folktinget.fi/fortroendevalda/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -79314,9 +79612,20 @@
         "seats": 1,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Swedish Assembly of Finland",
+        "seats": 30,
+        "totalSeats": 75,
+        "year": 2025,
+        "checkedAt": "2026-12-23",
+        "url": "https://folktinget.fi/fortroendevalda/"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "assemblies": [
+      "FI-SWE"
+    ]
   },
   {
     "id": "fi-sv",
@@ -79403,6 +79712,11 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q385927?oldid=2474763882",
         "retrievedAt": "2026-12-17T13:42:55.283Z"
+      },
+      {
+        "label": "Swedish Assembly of Finland · official site",
+        "url": "https://folktinget.fi/fortroendevalda/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -79452,10 +79766,21 @@
         "seats": 3,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Swedish Assembly of Finland",
+        "seats": 1,
+        "totalSeats": 75,
+        "year": 2025,
+        "checkedAt": "2026-12-23",
+        "url": "https://folktinget.fi/fortroendevalda/"
       }
     ],
     "governmentRole": "opposition",
-    "notes": "Former member of the Party of the European Left (departed 2024 to co-found ELA)."
+    "notes": "Former member of the Party of the European Left (departed 2024 to co-found ELA).",
+    "assemblies": [
+      "FI-SWE"
+    ]
   },
   {
     "id": "fi-vihr",
@@ -79523,6 +79848,11 @@
       {
         "label": "Wikidata aliases (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q196695?oldid=2548606267"
+      },
+      {
+        "label": "Swedish Assembly of Finland · official site",
+        "url": "https://folktinget.fi/fortroendevalda/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -79628,9 +79958,20 @@
         "seats": 2,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
+      },
+      {
+        "chamber": "Swedish Assembly of Finland",
+        "seats": 4,
+        "totalSeats": 75,
+        "year": 2025,
+        "checkedAt": "2026-12-23",
+        "url": "https://folktinget.fi/fortroendevalda/"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "assemblies": [
+      "FI-SWE"
+    ]
   },
   {
     "id": "fr-communist-unity",
@@ -119951,6 +120292,11 @@
       {
         "url": "https://pvdlugina.org/",
         "label": "Official website"
+      },
+      {
+        "label": "2026 Albanian National Council election · Republic Electoral Commission report",
+        "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/759/Izvestaj%20Albanci.pdf",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "representation": {
@@ -119988,9 +120334,33 @@
         "seats": 1,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Party_for_Democratic_Action"
+      },
+      {
+        "chamber": "Albanian National Council of Serbia",
+        "seats": 10,
+        "totalSeats": 29,
+        "year": 2026,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/759/Izvestaj%20Albanci.pdf"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "results": [
+      {
+        "election": "2026 Albanian National Council election",
+        "date": "2026-11-08",
+        "scope": "regional",
+        "votes": 4752,
+        "voteShare": 33.3,
+        "seats": 10,
+        "totalSeats": 29,
+        "source": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/759/Izvestaj%20Albanci.pdf",
+        "assembly": "RS-ALB"
+      }
+    ],
+    "assemblies": [
+      "RS-ALB"
+    ]
   },
   {
     "id": "rs-pes",
@@ -120278,6 +120648,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q1264885?oldid=2575754137"
+      },
+      {
+        "label": "2026 Bosniak National Council election · Republic Electoral Commission report",
+        "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/303/Izvestaj%20Bosnjaci.pdf",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "representation": {
@@ -120324,6 +120699,17 @@
         "election": "Parliamentary election",
         "voteShare": 0.28,
         "seats": 1
+      },
+      {
+        "election": "2026 Bosniak National Council election",
+        "date": "2026-11-08",
+        "scope": "regional",
+        "votes": 15100,
+        "voteShare": 42,
+        "seats": 15,
+        "totalSeats": 35,
+        "source": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/303/Izvestaj%20Bosnjaci.pdf",
+        "assembly": "RS-BOS"
       }
     ],
     "europeanAffiliations": [],
@@ -120337,13 +120723,18 @@
         "url": "https://en.wikipedia.org/wiki/Party_of_Democratic_Action_of_Sand%C5%BEak"
       },
       {
-        "chamber": "Bosniak National Council",
-        "seats": 10,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Party_of_Democratic_Action_of_Sand%C5%BEak"
+        "chamber": "Bosniak National Council of Serbia",
+        "seats": 15,
+        "totalSeats": 35,
+        "year": 2026,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/303/Izvestaj%20Bosnjaci.pdf"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "assemblies": [
+      "RS-BOS"
+    ]
   },
   {
     "id": "rs-sdp",
@@ -120613,6 +121004,11 @@
       {
         "url": "https://spp.rs/",
         "label": "Official website"
+      },
+      {
+        "label": "2026 Bosniak National Council election · Republic Electoral Commission report",
+        "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/303/Izvestaj%20Bosnjaci.pdf",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -120646,10 +121042,12 @@
         "url": "https://en.wikipedia.org/wiki/Justice_and_Reconciliation_Party"
       },
       {
-        "chamber": "Bosniak National Council",
+        "chamber": "Bosniak National Council of Serbia",
         "seats": 7,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Justice_and_Reconciliation_Party"
+        "totalSeats": 35,
+        "year": 2026,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/303/Izvestaj%20Bosnjaci.pdf"
       }
     ],
     "results": [
@@ -120666,9 +121064,23 @@
         "voteShare": 0.78,
         "seats": 2,
         "source": "https://en.wikipedia.org/wiki/2023_Serbian_parliamentary_election"
+      },
+      {
+        "election": "2026 Bosniak National Council election",
+        "date": "2026-11-08",
+        "scope": "regional",
+        "votes": 7295,
+        "voteShare": 20.29,
+        "seats": 7,
+        "totalSeats": 35,
+        "source": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/303/Izvestaj%20Bosnjaci.pdf",
+        "assembly": "RS-BOS"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "assemblies": [
+      "RS-BOS"
+    ]
   },
   {
     "id": "rs-spp-pokret-za-ujedinjenje",
@@ -165736,7 +166148,7 @@
   {
     "id": "rs-democratic-party-of-macedonians",
     "country": "RS",
-    "nativeName": "Демократска партија на македонцитеДемократска партија Македонаца",
+    "nativeName": "Демократска партија на македонците",
     "englishName": "Democratic Party of Macedonians",
     "abbreviation": "DPM",
     "color": "#F7D10C",
@@ -165754,13 +166166,48 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389017311"
+      },
+      {
+        "label": "2026 Macedonian National Council election · Republic Electoral Commission report",
+        "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/324/Izvestaj%20Makedonci.pdf",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q16822402",
-    "colorSource": "Wikipedia · Democratic Party of Macedonians"
+    "colorSource": "Wikipedia · Democratic Party of Macedonians",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Macedonian National Council of Serbia",
+        "seats": 4,
+        "totalSeats": 19,
+        "year": 2026,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/324/Izvestaj%20Makedonci.pdf"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Macedonian National Council election",
+        "date": "2026-11-08",
+        "scope": "regional",
+        "votes": 601,
+        "voteShare": 21.41,
+        "seats": 4,
+        "totalSeats": 19,
+        "source": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/324/Izvestaj%20Makedonci.pdf",
+        "assembly": "RS-MAC"
+      }
+    ],
+    "assemblies": [
+      "RS-MAC"
+    ],
+    "aliases": [
+      "Демократска партија Македонаца"
+    ],
+    "website": "https://dpm-srbija.rs/"
   },
   {
     "id": "rs-fatherland",
@@ -166134,7 +166581,7 @@
   {
     "id": "rs-alternative-for-changes",
     "country": "RS",
-    "nativeName": "Alternativa për ndryshimаАлтернатива за променеAlternativa za promene",
+    "nativeName": "Alternativa për Ndryshim",
     "englishName": "Alternative for Changes",
     "abbreviation": "APN/AZP",
     "color": "#1A70AB",
@@ -166148,13 +166595,48 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alternative_for_Changes"
+      },
+      {
+        "label": "2026 Albanian National Council election · Republic Electoral Commission report",
+        "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/759/Izvestaj%20Albanci.pdf",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q106506057",
-    "colorSource": "Wikipedia · Alternative for Changes"
+    "colorSource": "Wikipedia · Alternative for Changes",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Albanian National Council of Serbia",
+        "seats": 5,
+        "totalSeats": 29,
+        "year": 2026,
+        "checkedAt": "2026-12-23",
+        "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/759/Izvestaj%20Albanci.pdf"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Albanian National Council election",
+        "date": "2026-11-08",
+        "scope": "regional",
+        "votes": 2843,
+        "voteShare": 19.92,
+        "seats": 5,
+        "totalSeats": 29,
+        "source": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/759/Izvestaj%20Albanci.pdf",
+        "assembly": "RS-ALB"
+      }
+    ],
+    "assemblies": [
+      "RS-ALB"
+    ],
+    "aliases": [
+      "Alternativa za promene",
+      "Алтернатива за промене"
+    ]
   },
   {
     "id": "rs-hungarian-civic-alliance",

@@ -1,3 +1,4 @@
+import { assemblyOf, assemblySeats, isAssembly } from './assemblies.js';
 import { internationalForLabel } from './internationals.js';
 import { organizationAffiliation, transnationalPartyKey } from './transnational.js';
 
@@ -6,7 +7,7 @@ const NATIONAL_LOWER_CHAMBER = /^(?:parliament|national assembly|chamber of depu
 
 export function partySeats(party) {
   const reps = Array.isArray(party?.parliamentaryRepresentation) ? party.parliamentaryRepresentation : [];
-  const valid = reps.filter(r => r?.chamber && Number.isFinite(r?.seats) && r.seats > 0);
+  const valid = reps.filter(r => r?.chamber && Number.isFinite(r?.seats) && r.seats > 0 && !assemblyOf(r));
   if (!valid.length) return 0;
   const exact = valid.filter(r => NATIONAL_LOWER_CHAMBER.test(r.chamber || '') && !NON_NATIONAL_CHAMBER.test(r.chamber || ''));
   if (exact.length) return Math.max(...exact.map(r => r.seats));
@@ -75,6 +76,7 @@ function uniqueRank(list, seats, index) {
 }
 
 export function pickRankedForTerritory(list, territory, rankIndex) {
+  if (isAssembly(territory)) return uniqueRank(list, party => assemblySeats(party, territory.id), rankIndex);
   const lead = rankIndex === 0 ? pickMainGovernment(list, territory) : null;
   if (lead && useLeadership.has(territory?.country ?? territory?.id)) return lead;
   const independent = p => /^non-?partisan\b|^independents?$/i.test(p.englishName ?? p.nativeName ?? '');

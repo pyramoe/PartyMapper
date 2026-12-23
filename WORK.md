@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-23 More overlapping parliaments
+
+- **55 layers added**, 57 in all: Serbia's 23 national minority councils, Hungary's 13 national minority self-governments, 14 autonomous councils in India, three Belgian community assemblies, the General Council of Aran and the Swedish Assembly of Finland.
+- **74 parties and lists added** with their seats and results. Existing parties gained seats in the councils they sit in.
+- **Shared land**: several layers can now cover the same area. Filled layers take alternating stripes, logos share the space, and layers that overlap others are drawn and listed only once picked or while their country is open.
+- **Layer results stay apart**: results carry an `assembly` ID, so a council result never replaces a party's national share, rank or auto-fill order. Inside a layer the picker shows that parliament's own seats and result.
+- **Corrections**: outdated Brussels, French Community and Bosniak council seats were replaced; the 12 Bosniak council seats on `epm-rs-sdps` belong to the Sandžak Democratic Party; Team Fouad Ahidar is now available in Brussels; `in-vpp` had a Tamil name, and `rs-alternative-for-changes` and `rs-democratic-party-of-macedonians` had several names run together.
+- **Boundaries**: Indian districts and Aranese municipalities come from geoBoundaries. No other shape changed.
+- **Gaps** are listed in `COVERAGE.md`.
+
 ## 2026-12-23 Overlapping parliaments
 
 - **Layer**: a parliament that represents a people or community, not a region, is now an optional layer over its country. It has its own pick, never changes the national or regional pick beneath it, and is off by default (**Show overlapping parliaments**). The first pick in it turns the layer on. Hiding it keeps the pick.

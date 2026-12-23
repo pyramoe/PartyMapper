@@ -75,7 +75,32 @@ await withPage(async ({ call, run, query, errors }) => {
   await click('#assemblies');
   await run(() => { for (const id of ['SE-SAMI', 'NO-SAMI']) document.querySelector(`#map-canvas [data-geometry-id="${id}"]`).dispatchEvent(new MouseEvent('click', { bubbles: true })); });
   assert.match(await run(() => document.querySelector('#territory-name').textContent), /Norway/);
+
+  // Councils that share land: each appears once picked, with its own logo.
+  await click('[data-territory="RS"]');
+  assert.ok(!await query('#map-canvas [data-geometry-id="RS-HUN"]'), 'Unpicked councils draw no outline.');
+  for (const [id, party] of [['RS-HUN', 'rs-magyar-osszefogas'], ['RS-CRO', 'rs-hrvatska-nacionalna-vizija'], ['RS-BOS', 'rs-sda-sandzaka'], ['RS-SVK', 'rs-matica-slovacka']]) {
+    await choose(id);
+    await click(`[data-party-choice="${party}"]`);
+    await saved(map => map.selections[id] === party && !map.selections.RS, id);
+    assert.ok(await query(`#map-canvas [data-geometry-id="${id}"][data-party="${party}"]`), id);
+  }
+  for (const [id, party, country] of [['HU-GER', 'hu-emnosz', 'HU'], ['BE-FWB', 'be-mr', 'BE'], ['BE-COCOF', 'be-ps', 'BE'], ['ES-ARAN', 'es-unitat-d-aran', 'ES'], ['FI-SWE', 'fi-sfp', 'FI']]) {
+    await click(`[data-territory="${country}"]`);
+    await choose(id);
+    await click(`[data-party-choice="${party}"]`);
+    await saved(map => map.selections[id] === party && !map.selections[country], id);
+  }
+  await shot('shared');
   await click('[data-region-choice="world"]');
+  await click('[data-territory="IN"]');
+  const badge = () => run(() => document.querySelector('[data-party-choice="in-bjp"] .is-result').textContent);
+  assert.equal(await badge(), '36.56%', 'A council result never replaces the national one.');
+  await choose('IN-TTADC');
+  assert.equal(await badge(), '27.44%');
+  await choose('IN-BTC');
+  await click('[data-party-choice="in-bpf"]');
+  await saved(map => map.selections['IN-BTC'] === 'in-bpf' && !map.selections.IN, 'IN-BTC');
   await shot('world');
   assert.deepEqual(errors, []);
   console.log('Overlapping parliament layers passed.');

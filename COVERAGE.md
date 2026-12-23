@@ -78,8 +78,43 @@ The recorded addresses of these 32 parties had expired, were for sale, or now se
 - `rs-ak` and `rs-albanian-coalition-of-presevo-valley` described the same 2026 list, so its two seats were counted twice. They are now recorded on the second profile only.
 - Rodrigues seats are recorded on the two 2022 electoral alliances, because the sources do not divide them between member parties.
 - Príncipe's 2026 figures are the electoral commission's provisional results.
-- The Sámi Parliament layers cover whole northern counties. This is an approximation: Sápmi has no official boundary, also reaches parts of counties further south, and Sámi voters are registered nationwide. Finland has no layer because its Sámi Parliament elects individuals. No other seated parliament of this kind was found in the catalog.
+- The Sámi Parliament layers cover whole northern counties. This is an approximation: Sápmi has no official boundary, also reaches parts of counties further south, and Sámi voters are registered nationwide. Finland's Sámi Parliament elects individuals, so it has no layer. Other parliaments of this kind are listed [below](#overlapping-parliaments-23-december-2026).
 - Bougainville's 2025 seat totals by party were not found. The Finnish Sámi Parliament and Puntland elect individuals or clan delegates rather than parties.
+
+## Overlapping parliaments, 23 December 2026
+
+57 layers in eight countries. Every party or list holding a seat is recorded, and a test checks that seats add up. Members without a party profile are 20 independents in Brussels and India and the seven Åland members of the Swedish Assembly of Finland. Nominated members are not counted.
+
+| Country | Layers | Results |
+| --- | --- | --- |
+| Belgium | French Community Parliament, French-speaking Brussels Parliament, Flemish Community Commission council | 2024 |
+| Finland | Swedish Assembly | 2025 |
+| Hungary | 13 national minority self-governments | 9 June 2024 |
+| India | 14 autonomous councils in Assam, Meghalaya, Mizoram and Tripura | 2020 to 2026 |
+| Norway, Sweden | Sámi Parliaments | 2025 |
+| Serbia | 23 national minority councils | 8 November 2026 |
+| Spain | General Council of Aran | 28 May 2023 |
+
+**Areas are approximate** unless the layer note says otherwise. Serbian and Hungarian minorities vote wherever they live, so their layers cover the main home area. Where a minority has none, the layer sits symbolically over the capital.
+
+**Logos.** 30 of the 74 new parties and lists have their own logo or registered emblem. These 44 use an unofficial wordmark because image search and the election registers showed no logo that could be tied to them:
+
+- **Serbia (39)**: every new list except `rs-lpd`, `rs-partia-demokratike`, `rs-sandzacka-demokratska-partija`, `rs-savez-backih-bunjevaca`, `rs-hrvatska-nacionalna-vizija`, `rs-matica-slovacka` and `rs-vajdasagi-magyar-ujrakezdes`. Most exist only as a ballot name.
+- **Hungary (5)**: `hu-roma-polgarjogi-mozgalom-baz`, `hu-horue`, `hu-krug`, `hu-szegedi-szerb-kozosseg`, `hu-csongradi-ukranok`. The registry holds no emblem for them. A Budapest gallery called KRUG was not used because no link to the association was found.
+
+**Colors.** Serbian lists without a published color use one marked `PartyMapper display color`. Hungarian colors come from the election office.
+
+**Facts.** Most of these lists are associations or ballot names that publish no founding date, website or position, so those fields are empty. Hungarian vote shares are recorded for the Roma lists only.
+
+**To review**
+
+- The Rabha Hasong results rest on a Wikipedia article flagged as possibly machine-written.
+- The Tiwa council was elected in 2020 and its term has passed. The Garo Hills council was elected in 2021; its seats reflect later defections, and the next election is due on 29 January 2027.
+- Joint Hungarian lists are one record each, with member associations as aliases and one member's registered emblem.
+- `rs-magyar-osszefogas` is a joint list led by `rs-svm`. Seats of *Čuvari Sandžaka* are recorded on `rs-sda-sandzaka`, and those of Usame Zukorlić's list on `rs-spp`.
+- `rs-sandzacka-demokratska-partija` also belongs to the national list `rs-sdp`, whose National Assembly seat is not repeated.
+
+**Left out**: the Mising and Sonowal Kachari councils (no party results found), the Gorkhaland Territorial Administration (run by an administrator since September 2026), the Ladakh hill councils (they govern ordinary districts), Croatian minority councils (local bodies), and bodies that elect individuals, such as the Finnish Sámi Parliament, the First Peoples' Assembly of Victoria, Slovenia's community councils and the Qurultay of the Crimean Tatar People.
 
 ## Leading and governing parties on 22 December 2026
 
@@ -941,4 +976,4 @@ All 25 records across the five organizations use publication initials after ICP.
 
 ## Regional coverage, 18 December 2026
 
-354 subdivisions and two overlapping parliament layers. US includes all 50 states and DC, Australia has six states and two mainland territories, Germany 16 states, Czechia 14 regions and Spain 17 communities plus Ceuta and Melilla. Metropolitan France retains four finer party areas and Italy retains separate Trentino and South Tyrol. Italian regional parties formerly assigned to the entire north and centre now use Tuscany, Friuli-Venezia Giulia or Emilia-Romagna as applicable. Romagna is approximated by Emilia-Romagna. Two-region countries are unchanged. Other grouped areas including Philippine and Ethiopian regions remain incomplete.
+354 subdivisions and 57 overlapping parliament layers. US includes all 50 states and DC, Australia has six states and two mainland territories, Germany 16 states, Czechia 14 regions and Spain 17 communities plus Ceuta and Melilla. Metropolitan France retains four finer party areas and Italy retains separate Trentino and South Tyrol. Italian regional parties formerly assigned to the entire north and centre now use Tuscany, Friuli-Venezia Giulia or Emilia-Romagna as applicable. Romagna is approximated by Emilia-Romagna. Two-region countries are unchanged. Other grouped areas including Philippine and Ethiopian regions remain incomplete.

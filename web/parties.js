@@ -1,4 +1,4 @@
-import { isAssembly } from './assemblies.js';
+import { assemblyOf, isAssembly } from './assemblies.js';
 import { coalitionLabel } from './coalitions.js';
 import { regionalFocus } from './regional.js';
 import { sanitizeLogoSVG } from './svg-sanitize.js';
@@ -74,7 +74,14 @@ const isPresidentialElection = (entry) => /\bpresidential\b/i.test(String(entry?
 const REGIONAL_PARLIAMENT_RULES = {
   "IQ-KR": { election: /kurdistan region/i, chamber: /kurdistan region parliament/i },
 };
-const isRegionalParliamentElection = (entry) => Object.values(REGIONAL_PARLIAMENT_RULES).some((rule) => rule.election.test(String(entry?.election ?? "")));
+// A territory whose list shows the seats and results of its own parliament.
+const parliamentRule = (territory) => {
+  const id = String(territory?.id ?? "").toUpperCase();
+  if (isAssembly(id)) return { election: (entry) => entry.assembly === id, chamber: (entry) => assemblyOf(entry) === id };
+  const rule = REGIONAL_PARLIAMENT_RULES[id];
+  return rule ? { election: (entry) => rule.election.test(String(entry.election ?? "")), chamber: (entry) => rule.chamber.test(String(entry.chamber ?? "")) } : null;
+};
+const isRegionalParliamentElection = (entry) => Boolean(entry?.assembly) || Object.values(REGIONAL_PARLIAMENT_RULES).some((rule) => rule.election.test(String(entry?.election ?? "")));
 const parseDateMs = (dateStr) => {
   const s = String(dateStr ?? "").trim();
   if (!s) return NaN;
@@ -91,13 +98,13 @@ const withinLatestCycle = (entry, latestCycleMs) => {
 };
 const latestTerritoryCycleMs = (parties, territory = null) => {
   if (!territory) return NaN;
-  const rule = REGIONAL_PARLIAMENT_RULES[String(territory.id || "").toUpperCase()] ?? null;
+  const rule = parliamentRule(territory);
   let maxMs = NaN;
   for (const party of parties) {
     for (const entry of array(party.results)) {
       if (!entry) continue;
       if (rule) {
-        if (!rule.election.test(String(entry.election ?? ""))) continue;
+        if (!rule.election(entry)) continue;
       } else {
         if (isEpElection(entry) || isRegionalParliamentElection(entry) || isPresidentialElection(entry)) continue;
       }
@@ -109,9 +116,9 @@ const latestTerritoryCycleMs = (parties, territory = null) => {
 };
 const latestResult = (party, territory = null, latestCycleMs = NaN) => {
   const all = [...array(party.results)].filter(Boolean).sort(byNewest);
-  const rule = territory ? REGIONAL_PARLIAMENT_RULES[String(territory.id || "").toUpperCase()] : null;
+  const rule = parliamentRule(territory);
   if (rule) {
-    const hit = all.find((entry) => rule.election.test(String(entry?.election ?? "")));
+    const hit = all.find((entry) => rule.election(entry));
     return hit && withinLatestCycle(hit, latestCycleMs) ? hit : null;
   }
   const natParl = all.find((entry) => !isEpElection(entry) && !isRegionalParliamentElection(entry) && !isPresidentialElection(entry));
@@ -1065,18 +1072,19 @@ export function createPartyPanel(root, actions) {
     const eligible = allEligible();
     const ranked = eligible.filter(searchMatches);
     const activeTerritory = databaseOpen ? null : state.territory;
-    const regionRule = activeTerritory ? REGIONAL_PARLIAMENT_RULES[String(activeTerritory.id || "").toUpperCase()] : null;
+    const regionRule = parliamentRule(activeTerritory);
     const latestCycleMs = activeTerritory ? latestTerritoryCycleMs(eligible, activeTerritory) : NaN;
     const seatStrength = (party) => {
       const valid = array(party.parliamentaryRepresentation).filter((entry) => Number.isFinite(Number(entry?.seats)) && Number(entry.seats) > 0);
       if (!valid.length) return 0;
       if (regionRule) {
-        const matched = valid.filter((entry) => regionRule.chamber.test(String(entry?.chamber ?? "")));
+        const matched = valid.filter((entry) => regionRule.chamber(entry));
         return matched.length ? Math.max(...matched.map((entry) => Number(entry.seats))) : 0;
       }
-      const exact = valid.filter((entry) => NATIONAL_LOWER_CHAMBER.test(String(entry?.chamber ?? "")) && !NON_NATIONAL_CHAMBER.test(String(entry?.chamber ?? "")));
+      const national = valid.filter((entry) => !assemblyOf(entry));
+      const exact = national.filter((entry) => NATIONAL_LOWER_CHAMBER.test(String(entry?.chamber ?? "")) && !NON_NATIONAL_CHAMBER.test(String(entry?.chamber ?? "")));
       if (exact.length) return Math.max(...exact.map((entry) => Number(entry.seats)));
-      const nonLocal = valid.filter((entry) => !NON_NATIONAL_CHAMBER.test(String(entry?.chamber ?? "")));
+      const nonLocal = national.filter((entry) => !NON_NATIONAL_CHAMBER.test(String(entry?.chamber ?? "")));
       return nonLocal.length ? Math.max(...nonLocal.map((entry) => Number(entry.seats))) : 0;
     };
     const latestShare = (party) => {

@@ -24,7 +24,8 @@ export function compareMaps(current, other, countries, resolve = id => id) {
     for (const item of country.assemblies ?? []) {
       const pick = map => map.settings?.assemblies ? resolve(map.selections[item.id]) ?? null : null;
       if (!current.settings?.assemblies && !other.settings?.assemblies) continue;
-      cells.push({ id: item.id, name: item.name, countryId: country.id, countryName: country.name, current: pick(current), other: pick(other) });
+      const picks = { current: pick(current), other: pick(other) };
+      if (picks.current || picks.other) cells.push({ id: item.id, name: item.name, countryId: country.id, countryName: country.name, ...picks });
     }
     for (const item of cells) {
       if (item.current !== item.other) {
