@@ -36,6 +36,7 @@ Empty fields among the 7,665 active profiles: results 4,624, website 2,986, Wiki
 
 Party profiles carry overlapping seat counts where a party and its alliance are both listed, so they are never summed. Seat charts use `data/parliaments.json` instead, checked on 23 December 2026.
 
+- **French Assembly**: party seats are parliamentary group sizes, including associated members, so they differ slightly from party membership. Ensemble’s 159 seats in 2024 use the Interior Ministry’s labels; Le Monde counts 168. Renaissance’s 98 seats that year rest on party counts, because the Ministry published none. The 13 seats and 14.6% shown for its 2024 European result belong to the joint list.
 - **Chambers without a chart**: about 35, mostly appointed, dissolved or non-partisan. `node scripts/build-parliaments.mjs --report` prints each with its reason, along with groups that have no party record.
 - **Alliances**: some sources give only alliance totals, for example in the Chilean Senate.
 - **Member lists**: 163 of 338 chambers in 117 countries and territories have one. Each list was accepted only after its party counts, or for a Wikidata term its number of holders, were compared with the seats in the chart. `data/member-sources.json` names the page for each. The other chambers have no current list that could be read; old terms were rejected.

@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-23 French Assembly and Ensemble figures
+
+- **2024 election**: Ensemble (`fr-epr`) had 20.04% and 92 seats. The share covered only candidates the Interior Ministry labelled ENS, and 92 was a later group size. With its Horizons (HOR) and UDI labels the alliance won 6,820,446 of 32,057,946 valid first-round votes, 21.28%, in the [Ministry’s final file](https://static.data.gouv.fr/resources/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour/20240710-171459/resultats-definitifs-france-entiere.xlsx), and 159 seats. Renaissance has the joint share and its own 98 seats, as with AD and PSD in Portugal.
+- **Current seats**: ten parties and the seat chart now follow the [Assembly’s own group page](https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif), through `data/parliament-corrections.json`. `fr-epr` counts the alliance’s three groups (EPR 89, Democrats 37, Horizons 35: 161), so it is now the largest French entry ahead of the National Rally (120). The chart still shows the three groups separately.
+- **European Parliament**: Renaissance has 5 members, not 6.
+
 ## 2026-12-23 Missing details of caucuses, wings and member parties
 
 - Filled about 125 leaders, 18 abbreviations, 8 websites, 21 Wikipedia links, 5 Wikidata items, 4 positions and 2 founding dates of linked organizations. Each cites an article revision, Wikidata or a news or party page. Collective leadership is recorded as such. Remaining gaps are in `COVERAGE.md`.
