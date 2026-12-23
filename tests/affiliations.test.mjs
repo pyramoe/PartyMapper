@@ -28,6 +28,9 @@ test('every chamber adds up, names its revision and uses known parties', () => {
   // Colored section headings once left supporters and opposition groups on the wrong side.
   const side = (id, name) => chambers.find(chamber => chamber.id === id).groups.find(group => group.name === name)?.side;
   assert.deepEqual([side('id:people-s-representative-council', 'PDI-P'), side('dk:folketing', 'Red–Green Alliance'), side('dk:folketing', 'Venstre')], ['other', 'support', 'opposition']);
+  // No chamber may list more seats than it has, or a seat nobody accounts for.
+  assert.deepEqual(chambers.filter(chamber => chamber.statedSeats || chamber.groups.some(group => group.name === 'Not listed in the source')).map(chamber => chamber.id), []);
+  for (const chamber of chambers) if (chamber.sits) assert.ok(chamber.incoming && /^\d{4}-\d\d-\d\d$/.test(chamber.sits), chamber.id);
   const seats = id => chambers.find(chamber => chamber.id === id)?.seats;
   assert.deepEqual(['us:house-of-representatives', 'us:senate', 'gb:house-of-commons', 'fr:national-assembly', 'de:bundestag', 'au:house-of-representatives'].map(seats), [435, 100, 650, 577, 630, 150]);
   // An abbreviation once matched the Senate's centrists to a Catalan regional party.

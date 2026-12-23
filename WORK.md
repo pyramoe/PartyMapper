@@ -16,6 +16,17 @@
 - **Logo**: the stored artwork was already the Anders logo. It now comes from anders.be, with its source and license recorded.
 - **Color**: the map color is now the violet-blue of the new logo (`#3F38FF`). The former blue is kept as a secondary color.
 
+## 2026-12-23 Remaining seat chart uncertainties
+
+- **Every chart adds up**: the 12 chambers with surplus or unnamed seats now have a source for the difference: Ukraine, Papua New Guinea, Myanmar’s upper house, Montenegro, North Macedonia, Nicaragua, Venezuela, Ethiopia, the Falkland Islands, and the senates of Nigeria, Spain (outgoing) and the Republic of the Congo. A test keeps it that way.
+- **Ethiopia** still showed the House elected in 2021. It now follows the election board’s results of June 2026.
+- **Papua New Guinea** follows the ANU–UPNG member database of 7 December 2026: 109 members and nine empty seats.
+- **Guinea**: the Supreme Court’s final results match the provisional ones, so they are no longer marked provisional.
+- **Regional chambers** compared with their own sites: Scotland, Northern Ireland, Alberta, Andalusia, Aragon and Sicily match. Quebec (one seat from the Liberals to the Parti Québécois), Åland (two members who left their groups) and Corsica (changes of group since 2021) were corrected, and so was the Canary Islands’ member who left Vox.
+- **Northern Cyprus**: the assembly elected on 6 December was sworn in on 19 December 2026 and replaces the outgoing one. A correction can now do this with `replaces`.
+- **Newly elected chambers** can carry a `sits` date, shown as the day the first sitting is due: Spain 23 December 2026, the United States 3 January, New Zealand 14 January and Brazil 1 February 2027.
+- Reasons and sources are in `data/parliament-corrections.json`; what is still open is in `COVERAGE.md`.
+
 ## 2026-12-23 Profiles of the parties in overlapping parliaments
 
 - **Leaders**: all 125 seated parties and lists now name a party leader, a list leader or both. These are separate fields (`leader`, `listLeader`), because a ballot list often has no organization behind it. `leaderAsOf` dates a leader taken from an older source. All are shown in the party details and searchable.

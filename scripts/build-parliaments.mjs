@@ -97,32 +97,35 @@ for (const { country, chambers: list } of sources) for (const source of list) {
     });
     chambers.push({ id: [country, slug(source.region ?? ''), slug(source.name), part.next ? 'elected' : ''].filter(Boolean).join(':').toLowerCase(),
       country, ...(source.region && { region: source.region }), name: source.name, level: source.level || 'single',
-      ...(part.next && { incoming: true }), ...(source.lapsed && { lapsed: source.lapsed }), seats: seats.reduce((sum, row) => sum + row.seats, 0),
+      ...(part.next && { incoming: true, ...(source.sits && { sits: source.sits }) }), ...(source.lapsed && { lapsed: source.lapsed }), seats: seats.reduce((sum, row) => sum + row.seats, 0),
       ...(stated && missing < 0 && { statedSeats: stated }), checkedAt: page.fetchedAt,
       source: `https://en.wikipedia.org/w/index.php?oldid=${page.revid}`, article: 'https://en.wikipedia.org/wiki/' + encodeURI(page.title.replaceAll(' ', '_')), groups: seats });
   }
 }
 // A reviewed correction replaces an article's breakdown, or adds a chamber the articles do not cover.
-const PLACE = ['incoming', 'country', 'name', 'level', 'article'];
+const PLACE = ['incoming', 'sits', 'country', 'name', 'level', 'article'];
 for (const fix of json('data/parliament-corrections.json')) {
   let index = chambers.findIndex(chamber => chamber.id === fix.id);
   const article = chambers[index], base = article ?? chambers.find(chamber => chamber.id === fix.id.replace(/:elected$/, ''));
   const place = article ?? fix;
+  // Once the newly elected members are sworn in, their composition takes the place of the outgoing one.
+  const replaced = fix.replaces && chambers.find(chamber => chamber.id === fix.replaces);
   if (!place.country) throw Error(fix.id + ': a correction for a chamber without an article breakdown needs its country, name and level');
   const newest = article?.checkedAt;
   if (newest > fix.checkedAt) problems.push([fix.country ?? article.country, fix.id, `corrected on ${fix.checkedAt}, article fetched ${newest}: check again`].join(' · '));
   const groups = fix.groups.map(([name, count, side, party]) => {
     if (party && !catalog.lookup(party)) throw Error('Unknown party ' + party);
-    const known = base?.groups.find(group => party ? group.party === party : group.name === name);
+    const known = [base, replaced].flatMap(chamber => chamber?.groups ?? []).find(group => party ? group.party === party : group.name === name);
     return { name, seats: count, side, ...(party && { party }), ...(known?.color && { color: known.color }), ...(known?.wikipedia && { wikipedia: known.wikipedia }) };
   });
-  const row = { id: fix.id, ...Object.fromEntries(PLACE.filter(key => place[key]).map(key => [key, place[key]])), seats: groups.reduce((sum, group) => sum + group.seats, 0),
+  const row = { id: fix.id, ...Object.fromEntries(PLACE.filter(key => place[key] ?? fix[key]).map(key => [key, place[key] ?? fix[key]])), seats: groups.reduce((sum, group) => sum + group.seats, 0),
     checkedAt: fix.checkedAt, source: fix.source, sourceName: fix.sourceName, note: fix.note, groups };
   if (article) chambers[index] = row;
   else {
     index = chambers.findLastIndex(chamber => chamber.country === row.country);
     chambers.splice(index < 0 ? chambers.length : index + 1, 0, row);
   }
+  if (replaced) chambers.splice(chambers.indexOf(replaced), 1);
 }
 writeFileSync('data/parliaments.json', '[\n' + chambers.map(row => JSON.stringify(row)).join(',\n') + '\n]\n');
 const listed = chambers.reduce((sum, row) => sum + row.seats, 0);

@@ -7,7 +7,7 @@ The editor can show chamber membership, election results, and government or oppo
 | File | Role |
 | --- | --- |
 | `data/parliament-sources.json`, `data/parliament-matches.json` | Reviewed input: the article for each chamber, manual party matches and reviewed splits |
-| `data/parliament-corrections.json` | Reviewed input: seat breakdowns that replace an article or add a chamber, each with its source and reason |
+| `data/parliament-corrections.json` | Reviewed input: seat breakdowns that replace an article or add a chamber, each with its source and reason. `replaces` names the newly elected chamber whose members have since been sworn in; `sits` is the date a newly elected chamber first meets |
 | `data/parliaments.json` | Built seat breakdowns, one count per seat |
 | `data/affiliate-sources.json` | Reviewed input: each organization, its host parties and its member lists |
 | `data/member-sources.json` | Reviewed input: the member list used for each chamber |
