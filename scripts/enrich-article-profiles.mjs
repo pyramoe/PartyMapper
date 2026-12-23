@@ -274,7 +274,11 @@ function enrich(candidates = null) {
       const text = JSON.stringify(after, null, 2) + '\n';
       fs.writeFileSync(path, before.includes('\r\n') ? text.replaceAll('\n', '\r\n') : text);
     }
-    fs.writeFileSync('data/article-dissolution-review.json', JSON.stringify(review, null, 2) + '\n');
+    // Entries someone has already judged keep their decision; only new cases are added.
+    const path = 'data/article-dissolution-review.json';
+    const judged = JSON.parse(fs.readFileSync(path, 'utf8')).filter(entry => entry.decision);
+    const known = new Set(judged.map(entry => entry.id));
+    fs.writeFileSync(path, JSON.stringify([...judged, ...review.filter(entry => !known.has(entry.id))], null, 2) + '\n');
   }
   return { parties: used, added, unconfirmedWebsites: unconfirmed, dissolutionReview: review.length, examples, review };
 }

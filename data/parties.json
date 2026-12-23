@@ -26923,8 +26923,8 @@
       "Socialism"
     ],
     "europeanAffiliations": [],
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "reference-imported",
     "sources": [
       {
@@ -26938,6 +26938,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3896728?oldid=2501944049"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388981461",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -26953,7 +26958,8 @@
       "https://hy.wikipedia.org/wiki/%D4%B1%D6%80%D6%81%D5%A1%D5%AD%D5%AB_%D5%AF%D5%B8%D5%B4%D5%B8%D6%82%D5%B6%D5%AB%D5%BD%D5%BF%D5%A1%D5%AF%D5%A1%D5%B6_%D5%AF%D5%B8%D6%82%D5%BD%D5%A1%D5%AF%D6%81%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "preReviewStatus": "active"
   },
   {
     "id": "epm-az-dmp",
@@ -27646,8 +27652,8 @@
       "United Armenia (Armenia-Artsakh unification)"
     ],
     "europeanAffiliations": [],
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "reference-imported",
     "sources": [
       {
@@ -27657,6 +27663,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/United_Armenia_Party",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389029464",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -27671,7 +27682,8 @@
       "https://en.wikipedia.org/wiki/United_Armenia_Party"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "preReviewStatus": "active"
   },
   {
     "id": "epm-az-um",
@@ -28577,8 +28589,8 @@
     "color": "#0A5A91",
     "ideologies": [],
     "europeanAffiliations": [],
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "reference-imported",
     "sources": [
       {
@@ -28588,6 +28600,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Party_of_Democratic_Activity",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389019380",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -28597,7 +28614,15 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "preReviewStatus": "active",
+    "dissolved": "2021-02-27",
+    "successors": [
+      "People's European Union of Bosnia and Herzegovina"
+    ],
+    "historicalEvents": [
+      "Dissolved on 27 February 2021 and succeeded by the People's European Union."
+    ]
   },
   {
     "id": "epm-ba-pokretda",
@@ -37885,8 +37910,8 @@
       "Progressivism"
     ],
     "europeanAffiliations": [],
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "reference-imported",
     "sources": [
       {
@@ -37896,6 +37921,11 @@
       {
         "url": "https://fr.wikipedia.org/wiki/Alternative_d%C3%A9mocratie_socialisme",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1310562657",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -37910,7 +37940,12 @@
       "https://en.wikipedia.org/wiki/Convention_for_a_Progressive_Alternative"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "preReviewStatus": "active",
+    "dissolved": "2009",
+    "historicalEvents": [
+      "Dissolved in 2009."
+    ]
   },
   {
     "id": "epm-fr-af",
@@ -50059,8 +50094,8 @@
       "Anti-immigration"
     ],
     "europeanAffiliations": [],
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "reference-imported",
     "sources": [
       {
@@ -50070,6 +50105,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/National_Alliance_(Ireland)",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389038579",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -50092,6 +50132,11 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Ireland"
       }
+    ],
+    "preReviewStatus": "active",
+    "dissolved": "2025-02",
+    "historicalEvents": [
+      "Electoral alliance for the 2024 general election. The National Party said it was defunct in February 2025."
     ]
   },
   {
@@ -57133,8 +57178,8 @@
     ],
     "europeanAffiliations": [],
     "website": "https://www.splinterpolitiek.nl/",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "reference-imported",
     "sources": [
       {
@@ -57148,6 +57193,11 @@
       {
         "url": "https://www.splinterpolitiek.nl/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031240",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -57161,14 +57211,7 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "Woerden municipal council",
-        "seats": 1,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Splinter_(political_party)"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "results": [
       {
         "date": "2021",
@@ -57183,6 +57226,19 @@
         "voteShare": 0.12,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2023_Dutch_general_election"
+      }
+    ],
+    "preReviewStatus": "active",
+    "dissolved": "2026-03",
+    "historicalEvents": [
+      "Dissolved in March 2026."
+    ],
+    "historicalRepresentation": [
+      {
+        "chamber": "Woerden municipal council",
+        "seats": 1,
+        "checkedAt": "2026-12-02",
+        "url": "https://en.wikipedia.org/wiki/Splinter_(political_party)"
       }
     ]
   },
@@ -77711,13 +77767,18 @@
     "nativeName": "Partido del Trabajo Democrático",
     "englishName": "Democratic Labour Party",
     "abbreviation": "PTD",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
         "url": "https://es.wikipedia.org/wiki/Partido_del_Trabajo_Democr%C3%A1tico",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175114631",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q48781953",
@@ -77736,7 +77797,12 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2013"
+    "founded": "2013",
+    "preReviewStatus": "active",
+    "dissolved": "2023",
+    "historicalEvents": [
+      "Announced in 2023 that it had ceased activity."
+    ]
   },
   {
     "id": "es-salf",
@@ -83386,8 +83452,14 @@
     "quality": "source-checked",
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/International_Socialist_League",
-        "label": "Wikipedia"
+        "label": "Socialist Voice · British affiliate of the IWL-FI",
+        "url": "https://www.marxists.org/history/etol/newspape/socialist-voice-uk/index.htm",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Socialist Voice 49 · April 2024",
+        "url": "https://internationalsocialistleague.net/wp-content/uploads/2024/04/sv-49-april-2024-web.pdf",
+        "checkedAt": "2026-12-23"
       }
     ],
     "ideologies": [
@@ -83400,14 +83472,10 @@
     "internationalAffiliations": [
       "IWL-FI / International Workers League – Fourth International"
     ],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/International_Socialist_League"
-    ],
     "color": "#E65100",
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "1915-09",
     "contextQid": "Q6053261"
   },
   {
@@ -91821,7 +91889,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "1890-12-07",
-    "status": "active",
+    "status": "defunct",
     "ideologies": [
       "Social democracy",
       "Socialism"
@@ -91839,10 +91907,20 @@
     "sources": [
       {
         "url": "https://www.wikidata.org/wiki/Q839826"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388980466",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "verifiedAt": "2026-12-02",
-    "quality": "wikidata"
+    "verifiedAt": "2026-12-23",
+    "quality": "wikidata",
+    "preReviewStatus": "active",
+    "dissolved": "2013-02",
+    "historicalEvents": [
+      "Last statement in February 2013. It has not contested a national election since 2002."
+    ]
   },
   {
     "id": "hu-tisza",
@@ -95216,13 +95294,18 @@
     "nativeName": "Azione–Italia Viva",
     "englishName": "Action – Italia Viva",
     "abbreviation": "Az-IV",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
         "url": "https://en.wikipedia.org/wiki/Action_%E2%80%93_Italia_Viva",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034471",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q114246565",
@@ -95242,7 +95325,12 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
-    "founded": "2022-08-11"
+    "founded": "2022-08-11",
+    "preReviewStatus": "active",
+    "dissolved": "2023-10-19",
+    "historicalEvents": [
+      "Joint list and parliamentary group, ended in October 2023."
+    ]
   },
   {
     "id": "it-carc",
@@ -97828,8 +97916,8 @@
     "regions": [],
     "nativeName": "Italia Sovrana e Popolare",
     "englishName": "Sovereign and Popular Italy",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
@@ -97839,6 +97927,11 @@
       {
         "url": "https://italiasovranaepopolare.net/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034017",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q113490502",
@@ -97860,7 +97953,15 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2022"
+    "founded": "2022",
+    "preReviewStatus": "active",
+    "dissolved": "2022-12-21",
+    "successors": [
+      "Sovereign Popular Democracy"
+    ],
+    "historicalEvents": [
+      "Alliance disbanded after the 2022 election. Some members formed Sovereign Popular Democracy."
+    ]
   },
   {
     "id": "it-svp",
@@ -105749,8 +105850,8 @@
     "nativeName": "Albanska alternativa",
     "englishName": "Albanian Alternative",
     "abbreviation": "AA",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
@@ -105764,6 +105865,11 @@
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391061229",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q4709066",
@@ -105803,7 +105909,16 @@
         "source": "https://en.wikipedia.org/wiki/2023_Montenegrin_parliamentary_election"
       }
     ],
-    "parliamentaryRepresentation": [
+    "parliamentaryRepresentation": [],
+    "preReviewStatus": "active",
+    "dissolved": "2026-05",
+    "successors": [
+      "Albanian Forum"
+    ],
+    "historicalEvents": [
+      "Merged into the Albanian Forum in May 2026."
+    ],
+    "historicalRepresentation": [
       {
         "chamber": "Parliament",
         "seats": 1,
@@ -105823,7 +105938,7 @@
         "url": "https://en.wikipedia.org/wiki/Albanian_Alternative"
       }
     ],
-    "governmentRole": "opposition"
+    "formerGovernmentRole": "opposition"
   },
   {
     "id": "me-albanian-forum",
@@ -105890,8 +106005,8 @@
     "country": "ME",
     "regions": [],
     "nativeName": "Aleksa i Dritan – Hrabro se broji!",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
@@ -105902,6 +106017,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Aleksa_and_Dritan_%E2%80%93_Count_Bravely!",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035548",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#33691E",
@@ -105919,6 +106039,11 @@
     "qid": "Q119424197",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Aleksa_and_Dritan_%E2%80%93_Count_Bravely!"
+    ],
+    "preReviewStatus": "active",
+    "dissolved": "2023-07",
+    "historicalEvents": [
+      "Coalition formed for the June 2023 election and ended in July 2023."
     ]
   },
   {
@@ -122632,7 +122757,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2005",
-    "status": "active",
+    "status": "merged",
     "ideologies": [],
     "europeanAffiliations": [
       "EGP / European Green Party"
@@ -122648,10 +122773,23 @@
     "sources": [
       {
         "url": "https://www.wikidata.org/wiki/Q12356419"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389002636",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "verifiedAt": "2026-12-02",
-    "quality": "wikidata"
+    "verifiedAt": "2026-12-23",
+    "quality": "wikidata",
+    "preReviewStatus": "active",
+    "dissolved": "2006-06-11",
+    "successors": [
+      "Yabloko"
+    ],
+    "historicalEvents": [
+      "Merged into Yabloko in June 2006 and continued as its Green Russia faction."
+    ]
   },
   {
     "id": "ru-greens",
@@ -144123,7 +144261,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2021-12-04",
-    "status": "active",
+    "status": "merged",
     "ideologies": [
       "Liberalism",
       "Conservative liberalism",
@@ -144148,19 +144286,33 @@
         "label": "Wikipedia",
         "url": "https://it.wikipedia.org/wiki/Konkretno",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389032866",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-23",
     "quality": "wikidata",
-    "parliamentaryRepresentation": [
+    "parliamentaryRepresentation": [],
+    "position": "centre",
+    "preReviewStatus": "active",
+    "dissolved": "2025-06",
+    "successors": [
+      "Democrats"
+    ],
+    "historicalEvents": [
+      "Merged into the Democrats in June 2025."
+    ],
+    "historicalRepresentation": [
       {
         "chamber": "Municipal council",
         "seats": 9,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Concretely"
       }
-    ],
-    "position": "centre"
+    ]
   },
   {
     "id": "si-dem",
@@ -145894,7 +146046,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "1989",
-    "status": "active",
+    "status": "defunct",
     "ideologies": [
       "Green politics",
       "Environmentalism"
@@ -145912,10 +146064,20 @@
     "sources": [
       {
         "url": "https://www.wikidata.org/wiki/Q259098"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388980973",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "verifiedAt": "2026-12-02",
-    "quality": "wikidata"
+    "verifiedAt": "2026-12-23",
+    "quality": "wikidata",
+    "preReviewStatus": "active",
+    "dissolved": "2022-03-23",
+    "historicalEvents": [
+      "Dissolved in March 2022."
+    ]
   },
   {
     "id": "sk-hlas",
@@ -147999,8 +148161,8 @@
     "nativeName": "Noi per la Repubblica",
     "englishName": "We for the Republic",
     "abbreviation": "NPR",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
@@ -148014,6 +148176,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q107657299?oldid=2172762978"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031932",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q107657299",
@@ -148035,7 +148202,12 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2019-10-26"
+    "founded": "2019-10-26",
+    "preReviewStatus": "active",
+    "dissolved": "2024-03-14",
+    "historicalEvents": [
+      "Electoral alliance, ended in March 2024."
+    ]
   },
   {
     "id": "sm-pdcs",
@@ -152695,7 +152867,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2006-04-18",
-    "status": "active",
+    "status": "defunct",
     "position": "centre",
     "ideologies": [
       "Liberalism"
@@ -152719,8 +152891,13 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389010575"
       }
     ],
-    "verifiedAt": "2026-12-02",
-    "quality": "wikidata"
+    "verifiedAt": "2026-12-23",
+    "quality": "wikidata",
+    "preReviewStatus": "active",
+    "dissolved": "2020",
+    "historicalEvents": [
+      "Abolished in 2020."
+    ]
   },
   {
     "id": "xk-irdk",
@@ -166205,12 +166382,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Union_of_War_Veterans"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390725055",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "qid": "Q131933332"
+    "qid": "Q131933332",
+    "preReviewStatus": "active",
+    "dissolved": "2015",
+    "historicalEvents": [
+      "Dissolved in 2015."
+    ]
   },
   {
     "id": "pl-peasants-party",

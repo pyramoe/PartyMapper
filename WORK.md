@@ -3298,3 +3298,12 @@ Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF,
 - **`scripts/enrich-world-results.mjs`** reads the election articles the catalog already cites and adds results for parties missing from them: 245 results for 216 parties, 144 of which had none. A table is used only if it reproduces the results already recorded for other parties. 200 of 284 articles passed.
 - **Wikidata**: 4 IDs, 20 websites and 59 aliases from the refreshed cache.
 - Remaining gaps are in `COVERAGE.md`.
+
+## 23 December 2026 — Review of possibly dissolved parties
+
+- Reviewed all 132 records in `data/article-dissolution-review.json`: 29 merged, 47 defunct, 11 dissolved by decree, 2 inactive, 1 an earlier name, 1 banned, 20 uncertain, 21 kept active. Each entry now has a decision and reason, and `scripts/enrich-article-profiles.mjs` no longer overwrites judged entries.
+- **Decrees**: Burkina Faso (29 January 2026) and Mali (13 May 2025) dissolved every party, so the ten other parties there still marked active, and the duplicate row `bf-rdebf`, got the same status.
+- **Wrong articles**: removed links and Wikidata IDs that belonged to another party from `gb-isl`, `cn-sdpc`, `lk-tamil-national-party` and `ao-fpd`. `kr-lup` now points to the party founded in 2016.
+- **Colombia**: `co-ph` keeps its ID and now describes the Historic Pact party registered on 3 December 2025, not the earlier coalition.
+- **Liberia**: `lr-nudp`, `lr-ldp` and `lr-nrp` had seats from the 2011 election recorded as current. These are now historical.
+- Seats of parties that merged or dissolved moved to `historicalRepresentation`. Successors are in `successors`, because `mergedInto` folds duplicate records together.

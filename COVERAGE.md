@@ -8,7 +8,10 @@ Empty fields among the 7,665 active profiles: results 4,624, website 2,986, Wiki
 - **Northern Cyprus**: seats and shares follow the 6 December 2026 election. The article names the CTP leader as prime minister, but the coalition partners were not confirmed, so only the CTP has a governing role.
 - **Not yet seated**: Guam's November 2026 result is recorded, while current seats stay as they were until the new legislature convenes in January 2027. The 2026 elections in the US Virgin Islands, the Northern Mariana Islands and American Samoa have not been entered.
 - **No party-level result found** for several parties in Abkhazia, South Ossetia, Transnistria, Bougainville and the Caribbean Netherlands that did not stand or were not listed separately.
-- **Possibly dissolved**: `data/article-dissolution-review.json` lists 132 records marked active whose linked article gives a dissolution date or describes the party in the past tense. Status was not changed from the article alone.
+- **Possibly dissolved**: all 132 records flagged by their linked article were reviewed on 23 December 2026. 90 had ended, 1 is banned, 20 are uncertain and 21 stay active. `data/article-dissolution-review.json` has the decision and reason for each. Most decisions rest on Wikipedia, not on an official register.
+- **Uncertain after review**: 20 records, because sources disagree or only describe the party in the past tense. Eight are in the Solomon Islands and Bougainville.
+- **Ethiopian seats**: `et-ando`, `et-gpdp` and `et-udj` are reported as former or banned but credited with a seat each in the 2026 election article. They stay active until an official result settles it.
+- **No profile yet**: the Front for the Refoundation of the Nation (DR Congo), which absorbed the Congo River Alliance in October 2026. The March 23 Movement also joined it and is still listed separately.
 - **Websites**: 143 addresses found in infoboxes were left out because the page did not load or did not name the party.
 
 ## Seat charts, organizations and missing roles

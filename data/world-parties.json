@@ -5416,7 +5416,7 @@
     "englishName": "Liberty Unification Party",
     "abbreviation": "LUP",
     "color": "#0958A7",
-    "founded": "2016",
+    "founded": "2016-03-03",
     "position": "far-right",
     "ideologies": [
       "Christian right",
@@ -5437,18 +5437,25 @@
     "country": "KR",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Liberty_Unification_Party"
+      "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9C%A0%ED%86%B5%EC%9D%BC%EB%8B%B9"
     ],
     "sources": [
       {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Liberty_Unification_Party"
+        "label": "Korean Wikipedia (CC BY-SA 4.0) · founded, former names, website",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42992071",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q85984520"
+    "qid": "Q23636034",
+    "website": "https://jayuparty.kr",
+    "formerNames": [
+      "기독자유당",
+      "기독자유통일당",
+      "국민혁명당"
+    ]
   },
   {
     "id": "kr-gpk",
@@ -5637,12 +5644,25 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q125476988?oldid=2430832094"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392613381",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "qid": "Q125476988"
+    "qid": "Q125476988",
+    "preReviewStatus": "active",
+    "dissolved": "2026-09-04",
+    "successors": [
+      "Democratic Party"
+    ],
+    "historicalEvents": [
+      "Dissolved on 4 September 2026. Members joined the Democratic Party individually."
+    ]
   },
   {
     "id": "kr-wp",
@@ -7365,10 +7385,10 @@
   {
     "id": "co-ph",
     "nativeName": "Pacto Histórico",
-    "englishName": "Historic Pact for Colombia",
+    "englishName": "Historic Pact",
     "abbreviation": "PH",
     "color": "#6D28D9",
-    "founded": "2021",
+    "founded": "2025-06-13",
     "position": "left",
     "ideologies": [
       "Democratic socialism",
@@ -7423,18 +7443,32 @@
     "country": "CO",
     "regions": [],
     "wikipedia": [
+      "https://en.wikipedia.org/wiki/Historic_Pact",
       "https://en.wikipedia.org/wiki/Historic_Pact_for_Colombia"
     ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Historic_Pact_for_Colombia"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · founded, website",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392513852",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q107790469"
+    "qid": "Q135581316",
+    "aliases": [
+      "Historic Pact for Colombia"
+    ],
+    "previousQid": "Q107790469",
+    "website": "https://www.movimientopactohistorico.co/",
+    "historicalEvents": [
+      "Formed in 2021 as an electoral coalition. Its members merged into a single party, registered on 3 December 2025."
+    ]
   },
   {
     "id": "co-cd",
@@ -9094,12 +9128,22 @@
       {
         "label": "Wikidata (CC0) · founded, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q114582673?oldid=2501001067"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034609",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "qid": "Q114582673"
+    "qid": "Q114582673",
+    "preReviewStatus": "active",
+    "dissolved": "2026-02-12",
+    "historicalEvents": [
+      "Dissolved after missing the 5% threshold in the 2025 parliamentary election."
+    ]
   },
   {
     "id": "cl-pdg",
@@ -9989,12 +10033,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_Party_(Chile)"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388980198",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "qid": "Q3366240"
+    "qid": "Q3366240",
+    "preReviewStatus": "active",
+    "dissolved": "1984",
+    "historicalEvents": [
+      "Disappeared inside Chile about 1979. The organization in exile dissolved about 1984."
+    ]
   },
   {
     "id": "cl-sr",
@@ -16160,14 +16214,7 @@
       "Centrism",
       "Liberalism"
     ],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Assembly of Ecuador",
-        "seats": 1,
-        "checkedAt": "2026-12-07",
-        "url": "https://en.wikipedia.org/wiki/2025_Ecuadorian_general_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "results": [
       {
         "election": "2025 Ecuadorian general election",
@@ -16190,10 +16237,15 @@
         "label": "Wikidata (CC0) · aliases · founded",
         "url": "https://www.wikidata.org/wiki/Q99136094?oldid=2564056905",
         "retrievedAt": "2026-12-17T13:41:35.350Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391087895",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "qid": "Q99136094",
     "aliases": [
@@ -16201,7 +16253,20 @@
       "Construye Ecuador",
       "MCE"
     ],
-    "colorSource": "Wikipedia · Movimiento Construye"
+    "colorSource": "Wikipedia · Movimiento Construye",
+    "preReviewStatus": "active",
+    "dissolved": "2026-04-26",
+    "historicalEvents": [
+      "Dissolved on 26 April 2026."
+    ],
+    "historicalRepresentation": [
+      {
+        "chamber": "National Assembly of Ecuador",
+        "seats": 1,
+        "checkedAt": "2026-12-07",
+        "url": "https://en.wikipedia.org/wiki/2025_Ecuadorian_general_election"
+      }
+    ]
   },
   {
     "id": "ec-suma",
@@ -16496,12 +16561,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/PAIS_Alliance"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389000155",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "qid": "Q289078"
+    "qid": "Q289078",
+    "preReviewStatus": "active",
+    "dissolved": "2024-01-27",
+    "legalStatus": "Registration cancelled",
+    "historicalEvents": [
+      "The National Electoral Council cancelled its registration on 27 January 2024."
+    ]
   },
   {
     "id": "ec-pid",
@@ -18492,12 +18568,23 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Frente_Para_la_Victoria_(Bolivia)"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176354098",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "qid": "Q132587352"
+    "qid": "Q132587352",
+    "preReviewStatus": "active",
+    "dissolved": "2025-05-07",
+    "legalStatus": "Registration cancelled",
+    "historicalEvents": [
+      "The Supreme Electoral Tribunal cancelled its legal status on 7 May 2025."
+    ]
   },
   {
     "id": "bo-panbol",
@@ -18520,12 +18607,23 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Partido_de_Acci%C3%B3n_Nacional_Boliviano"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=172459205",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "qid": "Q133882496"
+    "qid": "Q133882496",
+    "preReviewStatus": "active",
+    "dissolved": "2025-05-07",
+    "legalStatus": "Registration cancelled",
+    "historicalEvents": [
+      "The Supreme Electoral Tribunal cancelled its legal status on 7 May 2025. The Constitutional Court upheld this on 5 June."
+    ]
   },
   {
     "id": "bo-adn",
@@ -18679,12 +18777,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Bolivia_(Marxist%E2%80%93Leninist)"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391724071",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "qid": "Q5154339"
+    "qid": "Q5154339",
+    "preReviewStatus": "active",
+    "historicalEvents": [
+      "Its article describes it as a former party and gives no end date."
+    ]
   },
   {
     "id": "bo-lorci",
@@ -18742,12 +18849,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Socialist_Party-1"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388983397",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "qid": "Q7551626"
+    "qid": "Q7551626",
+    "preReviewStatus": "active",
+    "dissolved": "1999-05-04",
+    "legalStatus": "Registration cancelled",
+    "historicalEvents": [
+      "Lost its legal status on 4 May 1999 after missing two consecutive elections."
+    ]
   },
   {
     "id": "bo-mst",
@@ -29405,7 +29523,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "1998",
-    "status": "active",
+    "status": "merged",
     "position": "centre",
     "ideologies": [
       "Pancasila",
@@ -29428,7 +29546,21 @@
         "type": "wikipedia",
         "url": "https://id.wikipedia.org/wiki/Partai_Republik_(Indonesia)",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=28769463",
+        "checkedAt": "2026-12-23"
       }
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23",
+    "dissolved": "2002-01-20",
+    "successors": [
+      "Partai Bintang Reformasi"
+    ],
+    "historicalEvents": [
+      "Merged into the Star of Reform Party on 20 January 2002."
     ]
   },
   {
@@ -31945,7 +32077,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2014",
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Big tent",
@@ -31966,6 +32098,11 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_Democratic_Party_(Solomon_Islands)",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1335224726",
+        "checkedAt": "2026-12-23"
       }
     ],
     "results": [
@@ -31977,7 +32114,9 @@
         "source": "https://en.wikipedia.org/wiki/2019_Solomon_Islands_general_election"
       }
     ],
-    "colorSource": "Wikipedia · United Democratic Party (Solomon Islands)"
+    "colorSource": "Wikipedia · United Democratic Party (Solomon Islands)",
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-pldp",
@@ -32275,7 +32414,7 @@
     ],
     "formerNames": [],
     "founded": "1997",
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Big tent",
@@ -32296,8 +32435,15 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Party_(Solomon_Islands)",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1294927647",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-silp",
@@ -32312,7 +32458,7 @@
     ],
     "formerNames": [],
     "founded": "1988",
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Liberalism",
@@ -32338,9 +32484,16 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q5943774?oldid=2106873854",
         "retrievedAt": "2026-12-17T13:41:41.370Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1275718577",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "colorSource": "Wikipedia · Solomon Islands Liberal Party"
+    "colorSource": "Wikipedia · Solomon Islands Liberal Party",
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-aim",
@@ -35116,7 +35269,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2005",
-    "status": "active",
+    "status": "inactive",
     "position": "centre",
     "ideologies": [
       "Pro-democracy",
@@ -35137,7 +35290,17 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Democratic_Party_(Tonga)",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388979522",
+        "checkedAt": "2026-12-23"
       }
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23",
+    "historicalEvents": [
+      "Its article describes it as inactive, without candidates or members of parliament."
     ]
   },
   {
@@ -35778,7 +35941,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2010-05-30",
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Christian democracy",
@@ -35804,7 +35967,9 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389009478"
       }
-    ]
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-ppap",
@@ -35815,7 +35980,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2010",
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Populism",
@@ -35836,8 +36001,15 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Power_Action_Party",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1319865515",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-rupp",
@@ -35851,7 +36023,7 @@
     ],
     "formerNames": [],
     "founded": "2010",
-    "status": "active",
+    "status": "uncertain",
     "position": "centre",
     "ideologies": [
       "Agrarianism",
@@ -35877,8 +36049,15 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q7380568?oldid=2171641305",
         "retrievedAt": "2026-12-17T13:41:42.786Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389010694",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-ddp",
@@ -41232,7 +41411,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "1982",
-    "status": "active",
+    "status": "uncertain",
     "position": "centre-right",
     "ideologies": [
       "Conservatism"
@@ -41252,8 +41431,15 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Comorian_Union_for_Progress"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388993915",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mv-pnc",
@@ -43041,7 +43227,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "1994",
-    "status": "active",
+    "status": "merged",
     "position": "centre",
     "ideologies": [
       "Liberalism"
@@ -43063,7 +43249,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Seychelles_National_Party"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388972584",
+        "checkedAt": "2026-12-23"
       }
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23",
+    "dissolved": "2021-09-21",
+    "successors": [
+      "Linyon Demokratik Seselwa"
+    ],
+    "historicalEvents": [
+      "Merged into Linyon Demokratik Seselwa in September 2021."
     ]
   },
   {
@@ -43075,7 +43275,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2015",
-    "status": "active",
+    "status": "defunct",
     "position": "centre",
     "ideologies": [
       "Liberalism",
@@ -43097,7 +43297,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Seychellois_Alliance"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389026701",
+        "checkedAt": "2026-12-23"
       }
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23",
+    "dissolved": "2021-05",
+    "historicalEvents": [
+      "Alliance dissolved in May 2021."
     ]
   },
   {
@@ -44992,7 +45203,7 @@
     ],
     "formerNames": [],
     "founded": "2009-06-08",
-    "status": "active",
+    "status": "historical",
     "position": "centre-right",
     "ideologies": [
       "Nationalism",
@@ -45029,7 +45240,22 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded, aliases",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389009304"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392840949",
+        "checkedAt": "2026-12-23"
       }
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23",
+    "dissolved": "2026-06-13",
+    "successors": [
+      "National Vision Party"
+    ],
+    "legalStatus": "Earlier name of the National Vision Party",
+    "historicalEvents": [
+      "Reorganized and renamed the National Vision Party in June 2026. See the separate profile."
     ]
   },
   {
@@ -51504,7 +51730,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2023",
-    "status": "active",
+    "status": "merged",
     "position": "centre-right",
     "ideologies": [
       "Separatism",
@@ -51543,7 +51769,21 @@
       {
         "label": "Electoral Commission of South Africa · national ballot votes, 2024",
         "url": "https://results.elections.org.za/home/NPEPublicReports/1334/National%20Ballot/Results%20Report/National.pdf#page=2"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390404361",
+        "checkedAt": "2026-12-23"
       }
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23",
+    "dissolved": "2026-03-25",
+    "successors": [
+      "Freedom Front Plus"
+    ],
+    "historicalEvents": [
+      "Merged into the Freedom Front Plus in March 2026."
     ]
   },
   {
@@ -56286,7 +56526,7 @@
     ],
     "formerNames": [],
     "founded": "1994",
-    "status": "active",
+    "status": "inactive",
     "position": "centre-right",
     "ideologies": [
       "Classical liberalism",
@@ -56312,7 +56552,17 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q6382995?oldid=1384885671",
         "retrievedAt": "2026-12-17T13:41:49.659Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389000114",
+        "checkedAt": "2026-12-23"
       }
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23",
+    "historicalEvents": [
+      "Inactive since the 2014 election."
     ]
   },
   {
@@ -61631,7 +61881,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2004",
-    "status": "active",
+    "status": "uncertain",
     "position": "left",
     "ideologies": [
       "Social democracy",
@@ -61673,8 +61923,15 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q131538345?oldid=2350732845"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389038804",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ps-liberty",
@@ -74108,7 +74365,7 @@
     ],
     "formerNames": [],
     "founded": "1960",
-    "status": "active",
+    "status": "defunct",
     "position": "centre",
     "ideologies": [
       "Kurdish minority interests",
@@ -74136,7 +74393,18 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q6445738?oldid=2241202448"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001748",
+        "checkedAt": "2026-12-23"
       }
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23",
+    "dissolved": "1991",
+    "historicalEvents": [
+      "Ceased activity and lost its legal status in 1991."
     ]
   },
   {
@@ -79469,7 +79737,7 @@
     ],
     "formerNames": [],
     "founded": "1976",
-    "status": "active",
+    "status": "defunct",
     "position": "centre-right",
     "ideologies": [
       "Economic liberalism",
@@ -79508,8 +79776,12 @@
     ],
     "transliteration": "Hizb al-Ahrar al-Ishtirakiyin",
     "historicalEvents": [
-      "The party grew from the Arab Socialist Union’s right wing in 1976. It won a seat in 2000 and lost it in 2005."
-    ]
+      "The party grew from the Arab Socialist Union’s right wing in 1976. It won a seat in 2000 and lost it in 2005.",
+      "Dissolved in 2011."
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23",
+    "dissolved": "2011"
   },
   {
     "id": "eg-ht",
@@ -85382,7 +85654,7 @@
     "abbreviation": "KPIK-RF",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "merged",
     "position": "left",
     "ideologies": [
       "Social democracy",
@@ -85409,7 +85681,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Komala_Party_of_Iranian_Kurdistan_%E2%80%93_Reunification_Faction"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389029502",
+        "checkedAt": "2026-12-23"
       }
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23",
+    "dissolved": "2014",
+    "successors": [
+      "Komala Party of Iranian Kurdistan"
+    ],
+    "historicalEvents": [
+      "Reunited with the Komala Party of Iranian Kurdistan in 2014."
     ]
   },
   {
@@ -86180,7 +86466,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "1994",
-    "status": "active",
+    "status": "banned",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -86211,9 +86497,19 @@
         "label": "UCP-CPSU · listed member party, independent of domestic legal status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389001160",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391467518",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "colorSource": "Wikipedia · Communist Party of Uzbekistan (1994)"
+    "colorSource": "Wikipedia · Communist Party of Uzbekistan (1994)",
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23",
+    "historicalEvents": [
+      "Refused registration and banned in Uzbekistan. It remains a listed UCP-CPSU member."
+    ]
   },
   {
     "id": "tj-pdpt",
@@ -86720,7 +87016,7 @@
     "aliases": [],
     "formerNames": [],
     "founded": "1991",
-    "status": "active",
+    "status": "defunct",
     "position": "centre",
     "ideologies": [
       "Pamiri regionalism",
@@ -86745,7 +87041,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Lali_Badakhshan"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388997105",
+        "checkedAt": "2026-12-23"
       }
+    ],
+    "preReviewStatus": "active",
+    "verifiedAt": "2026-12-23",
+    "dissolved": "1999",
+    "historicalEvents": [
+      "Dissolved in 1999."
     ]
   },
   {
@@ -88598,12 +88905,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Socialist_Party_of_Kazakhstan",
         "checkedAt": "2026-12-09T11:35:39.341Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389029350",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-09T11:35:39.341Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q25451583"
+    "qid": "Q25451583",
+    "preReviewStatus": "active",
+    "dissolved": "2003-04-05",
+    "historicalEvents": [
+      "Dissolved in April 2003."
+    ]
   },
   {
     "id": "kz-koshe",
@@ -97428,12 +97745,23 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Movement_for_Democracy_in_Algeria",
         "checkedAt": "2026-12-09T12:12:30.343Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388968544",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-09T12:12:30.343Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q642594"
+    "qid": "Q642594",
+    "preReviewStatus": "active",
+    "dissolved": "1997-06-10",
+    "legalStatus": "Historical ban",
+    "historicalEvents": [
+      "Banned on 10 June 1997."
+    ]
   },
   {
     "id": "dz-pln",
@@ -97794,12 +98122,25 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Alliance_Party_(Tunisia)",
         "checkedAt": "2026-12-09T12:12:30.343Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1296850429",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-09T12:12:30.343Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q12184848"
+    "qid": "Q12184848",
+    "preReviewStatus": "active",
+    "dissolved": "2017-10-15",
+    "successors": [
+      "Democratic Current"
+    ],
+    "historicalEvents": [
+      "Merged into the Democratic Current in October 2017."
+    ]
   },
   {
     "id": "tn-dsnp",
@@ -100822,16 +101163,27 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q17001530?oldid=1488214223",
         "retrievedAt": "2026-12-17T13:41:57.270Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391099177",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-09T12:12:30.343Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q17001530",
     "aliases": [
       "Sursaut"
     ],
-    "colorSource": "Wikipedia · Burst of Youth for the Nation"
+    "colorSource": "Wikipedia · Burst of Youth for the Nation",
+    "preReviewStatus": "active",
+    "dissolved": "2023-10-19",
+    "legalStatus": "Registration cancelled",
+    "historicalEvents": [
+      "Deregistered on 19 October 2023 after two consecutive local elections below 1%."
+    ]
   },
   {
     "id": "mr-ravah",
@@ -101877,20 +102229,17 @@
     "results": [],
     "country": "CN",
     "regions": [],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_China"
-    ],
     "sources": [
       {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_China",
-        "checkedAt": "2026-12-09T12:25:10.417Z"
+        "label": "Party programme · forum copy",
+        "url": "https://www.bannedbook.org/forum21/topic7049.html",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09T12:25:10.417Z",
     "quality": "verified",
-    "qid": "Q126687780"
+    "previousQid": "Q126687780"
   },
   {
     "id": "cn-fdc",
@@ -108469,12 +108818,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Kowloon_East_Community",
         "checkedAt": "2026-12-09T12:47:14.799Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389022070",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-09T12:47:14.799Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q22079839"
+    "qid": "Q22079839",
+    "preReviewStatus": "active",
+    "dissolved": "2020",
+    "historicalEvents": [
+      "Disbanded in 2020."
+    ]
   },
   {
     "id": "hk-nhk",
@@ -110719,12 +111078,18 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_People_of_Cambodia",
         "checkedAt": "2026-12-09T12:59:02.173Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389003766",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-09T12:59:02.173Z",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q7889049"
+    "qid": "Q7889049",
+    "preReviewStatus": "active"
   },
   {
     "id": "kh-ngp",
@@ -112975,11 +113340,20 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Solidarity_Movement_of_Afghanistan_(Feda%27ian)",
         "checkedAt": "2026-12-14T16:06:24.457Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1312109633",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:06:24.457Z",
-    "quality": "verified"
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
+    "quality": "verified",
+    "preReviewStatus": "active",
+    "historicalEvents": [
+      "Its article describes it as a former party and gives no end date."
+    ]
   },
   {
     "id": "af-cmpa",
@@ -113318,11 +113692,21 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q7487257?oldid=1700281357"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389006189",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:06:24.457Z",
-    "quality": "verified"
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
+    "quality": "verified",
+    "preReviewStatus": "active",
+    "legalStatus": "Historical ban",
+    "historicalEvents": [
+      "Banned in 1969. It is listed among Afghanistan's former parties."
+    ]
   },
   {
     "id": "sa-house-of-saud",
@@ -116201,12 +116585,25 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Loktantrik_Samajwadi_Party,_Nepal",
         "checkedAt": "2026-12-14T16:30:42.083Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392193459",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:30:42.083Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q108140300"
+    "qid": "Q108140300",
+    "preReviewStatus": "active",
+    "dissolved": "2025-01-11",
+    "successors": [
+      "People's Socialist Party, Nepal"
+    ],
+    "historicalEvents": [
+      "Merged into the People's Socialist Party, Nepal in January 2025."
+    ]
   },
   {
     "id": "np-nup",
@@ -117869,13 +118266,30 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Democratic_Force",
         "checkedAt": "2026-12-14T16:30:42.083Z"
+      },
+      {
+        "label": "Forced dissolution · 2025-09-09 · en.wikipedia.org",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389009342",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:30:42.083Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q4381498",
-    "colorSource": "Wikipedia · National Democratic Force"
+    "colorSource": "Wikipedia · National Democratic Force",
+    "preReviewStatus": "active",
+    "dissolved": "2025",
+    "legalStatus": "Forced dissolution (2025)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2025-09-09",
+      "kind": "dissolved",
+      "detail": "The military government dissolved the party for not meeting registration criteria.",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1389009342"
+      ]
+    }
   },
   {
     "id": "mm-ald",
@@ -119627,13 +120041,26 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Party_(Sri_Lanka)",
         "checkedAt": "2026-12-14T16:37:52.485Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390383661",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:37:52.485Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q14943188",
-    "colorSource": "Wikipedia · Democratic Party (Sri Lanka)"
+    "colorSource": "Wikipedia · Democratic Party (Sri Lanka)",
+    "preReviewStatus": "active",
+    "dissolved": "2016-07-30",
+    "successors": [
+      "United National Party"
+    ],
+    "historicalEvents": [
+      "Merged into the United National Party in July 2016."
+    ]
   },
   {
     "id": "lk-democratic-left-front",
@@ -119702,12 +120129,25 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_National_Front_(Sri_Lanka)",
         "checkedAt": "2026-12-14T16:37:52.485Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388982576",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:37:52.485Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q3534813"
+    "qid": "Q3534813",
+    "preReviewStatus": "active",
+    "dissolved": "2020",
+    "successors": [
+      "Samagi Jana Balawegaya"
+    ],
+    "historicalEvents": [
+      "Alliance ended in 2020."
+    ]
   },
   {
     "id": "lk-liberal-democratic-party",
@@ -119843,12 +120283,18 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Socialist_Party_of_Sri_Lanka",
         "checkedAt": "2026-12-14T16:37:52.485Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388999081",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:37:52.485Z",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q7551708"
+    "qid": "Q7551708",
+    "preReviewStatus": "active"
   },
   {
     "id": "lk-eelam-revolutionary-organisation-of-stud",
@@ -120134,12 +120580,23 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Eelam_National_Democratic_Liberation_Front",
         "checkedAt": "2026-12-14T16:37:52.485Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391064072",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:37:52.485Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q5347073"
+    "qid": "Q5347073",
+    "preReviewStatus": "active",
+    "dissolved": "2011-08",
+    "legalStatus": "Deregistered",
+    "historicalEvents": [
+      "Deregistered in August 2011."
+    ]
   },
   {
     "id": "lk-muslim-tamil-national-alliance",
@@ -120346,7 +120803,6 @@
     "englishName": "Tamil National Party",
     "abbreviation": "TNP",
     "color": "#0284C7",
-    "founded": "1962",
     "position": "centre-left",
     "ideologies": [
       "Tamil nationalism",
@@ -120358,20 +120814,17 @@
     "results": [],
     "country": "LK",
     "regions": [],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Tamil_National_Party"
-    ],
     "sources": [
       {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Tamil_National_Party",
-        "checkedAt": "2026-12-14T16:44:56.740Z"
+        "label": "Wikipedia · list of parties",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Sri_Lanka",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14T16:37:52.485Z",
     "quality": "verified",
-    "qid": "Q7681384"
+    "previousQid": "Q7681384"
   },
   {
     "id": "lk-democratic-tamil-national-front",
@@ -120494,10 +120947,17 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034765"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:37:52.485Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q115805594"
+    "qid": "Q115805594",
+    "preReviewStatus": "active",
+    "successors": [
+      "Rastriya Swatantra Party"
+    ],
+    "historicalEvents": [
+      "Merged into the Rastriya Swatantra Party. The article gives no date."
+    ]
   },
   {
     "id": "np-nepal-federal-socialist-party",
@@ -120884,14 +121344,27 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1776516?oldid=2572080470",
         "retrievedAt": "2026-12-17T13:42:02.652Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389011051",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:37:52.485Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q1776516",
     "aliases": [
       "Nepal Sadbhavana Party"
+    ],
+    "preReviewStatus": "active",
+    "dissolved": "2026-05-31",
+    "successors": [
+      "Nepali Congress"
+    ],
+    "historicalEvents": [
+      "Merged into Nepali Congress on 31 May 2026."
     ]
   },
   {
@@ -122264,13 +122737,26 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q21521470?oldid=1455434927"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390768116",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:37:52.485Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q21521470",
-    "colorSource": "Wikipedia · Mon National Party"
+    "colorSource": "Wikipedia · Mon National Party",
+    "preReviewStatus": "active",
+    "dissolved": "2018-09",
+    "successors": [
+      "Mon Unity Party"
+    ],
+    "historicalEvents": [
+      "Merged with the All Mon Region Democracy Party to form the Mon Unity Party in September 2018."
+    ]
   },
   {
     "id": "mm-kachin-state-democracy-party",
@@ -122303,13 +122789,26 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q21468592?oldid=2385848690"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389021903",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:37:52.485Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q21468592",
-    "colorSource": "Wikipedia · Kachin State Democracy Party"
+    "colorSource": "Wikipedia · Kachin State Democracy Party",
+    "preReviewStatus": "active",
+    "dissolved": "2019-06-07",
+    "successors": [
+      "Kachin State People's Party"
+    ],
+    "historicalEvents": [
+      "Merged with two other parties to form the Kachin State People's Party in June 2019."
+    ]
   },
   {
     "id": "mm-wa-democratic-party",
@@ -122381,13 +122880,26 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q4729085?oldid=1445904276"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389013279",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:37:52.485Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q4729085",
-    "colorSource": "Wikipedia · All Mon Region Democracy Party"
+    "colorSource": "Wikipedia · All Mon Region Democracy Party",
+    "preReviewStatus": "active",
+    "dissolved": "2018-09",
+    "successors": [
+      "Mon Unity Party"
+    ],
+    "historicalEvents": [
+      "Merged with the Mon National Party to form the Mon Unity Party in September 2018."
+    ]
   },
   {
     "id": "mm-lahu-national-development-party",
@@ -122755,12 +123267,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Confederate_Farmers_Party",
         "checkedAt": "2026-12-14T16:37:52.485Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390763893",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:37:52.485Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q22079667"
+    "qid": "Q22079667",
+    "preReviewStatus": "active",
+    "dissolved": "2019-08-20",
+    "historicalEvents": [
+      "Dissolved in August 2019."
+    ]
   },
   {
     "id": "mm-dawei-nationalities-party",
@@ -126099,12 +126621,25 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pakistan_Mazdoor_Kissan_Party",
         "checkedAt": "2026-12-14T16:51:12.160Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389013970",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T16:51:12.160Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q25113049"
+    "qid": "Q25113049",
+    "preReviewStatus": "active",
+    "dissolved": "2015-12-20",
+    "successors": [
+      "Mazdoor Kisan Party"
+    ],
+    "historicalEvents": [
+      "Merged with the Communist Mazdoor Kissan Party in December 2015 to form the current Mazdoor Kisan Party."
+    ]
   },
   {
     "id": "pk-mkp",
@@ -130189,12 +130724,21 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Krishak_Sramik_Party",
         "checkedAt": "2026-12-14T17:14:07.782Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389005537",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T17:14:07.782Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q7238121"
+    "qid": "Q7238121",
+    "preReviewStatus": "active",
+    "historicalEvents": [
+      "A party of the Pakistan era, categorized as disestablished in 1971."
+    ]
   },
   {
     "id": "bd-parbatya-chattagram-jana-samhati-samiti-",
@@ -131694,12 +132238,25 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Provisional_Central_Committee,_Communist_Party_of_India_(Marxist–Leninist)",
         "checkedAt": "2026-12-14T17:43:39.491Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392431133",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T17:43:39.491Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q7252726"
+    "qid": "Q7252726",
+    "preReviewStatus": "active",
+    "dissolved": "2024-03",
+    "successors": [
+      "Communist Party of India (Marxist–Leninist) Mass Line"
+    ],
+    "historicalEvents": [
+      "Merged with two other groups in March 2024 to form the CPI(ML) Mass Line."
+    ]
   },
   {
     "id": "in-cpimaoist",
@@ -138938,13 +139495,23 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Union_of_Timor",
         "checkedAt": "2026-12-14T18:40:01.095Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388410663",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-14T18:40:01.095Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q1267189",
-    "colorSource": "Wikipedia · Christian Democratic Union of Timor"
+    "colorSource": "Wikipedia · Christian Democratic Union of Timor",
+    "preReviewStatus": "active",
+    "dissolved": "2007",
+    "historicalEvents": [
+      "Listed as defunct since about 2007."
+    ]
   },
   {
     "id": "gm-nrp",
@@ -139610,12 +140177,23 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gambia_Socialist_Revolutionary_Party",
         "checkedAt": "2026-12-15T12:48:01.708Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389028470",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:48:01.708Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q1492961"
+    "qid": "Q1492961",
+    "preReviewStatus": "active",
+    "dissolved": "1980-10",
+    "legalStatus": "Historical ban",
+    "historicalEvents": [
+      "Banned in October 1980 and effectively dissolved after the 1981 coup attempt."
+    ]
   },
   {
     "id": "sn-pds",
@@ -142483,12 +143061,25 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/African_Independence_Party_(Burkina_Faso)",
         "checkedAt": "2026-12-15T12:48:01.708Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388986544",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:48:01.708Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q4689797"
+    "qid": "Q4689797",
+    "preReviewStatus": "active",
+    "dissolved": "2012",
+    "successors": [
+      "Party for Democracy and Socialism/Metba"
+    ],
+    "historicalEvents": [
+      "Split in 1999. The remaining party merged into the Party for Democracy and Socialism/Metba in 2012."
+    ]
   },
   {
     "id": "bf-rdeb",
@@ -142521,12 +143112,34 @@
         "label": "AGF · Global Greens · African federation roster",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388987774",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:48:01.708Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q7287105"
+    "qid": "Q7287105",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-ajir",
@@ -145597,13 +146210,35 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q2996342?oldid=2451664286"
+      },
+      {
+        "label": "Forced dissolution · 2025-05-13 · sgg-mali.ml",
+        "url": "https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf#page=11",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1361311241",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q2996342",
-    "colorSource": "Wikipedia · Social Democratic Convention"
+    "colorSource": "Wikipedia · Social Democratic Convention",
+    "preReviewStatus": "active",
+    "dissolved": "2025",
+    "legalStatus": "Forced dissolution (2025)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2025-05-13",
+      "kind": "dissolved",
+      "detail": "Decree 2025-0339 dissolved political parties nationwide.",
+      "sources": [
+        "https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf#page=11"
+      ]
+    }
   },
   {
     "id": "ml-union-of-democratic-forces-for-progress",
@@ -145636,13 +146271,30 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q17108800?oldid=2171640327"
+      },
+      {
+        "label": "Forced dissolution · 2025-05-13 · sgg-mali.ml",
+        "url": "https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf#page=11",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q17108800",
-    "colorSource": "Wikipedia · Union of Democratic Forces for Progress"
+    "colorSource": "Wikipedia · Union of Democratic Forces for Progress",
+    "preReviewStatus": "active",
+    "dissolved": "2025",
+    "legalStatus": "Forced dissolution (2025)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2025-05-13",
+      "kind": "dissolved",
+      "detail": "Decree 2025-0339 dissolved political parties nationwide.",
+      "sources": [
+        "https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf#page=11"
+      ]
+    }
   },
   {
     "id": "ml-convergence-for-alternance-and-change",
@@ -145669,12 +146321,29 @@
         "label": "Wikipedia — List of political parties in Mali",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Mali",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2025-05-13 · sgg-mali.ml",
+        "url": "https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf#page=11",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q5166379"
+    "qid": "Q5166379",
+    "preReviewStatus": "active",
+    "dissolved": "2025",
+    "legalStatus": "Forced dissolution (2025)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2025-05-13",
+      "kind": "dissolved",
+      "detail": "Decree 2025-0339 dissolved political parties nationwide.",
+      "sources": [
+        "https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf#page=11"
+      ]
+    }
   },
   {
     "id": "ml-rally-for-education-about-sustainable-de",
@@ -145701,12 +146370,29 @@
         "label": "Wikipedia — List of political parties in Mali",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Mali",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2025-05-13 · sgg-mali.ml",
+        "url": "https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf#page=11",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q6926656"
+    "qid": "Q6926656",
+    "preReviewStatus": "active",
+    "dissolved": "2025",
+    "legalStatus": "Forced dissolution (2025)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2025-05-13",
+      "kind": "dissolved",
+      "detail": "Decree 2025-0339 dissolved political parties nationwide.",
+      "sources": [
+        "https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf#page=11"
+      ]
+    }
   },
   {
     "id": "ml-party-for-democracy-and-progress",
@@ -145734,12 +146420,29 @@
         "label": "Wikipedia — List of political parties in Mali",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Mali",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2025-05-13 · sgg-mali.ml",
+        "url": "https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf#page=11",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q17108756"
+    "qid": "Q17108756",
+    "preReviewStatus": "active",
+    "dissolved": "2025",
+    "legalStatus": "Forced dissolution (2025)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2025-05-13",
+      "kind": "dissolved",
+      "detail": "Decree 2025-0339 dissolved political parties nationwide.",
+      "sources": [
+        "https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf#page=11"
+      ]
+    }
   },
   {
     "id": "ml-rally-for-democracy-and-progress",
@@ -145772,12 +146475,29 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q17108778?oldid=2556045146"
+      },
+      {
+        "label": "Forced dissolution · 2025-05-13 · sgg-mali.ml",
+        "url": "https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf#page=11",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q17108778"
+    "qid": "Q17108778",
+    "preReviewStatus": "active",
+    "dissolved": "2025",
+    "legalStatus": "Forced dissolution (2025)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2025-05-13",
+      "kind": "dissolved",
+      "detail": "Decree 2025-0339 dissolved political parties nationwide.",
+      "sources": [
+        "https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf#page=11"
+      ]
+    }
   },
   {
     "id": "bf-alternative-faso",
@@ -145860,12 +146580,34 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1335991994",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q7148044"
+    "qid": "Q7148044",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-alliance-for-progress-and-freedom",
@@ -145892,12 +146634,34 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1335992067",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q4732390"
+    "qid": "Q4732390",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-burkinabe-party-for-refoundation",
@@ -145924,12 +146688,29 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q4999058"
+    "qid": "Q4999058",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-ecologist-party-for-the-development-of-b",
@@ -145958,16 +146739,33 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q5333272",
     "internationalAffiliations": [
       "GG / Global Greens",
       "AGF / African Greens Federation"
-    ]
+    ],
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-national-convention-of-progressive-democ",
@@ -145994,12 +146792,29 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q6971837"
+    "qid": "Q6971837",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-national-union-for-democracy-and-develop",
@@ -146026,12 +146841,34 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1364611361",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q6979092"
+    "qid": "Q6979092",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-organisation-for-democracy-and-labour",
@@ -146058,12 +146895,34 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389019330",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q18618899"
+    "qid": "Q18618899",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-sankarist-democratic-front",
@@ -146092,12 +146951,34 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388987801",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q7418675"
+    "qid": "Q7418675",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-social-forces-front",
@@ -146127,12 +147008,34 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388987770",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q1470082"
+    "qid": "Q1470082",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-greens-of-burkina",
@@ -146161,12 +147064,34 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389019585",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q19895204"
+    "qid": "Q19895204",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-unified-socialist-party",
@@ -146194,12 +147119,34 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388986552",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q7884954"
+    "qid": "Q7884954",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-union-of-democratic-peasants-labour-part",
@@ -146227,12 +147174,29 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q7886571"
+    "qid": "Q7886571",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "bf-union-of-independent-democrats-and-progr",
@@ -146259,12 +147223,29 @@
         "label": "Wikipedia — List of political parties in Burkina Faso",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Burkina_Faso",
         "checkedAt": "2026-12-15T12:53:24.946Z"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T12:53:24.946Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q7886574"
+    "qid": "Q7886574",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "ne-alliance-for-democratic-renewal",
@@ -147754,12 +148735,25 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/MELS_Movement_of_Botswana",
         "checkedAt": "2026-12-15T13:05:36.758Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388979073",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T13:05:36.758Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q949934"
+    "qid": "Q949934",
+    "preReviewStatus": "active",
+    "dissolved": "2013",
+    "successors": [
+      "Botswana Congress Party"
+    ],
+    "historicalEvents": [
+      "Merged into the Botswana Congress Party in 2013."
+    ]
   },
   {
     "id": "bw-ap",
@@ -147945,12 +148939,25 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Botswana_Alliance_Movement",
         "checkedAt": "2026-12-15T13:05:36.758Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388976954",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T13:05:36.758Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q4893655"
+    "qid": "Q4893655",
+    "preReviewStatus": "active",
+    "dissolved": "2010-05-14",
+    "successors": [
+      "Botswana Congress Party"
+    ],
+    "historicalEvents": [
+      "Merged into the Botswana Congress Party in May 2010."
+    ]
   },
   {
     "id": "ls-rfp",
@@ -150065,12 +151072,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Imbokodvo_National_Movement",
         "checkedAt": "2026-12-15T13:05:36.758Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389019061",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T13:05:36.758Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q6025175"
+    "qid": "Q6025175",
+    "preReviewStatus": "active",
+    "dissolved": "1973",
+    "historicalEvents": [
+      "Dissolved in 1973."
+    ]
   },
   {
     "id": "sz-audp",
@@ -152836,13 +153853,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Party_of_the_Alliance_of_Youth%2C_Workers_and_Farmers_of_Angola",
         "checkedAt": "2026-12-15T13:19:11.202Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388976184",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T13:19:11.202Z",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q4893679",
-    "colorSource": "Wikipedia · Party of the Alliance of Youth, Workers and Farmers of Angola"
+    "colorSource": "Wikipedia · Party of the Alliance of Youth, Workers and Farmers of Angola",
+    "preReviewStatus": "active"
   },
   {
     "id": "ao-fpd",
@@ -152858,20 +153881,25 @@
     ],
     "country": "AO",
     "regions": [],
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Front_for_Democracy"
-    ],
     "sources": [
       {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Front_for_Democracy",
-        "checkedAt": "2026-12-15T13:19:11.202Z"
+        "label": "Wikipedia · listed as defunct",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Angola",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T13:19:11.202Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q5505861"
+    "preReviewStatus": "active",
+    "dissolved": "2010",
+    "successors": [
+      "Democratic Bloc"
+    ],
+    "historicalEvents": [
+      "Listed among Angola's defunct parties. The Democratic Bloc was founded in 2010."
+    ],
+    "previousQid": "Q5505861"
   },
   {
     "id": "ao-pld",
@@ -153703,12 +154731,25 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Socialist_League_of_Malawi",
         "checkedAt": "2026-12-15T13:19:11.202Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389018519",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T13:19:11.202Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q17111012"
+    "qid": "Q17111012",
+    "preReviewStatus": "active",
+    "dissolved": "1991",
+    "successors": [
+      "United Front for Multiparty Democracy"
+    ],
+    "historicalEvents": [
+      "Merged into the United Front for Multiparty Democracy in 1991."
+    ]
   },
   {
     "id": "mz-podemos",
@@ -156876,7 +157917,10 @@
     "verifiedAt": "2026-12-15T13:33:54.180Z",
     "quality": "verified",
     "qid": "Q1239685",
-    "notes": "SI · observer party."
+    "notes": "SI · observer party.",
+    "historicalEvents": [
+      "Lost its place among the three official national parties to Kaah in November 2024."
+    ]
   },
   {
     "id": "xs-shacabka",
@@ -157185,12 +158229,25 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Daljir_Party",
         "checkedAt": "2026-12-15T13:33:54.180Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389021704",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T13:33:54.180Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q22079825"
+    "qid": "Q22079825",
+    "preReviewStatus": "active",
+    "dissolved": "2018-10-04",
+    "successors": [
+      "Union for Peace and Development Party"
+    ],
+    "historicalEvents": [
+      "Merged into the Union for Peace and Development Party in October 2018."
+    ]
   },
   {
     "id": "so-hiil-qaran",
@@ -158541,12 +159598,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/All_Ethiopian_Unity_Party",
         "checkedAt": "2026-12-15T13:46:29.973Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1354322527",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T13:46:29.973Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q1135310"
+    "qid": "Q1135310",
+    "preReviewStatus": "active",
+    "dissolved": "2019",
+    "historicalEvents": [
+      "Disestablished in 2019."
+    ]
   },
   {
     "id": "et-enat",
@@ -162229,11 +163296,20 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Advanced_Congress_of_Democrats",
         "checkedAt": "2026-12-15T14:16:30.486Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1301203727",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T14:16:30.486Z",
-    "quality": "verified"
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
+    "quality": "verified",
+    "preReviewStatus": "active",
+    "historicalEvents": [
+      "Its leaders merged into the Action Congress in September 2006. A small organization remained after 2007 and is now described as defunct."
+    ]
   },
   {
     "id": "ng-abp",
@@ -162619,14 +163695,20 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q7888996?oldid=2582671836",
         "retrievedAt": "2026-12-17T13:42:15.814Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388979870",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T14:16:30.486Z",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "aliases": [
       "Nathan Averty"
-    ]
+    ],
+    "preReviewStatus": "active"
   },
   {
     "id": "tg-mocep",
@@ -169729,11 +170811,24 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Congo_River_Alliance",
         "checkedAt": "2026-12-15T14:45:10.645Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392347115",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T14:45:10.645Z",
-    "quality": "verified"
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
+    "quality": "verified",
+    "preReviewStatus": "active",
+    "dissolved": "2026-10-14",
+    "successors": [
+      "Front for the Refoundation of the Nation"
+    ],
+    "historicalEvents": [
+      "Dissolved on 14 October 2026 and absorbed into the Front for the Refoundation of the Nation."
+    ]
   },
   {
     "id": "cd-m23",
@@ -178396,13 +179491,26 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/New_Democratic_Forces",
         "checkedAt": "2026-12-15T18:00:05.708Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1058701280",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T18:00:05.708Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "founded": "2007",
-    "qid": "Q7006877"
+    "qid": "Q7006877",
+    "preReviewStatus": "active",
+    "dissolved": "2011-07-19",
+    "successors": [
+      "Congolese Labour Party"
+    ],
+    "historicalEvents": [
+      "Merged into the Congolese Labour Party in July 2011."
+    ]
   },
   {
     "id": "cg-ufd",
@@ -180277,12 +181385,21 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Socialist_Party_(Guinea-Bissau)",
         "checkedAt": "2026-12-15T18:00:05.708Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1272815886",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T18:00:05.708Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q5255827"
+    "qid": "Q5255827",
+    "preReviewStatus": "active",
+    "historicalEvents": [
+      "Its article describes it as a former party and gives no end date."
+    ]
   },
   {
     "id": "cf-prc",
@@ -181068,12 +182185,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bubi_Union",
         "checkedAt": "2026-12-15T18:08:45.017Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389041113",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T18:08:45.017Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
-    "qid": "Q11054183"
+    "qid": "Q11054183",
+    "preReviewStatus": "active",
+    "dissolved": "1970",
+    "historicalEvents": [
+      "Dissolved in 1970."
+    ]
   },
   {
     "id": "gq-code",
@@ -181919,14 +183046,20 @@
         "label": "Wikidata (CC0) · founding year",
         "url": "https://www.wikidata.org/wiki/Q6979206?oldid=2537312903",
         "retrievedAt": "2026-12-17T13:42:23.279Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1367769541",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T18:08:45.017Z",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "qid": "Q6979206",
     "founded": "2001",
-    "colorSource": "Wikipedia · National Unity Party (Guinea-Bissau)"
+    "colorSource": "Wikipedia · National Unity Party (Guinea-Bissau)",
+    "preReviewStatus": "active"
   },
   {
     "id": "gw-undp",
@@ -183098,14 +184231,27 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Patriots_of_Alanya",
         "checkedAt": "2026-12-15T18:49:25.783Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392881714",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T18:49:25.783Z",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "founded": "2025",
     "qid": "Q136476737",
-    "colorSource": "Wikipedia · Patriots of Alanya"
+    "colorSource": "Wikipedia · Patriots of Alanya",
+    "preReviewStatus": "active",
+    "dissolved": "2024-04-16",
+    "successors": [
+      "People's Party"
+    ],
+    "historicalEvents": [
+      "Merged into the People's Party on 16 April 2024."
+    ]
   },
   {
     "id": "pg-nsb-bpap",
@@ -183211,13 +184357,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bougainville_People%27s_Congress",
         "checkedAt": "2026-12-15T18:49:25.783Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387873523",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T18:49:25.783Z",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "founded": "1999",
-    "qid": "Q4949390"
+    "qid": "Q4949390",
+    "preReviewStatus": "active"
   },
   {
     "id": "pg-nsb-bim",
@@ -183242,13 +184394,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bougainville_Independence_Movement",
         "checkedAt": "2026-12-15T18:49:25.783Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1344138306",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T18:49:25.783Z",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "founded": "2005",
-    "qid": "Q4949385"
+    "qid": "Q4949385",
+    "preReviewStatus": "active"
   },
   {
     "id": "pg-nsb-blp",
@@ -185974,13 +187132,23 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Green_Party_of_Fiji",
         "checkedAt": "2026-12-15T19:39:33.705Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389005108",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T19:39:33.705Z",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "founded": "2008",
-    "qid": "Q5603001"
+    "qid": "Q5603001",
+    "preReviewStatus": "active",
+    "dissolved": "2013",
+    "historicalEvents": [
+      "Ended in 2013 after new rules required parties to have 5,000 members."
+    ]
   },
   {
     "id": "in-upp",
@@ -186384,13 +187552,30 @@
         "label": "AGF · listed member",
         "url": "https://africangreens.org/african-greens-federation-members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Forced dissolution · 2026-01-29 · www.presidencedufaso.bf",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-15T19:39:33.705Z",
+    "status": "dissolved",
+    "verifiedAt": "2026-12-23",
     "quality": "verified",
     "founded": "2003",
-    "qid": "Q7287105"
+    "qid": "Q7287105",
+    "preReviewStatus": "active",
+    "dissolved": "2026",
+    "legalStatus": "Forced dissolution (2026)",
+    "manualSelectable": true,
+    "restriction": {
+      "date": "2026-01-29",
+      "kind": "dissolved",
+      "detail": "The military government adopted a decree dissolving political parties nationwide.",
+      "sources": [
+        "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/"
+      ]
+    }
   },
   {
     "id": "cf-mvc",
@@ -223947,16 +225132,9 @@
       "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D9%84%D9%84%D8%AA%D9%82%D8%AF%D9%85_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A"
     ],
     "qid": "Q16937291",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "House of Representatives",
-        "seats": 6,
-        "totalSeats": 73,
-        "year": 2026
-      }
-    ],
-    "status": "active",
-    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "parliamentaryRepresentation": [],
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "regions": [],
     "sources": [
@@ -223974,6 +225152,24 @@
         "label": "Wikipedia",
         "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D9%84%D9%84%D8%AA%D9%82%D8%AF%D9%85_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389012173",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "preReviewStatus": "active",
+    "historicalEvents": [
+      "Listed among Liberia's historical parties. It won no seat in the 2023 election."
+    ],
+    "historicalRepresentation": [
+      {
+        "chamber": "House of Representatives",
+        "seats": 6,
+        "totalSeats": 73,
+        "year": 2011,
+        "url": "https://en.wikipedia.org/wiki/Legislature_of_Liberia"
       }
     ]
   },
@@ -223989,13 +225185,7 @@
       "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
     ],
     "qid": "Q6975241",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "Legislature of Liberia",
-        "seats": 1,
-        "year": 2026
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "status": "active",
     "verifiedAt": "2026-12-23T00:00:00.000Z",
     "quality": "source-checked",
@@ -224016,6 +225206,14 @@
         "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A",
         "checkedAt": "2026-12-23T00:00:00.000Z"
       }
+    ],
+    "historicalRepresentation": [
+      {
+        "chamber": "Legislature of Liberia",
+        "seats": 1,
+        "year": 2011,
+        "url": "https://en.wikipedia.org/wiki/Legislature_of_Liberia"
+      }
     ]
   },
   {
@@ -224031,15 +225229,9 @@
       "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D9%85%D8%B5%D9%8A%D8%B1_%D9%84%D9%8A%D8%A8%D9%8A%D8%B1%D9%8A%D8%A7"
     ],
     "qid": "Q6541121",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "Legislature of Liberia",
-        "seats": 1,
-        "year": 2026
-      }
-    ],
-    "status": "active",
-    "verifiedAt": "2026-12-23T00:00:00.000Z",
+    "parliamentaryRepresentation": [],
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "regions": [],
     "sources": [
@@ -224057,6 +225249,23 @@
         "label": "Wikipedia",
         "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D9%85%D8%B5%D9%8A%D8%B1_%D9%84%D9%8A%D8%A8%D9%8A%D8%B1%D9%8A%D8%A7",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1288349215",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "preReviewStatus": "active",
+    "historicalEvents": [
+      "Listed among Liberia's historical parties. It won no seat in the 2023 election."
+    ],
+    "historicalRepresentation": [
+      {
+        "chamber": "Legislature of Liberia",
+        "seats": 1,
+        "year": 2011,
+        "url": "https://en.wikipedia.org/wiki/Legislature_of_Liberia"
       }
     ]
   },

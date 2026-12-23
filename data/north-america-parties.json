@@ -13198,12 +13198,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Progressive_Labour_Party_(Saint_Lucia)"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389530610",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "qid": "Q7248759"
+    "qid": "Q7248759",
+    "preReviewStatus": "active",
+    "dissolved": "1987",
+    "historicalEvents": [
+      "Existed until the general election of 30 April 1987."
+    ]
   },
   {
     "id": "vc-ndp",
@@ -13967,12 +13977,25 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Grenada_National_Party"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389005958",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
-    "qid": "Q5607370"
+    "qid": "Q5607370",
+    "preReviewStatus": "active",
+    "dissolved": "1984",
+    "successors": [
+      "New National Party"
+    ],
+    "historicalEvents": [
+      "Merged into the New National Party in 1984."
+    ]
   },
   {
     "id": "gd-tpm",
@@ -15087,14 +15110,27 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Partido_Liberal_Nacional_de_Cuba"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388976294",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
+    "status": "merged",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "qid": "Q9056216",
     "internationalAffiliations": [
       "RELIAL / Liberal Network for Latin America"
+    ],
+    "preReviewStatus": "active",
+    "dissolved": "2014-02-20",
+    "successors": [
+      "Cuban Liberal Solidarity Party"
+    ],
+    "historicalEvents": [
+      "Merged into the Cuban Liberal Solidarity Party in February 2014."
     ]
   },
   {
@@ -17583,14 +17619,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/V%C3%A9rit%C3%A9_(political_party)"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389036413",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "qid": "Q123925112",
     "formerGovernmentRole": "opposition",
-    "colorSource": "Wikipedia · Vérité (political party)"
+    "colorSource": "Wikipedia · Vérité (political party)",
+    "preReviewStatus": "active"
   },
   {
     "id": "ht-kid",
@@ -20443,16 +20485,22 @@
       {
         "label": "Wikidata (CC0) · Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q8034751?oldid=2252911662"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1282162169",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "wikipedia": [
       "https://es.wikipedia.org/wiki/Partido_Socialista_de_los_Trabajadores_(Panam%C3%A1)",
       "https://en.wikipedia.org/wiki/Socialist_Workers_Party_(Panama)"
     ],
-    "qid": "Q8034751"
+    "qid": "Q8034751",
+    "preReviewStatus": "active"
   },
   {
     "id": "pa-polo",
@@ -23183,10 +23231,15 @@
         "label": "Wikidata (CC0) · aliases, founded, Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q5255838?oldid=2448207031",
         "retrievedAt": "2026-12-17T13:41:32.771Z"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · party status",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388975903",
+        "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
+    "status": "defunct",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "qid": "Q5255838",
     "internationalAffiliations": [
@@ -23205,6 +23258,12 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1375969911",
         "checkedAt": "2026-12-23"
       }
+    ],
+    "preReviewStatus": "active",
+    "dissolved": "2025-03-18",
+    "legalStatus": "Registration cancelled",
+    "historicalEvents": [
+      "Lost its registration in March 2025."
     ]
   },
   {
@@ -25177,12 +25236,13 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390236869"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-07",
+    "status": "uncertain",
+    "verifiedAt": "2026-12-23",
     "quality": "curated",
     "qid": "Q5122720",
     "colorSource": "Wikipedia · Citizens Party of the United States",
-    "position": "centre-left"
+    "position": "centre-left",
+    "preReviewStatus": "active"
   },
   {
     "id": "us-national-socialist-movement",
