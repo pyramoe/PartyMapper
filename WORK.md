@@ -3279,3 +3279,13 @@ Rebuilt seven countries using the pinned Natural Earth 50m admin1 and Eurostat N
 ## 21 December 2026 — Logo line endings
 
 Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF, so their bytes match their filename and `logo-index.json` hashes again. Artwork and hashes are unchanged. The `-text` rule in `.gitattributes`, added for SVG in bdc7fb9, now covers every file in `data/logos` because Git also treated three PNG files there as text.
+
+## 23 December 2026 — Separate-ballot parties and missing profile fields
+
+- **Sámi Parliaments**: Swedish party results for every election since 1993 and Norwegian ones since 2005, with votes, shares and seats, plus abbreviations, founding dates, ideologies and council or opposition roles. Added `no-samenes-folkeforbund`. The nationwide Norwegian parties' Sámi results carry `assembly: "NO-SAMI"`, so they never stand in for a Storting result.
+- **Layer behaviour**: in an overlapping parliament, autofill and the Gov/Opp tags ignore roles held in the national government. Before this, Labour could be picked as the governing party of the Norwegian Sámi Parliament.
+- **Other separate ballots**: Northern Cyprus (6 December 2026), Isle of Man (September 2026), Guam, Niue and Tokelau 2026, and votes for Abkhazia 2022 and South Ossetia 2024. Amtsakhara's 2022 seats were corrected from 4 to 5. Three Caribbean Netherlands websites that pointed to news or encyclopedia pages were replaced or removed.
+- **`scripts/enrich-article-profiles.mjs`** fills empty founding dates, positions, ideologies, abbreviations and websites from the infobox or opening sentence of the article a record links to: 222 fields on 197 profiles. It skips claims tagged as unsourced, and adds a website only if the page names the party.
+- **`scripts/enrich-world-results.mjs`** reads the election articles the catalog already cites and adds results for parties missing from them: 245 results for 216 parties, 144 of which had none. A table is used only if it reproduces the results already recorded for other parties. 200 of 284 articles passed.
+- **Wikidata**: 4 IDs, 20 websites and 59 aliases from the refreshed cache.
+- Remaining gaps are in `COVERAGE.md`.

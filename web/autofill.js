@@ -40,7 +40,7 @@ const useLeadership = new Set([
 ]);
 
 export function pickMainGovernment(list, territory) {
-  const eligible = list.filter(p => !p.catalogOnly);
+  const eligible = list.filter(p => !p.catalogOnly && (!isAssembly(territory) || p.regions?.includes(territory.id)));
   // A separately governed region or a different ballot has its own lead.
   const local = leaders[territory?.id];
   if (local && territory?.id !== territory?.country) {

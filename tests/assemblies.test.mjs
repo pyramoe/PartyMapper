@@ -1,12 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { ASSEMBLIES, assemblySeats, isAssembly } from '../web/assemblies.js';
-import { partySeats, pickRankedForTerritory } from '../web/autofill.js';
+import { ASSEMBLIES, assemblySeats, isAssembly, roleIn } from '../web/assemblies.js';
+import { partySeats, pickMainGovernment, pickRankedForTerritory } from '../web/autofill.js';
 import { compareMaps } from '../web/compare.js';
 import { interiorLogoPlacement, shareLogoSpace } from '../web/logo-placement.js';
 import { visibleTerritories } from '../web/map.js';
 import { partyIsAvailable } from '../web/parties.js';
+import { regionalFocus } from '../web/regional.js';
 import { newMap, normalizeMap, isSeparateTerritory, effectiveParty, inheritedParty, mergeCatalog, visibleAssignments } from '../web/state.js';
 
 const data = file => JSON.parse(readFileSync(new URL(`../data/${file}.json`, import.meta.url), 'utf8'));
@@ -143,4 +144,23 @@ test('layer seats and results never stand in for national strength', () => {
   const list = parties.filter(party => partyIsAvailable(party, unit('RS-ALB')));
   assert.equal(pickRankedForTerritory(list, unit('RS-ALB'), 0).id, 'rs-pdd');
   assert.equal(pickRankedForTerritory(list, unit('RS-ALB'), 1).id, 'rs-lpd');
+});
+
+test('a Sámi Parliament is led by its own council, not the national government', () => {
+  const layer = code => ({ ...country(code).assemblies.find(item => item.id === `${code}-SAMI`), country: code });
+  const leader = unit => pickMainGovernment(parties.filter(party => partyIsAvailable(party, unit)), unit)?.id;
+  assert.equal(leader(layer('NO')), 'no-nsr');
+  assert.equal(leader(layer('SE')), 'se-samelandspartiet');
+  const labour = catalog.lookup('no-ap');
+  assert.equal(roleIn(labour, layer('NO')), undefined);
+  assert.equal(regionalFocus(catalog.lookup('no-nsr')), '');
+  assert.equal(roleIn(labour, { ...country('NO'), country: 'NO' }), 'main-government');
+});
+
+test('Sámi election records add up to their published chamber sizes', () => {
+  const seats = (layer, year) => parties.flatMap(party => party.results ?? [])
+    .filter(row => row.assembly === layer && row.date.startsWith(year)).reduce((sum, row) => sum + (row.seats ?? 0), 0);
+  assert.equal(seats('NO-SAMI', '2025'), 39);
+  assert.equal(seats('SE-SAMI', '2025'), 31);
+  assert.equal(seats('SE-SAMI', '2021'), 31);
 });

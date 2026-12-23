@@ -898,6 +898,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Djathtas_p%C3%ABr_Zhvillim",
         "label": "Wikipedia"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389789576",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q135067915",
@@ -925,7 +930,8 @@
         "source": "https://en.wikipedia.org/wiki/2025_Albanian_parliamentary_election"
       }
     ],
-    "website": "https://www.gazetaexpress.com/49-parti-te-regjistruara-ne-kqz-per-zgjedhjet-e-11-majit/"
+    "website": "https://www.gazetaexpress.com/49-parti-te-regjistruara-ne-kqz-per-zgjedhjet-e-11-majit/",
+    "founded": "2025-03-03"
   },
   {
     "id": "al-la",
@@ -3834,7 +3840,10 @@
     "founded": "2006-07-31",
     "status": "active",
     "position": "centre-left",
-    "ideologies": [],
+    "ideologies": [
+      "Pirate politics",
+      "Social liberalism"
+    ],
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
@@ -3860,6 +3869,11 @@
         "label": "PPI · listed as a former ordinary member",
         "url": "https://pp-international.net/pirate-parties/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389003029",
+        "checkedAt": "2026-12-23"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -11634,6 +11648,11 @@
       {
         "url": "https://fr.wikipedia.org/wiki/Ensemble_%C3%A0_gauche",
         "label": "Wikipedia"
+      },
+      {
+        "label": "French Wikipedia (CC BY-SA 4.0) · website",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=241933810",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q20012603",
@@ -11648,7 +11667,8 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2011"
+    "founded": "2011",
+    "website": "https://eag-ge.ch/"
   },
   {
     "id": "ch-edu",
@@ -11937,13 +11957,19 @@
       {
         "url": "https://fdp.ch",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q202638?oldid=2558847525",
+        "retrievedAt": "2026-12-17T13:42:32.176Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#0E52A0",
     "aliases": [
-      "FDP.Die Liberalen / PLR.Les Libéraux-Radicaux"
+      "FDP.Die Liberalen / PLR.Les Libéraux-Radicaux",
+      "LRP.The Liberal-Radicals"
     ],
     "aliasIds": [
       "epm-ch-fdp"
@@ -14413,7 +14439,7 @@
     "englishName": "Republican Turkish Party",
     "abbreviation": "CTP",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
@@ -14442,6 +14468,11 @@
         "label": "PES · party directory",
         "url": "https://pes.eu/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "representation": {
@@ -14449,11 +14480,31 @@
     },
     "results": [
       {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "voteShare": 40.18,
+        "seats": 25,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+      },
+      {
         "date": "2022-01-23",
         "election": "Territorial parliamentary election",
         "voteShare": 32,
         "seats": 18,
         "source": "https://doi.org/10.1017/S2047884400703570"
+      },
+      {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "voteShare": 40.2,
+        "votes": 3068050,
+        "seats": 25,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391545021",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#008000",
@@ -14489,9 +14540,10 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "Parliament",
-        "seats": 18,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Republican_Turkish_Party"
+        "seats": 25,
+        "totalSeats": 50,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
       },
       {
         "chamber": "Municipalities",
@@ -14500,7 +14552,10 @@
         "url": "https://en.wikipedia.org/wiki/Republican_Turkish_Party"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-government",
+    "sourceNotes": [
+      "The article names party leader Sıla Usar İncirli as prime minister after the December 2026 election. Coalition partners were not confirmed."
+    ]
   },
   {
     "id": "cy-nc-dp",
@@ -14512,7 +14567,7 @@
     "englishName": "Democratic Party",
     "abbreviation": "DP",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
@@ -14528,6 +14583,11 @@
         "label": "T-VINE · party history and leadership, 2019",
         "url": "https://t-vine.com/serdar-denktas-hands-over-reigns-of-democratic-party-after-23-years-in-charge",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "color": "#E5382B",
@@ -14539,12 +14599,32 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "governmentRole": "government",
+    "governmentRole": "opposition",
     "qid": "Q833597",
     "founded": "1992-07-30",
     "position": "centre-right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Democratic_Party_(Northern_Cyprus)"
+    ],
+    "results": [
+      {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "voteShare": 5.63,
+        "seats": 1,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+      }
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Parliament",
+        "seats": 1,
+        "totalSeats": 50,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+      }
     ]
   },
   {
@@ -14557,7 +14637,7 @@
     "englishName": "Communal Democracy Party",
     "abbreviation": "TDP",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
@@ -14576,6 +14656,11 @@
         "label": "SI · full member party",
         "url": "https://www.socialistinternational.org/about-us/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "representation": {
@@ -14583,11 +14668,31 @@
     },
     "results": [
       {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "voteShare": 7.99,
+        "seats": 3,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+      },
+      {
         "date": "2022-01-23",
         "election": "Territorial parliamentary election",
         "voteShare": 4.4,
         "seats": 0,
         "source": "https://doi.org/10.1017/S2047884400703570"
+      },
+      {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "voteShare": 7.98,
+        "votes": 608700,
+        "seats": 3,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391545021",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#0D1AAF",
@@ -14614,6 +14719,13 @@
     "founded": "2007",
     "parliamentaryRepresentation": [
       {
+        "chamber": "Parliament",
+        "seats": 3,
+        "totalSeats": 50,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+      },
+      {
         "chamber": "Municipalities:",
         "seats": 1,
         "checkedAt": "2026-12-02",
@@ -14631,7 +14743,7 @@
     "englishName": "National Unity Party",
     "abbreviation": "UBP",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
@@ -14649,6 +14761,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1809278?oldid=2578709079"
+      },
+      {
+        "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "representation": {
@@ -14656,11 +14773,31 @@
     },
     "results": [
       {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "voteShare": 31.58,
+        "seats": 18,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+      },
+      {
         "date": "2022-01-23",
         "election": "Territorial parliamentary election",
         "voteShare": 39.6,
         "seats": 24,
         "source": "https://doi.org/10.1017/S2047884400703570"
+      },
+      {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "voteShare": 31.59,
+        "votes": 2410500,
+        "seats": 18,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391545021",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#FF7F00",
@@ -14688,9 +14825,10 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "Parliament",
-        "seats": 24,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/National_Unity_Party_(Northern_Cyprus)"
+        "seats": 18,
+        "totalSeats": 50,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
       },
       {
         "chamber": "Municipalities",
@@ -14699,7 +14837,7 @@
         "url": "https://en.wikipedia.org/wiki/National_Unity_Party_(Northern_Cyprus)"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-opposition"
   },
   {
     "id": "cy-nc-ydp",
@@ -14711,7 +14849,7 @@
     "englishName": "Rebirth Party",
     "abbreviation": "YDP",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
@@ -14725,6 +14863,11 @@
       {
         "url": "http://www.ydpkktc.com",
         "label": "Official website"
+      },
+      {
+        "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "color": "#00CCFF",
@@ -14748,12 +14891,24 @@
     "parliamentaryRepresentation": [
       {
         "chamber": "Parliament",
-        "seats": 2,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Rebirth_Party_(Northern_Cyprus)"
+        "seats": 3,
+        "totalSeats": 50,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "opposition",
+    "results": [
+      {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "voteShare": 7,
+        "seats": 3,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+      }
+    ]
   },
   {
     "id": "cy-neda",
@@ -24551,6 +24706,11 @@
       {
         "url": "http://www.nisma.al/",
         "label": "Official website"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031430",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -24572,7 +24732,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Nisma_Thurje"
       }
-    ]
+    ],
+    "position": "centre"
   },
   {
     "id": "epm-al-lzhk",
@@ -33196,7 +33357,11 @@
     "aliases": [],
     "founded": "2020",
     "color": "#772982",
-    "ideologies": [],
+    "ideologies": [
+      "Direct democracy",
+      "Right-wing populism",
+      "Nationalism"
+    ],
     "europeanAffiliations": [],
     "website": "https://aktion-bfg.de/",
     "status": "active",
@@ -33214,6 +33379,11 @@
       {
         "url": "https://aktion-bfg.de/",
         "label": "Official website"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389038716",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -40372,6 +40542,11 @@
       {
         "label": "Wikidata (CC0) · Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q127272169?oldid=2582372638"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392815906",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -40385,7 +40560,8 @@
       "https://en.wikipedia.org/wiki/For_a_Popular_and_Social_Ecology"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "position": "left-wing to far-left"
   },
   {
     "id": "epm-fr-pg",
@@ -42035,6 +42211,11 @@
       {
         "url": "https://fr.wikipedia.org/wiki/Utiles_(parti)",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "French Wikipedia (CC BY-SA 4.0) · founded, website",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=241605298",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -42048,7 +42229,9 @@
       "https://fr.wikipedia.org/wiki/Utiles_(parti)"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2023",
+    "website": "https://www.utiles-leparti.fr/"
   },
   {
     "id": "epm-fr-via",
@@ -44666,6 +44849,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388997442"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388997442",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -44702,7 +44890,8 @@
         "totalSeats": 96,
         "source": "https://en.wikipedia.org/wiki/Welsh_Conservatives"
       }
-    ]
+    ],
+    "position": "centre-right to right-wing"
   },
   {
     "id": "epm-gb-wgreen",
@@ -46859,7 +47048,18 @@
       "Δημοκράτες"
     ],
     "internationalAffiliations": [],
-    "epGroup": "Renew"
+    "epGroup": "Renew",
+    "results": [
+      {
+        "election": "2024 European Parliament election in Greece",
+        "date": "2024-06-09",
+        "voteShare": 1.45,
+        "votes": 57496,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386281740",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "epm-gr-dimiourgia",
@@ -48214,7 +48414,18 @@
       "https://hr.wikipedia.org/wiki/Blok_umirovljenici_zajedno"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2020 Croatian parliamentary election",
+        "date": "2020",
+        "voteShare": 0.32,
+        "votes": 5268,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387441938",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "epm-hr-demokrati",
@@ -49268,7 +49479,18 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "epGroup": "Renew"
+    "epGroup": "Renew",
+    "results": [
+      {
+        "election": "2024 European Parliament election in Hungary",
+        "date": "2024-06-09",
+        "voteShare": 0.64,
+        "votes": 29285,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1367400082",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "epm-hu-mr",
@@ -52606,6 +52828,11 @@
       {
         "url": "https://valuejersey.je/",
         "label": "Official website"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1363926460",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -52618,7 +52845,8 @@
       "https://en.wikipedia.org/wiki/Value_Jersey"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2025-10"
   },
   {
     "id": "epm-kz-dck",
@@ -53406,6 +53634,11 @@
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
+      },
+      {
+        "label": "French Wikipedia (CC BY-SA 4.0) · founded, website",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=241822096",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -53415,7 +53648,9 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2025",
+    "website": "https://generationmonaco.com/"
   },
   {
     "id": "epm-mc-horizon",
@@ -57022,6 +57257,17 @@
         "voteShare": 0.58,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election"
+      },
+      {
+        "election": "2025 Norwegian Sámi parliamentary election",
+        "date": "2025-09-08",
+        "scope": "regional",
+        "voteShare": 0.4,
+        "votes": 75,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "assembly": "NO-SAMI"
       }
     ],
     "assemblies": [
@@ -58450,7 +58696,11 @@
     "qid": "Q126362779",
     "aliases": [],
     "color": "#3FBF5A",
-    "ideologies": [],
+    "ideologies": [
+      "Hard Euroscepticism",
+      "Traditionalist conservatism",
+      "Right-libertarianism"
+    ],
     "europeanAffiliations": [],
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -58463,6 +58713,11 @@
       {
         "url": "https://pl.wikipedia.org/wiki/PolExit_(partia_polityczna)",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, position, ideologies, website",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389037978",
+        "checkedAt": "2026-12-23"
       }
     ],
     "sourceRecords": [
@@ -58476,7 +58731,10 @@
       "https://en.wikipedia.org/wiki/PolExit_(political_party)"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2019-01",
+    "position": "far-right",
+    "website": "https://polexit.org.pl/"
   },
   {
     "id": "epm-pl-por",
@@ -73722,6 +73980,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q2065158?oldid=2553399543"
+      },
+      {
+        "label": "Wikidata (CC0) · website",
+        "url": "https://www.wikidata.org/wiki/Q2065158?oldid=2553399543",
+        "retrievedAt": "2026-12-17T13:42:53.254Z"
       }
     ],
     "sourceRecords": [
@@ -73756,7 +74019,8 @@
         "totalSeats": 225,
         "source": "https://en.wikipedia.org/wiki/Strong_Ukraine"
       }
-    ]
+    ],
+    "website": "http://silnaukraina.com/"
   },
   {
     "id": "epm-ua-uoh",
@@ -75742,7 +76006,12 @@
     "founded": "2021-03-13",
     "status": "active",
     "position": "left",
-    "ideologies": [],
+    "ideologies": [
+      "Eco-socialism",
+      "Catalan nationalism",
+      "Republicanism",
+      "Progressivism"
+    ],
     "europeanAffiliations": [
       "EGP / European Green Party"
     ],
@@ -75759,10 +76028,16 @@
     "sources": [
       {
         "url": "https://www.wikidata.org/wiki/Q105946706"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · abbreviation, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392511207",
+        "checkedAt": "2026-12-23"
       }
     ],
     "verifiedAt": "2026-12-02",
-    "quality": "wikidata"
+    "quality": "wikidata",
+    "abbreviation": "EV"
   },
   {
     "id": "es-idpv",
@@ -85037,6 +85312,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Coalition_for_Change",
         "label": "Wikipedia"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389038342",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -85079,7 +85359,9 @@
     "contextQid": "Q130722101",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Coalition_for_Change_(Georgia)"
-    ]
+    ],
+    "founded": "2024-07-09",
+    "position": "centre to centre-right"
   },
   {
     "id": "ge-droa",
@@ -87319,7 +87601,18 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "June 2023 Greek parliamentary election",
+        "date": "2023-06-25",
+        "voteShare": 0.33,
+        "votes": 17181,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387408985",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "gr-pasok",
@@ -87787,7 +88080,20 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2024 Croatian parliamentary election",
+        "date": "2024-04-17",
+        "scope": "national",
+        "voteShare": 0.33,
+        "votes": 7051,
+        "seats": 0,
+        "totalSeats": 151,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389659799",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "hr-autochthonous-croatian-party-of-rights",
@@ -93372,7 +93678,18 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2024 European Parliament election in Ireland",
+        "date": "2024-06-09",
+        "voteShare": 0.63,
+        "votes": 11024,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388429405",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "is-b",
@@ -98156,6 +98473,20 @@
         "voteShare": 5.41,
         "seats": 4,
         "source": "https://en.wikipedia.org/wiki/2023_Kazakh_legislative_election"
+      },
+      {
+        "election": "2026 Kazakh legislative election",
+        "date": "2026-08-23",
+        "seats": 8,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387203276",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2026 Kazakh legislative election",
+        "date": "2026-08-23",
+        "seats": 8,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387203276",
+        "checkedAt": "2026-12-23"
       }
     ],
     "color": "#0045AF",
@@ -98307,6 +98638,20 @@
         "voteShare": 8.75,
         "seats": 6,
         "source": "https://en.wikipedia.org/wiki/2023_Kazakh_legislative_election"
+      },
+      {
+        "election": "2026 Kazakh legislative election",
+        "date": "2026-08-23",
+        "seats": 8,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387203276",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2026 Kazakh legislative election",
+        "date": "2026-08-23",
+        "seats": 8,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387203276",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -99158,7 +99503,11 @@
     "founded": "2003-01-28",
     "status": "active",
     "position": "right",
-    "ideologies": [],
+    "ideologies": [
+      "Christian democracy",
+      "Social conservatism",
+      "Russophilia"
+    ],
     "europeanAffiliations": [
       "ECPP / European Christian Political Party"
     ],
@@ -99176,6 +99525,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, abbreviation",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389037397"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389037397",
+        "checkedAt": "2026-12-23"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -103784,6 +104138,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q116693824?oldid=2548264161"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389105527",
+        "checkedAt": "2026-12-23"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -103816,7 +104175,8 @@
         "url": "https://en.wikipedia.org/wiki/Monegasque_National_Union"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "position": "centre to right-wing"
   },
   {
     "id": "md-alianta-moldovenii",
@@ -103837,7 +104197,18 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2025 Moldovan parliamentary election",
+        "date": "2025-09-28",
+        "voteShare": 0.22,
+        "votes": 3509,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379361722",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "md-alianta-pentru-unirea-romanilor",
@@ -106084,7 +106455,18 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2023 Montenegrin parliamentary election",
+        "date": "2023-06-11",
+        "voteShare": 2.77,
+        "votes": 8380,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392505927",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "me-rp",
@@ -106843,6 +107225,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q6509022?oldid=2524413793",
+        "retrievedAt": "2026-12-23T03:48:16.614Z"
       }
     ],
     "transliteration": "Komunistička partija na Makedonija",
@@ -106858,7 +107245,9 @@
     ],
     "color": "#1A237E",
     "europeanAffiliations": [],
-    "aliases": [],
+    "aliases": [
+      "League of Communists of Macedonia – Freedom Movement"
+    ],
     "formerNames": [],
     "founded": "1992",
     "qid": "Q6509022"
@@ -107071,7 +107460,18 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2020 North Macedonian parliamentary election",
+        "date": "2020",
+        "voteShare": 0.21,
+        "votes": 1894,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375558539",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "mk-party-5",
@@ -107396,7 +107796,13 @@
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Wikidata (CC0) · website",
+        "url": "https://www.wikidata.org/wiki/Q31361031?oldid=2122105936",
+        "retrievedAt": "2026-12-23T03:48:16.614Z"
+      }
+    ],
     "transliteration": "Edinstvena Makedonija",
     "qid": "Q31361031",
     "ideologies": [
@@ -107413,7 +107819,8 @@
     "color": "#33691E",
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "http://www.edinstvenamakedonija.mk/"
   },
   {
     "id": "mk-vlen",
@@ -109665,6 +110072,11 @@
       {
         "url": "https://socialisme.nu",
         "label": "Official website"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388970137",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q2053171",
@@ -109688,7 +110100,8 @@
     ],
     "color": "#F80503",
     "europeanAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "1988"
   },
   {
     "id": "nl-ja21",
@@ -111269,6 +111682,61 @@
         "voteShare": 28.02,
         "seats": 53,
         "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election"
+      },
+      {
+        "election": "2021 Norwegian Sámi parliamentary election",
+        "date": "2021-09-13",
+        "scope": "regional",
+        "voteShare": 15.04,
+        "votes": 2081,
+        "seats": 7,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353489103",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2021 Norwegian Sámi parliamentary election",
+        "date": "2021-09-13",
+        "scope": "regional",
+        "voteShare": 15.04,
+        "votes": 2081,
+        "seats": 7,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353489103",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "date": "2017-09-11",
+        "scope": "regional",
+        "voteShare": 16.99,
+        "votes": 1998,
+        "seats": 9,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353491537",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "date": "2017-09-11",
+        "scope": "regional",
+        "voteShare": 16.99,
+        "votes": 1998,
+        "seats": 9,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353491537",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2025 Norwegian Sámi parliamentary election",
+        "date": "2025-09-08",
+        "scope": "regional",
+        "voteShare": 11.37,
+        "votes": 2113,
+        "seats": 4,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "assembly": "NO-SAMI"
       }
     ],
     "representation": {
@@ -111537,6 +112005,61 @@
         "voteShare": 23.85,
         "seats": 47,
         "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election"
+      },
+      {
+        "election": "2021 Norwegian Sámi parliamentary election",
+        "date": "2021-09-13",
+        "scope": "regional",
+        "voteShare": 4.77,
+        "votes": 660,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353489103",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2021 Norwegian Sámi parliamentary election",
+        "date": "2021-09-13",
+        "scope": "regional",
+        "voteShare": 4.77,
+        "votes": 660,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353489103",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "date": "2017-09-11",
+        "scope": "regional",
+        "voteShare": 7.48,
+        "votes": 879,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353491537",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "date": "2017-09-11",
+        "scope": "regional",
+        "voteShare": 7.48,
+        "votes": 879,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353491537",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2025 Norwegian Sámi parliamentary election",
+        "date": "2025-09-08",
+        "scope": "regional",
+        "voteShare": 3.9,
+        "votes": 725,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "assembly": "NO-SAMI"
       }
     ],
     "representation": {
@@ -111724,6 +112247,61 @@
         "voteShare": 14.65,
         "seats": 24,
         "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election"
+      },
+      {
+        "election": "2021 Norwegian Sámi parliamentary election",
+        "date": "2021-09-13",
+        "scope": "regional",
+        "voteShare": 4.31,
+        "votes": 596,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353489103",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2021 Norwegian Sámi parliamentary election",
+        "date": "2021-09-13",
+        "scope": "regional",
+        "voteShare": 4.31,
+        "votes": 596,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353489103",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "date": "2017-09-11",
+        "scope": "regional",
+        "voteShare": 6.4,
+        "votes": 752,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353491537",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "date": "2017-09-11",
+        "scope": "regional",
+        "voteShare": 6.4,
+        "votes": 752,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353491537",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2025 Norwegian Sámi parliamentary election",
+        "date": "2025-09-08",
+        "scope": "regional",
+        "voteShare": 2.81,
+        "votes": 523,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "assembly": "NO-SAMI"
       }
     ],
     "representation": {
@@ -112757,6 +113335,61 @@
         "voteShare": 5.59,
         "seats": 9,
         "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election"
+      },
+      {
+        "election": "2021 Norwegian Sámi parliamentary election",
+        "date": "2021-09-13",
+        "scope": "regional",
+        "voteShare": 9.59,
+        "votes": 1326,
+        "seats": 3,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353489103",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2021 Norwegian Sámi parliamentary election",
+        "date": "2021-09-13",
+        "scope": "regional",
+        "voteShare": 9.59,
+        "votes": 1326,
+        "seats": 3,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353489103",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "date": "2017-09-11",
+        "scope": "regional",
+        "voteShare": 7.56,
+        "votes": 889,
+        "seats": 2,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353491537",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "date": "2017-09-11",
+        "scope": "regional",
+        "voteShare": 7.56,
+        "votes": 889,
+        "seats": 2,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353491537",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2025 Norwegian Sámi parliamentary election",
+        "date": "2025-09-08",
+        "scope": "regional",
+        "voteShare": 3.84,
+        "votes": 714,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "assembly": "NO-SAMI"
       }
     ],
     "representation": {
@@ -112922,6 +113555,17 @@
         "voteShare": 5.63,
         "seats": 9,
         "source": "https://www.atlaselections.com/explore/countries/norway/elections"
+      },
+      {
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "date": "2017-09-11",
+        "scope": "regional",
+        "voteShare": 0.21,
+        "votes": 25,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1353491537",
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -117660,6 +118304,11 @@
       {
         "url": "https://www.atlaselections.com/explore/countries/romania/parties",
         "label": "ATLAS active-party directory"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391069968",
+        "checkedAt": "2026-12-23"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -117673,7 +118322,19 @@
     "color": "#006064",
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 1.16,
+        "votes": 107474,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "position": "centre to centre-right"
   },
   {
     "id": "ro-fd",
@@ -117962,7 +118623,18 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.44,
+        "votes": 40960,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-pcr-xxi",
@@ -118617,12 +119289,19 @@
       {
         "url": "https://pusl.ro/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q21017014?oldid=2557205015",
+        "retrievedAt": "2026-12-17T13:43:10.587Z"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "color": "#0066B6",
-    "aliases": [],
+    "aliases": [
+      "Partidul Puterii Umaniste (Social-Liberal)"
+    ],
     "aliasIds": [
       "epm-ro-pusl"
     ],
@@ -119402,7 +120081,18 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2026 Serbian parliamentary election",
+        "date": "2026-10-25",
+        "scope": "national",
+        "seats": 103,
+        "totalSeats": 250,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390431200",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "rs-alternativa-za-srbiju",
@@ -127595,6 +128285,24 @@
         "voteShare": 0.133241,
         "seats": 0,
         "source": "https://www.val.se/download/18.7faaad3f1a0b0c300e458a/1790069872234/roster-per-distrikt-slutligt-antal-roster-inklusive-totalt-valdeltagande-riksdagsvalet-2026.xlsx"
+      },
+      {
+        "election": "2019 European Parliament election in Sweden",
+        "date": "2019-05-26",
+        "voteShare": 0.04,
+        "votes": 1596,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374700691",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2019 European Parliament election in Sweden",
+        "date": "2019-05-26",
+        "voteShare": 0.04,
+        "votes": 1596,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374700691",
+        "checkedAt": "2026-12-23"
       }
     ],
     "notes": "The Christian Values Party campaigns for restrictions on abortion. It fields its own candidates independently of the Christian Democrats.",
@@ -153261,7 +153969,10 @@
     "englishName": "Alliance for a Great Albania",
     "abbreviation": "ASHM",
     "color": "#64748B",
-    "ideologies": [],
+    "ideologies": [
+      "Conservatism",
+      "Pro-Europeanism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Alliance_for_a_Magnificent_Albania",
       "https://sq.wikipedia.org/wiki/Aleanca_p%C3%ABr_Shqip%C3%ABrin%C3%AB_Madh%C3%ABshtore"
@@ -153279,6 +153990,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389039169"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389039169",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -153347,7 +154063,9 @@
     "englishName": "National Unity Party",
     "color": "#64748B",
     "founded": "1991",
-    "ideologies": [],
+    "ideologies": [
+      "Albanian nationalism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/National_Unity_Party_(Albania)"
     ],
@@ -153360,6 +154078,11 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6979203?oldid=2193447852"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388978666",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -153369,7 +154092,8 @@
     "aliases": [
       "Partiet for nasjonal enhet",
       "Partia e Unitetit Kombėtar"
-    ]
+    ],
+    "position": "far-right"
   },
   {
     "id": "al-albanian-national-front-party",
@@ -153562,6 +154286,11 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3025840?oldid=1446118006"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388968364",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -153574,7 +154303,8 @@
       "Liberala demokratiska unionen",
       "Liberal Demokrat Birliği"
     ],
-    "colorSource": "Wikipedia · Liberal Democratic Union (Albania)"
+    "colorSource": "Wikipedia · Liberal Democratic Union (Albania)",
+    "position": "centre"
   },
   {
     "id": "al-albanian-democratic-monarchist-movement-",
@@ -153583,7 +154313,9 @@
     "englishName": "Albanian Democratic Monarchist Movement Party",
     "color": "#64748B",
     "founded": "2004",
-    "ideologies": [],
+    "ideologies": [
+      "Monarchism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Albanian_Democratic_Monarchist_Movement_Party"
     ],
@@ -153592,6 +154324,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Albanian_Democratic_Monarchist_Movement_Party"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1343820388",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -154135,7 +154872,10 @@
     "abbreviation": "ULP",
     "color": "#2A5E41",
     "founded": "2002",
-    "ideologies": [],
+    "ideologies": [
+      "Social democracy",
+      "Pro-Europeanism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/United_Labour_Party_(Armenia)",
       "https://hy.wikipedia.org/wiki/%D5%84%D5%AB%D5%A1%D5%BE%D5%B8%D6%80%D5%BE%D5%A1%D5%AE_%D5%A1%D5%B7%D5%AD%D5%A1%D5%BF%D5%A1%D5%B6%D6%84%D5%A1%D5%B5%D5%AB%D5%B6_%D5%AF%D5%B8%D6%82%D5%BD%D5%A1%D5%AF%D6%81%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6"
@@ -154153,6 +154893,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3366799?oldid=2554716879"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388969062",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -154291,7 +155036,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q85752251",
-    "position": "centre-right to right-wing"
+    "position": "centre-right to right-wing",
+    "results": [
+      {
+        "election": "2018 Armenian parliamentary election",
+        "date": "2018",
+        "voteShare": 0.51,
+        "votes": 6458,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386358467",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "am-constitutional-rights-union",
@@ -154364,7 +155120,18 @@
     "quality": "curated",
     "qid": "Q2598674",
     "colorSource": "Wikipedia · Democratic Party of Armenia",
-    "position": "left"
+    "position": "left",
+    "results": [
+      {
+        "election": "2021 Armenian parliamentary election",
+        "date": "2021-06-20",
+        "voteShare": 0.39,
+        "votes": 5020,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1358449093",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "am-party-of-free-democrats",
@@ -154414,7 +155181,10 @@
     "englishName": "Green Party of Armenia",
     "abbreviation": "GPA",
     "color": "#64748B",
-    "ideologies": [],
+    "ideologies": [
+      "Green politics",
+      "Environmentalism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Green_Party_of_Armenia",
       "https://hy.wikipedia.org/wiki/%D5%80%D5%A1%D5%B5%D5%A1%D5%BD%D5%BF%D5%A1%D5%B6%D5%AB_%D5%AF%D5%A1%D5%B6%D5%A1%D5%B9%D5%B6%D5%A5%D6%80%D5%AB_%D5%AF%D5%B8%D6%82%D5%BD%D5%A1%D5%AF%D6%81%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6"
@@ -154432,13 +155202,19 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q104868405?oldid=2554716610"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389030509",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q104868405",
-    "position": "left"
+    "position": "left",
+    "founded": "1999-02"
   },
   {
     "id": "am-hayazn",
@@ -154447,7 +155223,10 @@
     "englishName": "Hayazn",
     "color": "#64748B",
     "founded": "2009",
-    "ideologies": [],
+    "ideologies": [
+      "Armenian nationalism",
+      "Euroscepticism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Hayazn"
     ],
@@ -154456,6 +155235,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hayazn"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389014896",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -154560,7 +155344,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q60764990",
-    "website": "http://nationalagenda.am"
+    "website": "http://nationalagenda.am",
+    "results": [
+      {
+        "election": "2021 Armenian parliamentary election",
+        "date": "2021-06-20",
+        "voteShare": 0.06,
+        "votes": 719,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1358449093",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "am-national-democratic-union",
@@ -154570,7 +155365,9 @@
     "abbreviation": "AZhM",
     "color": "#011166",
     "founded": "1991",
-    "ideologies": [],
+    "ideologies": [
+      "Liberalism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/National_Democratic_Union_(Armenia)",
       "https://hy.wikipedia.org/wiki/%D4%B1%D5%A6%D5%A3%D5%A1%D5%B5%D5%AB%D5%B6_%D5%AA%D5%B8%D5%B2%D5%B8%D5%BE%D6%80%D5%A4%D5%A1%D5%BE%D5%A1%D6%80%D5%A1%D5%AF%D5%A1%D5%B6_%D5%B4%D5%AB%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6"
@@ -154588,6 +155385,11 @@
       {
         "label": "Wikidata (CC0) · Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q6972251?oldid=2577037014"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388994495",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -154699,7 +155501,9 @@
     "englishName": "One Armenia Party",
     "color": "#64748B",
     "founded": "2019",
-    "ideologies": [],
+    "ideologies": [
+      "Progressivism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/One_Armenia_Party",
       "https://hy.wikipedia.org/wiki/%D5%84%D5%A5%D5%AF_%D5%80%D5%A1%D5%B5%D5%A1%D5%BD%D5%BF%D5%A1%D5%B6_%D5%AF%D5%B8%D6%82%D5%BD%D5%A1%D5%AF%D6%81%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6"
@@ -154717,6 +155521,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q97355960?oldid=2554716468"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389029792",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -154904,7 +155713,11 @@
     "abbreviation": "ԱԻՄ",
     "color": "#64748B",
     "founded": "1987",
-    "ideologies": [],
+    "ideologies": [
+      "Liberalism",
+      "Pro-Europeanism",
+      "Atlanticism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Union_for_National_Self-Determination",
       "https://hy.wikipedia.org/wiki/%D4%B1%D5%A6%D5%A3%D5%A1%D5%B5%D5%AB%D5%B6_%D5%AB%D5%B6%D6%84%D5%B6%D5%B8%D6%80%D5%B8%D5%B7%D5%B8%D6%82%D5%B4_%D5%B4%D5%AB%D5%A1%D5%BE%D5%B8%D6%80%D5%B8%D6%82%D5%B4"
@@ -154918,6 +155731,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q868894?oldid=2554716520"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389014858",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -155193,7 +156011,10 @@
     "englishName": "Neutral Free Austria",
     "color": "#64748B",
     "founded": "2003",
-    "ideologies": [],
+    "ideologies": [
+      "Direct democracy",
+      "Hard Euroscepticism"
+    ],
     "website": "http://www.nfoe.at/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Neutral_Free_Austria_Federation"
@@ -155207,6 +156028,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389000273"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389000273",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -155222,7 +156048,9 @@
     "englishName": "The Social Liberals",
     "color": "#64748B",
     "founded": "2002",
-    "ideologies": [],
+    "ideologies": [
+      "Social liberalism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/The_Social_Liberals"
     ],
@@ -155231,6 +156059,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/The_Social_Liberals"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388978973",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -155288,6 +156121,24 @@
         "seats": 1,
         "totalSeats": 125,
         "source": "https://en.wikipedia.org/wiki/2024_Azerbaijani_parliamentary_election"
+      },
+      {
+        "election": "2020 Azerbaijani parliamentary election",
+        "date": "2020",
+        "voteShare": 0.39,
+        "votes": 9004,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1351415520",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2020 Azerbaijani parliamentary election",
+        "date": "2020",
+        "voteShare": 0.39,
+        "votes": 9004,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1351415520",
+        "checkedAt": "2026-12-23"
       }
     ]
   },
@@ -155324,7 +156175,29 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q12841929",
-    "colorSource": "Wikipedia · National Revival Movement Party"
+    "colorSource": "Wikipedia · National Revival Movement Party",
+    "results": [
+      {
+        "election": "2020 Azerbaijani parliamentary election",
+        "date": "2020",
+        "voteShare": 0.21,
+        "votes": 4980,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1351415520",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2024 Azerbaijani parliamentary election",
+        "date": "2024-09-01",
+        "scope": "national",
+        "voteShare": 0.01,
+        "votes": 178,
+        "seats": 0,
+        "totalSeats": 125,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391761531",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "az-azerbaijan-democrat-party",
@@ -155361,7 +156234,29 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q724022",
-    "colorSource": "Wikipedia · Azerbaijan Democrat Party"
+    "colorSource": "Wikipedia · Azerbaijan Democrat Party",
+    "results": [
+      {
+        "election": "2020 Azerbaijani parliamentary election",
+        "date": "2020",
+        "voteShare": 0.26,
+        "votes": 6110,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1351415520",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2024 Azerbaijani parliamentary election",
+        "date": "2024-09-01",
+        "scope": "national",
+        "voteShare": 0.08,
+        "votes": 2013,
+        "seats": 0,
+        "totalSeats": 125,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391761531",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "az-united-communist-party-of-azerbaijan",
@@ -155548,7 +156443,10 @@
     "englishName": "Liberal Democrats",
     "color": "#325ABE",
     "founded": "2019",
-    "ideologies": [],
+    "ideologies": [
+      "Conservative liberalism",
+      "Euroscepticism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Liberal_Democrats_(Belgium)",
       "https://nl.wikipedia.org/wiki/Lib%C3%A9raux_D%C3%A9mocrates"
@@ -155562,13 +156460,20 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q86665519?oldid=2564824034"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies, website",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389032406",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q86665519",
-    "colorSource": "Wikipedia · Liberal Democrats (Belgium)"
+    "colorSource": "Wikipedia · Liberal Democrats (Belgium)",
+    "position": "right",
+    "website": "https://liberauxdemocrates.be/"
   },
   {
     "id": "ba-citizens-democratic-party",
@@ -155769,7 +156674,11 @@
     "nativeName": "Nezavisni blok Независни блок",
     "englishName": "Independent Bloc",
     "color": "#4089B6",
-    "ideologies": [],
+    "ideologies": [
+      "Civic nationalism",
+      "Conservatism",
+      "Pro-Europeanism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Independent_Bloc_(Bosnia_and_Herzegovina)"
     ],
@@ -155782,6 +156691,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · website, founded, position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389027431"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389027431",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -155826,7 +156740,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q18285328",
-    "colorSource": "Wikipedia · Labour Party of Bosnia and Herzegovina"
+    "colorSource": "Wikipedia · Labour Party of Bosnia and Herzegovina",
+    "results": [
+      {
+        "election": "2022 Bosnian general election",
+        "date": "2022-10-02",
+        "voteShare": 0.23,
+        "votes": 3727,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383898062",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ba-pirate-party",
@@ -155922,7 +156847,18 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q110112777"
+    "qid": "Q110112777",
+    "results": [
+      {
+        "election": "2022 Bosnian general election",
+        "date": "2022-10-02",
+        "voteShare": 0.75,
+        "votes": 11831,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383898062",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "bg-political-movement-social-democrats",
@@ -156003,7 +156939,9 @@
     "englishName": "Civil Union \"Roma\"",
     "color": "#64748B",
     "founded": "2001",
-    "ideologies": [],
+    "ideologies": [
+      "Social democracy"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/European_Security_and_Integration",
       "https://bg.wikipedia.org/wiki/%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%B0_%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B8_%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F"
@@ -156021,6 +156959,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3772946?oldid=2514896840"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388982863",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -156136,7 +157079,11 @@
     "nativeName": "Съпротива",
     "englishName": "Българско национално обединение",
     "color": "#3B5998",
-    "ideologies": [],
+    "ideologies": [
+      "Bulgarian nationalism",
+      "National conservatism",
+      "Euroscepticism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Bulgarian_National_Unification"
     ],
@@ -156149,6 +157096,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389031848"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031848",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -156156,7 +157108,28 @@
     "quality": "curated",
     "qid": "Q107342986",
     "colorSource": "Wikipedia · Bulgarian National Unification",
-    "founded": "2013-12-01"
+    "founded": "2013-12-01",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Bulgaria",
+        "date": "2019-05-26",
+        "voteShare": 0.12,
+        "votes": 2370,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1382908011",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "June 2024 Bulgarian parliamentary election",
+        "date": "2024",
+        "voteShare": 0.04,
+        "votes": 920,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1382908562",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "position": "right"
   },
   {
     "id": "bg-democrats-for-responsibility-solidarity-",
@@ -156166,7 +157139,9 @@
     "abbreviation": "DOST",
     "color": "#64748B",
     "founded": "2016-04-10",
-    "ideologies": [],
+    "ideologies": [
+      "Pro-Europeanism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Democrats_for_Responsibility%2C_Solidarity_and_Tolerance"
     ],
@@ -156179,13 +157154,38 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · website, founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389025535"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389025535",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q26206042",
-    "website": "http://dost.bg/"
+    "website": "http://dost.bg/",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Bulgaria",
+        "date": "2019-05-26",
+        "voteShare": 0.36,
+        "votes": 7130,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1382908011",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "October 2024 Bulgarian parliamentary election",
+        "date": "2024-10-27",
+        "voteShare": 0.09,
+        "votes": 2260,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391464950",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "bg-republicans-for-bulgaria",
@@ -156273,7 +157273,10 @@
     "abbreviation": "ГН",
     "color": "#64748B",
     "founded": "2013",
-    "ideologies": [],
+    "ideologies": [
+      "Populism",
+      "Conservatism"
+    ],
     "website": "http://glasnaroden.bg/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/People's_Voice_(Bulgaria)"
@@ -156283,12 +157286,37 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People's_Voice_(Bulgaria)"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389018528",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q20497195"
+    "qid": "Q20497195",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Bulgaria",
+        "date": "2019-05-26",
+        "voteShare": 0.31,
+        "votes": 6136,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1382908011",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "October 2024 Bulgarian parliamentary election",
+        "date": "2024-10-27",
+        "voteShare": 0.3,
+        "votes": 7298,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391464950",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "bg-party-of-the-bulgarian-communists",
@@ -156420,7 +157448,9 @@
     "englishName": "Bulgarian Progressive Line",
     "abbreviation": "BPL",
     "color": "#B82026",
-    "ideologies": [],
+    "ideologies": [
+      "Democratic socialism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Bulgarian_Progressive_Line"
     ],
@@ -156433,6 +157463,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, website, founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389031863"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031863",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -156537,6 +157572,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Green_Party_(Bulgaria)"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388982877",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -156545,7 +157585,8 @@
     "qid": "Q851822",
     "internationalAffiliations": [
       "GG / Global Greens"
-    ]
+    ],
+    "position": "centre-left"
   },
   {
     "id": "bg-movement-for-an-equal-public-model",
@@ -156674,7 +157715,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q25485773",
-    "position": "right"
+    "position": "right",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Bulgaria",
+        "date": "2019-05-26",
+        "voteShare": 3.62,
+        "votes": 70830,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1382908011",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "hr-milan-bandic-365-the-party-of-labour-and",
@@ -156705,7 +157757,27 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q20648974"
+    "qid": "Q20648974",
+    "results": [
+      {
+        "election": "2020 Croatian parliamentary election",
+        "date": "2020",
+        "voteShare": 0.59,
+        "votes": 9897,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387441938",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2019 European Parliament election in Croatia",
+        "date": "2019-05-26",
+        "voteShare": 1.97,
+        "votes": 21175,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374699266",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "hr-nezavisna-lista-mladih-stranka",
@@ -156803,7 +157875,20 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1290995"
+    "qid": "Q1290995",
+    "results": [
+      {
+        "election": "2024 Croatian parliamentary election",
+        "date": "2024-04-17",
+        "scope": "national",
+        "voteShare": 0.04,
+        "votes": 882,
+        "seats": 0,
+        "totalSeats": 151,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389659799",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "hr-democratic-alliance-of-serbs",
@@ -156835,7 +157920,18 @@
     "qid": "Q60044288",
     "colorSource": "Wikipedia · Democratic Alliance of Serbs",
     "founded": "2016-06-27",
-    "position": "centre-left to left-wing"
+    "position": "centre-left to left-wing",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Croatia",
+        "date": "2019-05-26",
+        "voteShare": 0.19,
+        "votes": 2036,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374699266",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "hr-democratic-hss",
@@ -157011,7 +158107,12 @@
     "englishName": "Jasmine Movement",
     "color": "#64748B",
     "founded": "2019",
-    "ideologies": [],
+    "ideologies": [
+      "Socialism",
+      "Left-wing nationalism",
+      "Anti-imperialism",
+      "Cypriotism"
+    ],
     "website": "http://jasmine.cypriots.org",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Jasmine_Movement"
@@ -157025,13 +158126,29 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028679"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389028679",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q79413770",
-    "position": "left"
+    "position": "left",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Cyprus",
+        "date": "2019-05-26",
+        "voteShare": 1.7,
+        "votes": 4786,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392517382",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "cy-united-republican-party-of-cyprus",
@@ -157039,7 +158156,10 @@
     "nativeName": "Ενωμένο Ρεπουμπλικανικό Κόμμα Κύπρου",
     "englishName": "United Republican Party of Cyprus",
     "color": "#64748B",
-    "ideologies": [],
+    "ideologies": [
+      "Euroscepticism",
+      "United Cyprus"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/United_Republican_Party_of_Cyprus"
     ],
@@ -157048,12 +158168,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_Republican_Party_of_Cyprus"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389037494",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q126284804"
+    "qid": "Q126284804",
+    "founded": "2021-01-19"
   },
   {
     "id": "cz-alliance-for-the-future",
@@ -157063,7 +158189,11 @@
     "abbreviation": "APB",
     "color": "#005094",
     "founded": "2016",
-    "ideologies": [],
+    "ideologies": [
+      "Conservative liberalism",
+      "Green politics",
+      "Pro-Europeanism"
+    ],
     "website": "https://www.oda.cz/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Alliance_for_the_Future_(Czech_Republic)",
@@ -157082,6 +158212,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q32996405?oldid=2553401836"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389284474",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -157099,7 +158234,9 @@
     "abbreviation": "KAN",
     "color": "#10547D",
     "founded": "1968",
-    "ideologies": [],
+    "ideologies": [
+      "Liberal conservatism"
+    ],
     "website": "http://www.kan.cz/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Club_of_Committed_Non-Party_Members"
@@ -157113,6 +158250,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388989851"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388989851",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -157120,7 +158262,27 @@
     "quality": "curated",
     "qid": "Q3565836",
     "colorSource": "Wikipedia · Club of Committed Non-Party Members",
-    "position": "centre-right to right-wing"
+    "position": "centre-right to right-wing",
+    "results": [
+      {
+        "election": "2019 European Parliament election in the Czech Republic",
+        "date": "2019-05-26",
+        "voteShare": 0.11,
+        "votes": 2580,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387151126",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2024 European Parliament election in the Czech Republic",
+        "date": "2024-06-09",
+        "voteShare": 0.15,
+        "votes": 4561,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387151772",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "cz-conservative-party",
@@ -157216,7 +158378,9 @@
     "englishName": "Democratic Party of Greens – For Animal Rights",
     "color": "#007B33",
     "founded": "2009-03-10",
-    "ideologies": [],
+    "ideologies": [
+      "Animal rights"
+    ],
     "website": "https://dsz-zapravazvirat.cz/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Democratic_Party_of_Greens",
@@ -157232,6 +158396,11 @@
         "label": "Wikidata (CC0) · aliases · founded · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1186054?oldid=2553402114",
         "retrievedAt": "2026-12-17T13:43:21.595Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389028369",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -157241,7 +158410,27 @@
     "aliases": [
       "DSZ - ZA PRÁVA ZVÍŘAT"
     ],
-    "colorSource": "Wikipedia · Democratic Party of Greens"
+    "colorSource": "Wikipedia · Democratic Party of Greens",
+    "results": [
+      {
+        "election": "2019 European Parliament election in the Czech Republic",
+        "date": "2019-05-26",
+        "voteShare": 0.6,
+        "votes": 14339,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387151126",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2024 European Parliament election in the Czech Republic",
+        "date": "2024-06-09",
+        "voteShare": 0.42,
+        "votes": 12448,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387151772",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "cz-freeholder-party-of-the-czech-republic",
@@ -157251,7 +158440,9 @@
     "abbreviation": "Soukromníci",
     "color": "#CDB649",
     "founded": "2008",
-    "ideologies": [],
+    "ideologies": [
+      "Conservatism"
+    ],
     "website": "http://www.soukromnici.cz/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Freeholder_Party_of_the_Czech_Republic",
@@ -157270,6 +158461,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q12056523?oldid=2553402182"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389023813",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -157277,7 +158473,18 @@
     "quality": "curated",
     "qid": "Q12056523",
     "colorSource": "Wikipedia · Freeholder Party of the Czech Republic",
-    "position": "centre-right"
+    "position": "centre-right",
+    "results": [
+      {
+        "election": "2019 European Parliament election in the Czech Republic",
+        "date": "2019-05-26",
+        "voteShare": 0.37,
+        "votes": 8720,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387151126",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "cz-liberal-environmental-party",
@@ -157288,7 +158495,10 @@
     "color": "#008080",
     "founded": "2013-09-05",
     "position": "centre-left",
-    "ideologies": [],
+    "ideologies": [
+      "Green liberalism",
+      "Pro-Europeanism"
+    ],
     "website": "http://www.stranales.cz/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Liberal-Environmental_Party",
@@ -157303,6 +158513,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q15735224?oldid=2553402262"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389023966",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -157319,7 +158534,12 @@
     "abbreviation": "Moravané",
     "color": "#FFE101",
     "founded": "1994",
-    "ideologies": [],
+    "ideologies": [
+      "Autonomism",
+      "Regionalism",
+      "Federalism",
+      "Euroscepticism"
+    ],
     "website": "https://www.moravane.cz",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Moravan%C3%A9"
@@ -157329,13 +158549,30 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Moravan%C3%A9"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001135",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q3110690",
-    "colorSource": "Wikipedia · Moravané"
+    "colorSource": "Wikipedia · Moravané",
+    "results": [
+      {
+        "election": "2019 European Parliament election in the Czech Republic",
+        "date": "2019-05-26",
+        "voteShare": 0.28,
+        "votes": 6599,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387151126",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "position": "centre"
   },
   {
     "id": "cz-national-democracy",
@@ -157345,7 +158582,12 @@
     "abbreviation": "ND",
     "color": "#284696",
     "founded": "1994-03-02",
-    "ideologies": [],
+    "ideologies": [
+      "Czech nationalism",
+      "Ultranationalism",
+      "National conservatism",
+      "Hard Euroscepticism"
+    ],
     "website": "https://www.narodnidemokracie.cz/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/National_Democracy_(Czech_Republic)"
@@ -157363,6 +158605,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q600394?oldid=2553402289"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389019372",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -157379,7 +158626,11 @@
     "englishName": "Right Bloc",
     "color": "#C5DDFD",
     "founded": "1996",
-    "ideologies": [],
+    "ideologies": [
+      "Anti-communism",
+      "Direct democracy",
+      "Right-wing populism"
+    ],
     "website": "https://www.cibulka.net/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Right_Bloc",
@@ -157398,6 +158649,11 @@
       {
         "label": "Wikidata (CC0) · Wikipedia, aliases",
         "url": "https://www.wikidata.org/wiki/Q1279467?oldid=2553402561"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389009474",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -157408,6 +158664,35 @@
     "position": "right",
     "aliases": [
       "Volte Pravý Blok www.cibulka.net"
+    ],
+    "results": [
+      {
+        "election": "2019 European Parliament election in the Czech Republic",
+        "date": "2019-05-26",
+        "voteShare": 0.2,
+        "votes": 4752,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387151126",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2024 European Parliament election in the Czech Republic",
+        "date": "2024-06-09",
+        "voteShare": 0.11,
+        "votes": 3392,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387151772",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2025 Czech parliamentary election",
+        "date": "2025-10-04",
+        "voteShare": 0.01,
+        "votes": 429,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390266027",
+        "checkedAt": "2026-12-23"
+      }
     ]
   },
   {
@@ -157509,7 +158794,27 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q108280976",
-    "colorSource": "Wikipedia · Urza.cz"
+    "colorSource": "Wikipedia · Urza.cz",
+    "results": [
+      {
+        "election": "2024 European Parliament election in the Czech Republic",
+        "date": "2024-06-09",
+        "voteShare": 0.08,
+        "votes": 2426,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387151772",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2025 Czech parliamentary election",
+        "date": "2025-10-04",
+        "voteShare": 0.01,
+        "votes": 282,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390266027",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "cz-voice",
@@ -157519,7 +158824,10 @@
     "abbreviation": "Hlas",
     "color": "#E8387F",
     "founded": "2019-02-22",
-    "ideologies": [],
+    "ideologies": [
+      "Liberalism",
+      "Pro-Europeanism"
+    ],
     "website": "https://www.hnutihlas.cz/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Hlas_(Czech_political_party)"
@@ -157538,6 +158846,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028237"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389028237",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -157548,7 +158861,27 @@
       "HLAS movenent"
     ],
     "colorSource": "Wikipedia · Hlas (Czech political party)",
-    "position": "centre"
+    "position": "centre",
+    "results": [
+      {
+        "election": "2019 European Parliament election in the Czech Republic",
+        "date": "2019-05-26",
+        "voteShare": 2.38,
+        "votes": 56449,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387151126",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2024 European Parliament election in the Czech Republic",
+        "date": "2024-06-09",
+        "voteShare": 0.21,
+        "votes": 6328,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387151772",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "cz-us",
@@ -157914,6 +159247,11 @@
       {
         "label": "Wikidata aliases (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q1455237?oldid=2549942924"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388975453",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -157943,7 +159281,8 @@
       "Partito Progressista Danese",
       "Partito Progressista (Danimarca)"
     ],
-    "colorSource": "Wikipedia · Progress Party (Denmark)"
+    "colorSource": "Wikipedia · Progress Party (Denmark)",
+    "position": "far-right"
   },
   {
     "id": "dk-social-balance",
@@ -157975,7 +159314,9 @@
     "englishName": "The Synthetic Party",
     "color": "#64748B",
     "founded": "2022",
-    "ideologies": [],
+    "ideologies": [
+      "Radical democracy"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/The_Synthetic_Party"
     ],
@@ -157984,6 +159325,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/The_Synthetic_Party"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034666",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -158097,7 +159443,18 @@
       "Totuuspuolue r.p."
     ],
     "colorSource": "Wikipedia · Truth Party (Finland)",
-    "position": "far-right"
+    "position": "far-right",
+    "results": [
+      {
+        "election": "2024 European Parliament election in Finland",
+        "date": "2024-06-09",
+        "voteShare": 0.04,
+        "votes": 807,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391463234",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "fi-feminist-party",
@@ -158151,7 +159508,27 @@
       "Feminisma Partio",
       "女权主义党"
     ],
-    "colorSource": "Wikipedia · Feminist Party (Finland)"
+    "colorSource": "Wikipedia · Feminist Party (Finland)",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Finland",
+        "date": "2019-05-26",
+        "voteShare": 0.24,
+        "votes": 4442,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374699299",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2023 Finnish parliamentary election",
+        "date": "2023-04-02",
+        "voteShare": 0.04,
+        "votes": 1114,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391705023",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "fi-change-2011",
@@ -158255,12 +159632,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Union_of_the_Right_and_Centre"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389730614",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q111212036"
+    "qid": "Q111212036",
+    "founded": "1967",
+    "position": "centre-right"
   },
   {
     "id": "fr-brittany-movement-and-progress",
@@ -158325,7 +159709,9 @@
     "abbreviation": "RSM",
     "color": "#03693A",
     "founded": "1996",
-    "ideologies": [],
+    "ideologies": [
+      "Autonomism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Saint-Martinois_Rally"
     ],
@@ -158339,6 +159725,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q3326916?oldid=2503350631",
         "retrievedAt": "2026-12-17T13:41:27.171Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389033413",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -158733,7 +160124,11 @@
     "englishName": "Georgian March",
     "color": "#64748B",
     "founded": "2020",
-    "ideologies": [],
+    "ideologies": [
+      "Nationalism",
+      "Nativism",
+      "Hard Euroscepticism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Georgian_March",
       "https://ka.wikipedia.org/wiki/%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A8%E1%83%98"
@@ -158747,12 +160142,18 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q55394462?oldid=2555343798"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389026867",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q55394462"
+    "qid": "Q55394462",
+    "position": "far-right"
   },
   {
     "id": "ge-victorious-georgia",
@@ -158855,6 +160256,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391477371"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · website",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391477371",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -158865,7 +160271,8 @@
       "The Federalists"
     ],
     "colorSource": "Wikipedia · Federalists (Georgia)",
-    "position": "centre to centre-right"
+    "position": "centre to centre-right",
+    "website": "https://federalists.ge/"
   },
   {
     "id": "ge-united-neutral-georgia",
@@ -158936,7 +160343,18 @@
     "aliases": [
       "Alliance for Human Rights, Animal and Nature Protection"
     ],
-    "colorSource": "Wikipedia · Alliance for Human Rights, Animal and Nature Protection"
+    "colorSource": "Wikipedia · Alliance for Human Rights, Animal and Nature Protection",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Germany",
+        "date": "2019-05-26",
+        "voteShare": 0.18,
+        "votes": 68572,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346817",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "de-alliance-of-german-democrats",
@@ -159131,7 +160549,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q897197",
-    "position": "syncretic"
+    "position": "syncretic",
+    "results": [
+      {
+        "election": "2025 German federal election",
+        "date": "2025-02-23",
+        "voteShare": 0,
+        "votes": 676,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391905900",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "de-ecological-left-liberal-democratic-party",
@@ -159234,7 +160663,18 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q321615"
+    "qid": "Q321615",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Germany",
+        "date": "2019-05-26",
+        "voteShare": 0.15,
+        "votes": 55293,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346817",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "de-free-horizon",
@@ -159455,7 +160895,36 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q26271103"
+    "qid": "Q26271103",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Germany",
+        "date": "2019-05-26",
+        "voteShare": 0.19,
+        "votes": 70869,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346817",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2024 European Parliament election in Germany",
+        "date": "2024-06-09",
+        "voteShare": 0.05,
+        "votes": 18935,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391905825",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2025 German federal election",
+        "date": "2025-02-23",
+        "voteShare": 0,
+        "votes": 303,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391905900",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "de-peto",
@@ -159613,7 +161082,18 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q21040614"
+    "qid": "Q21040614",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Germany",
+        "date": "2019-05-26",
+        "voteShare": 0.03,
+        "votes": 12756,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346817",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "de-the-violets-for-spiritual-politics",
@@ -159646,7 +161126,18 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1217286"
+    "qid": "Q1217286",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Germany",
+        "date": "2019-05-26",
+        "voteShare": 0.07,
+        "votes": 27784,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346817",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "de-wir-burger",
@@ -159702,6 +161193,17 @@
       "Alliance for Progress and Awakening",
       "Liberal Conservative Reformers",
       "We Citizens"
+    ],
+    "results": [
+      {
+        "election": "2019 European Parliament election in Germany",
+        "date": "2019-05-26",
+        "voteShare": 0.12,
+        "votes": 43961,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346817",
+        "checkedAt": "2026-12-23"
+      }
     ]
   },
   {
@@ -159712,7 +161214,9 @@
     "abbreviation": "W2020",
     "color": "#64748B",
     "founded": "2020-06-14",
-    "ideologies": [],
+    "ideologies": [
+      "Anti-lockdown"
+    ],
     "website": "https://wir2020-partei.de",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/WiR2020"
@@ -159726,6 +161230,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032897"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389032897",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -159771,7 +161280,18 @@
     "quality": "curated",
     "qid": "Q213114",
     "colorSource": "Wikipedia · United Popular Front",
-    "position": "big tent"
+    "position": "big tent",
+    "results": [
+      {
+        "election": "2024 European Parliament election in Greece",
+        "date": "2024-06-09",
+        "voteShare": 0.35,
+        "votes": 13816,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386281740",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "gr-christian-democratic-party-of-greece",
@@ -160067,7 +161587,36 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q82807",
-    "colorSource": "Wikipedia · Organisation of Internationalist Communists of Greece"
+    "colorSource": "Wikipedia · Organisation of Internationalist Communists of Greece",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Greece",
+        "date": "2019-05-26",
+        "voteShare": 0.08,
+        "votes": 4803,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377840964",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2024 European Parliament election in Greece",
+        "date": "2024-06-09",
+        "voteShare": 0.05,
+        "votes": 1973,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386281740",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "June 2023 Greek parliamentary election",
+        "date": "2023-06-25",
+        "voteShare": 0.03,
+        "votes": 1374,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387408985",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "gr-panathinaikos-movement",
@@ -160098,7 +161647,18 @@
     "quality": "curated",
     "qid": "Q12882752",
     "colorSource": "Wikipedia · Panathinaikos Movement",
-    "position": "centre"
+    "position": "centre",
+    "results": [
+      {
+        "election": "June 2023 Greek parliamentary election",
+        "date": "2023-06-25",
+        "voteShare": 0,
+        "votes": 122,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387408985",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "gr-greek-hunters-fishermen-party",
@@ -160179,7 +161739,14 @@
     "abbreviation": "LEPEN",
     "color": "#2E3093",
     "founded": "2015",
-    "ideologies": [],
+    "ideologies": [
+      "Greek nationalism",
+      "Social conservatism",
+      "National conservatism",
+      "Hard Euroscepticism",
+      "Right-wing populism",
+      "Identitarianism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/LEPEN_(political_party)"
     ],
@@ -160192,6 +161759,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028422"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389028422",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -160228,7 +161800,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q139514",
-    "colorSource": "Wikipedia · Popular Unions of Bipartisan Social Groups"
+    "colorSource": "Wikipedia · Popular Unions of Bipartisan Social Groups",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Greece",
+        "date": "2019-05-26",
+        "voteShare": 0.05,
+        "votes": 2886,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377840964",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "gr-rainbow",
@@ -160255,7 +161838,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q1397277",
-    "colorSource": "Wikipedia · Rainbow (Greece)"
+    "colorSource": "Wikipedia · Rainbow (Greece)",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Greece",
+        "date": "2019-05-26",
+        "voteShare": 0.11,
+        "votes": 6364,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377840964",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "gr-revolutionary-communist-movement-of-gree",
@@ -160859,6 +162453,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q109000279?oldid=2387183955",
         "retrievedAt": "2026-12-17T13:43:23.213Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389032365",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -160870,7 +162469,8 @@
       "Movimento 3V Libertà di Scelta",
       "Movement 3V"
     ],
-    "colorSource": "Wikipedia · 3V Movement"
+    "colorSource": "Wikipedia · 3V Movement",
+    "position": "big tent"
   },
   {
     "id": "it-august-24th-movement",
@@ -160946,13 +162546,20 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q141328160?oldid=2551033955"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position, website",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389041531",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q141328160",
-    "founded": "2022"
+    "founded": "2022",
+    "position": "far-left",
+    "website": "https://www.partitocapibara.it/it"
   },
   {
     "id": "it-civic-project-italy",
@@ -161136,7 +162743,11 @@
     "abbreviation": "IC",
     "color": "#64748B",
     "founded": "2013",
-    "ideologies": [],
+    "ideologies": [
+      "Populism",
+      "Euroscepticism",
+      "Regionalism"
+    ],
     "website": "http://iocambio.it/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/I_Change"
@@ -161146,6 +162757,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/I_Change"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389951393",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -161209,13 +162825,19 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034098"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · website",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034098",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q113630339",
-    "position": "centre"
+    "position": "centre",
+    "website": "https://litaliace.it/"
   },
   {
     "id": "it-liberal-democrats",
@@ -161600,13 +163222,19 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389000440"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · website",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389000440",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q98239160",
-    "position": "centre"
+    "position": "centre",
+    "website": "https://per-un-italia-diversa.webnode.it/"
   },
   {
     "id": "it-social-idea-movement",
@@ -161697,6 +163325,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded, position, ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034193"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · website",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034193",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -161705,7 +163338,8 @@
     "qid": "Q113876307",
     "colorSource": "Wikipedia · Together (Italy, 2020)",
     "founded": "2020-10-04",
-    "position": "centre"
+    "position": "centre",
+    "website": "https://insieme-per.it/"
   },
   {
     "id": "it-united-right-italy",
@@ -162099,7 +163733,18 @@
       "Lithuania For All",
       "KSLV"
     ],
-    "colorSource": "Wikipedia · Lithuania – For Everyone"
+    "colorSource": "Wikipedia · Lithuania – For Everyone",
+    "results": [
+      {
+        "election": "2020 Lithuanian parliamentary election",
+        "date": "2020",
+        "voteShare": 1,
+        "votes": 11352,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1358439478",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "lt-party-together-with-the-vytis",
@@ -162130,13 +163775,19 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q99730964?oldid=2537645551"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389036526",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q99730964",
-    "colorSource": "Wikipedia · Together with the Vytis"
+    "colorSource": "Wikipedia · Together with the Vytis",
+    "position": "right"
   },
   {
     "id": "lt-centre-of-trade-unions-political-party",
@@ -162352,7 +164003,18 @@
     "aliases": [
       "Movement of Professionals \"Hope\""
     ],
-    "position": "centre-left"
+    "position": "centre-left",
+    "results": [
+      {
+        "election": "2021 Moldovan parliamentary election",
+        "date": "2021",
+        "voteShare": 0.19,
+        "votes": 2814,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378232418",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "md-national-liberal-party",
@@ -162433,7 +164095,27 @@
       "Romanian National Party"
     ],
     "colorSource": "Wikipedia · New Historical Option",
-    "position": "centre"
+    "position": "centre",
+    "results": [
+      {
+        "election": "2025 Moldovan parliamentary election",
+        "date": "2025-09-28",
+        "voteShare": 0.09,
+        "votes": 1412,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379361722",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2021 Moldovan parliamentary election",
+        "date": "2021",
+        "voteShare": 0.01,
+        "votes": 197,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378232418",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "md-party-of-law-and-justice",
@@ -162463,7 +164145,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q4345985",
-    "colorSource": "Wikipedia · Party of Law and Justice"
+    "colorSource": "Wikipedia · Party of Law and Justice",
+    "results": [
+      {
+        "election": "2021 Moldovan parliamentary election",
+        "date": "2021",
+        "voteShare": 0.1,
+        "votes": 1444,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378232418",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "md-party-of-regions-of-moldova",
@@ -162496,7 +164189,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q4346019",
-    "colorSource": "Wikipedia · Party of Regions of Moldova"
+    "colorSource": "Wikipedia · Party of Regions of Moldova",
+    "results": [
+      {
+        "election": "2021 Moldovan parliamentary election",
+        "date": "2021",
+        "voteShare": 0.09,
+        "votes": 1264,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378232418",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "md-people-s-party-of-the-republic-of-moldov",
@@ -162712,7 +164416,18 @@
       "Working People's Party (Moldova)"
     ],
     "colorSource": "Wikipedia · Working People's Party (Moldova)",
-    "position": "centre-left"
+    "position": "centre-left",
+    "results": [
+      {
+        "election": "2021 Moldovan parliamentary election",
+        "date": "2021",
+        "voteShare": 0.1,
+        "votes": 1467,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378232418",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "md-christian-democratic-people-s-party",
@@ -162768,7 +164483,9 @@
     "englishName": "Party of United Pensioners and the Disabled",
     "color": "#696969",
     "founded": "2009",
-    "ideologies": [],
+    "ideologies": [
+      "Pensioners' interests"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Party_of_United_Pensioners_and_the_Disabled"
     ],
@@ -162777,6 +164494,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Party_of_United_Pensioners_and_the_Disabled"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389029578",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -162864,7 +164586,11 @@
     "englishName": "Jesus Lives",
     "color": "#5175B8",
     "founded": "2013",
-    "ideologies": [],
+    "ideologies": [
+      "Social conservatism",
+      "Anti-abortion",
+      "Hard Euroscepticism"
+    ],
     "website": "https://www.jezusleeft.nl",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Jezus_Leeft"
@@ -162878,6 +164604,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028373"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389028373",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -162885,7 +164616,26 @@
     "quality": "curated",
     "qid": "Q28660340",
     "colorSource": "Wikipedia · Jezus Leeft",
-    "position": "right"
+    "position": "right",
+    "results": [
+      {
+        "election": "2021 Dutch general election",
+        "date": "2021",
+        "voteShare": 0.05,
+        "votes": 5015,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378900609",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2019 European Parliament election in the Netherlands",
+        "date": "2019-05-26",
+        "voteShare": 0.15,
+        "votes": 8292,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374700818",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "nl-liberal-democratic-party",
@@ -162915,6 +164665,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q828492?oldid=2448839995"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · website",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389014107",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -162922,7 +164677,8 @@
     "quality": "curated",
     "qid": "Q828492",
     "colorSource": "Wikipedia · Liberal Democratic Party (Netherlands)",
-    "position": "centre"
+    "position": "centre",
+    "website": "https://libdem.nl/"
   },
   {
     "id": "nl-party-for-the-republic",
@@ -162954,7 +164710,18 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q111810416"
+    "qid": "Q111810416",
+    "results": [
+      {
+        "election": "2021 Dutch general election",
+        "date": "2021",
+        "voteShare": 0,
+        "votes": 255,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378900609",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "nl-party-for-sports",
@@ -162991,7 +164758,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q110853886",
-    "colorSource": "Wikipedia · Party for Sports"
+    "colorSource": "Wikipedia · Party for Sports",
+    "results": [
+      {
+        "election": "2023 Dutch general election",
+        "date": "2023-11-22",
+        "voteShare": 0.04,
+        "votes": 3966,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1376496204",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "nl-pirate-party",
@@ -163032,7 +164810,9 @@
     "englishName": "The Greens",
     "color": "#019354",
     "founded": "1983",
-    "ideologies": [],
+    "ideologies": [
+      "Green politics"
+    ],
     "website": "http://www.degroenen.nl",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/The_Greens_(Netherlands)"
@@ -163042,6 +164822,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/The_Greens_(Netherlands)"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388968570",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -163054,7 +164839,27 @@
     "europeanAffiliations": [
       "EGP / European Green Party"
     ],
-    "colorSource": "Wikipedia · The Greens (Netherlands)"
+    "colorSource": "Wikipedia · The Greens (Netherlands)",
+    "results": [
+      {
+        "election": "2021 Dutch general election",
+        "date": "2021",
+        "voteShare": 0,
+        "votes": 119,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378900609",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2019 European Parliament election in the Netherlands",
+        "date": "2019-05-26",
+        "voteShare": 0.17,
+        "votes": 9546,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374700818",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "position": "centre-left"
   },
   {
     "id": "nl-politieke-partij-voor-basisinkomen",
@@ -163085,7 +164890,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q104864960",
-    "founded": "2013-10-04"
+    "founded": "2013-10-04",
+    "results": [
+      {
+        "election": "2023 Dutch general election",
+        "date": "2023-11-22",
+        "voteShare": 0.01,
+        "votes": 1038,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1376496204",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "nl-proud-of-the-netherlands",
@@ -163126,6 +164942,17 @@
     "position": "right",
     "aliases": [
       "TON"
+    ],
+    "results": [
+      {
+        "election": "2021 Dutch general election",
+        "date": "2021",
+        "voteShare": 0.13,
+        "votes": 13198,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378900609",
+        "checkedAt": "2026-12-23"
+      }
     ]
   },
   {
@@ -163213,7 +165040,10 @@
     "nativeName": "За европска иднинаPër të ardhme evropiane",
     "englishName": "For a European Future",
     "color": "#CE2028",
-    "ideologies": [],
+    "ideologies": [
+      "Social democracy",
+      "Pro-Europeanism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/For_a_European_Future"
     ],
@@ -163222,13 +165052,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/For_a_European_Future"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392264160",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q125635628",
-    "colorSource": "Wikipedia · For a European Future"
+    "colorSource": "Wikipedia · For a European Future",
+    "position": "centre-left"
   },
   {
     "id": "mk-party-of-united-democrats-of-macedonia",
@@ -163782,7 +165618,11 @@
     "abbreviation": "WP",
     "color": "#64748B",
     "founded": "2014",
-    "ideologies": [],
+    "ideologies": [
+      "Silesian regionalism",
+      "Pro-Europeanism",
+      "Economic interventionism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Common_Powiat"
     ],
@@ -163795,6 +165635,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389427456"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389427456",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -163832,6 +165677,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q86681591?oldid=2459937379"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · website",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389030529",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -163839,7 +165689,8 @@
     "quality": "curated",
     "qid": "Q86681591",
     "colorSource": "Wikipedia · Union of Christian Families",
-    "position": "right"
+    "position": "right",
+    "website": "https://zchr.pl/"
   },
   {
     "id": "pl-real-europe-movement",
@@ -163882,7 +165733,10 @@
     "englishName": "Democratic Left Association",
     "abbreviation": "SLD",
     "color": "#E10914",
-    "ideologies": [],
+    "ideologies": [
+      "Social democracy",
+      "Pro-Europeanism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Democratic_Left_Association"
     ],
@@ -163895,6 +165749,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded, position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035057"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035057",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -164040,12 +165899,18 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035908"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035908",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q122212543"
+    "qid": "Q122212543",
+    "position": "centre-left to left-wing"
   },
   {
     "id": "pl-jurassic-silesian-association-european-h",
@@ -164126,7 +165991,12 @@
     "abbreviation": "KPEiR",
     "color": "#64748B",
     "founded": "1994",
-    "ideologies": [],
+    "ideologies": [
+      "Pensioners' interests",
+      "Democratic socialism",
+      "Social democracy",
+      "Catholic socialism"
+    ],
     "website": "http://www.kpeir.org/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/State_Party_of_Retirees_and_Pensioners"
@@ -164141,6 +166011,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q3826041?oldid=2569496766",
         "retrievedAt": "2026-12-17T13:43:24.645Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389000648",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -164149,7 +166024,8 @@
     "qid": "Q3826041",
     "aliases": [
       "National Party of Retirees and Pensioners"
-    ]
+    ],
+    "position": "left"
   },
   {
     "id": "pl-union-of-war-veterans",
@@ -164288,7 +166164,13 @@
     "englishName": "Polish Party of Animal Protection",
     "abbreviation": "PPOZ",
     "color": "#64748B",
-    "ideologies": [],
+    "ideologies": [
+      "Animal rights",
+      "Animal welfare",
+      "Environmentalism",
+      "Green politics",
+      "Social democracy"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Polish_Party_of_Animal_Protection"
     ],
@@ -164301,6 +166183,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded, position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035784"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035784",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -164573,6 +166460,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035977"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035977",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -164581,7 +166473,8 @@
     "qid": "Q86673880",
     "aliases": [
       "United Beyond Divisions"
-    ]
+    ],
+    "position": "left"
   },
   {
     "id": "pl-volt-poland",
@@ -164708,7 +166601,10 @@
     "nativeName": "Fazemos",
     "englishName": "Fazemos",
     "color": "#64748B",
-    "ideologies": [],
+    "ideologies": [
+      "Reformism",
+      "Regionalism"
+    ],
     "website": "https://partidofazemos.pt",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Fazemos"
@@ -164722,6 +166618,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391034268"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392921075",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -164802,7 +166703,18 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2748251"
+    "qid": "Q2748251",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.04,
+        "votes": 4128,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-association-of-macedonians-of-romania",
@@ -164833,7 +166745,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q19901877",
-    "colorSource": "Wikipedia · Association of Macedonians of Romania"
+    "colorSource": "Wikipedia · Association of Macedonians of Romania",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.15,
+        "votes": 13800,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-bulgarian-union-of-banat-romania",
@@ -164861,6 +166784,17 @@
     "qid": "Q962965",
     "europeanAffiliations": [
       "ECPP / European Christian Political Party"
+    ],
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.06,
+        "votes": 5089,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
     ]
   },
   {
@@ -164887,7 +166821,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q12725332",
-    "colorSource": "Wikipedia · Community of the Lipovan Russians in Romania"
+    "colorSource": "Wikipedia · Community of the Lipovan Russians in Romania",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.08,
+        "votes": 7434,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-cultural-union-of-ruthenians-of-romania",
@@ -164916,7 +166861,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q19902171",
-    "website": "https://rutenii.ro/"
+    "website": "https://rutenii.ro/",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.05,
+        "votes": 4571,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-democratic-union-of-turkic-muslim-tatars",
@@ -164951,6 +166907,17 @@
     "aliases": [
       "Uniunea Democrată a Tătarilor Turco-Musulmani din România",
       "Romanya Müslüman Tatar Türklerĭ Demokrat Bĭrlĭgĭ"
+    ],
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.05,
+        "votes": 4908,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
     ]
   },
   {
@@ -164991,7 +166958,18 @@
     "aliases": [
       "Federation of the Romanian Jewish Communities"
     ],
-    "colorSource": "Wikipedia · Federation of the Jewish Communities in Romania"
+    "colorSource": "Wikipedia · Federation of the Jewish Communities in Romania",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.06,
+        "votes": 5281,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-forum-of-czechs-in-romania",
@@ -165020,7 +166998,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q141404870",
-    "colorSource": "Wikipedia · Forum of Czechs in Romania"
+    "colorSource": "Wikipedia · Forum of Czechs in Romania",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.03,
+        "votes": 2817,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-hellenic-union-of-romania",
@@ -165050,7 +167039,18 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q20036960"
+    "qid": "Q20036960",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.08,
+        "votes": 7565,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-league-of-albanians-of-romania",
@@ -165059,7 +167059,9 @@
     "englishName": "League of Albanians of Romania",
     "color": "#64748B",
     "founded": "1999",
-    "ideologies": [],
+    "ideologies": [
+      "Albanian minority interests"
+    ],
     "website": "https://alar.ro/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/League_of_Albanians_of_Romania"
@@ -165069,12 +167071,28 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/League_of_Albanians_of_Romania"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389019958",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2390204"
+    "qid": "Q2390204",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.1,
+        "votes": 9177,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-democratic-turkish-union-of-romania",
@@ -165109,7 +167127,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q18548898",
-    "colorSource": "Wikipedia · Democratic Turkish Union of Romania"
+    "colorSource": "Wikipedia · Democratic Turkish Union of Romania",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.05,
+        "votes": 4547,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-union-of-armenians-of-romania",
@@ -165140,7 +167169,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q18548897",
-    "colorSource": "Wikipedia · Union of Armenians of Romania"
+    "colorSource": "Wikipedia · Union of Armenians of Romania",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.05,
+        "votes": 4747,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-union-of-croatians-of-romania",
@@ -165171,7 +167211,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q2349920",
-    "colorSource": "Wikipedia · Union of Croats of Romania"
+    "colorSource": "Wikipedia · Union of Croats of Romania",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.05,
+        "votes": 4413,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-the-union-of-poles-in-romania-dom-polski",
@@ -165211,7 +167262,18 @@
       "UPR",
       "Union of Poles of Romania"
     ],
-    "colorSource": "Wikipedia · Union of Poles of Romania"
+    "colorSource": "Wikipedia · Union of Poles of Romania",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.05,
+        "votes": 4215,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-union-of-serbs-of-romania",
@@ -165221,7 +167283,9 @@
     "abbreviation": "USR",
     "color": "#7D2124",
     "founded": "1989",
-    "ideologies": [],
+    "ideologies": [
+      "Serb minority interests"
+    ],
     "website": "http://savezsrba.ro/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Union_of_Serbs_of_Romania"
@@ -165240,6 +167304,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389160155"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389160155",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -165250,7 +167319,18 @@
       "Democratic Union of Serbs in Romania"
     ],
     "colorSource": "Wikipedia · Union of Serbs of Romania",
-    "position": "centre"
+    "position": "centre",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.09,
+        "votes": 7962,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-union-of-the-ukrainians-of-romania",
@@ -165290,7 +167370,18 @@
     "aliases": [
       "Union of Ukrainians in Romania"
     ],
-    "colorSource": "Wikipedia · Union of the Ukrainians of Romania"
+    "colorSource": "Wikipedia · Union of the Ukrainians of Romania",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.09,
+        "votes": 8750,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-aer-pentrufor-romania",
@@ -165431,7 +167522,18 @@
     "aliases": [
       "UNPR"
     ],
-    "colorSource": "Wikipedia · Party for the Homeland, Military and Police"
+    "colorSource": "Wikipedia · Party for the Homeland, Military and Police",
+    "results": [
+      {
+        "election": "2019 European Parliament election in Romania",
+        "date": "2019-05-26",
+        "voteShare": 0.61,
+        "votes": 54942,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1385017031",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-new-right",
@@ -165709,13 +167811,19 @@
         "label": "Wikidata (CC0) · abbreviation · founded",
         "url": "https://www.wikidata.org/wiki/Q111938657?oldid=2552807351",
         "retrievedAt": "2026-12-17T13:41:28.361Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · website",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389033487",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q111938657",
-    "abbreviation": "NOI"
+    "abbreviation": "NOI",
+    "website": "https://partidulnoi.ro/"
   },
   {
     "id": "ro-national-action-league-party",
@@ -165753,7 +167861,18 @@
     "colorSource": "Wikipedia · National Action League Party",
     "founded": "2022",
     "position": "centre",
-    "website": "https://planromania.ro/"
+    "website": "https://planromania.ro/",
+    "results": [
+      {
+        "election": "2024 Romanian parliamentary election",
+        "date": "2024-12-01",
+        "voteShare": 0.03,
+        "votes": 2912,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386257053",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ro-social-justice-party",
@@ -165845,13 +167964,19 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · website, founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390534776"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390534776",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q126372357",
-    "website": "https://www.del.sm"
+    "website": "https://www.del.sm",
+    "position": "centre"
   },
   {
     "id": "rs-vlach-national-party",
@@ -165860,7 +167985,9 @@
     "englishName": "Vlach National Party",
     "abbreviation": "PNR, VNS",
     "color": "#FFFF00",
-    "ideologies": [],
+    "ideologies": [
+      "Romanian nationalism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Vlach_National_Party",
       "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%88%D0%BA%D0%B0_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BA%D0%B0"
@@ -165878,6 +168005,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029729"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389029729",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -165968,6 +168100,24 @@
         "seats": 2,
         "totalSeats": 250,
         "source": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election"
+      },
+      {
+        "election": "2022 Serbian general election",
+        "date": "2022",
+        "voteShare": 0.28,
+        "votes": 10165,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383791767",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2022 Serbian general election",
+        "date": "2022",
+        "voteShare": 0.28,
+        "votes": 10165,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383791767",
+        "checkedAt": "2026-12-23"
       }
     ]
   },
@@ -165979,7 +168129,9 @@
     "abbreviation": "BDZ",
     "color": "#004E00",
     "founded": "2010",
-    "ideologies": [],
+    "ideologies": [
+      "Bosniak minority interests"
+    ],
     "website": "https://bdz.rs/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Bosniak_Democratic_Union"
@@ -165989,6 +168141,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bosniak_Democratic_Union"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389017314",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -166071,7 +168228,9 @@
     "abbreviation": "DPM",
     "color": "#F7D10C",
     "founded": "2004-11-15",
-    "ideologies": [],
+    "ideologies": [
+      "Macedonian minority interests"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Democratic_Party_of_Macedonians"
     ],
@@ -166089,6 +168248,16 @@
         "label": "2026 Macedonian National Council election · Republic Electoral Commission report",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/324/Izvestaj%20Makedonci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · website",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389017311",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389017311",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -166205,7 +168374,11 @@
     "englishName": "National Network",
     "abbreviation": "NM",
     "color": "#46B8E9",
-    "ideologies": [],
+    "ideologies": [
+      "Serbian nationalism",
+      "Social conservatism",
+      "Hard Euroscepticism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/National_Network_(Serbia)"
     ],
@@ -166218,6 +168391,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · website, founded, position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032992"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389032992",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -166305,7 +168483,9 @@
     "englishName": "Reformists of Vojvodina",
     "color": "#E46713",
     "founded": "1990",
-    "ideologies": [],
+    "ideologies": [
+      "Social democracy"
+    ],
     "website": "http://www.reformisti.org.rs/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Reformists_of_Vojvodina"
@@ -166321,6 +168501,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388996025"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388996025",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -166360,7 +168545,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q1252359",
-    "colorSource": "Wikipedia · Roma Party"
+    "colorSource": "Wikipedia · Roma Party",
+    "results": [
+      {
+        "election": "2022 Serbian general election",
+        "date": "2022",
+        "voteShare": 0.17,
+        "votes": 6393,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383791767",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "rs-roma-union-of-serbia",
@@ -166370,7 +168566,9 @@
     "abbreviation": "URS",
     "color": "#A3C5EA",
     "founded": "2004",
-    "ideologies": [],
+    "ideologies": [
+      "Romani minority interests"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Roma_Union_of_Serbia",
       "https://sr.wikipedia.org/wiki/%D0%A3%D0%BD%D0%B8%D1%98%D0%B0_%D0%A0%D0%BE%D0%BC%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5"
@@ -166384,6 +168582,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q1251921?oldid=2553216013"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388995097",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -166403,7 +168606,9 @@
     "abbreviation": "SL",
     "color": "#C8373E",
     "founded": "2022-01-23",
-    "ideologies": [],
+    "ideologies": [
+      "Democratic socialism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Serbian_Left_(2022)",
       "https://sr.wikipedia.org/wiki/%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B0_%D0%BB%D0%B5%D0%B2%D0%B8%D1%86%D0%B0"
@@ -166417,13 +168622,19 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q110752960?oldid=2389938980"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392658576",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q110752960",
-    "colorSource": "Wikipedia · Serbian Left (2022)"
+    "colorSource": "Wikipedia · Serbian Left (2022)",
+    "position": "left"
   },
   {
     "id": "rs-there-s-no-going-back-serbia-is-behind",
@@ -166432,7 +168643,9 @@
     "englishName": "There's no Going Back – Serbia is Behind",
     "abbreviation": "NN–IJS",
     "color": "#235DA6",
-    "ideologies": [],
+    "ideologies": [
+      "National conservatism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/There's_no_Going_Back_%E2%80%93_Serbia_Is_Behind",
       "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BC%D0%B0_%D0%BD%D0%B0%D0%B7%D0%B0%D0%B4_%E2%80%94_%D0%98%D0%B7%D0%B0_%D1%98%D0%B5_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B0"
@@ -166450,6 +168663,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q113463648?oldid=2171591326"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034059",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -166504,7 +168722,9 @@
     "abbreviation": "APN/AZP",
     "color": "#1A70AB",
     "founded": "2015",
-    "ideologies": [],
+    "ideologies": [
+      "Albanian minority interests"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Alternative_for_Changes"
     ],
@@ -166518,6 +168738,11 @@
         "label": "2026 Albanian National Council election · Republic Electoral Commission report",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/759/Izvestaj%20Albanci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389458339",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -166546,6 +168771,15 @@
         "totalSeats": 29,
         "source": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/759/Izvestaj%20Albanci.pdf",
         "assembly": "RS-ALB"
+      },
+      {
+        "election": "2022 Serbian general election",
+        "date": "2022",
+        "voteShare": 0.09,
+        "votes": 3267,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383791767",
+        "checkedAt": "2026-12-23"
       }
     ],
     "assemblies": [
@@ -166632,7 +168866,11 @@
     "nativeName": "Ослобођење",
     "englishName": "Liberation Movement",
     "color": "#18478E",
-    "ideologies": [],
+    "ideologies": [
+      "National conservatism",
+      "Social conservatism",
+      "Russophilia"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Liberation_Movement_(Serbia)"
     ],
@@ -166645,6 +168883,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, website, founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030379"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389030379",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -166804,7 +169047,9 @@
     "abbreviation": "SV/SN",
     "color": "#83D0F4",
     "founded": "2015",
-    "ideologies": [],
+    "ideologies": [
+      "Slovak minority interests"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Slovaks_Forward"
     ],
@@ -166813,6 +169058,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Slovaks_Forward"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389030935",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -166858,7 +169108,13 @@
     "englishName": "Life – National party",
     "color": "#032F67",
     "founded": "2019",
-    "ideologies": [],
+    "ideologies": [
+      "Christian right",
+      "Christian nationalism",
+      "National conservatism",
+      "Social conservatism",
+      "Anti-abortion"
+    ],
     "website": "https://strana-zivot.sk/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Life_%E2%80%93_National_Party",
@@ -166874,6 +169130,11 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q61748110?oldid=2553402892",
         "retrievedAt": "2026-12-17T13:43:26.446Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389030567",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -166883,7 +169144,8 @@
     "aliases": [
       "Život – National Party"
     ],
-    "colorSource": "Wikipedia · Life – National Party"
+    "colorSource": "Wikipedia · Life – National Party",
+    "position": "far-right"
   },
   {
     "id": "sk-slovak-democratic-and-christian-union-de",
@@ -166921,7 +169183,27 @@
       "CDI / Centrist Democrat International",
       "IDU / International Democracy Union"
     ],
-    "colorSource": "Wikipedia · Slovak Democratic and Christian Union – Democratic Party"
+    "colorSource": "Wikipedia · Slovak Democratic and Christian Union – Democratic Party",
+    "results": [
+      {
+        "election": "2023 Slovak parliamentary election",
+        "date": "2023-09-30",
+        "voteShare": 0.03,
+        "votes": 771,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390254345",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2024 European Parliament election in Slovakia",
+        "date": "2024-06-09",
+        "voteShare": 0.03,
+        "votes": 416,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377710429",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "sk-socialists-sk",
@@ -166959,7 +169241,18 @@
     "qid": "Q72949016",
     "colorSource": "Wikipedia · Socialisti.sk",
     "founded": "2019-10-08",
-    "position": "left"
+    "position": "left",
+    "results": [
+      {
+        "election": "2024 European Parliament election in Slovakia",
+        "date": "2024-06-09",
+        "voteShare": 0.12,
+        "votes": 1800,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377710429",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "si-pirate-party",
@@ -167098,7 +169391,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q106105431",
-    "colorSource": "Wikipedia · Our Country (Slovenia)"
+    "colorSource": "Wikipedia · Our Country (Slovenia)",
+    "results": [
+      {
+        "election": "2022 Slovenian parliamentary election",
+        "date": "2022-04-24",
+        "voteShare": 1.5,
+        "votes": 17846,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387287627",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "si-for-the-people-of-slovenia",
@@ -167130,7 +169434,18 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q111200942",
-    "colorSource": "Wikipedia · For the People of Slovenia"
+    "colorSource": "Wikipedia · For the People of Slovenia",
+    "results": [
+      {
+        "election": "2022 Slovenian parliamentary election",
+        "date": "2022-04-24",
+        "voteShare": 0.7,
+        "votes": 8340,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387287627",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "si-party-of-slovenian-people",
@@ -167176,7 +169491,12 @@
     "englishName": "Voice for Children and Families",
     "color": "#FEEF2C",
     "founded": "2017",
-    "ideologies": [],
+    "ideologies": [
+      "Christian democracy",
+      "Political Catholicism",
+      "Social conservatism",
+      "Populism"
+    ],
     "website": "http://www.zaotrokeindruzine.si/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Voice_for_Children_and_Families",
@@ -167195,6 +169515,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q30591436?oldid=2553403167"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389025021",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -167996,6 +170321,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391590531"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391590531",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -168007,7 +170337,8 @@
       "Asociación Núcleo Nacional"
     ],
     "colorSource": "Wikipedia · National November",
-    "position": "far-right"
+    "position": "far-right",
+    "founded": "2024-01"
   },
   {
     "id": "es-andalusian-left",
@@ -168810,6 +171141,24 @@
         "voteShare": 0.000214,
         "seats": 0,
         "source": "https://www.val.se/download/18.162047b519a91d05331178aa/1718718968853/slutligt-valresultat-europaparlamentet-2024-vallokalernas-rostrakning.xlsx"
+      },
+      {
+        "election": "2019 European Parliament election in Sweden",
+        "date": "2019-05-26",
+        "voteShare": 0,
+        "votes": 29,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374700691",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2019 European Parliament election in Sweden",
+        "date": "2019-05-26",
+        "voteShare": 0,
+        "votes": 29,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374700691",
+        "checkedAt": "2026-12-23"
       }
     ],
     "notes": "EAP is the Swedish branch of the LaRouche movement. Valmyndigheten lists it as Europeiska Arbetarpartiet-EAP in 2022 and 2024."
@@ -169066,13 +171415,19 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q50379906?oldid=2473390752"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389018647",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q50379906",
-    "colorSource": "Wikipedia · True Path Party (2007)"
+    "colorSource": "Wikipedia · True Path Party (2007)",
+    "position": "centre-right"
   },
   {
     "id": "tr-national-party",
@@ -169249,7 +171604,14 @@
     "nativeName": "Ötüken Union Party",
     "englishName": "Ötüken Union Party",
     "color": "#64748B",
-    "ideologies": [],
+    "ideologies": [
+      "Turkish nationalism",
+      "Ultranationalism",
+      "Pan-Turkism",
+      "Neo-fascism",
+      "Antisemitism",
+      "Secularism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/%C3%96t%C3%BCken_Union_Party"
     ],
@@ -169258,12 +171620,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/%C3%96t%C3%BCken_Union_Party"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, position, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389037136",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q48743425"
+    "qid": "Q48743425",
+    "founded": "2017-12-20",
+    "position": "far-right"
   },
   {
     "id": "ua-unity",
@@ -169368,7 +171737,10 @@
     "abbreviation": "SDPU",
     "color": "#FE0002",
     "founded": "1990-05-27",
-    "ideologies": [],
+    "ideologies": [
+      "Democratic socialism",
+      "Federalism"
+    ],
     "website": "http://sdpu.in.ua/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Ukraine"
@@ -169387,6 +171759,11 @@
         "label": "SI · full member party (SDPU, sdpu.in.ua)",
         "url": "https://www.socialistinternational.org/about-us/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389014554",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -169695,12 +172072,18 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q4260831?oldid=2553399387"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388981293",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q4260831"
+    "qid": "Q4260831",
+    "position": "centre-right"
   },
   {
     "id": "ua-hromada",
@@ -169728,6 +172111,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q1984877?oldid=2553399436",
         "retrievedAt": "2026-12-17T13:43:27.924Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389006647",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -169737,7 +172125,8 @@
     "aliases": [
       "All-Ukrainian Association \"Community\""
     ],
-    "colorSource": "Wikipedia · Hromada (political party)"
+    "colorSource": "Wikipedia · Hromada (political party)",
+    "position": "centre-left"
   },
   {
     "id": "ua-christian-democratic-union",
@@ -169758,6 +172147,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Union_(Ukraine)"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388989208",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -169770,7 +172164,8 @@
     "europeanAffiliations": [
       "ECPP / European Christian Political Party"
     ],
-    "colorSource": "Wikipedia · Christian Democratic Union (Ukraine)"
+    "colorSource": "Wikipedia · Christian Democratic Union (Ukraine)",
+    "position": "centre-right"
   },
   {
     "id": "ua-democratic-axe-party",
@@ -169907,7 +172302,9 @@
     "englishName": "Aktsent",
     "color": "#008DA2",
     "founded": "1991",
-    "ideologies": [],
+    "ideologies": [
+      "Liberalism"
+    ],
     "website": "http://viche.org/94",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Aktsent"
@@ -169922,6 +172319,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q4110165?oldid=2553399368",
         "retrievedAt": "2026-12-17T13:43:27.926Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388989004",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -170180,6 +172582,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q2838234?oldid=2549845760",
         "retrievedAt": "2026-12-17T13:43:29.321Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389314767",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -170190,7 +172597,8 @@
       "The Alliance for Workers' Liberty",
       "AWL",
       "Workers' Liberty"
-    ]
+    ],
+    "position": "far-left"
   },
   {
     "id": "gb-britain-first",
@@ -170633,7 +173041,10 @@
     "abbreviation": "NIP",
     "color": "#9E1C34",
     "founded": "2020-10-22",
-    "ideologies": [],
+    "ideologies": [
+      "Sovereigntism",
+      "Democratic socialism"
+    ],
     "website": "https://www.freethenorth.co.uk",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Northern_Independence_Party"
@@ -170647,6 +173058,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389743305"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389743305",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -170974,7 +173390,9 @@
     "englishName": "Whig Party",
     "color": "#819FF7",
     "founded": "2014",
-    "ideologies": [],
+    "ideologies": [
+      "Pro-Europeanism"
+    ],
     "website": "http://whigs.uk",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Whig_Party_(British_political_party)"
@@ -170988,6 +173406,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389020327"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389020327",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -171866,13 +174289,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Kurdistan_(Turkey)"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · abbreviation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985943",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q1754291",
-    "colorSource": "Wikipedia · Communist Party of Kurdistan (Turkey)"
+    "colorSource": "Wikipedia · Communist Party of Kurdistan (Turkey)",
+    "abbreviation": "KKP"
   },
   {
     "id": "tr-tkip",
@@ -171971,12 +174400,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Revolutionary_People's_Liberation_Party%2FFront"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · abbreviation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391329220",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q611202"
+    "qid": "Q611202",
+    "abbreviation": "DHKP-C"
   },
   {
     "id": "gb-communist-league",
@@ -172036,13 +174471,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Britain_(Marxist%E2%80%93Leninist)"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · abbreviation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392259335",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q5154341",
-    "colorSource": "Wikipedia · Communist Party of Britain (Marxist–Leninist)"
+    "colorSource": "Wikipedia · Communist Party of Britain (Marxist–Leninist)",
+    "abbreviation": "CPB-ML"
   },
   {
     "id": "gb-wrp",

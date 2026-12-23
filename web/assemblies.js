@@ -364,3 +364,6 @@ const byName = new Map(ASSEMBLIES.map(assembly => [assembly.name, assembly.id]))
 export const assemblyOf = entry => entry?.assembly ?? byName.get(entry?.chamber);
 export const assemblySeats = (party, id) =>
   Math.max(0, ...(party?.parliamentaryRepresentation ?? []).filter(entry => assemblyOf(entry) === id).map(entry => entry.seats));
+
+// A nationwide party's role in the national government says nothing about this parliament.
+export const roleIn = (party, territory) => isAssembly(territory) && !party.regions?.includes(territory.id) ? undefined : party.governmentRole;

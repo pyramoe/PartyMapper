@@ -10,7 +10,7 @@ const movement = /\b(?:separatism|independence|independentism|self[- ]determinat
 export function regionalFocus(party) {
   if (!party.regions?.length) return '';
   const ballot = legislativeCampaigns.has(party.id) || party.results?.some(result =>
-    nationalElection.test(result?.election) && !otherElection.test(result?.election));
+    !result?.assembly && nationalElection.test(result?.election) && !otherElection.test(result?.election));
   const represented = party.parliamentaryRepresentation?.some(entry => entry?.seats > 0 &&
     /^(?:House of Commons|House of Councillors of Japan|Bundestag|Nationalrat|National Assembly|Congress of Deputies|Congreso de los Diputados|Lok Sabha|Chamber of Deputies|Dáil Éireann|Council of Representatives)(?:$| \()/i.test(entry.chamber));
   const autonomy = selfRuleCampaigns.has(party.id) || party.ideologies?.some(tag => movement.test(tag) && !/^local autonomy$/i.test(tag));

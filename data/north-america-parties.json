@@ -213,11 +213,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Libertarian_Party_(United_States)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q558334?oldid=2570995250",
+        "retrievedAt": "2026-12-17T13:44:56.897Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "United States Libertarian Party",
+      "U.S. Libertarian Party"
+    ]
   },
   {
     "id": "us-gpus",
@@ -650,11 +659,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Socialist_Alternative_(United_States)"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q289193?oldid=2549846016",
+        "retrievedAt": "2026-12-17T13:43:33.442Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Labor Militant",
+      "SAlt",
+      "SAlt US",
+      "SAlt USA"
+    ]
   },
   {
     "id": "us-cpusa",
@@ -737,11 +757,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Socialist_Party_USA"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q581259?oldid=2540763134",
+        "retrievedAt": "2026-12-17T13:44:56.903Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Socialist Party of the United States",
+      "American Socialist Party"
+    ]
   },
   {
     "id": "us-sep",
@@ -1862,7 +1891,8 @@
     "aliases": [
       "Parti conservateur du Canada",
       "Conservatives",
-      "PCC"
+      "PCC",
+      "Tories"
     ],
     "color": "#1A4782",
     "founded": "2003",
@@ -1921,6 +1951,11 @@
         "label": "IDU · full member",
         "url": "https://idu.org/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q488523?oldid=2535957316",
+        "retrievedAt": "2026-12-17T13:44:56.910Z"
       }
     ],
     "status": "active",
@@ -1985,11 +2020,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bloc_Qu%C3%A9b%C3%A9cois"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q735105?oldid=2538865580",
+        "retrievedAt": "2026-12-17T13:44:56.911Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Bloquiste"
+    ]
   },
   {
     "id": "ca-ndp",
@@ -2076,7 +2119,9 @@
     "abbreviation": "GPC",
     "aliases": [
       "Parti vert du Canada",
-      "PVC"
+      "PVC",
+      "Green Party",
+      "Canadian Greens"
     ],
     "color": "#3D9B35",
     "founded": "1983",
@@ -2128,6 +2173,11 @@
         "label": "FPVA · Global Greens · Americas federation roster",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q691730?oldid=2582237580",
+        "retrievedAt": "2026-12-17T13:44:56.911Z"
       }
     ],
     "status": "active",
@@ -2397,7 +2447,8 @@
     "englishName": "Animal Protection Party of Canada",
     "abbreviation": "APPC",
     "aliases": [
-      "Parti pour la protection des animaux du Canada"
+      "Parti pour la protection des animaux du Canada",
+      "Animal Alliance Environment Voters Party of Canada"
     ],
     "color": "#10B981",
     "founded": "2005",
@@ -2416,6 +2467,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Animal_Protection_Party_of_Canada"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2849999?oldid=2420237674",
+        "retrievedAt": "2026-12-17T13:44:59.695Z"
       }
     ],
     "status": "active",
@@ -3281,7 +3337,17 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "results": [
+      {
+        "election": "2024 Puerto Rican general election",
+        "date": "2024-11-05",
+        "voteShare": 0.12,
+        "votes": 1522,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1381051368",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "pr-ppt",
@@ -4240,11 +4306,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Coalition_Avenir_Qu%C3%A9bec"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2348226?oldid=2559701069",
+        "retrievedAt": "2026-12-17T13:44:59.702Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Coalition for Quebec's Future",
+      "Coalition for the Future of Quebec",
+      "Caquiste",
+      "Daded"
+    ]
   },
   {
     "id": "ca-qc-plq",
@@ -4272,11 +4349,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Quebec_Liberal_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1631384?oldid=2578916089",
+        "retrievedAt": "2026-12-17T13:44:59.702Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "QLP"
+    ]
   },
   {
     "id": "ca-qc-qs",
@@ -4596,11 +4681,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Saskatchewan_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2225652?oldid=2523869156",
+        "retrievedAt": "2026-12-17T13:44:59.704Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Sask Party"
+    ]
   },
   {
     "id": "ca-sk-united",
@@ -5512,11 +5605,25 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Minnesota_Democratic%E2%80%93Farmer%E2%80%93Labor_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q1937395?oldid=2530270133",
+        "retrievedAt": "2026-12-17T13:45:01.524Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Democratic–Farmer–Labor Party",
+      "Democratic-Farmer-Labor Party of Minnesota",
+      "dfl.org",
+      "Minnesota DFL",
+      "Minnesota Democrats",
+      "MN Democrats",
+      "DFL Party of Minnesota"
+    ]
   },
   {
     "id": "us-mn-ip",
@@ -5822,11 +5929,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/North_Dakota_Democratic%E2%80%93Nonpartisan_League_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q7055001?oldid=2542557393",
+        "retrievedAt": "2026-12-17T13:45:01.525Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "D-NPL",
+      "Democratic NPL",
+      "demnpl.com",
+      "North Dakota Democrats",
+      "North Dakota Democratic-NPL Party",
+      "ND Dem-NPL"
+    ]
   },
   {
     "id": "us-or-ipo",
@@ -6198,6 +6318,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Vermont_Progressive_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q2120957?oldid=2483642453",
+        "retrievedAt": "2026-12-17T13:45:01.526Z"
       }
     ],
     "status": "active",
@@ -6212,6 +6337,9 @@
         "totalSeats": 150,
         "source": "https://en.wikipedia.org/wiki/Vermont_Progressive_Party"
       }
+    ],
+    "aliases": [
+      "Progressive Party of Vermont"
     ]
   },
   {
@@ -9939,7 +10067,7 @@
     "englishName": "Bonaire People’s Movement",
     "abbreviation": "MPB",
     "color": "#36BCEE",
-    "founded": "2013",
+    "founded": "2013-12-15",
     "position": "centre-right",
     "ideologies": [
       "Christian democracy",
@@ -9980,13 +10108,17 @@
       {
         "label": "OAS · final island council results · table 2.1.1",
         "url": "https://www.eerstekamer.nl/overig/20230925/bijlage_20_island_council_and/document"
+      },
+      {
+        "label": "Background reference",
+        "url": "https://bes-reporter.com/index.php/2019/05/28/d66-wins-in-electoral-college-bonaire/",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q97771215",
-    "website": "https://bes-reporter.com/index.php/2019/05/28/d66-wins-in-electoral-college-bonaire/",
     "aliases": [
       "Movement of Bonaire People"
     ],
@@ -10341,7 +10473,7 @@
     "englishName": "Democratic Party (Sint Eustatius)",
     "abbreviation": "DP-SE",
     "color": "#DC2626",
-    "founded": "1948",
+    "founded": "1948-12-31",
     "position": "centre",
     "ideologies": [
       "Liberalism"
@@ -10376,13 +10508,18 @@
       {
         "label": "OAS · final island council results · table 2.3.1",
         "url": "https://www.eerstekamer.nl/overig/20230925/bijlage_20_island_council_and/document"
+      },
+      {
+        "label": "Background reference",
+        "url": "https://www.thedailyherald.sx/islands/raquel-spanner-carty-elected-statia-democratic-party-leader",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q5255691",
-    "website": "https://www.thedailyherald.sx/islands/raquel-spanner-carty-elected-statia-democratic-party-leader"
+    "website": "http://www.dp-eux.com/"
   },
   {
     "id": "bq-se-upc",
@@ -10454,13 +10591,17 @@
       {
         "label": "OAS · final island council results · table 2.2.1",
         "url": "https://www.eerstekamer.nl/overig/20230925/bijlage_20_island_council_and/document"
+      },
+      {
+        "label": "Background reference",
+        "url": "http://www.curacao-encyclopedia.com/?node=main&id=374&lang=",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q8024800",
-    "website": "http://www.curacao-encyclopedia.com/?node=main&id=374&lang="
+    "qid": "Q8024800"
   },
   {
     "id": "bq-sa-pep",
@@ -10904,11 +11045,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Institutional_Revolutionary_Party"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q682969?oldid=2576550028",
+        "retrievedAt": "2026-12-17T13:45:01.528Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Partido Constitucionalista",
+      "National Revolutionary Party",
+      "Party of the Mexican Revolution",
+      "P.R.I."
+    ]
   },
   {
     "id": "mx-mc",
@@ -10976,11 +11128,19 @@
         "label": "PA · participating party",
         "url": "https://progressive-alliance.info/network/parties-and-organisations/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q10920094?oldid=2576204585",
+        "retrievedAt": "2026-12-17T13:45:01.529Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Convergence for Democracy"
+    ]
   },
   {
     "id": "mx-prd",
@@ -13529,7 +13689,18 @@
     "quality": "curated",
     "qid": "Q134574183",
     "website": "https://www.facebook.com/BajanFreeParty/",
-    "colorSource": "Wikipedia · Bajan Free Party"
+    "colorSource": "Wikipedia · Bajan Free Party",
+    "results": [
+      {
+        "election": "2026 Barbadian general election",
+        "date": "2026-02-11",
+        "voteShare": 0.16,
+        "votes": 161,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392937150",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "bb-bs",
@@ -13762,7 +13933,18 @@
     "quality": "curated",
     "qid": "Q5607378",
     "website": "https://gulpgrenada.com/",
-    "colorSource": "Wikipedia · Grenada United Labour Party"
+    "colorSource": "Wikipedia · Grenada United Labour Party",
+    "results": [
+      {
+        "election": "2022 Grenadian general election",
+        "date": "2022-06-23",
+        "voteShare": 0.11,
+        "votes": 64,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387959646",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "gd-gnp",
@@ -14124,7 +14306,18 @@
     "quality": "curated",
     "qid": "Q134412988",
     "website": "https://newsday.co.tt/2025/02/25/pushback-on-kamla-new-election-coalition-forms-without-unc/",
-    "colorSource": "Wikipedia · National Transformation Alliance"
+    "colorSource": "Wikipedia · National Transformation Alliance",
+    "results": [
+      {
+        "election": "2025 Trinidad and Tobago general election",
+        "date": "2025-04-28",
+        "voteShare": 0.94,
+        "votes": 5860,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390536662",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "tt-pep",
@@ -14147,6 +14340,24 @@
         "date": "2020-08-10",
         "voteShare": 0.9,
         "seats": 0
+      },
+      {
+        "election": "2025 Trinidad and Tobago general election",
+        "date": "2025-04-28",
+        "voteShare": 1.51,
+        "votes": 9379,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390536662",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2025 Trinidad and Tobago general election",
+        "date": "2025-04-28",
+        "voteShare": 1.51,
+        "votes": 9379,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390536662",
+        "checkedAt": "2026-12-23"
       }
     ],
     "wikipedia": [
@@ -14198,7 +14409,18 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q777399",
-    "website": "http://www.coptnt.com/"
+    "website": "http://www.coptnt.com/",
+    "results": [
+      {
+        "election": "2025 Trinidad and Tobago general election",
+        "date": "2025-04-28",
+        "voteShare": 1.05,
+        "votes": 6481,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390536662",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "tt-pdp",
@@ -14231,7 +14453,18 @@
     "quality": "curated",
     "qid": "Q109836180",
     "website": "https://pdptobago.org/",
-    "colorSource": "Wikipedia · Progressive Democratic Patriots"
+    "colorSource": "Wikipedia · Progressive Democratic Patriots",
+    "results": [
+      {
+        "election": "2025 Trinidad and Tobago general election",
+        "date": "2025-04-28",
+        "voteShare": 0.23,
+        "votes": 1396,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390536662",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "tt-msj",
@@ -14316,7 +14549,18 @@
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "results": [
+      {
+        "election": "2025 Trinidad and Tobago general election",
+        "date": "2025-04-28",
+        "voteShare": 0.09,
+        "votes": 556,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390536662",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "tt-cptt",
@@ -15234,7 +15478,18 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "results": [
+      {
+        "election": "2021 Bahamian general election",
+        "date": "2021-09-16",
+        "voteShare": 0.1,
+        "votes": 120,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1354675013",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "bs-rgm",
@@ -15259,7 +15514,18 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "results": [
+      {
+        "election": "2021 Bahamian general election",
+        "date": "2021-09-16",
+        "voteShare": 0.05,
+        "votes": 61,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1354675013",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "bs-gcp",
@@ -15278,7 +15544,18 @@
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "results": [
+      {
+        "election": "2021 Bahamian general election",
+        "date": "2021-09-16",
+        "voteShare": 0.21,
+        "votes": 260,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1354675013",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "jm-jlp",
@@ -15925,6 +16202,22 @@
         "voteShare": 1.29,
         "seats": 2,
         "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+      },
+      {
+        "election": "2020 Dominican Republic general election",
+        "date": "2020-07-05",
+        "voteShare": 1.13,
+        "votes": 45162,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384534165",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2020 Dominican Republic general election",
+        "date": "2020-07-05",
+        "voteShare": 1.13,
+        "votes": 45162,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384534165",
+        "checkedAt": "2026-12-23"
       }
     ],
     "wikipedia": [
@@ -16236,6 +16529,22 @@
         "voteShare": 0.39,
         "seats": 1,
         "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+      },
+      {
+        "election": "2020 Dominican Republic general election",
+        "date": "2020-07-05",
+        "voteShare": 0.48,
+        "votes": 19414,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384534165",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2020 Dominican Republic general election",
+        "date": "2020-07-05",
+        "voteShare": 0.48,
+        "votes": 19414,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384534165",
+        "checkedAt": "2026-12-23"
       }
     ],
     "wikipedia": [
@@ -16256,6 +16565,11 @@
       {
         "label": "Dominican JCE · recognized parties, September 2023",
         "url": "https://jce.gob.do/DesktopModules/Bring2mind/DMX/Download.aspx?Command=Core_Download&EntryId=27328&PortalId=1&TabId=657&language=es-ES#page=9"
+      },
+      {
+        "label": "Wikidata (CC0) · website",
+        "url": "https://www.wikidata.org/wiki/Q25406051?oldid=2552573188",
+        "retrievedAt": "2026-12-17T13:41:31.320Z"
       }
     ],
     "status": "active",
@@ -16270,7 +16584,8 @@
     "aliases": [
       "PQCD"
     ],
-    "colorSource": "Wikipedia · Quisqueyano Christian Democratic Party"
+    "colorSource": "Wikipedia · Quisqueyano Christian Democratic Party",
+    "website": "http://www.pqdc.org/"
   },
   {
     "id": "do-psc",
@@ -16348,6 +16663,22 @@
         "voteShare": 0.11,
         "seats": 1,
         "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+      },
+      {
+        "election": "2020 Dominican Republic general election",
+        "date": "2020-07-05",
+        "voteShare": 0.31,
+        "votes": 12517,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384534165",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2020 Dominican Republic general election",
+        "date": "2020-07-05",
+        "voteShare": 0.31,
+        "votes": 12517,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384534165",
+        "checkedAt": "2026-12-23"
       }
     ],
     "wikipedia": [
@@ -16407,6 +16738,24 @@
         "date": "2020-07-05",
         "seats": 2,
         "source": "https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election"
+      },
+      {
+        "election": "2024 Dominican Republic general election",
+        "date": "2024-05-19",
+        "voteShare": 0.54,
+        "votes": 22884,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389279603",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2024 Dominican Republic general election",
+        "date": "2024-05-19",
+        "voteShare": 0.54,
+        "votes": 22884,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389279603",
+        "checkedAt": "2026-12-23"
       }
     ],
     "wikipedia": [
@@ -16609,6 +16958,24 @@
         "date": "2020-07-05",
         "seats": 1,
         "source": "https://en.wikipedia.org/wiki/2020_Dominican_Republic_general_election"
+      },
+      {
+        "election": "2024 Dominican Republic general election",
+        "date": "2024-05-19",
+        "voteShare": 0.28,
+        "votes": 11974,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389279603",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2024 Dominican Republic general election",
+        "date": "2024-05-19",
+        "voteShare": 0.28,
+        "votes": 11974,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389279603",
+        "checkedAt": "2026-12-23"
       }
     ],
     "wikipedia": [
@@ -16789,7 +17156,26 @@
     "quality": "curated",
     "qid": "Q28455046",
     "website": "http://partidomoda.org.do",
-    "colorSource": "Wikipedia · Alternative Democratic Movement"
+    "colorSource": "Wikipedia · Alternative Democratic Movement",
+    "results": [
+      {
+        "election": "2024 Dominican Republic general election",
+        "date": "2024-05-19",
+        "voteShare": 0.65,
+        "votes": 27646,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389279603",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2020 Dominican Republic general election",
+        "date": "2020-07-05",
+        "voteShare": 0.82,
+        "votes": 32723,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384534165",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "do-pvd",
@@ -16870,7 +17256,26 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q97278026",
-    "colorSource": "Wikipedia · Institutional Democratic Party (Dominican Republic)"
+    "colorSource": "Wikipedia · Institutional Democratic Party (Dominican Republic)",
+    "results": [
+      {
+        "election": "2024 Dominican Republic general election",
+        "date": "2024-05-19",
+        "voteShare": 0.15,
+        "votes": 6298,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389279603",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2020 Dominican Republic general election",
+        "date": "2020-07-05",
+        "voteShare": 0.2,
+        "votes": 7997,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384534165",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "do-udc",
@@ -16902,7 +17307,26 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q5109528",
-    "colorSource": "Wikipedia · Christian Democratic Union (Dominican Republic)"
+    "colorSource": "Wikipedia · Christian Democratic Union (Dominican Republic)",
+    "results": [
+      {
+        "election": "2024 Dominican Republic general election",
+        "date": "2024-05-19",
+        "voteShare": 0.25,
+        "votes": 10608,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389279603",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2020 Dominican Republic general election",
+        "date": "2020-07-05",
+        "voteShare": 0.45,
+        "votes": 18199,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384534165",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "do-pct",
@@ -18620,7 +19044,18 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q2033977",
-    "colorSource": "Wikipedia · Citizens' Action Party (Costa Rica)"
+    "colorSource": "Wikipedia · Citizens' Action Party (Costa Rica)",
+    "results": [
+      {
+        "election": "2022 Costa Rican general election",
+        "date": "2022-02-06",
+        "voteShare": 2.15,
+        "votes": 44622,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391456652",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "cr-avanza",
@@ -18709,6 +19144,24 @@
         "voteShare": 0.24,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+      },
+      {
+        "election": "2022 Costa Rican general election",
+        "date": "2022-02-06",
+        "voteShare": 1.79,
+        "votes": 37144,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391456652",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2022 Costa Rican general election",
+        "date": "2022-02-06",
+        "voteShare": 1.79,
+        "votes": 37144,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391456652",
+        "checkedAt": "2026-12-23"
       }
     ],
     "wikipedia": [
@@ -18767,7 +19220,18 @@
     "quality": "curated",
     "qid": "Q6106529",
     "website": "https://restauracion.cr/",
-    "colorSource": "Wikipedia · National Restoration Party (Costa Rica)"
+    "colorSource": "Wikipedia · National Restoration Party (Costa Rica)",
+    "results": [
+      {
+        "election": "2022 Costa Rican general election",
+        "date": "2022-02-06",
+        "voteShare": 2.05,
+        "votes": 42495,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391456652",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "cr-prsc",
@@ -18807,7 +19271,18 @@
       "IDU / International Democracy Union",
       "UPLA / Union of Latin American Parties"
     ],
-    "colorSource": "Wikipedia · Social Christian Republican Party"
+    "colorSource": "Wikipedia · Social Christian Republican Party",
+    "results": [
+      {
+        "election": "2022 Costa Rican general election",
+        "date": "2022-02-06",
+        "voteShare": 1.5,
+        "votes": 31227,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391456652",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "cr-pin",
@@ -18842,7 +19317,18 @@
     "quality": "curated",
     "qid": "Q3366300",
     "website": "http://www.pin.cr",
-    "colorSource": "Wikipedia · National Integration Party (Costa Rica)"
+    "colorSource": "Wikipedia · National Integration Party (Costa Rica)",
+    "results": [
+      {
+        "election": "2022 Costa Rican general election",
+        "date": "2022-02-06",
+        "voteShare": 1.09,
+        "votes": 22710,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391456652",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "cr-ml",
@@ -18888,6 +19374,17 @@
     "colorSource": "Wikipedia · Libertarian Movement (Costa Rica)",
     "aliases": [
       "Partido Movimiento Libertario"
+    ],
+    "results": [
+      {
+        "election": "2022 Costa Rican general election",
+        "date": "2022-02-06",
+        "voteShare": 0.65,
+        "votes": 13473,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391456652",
+        "checkedAt": "2026-12-23"
+      }
     ]
   },
   {
@@ -18922,7 +19419,18 @@
     "quality": "curated",
     "qid": "Q4672493",
     "website": "http://partidopase.org",
-    "colorSource": "Wikipedia · Accessibility without Exclusion Party"
+    "colorSource": "Wikipedia · Accessibility without Exclusion Party",
+    "results": [
+      {
+        "election": "2022 Costa Rican general election",
+        "date": "2022-02-06",
+        "voteShare": 1.51,
+        "votes": 31339,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391456652",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "cr-pve",
@@ -19071,7 +19579,18 @@
       "Partido de la Clase Trabajadora",
       "PCT"
     ],
-    "colorSource": "Wikipedia · Working Class Party (Costa Rica)"
+    "colorSource": "Wikipedia · Working Class Party (Costa Rica)",
+    "results": [
+      {
+        "election": "2022 Costa Rican general election",
+        "date": "2022-02-06",
+        "voteShare": 0.27,
+        "votes": 5631,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391456652",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "cr-nps",
@@ -19243,6 +19762,11 @@
         "label": "Wikidata (CC0) · aliases · founded",
         "url": "https://www.wikidata.org/wiki/Q106319619?oldid=2462920543",
         "retrievedAt": "2026-12-17T13:43:41.311Z"
+      },
+      {
+        "label": "Wikidata (CC0) · website",
+        "url": "https://www.wikidata.org/wiki/Q106319619?oldid=2462920543",
+        "retrievedAt": "2026-12-17T13:43:41.311Z"
       }
     ],
     "status": "active",
@@ -19252,7 +19776,8 @@
     "aliases": [
       "Arrastrados"
     ],
-    "colorSource": "Wikipedia · Realizing Goals"
+    "colorSource": "Wikipedia · Realizing Goals",
+    "website": "https://somosrmpa.com/"
   },
   {
     "id": "pa-vamos",
@@ -20837,6 +21362,11 @@
         "label": "Wikidata (CC0) · aliases · founded",
         "url": "https://www.wikidata.org/wiki/Q1953774?oldid=2379169687",
         "retrievedAt": "2026-12-17T13:43:41.318Z"
+      },
+      {
+        "label": "Wikidata (CC0) · website",
+        "url": "https://www.wikidata.org/wiki/Q1953774?oldid=2379169687",
+        "retrievedAt": "2026-12-17T13:43:41.318Z"
       }
     ],
     "status": "active",
@@ -20845,7 +21375,8 @@
     "qid": "Q1953774",
     "aliases": [
       "Party of Hope"
-    ]
+    ],
+    "website": "http://pdcelsalvador.org/"
   },
   {
     "id": "sv-vamos",
@@ -22418,6 +22949,24 @@
         "seats": 2,
         "source": "https://en.wikipedia.org/wiki/2025_Honduran_general_election",
         "votes": 634168
+      },
+      {
+        "election": "2021 Honduran general election",
+        "date": "2021-11-28",
+        "voteShare": 1.06,
+        "votes": 335236,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375969911",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2021 Honduran general election",
+        "date": "2021-11-28",
+        "voteShare": 1.06,
+        "votes": 335236,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375969911",
+        "checkedAt": "2026-12-23"
       }
     ],
     "wikipedia": [
@@ -22433,13 +22982,19 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q6036212?oldid=2481705379"
+      },
+      {
+        "label": "Wikidata (CC0) · website",
+        "url": "https://www.wikidata.org/wiki/Q6036212?oldid=2481705379",
+        "retrievedAt": "2026-12-17T13:43:41.324Z"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q6036212",
-    "colorSource": "Wikipedia · Innovation and Unity Party"
+    "colorSource": "Wikipedia · Innovation and Unity Party",
+    "website": "http://www.pinusd.hn/"
   },
   {
     "id": "hn-dc",
@@ -22639,6 +23194,17 @@
     ],
     "aliases": [
       "PUD"
+    ],
+    "results": [
+      {
+        "election": "2021 Honduran general election",
+        "date": "2021-11-28",
+        "voteShare": 0.49,
+        "votes": 154601,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375969911",
+        "checkedAt": "2026-12-23"
+      }
     ]
   },
   {
@@ -22679,7 +23245,18 @@
     "aliases": [
       "Patriotic Alliance Party"
     ],
-    "colorSource": "Wikipedia · Honduran Patriotic Alliance"
+    "colorSource": "Wikipedia · Honduran Patriotic Alliance",
+    "results": [
+      {
+        "election": "2021 Honduran general election",
+        "date": "2021-11-28",
+        "voteShare": 0.71,
+        "votes": 224940,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375969911",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "hn-faper",
@@ -22707,7 +23284,18 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q5502797"
+    "qid": "Q5502797",
+    "results": [
+      {
+        "election": "2021 Honduran general election",
+        "date": "2021-11-28",
+        "voteShare": 0.21,
+        "votes": 67736,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375969911",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "hn-vamos",
@@ -24668,7 +25256,10 @@
     "englishName": "News and Letters Committees",
     "color": "#64748B",
     "founded": "1955",
-    "ideologies": [],
+    "ideologies": [
+      "Socialism",
+      "Anti-Stalinism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/News_and_Letters_Committees"
     ],
@@ -24681,6 +25272,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, website",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388999710"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388999710",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -24777,6 +25373,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389036803"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389036803",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -24784,7 +25385,8 @@
     "quality": "curated",
     "qid": "Q124625438",
     "colorSource": "Wikipedia · Colorado Center Party",
-    "position": "centre"
+    "position": "centre",
+    "founded": "2022-01"
   },
   {
     "id": "us-connecticut-green-party",
@@ -24856,7 +25458,11 @@
     "nativeName": "Connecticut Working Families Party",
     "englishName": "Connecticut Working Families Party",
     "color": "#64748B",
-    "ideologies": [],
+    "ideologies": [
+      "Social democracy",
+      "Progressivism",
+      "Democratic socialism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Connecticut_Working_Families_Party"
     ],
@@ -24865,12 +25471,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Connecticut_Working_Families_Party"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389005580",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q29641508"
+    "qid": "Q29641508",
+    "position": "centre-left to left-wing"
   },
   {
     "id": "us-american-party",
@@ -25062,7 +25674,13 @@
     "englishName": "Red Sun - People's Movement",
     "color": "#64748B",
     "founded": "2016",
-    "ideologies": [],
+    "ideologies": [
+      "Marxism–Leninism–Maoism",
+      "Communism",
+      "New Democracy",
+      "Anti-imperialism",
+      "Gonzalo Thought"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Red_Sun_-_People's_Movement"
     ],
@@ -25071,6 +25689,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Red_Sun_-_People's_Movement"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392244284",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -25116,7 +25739,26 @@
       "IDU / International Democracy Union",
       "UPLA / Union of Latin American Parties"
     ],
-    "colorSource": "Wikipedia · National Progressive Force"
+    "colorSource": "Wikipedia · National Progressive Force",
+    "results": [
+      {
+        "election": "2024 Dominican Republic general election",
+        "date": "2024-05-19",
+        "voteShare": 0.07,
+        "votes": 2885,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389279603",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2020 Dominican Republic general election",
+        "date": "2020-07-05",
+        "voteShare": 0.27,
+        "votes": 10959,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384534165",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ht-respect",
@@ -25282,7 +25924,18 @@
     "quality": "curated",
     "qid": "Q15890143",
     "colorSource": "Wikipedia · Christian Democratic Alliance (Costa Rica)",
-    "position": "centre-right to right-wing"
+    "position": "centre-right to right-wing",
+    "results": [
+      {
+        "election": "2022 Costa Rican general election",
+        "date": "2022-02-06",
+        "voteShare": 0.89,
+        "votes": 18475,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391456652",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "sv-salvadoran-democracy-party",
@@ -25695,7 +26348,12 @@
     "englishName": "People's Coalition for Progress",
     "abbreviation": "PCP",
     "color": "#EA8D26",
-    "ideologies": [],
+    "ideologies": [
+      "Social democracy",
+      "Progressivism",
+      "Conservatism",
+      "Multiculturalism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/People's_Coalition_for_Progress"
     ],
@@ -25708,6 +26366,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded, position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389599945"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389599945",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -25716,7 +26379,18 @@
     "qid": "Q138300216",
     "colorSource": "Wikipedia · People's Coalition for Progress",
     "founded": "2026-01-19",
-    "position": "centre-left to centre-right"
+    "position": "centre-left to centre-right",
+    "results": [
+      {
+        "election": "2026 Barbadian general election",
+        "date": "2026-02-11",
+        "voteShare": 0.89,
+        "votes": 910,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392937150",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "bb-clement-payne-movement",
@@ -25756,7 +26430,11 @@
     "englishName": "People's Party for Democracy and Development",
     "color": "#BBD17A",
     "founded": "2019",
-    "ideologies": [],
+    "ideologies": [
+      "Social democracy",
+      "Christian left",
+      "Christian democracy"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/People's_Party_for_Democracy_and_Development"
     ],
@@ -25774,6 +26452,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032639"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389032639",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -25816,6 +26499,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3366231?oldid=2451511029"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · abbreviation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389027040",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -25824,7 +26512,8 @@
     "qid": "Q3366231",
     "internationalAffiliations": [
       "FSP / São Paulo Forum"
-    ]
+    ],
+    "abbreviation": "PKLS"
   },
   {
     "id": "sv-rc",
@@ -27214,7 +27903,8 @@
     "abbreviation": "AFP",
     "aliases": [
       "American Third Position Party",
-      "A3P"
+      "A3P",
+      "American Third Position"
     ],
     "formerNames": [
       "American Third Position Party (2009–2013)"
@@ -27246,6 +27936,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/American_Freedom_Party",
         "retrievedAt": "2026-12-16T11:45:00.000Z"
+      },
+      {
+        "label": "Wikidata (CC0) · aliases",
+        "url": "https://www.wikidata.org/wiki/Q4144208?oldid=2467526494",
+        "retrievedAt": "2026-12-17T13:45:01.533Z"
       }
     ]
   },
@@ -27456,7 +28151,26 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Friends_of_Democracy"
     ],
-    "results": [],
+    "results": [
+      {
+        "election": "2026 Barbadian general election",
+        "date": "2026-02-11",
+        "voteShare": 1.4,
+        "votes": 1424,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392937150",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2026 Barbadian general election",
+        "date": "2026-02-11",
+        "voteShare": 1.4,
+        "votes": 1424,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392937150",
+        "checkedAt": "2026-12-23"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia (CC BY-SA 4.0) · Senate of Barbados",

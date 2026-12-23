@@ -1,4 +1,4 @@
-import { assemblyOf, isAssembly } from './assemblies.js';
+import { assemblyOf, isAssembly, roleIn } from './assemblies.js';
 import { coalitionLabel } from './coalitions.js';
 import { regionalFocus } from './regional.js';
 import { sanitizeLogoSVG } from './svg-sanitize.js';
@@ -1020,6 +1020,7 @@ export function createPartyPanel(root, actions) {
     return state.territory ? state.parties.filter((party) => partyIsAvailable(party, state.territory)) : [];
   }
 
+  const role = (party) => roleIn(party, databaseOpen ? null : state.territory);
   function searchMatches(party) {
     if (!searchParty(party, filters.query, state.regionNames)) return false;
     if (filters.jointLists && !party.coalition?.jointList) return false;
@@ -1032,8 +1033,8 @@ export function createPartyPanel(root, actions) {
     if (filters.scope === "focus" && !regionalFocus(party)) return false;
     if (filters.scope === "national" && array(party.regions).length > 0) return false;
     if (filters.scope === "regional" && array(party.regions).length === 0) return false;
-    if (filters.role === "gov" && party.governmentRole !== "main-government" && party.governmentRole !== "government") return false;
-    if (filters.role === "opp" && party.governmentRole !== "main-opposition" && party.governmentRole !== "opposition") return false;
+    if (filters.role === "gov" && role(party) !== "main-government" && role(party) !== "government") return false;
+    if (filters.role === "opp" && role(party) !== "main-opposition" && role(party) !== "opposition") return false;
     if (filters.ideology && !array(party.ideologies).includes(filters.ideology)) return false;
     if (filters.legal && party.legalStatus !== filters.legal) return false;
     if (filters.affiliation && !formatAffiliation(party).includes(filters.affiliation)) return false;
@@ -1123,8 +1124,8 @@ export function createPartyPanel(root, actions) {
       return shares.get(party.id);
     };
     const inLatestCycle = (party) => (latestShare(party) >= 0 || latestSeats(party) > 0 || Boolean(latestResult(party, activeTerritory, latestCycleMs))) ? 1 : 0;
-    const rulingWithoutBallot = (party) => (!databaseOpen && party.governmentRole === "main-government" && !inLatestCycle(party)) ? 1 : 0;
-    const govPriority = (party) => party.governmentRole === "main-government" ? 2 : party.governmentRole === "government" ? 1 : 0;
+    const rulingWithoutBallot = (party) => (!databaseOpen && role(party) === "main-government" && !inLatestCycle(party)) ? 1 : 0;
+    const govPriority = (party) => role(party) === "main-government" ? 2 : role(party) === "government" ? 1 : 0;
     const quality = (party) => (state.usage?.[party.id] ?? 0) + (recentUsage.get(party.id) ?? 0);
     const contacts = filters.sort === "contact" ? new Map(ranked.map((party) => [party.id, latestContact(party, state.parties, state.relatedTo)?.date ?? ""])) : null;
     ranked.sort((a, b) => {
@@ -1213,12 +1214,12 @@ export function createPartyPanel(root, actions) {
       for (const epTag of partyEpGroups(party)) {
         tags.push(el("span", { className: "pm-party-tag is-ep" }, epTag));
       }
-      if (GOVERNMENT_ROLE_TAG[party.governmentRole]) {
-        const isGov = party.governmentRole === "main-government" || party.governmentRole === "government";
+      if (GOVERNMENT_ROLE_TAG[role(party)]) {
+        const isGov = role(party) === "main-government" || role(party) === "government";
         tags.push(el("span", {
           className: `pm-party-tag ${isGov ? "is-gov" : "is-opp"}`,
-          title: GOVERNMENT_ROLE_DETAIL[party.governmentRole],
-        }, GOVERNMENT_ROLE_TAG[party.governmentRole]));
+          title: GOVERNMENT_ROLE_DETAIL[role(party)],
+        }, GOVERNMENT_ROLE_TAG[role(party)]));
       }
       tags.push(...array(party.ideologies).slice(0, 3).map((value) => el("span", { className: "pm-party-tag" }, value)));
       const hasParl = seatStrength(party) > 0;
@@ -1326,8 +1327,8 @@ export function createPartyPanel(root, actions) {
       }
       if (hasNational) makeScope("regional", "Regional parties");
     }
-    const hasGov = eligible.some((party) => party.governmentRole === "main-government" || party.governmentRole === "government");
-    const hasOpp = eligible.some((party) => party.governmentRole === "main-opposition" || party.governmentRole === "opposition");
+    const hasGov = eligible.some((party) => role(party) === "main-government" || role(party) === "government");
+    const hasOpp = eligible.some((party) => role(party) === "main-opposition" || role(party) === "opposition");
     const roleButtons = [];
     if (hasGov || hasOpp) {
       const makeRole = (value, label) => {

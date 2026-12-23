@@ -2020,6 +2020,11 @@
         "label": "Council of Ministers including Sarah Maltby",
         "url": "https://www.gov.im/news/2026/oct/16/council-of-ministers-unveiled",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "2026 Manx general election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Manx_general_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "color": "#DC241F",
@@ -2054,6 +2059,15 @@
       }
     ],
     "results": [
+      {
+        "election": "2026 Manx general election",
+        "date": "2026-09-24",
+        "votes": 2849,
+        "voteShare": 4.86,
+        "seats": 2,
+        "totalSeats": 24,
+        "source": "https://en.wikipedia.org/wiki/2026_Manx_general_election"
+      },
       {
         "election": "2021 Manx general election",
         "date": "2021-09-23",
@@ -2092,6 +2106,11 @@
       {
         "url": "https://liberalvannin.im",
         "label": "Official website"
+      },
+      {
+        "label": "2026 Manx general election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Manx_general_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "color": "#FA8000",
@@ -2107,16 +2126,16 @@
     "internationalAffiliations": [],
     "formerNames": [],
     "founded": "2006-08",
-    "governmentRole": "main-opposition",
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "House of Keys",
-        "seats": 1,
-        "checkedAt": "2026-12-08",
-        "url": "https://en.wikipedia.org/wiki/2021_Manx_general_election"
-      }
-    ],
     "results": [
+      {
+        "election": "2026 Manx general election",
+        "date": "2026-09-24",
+        "votes": 1649,
+        "voteShare": 2.81,
+        "seats": 0,
+        "totalSeats": 24,
+        "source": "https://en.wikipedia.org/wiki/2026_Manx_general_election"
+      },
       {
         "election": "2021 Manx general election",
         "date": "2021-09-23",
@@ -2124,6 +2143,9 @@
         "seats": 1,
         "source": "https://en.wikipedia.org/wiki/2021_Manx_general_election"
       }
+    ],
+    "sourceNotes": [
+      "Lost its only House of Keys seat in September 2026."
     ]
   },
   {
@@ -2140,13 +2162,29 @@
       {
         "url": "https://vote2026.im/2026/parties/",
         "label": "Vote 2026 registered parties"
+      },
+      {
+        "label": "2026 Manx general election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Manx_general_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "color": "#C80115",
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2026 Manx general election",
+        "date": "2026-09-24",
+        "votes": 177,
+        "voteShare": 0.3,
+        "seats": 0,
+        "totalSeats": 24,
+        "source": "https://en.wikipedia.org/wiki/2026_Manx_general_election"
+      }
+    ]
   },
   {
     "id": "im-change",
@@ -2167,6 +2205,11 @@
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
+      },
+      {
+        "label": "2026 Manx general election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Manx_general_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "color": "#297887",
@@ -2184,7 +2227,18 @@
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2026 Manx general election",
+        "date": "2026-09-24",
+        "votes": 1539,
+        "voteShare": 2.62,
+        "seats": 0,
+        "totalSeats": 24,
+        "source": "https://en.wikipedia.org/wiki/2026_Manx_general_election"
+      }
+    ]
   },
   {
     "id": "gi-gslp",
@@ -2478,6 +2532,17 @@
         "election": "Parliamentary election",
         "voteShare": 39.6,
         "seats": 24
+      },
+      {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "voteShare": 31.59,
+        "votes": 2410500,
+        "seats": 18,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391545021",
+        "checkedAt": "2026-12-23"
       }
     ],
     "europeanAffiliations": [],
@@ -2567,6 +2632,17 @@
         "election": "Parliamentary election",
         "voteShare": 32,
         "seats": 18
+      },
+      {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "voteShare": 40.2,
+        "votes": 3068050,
+        "seats": 25,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391545021",
+        "checkedAt": "2026-12-23"
       }
     ],
     "formerNames": [],
@@ -2692,7 +2768,7 @@
     ],
     "website": "https://www.bagimsizlikyolu.org",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
@@ -2714,6 +2790,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q110712648?oldid=2274122523"
+      },
+      {
+        "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "representation": {
@@ -2736,7 +2817,17 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2018-06-21"
+    "founded": "2018-06-21",
+    "results": [
+      {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "seats": 0,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+      }
+    ]
   },
   {
     "id": "nc-hp",
@@ -2752,7 +2843,7 @@
     ],
     "website": "http://www.halkinpartisi.biz",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
@@ -2774,6 +2865,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q22350293?oldid=2175477331"
+      },
+      {
+        "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "representation": {
@@ -2791,7 +2887,17 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2016-01-06"
+    "founded": "2016-01-06",
+    "results": [
+      {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "seats": 0,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+      }
+    ]
   },
   {
     "id": "nc-tdp",
@@ -2846,6 +2952,17 @@
         "election": "Parliamentary election",
         "voteShare": 4.4,
         "seats": 0
+      },
+      {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "voteShare": 7.98,
+        "votes": 608700,
+        "seats": 3,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391545021",
+        "checkedAt": "2026-12-23"
       }
     ],
     "europeanAffiliations": [],
@@ -2873,7 +2990,7 @@
     "englishName": "Social Justice and Struggle Party",
     "ideologies": [],
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-23",
     "quality": "source-checked",
     "sources": [
       {
@@ -2883,6 +3000,11 @@
       {
         "url": "https://6aralik.com/parti",
         "label": "Related record"
+      },
+      {
+        "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "representation": {
@@ -2893,7 +3015,17 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2026 Northern Cypriot parliamentary election",
+        "date": "2026-12-06",
+        "scope": "national",
+        "seats": 0,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+      }
+    ]
   },
   {
     "id": "nc-ksp",
@@ -3450,6 +3582,11 @@
         "label": "HATVP · Patrick Lebreton’s declaration of interests (Progrès 974)",
         "url": "https://www.hatvp.fr/livraison/dossiers/lebreton-patrick-dim35165-region-04.pdf",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Wikidata (CC0) · identity",
+        "url": "https://www.wikidata.org/wiki/Q112805929?oldid=2492032129",
+        "retrievedAt": "2026-12-23T03:49:05.171Z"
       }
     ],
     "regions": [],
@@ -3462,7 +3599,8 @@
     "aliases": [
       "Progrès 974",
       "Mouvement Le Progrès"
-    ]
+    ],
+    "qid": "Q112805929"
   },
   {
     "id": "re-or",
@@ -4169,6 +4307,16 @@
     "qid": "Q283184",
     "aliases": [
       "Parti travailliste"
+    ],
+    "results": [
+      {
+        "election": "2019 New Caledonian legislative election",
+        "date": "2019-05-12",
+        "voteShare": 3.8,
+        "votes": 4182,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1385790638",
+        "checkedAt": "2026-12-23"
+      }
     ]
   },
   {
@@ -4711,6 +4859,15 @@
     ],
     "results": [
       {
+        "election": "2026 Guamanian legislative election",
+        "date": "2026-11-03",
+        "votes": 159808,
+        "voteShare": 47.01,
+        "seats": 8,
+        "totalSeats": 15,
+        "source": "https://en.wikipedia.org/wiki/2026_Guamanian_legislative_election"
+      },
+      {
         "election": "2024 Guamanian legislative election",
         "date": "2024-11-05",
         "voteShare": 53.67,
@@ -4731,6 +4888,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q7314652?oldid=2270629571",
         "retrievedAt": "2026-12-17T13:43:30.714Z"
+      },
+      {
+        "label": "2026 Guamanian legislative election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Guamanian_legislative_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "regions": [],
@@ -4740,6 +4902,9 @@
     "qid": "Q7314652",
     "aliases": [
       "Guam Grand Old Party"
+    ],
+    "sourceNotes": [
+      "Representation shows the outgoing legislature until the one elected in November 2026 convenes."
     ]
   },
   {
@@ -4767,6 +4932,15 @@
     ],
     "results": [
       {
+        "election": "2026 Guamanian legislative election",
+        "date": "2026-11-03",
+        "votes": 179660,
+        "voteShare": 52.85,
+        "seats": 7,
+        "totalSeats": 15,
+        "source": "https://en.wikipedia.org/wiki/2026_Guamanian_legislative_election"
+      },
+      {
         "election": "2024 Guamanian legislative election",
         "date": "2024-11-05",
         "voteShare": 46.02,
@@ -4786,6 +4960,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q5255716?oldid=2542554654",
         "retrievedAt": "2026-12-17T13:41:29.858Z"
+      },
+      {
+        "label": "2026 Guamanian legislative election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Guamanian_legislative_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "regions": [],
@@ -4796,6 +4975,9 @@
     "aliases": [
       "Guam Democrats",
       "Guam Democratic Party"
+    ],
+    "sourceNotes": [
+      "Representation shows the outgoing legislature until the one elected in November 2026 convenes."
     ]
   },
   {
@@ -5132,6 +5314,22 @@
         "seats": 6,
         "totalSeats": 54,
         "source": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election"
+      },
+      {
+        "election": "2019 New Caledonian legislative election",
+        "date": "2019-05-12",
+        "voteShare": 10.23,
+        "votes": 11269,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1385790638",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2019 New Caledonian legislative election",
+        "date": "2019-05-12",
+        "voteShare": 10.23,
+        "votes": 11269,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1385790638",
+        "checkedAt": "2026-12-23"
       }
     ]
   },
@@ -5142,7 +5340,11 @@
     "englishName": "Caledonian People's Movement",
     "color": "#3C5190",
     "position": "centre",
-    "ideologies": [],
+    "ideologies": [
+      "Conservatism",
+      "Liberal conservatism",
+      "Federalism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Caledonian_People's_Movement",
       "https://fr.wikipedia.org/wiki/Mouvement_populaire_cal%C3%A9donien"
@@ -5161,6 +5363,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035012"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035012",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -5210,7 +5417,17 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q205150"
+    "qid": "Q205150",
+    "results": [
+      {
+        "election": "2019 New Caledonian legislative election",
+        "date": "2019-05-12",
+        "voteShare": 2.46,
+        "votes": 2707,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1385790638",
+        "checkedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "ncl-generations-nc",
@@ -5220,7 +5437,11 @@
     "color": "#F28D3F",
     "founded": "2019-07-03",
     "position": "centre",
-    "ideologies": [],
+    "ideologies": [
+      "Autonomism",
+      "Conservative liberalism",
+      "Centralism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/G%C3%A9n%C3%A9rations_NC"
     ],
@@ -5237,6 +5458,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q80196524?oldid=2500796419"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034211",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -5255,7 +5481,11 @@
     "color": "#FFD600",
     "founded": "1981",
     "position": "left",
-    "ideologies": [],
+    "ideologies": [
+      "Separatism",
+      "Melanesian socialism",
+      "Democratic socialism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Kanak_Socialist_Liberation"
     ],
@@ -5269,6 +5499,11 @@
         "label": "2026 New Caledonian legislative election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391130395",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -5292,6 +5527,22 @@
         "seats": 3,
         "totalSeats": 54,
         "source": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election"
+      },
+      {
+        "election": "2019 New Caledonian legislative election",
+        "date": "2019-05-12",
+        "voteShare": 1.39,
+        "votes": 1536,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1385790638",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "election": "2019 New Caledonian legislative election",
+        "date": "2019-05-12",
+        "voteShare": 1.39,
+        "votes": 1536,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1385790638",
+        "checkedAt": "2026-12-23"
       }
     ]
   },
@@ -5303,7 +5554,11 @@
     "color": "#DC2626",
     "founded": "2004",
     "position": "left",
-    "ideologies": [],
+    "ideologies": [
+      "Separatism",
+      "Melanesian socialism",
+      "Christian democracy"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Renewed_Caledonian_Union",
       "https://fr.wikipedia.org/wiki/Unir_et_construire_dans_le_renouveau"
@@ -5317,6 +5572,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3550671?oldid=2380706098"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1313261628",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
@@ -5451,12 +5711,18 @@
       {
         "label": "Wikipedia",
         "url": "https://fr.wikipedia.org/wiki/A_Fano_Ti%E2%80%99a"
+      },
+      {
+        "label": "French Wikipedia (CC BY-SA 4.0) · founded",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=242032483",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q141869119"
+    "qid": "Q141869119",
+    "founded": "2026"
   },
   {
     "id": "pf-tapura-amui-no-te-faatereraa-manahun",
@@ -5497,12 +5763,18 @@
       {
         "label": "Wikipedia",
         "url": "https://fr.wikipedia.org/wiki/Union_pour_la_d%C3%A9mocratie"
+      },
+      {
+        "label": "French Wikipedia (CC BY-SA 4.0) · founded",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240794937",
+        "checkedAt": "2026-12-23"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3550426"
+    "qid": "Q3550426",
+    "founded": "2004"
   },
   {
     "id": "wf-oceanian-awakening",
@@ -5715,6 +5987,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Politics_of_Niue"
+      },
+      {
+        "label": "2026 Niuean general election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Niuean_general_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "regions": [],
@@ -5722,6 +5999,13 @@
     "verifiedAt": "2026-12-08",
     "quality": "curated",
     "results": [
+      {
+        "election": "2026 Niuean general election",
+        "date": "2026-05-02",
+        "voteShare": 100,
+        "seats": 20,
+        "source": "https://en.wikipedia.org/wiki/2026_Niuean_general_election"
+      },
       {
         "election": "2023 Niuean general election",
         "date": "2023-04-29",
@@ -5759,6 +6043,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Politics_of_Tokelau"
+      },
+      {
+        "label": "2026 Tokelauan general election · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Tokelauan_general_election",
+        "checkedAt": "2026-12-23T00:00:00.000Z"
       }
     ],
     "regions": [],
@@ -5766,6 +6055,13 @@
     "verifiedAt": "2026-12-08",
     "quality": "curated",
     "results": [
+      {
+        "election": "2026 Tokelauan general election",
+        "date": "2026-02-05",
+        "voteShare": 100,
+        "seats": 20,
+        "source": "https://en.wikipedia.org/wiki/2026_Tokelauan_general_election"
+      },
       {
         "election": "2023 Tokelauan general election",
         "date": "2023-01-26",

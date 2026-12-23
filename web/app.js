@@ -2,7 +2,7 @@ import { enrichFromPpdb, ppdbCandidate } from './ppdb.js';
 import { affiliationOptions, partySeats, pickMainGovernment, pickRankedForTerritory } from './autofill.js';
 import { colourCategories, colourCategory, foundedYear, positionKey, partyEpGroups, partyFill } from './party-colors.js';
 import { compareMaps } from './compare.js';
-import { assemblyOf, isAssembly } from './assemblies.js';
+import { assemblyOf, isAssembly, roleIn } from './assemblies.js';
 import { nameScore, partyIndex, searchIndex } from './party-search.js';
 import { BACKUP_KIND, createBackup, restoreBackup } from './backup.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
@@ -2007,9 +2007,9 @@ function bindEvents() {
     if ($('autofill-random-tie')?.checked) return list[Math.floor(Math.random() * list.length)];
     return [...list].sort(comparePartySize)[0];
   };
-  const pickMainOpposition = list => {
+  const pickMainOpposition = (list, territory) => {
     for (const role of ['main-opposition', 'opposition']) {
-      const matches = list.filter(party => party.governmentRole === role).sort(comparePartySize);
+      const matches = list.filter(party => roleIn(party, territory) === role).sort(comparePartySize);
       if (matches.length) return matches[0];
     }
     return null;

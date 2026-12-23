@@ -1,7 +1,7 @@
 {
   "license": "https://www.wikidata.org/wiki/Wikidata:Licensing",
-  "profiles": 5769,
-  "matched": 4423,
+  "profiles": 5834,
+  "matched": 4472,
   "dissolutionReview": [
     {
       "id": "be-groen",
@@ -19,15 +19,6 @@
       "article": true,
       "dates": [
         "+2007-00-00T00:00:00Z"
-      ]
-    },
-    {
-      "id": "epm-by-ucp",
-      "url": "https://www.wikidata.org/wiki/Q174439?oldid=2573279249",
-      "named": true,
-      "article": false,
-      "dates": [
-        "+2023-08-00T00:00:00Z"
       ]
     },
     {
@@ -77,30 +68,12 @@
       ]
     },
     {
-      "id": "epm-pt-erguete",
-      "url": "https://www.wikidata.org/wiki/Q2054681?oldid=2555617365",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+2025-06-12T00:00:00Z"
-      ]
-    },
-    {
       "id": "epm-ru-gp",
       "url": "https://www.wikidata.org/wiki/Q1021381?oldid=2547961288",
       "named": true,
       "article": true,
       "dates": [
         "+2026-04-30T00:00:00Z"
-      ]
-    },
-    {
-      "id": "epm-ru-navalny",
-      "url": "https://www.wikidata.org/wiki/Q111678059?oldid=2358890991",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+2021-04-26T00:00:00Z"
       ]
     },
     {
@@ -113,15 +86,6 @@
       ]
     },
     {
-      "id": "epm-sk-patriot",
-      "url": "https://www.wikidata.org/wiki/Q106407851?oldid=2553403146",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+2026-02-03T00:00:00Z"
-      ]
-    },
-    {
       "id": "fr-eac",
       "url": "https://www.wikidata.org/wiki/Q2838275?oldid=2258349678",
       "named": true,
@@ -131,21 +95,21 @@
       ]
     },
     {
+      "id": "gr-party",
+      "url": "https://www.wikidata.org/wiki/Q139890024?oldid=2495867834",
+      "named": false,
+      "article": false,
+      "dates": [
+        "+2023-06-00T00:00:00Z"
+      ]
+    },
+    {
       "id": "ie-socialist-democracy",
       "url": "https://www.wikidata.org/wiki/Q2706972?oldid=2484899520",
       "named": false,
       "article": false,
       "dates": [
         "+1996-00-00T00:00:00Z"
-      ]
-    },
-    {
-      "id": "md-pnm",
-      "url": "https://www.wikidata.org/wiki/Q6974376?oldid=2506646275",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+1918-01-01T00:00:00Z"
       ]
     },
     {
@@ -176,21 +140,21 @@
       ]
     },
     {
-      "id": "se-c",
-      "url": "https://www.wikidata.org/wiki/Q14202541?oldid=2560862194",
-      "named": true,
-      "article": false,
-      "dates": [
-        "+1957-00-00T00:00:00Z"
-      ]
-    },
-    {
       "id": "ua-udar",
       "url": "https://www.wikidata.org/wiki/Q290441?oldid=2553399784",
       "named": false,
-      "article": false,
+      "article": true,
       "dates": [
         "+2015-08-28T00:00:00Z"
+      ]
+    },
+    {
+      "id": "at-bierpartei",
+      "url": "https://www.wikidata.org/wiki/Q88487372?oldid=2446204382",
+      "named": true,
+      "article": true,
+      "dates": [
+        "+2025-02-03T00:00:00Z"
       ]
     },
     {
@@ -200,6 +164,33 @@
       "article": false,
       "dates": [
         "+1996-00-00T00:00:00Z"
+      ]
+    },
+    {
+      "id": "ca-libertarian",
+      "url": "https://www.wikidata.org/wiki/Q3366481?oldid=2576737440",
+      "named": true,
+      "article": true,
+      "dates": [
+        "+2026-03-00T00:00:00Z"
+      ]
+    },
+    {
+      "id": "ca-marijuana",
+      "url": "https://www.wikidata.org/wiki/Q512498?oldid=2576738056",
+      "named": true,
+      "article": true,
+      "dates": [
+        "+2025-10-00T00:00:00Z"
+      ]
+    },
+    {
+      "id": "ca-pirate",
+      "url": "https://www.wikidata.org/wiki/Q50572?oldid=2337961463",
+      "named": true,
+      "article": true,
+      "dates": [
+        "+2017-11-30T00:00:00Z"
       ]
     },
     {
@@ -239,6 +230,15 @@
       ]
     },
     {
+      "id": "us-ak-aip",
+      "url": "https://www.wikidata.org/wiki/Q1515182?oldid=2578947732",
+      "named": true,
+      "article": true,
+      "dates": [
+        "+2025-00-00T00:00:00Z"
+      ]
+    },
+    {
       "id": "ky-udp",
       "url": "https://www.wikidata.org/wiki/Q7887698?oldid=2159315827",
       "named": true,
@@ -275,12 +275,30 @@
       ]
     },
     {
-      "id": "ag-aclm",
-      "url": "https://www.wikidata.org/wiki/Q4774783?oldid=2501944129",
+      "id": "mx-panal",
+      "url": "https://www.wikidata.org/wiki/Q2080372?oldid=2454085328",
       "named": true,
       "article": true,
       "dates": [
-        "+1992-00-00T00:00:00Z"
+        "+2018-09-03T00:00:00Z"
+      ]
+    },
+    {
+      "id": "mx-pps",
+      "url": "https://www.wikidata.org/wiki/Q753446?oldid=2501944614",
+      "named": true,
+      "article": true,
+      "dates": [
+        "+1997-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "mx-prt",
+      "url": "https://www.wikidata.org/wiki/Q3227945?oldid=2186016041",
+      "named": true,
+      "article": false,
+      "dates": [
+        "+1996-00-00T00:00:00Z"
       ]
     },
     {
@@ -527,60 +545,6 @@
       ]
     },
     {
-      "id": "sy-scp-bakdash",
-      "url": "https://www.wikidata.org/wiki/Q1637815?oldid=2359324455",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+2025-01-29T00:00:00Z"
-      ]
-    },
-    {
-      "id": "sy-scp-unified",
-      "url": "https://www.wikidata.org/wiki/Q1484270?oldid=2501942571",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+2025-01-29T00:00:00Z"
-      ]
-    },
-    {
-      "id": "sy-sup",
-      "url": "https://www.wikidata.org/wiki/Q4268821?oldid=2498794797",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+2025-01-29T00:00:00Z"
-      ]
-    },
-    {
-      "id": "sy-asu",
-      "url": "https://www.wikidata.org/wiki/Q7916239?oldid=2544981982",
-      "named": false,
-      "article": true,
-      "dates": [
-        "+2025-01-29T00:00:00Z"
-      ]
-    },
-    {
-      "id": "sy-ncp",
-      "url": "https://www.wikidata.org/wiki/Q6979333?oldid=2325841331",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+2025-01-29T00:00:00Z"
-      ]
-    },
-    {
-      "id": "sy-dsup",
-      "url": "https://www.wikidata.org/wiki/Q4268694?oldid=2326779502",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+2025-01-29T00:00:00Z"
-      ]
-    },
-    {
       "id": "sy-levant-front",
       "url": "https://www.wikidata.org/wiki/Q18702322?oldid=2305559194",
       "named": true,
@@ -590,30 +554,12 @@
       ]
     },
     {
-      "id": "eg-ndp",
-      "url": "https://www.wikidata.org/wiki/Q841133?oldid=2481824322",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+2011-04-16T00:00:00Z"
-      ]
-    },
-    {
       "id": "eg-adnp",
       "url": "https://www.wikidata.org/wiki/Q623898?oldid=2523768461",
       "named": true,
       "article": true,
       "dates": [
         "+2012-00-00T00:00:00Z"
-      ]
-    },
-    {
-      "id": "ir-iipf",
-      "url": "https://www.wikidata.org/wiki/Q1509407?oldid=2460818134",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+2010-09-27T00:00:00Z"
       ]
     },
     {
@@ -677,15 +623,6 @@
       "article": true,
       "dates": [
         "+2008-04-17T00:00:00Z"
-      ]
-    },
-    {
-      "id": "dz-fis",
-      "url": "https://www.wikidata.org/wiki/Q734545?oldid=2515880990",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+1992-03-04T00:00:00Z"
       ]
     },
     {
@@ -779,30 +716,12 @@
       ]
     },
     {
-      "id": "af-pdpa",
-      "url": "https://www.wikidata.org/wiki/Q1186355?oldid=2562038772",
-      "named": false,
-      "article": true,
-      "dates": [
-        "+1992-03-01T00:00:00Z"
-      ]
-    },
-    {
       "id": "np-ncp",
       "url": "https://www.wikidata.org/wiki/Q506537?oldid=2499600829",
       "named": true,
       "article": true,
       "dates": [
         "+2025-11-04T00:00:00Z"
-      ]
-    },
-    {
-      "id": "mm-ald",
-      "url": "https://www.wikidata.org/wiki/Q4783800?oldid=2399958014",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+2014-01-13T00:00:00Z"
       ]
     },
     {
@@ -878,15 +797,6 @@
       ]
     },
     {
-      "id": "bd-al",
-      "url": "https://www.wikidata.org/wiki/Q1281480?oldid=2577418913",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+2025-05-10T00:00:00Z"
-      ]
-    },
-    {
       "id": "in-tmcm",
       "url": "https://www.wikidata.org/wiki/Q3275369?oldid=2554061472",
       "named": true,
@@ -911,15 +821,6 @@
       "article": true,
       "dates": [
         "+1999-00-00T00:00:00Z"
-      ]
-    },
-    {
-      "id": "ne-sawaba",
-      "url": "https://www.wikidata.org/wiki/Q2045271?oldid=2506345711",
-      "named": true,
-      "article": true,
-      "dates": [
-        "+1959-00-00T00:00:00Z"
       ]
     },
     {
@@ -1110,28 +1011,30 @@
       "dates": [
         "+1934-05-00T00:00:00Z"
       ]
+    },
+    {
+      "id": "et-udj",
+      "url": "https://www.wikidata.org/wiki/Q280646?oldid=2517406460",
+      "named": true,
+      "article": true,
+      "dates": [
+        "+2019-05-00T00:00:00Z"
+      ]
+    },
+    {
+      "id": "az-akp",
+      "url": "https://www.wikidata.org/wiki/Q724085?oldid=2555344419",
+      "named": true,
+      "article": true,
+      "dates": [
+        "+2023-05-04T00:00:00Z"
+      ]
     }
   ],
   "identityReview": [
     {
-      "id": "al-pksh",
-      "url": "https://www.wikidata.org/wiki/Q1217205?oldid=2539142357",
-      "types": [
-        "Q4167410"
-      ],
-      "replacement": null
-    },
-    {
       "id": "at-left-turn",
       "url": "https://www.wikidata.org/wiki/Q1774986?oldid=2539422364",
-      "types": [
-        "Q4167410"
-      ],
-      "replacement": null
-    },
-    {
-      "id": "at-soal",
-      "url": "https://www.wikidata.org/wiki/Q239456?oldid=2538364044",
       "types": [
         "Q4167410"
       ],
@@ -1158,14 +1061,6 @@
       "url": "https://www.wikidata.org/wiki/Q106920905?oldid=2547060242",
       "types": [
         "Q4167410"
-      ],
-      "replacement": null
-    },
-    {
-      "id": "epm-gr-dimokrates",
-      "url": "https://www.wikidata.org/wiki/Q124742081?oldid=2539094411",
-      "types": [
-        "Q5"
       ],
       "replacement": null
     },
@@ -1204,14 +1099,6 @@
     {
       "id": "ge-coalition-for-change",
       "url": "https://www.wikidata.org/wiki/Q130722101?oldid=2547860975",
-      "types": [
-        "Q4167410"
-      ],
-      "replacement": null
-    },
-    {
-      "id": "gr-p-m",
-      "url": "https://www.wikidata.org/wiki/Q19922907?oldid=2544052081",
       "types": [
         "Q4167410"
       ],
@@ -1320,14 +1207,6 @@
         "Q4167410"
       ],
       "replacement": "Q546903"
-    },
-    {
-      "id": "us-fsp",
-      "url": "https://www.wikidata.org/wiki/Q5500643?oldid=2540949698",
-      "types": [
-        "Q4167410"
-      ],
-      "replacement": null
     },
     {
       "id": "us-prohibition",
@@ -1575,7 +1454,7 @@
       "types": [
         "Q4167410"
       ],
-      "replacement": null
+      "replacement": "Q8034829"
     },
     {
       "id": "uz-birlik",
@@ -1714,14 +1593,6 @@
       "replacement": null
     },
     {
-      "id": "bf-ajir",
-      "url": "https://www.wikidata.org/wiki/Q167129?oldid=2352830420",
-      "types": [
-        "Q13406463"
-      ],
-      "replacement": null
-    },
-    {
       "id": "ss-nas",
       "url": "https://www.wikidata.org/wiki/Q4493034?oldid=2540567356",
       "types": [
@@ -1838,22 +1709,6 @@
       "url": "https://www.wikidata.org/wiki/Q3526776?oldid=2534303077",
       "types": [
         "Q5"
-      ],
-      "replacement": null
-    },
-    {
-      "id": "se-malmolistan",
-      "url": "https://www.wikidata.org/wiki/Q111604480?oldid=2372367973",
-      "types": [
-        "Q5"
-      ],
-      "replacement": null
-    },
-    {
-      "id": "be-pcb",
-      "url": "https://www.wikidata.org/wiki/Q1120545?oldid=2353262243",
-      "types": [
-        "Q13406463"
       ],
       "replacement": null
     }

@@ -1,5 +1,16 @@
 # Party data coverage
 
+## Profile and separate-ballot gaps, 23 December 2026
+
+Empty fields among the 7,665 active profiles: results 4,624, website 2,986, Wikidata ID 1,656, Wikipedia article 1,095, founding date 1,019, position 706, abbreviation 634, ideology 326. Where a linked article has the information in a readable form it has now been used; most of the rest have no article of their own.
+
+- **Sámi parties**: no source used here gives a left–right position for the Swedish and Norwegian Sámi parties, so `position` stays empty where it was not already sourced. The Swedish 2009, 2013 and 2017 results add up to 30, 30 and 29 of 31 seats, and 1993–2001 to fewer, because parties that no longer exist are not in the catalog. nsr.no and guovssonasti.se refuse automated requests and were not read. The Sameland List (52 votes in 2025) has no record.
+- **Northern Cyprus**: seats and shares follow the 6 December 2026 election. The article names the CTP leader as prime minister, but the coalition partners were not confirmed, so only the CTP has a governing role.
+- **Not yet seated**: Guam's November 2026 result is recorded, while current seats stay as they were until the new legislature convenes in January 2027. The 2026 elections in the US Virgin Islands, the Northern Mariana Islands and American Samoa have not been entered.
+- **No party-level result found** for several parties in Abkhazia, South Ossetia, Transnistria, Bougainville and the Caribbean Netherlands that did not stand or were not listed separately.
+- **Possibly dissolved**: `data/article-dissolution-review.json` lists 132 records marked active whose linked article gives a dissolution date or describes the party in the past tense. Status was not changed from the article alone.
+- **Websites**: 143 addresses found in infoboxes were left out because the page did not load or did not name the party.
+
 ## Seat charts, organizations and missing roles
 
 Party profiles carry overlapping seat counts where a party and its alliance are both listed, so they are never summed. Seat charts use `data/parliaments.json` instead, checked on 23 December 2026.
@@ -34,7 +45,7 @@ This review covers parties with seats in a national chamber, or in the legislatu
 - **Result**: 2209 active profiles have recorded seats. 2129 have a sourced logo or emblem, 80 do not.
 - **Seats** come from Wikipedia's election and legislature articles, and each row was read before use. Mongolian candidate counts, Rwandan and Bulgarian coalition totals and Zambian, Peruvian and Taiwanese rows were not applied.
 - **Status**: 30 uncertain profiles and `it-ppa` became active because they hold seats in a current chamber.
-- **Empty fields among the 2209**: website 498, results 186, Wikidata ID 208, position 170, founding date 131, Wikipedia article 97, ideology 86, abbreviation 52. Most are Philippine party lists, Myanmar ethnic parties, DR Congo groupings, and Chadian and Guinean parties for which no source states them. They were left empty.
+- **Empty fields among the 2209**: website 484, results 183, Wikidata ID 205, position 169, founding date 129, Wikipedia article 96, ideology 86, abbreviation 43. Most are Philippine party lists, Myanmar ethnic parties, DR Congo groupings, and Chadian and Guinean parties for which no source states them. They were left empty.
 - **Results from joint lists**: where a party won its seats on a joint list, only its seats are recorded and the list's vote share is left out. Parties whose seats come from later defections have no result.
 - **Logo copies**: some emblems come from the Bing image index's copy of a public party page, because the page itself does not serve the file. The record says so and links to the page.
 
