@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 2026-12-24 Historical left-wing organizations
+
+- Added 75 organizations from the owner's list, among them liberation fronts, parties, coalitions and one student organization (`bi-meproba`). `organizationType` states which.
+- Completed or corrected 19 records that were already in the catalog. `COVERAGE.md` lists the changes and the gaps.
+- Earlier doctrines and ties go to `data/ideology-evidence.json` as historical claims, not to the record.
+- `uz-communist-party-of-uzbekistan` had the literal native name "nativename". It is now marked distinct from `uz-cpu`, because both use the same name.
+
 ## 2026-12-24 Logos for the Partido Cristiano and the Great Patriotic Pole
 
 - `cl-psc` shows the logo of the Partido Cristiano de Chile, launched in June 2026, from its website. It had the symbol of a conservative party of the last century.

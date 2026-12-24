@@ -14868,7 +14868,10 @@
       "United Progressive Party"
     ],
     "notes": "Encyclopedia.com places the end of the ACLM in 1993.",
-    "leader": "Tim Hector"
+    "leader": "Tim Hector",
+    "founders": [
+      "Tim Hector"
+    ]
   },
   {
     "id": "kn-sknlp",
@@ -16459,7 +16462,7 @@
     "englishName": "Workers' Party of Barbados",
     "abbreviation": "WPB",
     "color": "#B91C1C",
-    "founded": "1985",
+    "founded": "1985-05-01",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -16482,13 +16485,19 @@
         "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
+    "status": "inactive",
+    "verifiedAt": "2026-12-24",
     "quality": "curated",
     "qid": "Q8216291",
     "website": "https://archive.org/stream/countryreportson1989unit/countryreportson1989unit_djvu.txt",
     "leader": "George Belle",
-    "leaderAsOf": "2026-12-01"
+    "founders": [
+      "George Belle"
+    ],
+    "historicalEvents": [
+      "Won 40 votes in the 1986 election."
+    ],
+    "notes": "No activity after the 1980s was found."
   },
   {
     "id": "gd-ndc",
@@ -16927,17 +16936,27 @@
         "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
+    "status": "merged",
+    "verifiedAt": "2026-12-24",
     "quality": "curated",
     "qid": "Q6792889",
-    "website": "https://archive.org/stream/countryreportson1989unit/countryreportson1989unit_djvu.txt",
     "colorSource": "Wikipedia · Maurice Bishop Patriotic Movement",
-    "leader": "George Louison, Kendrick Radix",
+    "leader": "Terrence Marryshow",
     "predecessors": [
       "New JEWEL Movement"
     ],
-    "leaderAsOf": "2026-12-01"
+    "dissolved": "2002",
+    "founders": [
+      "George Louison",
+      "Kendrick Radix"
+    ],
+    "successors": [
+      "People's Labour Movement"
+    ],
+    "historicalEvents": [
+      "Founded in 1984 by surviving members of the New JEWEL Movement.",
+      "Merged into the People's Labour Movement in 2002."
+    ]
   },
   {
     "id": "tt-unc",
@@ -17616,14 +17635,18 @@
         "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
+    "status": "inactive",
+    "verifiedAt": "2026-12-24",
     "quality": "curated",
     "qid": "Q4229912",
     "website": "http://www.leninism.org/stream/98/hardial-1st-anniv.htm",
     "founders": [
       "Hardial Bains"
-    ]
+    ],
+    "historicalEvents": [
+      "Published the newspaper Class Struggle."
+    ],
+    "notes": "It faded by the end of the 1980s. No later activity was found."
   },
   {
     "id": "cu-pcc",

@@ -28086,6 +28086,18 @@
       "organizationType": "political party"
     }
   },
+  "is-cl": {
+    "item": "Q5154295",
+    "revision": 2570250485,
+    "fields": {
+      "organizationType": "political organization"
+    }
+  },
+  "is-cu": {
+    "fields": {
+      "organizationType": "political organization"
+    }
+  },
   "is-d": {
     "item": "Q218303",
     "revision": 2549974055,
@@ -28149,6 +28161,13 @@
       ]
     }
   },
+  "is-mso": {
+    "item": "Q16419140",
+    "revision": 681464688,
+    "fields": {
+      "organizationType": "political organization"
+    }
+  },
   "is-national-awakening": {
     "item": "Q1166996",
     "revision": 2359687559,
@@ -28194,6 +28213,13 @@
       "wikipedia": [
         "https://is.wikipedia.org/wiki/H%C3%BAmanistaflokkurinn"
       ]
+    }
+  },
+  "is-pup": {
+    "item": "Q1974972",
+    "revision": 2501943164,
+    "fields": {
+      "organizationType": "political party"
     }
   },
   "is-s": {
@@ -32458,6 +32484,11 @@
   "mc-pcf-1944": {
     "fields": {
       "organizationType": "cross-border party record"
+    }
+  },
+  "mc-pcm": {
+    "fields": {
+      "organizationType": "political party"
     }
   },
   "mc-rally-issues": {
@@ -42714,6 +42745,13 @@
       ]
     }
   },
+  "sm-rc": {
+    "item": "Q2003621",
+    "revision": 2388972735,
+    "fields": {
+      "organizationType": "political party"
+    }
+  },
   "sm-rds": {
     "fields": {
       "organizationType": "political party"
@@ -45311,6 +45349,11 @@
       "organizationType": "political party"
     }
   },
+  "xk-cmlp": {
+    "fields": {
+      "organizationType": "political party"
+    }
+  },
   "xk-dsb": {
     "fields": {
       "englishName": "Democratic Party of Bosniaks",
@@ -45412,6 +45455,13 @@
       ]
     }
   },
+  "xk-lck": {
+    "item": "Q1265773",
+    "revision": 2563738077,
+    "fields": {
+      "organizationType": "political party"
+    }
+  },
   "xk-ldk": {
     "item": "Q1164022",
     "revision": 2506543866,
@@ -45447,6 +45497,13 @@
         "Liberalna partija Kosova",
         "PLK"
       ]
+    }
+  },
+  "xk-lkck": {
+    "item": "Q6974416",
+    "revision": 2497286610,
+    "fields": {
+      "organizationType": "liberation movement"
     }
   },
   "xk-lpk": {
@@ -45521,6 +45578,16 @@
         "https://sq.wikipedia.org/wiki/Nisma_Socialdemokrate",
         "https://sr.wikipedia.org/wiki/%D0%A1%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D1%81%D0%BA%D0%B0_%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D1%98%D0%B0%D1%82%D0%B8%D0%B2%D0%B0"
       ]
+    }
+  },
+  "xk-nlmk": {
+    "fields": {
+      "organizationType": "liberation movement"
+    }
+  },
+  "xk-omlk": {
+    "fields": {
+      "organizationType": "political organization"
     }
   },
   "xk-pd": {
@@ -45651,6 +45718,11 @@
       "aliases": [
         "Ромска иницијатива"
       ]
+    }
+  },
+  "xk-rpf": {
+    "fields": {
+      "organizationType": "political organization"
     }
   },
   "xk-sda": {

@@ -115193,7 +115193,15 @@
     "verifiedAt": "2026-12-24",
     "quality": "verified",
     "qid": "Q1823176",
-    "dissolved": "1952"
+    "dissolved": "1952",
+    "headquarters": [
+      "Benghazi"
+    ],
+    "leader": "Valentino Parlato",
+    "historicalEvents": [
+      "Leading members were expelled from Libya in 1951.",
+      "Banned in 1952."
+    ]
   },
   {
     "id": "sd-ncp",
@@ -168685,6 +168693,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028470",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Historical Dictionary of The Gambia",
+        "url": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "defunct",
@@ -168692,12 +168705,18 @@
     "quality": "verified",
     "qid": "Q1492961",
     "preReviewStatus": "active",
-    "dissolved": "1980-10",
+    "dissolved": "1981",
     "legalStatus": "Historical ban",
     "historicalEvents": [
-      "Banned in October 1980 and effectively dissolved after the 1981 coup attempt."
+      "Banned on 30 October 1980. It then renamed itself Gambia Underground Socialist Revolutionary Workers Party.",
+      "Its founder Gibril L. \"Pengu\" George was killed in the coup attempt of July 1981."
     ],
-    "leader": "Gibril L George"
+    "leader": "Gibril L George",
+    "aliases": [
+      "Gambia Underground Socialist Revolutionary Workers Party",
+      "GUSRWP",
+      "GSRP"
+    ]
   },
   {
     "id": "sn-pds",
@@ -189809,12 +189828,28 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Eritrean_Liberation_Front",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381003088",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "qid": "Q429305"
+    "qid": "Q429305",
+    "founders": [
+      "Idris Mohammed Adem"
+    ],
+    "leader": "Ahmed Nasser (1975–1981)",
+    "predecessors": [
+      "Eritrean Liberation Movement"
+    ],
+    "historicalEvents": [
+      "Its first headquarters abroad was in Kassala, Sudan.",
+      "The Eritrean People's Liberation Front pushed it out of Eritrea in 1981."
+    ]
   },
   {
     "id": "er-elf-rc",
@@ -217696,6 +217731,11 @@
         "label": "SI · consultative party",
         "url": "https://www.socialistinternational.org/about-us/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388973020",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -217735,7 +217775,15 @@
       "African Party for the Independence of Guinea",
       "ПАИГК"
     ],
-    "colorSource": "Wikipedia · African Party for the Independence of Guinea and Cape Verde"
+    "colorSource": "Wikipedia · African Party for the Independence of Guinea and Cape Verde",
+    "leader": "Domingos Simões Pereira",
+    "founders": [
+      "Amílcar Cabral",
+      "Henri Labéry"
+    ],
+    "headquarters": [
+      "Bissau"
+    ]
   },
   {
     "id": "gw-madem",
@@ -291432,7 +291480,7 @@
     "id": "uz-communist-party-of-uzbekistan",
     "country": "UZ",
     "regions": [],
-    "nativeName": "nativename",
+    "nativeName": "Oʻzbekiston Kommunistik partiyasi",
     "englishName": "Communist Party of Uzbekistan",
     "aliases": [
       "ru",
@@ -291474,7 +291522,8 @@
         "url": "https://www.wikidata.org/wiki/Q3218145?oldid=2577982046",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "distinctOrganization": true
   },
   {
     "id": "nl-communist-party-of-the-netherlands",
@@ -316530,7 +316579,7 @@
     "englishName": "Movement for National Unity",
     "aliases": [],
     "formerNames": [],
-    "status": "defunct",
+    "status": "merged",
     "manualSelectable": true,
     "founded": "1984",
     "dissolved": "1994",
@@ -316585,6 +316634,24 @@
         "url": "https://www.wikidata.org/wiki/Q6926675?oldid=2445292877",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "ideologies": [
+      "Socialism"
+    ],
+    "position": "left",
+    "leader": "Ralph Gonsalves",
+    "founders": [
+      "Ralph Gonsalves"
+    ],
+    "splitFrom": [
+      "United People's Movement"
+    ],
+    "successors": [
+      "Unity Labour Party"
+    ],
+    "abbreviation": "MNU",
+    "historicalEvents": [
+      "Merged with the Saint Vincent Labour Party in 1994 to form the Unity Labour Party."
     ]
   },
   {
@@ -328835,6 +328902,12 @@
     ],
     "historicalEvents": [
       "Merged into Democratic League of Kosovo in 2013."
+    ],
+    "predecessors": [
+      "Communist Marxist–Leninist Party of Albanians in Yugoslavia",
+      "National Liberation Movement of Kosovo and Other Albanian Regions of Yugoslavia",
+      "Marxist–Leninist Organisation of Kosova",
+      "Red Popular Front"
     ]
   },
   {
@@ -352032,5 +352105,4241 @@
     "sourceNotes": [
       "Wikipedia has no article on this faction. The link goes to the article on the Brotherhood in Egypt."
     ]
+  },
+  {
+    "id": "om-pflo",
+    "country": "OM",
+    "regions": [],
+    "nativeName": "الجبهة الشعبية لتحرير عمان",
+    "englishName": "Popular Front for the Liberation of Oman",
+    "abbreviation": "PFLO",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#CE1126",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1974",
+    "dissolved": "1994",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Arab nationalism",
+      "Scientific socialism",
+      "Feminism",
+      "Communism",
+      "Marxism",
+      "Nationalism",
+      "Socialism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Popular Front for the Liberation of Oman and the Arabian Gulf"
+    ],
+    "relatedTerritories": [
+      "BH",
+      "QA",
+      "AE"
+    ],
+    "qid": "Q4918934",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Popular_Front_for_the_Liberation_of_Oman",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D8%A9_%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9_%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1_%D8%B9%D9%85%D8%A7%D9%86"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388986409",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q4918934?oldid=2350026615",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Took its name in 1974, when the Bahraini branch became a separate organization.",
+      "The Dhofar rebellion ended by 1976. The front kept some activity afterwards."
+    ],
+    "notes": "The end date is unofficial: sources give 1992 or 1994.",
+    "transliteration": "Al-Jabha al-Sha'biyya li-Tahrir Uman",
+    "organizationType": "Liberation front"
+  },
+  {
+    "id": "om-ndfloag",
+    "country": "OM",
+    "regions": [],
+    "nativeName": "الجبهة الوطنية الديمقراطية لتحرير عمان والخليج العربي",
+    "englishName": "National Democratic Front for the Liberation of Oman and the Arabian Gulf",
+    "abbreviation": "NDFLOAG",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1969",
+    "dissolved": "1971-12",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Ba'athism",
+      "Arab nationalism",
+      "Pan-Arabism",
+      "Arab socialism",
+      "Nationalism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Popular Front for the Liberation of Oman and the Arabian Gulf"
+    ],
+    "qid": "Q6972220",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/National_Democratic_Front_for_the_Liberation_of_Oman_and_the_Arabian_Gulf",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D8%A9_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9_%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1_%D8%B9%D9%85%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1377622217",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q6972220?oldid=2454367757",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Formed in Iraq by Omani students and emigrants.",
+      "Attacked garrisons at Izki and Nizwa on 12 June 1970.",
+      "Merged in December 1971 into the Popular Front for the Liberation of Oman and the Arabian Gulf."
+    ],
+    "notes": "Sources call it Ba'ath-oriented, with members from left-wing groups. No source found calls it Marxist–Leninist.",
+    "transliteration": "Al-Jabha al-Wataniyya al-Dimuqratiyya li-Tahrir Uman wa-l-Khalij al-Arabi",
+    "organizationType": "Liberation front"
+  },
+  {
+    "id": "om-prm",
+    "country": "OM",
+    "regions": [],
+    "nativeName": "Popular Revolutionary Movement in Oman and the Arabian Gulf",
+    "englishName": "Popular Revolutionary Movement in Oman and the Arabian Gulf",
+    "abbreviation": "PRM",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Arab Nationalist Movement"
+    ],
+    "relatedTerritories": [
+      "BH",
+      "QA",
+      "KW",
+      "AE"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "New Left Review I/66 · introduction to interview on Oman and Dhofar",
+        "url": "https://newleftreview.org/issues/i66/articles/nlr-editors-introduction-to-interview-on-oman-and-dhofar",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Formed from Gulf branches of the Arab Nationalist Movement after 1968. It was active in the Trucial States, Bahrain, Qatar and Kuwait."
+    ],
+    "notes": "No source found gives founding and closing dates or the Arabic name.",
+    "organizationType": "Revolutionary organization"
+  },
+  {
+    "id": "sa-cpsa",
+    "country": "SA",
+    "regions": [],
+    "nativeName": "الحزب الشيوعي في السعودية",
+    "englishName": "Communist Party in Saudi Arabia",
+    "abbreviation": "CPSA",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1975-08-31",
+    "dissolved": "1991",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Mustafa Wahba",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "National Liberation Front"
+    ],
+    "qid": "Q2575731",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_in_Saudi_Arabia",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%B9%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388974407",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q2575731?oldid=2068552793",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Published the newspaper Tareeq al-Kadiheen.",
+      "Reorganized as the Democratic Assembly in the early 1990s."
+    ],
+    "transliteration": "Al-Hizb al-Shuyu'i fi al-Sa'udiyya",
+    "organizationType": "political party"
+  },
+  {
+    "id": "sa-pdf",
+    "country": "SA",
+    "regions": [],
+    "nativeName": "الجبهة الديمقراطية الشعبية في الجزيرة العربية",
+    "englishName": "Popular Democratic Front in the Arabian Peninsula",
+    "abbreviation": "PDF",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1965",
+    "dissolved": "1970",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Mirza al-Khunayzi",
+    "founders": [
+      "Anwar Thabit",
+      "Mirza al-Khunayzi"
+    ],
+    "ideologies": [
+      "Marxism–Leninism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "splitFrom": [
+      "Arab Socialist Ba'ath Party (Saudi branch)"
+    ],
+    "successors": [
+      "Popular Democratic Party in the Arabian Peninsula"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "Matthiesen · Migration, Minorities, and Radical Networks, International Review of Social History (2014)",
+        "url": "https://files.libcom.org/files/Labour%20and%20Opposition%20in%20Saudi%20Arabia.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Founded in 1965 by the left wing of the Saudi Ba'ath.",
+      "Its remaining cadres joined the Popular Democratic Party in 1969 or 1970."
+    ],
+    "notes": "The Arabic script is restored from the transliteration in the source.",
+    "transliteration": "Al-Jabha al-Dimuqratiyya al-Sha'biyya",
+    "organizationType": "Liberation front"
+  },
+  {
+    "id": "sa-pdp",
+    "country": "SA",
+    "regions": [],
+    "nativeName": "الحزب الديمقراطي الشعبي في الجزيرة العربية",
+    "englishName": "Popular Democratic Party in the Arabian Peninsula",
+    "abbreviation": "PDPAP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1970",
+    "dissolved": "1975",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Popular Democratic Front in the Arabian Peninsula",
+      "National Revolution Organization"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "Matthiesen · Migration, Minorities, and Radical Networks, International Review of Social History (2014)",
+        "url": "https://files.libcom.org/files/Labour%20and%20Opposition%20in%20Saudi%20Arabia.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Formed in 1969 or 1970 by the National Revolution Organization and cadres of the Popular Democratic Front.",
+      "Dissolved after the amnesty of the mid-1970s."
+    ],
+    "notes": "The founding and closing years are approximate. The Arabic script is restored from the transliteration in the source.",
+    "transliteration": "Al-Hizb al-Dimuqrati al-Sha'bi",
+    "organizationType": "political party"
+  },
+  {
+    "id": "sa-sap",
+    "country": "SA",
+    "regions": [],
+    "nativeName": "حزب العمل الاشتراكي العربي ـ الجزيرة العربية",
+    "englishName": "Arab Socialist Action Party – Arabian Peninsula",
+    "abbreviation": "ASAP-AP",
+    "aliases": [
+      "Socialist Action Party in the Arabian Peninsula"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1972",
+    "dissolved": "1990",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Marxism",
+      "Marxism–Leninism",
+      "Arab nationalism",
+      "Socialism",
+      "Communism",
+      "Nationalism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q3366265",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Arab_Socialist_Action_Party_%E2%80%93_Arabian_Peninsula",
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%B9%D9%85%D9%84_%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D9%8A_(%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388977269",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q3366265?oldid=2017755403",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Matthiesen · Migration, Minorities, and Radical Networks, International Review of Social History (2014)",
+        "url": "https://files.libcom.org/files/Labour%20and%20Opposition%20in%20Saudi%20Arabia.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Published the newspaper al-Masira.",
+      "It was the Saudi section of the Arab Socialist Action Party until 1978."
+    ],
+    "transliteration": "Hizb al-Amal al-Ishtiraki al-Arabi, al-Jazira al-Arabiyya",
+    "organizationType": "political party"
+  },
+  {
+    "id": "ye-pdu",
+    "country": "YE",
+    "regions": [],
+    "nativeName": "الاتحاد الشعبي الديمقراطي",
+    "englishName": "People's Democratic Union",
+    "abbreviation": "PDU",
+    "aliases": [
+      "Popular Democratic Union"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1961-10-22",
+    "dissolved": "1979-03-05",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Abdullah Badhib",
+    "founders": [
+      "Abdullah Badhib"
+    ],
+    "ideologies": [
+      "Marxism–Leninism",
+      "Scientific socialism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Yemeni Popular Unity Party",
+      "Yemeni Socialist Party"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "News Yemen · history of the Yemeni left parties",
+        "url": "https://www.newsyemen.net/article/11390",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Aden Gad · history of the Yemeni left parties",
+        "url": "https://www.adngad.net/articles/31986",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Hayrout · history of the Democratic People's Union",
+        "url": "https://hayrout.com/75832/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Rebbon · Abdullah Badhib",
+        "url": "https://rebbon.net/?p=18283",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "The southern branch joined the United Political Organization – National Front in October 1975.",
+      "The northern branch joined the Yemeni Popular Unity Party on 5 March 1979."
+    ],
+    "transliteration": "Al-Ittihad al-Sha'bi al-Dimuqrati",
+    "organizationType": "political party"
+  },
+  {
+    "id": "ye-rdp",
+    "country": "YE",
+    "regions": [],
+    "nativeName": "الحزب الديمقراطي الثوري اليمني",
+    "englishName": "Revolutionary Democratic Party of Yemen",
+    "abbreviation": "RDPY",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1968-06",
+    "dissolved": "1979-03-05",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Sultan Omar",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "splitFrom": [
+      "Arab Nationalist Movement"
+    ],
+    "successors": [
+      "Yemeni Popular Unity Party",
+      "Yemeni Socialist Party"
+    ],
+    "qid": "Q7318790",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Revolutionary_Democratic_Party_of_Yemen",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A_%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A_%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388997971",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q7318790?oldid=2501395156",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "A founding member of the National Democratic Front in 1976."
+    ],
+    "transliteration": "Al-Hizb al-Dimuqrati al-Thawri al-Yamani",
+    "organizationType": "political party"
+  },
+  {
+    "id": "ye-oyrr",
+    "country": "YE",
+    "regions": [],
+    "nativeName": "منظمة المقاومين الثوريين اليمنيين",
+    "englishName": "Organisation of Yemeni Revolutionary Resistors",
+    "abbreviation": "OYRR",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1971-01-25",
+    "dissolved": "1979-03-05",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Nasser Al-Saeed",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Yemeni Popular Unity Party",
+      "Yemeni Socialist Party"
+    ],
+    "qid": "Q7101898",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Organisation_of_Yemeni_Revolutionary_Resistors",
+      "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A%D9%8A%D9%86_%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A%D9%8A%D9%86"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388997988",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q7101898?oldid=2172797673",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "A founding member of the National Democratic Front in 1976."
+    ],
+    "transliteration": "Munazzamat al-Muqawimin al-Thawriyyin al-Yamaniyyin",
+    "organizationType": "Revolutionary organization"
+  },
+  {
+    "id": "ye-pvp",
+    "country": "YE",
+    "regions": [],
+    "nativeName": "حزب الطليعة الشعبية",
+    "englishName": "People's Vanguard Party",
+    "abbreviation": "PVP",
+    "aliases": [
+      "Popular Vanguard"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1971",
+    "dissolved": "1979-03-05",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Anis Hassan Yahya",
+    "headquarters": [
+      "Aden"
+    ],
+    "ideologies": [
+      "Neo-Ba'athism",
+      "Ba'athism",
+      "Pan-Arabism",
+      "Arab socialism",
+      "Arab nationalism",
+      "Socialism",
+      "Nationalism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Yemeni Popular Unity Party",
+      "Yemeni Socialist Party"
+    ],
+    "qid": "Q7165809",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/People's_Vanguard_Party_(Yemen)",
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%B7%D9%84%D9%8A%D8%B9%D8%A9_%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9_(%D8%AC%D9%86%D9%88%D8%A8_%D8%A7%D9%84%D9%8A%D9%85%D9%86)"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391882665",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q7165809?oldid=2279401915",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "The southern party joined the United Political Organization – National Front in October 1975.",
+      "A founding member of the National Democratic Front in 1976.",
+      "The northern party joined the Yemeni Popular Unity Party in 1979."
+    ],
+    "notes": "The English article gives 1982 as the end of the northern party.",
+    "transliteration": "Hizb al-Tali'a al-Sha'biyya",
+    "organizationType": "political party"
+  },
+  {
+    "id": "ye-lp",
+    "country": "YE",
+    "regions": [],
+    "nativeName": "حزب العمل اليمني",
+    "englishName": "Yemeni Labour Party",
+    "aliases": [
+      "Labour Party"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1969-09",
+    "dissolved": "1979-03-05",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Abdulwahid al-Muradi",
+    "ideologies": [
+      "Marxism",
+      "Scientific socialism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Yemeni Popular Unity Party",
+      "Yemeni Socialist Party"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "News Yemen · history of the Yemeni left parties",
+        "url": "https://www.newsyemen.net/article/11390",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Aden Gad · history of the Yemeni left parties",
+        "url": "https://www.adngad.net/articles/31986",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "A founding member of the National Democratic Front in 1976."
+    ],
+    "notes": "One source gives 1970 as the founding year. This is not the Yemeni Labour Party of 2012.",
+    "transliteration": "Hizb al-Amal al-Yamani",
+    "distinctOrganization": true,
+    "organizationType": "political party"
+  },
+  {
+    "id": "ye-ndf",
+    "country": "YE",
+    "regions": [],
+    "nativeName": "الجبهة الوطنية الديمقراطية",
+    "englishName": "National Democratic Front",
+    "abbreviation": "NDF",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#CE1126",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1976-02-02",
+    "dissolved": "1982",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Yahya Shami, Sultan Ahmad Umar",
+    "headquarters": [
+      "Aden"
+    ],
+    "ideologies": [
+      "Marxism–Leninism",
+      "Nasserism",
+      "Neo-Ba'athism",
+      "Revolutionary socialism",
+      "Anti-imperialism",
+      "Communism",
+      "Marxism",
+      "Arab nationalism",
+      "Arab socialism",
+      "Ba'athism",
+      "Socialism",
+      "Nationalism",
+      "Pan-Arabism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "National Democratic Front Party"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/National_Democratic_Front_(Yemen)",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D8%A9_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390690834",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Formed in Sanaa by the Revolutionary Democratic Party, the Organisation of Yemeni Revolutionary Resistors, the Labour Party, the Popular Vanguard and the Popular Democratic Union.",
+      "Fought the government of North Yemen in the NDF rebellion until 1982."
+    ],
+    "notes": "The party that later took this name has a separate record, National Democratic Front Party.",
+    "transliteration": "Al-Jabha al-Wataniyya al-Dimuqratiyya",
+    "distinctOrganization": true,
+    "organizationType": "Political coalition"
+  },
+  {
+    "id": "is-pup",
+    "country": "IS",
+    "regions": [],
+    "nativeName": "Sameiningarflokkur alþýðu – Sósíalistaflokkurinn",
+    "englishName": "People's Unity Party – Socialist Party",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1938-10-24",
+    "dissolved": "1968",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Einar Olgeirsson",
+    "founders": [
+      "Héðinn Valdimarsson"
+    ],
+    "headquarters": [
+      "Reykjavík"
+    ],
+    "ideologies": [
+      "Socialism",
+      "Anti-fascism",
+      "Communism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Communist Party of Iceland",
+      "Workers' Party of the Left Socialists"
+    ],
+    "successors": [
+      "People's Alliance"
+    ],
+    "qid": "Q1974972",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/People's_Unity_Party_%E2%80%93_Socialist_Party",
+      "https://is.wikipedia.org/wiki/Sameiningarflokkur_al%C3%BE%C3%BD%C3%B0u_-_S%C3%B3s%C3%ADalistaflokkurinn"
+    ],
+    "results": [
+      {
+        "election": "1953 Icelandic parliamentary election",
+        "date": "1953-06-28",
+        "voteShare": 16.05,
+        "votes": 12422,
+        "seats": 7,
+        "totalSeats": 52,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1323334121",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1949 Icelandic parliamentary election",
+        "date": "1949-10-23",
+        "voteShare": 19.49,
+        "votes": 14077,
+        "seats": 9,
+        "totalSeats": 52,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1323334091",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1946 Icelandic parliamentary election",
+        "date": "1946-06-30",
+        "voteShare": 19.5,
+        "votes": 13049,
+        "seats": 10,
+        "totalSeats": 52,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1323334061",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "October 1942 Icelandic parliamentary election",
+        "date": "1942-10-18",
+        "voteShare": 18.53,
+        "votes": 11059,
+        "seats": 10,
+        "totalSeats": 52,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378247028",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "July 1942 Icelandic parliamentary election",
+        "date": "1942-07-05",
+        "voteShare": 16.21,
+        "votes": 9423,
+        "seats": 6,
+        "totalSeats": 49,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378247018",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388977203",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q1974972?oldid=2501943164",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Published the newspaper Þjóðviljinn.",
+      "Ran in the People's Alliance from 1956 and merged into it in 1968."
+    ]
+  },
+  {
+    "id": "is-cu",
+    "country": "IS",
+    "regions": [],
+    "nativeName": "Kommúnistasamtökin",
+    "englishName": "Communist Union",
+    "abbreviation": "KS",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1980-05",
+    "dissolved": "1985",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Ari Trausti Guðmundsson",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Anti-revisionism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Communist Unity Movement (Marxist–Leninist)",
+      "Communist Party of Iceland (Marxist–Leninist)"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · context (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388986051",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Encyclopedia of Anti-Revisionism On-Line · notes on Icelandic Marxist–Leninists",
+        "url": "https://www.marxists.org/history/erol/iceland/notes-iceland.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Published Verkalýðsblaðið until March 1983."
+    ],
+    "notes": "It ended in the mid-1980s. The exact year is not established."
+  },
+  {
+    "id": "is-mso",
+    "country": "IS",
+    "regions": [],
+    "nativeName": "Baráttusamtök sósíalista",
+    "englishName": "Militant Socialist Organization",
+    "aliases": [
+      "Fylkingin"
+    ],
+    "formerNames": [
+      "Æskulýðsfylkingin",
+      "Fylkingin – baráttusamtök sósíalista",
+      "Fylking byltingarsinnaðra kommúnista"
+    ],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1938-11",
+    "dissolved": "1985",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Ragnar Stefánsson, Birna Þórðardóttir",
+    "ideologies": [
+      "Trotskyism",
+      "Revolutionary Marxism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q16419140",
+    "wikipedia": [
+      "https://is.wikipedia.org/wiki/%C3%86skul%C3%BD%C3%B0sfylkingin"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "Icelandic Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://is.wikipedia.org/w/index.php?oldid=1948289",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q16419140?oldid=681464688",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Encyclopedia of Anti-Revisionism On-Line · notes on Icelandic Marxist–Leninists",
+        "url": "https://www.marxists.org/history/erol/iceland/notes-iceland.pdf",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Neistar · in memory of Ragnar Stefánsson",
+        "url": "https://neistar.is/greinar/byltingin-her-og-nu-i-minningu-ragnars-stefanssonar/",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Began in November 1938 as the youth league of the Socialist Party and became an independent party in 1970.",
+      "Many members joined the People's Alliance in 1984. The name Baráttusamtök sósíalista dates from 1985."
+    ],
+    "notes": "It faded after 1985. The closing year is approximate. Its newspaper was Neisti."
+  },
+  {
+    "id": "is-cl",
+    "country": "IS",
+    "regions": [],
+    "nativeName": "Kommúnistadeildin",
+    "englishName": "Communist League",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "2002",
+    "dissolved": "2007",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Trotskyism",
+      "Revolutionary Marxism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q5154295",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_League_(Iceland)",
+      "https://is.wikipedia.org/wiki/Komm%C3%BAnistadeildin_(%C3%8Dsland)"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1324237029",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q5154295?oldid=2570250485",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Members of the Young Socialists formed an organizing committee in 2001."
+    ],
+    "notes": "It has not been active since 2006 or 2007."
+  },
+  {
+    "id": "xk-lck",
+    "country": "XK",
+    "regions": [],
+    "nativeName": "Lidhja e Komunistëve të Kosovës",
+    "englishName": "League of Communists of Kosovo",
+    "abbreviation": "LKK",
+    "aliases": [
+      "Savez komunista Kosova",
+      "Савез комуниста Косова"
+    ],
+    "formerNames": [
+      "Communist Party of Kosovo"
+    ],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1937-07-25",
+    "dissolved": "1990-10-12",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "headquarters": [
+      "Pristina"
+    ],
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Titoism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Socialist Party of Serbia",
+      "Social Democratic Party of Kosovo"
+    ],
+    "qid": "Q1265773",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/League_of_Communists_of_Kosovo",
+      "https://sq.wikipedia.org/wiki/Lidhja_e_Komunist%C3%ABve_t%C3%AB_Kosov%C3%ABs"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389016145",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q1265773?oldid=2563738077",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Kosovo branch of the League of Communists of Yugoslavia."
+    ]
+  },
+  {
+    "id": "xk-omlk",
+    "country": "XK",
+    "regions": [],
+    "nativeName": "Organizata Marksiste-Leniniste e Kosovës",
+    "englishName": "Marxist–Leninist Organisation of Kosova",
+    "abbreviation": "OMLK",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "dissolved": "1982-05-15",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Xhafer Shatri",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Hoxhaism",
+      "Communism",
+      "Marxism",
+      "Anti-revisionism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Marxist–Leninist Group of Kosovo"
+    ],
+    "successors": [
+      "People's Movement of Kosovo"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "Südosteuropa (2021) · Marxist–Leninist groups in Kosovo",
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/soeu-2021-0026/html",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Pashtriku · Osman Osmani on the founding of the LRSSHJ",
+        "url": "https://pashtriku.org/osman-osmani-31-vjet-nga-themelimi-i-levizjes-per-republiken-socialiste-shqiptare-ne-jugosllavi-lrsshj/",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Successor to the Marxist–Leninist Group of the 1970s.",
+      "Called itself the Popular Front for the Republic of Kosovo from mid-1981.",
+      "Joined the movement that became the People's Movement of Kosovo on 15 May 1982."
+    ],
+    "notes": "No source found gives a founding date."
+  },
+  {
+    "id": "xk-cmlp",
+    "country": "XK",
+    "regions": [],
+    "nativeName": "Partia Komuniste Marksiste-Leniniste e Shqiptarëve në Jugosllavi",
+    "englishName": "Communist Marxist–Leninist Party of Albanians in Yugoslavia",
+    "abbreviation": "PKMLSHJ",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1978",
+    "dissolved": "1982-02-17",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Abdullah Prapashtica",
+    "founders": [
+      "Abdullah Prapashtica",
+      "Osman Osmani",
+      "Rexhep Maqedonci"
+    ],
+    "headquarters": [
+      "Pristina"
+    ],
+    "ideologies": [
+      "Marxism–Leninism",
+      "Hoxhaism",
+      "Communism",
+      "Marxism",
+      "Anti-revisionism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "People's Movement of Kosovo"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · context (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388981663",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Pashtriku · Osman Osmani on the founding of the LRSSHJ",
+        "url": "https://pashtriku.org/osman-osmani-31-vjet-nga-themelimi-i-levizjes-per-republiken-socialiste-shqiptare-ne-jugosllavi-lrsshj/",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Its first group formed in 1975 and the party was founded in summer 1978.",
+      "Merged on 17 February 1982 into the movement that became the People's Movement of Kosovo."
+    ]
+  },
+  {
+    "id": "xk-nlmk",
+    "country": "XK",
+    "regions": [],
+    "nativeName": "Lëvizja Nacionalçlirimtare e Kosovës dhe e Viseve të tjera Shqiptare në Jugosllavi",
+    "englishName": "National Liberation Movement of Kosovo and Other Albanian Regions of Yugoslavia",
+    "abbreviation": "LNÇKVSHJ",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1978-02",
+    "dissolved": "1982-02-17",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Metush Krasniqi",
+    "founders": [
+      "Metush Krasniqi",
+      "Jusuf Gërvalla",
+      "Sabri Novosella"
+    ],
+    "ideologies": [
+      "Marxism–Leninism",
+      "Albanian nationalism",
+      "Communism",
+      "Marxism",
+      "Nationalism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "People's Movement of Kosovo"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · context (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388981663",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Pashtriku · Osman Osmani on the founding of the LRSSHJ",
+        "url": "https://pashtriku.org/osman-osmani-31-vjet-nga-themelimi-i-levizjes-per-republiken-socialiste-shqiptare-ne-jugosllavi-lrsshj/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Südosteuropa (2021) · Marxist–Leninist groups in Kosovo",
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/soeu-2021-0026/html",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Merged on 17 February 1982 into the movement that became the People's Movement of Kosovo."
+    ],
+    "notes": "Its ideology is disputed: co-founder Sabri Novosella says Metush Krasniqi rejected communism."
+  },
+  {
+    "id": "xk-rpf",
+    "country": "XK",
+    "regions": [],
+    "nativeName": "Fronti i Kuq Popullor",
+    "englishName": "Red Popular Front",
+    "abbreviation": "FKP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1978-09",
+    "dissolved": "1982-01-17",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Ibrahim Kelmendi",
+    "founders": [
+      "Ibrahim Kelmendi",
+      "Besim Rexha",
+      "Xhevat Ramabaja",
+      "Idriz Bajra"
+    ],
+    "headquarters": [
+      "Bochum"
+    ],
+    "ideologies": [
+      "Marxism–Leninism",
+      "Hoxhaism",
+      "Albanian nationalism",
+      "Communism",
+      "Marxism",
+      "Anti-revisionism",
+      "Nationalism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "People's Movement of Kosovo"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "Fjala e Lirë · Ibrahim Kelmendi on the Red Popular Front",
+        "url": "https://www.fjalaelire.com/post/fronti-i-kuq-popullor-fkp",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Founded by Kosovo Albanian emigrants in West Germany.",
+      "Published the newspaper Bashkimi."
+    ],
+    "notes": "Dates come from the account of its founder Ibrahim Kelmendi."
+  },
+  {
+    "id": "xk-lkck",
+    "country": "XK",
+    "regions": [],
+    "nativeName": "Lëvizja Kombëtare për Çlirimin e Kosovës",
+    "englishName": "National Movement for the Liberation of Kosovo",
+    "abbreviation": "LKÇK",
+    "aliases": [
+      "National Liberation Movement of Kosovo"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1993-05-25",
+    "dissolved": "2011-05-23",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Avni Klinaku",
+    "founders": [
+      "Avni Klinaku",
+      "Bahri Fazliu",
+      "Salih Mustafa"
+    ],
+    "headquarters": [
+      "Pristina"
+    ],
+    "ideologies": [
+      "Marxism–Leninism",
+      "Hoxhaism",
+      "Albanian nationalism",
+      "Left-wing nationalism",
+      "Communism",
+      "Marxism",
+      "Anti-revisionism",
+      "Nationalism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "splitFrom": [
+      "People's Movement of Kosovo"
+    ],
+    "successors": [
+      "Movement for Unification"
+    ],
+    "qid": "Q6974416",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/National_Movement_for_the_Liberation_of_Kosovo",
+      "https://sq.wikipedia.org/wiki/L%C3%ABvizja_Komb%C3%ABtare_p%C3%ABr_%C3%87lirimin_e_Kosov%C3%ABs"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389008589",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q6974416?oldid=2497286610",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Merged into the Movement for Unification in 2011."
+    ]
+  },
+  {
+    "id": "mc-pcm",
+    "country": "MC",
+    "regions": [],
+    "nativeName": "Parti communiste monégasque",
+    "englishName": "Monegasque Communist Party",
+    "abbreviation": "PCM",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Communism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "French Wikipedia contributors · context (CC BY-SA 4.0)",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=236883268",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "UFAC Bagnolet · the liberation of Monaco",
+        "url": "https://ufacbagnolet.over-blog.com/article-23208615.html",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "In August 1944 its members planned to proclaim a republic in Monaco."
+    ],
+    "notes": "It appears to have been the Monaco section of the French Communist Party. No source found gives founding and closing dates."
+  },
+  {
+    "id": "sm-rc",
+    "country": "SM",
+    "regions": [],
+    "nativeName": "Rifondazione Comunista Sammarinese",
+    "englishName": "Sammarinese Communist Refoundation",
+    "abbreviation": "RCS",
+    "aliases": [
+      "Communist Refoundation"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1992",
+    "dissolved": "2012",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Angelo Della Valle",
+    "headquarters": [
+      "Borgo Maggiore"
+    ],
+    "ideologies": [
+      "Communism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [
+      "PEL / Party of the European Left"
+    ],
+    "splitFrom": [
+      "Sammarinese Democratic Progressive Party"
+    ],
+    "successors": [
+      "United Left"
+    ],
+    "qid": "Q2003621",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Sammarinese_Communist_Refoundation",
+      "https://it.wikipedia.org/wiki/Rifondazione_Comunista_Sammarinese"
+    ],
+    "results": [
+      {
+        "election": "2001 San Marino general election",
+        "date": "2001-06-10",
+        "voteShare": 3.39,
+        "votes": 738,
+        "seats": 2,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1345951812",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1998 San Marino general election",
+        "date": "1998-05-31",
+        "voteShare": 3.27,
+        "votes": 714,
+        "seats": 2,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1345951800",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1993 San Marino general election",
+        "date": "1993-05",
+        "voteShare": 3.36,
+        "votes": 731,
+        "seats": 2,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1345951791",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388974382",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q2003621?oldid=2388972735",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Formed when the Sammarinese Communist Party became the Sammarinese Democratic Progressive Party.",
+      "Ran in the United Left from 2006 and merged into it in 2012."
+    ]
+  },
+  {
+    "id": "my-nkcp",
+    "country": "MY",
+    "regions": [],
+    "nativeName": "Parti Komunis Kalimantan Utara",
+    "englishName": "North Kalimantan Communist Party",
+    "abbreviation": "NKCP",
+    "aliases": [
+      "北加里曼丹共產黨",
+      "PKKU"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1971-09-19",
+    "dissolved": "1990-10-17",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Wen Ming Chyuan",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Mao Zedong Thought",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "relatedTerritories": [
+      "BN"
+    ],
+    "qid": "Q7055750",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/North_Kalimantan_Communist_Party",
+      "https://ms.wikipedia.org/wiki/Parti_Komunis_Kalimantan_Utara",
+      "https://zh.wikipedia.org/wiki/%E5%8C%97%E5%8A%A0%E9%87%8C%E6%9B%BC%E4%B8%B9%E5%85%B1%E4%BA%A7%E5%85%9A"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388976783",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q7055750?oldid=2452181529",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Its members counted 19 September 1965 as the founding date.",
+      "Active in the Sarawak insurgency until the peace agreement of 17 October 1990."
+    ],
+    "organizationType": "political party"
+  },
+  {
+    "id": "bn-prb",
+    "country": "BN",
+    "regions": [],
+    "nativeName": "Parti Rakyat Brunei",
+    "englishName": "Brunei People's Party",
+    "abbreviation": "PRB",
+    "aliases": [
+      "ڤرتي رعيت بروني",
+      "BRP"
+    ],
+    "formerNames": [],
+    "color": "#964B00",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1956-01-21",
+    "dissolved": "1962-12-09",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "A. M. Azahari",
+    "founders": [
+      "A. M. Azahari",
+      "Salleh Masri"
+    ],
+    "headquarters": [
+      "Bandar Seri Begawan"
+    ],
+    "ideologies": [
+      "Left-wing nationalism",
+      "Malay nationalism",
+      "Anti-colonialism",
+      "Nationalism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "membership": {
+      "count": 16000,
+      "date": "1957"
+    },
+    "qid": "Q4721260",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Brunei_People's_Party",
+      "https://ms.wikipedia.org/wiki/Parti_Rakyat_Brunei"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388990446",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q4721260?oldid=2502640920",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Won the district council elections of 1962.",
+      "Banned on 9 December 1962. Members continued in exile."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "BN",
+      "period": "1962-12-09",
+      "type": "Former ban",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388990446"
+    },
+    "organizationType": "political party"
+  },
+  {
+    "id": "kh-cnup",
+    "country": "KH",
+    "regions": [],
+    "nativeName": "គណបក្សសាមគ្គីជាតិកម្ពុជា",
+    "englishName": "Cambodian National Unity Party",
+    "abbreviation": "CNUP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#DC143C",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1992-11-30",
+    "dissolved": "1997",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Khieu Samphan",
+    "founders": [
+      "Khieu Samphan",
+      "Son Sen"
+    ],
+    "ideologies": [
+      "Liberal democracy"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Party of Democratic Kampuchea"
+    ],
+    "successors": [
+      "Khmer National Solidarity Party"
+    ],
+    "qid": "Q5025167",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Cambodian_National_Unity_Party",
+      "https://km.wikipedia.org/wiki/%E1%9E%82%E1%9E%8E%E1%9E%94%E1%9E%80%E1%9F%92%E1%9E%9F%E1%9E%9F%E1%9E%B6%E1%9E%98%E1%9E%82%E1%9F%92%E1%9E%82%E1%9E%B8%E1%9E%87%E1%9E%B6%E1%9E%8F%E1%9E%B7%E1%9E%80%E1%9E%98%E1%9F%92%E1%9E%96%E1%9E%BB%E1%9E%87%E1%9E%B6"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391837098",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q5025167?oldid=2501000704",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Created by the Khmer Rouge to take part in the 1993 election, which it then boycotted."
+    ],
+    "notes": "The party professed liberal democracy. Its leaders came from the Khmer Rouge.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "kh-pracheachon",
+    "country": "KH",
+    "regions": [],
+    "nativeName": "ក្រុមប្រជាជន",
+    "englishName": "Krom Pracheachon",
+    "aliases": [
+      "Pracheachon",
+      "People's Group"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1954",
+    "dissolved": "1972",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Non Suon, Keo Meas",
+    "headquarters": [
+      "Phnom Penh"
+    ],
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q4919247",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Pracheachon"
+    ],
+    "results": [
+      {
+        "election": "1958 Cambodian general election",
+        "date": "1958-03-23",
+        "voteShare": 0.02,
+        "votes": 409,
+        "seats": 0,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1361301683",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1955 Cambodian general election",
+        "date": "1955",
+        "voteShare": 3.87,
+        "votes": 29505,
+        "seats": 0,
+        "totalSeats": 91,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1361300955",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389007530",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q4919247?oldid=2413043765",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Legal front of the Cambodian communists after the Geneva Conference."
+    ],
+    "notes": "Sources differ on its 1955 vote. The article on the party gives 31,034.",
+    "organizationType": "Political front"
+  },
+  {
+    "id": "my-cpm",
+    "country": "MY",
+    "regions": [],
+    "nativeName": "Parti Komunis Malaya",
+    "englishName": "Communist Party of Malaya",
+    "abbreviation": "CPM",
+    "aliases": [
+      "Malayan Communist Party",
+      "MCP",
+      "PKM",
+      "馬來亞共產黨",
+      "马来亚共产党"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1930-04-30",
+    "dissolved": "1989-12-02",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Chin Peng",
+    "founders": [
+      "Lei Kuang-juan",
+      "Wu Ching",
+      "Wei Ching-chow",
+      "Lin Ching-chung",
+      "Chen Shao-chang"
+    ],
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Mao Zedong Thought",
+      "Anti-imperialism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "South Seas Communist Party"
+    ],
+    "relatedTerritories": [
+      "SG"
+    ],
+    "membership": {
+      "count": 40000,
+      "date": "1939"
+    },
+    "qid": "Q2448312",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Malayan_Communist_Party",
+      "https://ms.wikipedia.org/wiki/Parti_Komunis_Malaya",
+      "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%9D%A5%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390506890",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q2448312?oldid=2558497926",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Led the armed struggle in the Malayan Emergency from 1948 to 1960.",
+      "Laid down its arms under the Hat Yai peace agreement of 2 December 1989."
+    ],
+    "organizationType": "political party"
+  },
+  {
+    "id": "my-mnlf",
+    "country": "MY",
+    "regions": [],
+    "nativeName": "馬來亞民族解放陣線",
+    "englishName": "Malayan National Liberation Front",
+    "abbreviation": "MNLF",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1968-11-25",
+    "dissolved": "1989-12-02",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "founders": [
+      "蔡健樞",
+      "蔡忠龙"
+    ],
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Mao Zedong Thought",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "relatedTerritories": [
+      "SG"
+    ],
+    "qid": "Q16999194",
+    "wikipedia": [
+      "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%BE%86%E4%BA%9E%E6%B0%91%E6%97%8F%E8%A7%A3%E6%94%BE%E9%99%A3%E7%B7%9A"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "Chinese Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=85597450",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q16999194?oldid=2563239926",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · context (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387329975",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "National Archives of Singapore · government statement of 23 June 1975",
+        "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/19750623_0001.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Founded in Malacca. It joined the united front of the Communist Party of Malaya in October 1970.",
+      "Police broke up its organization in Singapore in the mid-1970s."
+    ],
+    "distinctOrganization": true,
+    "organizationType": "Liberation front"
+  },
+  {
+    "id": "my-mnll",
+    "country": "MY",
+    "regions": [],
+    "nativeName": "Malayan National Liberation League",
+    "englishName": "Malayan National Liberation League",
+    "abbreviation": "MNLL",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Communism",
+      "Anti-imperialism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "relatedTerritories": [
+      "SG"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "National Archives of Singapore · government statement of 23 June 1975",
+        "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/19750623_0001.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "United-front organization of the Communist Party of Malaya, with a mission in Jakarta in the 1960s."
+    ],
+    "notes": "No source found gives founding and closing dates.",
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "bi-ubu",
+    "country": "BI",
+    "regions": [],
+    "nativeName": "Parti des travailleurs du Burundi",
+    "englishName": "Burundi Workers' Party",
+    "abbreviation": "UBU",
+    "aliases": [
+      "Umugambwe w'Abakozi b'Uburundi"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1979-12",
+    "dissolved": "1986",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "founders": [
+      "Salvator Buyagu",
+      "Cyprien Ntaryamira",
+      "Melchior Ndadaye",
+      "Jérôme Ndiho",
+      "Festus Ntanyungu",
+      "Jean Ndikumana",
+      "Sylvestre Ntibantunganya"
+    ],
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Front for Democracy in Burundi"
+    ],
+    "qid": "Q3896830",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Burundi_Workers'_Party"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388984194",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q3896830?oldid=2279445197",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Drew its support from Burundian refugees in Rwanda."
+    ],
+    "organizationType": "political party"
+  },
+  {
+    "id": "bi-meproba",
+    "country": "BI",
+    "regions": [],
+    "nativeName": "Mouvement des étudiants progressistes barundi",
+    "englishName": "Movement of Progressive Barundi Students",
+    "abbreviation": "MEPROBA",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · context (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388984194",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Journal of Modern African Studies (2022) · Burundian exile politics",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/99A800704276CBEABD3B871F2AE747AF/S0022278X22000088a.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Organization of Burundian students in exile in Belgium.",
+      "Members later formed the Burundi Workers' Party."
+    ],
+    "notes": "Sources place its founding in the late 1960s or early 1970s. No source found gives a closing date.",
+    "organizationType": "Student organization"
+  },
+  {
+    "id": "km-fd",
+    "country": "KM",
+    "regions": [],
+    "nativeName": "Front démocratique des Comores",
+    "englishName": "Democratic Front of the Comoros",
+    "abbreviation": "FD",
+    "aliases": [
+      "Front démocratique",
+      "FDC"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "inactive",
+    "manualSelectable": true,
+    "founded": "1982",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Moustoifa Saïd Cheikh",
+    "ideologies": [
+      "Socialism",
+      "Communism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q20982156",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democratic_Front_of_the_Comoros",
+      "https://fr.wikipedia.org/wiki/Front_d%C3%A9mocratique_des_Comores"
+    ],
+    "results": [
+      {
+        "election": "1993 Comorian parliamentary election",
+        "date": "1993-12",
+        "seats": 0,
+        "totalSeats": 42,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1274641940",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1992 Comorian parliamentary election",
+        "date": "1992-11-22",
+        "voteShare": 7.97,
+        "votes": 11615,
+        "seats": 2,
+        "totalSeats": 42,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1360605929",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1254699597",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q20982156?oldid=2343720430",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "French Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=235014466",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Comores Droit · 30 years of the Democratic Front",
+        "url": "http://comoresdroit.centerblog.net/902-Le-Front-democratique-fete-ses-30-ans",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Masiwa · 8 March 1985",
+        "url": "https://masiwa-comores.com/culture/histoire/8-mars-1985-lechec-du-mouvement-revolutionnaire-comorien/",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Many members were arrested after the mutiny of 8 March 1985.",
+      "Lost both of its seats in the 1993 election.",
+      "Marked its 30th anniversary in March 2012."
+    ],
+    "notes": "No activity after 2012 was found.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "km-mcmlc",
+    "country": "KM",
+    "regions": [],
+    "nativeName": "Mouvement communiste marxiste-léniniste des Comores",
+    "englishName": "Comorian Marxist–Leninist Communist Movement",
+    "abbreviation": "MCMLC",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "dissolved": "1985",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Muzdalifa House · the Comorian revolutionary left",
+        "url": "https://muzdalifahouse.com/2022/11/04/16560/",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Clandestine core of the Democratic Front, broken up after the mutiny of 8 March 1985."
+    ],
+    "notes": "No source found gives a founding date.",
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "km-pasoco",
+    "country": "KM",
+    "regions": [],
+    "nativeName": "Parti socialiste des Comores",
+    "englishName": "Socialist Party of the Comoros",
+    "abbreviation": "PASOCO",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1968",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Salim Himidi",
+    "ideologies": [
+      "Revolutionary socialism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Muzdalifa House · Salim Himidi",
+        "url": "https://muzdalifahouse.com/2020/04/02/salim-himidi-le-kumredi-de-la-politique-comorienne/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Comores Infos · key dates in Comorian history",
+        "url": "https://www.comoresinfos.net/quelques-dates-reperes-de-lhistoire-des-comores/",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Independence party. Salim Himidi became its secretary-general in 1972.",
+      "Supported the front of Ali Soilihi."
+    ],
+    "notes": "It ended in the second half of the 1970s. The exact year is not established.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "km-cnpac",
+    "country": "KM",
+    "regions": [],
+    "nativeName": "National Council for an Alternative Party in the Comoros",
+    "englishName": "National Council for an Alternative Party in the Comoros",
+    "abbreviation": "CNPAC",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "unverified",
+    "manualSelectable": true,
+    "quality": "unverified",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [],
+    "notes": "No independent source for this organization was found in December 2026. The name comes from a list supplied to this project, which calls it revolutionary socialist.",
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "dj-mpl",
+    "country": "DJ",
+    "regions": [],
+    "nativeName": "Mouvement populaire de libération",
+    "englishName": "Popular Liberation Movement",
+    "abbreviation": "MPL",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1975",
+    "dissolved": "1979-06",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Mohamed Kamil Mohamed",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Maoism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Democratic Front for the Liberation of Djibouti"
+    ],
+    "qid": "Q3326757",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_populaire_de_lib%C3%A9ration_(Djibouti)"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "French Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=214108539",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q3326757?oldid=2242082898",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Won five seats in the assembly elected in May 1977.",
+      "Merged with the National Union for Independence in June 1979."
+    ],
+    "restrictionHistory": {
+      "jurisdiction": "DJ",
+      "period": "1977-12-16",
+      "type": "Former ban",
+      "source": "https://fr.wikipedia.org/w/index.php?oldid=214108539"
+    },
+    "organizationType": "Liberation movement"
+  },
+  {
+    "id": "er-eprp",
+    "country": "ER",
+    "regions": [],
+    "nativeName": "Eritrean People's Revolutionary Party",
+    "englishName": "Eritrean People's Revolutionary Party",
+    "abbreviation": "EPRP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1971",
+    "dissolved": "1989",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Isaias Afwerki",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Maoism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q112701297",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Eritrean_People's_Revolutionary_Party"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1306013300",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q112701297?oldid=2392591728",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Dan Connell · the EPLF and its clandestine party",
+        "url": "https://www.marxists.org/history/erol/eritrea/connell-eplf.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Clandestine party at the core of the Eritrean People's Liberation Front."
+    ],
+    "organizationType": "political party"
+  },
+  {
+    "id": "er-edwpp",
+    "country": "ER",
+    "regions": [],
+    "nativeName": "Eritrean Democratic Working People's Party",
+    "englishName": "Eritrean Democratic Working People's Party",
+    "abbreviation": "EDWPP",
+    "aliases": [
+      "Labour Party"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1968-11",
+    "dissolved": "1982",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "founders": [
+      "Azein Yassin",
+      "Saleh Iyay"
+    ],
+    "ideologies": [
+      "Marxism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Communism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q22948428",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Eritrean_Democratic_Working_People's_Party"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1301508577",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q22948428?oldid=2171593216",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Dan Connell · the EPLF and its clandestine party",
+        "url": "https://www.marxists.org/history/erol/eritrea/connell-eplf.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Clandestine party at the core of the Eritrean Liberation Front."
+    ],
+    "organizationType": "political party"
+  },
+  {
+    "id": "er-elm",
+    "country": "ER",
+    "regions": [],
+    "nativeName": "حركة التحرير الإريترية",
+    "englishName": "Eritrean Liberation Movement",
+    "abbreviation": "ELM",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1958",
+    "dissolved": "1965",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "founders": [
+      "Mohammed Saeed Nawed",
+      "Saleh Ahmed Iyay",
+      "Yasin Aqeda"
+    ],
+    "headquarters": [
+      "Port Sudan"
+    ],
+    "ideologies": [
+      "Eritrean nationalism",
+      "Nationalism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Eritrean Liberation Front"
+    ],
+    "qid": "Q135428097",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Eritrean_Liberation_Movement",
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%A5%D8%B1%D8%AA%D8%B1%D9%8A%D8%A9"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389039731",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q135428097?oldid=2571995213",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Founded in Port Sudan. The Eritrean Liberation Front destroyed its armed unit in 1965."
+    ],
+    "notes": "No source found describes the movement as Marxist.",
+    "transliteration": "Harakat al-Tahrir al-Iritriyya",
+    "organizationType": "Liberation movement"
+  },
+  {
+    "id": "gm-sp",
+    "country": "GM",
+    "regions": [],
+    "nativeName": "Gambia Socialist Party",
+    "englishName": "Gambia Socialist Party",
+    "abbreviation": "GSP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Socialism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Historical Dictionary of The Gambia",
+        "url": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "An early attempt of the 1970s, linked to Pengu George, who later led the Gambia Socialist Revolutionary Party."
+    ],
+    "notes": "The source calls it abortive and gives no exact dates.",
+    "distinctOrganization": true,
+    "organizationType": "political party"
+  },
+  {
+    "id": "gm-moja",
+    "country": "GM",
+    "regions": [],
+    "nativeName": "Movement for Justice in Africa – Gambia",
+    "englishName": "Movement for Justice in Africa – Gambia",
+    "abbreviation": "MOJA-G",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1979",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Koro Sallah, Ousman Manjang",
+    "ideologies": [
+      "Marxism",
+      "Pan-Africanism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · context (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388980663",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Historical Dictionary of The Gambia",
+        "url": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Banned on 30 October 1980. Members continued underground and in exile."
+    ],
+    "notes": "No source found gives a closing date.",
+    "restrictionHistory": {
+      "jurisdiction": "GM",
+      "period": "1980-10-30",
+      "type": "Former ban",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388980663"
+    },
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "lr-moja",
+    "country": "LR",
+    "regions": [],
+    "nativeName": "Movement for Justice in Africa",
+    "englishName": "Movement for Justice in Africa",
+    "abbreviation": "MOJA",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "founded": "1973",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Togba Nah Tipoteh",
+    "founders": [
+      "Togba Nah Tipoteh"
+    ],
+    "ideologies": [
+      "Social democracy",
+      "Democratic socialism",
+      "Pan-Africanism",
+      "Socialism"
+    ],
+    "position": "centre-left to left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Liberian People's Party"
+    ],
+    "qid": "Q6926669",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Movement_for_Justice_in_Africa"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388980663",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q6926669?oldid=2564654141",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Its members founded the Liberian People's Party."
+    ],
+    "notes": "Sources describe it as social democratic. No source found calls the organization Marxist.",
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "lr-ppp",
+    "country": "LR",
+    "regions": [],
+    "nativeName": "Progressive People's Party",
+    "englishName": "Progressive People's Party",
+    "abbreviation": "PPP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "founded": "1980",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Chea Cheapoo",
+    "ideologies": [],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Progressive Alliance of Liberia"
+    ],
+    "qid": "Q7248796",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Progressive_People's_Party_(Liberia)"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1247340901",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q7248796?oldid=2356665392",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Chea Cheapoo won 0.34% in the 1997 presidential election and 0.3% in 2011.",
+      "It won no seats in 1997 or 2011."
+    ],
+    "notes": "Its current status is not established. No source read for this record states its ideology.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "mr-pkm",
+    "country": "MR",
+    "regions": [],
+    "nativeName": "Parti des Kadihines de Mauritanie",
+    "englishName": "Mauritanian Kadihine Party",
+    "abbreviation": "PKM",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1973-10",
+    "dissolved": "1977",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Marxism",
+      "Marxism–Leninism",
+      "Maoism",
+      "Socialism",
+      "Communism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "National Democratic Movement"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "ROAPE · a journey with Cheddad into Mauritanian revolutionary activism",
+        "url": "https://roape.net/2024/03/05/a-journey-with-cheddad-into-mauritanian-revolutionary-activism/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Cridem · history of the Kadihine movement",
+        "url": "https://cridem.org/C_Info.php?article=731286",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Cridem · the Kadihine Party",
+        "url": "https://cridem.org/C_Info.php?article=746246",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Grew out of the National Democratic Movement of 1968 and was declared in October 1973.",
+      "Many members joined the ruling Mauritanian People's Party after 1975."
+    ],
+    "notes": "Its newspaper was Sayhat el Madhloum. The closing year is approximate.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "mz-pacomo",
+    "country": "MZ",
+    "regions": [],
+    "nativeName": "Partido Comunista de Moçambique",
+    "englishName": "Communist Party of Mozambique",
+    "abbreviation": "PACOMO",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "inactive",
+    "manualSelectable": true,
+    "founded": "1995-04-12",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Almeida Tesoura",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q5154421",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Mozambique",
+      "https://pt.wikipedia.org/wiki/Partido_Comunista_de_Mo%C3%A7ambique"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388983571",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q5154421?oldid=2221565274",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "organizationType": "political party"
+  },
+  {
+    "id": "sl-slparm",
+    "country": "SL",
+    "regions": [],
+    "nativeName": "Sierra Leone Pan-African Revolutionary Movement",
+    "englishName": "Sierra Leone Pan-African Revolutionary Movement",
+    "abbreviation": "SLPARM",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1987",
+    "dissolved": "1989",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Alie Kabbah",
+    "ideologies": [
+      "Pan-Africanism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Special Court for Sierra Leone · Taylor judgment",
+        "url": "https://www.rscsl.org/Documents/Decisions/Taylor/1283/SCSL-03-01-T-1283.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Formed among Sierra Leoneans who trained in Libya. Some of them later joined the Revolutionary United Front."
+    ],
+    "notes": "The dates are the years of activity named in the Taylor judgment.",
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "sl-youth-league",
+    "country": "SL",
+    "regions": [],
+    "nativeName": "West African Youth League (Sierra Leone)",
+    "englishName": "Sierra Leone Youth League",
+    "abbreviation": "WAYL",
+    "aliases": [
+      "West African Youth League"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1938-05-12",
+    "dissolved": "1950",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "I. T. A. Wallace-Johnson",
+    "founders": [
+      "I. T. A. Wallace-Johnson"
+    ],
+    "headquarters": [
+      "Freetown"
+    ],
+    "ideologies": [
+      "Anti-colonialism",
+      "Trade unionism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "National Council of Sierra Leone"
+    ],
+    "qid": "Q7984267",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/West_African_Youth_League"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1359590652",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q7984267?oldid=2517082428",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "International Review of Social History · Liberty or Death (Sierra Leone Youth League)",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2A1687E08A291A689B8A007F10EC4267/S0020859000113203a.pdf",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Hansard · Sierra Leone (Youth League), 8 May 1940",
+        "url": "https://hansard.parliament.uk/commons/1940-05-08/debates/cd6b72a4-9960-40cb-a46a-79aee8123912/SierraLeone(YouthLeague)",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Won the Freetown City Council election of 1938.",
+      "Declined after its leader was interned in 1939 and merged into the National Council of Sierra Leone in 1950."
+    ],
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "tz-umma",
+    "country": "TZ",
+    "regions": [],
+    "nativeName": "Umma Party",
+    "englishName": "Umma Party",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1963",
+    "dissolved": "1964-03-08",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Abdulrahman Muhammad Babu",
+    "founders": [
+      "Abdulrahman Muhammad Babu"
+    ],
+    "headquarters": [
+      "Zanzibar City"
+    ],
+    "ideologies": [
+      "Marxism",
+      "Scientific socialism",
+      "Arab socialism",
+      "Republicanism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "splitFrom": [
+      "Zanzibar Nationalist Party"
+    ],
+    "successors": [
+      "Afro-Shirazi Party"
+    ],
+    "qid": "Q3133287",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Umma_Party_(Zanzibar)"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389005018",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q3133287?oldid=2578719885",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Took part in the Zanzibar Revolution of January 1964 and merged into the Afro-Shirazi Party."
+    ],
+    "organizationType": "political party"
+  },
+  {
+    "id": "bs-vp",
+    "country": "BS",
+    "regions": [],
+    "nativeName": "Vanguard Nationalist and Socialist Party",
+    "englishName": "Vanguard Nationalist and Socialist Party",
+    "abbreviation": "VNSP",
+    "aliases": [
+      "Vanguard Party"
+    ],
+    "formerNames": [],
+    "color": "#000000",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1972",
+    "dissolved": "1987",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "John T. McCartney",
+    "founders": [
+      "John T. McCartney",
+      "Lionel Carey",
+      "Wallis Carey",
+      "Charles Fawkes"
+    ],
+    "ideologies": [
+      "Socialism",
+      "Black Power",
+      "Anti-colonialism",
+      "Anti-imperialism",
+      "Anti-racism",
+      "Feminism",
+      "Federalism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q17093423",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Vanguard_Nationalist_and_Socialist_Party"
+    ],
+    "results": [
+      {
+        "election": "1982 Bahamian general election",
+        "date": "1982-06-10",
+        "voteShare": 0.24,
+        "votes": 181,
+        "seats": 0,
+        "totalSeats": 43,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392350268",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1977 Bahamian general election",
+        "date": "1977-07-19",
+        "voteShare": 0.09,
+        "votes": 55,
+        "seats": 0,
+        "totalSeats": 38,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392067175",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392639718",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q17093423?oldid=2582437789",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Published the newspaper The Vanguard."
+    ],
+    "notes": "Its program followed the Black Panther Party. No source read for this record calls it Marxist–Leninist.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "bz-pac",
+    "country": "BZ",
+    "regions": [],
+    "nativeName": "People's Action Committee",
+    "englishName": "People's Action Committee",
+    "abbreviation": "PAC",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1969",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Assad Shoman, Said Musa",
+    "founders": [
+      "Assad Shoman",
+      "Said Musa"
+    ],
+    "ideologies": [
+      "Anti-colonialism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Amandala · the original Said",
+        "url": "https://amandala.com.bz/news/the-original-said/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Amandala · From the Publisher",
+        "url": "https://amandala.com.bz/news/publisher-88/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Ohio State University · thesis on Belizean nationalism",
+        "url": "https://kb.osu.edu/server/api/core/bitstreams/c976883a-8e74-474b-8e06-c9beecc64291/content",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Joined the United Black Association for Development in the Revolitical Action Movement in October 1969."
+    ],
+    "notes": "No source found gives a closing date.",
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "bz-ram",
+    "country": "BZ",
+    "regions": [],
+    "nativeName": "Revolitical Action Movement",
+    "englishName": "Revolitical Action Movement",
+    "abbreviation": "RAM",
+    "aliases": [
+      "Revolutionary Action Movement"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1969-10",
+    "dissolved": "1970",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Anti-capitalism",
+      "Black Power",
+      "Anti-colonialism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "United Black Association for Development",
+      "People's Action Committee"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "Amandala · From the Publisher",
+        "url": "https://amandala.com.bz/news/publisher-88/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Ohio State University · thesis on Belizean nationalism",
+        "url": "https://kb.osu.edu/server/api/core/bitstreams/c976883a-8e74-474b-8e06-c9beecc64291/content",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Alliance of the United Black Association for Development and the People's Action Committee. It broke up in early 1970."
+    ],
+    "organizationType": "Political coalition"
+  },
+  {
+    "id": "dm-dlma",
+    "country": "DM",
+    "regions": [],
+    "nativeName": "Dominica Liberation Movement Alliance",
+    "englishName": "Dominica Liberation Movement Alliance",
+    "abbreviation": "DLMA",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#975FBC",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1979",
+    "dissolved": "1985",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Atherton Martin",
+    "ideologies": [],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "splitFrom": [
+      "Dominica Labour Party"
+    ],
+    "successors": [
+      "Dominica Labour Party"
+    ],
+    "qid": "Q5290694",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Dominica_Liberation_Movement_Alliance"
+    ],
+    "results": [
+      {
+        "election": "1980 Dominican general election",
+        "date": "1980-07-21",
+        "voteShare": 8.42,
+        "votes": 2575,
+        "seats": 0,
+        "totalSeats": 21,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383801686",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389945595",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q5290694?oldid=2397928128",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Merged into the Dominica Labour Party in 1985."
+    ],
+    "notes": "The article calls it left-wing and names no ideology.",
+    "organizationType": "Political alliance"
+  },
+  {
+    "id": "dm-mnd",
+    "country": "DM",
+    "regions": [],
+    "nativeName": "Movement for a New Dominica",
+    "englishName": "Movement for a New Dominica",
+    "abbreviation": "MND",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "William \"Para\" Riviere",
+    "ideologies": [
+      "Black Power"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Dompedia · Black Power in Dominica",
+        "url": "https://www.dom767.com/dompedia/black-power-in-dominica/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Dompedia · William \"Para\" Riviere",
+        "url": "https://www.dom767.com/dompedia/william-emmanuel-para-riviere-from-dominica/",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "notes": "Active in the early 1970s. No source found gives exact dates.",
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "gd-njm",
+    "country": "GD",
+    "regions": [],
+    "nativeName": "New Jewel Movement",
+    "englishName": "New Jewel Movement",
+    "abbreviation": "NJM",
+    "aliases": [
+      "New JEWEL Movement",
+      "New Joint Endeavor for Welfare, Education, and Liberation"
+    ],
+    "formerNames": [],
+    "color": "#FF483E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1973-03-11",
+    "dissolved": "1983-10-29",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Maurice Bishop",
+    "founders": [
+      "Maurice Bishop",
+      "Unison Whiteman"
+    ],
+    "headquarters": [
+      "St. George's"
+    ],
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Revolutionary socialism",
+      "Pan-Africanism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Joint Endeavor for Welfare, Education, and Liberation",
+      "Movement for Assemblies of the People"
+    ],
+    "successors": [
+      "Maurice Bishop Patriotic Movement"
+    ],
+    "qid": "Q1267080",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/New_JEWEL_Movement"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389721992",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q1267080?oldid=2565256324",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Ran in the People's Alliance in the 1976 election. The alliance won six of 15 seats.",
+      "Took power on 13 March 1979 and governed until October 1983."
+    ],
+    "organizationType": "political party"
+  },
+  {
+    "id": "gd-orel",
+    "country": "GD",
+    "regions": [],
+    "nativeName": "Organisation for Revolutionary Education and Liberation",
+    "englishName": "Organisation for Revolutionary Education and Liberation",
+    "abbreviation": "OREL",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1975",
+    "dissolved": "1976",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Liam James",
+    "founders": [
+      "Liam James",
+      "Leon Cornwall",
+      "Ewart Layne",
+      "Hugh Romain"
+    ],
+    "ideologies": [
+      "Marxism–Leninism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "New JEWEL Movement"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · context (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389721992",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "The New Today Grenada · there would be no revolution without OREL",
+        "url": "https://www.thenewtodaygrenada.com/local-news/there-would-be-no-revolution-without-orel/",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Student group guided by Bernard Coard. It joined the New JEWEL Movement in about 1976."
+    ],
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "gt-pgt-pc",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Partido Guatemalteco del Trabajo – Partido Comunista",
+    "englishName": "Guatemalan Party of Labour – Communist Party",
+    "abbreviation": "PGT-PC",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1978",
+    "dissolved": "1983",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "splitFrom": [
+      "Guatemalan Party of Labour"
+    ],
+    "successors": [
+      "Guatemalan Party of Labour – Alamos"
+    ],
+    "qid": "Q5614267",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Guatemalan_Party_of_Labour_%E2%80%93_Communist_Party"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388988829",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q5614267?oldid=2068553751",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "organizationType": "political party"
+  },
+  {
+    "id": "gt-pgt-alamos",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Partido Guatemalteco del Trabajo – Alamos",
+    "englishName": "Guatemalan Party of Labour – Alamos",
+    "abbreviation": "PGT-A",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1983",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Guatemalan Party of Labour – Communist Party"
+    ],
+    "qid": "Q5614265",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Guatemalan_Party_of_Labour_%E2%80%93_Alamos"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388988868",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q5614265?oldid=1409396776",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "notes": "It ended in the late 1980s. The exact year is not established.",
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "gt-pgt-nucleo",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Núcleo de Dirección Nacional del Partido Guatemalteco del Trabajo",
+    "englishName": "Guatemalan Party of Labour – Leadership Nucleus",
+    "abbreviation": "PGT-NDN",
+    "aliases": [
+      "National Directive Nucleus of the Guatemalan Party of Labour"
+    ],
+    "formerNames": [],
+    "color": "#8B0000",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1978",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "José Alberto Cardoza",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Revolutionary socialism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "splitFrom": [
+      "Guatemalan Party of Labour"
+    ],
+    "successors": [
+      "Guatemalan National Revolutionary Unity"
+    ],
+    "qid": "Q6972299",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/National_Directive_Nucleus_of_the_Guatemalan_Party_of_Labour"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388982245",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q6972299?oldid=2508885200",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Co-founded the Guatemalan National Revolutionary Unity in 1982."
+    ],
+    "notes": "It had limited activity in the 1990s. No source found gives a closing date.",
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "gt-far",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Fuerzas Armadas Rebeldes",
+    "englishName": "Rebel Armed Forces",
+    "abbreviation": "FAR",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1961",
+    "dissolved": "1996",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Luis Augusto Turcios Lima (until 1966)",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Revolutionary Movement 13th November"
+    ],
+    "successors": [
+      "Guatemalan National Revolutionary Unity"
+    ],
+    "qid": "Q2060578",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Rebel_Armed_Forces",
+      "https://es.wikipedia.org/wiki/Fuerzas_Armadas_Rebeldes"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381356140",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q2060578?oldid=2549843274",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Joined the Guatemalan National Revolutionary Unity in 1982 and laid down its arms under the 1996 peace agreements."
+    ],
+    "organizationType": "Revolutionary organization"
+  },
+  {
+    "id": "gt-egp",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Ejército Guerrillero de los Pobres",
+    "englishName": "Guerrilla Army of the Poor",
+    "abbreviation": "EGP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1972-01-19",
+    "dissolved": "1997-02-15",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Rolando Morán",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Liberation theology",
+      "Guevarism",
+      "Socialism",
+      "Marxism",
+      "Christian left"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Guatemalan National Revolutionary Unity"
+    ],
+    "membership": {
+      "count": 10000,
+      "date": "1981"
+    },
+    "qid": "Q2060360",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Guerrilla_Army_of_the_Poor",
+      "https://es.wikipedia.org/wiki/Ej%C3%A9rcito_Guerrillero_de_los_Pobres"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1372880028",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q2060360?oldid=2483513426",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Joined the Guatemalan National Revolutionary Unity in 1982 and disbanded after the 1996 peace agreements."
+    ],
+    "organizationType": "Revolutionary organization"
+  },
+  {
+    "id": "gt-orpa",
+    "country": "GT",
+    "regions": [],
+    "nativeName": "Organización del Pueblo en Armas",
+    "englishName": "Revolutionary Organization of Armed People",
+    "abbreviation": "ORPA",
+    "aliases": [
+      "Organization of People in Arms"
+    ],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1971",
+    "dissolved": "1996",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Rodrigo Asturias",
+    "founders": [
+      "Rodrigo Asturias"
+    ],
+    "ideologies": [
+      "Left-wing nationalism",
+      "Anti-imperialism",
+      "Indigenism",
+      "Nationalism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Guatemalan National Revolutionary Unity"
+    ],
+    "qid": "Q7318826",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Organization_of_People_in_Arms",
+      "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_del_Pueblo_en_Armas"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1360680579",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q7318826?oldid=2406038406",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Joined the Guatemalan National Revolutionary Unity in 1982."
+    ],
+    "organizationType": "Revolutionary organization"
+  },
+  {
+    "id": "jm-wpj",
+    "country": "JM",
+    "regions": [],
+    "nativeName": "Workers Party of Jamaica",
+    "englishName": "Workers Party of Jamaica",
+    "abbreviation": "WPJ",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1978-12-17",
+    "dissolved": "1992",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Trevor Munroe",
+    "founders": [
+      "Trevor Munroe",
+      "Elean Thomas"
+    ],
+    "ideologies": [
+      "Marxism–Leninism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Workers Liberation League"
+    ],
+    "qid": "Q8034803",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Workers_Party_of_Jamaica"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1341776916",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q8034803?oldid=2515954161",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "notes": "It had ended by 1992.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "jm-cpj",
+    "country": "JM",
+    "regions": [],
+    "nativeName": "Communist Party of Jamaica",
+    "englishName": "Communist Party of Jamaica",
+    "abbreviation": "CPJ",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "inactive",
+    "manualSelectable": true,
+    "founded": "1975",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Chris Lawrence",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q4229915",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Jamaica"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389012253",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q4229915?oldid=2242075908",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "notes": "No activity after the early 1980s was found.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "lc-wrm",
+    "country": "LC",
+    "regions": [],
+    "nativeName": "Workers' Revolutionary Movement",
+    "englishName": "Workers' Revolutionary Movement",
+    "abbreviation": "WRM",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1976-08-17",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Earl Bousquet",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Revolutionary socialism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "The Voice · fifty years ploughing the grapevines",
+        "url": "https://thevoiceslu.com/2026/04/fifty-years-ploughing-the-grapevines/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "ACME · radical politics in Saint Lucia",
+        "url": "https://acme-journal.org/index.php/acme/article/download/1566/1461/7255",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Published the newspaper Tambu."
+    ],
+    "notes": "It ended in the 1980s. The exact year is not established.",
+    "organizationType": "Political organization"
+  },
+  {
+    "id": "vc-upm",
+    "country": "VC",
+    "regions": [],
+    "nativeName": "United People's Movement",
+    "englishName": "United People's Movement",
+    "abbreviation": "UPM",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#D852AB",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1979",
+    "dissolved": "1989",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Adrian Saunders",
+    "founders": [
+      "Renwick Rose",
+      "Ralph Gonsalves",
+      "Oscar Allen",
+      "Kenneth John"
+    ],
+    "ideologies": [
+      "Socialism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Youlou United Liberation Movement",
+      "Arwee",
+      "People's Democratic Movement"
+    ],
+    "qid": "Q7889040",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/United_People's_Movement_(Saint_Vincent_and_the_Grenadines)"
+    ],
+    "results": [
+      {
+        "election": "1989 Vincentian general election",
+        "date": "1989-05-16",
+        "voteShare": 1.07,
+        "votes": 468,
+        "seats": 0,
+        "totalSeats": 15,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1339107729",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1984 Vincentian general election",
+        "date": "1984-07-25",
+        "voteShare": 3.2,
+        "votes": 1350,
+        "seats": 0,
+        "totalSeats": 13,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383800551",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1979 Vincentian general election",
+        "date": "1979-12-05",
+        "voteShare": 13.55,
+        "votes": 4467,
+        "seats": 0,
+        "totalSeats": 13,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383800596",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1298020526",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q7889040?oldid=2548215189",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Searchlight · citation honouring Renwick Rose",
+        "url": "https://www.searchlight.vc/features/2011/07/12/extracts-from-the-citation-honouring-renwick-rose/",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Members who left before the 1984 election formed the Movement for National Unity."
+    ],
+    "notes": "It did not contest any election after 1989.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "vc-yulimo",
+    "country": "VC",
+    "regions": [],
+    "nativeName": "Youlou United Liberation Movement",
+    "englishName": "Youlou United Liberation Movement",
+    "abbreviation": "YULIMO",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1974-08",
+    "dissolved": "1979",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Renwick Rose",
+    "founders": [
+      "Renwick Rose",
+      "Ralph Gonsalves"
+    ],
+    "ideologies": [
+      "Marxism–Leninism",
+      "Socialism",
+      "Communism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Organisation for Black Cultural Awareness",
+      "Black Liberation Action Committee",
+      "Young Socialists Group"
+    ],
+    "successors": [
+      "United People's Movement"
+    ],
+    "qid": "Q8057779",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Youlou_United_Liberation_Movement"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1325729145",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q8057779?oldid=2442558741",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Searchlight · citation honouring Renwick Rose",
+        "url": "https://www.searchlight.vc/features/2011/07/12/extracts-from-the-citation-honouring-renwick-rose/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Searchlight · a 50th anniversary",
+        "url": "https://www.searchlight.vc/r-rose-eye-of-the-needle/2022/02/11/a-50th-anniversary-collective-rewards/",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Published the newspaper Freedom."
+    ],
+    "notes": "The article says it was absorbed into the Movement for National Unity. Other sources place it in the United People's Movement of 1979.",
+    "organizationType": "Liberation movement"
+  },
+  {
+    "id": "gy-wpvp",
+    "country": "GY",
+    "regions": [],
+    "nativeName": "Working People's Vanguard Party",
+    "englishName": "Working People's Vanguard Party",
+    "abbreviation": "WPVP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1969",
+    "dissolved": "1980",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Brindley Benn",
+    "founders": [
+      "Brindley Benn",
+      "Victor Downer"
+    ],
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Maoism",
+      "Anti-revisionism",
+      "Socialism",
+      "Marxism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "splitFrom": [
+      "People's Progressive Party"
+    ],
+    "successors": [
+      "Vanguard for Liberation and Democracy"
+    ],
+    "qid": "Q8034946",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Working_People's_Vanguard_Party"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391352481",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q8034946?oldid=1384971640",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Took part in the Working People's Alliance from 1974 to 1977.",
+      "Joined the Vanguard for Liberation and Democracy in 1980."
+    ],
+    "organizationType": "political party"
+  },
+  {
+    "id": "sr-kps",
+    "country": "SR",
+    "regions": [],
+    "nativeName": "Kommunistische Partij van Suriname",
+    "englishName": "Communist Party of Suriname",
+    "abbreviation": "KPS",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1973-06-24",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Bram Behr",
+    "founders": [
+      "Bram Behr"
+    ],
+    "headquarters": [
+      "Paramaribo"
+    ],
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Hoxhaism",
+      "Socialism",
+      "Marxism",
+      "Anti-revisionism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "predecessors": [
+      "Marxist–Leninist Centre Suriname"
+    ],
+    "membership": {
+      "count": 25,
+      "date": "1985"
+    },
+    "qid": "Q2091265",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Suriname",
+      "https://nl.wikipedia.org/wiki/Kommunistische_Partij_van_Suriname"
+    ],
+    "results": [
+      {
+        "election": "1977 Surinamese general election",
+        "date": "1977-10-31",
+        "voteShare": 0.78,
+        "votes": 964,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1348373535",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389010041",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q2091265?oldid=2451519088",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Dutch Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://nl.wikipedia.org/w/index.php?oldid=67944036",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "historicalEvents": [
+      "Ran as the Democratic People's Front in 1977.",
+      "Its leader Bram Behr was killed in the December murders of 8 December 1982."
+    ],
+    "notes": "It had ended by the close of the Cold War. The English article also names 1981 as a founding year.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "sr-rvp",
+    "country": "SR",
+    "regions": [],
+    "nativeName": "Revolutionaire Volkspartij",
+    "englishName": "Revolutionary People's Party",
+    "abbreviation": "RVP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1980-05-07",
+    "dissolved": "1987",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Marxism",
+      "Communism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "splitFrom": [
+      "People's Party"
+    ],
+    "qid": "Q64223599",
+    "wikipedia": [
+      "https://nl.wikipedia.org/wiki/Revolutionaire_Volkspartij_(Suriname)"
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "Dutch Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://nl.wikipedia.org/w/index.php?oldid=71485239",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q64223599?oldid=2452189103",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "notes": "It lost its influence after 1983. The closing year is approximate.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "sr-vp",
+    "country": "SR",
+    "regions": [],
+    "nativeName": "Volkspartij",
+    "englishName": "People's Party",
+    "abbreviation": "VP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1975-09-14",
+    "dissolved": "1987",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Rubin Lie Pauw Sam",
+    "ideologies": [
+      "Communism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q64211837",
+    "wikipedia": [
+      "https://nl.wikipedia.org/wiki/Volkspartij_(Suriname)"
+    ],
+    "results": [
+      {
+        "election": "1977 Surinamese general election",
+        "date": "1977-10-31",
+        "voteShare": 3.66,
+        "votes": 4534,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1348373535",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Dutch Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://nl.wikipedia.org/w/index.php?oldid=70945927",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q64211837?oldid=2479382036",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "notes": "The closing year is approximate. The Dutch article calls it communist and does not say Maoist.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "fj-cpf",
+    "country": "FJ",
+    "regions": [],
+    "nativeName": "Communist Party of Fiji",
+    "englishName": "Communist Party of Fiji",
+    "abbreviation": "CPF",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1949",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "ideologies": [
+      "Communism",
+      "Socialism"
+    ],
+    "position": "far-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "Pacific Islands Monthly, August 1949 · Fiji has a Communist Party",
+        "url": "https://nla.gov.au/nla.obj-372944579",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "notes": "A magazine report of August 1949 is the only record found. The founding year is the year of that report.",
+    "organizationType": "political party"
+  },
+  {
+    "id": "fj-btcp",
+    "country": "FJ",
+    "regions": [],
+    "nativeName": "Bula Tale Communist Party",
+    "englishName": "Bula Tale Communist Party",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#C8102E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1961-08-24",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-24",
+    "leader": "Ramatau",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "results": [],
+    "sources": [
+      {
+        "label": "National Museum of Ethnology, Japan · the Bula Tale movement in Fiji",
+        "url": "https://minpaku.repo.nii.ac.jp/record/297/files/NN%EF%BC%9APCO%2021%EF%BC%9A43-58.pdf",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "notes": "The group took this name in 1961. It called itself communist, but its actual ideology is uncertain.",
+    "organizationType": "Political organization"
   }
 ]
