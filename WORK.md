@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 2026-12-24 Communist organizations, second activity review
+
+- Seventeen uncertain organizations are now active, each with a dated 2026 statement, publication or report. Sixteen are among the 142 in the [activity review](docs/organization-activity-review.md), which lists the evidence. The other is the South Korean Hell Joseon committee (`kr-org-1911`).
+- 115 of the 142 stay uncertain. Seventeen of those have a more specific finding, such as the date of the last statement.
+- Logos from their own websites replaced the wordmarks of `kr-org-1911`, `ru-org-899` and `de-org-252`. 133 of the 298 standalone profiles still use a wordmark.
+- The former domains of the Venezuelan CRBZ and the Swiss Sozialistische Alternative now carry gambling content and must not be used as websites.
+
 ## 2026-12-23 Spain's new Congress and Senate
 
 - The charts and member lists now show the chambers [constituted on 23 December](https://en.wikipedia.org/w/index.php?oldid=1392981737) instead of the outgoing ones. Congress: PP 133, PSOE 117, Vox 52, ERC 10, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, PNV 3, BNG, Compromís, Coalición Canaria and Podemos 2 each, UPN 1.
