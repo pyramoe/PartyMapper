@@ -1,13 +1,14 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { countryForTerritory, visibleTerritories } from '../web/map.js';
+import { visibleTerritories } from '../web/map.js';
 import { regionBoundaries, crossBorderBoundaries } from '../web/region-boundaries.js';
 import { transnationalPartyKey } from '../web/transnational.js';
 import { normalizeMap } from '../web/state.js';
+import { readData } from '../scripts/shared.mjs';
 
-const geography = JSON.parse(await readFile(new URL('../data/geography.json',import.meta.url)));
-const spain = geography.countries.find(country=>country.id==='ES');
+const geography = readData('geography');
+const countryById = id=>geography.countries.find(country=>country.id===id);
+const spain = countryById('ES');
 const spanish = config=>visibleTerritories(geography,config).filter(unit=>unit.country.id==='ES');
 
 test('offline geography covers the complete project country list and local subdivision IDs',()=>{
@@ -20,11 +21,9 @@ test('offline geography covers the complete project country list and local subdi
   for (const [id,parent] of [['DK-GL','DK'],['DK-FO','DK'],['FI-AX','FI'],['GB-NIR','GB'],
     ['BE-DE','BE'],['FR-COR','FR'],['IT-88','IT'],['ES-CT','ES'],['ES-CN','ES'],['DE-BY','DE'],
     ['CY-NC','CY'],['MD-PMR','MD']]) {
-    const country = countryForTerritory(geography,id);
-    assert.equal(country.id,parent);
+    const country = countryById(parent);
     assert.ok(country.regions.find(region=>region.id===id)?.paths.length,id);
   }
-  assert.equal(countryForTerritory(geography,null),null);
 });
 
 test('SVG territory inputs inherit national assignments and cannot erase a regional override',()=>{
@@ -323,7 +322,7 @@ function checkMergedOutline(country) {
 }
 
 test('Iran shares regional borders, includes Ardabil and encloses Fars without overlap', () => {
-  const iran = countryForTerritory(geography,'IR');
+  const iran = countryById('IR');
   checkMergedOutline(iran);
   for (const [town,x,y,expected] of [
     ['Ardabil',48.29,38.25,'IR-AZ'], ['Tabriz',46.29,38.08,'IR-AZ'],
@@ -336,7 +335,7 @@ test('Iran shares regional borders, includes Ardabil and encloses Fars without o
 });
 
 test('Iraq stops at the Gulf coast and both regions share one continuous border', () => {
-  const iraq = countryForTerritory(geography,'IQ');
+  const iraq = countryById('IQ');
   const [federal,kurdistan] = ['IQ-0','IQ-KR'].map(id=>iraq.regions.find(r=>r.id===id));
   for (const unit of [iraq,federal]) {
     assert.ok(contains(unit,48.47,29.97),'Al-Faw peninsula');

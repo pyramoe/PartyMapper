@@ -32,9 +32,10 @@ export async function eventually(check, description, timeout = 15000) {
 
 export async function withPage(suite) {
   const profile = await mkdtemp(join(await realpath(tmpdir()), 'partymapper-tools-'));
-  const server = makeServer();
+  let server = makeServer();
   server.listen(0, '127.0.0.1');
   await once(server, 'listening');
+  const { port: appPort } = server.address();
   const browser = spawn(chromium, [
     '--headless', '--disable-gpu', '--disable-dev-shm-usage', '--no-first-run', '--disable-background-networking',
     '--remote-debugging-port=0', '--window-size=1440,900', '--user-data-dir=' + profile,
@@ -60,8 +61,16 @@ export async function withPage(suite) {
       else waiting.resolve(message.result);
     });
     const call = (method, params = {}) => new Promise((resolve, reject) => {
-      pending.set(++sequence, { resolve, reject });
-      socket.send(JSON.stringify({ id: sequence, method, params }));
+      const id = ++sequence;
+      const timer = setTimeout(() => {
+        pending.delete(id);
+        reject(new Error('Chromium command timed out: ' + method));
+      }, 180000); // The organization check spends over a minute in one call.
+      pending.set(id, {
+        resolve(value) { clearTimeout(timer); resolve(value); },
+        reject(error) { clearTimeout(timer); reject(error); },
+      });
+      socket.send(JSON.stringify({ id, method, params }));
     });
     async function run(fn, ...args) {
       const result = await call('Runtime.evaluate', {
@@ -71,13 +80,44 @@ export async function withPage(suite) {
       return result.result.value;
     }
     const query = selector => run(selector => Boolean(document.querySelector(selector)), selector);
+    const text = selector => run(selector => document.querySelector(selector)?.textContent, selector);
+    const click = selector => run(selector => {
+      const target = document.querySelector(selector);
+      if (!target) throw new Error('Missing ' + selector);
+      target.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+    }, selector);
+    const button = text => run(text => {
+      const target = [...document.querySelectorAll('button')].find(item => item.offsetWidth && item.textContent.trim() === text);
+      if (!target) throw new Error('Missing button ' + text);
+      target.click();
+    }, text);
+    const change = (selector, value, event = 'change') => run((selector, value, event) => {
+      const target = document.querySelector(selector);
+      if (!target) throw new Error('Missing ' + selector);
+      target.value = value;
+      target.dispatchEvent(new Event(event, { bubbles: true }));
+    }, selector, value, event);
+    const persisted = (awaitFn = () => true) => eventually(async () => {
+      const saved = await run(async () => {
+        const { openWorkspace } = await import('/web/state.js');
+        return (await openWorkspace()).state;
+      });
+      return awaitFn(saved) ? saved : false;
+    }, 'workspace save');
+    const current = saved => saved.maps.find(item => item.id === saved.activeId);
+    async function restartServer() {
+      await new Promise(resolve => server.close(resolve));
+      server = makeServer();
+      server.listen(appPort, '127.0.0.1');
+      await once(server, 'listening');
+    }
     await call('Runtime.enable');
     await call('Network.enable');
     await call('Network.setBlockedURLs', { urls: ['https://*'] });
     await call('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
-    await call('Page.navigate', { url: 'http://127.0.0.1:' + server.address().port });
+    await call('Page.navigate', { url: 'http://127.0.0.1:' + appPort });
     await eventually(() => query('.workspace[aria-busy=false]'), 'startup');
-    await suite({ call, run, query, errors });
+    await suite({ call, run, query, text, click, button, change, persisted, current, restartServer, errors });
   } finally {
     socket?.close();
     browser.kill();

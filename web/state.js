@@ -93,9 +93,9 @@ export function migrateRegionSelections(map) {
 }
 
 const territoryCode = /^[A-Z0-9]{2,3}(?:-[A-Z0-9]{1,6})?$/;
-const partyId = /^[a-zA-Z0-9][a-zA-Z0-9_.:-]{0,159}$/;
+export const partyId = /^[a-zA-Z0-9][a-zA-Z0-9_.:-]{0,159}$/;
 const color = /^#[0-9a-f]{6}$/i;
-const blocked = new Set(['__proto__', 'prototype', 'constructor']);
+export const blocked = new Set(['__proto__', 'prototype', 'constructor']);
 
 const palette = ['#486b89', '#a05068', '#3e8070', '#9d7042', '#71649f', '#73773b', '#a35942', '#437f90', '#915e93', '#5a7953', '#87694f', '#5369a0'];
 
@@ -109,7 +109,7 @@ const validPartyId = id => typeof id === 'string' && partyId.test(id) && !blocke
 const entries = value => value && typeof value === 'object' && !Array.isArray(value) ? Object.entries(value) : [];
 const limited = (value, limit) => typeof value === 'string' ? value.trim().slice(0, limit) : '';
 
-export const LATIN_AMERICA_CODES = new Set([
+const LATIN_AMERICA_CODES = new Set([
   // South America (12 sovereign + 2 territories)
   'AR', 'BO', 'BR', 'CL', 'CO', 'EC', 'FK', 'GF', 'GY', 'PE', 'PY', 'SR', 'UY', 'VE',
   // Mexico & Central America (8)
@@ -174,7 +174,7 @@ export function normalizeMap(raw, fallbackName = 'Imported map') {
   return migrateRegionSelections(result);
 }
 
-export const SEPARATE_TERRITORIES = new Set(['DK-FO', 'DK-GL', 'FI-AX', 'CY-NC', 'MD-PMR', 'GE-AB', 'GE-OS', 'PG-NSB', 'BQ-BO', 'BQ-SE', 'BQ-SA']);
+const SEPARATE_TERRITORIES = new Set(['DK-FO', 'DK-GL', 'FI-AX', 'CY-NC', 'MD-PMR', 'GE-AB', 'GE-OS', 'PG-NSB', 'BQ-BO', 'BQ-SE', 'BQ-SA']);
 
 export function isSeparateTerritory(regionOrId) {
   if (!regionOrId) return false;
@@ -250,24 +250,6 @@ export function effectiveParty(config, id, country) {
   }
   const explicit = (subdivided(config, country) || scoped?.includes(id)) ? config.selections[id] : undefined;
   return explicit ?? inheritedParty(config, id, country);
-}
-
-export function visibleAssignments(config, geography) {
-  const selected = new Set();
-  for (const country of geography.countries) {
-    if (config.selections[country.id]) selected.add(config.selections[country.id]);
-    const isSubdivided = subdivided(config, country.id);
-    const scoped = config.nationalScopes?.[country.id];
-    for (const region of country.regions ?? []) {
-      if (!isSubdivided && !scoped?.includes(region.id) && !isSeparateTerritory(region)) continue;
-      const party = config.selections[region.id];
-      if (party) selected.add(party);
-    }
-    if (config.settings?.assemblies) for (const { id } of country.assemblies ?? []) {
-      if (config.selections[id]) selected.add(config.selections[id]);
-    }
-  }
-  return selected;
 }
 
 const SEPARATE_REGION_COUNTRY = { 'DK-FO': 'FO', 'DK-GL': 'GL', 'FI-AX': 'AX', 'CY-NC': 'NC', 'MD-PMR': 'PMR', 'GE-AB': 'AB', 'GE-OS': 'OS', 'PG-NSB': 'NSB' };

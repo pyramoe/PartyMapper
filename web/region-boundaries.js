@@ -21,13 +21,30 @@ function regionEdges(country) {
   return topology.get(country);
 }
 
-export function regionBoundaries(country, regions, { lines, signatures, activeId, partyKey = id => id } = {}) {
-  const units = new Map(regions.map(unit => [unit.id, unit]));
-  const representatives = new Map(regions.map(unit => [unit.id, unit.id]));
+// Groups units that are joined one pair at a time. The first unit of a pair leads.
+function unitGroups(units) {
+  const representatives = new Map(units.map(unit => [unit.id, unit.id]));
   function root(id) {
     while (representatives.get(id) !== id) id = representatives.get(id);
     return id;
   }
+  return {
+    unite: (a, b) => representatives.set(root(b), root(a)),
+    groups() {
+      const found = new Map();
+      for (const unit of units) {
+        const key = root(unit.id);
+        if (!found.has(key)) found.set(key, []);
+        found.get(key).push(unit);
+      }
+      return found;
+    },
+  };
+}
+
+export function regionBoundaries(country, regions, { lines, signatures, activeId, partyKey = id => id } = {}) {
+  const units = new Map(regions.map(unit => [unit.id, unit]));
+  const { unite, groups } = unitGroups(regions);
   const boundaries = [];
   const joins = [];
   for (const edge of regionEdges(country)) {
@@ -39,19 +56,14 @@ export function regionBoundaries(country, regions, { lines, signatures, activeId
         && signatures?.get(first.id) === signatures?.get(second.id)
         && !first.customLabel && !second.customLabel && !first.partyCountries && !second.partyCountries));
     if (owners.length === 2 && sameParty && first.color === second.color && !first.disputed && !second.disputed) {
-      representatives.set(root(second.id), root(first.id));
+      unite(first.id, second.id);
       if (lines === 'all') boundaries.push({ ...edge, disputed: false });
       else joins.push({ ...edge, unit: first });
     } else {
       boundaries.push({ ...edge, disputed: owners.some(unit => unit.disputed) });
     }
   }
-  const components = new Map();
-  for (const unit of regions) {
-    const key = root(unit.id);
-    if (!components.has(key)) components.set(key, []);
-    components.get(key).push(unit);
-  }
+  const components = groups();
   const hideMarkers = new Set();
   const markerGroups = new Map();
   const allEdges = regionEdges(country);
@@ -180,15 +192,7 @@ export function crossBorderBoundaries(units, {
     const countries = new Set(groupUnits.map(unit => unit.country?.id ?? unit.countryId ?? unit.id));
     if (countries.size < 2) continue;
 
-    const representatives = new Map(groupUnits.map(unit => [unit.id, unit.id]));
-    function root(id) {
-      while (representatives.get(id) !== id) id = representatives.get(id);
-      return id;
-    }
-    function unite(a, b) {
-      const ra = root(a), rb = root(b);
-      if (ra !== rb) representatives.set(rb, ra);
-    }
+    const { unite, groups } = unitGroups(groupUnits);
 
     // Seed union-find with existing intra-country regional components so multi-region + neighbor merge cleanly.
     const unitById = new Map(groupUnits.map(unit => [unit.id, unit]));
@@ -244,14 +248,7 @@ export function crossBorderBoundaries(units, {
 
     if (!anyCrossBorder) continue;
 
-    const components = new Map();
-    for (const unit of groupUnits) {
-      const key = root(unit.id);
-      if (!components.has(key)) components.set(key, []);
-      components.get(key).push(unit);
-    }
-
-    for (const members of components.values()) {
+    for (const members of groups().values()) {
       const memberCountries = new Set(members.map(unit => unit.country?.id ?? unit.countryId ?? unit.id));
       if (memberCountries.size < 2) continue;
 

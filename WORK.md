@@ -4,6 +4,26 @@
 
 Added sources to 628 election rows, which leaves 57 of 4,885 without one. 111 rows disagreed with the linked source and now carry its figures. The seat count changes in 14 of them. Current chamber seats were not changed. The Americas changes are repeated in `scripts/build-north-america.mjs`. The [gap list](docs/election-source-gaps.md) records every correction and the reason each remaining row is open.
 
+## 2026-12-24 Communist organizations, second activity review
+
+- Seventeen uncertain organizations are now active, each with a dated 2026 statement, publication or report. Sixteen are among the 142 in the [activity review](docs/organization-activity-review.md), which lists the evidence. The other is the South Korean Hell Joseon committee (`kr-org-1911`).
+- 115 of the 142 stay uncertain. Seventeen of those have a more specific finding, such as the date of the last statement.
+- Logos from their own websites replaced the wordmarks of `kr-org-1911`, `ru-org-899` and `de-org-252`. 133 of the 298 standalone profiles still use a wordmark.
+- The former domains of the Venezuelan CRBZ and the Swiss Sozialistische Alternative now carry gambling content and must not be used as websites.
+
+## 2026-12-24 Dead and duplicate code
+
+- **Removed scripts**: 18 one-time passes over the older European files whose results are in the catalog. Later passes corrected those records, so running them again could undo corrections. They are named in older entries below and stay in the Git history: `populate-government-roles`, `sync-requested-left-parties`, `fix-native-names`, `sync-org-affiliates`, `sync-org-affiliates-wiki`, `sync-ep-seats`, `polish-parliament-metadata`, `refresh-parliament-seats`, `enrich-cohort-gaps`, `enrich-missing-all`, `enrich-all-parliamentary`, `enrich-election-history`, `enrich-election-results`, `enrich-wikidata-metadata`, `enrich-wikipedia-infobox`, `fill-all-logos`, `upgrade-fallback-logos` and `fetch-na-logos`.
+- **Removed code**: `tests/party-browser.mjs`, which no command ran and which no longer started, two unused parsers in `import-parse.mjs`, and functions only their own tests called (`visibleAssignments`, `countryForTerritory`).
+- **Shared helpers**: `scripts/shared.mjs` holds the file, hash, name-matching and Wikipedia request helpers that scripts and tests had copied. `tests/browser-harness.mjs` starts the browser for every browser suite.
+- **One seat rule**: the party list and auto-fill each had a list of chambers that are not national parliaments, and the two had drifted apart. The list now uses `partySeats` from `web/autofill.js`. This changes the seats used for sorting 68 parties by election results, mostly in Bosnia and Herzegovina, Spain and Iraq, where regional seats counted as national ones.
+
+## 2026-12-24 Defunct and worldwide parties
+
+- Auto-fill no longer places worldwide organizations or defunct parties. It used to exclude only the status `defunct`, so selectable `dissolved`, `historical`, `inactive` and `merged` records were still placed, and organization fills used the worldwide record where there was no local branch. Affiliation counts leave out the same records.
+- The party list shows operating parties first, then defunct ones, then worldwide organizations, under every sort order. Banned, exiled, underground and unverified parties count as operating. A defunct part of an active party moves out of its family into the defunct group. Search results with equally good names follow the same order.
+- Both groups can still be picked by hand. The rule is `partyTier` in `web/parties.js`.
+
 ## 2026-12-23 Spain's new Congress and Senate
 
 - The charts and member lists now show the chambers [constituted on 23 December](https://en.wikipedia.org/w/index.php?oldid=1392981737) instead of the outgoing ones. Congress: PP 133, PSOE 117, Vox 52, ERC 10, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, PNV 3, BNG, Compromís, Coalición Canaria and Podemos 2 each, UPN 1.
@@ -3482,3 +3502,11 @@ Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF,
 - **Inactive** is used where a party has stopped appearing but no source records its end. `ht-verite` is absent from the official Haitian list of 320 parties dated 7 July 2026.
 - `pa-pst` no longer shows IWL-FI membership, because the current Panamanian section is the Liga de Trabajadores hacia el Socialismo. The roster evidence is kept in `data/curated-left.json`.
 - Removed the alias "Nathan Averty" from `ng-unpp`. It is a person's name from Wikidata and `scripts/enrich-catalog-profiles.mjs` could add it again.
+
+## 24 December 2026 — One pattern for similar parts of the interface
+
+- **Party panel**: its buttons, filters and editor fields use the same text size, height, corners and focus outline as the rest of the app.
+- **Wording**: "unpicked" replaces "unselected" and "empty". A territory's style is "Customize territory" everywhere, and removing a regional pick is "Remove override". Result messages of auto-fill rules use the names on their buttons. European Parliament groups are written `ABBR / Full Name`.
+- **Destructive actions** share one red, and the button that confirms deleting or clearing a map is red.
+- Positions keep their hyphen (`Centre-left`) in the party list, and numbers there use English separators whatever the browser language.
+- The page description and `package.json` now give the README's counts.

@@ -1,9 +1,7 @@
-import { normalizeMap } from './state.js';
+import { blocked, normalizeMap, partyId } from './state.js';
 import { sanitizeLogo } from './parties.js';
 
 export const BACKUP_KIND = 'partymapper-backup';
-const recordId = /^[a-zA-Z0-9][a-zA-Z0-9_.:-]{0,159}$/;
-const blocked = new Set(['__proto__', 'prototype', 'constructor']);
 const isObject = value => Boolean(value) && typeof value === 'object' && !Array.isArray(value);
 
 export function createBackup(state, createdAt = new Date().toISOString()) {
@@ -35,7 +33,7 @@ function cleanRecord(raw) {
 }
 
 const records = value => isObject(value)
-  ? Object.entries(value).filter(([id, row]) => recordId.test(id) && !blocked.has(id) && isObject(row)) : [];
+  ? Object.entries(value).filter(([id, row]) => partyId.test(id) && !blocked.has(id) && isObject(row)) : [];
 const fingerprint = ({ id, view, ...map }) => JSON.stringify(map);
 
 /** Add a backup to a workspace. Nothing already in the workspace is replaced. */
@@ -55,7 +53,7 @@ export function restoreBackup(state, backup, prepareMap = () => {}) {
     state.overrides[id] = cleanRecord(row);
     added.edits++;
   }
-  const favorites = Array.isArray(backup.favorites) ? backup.favorites.filter(id => typeof id === 'string' && recordId.test(id)) : [];
+  const favorites = Array.isArray(backup.favorites) ? backup.favorites.filter(id => typeof id === 'string' && partyId.test(id)) : [];
   state.favorites = [...new Set([...state.favorites, ...favorites])];
   const known = new Set(state.maps.map(map => fingerprint(normalizeMap(map))));
   for (const map of incoming) {

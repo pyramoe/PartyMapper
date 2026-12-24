@@ -1,5 +1,4 @@
-import { createHash, randomUUID } from 'node:crypto';
-import { readFile, mkdir, rename, stat, writeFile } from 'node:fs/promises';
+import { readFile, mkdir, stat } from 'node:fs/promises';
 import { basename, join } from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { fileURLToPath } from 'node:url';
@@ -7,6 +6,7 @@ import { DOMParser, XMLSerializer } from '@xmldom/xmldom';
 import { sanitizeLogoSVG } from '../web/svg-sanitize.js';
 import { mergeCatalog } from '../web/state.js';
 import { referenceArticles, uniqueLogoMatch } from './logo-discovery.mjs';
+import { readJson, sha256, writeAtomic, writeJson } from './shared.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const data = (name) => join(root, 'data', name);
@@ -24,25 +24,6 @@ const rasterMime = new Map([
   ['image/jpeg', 'jpg'],
   ['image/webp', 'webp'],
 ]);
-
-async function readJson(path, fallback) {
-  try {
-    return JSON.parse((await readFile(path, 'utf8')).replace(/^\uFEFF/u, ''));
-  } catch (error) {
-    if (error.code === 'ENOENT' && fallback !== undefined) return fallback;
-    throw error;
-  }
-}
-
-async function writeAtomic(path, content) {
-  const temporary = path + '.' + randomUUID() + '.tmp';
-  await writeFile(temporary, content);
-  await rename(temporary, path);
-}
-
-function writeJson(path, record) {
-  return writeAtomic(path, JSON.stringify(record, null, 2) + '\n');
-}
 
 function retryDelay(value, attempt) {
   if (!value) return 1000 * (2 ** attempt);
@@ -221,7 +202,7 @@ async function existingLogo(record) {
     const metadata = await stat(asset);
     if (!metadata.isFile() || metadata.size > MAX_IMAGE_BYTES) return false;
     if (record.sha256) {
-      const actual = createHash('sha256').update(await readFile(asset)).digest('hex');
+      const actual = sha256(await readFile(asset));
       return actual === record.sha256;
     }
     return true;
@@ -349,7 +330,7 @@ async function updateLogos(args) {
       if (asset.svg) {
         try {
           const clean = sanitizedSvgBytes(bytes);
-          originalSha256 = createHash('sha256').update(bytes).digest('hex');
+          originalSha256 = sha256(bytes);
           await mkdir(data('logo-originals'),{recursive:true});
           await writeAtomic(data(join('logo-originals',originalSha256+'.bin')),bytes);
           bytes = clean;
@@ -363,7 +344,7 @@ async function updateLogos(args) {
         }
       }
       extension ??= validatedRasterExtension(bytes, mime);
-      const hash = createHash('sha256').update(bytes).digest('hex');
+      const hash = sha256(bytes);
       const filename = hash + '.' + extension;
       await writeAtomic(data(join('logos', filename)), bytes);
       const prior = index[party.id];

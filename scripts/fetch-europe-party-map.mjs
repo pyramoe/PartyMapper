@@ -1,9 +1,9 @@
-import { createHash, randomUUID } from 'node:crypto';
-import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { mkdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { setTimeout as sleep } from 'node:timers/promises';
-import { countryNames, nameKey } from './import-parse.mjs';
+import { countryNames } from './import-parse.mjs';
+import { fold, readJson, sha256 as hash, writeAtomic, writeJson } from './shared.mjs';
 import { referenceArticles } from './logo-discovery.mjs';
 import { runImport } from './import.mjs';
 import { sanitizedSvgBytes, validatedRasterExtension } from './logos.mjs';
@@ -14,14 +14,6 @@ const data = (...parts) => join(root, 'data', ...parts);
 const origin = 'https://europepartymap.app/';
 const partiesUrl = origin + 'parties.js?v=391813f35a66';
 const logosUrl = origin + 'logo-data.js?v=f0d6f797d5bf';
-const hash = bytes => createHash('sha256').update(bytes).digest('hex');
-async function atomic(path, content) {
-  const temp = path + '.' + randomUUID() + '.tmp';
-  await writeFile(temp, content);
-  await rename(temp, path);
-}
-const json = (path, value) => atomic(path, JSON.stringify(value, null, 2) + '\n');
-const readJson = async path => JSON.parse(await readFile(path, 'utf8'));
 const referencePath = filename => data('reference-inspection', filename);
 
 let retryAt = 0;
@@ -64,7 +56,7 @@ async function source(filename, url) {
     catch (error) { if (error.code !== 'ENOENT') throw error; }
   }
   const { bytes } = await fetchBytes(url, 16 * 1024 * 1024);
-  await atomic(path, bytes);
+  await writeAtomic(path, bytes);
   return bytes.toString('utf8');
 }
 const [partyData, logoData, geography] = await Promise.all([
@@ -114,7 +106,7 @@ for (const entry of grouped.values()) {
   else entry.resolvedRegions = [...entry.regions].sort();
 }
 if (rows.size < 100) throw new Error('The EuropePartyMap party table format changed.');
-await atomic(data('europe-party-map-snapshot.jsonl'), [...rows.values()].map(row => JSON.stringify(row)).join('\n') + '\n');
+await writeAtomic(data('europe-party-map-snapshot.jsonl'), [...rows.values()].map(row => JSON.stringify(row)).join('\n') + '\n');
 await runImport(root);
 const [audit, index, active, curated, territorial] = await Promise.all([
   readJson(data('source-audit.json')), readJson(data('logo-index.json')), readJson(data('parties.json')),
@@ -142,8 +134,8 @@ if (process.argv.includes('--match-wikidata')) {
           const title = entity.sitelinks?.[site]?.title;
           if (!title) continue;
           const rawLabels = [...Object.values(entity.labels ?? {}), ...Object.values(entity.aliases ?? {}).flat()].map(item => item.value);
-          const names = [...new Set(rawLabels.map(nameKey).filter(name => name.length >= 4))];
-          articleIdentities.set(site + ':' + nameKey(title), { qid: entity.id, names, rawLabels: [...new Set(rawLabels)] });
+          const names = [...new Set(rawLabels.map(fold).filter(name => name.length >= 4))];
+          articleIdentities.set(site + ':' + fold(title), { qid: entity.id, names, rawLabels: [...new Set(rawLabels)] });
         }
       } catch (error) {
         report.identityFailures.push({ site, error: error.message });
@@ -184,9 +176,9 @@ const activeById = new Map(active.map(party => [party.id, party]));
 let partiesModified = false;
 
 for (const epm of grouped.values()) {
-  const identity = epm.title ? articleIdentities.get(epm.site + ':' + nameKey(epm.title)) : null;
+  const identity = epm.title ? articleIdentities.get(epm.site + ':' + fold(epm.title)) : null;
   const strippedTitle = stripDisambiguation(epm.title);
-  const names = [...new Set([epm.nativeName, epm.title, strippedTitle].filter(Boolean).map(nameKey))];
+  const names = [...new Set([epm.nativeName, epm.title, strippedTitle].filter(Boolean).map(fold))];
   const compatCountries = new Set([epm.country]);
   if (epm.territories.has('CY-N')) compatCountries.add('NC');
   if (epm.territories.has('MD-TR')) compatCountries.add('PMR');
@@ -201,7 +193,7 @@ for (const epm of grouped.values()) {
       && ((party.qid && party.qid === identity?.qid)
         || [party.nativeName, party.englishName, ...(party.aliases ?? []), ...(party.formerNames ?? [])]
           .filter(Boolean).some(name => {
-            const k = nameKey(name);
+            const k = fold(name);
             return names.includes(k) || identity?.names.includes(k);
           }));
   });
@@ -268,11 +260,10 @@ for (const epm of grouped.values()) {
 }
 if (partiesModified) {
   active.sort((a, b) => a.id.localeCompare(b.id, 'en'));
-  await json(data('parties.json'), active);
+  await writeJson(data('parties.json'), active);
 }
 const cachePath = referencePath('logo-cache.json');
-let cache;
-try { cache = await readJson(cachePath); } catch (error) { if (error.code !== 'ENOENT') throw error; cache = {}; }
+const cache = await readJson(cachePath, {});
 const pending = new Map();
 function artwork(path) {
   if (!/^img\/[a-f0-9]+\.(?:svg|png|jpg|webp)$/i.test(path ?? '')) return null;
@@ -290,8 +281,8 @@ function artwork(path) {
     const extension = svg ? 'svg' : validatedRasterExtension(clean, mime);
     const sha256 = hash(clean);
     const filename = sha256 + '.' + extension;
-    await atomic(data('logos', filename), clean);
-    if (svg) await atomic(data('logo-originals', hash(bytes) + '.bin'), bytes);
+    await writeAtomic(data('logos', filename), clean);
+    if (svg) await writeAtomic(data('logo-originals', hash(bytes) + '.bin'), bytes);
     return cache[path] = { filename, sha256, sourceUrl: url, acquiredAt: new Date().toISOString() };
   })());
   return pending.get(path);
@@ -303,7 +294,7 @@ for (let offset = 0; offset < queue.length; offset += 8) {
     let key;
     if (keys.size > 1) {
       const priorKey = index[id]?.europePartyMapLogo?.key;
-      const sameName = new Set([...keys].map(k => nameKey(grouped.get(k)?.nativeName))).size === 1;
+      const sameName = new Set([...keys].map(k => fold(grouped.get(k)?.nativeName))).size === 1;
       if (priorKey && keys.has(priorKey)) key = priorKey;
       else if (sameName) key = [...keys].sort((a, b) => a.length - b.length)[0];
       else { report.ambiguous.push({ id, keys: [...keys] }); return; }
@@ -332,16 +323,16 @@ for (let offset = 0; offset < queue.length; offset += 8) {
       ...(map ? { mapLogo: '/data/logos/' + map.filename, mapLogoSource: map.sourceUrl, mapLogoBase: primary.logo } : {}) };
     report.linked.push(id);
   }));
-  await json(cachePath, cache);
-  await json(data('logo-index.json'), index);
-  await json(data('europe-party-map-report.json'), report);
+  await writeJson(cachePath, cache);
+  await writeJson(data('logo-index.json'), index);
+  await writeJson(data('europe-party-map-report.json'), report);
   if (Date.now() < retryAt) {
-    await atomic(cooldownPath, String(retryAt));
+    await writeAtomic(cooldownPath, String(retryAt));
     break;
   }
 }
 report.unprocessed = queue.length - new Set([...report.linked, ...report.missingAssets.map(row => row.id), ...report.ambiguous.map(row => row.id)]).size;
-await json(data('europe-party-map-report.json'), report);
+await writeJson(data('europe-party-map-report.json'), report);
 await runImport(root);
 console.log(`EuropePartyMap: ${rows.size} party rows (${grouped.size} unique), ${report.addedParties.length} active parties added, ${report.matchedParties.length} matched existing, ${report.linked.length} local records with artwork, ${report.failures.length} download failures.`);
 if (report.failures.length) process.exitCode = 1;

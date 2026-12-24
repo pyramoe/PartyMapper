@@ -1,18 +1,18 @@
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 import { mergeCatalog } from '../web/state.js';
 import { enrichFromPpdb, ppdbCandidate } from '../web/ppdb.js';
 import { rows } from './catalog-coverage.mjs';
+import { readData } from './shared.mjs';
 import { transnationalRecords } from '../web/transnational.js';
 import { coalitionCatalog } from '../web/coalitions.js';
 
-const read = name => JSON.parse(readFileSync('data/' + name + '.json'));
-const logos = read('logo-index');
-const review = read('review');
+const logos = readData('logo-index');
+const review = readData('review');
 const coalitions = coalitionCatalog(rows, []);
 const catalog = mergeCatalog([...rows, ...review.filter(p => p.mergedInto)],
-  [...transnationalRecords(read('transnational-parties'), rows), ...coalitions], {}, {}, logos);
+  [...transnationalRecords(readData('transnational-parties'), rows), ...coalitions], {}, {}, logos);
 const candidates = new Map(review.map(p => [p.id, p]));
-const profiles = read('ppdb');
+const profiles = readData('ppdb');
 const records = profiles.map(row => {
   const prior = catalog.lookup(row.target || ppdbCandidate(row).id);
   const base = prior ?? { ...(row.target ? candidates.get(row.target) : ppdbCandidate(row)), ...logos[row.target] };

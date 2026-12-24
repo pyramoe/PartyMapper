@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { catalog, rows, datasets } from './catalog-coverage.mjs';
+import { fold } from './shared.mjs';
 import { normalizeSearch } from '../web/parties.js';
 
 const dir = 'data/wikidata-cache/articles/';
@@ -19,7 +20,7 @@ const KEYS = {
   dissolved: ['dissolved', 'dissolution', 'disbanded', 'defunct', 'banned', 'merged', 'disparition', 'date de disparition', 'disolución', 'auflösung', 'extinção', 'dissoluzione', 'opgeheven'],
 };
 const present = v => Array.isArray(v) ? v.length > 0 : Boolean(v);
-export const lacking = p => ['abbreviation', 'founded', 'position', 'ideologies', 'website'].filter(f => !present(p[f]));
+const lacking = p => ['abbreviation', 'founded', 'position', 'ideologies', 'website'].filter(f => !present(p[f]));
 
 function links(party) {
   const list = typeof party.wikipedia === 'string' ? [party.wikipedia] : Object.values(party.wikipedia ?? {});
@@ -157,7 +158,7 @@ export function described(opening) {
   if (!found.ideologies.length) delete found.ideologies;
   return found;
 }
-export function foundedIn(opening, today) {
+function foundedIn(opening, today) {
   const dates = [...opening.matchAll(/(?:\bThe party|\bIt|'?\bparty) (?:was|is) (?:officially |formally )?(?:founded|established|formed|created|launched) (?:in|on) ((?:\d{1,2} )?(?:[A-Z][a-z]+ )?(?:\d{1,2}, )?(?:1[89]|20)\d\d)\b([^.]{0,60})/g)]
     .filter(m => !/UNSOURCED|\b(?:as a|refound|re-?establish)/i.test(m[2])).map(m => founded(m[1], today));
   return new Set(dates).size === 1 ? dates[0] : undefined;
@@ -169,7 +170,6 @@ const active = [...new Set(catalog.parties.values())].filter(p => p.status === '
 export const load = lang => { try { return JSON.parse(fs.readFileSync(`${dir}${lang}.json`, 'utf8')); } catch { return {}; } };
 
 const sites = (() => { try { return JSON.parse(fs.readFileSync(dir + 'sites.json', 'utf8')); } catch { return {}; } })();
-const letters = s => String(s ?? '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 // Lapsed domains are often parked or taken over, so the page has to name the party.
 async function checkSites(found) {
   const queue = found.filter(({ id, url }) => !(url in sites) && id);
@@ -178,8 +178,8 @@ async function checkSites(found) {
       const { party, url } = next;
       try {
         const response = await fetch(url, { headers: { 'user-agent': 'catalog-maintenance/1.0' }, signal: AbortSignal.timeout(15000) });
-        const text = ` ${letters((await response.text()).slice(0, 600000).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))))} `;
-        const names = [party.nativeName, party.englishName, ...(party.aliases ?? [])].map(letters).filter(n => n.length > 5);
+        const text = ` ${fold((await response.text()).slice(0, 600000).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))))} `;
+        const names = [party.nativeName, party.englishName, ...(party.aliases ?? [])].map(fold).filter(n => n.length > 5);
         sites[url] = response.ok && names.some(n => text.includes(n));
       } catch { sites[url] = false; }
     }

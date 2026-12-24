@@ -1,10 +1,10 @@
 import { correctRegionalScope } from './regional-scopes.mjs';
 import { normalizeProfile } from './normalize-catalog.mjs';
-import { createHash, randomUUID } from 'node:crypto';
-import { readFile, writeFile, rename } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve, join } from 'node:path';
-import { nameKey, countryNames } from './import-parse.mjs';
+import { countryNames } from './import-parse.mjs';
+import { fold, sha256, writeAtomic, writeJson } from './shared.mjs';
 import { mergeCatalog } from '../web/state.js';
 import { renderCoverage } from './coverage.mjs';
 import { buildAudit, renderReconciliation } from './audit.mjs';
@@ -13,7 +13,7 @@ import { applyParliamentRosters } from './parliament.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const unique = rows => [...new Map(rows.map(row => [JSON.stringify(row), row])).values()];
 const evidence = row => row.sources ?? (row.sourceUrl ? [{ url: row.sourceUrl, label: row.sourceLabel ?? row.source ?? 'Imported snapshot' }] : []);
-const identity = row => `${row.country}:${[...(row.regions ?? [])].sort().join(',')}:${nameKey(row.nativeName)}`;
+const identity = row => `${row.country}:${[...(row.regions ?? [])].sort().join(',')}:${fold(row.nativeName)}`;
 
 // Deliberately excludes abbreviations: matching acronyms cannot establish identity.
 export function buildImport({ seed, previous = [], review = [], excluded: previouslyExcluded = [], snapshots = [], curated = [], territories = [], parliament = [] }) {
@@ -73,7 +73,7 @@ export function buildImport({ seed, previous = [], review = [], excluded: previo
       }
       continue;
     }
-    const id = 'candidate-' + createHash('sha256').update(source + ':' + sourceId).digest('hex').slice(0, 24);
+    const id = 'candidate-' + sha256(source + ':' + sourceId).slice(0, 24);
     receipts.push({ ...receipt, canonicalId: id, duplicate: known.has(id),
       resolution: candidates.length > 1 ? 'ambiguous-identity' : incompatible.length ? 'conflicting-qid' : 'new-candidate' });
     if (!known.has(id)) known.set(id, {
@@ -133,11 +133,6 @@ async function optionalLines(path) {
   try { return await lines(path); }
   catch (error) { if (error.code === 'ENOENT') return []; throw error; }
 }
-async function atomic(path, content) {
-  const temp = path + '.' + randomUUID() + '.tmp';
-  await writeFile(temp, content);
-  await rename(temp, path);
-}
 
 export async function runImport(directory = root) {
   const data = name => join(directory, 'data', name);
@@ -182,16 +177,16 @@ export async function runImport(directory = root) {
     changes: { added: result.parties.filter(row => !old.has(row.id)).map(row => row.id),
       updated: result.parties.filter(row => old.has(row.id) && JSON.stringify(old.get(row.id)) !== JSON.stringify(row)).map(row => row.id),
       removed: previous.filter(row => !result.parties.some(party => party.id === row.id)).map(row => row.id) },
-    snapshotHashes: Object.fromEntries(await Promise.all(['base-seed.jsonl', 'reference-snapshot.jsonl', 'picker-snapshot.jsonl', 'curated-left.json', 'territory-parties.json', ...(wikidata.length ? ['wikidata-snapshot.jsonl'] : []), ...(ppdb.length ? ['ppdb-snapshot.jsonl'] : []), ...(europeVote.length ? ['europe-vote-snapshot.jsonl'] : []), ...(europePartyMap.length ? ['europe-party-map-snapshot.jsonl'] : []), ...(parliament.length ? ['parliament-rosters.json'] : [])].map(async name => [name, createHash('sha256').update(await readFile(data(name))).digest('hex')]))),
+    snapshotHashes: Object.fromEntries(await Promise.all(['base-seed.jsonl', 'reference-snapshot.jsonl', 'picker-snapshot.jsonl', 'curated-left.json', 'territory-parties.json', ...(wikidata.length ? ['wikidata-snapshot.jsonl'] : []), ...(ppdb.length ? ['ppdb-snapshot.jsonl'] : []), ...(europeVote.length ? ['europe-vote-snapshot.jsonl'] : []), ...(europePartyMap.length ? ['europe-party-map-snapshot.jsonl'] : []), ...(parliament.length ? ['parliament-rosters.json'] : [])].map(async name => [name, sha256(await readFile(data(name)))]))),
   };
   const coverage = renderCoverage({ report, reference, picker, wikidata, pickerCoverage, audit });
   for (const [name, value] of [['parties.json', result.parties], ['review.json', result.review], ['excluded.json', result.excluded], ['import-report.json', report]]) {
-    await atomic(data(name), JSON.stringify(value, null, 2) + '\n');
+    await writeJson(data(name), value);
   }
-  await atomic(join(directory, 'COVERAGE.md'), coverage);
-  await atomic(data('source-audit.json'), JSON.stringify(audit, null, 2) + '\n');
-  await atomic(data('SOURCE-RECONCILIATION.md'), renderReconciliation(audit));
-  await atomic(join(directory, 'data', 'IMPORT-CHANGELOG.md'), `# Snapshot rebuild changelog\n\nNo live retrieval or activity reverification was performed.\n\n- Active records added: ${report.changes.added.length}\n- Active records changed: ${report.changes.updated.length}\n- Active records removed: ${report.changes.removed.length}\n- Candidates in review: ${report.review}\n\nExact IDs, warnings and input SHA-256 hashes: [import-report.json](import-report.json).\n`);
+  await writeAtomic(join(directory, 'COVERAGE.md'), coverage);
+  await writeJson(data('source-audit.json'), audit);
+  await writeAtomic(data('SOURCE-RECONCILIATION.md'), renderReconciliation(audit));
+  await writeAtomic(join(directory, 'data', 'IMPORT-CHANGELOG.md'), `# Snapshot rebuild changelog\n\nNo live retrieval or activity reverification was performed.\n\n- Active records added: ${report.changes.added.length}\n- Active records changed: ${report.changes.updated.length}\n- Active records removed: ${report.changes.removed.length}\n- Candidates in review: ${report.review}\n\nExact IDs, warnings and input SHA-256 hashes: [import-report.json](import-report.json).\n`);
   return report;
 }
 

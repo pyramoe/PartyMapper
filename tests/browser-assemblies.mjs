@@ -3,17 +3,8 @@ import assert from 'node:assert/strict';
 import { writeFile } from 'node:fs/promises';
 import { eventually, withPage } from './browser-harness.mjs';
 
-await withPage(async ({ call, run, query, errors }) => {
-  const click = selector => run(selector => {
-    const target = document.querySelector(selector);
-    if (!target) throw new Error('Missing ' + selector);
-    target.dispatchEvent(new MouseEvent('click', { bubbles: true }));
-  }, selector);
-  const choose = id => run(id => {
-    const picker = document.querySelector('#region-picker');
-    picker.value = id;
-    picker.dispatchEvent(new Event('change', { bubbles: true }));
-  }, id);
+await withPage(async ({ call, run, query, click, change, errors }) => {
+  const choose = id => change('#region-picker', id);
   const saved = (check, description) => eventually(async () => check(await run(async () => {
     const { openWorkspace } = await import('/web/state.js');
     const { state } = await openWorkspace();

@@ -1,7 +1,8 @@
-import { countryNames, nameKey } from './import-parse.mjs';
+import { countryNames } from './import-parse.mjs';
+import { fold } from './shared.mjs';
 import { isCommunistOrSocialist } from '../web/parties.js';
 
-export const mandatorySources = ['europe-party-map', 'political-party-picker', 'ppdb', 'europe-vote', 'wikidata'];
+const mandatorySources = ['europe-party-map', 'political-party-picker', 'ppdb', 'europe-vote', 'wikidata'];
 const countBy = (rows, key) => rows.reduce((counts, row) => {
   const value = row[key] ?? 'unknown';
   counts[value] = (counts[value] ?? 0) + 1;
@@ -33,7 +34,7 @@ export function buildAudit({ catalog, result, aliases = new Map(), acquisitionRe
   }).sort((a, b) => a.id.localeCompare(b.id, 'en'));
   const names = new Map();
   for (const row of records.values()) {
-    const key = `${row.country}:${[...(row.regions ?? [])].sort().join(',')}:${nameKey(row.nativeName)}`;
+    const key = `${row.country}:${[...(row.regions ?? [])].sort().join(',')}:${fold(row.nativeName)}`;
     if (!names.has(key)) names.set(key, []);
     names.get(key).push(row);
   }
