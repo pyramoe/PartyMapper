@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 2026-12-24 Logos for the Partido Cristiano and the Great Patriotic Pole
+
+- `cl-psc` shows the logo of the Partido Cristiano de Chile, launched in June 2026, from its website. It had the symbol of a conservative party of the last century.
+- `ve-gpp` shows the logos of six member parties (`borrowedFrom`).
+
 ## 2026-12-24 Specific ideologies, inheritance and sources
 
 - **Hierarchy**: `web/ideologies.js` gained about 30 specific tags, among them Grantism, Cliffism (was "Cliffite Trotskyism"), Lambertism, Healyism, Spartacism, Mandelism, Lorism, Altamirism, Post-Morenism, the Militant and Workers' Power traditions, Kautskyism, Mariateguism, Italian Communist Left, Social anarchism, Especifismo, Nkrumahism–Toureism and Labour Zionism. A tag can have several broader tags. `ORIGINS` records what a tendency grew out of, separately from what it is a kind of.
