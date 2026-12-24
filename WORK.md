@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-24 Banned parties in the party list
+
+- Banned parties that still operate (status `banned`) now stand between the active and the defunct parties, under every sort order. The full order is active, banned, defunct, worldwide. Exiled, underground and unverified parties stay with the active ones. Auto-fill is unchanged.
+
 ## 2026-12-24 Youth and women's wings removed
 
 - Fourteen wings of parties are gone, with their logos and source rows: `us-ydsa`, `de-jusos`, `de-linksjugend`, `za-ancyl`, `za-ancwl`, `no-rod-ungdom`, `fi-vasemmistonuoret`, `in-nsui`, `in-iyc`, `in-bjym`, `ru-mger`, `ca-ycl`, `kw-yakuwait` and `ua-eurasian-youth-union`. None held seats. The "Youth wing" organization type is gone too.
