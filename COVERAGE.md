@@ -470,7 +470,7 @@ Party histories use revision links in each profile. English Wikipedia material i
 Eleven groups and three factions of the Muslim Brotherhood were added, and thirteen existing records were completed. The domestic catalog now has 121 Egyptian profiles, 82 of them with sourced or borrowed artwork.
 
 - **No Wikipedia article found**: `eg-democratic-front`, `eg-src`, `eg-genz002`, `eg-erc`, `eg-maydan`, `eg-amal-misr`, `eg-technocrats`, `eg-popular-front` and `eg-peoples-right`. The three Brotherhood factions link the article on the Brotherhood in Egypt.
-- **Logos cut from pictures**: `eg-ncp` (only 68 pixels wide), `eg-democratic-front`, `eg-cdm` and `eg-amal-misr`, whose lettering is left out because the picture covered part of it. Larger originals would be better.
+- **Logos cut from pictures**: `eg-ncp` (only 68 pixels wide), `eg-democratic-front` and `eg-cdm`. Larger originals would be better.
 - **Borrowed artwork**: the London Front and Change Current show the Brotherhood's emblem. The Popular Front and the People's Right alliance show the logos of their members.
 - **Websites not opened**: the X and Facebook pages of `eg-genz002`, `eg-erc` and `eg-amal-misr`, because those sites refuse automated reading. `ikhwan.site` answered only with a browser check.
 - **Weak evidence**: no activity of `eg-amal-misr` was found after 2021, and none of `eg-april-6` in 2026. `eg-peoples-right` is shown as ended because nothing was found after the 2025 election.
