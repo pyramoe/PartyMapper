@@ -66557,17 +66557,23 @@
     "logoVariants": []
   },
   "cl-psc": {
-    "logo": "/data/logos/c1fe144c1f452fcc2a09ad4bc3ec77b964818d405dcb97082aecda8f3d6378c6.svg",
-    "sha256": "c1fe144c1f452fcc2a09ad4bc3ec77b964818d405dcb97082aecda8f3d6378c6",
-    "format": "svg",
+    "logo": "/data/logos/152e6855b351d37c958dc3477346eba17602a190a0b9ecdfd39245bb513da312.png",
+    "sha256": "152e6855b351d37c958dc3477346eba17602a190a0b9ecdfd39245bb513da312",
+    "format": "png",
     "sanitized": false,
-    "logoSource": "https://commons.wikimedia.org/wiki/File%3ASimbolo_del_Partido_Conservador_Social_Cristiano_de_Chile.svg",
-    "author": "User:ElGatoSaez",
-    "license": "Public domain",
+    "logoSource": "https://partidocristiano.cl/",
+    "assetUrl": "https://partidocristiano.cl/img/logo.png",
+    "author": "partidocristiano.cl",
+    "license": "Official party logo",
     "licenseUrl": null,
-    "evidence": "Wikimedia Commons (File:Simbolo del Partido Conservador Social Cristiano de Chile.svg)",
-    "acquiredAt": "2026-12-07T22:56:03.267Z",
-    "logoVariants": []
+    "evidence": "Official party website (partidocristiano.cl)",
+    "acquiredAt": "2026-12-24T15:10:54.000Z",
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/c1fe144c1f452fcc2a09ad4bc3ec77b964818d405dcb97082aecda8f3d6378c6.svg",
+      "logoSource": "https://commons.wikimedia.org/wiki/File%3ASimbolo_del_Partido_Conservador_Social_Cristiano_de_Chile.svg",
+      "license": "Public domain"
+    }
   },
   "cl-ptch": {
     "logo": "/data/logos/854e9c9b5e05a74970e2c6ebcb643fb1d3af246c4bbc698b3332b2d46821e24e.jpg",
@@ -204475,6 +204481,27 @@
     "evidence": "Wikimedia Commons (File:GenteEmergente.png)",
     "acquiredAt": "2026-12-07T22:50:38.517Z",
     "logoVariants": []
+  },
+  "ve-gpp": {
+    "logo": "/data/logos/6de4c9ed4a96ce189d80ba08aaaffff840d8bcf2b2f4a6ea5fbeaf71a6bfce91.png",
+    "sha256": "6de4c9ed4a96ce189d80ba08aaaffff840d8bcf2b2f4a6ea5fbeaf71a6bfce91",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/Great_Patriotic_Pole",
+    "author": "ve-psuv: Partido Socialista Unido de Venezuela; ve-tupamaro: Nonamme3; ve-ppt: Election Commission website; ve-mep: Election Commission website; ve-podemos: Podemos; ve-ora: ORA venezuela",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T15:10:56.956Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "ve-psuv",
+      "ve-tupamaro",
+      "ve-ppt",
+      "ve-mep",
+      "ve-podemos",
+      "ve-ora"
+    ]
   },
   "ve-great-patriotic-pole": {
     "logo": "/data/logos/ece2f292b002098a196ac69079307424a47d7c888ae9957f9f0eb0333c5be9b8.svg",
