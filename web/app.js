@@ -6,11 +6,10 @@ import { assemblyOf, isAssembly, roleIn } from './assemblies.js';
 import { nameScore, partyIndex, searchIndex } from './party-search.js';
 import { BACKUP_KIND, createBackup, restoreBackup } from './backup.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
-import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
+import { defaults, displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, localLogo, visibleTerritories } from './map.js';
 import { createPartyPanel, normalizeSearch, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties, exportTerritories } from './export.js';
-import { defaults } from './state.js';
 import { flagIcon } from './flags.js';
 import { coalitionCatalog } from './coalitions.js';
 import { linkOrganizations, linkAlliances, applyRepresentation, createAffiliations } from './affiliations.js';
@@ -40,6 +39,10 @@ let affiliations = null, parliament = null, seatData = null;
 const config = () => state.maps.find(item => item.id === state.activeId);
 const countryFor = item => territories.get(item.country);
 const activeParty = id => catalog.lookup(id);
+// The catalog lists a party under each of its IDs; this gives every record once.
+const catalogParties = () => [...new Set(catalog.parties.values())].filter(party => !party.mergedInto);
+// The places on a map that can hold a pick, without insets and repeated markers.
+const mapUnits = current => visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
 const isRegion = item => Boolean(item && item.id !== item.country && !isSeparateTerritory(item));
 const selectableRegions = country => (country?.regions ?? []).filter(region => !region.selectionId || region.selectionId === region.id || isSeparateTerritory(region));
 const overlappingAssemblies = country => country?.assemblies ?? [];
@@ -419,9 +422,9 @@ function renderPanel() {
 }
 
 function nextUnpicked(current) {
-  const units = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
+  const units = mapUnits(current);
   const after = units.findIndex(unit => unit.selectionId === activeTerritory) + 1;
-  const available = [...new Set(catalog.parties.values())].filter(party => party.status === 'active' && !party.mergedInto);
+  const available = catalogParties().filter(party => party.status === 'active');
   return [...units.slice(after), ...units.slice(0, after)].find(unit =>
     !unit.partyId && available.some(party => partyIsAvailable(party, territories.get(unit.selectionId))))?.selectionId;
 }
@@ -441,7 +444,7 @@ function showToast(message) {
 }
 
 function mapTally() {
-  const visible = visibleTerritories(geography, config()).filter(unit => !unit.hideMarker);
+  const visible = mapUnits(config());
   const picked = visible.flatMap(unit => {
     const party = activeParty(unit.partyId);
     return party ? [{ unit, party }] : [];
@@ -622,8 +625,8 @@ function migrateEuropartySelections(item) {
   for (const [id, partyId] of Object.entries(item.selections)) {
     const affiliation = retiredEuropartyAffiliation(partyId);
     if (!affiliation) continue;
-    active ??= [...new Set(catalog.parties.values())].filter(party =>
-      party.status === 'active' && !party.mergedInto && partyCanBeSelected(party)).sort(comparePartySize);
+    active ??= catalogParties().filter(party =>
+      party.status === 'active' && partyCanBeSelected(party)).sort(comparePartySize);
     // Prefer the member parties themselves to an alliance that shares their label.
     const tagged = active.filter(party => hasAffiliation(party, affiliation));
     const parties = tagged.filter(party => !party.coalition);
@@ -680,7 +683,7 @@ function colorFamilyOf(hex) {
   const s = d === 0 ? 0 : d / (1 - Math.abs(2 * l - 1));
   if (l < 0.22 || (s < 0.14 && l < 0.45)) return 'dark';
   if (s < 0.14) return null;
-  let h = 0;
+  let h;
   if (max === r) h = ((g - b) / d + (g < b ? 6 : 0)) * 60;
   else if (max === g) h = ((b - r) / d + 2) * 60;
   else h = ((r - g) / d + 4) * 60;
@@ -695,7 +698,7 @@ function colorFamilyOf(hex) {
 function populateAutofillAffiliations() {
   const select = $('autofill-affiliation');
   const ideoSelect = $('autofill-ideology');
-  const parties = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto && partyCanBeSelected(party));
+  const parties = catalogParties().filter(partyCanBeSelected);
   const { options, organizations } = affiliationOptions(parties);
   const ideoCounts = new Map();
   for (const party of parties) {
@@ -813,7 +816,7 @@ function autofillOrganization({ name, parties }, chooseFromMatches, only) {
     if (chosen) assignments.set(id, [territory, chosen.id]);
     return Boolean(chosen);
   };
-  const targets = new Set(only ?? visibleTerritories(geography, current).filter(unit => !unit.hideMarker).map(unit => unit.selectionId));
+  const targets = new Set(only ?? mapUnits(current).map(unit => unit.selectionId));
   for (const id of targets) {
     const territory = territories.get(id);
     if (!territory) continue;
@@ -830,8 +833,8 @@ function runAutofill(label, pickBest, options = {}) {
   if (!options.only && startPaint(label, id => runAutofill(label, pickBest, { ...options, emptyOnly: false, only: [id] }))) return;
   const emptyOnly = options.emptyOnly ?? ($('autofill-empty-only')?.checked ?? true);
   const current = config();
-  const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
-  const allActive = [...new Set(catalog.parties.values())].filter(p => partyCanBeAutofilled(p) && (p.status === 'active' || p.mapSelectable));
+  const visible = mapUnits(current);
+  const allActive = catalogParties().filter(p => partyCanBeAutofilled(p) && (p.status === 'active' || p.mapSelectable));
   const assignments = new Map();
   // A caucus is not its party's rival, so ranking and random rules skip it.
   // Affiliation and ideology rules look for exactly such groups.
@@ -873,7 +876,7 @@ function runAutofill(label, pickBest, options = {}) {
 function pickRandomPartyForActive() {
   const item = territories.get(activeTerritory);
   if (!item || databaseMode) return;
-  const allActive = [...new Set(catalog.parties.values())].filter(p => p.status === 'active' && !p.mergedInto && !p.archived);
+  const allActive = catalogParties().filter(p => p.status === 'active' && !p.archived);
   const isNational = item.id === item.country && !isSeparateTerritory(item);
   const eligible = allActive.filter(p => partyIsAvailable(p, item) && (!isNational || !p.regions?.length));
   if (!eligible.length) { showToast('No eligible parties here'); return; }
@@ -892,24 +895,25 @@ const quizState = {
   question: null, answered: false, hintShown: false
 };
 
+// Parties filed under these country codes belong to a region on the map.
+const SEPARATE_TERRITORY_REGIONS = { FO: 'DK-FO', GL: 'DK-GL', AX: 'FI-AX', NC: 'CY-NC', PMR: 'MD-PMR', AB: 'GE-AB', OS: 'GE-OS', NSB: 'PG-NSB' };
+
 function territoryNameForParty(party) {
   if (party.worldwide === true || party.country === 'INT') return 'Worldwide';
-  const separateCodeMap = { FO: 'DK-FO', GL: 'DK-GL', AX: 'FI-AX', NC: 'CY-NC', PMR: 'MD-PMR', AB: 'GE-AB', OS: 'GE-OS', NSB: 'PG-NSB' };
-  const tid = separateCodeMap[party.country] ?? (party.regions?.length === 1 ? party.regions[0] : party.country);
+  const tid = SEPARATE_TERRITORY_REGIONS[party.country] ?? (party.regions?.length === 1 ? party.regions[0] : party.country);
   return territories.get(tid)?.name ?? territories.get(party.country)?.name ?? party.country;
 }
 
 function territoryIdForParty(party) {
-  const separateCodeMap = { FO: 'DK-FO', GL: 'DK-GL', AX: 'FI-AX', NC: 'CY-NC', PMR: 'MD-PMR', AB: 'GE-AB', OS: 'GE-OS', NSB: 'PG-NSB' };
-  if (separateCodeMap[party.country]) return separateCodeMap[party.country];
+  if (SEPARATE_TERRITORY_REGIONS[party.country]) return SEPARATE_TERRITORY_REGIONS[party.country];
   if (party.regions?.length === 1 && territories.has(party.regions[0])) return party.regions[0];
   return territories.has(party.country) ? party.country : null;
 }
 
 function nextQuizQuestion() {
   const poolMode = $('quiz-pool')?.value || 'parliament';
-  const allReal = [...new Set(catalog.parties.values())].filter(p =>
-    p.status === 'active' && !p.mergedInto && partyCanBeSelected(p) && preferredLogo(p)
+  const allReal = catalogParties().filter(p =>
+    p.status === 'active' && partyCanBeSelected(p) && preferredLogo(p)
     && !p.institutionalEmblem && !p.solidFlagAspect && !p.evidence?.startsWith('Shared political symbol')
   );
   let pool = allReal;
@@ -1171,7 +1175,7 @@ function render(redrawPanel = true, pickingRegion = false) {
   $('undo').disabled = !history().undo.length;
   $('redo').disabled = !history().redo.length;
   $('reset').disabled = !Object.keys(current.selections).length && !Object.keys(current.styles).length;
-  const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
+  const visible = mapUnits(current);
   const pickedCount = visible.filter(unit => unit.partyId).length;
   const pct = visible.length ? Math.round((pickedCount / visible.length) * 100) : 0;
   $('selection-count').textContent = `${pickedCount} / ${visible.length} picked (${pct}%)`;
@@ -1277,7 +1281,7 @@ function searchEverything(text) {
   const rank = (items, names, limit) => items.map(item => ({ item, score: Math.max(...names(item).map(name => nameScore(normalizeSearch(name), query))) }))
     .filter(({ score }) => score).sort((a, b) => b.score - a.score || sortNames.compare(names(a.item)[0], names(b.item)[0]))
     .slice(0, limit);
-  searchCache ??= partyIndex([...new Set(catalog.parties.values())].filter(party => !party.mergedInto));
+  searchCache ??= partyIndex(catalogParties());
   const parties = searchIndex(searchCache, text, 12);
   const places = rank([...territories.values()], item => [item.name, item.id], 6);
   const flat = item => normalizeSearch(item);

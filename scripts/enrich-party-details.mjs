@@ -7,12 +7,12 @@
 // Reads data/reference-cache/infobox-leads.json: article title -> { title, revid, timestamp, text }.
 // A value already in the catalog is never replaced. Websites are left out, because
 // enrich-article-profiles.mjs adds one only after loading the page.
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, writeFileSync } from 'node:fs';
 import { catalog } from './catalog-coverage.mjs';
 import { partyFiles } from './normalize-catalog.mjs';
+import { readData, readJsonSync } from './shared.mjs';
 
 const CACHE = 'data/reference-cache/infobox-leads.json';
-const read = path => JSON.parse(readFileSync(path, 'utf8'));
 const unique = values => [...new Set(values)];
 const list = value => value == null || value === '' ? [] : [].concat(value);
 
@@ -32,7 +32,7 @@ function splitTop(text, separator) {
 
 const strip = text => text.replace(/<!--[\s\S]*?-->/g, '').replace(/<ref[^>]*\/>/gi, '').replace(/<ref[^>]*>[\s\S]*?<\/ref>/gi, '');
 
-export function readInfobox(source) {
+function readInfobox(source) {
   const text = strip(source);
   const start = text.search(/\{\{\s*Infobox[^|\n}]*political party/i);
   if (start < 0) return null;
@@ -140,7 +140,7 @@ for (let a = 65; a < 91; a++) for (let b = 65; b < 91; b++) {
   const code = String.fromCharCode(a, b);
   try { const name = regionNames.of(code); if (name !== code) countries.add(name); } catch { /* not a region code */ }
 }
-const geography = read('data/geography.json');
+const geography = readData('geography');
 const areas = new Set();
 (function walk(node, inside) {
   if (Array.isArray(node)) node.forEach(child => walk(child, inside));
@@ -222,7 +222,7 @@ export function readDetails(page) {
   return { details, ended: ended ? lines(ended).join(' ') : '' };
 }
 
-export function articleTitle(party) {
+function articleTitle(party) {
   const url = list(party.wikipedia).find(link => /\/\/en\.wikipedia\.org\/wiki\//.test(link));
   if (!url || url.includes('#')) return null;
   try { return decodeURIComponent(new URL(url).pathname.replace('/wiki/', '')).replaceAll('_', ' '); } catch { return null; }
@@ -230,7 +230,7 @@ export function articleTitle(party) {
 
 if (import.meta.main) {
   if (!existsSync(CACHE)) throw new Error(`${CACHE} is missing.`);
-  const pages = read(CACHE);
+  const pages = readJsonSync(CACHE);
   const parties = [...catalog.parties.values()];
   // Several records can share an article about a wider party; its infobox describes only one of them.
   const uses = new Map();
@@ -260,7 +260,7 @@ if (import.meta.main) {
   if (process.argv.includes('--write')) {
     const checkedAt = new Date().toISOString().slice(0, 10);
     for (const file of partyFiles) {
-      const path = `data/${file}.json`, data = read(path);
+      const path = `data/${file}.json`, data = readJsonSync(path);
       let changed = false;
       for (const row of data.parties ?? data) {
         const update = !row.supplementOf && updates.get(row.id);

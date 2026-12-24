@@ -1,4 +1,5 @@
 import { inflateRawSync } from 'node:zlib';
+import { fold } from './shared.mjs';
 
 const names = {
   AL:'Albania',AD:'Andorra',AM:'Armenia',AT:'Austria',AZ:'Azerbaijan',BY:'Belarus',
@@ -13,15 +14,13 @@ const names = {
   AX:'Åland',FO:'Faroe Islands',GL:'Greenland',GI:'Gibraltar',GG:'Guernsey',JE:'Jersey',
   IM:'Isle of Man',NC:'Northern Cyprus',PMR:'Transnistria',
 };
-export const nameKey = value => String(value ?? '').normalize('NFKD').replace(/\p{M}/gu,'')
-  .toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
-const lookup = new Map(Object.entries(names).flatMap(([code,name]) => [[nameKey(name),code],[nameKey(code),code]]));
+const lookup = new Map(Object.entries(names).flatMap(([code,name]) => [[fold(name),code],[fold(code),code]]));
 for (const [label,code] of Object.entries({
   'Czech Republic':'CZ','Türkiye':'TR','UK':'GB','United Kingdom of Great Britain and Northern Ireland':'GB',
   'Republic of Moldova':'MD','The Netherlands':'NL','Åland Islands':'AX','Vatican':'VA','Holy See':'VA',
   'Bosnia':'BA','Aland':'AX','Macedonia':'MK','Russian Federation':'RU','Faroe Islands':'FO',
-})) lookup.set(nameKey(label),code);
-export const countryCode = name => lookup.get(nameKey(name)) ?? null;
+})) lookup.set(fold(label),code);
+const countryCode = name => lookup.get(fold(name)) ?? null;
 export const countryNames = names;
 
 const voteSections = {
@@ -70,7 +69,7 @@ export function parseEuropeVote(source) {
   return records;
 }
 
-export function decodeHtml(s) {
+function decodeHtml(s) {
   const entities = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '};
   return String(s).replace(/&(#x[\da-f]+|#\d+|[\w]+);/gi,(whole,code) => {
     if (code[0] !== '#') return entities[code] ?? whole;
@@ -78,29 +77,6 @@ export function decodeHtml(s) {
     const scalar = Number.parseInt(code.slice(hex?2:1),hex?16:10);
     return scalar > 0 && scalar <= 0x10ffff ? String.fromCodePoint(scalar) : whole;
   });
-}
-const stripTags = s => decodeHtml(s.replace(/<[^>]*>/g,'')).replace(/\s+/g,' ').trim();
-
-export function parsePartyPicker(page,country) {
-  const url = `https://politicalpartypicker.com/country/${country.toLowerCase()}/`;
-  const section = page.match(/<h[12]\b[^>]*>\s*Featured Political Parties\b[\s\S]*?<\/h[12]>([\s\S]*)/i)?.[1];
-  if (!section) throw new Error('Featured-party section was missing');
-  const headings = [...section.matchAll(/<h([234])\b[^>]*>([\s\S]*?)<\/h\1>/gi)];
-  const records = [];
-  for (let i=0;i<headings.length;i++) {
-    const current=headings[i], next=headings[i+1];
-    const nativeName=stripTags(current[2]);
-    if (/^(compare |explore |other |about |frequently |ready |political party picker|build |how )/i.test(nativeName)) break;
-    const card=section.slice(current.index+current[0].length,next?.index ?? section.length);
-    const detail=stripTags(card).match(/^([^•]{1,28})\s*•\s*(?:(?:far[- ]|cent(?:er|re)[- ])?(?:left|right)|cent(?:er|re))\b/i);
-    const profile=current[2].match(/\bhref="([^"]+)"/i)?.[1];
-    if (!detail && !profile) continue;
-    const sourceUrl=profile?new URL(decodeHtml(profile),url).href:url;
-    records.push({ source:'political-party-picker', country, nativeName, abbreviation:detail?.[1].trim() ?? null,
-      sourceId:profile ?? nativeName, sourceUrl, sourceLabel:'Political Party Picker featured parties' });
-  }
-  if (!records.length) throw new Error('No featured-party cards were recognized');
-  return records;
 }
 
 function unzipSpreadsheet(buffer) {
@@ -165,19 +141,5 @@ export function parsePpdbWorkbook(buffer) {
     }
   }
   if (!records.length) throw new Error('No PPDB workbook rows were recognized');
-  return records;
-}
-
-export function parseEuropePartyMapJson(payload,url) {
-  const parties=Array.isArray(payload) ? payload : payload.parties ?? payload.data?.parties;
-  const clusters=Array.isArray(parties)?[[null,parties]]:Object.entries(parties ?? payload ?? {}).filter(([,rows])=>Array.isArray(rows));
-  const records=clusters.flatMap(([bucket,rows])=>rows.flatMap(row=>{
-    const name=row?.nativeName ?? row?.name ?? row?.englishName;
-    if(typeof name!=='string' || !name.trim()) return [];
-    return [{ source:'europe-party-map',country:countryCode(row.country ?? row.countryCode ?? bucket),
-      sourceId:row.id??name,nativeName:name,englishName:row.englishName,abbreviation:row.abbreviation??row.acronym,
-      color:row.color,sourceUrl:url,sourceLabel:'EuropePartyMap structured data' }];
-  }));
-  if(!records.length) throw new Error('No parties were found in a supported EuropePartyMap JSON structure');
   return records;
 }

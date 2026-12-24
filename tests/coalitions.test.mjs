@@ -6,14 +6,14 @@ import { transnationalRecords } from '../web/transnational.js';
 import { mergeCatalog } from '../web/state.js';
 import { alliances } from '../web/alliances.js';
 import { coalitionCatalog, coalitionLabel } from '../web/coalitions.js';
-const data = name => JSON.parse(readFileSync(new URL('../data/' + name + '.json', import.meta.url)));
-const seed = data('parties');
+import { readData } from '../scripts/shared.mjs';
+const seed = readData('parties');
 const curated = ['territory-parties','north-america-parties','world-parties','curated-left','affiliate-parties'].flatMap(name => {
-  const rows = data(name);
+  const rows = readData(name);
   return rows.parties ?? rows;
 });
 const changes = coalitionCatalog(seed, curated);
-const catalog = mergeCatalog(seed, [...curated, ...transnationalRecords(data('transnational-parties'), [...seed, ...curated]), ...changes], {}, {}, data('logo-index'), data('ruling-list'));
+const catalog = mergeCatalog(seed, [...curated, ...transnationalRecords(readData('transnational-parties'), [...seed, ...curated]), ...changes], {}, {}, readData('logo-index'), readData('ruling-list'));
 const coalitions = [...catalog.parties.values()].filter(party => party.coalition);
 
 test('joint ballots link both ways and general alliances stay distinct', () => {

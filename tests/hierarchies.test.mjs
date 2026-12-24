@@ -1,13 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { directory } from '../scripts/catalog-coverage.mjs';
 import { alliances, newAlliances } from '../web/alliances.js';
 import { createAffiliations } from '../web/affiliations.js';
+import { readData } from '../scripts/shared.mjs';
 
-const read = name => JSON.parse(readFileSync(new URL('../data/' + name + '.json', import.meta.url)));
 const parties = [...new Set(directory.parties.values())];
-const links = createAffiliations({ chambers: read('parliaments'), organizations: read('affiliates'), legislators: read('legislators'), parties, lookup: id => directory.lookup(id) });
+const links = createAffiliations({ chambers: readData('parliaments'), organizations: readData('affiliates'), legislators: readData('legislators'), parties, lookup: id => directory.lookup(id) });
 const ids = new Set([...parties.map(party => party.id), ...links.organizations.map(row => row.id)]);
 
 test('a tree starts at the topmost alliance and keeps every level', () => {

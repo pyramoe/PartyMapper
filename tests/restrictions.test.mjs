@@ -4,8 +4,9 @@ import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { catalog } from '../scripts/catalog-coverage.mjs';
 import { partyIsAvailable } from '../web/parties.js';
+import { readData } from '../scripts/shared.mjs';
 
-const logos = JSON.parse(readFileSync('data/logo-index.json', 'utf8'));
+const logos = readData('logo-index');
 const parties = [...catalog.parties.values()].filter(p => p.restriction);
 
 test('restriction histories resolve offline with sources, artwork and manual selection', () => {

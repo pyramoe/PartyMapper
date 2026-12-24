@@ -1,8 +1,8 @@
-import { createHash, randomUUID } from 'node:crypto';
-import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { mkdir, readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { setTimeout as sleep } from 'node:timers/promises';
+import { readJson, sha256, writeAtomic, writeJson } from './shared.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const QUERY = 'https://query.wikidata.org/sparql';
@@ -83,17 +83,6 @@ export function normalizeEntity(entity, country, retrievedAt) {
   };
 }
 
-async function load(path, fallback) {
-  try { return JSON.parse(await readFile(path, 'utf8')); }
-  catch (error) { if (error.code === 'ENOENT') return fallback; throw error; }
-}
-async function atomic(path, content) {
-  const temporary = path + '.' + randomUUID() + '.tmp';
-  await writeFile(temporary, content);
-  await rename(temporary, path);
-}
-const json = (path, value) => atomic(path, JSON.stringify(value, null, 2) + '\n');
-
 export function retryDelay(value, attempt, now = Date.now()) {
   if (!value) return 1000 * (2 ** attempt);
   if (/^\d+(?:\.\d+)?$/.test(value)) return Number(value) * 1000;
@@ -107,12 +96,12 @@ export async function createClient(directory, { fetchImpl = fetch, wait = sleep,
   let lastRequest = 0;
   const unavailableHosts = new Set();
   const cooldownPath = join(directory, 'cooldowns.json');
-  const cooldowns = await load(cooldownPath, {});
+  const cooldowns = await readJson(cooldownPath, {});
   return async function request(url, validate) {
-    const key = createHash('sha256').update(url).digest('hex');
+    const key = sha256(url);
     const path = join(directory, key + '.json');
     if (!refresh) {
-      const cached = await load(path, null);
+      const cached = await readJson(path, null);
       if (cached) {
         if (cached.url !== url || !cached.retrievedAt) throw new Error('Invalid Wikidata cache metadata.');
         validate(cached.payload); return cached;
@@ -144,7 +133,7 @@ export async function createClient(directory, { fetchImpl = fetch, wait = sleep,
           if (response.status === 429 || (response.headers.get('retry-after') && delay > 30_000)) {
             cooldowns[host] = Date.now() + Math.max(1000, delay);
             retryAt = new Date(cooldowns[host]).toISOString();
-            await json(cooldownPath, cooldowns);
+            await writeJson(cooldownPath, cooldowns);
           }
           throw Object.assign(new Error(`Wikidata HTTP ${response.status}; cached snapshot retained.`),
             { permanent: true, httpStatus: response.status, retryAt });
@@ -163,7 +152,7 @@ export async function createClient(directory, { fetchImpl = fetch, wait = sleep,
         }
         validate(payload);
         const cached = { url, retrievedAt: new Date().toISOString(), license, payload };
-        await json(path, cached);
+        await writeJson(path, cached);
         return cached;
       } catch (error) {
         if (attempt === 2 && ['EACCES', 'ENOTFOUND', 'ECONNREFUSED'].includes(error.cause?.code)) unavailableHosts.add(host);
@@ -241,7 +230,7 @@ export async function updateWikidata({ directory = root, countries = Object.keys
     try {
       const records = await fetchCountry(country, client);
       snapshot = [...snapshot.filter(row => row.country !== country), ...records].sort((a, b) => a.sourceId.localeCompare(b.sourceId, 'en'));
-      await atomic(data('wikidata-snapshot.jsonl'), snapshot.map(row => JSON.stringify(row)).join('\n') + (snapshot.length ? '\n' : ''));
+      await writeAtomic(data('wikidata-snapshot.jsonl'), snapshot.map(row => JSON.stringify(row)).join('\n') + (snapshot.length ? '\n' : ''));
       report.countries[country] = { status: 'complete', records: records.length };
     } catch (error) {
       report.countries[country] = { status: 'failed', retained: snapshot.filter(row => row.country === country).length };
@@ -249,7 +238,7 @@ export async function updateWikidata({ directory = root, countries = Object.keys
         httpStatus: error.httpStatus ?? null, retryAt: error.retryAt ?? null });
     }
     // Checkpoint the report even when a later country fails or the process is interrupted.
-    await json(data('wikidata-report.json'), report);
+    await writeJson(data('wikidata-report.json'), report);
   }
   return report;
 }

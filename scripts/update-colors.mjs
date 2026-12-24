@@ -3,11 +3,11 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
-import { nameKey, countryNames } from './import-parse.mjs';
+import { countryNames } from './import-parse.mjs';
+import { fold, readJson } from './shared.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const data = (...parts) => join(root, 'data', ...parts);
-const readJson = async path => JSON.parse(await readFile(path, 'utf8'));
 const hex6 = value => {
   const m = String(value ?? '').trim().match(/^#?([0-9a-f]{6}|[0-9a-f]{3})$/i);
   if (!m) return null;
@@ -47,7 +47,7 @@ const resolveWiki = key => {
 };
 for (const k of [...Object.keys(wiki.full), ...Object.keys(wiki.alternate)]) {
   const res = resolveWiki(k);
-  if (res) wikiMap.set(nameKey(k), res);
+  if (res) wikiMap.set(fold(k), res);
 }
 
 const blockedWikiTargets = new Set(['independent politician', 'independent', 'nonpartisan', 'none', 'other', 'blank', 'invalid']);
@@ -80,20 +80,20 @@ const countryAlt = {
 };
 
 function findWikiColor(party) {
-  const accept = (hit, method) => hit && hit.color && !blockedWikiTargets.has(nameKey(hit.key)) ? { ...hit, method } : null;
+  const accept = (hit, method) => hit && hit.color && !blockedWikiTargets.has(fold(hit.key)) ? { ...hit, method } : null;
   for (const s of party.sources ?? []) {
     const u = typeof s === 'string' ? s : s?.url;
     const m = u?.match(/^https:\/\/en\.wikipedia\.org\/wiki\/([^#?]+)/);
     if (m) {
       const title = decodeURIComponent(m[1]).replaceAll('_', ' ');
-      const res = accept(resolveWiki(title) ?? wikiMap.get(nameKey(title)), 'enwiki-source');
+      const res = accept(resolveWiki(title) ?? wikiMap.get(fold(title)), 'enwiki-source');
       if (res) return res;
     }
   }
   const epmKey = logos[party.id]?.europePartyMapLogo?.key;
   const epmRow = epmKey ? epmByKey.get(epmKey) : null;
   if (epmRow?.site === 'enwiki' && epmRow.title) {
-    const res = accept(resolveWiki(epmRow.title) ?? wikiMap.get(nameKey(epmRow.title)), 'epm-enwiki');
+    const res = accept(resolveWiki(epmRow.title) ?? wikiMap.get(fold(epmRow.title)), 'epm-enwiki');
     if (res) return res;
   }
   const cNames = [countryNames[party.country], ...(countryAlt[party.country] ?? [])].filter(Boolean);
@@ -101,13 +101,13 @@ function findWikiColor(party) {
   for (const name of rawNames) {
     for (const cn of cNames) {
       for (const candidate of [`${name} (${cn})`, `${name} of ${cn}`, `${name} in ${cn}`]) {
-        const res = accept(resolveWiki(candidate) ?? wikiMap.get(nameKey(candidate)), 'country-disambig');
+        const res = accept(resolveWiki(candidate) ?? wikiMap.get(fold(candidate)), 'country-disambig');
         if (res) return res;
       }
     }
   }
   for (const name of rawNames) {
-    const k = nameKey(name);
+    const k = fold(name);
     if (k.length < 6 || genericNames.has(k)) continue;
     const res = accept(resolveWiki(name) ?? wikiMap.get(k), 'exact-name');
     if (res) return res;

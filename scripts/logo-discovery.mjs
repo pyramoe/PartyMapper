@@ -1,4 +1,4 @@
-import { nameKey } from './import-parse.mjs';
+import { fold } from './shared.mjs';
 
 function parseObjectLiteral(line) {
   const field = name => {
@@ -199,10 +199,10 @@ export function referenceArticles(source) {
 
 export function uniqueLogoMatch(party, rows, key) {
   const names = [party.nativeName, party.englishName, ...(party.aliases ?? [])]
-    .map(nameKey).filter(name => name.length >= 5 && name !== nameKey(party.abbreviation));
+    .map(fold).filter(name => name.length >= 5 && name !== fold(party.abbreviation));
   const matches = rows.filter(row => row.country === party.country && (key === 'qid'
-    ? (party.qid ? party.qid === row.qid : [row.nativeName,row.englishName,...(row.labels ?? [])].some(name => names.includes(nameKey(name))))
-    : row.title && (!row.region || party.regions?.includes(row.region)) && names.includes(nameKey(row.nativeName))));
+    ? (party.qid ? party.qid === row.qid : [row.nativeName,row.englishName,...(row.labels ?? [])].some(name => names.includes(fold(name))))
+    : row.title && (!row.region || party.regions?.includes(row.region)) && names.includes(fold(row.nativeName))));
   const distinct = new Map(matches.map(row => [key === 'qid' ? row.qid : row.site + ':' + row.title, row]));
   return distinct.size === 1 ? distinct.values().next().value : null;
 }

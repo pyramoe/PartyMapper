@@ -15,13 +15,13 @@ const svg = (tag, attributes, ...children) => {
 };
 const press = (label, onClick, props = {}) => el('button', { type: 'button', className: 'button', onClick, ...props }, label);
 
-export const groupColor = (group, describe) => {
+const groupColor = (group, describe) => {
   const party = group.party && describe(group.party);
   return party ? displayColor(party) : hex(group.color) ?? NEUTRAL;
 };
 
 // One <circle> per seat. `strong` says which seats keep full colour.
-export function seatChart(chamber, { data, arrange = 'position', strong = null, label = true } = {}) {
+function seatChart(chamber, { data, arrange = 'position', strong = null, label = true } = {}) {
   const ordered = orderGroups(chamber.groups, data.describe, arrange);
   const { seats, radius } = seatPositions(chamber.seats);
   const width = 2 + radius * 2, height = 1 + radius * 2;

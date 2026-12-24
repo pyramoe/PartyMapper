@@ -28,7 +28,7 @@ function roleScore(role = '') {
 }
 
 // Best inheritance source: strongest role first, then a specific tendency over a broad front.
-export function inheritanceSource(party, byLabel) {
+function inheritanceSource(party, byLabel) {
   let best = null;
   for (const link of party.rosterLinks ?? []) {
     const entry = byLabel.get(link.international);

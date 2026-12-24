@@ -1,15 +1,14 @@
 // Builds data/parliaments.json from the cached legislature infoboxes. Every seat
 // is counted once. Totals that disagree with the stated size are kept visible.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 import { directory as catalog } from './catalog-coverage.mjs';
 import { infoboxRows, compositionOf, seatCount, plain } from './parliament-infobox.mjs';
+import { fold, readJsonSync } from './shared.mjs';
 
 const cache = 'data/reference-cache/parliaments/';
-const json = path => JSON.parse(readFileSync(path, 'utf8'));
-const sources = json('data/parliament-sources.json');
-const links = json(cache + 'links.json');
-const matches = json('data/parliament-matches.json');
-const fold = value => String(value ?? '').normalize('NFKD').toLowerCase().replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const sources = readJsonSync('data/parliament-sources.json');
+const links = readJsonSync(cache + 'links.json');
+const matches = readJsonSync('data/parliament-matches.json');
 const INDEPENDENT = /^(ind(ependents?|s|\.)?\b|non-?(partisan|aligned|attached|affiliated|inscrits)|unaffiliated|ungrouped|NI$|others?$|crossbench|mixed group|no party)/i;
 const NONPARTY = /appoint|nominat|ex[- ]officio|speaker|attorney|bishop|chiefs|tatmadaw|senators|indirectly|presiden|persons with|twa$|minorit|indigenous seats|elders|social organi|not listed|traditional/i;
 
@@ -44,7 +43,7 @@ function matchParty(country, region, entry) {
 const slug = value => fold(value).replaceAll(' ', '-');
 const chambers = [], problems = [], unmatched = [];
 for (const { country, chambers: list } of sources) for (const source of list) {
-  const page = json(cache + encodeURIComponent(source.page) + '.json');
+  const page = readJsonSync(cache + encodeURIComponent(source.page) + '.json');
   const rows = infoboxRows(page.html);
   let groups = rows.filter(row => /political groups/i.test(row.label));
   if (source.row) groups = groups.filter(row => new RegExp(source.row, 'i').test(row.label));
@@ -104,7 +103,7 @@ for (const { country, chambers: list } of sources) for (const source of list) {
 }
 // A reviewed correction replaces an article's breakdown, or adds a chamber the articles do not cover.
 const PLACE = ['incoming', 'sits', 'country', 'region', 'name', 'level', 'article'];
-for (const fix of json('data/parliament-corrections.json')) {
+for (const fix of readJsonSync('data/parliament-corrections.json')) {
   let index = chambers.findIndex(chamber => chamber.id === fix.id);
   const article = chambers[index], base = article ?? chambers.find(chamber => chamber.id === fix.id.replace(/:elected$/, ''));
   const place = article ?? fix;

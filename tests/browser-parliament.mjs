@@ -2,19 +2,8 @@
 import assert from 'node:assert/strict';
 import { eventually, withPage } from './browser-harness.mjs';
 
-await withPage(async ({ call, run, query, errors }) => {
-  const text = selector => run(selector => document.querySelector(selector)?.textContent, selector);
+await withPage(async ({ call, run, query, text, click, change, errors }) => {
   const count = selector => run(selector => document.querySelectorAll(selector).length, selector);
-  const click = selector => run(selector => {
-    const target = document.querySelector(selector);
-    if (!target) throw new Error('Missing ' + selector);
-    target.dispatchEvent(new MouseEvent('click', { bubbles: true }));
-  }, selector);
-  const choose = (selector, value) => run((selector, value) => {
-    const control = document.querySelector(selector);
-    control.value = value;
-    control.dispatchEvent(new Event('change', { bubbles: true }));
-  }, selector, value);
   const clickText = (selector, words) => run((selector, words) => [...document.querySelectorAll(selector)].find(item => item.textContent.includes(words)).click(), selector, words);
 
   // The selected territory offers its own legislature.
@@ -29,9 +18,9 @@ await withPage(async ({ call, run, query, errors }) => {
   // The European Parliament is listed next to the countries.
   const country = await run(() => [...document.querySelectorAll('.parliament-body select, #parliament-dialog select')].find(item => [...item.options].some(option => option.value === 'EU'))?.id);
   assert.ok(country, 'European Union in the country list');
-  await choose('#' + country, 'EU');
+  await change('#' + country, 'EU');
   assert.equal(await count('.seat-figure circle'), 720);
-  await choose('#' + country, 'US');
+  await change('#' + country, 'US');
   assert.equal(await count('.seat-figure circle'), 435);
 
   // Coalition arithmetic, then an organization highlighted inside its party.
@@ -40,10 +29,10 @@ await withPage(async ({ call, run, query, errors }) => {
   await clickText('.majority button', 'Clear');
   await clickText('.majority button', 'Add up the government');
   assert.match(await text('.majority'), /Majority of 218 reached/);
-  await choose('#parliament-highlight-members-of', 'us-dsa');
+  await change('#parliament-highlight-members-of', 'us-dsa');
   assert.match(await text('.majority'), /Democratic Socialists of America: 2 members of 435/);
   assert.equal(await count('.seat-figure circle:not([opacity])'), 2);
-  await choose('#parliament-arrange-seats-by', 'side');
+  await change('#parliament-arrange-seats-by', 'side');
   assert.ok(await count('.side-row') >= 2);
 
   // Members show each affiliation, and each one leads to its organization.
@@ -59,7 +48,7 @@ await withPage(async ({ call, run, query, errors }) => {
   assert.ok(await count('.organization-tree ul ul .organization-card') > 5);
 
   // A tree starts at the topmost alliance, and a profile names every level above.
-  await choose('#parliament-country', 'IL');
+  await change('#parliament-country', 'IL');
   const nested = await run(() => [...document.querySelectorAll('.organization-tree > li')].map(function read(item) {
     return [item.querySelector(':scope > .organization-card strong').textContent, ...[...item.querySelectorAll(':scope > ul > li')].map(read)];
   }).find(([, ...parts]) => parts.some(part => part.length > 1)));
@@ -70,11 +59,11 @@ await withPage(async ({ call, run, query, errors }) => {
   await click('.organization-back');
 
   // Another country, a chamber without member lists, and the party profile.
-  await choose('#parliament-country', 'PT');
+  await change('#parliament-country', 'PT');
   await click('#parliament-tab-members');
   assert.match(await text('.empty-note'), /no member list/);
-  await choose('#parliament-country', 'FR');
-  await choose('#parliament-show', 'several');
+  await change('#parliament-country', 'FR');
+  await change('#parliament-show', 'several');
   assert.ok(await count('.person-row') > 5);
   await click('#parliament-dialog [data-close]');
   await run(() => document.activeElement?.blur());

@@ -40,6 +40,8 @@ const useLeadership = new Set([
   'AE', 'VA', 'YE', 'GG', 'IM', 'JE',
 ]);
 
+const isIndependent = party => /^non-?partisan\b|^independents?$/i.test(party.englishName ?? party.nativeName ?? '');
+
 export function pickMainGovernment(list, territory) {
   const eligible = list.filter(p => !p.catalogOnly && (!isAssembly(territory) || p.regions?.includes(territory.id)));
   // A separately governed region or a different ballot has its own lead.
@@ -61,7 +63,7 @@ export function pickMainGovernment(list, territory) {
   const main = eligible.filter(p => p.governmentRole === 'main-government' && !p.governmentBasis);
   if (main.length === 1) return main[0];
   const cabinet = eligible.filter(p => p.governmentBasis !== 'nonparty-cabinet' && ['government', 'junior-government', 'main-government'].includes(p.governmentRole)
-    && !/^non-?partisan\b|^independents?$/i.test(p.englishName ?? p.nativeName ?? ''));
+    && !isIndependent(p));
   if (!cabinet.length) {
     const nonparty = eligible.filter(p => p.governmentBasis === 'nonparty-cabinet');
     return nonparty.length === 1 ? nonparty[0] : null;
@@ -80,11 +82,10 @@ export function pickRankedForTerritory(list, territory, rankIndex) {
   if (isAssembly(territory)) return uniqueRank(list, party => assemblySeats(party, territory.id), rankIndex);
   const lead = rankIndex === 0 ? pickMainGovernment(list, territory) : null;
   if (lead && useLeadership.has(territory?.country ?? territory?.id)) return lead;
-  const independent = p => /^non-?partisan\b|^independents?$/i.test(p.englishName ?? p.nativeName ?? '');
-  const organized = list.filter(p => !independent(p));
+  const organized = list.filter(p => !isIndependent(p));
   if (lead && organized.length !== list.length) {
     const total = rows => rows.reduce((sum, p) => sum + partySeats(p), 0);
-    if (total(list.filter(independent)) > total(organized)) return lead;
+    if (total(list.filter(isIndependent)) > total(organized)) return lead;
   }
   list = organized;
   const fallbackIds = REGIONAL_FALLBACK_LEADERS[territory?.id];

@@ -6,31 +6,7 @@ import { partyTier } from '../web/parties.js';
 import { appCatalog } from './app-catalog.mjs';
 import { eventually, withPage } from './browser-harness.mjs';
 
-await withPage(async ({ run, query }) => {
-  const click = selector => run(selector => {
-    const target = document.querySelector(selector);
-    if (!target) throw new Error('Missing ' + selector);
-    target.dispatchEvent(new MouseEvent('click', { bubbles: true }));
-  }, selector);
-  const button = text => run(text => {
-    const target = [...document.querySelectorAll('button')].find(item => item.offsetWidth && item.textContent.trim() === text);
-    if (!target) throw new Error('Missing button ' + text);
-    target.click();
-  }, text);
-  const change = (selector, value, event = 'change') => run((selector, value, event) => {
-    const target = document.querySelector(selector);
-    if (!target) throw new Error('Missing ' + selector);
-    target.value = value;
-    target.dispatchEvent(new Event(event, { bubbles: true }));
-  }, selector, value, event);
-  const persisted = (awaitFn = () => true) => eventually(async () => {
-    const saved = await run(async () => {
-      const { openWorkspace } = await import('/web/state.js');
-      return (await openWorkspace()).state;
-    });
-    return awaitFn(saved) ? saved : false;
-  }, 'workspace save');
-  const current = saved => saved.maps.find(item => item.id === saved.activeId);
+await withPage(async ({ run, query, click, button, change, persisted, current }) => {
 
   await click('#map-canvas [data-territory="ES"]');
   await change('input[aria-label="Search parties"]', 'Partido Comunista de España', 'input');

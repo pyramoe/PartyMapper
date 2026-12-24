@@ -1,10 +1,10 @@
 import { displayColor } from './state.js';
 import { sanitizeLogoSVG } from './svg-sanitize.js';
 
-export const isSvgLogo = source => typeof source === 'string'
+const isSvgLogo = source => typeof source === 'string'
   && (/^data:image\/svg\+xml[;,]/i.test(source) || /\.svg$/i.test(source));
 
-export function isMonogram(party) {
+function isMonogram(party) {
   if (party.logoSettings?.variant || party.logo?.startsWith('data:') || party.pinned) return false;
   return /generated|monogram|initials fallback/i.test([party.evidence, party.author, party.source].join(' '));
 }

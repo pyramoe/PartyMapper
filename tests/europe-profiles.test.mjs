@@ -1,19 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { rows } from '../scripts/catalog-coverage.mjs';
 import { mergeCatalog } from '../web/state.js';
 import { coalitionCatalog } from '../web/coalitions.js';
 import { transnationalRecords } from '../web/transnational.js';
 import { searchParty } from '../web/parties.js';
+import { readData } from '../scripts/shared.mjs';
 
-const read = name => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'));
-const profiles = read('europe-profiles');
-const additions = [...transnationalRecords(read('transnational-parties'), rows), ...coalitionCatalog(rows, [])];
-const roster = read('ruling-list');
+const profiles = readData('europe-profiles');
+const additions = [...transnationalRecords(readData('transnational-parties'), rows), ...coalitionCatalog(rows, [])];
+const roster = readData('ruling-list');
 
 test('European research covers the picker without changing selection scope or activity', () => {
-  const europe = new Set(read('geography').countries.filter(c => (c.continent ?? 'EU') === 'EU').map(c => c.id));
+  const europe = new Set(readData('geography').countries.filter(c => (c.continent ?? 'EU') === 'EU').map(c => c.id));
   for (const code of ['FO', 'AX', 'PMR']) europe.add(code);
   const base = mergeCatalog(rows, additions, {}, {}, {}, roster);
   const enriched = mergeCatalog(rows, additions, {}, {}, {}, roster, profiles);
