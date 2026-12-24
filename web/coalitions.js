@@ -274,18 +274,76 @@ const aliases = {
   've-gpp': ['ve-great-patriotic-pole'],
 };
 
+// Ideologies of the alliances and members above, from the article revision that lists them. Labels an article
+// gives only to factions are left out.
+const ideologies = [
+  ['in-mahayuti', 1389038449, 'National conservatism|Right-wing populism'],
+  ['es-prex', 1389041992, 'Regionalism'],
+  ['es-crex', 1389041998, 'Regionalism'],
+  ['es-upc-canarias', 1389041933, 'Canarian nationalism|Progressivism|Green politics|Federalism'],
+  ['am-upf', 1389037896, 'Liberalism|Pro-Europeanism|Pro-Western|Anti-Russian sentiment'],
+  ['ba-troika', 1391026805, 'Liberalism|Secularism|Anti-corruption|Multiculturalism|Pro-Europeanism'],
+  ['fr-fgr', 1389276488, 'Democratic socialism'],
+  ['ge-opposition-alliance', 1389040857, 'Georgian nationalism|Pro-Western|Pro-Europeanism|Atlanticism'],
+  ['hr-our-croatia', 1389037189, 'Social democracy|Social liberalism|Regionalism'],
+  ['it-aea', 1386065773, 'Regionalism|Green politics'],
+  ['rs-ivica-dacic', 1390447305, 'Populism'],
+  ['sk-olano-friends', 1389036044, 'Conservatism|Populism|Christian right|Liberal conservatism'],
+  ['tr-lfa', 1389034185, 'Left-wing populism|Anti-capitalism|Minority rights'],
+  ['tr-hdk', 1389020543, 'Democratic socialism|Anti-capitalism|Minority rights'],
+  ['tr-hbdh', 1392385176, 'Revolutionary socialism|Communism|Marxism–Leninism|Anti-fascism|Libertarian socialism|Anti-capitalism'],
+  ['tr-kfda', 1389035314, 'Kurdish minority interests'],
+  ['iq-kurdistan-alliance', 1388977783, 'Kurdish nationalism'],
+  ['ba-hns', 1392016023, 'Federalism'],
+  ['in-india', 1391568721, 'Big tent'],
+  ['tw-pan-green', 1389704576, 'Taiwanese nationalism|Progressivism|Anti-communism|Anti-imperialism'],
+  ['tw-pan-blue', 1389280398, 'Conservatism|Three Principles of the People|Chinese nationalism'],
+  ['in-ldf', 1389013417, 'Socialism|Marxism|Secularism'],
+  ['in-inl', 1392431657, 'Secularism|Social justice'],
+  ['sy-ndr', 1388987933, 'Arab nationalism|Democratic socialism|Social democracy|Nasserism|Scientific socialism|Communism|Marxism'],
+  ['in-kcj', 1388017850, 'Secularism|Socialism|Democracy'],
+  ['lb-march8', 1392604488, 'Anti-Zionism'],
+  ['in-kcb', 1388134030, 'Democratic socialism'],
+  ['eg-cdm', 1389014727, 'Secularism'],
+  ['cl-chile-vamos', 1389021471, 'Conservatism|Liberal conservatism|Economic liberalism'],
+  ['in-jkc', 1355372656, 'Socialism'],
+  ['in-kdp', 1387772626, 'Liberalism'],
+  ['ve-alianza-democratica', 1389825038, 'Liberal democracy'],
+  ['bg-sek', 1389032313, 'Economic liberalism|Burgas regionalism|Pro-Europeanism'],
+  ['cl-socialismo-democratico', 1389033340, 'Progressivism'],
+  ['xk-dsb', 1389033495, 'Bosniak minority interests'],
+  ['mr-cpm', 1389034486, 'Populism|Liberal conservatism'],
+  ['bd-lda', 1391876514, 'Communism|Marxism–Leninism|Anti-imperialism'],
+  ['bd-duf', 1389040675, 'Communism|Marxism–Leninism|Anti-imperialism|Secularism'],
+  ['kh-atf', 1389036475, 'Liberal democracy|Liberalism'],
+  ['my-ipr', 1389560972, 'Big tent|Populism'],
+  ['in-isjd', 1388010933, 'Democratic socialism'],
+  ['ma-left-alliance', 1389041202, 'Democratic socialism|Progressivism|Anti-imperialism'],
+  ['za-tripartite', 1388988383, 'Social democracy|African nationalism'],
+  ['lk-tamil-progressive-alliance', 1389020735, 'Indian Tamil interests'],
+  ['tr-cumhur', 1389026670, 'National conservatism|Conservatism'],
+  ['ve-apr', 1389030334, 'Revolutionary socialism|Anti-imperialism|Bolivarianism|Chavismo'],
+  ['mx-shh', 1389036379, 'Left-wing nationalism|Progressivism|Green politics|Democratic socialism'],
+  ['zm-upnd-alliance', 1389038249, 'Social democracy|Liberalism'],
+  ['ni-unida-triunfa', 1389039855, 'Sandinismo'],
+  ['tw-go-go', 1392045021, 'Taiwanese independence|Progressivism'],
+  ['iq-coordination-framework', 1390559613, 'Shia interests'],
+  ['ir-cpfik', 1385060392, 'Kurdish minority interests'],
+  ['ps-apf', 1374562811, 'Palestinian nationalism'],
+];
+
 export function coalitionCatalog(imported, curated) {
   const added = [...additions, ...newAlliances.map(([id, nativeName, abbreviation, englishName, color, founded, url, , regions]) =>
     ({ ...record(id, nativeName, abbreviation || undefined, url, regions, color, englishName), verifiedAt: '2026-12-23', ...(founded && { founded }), distinctOrganization: true }))];
   const rows = [...imported, ...curated, ...added];
   const byId = new Map(rows.map(row => [row.id, row]));
   const patches = [];
-  function patch(id, change, url) {
+  function patch(id, change, url, label = change.coalition ? 'Coalition membership' : 'Member activity') {
     const row = byId.get(id);
     if (!row) return;
     patches.push({ id, nativeName: row.nativeName, country: row.country, ...change,
       sources: [row.sources?.find(source => source.url === url) ??
-        { label: change.coalition ? 'Coalition membership' : 'Member activity', url }] });
+        { label, url }] });
   }
   // The two sides sit as separate groups since the 2026 election.
   patch('bg-pp-db', { status: 'dissolved', dissolved: '2026-04-30' }, wiki('We_Continue_the_Change_–_Democratic_Bulgaria'));
@@ -295,6 +353,9 @@ export function coalitionCatalog(imported, curated) {
     aliases: ['Civil Union "Roma"'] }, bsp);
   for (const id of ['in-rjd', 'in-ncpsp', 'in-aitc']) {
     patch(id, { regions: ['IN-KL'] }, id === 'in-aitc' ? udf : ldf);
+  }
+  for (const [id, revision, tags] of ideologies) {
+    patch(id, { ideologies: tags.split('|') }, 'https://en.wikipedia.org/w/index.php?oldid=' + revision, 'English Wikipedia (CC BY-SA 4.0) · ideologies');
   }
   // One alliance can be read from several pages: the first row gives the year and
   // kind, later ones add members, and every page is kept as a source.

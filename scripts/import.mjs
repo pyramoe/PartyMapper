@@ -1,3 +1,4 @@
+import { completeIdeologies } from '../web/ideologies.js';
 import { correctRegionalScope } from './regional-scopes.mjs';
 import { normalizeProfile } from './normalize-catalog.mjs';
 import { readFile } from 'node:fs/promises';
@@ -81,7 +82,7 @@ export function buildImport({ seed, previous = [], review = [], excluded: previo
       englishName: raw.englishName ?? null, abbreviation: raw.abbreviation ?? null,
       qid: raw.qid ?? null, aliases: raw.aliases ?? [], founded: raw.founded ?? null,
       color: /^#[\da-f]{6}$/i.test(raw.color ?? '') ? raw.color : null,
-      ideologies: raw.ideologies ?? [], website: raw.website ?? null,
+      ideologies: completeIdeologies(raw.ideologies), website: raw.website ?? null,
       status: 'pending', verifiedAt: null, quality: 'needs-review', sources: evidence(raw),
       sourceRecords: [{ source, sourceId }],
       reviewReason: candidates.length > 1 ? 'Ambiguous name match; confirm organizational identity.' : 'Snapshot inclusion does not establish current activity.',

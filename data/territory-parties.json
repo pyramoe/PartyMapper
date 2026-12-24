@@ -548,7 +548,7 @@
       "Christian democracy",
       "Social conservatism",
       "Christian right",
-      "Anti-LGBT",
+      "Anti-LGBTQ",
       "Regionalism"
     ],
     "website": "https://midflokkurin.fo",
@@ -2257,7 +2257,10 @@
     "regions": [],
     "nativeName": "Transform Isle of Man",
     "englishName": "Transform Isle of Man",
-    "ideologies": [],
+    "ideologies": [
+      "Progressivism",
+      "Christian democracy"
+    ],
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -2270,6 +2273,11 @@
         "label": "2026 Manx general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Manx_general_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390335067",
+        "checkedAt": "2026-12-24"
       }
     ],
     "color": "#C80115",
@@ -2296,7 +2304,10 @@
     "nativeName": "The Change Movement",
     "abbreviation": "Change",
     "englishName": "The Change Movement",
-    "ideologies": [],
+    "ideologies": [
+      "Conservatism",
+      "Anti-environmentalism"
+    ],
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -2313,6 +2324,11 @@
         "label": "2026 Manx general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Manx_general_election",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390731418",
+        "checkedAt": "2026-12-24"
       }
     ],
     "color": "#297887",
@@ -2720,7 +2736,7 @@
     "englishName": "Republican Turkish Party",
     "ideologies": [
       "Social democracy",
-      "United Cyprus",
+      "Cypriot reunification",
       "Cypriotism",
       "Cypriot nationalism",
       "Socialism",
@@ -2906,7 +2922,7 @@
     "englishName": "Independence Path",
     "ideologies": [
       "Socialism",
-      "United Cyprus"
+      "Cypriot reunification"
     ],
     "website": "https://www.bagimsizlikyolu.org",
     "status": "active",
@@ -3070,7 +3086,7 @@
     "englishName": "Communal Democracy Party",
     "ideologies": [
       "Social democracy",
-      "United Cyprus",
+      "Cypriot reunification",
       "Cypriotism",
       "Cypriot nationalism",
       "Socialism",
@@ -4228,8 +4244,7 @@
     "ideologies": [
       "Conservatism",
       "Anti-independence",
-      "Gaullism",
-      "Separatism"
+      "Gaullism"
     ],
     "governmentRole": "main-government",
     "parliamentaryRepresentation": [
@@ -4284,8 +4299,7 @@
     "ideologies": [
       "Conservatism",
       "Gaullism",
-      "Anti-independence",
-      "Separatism"
+      "Anti-independence"
     ],
     "governmentRole": "government",
     "website": "http://www.rassemblement.nc",
@@ -4334,8 +4348,7 @@
     "position": "centre-right",
     "ideologies": [
       "Liberalism",
-      "Anti-independence",
-      "Separatism"
+      "Anti-independence"
     ],
     "governmentRole": "opposition",
     "parliamentaryRepresentation": [
@@ -5861,7 +5874,7 @@
       "Statism",
       "Russophilia",
       "Producerism",
-      "Right-wing antiglobalism",
+      "Anti-globalization",
       "Nationalism",
       "Conservatism",
       "Populism"
@@ -6207,7 +6220,10 @@
     "color": "#D97706",
     "founded": "1982",
     "position": "centre",
-    "ideologies": [],
+    "ideologies": [
+      "Nationalism",
+      "Radicalism"
+    ],
     "website": "http://www.aiaapi.pf/index.php?num=17&det=0&pho=0",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Aia_Api"
@@ -6217,6 +6233,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Aia_Api"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386674426",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -6231,7 +6252,11 @@
     "englishName": "A Fano Ti’a",
     "color": "#D97706",
     "position": "centre",
-    "ideologies": [],
+    "ideologies": [
+      "French Polynesian independence",
+      "Environmentalism",
+      "Separatism"
+    ],
     "wikipedia": [
       "https://fr.wikipedia.org/wiki/A_Fano_Ti%E2%80%99a"
     ],
@@ -6283,7 +6308,10 @@
     "englishName": "Union pour la démocratie",
     "color": "#D97706",
     "position": "centre",
-    "ideologies": [],
+    "ideologies": [
+      "French Polynesian independence",
+      "Separatism"
+    ],
     "wikipedia": [
       "https://fr.wikipedia.org/wiki/Union_pour_la_d%C3%A9mocratie"
     ],

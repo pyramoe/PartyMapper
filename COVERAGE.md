@@ -10,9 +10,10 @@
 - **Uncertain**: ten parties whose article gives an end date without describing or citing it, among them the Union of Centrists (GR) and Independents 4 Change (IE). Harmony (LV) voted in November 2026 to begin dissolving and stays active until that is finished.
 - **Government formation**: Spain, Serbia and Northern Cyprus had no new government on this date, so their roles follow the latest election.
 
-## Ideology gaps, 23 December 2026
+## Ideology gaps, 24 December 2026
 
-- 231 of about 8,760 catalog entries still have no ideology. Most are electoral lists, governments, ruling bodies, or small parties in Chad, Guinea, Guatemala and the Philippines. Checked Wikipedia articles give no ideology for most of those that have one.
+- 287 of 9,123 catalog entries still have no ideology, 223 of them active. Most are electoral lists, governments, ruling bodies, or small parties in the Philippines, Chad, Kenya, Guatemala, Guinea and Papua New Guinea. Checked Wikipedia articles give no ideology for most of those that have one.
+- `cw-pin`, `mw-uip` and `bw-rap` lost labels that no linked source supported. Their Wikipedia links point to other parties of the same name.
 - `gr-eko` keeps both Trotskyism and Marxism–Leninism, as does `co-org-1570`, because no source checked settles it.
 - `me-snp` is recorded as centre-left. Its Wikipedia infobox says centre-left on economic and centre-right on social questions, and a record holds only one position.
 - Several Fourth International sections, such as `us-tempest`, `lb-sf` and `ph-rpm-m`, are not labelled Trotskyist because membership alone does not show it.

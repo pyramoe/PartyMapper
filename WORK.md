@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-24 One set of ideologies
+
+- Every ideology now has one name. Variants in spelling, dashes and wording were merged ("Kurdish minority politics", "Kurdish minority rights" and "Kurdish interests" are "Kurdish minority interests"), which takes the names in use from 1,366 to 1,180. The rules are only in `web/ideologies.js`. `scripts/clean-ideologies.mjs` is gone.
+- Positions ("Centre-left"), list roles ("Opposition", "Electoral alliance") and labels a source calls alleged, denied, past or limited to a faction are no longer ideologies. 44 parties without a position get theirs from the PPDB label instead.
+- Filters, statistics, highlights, the legend and auto-fill use `ideologiesOf`, so a party with ideologies typed in the editor is found under the shared names while its profile still shows what was typed. "Anti-independence" no longer counts as a self-rule movement.
+- Ideologies from Wikipedia and Wikidata, each with a revision link, were added to 106 parties that had none. The new alliances are in the `ideologies` table of `web/coalitions.js`.
+- Labels that came from another party were corrected on `rs-sps`, `epm-rs-js` and five New Caledonian loyalist parties, and removed from `cw-pin`, `mw-uip` and `bw-rap`, whose only linked article is about a different party.
+
 ## 2026-12-24 Dead and duplicate code
 
 - **Removed scripts**: 18 one-time passes over the older European files whose results are in the catalog. Later passes corrected those records, so running them again could undo corrections. They are named in older entries below and stay in the Git history: `populate-government-roles`, `sync-requested-left-parties`, `fix-native-names`, `sync-org-affiliates`, `sync-org-affiliates-wiki`, `sync-ep-seats`, `polish-parliament-metadata`, `refresh-parliament-seats`, `enrich-cohort-gaps`, `enrich-missing-all`, `enrich-all-parliamentary`, `enrich-election-history`, `enrich-election-results`, `enrich-wikidata-metadata`, `enrich-wikipedia-infobox`, `fill-all-logos`, `upgrade-fallback-logos` and `fetch-na-logos`.

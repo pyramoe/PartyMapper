@@ -27,6 +27,8 @@ Keep stable IDs, aliases, previous source observations, and documented manual co
 
 The transnational supplement can refer to an existing party by ID or define a current branch with its own country, regions, and evidence. Use `logoId` to point every branch at one entry in the local logo index. Active branches are available in affiliation autofill. When an organization already has an affiliation label, use the existing label mapping in [the transnational module](../web/transnational.js). Update the supplement directly and verify every changed branch against the geography and licensing evidence.
 
+[`web/ideologies.js`](../web/ideologies.js) holds the one set of ideology names, their synonyms and the hierarchy. Record an ideology only where a source states it, and leave the field empty otherwise. Put a left–right position in `position`, never in `ideologies`. When a source uses a new variant of an existing ideology, add it to `SYNONYMS` there. Code that filters, counts or groups by ideology reads `ideologiesOf(party)`, not `party.ideologies`. `tests/ideologies.test.mjs` fails when a stored profile uses a variant.
+
 Election results, chamber membership, and government roles can come from different dates and should retain their own evidence. Unknown seat counts and reported zero seats carry different meanings. [See the parliamentary guide](parliament.md).
 
 ## Adding a territory or region

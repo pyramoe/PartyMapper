@@ -3,6 +3,7 @@ import { defaults, displayColor, inheritedParty, isSeparateTerritory, isLatinAme
 import { isAssembly } from './assemblies.js';
 import { regionalSignatures } from './regional.js';
 import { partyCanBeSelected } from './parties.js';
+import { ideologiesOf } from './ideologies.js';
 import { regionBoundaries, crossBorderBoundaries } from './region-boundaries.js';
 import { transnationalPartyKey } from './transnational.js';
 import { placeLabels } from './label-layout.js';
@@ -361,7 +362,7 @@ function legendRows(territories,parties,settings) {
       selected.set(key,{
         country:countryName, code, territoryId: separate ? territory.id : territory.country.id, colors:fill,
         label:names[0] ?? party.id, fullName:party.nativeName ?? party.name ?? names[0] ?? party.id,
-        group:colourCategory(party,settings.colourMode)?.label ?? (settings.legendGroup==='ideology' ? party.ideologies?.[0] ?? 'Unclassified'
+        group:colourCategory(party,settings.colourMode)?.label ?? (settings.legendGroup==='ideology' ? ideologiesOf(party)[0] ?? 'Unclassified'
           : settings.legendGroup==='affiliation' ? affiliationLabel(party)
             : countryName),
       });

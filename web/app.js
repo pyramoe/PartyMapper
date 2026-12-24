@@ -14,7 +14,7 @@ import { flagIcon } from './flags.js';
 import { coalitionCatalog } from './coalitions.js';
 import { linkOrganizations, linkAlliances, applyRepresentation, createAffiliations } from './affiliations.js';
 import { createParliament } from './parliament.js';
-import { applyIdeologies } from './ideologies.js';
+import { applyIdeologies, ideologiesOf } from './ideologies.js';
 import { applyInternationals } from './internationals.js';
 import { retiredEuropartyAffiliation, transnationalRecords } from './transnational.js';
 
@@ -460,7 +460,7 @@ function mapTally() {
   return {
     visible, picked, unique: new Set(picked.map(({ party }) => party.id)).size,
     percent: visible.length ? Math.round(picked.length / visible.length * 100) : 0,
-    ideologies: count(party => party.ideologies ?? []),
+    ideologies: count(ideologiesOf),
     affiliations: count(affiliationsOf),
     categories(mode) {
       const totals = count(keys(mode));
@@ -573,7 +573,7 @@ function renderStats() {
     section(title).append(chips);
   };
   addChips('Top ideologies', tally.ideologies, label => ({
-    key: 'ideology:' + label, label, test: (unit, party) => Boolean(party?.ideologies?.includes(label)),
+    key: 'ideology:' + label, label, test: (unit, party) => ideologiesOf(party).includes(label),
   }));
   addChips('Top affiliations', tally.affiliations, affiliationSpotlight);
 }
@@ -703,7 +703,7 @@ function populateAutofillAffiliations() {
   const ideoCounts = new Map();
   for (const party of parties) {
     if (party.status !== 'active') continue;
-    for (const ideo of party.ideologies ?? []) {
+    for (const ideo of ideologiesOf(party)) {
       ideoCounts.set(ideo, (ideoCounts.get(ideo) ?? 0) + 1);
     }
   }
@@ -2093,7 +2093,7 @@ function bindEvents() {
     $('autofill-ideology-apply').onclick = () => {
       const ideo = $('autofill-ideology').value;
       if (!ideo) return;
-      runAutofill(ideo, list => chooseFromMatches(list.filter(p => (p.ideologies ?? []).includes(ideo))), { withFactions: true });
+      runAutofill(ideo, list => chooseFromMatches(list.filter(p => ideologiesOf(p).includes(ideo))), { withFactions: true });
     };
   }
   if ($('autofill-position-apply')) {
