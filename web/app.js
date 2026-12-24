@@ -8,7 +8,7 @@ import { BACKUP_KIND, createBackup, restoreBackup } from './backup.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
 import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, localLogo, visibleTerritories } from './map.js';
-import { createPartyPanel, normalizeSearch, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
+import { createPartyPanel, normalizeSearch, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties, exportTerritories } from './export.js';
 import { defaults } from './state.js';
 import { flagIcon } from './flags.js';
@@ -809,8 +809,7 @@ function autofillOrganization({ name, parties }, chooseFromMatches, only) {
     if (emptyOnly && existingPick(current, territory)) return false;
     const candidates = parties.filter(party => partyIsAvailable(party, territory) &&
       (id !== country || !party.regions?.length));
-    const local = candidates.filter(party => party.country !== 'INT' && !party.worldwide);
-    const chosen = chooseFromMatches(local.length ? local : candidates);
+    const chosen = chooseFromMatches(candidates);
     if (chosen) assignments.set(id, [territory, chosen.id]);
     return Boolean(chosen);
   };
@@ -832,7 +831,7 @@ function runAutofill(label, pickBest, options = {}) {
   const emptyOnly = options.emptyOnly ?? ($('autofill-empty-only')?.checked ?? true);
   const current = config();
   const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
-  const allActive = [...new Set(catalog.parties.values())].filter(p => partyCanBeSelected(p) && !p.mergedInto && (p.status === 'active' || (p.mapSelectable && p.status !== 'defunct')));
+  const allActive = [...new Set(catalog.parties.values())].filter(p => partyCanBeAutofilled(p) && (p.status === 'active' || p.mapSelectable));
   const assignments = new Map();
   // A caucus is not its party's rival, so ranking and random rules skip it.
   // Affiliation and ideology rules look for exactly such groups.
