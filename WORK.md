@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-24 Third search for logos in parliament
+
+- **Own logos**: `lr-ltp` (register of Liberia's election commission), `gt-winaq` (Flags of the World), `cd-arr` and `cd-acc` (mediacongo.net, only 150 pixels wide).
+- **Borrowed logos**: `iq-saladin-unified` shows four member parties. Nine alliances in DR Congo show the party that leads their parliamentary group or whose leader they are named after. This was Claude's choice. `borrowedFrom` in `data/logo-index.json` marks them.
+- 89 parties and groups with seats still show initials, listed in `COVERAGE.md`.
+
 ## 2026-12-24 Logos for the Partido Cristiano and the Great Patriotic Pole
 
 - `cl-psc` shows the logo of the Partido Cristiano de Chile, launched in June 2026, from its website. It had the symbol of a conservative party of the last century.
