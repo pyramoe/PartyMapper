@@ -2297,8 +2297,9 @@ async function start() {
     localData('/data/europe-profiles.json', {}), localData('/data/internationals.json', []),
     localData('/data/parliaments.json', []), localData('/data/affiliates.json', []), localData('/data/legislators.json', {}),
     localData('/data/affiliate-parties.json', []), localData('/data/ideology-evidence.json', {}),
+    localData('/data/listed-parties.json', []),
   ]);
-  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster, research, registry, chambers, organizations, legislators, affiliateParties, evidence] = values;
+  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster, research, registry, chambers, organizations, legislators, affiliateParties, evidence, listedParties] = values;
   seatData = { chambers, organizations, legislators };
   internationals = Array.isArray(registry) ? registry : [];
   ideologyEvidence = evidence;
@@ -2314,6 +2315,7 @@ async function start() {
     ...(Array.isArray(northAmerica) ? northAmerica : northAmerica.parties ?? []),
     ...(Array.isArray(worldParties) ? worldParties : worldParties.parties ?? []),
     ...(Array.isArray(left) ? left : left.parties ?? []),
+    ...listedParties,
     ...affiliateParties,
   ];
   const coalitionRows = coalitionCatalog(imported, curated);

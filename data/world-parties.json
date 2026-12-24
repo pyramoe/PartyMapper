@@ -1324,11 +1324,30 @@
       {
         "label": "Official website",
         "url": "https://www.peoplefirstparty.au/"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, headquarters, splitFrom, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389038225",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Gerard Rennick",
+    "founders": [
+      "Gerard Rennick"
+    ],
+    "headquarters": [
+      "Chermside"
+    ],
+    "splitFrom": [
+      "Liberal National"
+    ],
+    "qid": "Q131840782",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Gerard_Rennick_People_First"
+    ]
   },
   {
     "id": "au-heart",
@@ -1343,7 +1362,8 @@
       "Medical freedom"
     ],
     "formerNames": [
-      "Informed Medical Options Party"
+      "Informed Medical Options Party",
+      "Health Australia Party"
     ],
     "website": "https://www.heartparty.com.au/",
     "country": "AU",
@@ -1360,6 +1380,11 @@
         "label": "HEART Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035892",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia · earlier organization",
+        "url": "https://en.wikipedia.org/wiki/Health_Australia_Party",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -5522,12 +5547,28 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tax_Cuts_Japan"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, headquarters, successors",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389014626",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q5513481"
+    "qid": "Q5513481",
+    "leader": "Takashi Kawamura",
+    "founders": [
+      "Takashi Kawamura"
+    ],
+    "headquarters": [
+      "Nagoya"
+    ],
+    "successors": [
+      "Tax Cuts Japan",
+      "Tax Cuts Japan and Yukoku Alliance"
+    ]
   },
   {
     "id": "jp-net",
@@ -6827,6 +6868,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Our_Republican_Party"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, predecessors, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389029300",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -6835,6 +6881,15 @@
     "contextQid": "Q97230855",
     "sourceNotes": [
       "The linked article is a background reference and does not identify this party."
+    ],
+    "leader": "Cho Won-jin",
+    "predecessors": [
+      "Liberty Unification Party",
+      "Our Republican Party"
+    ],
+    "qid": "Q87070001",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Our_Republican_Party_(2020)"
     ]
   },
   {
@@ -7379,11 +7434,30 @@
       {
         "label": "Official website",
         "url": "https://www.bhdang.com/"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, successors, predecessors, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391111895",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Yi Jong-hoe",
+    "headquarters": [
+      "Seoul"
+    ],
+    "successors": [
+      "Labor Party"
+    ],
+    "predecessors": [
+      "Promotion Committee for Revolutionary On-site Practice and Working Class Party"
+    ],
+    "qid": "Q22974054",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Socialist_Revolutionary_Workers'_Party"
+    ]
   },
   {
     "id": "kr-mts",
@@ -20143,18 +20217,28 @@
     "country": "BR",
     "regions": [],
     "wikipedia": [
+      "https://en.wikipedia.org/wiki/Socialist_Workers'_Current",
       "https://pt.wikipedia.org/wiki/Corrente_Socialista_dos_Trabalhadores"
     ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Corrente_Socialista_dos_Trabalhadores"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · splitFrom, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389022392",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "contextQid": "Q30933102"
+    "contextQid": "Q30933102",
+    "splitFrom": [
+      "Socialist Convergency"
+    ],
+    "qid": "Q10260859"
   },
   {
     "id": "br-pirata",
@@ -23535,12 +23619,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Revolutionary_Left_Front"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389009767",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "contextQid": "Q27790182"
+    "contextQid": "Q27790182",
+    "leader": "Edgar Guzmán Jáuregui",
+    "qid": "Q7318805",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Revolutionary_Left_Front_(Bolivia)"
+    ]
   },
   {
     "id": "bo-mnr",
@@ -66404,7 +66498,15 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Malaysian_United_People's_Party"
+      },
+      {
+        "label": "English Wikipedia · earlier organization",
+        "url": "https://en.wikipedia.org/wiki/United_Democratic_Sabah_People's_Power_Party",
+        "checkedAt": "2026-12-24"
       }
+    ],
+    "predecessors": [
+      "United Democratic Sabah People's Power Party"
     ]
   },
   {
@@ -94383,13 +94485,19 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · 2011–12 parliamentary results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1384365240"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389014378",
+        "checkedAt": "2026-12-24"
       }
     ],
     "transliteration": "Hizb al-Islah wal-Nahda",
     "historicalEvents": [
       "The 2011–12 election table attributes one Democratic Alliance seat to the Egyptian Reform Party. Sources differ on the Arabic name of the organization."
     ],
-    "coverageNote": "The catalog uses حزب الإصلاح والنهضة. The linked election profile uses حزب الإصلاح. The identification remains unresolved."
+    "coverageNote": "The catalog uses حزب الإصلاح والنهضة. The linked election profile uses حزب الإصلاح. The identification remains unresolved.",
+    "leader": "Hesham Mustafa Abdel Aziz"
   },
   {
     "id": "eg-freedom-egypt",
@@ -103739,11 +103847,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Birlik"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985471",
+        "checkedAt": "2026-12-24"
       }
     ],
     "contextQid": "Q4087041",
     "sourceNotes": [
       "The linked article is a background reference and does not identify this party."
+    ],
+    "leader": "Abdurakhim Pulat",
+    "qid": "Q7893745",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Unity_(Uzbekistan)"
     ]
   },
   {
@@ -104888,7 +105006,15 @@
         "label": "UCP-CPSU · listed member party, independent of domestic legal status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389001160",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391467551",
+        "checkedAt": "2026-12-24"
       }
+    ],
+    "founders": [
+      "Serdar Rahimow"
     ]
   },
   {
@@ -108302,6 +108428,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q1888857",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia · earlier organization",
+        "url": "https://en.wikipedia.org/wiki/Moroccan_Communist_Party",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -108313,7 +108444,8 @@
       "Rabat"
     ],
     "predecessors": [
-      "Party of Liberation and Socialism"
+      "Party of Liberation and Socialism",
+      "Moroccan Communist Party"
     ],
     "leaderAsOf": "2026-12-01",
     "founders": [
@@ -121351,6 +121483,11 @@
         "label": "Partido Democrático dos Camponeses e Trabalhadores da China · Wikipedia infobox",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=73727279",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia · earlier organization",
+        "url": "https://en.wikipedia.org/wiki/Productive_People's_Party",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -121369,6 +121506,9 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Deng Yanda"
+    ],
+    "predecessors": [
+      "Productive People's Party"
     ]
   },
   {
@@ -124328,6 +124468,11 @@
         "label": "Liberal Party (Hong Kong) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391886856",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia · earlier organization",
+        "url": "https://en.wikipedia.org/wiki/Co-operative_Resources_Centre",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -124344,7 +124489,8 @@
     },
     "predecessors": [
       "Co-operative",
-      "Resources Centre"
+      "Resources Centre",
+      "Co-operative Resources Centre"
     ],
     "leaderAsOf": "2026-12-16"
   },
@@ -125718,6 +125864,11 @@
         "label": "Hong Kong Association for Democracy and People's Livelihood · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392493199",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia · earlier organization",
+        "url": "https://en.wikipedia.org/wiki/Association_for_Democracy_and_Justice",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -125732,7 +125883,10 @@
       "count": 80,
       "date": "2018"
     },
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "predecessors": [
+      "Association for Democracy and Justice"
+    ]
   },
   {
     "id": "hk-demosisto",
@@ -137613,6 +137767,11 @@
         "label": "Shram Sanskriti Party · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Shram_Sanskriti_Party",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · identity",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389040291",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -137625,7 +137784,8 @@
     ],
     "headquarters": [
       "Kathmandu"
-    ]
+    ],
+    "qid": "Q136541534"
   },
   {
     "id": "np-rpp",
@@ -137873,6 +138033,11 @@
         "label": "The Kathmandu Post",
         "url": "https://www.kathmandupost.com/politics/2026/06/04/supreme-court-rules-in-favour-of-upendra-yadav-in-jsp-n-split-case",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, predecessors, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392189682",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -137880,7 +138045,18 @@
     "quality": "verified",
     "contextQid": "Q125731215",
     "leader": "Upendra Yadav",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "headquarters": [
+      "Lalitpur"
+    ],
+    "predecessors": [
+      "RJPN",
+      "SPN"
+    ],
+    "qid": "Q92259330",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/People's_Socialist_Party,_Nepal_(2020)"
+    ]
   },
   {
     "id": "np-janamat",
@@ -157750,12 +157926,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Socialist_Party_(India)",
         "checkedAt": "2026-12-14"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, identity",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383140119",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
-    "contextQid": "Q5994072"
+    "contextQid": "Q5994072",
+    "leader": "Thampan Thomas",
+    "headquarters": [
+      "Lucknow"
+    ],
+    "qid": "Q110661051"
   },
   {
     "id": "in-wpi",
@@ -167947,6 +168133,11 @@
         "label": "And-Jëf/African Party for Democracy and Socialism · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391282259",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia · earlier organization",
+        "url": "https://en.wikipedia.org/wiki/And-J%C3%ABf/Revolutionary_Movement_for_New_Democracy",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -167954,7 +168145,10 @@
     "quality": "verified",
     "qid": "Q489541",
     "leader": "Landing Savané (general secretary)",
-    "leaderAsOf": "2026-12-13"
+    "leaderAsOf": "2026-12-13",
+    "formerNames": [
+      "And-Jëf/Revolutionary Movement for New Democracy"
+    ]
   },
   {
     "id": "sn-fedes",
@@ -181555,11 +181749,27 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Sive_Siyinqaba",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, successors, predecessors, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389030116",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Ngomuyayona Gamedze",
+    "successors": [
+      "Ngomuyayona Gamedze"
+    ],
+    "predecessors": [
+      "Musa Nkambule"
+    ],
+    "qid": "Q98389907",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Sive_Siyinqaba_National_Movement"
+    ]
   },
   {
     "id": "sz-snpp",
@@ -182768,6 +182978,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Restoration_Party",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389010061",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -182776,6 +182991,14 @@
     "contextQid": "Q16877828",
     "sourceNotes": [
       "The linked article is a background reference and does not identify this party."
+    ],
+    "leader": "Ezra Tikwiza Ngulube",
+    "headquarters": [
+      "Lusaka"
+    ],
+    "qid": "Q5479265",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/National_Restoration_Party_(Zambia)"
     ]
   },
   {
@@ -185883,6 +186106,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Party_for_Peace%2C_Democracy_and_Development",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1302067083",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -185890,6 +186118,10 @@
     "quality": "verified",
     "internationalAffiliations": [
       "ALN / Africa Liberal Network"
+    ],
+    "qid": "Q1685523",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Party_for_Peace,_Democracy,_and_Development"
     ]
   },
   {
@@ -189509,13 +189741,26 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Somalia",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, headquarters, identity",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389030535",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "contextQid": "Q3366922",
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "leader": "Ali Mohamed Apollo",
+    "founders": [
+      "Ali Mohamed Apollo"
+    ],
+    "headquarters": [
+      "Mogadishu"
+    ],
+    "qid": "Q104871484"
   },
   {
     "id": "so-dps",
@@ -195232,11 +195477,24 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Benin",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, successors, identity",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985897",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Adrien Houngbedji",
+    "founders": [
+      "Adrien Houngbédji"
+    ],
+    "successors": [
+      "Progressive Union for Renewal"
+    ],
+    "qid": "Q5255784"
   },
   {
     "id": "bj-rb",
@@ -198474,11 +198732,17 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Tanzania",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · identity",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1330769263",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "qid": "Q7889034"
   },
   {
     "id": "tz-nra",
@@ -199944,11 +200208,26 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Rwanda",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, predecessors, identity",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389009726",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Placide Kayumba",
+    "founders": [
+      "Victoire Ingabire Umuhoza"
+    ],
+    "predecessors": [
+      "RDR",
+      "Democratic Resistance Forces",
+      "Democratic Alliance of Rwanda"
+    ],
+    "qid": "Q7887686"
   },
   {
     "id": "rw-rnc",
@@ -202241,11 +202520,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Uganda",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, leader, headquarters, identity",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388979233",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "founded": "2010",
+    "leader": "Mr. Sentongo Muzafalu",
+    "headquarters": [
+      "Namasuba Town"
+    ],
+    "qid": "Q7877598"
   },
   {
     "id": "ug-ldtp",
@@ -222115,6 +222405,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Greens_Party_(Turkey,_2020)",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, splitFrom, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388996641",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -222123,6 +222418,16 @@
     "founded": "2020",
     "europeanAffiliations": [
       "EGP / European Green Party"
+    ],
+    "headquarters": [
+      "Ankara"
+    ],
+    "splitFrom": [
+      "Green Left Party"
+    ],
+    "qid": "Q2096117",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Greens_Party_(Turkey)"
     ]
   },
   {
@@ -222572,12 +222877,22 @@
         "label": "APGF · associate member party",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1383363988",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1343812794",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "notes": "APGF · associate member party."
+    "notes": "APGF · associate member party.",
+    "founded": "2013",
+    "qid": "Q96372740",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Atjeh_Green_Party"
+    ]
   },
   {
     "id": "jo-jdnp",
@@ -224936,6 +225251,11 @@
         "label": "PPI · observer member",
         "url": "https://pp-international.net/pirate-parties/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389016678",
+        "checkedAt": "2026-12-24"
       }
     ],
     "logoUrl": "/data/logos/819563656389711da1aeb8f3ac8305fa846965540add65d11d27c1fac066da85.svg",
@@ -224953,7 +225273,14 @@
     "sourceNotes": [
       "Pirate Parties International"
     ],
-    "notes": "PPI · observer member."
+    "notes": "PPI · observer member.",
+    "headquarters": [
+      "Minsk"
+    ],
+    "qid": "Q13527392",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Pirates_Center_of_Belarus"
+    ]
   },
   {
     "id": "be-pirate",
@@ -226141,6 +226468,11 @@
         "label": "IALP · associate member since February 2026",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1383848969",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, leader, headquarters, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389032248",
+        "checkedAt": "2026-12-24"
       }
     ],
     "logoUrl": "/data/logos/71e54509aa6742f04454cd9df04afb2053eafa301e79e70348601f5170989277.svg",
@@ -226157,7 +226489,16 @@
     "sourceNotes": [
       "International Alliance of Libertarian Parties"
     ],
-    "notes": "IALP · associate member since February 2026."
+    "notes": "IALP · associate member since February 2026.",
+    "founded": "2021-03-28",
+    "leader": "Arusyak Hayrapetyan",
+    "headquarters": [
+      "Yerevan"
+    ],
+    "qid": "Q108809505",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Voice_Libertarian_Conservative_Party"
+    ]
   },
   {
     "id": "co-ml",
@@ -232410,7 +232751,13 @@
       "ICOR / International Coordination of Revolutionary Parties and Organizations"
     ],
     "logoUrl": "/data/logos/04ccff5b25a8b7563357c83c22bc547a8389832ca3fda0bb9154908384fb607d.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985976",
+        "checkedAt": "2026-12-24"
+      }
+    ],
     "nativeName": "Partido Comunista de Colombia – Maoista",
     "reportedStatus": "active",
     "quality": "needs-review",
@@ -232428,6 +232775,11 @@
     ],
     "sourceNotes": [
       "ICOR"
+    ],
+    "founded": "2001-08-07",
+    "qid": "Q1618322",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Colombian_Communist_Party_%E2%80%93_Maoist"
     ]
   },
   {
@@ -237758,9 +238110,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Volt_Europa"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034574",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Tirana"
+    ]
   },
   {
     "id": "hr-volt",
@@ -238920,8 +239280,24 @@
     "sourceNotes": [
       "Historical CIPOML records"
     ],
-    "sources": [],
-    "governmentRole": "extraparliamentary"
+    "sources": [
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, splitFrom, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390456990",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Hamburg"
+    ],
+    "splitFrom": [
+      "KPD/ML"
+    ],
+    "qid": "Q4229896",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Germany_(Roter_Morgen)"
+    ]
   },
   {
     "id": "no-kpml",
@@ -240522,8 +240898,22 @@
     "sourceNotes": [
       "European Christian Political Party (ECPP) membership directory and APPF register"
     ],
-    "sources": [],
-    "governmentRole": "extraparliamentary"
+    "sources": [
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034077",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "governmentRole": "extraparliamentary",
+    "leader": "Khosrov Harutyunyan",
+    "headquarters": [
+      "Yerevan"
+    ],
+    "qid": "Q113614217",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Christian_Democratic_Union_of_Armenia"
+    ]
   },
   {
     "id": "mt-abba",
@@ -241348,9 +241738,21 @@
         "label": "Ideology · English Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389005871",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, successors",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388987482",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "leader": "Sebastià Serra i Busquets",
+    "founders": [
+      "Sebastià Serra Busquets"
+    ],
+    "successors": [
+      "Socialist Party of Majorca"
+    ]
   },
   {
     "id": "gb-mk",
@@ -251607,6 +252009,11 @@
         "url": "https://veritaszim.net/sites/veritas_d/files/EU%20Election%20Observers%20Final%20Report%20Zimbabwe%202018-.pdf#page=13",
         "label": "EU Election Observation Mission · 2018 coalition composition",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, position, successors, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389026273",
+        "checkedAt": "2026-12-24"
       }
     ],
     "notes": "The Progressive Alliance lists the MDC Alliance separately from the Citizens Coalition for Change. The 2017 alliance is distinct from its MDC-T component. Current activity unverified.",
@@ -251614,6 +252021,15 @@
     "ideologies": [
       "Social democracy",
       "Socialism"
+    ],
+    "leader": "Douglas Mwonzora",
+    "position": "centre-left",
+    "successors": [
+      "Movement for Democratic Change"
+    ],
+    "qid": "Q48800088",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Movement_for_Democratic_Change_Alliance"
     ]
   },
   {
@@ -263725,6 +264141,11 @@
         "label": "Scientific Socialist Communist Party, Nepal · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Scientific_Socialist_Communist_Party,_Nepal",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1332868357",
+        "checkedAt": "2026-12-24"
       }
     ],
     "fullName": "Scientific Socialist Communist Party, Nepal",
@@ -263734,6 +264155,11 @@
     "regions": [],
     "secondaryColors": [
       "#FFFFFF"
+    ],
+    "leader": "Aahuti",
+    "qid": "Q105704583",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Scientific_Socialist_Communist_Party,_Nepal"
     ]
   },
   {
@@ -268044,6 +268470,11 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747263",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, headquarters, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388988194",
+        "checkedAt": "2026-12-24"
       }
     ],
     "regions": [],
@@ -268053,7 +268484,15 @@
       "Muslim interests",
       "Nationalism"
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "founded": "1945",
+    "headquarters": [
+      "Fort Lamy"
+    ],
+    "qid": "Q3550258",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Chadian_Democratic_Union"
+    ]
   },
   {
     "id": "td-and",
@@ -349866,6 +350305,11 @@
         "label": "Rebbon · Abdullah Badhib",
         "url": "https://rebbon.net/?p=18283",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389041506",
+        "checkedAt": "2026-12-24"
       }
     ],
     "historicalEvents": [
@@ -349873,7 +350317,14 @@
       "The northern branch joined the Yemeni Popular Unity Party on 5 March 1979."
     ],
     "transliteration": "Al-Ittihad al-Sha'bi al-Dimuqrati",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "headquarters": [
+      "Aden"
+    ],
+    "qid": "Q141307327",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Popular_Democratic_Union_(Yemen)"
+    ]
   },
   {
     "id": "ye-rdp",

@@ -11,6 +11,7 @@ The editor reads versioned data from the repository. Network acquisition is an e
 | [`data/curated-left.json`](../data/curated-left.json) and [`data/territory-parties.json`](../data/territory-parties.json) | Curated left-wing and separate-territory records merged into the catalog at startup |
 | [`data/north-america-parties.json`](../data/north-america-parties.json) | Supplemental catalog for North America, the Caribbean, and Central America |
 | [`data/world-parties.json`](../data/world-parties.json) | Worldwide catalog covering Asia, Africa, South America, Oceania, Middle East, international organizations (`country: "INT"`, `worldwide: true`), and curated additions |
+| [`data/listed-parties.json`](../data/listed-parties.json) | Parties from Wikipedia's country lists of political parties that no other file has, most of them ended |
 | [`data/transnational-parties.json`](../data/transnational-parties.json) | Shared organization metadata, stable national branch IDs, evidence, and references to common artwork |
 | [`data/review.json`](../data/review.json) | Pending candidates available for database review |
 | [`data/logo-index.json`](../data/logo-index.json) and `data/logos/` | Local artwork, variants, and source and license information |
@@ -45,6 +46,10 @@ Election results, chamber membership, and government roles can come from differe
 ## What is left out
 
 Youth, student and women's wings of parties are not in the catalog. Do not add them to `data/affiliate-sources.json` or a party file. Parties with youth or women in their name, and youth movements that belong to no party, stay.
+
+Strictly local parties, regional branches of a national party and earlier names or versions of a current party are also left out. A local party with a national following or national relevance can stay. Give it `regions: []`, as for Örebropartiet, so that it can be chosen nationally.
+
+A result from a state, provincial or other regional election needs `scope: "regional"`. Without it, the party list takes that election for the newest national one.
 
 ## Adding a territory or region
 

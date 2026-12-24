@@ -6,7 +6,7 @@ import { searchParty, partyIsAvailable, isCommunistOrSocialist } from '../web/pa
 import { readData } from '../scripts/shared.mjs';
 
 test('seminar history is searchable independently of current affiliations and map scope', () => {
-  const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(readData);
+  const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'listed-parties'].flatMap(readData);
   const catalog = mergeCatalog(readData('parties'), curated, {}, {}, readData('logo-index'));
   const event = 'International Communist Seminar';
   const roster = [...catalog.parties.values()].filter(p => p.historicalEvents?.some(e => e.includes(event)));
@@ -30,7 +30,7 @@ test('seminar history is searchable independently of current affiliations and ma
 
 test('bundled duplicate IDs resolve to the correct selectable parties', () => {
   const imported = [...readData('parties'), ...readData('review').filter(party => party.mergedInto)];
-  const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(readData);
+  const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'listed-parties'].flatMap(readData);
   const catalog = mergeCatalog(imported, curated, {}, {});
   for (const party of [...imported, ...curated].filter(party => party.mergedInto)) {
     assert.equal(catalog.lookup(party.id)?.id, party.mergedInto, party.id);

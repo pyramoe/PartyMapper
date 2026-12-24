@@ -16,6 +16,18 @@
 - **Kept without a source**: 414 organizations, listed under `unconfirmed` in `data/ideology-review.json`. They are parties with seats that still need a search each, specific doctrines of revolutionary groups, interests of a named group, and labels that come from PPDB or a parent party, and the Egyptian opposition groups added on 24 December.
 - **Corrections**: `km-chuma` no longer shows Federalism, because its source describes it as against federalism. `kr-wpk` and `epm-az-arf` show earlier doctrines as former.
 
+## 2026-12-24 Parties from Wikipedia's country lists
+
+- Read the 344 pages linked from [Lists of political parties](https://en.wikipedia.org/wiki/Lists_of_political_parties) and added 5,581 parties with an article of their own, from 205 countries and territories, in `data/listed-parties.json`. Most have ended: 3,565 defunct, 1,098 merged, 294 inactive, 249 uncertain, 372 active and 3 banned.
+- Data comes from the infobox and the results tables of each article. The address of the version read is the source.
+- Added 2,731 more parties that the lists name without an article. Data comes from the row of the list. A party whose list does not say whether it still exists is `uncertain`.
+- Filled empty fields of 69 existing records.
+- Left out: strictly local parties, regional branches, youth and women's wings, and earlier versions of current parties (the owner's rules).
+- Added logos for 1,953 of them from Wikipedia and Wikimedia Commons. Every image was looked at first, and flags, photos, posters, ballot icons and other parties' logos were left out.
+- Ties to internationals that have ended are written in the history, not as membership.
+- Contested ideologies that only Wikipedia gives are in `uncertain` in `data/ideology-review.json`.
+- A result with `scope: "regional"` no longer counts as the newest national election in the party list (`latestTerritoryCycleMs` in `web/parties.js`).
+
 ## 2026-12-24 Fourth search for logos in parliament
 
 - **Own logos**: `ma-pe` and `ma-prd` (Hespress guide to Morocco's 2026 elections), `cm-mdr` (Osidimbea encyclopedia of Cameroon), `lb-khatt-ahmar` and `lb-mada` (their own websites).

@@ -1,6 +1,6 @@
 # PartyMapper
 
-PartyMapper is an offline-first worldwide editor for creating, comparing, and exporting political party maps. It covers **238 countries and territories**, **361 regional subdivisions**, 57 optional layers for overlapping parliaments such as the Sámi Parliaments, Serbia's national minority councils and India's autonomous district councils, **10,000+ party and movement records** (including borderless worldwide international organizations), and locally bundled logos for **7,300+** of them. The rest show their initials.
+PartyMapper is an offline-first worldwide editor for creating, comparing, and exporting political party maps. It covers **238 countries and territories**, **361 regional subdivisions**, 57 optional layers for overlapping parliaments such as the Sámi Parliaments, Serbia's national minority councils and India's autonomous district councils, **18,000+ party and movement records** (including borderless worldwide international organizations), and locally bundled logos for **9,200+** of them. The rest show their initials.
 
 [Open PartyMapper](https://partymapper.pyramoe.com) · [Geographic coverage](docs/geography.md) · [Party data coverage](COVERAGE.md) · [Work log](WORK.md)
 
