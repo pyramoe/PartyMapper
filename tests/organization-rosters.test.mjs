@@ -20,7 +20,7 @@ test('native sources resolve roster aliases, mergers and section status', () => 
   assert.equal(lookup('br-org-2923').dissolved, '2019-05-28');
   for (const id of ['br-org-1024', 'br-org-1030', 'fr-org-347', 'fr-org-355']) {
     const party = lookup(id);
-    assert.equal(party.status, 'dissolved');
+    assert.equal(party.status, 'defunct');
     assert.ok(partyIsAvailable(party, { country: party.country }));
     assert.ok(!party.internationalAffiliations?.length);
   }
@@ -54,7 +54,7 @@ test('roster roles distinguish sections, signatures, inactivity and former names
   assert.ok(section.internationalAffiliations.some(s => s.startsWith('ICL-FI / ')));
   assert.ok(searchParty(section, 'ICL-FI'));
   assert.ok(searchParty(lookup('dk-org-81'), 'IMCWP'));
-  assert.equal(lookup('dk-org-81').status, 'dissolved');
+  assert.equal(lookup('dk-org-81').status, 'defunct');
   assert.equal(lookup('br-org-830').status, 'uncertain');
   assert.ok(searchParty(lookup('br-org-830'), 'founding signatory'));
   assert.deepEqual(lookup('br-org-830').internationalAffiliations, ['ICL-M / International Communist League (Maoist)']);
@@ -119,10 +119,18 @@ test('activity review changes statuses only where dated evidence exists', () => 
   assert.equal(reviewed.length, 142);
   for (const [, id, status] of reviewed) {
     if (status === 'merged record') assert.notEqual(lookup(id).id, id);
-    else assert.equal(lookup(id).status, status, id);
+    else assert.equal(lookup(id).status, /^(dissolved|historical)$/.test(status) ? 'defunct' : status, id);
   }
   for (const id of ['ar-org-1028', 'sv-org-2757', 've-org-2919', 'sz-org-1525']) {
     assert.equal(lookup(id).status, 'active');
+  }
+  for (const id of [
+    'tn-org-1258', 'sv-org-970', 'ar-org-1121', 'mx-org-838', 'de-org-252', 'uy-org-1071', 'pa-org-783',
+    'pa-org-568', 'pe-org-784', 'kr-org-1911', 'ru-org-899', 'it-org-844', 'br-org-1266',
+    'ar-org-1338', 'br-org-1334', 'gr-org-1308', 'it-org-736',
+  ]) {
+    assert.equal(lookup(id).status, 'active', id);
+    assert.equal(lookup(id).verifiedAt, '2026-12-24', id);
   }
   assert.equal(lookup('mx-org-521').dissolved, '2009');
   assert.equal(lookup('us-org-2865').dissolved, '2002');

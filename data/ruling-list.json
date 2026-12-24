@@ -82,10 +82,6 @@
     "epm-al-nsb": {
       "listed": [
         "Albania · other"
-      ],
-      "aliases": [
-        "LSDB",
-        "Lëvizja Shqipëria Bëhet"
       ]
     },
     "al-lb": {
@@ -394,7 +390,8 @@
       "founded": "2024",
       "ideologies": [
         "Federal Peronism",
-        "Jaldism"
+        "Jaldism",
+        "Peronism"
       ],
       "sources": [
         {
@@ -460,7 +457,9 @@
         "Progressivism",
         "Anti-neoliberalism",
         "Left-wing populism",
-        "Left-wing nationalism"
+        "Left-wing nationalism",
+        "Populism",
+        "Nationalism"
       ],
       "position": "centre-left to left",
       "sources": [
@@ -488,7 +487,7 @@
       "nativeName": "Hacemos Coalición Federal",
       "englishName": "Hacemos Federal Coalition",
       "abbreviation": "HCF",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2025",
@@ -502,7 +501,8 @@
       "founded": "2023",
       "ideologies": [
         "Pragmatism",
-        "Federal Peronism"
+        "Federal Peronism",
+        "Peronism"
       ],
       "position": "centre-right",
       "sources": [
@@ -537,7 +537,8 @@
         "Communism",
         "Marxism",
         "Trotskyism",
-        "Revolutionary socialism"
+        "Revolutionary socialism",
+        "Socialism"
       ],
       "position": "left to far-left",
       "sources": [
@@ -584,12 +585,12 @@
         {
           "label": "2025 Argentine legislative election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         },
         {
           "label": "Wikipedia",
           "url": "https://es.wikipedia.org/wiki/Innovaci%C3%B3n_Federal",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         },
         {
           "label": "Primera Edición · Argentina Federal replaces the bloc",
@@ -608,7 +609,7 @@
           "source": "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z",
+      "verifiedAt": "2026-12-23",
       "ideologies": [
         "Federalism",
         "Regionalism"
@@ -802,8 +803,8 @@
       "founded": "1923",
       "ideologies": [
         "Liberal conservatism",
-        "Conservatism (Australian)",
-        "Liberalism (Australian)",
+        "Conservatism",
+        "Liberalism",
         "Agrarianism"
       ],
       "position": "centre-right to right",
@@ -1128,7 +1129,7 @@
       "founded": "2025",
       "ideologies": [
         "Islamism",
-        "Conservatism (Bangladeshi)"
+        "Conservatism"
       ],
       "position": "right to far-right",
       "sources": [
@@ -1478,20 +1479,10 @@
         }
       ]
     },
-    "bo-yuqui-bia-recuate-indigenous-council": {
+    "bo-bia-yuqui": {
       "listed": [
         "Bolivia · other"
       ],
-      "country": "BO",
-      "regions": [
-        "BO-C"
-      ],
-      "nativeName": "Consejo Indígena Yuqui Bia Recuate",
-      "englishName": "Yuqui Bia Recuate Indigenous Council",
-      "abbreviation": "CIYBR",
-      "status": "active",
-      "mapSelectable": true,
-      "quality": "source-checked",
       "sources": [
         {
           "label": "Election context",
@@ -1504,32 +1495,8 @@
         {
           "label": "Europe Elects · country pages dataset",
           "url": "https://europe-elects.github.io/country-pages/",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
-      ],
-      "parliamentaryRepresentation": [
-        {
-          "chamber": "Chamber of Deputies",
-          "seats": 1,
-          "totalSeats": 130,
-          "year": 2025
-        }
-      ],
-      "results": [
-        {
-          "election": "2025 Bolivian general election",
-          "date": "2025-08-17",
-          "scope": "national",
-          "seats": 1,
-          "totalSeats": 130,
-          "source": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
-        }
-      ],
-      "color": "#0369A1",
-      "verifiedAt": "2026-12-23T00:00:00.000Z",
-      "founded": "2025",
-      "ideologies": [
-        "Regionalism"
       ]
     },
     "ba-snsd": {
@@ -1728,13 +1695,15 @@
         {
           "label": "Wikipedia",
           "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_Br%C3%A9sil_de_l%27espoir",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "ideologies": [
         "Social democracy",
         "Democratic socialism",
-        "Green politics"
+        "Green politics",
+        "Socialism",
+        "Environmentalism"
       ]
     },
     "br-pt": {
@@ -1838,7 +1807,7 @@
       ],
       "founded": "2022",
       "ideologies": [
-        "Liberalism (Brazilian)",
+        "Liberalism",
         "Third Way"
       ],
       "position": "centre to centre-right",
@@ -2208,8 +2177,11 @@
         "Right-wing populism",
         "Christian right",
         "Pinochetism",
-        "Right-wing antiglobalism",
-        "Anti-communism"
+        "Anti-globalization",
+        "Anti-communism",
+        "Nationalism",
+        "Conservatism",
+        "Populism"
       ],
       "position": "far-right",
       "sources": [
@@ -2266,7 +2238,7 @@
       "nativeName": "Partido Social Cristiano",
       "englishName": "Christian Social Party (Chile)",
       "abbreviation": "PSC",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2026",
@@ -2284,9 +2256,10 @@
         "Christian right",
         "Anti-communism",
         "Antifeminism",
-        "Anti-LGBT",
+        "Anti-LGBTQ",
         "Anti-abortion",
-        "Right-wing antiglobalism"
+        "Anti-globalization",
+        "Conservatism"
       ],
       "position": "far-right",
       "sources": [
@@ -2759,7 +2732,7 @@
         }
       ],
       "color": "#C2410C",
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "cd-unc": {
       "listed": [
@@ -3061,7 +3034,8 @@
       "founded": "2020",
       "ideologies": [
         "Liberal conservatism",
-        "Christian democracy"
+        "Christian democracy",
+        "Conservatism"
       ],
       "position": "centre-right",
       "sources": [
@@ -3233,7 +3207,7 @@
       "website": "https://web.archive.org/web/20130320165203/http://www.ump.dj/",
       "founded": "2003",
       "ideologies": [
-        "Social welfarism",
+        "Welfarism",
         "Socialism",
         "Social democracy"
       ],
@@ -3305,29 +3279,18 @@
         }
       ]
     },
-    "dj-djibouti-union-for-democracy-and-justice": {
+    "dj-udj": {
       "listed": [
         "Djibouti · other"
       ],
-      "country": "DJ",
-      "regions": [],
-      "nativeName": "Union djiboutienne pour la démocratie et la justice",
-      "englishName": "Djibouti Union for Democracy and Justice",
-      "abbreviation": "UDJ",
-      "status": "active",
-      "mapSelectable": true,
-      "quality": "source-checked",
-      "color": "#000000",
-      "colorSource": "Wikipedia infobox",
-      "qid": "Q5285308",
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Djibouti_Union_for_Democracy_and_Justice",
         "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%AC%D9%8A%D8%A8%D9%88%D8%AA%D9%8A_%D9%85%D9%86_%D8%A3%D8%AC%D9%84_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9",
         "https://fr.wikipedia.org/wiki/Union_pour_la_d%C3%A9mocratie_et_la_justice"
       ],
-      "founded": "2002",
-      "ideologies": [
-        "Political liberties advocacy"
+      "aliases": [
+        "Union djiboutienne pour la démocratie et la justice",
+        "Djibouti Union for Democracy and Justice"
       ],
       "sources": [
         {
@@ -3341,34 +3304,14 @@
         {
           "label": "2023 Djiboutian parliamentary election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2023_Djiboutian_parliamentary_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Djibouti_Union_for_Democracy_and_Justice",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
-      ],
-      "parliamentaryRepresentation": [
-        {
-          "chamber": "National Assembly",
-          "seats": 7,
-          "totalSeats": 65,
-          "year": 2023
-        }
-      ],
-      "results": [
-        {
-          "election": "2023 Djiboutian parliamentary election",
-          "date": "2023-02-24",
-          "scope": "national",
-          "seats": 7,
-          "totalSeats": 65,
-          "source": "https://en.wikipedia.org/wiki/2023_Djiboutian_parliamentary_election"
-        }
-      ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z",
-      "position": "big tent"
+      ]
     },
     "dm-dlp": {
       "listed": [
@@ -3510,7 +3453,7 @@
         }
       ],
       "color": "#7C3AED",
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "do-independent-revolutionary-party": {
       "listed": [
@@ -3540,12 +3483,12 @@
         {
           "label": "2024 Dominican Republic general election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         },
         {
           "label": "Official website",
           "url": "https://www.facebook.com/prioficialrd/",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -3567,7 +3510,7 @@
         }
       ],
       "color": "#047857",
-      "verifiedAt": "2026-12-23T00:00:00.000Z",
+      "verifiedAt": "2026-12-23",
       "website": "https://www.facebook.com/prioficialrd/"
     },
     "do-fp": {
@@ -3960,7 +3903,8 @@
       "website": "https://www.facebook.com/profile.php?id=100063936253963",
       "founded": "2023",
       "ideologies": [
-        "Wolaitans' nationalism"
+        "Wolaitans' nationalism",
+        "Nationalism"
       ],
       "sources": [
         {
@@ -4017,7 +3961,8 @@
         "Neoliberalism",
         "Progressive authoritarianism",
         "Secularism",
-        "Multiculturalism"
+        "Multiculturalism",
+        "Economic liberalism"
       ],
       "position": "centre",
       "sources": [
@@ -4580,7 +4525,7 @@
       "founded": "1949",
       "ideologies": [
         "Christian democracy",
-        "Conservatism (German)"
+        "Conservatism"
       ],
       "position": "centre-right",
       "internationalAffiliations": [
@@ -4680,7 +4625,7 @@
       "nativeName": "Κίνημα Δημοκρατών Σοσιαλιστών",
       "englishName": "Movement of Democratic Socialists",
       "abbreviation": "KIDISO",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2026",
@@ -4693,7 +4638,8 @@
       ],
       "founded": "2015",
       "ideologies": [
-        "Social democracy"
+        "Social democracy",
+        "Socialism"
       ],
       "position": "centre-left",
       "sources": [
@@ -4967,7 +4913,7 @@
       "nativeName": "Conseil présidentiel de transition",
       "englishName": "Transitional Presidential Council",
       "abbreviation": "TPC",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2026",
@@ -5215,7 +5161,9 @@
       "ideologies": [
         "National conservatism",
         "Right-wing populism",
-        "Hindutva (factions)"
+        "Nationalism",
+        "Conservatism",
+        "Populism"
       ],
       "position": "right",
       "sources": [
@@ -5533,7 +5481,10 @@
       "ideologies": [
         "Sikh nationalism",
         "Punjabi regionalism",
-        "Right-wing populism"
+        "Right-wing populism",
+        "Nationalism",
+        "Regionalism",
+        "Populism"
       ],
       "position": "right to far-right",
       "sources": [
@@ -5625,7 +5576,8 @@
       "ideologies": [
         "Pancasila",
         "Statism",
-        "Indonesian nationalism"
+        "Indonesian nationalism",
+        "Nationalism"
       ],
       "sources": [
         {
@@ -5703,7 +5655,7 @@
       "ideologies": [
         "Reformism",
         "Republicanism",
-        "Liberalism (Iranian)",
+        "Liberalism",
         "Islamic liberalism",
         "Islamic democracy",
         "Anti-Zionism"
@@ -5742,7 +5694,8 @@
       "ideologies": [
         "Conservatism",
         "Khomeinism",
-        "Shia Islamism"
+        "Shia Islamism",
+        "Islamism"
       ],
       "position": "right to far-right",
       "sources": [
@@ -5788,7 +5741,7 @@
       "nativeName": "ائتلاف الفتح",
       "englishName": "Fatah Alliance",
       "abbreviation": "Fatah",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2025",
@@ -5802,7 +5755,8 @@
       "website": "http://www.alfateh.iq/",
       "founded": "2018",
       "ideologies": [
-        "Shia Islamism"
+        "Shia Islamism",
+        "Islamism"
       ],
       "internationalAffiliations": [
         "Resistance Axis / Axis of Resistance"
@@ -5857,7 +5811,8 @@
       "ideologies": [
         "Iraqi nationalism",
         "Centrism",
-        "Reformism"
+        "Reformism",
+        "Nationalism"
       ],
       "position": "centre",
       "sources": [
@@ -6097,7 +6052,7 @@
       "nativeName": "תקווה חדשה הימין הממלכתי",
       "englishName": "New Hope (Israel)",
       "abbreviation": "New Hope",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2025",
@@ -6114,7 +6069,9 @@
       "ideologies": [
         "National liberalism",
         "Economic liberalism",
-        "Zionism"
+        "Zionism",
+        "Nationalism",
+        "Liberalism"
       ],
       "position": "centre-right to right",
       "sources": [
@@ -6143,7 +6100,7 @@
       "nativeName": "המחנה הממלכתי",
       "englishName": "National Unity (Israel)",
       "abbreviation": "National Unity",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2025",
@@ -6234,12 +6191,14 @@
       ],
       "founded": "2003",
       "ideologies": [
-        "Israeli Arab interests",
+        "Arab minority interests",
         "Arab nationalism",
         "Secularism",
         "Socialism",
         "Progressivism",
-        "Communism (Maki)"
+        "Communism",
+        "Nationalism",
+        "Minority interests"
       ],
       "position": "left",
       "sources": [
@@ -6375,7 +6334,8 @@
       "website": "http://elezioni2022.partitodemocratico.it",
       "founded": "2022",
       "ideologies": [
-        "Social democracy"
+        "Social democracy",
+        "Socialism"
       ],
       "position": "centre-left",
       "sources": [
@@ -6489,32 +6449,15 @@
         }
       ]
     },
-    "ci-rally-of-the-republicans": {
+    "ci-rdr": {
       "listed": [
         "Ivory Coast · ruling"
       ],
-      "country": "CI",
-      "regions": [],
-      "nativeName": "Rassemblement des Républicains",
-      "englishName": "Rally of the Republicans",
-      "abbreviation": "RDR",
-      "status": "uncertain",
-      "mapSelectable": true,
-      "quality": "needs-review",
-      "color": "#FF9933",
-      "colorSource": "Wikidata · P465",
-      "qid": "Q1669673",
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Rally_of_the_Republicans",
         "https://fr.wikipedia.org/wiki/Rassemblement_des_r%C3%A9publicains"
       ],
       "website": "http://rdrci.net/",
-      "founded": "1994",
-      "ideologies": [
-        "Liberalism",
-        "Republicanism"
-      ],
-      "position": "centre",
       "internationalAffiliations": [
         "LI / Liberal International",
         "CDI / Centrist Democrat International"
@@ -6528,8 +6471,7 @@
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q1669673?oldid=2549954854"
         }
-      ],
-      "websiteEvidence": "Reported website"
+      ]
     },
     "ci-pdci": {
       "listed": [
@@ -6753,7 +6695,7 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kenya_Kwanza",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "position": "big tent"
@@ -6843,7 +6785,7 @@
         {
           "label": "2022 Kenyan general election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "website": "https://www.upakenya.com/",
@@ -6866,7 +6808,7 @@
         }
       ],
       "color": "#7C3AED",
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "ke-chama-cha-kazi": {
       "listed": [
@@ -6909,7 +6851,7 @@
         {
           "label": "2022 Kenyan general election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "website": "https://kazinapesa.ke/",
@@ -6931,7 +6873,7 @@
           "source": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "ke-dp": {
       "listed": [
@@ -6981,7 +6923,7 @@
         {
           "label": "2022 Kenyan general election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "website": "https://www.gddp.ke/",
@@ -7003,7 +6945,7 @@
           "source": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "ke-movement-for-democracy-and-growth": {
       "listed": [
@@ -7045,7 +6987,7 @@
         {
           "label": "2022 Kenyan general election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "website": "https://www.mdg.co.ke/",
@@ -7067,7 +7009,7 @@
           "source": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "ke-tua": {
       "listed": [
@@ -7085,7 +7027,7 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Azimio_la_Umoja",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ]
     },
@@ -7177,7 +7119,7 @@
         {
           "label": "2022 Kenyan general election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "websiteEvidence": "Reported website",
@@ -7199,7 +7141,7 @@
           "source": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "ke-napk": {
       "listed": [
@@ -7229,7 +7171,7 @@
         {
           "label": "2022 Kenyan general election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -7672,7 +7614,7 @@
         {
           "label": "Official website",
           "url": "https://www.facebook.com/ososlebanon/",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -7694,7 +7636,7 @@
         }
       ],
       "color": "#0F766E",
-      "verifiedAt": "2026-12-23T00:00:00.000Z",
+      "verifiedAt": "2026-12-23",
       "website": "https://www.facebook.com/ososlebanon/"
     },
     "lb-ndp": {
@@ -7953,7 +7895,8 @@
       "ideologies": [
         "Populism",
         "Civic nationalism",
-        "Reformism"
+        "Reformism",
+        "Nationalism"
       ],
       "sources": [
         {
@@ -8299,10 +8242,11 @@
       "website": "https://www.barisannasional.org.my",
       "founded": "1974",
       "ideologies": [
-        "Conservatism (Malaysian)",
+        "Conservatism",
         "Social conservatism",
         "National conservatism",
-        "Economic liberalism"
+        "Economic liberalism",
+        "Nationalism"
       ],
       "position": "centre-right to right",
       "sources": [
@@ -8360,7 +8304,11 @@
         "Multiculturalism",
         "Bumiputera interests",
         "National conservatism",
-        "Sarawak autonomy rights"
+        "Sarawak autonomism",
+        "Regionalism",
+        "Nationalism",
+        "Conservatism",
+        "Autonomism"
       ],
       "position": "centre-right to right",
       "sources": [
@@ -8414,7 +8362,9 @@
         "Borneo multiracialism",
         "20-point agreement",
         "Bumiputera interests",
-        "Sabah & Sarawak unity"
+        "Sabah & Sarawak unity",
+        "Regionalism",
+        "Nationalism"
       ],
       "position": "centre to centre-right",
       "sources": [
@@ -8502,7 +8452,9 @@
       "founded": "1989",
       "ideologies": [
         "Liberal conservatism",
-        "Classical liberalism"
+        "Classical liberalism",
+        "Conservatism",
+        "Liberalism"
       ],
       "position": "centre-right",
       "sources": [
@@ -8562,7 +8514,10 @@
         "Religious conservatism",
         "Ketuanan Melayu",
         "Religious nationalism",
-        "Right-wing populism"
+        "Right-wing populism",
+        "Conservatism",
+        "Nationalism",
+        "Populism"
       ],
       "position": "right to far-right",
       "sources": [
@@ -8824,7 +8779,7 @@
         {
           "label": "2023 Mauritanian parliamentary election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2023_Mauritanian_parliamentary_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -8845,7 +8800,7 @@
           "source": "https://en.wikipedia.org/wiki/2023_Mauritanian_parliamentary_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "mr-democratic-alternation-pole": {
       "listed": [
@@ -8885,7 +8840,7 @@
         {
           "label": "2023 Mauritanian parliamentary election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2023_Mauritanian_parliamentary_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -8906,7 +8861,7 @@
           "source": "https://en.wikipedia.org/wiki/2023_Mauritanian_parliamentary_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "mr-ajdmr": {
       "listed": [
@@ -9074,7 +9029,7 @@
       "nativeName": "Blocul Comuniștilor și Socialiștilor",
       "englishName": "Bloc of Communists and Socialists",
       "abbreviation": "BCS",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2025",
@@ -9143,7 +9098,9 @@
         "Populism",
         "Social conservatism",
         "Eurasianism",
-        "Hard Euroscepticism"
+        "Hard Euroscepticism",
+        "Conservatism",
+        "Euroscepticism"
       ],
       "position": "left",
       "sources": [
@@ -9203,7 +9160,11 @@
         "Populism",
         "Social conservatism",
         "Social democracy",
-        "Hard Euroscepticism"
+        "Hard Euroscepticism",
+        "Nationalism",
+        "Conservatism",
+        "Socialism",
+        "Euroscepticism"
       ],
       "sources": [
         {
@@ -9390,7 +9351,8 @@
       "founded": "2006",
       "ideologies": [
         "Conservatism",
-        "Mongolian nationalism"
+        "Mongolian nationalism",
+        "Nationalism"
       ],
       "position": "centre-right",
       "sources": [
@@ -10069,7 +10031,8 @@
       "ideologies": [
         "Pan-Africanism",
         "Sankarism",
-        "Anti-imperialism"
+        "Anti-imperialism",
+        "Socialism"
       ],
       "sources": [
         {
@@ -10179,7 +10142,7 @@
       "nativeName": "Lëvizja Besa",
       "englishName": "Besa Movement",
       "abbreviation": "Besa",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2026",
@@ -10194,7 +10157,8 @@
       "website": "https://www.levizjabesa.mk/",
       "founded": "2014",
       "ideologies": [
-        "Albanian minority interests"
+        "Albanian minority interests",
+        "Minority interests"
       ],
       "sources": [
         {
@@ -10229,7 +10193,7 @@
       "nativeName": "Alternativa",
       "englishName": "Alternative (North Macedonia)",
       "abbreviation": "A",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2026",
@@ -10247,7 +10211,8 @@
       "website": "https://alternativa.org.mk/",
       "founded": "2019",
       "ideologies": [
-        "Albanian minority interests"
+        "Albanian minority interests",
+        "Minority interests"
       ],
       "position": "centre-right",
       "sources": [
@@ -10286,7 +10251,8 @@
       ],
       "ideologies": [
         "Social democracy",
-        "Pro-Europeanism"
+        "Pro-Europeanism",
+        "Socialism"
       ],
       "position": "centre-left",
       "sources": [
@@ -11017,7 +10983,7 @@
       "regions": [],
       "nativeName": "Alyansa para sa Bagong Pilipinas",
       "englishName": "Alyansa para sa Bagong Pilipinas",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2025",
@@ -11216,7 +11182,7 @@
       "nativeName": ".Nowoczesna",
       "englishName": "Modern",
       "abbreviation": ".N",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2025",
@@ -11233,9 +11199,10 @@
       "website": "https://nowoczesna.org/",
       "founded": "2015",
       "ideologies": [
-        "Liberalism (Polish)",
+        "Liberalism",
         "Neoliberalism",
-        "Pro-Europeanism"
+        "Pro-Europeanism",
+        "Economic liberalism"
       ],
       "position": "centre-right",
       "internationalAffiliations": [],
@@ -11267,7 +11234,7 @@
       "nativeName": "Inicjatywa Polska",
       "englishName": "Polish Initiative",
       "abbreviation": "iPL",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2025",
@@ -11283,7 +11250,9 @@
         "Social liberalism",
         "Social democracy",
         "Pro-Europeanism",
-        "Progressivism"
+        "Progressivism",
+        "Liberalism",
+        "Socialism"
       ],
       "position": "centre to centre-left",
       "sources": [
@@ -11387,7 +11356,10 @@
         "Social conservatism",
         "Social patriotism",
         "Christian democracy",
-        "Right-wing populism"
+        "Right-wing populism",
+        "Nationalism",
+        "Conservatism",
+        "Populism"
       ],
       "position": "right",
       "sources": [
@@ -11673,7 +11645,7 @@
         "Militarism",
         "Russian nationalism",
         "Soviet patriotism",
-        "Antisemitism (1998–2000s)"
+        "Nationalism"
       ],
       "sources": [
         {
@@ -11716,7 +11688,9 @@
         "Democratic socialism",
         "New Economic Policy",
         "Soviet patriotism",
-        "Left-wing populism"
+        "Left-wing populism",
+        "Socialism",
+        "Populism"
       ],
       "position": "centre-left to left",
       "sources": [
@@ -11870,14 +11844,6 @@
         "Libera San Marino"
       ]
     },
-    "sm-libera-ps": {
-      "listed": [
-        "San Marino · ruling"
-      ],
-      "aliases": [
-        "Socialist Party (San Marino)"
-      ]
-    },
     "sm-psd": {
       "listed": [
         "San Marino · ruling"
@@ -11992,7 +11958,7 @@
         {
           "label": "2024 Senegalese parliamentary election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "websiteEvidence": "Social page listed by Wikipedia",
@@ -12014,7 +11980,7 @@
           "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "sn-apr": {
       "listed": [
@@ -12062,7 +12028,8 @@
       "founded": "2024",
       "ideologies": [
         "Social democracy",
-        "Democratic socialism"
+        "Democratic socialism",
+        "Socialism"
       ],
       "position": "centre-left to left",
       "sources": [
@@ -12077,7 +12044,7 @@
         {
           "label": "2024 Senegalese parliamentary election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "websiteEvidence": "Social page listed by Wikipedia",
@@ -12099,7 +12066,7 @@
           "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "sn-new-responsibility": {
       "listed": [
@@ -12114,7 +12081,8 @@
       "mapSelectable": true,
       "quality": "needs-review",
       "ideologies": [
-        "Social democracy"
+        "Social democracy",
+        "Socialism"
       ],
       "position": "centre-left",
       "sources": [
@@ -12165,12 +12133,12 @@
         {
           "label": "2024 Senegalese parliamentary election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/S%C3%A0mm_Sa_K%C3%A0ddu",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "websiteEvidence": "Social page listed by Wikipedia",
@@ -12192,7 +12160,7 @@
           "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z",
+      "verifiedAt": "2026-12-23",
       "position": "big tent"
     },
     "sn-manko-taxawu-senegal": {
@@ -12286,7 +12254,7 @@
         {
           "label": "2024 Senegalese parliamentary election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -12307,7 +12275,7 @@
           "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "rs-serbia-must-not-stop": {
       "listed": [
@@ -12353,7 +12321,7 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/United_Serbia_(2026_coalition)",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "position": "big tent"
@@ -12525,7 +12493,9 @@
       "ideologies": [
         "National conservatism",
         "Euroscepticism",
-        "Monarchism"
+        "Monarchism",
+        "Nationalism",
+        "Conservatism"
       ],
       "position": "right",
       "sources": [
@@ -13045,7 +13015,8 @@
       ],
       "founded": "2024",
       "ideologies": [
-        "Left-wing populism"
+        "Left-wing populism",
+        "Populism"
       ],
       "sources": [
         {
@@ -13205,7 +13176,9 @@
         "Progressivism",
         "Green politics",
         "Social democracy",
-        "Democratic socialism"
+        "Democratic socialism",
+        "Environmentalism",
+        "Socialism"
       ],
       "position": "centre-left to left",
       "sources": [
@@ -13341,7 +13314,10 @@
         "Green politics",
         "Left-wing nationalism",
         "Catalan nationalism",
-        "Regionalism"
+        "Regionalism",
+        "Socialism",
+        "Environmentalism",
+        "Nationalism"
       ],
       "position": "left",
       "sources": [
@@ -13638,7 +13614,7 @@
       "founded": "2019",
       "ideologies": [
         "Anti-authoritarianism",
-        "Democratisation",
+        "Democratization",
         "Women's rights"
       ],
       "sources": [
@@ -13854,25 +13830,14 @@
         "Switzerland · other"
       ]
     },
-    "sy-syrian-transitional-government": {
+    "sy-transitional-government": {
       "listed": [
         "Syria · ruling"
       ],
-      "country": "SY",
-      "regions": [],
-      "nativeName": "الحكومة السورية الانتقالية",
-      "englishName": "Syrian transitional government",
-      "status": "uncertain",
-      "mapSelectable": true,
-      "quality": "needs-review",
-      "color": "#EDEDED",
-      "colorSource": "Wikipedia infobox",
-      "qid": "Q133714844",
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Syrian_transitional_government",
         "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9_%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9"
       ],
-      "founded": "2025",
       "sources": [
         {
           "label": "Wikipedia · Syrian transitional government",
@@ -14926,7 +14891,7 @@
       "founded": "2019",
       "ideologies": [
         "Christian democracy",
-        "Liberalism (Uruguayan)",
+        "Liberalism",
         "Conservatism"
       ],
       "position": "centre-right to right",
@@ -15154,7 +15119,10 @@
         "Left-wing nationalism",
         "Left-wing populism",
         "Socialism of the 21st century",
-        "Anti-imperialism"
+        "Anti-imperialism",
+        "Nationalism",
+        "Populism",
+        "Socialism"
       ],
       "position": "left to far-left",
       "sources": [
@@ -15368,8 +15336,12 @@
       "founded": "1930",
       "ideologies": [
         "Ho Chi Minh Thought",
-        "Laborism",
-        "Anti-corruption"
+        "Labourism",
+        "Anti-corruption",
+        "Marxism–Leninism",
+        "Socialism",
+        "Communism",
+        "Marxism"
       ],
       "sources": [
         {
@@ -15598,7 +15570,7 @@
       "website": "https://conservativebc.ca/",
       "founded": "1903",
       "ideologies": [
-        "Conservatism (Canadian)"
+        "Conservatism"
       ],
       "position": "centre-right to right",
       "sources": [
@@ -15641,7 +15613,8 @@
       "website": "https://bcgreens.ca/",
       "founded": "1983",
       "ideologies": [
-        "Green politics"
+        "Green politics",
+        "Environmentalism"
       ],
       "sources": [
         {
@@ -15686,7 +15659,7 @@
       "website": "https://www.pcmanitoba.ca/",
       "founded": "1882",
       "ideologies": [
-        "Conservatism (Canadian)",
+        "Conservatism",
         "Economic liberalism"
       ],
       "position": "centre-right",
@@ -15776,7 +15749,8 @@
       "founded": "1867",
       "ideologies": [
         "Economic liberalism",
-        "Progressive conservatism"
+        "Progressive conservatism",
+        "Conservatism"
       ],
       "position": "centre-right to right",
       "sources": [
@@ -15820,7 +15794,8 @@
       "website": "https://www.greenpartynb.ca/",
       "founded": "2008",
       "ideologies": [
-        "Green politics"
+        "Green politics",
+        "Environmentalism"
       ],
       "position": "centre-left",
       "sources": [
@@ -15866,7 +15841,8 @@
       "founded": "1949",
       "ideologies": [
         "Progressive conservatism",
-        "Red Toryism"
+        "Red Toryism",
+        "Conservatism"
       ],
       "position": "centre-right",
       "sources": [
@@ -15913,7 +15889,8 @@
       "founded": "1867",
       "ideologies": [
         "Red Toryism",
-        "Progressive conservatism"
+        "Progressive conservatism",
+        "Conservatism"
       ],
       "position": "centre to centre-right",
       "sources": [
@@ -15960,7 +15937,7 @@
       "website": "https://ontariopc.ca/",
       "founded": "1854",
       "ideologies": [
-        "Conservatism (Canadian)"
+        "Conservatism"
       ],
       "position": "centre-right",
       "sources": [
@@ -16002,7 +15979,7 @@
       "website": "https://ontarioliberal.ca/",
       "founded": "1857",
       "ideologies": [
-        "Liberalism (Canadian)",
+        "Liberalism",
         "Social liberalism"
       ],
       "position": "centre to centre-left",
@@ -16049,7 +16026,8 @@
       "website": "http://gpo.ca",
       "founded": "1983",
       "ideologies": [
-        "Green politics"
+        "Green politics",
+        "Environmentalism"
       ],
       "position": "centre-left",
       "sources": [
@@ -16093,7 +16071,9 @@
       "ideologies": [
         "Progressive conservatism",
         "Green conservatism",
-        "Red Toryism"
+        "Red Toryism",
+        "Conservatism",
+        "Environmentalism"
       ],
       "sources": [
         {
@@ -16137,7 +16117,10 @@
       "ideologies": [
         "Green politics",
         "Green liberalism",
-        "Social democracy"
+        "Social democracy",
+        "Environmentalism",
+        "Liberalism",
+        "Socialism"
       ],
       "position": "centre-left",
       "sources": [
@@ -16193,7 +16176,7 @@
       "website": "https://conservateur.quebec/",
       "founded": "2009",
       "ideologies": [
-        "Conservatism (Canadian)",
+        "Conservatism",
         "Economic liberalism"
       ],
       "position": "right",
@@ -16249,7 +16232,8 @@
       ],
       "ideologies": [
         "Chinese nationalism",
-        "Conservatism (HK)"
+        "Conservatism",
+        "Nationalism"
       ],
       "sources": [
         {
@@ -16368,7 +16352,7 @@
       ],
       "founded": "1986",
       "ideologies": [
-        "Liberalism (HK)",
+        "Liberalism",
         "Liberal democracy"
       ],
       "sources": [
@@ -16403,7 +16387,8 @@
       ],
       "ideologies": [
         "Conservatism",
-        "Chinese nationalism"
+        "Chinese nationalism",
+        "Nationalism"
       ],
       "sources": [
         {
@@ -16708,7 +16693,8 @@
       "ideologies": [
         "Socialism",
         "Social liberalism",
-        "Social democracy"
+        "Social democracy",
+        "Liberalism"
       ],
       "sources": [
         {
@@ -16788,8 +16774,11 @@
         "Separatism",
         "Scientific socialism",
         "Melanesian socialism",
-        "Anti-Imperialism",
-        "Left-wing nationalism"
+        "Anti-imperialism",
+        "Left-wing nationalism",
+        "Marxism",
+        "Socialism",
+        "Nationalism"
       ],
       "position": "left",
       "sources": [
@@ -16804,7 +16793,7 @@
         {
           "label": "2026 New Caledonian legislative election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -16825,7 +16814,7 @@
           "source": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "ncl-kanak-socialist-liberation": {
       "listed": [
@@ -16834,7 +16823,8 @@
       "ideologies": [
         "Separatism",
         "Melanesian socialism",
-        "Democratic socialism"
+        "Democratic socialism",
+        "Socialism"
       ],
       "sources": [
         {
@@ -16860,7 +16850,7 @@
       "nativeName": "L'Avenir en confiance",
       "englishName": "Future with Confidence",
       "abbreviation": "AEC",
-      "status": "dissolved",
+      "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
       "dissolved": "2020",
@@ -16903,7 +16893,9 @@
         "Autonomism",
         "Conservative liberalism",
         "Centralism",
-        "Ecologism"
+        "Environmentalism",
+        "Conservatism",
+        "Liberalism"
       ],
       "sources": [
         {
@@ -17119,7 +17111,8 @@
       "ideologies": [
         "Progressivism",
         "Green politics",
-        "Regionalism"
+        "Regionalism",
+        "Environmentalism"
       ],
       "position": "left",
       "sources": [
@@ -17165,7 +17158,9 @@
       "ideologies": [
         "Democratic socialism",
         "Asturian nationalism",
-        "Progressivism"
+        "Progressivism",
+        "Socialism",
+        "Nationalism"
       ],
       "position": "left",
       "sources": [
@@ -17229,7 +17224,7 @@
         {
           "label": "2023 Balearic regional election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2023_Balearic_regional_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -17250,7 +17245,7 @@
           "source": "https://en.wikipedia.org/wiki/2023_Balearic_regional_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "es-mxme": {
       "listed": [
@@ -17305,7 +17300,8 @@
         "Feminism",
         "Anti-capitalism",
         "Left-wing nationalism",
-        "Internationalism"
+        "Internationalism",
+        "Nationalism"
       ],
       "position": "left to far-left",
       "sources": [
@@ -17397,7 +17393,7 @@
         {
           "label": "2026 Castilian-Leonese regional election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -17418,7 +17414,7 @@
           "source": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "es-soria-ya": {
       "listed": [
@@ -17464,7 +17460,7 @@
         {
           "label": "2026 Castilian-Leonese regional election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -17485,7 +17481,7 @@
           "source": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "es-for-avila": {
       "listed": [
@@ -17534,7 +17530,7 @@
         {
           "label": "2026 Castilian-Leonese regional election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -17555,7 +17551,7 @@
           "source": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "epm-es-psc": {
       "listed": [
@@ -17593,7 +17589,8 @@
       "ideologies": [
         "Christian democracy",
         "Catalan nationalism",
-        "Spanish unionism"
+        "Spanish unionism",
+        "Nationalism"
       ],
       "position": "centre-right",
       "sources": [
@@ -17636,7 +17633,9 @@
       "ideologies": [
         "Left-wing populism",
         "Green politics",
-        "Progressivism"
+        "Progressivism",
+        "Populism",
+        "Environmentalism"
       ],
       "position": "left",
       "sources": [
@@ -17651,7 +17650,7 @@
         {
           "label": "2024 Catalan regional election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2024_Catalan_regional_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -17672,7 +17671,7 @@
           "source": "https://en.wikipedia.org/wiki/2024_Catalan_regional_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "es-cup": {
       "listed": [
@@ -17713,7 +17712,8 @@
         "Ceutan autonomism",
         "Regionalism",
         "Interculturalism",
-        "Progressivism"
+        "Progressivism",
+        "Autonomism"
       ],
       "position": "left",
       "sources": [
@@ -17733,7 +17733,7 @@
         {
           "label": "2023 Ceuta Assembly election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2023_Ceuta_Assembly_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -17754,7 +17754,7 @@
           "source": "https://en.wikipedia.org/wiki/2023_Ceuta_Assembly_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "es-ceuta-ya": {
       "listed": [
@@ -17785,7 +17785,9 @@
         "Regionalism",
         "Interculturalism",
         "Progressivism",
-        "Muslim interests"
+        "Muslim interests",
+        "Socialism",
+        "Autonomism"
       ],
       "position": "left",
       "sources": [
@@ -17805,7 +17807,7 @@
         {
           "label": "2023 Ceuta Assembly election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2023_Ceuta_Assembly_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -17826,7 +17828,7 @@
           "source": "https://en.wikipedia.org/wiki/2023_Ceuta_Assembly_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "es-unidas-por-extremadura": {
       "listed": [
@@ -17855,7 +17857,8 @@
         "Progressivism",
         "Environmentalism",
         "Agrarianism",
-        "Regionalism"
+        "Regionalism",
+        "Socialism"
       ],
       "position": "left",
       "sources": [
@@ -17875,7 +17878,7 @@
         {
           "label": "2025 Extremaduran regional election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2025_Extremaduran_regional_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "abbreviation": "Unidas",
@@ -17897,7 +17900,7 @@
           "source": "https://en.wikipedia.org/wiki/2025_Extremaduran_regional_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "epm-es-do": {
       "listed": [
@@ -17932,7 +17935,8 @@
         "Social democracy",
         "Progressivism",
         "Regionalism",
-        "Muslim and Berber rights"
+        "Muslim and Berber rights",
+        "Socialism"
       ],
       "position": "centre-left",
       "sources": [
@@ -17947,7 +17951,7 @@
         {
           "label": "2023 Melilla Assembly election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2023_Melilla_Assembly_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "websiteEvidence": "Reported website",
@@ -17969,7 +17973,7 @@
           "source": "https://en.wikipedia.org/wiki/2023_Melilla_Assembly_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "es-somos-melilla": {
       "listed": [
@@ -18015,7 +18019,7 @@
         {
           "label": "2023 Melilla Assembly election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2023_Melilla_Assembly_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -18036,7 +18040,7 @@
           "source": "https://en.wikipedia.org/wiki/2023_Melilla_Assembly_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "epm-es-gb": {
       "listed": [
@@ -18060,7 +18064,10 @@
         "Basque nationalism",
         "Progressivism",
         "Eco-socialism",
-        "Europeanism"
+        "Europeanism",
+        "Nationalism",
+        "Environmentalism",
+        "Pro-Europeanism"
       ],
       "position": "centre-left to left",
       "sources": [
@@ -18108,7 +18115,9 @@
         "Democratic socialism",
         "Left-wing populism",
         "Federalism",
-        "Republicanism"
+        "Republicanism",
+        "Socialism",
+        "Populism"
       ],
       "position": "left",
       "sources": [
@@ -18128,7 +18137,7 @@
         {
           "label": "2023 Navarrese regional election · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2023_Navarrese_regional_election",
-          "checkedAt": "2026-12-23T00:00:00.000Z"
+          "checkedAt": "2026-12-23"
         }
       ],
       "parliamentaryRepresentation": [
@@ -18149,7 +18158,7 @@
           "source": "https://en.wikipedia.org/wiki/2023_Navarrese_regional_election"
         }
       ],
-      "verifiedAt": "2026-12-23T00:00:00.000Z"
+      "verifiedAt": "2026-12-23"
     },
     "es-mes": {
       "listed": [
@@ -18172,7 +18181,7 @@
       "website": "http://verds.compromis.net/",
       "founded": "2014",
       "ideologies": [
-        "Ecologism",
+        "Environmentalism",
         "Green politics",
         "Federalism",
         "Valencianism"
@@ -18308,7 +18317,9 @@
       "founded": "2000",
       "ideologies": [
         "Social liberalism",
-        "Social democracy"
+        "Social democracy",
+        "Liberalism",
+        "Socialism"
       ],
       "position": "centre-left",
       "sources": [
@@ -18608,7 +18619,8 @@
         "https://sr.wikipedia.org/wiki/%D0%A0%D0%BE%D0%BC%D1%81%D0%BA%D0%B0_%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D1%98%D0%B0%D1%82%D0%B8%D0%B2%D0%B0"
       ],
       "ideologies": [
-        "Romani interests"
+        "Romani minority interests",
+        "Minority interests"
       ],
       "sources": [
         {
@@ -18704,8 +18716,11 @@
         "Palestinian nationalism",
         "Arab nationalism",
         "Pan-Arabism",
-        "Arab socialism Secularism",
-        "Anti-imperialism"
+        "Arab socialism",
+        "Secularism",
+        "Anti-imperialism",
+        "Nationalism",
+        "Socialism"
       ],
       "sources": [
         {
@@ -18982,7 +18997,8 @@
       ],
       "founded": "2005",
       "ideologies": [
-        "Kurdish nationalism"
+        "Kurdish nationalism",
+        "Nationalism"
       ],
       "sources": [
         {
@@ -19148,6 +19164,14 @@
           "label": "DR Congo · 2023 election",
           "url": "https://en.wikipedia.org/wiki/2023_Democratic_Republic_of_the_Congo_general_election"
         }
+      ]
+    },
+    "epm-sm-ps": {
+      "listed": [
+        "San Marino · ruling"
+      ],
+      "aliases": [
+        "Socialist Party (San Marino)"
       ]
     }
   }

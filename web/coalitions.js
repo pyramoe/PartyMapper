@@ -346,7 +346,7 @@ export function coalitionCatalog(imported, curated) {
         { label, url }] });
   }
   // The two sides sit as separate groups since the 2026 election.
-  patch('bg-pp-db', { status: 'dissolved', dissolved: '2026-04-30' }, wiki('We_Continue_the_Change_–_Democratic_Bulgaria'));
+  patch('bg-pp-db', { status: 'defunct', dissolved: '2026-04-30' }, wiki('We_Continue_the_Change_–_Democratic_Bulgaria'));
   patch('my-myppp', { status: 'active', verifiedAt: '2026-12-18' }, bn);
   patch('ve-pvv', { status: 'active', verifiedAt: '2026-12-20' }, venezuelanBallot);
   patch('bg-civil-union-roma', { englishName: 'European Security and Integration',
