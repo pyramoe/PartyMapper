@@ -3,7 +3,7 @@
 ## 2026-12-24 Logos for parties in parliament
 
 - Added the logos of the Mexican PRI, the Chinese Peasants' and Workers' Democratic Party and Guinea's RGT from their own websites, and four emblems from the register of Lesotho's electoral commission (`ls-lpc`, `ls-bcp`, `ls-rcl`, `ls-bdnp`). The Portuguese Pirate Party's logo comes from Wikimedia Commons.
-- 98 parties and groups with national seats still show initials. [COVERAGE.md](COVERAGE.md#logos-on-24-december-2026) lists them.
+- 122 parties and groups with national seats or in an alliance that holds them still show initials. [COVERAGE.md](COVERAGE.md#logos-on-24-december-2026) lists them.
 
 ## 2026-12-24 Data on parties in national parliaments
 
