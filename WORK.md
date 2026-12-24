@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-24 Election result sources, batch 2
+
+Added sources to 628 election rows, which leaves 57 of 4,885 without one. 111 rows disagreed with the linked source and now carry its figures. The seat count changes in 14 of them. Current chamber seats were not changed. The Americas changes are repeated in `scripts/build-north-america.mjs`. The [gap list](docs/election-source-gaps.md) records every correction and the reason each remaining row is open.
+
 ## 2026-12-23 Spain's new Congress and Senate
 
 - The charts and member lists now show the chambers [constituted on 23 December](https://en.wikipedia.org/w/index.php?oldid=1392981737) instead of the outgoing ones. Congress: PP 133, PSOE 117, Vox 52, ERC 10, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, PNV 3, BNG, Compromís, Coalición Canaria and Podemos 2 each, UPN 1.

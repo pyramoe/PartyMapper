@@ -218,11 +218,13 @@ Removed later for the same reason: `pl-td`, `ru-rost` and `cy-birlesik-kibris-pa
 
 The review of 976 leading, governing and main-opposition profiles leaves 13 without a verified logo. The [gap list](docs/leading-party-gaps.md) names them. Every largest group now has one. Nonpartisan cabinets, royal houses and military authorities have no party ideology or position, so those fields stay empty. 209 of the profiles have no website and 81 no Wikidata ID. Government roles were not independently rechecked.
 
-## Election result sources on 21 December 2026
+## Election result sources on 24 December 2026
 
-A recount of the five party files found 4,022 election rows, of which 751 had no result-level source URL. The first batch adds links to 58 rows and leaves 693. After duplicate profiles merge, the editor shows 3,980 rows and 691 without a source. The [gap list](docs/election-source-gaps.md) names every remaining row.
+The party files hold 4,885 election rows. Of these, 57 have no result-level source URL, down from 685 at the start of the day. The [gap list](docs/election-source-gaps.md) names each one and says why it is open: usually two sources disagree, or parties ran on a shared list.
 
-The batch covers Namibia 2024, Sri Lanka 2024, Macau 2021 and 2025, the 2023 Bhutanese primary round, Angola 2022 and Grenada 2018. A row received a link only where its share and seats match the source. Five elections use the election authority or official gazette. Angola uses a press report of the electoral commission's final results, and Grenada uses the observer mission's results table. Seven rows disagreed with an official source and now carry its figures.
+Most new links go to a fixed revision of the election's English Wikipedia article. 44 rows link to the Inter-Parliamentary Union's election data, three to a press report, and 23 repeat the source already recorded for the same result under another profile. A row received a link only where its share and seats match the source, or after it was corrected to the source. The gap list records 111 such corrections, mostly small changes in vote share.
+
+The first batch, on 21 December, covered 58 rows in Namibia, Sri Lanka, Macau, Bhutan, Angola and Grenada, mainly from election authorities and gazettes. Seven of them were corrected.
 
 ## Parties marked dissolved in PPDB
 
