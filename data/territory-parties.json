@@ -3379,6 +3379,11 @@
         "label": "Péyi Guyane · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032948",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q100989633",
+        "checkedAt": "2026-12-24"
       }
     ],
     "regions": [],
@@ -3391,7 +3396,13 @@
     ],
     "colorSource": "Wikipedia · Péyi Guyane",
     "leader": "Gabriel Serville (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Cayenne"
+    ],
+    "founders": [
+      "Gabriel Serville"
+    ]
   },
   {
     "id": "gf-mdes",
@@ -4095,6 +4106,11 @@
       {
         "label": "Wikidata (CC0) · Wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3326671?oldid=2459300760"
+      },
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q3326671",
+        "checkedAt": "2026-12-24"
       }
     ],
     "regions": [],
@@ -4109,6 +4125,9 @@
         "checkedAt": "2026-12-08",
         "url": "https://en.wikipedia.org/wiki/Departmental_Council_of_Mayotte"
       }
+    ],
+    "headquarters": [
+      "Mamoudzou"
     ]
   },
   {
@@ -4133,13 +4152,21 @@
       {
         "label": "Wikipedia",
         "url": "https://fr.wikipedia.org/wiki/Nouvel_%C3%89lan_pour_Mayotte"
+      },
+      {
+        "label": "Wikidata (CC0) · founders",
+        "url": "https://www.wikidata.org/wiki/Q3345132",
+        "checkedAt": "2026-12-24"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q3345132"
+    "qid": "Q3345132",
+    "founders": [
+      "Saïd Omar Oili"
+    ]
   },
   {
     "id": "yt-rn",
@@ -4335,7 +4362,10 @@
       "Rally for Caledonia"
     ],
     "leader": "Alcide Ponga (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Nouméa"
+    ]
   },
   {
     "id": "ncl-ce",
@@ -4442,6 +4472,11 @@
         "label": "Caledonian Union · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982724",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Каледонский союз · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=150910808",
+        "checkedAt": "2026-12-24"
       }
     ],
     "regions": [],
@@ -4454,7 +4489,10 @@
     "headquarters": [
       "Nouméa"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Roch Pidjot"
+    ]
   },
   {
     "id": "ncl-palika",
@@ -4596,13 +4634,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Oceanian_Awakening"
+      },
+      {
+        "label": "Oceanian Awakening · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035030",
+        "checkedAt": "2026-12-24"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q65123851"
+    "qid": "Q65123851",
+    "leader": "Milakulo Tukumuli",
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Nouméa"
+    ]
   },
   {
     "id": "ncl-pt",
@@ -4877,6 +4925,11 @@
         "label": "2023 French Polynesian legislative election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2023_French_Polynesian_legislative_election",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "ʻĀmuitahiraʻa o te Nūnaʻa Māʻohi · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388979910",
+        "checkedAt": "2026-12-24"
       }
     ],
     "regions": [],
@@ -4901,6 +4954,11 @@
         "totalSeats": 57,
         "source": "https://en.wikipedia.org/wiki/2023_French_Polynesian_legislative_election"
       }
+    ],
+    "leader": "Bruno Sandras (president)",
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Papeete"
     ]
   },
   {

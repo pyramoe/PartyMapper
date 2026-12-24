@@ -2512,6 +2512,11 @@
         "label": "New Democratic Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392355143",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Yeni Demokratik Parti (Kanada) · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=37018133",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -2525,7 +2530,10 @@
       "count": 100542,
       "date": "2026"
     },
-    "leaderAsOf": "2026-12-19"
+    "leaderAsOf": "2026-12-19",
+    "founders": [
+      "Tommy Douglas"
+    ]
   },
   {
     "id": "ca-gpc",
@@ -3771,6 +3779,11 @@
         "label": "Puerto Rican Independence Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388969593",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Партия независимости Пуэрто-Рико · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155773783",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -3783,7 +3796,11 @@
     "splitFrom": [
       "Popular Democratic Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Gilberto Concepción de Gracia",
+      "Fernando Milán Suárez"
+    ]
   },
   {
     "id": "pr-ppd",
@@ -7820,6 +7837,11 @@
         "label": "Democratic Party of the Virgin Islands · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391468842",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partito Democratico (Isole Vergini) · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=144204153",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -7837,7 +7859,10 @@
       "count": 20102,
       "date": "2024"
     },
-    "leaderAsOf": "2026-12-14"
+    "leaderAsOf": "2026-12-14",
+    "headquarters": [
+      "Charlotte Amalie"
+    ]
   },
   {
     "id": "vi-icm",
@@ -7961,13 +7986,23 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q2860223?oldid=2343057253"
+      },
+      {
+        "label": "Archipel demain · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240172962",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q2860223",
-    "website": "http://www.archipeldemain.fr/"
+    "website": "http://www.archipeldemain.fr/",
+    "leader": "Yannick Abraham",
+    "leaderAsOf": "2026-10-07",
+    "headquarters": [
+      "Saint-Pierre"
+    ]
   },
   {
     "id": "pm-csa",
@@ -8009,11 +8044,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Cap_sur_l%27avenir"
+      },
+      {
+        "label": "Cap sur l'avenir · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240160540",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Annick Girardin",
+    "leaderAsOf": "2026-10-07",
+    "headquarters": [
+      "Saint-Pierre"
+    ]
   },
   {
     "id": "pm-epc",
@@ -8647,13 +8692,21 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q65143318?oldid=2501000987"
+      },
+      {
+        "label": "Péyi-A · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240731366",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q65143318",
-    "colorSource": "Wikipedia · Péyi-A"
+    "colorSource": "Wikipedia · Péyi-A",
+    "headquarters": [
+      "Fort-de-France"
+    ]
   },
   {
     "id": "mq-bpm",
@@ -8994,11 +9047,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2022_Saint_Barth%C3%A9lemy_territorial_election"
+      },
+      {
+        "label": "2022 Saint Barthélemy Territorial Council election · Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1365640562",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Xavier Lédée",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "bl-sbda",
@@ -9036,11 +9096,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Saint-Barth_First!"
+      },
+      {
+        "label": "2022 Saint Barthélemy Territorial Council election · Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1365640562",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Romaric Magras",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "bl-sbae",
@@ -9131,11 +9198,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2022_Saint_Martin_territorial_election"
+      },
+      {
+        "label": "2022 Saint Martin Territorial Council election · Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1365640597",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Louis Mussington",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "mf-tg",
@@ -9598,13 +9672,26 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Caymanian_general_election"
+      },
+      {
+        "label": "Cayman Islands National Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389039428",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q131443239",
-    "website": "https://www.caymancompass.com/2024/11/07/general-election-set-for-30-april/"
+    "website": "https://www.caymancompass.com/2024/11/07/general-election-set-for-30-april/",
+    "leader": "Dan Scott",
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "George Town"
+    ],
+    "founders": [
+      "Dan Scott"
+    ]
   },
   {
     "id": "ky-tccp",
@@ -9638,10 +9725,21 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1390536695"
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Caymanian Community Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389039420",
+        "checkedAt": "2026-12-24"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "André Ebanks",
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "West Bay"
+    ]
   },
   {
     "id": "ky-udp",
@@ -10006,6 +10104,11 @@
         "label": "National Democratic Party (British Virgin Islands) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979075",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · founders",
+        "url": "https://www.wikidata.org/wiki/Q6972226",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -10019,7 +10122,10 @@
     ],
     "colorSource": "Wikipedia · National Democratic Party (British Virgin Islands)",
     "leader": "Marlon A. Penn",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Orlando Smith"
+    ]
   },
   {
     "id": "vg-pu",
@@ -10539,6 +10645,11 @@
         "label": "People's Electoral Movement (Aruba) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978959",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q1288512",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -10551,7 +10662,10 @@
     "founders": [
       "Betico Croes"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Oranjestad"
+    ]
   },
   {
     "id": "aw-futuro",
@@ -10598,13 +10712,21 @@
       {
         "label": "Government of Aruba · certified 2024 results",
         "url": "https://www.gobierno.aw/en/certification-election-results-2024"
+      },
+      {
+        "label": "FUTURO · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389039921",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q131389093",
-    "website": "https://arubapapers.com/aruba-prepares-for-election-day-tomorrow-why-youre-seeing-colored-flags-everywhere/"
+    "website": "https://arubapapers.com/aruba-prepares-for-election-day-tomorrow-why-youre-seeing-colored-flags-everywhere/",
+    "founders": [
+      "Gerlien Croes"
+    ]
   },
   {
     "id": "aw-ppa",
@@ -10664,6 +10786,11 @@
         "label": "Aruban Patriotic Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389565816",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q12331017",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -10681,7 +10808,10 @@
       "Oscar Henriquez",
       "Porfirio Croes"
     ],
-    "leaderAsOf": "2026-12-04"
+    "leaderAsOf": "2026-12-04",
+    "headquarters": [
+      "Oranjestad"
+    ]
   },
   {
     "id": "aw-raiz",
@@ -11058,6 +11188,11 @@
         "label": "National People's Party (Curaçao) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982109",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Nationale Volkspartij · Wikipedia infobox",
+        "url": "https://nl.wikipedia.org/w/index.php?oldid=72229084",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -11070,7 +11205,10 @@
     "splitFrom": [
       "Curaçaose Catholic Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Willemstad"
+    ]
   },
   {
     "id": "cw-par",
@@ -11111,13 +11249,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Real_Alternative_Party"
+      },
+      {
+        "label": "Real Alternative Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388982101",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q1269032",
-    "website": "http://www.partido-par.com/"
+    "website": "http://www.partido-par.com/",
+    "leader": "Quincy Girigorie",
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Willemstad"
+    ]
   },
   {
     "id": "cw-man",
@@ -11171,6 +11319,11 @@
         "label": "Partido MAN · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982136",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Партия MAN · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156373602",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -11183,7 +11336,10 @@
     ],
     "colorSource": "Wikipedia · Partido MAN",
     "leader": "Giselle McWilliam",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Don Martina"
+    ]
   },
   {
     "id": "cw-tpk",
@@ -11506,13 +11662,29 @@
       {
         "label": "Sint Maarten · final votes and seat allocation, August 2024",
         "url": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
+      },
+      {
+        "label": "Democratische Partij Sint Maarten · Wikipedia infobox",
+        "url": "https://nl.wikipedia.org/w/index.php?oldid=68048242",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Democratic Party Sint Maarten · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388982127",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q3040266",
-    "website": "http://www.dpsxm.com/"
+    "website": "http://www.dpsxm.com/",
+    "leader": "Sarah Wescot-Williams",
+    "leaderAsOf": "2024-08-31",
+    "founders": [
+      "Claude Wathey",
+      "Clem Labega"
+    ]
   },
   {
     "id": "sx-up",
@@ -11617,12 +11789,18 @@
       {
         "label": "Sint Maarten · final votes and seat allocation, August 2024",
         "url": "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20%2B%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
+      },
+      {
+        "label": "Official website",
+        "url": "https://pfp.sx",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q101628209"
+    "qid": "Q101628209",
+    "website": "https://pfp.sx"
   },
   {
     "id": "sx-sam",
@@ -11958,6 +12136,11 @@
         "label": "Bonaire Democratic Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982169",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Democratische Partij Bonaire · Wikipedia infobox",
+        "url": "https://nl.wikipedia.org/w/index.php?oldid=68076130",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -11970,7 +12153,10 @@
     "founders": [
       "Julio Antonio Abraham"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Antriol"
+    ]
   },
   {
     "id": "bq-upb",
@@ -12421,6 +12607,11 @@
         "label": "Windward Islands People's Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982182",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · founders",
+        "url": "https://www.wikidata.org/wiki/Q8024800",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -12431,7 +12622,10 @@
     "predecessors": [
       "Windward Islands People’s Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Will Johnson"
+    ]
   },
   {
     "id": "bq-sa-pep",
@@ -12708,7 +12902,10 @@
       "count": 366104,
       "date": "2026"
     },
-    "leaderAsOf": "2026-12-16"
+    "leaderAsOf": "2026-12-16",
+    "founders": [
+      "Manuel Gómez Morín"
+    ]
   },
   {
     "id": "mx-pvem",
@@ -14273,6 +14470,11 @@
         "label": "Antigua and Barbuda Labour Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388969015",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Laborista de Antigua y Barbuda · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176376112",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -14290,7 +14492,10 @@
     "founders": [
       "V.C. Bird"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "St. John's"
+    ]
   },
   {
     "id": "ag-upp",
@@ -14704,6 +14909,11 @@
         "label": "People's Labour Party (Saint Kitts and Nevis) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389020174",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partito Laburista del Popolo · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=142801795",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -14716,7 +14926,10 @@
     "splitFrom": [
       "St Kitts & Nevis Labour Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Basseterre"
+    ]
   },
   {
     "id": "kn-pam",
@@ -14774,6 +14987,11 @@
         "label": "People's Action Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979949",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Movimento d'Azione del Popolo · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=142801798",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -14786,7 +15004,10 @@
     "founders": [
       "William Valentine Herbert"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Basseterre"
+    ]
   },
   {
     "id": "kn-nrp",
@@ -14971,6 +15192,16 @@
         "label": "Dominica Labour Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392641151",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Laborista de Dominica · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176852993",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Trabalhista da Dominica · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=71737117",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -14980,7 +15211,14 @@
     "website": "http://www.dominicalabourparty.com",
     "colorSource": "Wikipedia · Dominica Labour Party",
     "leader": "Roosevelt Skerrit",
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "headquarters": [
+      "Roseau"
+    ],
+    "founders": [
+      "Phyllis Shand Allfrey",
+      "Christopher Loblack"
+    ]
   },
   {
     "id": "dm-uwp",
@@ -15031,6 +15269,11 @@
         "label": "United Workers' Party (Dominica) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392213187",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Объединённая рабочая партия (Доминика) · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156663242",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -15050,7 +15293,11 @@
     "headquarters": [
       "Roseau"
     ],
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "founders": [
+      "Edison James",
+      "Julius Timothy"
+    ]
   },
   {
     "id": "dm-tud",
@@ -15280,6 +15527,16 @@
         "label": "United Workers Party (Saint Lucia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388980026",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parti uni des travailleurs (Sainte-Lucie) · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=236095096",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Объединённая рабочая партия (Сент-Люсия) · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=146932195",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -15289,7 +15546,15 @@
     "website": "http://www.uwpstlucia.com/",
     "colorSource": "Wikipedia · United Workers Party (Saint Lucia)",
     "leader": "Allen Chastanet",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Castries"
+    ],
+    "founders": [
+      "John Compton",
+      "Vincent Monrose",
+      "Maurice Mason"
+    ]
   },
   {
     "id": "lc-ngp",
@@ -15522,6 +15787,11 @@
         "label": "Unity Labour Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388980036",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parti travailliste uni (Saint-Vincent-et-les-Grenadines) · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=235672224",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -15531,7 +15801,10 @@
     "website": "http://voteulp.com/",
     "colorSource": "Wikipedia · Unity Labour Party",
     "leader": "Ralph Gonsalves",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Kingstown"
+    ]
   },
   {
     "id": "vc-gp",
@@ -16088,6 +16361,11 @@
         "label": "National Democratic Congress (Grenada) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392065484",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Congrès démocratique national (Grenade) · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=241103353",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -16104,7 +16382,10 @@
     "splitFrom": [
       "New National Party"
     ],
-    "leaderAsOf": "2026-12-17"
+    "leaderAsOf": "2026-12-17",
+    "headquarters": [
+      "St. George's"
+    ]
   },
   {
     "id": "gd-nnp",
@@ -16170,6 +16451,11 @@
         "label": "New National Party (Grenada) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388969190",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Новая национальная партия (Гренада) · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=146672324",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -16182,7 +16468,13 @@
     "headquarters": [
       "Tempe"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Herbert Blaize",
+      "Francis Alexis",
+      "George Brizan",
+      "Winston Whyte"
+    ]
   },
   {
     "id": "gd-gup",
@@ -18817,6 +19109,11 @@
         "label": "Social Christian Reformist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392828196",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · founders",
+        "url": "https://www.wikidata.org/wiki/Q2153476",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -18830,7 +19127,10 @@
     "predecessors": [
       "Red Party"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "founders": [
+      "Joaquín Balaguer"
+    ]
   },
   {
     "id": "do-prsd",
@@ -18885,6 +19185,21 @@
       {
         "label": "Dominican JCE · recognized parties, September 2023",
         "url": "https://jce.gob.do/DesktopModules/Bring2mind/DMX/Download.aspx?Command=Core_Download&EntryId=27328&PortalId=1&TabId=657&language=es-ES#page=7"
+      },
+      {
+        "label": "Partido Revolucionario Social Demócrata · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176532284",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q9056303",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Revolutionary Social Democratic Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391484743",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -18894,6 +19209,14 @@
     "website": "http://www.prsd.com.do/",
     "internationalAffiliations": [
       "COPPPAL / Permanent Conference of Political Parties of Latin America and the Caribbean"
+    ],
+    "leader": "Luis Miguel De Camps (president)",
+    "leaderAsOf": "2026-11-30",
+    "headquarters": [
+      "Santo Domingo"
+    ],
+    "founders": [
+      "Hatuey De Camps"
     ]
   },
   {
@@ -18960,6 +19283,11 @@
         "label": "Dominicans for Change · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033944",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Dominicanos por el Cambio · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176548211",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -18973,7 +19301,10 @@
     ],
     "colorSource": "Wikipedia · Dominicans for Change",
     "leader": "Eduardo Estrella",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Santo Domingo"
+    ]
   },
   {
     "id": "do-prd",
@@ -19189,6 +19520,11 @@
         "label": "Civic Renovation Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389020372",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Cívico Renovador · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=171968408",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -19203,7 +19539,10 @@
     "splitFrom": [
       "Social Democratic Institutional Bloc"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Santo Domingo"
+    ]
   },
   {
     "id": "do-plr",
@@ -19259,6 +19598,11 @@
       {
         "label": "Dominican JCE · recognized parties, September 2023",
         "url": "https://jce.gob.do/DesktopModules/Bring2mind/DMX/Download.aspx?Command=Core_Download&EntryId=27328&PortalId=1&TabId=657&language=es-ES#page=11"
+      },
+      {
+        "label": "2024 Dominican Republic general election · Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389279603",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -19267,7 +19611,9 @@
     "contextQid": "Q102319185",
     "sourceNotes": [
       "The linked article is a background reference and does not identify this party."
-    ]
+    ],
+    "leader": "Karina Aristy",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "do-pqdc",
@@ -19362,7 +19708,10 @@
     "colorSource": "Wikipedia · Quisqueyano Christian Democratic Party",
     "website": "http://www.pqdc.org/",
     "leader": "Elías Wessin Chávez (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Santo Domingo"
+    ]
   },
   {
     "id": "do-psc",
@@ -21644,6 +21993,11 @@
         "label": "National Liberation Party (Costa Rica) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392224798",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Партия национального освобождения (Коста-Рика) · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156305920",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -21658,7 +22012,10 @@
       "count": 100000,
       "date": "2025"
     },
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "founders": [
+      "José Figueres Ferrer"
+    ]
   },
   {
     "id": "cr-fa",
@@ -21866,12 +22223,19 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Coalici%C3%B3n_Agenda_Ciudadana"
+      },
+      {
+        "label": "Coalición Agenda Ciudadana · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=172260490",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q138304221"
+    "qid": "Q138304221",
+    "leader": "Fabián Solano Fernández (president)",
+    "leaderAsOf": "2026-02-27"
   },
   {
     "id": "cr-ppsd",
@@ -22110,6 +22474,11 @@
         "label": "Citizens' Action Party (Costa Rica) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388976738",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parti d'action citoyenne · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=238874217",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -22135,7 +22504,10 @@
     "splitFrom": [
       "PLN"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "San José"
+    ]
   },
   {
     "id": "cr-avanza",
@@ -22924,6 +23296,11 @@
         "label": "Realizing Goals · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389031964",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Réaliser les objectifs · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=235783289",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -22946,7 +23323,10 @@
     "splitFrom": [
       "Democratic Change"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Panama City"
+    ]
   },
   {
     "id": "pa-vamos",
@@ -23327,6 +23707,11 @@
         "label": "Another Way Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389255614",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Movimiento Otro Camino · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=171009368",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -23340,7 +23725,10 @@
       "count": 46615,
       "date": "2022"
     },
-    "leaderAsOf": "2026-12-02"
+    "leaderAsOf": "2026-12-02",
+    "headquarters": [
+      "Panama City"
+    ]
   },
   {
     "id": "pa-pp",
@@ -23474,6 +23862,11 @@
         "label": "Alliance Party (Panama) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389265704",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Alianza · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176853147",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -23491,6 +23884,11 @@
     ],
     "splitFrom": [
       "Democratic Change"
+    ],
+    "leader": "José Muñoz Molina (president)",
+    "leaderAsOf": "2026-12-22",
+    "headquarters": [
+      "Panama City"
     ]
   },
   {
@@ -23919,6 +24317,11 @@
         "label": "People's United Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392065784",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Народная объединённая партия (Белиз) · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=153394232",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -23928,7 +24331,10 @@
     "headquarters": [
       "Belize City"
     ],
-    "leaderAsOf": "2026-12-17"
+    "leaderAsOf": "2026-12-17",
+    "founders": [
+      "George Cadle Price"
+    ]
   },
   {
     "id": "bz-udp",
@@ -24027,6 +24433,11 @@
         "label": "United Democratic Party (Belize) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388969229",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Объединённая демократическая партия (Белиз) · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=138718207",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -24037,7 +24448,10 @@
     "headquarters": [
       "Belize City"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Dean Lindo"
+    ]
   },
   {
     "id": "bz-bjm",
@@ -24558,6 +24972,11 @@
         "label": "Nuevas Ideas · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389777976",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "أفكار جديدة · Wikipedia infobox",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=78440742",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -24578,7 +24997,10 @@
     "splitFrom": [
       "Farabundo Martí National Liberation Front"
     ],
-    "leaderAsOf": "2026-12-05"
+    "leaderAsOf": "2026-12-05",
+    "founders": [
+      "Nayib Bukele"
+    ]
   },
   {
     "id": "sv-arena",
@@ -25410,6 +25832,11 @@
         "label": "Sandinista National Liberation Front · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392897843",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · founders",
+        "url": "https://www.wikidata.org/wiki/Q27389",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -25433,7 +25860,13 @@
     "headquarters": [
       "Managua"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "founders": [
+      "Tomás Borge",
+      "Silvio Mayorga",
+      "Rigoberto Cruz Argüello",
+      "Germán Pomares Ordóñez"
+    ]
   },
   {
     "id": "ni-plc",
@@ -25784,13 +26217,23 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q7024450?oldid=2455311920"
+      },
+      {
+        "label": "Nicaraguan Party of the Christian Path · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388993195",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q7024450",
-    "colorSource": "Wikipedia · Nicaraguan Party of the Christian Path"
+    "colorSource": "Wikipedia · Nicaraguan Party of the Christian Path",
+    "leader": "Guillermo Osorno",
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Guillermo Osorno"
+    ]
   },
   {
     "id": "ni-yatama",
@@ -25843,6 +26286,11 @@
         "label": "Registration cancelled or refused · 2023-10-04 · www.oas.org",
         "url": "https://www.oas.org/en/iachr/reports/pdfs/2025/informe_afro_%20ind%C3%ADgenas_nicaragua_eng.pdf#page=79",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q9096783",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "inactive",
@@ -25872,6 +26320,9 @@
         "checkedAt": "2026-12-07",
         "url": "https://en.wikipedia.org/wiki/2021_Nicaraguan_general_election"
       }
+    ],
+    "headquarters": [
+      "Puerto Cabezas"
     ]
   },
   {
@@ -27253,6 +27704,11 @@
         "label": "Vamos (Guatemala) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026985",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Vamos (Guatemala) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176578367",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -27269,7 +27725,10 @@
     "founders": [
       "Alejandro Giammattei"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Guatemala City"
+    ]
   },
   {
     "id": "gt-une",
@@ -27340,6 +27799,11 @@
         "label": "National Unity of Hope · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389803776",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Unidad Nacional de la Esperanza · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176616007",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -27357,7 +27821,10 @@
     "splitFrom": [
       "New Nation Alternative"
     ],
-    "leaderAsOf": "2026-12-05"
+    "leaderAsOf": "2026-12-05",
+    "headquarters": [
+      "Guatemala City"
+    ]
   },
   {
     "id": "gt-semilla",
@@ -27415,6 +27882,11 @@
         "label": "2023 Congress · national and district seats",
         "url": "https://en.wikipedia.org/wiki/2023_Guatemalan_general_election#Congress",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Movimiento Semilla · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389027259",
+        "checkedAt": "2026-12-24"
       }
     ],
     "manualSelectable": true,
@@ -27442,7 +27914,10 @@
     "sourceNotes": [
       "The previous 14.61% figure was replaced with the certified national-list share from TSE agreement 1361-2023."
     ],
-    "coverageNote": "Congress results show national-list vote shares and total seats across both tiers. In 2023 the party received 488,323 of 4,172,070 valid national-list votes."
+    "coverageNote": "Congress results show national-list vote shares and total seats across both tiers. In 2023 the party received 488,323 of 4,172,070 valid national-list votes.",
+    "headquarters": [
+      "Guatemala City"
+    ]
   },
   {
     "id": "gt-cabal",
@@ -27494,6 +27969,11 @@
         "label": "Cabal (political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034556",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Cabal (parti politique) · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=234530584",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -27511,7 +27991,10 @@
     "splitFrom": [
       "Humanist Party of Guatemala"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Guatemala City"
+    ]
   },
   {
     "id": "gt-viva",
@@ -27574,6 +28057,11 @@
         "label": "Vision with Values · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391161609",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Visión con Valores · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176513105",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -27587,7 +28075,10 @@
     "founders": [
       "Harold Caballeros"
     ],
-    "leaderAsOf": "2026-12-12"
+    "leaderAsOf": "2026-12-12",
+    "headquarters": [
+      "Guatemala City"
+    ]
   },
   {
     "id": "gt-valor",
@@ -27651,6 +28142,11 @@
         "label": "Valor (political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026979",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Valor (partido político) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176430923",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -27670,7 +28166,10 @@
     "predecessors": [
       "Guatemalan Republican Front"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Guatemala City"
+    ]
   },
   {
     "id": "gt-todos",
@@ -27727,6 +28226,11 @@
         "label": "Todos (Guatemala) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389021351",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Todos (Guatemala) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176728766",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -27743,7 +28247,10 @@
     "splitFrom": [
       "National Unity of Hope"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Guatemala City"
+    ]
   },
   {
     "id": "gt-unionista",
@@ -28018,6 +28525,11 @@
         "label": "Victory (political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389021327",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Victoria (partido político) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174859626",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -28030,7 +28542,10 @@
     "website": "https://partidovictoria.com/",
     "registrationCheckedAt": "2026-12-17",
     "leader": "Amílcar Rivera",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Escuintla"
+    ]
   },
   {
     "id": "gt-creo",
@@ -28093,6 +28608,11 @@
         "label": "Commitment, Renewal and Order · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389021319",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Compromiso, Renovación y Orden · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176513096",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -28103,7 +28623,10 @@
     "registrationCheckedAt": "2026-12-17",
     "colorSource": "Wikipedia · Commitment, Renewal and Order",
     "leader": "Roberto González Díaz-Durán",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Guatemala City"
+    ]
   },
   {
     "id": "gt-nosotros",
@@ -28232,6 +28755,11 @@
         "label": "Blue Party (Guatemala) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035230",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Azul (Guatemala) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176734907",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -28245,7 +28773,10 @@
     "splitFrom": [
       "Vision with Values"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Isaac Farchi"
+    ]
   },
   {
     "id": "gt-elefante",
@@ -28438,6 +28969,11 @@
         "label": "Winaq · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389006395",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · founders",
+        "url": "https://www.wikidata.org/wiki/Q8023686",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -28458,7 +28994,10 @@
     "splitFrom": [
       "New Nation Alternative"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Rigoberta Menchú"
+    ]
   },
   {
     "id": "gt-urng",
