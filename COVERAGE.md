@@ -2,7 +2,7 @@
 
 ## Parties from Wikipedia's country lists, 24 December 2026
 
-`data/listed-parties.json` holds 5,582 parties. Their Wikipedia articles do not give these fields:
+`data/listed-parties.json` holds 5,581 parties. Their Wikipedia articles do not give these fields:
 
 | Field | Entries without it |
 |---|---|
