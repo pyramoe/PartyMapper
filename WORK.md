@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 2026-12-24 Data on parties in national parliaments
+
+- **Added**: 245 leaders, 312 headquarters and 208 founders on parties with national seats, each with its source. They come from Wikipedia in 19 languages, Wikidata, election articles and, for DR Congo, Thailand and Uganda, news pages. Three websites were added after checking that the page names the party.
+- **Seat charts**: Japan's "Association of Patriots" and "Okinawa Whirlwind" and Mauritania's "People's Forces" were linked to unrelated parties, and Uruguay's Independent Party was not linked. The two Japanese groups have no record. `mr-apf` is new.
+- **Seats of earlier parliaments**: `bg-bsp-ol`, `bg-itn`, `cy-kosp`, `dk-nb`, `epm-nl-nsc`, `rs-mi-gin`, `epm-gr-spartans` and three parties of the former Artsakh parliament no longer count as holding seats. Their seats moved to `historicalRepresentation` and their role is `extraparliamentary`. `epm-az-arf` no longer repeats the Lebanese seats of `lb-arf`.
+- What is still empty is in [COVERAGE.md](COVERAGE.md#parties-in-national-parliaments-24-december-2026).
+
 ## 2026-12-24 Logos: wrong images, one format, initials
 
 - **Wrong logos**: every displayed logo was looked at. Hezbollah Al-Hejaz has its own emblem again. 24 other records showed something else (Transport for London on the Mexican PRI, X on the Tokyo Seikatsusha Network, Apple Podcasts, WTOP News, gambling sites, stock photos, other parties). They show initials until a real logo is added, and the record names what the image was. The logo of La Fuerza de la Paz is cropped from the site banner it was stored as.
