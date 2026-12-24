@@ -16,7 +16,9 @@ test('the party list puts each of them under one of the hosts that the tab shows
   for (const { party, depth } of rows) {
     path[depth] = party.id;
     // A defunct part of an active party stands among the defunct parties.
-    const hosts = links.hosts(party.id).filter(host => !links.isAlly(party.id, host) && partyTier(lookup(host)) === partyTier(party));
+    const hosts = links.hosts(party.id).filter(host => !links.isAlly(party.id, host) && partyTier(lookup(host)) === partyTier(party)
+      // A group that holds territory leaves an alliance that does not, to follow the government.
+      && (!party.territorialControl || lookup(host).territorialControl));
     if (depth ? !hosts.includes(path[depth - 1]) : hosts.length) wrong.push(`${party.id} under ${depth ? path[depth - 1] : 'nothing'}, not ${hosts}`);
   }
   assert.equal(rows.length, listed.length);
