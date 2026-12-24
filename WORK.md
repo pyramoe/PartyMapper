@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-24 Election result sources, batch 2
+
+Added sources to 628 election rows, which leaves 57 of 4,885 without one. 111 rows disagreed with the linked source and now carry its figures. The seat count changes in 14 of them. Current chamber seats were not changed. The Americas changes are repeated in `scripts/build-north-america.mjs`. The [gap list](docs/election-source-gaps.md) records every correction and the reason each remaining row is open.
+
 ## 2026-12-24 Communist organizations, second activity review
 
 - Seventeen uncertain organizations are now active, each with a dated 2026 statement, publication or report. Sixteen are among the 142 in the [activity review](docs/organization-activity-review.md), which lists the evidence. The other is the South Korean Hell Joseon committee (`kr-org-1911`).

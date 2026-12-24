@@ -1,8 +1,190 @@
 # Election results without a source
 
-Counted on 21 December 2026 across the five party files, 693 of 4,022 result rows have no `source` link. A row is listed even if the party record itself has sources. After duplicate profiles merge, the editor shows 3,980 rows, of which 691 have no source.
+Counted on 24 December 2026 across the party files, 57 of 4,885 result rows have no `source` link. A row is listed even if the party record itself has sources. After duplicate profiles merge, the editor shows 4,839 rows, of which the same 57 have no source.
 
-## Corrections from official sources
+## Rows still missing a source
+
+"Article" is the English Wikipedia article on the election. These figures were not changed, because the sources disagree or none was found.
+
+| Country | Date | Party ID | Catalog | Why it is open |
+| --- | --- | --- | --- | --- |
+| BF | 2020-11-22 | `bf-ajir` | 1 seat | Not in either source. |
+| CD | 2023-12-20 | `cd-aaap` | 22 seats | The Inter-Parliamentary Union gives 21 seats. |
+| CD | 2023-12-20 | `cd-aac-alt` | 17 seats | The Inter-Parliamentary Union gives 16 seats. |
+| CD | 2023-12-20 | `cd-apamlc` | 3 seats | The Inter-Parliamentary Union gives 2 seats. |
+| CD | 2023-12-20 | `cd-code` | 10 seats | The Inter-Parliamentary Union gives 9 seats. |
+| CD | 2023-12-20 | `cd-palu` | 8 seats | The Inter-Parliamentary Union gives 7 seats. |
+| CD | 2023-12-20 | `cd-unc` | 34 seats | The Inter-Parliamentary Union gives 35 seats. |
+| CF | 2020-12-27 | `cf-knk` | 9 seats | The article gives 10 seats and the Inter-Parliamentary Union 3. |
+| CF | 2020-12-27 | `cf-mlpc` | 7 seats | The article gives 8 seats and the Inter-Parliamentary Union 6. |
+| CF | 2025-12-28 | `cf-mcu` | 84 seats | The Inter-Parliamentary Union lists 111 seats but its text says "over 80". |
+| CN | 2023-03-05 | `cn-capd` | 58 seats | The article gives a different number of members. |
+| CN | 2023-03-05 | `cn-ccp` | 2091 seats | No source found for the number of members. |
+| CN | 2023-03-05 | `cn-cdl` | 57 seats | The article gives a different number of members. |
+| CN | 2023-03-05 | `cn-cndca` | 57 seats | The article gives a different number of members. |
+| CN | 2023-03-05 | `cn-cpwdp` | 54 seats | The article gives a different number of members. |
+| CN | 2023-03-05 | `cn-czgp` | 38 seats | The article gives a different number of members. |
+| CN | 2023-03-05 | `cn-jiusan` | 63 seats | The article gives a different number of members. |
+| CN | 2023-03-05 | `cn-rcck` | 44 seats | The article gives a different number of members. |
+| CN | 2023-03-05 | `cn-tdsl` | 13 seats | The article gives a different number of members. |
+| DZ | 2026-07-02 | `dz-fna` | 1 seat | Not in the official seat table. |
+| GM | 2022-04-09 | `gm-ganu` | 1.24%, 0 seats | Not in the results table. |
+| HK | 2016-09-04 | `hk-civic-passion` | 7.09%, 1 seat | Joint list: 7.11% and 1 seat together. |
+| HK | 2016-09-04 | `hk-hkfirst` | 1 seat | The winner is listed under the Civic Party. |
+| HK | 2016-09-04 | `hk-lsd` | 2.61%, 1 seat | Joint list with People Power: 7.20% and 2 seats together. |
+| HK | 2016-09-04 | `hk-ppower` | 4.21%, 1 seat | Joint list with the League of Social Democrats: 7.20% and 2 seats together. |
+| HK | 2016-09-04 | `hk-youngspiration` | 2.13%, 2 seats | The table gives only the ALLinHK alliance, 3.75% and 2 seats. |
+| HK | 2021-12-19 | `hk-cf` | 1 seat | Not in the results table. |
+| HK | 2021-12-19 | `hk-kwnd` | 2 seats | The table gives 1 seat. |
+| HK | 2021-12-19 | `hk-ntas` | 1 seat | Not in the results table. |
+| HK | 2025-12-07 | `hk-cf` | 1 seat | Not in the results table. |
+| HK | 2025-12-07 | `hk-few` | 4 seats | The table gives 2 seats. |
+| HK | 2025-12-07 | `hk-kwnd` | 2.01%, 3 seats | The table gives 1 seat. |
+| KP | 2026-03-15 | `kp-chongryon` | 5 seats | Not listed separately in 2026. |
+| KP | 2026-03-15 | `kp-chongu` | 22 seats | The 2026 report gives friendly parties and religious groups 6 seats together. |
+| KP | 2026-03-15 | `kp-ksdp` | 50 seats | The 2026 report gives friendly parties and religious groups 6 seats together. |
+| LS | 2022-10-07 | `ls-rfp` | 38.89%, 56 seats | The article gives 57 seats and the Inter-Parliamentary Union 56. |
+| MG | 2024-05-29 | `mg-mmm` | 1 seat | Not in either source under this name. |
+| ML | 2020-04-19 | `ml-cnid` | 4 seats | Not in either source. |
+| ML | 2020-04-19 | `ml-yelema` | 4 seats | The article gives 2 seats and the Inter-Parliamentary Union 3. |
+| MQ | 2021-06-27 | `mq-lme` | 27.01%, 11 seats | Adds two separate second-round lists: 14.47% and 6 seats, and 12.54% and 5 seats. |
+| MR | 2023-05-13 | `mr-frud` | 3.33%, 4 seats | Shared list, 3.33% and 7 seats together. |
+| MR | 2023-05-13 | `mr-mcc` | 1 seat | Not listed separately in the results. |
+| MR | 2023-05-13 | `mr-pmf` | 1 seat | Not listed separately in the results. |
+| MR | 2023-05-13 | `mr-rag` | 4 seats | Shared list with Sawab, which won 5 seats together. |
+| MR | 2023-05-13 | `mr-rdp` | 1 seat | Not listed separately in the results. |
+| MR | 2023-05-13 | `mr-sawab` | 4.1%, 1 seat | Shared list, 4.10% and 5 seats together. |
+| MS | 2024-10-24 | `ms-plm` | 2.81%, 0 seats | Not in the results table. |
+| PK | 2024-02-08 | `pk-anp` | 1.04%, 0 seats | The article gives 1.05% and 1 seat. The Inter-Parliamentary Union lists none. |
+| PK | 2024-02-08 | `pk-juif` | 3.7%, 10 seats | 3.65% and 7 seats after the election. 10 seems to include reserved seats awarded later. |
+| PK | 2024-02-08 | `pk-pmln` | 23.64%, 125 seats | 98 seats after the election. 125 seems to include reserved seats awarded later. |
+| PK | 2024-02-08 | `pk-pmlq` | 0.87%, 5 seats | 0.57% and 4 seats after the election. |
+| PK | 2024-02-08 | `pk-ppp` | 13.92%, 74 seats | 68 seats after the election. 74 seems to include reserved seats awarded later. |
+| SS | 2021-05-10 | `ss-splm-dc` | 10 seats | The article gives 10 seats to former detainees, not to this party. |
+| TN | 2023-01-29 | `tn-peoples` | 11 seats | Candidates stood as independents and the table has no party figures. |
+| VG | 2023-04-24 | `vg-pu` | 4.55%, 1 seat | The party stood only in a district, where the table gives 5.00%. |
+| VI | 2024-11-05 | `vi-dem` | 68%, 12 seats | The article gives 12 seats but no party share, so 68% has no source. |
+| ZW | 2023-08-23 | `zw-zanupf` | 56.18%, 176 seats | The article gives 177 seats and the Inter-Parliamentary Union 175. |
+
+## Corrections on 24 December 2026
+
+These 111 rows disagreed with the linked source and now carry its figures. Shares are calculated from its votes where it gives them. Current chamber seats were not changed.
+
+| Party ID | Election date | Before | Now |
+| --- | --- | --- | --- |
+| `ai-apm` | 2025-02-26 | 44.3%, 3 seats | [47.44%, 3 seats](https://en.wikipedia.org/w/index.php?oldid=1378187214) |
+| `ai-auf` | 2025-02-26 | 52.8%, 8 seats | [48.92%, 8 seats](https://en.wikipedia.org/w/index.php?oldid=1378187214) |
+| `bb-app` | 2022-01-19 | 2.81%, 0 seats | [2.71%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1390701561) |
+| `bb-sb` | 2022-01-19 | 0.61%, 0 seats | [0.69%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1390701561) |
+| `bd-bnp` | 2026-02-12 | 49.97%, 209 seats | [49.97%, 210 seats](https://en.wikipedia.org/w/index.php?oldid=1391730758) |
+| `bd-jamaat` | 2026-02-12 | 31.76%, 68 seats | [31.77%, 68 seats](https://en.wikipedia.org/w/index.php?oldid=1391730758) |
+| `bf-adf-rda` | 2020-11-22 | 2.46%, 4 seats | [2.47%, 3 seats](https://en.wikipedia.org/w/index.php?oldid=1392195976) |
+| `bf-mbf` | 2020-11-22 | 1.98%, 4 seats | [1.97%, 4 seats](https://en.wikipedia.org/w/index.php?oldid=1392195976) |
+| `bf-nafa` | 2020-11-22 | 1.75%, 2 seats | [1.73%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1392195976) |
+| `bf-ntd` | 2020-11-22 | 5.56%, 13 seats | [5.57%, 13 seats](https://en.wikipedia.org/w/index.php?oldid=1392195976) |
+| `bf-paren` | 2020-11-22 | 1.15%, 2 seats | [0.34%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1392195976) |
+| `bf-unir-ps` | 2020-11-22 | 2.47%, 5 seats | [2.45%, 5 seats](https://en.wikipedia.org/w/index.php?oldid=1392195976) |
+| `bf-upc` | 2020-11-22 | 10.22%, 12 seats | [10.18%, 12 seats](https://en.wikipedia.org/w/index.php?oldid=1392195976) |
+| `bl-sbae` | 2022-03-20 | 18.14%, 0 seats | [27.07%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1365640562) |
+| `bw-bcp` | 2024-10-30 | 20.99%, 15 seats | [21.06%, 15 seats](https://en.wikipedia.org/w/index.php?oldid=1392922164) |
+| `bw-bdp` | 2024-10-30 | 30.49%, 4 seats | [30.47%, 4 seats](https://en.wikipedia.org/w/index.php?oldid=1392922164) |
+| `bw-bpf` | 2024-10-30 | 8.31%, 5 seats | [8.26%, 5 seats](https://en.wikipedia.org/w/index.php?oldid=1392922164) |
+| `bw-brp` | 2024-10-30 | 2.65%, 0 seats | [0.5%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1392922164) |
+| `bw-udc` | 2024-10-30 | 37.22%, 36 seats | [37.21%, 36 seats](https://en.wikipedia.org/w/index.php?oldid=1392922164) |
+| `cf-pgd` | 2020-12-27 | 1 seat | [2 seats](https://en.wikipedia.org/w/index.php?oldid=1375738738) |
+| `cf-rdc` | 2020-12-27 | 6 seats | [5 seats](https://en.wikipedia.org/w/index.php?oldid=1375738738) |
+| `ci-rhdp` | 2025-12-27 | 197 seats | [196 seats](https://en.wikipedia.org/w/index.php?oldid=1373773519) |
+| `dm-tud` | 2022-12-06 | 15.27%, 0 seats | [0.83%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1392078158) |
+| `dz-fm` | 2021-06-12 | 3.33%, 48 seats | [3.34%, 48 seats](https://en.wikipedia.org/w/index.php?oldid=1387351363) |
+| `gm-ca` | 2022-04-09 | 1.81%, 0 seats | [1.76%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1391298127) |
+| `gm-gdc` | 2022-04-09 | 6.77%, 0 seats | [6.88%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1391298127) |
+| `gm-gfa` | 2022-04-09 | 0.35%, 0 seats | [0.23%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1391298127) |
+| `gm-nrp` | 2022-04-09 | 2.91%, 4 seats | [2.87%, 4 seats](https://en.wikipedia.org/w/index.php?oldid=1391298127) |
+| `gm-pdois` | 2022-04-09 | 5.05%, 2 seats | [5.01%, 2 seats](https://en.wikipedia.org/w/index.php?oldid=1391298127) |
+| `gm-ppp` | 2022-04-09 | 0.49%, 0 seats | [0.24%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1391298127) |
+| `gm-udp` | 2022-04-09 | 28.11%, 15 seats | [28.04%, 15 seats](https://en.wikipedia.org/w/index.php?oldid=1391298127) |
+| `hk-adpl` | 2016-09-04 | 1.98%, 0 seats | [1.53%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1392964273) |
+| `hk-ftu` | 2021-12-19 | 14.48%, 8 seats | [14.53%, 8 seats](https://en.wikipedia.org/w/index.php?oldid=1386390710) |
+| `hk-npp` | 2021-12-19 | 11.36%, 5 seats | [11.35%, 5 seats](https://en.wikipedia.org/w/index.php?oldid=1386390710) |
+| `hk-nwsc` | 2016-09-04 | 2.09%, 1 seat | [0.97%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1392964273) |
+| `in-aspkr` | 2024-06-04 | 0.09%, 1 seat | [0.11%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1391653284) |
+| `in-bap` | 2024-06-04 | 0.13%, 1 seat | [0.2%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1391653284) |
+| `in-ncp` | 2024-06-04 | 0.31%, 1 seat | [0.32%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1391653284) |
+| `kn-nrp` | 2022-08-05 | 8.38%, 0 seats | [8.91%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1391907345) |
+| `kn-pam` | 2022-08-05 | 16.38%, 1 seat | [16.13%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1391907345) |
+| `kn-sknlp` | 2020-06-05 | 37.11%, 2 seats | [37.35%, 2 seats](https://en.wikipedia.org/w/index.php?oldid=1365640209) |
+| `kp-wpk` | 2026-03-15 | 607 seats | [671 seats](https://en.wikipedia.org/w/index.php?oldid=1386630450) |
+| `ky-ppm` | 2025-04-30 | 27.35%, 7 seats | [27.37%, 7 seats](https://en.wikipedia.org/w/index.php?oldid=1390536695) |
+| `ls-abc` | 2022-10-07 | 7.29%, 8 seats | [7.3%, 8 seats](https://en.wikipedia.org/w/index.php?oldid=1374858103) |
+| `ls-ad` | 2022-10-07 | 4.03%, 5 seats | [4.02%, 5 seats](https://en.wikipedia.org/w/index.php?oldid=1374858103) |
+| `ls-bcm` | 2022-10-07 | 0.88%, 1 seat | [0.8%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1374858103) |
+| `ls-bnp` | 2022-10-07 | 1.43%, 1 seat | [1.42%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1374858103) |
+| `ls-lcd` | 2022-10-07 | 2.36%, 3 seats | [2.38%, 3 seats](https://en.wikipedia.org/w/index.php?oldid=1374858103) |
+| `ls-mec` | 2022-10-07 | 3.31%, 4 seats | [3.34%, 4 seats](https://en.wikipedia.org/w/index.php?oldid=1374858103) |
+| `ls-mfp` | 2022-10-07 | 0.34%, 1 seat | [0.34%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1374858103) |
+| `ls-sr` | 2022-10-07 | 2.08%, 2 seats | [2.07%, 2 seats](https://en.wikipedia.org/w/index.php?oldid=1374858103) |
+| `ly-ncp` | 2012-07-07 | 3.98%, 2 seats | [4%, 2 seats](https://en.wikipedia.org/w/index.php?oldid=1387839767) |
+| `mf-asm` | 2022-03-20 | 6.97%, 0 seats | [7.47%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1365640597) |
+| `mf-gh` | 2022-03-27 | 17.47%, 2 seats | [17.58%, 2 seats](https://en.wikipedia.org/w/index.php?oldid=1365640597) |
+| `mf-tg` | 2022-03-27 | 33.42%, 5 seats | [33.31%, 5 seats](https://en.wikipedia.org/w/index.php?oldid=1365640597) |
+| `mg-tgv` | 2024-05-29 | 40.39%, 84 seats | [41.75%, 84 seats](https://en.wikipedia.org/w/index.php?oldid=1377799492) |
+| `mg-tim` | 2024-05-29 | 14.95%, 22 seats | [14.9%, 22 seats](https://en.wikipedia.org/w/index.php?oldid=1377799492) |
+| `ml-udd` | 2020-04-19 | 1 seat | [4 seats](https://en.wikipedia.org/w/index.php?oldid=1387375362) |
+| `mn-mpp` | 2020-06-24 | 44.93%, 62 seats | [44.98%, 62 seats](https://en.wikipedia.org/w/index.php?oldid=1383304489) |
+| `mr-vadila` | 2023-05-13 | 1.78%, 3 seats | [1.78%, 2 seats](https://en.wikipedia.org/w/index.php?oldid=1377178352) |
+| `ms-mcap` | 2024-10-24 | 27.6%, 1 seat | [27.68%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1354489585) |
+| `ms-pdm` | 2024-10-24 | 28.91%, 3 seats | [28.95%, 3 seats](https://en.wikipedia.org/w/index.php?oldid=1354489585) |
+| `mw-udf` | 2025-09-16 | 5.01%, 4 seats | [3.22%, 4 seats](https://en.wikipedia.org/w/index.php?oldid=1390378375) |
+| `mw-utm` | 2025-09-16 | 3.22%, 8 seats | [5.01%, 8 seats](https://en.wikipedia.org/w/index.php?oldid=1390378375) |
+| `mz-frelimo` | 2024-10-09 | 65.17%, 171 seats | [71.43%, 171 seats](https://en.wikipedia.org/w/index.php?oldid=1359717044) |
+| `mz-mdm` | 2024-10-09 | 3.84%, 8 seats | [3.5%, 8 seats](https://en.wikipedia.org/w/index.php?oldid=1359717044) |
+| `mz-podemos` | 2024-10-09 | 20.32%, 43 seats | [12.94%, 43 seats](https://en.wikipedia.org/w/index.php?oldid=1359717044) |
+| `mz-renamo` | 2024-10-09 | 10.67%, 28 seats | [8.11%, 28 seats](https://en.wikipedia.org/w/index.php?oldid=1359717044) |
+| `ne-mpn` | 2020-12-27 | 3.98%, 6 seats | [3.97%, 6 seats](https://en.wikipedia.org/w/index.php?oldid=1391004088) |
+| `ne-mpr` | 2020-12-27 | 7.57%, 14 seats | [7.59%, 14 seats](https://en.wikipedia.org/w/index.php?oldid=1391004088) |
+| `ne-pjp` | 2020-12-27 | 2.86%, 2 seats | [2.88%, 2 seats](https://en.wikipedia.org/w/index.php?oldid=1391004088) |
+| `ne-pnds` | 2020-12-27 | 37.22%, 79 seats | [37.04%, 79 seats](https://en.wikipedia.org/w/index.php?oldid=1391004088) |
+| `ne-rsd` | 2020-12-27 | 1.07%, 1 seat | [1.03%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1391004088) |
+| `ne-udr` | 2020-12-27 | 0.99%, 2 seats | [0.14%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1391004088) |
+| `pk-bap` | 2024-02-08 | 0.19%, 1 seat | [0.15%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1392872212) |
+| `pk-bnpm` | 2024-02-08 | 0.23%, 1 seat | [0.28%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1392872212) |
+| `pk-gda` | 2024-02-08 | 1.98%, 0 seats | [1.99%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1392872212) |
+| `pk-ipp` | 2024-02-08 | 1.11%, 4 seats | [1.1%, 4 seats](https://en.wikipedia.org/w/index.php?oldid=1392872212) |
+| `pk-mqmp` | 2024-02-08 | 1.87%, 22 seats | [1.89%, 22 seats](https://en.wikipedia.org/w/index.php?oldid=1392872212) |
+| `pk-mwm` | 2024-02-08 | 0.16%, 1 seat | [0.11%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1392872212) |
+| `pk-np` | 2024-02-08 | 0.16%, 1 seat | [0.12%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1392872212) |
+| `pk-pkmap` | 2024-02-08 | 0.21%, 1 seat | [0.11%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1392872212) |
+| `pk-pmlz` | 2024-02-08 | 0.25%, 1 seat | [0.19%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1392872212) |
+| `pm-csa` | 2022-03-27 | 36.99%, 4 seats | [38.13%, 4 seats](https://outremers360.com/bassin-atlantique-appli/territoriales-2022-a-saint-pierre-et-miquelon-la-liste-archipel-demain-garde-la-tete-de-la-collectivite) |
+| `pm-epc` | 2022-03-27 | 11.23%, 0 seats | [10.09%, 0 seats](https://outremers360.com/bassin-atlantique-appli/territoriales-2022-a-saint-pierre-et-miquelon-la-liste-archipel-demain-garde-la-tete-de-la-collectivite) |
+| `rs-sda-sandzaka` | 2026-10-25 | 0.28%, 1 seat | [0.29%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1393021448) |
+| `sn-apr` | 2024-11-17 | 9.12%, 7 seats | [9.13%, 7 seats](https://en.wikipedia.org/w/index.php?oldid=1390726877) |
+| `tc-pdm` | 2025-02-07 | 38.76%, 2 seats | [38.14%, 2 seats](https://en.wikipedia.org/w/index.php?oldid=1372834252) |
+| `td-al-wassat` | 2024-12-29 | 4 seats | [1 seat](https://en.wikipedia.org/w/index.php?oldid=1386166588) |
+| `tn-errahma` | 2019-10-06 | 1.38%, 4 seats | [0.98%, 4 seats](https://en.wikipedia.org/w/index.php?oldid=1371302344) |
+| `tn-fp` | 2019-10-06 | 1.12%, 1 seat | [1.13%, 1 seat](https://en.wikipedia.org/w/index.php?oldid=1371302344) |
+| `tn-karama` | 2019-10-06 | 5.91%, 21 seats | [5.94%, 21 seats](https://en.wikipedia.org/w/index.php?oldid=1371302344) |
+| `tn-machrouu` | 2019-10-06 | 1.42%, 4 seats | [1.43%, 4 seats](https://en.wikipedia.org/w/index.php?oldid=1371302344) |
+| `tn-peoples` | 2019-10-06 | 4.52%, 15 seats | [4.53%, 15 seats](https://en.wikipedia.org/w/index.php?oldid=1371302344) |
+| `tn-qalb` | 2019-10-06 | 14.49%, 38 seats | [14.55%, 38 seats](https://en.wikipedia.org/w/index.php?oldid=1371302344) |
+| `tn-tahya` | 2019-10-06 | 4.06%, 14 seats | [4.08%, 14 seats](https://en.wikipedia.org/w/index.php?oldid=1371302344) |
+| `tn-upr` | 2019-10-06 | 2.09%, 3 seats | [2.1%, 3 seats](https://en.wikipedia.org/w/index.php?oldid=1371302344) |
+| `tt-pf` | 2025-04-28 | 3.45%, 0 seats | [3.42%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1390536662) |
+| `tt-pnm` | 2020-08-10 | 49.08%, 22 seats | [49.05%, 22 seats](https://en.wikipedia.org/w/index.php?oldid=1382766142) |
+| `tt-unc` | 2020-08-10 | 47.09%, 19 seats | [47.14%, 19 seats](https://en.wikipedia.org/w/index.php?oldid=1382766142) |
+| `vg-ndp` | 2023-04-24 | 26.11%, 3 seats | [26.08%, 3 seats](https://en.wikipedia.org/w/index.php?oldid=1382296471) |
+| `vg-pvim` | 2023-04-24 | 34.16%, 3 seats | [34.18%, 3 seats](https://en.wikipedia.org/w/index.php?oldid=1382296471) |
+| `xs-ucid` | 2021-05-31 | 25.86%, 21 seats | [25.85%, 21 seats](https://en.wikipedia.org/w/index.php?oldid=1379349084) |
+| `xs-waddani` | 2021-05-31 | 37.22%, 31 seats | [37.23%, 31 seats](https://en.wikipedia.org/w/index.php?oldid=1379349084) |
+| `zm-dp` | 2021-08-12 | 1.04%, 0 seats | [1.05%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1378003734) |
+| `zm-lm` | 2021-08-12 | 0.36%, 0 seats | [0.07%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1378003734) |
+| `zm-pf` | 2021-08-12 | 35.7%, 59 seats | [35.7%, 60 seats](https://en.wikipedia.org/w/index.php?oldid=1378003734) |
+| `zm-sp` | 2021-08-12 | 1.26%, 0 seats | [1.27%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1378003734) |
+| `zw-ccc` | 2023-08-23 | 41.56%, 103 seats | [41.46%, 103 seats](https://en.wikipedia.org/w/index.php?oldid=1377367219) |
+| `zw-mdct` | 2023-08-23 | 0.72%, 0 seats | [0.34%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1377367219) |
+| `zw-zapu` | 2023-08-23 | 0.25%, 0 seats | [0.24%, 0 seats](https://en.wikipedia.org/w/index.php?oldid=1377367219) |
+
+## Corrections on 21 December 2026
 
 These rows disagreed with an official source and were corrected on 21 December 2026. Namibian shares are calculated from the gazetted votes and the total of 1,092,685 valid votes.
 
@@ -15,126 +197,3 @@ These rows disagreed with an official source and were corrected on 21 December 2
 | `na-ndp` | 2024-11-27 | 0.52%, 0 seats | [0.61%, 1 seat](https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf) |
 | `mo-synergy` | 2021-09-12 | 6.62%, 1 seat | [6.64%, 1 seat](https://images.io.gov.mo//bo/i/2021/38/out-1-38-1-2021.pdf) |
 | `bt-dpt` | 2023-11-30 | 14.92%, 0 seats | [14.91%, 0 seats](https://www.ecb.bt/wp-content/uploads/2023/12/NAPRPressEng-01122023.pdf) |
-
-## Rows still missing a source
-
-| Country | Date | Election | Rows | Party IDs |
-| --- | --- | --- | ---: | --- |
-| AD | 2023-04-02 | Parliamentary election | 1 | `ad-ps` |
-| AG | 2018-03-21 | 2018 Antiguan general election | 2 | `ag-ablp`, `ag-upp` |
-| AG | 2023-01-18 | 2023 Antiguan general election | 1 | `ag-dna` |
-| AI | 2025-02-26 | 2025 Anguillian general election | 2 | `ai-auf`, `ai-apm` |
-| AT | 2024-09-29 | Parliamentary election | 1 | `at-kpo` |
-| BB | 2022-01-19 | 2022 Barbadian general election | 4 | `bb-blp`, `bb-dlp`, `bb-app`, `bb-sb` |
-| BD | 2026-02-12 | 2026 Bangladeshi general election | 9 | `bd-bnp`, `bd-jamaat`, `bd-ncp`, `bd-bkm`, `bd-gop`, `bd-gsa`, `bd-bjp`, `bd-iab`, `bd-km` |
-| BE | 2024-06-09 | Parliamentary election | 1 | `be-ptb-pvda` |
-| BF | 2020-11-22 | 2020 Burkinabé general election | 11 | `bf-ntd`, `bf-unir-ps`, `bf-mpp`, `bf-cdp`, `bf-upc`, `bf-mbf`, `bf-paren`, `bf-nafa`, `bf-pds-metba`, `bf-adf-rda`, `bf-ajir` |
-| BI | 2025-06-05 | 2025 Burundian parliamentary election | 3 | `bi-cnddfdd`, `bi-cnl`, `bi-uprona` |
-| BJ | 2026-01-11 | 2026 Beninese parliamentary election | 3 | `bj-upr`, `bj-br`, `bj-ld` |
-| BL | 2022-03-20 | 2022 Saint Barthélemy territorial election | 1 | `bl-sbae` |
-| BL | 2022-03-27 | 2022 Saint Barthélemy territorial election | 2 | `bl-unis`, `bl-sbda` |
-| BT | 2024-01-09 | 2023–24 Bhutanese National Assembly election | 2 | `bt-pdp`, `bt-btp` |
-| BW | 2024-10-30 | 2024 Botswana general election | 6 | `bw-bcp`, `bw-bdp`, `bw-udc`, `bw-bpf`, `bw-bmd`, `bw-brp` |
-| CD | 2023-12-20 | 2023 Democratic Republic of the Congo general election | 44 | `cd-udps`, `cd-afdc`, `cd-unc`, `cd-ab`, `cd-mlc`, `cd-ensemble`, `cd-palu`, `cd-nouvel-elan`, `cd-lgd`, `cd-aaap`, `cd-atdc`, `cd-ab50`, `cd-aac-alt`, `cd-aacpg`, `cd-a24`, `cd-anb`, `cd-aac`, `cd-code`, `cd-aacrd`, `cd-acpa`, `cd-aada`, `cd-aun`, `cd-2atdc`, `cd-av`, `cd-a3a`, `cd-aaec`, `cd-an`, `cd-amsc`, `cd-atua`, `cd-avancons`, `cd-avca`, `cd-a2r`, `cd-fpau`, `cd-acc`, `cd-a25`, `cd-avk`, `cd-dypro`, `cd-apamlc`, `cd-udps-k`, `cd-arr`, `cd-afcf`, `cd-aedca`, `cd-aadca`, `cd-aaad` |
-| CF | 2020-12-27 | 2020–21 Central African general election | 10 | `cf-urca`, `cf-knk`, `cf-mlpc`, `cf-mouni`, `cf-rdc`, `cf-patrie`, `cf-ce`, `cf-undp`, `cf-pgd`, `cf-unader` |
-| CF | 2025-12-28 | 2025–26 Central African general election | 1 | `cf-mcu` |
-| CG | 2022-07-10 | 2022 Republic of the Congo parliamentary election | 9 | `cg-pct`, `cg-upads`, `cg-udh-yuki`, `cg-mar`, `cg-prl`, `cg-club2002`, `cg-drd`, `cg-rdps`, `cg-urdc` |
-| CI | 2025-12-27 | 2025 Ivorian parliamentary election | 5 | `ci-rhdp`, `ci-pdci`, `ci-fpi`, `ci-unpr`, `ci-buffle` |
-| CM | 2020-02-09 | 2020 Cameroonian parliamentary election | 8 | `cm-cpdm`, `cm-undp`, `cm-sdf`, `cm-pcrn`, `cm-udc`, `cm-fsnc`, `cm-mdr`, `cm-ums` |
-| CN | 2023-03-05 | 14th National People's Congress | 9 | `cn-ccp`, `cn-jiusan`, `cn-capd`, `cn-cdl`, `cn-cndca`, `cn-cpwdp`, `cn-rcck`, `cn-czgp`, `cn-tdsl` |
-| CO | 2026-06-21 | 2026 Colombian presidential election | 1 | `co-dlp` |
-| CW | 2025-03-21 | 2025 Curaçao general election | 4 | `cw-mfk`, `cw-pnp`, `cw-par`, `cw-man` |
-| CY | 2026-05-24 | Parliamentary election | 1 | `cy-akel` |
-| DE | 2025-02-23 | Parliamentary election | 1 | `de-die-linke` |
-| DJ | 2023-02-24 | 2023 Djiboutian parliamentary election | 2 | `dj-udj`, `dj-rpp` |
-| DK | 2026-03-24 | Parliamentary election | 1 | `dk-enhedslisten` |
-| DM | 2019-12-06 | 2019 Dominican general election | 2 | `dm-dlp`, `dm-uwp` |
-| DM | 2022-12-06 | 2022 Dominican general election | 1 | `dm-tud` |
-| DZ | 2021-06-12 | 2021 Algerian legislative election | 14 | `dz-fln`, `dz-rnd`, `dz-fm`, `dz-msp`, `dz-elbina`, `dz-pvp`, `dz-pfj`, `dz-plj`, `dz-pd`, `dz-fjd`, `dz-jj`, `dz-fan`, `dz-fbg`, `dz-fna` |
-| DZ | 2026-07-02 | 2026 Algerian parliamentary election | 23 | `dz-fln`, `dz-rnd`, `dz-fm`, `dz-msp`, `dz-elbina`, `dz-pvp`, `dz-ffs`, `dz-pfj`, `dz-plj`, `dz-pd`, `dz-fjd`, `dz-rcd`, `dz-taj`, `dz-pt`, `dz-jj`, `dz-mri`, `dz-fan`, `dz-anr`, `dz-fbg`, `dz-fna`, `dz-fcl`, `dz-pra`, `dz-pund` |
-| ES | 2026-11-29 | Parliamentary election | 1 | `es-eh-bildu` |
-| ET | 2026-06-01 | 2026 Ethiopian general election | 13 | `et-adfm`, `et-pp`, `et-nama`, `et-ezema`, `et-medrek`, `et-app`, `et-gpdp`, `et-ando`, `et-fep`, `et-cud`, `et-gnm`, `et-ngp`, `et-onlf` |
-| FI | 2023-04-02 | Parliamentary election | 1 | `fi-vasemmistoliitto` |
-| GA | 2025-09-27 | 2025 Gabonese parliamentary election | 10 | `ga-udb`, `ga-pdg`, `ga-rpm`, `ga-un`, `ga-sdg`, `ga-upr`, `ga-fds`, `ga-psd`, `ga-rnr`, `ga-bdc` |
-| GD | 2022-06-23 | 2022 Grenadian general election | 1 | `gd-grm` |
-| GE | 2022-03-12 | 2022 Abkhazian parliamentary election | 2 | `ge-ab-amtsakhara`, `ge-ab-aitaira` |
-| GE | 2024-06-09 | 2024 South Ossetian parliamentary election | 4 | `ge-os-nykhas`, `ge-os-uo`, `ge-os-ppso`, `ge-os-cpso` |
-| GH | 2024-12-07 | 2024 Ghanaian general election | 2 | `gh-ndc`, `gh-npp` |
-| GM | 2022-04-09 | 2022 Gambian parliamentary election | 10 | `gm-nrp`, `gm-npp`, `gm-aprc`, `gm-udp`, `gm-pdois`, `gm-ca`, `gm-ganu`, `gm-gdc`, `gm-ppp`, `gm-gfa` |
-| GN | 2026-05-31 | 2026 Guinean legislative election | 3 | `gn-gmd`, `gn-bl`, `gn-frondeg` |
-| GP | 2021-06-27 | 2021 Guadeloupe regional election | 2 | `gp-gusr`, `gp-ps` |
-| GQ | 2022-11-20 | 2022 Equatorial Guinean general election | 1 | `gq-pdge` |
-| GR | 2023-06-25 | Parliamentary election | 2 | `gr-syriza`, `gr-kke` |
-| GW | 2023-06-04 | 2023 Guinea-Bissau parliamentary election | 5 | `gw-paigc`, `gw-madem`, `gw-prs`, `gw-ptg`, `gw-apu-pdgb` |
-| HK | 2016-09-04 | 2016 Hong Kong Legislative Council election | 16 | `hk-dp`, `hk-cp`, `hk-lsd`, `hk-labour`, `hk-ppower`, `hk-neo`, `hk-nwsc`, `hk-adpl`, `hk-demosisto`, `hk-civic-passion`, `hk-youngspiration`, `hk-dem-groundwork`, `hk-hkfirst`, `hk-prof-commons`, `hk-ptuhk`, `hk-land-justice` |
-| HK | 2021-12-19 | 2021 Hong Kong Legislative Council election | 15 | `hk-dab`, `hk-bpa`, `hk-ftu`, `hk-lp`, `hk-few`, `hk-npp`, `hk-kwnd`, `hk-flu`, `hk-pp`, `hk-ntas`, `hk-rt`, `hk-cf`, `hk-third-side`, `hk-nphk`, `hk-ncf` |
-| HK | 2025-12-07 | 2025 Hong Kong Legislative Council election | 12 | `hk-dab`, `hk-bpa`, `hk-ftu`, `hk-lp`, `hk-few`, `hk-npp`, `hk-kwnd`, `hk-flu`, `hk-pp`, `hk-ntas`, `hk-rt`, `hk-cf` |
-| IN | 2024-06-04 | 2024 Indian general election | 48 | `in-bjp`, `in-inc`, `in-cpim`, `in-aap`, `in-cpi`, `in-cpiml-l`, `in-aimim`, `in-rsp`, `in-bsp`, `in-npp`, `in-sp`, `in-rld`, `in-ads`, `in-aspkr`, `in-aitc`, `in-dmk`, `in-vck`, `in-mdmk`, `in-aiadmk`, `in-ntk`, `in-pmk`, `in-tdp`, `in-ysrcp`, `in-jsp`, `in-brs`, `in-jdu`, `in-ljprv`, `in-rjd`, `in-hams`, `in-ssubt`, `in-ncpsp`, `in-ss`, `in-ncp`, `in-iuml`, `in-kc`, `in-jmm`, `in-ajsu`, `in-jds`, `in-bjd`, `in-sad`, `in-rlp`, `in-bap`, `in-jknc`, `in-agp`, `in-uppl`, `in-skm`, `in-zpm`, `in-vpp` |
-| IS | 2024-11-30 | Parliamentary election | 1 | `is-sosialistaflokkur` |
-| JP | 2026-02-08 | 2026 Japanese general election | 1 | `jp-cra` |
-| KE | 2022-08-09 | 2022 Kenyan general election | 11 | `ke-uda`, `ke-odm`, `ke-jubilee`, `ke-wiper`, `ke-anc`, `ke-udm`, `ke-ford-k`, `ke-kanu`, `ke-dapk`, `ke-mccp`, `ke-tsp` |
-| KH | 2018-07-29 | 2018 Cambodian general election | 2 | `kh-cpp`, `kh-funcinpec` |
-| KH | 2023-07-23 | 2023 Cambodian general election | 15 | `kh-cpp`, `kh-funcinpec`, `kh-knup`, `kh-cyp`, `kh-dharmacracy`, `kh-cipdp`, `kh-kapp`, `kh-kup`, `kh-gdp`, `kh-kedp`, `kh-eckp`, `kh-cnp`, `kh-wfw`, `kh-kcp`, `kh-bsdp` |
-| KN | 2020-06-05 | 2020 Saint Kitts and Nevis general election | 1 | `kn-sknlp` |
-| KN | 2022-08-05 | 2022 Saint Kitts and Nevis general election | 5 | `kn-ccm`, `kn-plp`, `kn-pam`, `kn-nrp`, `kn-mrm` |
-| KP | 2026-03-15 | 2026 North Korean parliamentary election | 4 | `kp-wpk`, `kp-ksdp`, `kp-chongu`, `kp-chongryon` |
-| KY | 2025-04-30 | 2025 Caymanian general election | 3 | `ky-ppm`, `ky-cinp`, `ky-tccp` |
-| KZ | 2023-03-19 | Parliamentary election | 1 | `kz-qdp` |
-| LA | 2021-02-21 | 2021 Laotian parliamentary election | 1 | `la-lprp` |
-| LA | 2026-02-22 | 2026 Laotian parliamentary election | 1 | `la-lprp` |
-| LC | 2021-07-26 | 2021 Saint Lucian general election | 3 | `lc-slp`, `lc-uwp`, `lc-ngp` |
-| LI | 2025-02-09 | Parliamentary election | 1 | `li-freie-liste` |
-| LR | 2023-10-10 | 2023 Liberian general election | 11 | `lr-up`, `lr-cdc`, `lr-cpp`, `lr-mdr`, `lr-pup`, `lr-alp`, `lr-linu`, `lr-lrp`, `lr-mpc`, `lr-ndc`, `lr-volt` |
-| LS | 2022-10-07 | 2022 Lesotho general election | 15 | `ls-rfp`, `ls-dc`, `ls-ad`, `ls-mec`, `ls-bap`, `ls-abc`, `ls-pfd`, `ls-mfp`, `ls-bnp`, `ls-lcd`, `ls-sr`, `ls-bcm`, `ls-nip`, `ls-hope`, `ls-bcp` |
-| LU | 2023-10-08 | Parliamentary election | 1 | `lu-dei-lenk` |
-| LY | 2012-07-07 | 2012 Libyan General National Congress election | 21 | `ly-nfa`, `ly-jcp`, `ly-nfp`, `ly-ufh`, `ly-ncp`, `ly-npdw`, `ly-wadi-hiya`, `ly-lndp`, `ly-message`, `ly-foundation`, `ly-nation-prosp`, `ly-auth-ren`, `ly-auth-prog`, `ly-mod-umma`, `ly-libik`, `ly-wadi-shati`, `ly-mod-youth`, `ly-list-fd`, `ly-nat-coal`, `ly-hope`, `ly-wisdom` |
-| MA | 2021-09-08 | 2021 Moroccan general election | 12 | `ma-pam`, `ma-rni`, `ma-istiqlal`, `ma-pjd`, `ma-mp`, `ma-usfp`, `ma-pps`, `ma-uc`, `ma-mds`, `ma-fgd`, `ma-psu`, `ma-ffd` |
-| MA | 2026-09-23 | 2026 Moroccan general election | 14 | `ma-pam`, `ma-rni`, `ma-istiqlal`, `ma-pjd`, `ma-mp`, `ma-usfp`, `ma-pps`, `ma-uc`, `ma-mds`, `ma-fgd`, `ma-ffd`, `ma-insaf`, `ma-pnd-new`, `ma-pud` |
-| MF | 2022-03-20 | 2022 Saint Martin territorial election | 2 | `mf-alt`, `mf-asm` |
-| MF | 2022-03-27 | 2022 Saint Martin territorial election | 3 | `mf-rsm`, `mf-tg`, `mf-gh` |
-| MG | 2024-05-29 | 2024 Malagasy parliamentary election | 5 | `mg-fivoi`, `mg-mmm`, `mg-tgv`, `mg-tim`, `mg-gjmp` |
-| MK | 2024-05-08 | Parliamentary election | 1 | `mk-levica` |
-| ML | 2020-04-19 | 2020 Malian parliamentary election | 13 | `ml-mpm`, `ml-adema-codem`, `ml-adema`, `ml-urd`, `ml-rpm`, `ml-codem`, `ml-asma`, `ml-yelema`, `ml-cnid`, `ml-sadi`, `ml-udd`, `ml-prvm`, `ml-parena` |
-| MM | 2026-01-25 | 2025–26 Myanmar general election | 1 | `mm-usdp` |
-| MN | 2020-06-24 | 2020 Mongolian legislative election | 4 | `mn-mpp`, `mn-dp`, `mn-hun`, `mn-mprp` |
-| MN | 2024-06-28 | 2024 Mongolian parliamentary election | 20 | `mn-mpp`, `mn-dp`, `mn-hun`, `mn-nc`, `mn-iznn`, `mn-trp`, `mn-cmp`, `mn-rep`, `mn-cup`, `mn-ppp`, `mn-gdcup`, `mn-motherland`, `mn-liberte`, `mn-pmgp`, `mn-fmpp`, `mn-mldp`, `mn-upp`, `mn-msdp`, `mn-mcp`, `mn-fip` |
-| MQ | 2021-06-27 | 2021 Martinique territorial election | 3 | `mq-ppm`, `mq-mim`, `mq-lme` |
-| MR | 2023-05-13 | 2023 Mauritanian parliamentary election | 22 | `mr-insaf`, `mr-tewassoul`, `mr-udp`, `mr-and`, `mr-islah`, `mr-karama`, `mr-nida`, `mr-rag`, `mr-ajdmr`, `mr-frud`, `mr-hatem`, `mr-hiwar`, `mr-vadila`, `mr-sawab`, `mr-rdp`, `mr-mcc`, `mr-pmf`, `mr-ufp`, `mr-rfd`, `mr-prdr`, `mr-state-justice`, `mr-pud` |
-| MS | 2024-10-24 | 2024 Montserratian general election | 4 | `ms-ua`, `ms-pdm`, `ms-mcap`, `ms-plm` |
-| MW | 2025-09-16 | 2025 Malawian general election | 9 | `mw-dpp`, `mw-udf`, `mw-utm`, `mw-mcp`, `mw-pp`, `mw-pdp`, `mw-fp`, `mw-ndp`, `mw-aford` |
-| MZ | 2024-10-09 | 2024 Mozambican general election | 4 | `mz-renamo`, `mz-mdm`, `mz-podemos`, `mz-frelimo` |
-| NC | 2022-01-23 | Parliamentary election | 3 | `nc-ubp`, `nc-ctp`, `nc-tdp` |
-| NE | 2020-12-27 | 2020–21 Nigerien general election | 13 | `ne-mpr`, `ne-moden`, `ne-pnds`, `ne-andp`, `ne-mpn`, `ne-mnsd`, `ne-cpr`, `ne-rdr`, `ne-rdp`, `ne-pjp`, `ne-cds`, `ne-rsd`, `ne-udr` |
-| NG | 2023-02-25 | 2023 Nigerian House of Representatives election | 8 | `ng-apc`, `ng-pdp`, `ng-lp`, `ng-nnpp`, `ng-apga`, `ng-sdp`, `ng-adc`, `ng-ypp` |
-| NL | 2025-10-29 | Parliamentary election | 1 | `nl-socialistische-partij` |
-| NO | 2025-09-08 | Parliamentary election | 2 | `no-sv`, `no-rodt` |
-| NP | 2026-03-05 | 2026 Nepalese general election | 6 | `np-rsp`, `np-nc`, `np-uml`, `np-ncp`, `np-ssp`, `np-rpp` |
-| PG | 2025-09-05 | 2025 Bougainvillean general election | 2 | `pg-nsb-bpap`, `pg-nsb-nbp` |
-| PK | 2024-02-08 | 2024 Pakistani general election | 17 | `pk-pti`, `pk-pmln`, `pk-ppp`, `pk-mqmp`, `pk-juif`, `pk-pmlq`, `pk-ipp`, `pk-pmlz`, `pk-bnpm`, `pk-pkmap`, `pk-bap`, `pk-np`, `pk-mwm`, `pk-tlp`, `pk-ji`, `pk-gda`, `pk-anp` |
-| PM | 2022-03-27 | 2022 Saint Pierre and Miquelon territorial election | 3 | `pm-ad`, `pm-csa`, `pm-epc` |
-| PT | 2025-05-18 | Parliamentary election | 1 | `pt-bloco` |
-| RS | 2026-10-25 | Parliamentary election | 1 | `rs-sda-sandzaka` |
-| RU | 2026-09-20 | Parliamentary election | 1 | `ru-kprf` |
-| RW | 2024-07-15 | 2024 Rwandan general election | 6 | `rw-rpf`, `rw-pl`, `rw-psd`, `rw-pdi`, `rw-dgpr`, `rw-psi` |
-| SD | 2015-04-13 | 2015 Sudanese general election | 2 | `sd-ncp`, `sd-dup` |
-| SI | 2026-03-22 | Parliamentary election | 1 | `si-levica` |
-| SL | 2023-06-24 | 2023 Sierra Leonean general election | 2 | `sl-slpp`, `sl-apc` |
-| SN | 2024-11-17 | 2024 Senegalese parliamentary election | 4 | `sn-pds`, `sn-apr`, `sn-pastef`, `sn-pur` |
-| SS | 2021-05-10 | 2021 Revitalized TNLA reconstitution | 4 | `ss-ssoa`, `ss-splm-io`, `ss-splm`, `ss-splm-dc` |
-| TC | 2025-02-07 | 2025 Turks and Caicos Islands general election | 2 | `tc-pnp`, `tc-pdm` |
-| TD | 2024-12-29 | 2024 Chadian parliamentary election | 5 | `td-mps`, `td-rdp`, `td-rndt`, `td-undr`, `td-al-wassat` |
-| TG | 2024-04-29 | 2024 Togolese parliamentary election | 5 | `tg-unir`, `tg-addi`, `tg-anc`, `tg-dmp`, `tg-fdr` |
-| TN | 2019-10-06 | 2019 Tunisian parliamentary election | 16 | `tn-peoples`, `tn-ennahda`, `tn-qalb`, `tn-attayar`, `tn-karama`, `tn-pdl`, `tn-tahya`, `tn-machrouu`, `tn-errahma`, `tn-upr`, `tn-badil`, `tn-nidaa`, `tn-afek`, `tn-fp`, `tn-mahabba`, `tn-farmers` |
-| TN | 2023-01-29 | 2022–23 Tunisian parliamentary election | 1 | `tn-peoples` |
-| TT | 2020-08-10 | 2020 Trinidad and Tobago general election | 3 | `tt-unc`, `tt-pnm`, `tt-pep` |
-| TT | 2025-04-28 | 2025 Trinidad and Tobago general election | 1 | `tt-pf` |
-| TZ | 2025-10-29 | 2025 Tanzanian general election | 2 | `tz-ccm`, `tz-act` |
-| UG | 2026-01-15 | 2026 Ugandan general election | 7 | `ug-nrm`, `ug-nup`, `ug-upc`, `ug-fdc`, `ug-dp`, `ug-pff`, `ug-ant` |
-| VC | 2020-11-05 | 2020 Vincentian general election | 3 | `vc-ndp`, `vc-ulp`, `vc-gp` |
-| VG | 2023-04-24 | 2023 British Virgin Islands general election | 4 | `vg-vip`, `vg-pvim`, `vg-ndp`, `vg-pu` |
-| VI | 2024-11-05 | 2024 United States Virgin Islands general election | 1 | `vi-dem` |
-| VN | 2021-05-23 | 2021 Vietnamese legislative election | 1 | `vn-cpv` |
-| VN | 2026-03-15 | 2026 Vietnamese legislative election | 1 | `vn-cpv` |
-| XS | 2021-05-31 | 2021 Somaliland parliamentary election | 3 | `xs-kulmiye`, `xs-waddani`, `xs-ucid` |
-| ZM | 2021-08-12 | 2021 Zambian general election | 9 | `zm-pf`, `zm-upnd`, `zm-unip`, `zm-sp`, `zm-pnup`, `zm-mmd`, `zm-dp`, `zm-fdd`, `zm-lm` |
-| ZW | 2023-08-23 | 2023 Zimbabwean general election | 4 | `zw-mdct`, `zw-ccc`, `zw-zanupf`, `zw-zapu` |
