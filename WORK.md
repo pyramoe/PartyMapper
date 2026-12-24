@@ -1,5 +1,17 @@
 # PartyMapper work log
 
+## 2026-12-24 Newly elected parliaments and governments
+
+- Once a new parliament is elected, it stands in for the outgoing one (`currentChambers` in `web/affiliations.js`): it opens first, and party seats come from it. The outgoing chamber stays in the chamber list, and its members are shown until the new ones are listed.
+- Added the newly elected chambers of the US states that voted on 3 November 2026 and whose composition changes, and Guinea's first Senate (provisional results).
+- The elected Brazilian chamber follows the chamber's own totals per federation. Seats are now recorded per party inside a federation, for example 70 for the PT and 11 for the PCdoB.
+- 279 parties, most of them with seats, had no role although their seat chart or alliance shows one. They now have it.
+- Kenya: members of the Ukombozi Alliance (Wiper, Jubilee, KANU, DAP-K, DP, UDP) are in opposition. The article counted them as government.
+- Ended: `mm-sac`, `sy-ahrar`, `sy-faylaq-al-sham`, `sy-levant-front`, `sy-jaysh-al-islam`. `ye-stc` has no government role and a note that its dissolution is disputed. `cl-psc` is now the Christian Party of Chile, the successor launched in June 2026. `jo-nip` was renamed and is merged into `jo-islah`.
+- A new government is shown once it is confirmed or extremely likely: the Student List in Serbia, PP in Spain (with Vox in support) and CTP in Northern Cyprus. Bosnia's NiP, NS and Greens are back in government.
+- 27 leaders of administrations, royal houses and governing parties were added.
+- The party profile leaves out a national entry of the Wikipedia roster that contradicts the recorded role.
+
 ## 2026-12-24 Historical left-wing organizations
 
 - Added 75 organizations from the owner's list, among them liberation fronts, parties, coalitions and one student organization (`bi-meproba`). `organizationType` states which.

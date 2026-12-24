@@ -187,6 +187,10 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
   function membersTab(chamber) {
     const everyone = data.people.filter(person => person.chamber === chamber.id);
     if (!everyone.length) {
+      const outgoing = chamber.incoming && data.chamber(chamber.id.replace(/:elected$/, ''));
+      if (outgoing && outgoing !== chamber && data.people.some(person => person.chamber === outgoing.id)) {
+        return [el('p', { className: 'parliament-note' }, 'The newly elected members are not listed yet. This is the outgoing chamber.'), ...membersTab(outgoing)];
+      }
       const nearby = data.chambersFor(chamber.country).filter(item => data.rosters[item.id]);
       return [el('p', { className: 'empty-note' }, `PartyMapper has no member list for this chamber yet. ${Object.keys(data.rosters).length} other chambers have one.`),
         nearby.length > 0 && el('div', { className: 'affiliation-chips' }, nearby.map(item => press(item.name, () => go({ chamber: item.id, shown: 60, query: '', only: '' }))))];
