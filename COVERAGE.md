@@ -229,7 +229,7 @@ The first batch, on 21 December, covered 58 rows in Namibia, Sri Lanka, Macau, B
 
 ## Duplicates and status words, 24 December 2026
 
-The whole catalog was compared by name, abbreviation, Wikidata ID, article, website and logo. 21 duplicates were merged, which leaves 9,102 records. Old IDs still open the kept record. Pairs without proof that they are one organization stay separate:
+The whole catalog was compared by name, abbreviation, Wikidata ID, article, website and logo. 22 duplicates were merged, which leaves 9,101 records. Old IDs still open the kept record. Pairs without proof that they are one organization stay separate:
 
 - `br-semear` (listed by ALBA Movimientos) and `br-psol-semear` (a PSOL tendency founded in March 2026).
 - `za-org-662` (International Socialists) and `za-kl` (Keep Left). Another South African group, the International Socialist Movement, is an equally possible match.

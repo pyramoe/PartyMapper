@@ -29192,39 +29192,6 @@
     ]
   },
   {
-    "id": "epm-az-dmp",
-    "country": "AZ",
-    "regions": [],
-    "nativeName": "Democratic Enlightenment",
-    "englishName": "Democratic Enlightenment",
-    "abbreviation": "DMP",
-    "aliases": [],
-    "color": "#7C8EBC",
-    "ideologies": [],
-    "europeanAffiliations": [],
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
-    "sources": [
-      {
-        "url": "https://europepartymap.app/parties.js?v=391813f35a66",
-        "label": "EuropePartyMap party listing"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Azerbaijan_Democratic_Enlightenment_Party",
-        "label": "Wikipedia reference linked by EuropePartyMap"
-      }
-    ],
-    "sourceRecords": [
-      {
-        "source": "europe-party-map",
-        "sourceId": "AZ:dmp"
-      }
-    ],
-    "internationalAffiliations": [],
-    "formerNames": []
-  },
-  {
     "id": "epm-az-dpa",
     "country": "AZ",
     "regions": [],
@@ -169744,7 +169711,13 @@
     "founders": [
       "Mammadhanife Musayev"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "sourceRecords": [
+      {
+        "source": "europe-party-map",
+        "sourceId": "AZ:dmp"
+      }
+    ]
   },
   {
     "id": "az-national-revival-movement-party",
