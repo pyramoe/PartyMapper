@@ -6,11 +6,11 @@ On 21 December 2026 [PPDB coverage](ppdb-coverage.csv) flagged 55 records that P
 | --- | ---: | --- |
 | Defunct | 25 | Status set to defunct |
 | Merged | 10 | Status set to merged |
-| Deregistered or inactive | 5 | Status set to inactive |
-| Still active | 2 | None |
-| Uncertain | 13 | None |
+| Deregistered or inactive | 6 | Status set to inactive |
+| Still active | 3 | None |
+| Uncertain | 11 | None |
 
-The PPDB column gives the end date in PPDB. A few verdicts rest mainly on Wikipedia, as the source column shows. Links marked “cited by Wikipedia” were not opened separately. Ended parties stay selectable for historical maps. The last 15 rows remain flagged in the coverage file.
+The PPDB column gives the end date in PPDB. A few verdicts rest mainly on Wikipedia, as the source column shows. Links marked “cited by Wikipedia” were not opened separately. Ended parties stay selectable for historical maps. The last 14 rows remain flagged in the coverage file.
 
 ## Corrected records
 
@@ -56,6 +56,7 @@ The PPDB column gives the end date in PPDB. A few verdicts rest mainly on Wikipe
 | `epm-sk-pirati` | Pirate Party | 2021-06-23 | Defunct | The civic association behind the party is recorded as in liquidation. PPDB reports dissolution by the Interior Ministry on 23 June 2021. The date was not independently confirmed. The European Pirate Party still listed the group in December 2026. | [FirmyPlus · company register entry, August 2026](https://firmyplus.sk/firma/42233836) |
 | `gr-party` | Πατριωτικός Συνασπισμός | 2023-07-07 | Defunct (2023-07-05) | Prodromos Emfietzoglou announced the end of the party’s operations after his cooperation with Konstantinos Bogdanos broke down. | [Ieidiseis · end of the party, 6 July 2023](https://www.ieidiseis.gr/politiki/205621/telos-i-synergasia-emfietzoglou-me-bogdano-dialyetai-o-patriotikos-synaspismos) |
 | `at-the-social-liberals` | The Social Liberals | 2006 | Inactive | No activity was found after 2007. The party is still on the register of 23 December 2026 (no. 500362), so it has not been formally dissolved. | [Austrian Interior Ministry · party register](https://citizen.bmi.gv.at/at.gv.bmi.fnsweb-p/par/public/api/ParteienGesamtverzeichnis.pdf?applID=b16935f0-b231-43c8-b1ea-2158a5797c78) |
+| `epm-ad-unp` | National Union of Progress | 2011 | Inactive | Its last election was in 2009, with 0.6%. Catalan Wikipedia lists it among former parties. No formal end was found. | [Catalan Wikipedia](https://ca.wikipedia.org/w/index.php?oldid=33234184) |
 
 ## Still active
 
@@ -63,10 +64,11 @@ The PPDB column gives the end date in PPDB. A few verdicts rest mainly on Wikipe
 | --- | --- | --- | --- | --- |
 | `il-bw` | Blue and White | 2022-08-14 | PPDB’s row describes the 2019–2022 alliance. The party returned to the Blue and White name in July 2025 and submitted a slate in September 2026. Benny Gantz withdrew from the race eight days before the vote, which is not a dissolution. | [Wikipedia](https://en.wikipedia.org/wiki/Blue_and_White_%28political_party%29), [Times of Israel](https://www.timesofisrael.com/liveblog_entry/gantz-pulls-out-of-election-race-eight-days-ahead-of-vote/) |
 | `bg-pp-db` | We Continue the Change–Democratic Bulgaria | 2026-04-30 | The members formed separate parliamentary groups on 29–30 April 2026 but kept the electoral alliance, including for the presidential election. | [Wikipedia](https://en.wikipedia.org/wiki/We_Continue_the_Change_%E2%80%93_Democratic_Bulgaria), [BNT](https://bntnews.bg/news/tensions-in-we-continue-the-change–democratic-bulgaria-will-the-alliance-remain-united-without-a-signed-coalition-agreem-1390628news.html) |
+| `bg-volya` | Volya | 2024-01-29 | Bulgarian Wikipedia lists the party as operating, under the article title “За велика България”. It names Nikolay Pochekanov as leader, while English Wikipedia names Veselin Mareshki. The party last ran alone in November 2021. The court registration was not checked. | [Bulgarian Wikipedia](https://bg.wikipedia.org/w/index.php?oldid=13066961) |
 
 ## Uncertain
 
-These records keep their active status until better evidence is found. That status is not a finding of current activity. All 15 were checked again on 24 December 2026, which settled two of them. For Third Way, a statement of February 2023 said the party was not disappearing, but it did not stand in April 2023.
+These records keep their active status until better evidence is found. That status is not a finding of current activity. All 15 were checked again on 24 December 2026, which settled four of them. For Third Way, a statement of February 2023 said the party was not disappearing, but it did not stand in April 2023.
 
 | ID | Party | PPDB | Reason | Sources |
 | --- | --- | --- | --- | --- |
@@ -74,11 +76,9 @@ These records keep their active status until better evidence is found. That stat
 | `af-hik` | Hezb-i Islami Khalis | no date | Wikipedia says the group merged into the Taliban but gives no date and also describes Din Mohammad leading it after 2006. The Taliban banned all parties on 16 August 2023. The fate of the organization is unclear. | [Wikipedia](https://en.wikipedia.org/wiki/Hezb-i_Islami_Khalis), [VOA](https://www.voanews.com/a/taliban-ban-afghan-political-parties-citing-sharia-violations/7228136.html) |
 | `al-dzh` | Djathtas për Zhvillim | no date | Leader Dashamir Shehi resigned after the May 2025 election. No source for a formal end of the coalition was found. | [A2 News](https://a2news.com/english/shqiperia/politike/pranoj-humbjen-shehi-jep-doreheqjen-nga-drejtimi-i-koalicioni-i1148591) |
 | `al-libra-party` | Libra Party | 2019-11-24 | Ben Blushi stepped down in January 2018 and hoped others would continue the party. Wikipedia presents it as existing. The current Albanian party register was not checked. | [Balkanweb](https://www.balkanweb.com/lajm-i-fundit-ben-blush-terhiqet-nga-drejtimi-i-libra-s-tregon-arsyet/), [Wikipedia](https://en.wikipedia.org/wiki/Libra_Party) |
-| `epm-ad-unp` | National Union of Progress | 2011 | PPDB dates the end to 2011. The party’s last list found was in 2009 and no source for its end was found. The Catalan Wikipedia article could not be opened. | [Catalan Wikipedia, not opened](https://ca.wikipedia.org/wiki/Uni%C3%B3_Nacional_de_Progr%C3%A9s) |
 | `epm-ad-tv` | Third Way | 2023-08 | Wikipedia describes Andorra Forward as the de facto successor. No source for a dissolution was found. | [Wikipedia](https://en.wikipedia.org/wiki/Third_Way_%28Andorra%29) |
 | `am-one-armenia-party` | One Armenia Party | 2022-10 | Arthur Ghazinyan gave up his seat in July 2022. Wikipedia still describes the party as an extra-parliamentary force. | [Wikipedia](https://en.wikipedia.org/wiki/One_Armenia_Party) |
 | `by-republican-coordinating-council-of-heads` | Republican Coordinating Council of Heads of Political Parties and Public Associations | 2010-08 | PPDB dates the end to August 2010. Wikipedia gives no end and its last dated activity is from 2004. | [Wikipedia](https://en.wikipedia.org/wiki/Republican_Coordinating_Council_of_Heads_of_Political_Parties_and_Public_Associations) |
-| `bg-volya` | Volya | 2024-01-29 | The Bulgarian Wikipedia article is titled “За велика България” (For a Great Bulgaria). This suggests the party was renamed in January 2024 and still exists. The court registration was not confirmed and the article could not be opened. | [Bulgarian Wikipedia, not opened](https://bg.wikipedia.org/wiki/%D0%97%D0%B0_%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F), [Wikipedia](https://en.wikipedia.org/wiki/Volya_Movement) |
 | `il-fdi` | Free Democratic Israel | no date | The party won 0.02% in 2022. No later activity or dissolution source was found. | [Zman Israel](https://www.zman.co.il/live/349245) |
 | `epm-ua-justice` | Justice | 2022-07-12 | PPDB says the group merged in July 2022, but reports of the split within Holos continued. The faction elected Yuliia Sirko and Maksym Khlapuk as joint leaders on 18 December 2026 without mention of the association. Whether the association still exists is unclear. | [Interfax-Ukraine, 18 December 2026](https://interfax.com.ua/news/political/1254717.html), [Wikipedia](https://en.wikipedia.org/wiki/Justice_%28parliamentary_group%29) |
 | `ua-organization-of-ukrainian-nationalists` | Organization of Ukrainian Nationalists | 2024-03-06 | The PartyMapper record is the historical organization founded in 1929. PPDB describes a separately registered party. In December 2023 the Supreme Court returned the case on annulling that registration to the appeal court. The outcome was not found. | [Supreme Court of Ukraine](https://supreme.court.gov.ua/supreme/pres-centr/news/1529161/), [Wikipedia](https://en.wikipedia.org/wiki/Organisation_of_Ukrainian_Nationalists) |

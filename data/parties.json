@@ -26597,8 +26597,8 @@
       "Economic interventionism"
     ],
     "europeanAffiliations": [],
-    "status": "active",
-    "verifiedAt": "2026-12-02",
+    "status": "inactive",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -26608,6 +26608,11 @@
       {
         "url": "https://ca.wikipedia.org/wiki/Uni%C3%B3_Nacional_de_Progr%C3%A9s",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Catalan Wikipedia · founding, 2009 result and former-party listing",
+        "url": "https://ca.wikipedia.org/w/index.php?oldid=33234184",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -26621,7 +26626,12 @@
       "https://ca.wikipedia.org/wiki/Uni%C3%B3_Nacional_de_Progr%C3%A9s"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2007",
+    "mapSelectable": true,
+    "historicalEvents": [
+      "The party won 0.6% in 2009. No later activity was found, and Catalan Wikipedia lists it among former parties."
+    ]
   },
   {
     "id": "epm-al-d1912",
@@ -171511,10 +171521,15 @@
         "label": "Volya Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391025620",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Bulgarian Wikipedia · listed among operating parties",
+        "url": "https://bg.wikipedia.org/w/index.php?oldid=13066961",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-07",
+    "verifiedAt": "2026-12-24",
     "quality": "curated",
     "qid": "Q25485773",
     "position": "right",
@@ -171533,7 +171548,14 @@
     "predecessors": [
       "National Movement for Freedom and Democracy"
     ],
-    "leaderAsOf": "2026-12-11"
+    "leaderAsOf": "2026-12-11",
+    "aliases": [
+      "За велика България"
+    ],
+    "formerNames": [
+      "Либерален алианс",
+      "Днес"
+    ]
   },
   {
     "id": "hr-milan-bandic-365-the-party-of-labour-and",

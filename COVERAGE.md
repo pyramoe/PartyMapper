@@ -232,13 +232,13 @@ The whole catalog was compared by name, abbreviation, Wikidata ID, article, webs
 - `za-org-662` (International Socialists) and `za-kl` (Keep Left). Another South African group, the International Socialist Movement, is an equally possible match.
 - `co-org-1563` (Unidad Democrática) and Esperanza Democrática.
 
-`bg-pp-db` is shown as defunct from 30 April 2026, although the [review](docs/ppdb-dissolved-review.md) found that its members kept the electoral alliance. This is open. The Bulgarian and Catalan Wikipedia could not be read, so `bg-volya` and `epm-ad-unp` are still uncertain.
+`bg-pp-db` is shown as defunct from 30 April 2026, although the [review](docs/ppdb-dissolved-review.md) found that its members kept the electoral alliance. This is open. `bg-volya` has two different leaders in the English and Bulgarian Wikipedia.
 
 Status words: active, banned, exiled and underground for parties that still operate; inactive, defunct and merged for those that ended; uncertain and unverified where activity is not established. `scripts/normalize-catalog.mjs` applies these and the matching words for government roles, positions and dates.
 
 ## Parties marked dissolved in PPDB
 
-The [21 December 2026 review](docs/ppdb-dissolved-review.md) checked 55 active records that PPDB lists as dissolved. It corrected 38 and found two still active. A second check on 24 December settled two of the 15 uncertain ones, which leaves 13, mostly because no source for an end was found. They keep their active status, which is not evidence of current activity. Deregistered parties are marked inactive because losing registration does not establish dissolution.
+The [21 December 2026 review](docs/ppdb-dissolved-review.md) checked 55 active records that PPDB lists as dissolved. It corrected 38 and found two still active. A second check on 24 December settled four of the 15 uncertain ones, which leaves 11, mostly because no source for an end was found. They keep their active status, which is not evidence of current activity. Deregistered parties are marked inactive because losing registration does not establish dissolution.
 
 ## Communist organization rosters
 

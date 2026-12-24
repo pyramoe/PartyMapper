@@ -7,7 +7,7 @@
 - **Duplicates**: 21 merged, four of them roster organizations. Old IDs resolve to the kept record through `supplementOf` or `aliasIds`.
 - **Names**: 29 native names that ran two languages together are split, with the second as an alias. Eleven English names that were transliterations are translated.
 - **Status**: `dissolved` and `historical` became `defunct`, `banned/exiled` became `banned`, `extra-parliamentary` became `unverified` with the role `extraparliamentary`. Roles use `support` and `government` instead of `parliamentary-support` and `junior-government`. Position ranges read "centre-left to left". Check dates have no time of day. Ended parties have no parliamentary role, and the seats of three Chilean 2025 coalitions are historical.
-- **PPDB review**: `gr-party` is defunct (5 July 2023) and `at-the-social-liberals` inactive. The other 13 stay uncertain.
+- **PPDB review**: `gr-party` is defunct (5 July 2023), `at-the-social-liberals` and `epm-ad-unp` are inactive, and `bg-volya` is confirmed as still listed. The other 11 stay uncertain.
 - Tests cover the vocabulary. Open points are in [COVERAGE.md](COVERAGE.md).
 
 ## 2026-12-23 Spain's new Congress and Senate

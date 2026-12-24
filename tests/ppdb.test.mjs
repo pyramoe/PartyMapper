@@ -103,7 +103,7 @@ test('reviewed PPDB dissolution conflicts are corrected or documented', () => {
   const doc = fs.readFileSync('docs/ppdb-dissolved-review.md', 'utf8');
   const [, corrected, open] = doc.split(/^## (?:Corrected records|Still active)$/m);
   const ids = text => [...text.matchAll(/^\| `([^`]+)`/gm)].map(m => m[1]);
-  assert.equal(ids(corrected).length, 40);
+  assert.equal(ids(corrected).length, 41);
   for (const id of ids(corrected)) {
     const party = catalog.lookup(id);
     assert.ok(['defunct', 'merged', 'inactive'].includes(party.status), id);
