@@ -1,5 +1,6 @@
 import { assemblyOf, assemblySeats, isAssembly } from './assemblies.js';
 import { internationalForLabel } from './internationals.js';
+import { partyIsWorldwide, partyTier } from './parties.js';
 import { organizationAffiliation, transnationalPartyKey } from './transnational.js';
 
 const NON_NATIONAL_CHAMBER = /chamber of senators|senatul|seanad|council of states|federal council|HoP |HoR FBiH|NA RS|PACE:|presidential leadership|kurdistan region|heads of state|grand council of geneva|executive council|town assembly|parliament of (wallonia|galicia|navarre|andalusia)|basque parliament|departmental council|french citizens abroad|commissioners|district presidents|city presidents|gmina|bosniak national council|sicilian assembly|äkims|sámi parliament|powiat|voivodes|assembly of madeira|ministers|vermont house|2016–2020|i=no|municipal|local|councillor|councilor|council led|councils led|city council|city assembl|town council|council seats|county|district council|borough council|parish|regional|\bregions\b|provinc|canton|prefect|parlament.*catal|scottish|senedd|northern ireland|london assembly|european parliament|senate|senat\b|bundesrat|house of lords|upper house|ständerat|eerste kamer|federation council|council of the republic|house of councillors|conseil de|asamblea|cortes de|parlamento de|consiglio regionale|conseil régional|assemblea|mayor|alcalde|burgomaster|kommun|regionfullmäktige|fylkesting|amtsråd|byråd|gemeinderat|stadtrat|bezirk|voivodeship|sejmik|oblast|krai|okrug|governor|juntas generales|zagreb|budapest|prague|sofia|ward|commune|dept|département|departamental|metropolitan|assembly of vojvod|general assembly of|flemish parliament|walloon parliament|brussels parliament|parliament of the french community|parliament of the german-speaking community|state parliament|landtage|landtag seats|landtag of (?!liechtenstein)|corsican|canarian|cabildo|island councils|water board|states-provincial|benelux|pccs and pfccs/i;
@@ -118,29 +119,29 @@ function optionName(label) {
 export function affiliationOptions(parties) {
   const tagged = new Map();
   const organizations = new Map();
-  const add = (groups, value, name, party) => {
-    const group = groups.get(value) ?? { name, parties: new Set() };
-    group.parties.add(party);
-    groups.set(value, group);
+  const group = (groups, value, name) => {
+    if (!groups.has(value)) groups.set(value, { name, parties: new Set() });
+    return groups.get(value);
   };
   // Sharing a map identity across branches does not make a party an affiliation.
-  const worldwide = new Set(parties.filter(party =>
-    party.country === 'INT' || party.worldwide).map(transnationalPartyKey));
+  const worldwide = new Set(parties.filter(partyIsWorldwide).map(transnationalPartyKey));
   for (const party of parties) {
     const active = party.status === 'active';
     const key = transnationalPartyKey(party);
     const affiliation = organizationAffiliation(key);
-    // Worldwide records defer to local branches, including banned ones.
+    // Organizations are placed through their local branches, including banned ones.
     const banned = party.status === 'banned' || party.status === 'banned/exiled';
     if (worldwide.has(key) || (affiliation && (active || banned || party.autofillMapCoverage === true))) {
       const name = party.transnationalName || party.englishName || party.nativeName;
-      add(organizations, affiliation ?? 'organization:' + key,
-        affiliation ?? (party.abbreviation ? `${party.abbreviation} / ${name}` : name), party);
+      const organization = group(organizations, affiliation ?? 'organization:' + key,
+        affiliation ?? (party.abbreviation ? `${party.abbreviation} / ${name}` : name));
+      // A worldwide record names its organization but is not placed itself.
+      if (!partyTier(party)) organization.parties.add(party);
     }
     // Count the same parties that autofill can place, including selectable unverified ones.
-    if (active || (party.mapSelectable && party.status !== 'defunct')) {
+    if (!partyTier(party) && (active || party.mapSelectable)) {
       for (const label of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
-        if (!SPLIT_AFFILIATIONS.has(label)) add(tagged, label, label, party);
+        if (!SPLIT_AFFILIATIONS.has(label)) group(tagged, label, label).parties.add(party);
       }
     }
   }
@@ -153,6 +154,7 @@ export function affiliationOptions(parties) {
     groups.set(value, group);
   }
   const options = [...groups]
+    .filter(([, { parties: members }]) => members.size)
     .map(([value, { name, parties: members }]) => ({ value, name: optionName(name), count: members.size }))
     .sort((a, b) => b.count - a.count || optionNames.compare(a.name, b.name));
   return {

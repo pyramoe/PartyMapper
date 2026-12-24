@@ -1,4 +1,4 @@
-import { normalizeSearch } from './parties.js';
+import { normalizeSearch, partyTier } from './parties.js';
 import { partySeats } from './autofill.js';
 
 const list = value => Array.isArray(value) ? value : value ? [value] : [];
@@ -26,7 +26,8 @@ export function searchIndex(index, text, limit = 12) {
   if (!query) return [];
   return index.map(entry => ({ ...entry, score: Math.max(0, ...entry.names.map(name => nameScore(name, query))) }))
     .filter(entry => entry.score)
-    .sort((a, b) => b.score - a.score || (b.party.status === 'active') - (a.party.status === 'active') ||
+    .sort((a, b) => b.score - a.score || partyTier(a.party) - partyTier(b.party) ||
+      (b.party.status === 'active') - (a.party.status === 'active') ||
       b.seats - a.seats || String(a.party.nativeName).localeCompare(String(b.party.nativeName)))
     .slice(0, limit).map(entry => entry.party);
 }
