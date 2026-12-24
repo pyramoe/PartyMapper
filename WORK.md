@@ -7,6 +7,13 @@
 - Logos from their own websites replaced the wordmarks of `kr-org-1911`, `ru-org-899` and `de-org-252`. 133 of the 298 standalone profiles still use a wordmark.
 - The former domains of the Venezuelan CRBZ and the Swiss Sozialistische Alternative now carry gambling content and must not be used as websites.
 
+## 2026-12-24 Dead and duplicate code
+
+- **Removed scripts**: 18 one-time passes over the older European files whose results are in the catalog. Later passes corrected those records, so running them again could undo corrections. They are named in older entries below and stay in the Git history: `populate-government-roles`, `sync-requested-left-parties`, `fix-native-names`, `sync-org-affiliates`, `sync-org-affiliates-wiki`, `sync-ep-seats`, `polish-parliament-metadata`, `refresh-parliament-seats`, `enrich-cohort-gaps`, `enrich-missing-all`, `enrich-all-parliamentary`, `enrich-election-history`, `enrich-election-results`, `enrich-wikidata-metadata`, `enrich-wikipedia-infobox`, `fill-all-logos`, `upgrade-fallback-logos` and `fetch-na-logos`.
+- **Removed code**: `tests/party-browser.mjs`, which no command ran and which no longer started, two unused parsers in `import-parse.mjs`, and functions only their own tests called (`visibleAssignments`, `countryForTerritory`).
+- **Shared helpers**: `scripts/shared.mjs` holds the file, hash, name-matching and Wikipedia request helpers that scripts and tests had copied. `tests/browser-harness.mjs` starts the browser for every browser suite.
+- **One seat rule**: the party list and auto-fill each had a list of chambers that are not national parliaments, and the two had drifted apart. The list now uses `partySeats` from `web/autofill.js`. This changes the seats used for sorting 68 parties by election results, mostly in Bosnia and Herzegovina, Spain and Iraq, where regional seats counted as national ones.
+
 ## 2026-12-24 Defunct and worldwide parties
 
 - Auto-fill no longer places worldwide organizations or defunct parties. It used to exclude only the status `defunct`, so selectable `dissolved`, `historical`, `inactive` and `merged` records were still placed, and organization fills used the worldwide record where there was no local branch. Affiliation counts leave out the same records.

@@ -6,11 +6,11 @@ import { mergeCatalog } from '../web/state.js';
 import { transnationalRecords } from '../web/transnational.js';
 import { coalitionCatalog } from '../web/coalitions.js';
 import { hasBanHistory, partyCanBeSelected } from '../web/parties.js';
+import { readData } from '../scripts/shared.mjs';
 
-const read = name => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'));
-const additions = transnationalRecords(read('transnational-parties'), rows);
+const additions = transnationalRecords(readData('transnational-parties'), rows);
 const directory = mergeCatalog(rows, [...additions, ...coalitionCatalog(rows, [])],
-  {}, {}, read('logo-index'), read('ruling-list'), read('europe-profiles'));
+  {}, {}, readData('logo-index'), readData('ruling-list'), readData('europe-profiles'));
 
 test('listed organizations retain offline artwork, attribution and picker access after merging', () => {
   const listed = [...directory.parties.values()].filter(p =>

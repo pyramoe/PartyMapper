@@ -2,13 +2,7 @@
 import assert from 'node:assert/strict';
 import { eventually, withPage } from './browser-harness.mjs';
 
-await withPage(async ({ call, run, query, errors }) => {
-  const text = selector => run(selector => document.querySelector(selector)?.textContent, selector);
-  const click = selector => run(selector => {
-    const target = document.querySelector(selector);
-    if (!target) throw new Error('Missing ' + selector);
-    target.dispatchEvent(new MouseEvent('click', { bubbles: true }));
-  }, selector);
+await withPage(async ({ call, run, query, text, click, errors }) => {
   const key = (key, modifiers = {}) => run((key, modifiers) =>
     (document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true, ...modifiers })), key, modifiers);
   const type = value => run(value => {

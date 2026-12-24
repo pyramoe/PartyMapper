@@ -1,12 +1,12 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { catalog } from '../scripts/catalog-coverage.mjs';
 import { applyInternationals, internationalIndex, withInternationalProfile } from '../web/internationals.js';
 import { searchParty } from '../web/parties.js';
+import { readData } from '../scripts/shared.mjs';
 
-const registry = JSON.parse(readFileSync('data/internationals.json', 'utf8'));
-const curated = JSON.parse(readFileSync('data/curated-left.json', 'utf8'));
+const registry = readData('internationals');
+const curated = readData('curated-left');
 const CATEGORIES = new Set(['Marxist–Leninist', 'Maoist', 'Anti-revisionist', 'Trotskyist', 'Left communist', 'Left socialist',
   'Revolutionary Marxist (multi-tendency)', 'Democratic socialist / broad left', 'Anti-imperialist front', 'Pan-Africanist socialist',
   'Anarchist', 'Mass / front organization',

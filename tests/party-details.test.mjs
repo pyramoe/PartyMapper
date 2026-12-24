@@ -1,10 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { mergeCatalog } from '../web/state.js';
 import { readCity, readDetails, readLeader, readNames } from '../scripts/enrich-party-details.mjs';
+import { readData } from '../scripts/shared.mjs';
 
-const read = name => JSON.parse(readFileSync(new URL(`../data/${name}.json`, import.meta.url)));
 
 test('infobox leaders keep their office and leave out past holders', () => {
   assert.equal(readLeader({ leader: '[[Ana Silva]]' }), 'Ana Silva');
@@ -38,10 +37,10 @@ test('a later duplicate row does not erase seats or results', () => {
 });
 
 test('regional legislatures and the European Parliament have seat charts', () => {
-  const chambers = read('parliaments');
+  const chambers = readData('parliaments');
   const regional = chambers.filter(chamber => chamber.region);
   assert.ok(regional.length > 200);
   for (const chamber of regional) assert.equal(chamber.level, 'regional', chamber.id);
-  for (const { id, region } of read('parliament-corrections')) if (region) assert.equal(chambers.find(chamber => chamber.id === id).region, region, id);
+  for (const { id, region } of readData('parliament-corrections')) if (region) assert.equal(chambers.find(chamber => chamber.id === id).region, region, id);
   assert.equal(chambers.find(chamber => chamber.country === 'EU').seats, 720);
 });

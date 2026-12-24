@@ -1,6 +1,7 @@
 // Finds the member list inside an article's tables and checks it against the
 // seats of the chamber. A list is only as good as its agreement with those.
-export const fold = value => String(value ?? '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+import { fold } from './shared.mjs';
+
 const PERSON = /\b(name|members?|mps?|deput(y|ies)|representatives?|senators?|incumbent|legislators?|councillors?|m[lkshn]as?|mk|tds?|holder|elected|winner|candidate)\b/i;
 const PLACE = /\b(constituenc\w*|districts?|states?|provinces?|regions?|electorates?|county|counties|ridings?|seats?|division|island|department|governorates?|islands|municipality|city|birthplace|born|residence|area|canton|prefecture|atoll|parish)\b/i;
 const NOTE = /\b(portfolio|office|position|committee|occupation|notes?|ref|remarks|responsibilit\w*|predecessor|previous|term|since|replac\w*|succeed\w*|spokes\w*|coalition|leader|minister)\b/i;

@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { catalog } from '../scripts/catalog-coverage.mjs';
 import { regionalFocus, regionalSignatures } from '../web/regional.js';
 import { partyCanBeSelected, partyIsAvailable } from '../web/parties.js';
 import { regionBoundaries } from '../web/region-boundaries.js';
 import { normalizeMap } from '../web/state.js';
+import { readData } from '../scripts/shared.mjs';
 
-const geo = JSON.parse(readFileSync('data/geography.json'));
+const geo = readData('geography');
 const signatures = regionalSignatures(catalog.parties, partyCanBeSelected);
 
 test('reviewed scopes match actual picker eligibility, including legacy parent fallback', () => {

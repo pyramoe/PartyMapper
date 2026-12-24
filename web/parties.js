@@ -3,9 +3,9 @@ import { coalitionLabel } from './coalitions.js';
 import { regionalFocus } from './regional.js';
 import { sanitizeLogoSVG } from './svg-sanitize.js';
 import { preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoLabel, presentCatalogLogo } from './logo-style.js';
-export { sanitizeLogoSVG } from './svg-sanitize.js';
 import { displayColor } from "./state.js";
 import { internationalForLabel } from './internationals.js';
+import { partySeats } from './autofill.js';
 
 const OWN_LOGO = /^data:image\/(?:png|jpeg|webp|gif|svg\+xml)[;,]/i;
 
@@ -19,7 +19,7 @@ export function normalizeSearch(value) {
     .replace(/[’']/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 }
 
-export async function readPartyLogo(file) {
+async function readPartyLogo(file) {
   if (!file || file.size > 768 * 1024) throw new Error("Choose a logo smaller than 768 KB.");
   if (file.type === "image/svg+xml" || /\.svg$/i.test(file.name)) {
     return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(sanitizeLogoSVG(await file.text()));
@@ -89,8 +89,6 @@ const parseDateMs = (dateStr) => {
   const iso = /^\d{4}$/.test(s) ? `${s}-06-15` : /^\d{4}-\d{2}$/.test(s) ? `${s}-15` : s;
   return Date.parse(iso);
 };
-const NON_NATIONAL_CHAMBER = /vermont house|municipal|local|councillor|councilor|council led|councils led|city council|city assembl|town council|council seats|county|district council|borough council|parish|regional|\bregions\b|provinc|canton|prefect|parlament.*catal|scottish|senedd|northern ireland|london assembly|european parliament|senate|senat\b|bundesrat|house of lords|upper house|ständerat|eerste kamer|federation council|council of the republic|house of councillors|conseil de|asamblea|cortes de|parlamento de|consiglio regionale|conseil régional|assemblea|mayor|alcalde|burgomaster|kommun|regionfullmäktige|fylkesting|amtsråd|byråd|gemeinderat|stadtrat|bezirk|voivodeship|sejmik|oblast|krai|okrug|governor|juntas generales|zagreb|budapest|prague|sofia|ward|commune|dept|département|departamental|metropolitan|assembly of vojvod|general assembly of|flemish parliament|walloon parliament|brussels parliament|parliament of the french community|parliament of the german-speaking community|state parliament|landtage|landtag seats|landtag of (?!liechtenstein)|corsican|canarian|cabildo|island councils|water board|states-provincial|benelux|pccs and pfccs/i;
-const NATIONAL_LOWER_CHAMBER = /^(?:parliament|national assembly|chamber of deputies|chamber of representatives|congress of deputies|house of commons|house of representatives|national council|general council|grand and general council|supreme council|assembly|sabor|sejm|seimas|saeima|riigikogu|riksdag|folketing|storting|eduskunta|bundestag|tweede kamer|nationalrat|dáil éireann|alþingi|verkhovna rada|state duma|mazhilis|hellenic parliament|assembly of the republic|assembleia da república|camera deputaților|parlamentul|conseil national|lagtinget|løgting|inatsisartut|states assembly|states of guernsey|house of keys|türkiye büyük millet|grand national assembly|landtag|lok sabha|national people's congress|supreme people's assembly|knesset|jatiya sangsad|shura council)|(?:riksdag|folketing|storting|eduskunta|bundestag|house of commons|national assembly|chamber of deputies|chamber of representatives|congress of deputies|sejm|tweede kamer|house of representatives|nationalrat|national council|dáil éireann|alþingi|seimas|saeima|riigikogu|sabor|verkhovna rada|state duma|mazhilis|hellenic parliament|assembly of the republic|assembleia da república|camera deputaților|parlamentul|grand and general council|landtag of liechtenstein|conseil national|general council|lagtinget|løgting|inatsisartut|states assembly|states of guernsey|house of keys|supreme council|parliament of |assembly of kosovo|türkiye büyük millet|grand national assembly|national parliament|seats in parliament)/i;
 
 const withinLatestCycle = (entry, latestCycleMs) => {
   if (!Number.isFinite(latestCycleMs)) return true;
@@ -803,7 +801,6 @@ function buildEditor(party, state, actions, close) {
   });
   const collapsible = (title, ...children) => el("details", { className: "pm-editor-section" }, el("summary", {}, title), ...children);
   const countryCodes = distinct([...array(state.countries).map((country) => country.country || country.id || country), ...state.parties.map((item) => item.country), territory?.country]).sort(collator.compare);
-  const currentStatus = draft.status ?? "active";
   const verificationDay = draft.verifiedAt?.slice(0, 10) ?? "";
   const core = editorGroup("Identity",
     editorInput("Native name", "nativeName", draft.nativeName, { required: true, maxlength: 250, wide: true }),
@@ -1203,17 +1200,9 @@ export function createPartyPanel(root, actions) {
     const regionRule = parliamentRule(activeTerritory);
     const latestCycleMs = activeTerritory ? latestTerritoryCycleMs(eligible, activeTerritory) : NaN;
     const seatStrength = (party) => {
-      const valid = array(party.parliamentaryRepresentation).filter((entry) => Number.isFinite(Number(entry?.seats)) && Number(entry.seats) > 0);
-      if (!valid.length) return 0;
-      if (regionRule) {
-        const matched = valid.filter((entry) => regionRule.chamber(entry));
-        return matched.length ? Math.max(...matched.map((entry) => Number(entry.seats))) : 0;
-      }
-      const national = valid.filter((entry) => !assemblyOf(entry));
-      const exact = national.filter((entry) => NATIONAL_LOWER_CHAMBER.test(String(entry?.chamber ?? "")) && !NON_NATIONAL_CHAMBER.test(String(entry?.chamber ?? "")));
-      if (exact.length) return Math.max(...exact.map((entry) => Number(entry.seats)));
-      const nonLocal = national.filter((entry) => !NON_NATIONAL_CHAMBER.test(String(entry?.chamber ?? "")));
-      return nonLocal.length ? Math.max(...nonLocal.map((entry) => Number(entry.seats))) : 0;
+      if (!regionRule) return partySeats(party);
+      const matched = array(party.parliamentaryRepresentation).filter((entry) => Number(entry?.seats) > 0 && regionRule.chamber(entry));
+      return Math.max(0, ...matched.map((entry) => Number(entry.seats)));
     };
     const recordedShare = (party) => {
       const share = latestResult(party, activeTerritory, latestCycleMs)?.voteShare;

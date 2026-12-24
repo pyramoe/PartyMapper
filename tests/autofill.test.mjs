@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import { catalog } from '../scripts/catalog-coverage.mjs';
 import { affiliationOptions, pickRankedForTerritory, pickMainGovernment } from '../web/autofill.js';
 
-import { readFileSync } from 'node:fs';
 import { applyInternationals } from '../web/internationals.js';
 import { nestParties, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, partyTier } from '../web/parties.js';
 import { visibleTerritories } from '../web/map.js';
 import { normalizeMap } from '../web/state.js';
+import { readData } from '../scripts/shared.mjs';
 
-const geo = JSON.parse(readFileSync('data/geography.json', 'utf8'));
+const geo = readData('geography');
 const parties = [...new Set(catalog.parties.values())].filter(p => partyCanBeAutofilled(p) && (p.status === 'active' || p.mapSelectable));
 
 test('government and largest cover every target in both map modes', () => {
@@ -69,7 +69,7 @@ test('government follows officeholders before parliamentary strength inside cabi
 });
 
 test('affiliation options are unique, consistently named and sorted by party count', () => {
-  applyInternationals(new Map(), JSON.parse(readFileSync('data/internationals.json', 'utf8')));
+  applyInternationals(new Map(), readData('internationals'));
   const selectable = [...new Set(catalog.parties.values())].filter(p => !p.mergedInto && partyCanBeSelected(p));
   const { options, organizations } = affiliationOptions(selectable);
   assert.ok(options.length > 100);

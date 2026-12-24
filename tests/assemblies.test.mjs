@@ -1,6 +1,5 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { ASSEMBLIES, assemblySeats, isAssembly, roleIn } from '../web/assemblies.js';
 import { partySeats, pickMainGovernment, pickRankedForTerritory } from '../web/autofill.js';
 import { compareMaps } from '../web/compare.js';
@@ -8,12 +7,12 @@ import { interiorLogoPlacement, shareLogoSpace } from '../web/logo-placement.js'
 import { visibleTerritories } from '../web/map.js';
 import { partyIsAvailable, searchParty } from '../web/parties.js';
 import { regionalFocus } from '../web/regional.js';
-import { newMap, normalizeMap, isSeparateTerritory, effectiveParty, inheritedParty, mergeCatalog, visibleAssignments } from '../web/state.js';
+import { newMap, normalizeMap, isSeparateTerritory, effectiveParty, inheritedParty, mergeCatalog } from '../web/state.js';
+import { readData } from '../scripts/shared.mjs';
 
-const data = file => JSON.parse(readFileSync(new URL(`../data/${file}.json`, import.meta.url), 'utf8'));
-const geography = data('geography');
+const geography = readData('geography');
 const country = id => geography.countries.find(item => item.id === id);
-const catalog = mergeCatalog(data('parties'), ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(data), {}, {}, {});
+const catalog = mergeCatalog(readData('parties'), ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(readData), {}, {}, {});
 const parties = [...catalog.parties.values()];
 const at = (id, unit) => partyIsAvailable(catalog.lookup(id), unit);
 
@@ -59,10 +58,8 @@ test('the layer is off by default and keeps its pick apart from the national one
   map.selections = { SE: 'se-s', 'SE-SAMI': 'se-samelandspartiet' };
   const ids = () => visibleTerritories(geography, map).filter(unit => unit.country.id === 'SE').map(unit => [unit.id, unit.partyId]);
   assert.deepEqual(ids(), [['SE', 'se-s']]);
-  assert.ok(!visibleAssignments(map, geography).has('se-samelandspartiet'));
   map.settings.assemblies = true;
   assert.deepEqual(ids(), [['SE', 'se-s'], ['SE-SAMI', 'se-samelandspartiet']]);
-  assert.ok(visibleAssignments(map, geography).has('se-samelandspartiet'));
   map.mode = 'regional';
   assert.deepEqual(ids(), [['SE', 'se-s'], ['SE-SAMI', 'se-samelandspartiet']]);
   delete map.selections['SE-SAMI'];

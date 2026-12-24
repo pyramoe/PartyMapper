@@ -5,12 +5,12 @@ import { createHash } from 'node:crypto';
 import { catalog } from '../scripts/catalog-coverage.mjs';
 import { ppdbCandidate, enrichFromPpdb } from '../web/ppdb.js';
 import { partyCanBeSelected, searchParty } from '../web/parties.js';
+import { readData } from '../scripts/shared.mjs';
 
-const read = name => JSON.parse(fs.readFileSync('data/' + name + '.json'));
-const profiles = read('ppdb');
+const profiles = readData('ppdb');
 
 test('every live PPDB ID resolves once in the offline database', () => {
-  const review = new Map(read('review').map(p => [p.id, p]));
+  const review = new Map(readData('review').map(p => [p.id, p]));
   const ids = new Set();
   assert.equal(profiles.length, 2739);
   // Sorted, case-sensitive ID list from the live PPDB party-index.json.

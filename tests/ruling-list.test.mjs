@@ -6,14 +6,14 @@ import { mergeCatalog } from '../web/state.js';
 import { coalitionCatalog } from '../web/coalitions.js';
 import { transnationalRecords } from '../web/transnational.js';
 import { partyIsAvailable, searchParty } from '../web/parties.js';
+import { readData } from '../scripts/shared.mjs';
 
-const data = name => JSON.parse(readFileSync(new URL('../data/' + name + '.json', import.meta.url)));
-const roster = data('ruling-list');
-const seed = data('parties');
-const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(data);
-const rows = [...curated, ...transnationalRecords(data('transnational-parties'), [...seed, ...curated]),
+const roster = readData('ruling-list');
+const seed = readData('parties');
+const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(readData);
+const rows = [...curated, ...transnationalRecords(readData('transnational-parties'), [...seed, ...curated]),
   ...coalitionCatalog(seed, curated)];
-const logos = data('logo-index');
+const logos = readData('logo-index');
 const catalog = mergeCatalog(seed, rows, {}, {}, logos, roster);
 
 test('historical organizations retain selectable identities, evidence and offline artwork', () => {
@@ -52,9 +52,9 @@ test('historical organizations retain selectable identities, evidence and offlin
 });
 
 test('the ruling list resolves to sourced profiles and valid geography', () => {
-  const geo = new Map(data('geography').countries.map(c => [c.id, c]));
+  const geo = new Map(readData('geography').countries.map(c => [c.id, c]));
   const seen = new Set();
-  for (const { id, url } of data('profile-review').identityReview) {
+  for (const { id, url } of readData('profile-review').identityReview) {
     assert.notEqual(catalog.lookup(id)?.qid, url.match(/wiki\/(Q\d+)/)[1], id);
   }
   for (const [id, patch] of Object.entries(roster.profiles)) {

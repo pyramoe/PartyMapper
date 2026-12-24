@@ -1,14 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { newMap, effectiveParty, inheritedParty, subdivided, normalizeMap, mergeCatalog, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride } from '../web/state.js';
 import { transnationalPartyKey } from '../web/transnational.js';
 import { searchParty, partyIsAvailable, isCommunistOrSocialist } from '../web/parties.js';
+import { readData } from '../scripts/shared.mjs';
 
 test('seminar history is searchable independently of current affiliations and map scope', () => {
-  const data = file => JSON.parse(readFileSync(new URL(`../data/${file}.json`, import.meta.url), 'utf8'));
-  const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(data);
-  const catalog = mergeCatalog(data('parties'), curated, {}, {}, data('logo-index'));
+  const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(readData);
+  const catalog = mergeCatalog(readData('parties'), curated, {}, {}, readData('logo-index'));
   const event = 'International Communist Seminar';
   const roster = [...catalog.parties.values()].filter(p => p.historicalEvents?.some(e => e.includes(event)));
   assert.equal(roster.length, 55);
@@ -30,9 +29,8 @@ test('seminar history is searchable independently of current affiliations and ma
 });
 
 test('bundled duplicate IDs resolve to the correct selectable parties', () => {
-  const data = file => JSON.parse(readFileSync(new URL(`../data/${file}.json`, import.meta.url), 'utf8'));
-  const imported = [...data('parties'), ...data('review').filter(party => party.mergedInto)];
-  const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(data);
+  const imported = [...readData('parties'), ...readData('review').filter(party => party.mergedInto)];
+  const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(readData);
   const catalog = mergeCatalog(imported, curated, {}, {});
   for (const party of [...imported, ...curated].filter(party => party.mergedInto)) {
     assert.equal(catalog.lookup(party.id)?.id, party.mergedInto, party.id);

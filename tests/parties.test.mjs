@@ -1,7 +1,7 @@
-import { readFileSync } from 'node:fs';
 import assert from "node:assert/strict";
 import test from "node:test";
 import { foldFamilies, isCommunistOrSocialist, nestParties, normalizeSearch, partyIsAvailable, sanitizeLogo, searchParty } from "../web/parties.js";
+import { readData } from '../scripts/shared.mjs';
 
 const nested = (...args) => nestParties(...args).map(({ party, depth }) => "-".repeat(depth) + party.id).join(" ");
 
@@ -95,8 +95,7 @@ test("validates imported local logo and inline raster paths", () => {
 
 
 test('Open Vld is listed under its current name and still found by its old one', () => {
-  const read = name => JSON.parse(readFileSync(new URL(`../data/${name}.json`, import.meta.url), 'utf8'));
-  const party = read('parties').find(p => p.id === 'be-open-vld');
+  const party = readData('parties').find(p => p.id === 'be-open-vld');
   assert.equal(party.nativeName, 'Anders');
   for (const query of ['Anders', 'Open Vld', 'Open Vlaamse Liberalen']) assert.ok(searchParty(party, query), query);
 });

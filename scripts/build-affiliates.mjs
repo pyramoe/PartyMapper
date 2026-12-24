@@ -9,12 +9,12 @@ import { normalizeProfile } from './normalize-catalog.mjs';
 import { TYPES, roleFor } from '../web/affiliations.js';
 import { cache, readPage, readRosters, memberSections, section, entries, rows, linksOf } from './affiliate-lists.mjs';
 import { keepDetails } from './keep-details.mjs';
+import { fold, readJsonSync } from './shared.mjs';
 
-const read = file => JSON.parse(readFileSync(file, 'utf8'));
-const sources = read('data/affiliate-sources.json');
-const links = read(cache + 'links.json'), facts = read(cache + 'wikidata.json');
-const matches = read('data/parliament-matches.json');
-const chambers = new Map(read('data/parliaments.json').map(row => [row.id, row]));
+const sources = readJsonSync('data/affiliate-sources.json');
+const links = readJsonSync(cache + 'links.json'), facts = readJsonSync(cache + 'wikidata.json');
+const matches = readJsonSync('data/parliament-matches.json');
+const chambers = new Map(readJsonSync('data/parliaments.json').map(row => [row.id, row]));
 const report = process.argv.includes('--report');
 const problems = [];
 
@@ -22,7 +22,6 @@ const problems = [];
 const lookup = id => { const party = directory.lookup(id); return party?.partOf ? undefined : party; };
 const parties = [...new Set(directory.parties.values())].filter(party => !party.partOf);
 const byQid = new Map(), byName = new Map();
-const fold = value => String(value ?? '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const rank = party => (party.status === 'active' ? 2 : 0) + (party.coalition ? 0 : 1);
 for (const party of parties.sort((a, b) => rank(b) - rank(a))) {
   const key = value => `${party.country}|${value}`;
@@ -267,10 +266,10 @@ const hostOf = (id, field, seen = new Set()) => {
   return undefined;
 };
 // Details that other scripts add to the built records survive a rebuild. Source rows win.
-const previous = new Map(JSON.parse(readFileSync('data/affiliate-parties.json', 'utf8')).map(record => [record.id, record]));
+const previous = new Map(readJsonSync('data/affiliate-parties.json').map(record => [record.id, record]));
 const partyRecords = records.map(({ row, id, within, evidence, founded, wikipedia, qid, website }) => {
   const inherited = ['color', 'position', 'ideologies'].filter(field => !row[field]?.length && hostOf(id, field));
-  const seats = output.find(item => item.id === id).seats ?? [], hosts = within.map(host => lookup(host)).filter(Boolean);
+  const seats = output.find(item => item.id === id).seats ?? [];
   const names = within.map(host => lookup(host)?.englishName ?? records.find(record => record.id === host)?.row.name ?? host);
   return keepDetails(normalizeProfile({
     id, country: row.country, regions: row.regions ?? [], nativeName: row.name, englishName: row.englishName ?? row.name, abbreviation: row.abbreviation, formerNames: row.formerNames,
