@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-24 Fourth search for logos in parliament
+
+- **Own logos**: `ma-pe` and `ma-prd` (Hespress guide to Morocco's 2026 elections), `cm-mdr` (Osidimbea encyclopedia of Cameroon), `lb-khatt-ahmar` and `lb-mada` (their own websites).
+- 84 parties and groups with seats still show initials, listed in `COVERAGE.md`. The older "No logo found" list there no longer names profiles that have a logo.
+- myanmarelectionwatch.org now shows gambling content. Do not use it as a source.
+
 ## 2026-12-24 Third search for logos in parliament
 
 - **Own logos**: `lr-ltp` (register of Liberia's election commission), `gt-winaq` (Flags of the World), `cd-arr` and `cd-acc` (mediacongo.net, only 150 pixels wide).
