@@ -7,6 +7,13 @@
 - `eg-ncp` carries the name National Social Accord Party. It is the same party as the National Conciliation Party.
 - The Socialist Popular Alliance is led by Talaat Fahmy, not Abu Al-Izz Al-Hariri. The other records got leaders, legal status, Arabic Wikipedia links and dated sources.
 - `tests/egypt.test.mjs` checks these records. Remaining gaps are in COVERAGE.md.
+
+## 2026-12-24 Logos of parties that ended since 1990
+
+- Added 452 logos from Wikipedia and Wikimedia Commons to parties that ended since 1990. Each image was looked at first, and 25 files, such as plain flags, state emblems and another party's mark, were left out.
+- Files are thumbnails of up to 500 pixels. Each record links the file page and states its author and license.
+- `COVERAGE.md` lists the parties whose files are still to download.
+
 ## 2026-12-24 Logos from Wikimedia and for new groups in parliament
 
 - 74 parties outside parliament have a logo from Wikipedia or Wikimedia Commons. Eight more downloads were rejected because they showed a photo or another party, such as the Kuwaiti alliance for Libya's `ly-nda`. `COVERAGE.md` lists them.
