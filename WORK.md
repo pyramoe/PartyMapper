@@ -8,6 +8,13 @@
 - **One format**: `scripts/normalize-logo-index.mjs` names every file by its hash and real type, turns GIFs into PNGs and gives every record the same fields. Four SVG files stored as `.png`, among them Kadima's, did not display before.
 - **Credits**: 734 records that only said "Wikipedia" now carry the author and license of their file page.
 
+## 2026-12-24 Five more party records
+
+- `gl-qulleq` linked to an island of that name. The article, Wikidata ID and website are gone, and its leader and year come from the 2025 election article.
+- `ph-list-ang-probinsyano` had the website of Agimat Partylist, which its Wikipedia article also shows by mistake.
+- `pf-a-fano-ti-a` is left and `pf-union-pour-la-democratie` centre-left, as in French Wikipedia. Both were centre without a source.
+- `epm-az-dmp` is merged into `az-azerbaijan-democratic-enlightenment-part`, which has the same article and color. The catalog has 9,101 records.
+
 ## 2026-12-24 One set of ideologies
 
 - Every ideology now has one name. Variants in spelling, dashes and wording were merged ("Kurdish minority politics", "Kurdish minority rights" and "Kurdish interests" are "Kurdish minority interests"), which takes the names in use from 1,366 to 1,179. The rules are only in `web/ideologies.js`. `scripts/clean-ideologies.mjs` is gone.
