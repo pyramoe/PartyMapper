@@ -4,9 +4,17 @@ import { sanitizeLogoSVG } from './svg-sanitize.js';
 const isSvgLogo = source => typeof source === 'string'
   && (/^data:image\/svg\+xml[;,]/i.test(source) || /\.svg$/i.test(source));
 
+// Monograms and name cards drawn by PartyMapper stand in for a logo that was not found.
+// To show the name cards again, remove `unofficial` here.
+const standIn = /generated|monogram|unofficial|initials fallback/i;
+
+export function isStandInLogo(party) {
+  return standIn.test([party.evidence, party.author, party.source].join(' '));
+}
+
 function isMonogram(party) {
   if (party.logoSettings?.variant || party.logo?.startsWith('data:') || party.pinned) return false;
-  return /generated|monogram|initials fallback/i.test([party.evidence, party.author, party.source].join(' '));
+  return isStandInLogo(party);
 }
 
 export function preferredLogo(party) {

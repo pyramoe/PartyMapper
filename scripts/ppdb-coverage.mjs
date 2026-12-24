@@ -1,6 +1,7 @@
 import { writeFileSync } from 'node:fs';
 import { mergeCatalog } from '../web/state.js';
 import { enrichFromPpdb, ppdbCandidate } from '../web/ppdb.js';
+import { isStandInLogo } from '../web/logo-style.js';
 import { rows } from './catalog-coverage.mjs';
 import { readData } from './shared.mjs';
 import { transnationalRecords } from '../web/transnational.js';
@@ -21,7 +22,7 @@ const records = profiles.map(row => {
   const website = party.website && !party.website.includes('web.archive.org/');
   return {
     id: row.id, party: party.id, linked: Boolean(prior || row.target),
-    artwork: Boolean(party.logo && !/initial|generated|monogram/i.test([party.evidence, party.author].join(' '))),
+    artwork: Boolean(party.logo && !isStandInLogo(party)),
     website: Boolean(website),
     websiteOrArchive: Boolean(party.website || row.archive),
     wikipedia: Boolean(party.wikipedia && Object.keys(party.wikipedia).length),

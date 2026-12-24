@@ -7,12 +7,13 @@ import {EP_COLORS, epGroup, partyFill, positionKey, spectrumGroup} from '../web/
 import {logoSurface, preferredLogo, needsLogoOutline, mapRasterArtwork} from '../web/logo-style.js';
 import { readData } from '../scripts/shared.mjs';
 
-test('Egyptian parties have distinct offline artwork with visible attribution', () => {
+test('Egyptian parties have distinct offline artwork with visible attribution, or initials', () => {
   const logos = readData('logo-index');
   const paths = new Set();
   for (const party of readData('world-parties').filter(p => p.country === 'EG')) {
     const entry = logos[party.id];
-    const path = preferredLogo({...party, ...entry});
+    const path = entry.logo;
+    assert.equal(preferredLogo({...party, ...entry}), entry.author === 'PartyMapper' ? null : path, party.id);
     assert.match(path, /^\/data\/logos\//, party.id);
     assert.ok(!paths.has(path), party.id);
     paths.add(path);
@@ -44,6 +45,15 @@ test('indexed logos, variants and map artwork match their recorded and filename 
     for (const variant of entry.logoVariants ?? []) {
       check(id, typeof variant === 'string' ? variant : variant.src, variant.sha256);
     }
+  }
+});
+
+test('logo files have the type their name says', () => {
+  const signature = {png: '89504e47', jpg: 'ffd8', webp: '52494646'};
+  for (const [id, {logo}] of Object.entries(readData('logo-index'))) if (logo) {
+    const bytes = readFileSync('.' + logo), type = logo.split('.').pop();
+    if (type === 'svg') assert.ok(bytes.includes('<svg'), `${id}: ${logo}`);
+    else assert.ok(bytes.toString('hex', 0, 4).startsWith(signature[type]), `${id}: ${logo}`);
   }
 });
 

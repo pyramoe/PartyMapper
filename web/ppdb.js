@@ -1,3 +1,4 @@
+import { isStandInLogo } from './logo-style.js';
 import { positionFromLabels } from './ideologies.js';
 
 /** PPDB is a directory, not evidence that a party is currently selectable. */
@@ -53,7 +54,7 @@ export function enrichFromPpdb(party, row, overrides = {}) {
     if (value?.length && empty && !Object.hasOwn(overrides, key)) result[key] = value;
   }
   if (row.logo && !historicalConflict && !Object.hasOwn(overrides, 'logo') &&
-      (!party.logo || /initial|generated|monogram/i.test([party.evidence, party.author].join(' ')))) {
+      (!party.logo || isStandInLogo(party))) {
     Object.assign(result, {
       logo: row.logo, logoSource: row.artUrl, evidence: 'PPDB artwork', license: null,
       licenseUrl: null, author: null, originalSha256: row.originalHash,

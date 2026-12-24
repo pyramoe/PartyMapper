@@ -6,13 +6,14 @@ import { api, fetchBounded, sanitizedSvgBytes, validatedRasterExtension, isReusa
 import { directory } from './catalog-coverage.mjs';
 import { cache, readPage } from './affiliate-lists.mjs';
 import { readJsonSync, sha256 } from './shared.mjs';
+import { isStandInLogo } from '../web/logo-style.js';
 
 const facts = readJsonSync(cache + 'wikidata.json'), index = readJsonSync('data/logo-index.json');
 const built = new Map(readJsonSync('data/affiliates.json').map(row => [row.id, row]));
 const infobox = /\|\s*(?:logo|image|logotipo|Logo|Dateiname|imagen)\s*=\s*(?:\[\[)?(?:File:|Image:|Datei:|Fichier:|Fitxer:)?([^|\]\n{}]+\.(?:svg|png|jpe?g|webp))/i;
 const existing = id => { const party = directory.lookup(id); return party && !party.partOf; };
 // A wordmark drawn by PartyMapper is only a stand-in, so a published logo replaces it.
-const hasLogo = id => index[id]?.logo && index[id].evidence !== 'Unofficial wordmark by PartyMapper';
+const hasLogo = id => index[id]?.logo && !isStandInLogo(index[id]);
 const jobs = [];
 for (const row of readJsonSync('data/affiliate-sources.json')) {
   if (!built.has(row.id) || existing(row.id) || hasLogo(row.id) || row.logo === 'none') continue;
