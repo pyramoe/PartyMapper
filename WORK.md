@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-24 Ideology review, second part
+
+- **International Socialist Tendency**: its [official list](https://www.internationalsocialists.org/organisations) was compared with the groups around it. Ties short of membership are recorded for sympathizers (`de-svu`, `fr-a2c`, `eg-rs`, `sy-rlc`), groups in its tradition (`de-revolinks`, `de-marx21`, `gb-rs21`, `gb-counterfire`, `au-salt`, `gr-dea`, `rs-marx21`, `nz-iso`), looser contacts (`lb-sf`, `epm-ie-pbp`) and former members (`ru-socialist-tendency`, `tr-antikapitalist`, `br-revolutas`). None is shown as a member.
+- **Records**: added Sozialismus von unten (`de-svu`), Autonomie de Classe (`fr-a2c`) and Socialist Tendency (`ru-socialist-tendency`). `sy-rlcs` was the same organization as `sy-rlc` and is merged into it. `tr-antikapitalist` ended in 2010.
+- **Party databases**: labels were compared with [ParlGov](https://www.parlgov.org/) party families, the [Chapel Hill Expert Survey](https://www.chesdata.eu/) and [The PopuList 4.0](https://popu-list.org/), matched through [Party Facts](https://partyfacts.herokuapp.com/). 798 claims were added, most of them a second source for an existing label. Euroscepticism means a position of 2.5 or less of 7 in the Chapel Hill survey, Pro-Europeanism 6 or more. PopuList entries it marks as borderline were not used, and mismatched identifiers in its file were removed by hand.
+- **Party websites**: 150 labels were confirmed by reading the passage on the party's own site.
+- **Country lists**: records without an ideology field in an own article were compared with the party lists of Wikipedia in English and other languages.
+- One label can now have several sources, as long as each has its own address.
+- `unconfirmed` in `data/ideology-review.json` lists recorded labels that no readable source of the record names. They were kept and need a source or removal.
+
 ## 2026-12-24 Third search for logos in parliament
 
 - **Own logos**: `lr-ltp` (register of Liberia's election commission), `gt-winaq` (Flags of the World), `cd-arr` and `cd-acc` (mediacongo.net, only 150 pixels wide).

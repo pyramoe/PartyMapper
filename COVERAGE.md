@@ -81,8 +81,8 @@ The index holds 11,181 records. 2,254 have only a drawn stand-in and 22 have no 
 
 ## Ideology gaps, 24 December 2026
 
-- 473 of 10,036 organizations have no ideology. For 236 of them the linked pages were read and state none. The other 235 have no linked page and were not researched. `docs/ideology-review.md` lists them by country.
-- 2,855 organizations have ideologies recorded earlier that were not checked again, because no linked article gives an ideology field.
+- 445 of 10,113 organizations have no current ideology. For 229 of them the linked pages were read and state none. The other 215 have no linked page with an ideology and were not fully researched. `docs/ideology-review.md` lists them by country.
+- 2,349 organizations have ideologies recorded earlier that were not confirmed. For 1,195 of them a script read the linked pages and did not find at least one label. These are listed under `unconfirmed` in `data/ideology-review.json`. Some follow from the text in other words, others seem to rest only on a name.
 - Most of the labels added on 24 December rest on Wikipedia articles that cite them, so they carry medium confidence. 1,597 organizations have labels that were left out as uncertain, listed in `data/ideology-review.json`.
 - Anarkismo and ICOA members other than `fr-ucl`, `de-dieplattform` and `uy-fau` carry both Platformism and Especifismo without a source that separates them.
 - 42 roster-only groups lost the label of a forum, meeting or uncertain connection, and no other source was found, among them `fr-org-1021` (Groupe bolchevik), whose website could not be reached.

@@ -135,9 +135,9 @@ test('ideology evidence names known parties, canonical labels, sources and confi
       assert.ok(['current', 'historical'].includes(claim.period), id);
       assert.ok(['high', 'medium', 'low'].includes(claim.confidence), id);
       if (claim.international) assert.ok(ids.has(claim.international), `${id}: ${claim.international}`);
-      current.push(...claim.ideologies.map(tag => tag + claim.period));
+      current.push(...claim.ideologies.map(tag => [tag, claim.period, claim.url].join('|')));
     }
-    assert.equal(new Set(current).size, current.length, `${id} repeats a label`);
+    assert.equal(new Set(current).size, current.length, `${id} repeats a source for a label`);
     for (const tie of record.relationships ?? []) assert.ok(ids.has(tie.international) && tie.relationship && ['current', 'historical'].includes(tie.period), id);
     for (const row of [...record.claims ?? [], ...record.relationships ?? [], ...record.notInherited ?? []]) assert.match(row.url, /^https?:\/\//, id);
   }

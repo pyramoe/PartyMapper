@@ -59852,7 +59852,7 @@
     "id": "affiliation-check-sy-rlcs",
     "country": "SY",
     "nativeName": "التيار اليساري الثوري",
-    "supplementOf": "sy-rlcs",
+    "supplementOf": "sy-rlc",
     "sources": [
       {
         "label": "IST · official member list · party not listed",
@@ -89358,6 +89358,139 @@
       {
         "label": "Al-Mamlaka · renamed Al-Islah",
         "url": "https://almamlakatv.com/ar/news/191075-الوطني-الإسلامي-يغيّر-اسمه-إلى-حزب-الإصلاح",
+        "checkedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "de-svu",
+    "country": "DE",
+    "nativeName": "Sozialismus von unten",
+    "englishName": "Socialism from Below",
+    "abbreviation": "SVU",
+    "founded": "2023",
+    "color": "#C8102E",
+    "position": "far-left",
+    "ideologies": [
+      "Revolutionary socialism",
+      "Trotskyism",
+      "State capitalism theory",
+      "Socialism from below",
+      "Anti-capitalism",
+      "Anti-fascism",
+      "Anti-racism",
+      "Anti-militarism",
+      "Socialism",
+      "Revolutionary Marxism",
+      "Communism",
+      "Marxism"
+    ],
+    "website": "https://sozvu.org/",
+    "status": "active",
+    "quality": "curated",
+    "verifiedAt": "2026-12-24",
+    "notes": "Split from Marx21. Its founding principles of November 2023 say that it joins the International Socialist Tendency, but the official IST list does not name it.",
+    "sources": [
+      {
+        "label": "SVU · political principles",
+        "url": "https://sozvu.org/organisation/politische-leitsaetze-svu/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "SVU · organization page",
+        "url": "https://sozvu.org/organisation/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "IST · official member list · not listed",
+        "url": "https://www.internationalsocialists.org/organisations",
+        "checkedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "fr-a2c",
+    "country": "FR",
+    "nativeName": "Autonomie de Classe",
+    "englishName": "Class Autonomy",
+    "abbreviation": "A2C",
+    "color": "#C8102E",
+    "position": "far-left",
+    "ideologies": [
+      "Revolutionary socialism",
+      "Trotskyism",
+      "Anti-capitalism",
+      "Anti-racism",
+      "Socialism",
+      "Revolutionary Marxism",
+      "Communism",
+      "Marxism"
+    ],
+    "website": "https://www.autonomiedeclasse.org/",
+    "status": "active",
+    "quality": "curated",
+    "verifiedAt": "2026-12-24",
+    "notes": "Observer of the International Socialist Tendency. The Danish IST section calls it a sister organization; the official IST list does not name it.",
+    "sources": [
+      {
+        "label": "French Wikipedia · IST · listed as observer",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=242373649",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Internationale Socialister · interview with an A2C member",
+        "url": "https://socialister.dk/antiracistisk-kamp-i-frankrig-interview-med-fransk-anti-racist/",
+        "checkedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "ru-socialist-tendency",
+    "country": "RU",
+    "nativeName": "Социалистическая тенденция",
+    "englishName": "Socialist Tendency",
+    "color": "#C8102E",
+    "position": "far-left",
+    "ideologies": [
+      "Revolutionary socialism",
+      "Trotskyism",
+      "Socialism",
+      "Revolutionary Marxism",
+      "Communism",
+      "Marxism"
+    ],
+    "founded": "2019",
+    "status": "uncertain",
+    "quality": "curated",
+    "verifiedAt": "2026-12-24",
+    "notes": "IST section from July 2021. Left in 2022 over the war in Ukraine and joined the Revolutionary Communist International Tendency. Its former website no longer belongs to it.",
+    "sources": [
+      {
+        "label": "Russian Wikipedia · IST",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=149835069",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "IST · joint statement on Karabakh, 2020",
+        "url": "https://www.internationalsocialists.org/announcements/joint-statement-by-revolutionary-socialists-in-turkey-and-russia-on-the-situation-in-karabakh",
+        "checkedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "sy-rlcs",
+    "country": "SY",
+    "nativeName": "التيار اليساري الثوري",
+    "englishName": "Revolutionary Left Current in Syria",
+    "aliases": [
+      "التيار اليساري الثوري",
+      "Revolutionary Left Current in Syria"
+    ],
+    "supplementOf": "sy-rlc",
+    "sources": [
+      {
+        "label": "IST · joint statement, 2020 · signed as Revolutionary Left Current (Syria)",
+        "url": "https://www.internationalsocialists.org/announcements/no-to-war-in-the-eastern-mediterranean",
         "checkedAt": "2026-12-24"
       }
     ]

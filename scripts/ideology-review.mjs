@@ -33,6 +33,7 @@ const totals = [
   ['With labels from an informal tie, shared doctrine or organizational history', count(has(['informal', 'alignment', 'lineage']))],
   ['With former ideologies', count(({ party }) => party.historicalIdeologies)],
   ['With labels left out as uncertain', Object.keys(review.uncertain).length],
+  ['With recorded labels that their readable sources do not name', Object.keys(review.unconfirmed).length],
 ];
 
 const option = name => { const at = process.argv.indexOf(name); return at < 0 ? null : process.argv[at + 1]; };
