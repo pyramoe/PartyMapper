@@ -21,13 +21,14 @@ test('European picker records resolve to offline artwork, including coalition ad
   ]));
   const { parties } = mergeCatalog([...rows, ...readData('review').filter(p => p.mergedInto)],
     [...transnationalRecords(readData('transnational-parties'), rows), ...additions], {}, {}, readData('logo-index'), readData('ruling-list'));
+  const listed = new Set(readData('listed-parties').map(row => row.id));
   const missing = [];
   for (const p of parties.values()) {
     if (!europe.has(p.country)) continue;
     const party = enrichFromPpdb(p, profiles.get(p.id));
     const path = party.logo;
-    // An ended party without any artwork shows its initials.
-    if (!path && ['defunct', 'merged', 'inactive'].includes(party.status)) {
+    // An ended party without any artwork shows its initials, and so does every record from Wikipedia's party lists.
+    if (!path && (['defunct', 'merged', 'inactive'].includes(party.status) || listed.has(p.id))) {
       assert.equal(preferredLogo(party), null, p.id);
       continue;
     }

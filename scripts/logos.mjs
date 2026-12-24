@@ -220,7 +220,7 @@ function placeholderLogo(record) {
 async function updateLogos(args) {
   const [seedParties, ...supplements] = await Promise.all([
     readJson(data('parties.json')),
-    ...['territory-parties.json', 'north-america-parties.json', 'world-parties.json', 'curated-left.json']
+    ...['territory-parties.json', 'north-america-parties.json', 'world-parties.json', 'curated-left.json', 'listed-parties.json']
       .map(name => readJson(data(name), [])),
   ]);
   const curated = supplements.flatMap(file => Array.isArray(file) ? file : (file.parties || []));

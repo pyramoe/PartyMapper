@@ -9,7 +9,7 @@ import { directory } from './catalog-coverage.mjs';
 import { currentChambers } from '../web/affiliations.js';
 import { partySeats, isNationalChamber } from '../web/autofill.js';
 
-const FILES = ['parties', 'territory-parties', 'north-america-parties', 'world-parties'];
+const FILES = ['parties', 'territory-parties', 'north-america-parties', 'world-parties', 'listed-parties'];
 const UPPER = /senat|senad|sénat|seanad|house of councillors|rajya|house of lords|federation council|amyotha|house of federation/i;
 const ENDED = new Set(['inactive', 'defunct', 'merged']);
 // Groups that are the party itself although their name or article differs.

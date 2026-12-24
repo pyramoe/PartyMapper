@@ -116,7 +116,7 @@ const latestTerritoryCycleMs = (parties, territory = null) => {
       if (rule) {
         if (!rule.election(entry)) continue;
       } else {
-        if (isEpElection(entry) || isRegionalParliamentElection(entry) || isPresidentialElection(entry)) continue;
+        if (entry.scope === "regional" || isEpElection(entry) || isRegionalParliamentElection(entry) || isPresidentialElection(entry)) continue;
       }
       const ms = parseDateMs(entry.date);
       if (Number.isFinite(ms) && (!Number.isFinite(maxMs) || ms > maxMs)) maxMs = ms;

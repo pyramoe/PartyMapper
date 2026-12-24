@@ -226,6 +226,8 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
   await click('[data-party-choice="bz-pup"]');
   assert.ok(await query('#map-canvas [data-territory="BZ"][data-party="bz-pup"]'));
   await click('#map-canvas [data-territory="DE"]');
+  // Germany has more parties than the first page of the list shows.
+  while (!await query('[data-party-detail="de-org-732"]')) await button('Show more parties');
   await click('[data-party-detail="de-org-732"]');
   assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /IdeologyTrotskyism \(via IRL\)Broader ideologiesRevolutionary Marxism; Communism; Marxism; SocialismFormer ideologiesMilitant tradition/);
   assert.match(await run(() => document.querySelector('.pm-party-details').textContent), /IRL: Trotskyist · Split from the CWI/);
