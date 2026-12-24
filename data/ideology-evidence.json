@@ -1,4 +1,20 @@
 {
+ "ad-aco": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Liberalism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://ca.wikipedia.org/w/index.php?oldid=34796629",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "ad-ae": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -1663,7 +1679,16 @@
     "note": "Comes from the International Socialist tradition. It is not a member of the tendency."
    }
   ],
-  "outcome": "classified"
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "tradition",
+    "period": "current",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1393002772",
+    "sourceType": "wikipedia"
+   }
+  ]
  },
  "au-sap": {
   "checkedAt": "2026-12-24",
@@ -2294,6 +2319,22 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "bd-nationalist-democratic-movement": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Centrism"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389026011",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "bd-ncp": {
   "checkedAt": "2026-12-24",
@@ -2992,6 +3033,38 @@
    }
   ]
  },
+ "bi-abasa": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Centrism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1063935143",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
+ "bi-alide": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Economic liberalism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1136920632",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "bi-cnddfdd": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -3024,6 +3097,22 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "bi-pl": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Centrism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389686765",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "bi-uprona": {
   "checkedAt": "2026-12-24",
@@ -3976,6 +4065,34 @@
     "period": "historical",
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1392616064",
+    "sourceType": "wikipedia"
+   }
+  ]
+ },
+ "br-revolutas": {
+  "checkedAt": "2026-12-24",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "former",
+    "period": "historical",
+    "url": "https://pt.wikipedia.org/wiki/Tendência_Socialista_Internacional",
+    "sourceType": "wikipedia",
+    "note": "Former tendency inside PSOL, described as ended."
+   }
+  ],
+  "outcome": "classified",
+  "claims": [
+   {
+    "ideologies": [
+     "Cliffism"
+    ],
+    "basis": "independent",
+    "international": "ist",
+    "relationship": "former",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://pt.wikipedia.org/wiki/Tendência_Socialista_Internacional",
     "sourceType": "wikipedia"
    }
   ]
@@ -5007,6 +5124,22 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "ci-cojep": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Nationalism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1366089193",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "ci-pdci": {
   "checkedAt": "2026-12-24",
@@ -6809,6 +6942,22 @@
    }
   ]
  },
+ "cy-uoc": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Progressivism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1378188484",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "cz-ano": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -7204,6 +7353,35 @@
    }
   ]
  },
+ "de-marx21": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Cliffism"
+    ],
+    "basis": "independent",
+    "international": "ist",
+    "relationship": "tradition",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://www.bpb.de/themen/1RQDMP,0,0,Das_trotzkistische_Spektrum_im_Linksextremismus.html",
+    "sourceType": "web",
+    "note": "Successor of Linksruck, the former IST section. Not on the current IST list."
+   }
+  ],
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "tradition",
+    "period": "current",
+    "url": "https://isj.org.uk/die-linkes-crisis/",
+    "sourceType": "web",
+    "note": "Successor of the former IST section Linksruck."
+   }
+  ]
+ },
  "de-national-democratic-party-of-germany": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -7299,6 +7477,46 @@
     "period": "current",
     "url": "https://www.leftvoice.org/a-three-way-split-in-marx21-which-way-forward-for-the-revolutionary-left-in-germany/",
     "sourceType": "web"
+   }
+  ]
+ },
+ "de-svu": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "State capitalism theory",
+     "Cliffism"
+    ],
+    "basis": "self-declared",
+    "international": "ist",
+    "relationship": "sympathizer",
+    "period": "current",
+    "confidence": "high",
+    "url": "https://sozvu.org/organisation/politische-leitsaetze-svu/",
+    "sourceType": "web",
+    "note": "Its principles say that it joins the IST and name the theory of state capitalism as a foundation. The official IST list does not name it."
+   },
+   {
+    "ideologies": [
+     "Socialism from below"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "high",
+    "url": "https://sozvu.org/organisation/politische-leitsaetze-svu/",
+    "sourceType": "web"
+   }
+  ],
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "sympathizer",
+    "period": "current",
+    "url": "https://sozvu.org/organisation/politische-leitsaetze-svu/",
+    "sourceType": "web",
+    "note": "Declares that it joins the IST. Not on the official list."
    }
   ]
  },
@@ -8114,6 +8332,22 @@
    }
   ]
  },
+ "dz-pna": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Centrism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388326184",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "dz-pst": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -8788,6 +9022,39 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389341958",
     "sourceType": "wikipedia"
+   },
+   {
+    "ideologies": [
+     "Cliffism"
+    ],
+    "basis": "alignment",
+    "international": "ist",
+    "relationship": "sympathizer",
+    "period": "current",
+    "confidence": "high",
+    "url": "https://revsoc.me/people/twny-klyf/",
+    "sourceType": "web",
+    "note": "Publishes the works of Tony Cliff, whom it presents as the founder of the International Socialist current."
+   },
+   {
+    "ideologies": [
+     "Socialism from below"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389341958",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "sympathizer",
+    "period": "current",
+    "url": "https://www.internationalsocialists.org/announcements/no-to-war-in-the-eastern-mediterranean",
+    "sourceType": "web",
+    "note": "Signed a 2020 statement as an IST organization of the region. Not on the official member list."
    }
   ]
  },
@@ -8808,6 +9075,23 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "eg-strong-egypt": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Centrism",
+     "Social democracy"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://ar.wikipedia.org/w/index.php?oldid=77104634",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "eg-wafd": {
   "checkedAt": "2026-12-24",
@@ -9763,6 +10047,22 @@
    }
   ]
  },
+ "epm-fr-utiles": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Pro-Europeanism"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241605298",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "epm-gb-coop": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -10166,6 +10466,20 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "epm-ie-pbp": {
+  "checkedAt": "2026-12-24",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "informal",
+    "period": "current",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388998723",
+    "sourceType": "wikipedia",
+    "note": "Founded by the Irish IST section, which still works inside it. The party itself is broader."
+   }
+  ],
+  "outcome": "classified"
  },
  "epm-it-adc": {
   "checkedAt": "2026-12-24",
@@ -11389,6 +11703,22 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "es-ea-aragon": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Aragonese nationalism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://ca.wikipedia.org/w/index.php?oldid=32018884",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "es-eh-bildu": {
   "checkedAt": "2026-12-24",
@@ -12772,6 +13102,68 @@
    }
   ]
  },
+ "fr-a2c": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Cliffism"
+    ],
+    "basis": "alignment",
+    "international": "ist",
+    "relationship": "sympathizer",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://socialister.dk/antiracistisk-kamp-i-frankrig-interview-med-fransk-anti-racist/",
+    "sourceType": "web",
+    "note": "Called a sister organization by the Danish IST section."
+   }
+  ],
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "sympathizer",
+    "period": "current",
+    "url": "https://fr.wikipedia.org/wiki/Tendance_socialiste_internationale",
+    "sourceType": "wikipedia",
+    "note": "Observer, not a listed member."
+   }
+  ]
+ },
+ "fr-amuitahira-a-o-te-nuna-a-ma-ohi": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "French Polynesian independence"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388979910",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
+ "fr-batasuna": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Feminism",
+     "Green politics"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=242540903",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "fr-cps": {
   "checkedAt": "2026-12-24",
   "claims": [
@@ -12808,6 +13200,24 @@
    }
   ]
  },
+ "fr-endavant": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Socialist feminism",
+     "Communism",
+     "Euroscepticism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390123754",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "fr-ge": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -12825,6 +13235,23 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "fr-lfi": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Democratic socialism",
+     "Euroscepticism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=242487479",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "fr-liot-group": {
   "checkedAt": "2026-12-24",
@@ -12914,6 +13341,24 @@
   ],
   "outcome": "classified"
  },
+ "fr-pcf": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Marxism–Leninism",
+     "Eurocommunism"
+    ],
+    "basis": "independent",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389984975",
+    "sourceType": "wikipedia",
+    "note": "Marxism–Leninism until 1979, Eurocommunism from the 1970s."
+   }
+  ],
+  "outcome": "classified"
+ },
  "fr-pcrf": {
   "checkedAt": "2026-12-24",
   "claims": [
@@ -12966,6 +13411,22 @@
    }
   ]
  },
+ "fr-ps": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Pro-Europeanism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1392403541",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "fr-rassemblement-saint-martinois": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -13016,6 +13477,23 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "fr-uc": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Progressivism",
+     "Decentralization"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=222894511",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "fr-uc-group": {
   "checkedAt": "2026-12-24",
@@ -13270,9 +13748,32 @@
     "url": "https://en.wikipedia.org/w/index.php?oldid=1372800219",
     "sourceType": "wikipedia",
     "note": "Founded by former leaders of the British Socialist Workers Party."
+   },
+   {
+    "ideologies": [
+     "Cliffism"
+    ],
+    "basis": "alignment",
+    "international": "ist",
+    "relationship": "lineage",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://www.counterfire.org/?p=12123",
+    "sourceType": "web",
+    "note": "Its own review defends Cliff's theory of state capitalism. It is not an IST member."
    }
   ],
-  "outcome": "classified"
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "tradition",
+    "period": "current",
+    "url": "https://ru.wikipedia.org/wiki/Международная_социалистическая_тенденция",
+    "sourceType": "wikipedia",
+    "note": "Shares the ideas of the IST without being a member."
+   }
+  ]
  },
  "gb-cpb-ml": {
   "checkedAt": "2026-12-24",
@@ -13343,6 +13844,22 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "gb-greens-organise": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Anti-capitalism"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384582090",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "gb-grn": {
   "checkedAt": "2026-12-24",
@@ -13428,6 +13945,23 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "gb-mainstream": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Democratic socialism",
+     "Progressivism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1368876614",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "gb-mk": {
   "checkedAt": "2026-12-24",
@@ -13564,6 +14098,22 @@
    }
   ]
  },
+ "gb-popcon": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Right-libertarianism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1376998743",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "gb-rs21": {
   "checkedAt": "2026-12-24",
   "claims": [
@@ -13581,7 +14131,17 @@
     "note": "Formed by members who left the British Socialist Workers Party."
    }
   ],
-  "outcome": "classified"
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "tradition",
+    "period": "current",
+    "url": "https://ru.wikipedia.org/wiki/Международная_социалистическая_тенденция",
+    "sourceType": "wikipedia",
+    "note": "Shares the ideas of the IST without being a member."
+   }
+  ]
  },
  "gb-scottish-libertarian-party": {
   "checkedAt": "2026-12-24",
@@ -14349,7 +14909,17 @@
     "note": "Split from the Greek IST section in 2001 and accepts the policies of the International Socialists."
    }
   ],
-  "outcome": "classified"
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "tradition",
+    "period": "current",
+    "url": "https://ru.wikipedia.org/wiki/Международная_социалистическая_тенденция",
+    "sourceType": "wikipedia",
+    "note": "Shares the ideas of the IST without being a member."
+   }
+  ]
  },
  "gr-democratic-revival": {
   "checkedAt": "2026-12-24",
@@ -14980,6 +15550,22 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "gw-paigc": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Marxism–Leninism"
+    ],
+    "basis": "independent",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388973020",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "gw-prs": {
   "checkedAt": "2026-12-24",
@@ -16434,6 +17020,22 @@
    }
   ]
  },
+ "ie-irsp": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Marxism–Leninism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1391463654",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "ie-lab": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -17614,6 +18216,22 @@
    }
   ]
  },
+ "in-rabha-hasong-joutha-mancha": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Autonomism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1362821501",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "in-rcpi": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -18450,6 +19068,22 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "ir-green-princ": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Centrism"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389025747",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "ir-icp-motalefeh": {
   "checkedAt": "2026-12-24",
@@ -21660,6 +22294,24 @@
    }
   ]
  },
+ "lb-lihaqqi": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Left-wing populism",
+     "Progressivism",
+     "Decentralization"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1377614929",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "lb-lpp": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -21796,6 +22448,20 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "lb-sf": {
+  "checkedAt": "2026-12-24",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "informal",
+    "period": "current",
+    "url": "https://www.internationalsocialists.org/announcements/in-support-of-the-popular-movement-in-lebanon-against-state-repression",
+    "sourceType": "web",
+    "note": "The IST calls its members comrades. It also works with the Fourth International, so no doctrine is passed on."
+   }
+  ],
+  "outcome": "classified"
  },
  "lb-ssnp": {
   "checkedAt": "2026-12-24",
@@ -23756,6 +24422,22 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "mg-avi": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Centrism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389000407",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "mg-leader-fanilo": {
   "checkedAt": "2026-12-24",
@@ -26125,6 +26807,22 @@
   ],
   "outcome": "classified"
  },
+ "ng-aa": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Social democracy"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1378192103",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "ng-aac": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -26242,6 +26940,23 @@
   ],
   "outcome": "classified"
  },
+ "ng-fdp": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Liberalism",
+     "Federalism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1223589231",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "ng-msa": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -26273,6 +26988,24 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "ng-nip": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Centrism",
+     "Social conservatism",
+     "Economic liberalism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389026717",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "ng-nnpp": {
   "checkedAt": "2026-12-24",
@@ -26971,6 +27704,22 @@
    }
   ]
  },
+ "np-jana-jagaran-party-nepal": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Republicanism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371530199",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "np-janamat": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -27331,6 +28080,45 @@
     "period": "current",
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1392744796",
+    "sourceType": "wikipedia"
+   }
+  ]
+ },
+ "nz-iso": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Cliffism"
+    ],
+    "basis": "lineage",
+    "international": "ist",
+    "relationship": "tradition",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388968615",
+    "sourceType": "wikipedia",
+    "note": "Founded by members of the Australian IST group. Not a member today."
+   },
+   {
+    "ideologies": [
+     "State capitalism theory"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://iso.org.nz/where-we-stand/",
+    "sourceType": "web",
+    "note": "Applied to China."
+   }
+  ],
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "tradition",
+    "period": "current",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388968615",
     "sourceType": "wikipedia"
    }
   ]
@@ -28059,6 +28847,22 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "pg-nsb-bpc": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Separatism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387873523",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "pg-plp": {
   "checkedAt": "2026-12-24",
@@ -30444,6 +31248,22 @@
    }
   ]
  },
+ "rs-bosniak-serb-alliance": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Regionalism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389034572",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "rs-hungarian-civic-alliance": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -30473,6 +31293,45 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1390447305",
     "sourceType": "wikipedia"
+   }
+  ]
+ },
+ "rs-marx21": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Socialism from below"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "high",
+    "url": "https://www.marks21.info/o-nama/",
+    "sourceType": "web"
+   },
+   {
+    "ideologies": [
+     "Cliffism"
+    ],
+    "basis": "self-declared",
+    "international": "ist",
+    "relationship": "tradition",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://www.marks21.info/o-nama/",
+    "sourceType": "web",
+    "note": "Former IST group that still claims the international socialist tradition."
+   }
+  ],
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "tradition",
+    "period": "current",
+    "url": "https://www.marks21.info/o-nama/",
+    "sourceType": "web",
+    "note": "Former IST group that still claims the international socialist tradition."
    }
   ]
  },
@@ -30996,6 +31855,35 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389012918",
     "sourceType": "wikipedia"
+   }
+  ]
+ },
+ "ru-socialist-tendency": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Cliffism"
+    ],
+    "basis": "independent",
+    "international": "ist",
+    "relationship": "former",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://ru.wikipedia.org/wiki/Международная_социалистическая_тенденция",
+    "sourceType": "wikipedia",
+    "note": "IST section from 2021 to 2022, then joined the RCIT."
+   }
+  ],
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "former",
+    "period": "historical",
+    "url": "https://ru.wikipedia.org/wiki/Международная_социалистическая_тенденция",
+    "sourceType": "wikipedia",
+    "note": "Left in 2022 over the war in Ukraine."
    }
   ]
  },
@@ -32135,6 +33023,22 @@
    }
   ]
  },
+ "sr-pvf": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Social democracy"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://nl.wikipedia.org/w/index.php?oldid=69679372",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
+ },
  "ss-kush-democratic-majority-party": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -32672,6 +33576,35 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389013793",
     "sourceType": "wikipedia"
+   }
+  ]
+ },
+ "sy-rlc": {
+  "checkedAt": "2026-12-24",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "sympathizer",
+    "period": "current",
+    "url": "https://www.internationalsocialists.org/announcements/international-socialist-tendency-statement-on-the-fall-of-the-assad-regime-in-syria",
+    "sourceType": "web",
+    "note": "The IST calls its members comrades, and it signed a 2020 statement as an IST organization. Not on the official member list."
+   }
+  ],
+  "outcome": "classified",
+  "claims": [
+   {
+    "ideologies": [
+     "Cliffism"
+    ],
+    "basis": "alignment",
+    "international": "ist",
+    "relationship": "sympathizer",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://www.internationalsocialists.org/announcements/no-to-war-in-the-eastern-mediterranean",
+    "sourceType": "web",
+    "note": "Signed as an IST organization of the region."
    }
   ]
  },
@@ -33414,6 +34347,33 @@
     "period": "current",
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1391907616",
+    "sourceType": "wikipedia"
+   }
+  ]
+ },
+ "tr-antikapitalist": {
+  "checkedAt": "2026-12-24",
+  "relationships": [
+   {
+    "international": "ist",
+    "relationship": "former",
+    "period": "historical",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1254631134",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified",
+  "claims": [
+   {
+    "ideologies": [
+     "Cliffism"
+    ],
+    "basis": "independent",
+    "international": "ist",
+    "relationship": "former",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1254631134",
     "sourceType": "wikipedia"
    }
   ]
@@ -35460,6 +36420,22 @@
    }
   ]
  },
+ "us-tempest": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Socialism from below"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "high",
+    "url": "https://www.tempestmag.org/about/",
+    "sourceType": "web"
+   }
+  ],
+  "outcome": "classified"
+ },
  "us-the-revolutionary-black-panther-party": {
   "checkedAt": "2026-12-24",
   "outcome": "classified",
@@ -35682,6 +36658,22 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "uy-pcom": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Progressivism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1253902117",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "uy-peri": {
   "checkedAt": "2026-12-24",
@@ -36285,6 +37277,23 @@
     "sourceType": "wikipedia"
    }
   ]
+ },
+ "vu-nca": {
+  "checkedAt": "2026-12-24",
+  "claims": [
+   {
+    "ideologies": [
+     "Social liberalism",
+     "Nationalism"
+    ],
+    "basis": "independent",
+    "period": "current",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1254691448",
+    "sourceType": "wikipedia"
+   }
+  ],
+  "outcome": "classified"
  },
  "vu-nup": {
   "checkedAt": "2026-12-24",

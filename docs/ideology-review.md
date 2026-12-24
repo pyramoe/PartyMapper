@@ -4,16 +4,16 @@ Written by `node scripts/ideology-review.mjs` from data checked on 2026-12-24. T
 
 | Status | Organizations |
 |---|---:|
-| Reviewed, with a source for each added label | 2,117 |
-| Recorded labels compared with the linked article or website, nothing to add | 4,586 |
+| Reviewed, with a source for each added label | 2,165 |
+| Recorded labels compared with the linked article or website, nothing to add | 4,581 |
 | Labels only from a current international membership | 7 |
-| Labels recorded and sourced earlier, not checked again in this review | 2,855 |
+| Labels recorded and sourced earlier, not checked again in this review | 2,814 |
 | Linked pages read, no ideology stated | 236 |
 | No ideology and not researched yet | 235 |
-| Organizations in the catalog | 10,036 |
+| Organizations in the catalog | 10,038 |
 | With labels from a formal membership | 601 |
-| With labels from an informal tie, shared doctrine or organizational history | 18 |
-| With former ideologies | 293 |
+| With labels from an informal tie, shared doctrine or organizational history | 23 |
+| With former ideologies | 292 |
 | With labels left out as uncertain | 1,597 |
 
 ## Organizations without an ideology
