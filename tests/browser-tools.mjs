@@ -27,6 +27,12 @@ await withPage(async ({ call, run, query, text, click, errors }) => {
     input.value = value;
     input.dispatchEvent(new Event('input', { bubbles: true }));
   }, value);
+  // In Sudan the RSF follows the government and says that it holds territory.
+  await click('#territory-list [data-territory="SD"]');
+  await eventually(() => choice('sd-rsf'), 'the Sudanese party list');
+  const listed = () => run(() => [...document.querySelectorAll('.pm-party-choice')].map(item => item.dataset.partyChoice));
+  assert.deepEqual((await listed()).slice(0, 2), ['sd-saf', 'sd-rsf']);
+  assert.match(await text('[data-party-choice="sd-rsf"]'), /Holds territory/);
   await click('#territory-list [data-territory="US"]');
   await eventually(() => choice('us-dsa'), 'the US party list');
   assert.match(await text('[data-party-choice="us-dsa"]'), /Movement allied with DEM/);
