@@ -11,6 +11,17 @@
 - 27 leaders of administrations, royal houses and governing parties were added.
 - The party profile leaves out a national entry of the Wikipedia roster that contradicts the recorded role.
 
+## 2026-12-24 Specific ideologies, inheritance and sources
+
+- **Hierarchy**: `web/ideologies.js` gained about 30 specific tags, among them Grantism, Cliffism (was "Cliffite Trotskyism"), Lambertism, Healyism, Spartacism, Mandelism, Lorism, Altamirism, Post-Morenism, the Militant and Workers' Power traditions, Kautskyism, Mariateguism, Italian Communist Left, Social anarchism, Especifismo, Nkrumahism–Toureism and Labour Zionism. A tag can have several broader tags. `ORIGINS` records what a tendency grew out of, separately from what it is a kind of.
+- **Internationals**: all 197 records in `data/internationals.json` were reviewed, and 145 changed ideologies. Each now states whether its sections inherit (72 strong, 13 conditional, 112 none) and which labels.
+- **Inheritance** is worked out in `web/internationals.js` when the catalog loads. Attendance, signatures and forum membership pass nothing, and former membership passes former ideologies only. 75 records lost labels that rested on such a link alone, or were corrected or renamed.
+- **Evidence**: `data/ideology-evidence.json` holds sourced claims, ties short of membership and rejected labels for 2,117 organizations. 2,590 organizations have more specific or additional ideologies than before, and 293 have former ideologies.
+- **Method**: the ideology fields of all linked Wikipedia articles (6,286 with a field) were read by script. A label was added only if the article cites it or repeats it in the text. Contested labels such as Neo-fascism or Neoliberalism, and labels that contradict the record, were left out and listed as uncertain. Trotskyist, Marxist–Leninist, anarchist and unclassified groups were also checked by hand against their own websites.
+- **Corrected**: `fr-ucl` and `de-dieplattform` are Platformist, not Especifist. `uy-fau` is Especifist, not Platformist. `co-mts` follows Post-Morenism, and `es-ir` is no longer shown as Grantist.
+- **Interface**: party details show the basis of each ideology, broader and former ideologies, and ties to internationals. Search finds them, and filters match a specific tag and its broader ones without counting a party twice.
+- `scripts/ideology-review.mjs` tracks progress. `docs/ideology-review.md` lists what is still open.
+
 ## 2026-12-24 Egyptian opposition groups
 
 - Added `eg-hope-current`, `eg-democratic-front`, `eg-src`, `eg-april-6`, `eg-genz002`, `eg-erc`, `eg-maydan`, `eg-amal-misr`, `eg-technocrats`, `eg-popular-front` and `eg-peoples-right`. The Brotherhood's London Front, Istanbul Front and Change Current are factions of `eg-mb`.

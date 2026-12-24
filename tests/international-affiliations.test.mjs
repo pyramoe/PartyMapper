@@ -43,7 +43,6 @@ test('every affiliation label in the catalog has a registry record', () => {
   assert.deepEqual([...missing], []);
   for (const entry of registry.filter(item => !item.workbookId)) {
     assert.ok(entry.website || entry.wikipedia || entry.sources.length, entry.id);
-    assert.equal(entry.inheritIdeologies, false, entry.id);
   }
 });
 

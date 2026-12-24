@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { applyIdeologies, canonicalIdeologies, completeIdeologies, ideologiesOf, ideologyParents, IDEOLOGY_PARENTS, positionFromLabels } from '../web/ideologies.js';
+import { applyIdeologies, canonicalIdeologies, completeIdeologies, ideologiesOf, ideologyOrigin, ideologyParents, IDEOLOGY_PARENTS, namedIdeology, positionFromLabels, splitIdeologies } from '../web/ideologies.js';
 import { partyFiles } from '../scripts/normalize-catalog.mjs';
 import { appCatalog } from './app-catalog.mjs';
 
@@ -23,6 +23,31 @@ test('related but separate ideologies stay independent', () => {
     ['Popular sovereignty', 'Separatism'], ['Internationalism', 'Nationalism'], ['Post-Islamism', 'Islamism'], ['Trotskyism', 'Marxism–Leninism'],
     ['Left communism', 'Marxism–Leninism'], ['Anarchist communism', 'Marxism'], ['Anti-Zionism', 'Zionism'],
   ]) assert.ok(!completeIdeologies([tag]).includes(wrong), `${tag} → ${wrong}`);
+});
+
+test('tendencies on the left sit under their own tradition', () => {
+  for (const [tag, ...above] of [
+    ['Grantism', 'Trotskyism', 'Revolutionary Marxism', 'Communism'], ['Cannonism', 'Orthodox Trotskyism', 'Trotskyism'], ['Third camp Trotskyism', 'Trotskyism', 'Third camp socialism'],
+    ['Hoxhaism', 'Anti-revisionism', 'Marxism–Leninism'], ['Bordigism', 'Italian Communist Left', 'Left communism'], ['Platformism', 'Anarchist communism', 'Social anarchism', 'Anarchism'],
+    ['Nkrumahism–Toureism', 'Nkrumaism', 'Pan-Africanism', 'Scientific socialism'],
+  ]) for (const parent of above) assert.ok(completeIdeologies([tag]).includes(parent), `${tag} → ${parent}`);
+  // Where a current came from is history, not a broader ideology it still belongs to.
+  assert.equal(ideologyOrigin('Post-Morenism'), 'Morenism');
+  assert.ok(!completeIdeologies(['Post-Morenism']).includes('Morenism'));
+  // A profile shows the most specific labels first and counts each party once per broader label.
+  const { specific, broader } = splitIdeologies(['Marxism', 'Grantism', 'Trotskyism', 'Republicanism', 'Socialism', 'Communism']);
+  assert.deepEqual(specific, ['Grantism', 'Republicanism']);
+  assert.ok(broader.includes('Trotskyism') && !broader.includes('Grantism'));
+});
+
+test('names of adherents and translations lead to one tag', () => {
+  for (const [variant, name] of [
+    ['Grantite', 'Grantism'], ['Cliffite Trotskyism', 'Cliffism'], ['Morenist', 'Morenism'], ['Morenite', 'Morenism'], ['Taaffeism', 'Militant tradition'],
+    ['Labor Zionism', 'Labour Zionism'], ['Mariáteguism', 'Mariateguism'],
+  ]) {
+    assert.deepEqual(canonicalIdeologies([variant]), [name]);
+    assert.equal(namedIdeology(variant), name);
+  }
 });
 
 test('the hierarchy has no cycles and uses canonical names', () => {
@@ -84,7 +109,7 @@ test('the whole catalog uses one spelling and one name per ideology', () => {
 });
 
 test('matching uses the shared names even for ideologies the user typed', () => {
-  assert.deepEqual(ideologiesOf({ ideologies: ['trotskyism'] }), ['Trotskyism', 'Communism', 'Marxism', 'Socialism']);
+  assert.deepEqual(ideologiesOf({ ideologies: ['trotskyism'] }), ['Trotskyism', 'Revolutionary Marxism', 'Communism', 'Marxism', 'Socialism']);
   assert.deepEqual(ideologiesOf({ ideologies: ['Left-wing'] }), ['Left-wing']);
   assert.deepEqual(ideologiesOf({}), []);
   assert.ok(!ideologiesOf({ ideologies: ['Anti-independence'] }).includes('Separatism'));
