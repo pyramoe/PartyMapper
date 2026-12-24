@@ -374,7 +374,7 @@
       "nativeName": "Independencia",
       "englishName": "Independence",
       "abbreviation": "Independence",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#255FCF",
@@ -410,7 +410,16 @@
       ],
       "leader": "Osvaldo Jaldo",
       "leaderAsOf": "2026-12-01",
-      "position": "right"
+      "position": "right",
+      "verifiedAt": "2026-12-24",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Chamber of Deputies of the Nation",
+          "seats": 3,
+          "checkedAt": "2026-12-23",
+          "url": "https://www.diputados.gov.ar/diputados/"
+        }
+      ]
     },
     "ar-production-and-labour": {
       "listed": [
@@ -423,7 +432,7 @@
       "nativeName": "Producción y Trabajo",
       "englishName": "Production and Labour",
       "abbreviation": "PyT",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#6BBEB6",
@@ -457,6 +466,15 @@
       "leaderAsOf": "2026-03-17",
       "headquarters": [
         "San Juan"
+      ],
+      "verifiedAt": "2026-12-24",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Chamber of Deputies of the Nation",
+          "seats": 2,
+          "checkedAt": "2026-12-23",
+          "url": "https://www.diputados.gov.ar/diputados/"
+        }
       ]
     },
     "ar-fuerza-patria": {
@@ -673,7 +691,7 @@
       "nativeName": "Somos Energía para Renovar Santa Cruz",
       "englishName": "SER Santa Cruz",
       "abbreviation": "SER",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#0268B3",
@@ -710,6 +728,15 @@
       "leaderAsOf": "2026-12-01",
       "headquarters": [
         "Caleta Olivia"
+      ],
+      "verifiedAt": "2026-12-24",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Chamber of Deputies of the Nation",
+          "seats": 1,
+          "checkedAt": "2026-12-23",
+          "url": "https://www.diputados.gov.ar/diputados/"
+        }
       ]
     },
     "ar-mpn": {
@@ -5546,7 +5573,7 @@
       "nativeName": "Akali Dal (Waris Punjab De)",
       "englishName": "Akali Dal (Waris Punjab De)",
       "abbreviation": "AD(WPD)",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#FFC305",
@@ -5604,6 +5631,15 @@
         "Amritpal Singh",
         "Tarsem Singh",
         "Sarabjeet Singh Khalsa"
+      ],
+      "verifiedAt": "2026-12-24",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Lok Sabha",
+          "seats": 1,
+          "checkedAt": "2026-12-23",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392864948"
+        }
       ]
     },
     "in-sad": {
@@ -5745,7 +5781,7 @@
       "nativeName": "اصلاح‌طلبان",
       "englishName": "Iranian reformists",
       "abbreviation": "Reformists",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#008560",
@@ -5781,6 +5817,15 @@
       ],
       "headquarters": [
         "Tehran"
+      ],
+      "verifiedAt": "2026-12-24",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Islamic Consultative Assembly",
+          "seats": 43,
+          "checkedAt": "2026-12-23",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390406747"
+        }
       ]
     },
     "ir-iranian-principlists": {
@@ -5792,7 +5837,7 @@
       "nativeName": "اصول‌گرایان",
       "englishName": "Iranian principlists",
       "abbreviation": "Principlists",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#4169E1",
@@ -5817,6 +5862,15 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q17173896?oldid=2556293268"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Islamic Consultative Assembly",
+          "seats": 198,
+          "checkedAt": "2026-12-23",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390406747"
         }
       ]
     },
@@ -8014,7 +8068,15 @@
       ],
       "verifiedAt": "2026-12-20",
       "leader": "'Malichaba Lekhoaba",
-      "leaderAsOf": "2026-12-01"
+      "leaderAsOf": "2026-12-01",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 1,
+          "checkedAt": "2026-12-23",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388746570"
+        }
+      ]
     },
     "ls-basotho-patriotic-party": {
       "listed": [
@@ -8052,7 +8114,15 @@
       ],
       "verifiedAt": "2026-12-20",
       "leader": "Tefo Mapesela",
-      "leaderAsOf": "2026-12-01"
+      "leaderAsOf": "2026-12-01",
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 1,
+          "checkedAt": "2026-12-23",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388746570"
+        }
+      ]
     },
     "lr-up": {
       "listed": [
@@ -8101,6 +8171,14 @@
           "label": "Organization website",
           "url": "https://cdcliberia.org/",
           "checkedAt": "2026-12-20"
+        }
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "House of Representatives",
+          "seats": 25,
+          "checkedAt": "2026-12-23",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388746098"
         }
       ]
     },
@@ -8988,9 +9066,9 @@
       "parliamentaryRepresentation": [
         {
           "chamber": "National Assembly",
-          "seats": 7,
-          "totalSeats": 176,
-          "year": 2023
+          "seats": 5,
+          "checkedAt": "2026-12-23",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388746654"
         }
       ],
       "results": [
@@ -15374,6 +15452,14 @@
       ],
       "founders": [
         "Hugo Chávez"
+      ],
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "National Assembly",
+          "seats": 253,
+          "checkedAt": "2026-12-23",
+          "url": "https://www.asambleanacional.gob.ve/diputados?partido=AP"
+        }
       ]
     },
     "ve-psuv": {
@@ -17038,9 +17124,9 @@
       "parliamentaryRepresentation": [
         {
           "chamber": "Congress of New Caledonia",
-          "seats": 6,
-          "totalSeats": 54,
-          "year": 2026
+          "seats": 7,
+          "checkedAt": "2026-12-23",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388747628"
         }
       ],
       "results": [
