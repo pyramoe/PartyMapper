@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 2026-12-24 More data for historical left-wing organizations
+
+- Added founders, leaders, headquarters, dates and events to 18 records, each with its source. `bi-meproba` and `xk-omlk` now have founding dates.
+- `bs-vp` is recorded as Marxist–Leninist and `gm-moja` too, because sources found in this search say so.
+- `mw-lesoma` had Yatuta Chisiza, who died in 1967, as leader. It now has Attati Mpakati, and its own emblem instead of a generic hammer and sickle.
+- `km-pasoco` shows its flag.
+
 ## 2026-12-24 Third search for logos in parliament
 
 - **Own logos**: `lr-ltp` (register of Liberia's election commission), `gt-winaq` (Flags of the World), `cd-arr` and `cd-acc` (mediacongo.net, only 150 pixels wide).
