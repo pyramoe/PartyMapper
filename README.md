@@ -31,11 +31,11 @@ In **Find a territory**, type a name or code such as `ES-CT`. Press Enter to ope
 
 In **Auto-fill**, **Governing group** includes nonparty authorities and factions. **Largest party or group** uses parliamentary seats where meaningful and otherwise falls back to the governing group. See [coverage and exceptions](COVERAGE.md). To preview the result, check **Review changes before applying** to see each proposed selection. **Back** discards the preview. **Apply changes** keeps the displayed choices, including random picks. Undo reverses the whole fill in one step.
 
-To start quickly, choose **Who governs**, **Largest parties**, **Main opposition** or **Oldest parties** under **Start with a ready-made map**. They fill only empty territories. To apply a rule one territory at a time, check **Paint: apply only where I click** in **Auto-fill**, choose the rule, then click the map. Press Escape to stop.
+To start quickly, choose **Who governs**, **Largest parties**, **Main opposition** or **Oldest parties** under **Start with a ready-made map**. They fill only unpicked territories. To apply a rule one territory at a time, check **Paint: apply only where I click** in **Auto-fill**, choose the rule, then click the map. Press Escape to stop.
 
 Colour the map by **Party**, **EP group**, **Spectrum**, government **Role** or founding **Era**. Except in Party mode, a key shows how many territories fall in each group. Click a group to highlight it on screen; highlights are never exported. Right-click a territory to highlight every area held by its party.
 
-**Compare** lists the differences between this map and another saved map. You can copy the other map's picks into your empty territories or highlight the differences.
+**Compare** lists the differences between this map and another saved map. You can copy the other map's picks into your unpicked territories or highlight the differences.
 
 **Parliament** opens the legislature of the selected territory. **Seats** charts every seat and adds up a coalition against the majority. **Members** lists each person's party, parliamentary group and caucuses. **Organizations** shows the caucuses, factions and allied groups linked to each party. Member lists cover a limited set of chambers; see [coverage](COVERAGE.md).
 
