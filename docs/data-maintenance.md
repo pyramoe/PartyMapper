@@ -31,6 +31,10 @@ The transnational supplement can refer to an existing party by ID or define a cu
 
 Election results, chamber membership, and government roles can come from different dates and should retain their own evidence. Unknown seat counts and reported zero seats carry different meanings. [See the parliamentary guide](parliament.md).
 
+## What is left out
+
+Youth, student and women's wings of parties are not in the catalog. Do not add them to `data/affiliate-sources.json` or a party file. Parties with youth or women in their name, and youth movements that belong to no party, stay.
+
 ## Adding a territory or region
 
 1. Choose stable ISO alpha-2 and ISO 3166-2 identifiers where available. Document any local convention and whether a separately elected territory can inherit a parent assignment. Update the [geography builder](../scripts/build-geography.mjs) and review the generated boundaries in the relevant views.

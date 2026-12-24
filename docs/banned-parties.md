@@ -2,7 +2,7 @@
 
 The [Wikipedia list, revision 1391829092](https://en.wikipedia.org/w/index.php?oldid=1391829092) is the scope for this review. The date test includes any existence on or after 1 January 2000, including underground or exile activity, later legalization and renewed bans. The restriction year alone does not determine inclusion. A listed ban is a historical claim and does not establish current legal status or activity.
 
-Of 225 named table entries, 148 are represented below. The joint Russian entry has separate records for the Anti-Corruption Foundation and Navalny Headquarters. The two rows for Moldova’s Victory bloc describe one organization. The 77 remaining entries are listed separately below. Japan appears only in the prose and is retained for context outside the Ban history filter. Blanket bans without a roster, parties mentioned as successors or exceptions, and linked lists are outside this inventory.
+Of 225 named table entries, 147 are represented below. The joint Russian entry has separate records for the Anti-Corruption Foundation and Navalny Headquarters. The two rows for Moldova’s Victory bloc describe one organization. The 77 remaining entries are listed separately below. The Eurasian Youth Union, banned in Ukraine in 2011, is left out as the youth wing of the Eurasia Party. Japan appears only in the prose and is retained for context outside the Ban history filter. Blanket bans without a roster, parties mentioned as successors or exceptions, and linked lists are outside this inventory.
 
 Names, dates, links and classifications draw on Wikipedia contributors, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and Wikidata, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). See each profile for article revisions and other sources. Artwork has separate [credits and reuse terms](../data/logo-index.json). A related article covers a broader topic when a dedicated article could not be verified. Website links may be historical.
 
@@ -131,7 +131,6 @@ Names, dates, links and classifications draw on Wikipedia contributors, [CC BY-S
 | TR | People's Democracy Party | `tr-hadep` | 2003 | [Article](https://en.wikipedia.org/wiki/People%27s_Democracy_Party) | Published |
 | TR | Democratic Society Party | `tr-dtp` | 2009 | [Article](https://en.wikipedia.org/wiki/Democratic_Society_Party) | Published |
 | UA | Donetsk Republic | `ua-donetsk-republic` | 2007 | [Article](https://en.wikipedia.org/wiki/Donetsk_Republic_%28movement%29) | Published |
-| UA | Eurasian Youth Union | `ua-eurasian-youth-union` | 2011 | [Article](https://en.wikipedia.org/wiki/Eurasian_Youth_Union) | Published |
 | UA | Russian Unity | `ua-russian-unity` | 2014 | [Article](https://en.wikipedia.org/wiki/Russian_Unity) | Published |
 | UA | Russian Bloc | `ua-russian-bloc` | 2014 | [Article](https://en.wikipedia.org/wiki/Russian_Bloc_%28party%29) | Published |
 | UA | Communist Party of the Donetsk People’s Republic | `ua-kpdnr` | 2014 | [Article](https://en.wikipedia.org/wiki/Communist_Party_of_the_Donetsk_People's_Republic) | Published |
