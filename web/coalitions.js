@@ -37,6 +37,8 @@ const venezuela = wiki('2025_Venezuelan_parliamentary_election');
 const venezuelanBallot = 'https://efectococuyo.com/politica/partidos-nacionales-para-el-25-de-mayo-reinan-tarjetas-judicializadas-y-de-aprobacion-expres/';
 const apnu = 'https://newsroom.gy/2025/06/26/new-parties-join-apnu-coalition/';
 
+const egyptMovement = 'https://masr360.net/2026/09/20/%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9/';
+
 function ballot(id, nativeName, abbreviation, url, color, englishName) {
   return { ...record(id, nativeName, abbreviation, url, [], color, englishName),
     verifiedAt: '2026-12-20', distinctOrganization: true };
@@ -233,6 +235,11 @@ const lineups = [
   ['il-israelfirst-aleyarok', 'il-israelfirst il-aleyarok', israel, 2026, 'list'],
   ['ph-makabayan', 'ph-bayanmuna ph-gabriela ph-act ph-kabataan', wiki('Makabayan')],
   ['lk-npp', 'lk-jvp', wiki("National_People%27s_Power")],
+  ['eg-cdm', 'eg-karama eg-spap eg-bread-freedom eg-esp eg-ncp eg-dostour', egyptMovement],
+  ['eg-cdm', 'eg-ecp-comm', 'https://manassa.news/stories/32207'],
+  ['eg-cdm', 'eg-democratic-front', 'https://soulta4.net/?p=136733'],
+  ['eg-popular-front', 'eg-karama eg-esp eg-spap eg-ecp-comm eg-adnp eg-bread-freedom eg-ncp', 'https://www.vetogate.com/5215614'],
+  ['eg-peoples-right', 'eg-popular-front eg-hope-current eg-rs eg-democratic-front', 'https://manassa.news/news/26995', 2025],
 ];
 
 // The same organizations already had review IDs. Preserve saved selections and
@@ -304,7 +311,6 @@ const ideologies = [
   ['in-kcj', 1388017850, 'Secularism|Socialism|Democracy'],
   ['lb-march8', 1392604488, 'Anti-Zionism'],
   ['in-kcb', 1388134030, 'Democratic socialism'],
-  ['eg-cdm', 1389014727, 'Secularism'],
   ['cl-chile-vamos', 1389021471, 'Conservatism|Liberal conservatism|Economic liberalism'],
   ['in-jkc', 1355372656, 'Socialism'],
   ['in-kdp', 1387772626, 'Liberalism'],

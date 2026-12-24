@@ -76264,6 +76264,19 @@
     "acquiredAt": "2026-12-09T10:03:14.323Z",
     "logoVariants": []
   },
+  "eg-amal-misr": {
+    "logo": "/data/logos/85fc6a759ac01d0bfc7ca6c6fe3e4e0f2591c5a76266ab229bda0c8a1983b12c.svg",
+    "sha256": "85fc6a759ac01d0bfc7ca6c6fe3e4e0f2591c5a76266ab229bda0c8a1983b12c",
+    "format": "svg",
+    "sanitized": true,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
+    "author": "PartyMapper",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence": "Unofficial wordmark by PartyMapper",
+    "acquiredAt": "2026-12-24T13:19:02.000Z",
+    "logoVariants": []
+  },
   "eg-ansar": {
     "logo": "/data/logos/be0c43f1d7cea62ac3d13b1ac1311bf26c45e7edbee449f0d8d26e9b36d149b5.svg",
     "sha256": "be0c43f1d7cea62ac3d13b1ac1311bf26c45e7edbee449f0d8d26e9b36d149b5",
@@ -76353,6 +76366,19 @@
       "author": "",
       "logoVariants": []
     }
+  },
+  "eg-april-6": {
+    "logo": "/data/logos/e6e8d3b415206925a20d54e3ffaec156cfad7a6800c1311a989f9d7790ffff7d.svg",
+    "sha256": "e6e8d3b415206925a20d54e3ffaec156cfad7a6800c1311a989f9d7790ffff7d",
+    "format": "svg",
+    "sanitized": true,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
+    "author": "PartyMapper",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence": "Unofficial wordmark by PartyMapper",
+    "acquiredAt": "2026-12-24T13:19:02.000Z",
+    "logoVariants": []
   },
   "eg-arabism": {
     "logo": "/data/logos/fb750f55cdaedce5b179a635ea8cfb1ca86e049d61b70d8734f9a91ecb4db3ec.svg",
@@ -76445,17 +76471,25 @@
     "logoVariants": []
   },
   "eg-cdm": {
-    "logo": "/data/logos/7e594167ce7db6375d42947f45c9f697c8b525d43083daffa1dc063be54ffd06.svg",
-    "sha256": "7e594167ce7db6375d42947f45c9f697c8b525d43083daffa1dc063be54ffd06",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T05:22:28.000Z",
-    "logoVariants": []
+    "logo": "/data/logos/a1df8381ff059f820b7490743370f85dcd789cef15844159e8116a40e6418a7c.png",
+    "sha256": "a1df8381ff059f820b7490743370f85dcd789cef15844159e8116a40e6418a7c",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/web/coalitions.js",
+    "author": "eg-karama: Dignity Party 'Hizb Al Karama'; eg-spap: not recorded; eg-bread-freedom: not recorded; eg-esp: not recorded; eg-dostour: not recorded; eg-ecp-comm: not recorded",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T13:19:27.177Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "eg-karama",
+      "eg-spap",
+      "eg-bread-freedom",
+      "eg-esp",
+      "eg-dostour",
+      "eg-ecp-comm"
+    ]
   },
   "eg-civilization": {
     "logo": "/data/logos/4121cbe523b06778d32207d48213ad915f9a144ded060ab5ce024963720f3162.png",
@@ -76507,6 +76541,19 @@
     "licenseUrl": null,
     "evidence": "Wikipedia/Commons official party logo (en)",
     "acquiredAt": "2026-12-09T10:03:14.323Z",
+    "logoVariants": []
+  },
+  "eg-democratic-front": {
+    "logo": "/data/logos/10f383a45feb0975bd98edfb68cbc2a3376740d134099665280d35387483df2a.svg",
+    "sha256": "10f383a45feb0975bd98edfb68cbc2a3376740d134099665280d35387483df2a",
+    "format": "svg",
+    "sanitized": true,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
+    "author": "PartyMapper",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence": "Unofficial wordmark by PartyMapper",
+    "acquiredAt": "2026-12-24T13:19:02.000Z",
     "logoVariants": []
   },
   "eg-dfp": {
@@ -76828,6 +76875,19 @@
     "acquiredAt": "2026-12-09T10:03:14.323Z",
     "logoVariants": []
   },
+  "eg-erc": {
+    "logo": "/data/logos/b4ef4a590f09a40fd3a23b07bb767916d84c909fe2dbe5a6deaee1bc59b29862.svg",
+    "sha256": "b4ef4a590f09a40fd3a23b07bb767916d84c909fe2dbe5a6deaee1bc59b29862",
+    "format": "svg",
+    "sanitized": true,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
+    "author": "PartyMapper",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence": "Unofficial wordmark by PartyMapper",
+    "acquiredAt": "2026-12-24T13:19:02.000Z",
+    "logoVariants": []
+  },
   "eg-erp-nahda": {
     "logo": "/data/logos/336b486b1d3007df47cc2a7c690dc5125404381360ba7a6f1195f31d4f6a4d31.svg",
     "sha256": "336b486b1d3007df47cc2a7c690dc5125404381360ba7a6f1195f31d4f6a4d31",
@@ -77122,6 +77182,19 @@
       "logoVariants": []
     }
   },
+  "eg-genz002": {
+    "logo": "/data/logos/96fc0f00caf3b11a31b9706d884fad9e44aae706ed98e7866c11225f498f8494.svg",
+    "sha256": "96fc0f00caf3b11a31b9706d884fad9e44aae706ed98e7866c11225f498f8494",
+    "format": "svg",
+    "sanitized": true,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
+    "author": "PartyMapper",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence": "Unofficial wordmark by PartyMapper",
+    "acquiredAt": "2026-12-24T13:19:02.000Z",
+    "logoVariants": []
+  },
   "eg-ghad-thawra": {
     "logo": "/data/logos/fbc74a6c8b912a958eff3a356aa204e834ee42fefcbd9e11a2e40252df17e9c9.png",
     "sha256": "fbc74a6c8b912a958eff3a356aa204e834ee42fefcbd9e11a2e40252df17e9c9",
@@ -77198,6 +77271,20 @@
     "licenseUrl": null,
     "evidence": "Wikipedia/Commons official party logo (en)",
     "acquiredAt": "2026-12-09T10:03:14.323Z",
+    "logoVariants": []
+  },
+  "eg-hope-current": {
+    "logo": "/data/logos/d235ae1f27b7e0d51ca3301b19e7f9966ceee84841279039d8dde19d5ef8aa65.png",
+    "sha256": "d235ae1f27b7e0d51ca3301b19e7f9966ceee84841279039d8dde19d5ef8aa65",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:The_logo_of_the_Amal_Party_(2024).png",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/The_logo_of_the_Amal_Party_%282024%29.png/330px-The_logo_of_the_Amal_Party_%282024%29.png",
+    "author": "Hope Current Party",
+    "license": "See the Wikimedia Commons file page",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons party logo",
+    "acquiredAt": "2026-12-24T13:19:22.000Z",
     "logoVariants": []
   },
   "eg-hrcp": {
@@ -77356,6 +77443,21 @@
       "logoVariants": []
     }
   },
+  "eg-maydan": {
+    "logo": "/data/logos/09e8cacd0cdccc1b6386eadf9d708032063f72e0d2958e31e4078484e381498f.png",
+    "sha256": "09e8cacd0cdccc1b6386eadf9d708032063f72e0d2958e31e4078484e381498f",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://mydaneg.com/",
+    "assetUrl": "https://mydaneg.com/wp-content/themes/mayadeen/dist/img/logo.svg",
+    "author": "Maydan",
+    "license": "Party artwork; reuse terms not stated",
+    "licenseUrl": null,
+    "evidence": "Logo in the header of the official website, rendered as PNG",
+    "acquiredAt": "2026-12-24T13:19:22.000Z",
+    "originalSha256": "526800208d530d428fba611776bfb5bc3f69bd9ae96e194f55d30b6fda948310",
+    "logoVariants": []
+  },
   "eg-mb": {
     "logo": "/data/logos/a8478c347569b76fce3e454a4abad2286aa90fae5b51572fb857c1e8d539f574.svg",
     "sha256": "a8478c347569b76fce3e454a4abad2286aa90fae5b51572fb857c1e8d539f574",
@@ -77368,6 +77470,53 @@
     "evidence": "Wikipedia/Commons official party logo (en)",
     "acquiredAt": "2026-12-09T10:03:14.323Z",
     "logoVariants": []
+  },
+  "eg-mb-change": {
+    "logo": "/data/logos/a8478c347569b76fce3e454a4abad2286aa90fae5b51572fb857c1e8d539f574.svg",
+    "sha256": "a8478c347569b76fce3e454a4abad2286aa90fae5b51572fb857c1e8d539f574",
+    "format": "svg",
+    "sanitized": false,
+    "logoSource": "https://manassa.news/en/stories/32702",
+    "author": null,
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T13:19:27.177Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "eg-mb"
+    ]
+  },
+  "eg-mb-istanbul": {
+    "logo": "/data/logos/e179b8c29208bae363efe3c539b9a7f82d9dc2b1918b912836c7c8d5da5803a3.png",
+    "sha256": "e179b8c29208bae363efe3c539b9a7f82d9dc2b1918b912836c7c8d5da5803a3",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://www.ikhwanonline.com/",
+    "assetUrl": "https://www.ikhwanonline.com/themes/online/assets/images/logo.png",
+    "author": "Ikhwan Online",
+    "license": "Party artwork; reuse terms not stated",
+    "licenseUrl": null,
+    "evidence": "Emblem from the logo on the front’s website",
+    "acquiredAt": "2026-12-24T13:19:22.000Z",
+    "originalSha256": "212b0217a27b247b01d51bfbef6a5d53a2e5d2931b9a833b03a7304b1543258b",
+    "logoVariants": []
+  },
+  "eg-mb-london": {
+    "logo": "/data/logos/a8478c347569b76fce3e454a4abad2286aa90fae5b51572fb857c1e8d539f574.svg",
+    "sha256": "a8478c347569b76fce3e454a4abad2286aa90fae5b51572fb857c1e8d539f574",
+    "format": "svg",
+    "sanitized": false,
+    "logoSource": "https://manassa.news/en/stories/32702",
+    "author": null,
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T13:19:27.177Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "eg-mb"
+    ]
   },
   "eg-mep": {
     "logo": "/data/logos/138fe46e8bc367eaf4836f238bb0b4dbeeb57270ce254aa5cdeb91db3f1fd82a.png",
@@ -77448,16 +77597,16 @@
     "logoVariants": []
   },
   "eg-ncp": {
-    "logo": "/data/logos/8d00f2adfb59c9d22b5e6747dee4b334c4982fda9f3cd39f6e038a76ba062afc.svg",
-    "sha256": "8d00f2adfb59c9d22b5e6747dee4b334c4982fda9f3cd39f6e038a76ba062afc",
+    "logo": "/data/logos/26a328357d70d94ccd0040a6f67c9603eeda63d8f13c664444c15e5cc1d43ed3.svg",
+    "sha256": "26a328357d70d94ccd0040a6f67c9603eeda63d8f13c664444c15e5cc1d43ed3",
     "format": "svg",
-    "sanitized": false,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#egyptian-party-artwork",
+    "sanitized": true,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
     "author": "PartyMapper",
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial Arabic wordmark by PartyMapper",
-    "acquiredAt": "2026-12-20T18:18:20.030Z",
+    "evidence": "Unofficial wordmark by PartyMapper",
+    "acquiredAt": "2026-12-24T13:19:02.000Z",
     "logoVariants": [],
     "previousArtwork": {
       "logo": "/data/logos/7ea544b4ff263299a4f5389a99a9f0ac880817f1d347c241e83565076865d2b8.svg",
@@ -77667,6 +77816,23 @@
       "logoVariants": []
     }
   },
+  "eg-peoples-right": {
+    "logo": "/data/logos/9401f096db3f25ca646508ef23ec4f1c1e580119474668b2e9120b186b523785.png",
+    "sha256": "9401f096db3f25ca646508ef23ec4f1c1e580119474668b2e9120b186b523785",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/web/coalitions.js",
+    "author": "eg-hope-current: Hope Current Party; eg-rs: not recorded",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T13:19:27.177Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "eg-hope-current",
+      "eg-rs"
+    ]
+  },
   "eg-popular-current": {
     "logo": "/data/logos/bda19459e9c91b85684cb71dc05550e6af4cf9bb3a265feede82f29fb07f98e9.jpg",
     "sha256": "bda19459e9c91b85684cb71dc05550e6af4cf9bb3a265feede82f29fb07f98e9",
@@ -77693,6 +77859,27 @@
       "author": "",
       "logoVariants": []
     }
+  },
+  "eg-popular-front": {
+    "logo": "/data/logos/e7aaa3e7c2adfcf85ebc2a9f0dbd04ae0c30d55792037b1c0f58f24a99cad9ae.png",
+    "sha256": "e7aaa3e7c2adfcf85ebc2a9f0dbd04ae0c30d55792037b1c0f58f24a99cad9ae",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/web/coalitions.js",
+    "author": "eg-karama: Dignity Party 'Hizb Al Karama'; eg-esp: not recorded; eg-spap: not recorded; eg-ecp-comm: not recorded; eg-adnp: not recorded; eg-bread-freedom: not recorded",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T13:19:27.177Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "eg-karama",
+      "eg-esp",
+      "eg-spap",
+      "eg-ecp-comm",
+      "eg-adnp",
+      "eg-bread-freedom"
+    ]
   },
   "eg-quiver": {
     "logo": "/data/logos/b5e565215860d7d96fae3c163792692977a1702ca2e9c696143dd9840f3fa737.svg",
@@ -77956,6 +78143,21 @@
     "acquiredAt": "2026-12-09T10:08:21.536Z",
     "logoVariants": []
   },
+  "eg-src": {
+    "logo": "/data/logos/f557b74dc235da236a69e5d7c1f3cc9d75f7d92c97b386ebce69c85d5b91b464.png",
+    "sha256": "f557b74dc235da236a69e5d7c1f3cc9d75f7d92c97b386ebce69c85d5b91b464",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://soc-rev-egy.org/",
+    "assetUrl": "https://socrevegy.wordpress.com/wp-content/uploads/2024/04/d8aad98ad8a7d8b1-d8a7d984d8abd988d8b1d8a9-d8a7d984d8a7d8b4d8aad8b1d8a7d983d98ad8a9.jpg",
+    "author": "Socialist Revolution Current",
+    "license": "Party artwork; reuse terms not stated",
+    "licenseUrl": null,
+    "evidence": "Emblem cut out of the banner on the official website",
+    "acquiredAt": "2026-12-24T13:19:22.000Z",
+    "originalSha256": "2b0896d8c24eca59edb8982d4dfd83f4e8c6e8930e5a18806b2f85c2f5331030",
+    "logoVariants": []
+  },
   "eg-strong-egypt": {
     "logo": "/data/logos/ff150aa7015f8d28413d8dedde6d3ba3c43365bc6b5838c9268599e0d947c7ee.png",
     "sha256": "ff150aa7015f8d28413d8dedde6d3ba3c43365bc6b5838c9268599e0d947c7ee",
@@ -77980,6 +78182,21 @@
     "licenseUrl": null,
     "evidence": "Wikipedia/Commons official party logo (en)",
     "acquiredAt": "2026-12-09T10:03:14.323Z",
+    "logoVariants": []
+  },
+  "eg-technocrats": {
+    "logo": "/data/logos/1ce66ec68046ab69e3a195c0ec8a230c41cbe9176077178851391a13e40bf049.png",
+    "sha256": "1ce66ec68046ab69e3a195c0ec8a230c41cbe9176077178851391a13e40bf049",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://www.egytechnocratparty.com/",
+    "assetUrl": "https://www.egytechnocratparty.com/data/files/untitleddrawing3.png",
+    "author": "Technocrats of Egypt",
+    "license": "Party artwork; reuse terms not stated",
+    "licenseUrl": null,
+    "evidence": "Logo on the official website, empty margin removed",
+    "acquiredAt": "2026-12-24T13:19:22.000Z",
+    "originalSha256": "995e5acf18b05856861316fbc360bf79861a8ba1f10ea4d809c917b2e0b9c6f3",
     "logoVariants": []
   },
   "eg-udep": {

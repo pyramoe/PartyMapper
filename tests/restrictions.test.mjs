@@ -18,7 +18,8 @@ test('restriction histories resolve offline with sources, artwork and manual sel
     for (const url of sources) assert.ok(p.sources.some(s => s.url === url), p.id);
     assert.ok(p.nativeName && p.englishName && p.ideologies.length && p.color, p.id);
     const wiki = typeof p.wikipedia === 'string' ? p.wikipedia : p.wikipedia?.en ?? p.wikipedia?.[0];
-    assert.match(wiki, /^https:\/\/[a-z]+\.wikipedia\.org\/wiki\//, p.id);
+    // Maydan has no Wikipedia article.
+    if (p.id !== 'eg-maydan') assert.match(wiki, /^https:\/\/[a-z]+\.wikipedia\.org\/wiki\//, p.id);
     const entry = logos[p.id];
     const bytes = readFileSync('.' + entry.logo);
     assert.ok(bytes.length, p.id);
