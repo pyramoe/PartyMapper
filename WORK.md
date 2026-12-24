@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 2026-12-24 Public counts and country lists
+
+- The README, `package.json` and the page metadata say 9,000+ records (9,088 in the editor's catalog, counted without alternative IDs). The README now counts the records that show a logo (6,686) instead of index entries, which included drawn stand-ins.
+- `docs/geography.md` and the README name the subdivided countries they had left out, such as Croatia, India and Ethiopia.
+
 ## 2026-12-24 Banned parties in the party list
 
 - Banned parties that still operate (status `banned`) now stand between the active and the defunct parties, under every sort order. The full order is active, banned, defunct, worldwide. Exiled, underground and unverified parties stay with the active ones. Auto-fill is unchanged.

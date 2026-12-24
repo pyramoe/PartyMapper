@@ -1,15 +1,16 @@
 # PartyMapper
 
-PartyMapper is an offline-first worldwide editor for creating, comparing, and exporting political party maps. It covers **238 countries and territories**, **361 regional subdivisions**, 57 optional layers for overlapping parliaments such as the Sámi Parliaments, Serbia's national minority councils and India's autonomous district councils, **8,700+ party and movement records** (including borderless worldwide international organizations), and **8,690+ locally bundled logos**.
+PartyMapper is an offline-first worldwide editor for creating, comparing, and exporting political party maps. It covers **238 countries and territories**, **361 regional subdivisions**, 57 optional layers for overlapping parliaments such as the Sámi Parliaments, Serbia's national minority councils and India's autonomous district councils, **9,000+ party and movement records** (including borderless worldwide international organizations), and locally bundled logos for **6,600+** of them. The rest show their initials.
 
 [Open PartyMapper](https://partymapper.pyramoe.com) · [Geographic coverage](docs/geography.md) · [Party data coverage](COVERAGE.md) · [Work log](WORK.md)
 
 ## What you can map today
 
 - **World** covers sovereign states, autonomous regions, microstates, dependencies, and disputed or separate-ballot territories across Europe, the Americas, Africa, Asia, and Oceania.
-- **Europe** includes all European countries, microstates, dependencies, and regional subdivisions (including Belgium, Bosnia and Herzegovina, Cyprus, Denmark, Finland, France, Georgia, Germany, Italy, Moldova, Netherlands, Poland, Portugal, Serbia, Spain, Switzerland, and the United Kingdom).
-- **North America** includes Canada's 13 provinces and territories, the United States (50 states + DC), Mexico, Caribbean countries and dependencies, and Central America (including Belize, Costa Rica, and Panama), plus Greenland.
-- **Latin America** focuses on South America, Central America, Mexico, and the Caribbean. [See the territory inventory and coverage boundaries](docs/geography.md).
+- **Europe** includes all European countries, microstates, dependencies, and regional subdivisions in 24 of them, from Germany's 16 states and Spain's 17 communities to Czechia's 14 regions.
+- **North America** includes Canada's 13 provinces and territories, the United States (50 states + DC), Mexico (3 areas), Caribbean countries and dependencies, and Central America (including Belize, Costa Rica, and Panama), plus Greenland.
+- **Latin America** focuses on South America, Central America, Mexico, and the Caribbean, with 15 areas in Argentina and two in Bolivia.
+- **Africa, Asia, and Oceania** appear in the World view. India (36 states and union territories), Ethiopia, Australia, Iran, the Philippines, Pakistan, Japan and 16 other countries there have subdivisions. [See the territory inventory and coverage boundaries](docs/geography.md).
 
 Party records include native and English names, aliases and former names, colors and border-fitted logos, ideological tags, canonical European and international affiliations (`ABBR / Full Name`), election results, legislative seats, government or opposition roles, and documented bilateral relationships. Single-identity multinational parties (such as Volt Europa, MERA25/DiEM25, Hizb ut-Tahrir, A-APRP, ICC, EDE, the International Paneuropean Union, NMR, and cross-border UK/Irish/French/Middle Eastern branches) merge contiguously across national borders with unified logos and colors, while worldwide borderless organizations (`country: "INT"`, `worldwide: true`) can be selected in any territory worldwide. [See how records are sourced and reviewed](docs/data-maintenance.md).
 
