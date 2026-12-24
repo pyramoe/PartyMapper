@@ -5,6 +5,13 @@
 - 28 leaders and a few founding dates, founders and headquarters from local news, party websites and Kenya's party registrar, mostly in Guinea, Kenya, Nepal and Sint Maarten. Each has its source.
 - `sr-vhp` has Glenn Oehlers, provisional chair since May 2026. `cd-afdc` has Modeste Bahati Lukwebo, re-elected in March 2026 but not yet confirmed by the ministry.
 
+## 2026-12-24 Logos for every group in parliament
+
+- **Own logos**: `ar-despierta-chubut` and `ar-primero-los-saltenos` (cropped from Argentina's official 2025 ballots, so they are small), `mo-apsse`, `jo-islah`, `eg-rep` and `gb-tulo-mps`. `et-pec` and `et-wpdm` show their ballot symbols for the 2026 election.
+- **`et-wpdm`** is matched to the "Wolaita Peoples Democratic Front" of electionwatch.et, the only Wolaita party with a federal seat there.
+- **Borrowed logos**: 24 caucuses and coalitions without a logo of their own show their parties' logos, side by side when there are several. `borrowedFrom` in `data/logo-index.json` names the lenders. This was Claude's choice. Adding `borrowed` to the stand-in pattern in `web/logo-style.js` brings back the initials.
+- **Not added**: `Mada Logo.svg` on Wikimedia Commons is a Saudi payment network, not the Lebanese party.
+
 ## 2026-12-24 Logos for parties in parliament
 
 - Added the logos of the Mexican PRI, the Chinese Peasants' and Workers' Democratic Party and Guinea's RGT from their own websites, and four emblems from the register of Lesotho's electoral commission (`ls-lpc`, `ls-bcp`, `ls-rcl`, `ls-bdnp`). Nine come from Wikipedia or Wikimedia Commons: Israel's Together (`il-together`), Nepal's `np-jsp`, `pt-pirate`, `kr-dlp-2000`, and five whose wrong image had been removed (`jp-net`, `lb-sul`, `in-abhm`, `in-tvk`, `mx-uns`).

@@ -3294,16 +3294,17 @@
     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Democracia_para_Siempre_%28Uni%C3%B3n_C%C3%ADvica_Radical%29.png"
   },
   "ar-despierta-chubut": {
-    "logo": "/data/logos/92ff883f0f02df9b5e1f9ea4853351ad7d87b77fff12c57c2780fb74a7f3cb6c.svg",
-    "sha256": "92ff883f0f02df9b5e1f9ea4853351ad7d87b77fff12c57c2780fb74a7f3cb6c",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#parties-added-from-the-seat-charts",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T05:16:58.000Z",
+    "logo": "/data/logos/2277e287b66f17d99eb532444488180989d6d0ace1e94003fcf9c4e89798dc61.png",
+    "sha256": "2277e287b66f17d99eb532444488180989d6d0ace1e94003fcf9c4e89798dc61",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://www.argentina.gob.ar/elecciones-2025/boletas-unicas-papel-oficializadas",
+    "assetUrl": "https://www.argentina.gob.ar/sites/default/files/chubut-bup.png",
+    "author": "Gobierno de Argentina",
+    "license": "No license stated on the page",
+    "licenseUrl": null,
+    "evidence": "Logo on the official 2025 ballot of Chubut, cropped",
+    "acquiredAt": "2026-12-24T12:46:56.000Z",
     "logoVariants": []
   },
   "ar-ds": {
@@ -4470,16 +4471,17 @@
     "logoVariants": []
   },
   "ar-primero-los-saltenos": {
-    "logo": "/data/logos/351d862edb0229cc473dc7eb53094d0c58e455506d1656e4f66480a12af013a6.svg",
-    "sha256": "351d862edb0229cc473dc7eb53094d0c58e455506d1656e4f66480a12af013a6",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#parties-added-from-the-seat-charts",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T05:16:58.000Z",
+    "logo": "/data/logos/078fe638bfd45aea173e6ee169718bf513ba8945bc7e03efe258e76b75a19a0a.png",
+    "sha256": "078fe638bfd45aea173e6ee169718bf513ba8945bc7e03efe258e76b75a19a0a",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://www.argentina.gob.ar/elecciones-2025/boletas-unicas-papel-oficializadas",
+    "assetUrl": "https://www.argentina.gob.ar/sites/default/files/salta-bup.png",
+    "author": "Gobierno de Argentina",
+    "license": "No license stated on the page",
+    "licenseUrl": null,
+    "evidence": "Logo on the official 2025 ballot of Salta, cropped",
+    "acquiredAt": "2026-12-24T12:46:56.000Z",
     "logoVariants": []
   },
   "ar-pro": {
@@ -5914,30 +5916,36 @@
     "logoVariants": []
   },
   "au-labor-left": {
-    "logo": "/data/logos/fbbae4b4433e57933e091df9e999ddf12442fc7b3f1dd589957a4ca4cb1bee46.svg",
-    "sha256": "fbbae4b4433e57933e091df9e999ddf12442fc7b3f1dd589957a4ca4cb1bee46",
+    "logo": "/data/logos/ddd754f2f53fedfcd0a17d028f1fa7628d0e5c855d05fdc7ab2d3a05005a47ae.svg",
+    "sha256": "ddd754f2f53fedfcd0a17d028f1fa7628d0e5c855d05fdc7ab2d3a05005a47ae",
     "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
-    "logoVariants": []
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/Labor_Left",
+    "author": "Rileyb",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "au-alp"
+    ]
   },
   "au-labor-right": {
-    "logo": "/data/logos/61f108e66ddf150631bddf4f6bc0f8535c4f1e640d2c5a21ecb00240f0609135.svg",
-    "sha256": "61f108e66ddf150631bddf4f6bc0f8535c4f1e640d2c5a21ecb00240f0609135",
+    "logo": "/data/logos/ddd754f2f53fedfcd0a17d028f1fa7628d0e5c855d05fdc7ab2d3a05005a47ae.svg",
+    "sha256": "ddd754f2f53fedfcd0a17d028f1fa7628d0e5c855d05fdc7ab2d3a05005a47ae",
     "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
-    "logoVariants": []
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/Labor_Right",
+    "author": "Rileyb",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "au-alp"
+    ]
   },
   "au-lca": {
     "logo": "/data/logos/2adf0d791af12219ad0e48e68d4239598312d10b2ddf811b864503c93c53fc51.png",
@@ -5966,43 +5974,52 @@
     "logoVariants": []
   },
   "au-lib-centre-right": {
-    "logo": "/data/logos/458d734d76c1433c0f24894ab31e210b915875a1a7bb507603e3dcfdf6188421.svg",
-    "sha256": "458d734d76c1433c0f24894ab31e210b915875a1a7bb507603e3dcfdf6188421",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
-    "logoVariants": []
+    "logo": "/data/logos/eda689acd6590d9a5b4775c9a76a15c7a7bea1b1bb5fab4a624bcb483dbf6047.png",
+    "sha256": "eda689acd6590d9a5b4775c9a76a15c7a7bea1b1bb5fab4a624bcb483dbf6047",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/Centre_Right_(Liberal_Party_of_Australia)",
+    "author": "Liberal Party of Australia",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "au-lp"
+    ]
   },
   "au-lib-moderates": {
-    "logo": "/data/logos/74a5774ad84089ccaf085c4b1c519842510708276b7390b85f78dee6eadeaf34.svg",
-    "sha256": "74a5774ad84089ccaf085c4b1c519842510708276b7390b85f78dee6eadeaf34",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
-    "logoVariants": []
+    "logo": "/data/logos/eda689acd6590d9a5b4775c9a76a15c7a7bea1b1bb5fab4a624bcb483dbf6047.png",
+    "sha256": "eda689acd6590d9a5b4775c9a76a15c7a7bea1b1bb5fab4a624bcb483dbf6047",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/Moderates_(Liberal_Party_of_Australia)",
+    "author": "Liberal Party of Australia",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "au-lp"
+    ]
   },
   "au-lib-national-right": {
-    "logo": "/data/logos/69fc0925957cc8c4ea7dc5ac2bd0c15bda26dd5b11c88c643cae61dd6479cb2f.svg",
-    "sha256": "69fc0925957cc8c4ea7dc5ac2bd0c15bda26dd5b11c88c643cae61dd6479cb2f",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
-    "logoVariants": []
+    "logo": "/data/logos/eda689acd6590d9a5b4775c9a76a15c7a7bea1b1bb5fab4a624bcb483dbf6047.png",
+    "sha256": "eda689acd6590d9a5b4775c9a76a15c7a7bea1b1bb5fab4a624bcb483dbf6047",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/National_Right_(Liberal_Party_of_Australia)",
+    "author": "Liberal Party of Australia",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "au-lp"
+    ]
   },
   "au-lnp": {
     "logo": "/data/logos/d3f535d047e83ac8423497715f216bd54e7eb3325cde9879c1a86a63d93b5fa4.svg",
@@ -15000,6 +15017,23 @@
     "acquiredAt": "2026-12-07T21:29:00.374Z",
     "logoVariants": []
   },
+  "br-psdb-cid": {
+    "logo": "/data/logos/bbd9bc7fc614452a48651fa7a556ff2b4cbb23685d92d499128b3eca2a865015.png",
+    "sha256": "bbd9bc7fc614452a48651fa7a556ff2b4cbb23685d92d499128b3eca2a865015",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/web/coalitions.js",
+    "author": "br-psdb: Brazilian Social Democracy Party; br-cid: Partido Cidadania (Brasil)",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "br-psdb",
+      "br-cid"
+    ]
+  },
   "br-psol": {
     "logo": "/data/logos/a665a4383e9e910678104b42ee95ec5f732b2201c0a1347bf8d5356e54b92e4f.svg",
     "sha256": "a665a4383e9e910678104b42ee95ec5f732b2201c0a1347bf8d5356e54b92e4f",
@@ -15053,17 +15087,20 @@
     "logoVariants": []
   },
   "br-psol-mrb": {
-    "logo": "/data/logos/674fa39c0047d79ec8432c6c7103979c7eee595e53145e99b442e31573521daa.svg",
-    "sha256": "674fa39c0047d79ec8432c6c7103979c7eee595e53145e99b442e31573521daa",
+    "logo": "/data/logos/a665a4383e9e910678104b42ee95ec5f732b2201c0a1347bf8d5356e54b92e4f.svg",
+    "sha256": "a665a4383e9e910678104b42ee95ec5f732b2201c0a1347bf8d5356e54b92e4f",
     "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
-    "logoVariants": []
+    "sanitized": false,
+    "logoSource": "https://pt.wikipedia.org/wiki/Tend%C3%AAncias_do_Partido_Socialismo_e_Liberdade",
+    "author": "Partido Socialismo e Liberdade / Ziraldo",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "br-psol"
+    ]
   },
   "br-psol-primavera": {
     "logo": "/data/logos/762d8db9c445de82fa4950bf8bd7f30098966cd74b6bd966c98e3dfeaf9ba0b7.png",
@@ -15077,6 +15114,23 @@
     "evidence": "Organization website · published logo",
     "acquiredAt": "2026-12-23T13:53:56.871Z",
     "logoVariants": []
+  },
+  "br-psol-rede": {
+    "logo": "/data/logos/b974da77d39cb55a794e089b7693f3c9f9a88e93b450ced448bf1b9ebf49caa0.png",
+    "sha256": "b974da77d39cb55a794e089b7693f3c9f9a88e93b450ced448bf1b9ebf49caa0",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/web/coalitions.js",
+    "author": "br-psol: Partido Socialismo e Liberdade / Ziraldo; br-rede: Rede Sustentabilidade",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "br-psol",
+      "br-rede"
+    ]
   },
   "br-psol-semear": {
     "logo": "/data/logos/ebce2cc5a379864feef7fe9064d4320189ab3b26c0620f16c303faf54d38f8df.svg",
@@ -15207,6 +15261,24 @@
     "evidence": "Wikimedia Commons (File:Rede Sustentabilidade logo.svg)",
     "acquiredAt": "2026-12-07T21:28:57.515Z",
     "logoVariants": []
+  },
+  "br-renovacao": {
+    "logo": "/data/logos/27ecf7bd608aa202c818f8309782e25b14aafb6360949d22261663af39152c23.png",
+    "sha256": "27ecf7bd608aa202c818f8309782e25b14aafb6360949d22261663af39152c23",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/web/coalitions.js",
+    "author": "br-prd: Partido Renovação Democrática; br-sd: Solidariedade (Brasil); br-avante: Avante",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "br-prd",
+      "br-sd",
+      "br-avante"
+    ]
   },
   "br-rep": {
     "logo": "/data/logos/991383d58e5effe5a72c40dbb68a618f9d3450052973e5283b161fb2345e1d25.svg",
@@ -77758,29 +77830,18 @@
     }
   },
   "eg-rep": {
-    "logo": "/data/logos/5bad03321717025d5f0fd494c94cad35652ff54a44e4fae885baa3da4735bc0b.svg",
-    "sha256": "5bad03321717025d5f0fd494c94cad35652ff54a44e4fae885baa3da4735bc0b",
-    "format": "svg",
+    "logo": "/data/logos/f0d8e3fce96b0fd0298c0348461964e3f7ae9fe144f7656180b40c2baa3b1d5e.png",
+    "sha256": "f0d8e3fce96b0fd0298c0348461964e3f7ae9fe144f7656180b40c2baa3b1d5e",
+    "format": "png",
     "sanitized": false,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#egyptian-party-artwork",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial Arabic wordmark by PartyMapper",
-    "acquiredAt": "2026-12-20T18:18:20.022Z",
-    "logoVariants": [],
-    "previousArtwork": {
-      "logo": "/data/logos/c52b772790f06e2ec1a05f742f566d8d5fe5e23660fa3dcc7e203aed566e91ff.svg",
-      "logoSource": "",
-      "sha256": "c52b772790f06e2ec1a05f742f566d8d5fe5e23660fa3dcc7e203aed566e91ff",
-      "acquiredAt": "2026-12-09T10:08:21.536Z",
-      "evidence": "Generated monogram badge (no official logo on Wikimedia Commons/Wikipedia)",
-      "format": "svg",
-      "license": "CC0 1.0",
-      "licenseUrl": "",
-      "author": "",
-      "logoVariants": []
-    }
+    "logoSource": "https://www.almsryeen.com/",
+    "assetUrl": "https://www.almsryeen.com/ix/GfX/logo250.png",
+    "author": "www.almsryeen.com",
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "evidence": "Official party website (www.almsryeen.com)",
+    "acquiredAt": "2026-12-24T12:46:56.000Z",
+    "logoVariants": []
   },
   "eg-rev-guards": {
     "logo": "/data/logos/7875579a238635e3f8d68f6bd70369af3532a5d9c19d2e5be579c34fc3842d85.svg",
@@ -108186,16 +108247,17 @@
     "logoVariants": []
   },
   "et-pec": {
-    "logo": "/data/logos/65e2baf02f1b358eb08ea3343c15bbc47453267a0887cc590b8d994c1235ebed.svg",
-    "sha256": "65e2baf02f1b358eb08ea3343c15bbc47453267a0887cc590b8d994c1235ebed",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#parliamentary-party-coverage-2026-12-23",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T00:00:00.000Z",
+    "logo": "/data/logos/3f27ae1e589d56d093da652db706fcc3a028d071c994106f4e1ea235537906cc.png",
+    "sha256": "3f27ae1e589d56d093da652db706fcc3a028d071c994106f4e1ea235537906cc",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://electionwatch.et/parties/peace-for-ethiopia-coalition",
+    "assetUrl": "https://electionwatch.et/symbols/peace-for-ethiopia-coalition.png",
+    "author": null,
+    "license": "No license stated on the page",
+    "licenseUrl": null,
+    "evidence": "Ballot symbol for the 2026 election, published by electionwatch.et",
+    "acquiredAt": "2026-12-24T12:46:56.000Z",
     "logoVariants": []
   },
   "et-pp": {
@@ -108370,16 +108432,17 @@
     "logoVariants": []
   },
   "et-wpdm": {
-    "logo": "/data/logos/6a856bfa7e7573e807c8ed528c5f93d8dde983a8d13cb6d6cc2a503ef6e6c020.svg",
-    "sha256": "6a856bfa7e7573e807c8ed528c5f93d8dde983a8d13cb6d6cc2a503ef6e6c020",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#parliamentary-party-coverage-2026-12-23",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T00:00:00.000Z",
+    "logo": "/data/logos/19da12604eea10a0906d0f5039551cc36b6e83c85e9aecd20b242988e8ec9a17.png",
+    "sha256": "19da12604eea10a0906d0f5039551cc36b6e83c85e9aecd20b242988e8ec9a17",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://electionwatch.et/results/party/wolaita-peoples-democratic-front/",
+    "assetUrl": "https://electionwatch.et/symbols/wolaita-peoples-democratic-front.png",
+    "author": null,
+    "license": "No license stated on the page",
+    "licenseUrl": null,
+    "evidence": "Ballot symbol for the 2026 election, published by electionwatch.et",
+    "acquiredAt": "2026-12-24T12:46:56.000Z",
     "logoVariants": []
   },
   "et-wsdp": {
@@ -111954,17 +112017,20 @@
     "logoVariants": []
   },
   "gb-common-sense": {
-    "logo": "/data/logos/bd2ed4016c36e51d2b44e94753107fa4153eefa3725f2bdbaf0ca6fbba0bbbfe.svg",
-    "sha256": "bd2ed4016c36e51d2b44e94753107fa4153eefa3725f2bdbaf0ca6fbba0bbbfe",
+    "logo": "/data/logos/0577cef3a39333b61d44c38ba1258620722f5308d16457797be671f046a2b76b.svg",
+    "sha256": "0577cef3a39333b61d44c38ba1258620722f5308d16457797be671f046a2b76b",
     "format": "svg",
     "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
-    "logoVariants": []
+    "logoSource": "https://en.wikipedia.org/wiki/Common_Sense_Group",
+    "author": null,
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "gb-con"
+    ]
   },
   "gb-communist-league": {
     "logo": "/data/logos/ebbf2fbf3f7a1632af300b1e48451dca1a7e44b2ca55946c4ffa6d6b8d2abb18.svg",
@@ -112848,17 +112914,20 @@
     "logoVariants": []
   },
   "gb-lrc": {
-    "logo": "/data/logos/2bd2e144a5ea75e256db42aacb5aa6e6370e9542923fb5bc7fee7a216b3fdc6d.svg",
-    "sha256": "2bd2e144a5ea75e256db42aacb5aa6e6370e9542923fb5bc7fee7a216b3fdc6d",
+    "logo": "/data/logos/06785ebf11f2837c218c27dad4da2d83f92b50be121bd677df1766b8d0ea0c79.svg",
+    "sha256": "06785ebf11f2837c218c27dad4da2d83f92b50be121bd677df1766b8d0ea0c79",
     "format": "svg",
     "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
-    "logoVariants": []
+    "logoSource": "https://en.wikipedia.org/wiki/Labour_Representation_Committee_(2004)",
+    "author": "The Labour Party",
+    "license": "Official Labour Party logo, marked non-free at source",
+    "licenseUrl": "https://en.wikipedia.org/wiki/File:Labour_Party_(UK)_logo.svg#Licensing",
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "gb-lab"
+    ]
   },
   "gb-lu": {
     "logo": "/data/logos/f504491c360c6d39be7b5e776b53f785058b67b8de3e3937dd1833bb15550abc.jpg",
@@ -113243,17 +113312,20 @@
     "logoVariants": []
   },
   "gb-nrg": {
-    "logo": "/data/logos/cd41d2039927da58f18f0e2fcf46aac77df8395f1e35412905a45e73e66c1164.svg",
-    "sha256": "cd41d2039927da58f18f0e2fcf46aac77df8395f1e35412905a45e73e66c1164",
+    "logo": "/data/logos/0577cef3a39333b61d44c38ba1258620722f5308d16457797be671f046a2b76b.svg",
+    "sha256": "0577cef3a39333b61d44c38ba1258620722f5308d16457797be671f046a2b76b",
     "format": "svg",
     "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
-    "logoVariants": []
+    "logoSource": "https://en.wikipedia.org/wiki/Northern_Research_Group",
+    "author": null,
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "gb-con"
+    ]
   },
   "gb-official-monster-raving-loony-party": {
     "logo": "/data/logos/16ab7d508226aeb53ef3101927d877ae0f2168cd92e398619bab251ce8c0a819.png",
@@ -113269,17 +113341,20 @@
     "logoVariants": []
   },
   "gb-one-nation": {
-    "logo": "/data/logos/945906379ddb92a4e3fc7a5461751f969fe43b42dd9c8d89a526ffa9ac3b1f75.svg",
-    "sha256": "945906379ddb92a4e3fc7a5461751f969fe43b42dd9c8d89a526ffa9ac3b1f75",
+    "logo": "/data/logos/0577cef3a39333b61d44c38ba1258620722f5308d16457797be671f046a2b76b.svg",
+    "sha256": "0577cef3a39333b61d44c38ba1258620722f5308d16457797be671f046a2b76b",
     "format": "svg",
     "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
-    "logoVariants": []
+    "logoSource": "https://en.wikipedia.org/wiki/One_Nation_Conservatives_(caucus)",
+    "author": null,
+    "license": "Official party logo",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "gb-con"
+    ]
   },
   "gb-open-labour": {
     "logo": "/data/logos/9ad0c206b9331ecd214f0e15d7b2e33835566b544783adc1ae27cc53a2c9624a.png",
@@ -114262,16 +114337,17 @@
     "logoVariants": []
   },
   "gb-tulo-mps": {
-    "logo": "/data/logos/fa686c0cefa01804f29a2a04841e66e7f510544b8b38c2361b330fe273c8c093.svg",
-    "sha256": "fa686c0cefa01804f29a2a04841e66e7f510544b8b38c2361b330fe273c8c093",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
+    "logo": "/data/logos/be7154d430ca56782e2d1f97ac2b285c5926293552e9abc8480d32c1869378f6.png",
+    "sha256": "be7154d430ca56782e2d1f97ac2b285c5926293552e9abc8480d32c1869378f6",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://labourunions.org.uk/trade-union-group/",
+    "assetUrl": "https://d1bjkg80djm167.cloudfront.net/uploads/2025/07/TUG-Logo-1200-width.png",
+    "author": "labourunions.org.uk",
+    "license": "Official logo of the group",
+    "licenseUrl": null,
+    "evidence": "Official website (labourunions.org.uk)",
+    "acquiredAt": "2026-12-24T12:46:56.000Z",
     "logoVariants": []
   },
   "gb-tuv": {
@@ -126421,17 +126497,20 @@
     "logoVariants": []
   },
   "il-homat-torat-yisrael": {
-    "logo": "/data/logos/9cf1a85ef3ec0408c4d9dcd93a37a209184b2c23629aed4af9ca2f03a33df877.svg",
-    "sha256": "9cf1a85ef3ec0408c4d9dcd93a37a209184b2c23629aed4af9ca2f03a33df877",
+    "logo": "/data/logos/a0ccba99ba9057474c6d4020860ccccc0701c2766fa70641e744a00cfa1cf80b.svg",
+    "sha256": "a0ccba99ba9057474c6d4020860ccccc0701c2766fa70641e744a00cfa1cf80b",
     "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#parliamentary-party-coverage-2026-12-23",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T00:00:00.000Z",
-    "logoVariants": []
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/Homat_Torat_Yisrael",
+    "author": "United Torah Judaism",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "il-utj"
+    ]
   },
   "il-israelfirst": {
     "logo": "/data/logos/9dd48df7c9e24036e60f39097b61e54f6146fe9433ced3a47f7e09b03236f655.png",
@@ -131061,17 +131140,20 @@
     }
   },
   "iq-uitf": {
-    "logo": "/data/logos/6d9f5a24427ba1d17bd887b03d3cda885ea359c29ae53d68e6297dfc0272411a.svg",
-    "sha256": "6d9f5a24427ba1d17bd887b03d3cda885ea359c29ae53d68e6297dfc0272411a",
+    "logo": "/data/logos/ea482297495c9a77ed848c87f057100227096f6ce8f33032170dfb1843cd26d9.svg",
+    "sha256": "ea482297495c9a77ed848c87f057100227096f6ce8f33032170dfb1843cd26d9",
     "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#parliamentary-party-coverage-2026-12-23",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T00:00:00.000Z",
-    "logoVariants": []
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election",
+    "author": null,
+    "license": "Public domain / Wikimedia Commons",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "iq-itf"
+    ]
   },
   "iq-wasit-ajmal": {
     "logo": "/data/logos/babaf209f270d23d494cdd9882dde1d8744d49d5b2384217136559381c503dbc.jpg",
@@ -131680,6 +131762,48 @@
     "evidence": "Wikipedia/Commons official party logo (en)",
     "acquiredAt": "2026-12-09T10:55:31.281Z",
     "logoVariants": []
+  },
+  "ir-iranian-principlists": {
+    "logo": "/data/logos/d05f68263980d1029ef1b011eaa2ef732afb19d6fbf08e643af5cffa508f7c18.png",
+    "sha256": "d05f68263980d1029ef1b011eaa2ef732afb19d6fbf08e643af5cffa508f7c18",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/web/coalitions.js",
+    "author": "ir-paydari: not recorded; ir-sstq: not recorded; ir-fadayeen: not recorded; ir-mtpii: not recorded; ir-cca: not recorded; ir-ccirf: not recorded",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "ir-paydari",
+      "ir-sstq",
+      "ir-fadayeen",
+      "ir-mtpii",
+      "ir-cca",
+      "ir-ccirf"
+    ]
+  },
+  "ir-iranian-reformists": {
+    "logo": "/data/logos/1790f60e596b350ea7a5bbd2d77039a04120d95037463db7373a3255f88a8cc3.png",
+    "sha256": "1790f60e596b350ea7a5bbd2d77039a04120d95037463db7373a3255f88a8cc3",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/web/coalitions.js",
+    "author": "ir-ecp: not recorded; ir-uiipp: not recorded; ir-mdp: not recorded; ir-acc: not recorded; ir-ntp: not recorded; ir-neda: not recorded",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "ir-ecp",
+      "ir-uiipp",
+      "ir-mdp",
+      "ir-acc",
+      "ir-ntp",
+      "ir-neda"
+    ]
   },
   "ir-isa": {
     "logo": "/data/logos/71934b9499b79fce66131b05be1a0055e88f95cb3f924e01693e9b4fe93d19d4.svg",
@@ -133035,17 +133159,23 @@
     "logoVariants": []
   },
   "it-autonomies-group": {
-    "logo": "/data/logos/d540a0651e970941af6cc19b3a3a76ffd749b86abd64529fce0132dc57b61a71.svg",
-    "sha256": "d540a0651e970941af6cc19b3a3a76ffd749b86abd64529fce0132dc57b61a71",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
-    "logoVariants": []
+    "logo": "/data/logos/a9e6c444e8ccc4af5175efb26e7e50ff2c4799ca4cbe3621a5351c201bf0b572.png",
+    "sha256": "a9e6c444e8ccc4af5175efb26e7e50ff2c4799ca4cbe3621a5351c201bf0b572",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://www.quirinale.it/elementi/72488",
+    "author": "epm-it-svp: not recorded; epm-it-patt: not recorded; epm-it-campobase: not recorded; it-scn: not recorded",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "epm-it-svp",
+      "epm-it-patt",
+      "epm-it-campobase",
+      "it-scn"
+    ]
   },
   "it-avs": {
     "logo": "/data/logos/5aa5a6c00e4e077431c73378ee6c3fb84b877f1c0a9a625b1f78fa43517d5b35.svg",
@@ -136245,16 +136375,17 @@
     "logoVariants": []
   },
   "jo-islah": {
-    "logo": "/data/logos/df8d603c9a51fd75cd96d0cc74976fb868ed3ed1ca68b291557b46e03f48a000.svg",
-    "sha256": "df8d603c9a51fd75cd96d0cc74976fb868ed3ed1ca68b291557b46e03f48a000",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#parties-added-from-the-seat-charts",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T05:18:16.000Z",
+    "logo": "/data/logos/01cfc8ae64b5e2bcdadc988f78c74ac6fb689af8978a0a037491b37629d09cd9.jpg",
+    "sha256": "01cfc8ae64b5e2bcdadc988f78c74ac6fb689af8978a0a037491b37629d09cd9",
+    "format": "jpg",
+    "sanitized": false,
+    "logoSource": "https://jppm.info/%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A-%D9%8A%D8%BA%D9%8A%D9%91%D8%B1-%D9%85%D8%B3%D9%85%D8%A7%D9%87-%D8%B1%D8%B3%D9%85%D9%8A%D8%A7%D9%8B-%D8%A5/",
+    "assetUrl": "https://jppm.info/wp-content/uploads/2026/04/لوغو-حزب-الإصلاح.jpg",
+    "author": null,
+    "license": "No license stated on the page",
+    "licenseUrl": null,
+    "evidence": "Party logo published by the Jordanian Political Parties Monitor",
+    "acquiredAt": "2026-12-24T12:46:56.000Z",
     "logoVariants": []
   },
   "jo-jasbp": {
@@ -137417,17 +137548,20 @@
     "logoVariants": []
   },
   "jp-shikokai": {
-    "logo": "/data/logos/f7e9829b13b00547fc387dab91467591e9fc88f477ce38f1be3f89a356a7196b.svg",
-    "sha256": "f7e9829b13b00547fc387dab91467591e9fc88f477ce38f1be3f89a356a7196b",
+    "logo": "/data/logos/afdf688f9ab96e80cf22ca9115ee602e8d5766ea9ab24d52faa4579a9233580b.svg",
+    "sha256": "afdf688f9ab96e80cf22ca9115ee602e8d5766ea9ab24d52faa4579a9233580b",
     "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T03:50:59.000Z",
-    "logoVariants": []
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/Shik%C5%8Dkai",
+    "author": "アップロード者と同じ",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "jp-ldp"
+    ]
   },
   "jp-shimpu": {
     "logo": "/data/logos/9cc504c06b74a5404f84f717a2f82eaedd023c330da9172007b35a2b46e7b2d9.svg",
@@ -141960,17 +142094,23 @@
     "logoVariants": []
   },
   "lb-forces-of-change": {
-    "logo": "/data/logos/c6821b53f4252c7b6a97f281c36fee7b73f91e3b2da965185659f1b6db823e6c.svg",
-    "sha256": "c6821b53f4252c7b6a97f281c36fee7b73f91e3b2da965185659f1b6db823e6c",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#linked-organizations",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T05:22:28.000Z",
-    "logoVariants": []
+    "logo": "/data/logos/b7af64d64e3b69be72d91b9e37f7f3ca9f2c66a8fa29693be8382537d78b560e.png",
+    "sha256": "b7af64d64e3b69be72d91b9e37f7f3ca9f2c66a8fa29693be8382537d78b560e",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/Forces_of_Change",
+    "author": "lb-taqaddom: not recorded; lb-lana: not recorded; lb-relebanon: ReLebanon; lb-watani: Watani Alliance",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "lb-taqaddom",
+      "lb-lana",
+      "lb-relebanon",
+      "lb-watani"
+    ]
   },
   "lb-fplc": {
     "logo": "/data/logos/02ffa5e9c52b833395ad23f315a2fde64f6e869f18a94bca4ac843baf8e4a821.svg",
@@ -149638,17 +149778,20 @@
     "mapLogoBase": "/data/logos/cc0ee59acb0d1340f5ad1a06be3b9cc9a43411d607c2ec1bdbd94a8f65883f12.webp"
   },
   "me-snp-demos": {
-    "logo": "/data/logos/12c47ee5907f1cb277a41fe3b074432d961b9ce7836306e829672217e202f9d8.svg",
-    "sha256": "12c47ee5907f1cb277a41fe3b074432d961b9ce7836306e829672217e202f9d8",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#european-party-artwork",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-20T23:21:59.918Z",
+    "logo": "/data/logos/cc0ee59acb0d1340f5ad1a06be3b9cc9a43411d607c2ec1bdbd94a8f65883f12.webp",
+    "sha256": "cc0ee59acb0d1340f5ad1a06be3b9cc9a43411d607c2ec1bdbd94a8f65883f12",
+    "format": "webp",
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/2023_Montenegrin_parliamentary_election",
+    "author": null,
+    "license": null,
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its party",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
     "logoVariants": [],
+    "borrowedFrom": [
+      "me-snp"
+    ],
     "previousArtwork": {
       "logo": "/data/logos/44d7753d1babb0ce7dc8a78a2ce09399180b4d758310da4709375bff82c825b0.svg",
       "logoSource": null,
@@ -153398,16 +153541,17 @@
     "logoVariants": []
   },
   "mo-apsse": {
-    "logo": "/data/logos/5c6c0282e1d922049cb6be8308caf950034cc8c2d584be50799cf7c040f6261b.svg",
-    "sha256": "5c6c0282e1d922049cb6be8308caf950034cc8c2d584be50799cf7c040f6261b",
-    "format": "svg",
+    "logo": "/data/logos/d8bbeef76760287034c204b8972b75f8b1ddf973e405f27105da895a492ce90a.jpg",
+    "sha256": "d8bbeef76760287034c204b8972b75f8b1ddf973e405f27105da895a492ce90a",
+    "format": "jpg",
     "sanitized": false,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Generated monogram emblem (no official logo file on Wikimedia/party site)",
-    "acquiredAt": "2026-12-09T12:42:15.110Z",
+    "logoSource": "https://www.eal.gov.mo/zh_hant/pp.html",
+    "assetUrl": "https://www.eal.gov.mo/images/2025/candidates/logo/2025年澳門立法會選舉(間接選舉)提名委員會_社會服務教育促進會_彩色標誌.jpg",
+    "author": null,
+    "license": "No license stated on the page",
+    "licenseUrl": null,
+    "evidence": "Emblem in the candidate list of the Macau Legislative Assembly Electoral Affairs Commission",
+    "acquiredAt": "2026-12-24T12:46:56.000Z",
     "logoVariants": []
   },
   "mo-cccae": {
@@ -154037,6 +154181,25 @@
     "acquiredAt": "2026-12-09T11:58:53.572Z",
     "logoVariants": []
   },
+  "mr-apf": {
+    "logo": "/data/logos/93452d604459d29742bef1e14de32ca3503baa4631be52f7874f7c2a2148b911.png",
+    "sha256": "93452d604459d29742bef1e14de32ca3503baa4631be52f7874f7c2a2148b911",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/Alliance_of_People%27s_Forces",
+    "author": "mr-ufp: not recorded; mr-rfd: Rassemblement des Forces Démocratiques - Mauritanie; mr-frud: Republican Front for Unity and Democracy; mr-hope-mauritania: See file description",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "mr-ufp",
+      "mr-rfd",
+      "mr-frud",
+      "mr-hope-mauritania"
+    ]
+  },
   "mr-app": {
     "logo": "/data/logos/c8a0735718ff8d1c5d8b930d8851447b3ae353b3679ccf37a20348180120c8c9.svg",
     "sha256": "c8a0735718ff8d1c5d8b930d8851447b3ae353b3679ccf37a20348180120c8c9",
@@ -154077,17 +154240,21 @@
     "logoVariants": []
   },
   "mr-democratic-alternation-pole": {
-    "logo": "/data/logos/753f41b449c17d0b8241bcf00d97ab90887c7ac2324b5c98cfbb284f7127e494.svg",
-    "sha256": "753f41b449c17d0b8241bcf00d97ab90887c7ac2324b5c98cfbb284f7127e494",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#parliamentary-party-coverage-2026-12-23",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-23T00:00:00.000Z",
-    "logoVariants": []
+    "logo": "/data/logos/f0798b2ac2c89a1bff81c122a9bf94df176b0dde931e81a27b9948ed5f2c0dd5.png",
+    "sha256": "f0798b2ac2c89a1bff81c122a9bf94df176b0dde931e81a27b9948ed5f2c0dd5",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/web/coalitions.js",
+    "author": "mr-rag: not recorded; mr-sawab: not recorded",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
+    "logoVariants": [],
+    "borrowedFrom": [
+      "mr-rag",
+      "mr-sawab"
+    ]
   },
   "mr-forward": {
     "logo": "/data/logos/19bb6ad100d7f2bf5f932eb31f07875219ea202f818d2a291f32e21a0278d01b.svg",
@@ -173967,17 +174134,21 @@
     }
   },
   "rs-albanian-coalition-of-presevo-valley": {
-    "logo": "/data/logos/f77889baeab570f3214095596729cf6cf4801988afd06235a3b3182752e1c843.svg",
-    "sha256": "f77889baeab570f3214095596729cf6cf4801988afd06235a3b3182752e1c843",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#european-party-artwork",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-20T23:22:00.421Z",
+    "logo": "/data/logos/12392089fa70d0c1b7f078d16a1975f7b9c8ba34b550e5c140a6fd9f274f6875.png",
+    "sha256": "12392089fa70d0c1b7f078d16a1975f7b9c8ba34b550e5c140a6fd9f274f6875",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/web/coalitions.js",
+    "author": "rs-pdd: not recorded; rs-alternative-for-changes: Alternative for Changes",
+    "license": "See the record of each party in borrowedFrom",
+    "licenseUrl": null,
+    "evidence": "Borrowed: logo of its member parties",
+    "acquiredAt": "2026-12-24T12:47:22.156Z",
     "logoVariants": [],
+    "borrowedFrom": [
+      "rs-pdd",
+      "rs-alternative-for-changes"
+    ],
     "previousArtwork": {
       "logo": "/data/logos/eb64f4aea105a4d94138383c77526f361abbf9652fdbc855ac9d1ec3f1664cd3.svg",
       "logoSource": null,
