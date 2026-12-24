@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { applyIdeologies, canonicalIdeologies, completeIdeologies, ideologyParents, IDEOLOGY_PARENTS } from '../web/ideologies.js';
+import { applyIdeologies, canonicalIdeologies, completeIdeologies, ideologiesOf, ideologyParents, IDEOLOGY_PARENTS, positionFromLabels } from '../web/ideologies.js';
 import { partyFiles } from '../scripts/normalize-catalog.mjs';
+import { appCatalog } from './app-catalog.mjs';
 
 const rows = [...partyFiles, 'transnational-parties'].flatMap(name => JSON.parse(readFileSync(`data/${name}.json`, 'utf8')));
 const party = id => rows.find(row => row.id === id);
@@ -49,4 +50,42 @@ test('runtime completion leaves edited ideologies as entered', () => {
   applyIdeologies(parties, { b: { ideologies: ['Trotskyism'] } });
   assert.ok(parties.get('a').ideologies.includes('Socialism'));
   assert.deepEqual(parties.get('b').ideologies, ['Trotskyism']);
+});
+
+test('one ideology has one name', () => {
+  for (const [variant, name] of [
+    ['anti‑capitalism', 'Anti-capitalism'], ['Marxism-Leninism', 'Marxism–Leninism'], ['Ba’athism', "Ba'athism"], ['Liberalism (Polish)', 'Liberalism'],
+    ['Kurdish minority politics', 'Kurdish minority interests'], ['Kurdish minority rights', 'Kurdish minority interests'], ['National minority interests', 'Minority interests'],
+    ['Unionism in the United Kingdom', 'British unionism'], ['Centre', 'Centrism'], ['Agrarianism (Nordic)', 'Nordic agrarianism'],
+  ]) assert.deepEqual(canonicalIdeologies([variant]), [name], variant);
+  assert.ok(completeIdeologies(['Kurdish minority interests']).includes('Minority interests'));
+});
+
+test('positions, list roles and disputed labels are not ideologies', () => {
+  assert.deepEqual(canonicalIdeologies(['Centre-left', 'Far-right', 'Opposition', 'Electoral alliance', 'Neo-Nazism (alleged)', 'Socialism (until 2004)', 'Fascism (factions)']), []);
+  assert.equal(positionFromLabels(['Centre-left', 'Social democracy']), 'centre-left');
+  assert.equal(positionFromLabels(['Left-wing']), 'left');
+  assert.equal(positionFromLabels(['Far-left', 'Left-wing']), 'far-left to left-wing');
+  assert.equal(positionFromLabels(['Social democracy']), undefined);
+  assert.equal(positionFromLabels(undefined), undefined);
+});
+
+test('the whole catalog uses one spelling and one name per ideology', () => {
+  const names = new Map();
+  for (const row of appCatalog().parties.values()) {
+    if (!row.ideologies) continue;
+    assert.deepEqual(row.ideologies, completeIdeologies(row.ideologies), row.id);
+    for (const tag of row.ideologies) {
+      const key = tag.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+      assert.equal(names.get(key) ?? tag, tag, row.id);
+      names.set(key, tag);
+    }
+  }
+});
+
+test('matching uses the shared names even for ideologies the user typed', () => {
+  assert.deepEqual(ideologiesOf({ ideologies: ['trotskyism'] }), ['Trotskyism', 'Communism', 'Marxism', 'Socialism']);
+  assert.deepEqual(ideologiesOf({ ideologies: ['Left-wing'] }), ['Left-wing']);
+  assert.deepEqual(ideologiesOf({}), []);
+  assert.ok(!ideologiesOf({ ideologies: ['Anti-independence'] }).includes('Separatism'));
 });

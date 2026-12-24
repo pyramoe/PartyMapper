@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import { normalizeProfile } from './normalize-catalog.mjs';
+import { completeIdeologies } from '../web/ideologies.js';
 
 const VERIFIED = '2026-12-03';
 
@@ -21,7 +22,7 @@ function makeParty(p) {
     color: p.color,
     ...(p.founded ? { founded: String(p.founded) } : {}),
     ...(p.position ? { position: p.position } : {}),
-    ideologies: p.ideologies ?? [],
+    ideologies: completeIdeologies(p.ideologies),
     internationalAffiliations: p.internationalAffiliations ?? [],
     ...(p.governmentRole ? { governmentRole: p.governmentRole } : {}),
     ...(p.parliamentaryRepresentation?.length ? { parliamentaryRepresentation: p.parliamentaryRepresentation } : {}),

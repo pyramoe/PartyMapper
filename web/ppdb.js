@@ -1,3 +1,5 @@
+import { positionFromLabels } from './ideologies.js';
+
 /** PPDB is a directory, not evidence that a party is currently selectable. */
 export function ppdbCandidate(row) {
   return {
@@ -35,13 +37,14 @@ export function enrichFromPpdb(party, row, overrides = {}) {
   const historicalConflict = party.status === 'active' && (row.status === 'Dissolved' || row.dissolved);
   const wiki = row.references?.filter(url => /^https?:\/\/[a-z-]+\.wikipedia\.org\/(wiki\/|w\/index)/.test(url))
     .sort((a,b) => Number(b.includes('//en.')) - Number(a.includes('//en.')));
+  const labels = historicalConflict ? null : row.labels?.filter((_, i) => !row.secondaryLabels?.includes(i));
   const fields = {
     website: historicalConflict || party.status === 'defunct' ? null : row.website || row.wdWebsite,
     wikipedia: row.wdWiki || (relatedArticles.has(row.id) ? null : wiki),
     abbreviation: row.acronym,
     englishName: row.name,
     founded: row.established?.slice(0, 4),
-    ideologies: historicalConflict ? null : row.labels?.filter((_, i) => !row.secondaryLabels?.includes(i)),
+    ideologies: labels, position: positionFromLabels(labels),
     qid: row.qid,
   };
   for (const [key, value] of Object.entries(fields)) {

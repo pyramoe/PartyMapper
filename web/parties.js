@@ -5,6 +5,7 @@ import { sanitizeLogoSVG } from './svg-sanitize.js';
 import { preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoLabel, presentCatalogLogo } from './logo-style.js';
 import { displayColor } from "./state.js";
 import { internationalForLabel } from './internationals.js';
+import { ideologiesOf } from './ideologies.js';
 import { partySeats } from './autofill.js';
 
 const OWN_LOGO = /^data:image\/(?:png|jpeg|webp|gif|svg\+xml)[;,]/i;
@@ -1136,7 +1137,7 @@ export function createPartyPanel(root, actions) {
     if (filters.scope === "regional" && array(party.regions).length === 0) return false;
     if (filters.role === "gov" && role(party) !== "main-government" && role(party) !== "government") return false;
     if (filters.role === "opp" && role(party) !== "main-opposition" && role(party) !== "opposition") return false;
-    if (filters.ideology && !array(party.ideologies).includes(filters.ideology)) return false;
+    if (filters.ideology && !ideologiesOf(party).includes(filters.ideology)) return false;
     if (filters.legal && party.legalStatus !== filters.legal) return false;
     if (filters.affiliation && !formatAffiliation(party).includes(filters.affiliation)) return false;
     if (!databaseOpen || !filters.active) return true;
@@ -1165,7 +1166,7 @@ export function createPartyPanel(root, actions) {
       el("div", { className: "pm-party-options" },
         make("sort", "Sort parties", [["strength", "Election result"], ["name", "Name"], ["frequent", "Frequently used"], ...(state.relatedTo ? [["contact", "Latest contact"]] : [])]),
         databaseOpen && make("databaseCountry", "Filter by country", [["", "All countries"], ...territories.map((country) => [country, country])]),
-        make("ideology", "Filter by ideology", [["", "Any ideology"], ...options((party) => array(party.ideologies))]),
+        make("ideology", "Filter by ideology", [["", "Any ideology"], ...options(ideologiesOf)]),
         make("affiliation", "Filter by affiliation", [["", "Any affiliation"], ...options(formatAffiliation)]),
       ),
     );

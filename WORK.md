@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-24 One set of ideologies
+
+- Every ideology now has one name. Variants in spelling, dashes and wording were merged ("Kurdish minority politics", "Kurdish minority rights" and "Kurdish interests" are "Kurdish minority interests"), which takes the names in use from 1,366 to 1,179. The rules are only in `web/ideologies.js`. `scripts/clean-ideologies.mjs` is gone.
+- Positions ("Centre-left"), list roles ("Opposition", "Electoral alliance") and labels a source calls alleged, denied, past or limited to a faction are no longer ideologies. 44 parties without a position get theirs from the PPDB label instead.
+- Filters, statistics, highlights, the legend and auto-fill use `ideologiesOf`, so a party with ideologies typed in the editor is found under the shared names while its profile still shows what was typed. "Anti-independence" no longer counts as a self-rule movement.
+- Ideologies from Wikipedia and Wikidata, each with a revision link, were added to 106 parties that had none. The new alliances are in the `ideologies` table of `web/coalitions.js`.
+- Labels that came from another party were corrected on `rs-sps`, `epm-rs-js` and five New Caledonian loyalist parties, and removed from `cw-pin` and `mw-uip`, whose only linked article was about a different party. `bw-rap` had the same problem and now shows its PPDB labels.
+
 ## 2026-12-24 Party records: wrong identities, duplicates and one vocabulary
 
 - **Another party's data**: `rs-sps` (Socialist Party of Serbia) carried United Serbia's name, leader, website and seats, now on `epm-rs-js`. `cw-pin`, `mw-uip`, `bw-rap`, `au-cl` and `cr-osr` had the article or Wikidata ID of an unrelated organization. `sm-demos` was Montenegro's Demos and now opens `sm-ds`. San Marino's Socialist Party and the joint Libera/PS list are separate again, as are the Albania Becomes party and its 2025 coalition. `pe-fep` is the 2015 Hope Front, not its successor.
