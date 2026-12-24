@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 2026-12-24 Logos from Wikimedia and for new groups in parliament
+
+- 74 parties outside parliament have a logo from Wikipedia or Wikimedia Commons. Eight more downloads were rejected because they showed a photo or another party, such as the Kuwaiti alliance for Libya's `ly-nda`. `COVERAGE.md` lists them.
+- Of the 21 groups in parliament added today, `lb-project-watan` has its own logo. `tn-national-sovereign-line`, `lb-independent-national-bloc` and `jp-okinawa-no-kaze` show their parties' logos (`borrowedFrom`). No logo or list of member parties was found for the other 17.
+
 ## 2026-12-24 Everything that sits in a national parliament
 
 - Seat numbers of about 360 records now match the current seat charts. `scripts/sync-chart-seats.mjs` does this and can be run again (`--dry-run` lists the changes). It skips ended parties and groups that are wider than one party.
