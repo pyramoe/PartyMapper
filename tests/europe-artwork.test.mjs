@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { rows } from '../scripts/catalog-coverage.mjs';
 import { coalitionCatalog } from '../web/coalitions.js';
-import { preferredLogo } from '../web/logo-style.js';
+import { isStandInLogo, preferredLogo } from '../web/logo-style.js';
 import { enrichFromPpdb, ppdbCandidate } from '../web/ppdb.js';
 import { mergeCatalog } from '../web/state.js';
 import { transnationalRecords } from '../web/transnational.js';
@@ -25,8 +25,10 @@ test('European picker records resolve to offline artwork, including coalition ad
   for (const p of parties.values()) {
     if (!europe.has(p.country)) continue;
     const party = enrichFromPpdb(p, profiles.get(p.id));
-    const path = preferredLogo(party);
+    const path = party.logo;
     if (!path?.startsWith('/data/logos/') || !existsSync('.' + path)) missing.push(p.id);
+    // A drawn stand-in is kept on disk, but the party shows its initials.
+    assert.equal(preferredLogo(party) === null, isStandInLogo(party), p.id);
     if (party.evidence === 'Unofficial wordmark by PartyMapper') {
       assert.equal(party.author, 'PartyMapper', p.id);
       assert.match(readFileSync('.' + path, 'utf8'), /<title>.*unofficial PartyMapper wordmark<\/title>/i, p.id);

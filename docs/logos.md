@@ -6,7 +6,7 @@ PartyMapper keeps source artwork separate from its display treatment. The logo u
 
 The live [EuropePartyMap](https://europepartymap.app/) was inspected on 2 December 2026 after the user identified it as the desired reference. Its rendered map places unframed logos directly over party-colored territories. Its publicly accessible `app.js` and `logo-tweaks.js` describe separate original/sidebar and processed/map assets, background removal, color replacement, retained secondary colors, cropping and territory-dependent sizing. Source files were read as text for reference; no code was executed or incorporated into PartyMapper.
 
-PartyMapper implements that presentation independently: map artwork has no default tile behind it, and an interior placement search fits logos to the principal landmass. Logos grow with the map while zooming. Existing collision handling still prioritizes active regions and explicit regional choices. Abbreviations are used when no logo exists; showing them beneath existing logos is optional. The map's neutral sea/canvas settings are independent of party colors.
+PartyMapper implements that presentation independently: map artwork has no default tile behind it, and an interior placement search fits logos to the principal landmass. Logos grow with the map while zooming. Existing collision handling still prioritizes active regions and explicit regional choices. Initials are used when no logo exists; showing them beneath existing logos is optional. The map's neutral sea/canvas settings are independent of party colors.
 
 ## Originals and variants
 
@@ -15,6 +15,14 @@ PartyMapper implements that presentation independently: map artwork has no defau
 - SVG source bytes are preserved under `data/logo-originals/<hash>.bin`, which the local server does not serve as an image. The rendering asset is a sanitized SVG with its own hash. External DTD declarations without internal subsets are removed without fetching them; entity declarations remain rejected.
 - Imported and uploaded SVGs share an allowlist sanitizer. Scripts, event handlers, external references and unsupported elements cannot enter the rendering asset. Simple static class/ID styles are flattened into attributes so their colors survive sanitization.
 - SVG is preferred among default variants. An explicitly chosen variant or a pinned primary asset can use raster artwork.
+
+## Parties without a logo
+
+A party whose logo was not found shows its initials in its color, everywhere in the editor. The index keeps a drawn stand-in for these records (a monogram or a name card with evidence beginning "Generated" or "Unofficial", credited to PartyMapper), but `isStandInLogo` in `web/logo-style.js` holds it back from the map, party list and quiz. Published PPDB artwork replaces a stand-in. A record that once held another organization's image keeps it under `previousArtwork` and has no logo.
+
+## Index format
+
+`node scripts/normalize-logo-index.mjs` brings every record to one form. Files are named by the SHA-256 of their bytes and are SVG, PNG, JPG or WebP; a GIF is stored as a PNG of its first frame, with the original's hash. Every record has the same fields: `logo`, `sha256`, `format`, `sanitized`, `logoSource` (the page that shows or documents the file), `author`, `license`, `licenseUrl`, `evidence`, `acquiredAt` and `logoVariants`. A field nobody recorded is null. Run it after adding logos. It needs ImageMagick only when a GIF was added.
 
 ## Contrast and backgrounds
 

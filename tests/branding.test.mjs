@@ -7,12 +7,13 @@ import {EP_COLORS, epGroup, partyFill, positionKey, spectrumGroup} from '../web/
 import {logoSurface, preferredLogo, needsLogoOutline, mapRasterArtwork} from '../web/logo-style.js';
 import { readData } from '../scripts/shared.mjs';
 
-test('Egyptian parties have distinct offline artwork with visible attribution', () => {
+test('Egyptian parties have distinct offline artwork with visible attribution, or initials', () => {
   const logos = readData('logo-index');
   const paths = new Set();
   for (const party of readData('world-parties').filter(p => p.country === 'EG')) {
     const entry = logos[party.id];
-    const path = preferredLogo({...party, ...entry});
+    const path = entry.logo;
+    assert.equal(preferredLogo({...party, ...entry}), entry.author === 'PartyMapper' ? null : path, party.id);
     assert.match(path, /^\/data\/logos\//, party.id);
     assert.ok(!paths.has(path), party.id);
     paths.add(path);

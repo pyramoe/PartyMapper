@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { DOMParser, XMLSerializer } from '@xmldom/xmldom';
 import { sanitizeLogoSVG } from '../web/svg-sanitize.js';
 import { mergeCatalog } from '../web/state.js';
+import { isStandInLogo } from '../web/logo-style.js';
 import { referenceArticles, uniqueLogoMatch } from './logo-discovery.mjs';
 import { readJson, sha256, writeAtomic, writeJson } from './shared.mjs';
 
@@ -213,7 +214,7 @@ async function existingLogo(record) {
 }
 
 function placeholderLogo(record) {
-  return /^(?:generated\b|partymapper monogram\b)/i.test(record?.evidence ?? record?.logoSource ?? record?.source ?? '');
+  return Boolean(record) && isStandInLogo(record);
 }
 
 async function updateLogos(args) {
