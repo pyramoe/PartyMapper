@@ -20,7 +20,6 @@ const clamp = (number, low, high) => Math.min(high, Math.max(low, number));
 const numberOr = (value, fallback) => value != null && Number.isFinite(Number(value)) ? Number(value) : fallback;
 const coordinates = value => String(Math.round(value * 100) / 100);
 const colorOr = (value, fallback) => typeof value === 'string' && /^#[\da-f]{3,8}$/i.test(value) ? value : fallback;
-const sameId = (id, country) => typeof id === 'string' && (id === country.id || id.startsWith(country.id + '-'));
 
 export async function loadGeography() {
   const buildVersion = typeof document !== 'undefined' ? (document.querySelector('meta[name="app-build"]')?.content || '') : '';
@@ -28,10 +27,6 @@ export async function loadGeography() {
   const response = await fetch(url, { cache: 'no-cache' });
   if (!response.ok) throw new Error('Could not read the local geographic data.');
   return response.json();
-}
-
-export function countryForTerritory(geography, id) {
-  return geography.countries.find(country => sameId(id, country)) ?? null;
 }
 
 function subdivisionEnabled(config, country) {

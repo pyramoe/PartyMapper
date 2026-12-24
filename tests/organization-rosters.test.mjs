@@ -4,10 +4,11 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { catalog, rows } from '../scripts/catalog-coverage.mjs';
 import { partyIsAvailable, searchParty } from '../web/parties.js';
+import { readData } from '../scripts/shared.mjs';
 
 const { lookup } = catalog;
 const rosters = rows.filter(p => p.rosterLinks);
-const logos = JSON.parse(readFileSync('data/logo-index.json', 'utf8'));
+const logos = readData('logo-index');
 
 test('native sources resolve roster aliases, mergers and section status', () => {
   assert.equal(lookup('ir-org-191').id, 'ir-ranjbaran');

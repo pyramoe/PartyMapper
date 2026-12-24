@@ -29,21 +29,21 @@ function clearance(x,y,rings,holes=[]) {
   return inside?nearest:-nearest;
 }
 
-/** Independent bounded grid search for a roomy point on the principal landmass. */
-export function interiorLogoPlacement(rings,fallback,holes=[]) {
-  const valid=rings.filter(ring=>ring.length>=3);
-  const main=[...valid].sort((a,b)=>area(b)-area(a))[0];
-  if(!main)return {x:fallback[0],y:fallback[1],radius:4};
-  const xs=main.map(point=>point[0]),ys=main.map(point=>point[1]);
-  let left=Math.min(...xs),right=Math.max(...xs),top=Math.min(...ys),bottom=Math.max(...ys);
+function pointBounds(points) {
+  let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity;
+  for(const [x,y] of points){if(x<left)left=x;if(x>right)right=x;if(y<top)top=y;if(y>bottom)bottom=y;}
+  return {left,right,top,bottom};
+}
+// Narrow a grid around the roomiest point that stays near the center of the bounds.
+function roomiestPoint({left,right,top,bottom},room,fallback,countCenter=false) {
   const center=[(left+right)/2,(top+bottom)/2];
-  let best={x:center[0],y:center[1],radius:Math.max(0,clearance(...center,valid,holes))};
-  let score=-Infinity;
+  let best={x:center[0],y:center[1],radius:Math.max(0,room(...center))};
+  let score=countCenter&&best.radius>0?best.radius:-Infinity;
   for(let pass=0;pass<4;pass++) {
     const sx=(right-left)/12,sy=(bottom-top)/12;
     if(!sx||!sy)break;
     for(let i=0;i<=12;i++)for(let j=0;j<=12;j++) {
-      const x=left+i*sx,y=top+j*sy,distance=clearance(x,y,valid,holes);
+      const x=left+i*sx,y=top+j*sy,distance=room(x,y);
       if(distance<=0)continue;
       const value=distance-Math.hypot(x-center[0],y-center[1])*0.15;
       if(value>score){best={x,y,radius:distance};score=value;}
@@ -53,35 +53,27 @@ export function interiorLogoPlacement(rings,fallback,holes=[]) {
   return best.radius>0?best:{x:fallback[0],y:fallback[1],radius:4};
 }
 
+/** Independent bounded grid search for a roomy point on the principal landmass. */
+export function interiorLogoPlacement(rings,fallback,holes=[]) {
+  const valid=rings.filter(ring=>ring.length>=3);
+  const main=[...valid].sort((a,b)=>area(b)-area(a))[0];
+  if(!main)return {x:fallback[0],y:fallback[1],radius:4};
+  return roomiestPoint(pointBounds(main),(x,y)=>clearance(x,y,valid,holes),fallback);
+}
+
 /** Bounded grid search for the visual center of a contiguous group of merged regions. */
 export function interiorGroupPlacement(memberRings,outerSegments,fallback) {
   const validMembers=memberRings.map(rings=>rings.filter(ring=>ring.length>=3)).filter(rings=>rings.length);
   if(!validMembers.length||!outerSegments.length)return {x:fallback[0],y:fallback[1],radius:4};
   // Bounding box of the primary ring of each member avoids skewing by tiny coastal islets.
   const mainPoints=validMembers.flatMap(rings=>[...rings].sort((a,b)=>area(b)-area(a))[0]);
-  let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity;
-  for(const [x,y] of mainPoints){if(x<left)left=x;if(x>right)right=x;if(y<top)top=y;if(y>bottom)bottom=y;}
-  const center=[(left+right)/2,(top+bottom)/2];
   const groupClearance=(x,y)=>{
     if(!validMembers.some(rings=>pointInRings(x,y,rings)))return -1;
     let nearest=Infinity;
     for(const [ax,ay,bx,by] of outerSegments)nearest=Math.min(nearest,segmentDistance(x,y,ax,ay,bx,by));
     return nearest;
   };
-  let best={x:center[0],y:center[1],radius:Math.max(0,groupClearance(...center))};
-  let score=best.radius>0?best.radius:-Infinity;
-  for(let pass=0;pass<4;pass++) {
-    const sx=(right-left)/12,sy=(bottom-top)/12;
-    if(!sx||!sy)break;
-    for(let i=0;i<=12;i++)for(let j=0;j<=12;j++) {
-      const x=left+i*sx,y=top+j*sy,distance=groupClearance(x,y);
-      if(distance<=0)continue;
-      const value=distance-Math.hypot(x-center[0],y-center[1])*0.15;
-      if(value>score){best={x,y,radius:distance};score=value;}
-    }
-    left=best.x-sx;right=best.x+sx;top=best.y-sy;bottom=best.y+sy;
-  }
-  return best.radius>0?best:{x:fallback[0],y:fallback[1],radius:4};
+  return roomiestPoint(pointBounds(mainPoints),groupClearance,fallback,true);
 }
 
 function segmentsCross(ax, ay, bx, by, cx, cy, dx, dy) {
@@ -219,13 +211,7 @@ export function interiorOrientedPlacement(memberRings, outerSegments, aspect, fa
 
   const inside = (x, y) => validMembers.some(rings => pointInRings(x, y, rings)) && !holes.some(rings => pointInRings(x, y, rings));
   const mainPoints = validMembers.flatMap(rings => [...rings].sort((a, b) => area(b) - area(a))[0]);
-  let left = Infinity, right = -Infinity, top = Infinity, bottom = -Infinity;
-  for (const [x, y] of mainPoints) {
-    if (x < left) left = x;
-    if (x > right) right = x;
-    if (y < top) top = y;
-    if (y > bottom) bottom = y;
-  }
+  const { left, right, top, bottom } = pointBounds(mainPoints);
   const span = Math.hypot(right - left, bottom - top);
   if (!span) return { x: fallback[0], y: fallback[1], width: 8, height: 8, angle: 0 };
 

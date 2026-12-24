@@ -1,12 +1,13 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync } from 'node:fs';
 import { preferredLogo, logoBackground, logoPixelTone, contrastingInk, mapRasterArtwork } from '../web/logo-style.js';
 import { interiorLogoPlacement, interiorGroupPlacement, interiorOrientedPlacement, logoBoundary, visibleLogoPlacement } from '../web/logo-placement.js';
 import { sanitizedSvgBytes, chooseCommonsImage } from '../scripts/logos.mjs';
+import { readData } from '../scripts/shared.mjs';
 
 test('all indexed local logo files can be bundled for offline use', () => {
-  const index = JSON.parse(readFileSync(new URL('../data/logo-index.json', import.meta.url), 'utf8'));
+  const index = readData('logo-index');
   const missing = new Set();
   for (const entry of Object.values(index)) {
     const variants = (entry.logoVariants ?? []).map(variant => typeof variant === 'string' ? variant : variant.src);

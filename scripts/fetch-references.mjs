@@ -1,32 +1,21 @@
 import { createHash, randomUUID } from 'node:crypto';
-import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
+import { mkdir, readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { parseEuropeVote, parsePpdbWorkbook } from './import-parse.mjs';
+import { readJson, sha256, writeAtomic, writeJson } from './shared.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const sources = {
   ppdb: { repo: 'PLATELru/ppdb', path: 'data/PPDB database.xlsx', parse: parsePpdbWorkbook },
   'europe-vote': { repo: 'OguHunter/EuropeVote', path: 'script.js', parse: bytes => parseEuropeVote(bytes.toString('utf8')) },
 };
-const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const gitBlobHash = bytes => createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex');
-async function load(path, fallback) {
-  try { return JSON.parse(await readFile(path, 'utf8')); }
-  catch (error) { if (error.code === 'ENOENT') return fallback; throw error; }
-}
-async function atomic(path, content) {
-  const temporary = path + '.' + randomUUID() + '.tmp';
-  await writeFile(temporary, content);
-  await rename(temporary, path);
-}
-const json = (path, value) => atomic(path, JSON.stringify(value, null, 2) + '\n');
-
 export async function createReferenceClient(directory, { fetchImpl = fetch, wait = sleep } = {}) {
   await mkdir(directory, { recursive: true });
   const cooldownPath = join(directory, 'cooldowns.json');
-  const cooldowns = await load(cooldownPath, {});
+  const cooldowns = await readJson(cooldownPath, {});
   let lastRequest = 0;
   return async (url, { refresh = false, limit = 16 * 1024 * 1024 } = {}) => {
     const target = new URL(url);
@@ -35,7 +24,7 @@ export async function createReferenceClient(directory, { fetchImpl = fetch, wait
     const key = sha256(url);
     const path = join(directory, key);
     if (!refresh) {
-      const meta = await load(path + '.json', null);
+      const meta = await readJson(path + '.json', null);
       if (meta) {
         const bytes = await readFile(path + '.bin');
         if (meta.url !== url || sha256(bytes) !== meta.sha256 || bytes.length !== meta.bytes
@@ -68,7 +57,7 @@ export async function createReferenceClient(directory, { fetchImpl = fetch, wait
           if (response.status === 429 || reset || delay > 30_000) {
             cooldowns[target.hostname] = Date.now() + Math.max(1000, delay);
             retryAt = new Date(cooldowns[target.hostname]).toISOString();
-            await json(cooldownPath, cooldowns);
+            await writeJson(cooldownPath, cooldowns);
           }
           throw Object.assign(new Error(`Reference HTTP ${response.status}; previous snapshot retained.`),
             { permanent: true, httpStatus: response.status, retryAt });
@@ -87,8 +76,8 @@ export async function createReferenceClient(directory, { fetchImpl = fetch, wait
         const bytes = Buffer.concat(chunks);
         const meta = { url, retrievedAt: new Date().toISOString(), sha256: sha256(bytes),
           bytes: bytes.length, contentType: response.headers.get('content-type'), cacheKey: key };
-        await atomic(path + '.bin', bytes);
-        await json(path + '.json', meta);
+        await writeAtomic(path + '.bin', bytes);
+        await writeJson(path + '.json', meta);
         return { bytes, meta };
       } catch (error) {
         if (error.permanent || attempt === 2) throw error;
@@ -139,18 +128,18 @@ export async function updateReferences({ directory = root, selected = Object.key
   const data = name => join(directory, 'data', name);
   await mkdir(data('reference-cache'), { recursive: true });
   const client = request ?? await createReferenceClient(data('reference-cache'));
-  const previous = await load(data('references-report.json'), null);
+  const previous = await readJson(data('references-report.json'), null);
   const report = { runAt: new Date().toISOString(), refresh, sources: {}, failures: [], activityVerified: false };
   if (previous) {
     await mkdir(data('reference-reports'), { recursive: true });
     const history = join('reference-reports', randomUUID() + '.json');
-    await json(data(history), previous);
+    await writeJson(data(history), previous);
     report.previousReport = history.replaceAll('\\', '/');
   }
   for (const name of [...new Set(selected)]) {
     try {
       const { records, evidence } = await acquireReference(name, client, refresh);
-      await atomic(data(name + '-snapshot.jsonl'), records.map(row => JSON.stringify(row)).join('\n') + '\n');
+      await writeAtomic(data(name + '-snapshot.jsonl'), records.map(row => JSON.stringify(row)).join('\n') + '\n');
       report.sources[name] = evidence;
     } catch (error) {
       let retainedRecords = 0;
@@ -160,7 +149,7 @@ export async function updateReferences({ directory = root, selected = Object.key
       report.failures.push({ source: name, country: null, error: error.message,
         httpStatus: error.httpStatus ?? null, retryAt: error.retryAt ?? null, cause: error.cause?.code ?? null });
     }
-    await json(data('references-report.json'), report);
+    await writeJson(data('references-report.json'), report);
   }
   return report;
 }
