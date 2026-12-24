@@ -1,20 +1,13 @@
-import { createHash, randomUUID } from 'node:crypto';
-import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { setTimeout as sleep } from 'node:timers/promises';
-import { countryNames, nameKey } from './import-parse.mjs';
+import { countryNames } from './import-parse.mjs';
+import { fold, readJson, sha256 as hash, writeAtomic, writeJson } from './shared.mjs';
 import { sanitizedSvgBytes, validatedRasterExtension } from './logos.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const data = (...parts) => join(root, 'data', ...parts);
-const readJson = async path => JSON.parse(await readFile(path, 'utf8'));
-const hash = bytes => createHash('sha256').update(bytes).digest('hex');
-async function atomic(path, content) {
-  const temp = path + '.' + randomUUID() + '.tmp';
-  await writeFile(temp, content);
-  await rename(temp, path);
-}
 const UA = 'PartyMapper/1.0 (local offline European political map editor)';
 
 const [parties, curated, territories, logos, wikiColors] = await Promise.all([
@@ -35,7 +28,7 @@ const allActive = [...parties, ...curated, ...territories].filter(p => p.status 
 const resolveWikiKey = name => {
   let cur = name;
   for (let i = 0; i < 4; i++) {
-    if (wikiColors.full[cur]) return nameKey(cur);
+    if (wikiColors.full[cur]) return fold(cur);
     if (wikiColors.alternate[cur]) cur = wikiColors.alternate[cur];
     else break;
   }
@@ -49,13 +42,13 @@ const stillMissing = [];
 for (const party of allActive) {
   if (logos[party.id]?.logo) continue;
   const sameCountry = activeWithLogo.filter(other => other.country === party.country);
-  const pNames = new Set([party.nativeName, party.englishName, ...(party.aliases ?? [])].filter(Boolean).map(nameKey));
+  const pNames = new Set([party.nativeName, party.englishName, ...(party.aliases ?? [])].filter(Boolean).map(fold));
   const pWikiKeys = new Set([party.nativeName, party.englishName].filter(Boolean).map(resolveWikiKey).filter(Boolean));
-  const pAbbr = party.abbreviation ? nameKey(party.abbreviation) : null;
+  const pAbbr = party.abbreviation ? fold(party.abbreviation) : null;
 
   // Match by shared Wikipedia canonical name (safe!) or exact name match
   let match = sameCountry.filter(other => {
-    const oNames = [other.nativeName, other.englishName, ...(other.aliases ?? [])].filter(Boolean).map(nameKey);
+    const oNames = [other.nativeName, other.englishName, ...(other.aliases ?? [])].filter(Boolean).map(fold);
     if (oNames.some(n => pNames.has(n))) return true;
     const oWiki = [other.nativeName, other.englishName].filter(Boolean).map(resolveWikiKey).filter(Boolean);
     if (oWiki.some(k => pWikiKeys.has(k))) return true;
@@ -63,7 +56,7 @@ for (const party of allActive) {
   });
   // Fallback: unique abbreviation match (>= 2 chars) within the same country when only 1 logo-bearing party has that abbr
   if (match.length !== 1 && pAbbr && pAbbr.length >= 2) {
-    const abbrHits = sameCountry.filter(other => other.abbreviation && nameKey(other.abbreviation) === pAbbr);
+    const abbrHits = sameCountry.filter(other => other.abbreviation && fold(other.abbreviation) === pAbbr);
     if (abbrHits.length === 1) match = abbrHits;
   }
   if (match.length === 1) {
@@ -230,8 +223,8 @@ async function downloadAsset(info) {
     const ext = isSvg ? 'svg' : validatedRasterExtension(clean, info.mime);
     const sha256 = hash(clean);
     const filename = sha256 + '.' + ext;
-    await atomic(data('logos', filename), clean);
-    if (isSvg) await atomic(data('logo-originals', hash(raw) + '.bin'), raw);
+    await writeAtomic(data('logos', filename), clean);
+    if (isSvg) await writeAtomic(data('logo-originals', hash(raw) + '.bin'), raw);
     const saved = { filename, sha256, ext, acquiredAt: new Date().toISOString() };
     downloadCache.set(info.url, saved);
     return saved;
@@ -240,7 +233,7 @@ async function downloadAsset(info) {
 }
 
 // Save Stage 1 local links immediately
-await atomic(data('logo-index.json'), JSON.stringify(logos, null, 2) + '\n');
+await writeJson(data('logo-index.json'), logos);
 
 const entries = [...partyLogoFile.entries()];
 let processed = 0;
@@ -272,12 +265,12 @@ for (const [partyId, { lang, file }] of entries) {
   }
   processed++;
   if (processed % 15 === 0) {
-    await atomic(data('logo-index.json'), JSON.stringify(logos, null, 2) + '\n');
+    await writeJson(data('logo-index.json'), logos);
     console.log(`Progress: ${processed}/${entries.length} (downloaded: ${downloaded}, failed: ${failed})`);
   }
   await sleep(600);
 }
 
-await atomic(data('logo-index.json'), JSON.stringify(logos, null, 2) + '\n');
+await writeJson(data('logo-index.json'), logos);
 console.log(`Done! Local reused: ${linkedLocal}, Wikipedia downloaded: ${downloaded}, failed: ${failed}.`);
 if (failures.length) console.log('Sample failures:', failures.slice(0, 10));

@@ -1,12 +1,12 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { catalog } from '../scripts/catalog-coverage.mjs';
 import { applyInternationals, internationalForLabel } from '../web/internationals.js';
 import { searchParty } from '../web/parties.js';
+import { readData } from '../scripts/shared.mjs';
 
-const registry = JSON.parse(readFileSync('data/internationals.json', 'utf8'));
-const rulingList = JSON.parse(readFileSync('data/ruling-list.json', 'utf8'));
+const registry = readData('internationals');
+const rulingList = readData('ruling-list');
 const REQUESTED = `imcwp rci icor wap fi-usfi isl cipoml ist iwl-fi cwi icc uit-ci ucp-cpsu ft-ci icl-maoist isa isp eca rcit icfi
   icl-fi uci cori-ci cpsu-2001 ict irl lfi corep cir crir cerci wsm iltt trci pathfinder fi-posadist ocrfi flti icfi-wrp ibt bt itc
   lcfi cofi nti-ci la-marx isa-r icp-programma icp-proletaire icp-el-comunista icp-partito icp-icp-org pel ela pi fsp ipa ilps ail

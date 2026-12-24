@@ -161,13 +161,10 @@ const microstates = new Set(['AD','LI','LU','MC','SM','VA','GI','JE','GG','IM','
 const mainlandWindow = [-32, 25, 68, 81.5];
 const greenlandWindow = [-76, 59, -10, 84];
 const northAmericaWindow = [-179.9, 7, -10, 84];
-const transatlanticWindow = [-179.9, 7, 68, 84];
 const worldWindow = [-180, -58, 200, 84];
-const eastOfEuropeWindow = [68, 25, 179.9, 84];
 const usContiguousWindow = [-126, 24, -66, 50];
 const alaskaWindow = [-179.9, 51, -129, 72];
 const hawaiiWindow = [-161, 18.5, -154.5, 22.5];
-const puertoRicoWindow = [-68, 17.5, -65, 19];
 const rounded = n => +n.toFixed(3);
 const samePoint = (a,b) => a[0] === b[0] && a[1] === b[1];
 

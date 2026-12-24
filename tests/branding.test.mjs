@@ -5,12 +5,12 @@ import {createHash} from 'node:crypto';
 import {catalog} from '../scripts/catalog-coverage.mjs';
 import {EP_COLORS, epGroup, partyFill, positionKey, spectrumGroup} from '../web/party-colors.js';
 import {logoSurface, preferredLogo, needsLogoOutline, mapRasterArtwork} from '../web/logo-style.js';
+import { readData } from '../scripts/shared.mjs';
 
-const read = file => JSON.parse(readFileSync('data/'+file+'.json'));
 test('Egyptian parties have distinct offline artwork with visible attribution', () => {
-  const logos = read('logo-index');
+  const logos = readData('logo-index');
   const paths = new Set();
-  for (const party of read('world-parties').filter(p => p.country === 'EG')) {
+  for (const party of readData('world-parties').filter(p => p.country === 'EG')) {
     const entry = logos[party.id];
     const path = preferredLogo({...party, ...entry});
     assert.match(path, /^\/data\/logos\//, party.id);
@@ -37,7 +37,7 @@ test('indexed logos, variants and map artwork match their recorded and filename 
     if (filenameHash) assert.equal(actual, filenameHash, id + ' ' + path);
     if (expected) assert.equal(actual, expected, id + ' ' + path);
   }
-  for (const [id, entry] of Object.entries(read('logo-index'))) {
+  for (const [id, entry] of Object.entries(readData('logo-index'))) {
     check(id, entry.logo, entry.sha256);
     check(id, entry.mapLogo);
     check(id, entry.mapLogoBase);
@@ -48,7 +48,7 @@ test('indexed logos, variants and map artwork match their recorded and filename 
 });
 
 test('reference colors resolve to their intended parties and retain the prior swatch', () => {
-  const {entries} = read('party-color-sources');
+  const {entries} = readData('party-color-sources');
   for (const [id,entry] of Object.entries(entries)) {
     assert.match(entry.previous, /^#[a-f0-9]{6}$/i);
     assert.match(entry.color, /^#[a-f0-9]{6}$/i);
@@ -78,7 +78,7 @@ test('placeholder art yields to current initials or a user-selected asset', () =
   const own='data:image/png;base64,AAAA';
   assert.equal(preferredLogo({...placeholder,logo:own}),own);
   assert.equal(preferredLogo({...placeholder,logoSettings:{variant:own}}),own);
-  const index=read('logo-index');
+  const index=readData('logo-index');
   assert.match(index['ua-nf'].logoSource, /Popular_Front_Ukraine_logo\.svg$/);
   assert.equal(preferredLogo(index['ua-nf']), index['ua-nf'].logo);
   for (const id of ['bb-wpb','gd-mbpm','af-mloa','ht-batay-ouvriye']) assert.equal(preferredLogo(index[id]),null);
@@ -103,7 +103,7 @@ test('surface selection ignores transparent padding and edge checks preserve int
 });
 
 test('institutional arms are traceable local artwork and custom logos take precedence', () => {
-  const index = read('logo-index');
+  const index = readData('logo-index');
   for (const id of ['jo-hashemites', 'gw-command', 'gg-prc', 'ir-leadership', 'mh-cabinet', 'qa-nonpartisan']) {
     assert.ok(index[id].institutionalEmblem, id);
   }

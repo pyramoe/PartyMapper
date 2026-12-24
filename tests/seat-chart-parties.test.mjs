@@ -1,11 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { directory } from '../scripts/catalog-coverage.mjs';
 import { partySeats } from '../web/autofill.js';
+import { readData } from '../scripts/shared.mjs';
 
-const read = name => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'));
-const chamber = id => read('parliaments').find(row => row.id === id);
+const chamber = id => readData('parliaments').find(row => row.id === id);
 
 test('every party in the Papua New Guinea seat chart has a record with the same seats', () => {
   const { groups } = chamber('pg:national-parliament');

@@ -1,13 +1,13 @@
 // Reads tables out of rendered Wikipedia articles, for the member lists of
 // legislatures. Cells keep their text, article links and party colour.
-import { createHash } from 'node:crypto';
+import { sha256 } from './shared.mjs';
 import { decode, plain } from './parliament-infobox.mjs';
 
 export const memberCache = 'data/reference-cache/members/';
 export const memberFile = page => {
   const name = encodeURIComponent(page).replaceAll('*', '%2A');
   // Titles outside the Latin script outgrow the file system once encoded.
-  return memberCache + (name.length < 200 ? name : page.split(':')[0] + '-' + createHash('sha256').update(page).digest('hex').slice(0, 32)) + '.json';
+  return memberCache + (name.length < 200 ? name : page.split(':')[0] + '-' + sha256(page).slice(0, 32)) + '.json';
 };
 
 const linksIn = html => [...html.matchAll(/<a [^>]*href="([^"]+)"[^>]*>(.*?)<\/a>/gs)].flatMap(([, href, label]) => {

@@ -22,13 +22,16 @@
 .pm-party-panel :is(input:not([type=checkbox]), select, textarea) {
   box-sizing: border-box;
   min-width: 0;
-  padding: .5rem .62rem;
+  min-height: 34px;
+  padding: 6px 9px;
   border: 1px solid var(--line, #364454);
-  border-radius: .45rem;
+  border-radius: var(--radius-sm);
   background: var(--surface, #16212b);
+  font-size: 13px;
 }
+.pm-party-panel :is(input:not([type=checkbox]), select, textarea):hover { border-color: var(--line-strong); }
 .pm-party-panel :is(input, select, textarea, button, summary, a):focus-visible {
-  outline: 2px solid var(--accent, #8ee4c5);
+  outline: 2px solid var(--focus);
   outline-offset: 2px;
 }
 .pm-party-panel button { cursor: pointer; }
@@ -56,17 +59,20 @@
 .pm-party-button,
 .pm-party-chip,
 .pm-party-icon {
-  padding: .38rem .55rem;
+  min-height: 34px;
+  padding: 6px 12px;
   border: 1px solid var(--line, #364454);
-  border-radius: .42rem;
+  border-radius: var(--radius-sm);
   background: var(--surface, #16212b);
   color: var(--text, #e1e9f2);
-  font-size: .79rem !important;
-  font-weight: 580 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
   line-height: 1.3;
 }
+.pm-party-button { box-shadow: var(--shadow-sm); white-space: nowrap; }
 .pm-party-panel :is(.pm-party-button, .pm-party-chip, .pm-party-icon):hover {
   background: var(--hover, #273744);
+  border-color: var(--line-strong);
 }
 .pm-party-panel .pm-party-primary,
 .pm-party-chip[aria-pressed=true] {
@@ -77,17 +83,17 @@
 .pm-party-panel .pm-party-primary:hover,
 .pm-party-chip[aria-pressed=true]:hover {
   background: var(--accent-fill, #2f6bea);
-  filter: brightness(1.07);
+  border-color: var(--accent-fill, #2f6bea);
+  filter: brightness(0.93);
 }
-.pm-party-chip { border-radius: 999px; }
+.pm-party-chip { min-height: 28px; padding: 4px 9px; border-radius: 999px; font-size: 12px !important; }
 .pm-party-options {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
   gap: .35rem;
   margin-top: .6rem;
 }
 .pm-party-options select {
-  font-size: .74rem;
   width: 100%;
 }
 .pm-party-selection {
@@ -188,16 +194,16 @@
 }
 .pm-results-header { display: flex; align-items: center; gap: .7rem; padding-block: .45rem; }
 .pm-results-header .pm-party-count { margin: 0; }
-.pm-party-panel .pm-party-add { margin-inline-start: auto; border-color: transparent; background: none; color: var(--accent); }
+.pm-party-panel .pm-party-add { margin-inline-start: auto; border-color: transparent; background: none; box-shadow: none; color: var(--accent); }
 @media (max-width: 860px), (max-width: 1100px) and (max-height: 500px) {
-  .pm-party-panel :is(input:not([type=checkbox], [type=color]), select, textarea) { font-size: 16px !important; }
+  .pm-party-panel :is(input:not([type=checkbox], [type=color]), select, textarea) { min-height: 40px; font-size: 16px !important; }
   .pm-party-panel .pm-filter-toggle { min-height: 40px; }
   .pm-party-panel .pm-party-button { min-height: 36px; }
   .pm-regional-picks-head { min-height: 24px; align-items: center; }
   .pm-party-panel .pm-party-icon { min-width: 36px; min-height: 36px; }
   .pm-party-panel .pm-party-chip { min-height: 36px; }
 }
-.pm-results-header :is(.pm-clear-filters, .pm-fold-all) { color: var(--accent); font-size: 13px; }
+.pm-results-header :is(.pm-clear-filters, .pm-fold-all) { color: var(--accent); font-size: 12px; font-weight: 550; }
 .pm-party-count,
 .pm-party-empty {
   margin: .65rem 0 .45rem;
@@ -486,12 +492,14 @@
   align-content: start;
   gap: .25rem;
   min-width: 0;
-  font-size: .74rem;
+  font-size: 12.5px;
+  font-weight: 550;
   line-height: 1.35;
 }
 .pm-editor-group label > small {
   color: var(--muted, #929fb0);
-  font-size: .68rem;
+  font-size: 12px;
+  font-weight: 400;
 }
 .pm-editor-group :is(input, select, textarea) { width: 100%; }
 .pm-editor-group input[type=color] { padding: .14rem .3rem; min-height: 2.1rem; }
@@ -519,7 +527,7 @@
   border: 1px solid var(--line, #364454);
   border-radius: .5rem;
   padding: .48rem;
-  font-size: .77rem;
+  font-size: 13px;
 }
 .pm-editor-section > summary {
   cursor: pointer;

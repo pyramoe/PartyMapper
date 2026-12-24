@@ -9,13 +9,15 @@ const parties = [
   { id: 'small', nativeName: 'Labour Party', status: 'active' },
   { id: 'big', nativeName: 'Labour Party', status: 'active', parliamentaryRepresentation: seats(90) },
   { id: 'old', nativeName: 'Labour Party', status: 'defunct', parliamentaryRepresentation: seats(99) },
+  { id: 'world', nativeName: 'Labour Party', status: 'active', country: 'INT' },
+  { id: 'banned', nativeName: 'Labour Party', status: 'banned' },
   { id: 'abbr', nativeName: 'Something else', abbreviation: 'LP', status: 'active' },
   { id: 'accent', nativeName: 'Partido Comunista de España', aliases: ['PCE'], status: 'active' },
 ];
 const search = text => searchIndex(partyIndex(parties), text).map(party => party.id);
 
 test('global party search ranks exact names, activity and size', () => {
-  assert.deepEqual(search('labour party'), ['big', 'small', 'old']);
+  assert.deepEqual(search('labour party'), ['big', 'small', 'banned', 'old', 'world']);
   assert.deepEqual(search('lp'), ['abbr']);
   assert.deepEqual(search('espana'), ['accent']);
   assert.deepEqual(search('pce'), ['accent']);

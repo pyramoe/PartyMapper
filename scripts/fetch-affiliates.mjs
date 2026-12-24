@@ -3,21 +3,11 @@
 // The offline builder (build-affiliates.mjs) turns the cache into runtime data.
 import { readFile, writeFile, mkdir, access } from 'node:fs/promises';
 import { pageFile, rosterPages, linkTargets, cache } from './affiliate-lists.mjs';
+import { mediaWiki, resolveTitles } from './shared.mjs';
 
-const UA = 'PartyMapper/1.0 (https://github.com/pyramoe/PartyMapper)';
 const refresh = process.argv.includes('--refresh');
 await mkdir(cache, { recursive: true });
 
-async function request(host, query, tries = 5) {
-  for (let attempt = 0; ; attempt++) {
-    const response = await fetch(`https://${host}/w/api.php?` + new URLSearchParams({ format: 'json', formatversion: 2, maxlag: 5, ...query }),
-      { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(45000) }).catch(error => ({ ok: false, status: error.message }));
-    const body = response.ok ? await response.json() : null;
-    if (body && !['maxlag', 'ratelimited'].includes(body.error?.code)) return body;
-    if (attempt >= tries) throw new Error(`${host} request failed: ${response.status}`);
-    await new Promise(done => setTimeout(done, 2000 * 2 ** attempt));
-  }
-}
 async function pool(items, task, size = 4) {
   const queue = [...items];
   await Promise.all(Array.from({ length: size }, async () => { while (queue.length) await task(queue.shift()); }));
@@ -34,7 +24,7 @@ const failed = [];
 await pool(pages, async page => {
   if (!refresh && await access(pageFile(page)).then(() => true, () => false)) return;
   const [lang, title] = [page.slice(0, page.indexOf(':')), page.slice(page.indexOf(':') + 1)];
-  const body = await request(`${lang}.wikipedia.org`, { action: 'parse', page: title, prop: 'wikitext|revid|properties', redirects: 1 });
+  const body = await mediaWiki(`${lang}.wikipedia.org`, { action: 'parse', page: title, prop: 'wikitext|revid|properties', redirects: 1 });
   if (body.error) return void failed.push(`${page}: ${body.error.code}`);
   await writeFile(pageFile(page), JSON.stringify({
     lang, title: body.parse.title, revid: body.parse.revid, qid: body.parse.properties?.wikibase_item ?? body.parse.properties?.find?.(p => p.name === 'wikibase_item')?.value,
@@ -51,14 +41,8 @@ for (const [lang, titles] of Object.entries(await linkTargets(sources))) {
   const wanted = titles.filter(title => !(title in known)), batches = [];
   while (wanted.length) batches.push(wanted.splice(0, 50));
   await pool(batches, async batch => {
-    const { query } = await request(`${lang}.wikipedia.org`, { action: 'query', titles: batch.join('|'), redirects: 1, prop: 'pageprops', ppprop: 'wikibase_item' });
-    const step = new Map([...(query.normalized ?? []), ...(query.redirects ?? [])].map(row => [row.from, row.to]));
-    const byTitle = new Map(query.pages.map(page => [page.title, page]));
-    for (const title of batch) {
-      let target = title;
-      for (let hops = 0; step.has(target) && hops < 5; hops++) target = step.get(target);
-      const page = byTitle.get(target);
-      known[title] = page && !page.missing ? [page.title, page.pageprops?.wikibase_item ?? null] : null;
+    for (const [title, page] of await resolveTitles(`${lang}.wikipedia.org`, batch)) {
+      known[title] = page && [page.title, page.pageprops?.wikibase_item ?? null];
     }
   }, 3);
   console.log(lang, Object.keys(known).length, 'links resolved');
@@ -72,7 +56,7 @@ for (const row of sources) if (row.article) {
 }
 const facts = {};
 for (let i = 0; i < qids.length; i += 50) {
-  const { entities } = await request('www.wikidata.org', { action: 'wbgetentities', ids: [...new Set(qids.slice(i, i + 50))].join('|'), props: 'claims|labels|sitelinks|info', languages: 'en' });
+  const { entities } = await mediaWiki('www.wikidata.org', { action: 'wbgetentities', ids: [...new Set(qids.slice(i, i + 50))].join('|'), props: 'claims|labels|sitelinks|info', languages: 'en' });
   for (const [qid, entity] of Object.entries(entities)) {
     const values = property => (entity.claims?.[property] ?? []).filter(c => c.rank !== 'deprecated' && !(property === 'P856' && c.qualifiers?.P582)).sort((a, b) => (b.rank === 'preferred') - (a.rank === 'preferred')).map(c => c.mainsnak.datavalue?.value).filter(Boolean);
     facts[qid] = {

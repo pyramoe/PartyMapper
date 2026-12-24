@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { directory } from './catalog-coverage.mjs';
 import { partyFiles } from './normalize-catalog.mjs';
+import { PLAIN_ROLES } from '../web/affiliations.js';
 
 // Countries where the chart was checked and does not settle the role.
 const SKIP = {
@@ -24,11 +25,10 @@ const REVIEWED = {
   'my-umno': ['opposition', 'https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946'],
   'hr-dp': ['opposition', 'https://www.thestar.com.my/news/world/2026/12/17/croatia039s-ruling-coalition-breaks-up-after-junior-partner-quits'],
 };
-const ROLE = { government: 'government', support: 'support', opposition: 'opposition' };
 const inOffice = role => /government$/.test(role ?? ''), against = role => /opposition$/.test(role ?? '');
 const conflicts = (side, role) => side === 'government' ? against(role) : side === 'support' ? against(role) : side === 'opposition' ? inOffice(role) : false;
 
-export function roleChanges(chambers, lookup) {
+function roleChanges(chambers, lookup) {
   const changes = new Map();
   for (const chamber of chambers) {
     if (chamber.region || chamber.incoming || chamber.lapsed || chamber.level === 'upper' || SKIP[chamber.country]) continue;
@@ -39,7 +39,7 @@ export function roleChanges(chambers, lookup) {
       const side = groups[0].side, role = lookup(id).governmentRole;
       // A regional party's role describes its own region.
       if (lookup(id).regions?.length || groups.some(group => group.side !== side) || !conflicts(side, role)) continue;
-      changes.set(id, { from: role, to: ROLE[side], label: chamber.name, url: chamber.source, checkedAt: chamber.checkedAt });
+      changes.set(id, { from: role, to: PLAIN_ROLES[side], label: chamber.name, url: chamber.source, checkedAt: chamber.checkedAt });
     }
   }
   for (const [id, [to, url]] of Object.entries(REVIEWED)) {

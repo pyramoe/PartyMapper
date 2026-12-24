@@ -2,33 +2,11 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { visibleTerritories } from '../web/map.js';
+import { partyTier } from '../web/parties.js';
+import { appCatalog } from './app-catalog.mjs';
 import { eventually, withPage } from './browser-harness.mjs';
 
-await withPage(async ({ run, query }) => {
-  const click = selector => run(selector => {
-    const target = document.querySelector(selector);
-    if (!target) throw new Error('Missing ' + selector);
-    target.dispatchEvent(new MouseEvent('click', { bubbles: true }));
-  }, selector);
-  const button = text => run(text => {
-    const target = [...document.querySelectorAll('button')].find(item => item.offsetWidth && item.textContent.trim() === text);
-    if (!target) throw new Error('Missing button ' + text);
-    target.click();
-  }, text);
-  const change = (selector, value, event = 'change') => run((selector, value, event) => {
-    const target = document.querySelector(selector);
-    if (!target) throw new Error('Missing ' + selector);
-    target.value = value;
-    target.dispatchEvent(new Event(event, { bubbles: true }));
-  }, selector, value, event);
-  const persisted = (awaitFn = () => true) => eventually(async () => {
-    const saved = await run(async () => {
-      const { openWorkspace } = await import('/web/state.js');
-      return (await openWorkspace()).state;
-    });
-    return awaitFn(saved) ? saved : false;
-  }, 'workspace save');
-  const current = saved => saved.maps.find(item => item.id === saved.activeId);
+await withPage(async ({ run, query, click, button, change, persisted, current }) => {
 
   await click('#map-canvas [data-territory="ES"]');
   await change('input[aria-label="Search parties"]', 'Partido Comunista de España', 'input');
@@ -133,7 +111,8 @@ await withPage(async ({ run, query }) => {
   for (const code of ['AZ', 'CN', 'DE', 'GB', 'ID', 'IN', 'RU', 'TM', 'TR']) {
     assert.equal(ht.selections[code], code.toLowerCase() + '-ht');
   }
-  assert.equal(ht.selections.BR, 'int-hizb-ut-tahrir');
+  // No local branch, so the worldwide record is left for manual picks.
+  assert.equal(ht.selections.BR, undefined);
   await click('#undo');
   for (const mode of ['main-gov', 'largest']) {
     await click('#open-autofill');
@@ -194,6 +173,20 @@ await withPage(async ({ run, query }) => {
       await persisted(saved => current(saved).selections.SY === 'sy-transitional-government');
     }
     await click('#undo');
+  }
+  // Operating parties come first, then defunct ones, then worldwide organizations, under every sort order.
+  const { lookup } = appCatalog();
+  await click('#map-canvas [data-territory="DE"]');
+  if (!await query('select[name="sort"]')) await click('.pm-filter-toggle');
+  for (const sort of ['strength', 'name', 'frequent']) {
+    await change('select[name="sort"]', sort);
+    const ids = await run(() => {
+      for (let more; (more = document.querySelector('.pm-party-more'));) more.click();
+      return [...document.querySelectorAll('[data-party-choice]')].map(choice => choice.dataset.partyChoice);
+    });
+    const tiers = ids.map(id => partyTier(lookup(id)));
+    assert.deepEqual([...new Set(tiers)], [0, 1, 2], sort);
+    assert.deepEqual(tiers, [...tiers].sort(), sort);
   }
   console.log('Auto-fill workflow passed.');
 });

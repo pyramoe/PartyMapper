@@ -141,7 +141,7 @@ export function seatPositions(total) {
   return { seats, radius: Math.min(0.09, closest * 0.43) };
 }
 
-const PLAIN_ROLES = { government: 'government', support: 'support', opposition: 'opposition' };
+export const PLAIN_ROLES = { government: 'government', support: 'support', opposition: 'opposition' };
 // Older imports call some parties extra-parliamentary or of uncertain activity
 // although a sitting chamber lists their members. The seats decide; closed
 // (dissolved, merged, inactive) records and personal edits stay as they are.

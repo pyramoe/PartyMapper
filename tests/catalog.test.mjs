@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { rows, catalog, report } from '../scripts/catalog-coverage.mjs';
 import { partyCanBeSelected, partyIsAvailable, searchParty } from '../web/parties.js';
 import { normalizeMap } from '../web/state.js';
 import { normalizeProfile } from '../scripts/normalize-catalog.mjs';
+import { readData } from '../scripts/shared.mjs';
 
 test('bundled party and transnational profiles use consistent field formats', () => {
-  const groups = JSON.parse(readFileSync('data/transnational-parties.json', 'utf8'));
+  const groups = readData('transnational-parties');
   for (const row of [...rows, ...groups]) {
     assert.deepEqual(normalizeProfile(row), row, row.id + ' needs npm run normalize:catalog');
     for (const source of row.sources) assert.match(source.url, /^https?:\/\//i, row.id);
@@ -82,7 +82,7 @@ test('statuses, roles and check dates use one vocabulary', () => {
 });
 
 test('all bundled IDs resolve and regional codes exist under the correct parent', () => {
-  const geo = JSON.parse(readFileSync('data/geography.json', 'utf8'));
+  const geo = readData('geography');
   const countryRegions = new Map(geo.countries.map(c => [c.id, new Set([...(c.regions ?? []), ...(c.assemblies ?? [])].map(r => r.id))]));
   for (const row of rows) {
     assert.ok(row.nativeName?.trim(), row.id);
@@ -91,7 +91,7 @@ test('all bundled IDs resolve and regional codes exist under the correct parent'
     for (const code of [...(row.regions ?? []), ...(row.assemblies ?? [])]) assert.ok(countryRegions.get(row.country)?.has(code), row.id + ' ' + code);
     if (row.supplementOf) assert.equal(catalog.lookup(row.id), catalog.lookup(row.supplementOf), row.id);
   }
-  assert.deepEqual(report, JSON.parse(readFileSync('data/catalog-coverage.json', 'utf8')), 'Refresh with node scripts/catalog-coverage.mjs');
+  assert.deepEqual(report, readData('catalog-coverage'), 'Refresh with node scripts/catalog-coverage.mjs');
 });
 
 test('Sint Maarten August 2024 results reconcile with the final count', () => {
@@ -173,7 +173,7 @@ test('the Nepal joint list does not confer Ujyaalo identity or artwork', () => {
   assert.equal(party.qid, undefined);
   assert.equal(party.website, undefined);
   assert.equal(catalog.lookup('np-ujyaalo-nepal-party').qid, 'Q137049435');
-  const logos = JSON.parse(readFileSync('data/logo-index.json', 'utf8'));
+  const logos = readData('logo-index');
   assert.equal(logos[party.id].logo, null);
   assert.equal(logos[party.id].previousArtwork.logo, logos['np-ujyaalo-nepal-party'].logo);
 });
@@ -213,7 +213,7 @@ test('Zug uses a separate ballot and inherits old regional picks only once', () 
 });
 
 test('profile corrections keep evidence separate from activity and historical picks', () => {
-  const review = JSON.parse(readFileSync('data/profile-review.json','utf8'));
+  const review = readData('profile-review');
   for (const row of review.identityReview) {
     const party = catalog.lookup(row.id);
     assert.ok(party, row.id);
@@ -285,7 +285,7 @@ test('Belgian communist directory IDs resolve to the two post-2018 organizations
     assert.ok(partyIsAvailable(pcb, { country: 'BE', id }));
     assert.equal(partyIsAvailable(regional, { country: 'BE', id }), ['BE-WAL', 'BE-BRU'].includes(id));
   }
-  const ppdb = JSON.parse(readFileSync('data/ppdb.json', 'utf8'));
+  const ppdb = readData('ppdb');
   assert.equal(ppdb.find(row => row.id === 'bePCBCPB').target, pcb.id);
 });
 

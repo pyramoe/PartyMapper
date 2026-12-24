@@ -1,117 +1,10 @@
+// The main editing workflow, from the first start to export, import and recovery.
 import assert from 'node:assert/strict';
-import { spawn } from 'node:child_process';
-import { existsSync } from 'node:fs';
-import { mkdtemp, readFile, realpath, rm, writeFile } from 'node:fs/promises';
-import { dirname, join } from 'node:path';
-import { tmpdir } from 'node:os';
-import { once } from 'node:events';
-import { setTimeout as sleep } from 'node:timers/promises';
-import { makeServer } from '../server.mjs';
+import { writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { eventually, withPage } from './browser-harness.mjs';
 
-const chromium = [
-  process.env.PARTYMAPPER_BROWSER,
-  'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
-  'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
-  '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
-  '/usr/bin/chromium', '/usr/bin/google-chrome'
-].find(path => path && existsSync(path));
-if (!chromium) throw new Error('Set PARTYMAPPER_BROWSER to a Chromium browser executable path.');
-
-const temp = await realpath(tmpdir());
-const profile = await mkdtemp(join(temp, 'partymapper-ui-'));
-let server = makeServer();
-server.listen(0, '127.0.0.1');
-await once(server, 'listening');
-const localPort = server.address().port;
-const origin = 'http://127.0.0.1:' + localPort;
-const browser = spawn(chromium, [
-  '--headless', '--disable-gpu', '--disable-dev-shm-usage', '--no-first-run',
-  '--disable-background-networking', '--remote-debugging-port=0', '--window-size=1440,900',
-  '--user-data-dir=' + profile,
-  ...(process.env.PARTYMAPPER_TEST_NO_SANDBOX === '1' ? ['--no-sandbox'] : []),
-  'about:blank'
-], { windowsHide: true, stdio: 'ignore' });
-
-async function eventually(fn, description, timeout = 12000) {
-  const deadline = Date.now() + timeout;
-  let error;
-  while (Date.now() < deadline) {
-    try {
-      const result = await fn();
-      if (result) return result;
-    } catch (caught) { error = caught; }
-    await sleep(100);
-  }
-  throw new Error('Timed out waiting for ' + description, { cause: error });
-}
-
-let socket;
-try {
-  const port = await eventually(async () => (await readFile(join(profile, 'DevToolsActivePort'), 'utf8')).split(/\r?\n/)[0], 'Chromium debugging port');
-  const pages = await (await fetch('http://127.0.0.1:' + port + '/json/list')).json();
-  socket = new WebSocket(pages.find(page => page.type === 'page').webSocketDebuggerUrl);
-  await once(socket, 'open');
-  let sequence = 0;
-  const pending = new Map();
-  socket.addEventListener('message', event => {
-    const message = JSON.parse(event.data);
-    if (!pending.has(message.id)) return;
-    const { resolve, reject } = pending.get(message.id);
-    pending.delete(message.id);
-    if (message.error) reject(new Error(message.error.message));
-    else resolve(message.result);
-  });
-  const call = (method, params = {}) => new Promise((resolve, reject) => {
-    const id = ++sequence;
-    const timer = setTimeout(() => {
-      pending.delete(id);
-      reject(new Error('Chromium command timed out: ' + method));
-    }, 45000);
-    pending.set(id, {
-      resolve(value) { clearTimeout(timer); resolve(value); },
-      reject(error) { clearTimeout(timer); reject(error); }
-    });
-    socket.send(JSON.stringify({ id, method, params }));
-  });
-  async function run(fn, ...args) {
-    const result = await call('Runtime.evaluate', {
-      expression: '(' + fn + ')(...'+ JSON.stringify(args) + ')',
-      awaitPromise: true, returnByValue: true
-    });
-    if (result.exceptionDetails) throw new Error(result.exceptionDetails.exception?.description ?? result.exceptionDetails.text);
-    return result.result.value;
-  }
-  const query = selector => run(selector => Boolean(document.querySelector(selector)), selector);
-  const click = selector => run(selector => {
-    const target = document.querySelector(selector);
-    if (!target) throw new Error('Missing ' + selector);
-    target.dispatchEvent(new MouseEvent('click', { bubbles: true }));
-  }, selector);
-  const button = text => run(text => {
-    const target = [...document.querySelectorAll('button')].find(item => item.offsetWidth && item.textContent.trim() === text);
-    if (!target) throw new Error('Missing button ' + text);
-    target.click();
-  }, text);
-  const change = (selector, value, event = 'change') => run((selector, value, event) => {
-    const target = document.querySelector(selector);
-    if (!target) throw new Error('Missing ' + selector);
-    target.value = value;
-    target.dispatchEvent(new Event(event, { bubbles: true }));
-  }, selector, value, event);
-  const persisted = (awaitFn = () => true) => eventually(async () => {
-    const saved = await run(async () => {
-      const { openWorkspace } = await import('/web/state.js');
-      return (await openWorkspace()).state;
-    });
-    return awaitFn(saved) ? saved : false;
-  }, 'workspace save');
-  const current = saved => saved.maps.find(item => item.id === saved.activeId);
-
-  await call('Network.enable');
-  await call('Network.setBlockedURLs', { urls: ['https://*'] });
-  await call('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
-  await call('Page.navigate', { url: origin });
-  await eventually(() => query('.workspace[aria-busy=false]'), 'workspace startup');
+await withPage(async ({ call, run, query, click, button, change, persisted, current, restartServer }) => {
   assert.ok(await query('#map-canvas svg path'));
   assert.equal(await run(() => document.documentElement.dataset.theme), 'dark');
   assert.deepEqual(await run(() => Array.from(document.querySelectorAll('#map-canvas [data-export-background]'),
@@ -554,10 +447,7 @@ try {
   await button('Save party');
   const custom = await persisted(saved => Object.values(saved.custom).some(party => party.nativeName === 'Test local party'));
   const id = Object.values(custom.custom).find(party => party.nativeName === 'Test local party').id;
-  await new Promise(resolve => server.close(resolve));
-  server = makeServer();
-  server.listen(localPort, '127.0.0.1');
-  await once(server, 'listening');
+  await restartServer();
   await call('Page.reload', { ignoreCache: true });
   await eventually(() => query('.workspace[aria-busy=false]'), 'workspace reload');
   await click('[data-territory="SE"]');
@@ -703,12 +593,4 @@ try {
     await writeFile(process.env.PARTYMAPPER_TEST_SCREENSHOT, Buffer.from(screenshot.data, 'base64'));
   }
   console.log('Browser workflow passed with remote requests blocked.');
-} finally {
-  socket?.close();
-  browser.kill();
-  server.close();
-  const resolvedProfile = await realpath(profile);
-  if (dirname(resolvedProfile) === temp) {
-    await rm(resolvedProfile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }).catch(() => {});
-  }
-}
+});

@@ -6,11 +6,10 @@ import { assemblyOf, isAssembly, roleIn } from './assemblies.js';
 import { nameScore, partyIndex, searchIndex } from './party-search.js';
 import { BACKUP_KIND, createBackup, restoreBackup } from './backup.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
-import { displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
+import { defaults, displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, localLogo, visibleTerritories } from './map.js';
-import { createPartyPanel, normalizeSearch, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
+import { createPartyPanel, normalizeSearch, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties, exportTerritories } from './export.js';
-import { defaults } from './state.js';
 import { flagIcon } from './flags.js';
 import { coalitionCatalog } from './coalitions.js';
 import { linkOrganizations, linkAlliances, applyRepresentation, createAffiliations } from './affiliations.js';
@@ -40,6 +39,10 @@ let affiliations = null, parliament = null, seatData = null;
 const config = () => state.maps.find(item => item.id === state.activeId);
 const countryFor = item => territories.get(item.country);
 const activeParty = id => catalog.lookup(id);
+// The catalog lists a party under each of its IDs; this gives every record once.
+const catalogParties = () => [...new Set(catalog.parties.values())].filter(party => !party.mergedInto);
+// The places on a map that can hold a pick, without insets and repeated markers.
+const mapUnits = current => visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
 const isRegion = item => Boolean(item && item.id !== item.country && !isSeparateTerritory(item));
 const selectableRegions = country => (country?.regions ?? []).filter(region => !region.selectionId || region.selectionId === region.id || isSeparateTerritory(region));
 const overlappingAssemblies = country => country?.assemblies ?? [];
@@ -419,9 +422,9 @@ function renderPanel() {
 }
 
 function nextUnpicked(current) {
-  const units = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
+  const units = mapUnits(current);
   const after = units.findIndex(unit => unit.selectionId === activeTerritory) + 1;
-  const available = [...new Set(catalog.parties.values())].filter(party => party.status === 'active' && !party.mergedInto);
+  const available = catalogParties().filter(party => party.status === 'active');
   return [...units.slice(after), ...units.slice(0, after)].find(unit =>
     !unit.partyId && available.some(party => partyIsAvailable(party, territories.get(unit.selectionId))))?.selectionId;
 }
@@ -441,7 +444,7 @@ function showToast(message) {
 }
 
 function mapTally() {
-  const visible = visibleTerritories(geography, config()).filter(unit => !unit.hideMarker);
+  const visible = mapUnits(config());
   const picked = visible.flatMap(unit => {
     const party = activeParty(unit.partyId);
     return party ? [{ unit, party }] : [];
@@ -622,8 +625,8 @@ function migrateEuropartySelections(item) {
   for (const [id, partyId] of Object.entries(item.selections)) {
     const affiliation = retiredEuropartyAffiliation(partyId);
     if (!affiliation) continue;
-    active ??= [...new Set(catalog.parties.values())].filter(party =>
-      party.status === 'active' && !party.mergedInto && partyCanBeSelected(party)).sort(comparePartySize);
+    active ??= catalogParties().filter(party =>
+      party.status === 'active' && partyCanBeSelected(party)).sort(comparePartySize);
     // Prefer the member parties themselves to an alliance that shares their label.
     const tagged = active.filter(party => hasAffiliation(party, affiliation));
     const parties = tagged.filter(party => !party.coalition);
@@ -680,7 +683,7 @@ function colorFamilyOf(hex) {
   const s = d === 0 ? 0 : d / (1 - Math.abs(2 * l - 1));
   if (l < 0.22 || (s < 0.14 && l < 0.45)) return 'dark';
   if (s < 0.14) return null;
-  let h = 0;
+  let h;
   if (max === r) h = ((g - b) / d + (g < b ? 6 : 0)) * 60;
   else if (max === g) h = ((b - r) / d + 2) * 60;
   else h = ((r - g) / d + 4) * 60;
@@ -695,7 +698,7 @@ function colorFamilyOf(hex) {
 function populateAutofillAffiliations() {
   const select = $('autofill-affiliation');
   const ideoSelect = $('autofill-ideology');
-  const parties = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto && partyCanBeSelected(party));
+  const parties = catalogParties().filter(partyCanBeSelected);
   const { options, organizations } = affiliationOptions(parties);
   const ideoCounts = new Map();
   for (const party of parties) {
@@ -754,7 +757,7 @@ function completeAutofill(label, emptyOnly, assignments) {
   const dialog = $('autofill-dialog');
   if (!changes.length) {
     const message = assignments.size ? 'Selections already match ' + label + '.'
-      : `No matching ${emptyOnly ? 'unselected ' : ''}territories for ${label}`;
+      : `No matching ${emptyOnly ? 'unpicked ' : ''}territories for ${label}`;
     if (!dialog.open) return showToast(message);
     $('fill-feedback').textContent = message;
     $('fill-feedback').scrollIntoView({ block: 'nearest' });
@@ -767,7 +770,7 @@ function completeAutofill(label, emptyOnly, assignments) {
       for (const [territory, partyId] of changes) applyPick(item, territory, partyId);
     });
     dialog.close();
-    showToast(`Updated ${count} (${label}) — Ctrl+Z to undo`);
+    showToast(`Updated ${count} (${label}). Use Undo to reverse it.`);
   };
   if (!dialog.open || !$('autofill-preview').checked) return apply();
 
@@ -809,12 +812,11 @@ function autofillOrganization({ name, parties }, chooseFromMatches, only) {
     if (emptyOnly && existingPick(current, territory)) return false;
     const candidates = parties.filter(party => partyIsAvailable(party, territory) &&
       (id !== country || !party.regions?.length));
-    const local = candidates.filter(party => party.country !== 'INT' && !party.worldwide);
-    const chosen = chooseFromMatches(local.length ? local : candidates);
+    const chosen = chooseFromMatches(candidates);
     if (chosen) assignments.set(id, [territory, chosen.id]);
     return Boolean(chosen);
   };
-  const targets = new Set(only ?? visibleTerritories(geography, current).filter(unit => !unit.hideMarker).map(unit => unit.selectionId));
+  const targets = new Set(only ?? mapUnits(current).map(unit => unit.selectionId));
   for (const id of targets) {
     const territory = territories.get(id);
     if (!territory) continue;
@@ -831,8 +833,8 @@ function runAutofill(label, pickBest, options = {}) {
   if (!options.only && startPaint(label, id => runAutofill(label, pickBest, { ...options, emptyOnly: false, only: [id] }))) return;
   const emptyOnly = options.emptyOnly ?? ($('autofill-empty-only')?.checked ?? true);
   const current = config();
-  const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
-  const allActive = [...new Set(catalog.parties.values())].filter(p => partyCanBeSelected(p) && !p.mergedInto && (p.status === 'active' || (p.mapSelectable && p.status !== 'defunct')));
+  const visible = mapUnits(current);
+  const allActive = catalogParties().filter(p => partyCanBeAutofilled(p) && (p.status === 'active' || p.mapSelectable));
   const assignments = new Map();
   // A caucus is not its party's rival, so ranking and random rules skip it.
   // Affiliation and ideology rules look for exactly such groups.
@@ -874,7 +876,7 @@ function runAutofill(label, pickBest, options = {}) {
 function pickRandomPartyForActive() {
   const item = territories.get(activeTerritory);
   if (!item || databaseMode) return;
-  const allActive = [...new Set(catalog.parties.values())].filter(p => p.status === 'active' && !p.mergedInto && !p.archived);
+  const allActive = catalogParties().filter(p => p.status === 'active' && !p.archived);
   const isNational = item.id === item.country && !isSeparateTerritory(item);
   const eligible = allActive.filter(p => partyIsAvailable(p, item) && (!isNational || !p.regions?.length));
   if (!eligible.length) { showToast('No eligible parties here'); return; }
@@ -884,7 +886,7 @@ function pickRandomPartyForActive() {
   const pool = eligible.length > 1 ? eligible.filter(p => p.id !== currentId) : eligible;
   const chosen = pool[Math.floor(Math.random() * pool.length)];
   assignParty(item, chosen);
-  showToast(`🎲 ${item.name}: ${chosen.nativeName || chosen.englishName}`);
+  showToast(`${item.name}: ${chosen.nativeName || chosen.englishName}`);
 }
 
 const quizState = {
@@ -893,24 +895,25 @@ const quizState = {
   question: null, answered: false, hintShown: false
 };
 
+// Parties filed under these country codes belong to a region on the map.
+const SEPARATE_TERRITORY_REGIONS = { FO: 'DK-FO', GL: 'DK-GL', AX: 'FI-AX', NC: 'CY-NC', PMR: 'MD-PMR', AB: 'GE-AB', OS: 'GE-OS', NSB: 'PG-NSB' };
+
 function territoryNameForParty(party) {
   if (party.worldwide === true || party.country === 'INT') return 'Worldwide';
-  const separateCodeMap = { FO: 'DK-FO', GL: 'DK-GL', AX: 'FI-AX', NC: 'CY-NC', PMR: 'MD-PMR', AB: 'GE-AB', OS: 'GE-OS', NSB: 'PG-NSB' };
-  const tid = separateCodeMap[party.country] ?? (party.regions?.length === 1 ? party.regions[0] : party.country);
+  const tid = SEPARATE_TERRITORY_REGIONS[party.country] ?? (party.regions?.length === 1 ? party.regions[0] : party.country);
   return territories.get(tid)?.name ?? territories.get(party.country)?.name ?? party.country;
 }
 
 function territoryIdForParty(party) {
-  const separateCodeMap = { FO: 'DK-FO', GL: 'DK-GL', AX: 'FI-AX', NC: 'CY-NC', PMR: 'MD-PMR', AB: 'GE-AB', OS: 'GE-OS', NSB: 'PG-NSB' };
-  if (separateCodeMap[party.country]) return separateCodeMap[party.country];
+  if (SEPARATE_TERRITORY_REGIONS[party.country]) return SEPARATE_TERRITORY_REGIONS[party.country];
   if (party.regions?.length === 1 && territories.has(party.regions[0])) return party.regions[0];
   return territories.has(party.country) ? party.country : null;
 }
 
 function nextQuizQuestion() {
   const poolMode = $('quiz-pool')?.value || 'parliament';
-  const allReal = [...new Set(catalog.parties.values())].filter(p =>
-    p.status === 'active' && !p.mergedInto && partyCanBeSelected(p) && preferredLogo(p)
+  const allReal = catalogParties().filter(p =>
+    p.status === 'active' && partyCanBeSelected(p) && preferredLogo(p)
     && !p.institutionalEmblem && !p.solidFlagAspect && !p.evidence?.startsWith('Shared political symbol')
   );
   let pool = allReal;
@@ -1085,7 +1088,7 @@ function openContextMenu(event, id) {
   const title = document.createElement('strong');
   title.textContent = item.name;
   const sub = document.createElement('span');
-  sub.textContent = party ? (party.nativeName || party.englishName) : 'Unselected';
+  sub.textContent = party ? (party.nativeName || party.englishName) : 'Unpicked';
   header.append(title, sub);
   menu.append(header);
 
@@ -1101,7 +1104,7 @@ function openContextMenu(event, id) {
 
   addAction('Select in panel', () => openTerritory(id));
   if (!item.inset) addAction('Zoom to territory', () => { openTerritory(id); map.focusTerritory(id); });
-  addAction('Customize color & label', () => { openTerritory(id); $('territory-style').click(); });
+  addAction('Customize territory', () => { openTerritory(id); $('territory-style').click(); });
   if (hasRegularRegions) {
     const isSub = subdivided(current, parent.id);
     addAction(isSub ? `Collapse ${parent.name} regions` : `Show ${parent.name} regions`, () => {
@@ -1136,7 +1139,7 @@ function openContextMenu(event, id) {
       ));
     }
     if (explicitPartyId(current, item)) {
-      addAction(isRegion(item) ? 'Remove regional override' : 'Clear selection', () => clearParty(item), true);
+      addAction(isRegion(item) ? 'Remove override' : 'Clear selection', () => clearParty(item), true);
     }
   }
 
@@ -1172,7 +1175,7 @@ function render(redrawPanel = true, pickingRegion = false) {
   $('undo').disabled = !history().undo.length;
   $('redo').disabled = !history().redo.length;
   $('reset').disabled = !Object.keys(current.selections).length && !Object.keys(current.styles).length;
-  const visible = visibleTerritories(geography, current).filter(unit => !unit.hideMarker);
+  const visible = mapUnits(current);
   const pickedCount = visible.filter(unit => unit.partyId).length;
   const pct = visible.length ? Math.round((pickedCount / visible.length) * 100) : 0;
   $('selection-count').textContent = `${pickedCount} / ${visible.length} picked (${pct}%)`;
@@ -1272,13 +1275,13 @@ function showParty(party) {
 
 function searchEverything(text) {
   const query = normalizeSearch(text);
-  const actions = [...mapActions, ...buttonActions('data-region-choice', 'Show region: '), ...buttonActions('data-colour-choice', 'Color by: ')]
+  const actions = [...mapActions, ...buttonActions('data-region-choice', 'Map region: '), ...buttonActions('data-colour-choice', 'Color by: ')]
     .filter(action => action.available());
   if (!query) return [['Actions', actions.slice(0, 8)]];
   const rank = (items, names, limit) => items.map(item => ({ item, score: Math.max(...names(item).map(name => nameScore(normalizeSearch(name), query))) }))
     .filter(({ score }) => score).sort((a, b) => b.score - a.score || sortNames.compare(names(a.item)[0], names(b.item)[0]))
     .slice(0, limit);
-  searchCache ??= partyIndex([...new Set(catalog.parties.values())].filter(party => !party.mergedInto));
+  searchCache ??= partyIndex(catalogParties());
   const parties = searchIndex(searchCache, text, 12);
   const places = rank([...territories.values()], item => [item.name, item.id], 6);
   const flat = item => normalizeSearch(item);
@@ -1490,7 +1493,8 @@ function switchMap(id) {
   render();
 }
 
-function confirmMap({ title, name = '', note, action = 'Save' }, commit) {
+// Actions that remove something get the red button.
+function confirmMap({ title, name = '', note, action = 'Save', danger = false }, commit) {
   const dialog = $('text-dialog');
   dialog.returnValue = 'cancel';
   $('text-title').textContent = title;
@@ -1499,6 +1503,7 @@ function confirmMap({ title, name = '', note, action = 'Save' }, commit) {
   $('text-note').hidden = !note;
   $('text-note').textContent = note || '';
   $('confirm-text').textContent = action;
+  $('confirm-text').classList.toggle('danger', danger);
   dialog.addEventListener('close', () => {
     const value = $('text-value').value.trim();
     if (dialog.returnValue === 'confirm' && (value || note)) commit(value);
@@ -1545,7 +1550,7 @@ const fields = [
   [
     ['title', 'Map title', 'text'], ['subtitle', 'Map subtitle', 'text'],
     ['background', 'Canvas color', 'color'], ['sea', 'Sea color', 'color'],
-    ['neutral', 'Unselected territory', 'color'], ['border', 'Country border', 'color'],
+    ['neutral', 'Unpicked territory', 'color'], ['border', 'Country border', 'color'],
     ['colourMode', 'Territory colors', { party: 'Party colors', ep: 'European Parliament groups', spectrum: 'Political spectrum', role: 'Government role', era: 'Year founded' }],
     ['regionalLines', 'Regional borders', { political: 'National contests & self-rule', all: 'All subdivisions', picks: 'Selection changes only' }],
     ['regionBorder', 'Regional border', 'color'], ['borderWidth', 'Country border width', 'number', 0, 6, 0.1],
@@ -1714,7 +1719,7 @@ function bindEvents() {
       await navigator.clipboard.writeText(location.origin + location.pathname + fragment);
       showToast(selectedRecords().some(party => party.custom)
         ? 'Link copied. Share map JSON to include custom parties.'
-        : 'Shareable map link copied to clipboard');
+        : 'Map link copied to clipboard');
     } catch (error) {
       showToast('Could not copy the map link. ' + error.message);
     }
@@ -1930,7 +1935,7 @@ function bindEvents() {
   $('delete-map').onclick = () => {
     const item = config();
     confirmMap({
-      title: 'Delete map', action: 'Delete',
+      title: 'Delete map', action: 'Delete', danger: true,
       note: 'Delete “' + item.name + '” from this device? You can restore it until you reload, close this tab or delete another map.'
     }, () => {
       const index = state.maps.indexOf(item);
@@ -1995,7 +2000,7 @@ function bindEvents() {
         await navigator.clipboard.writeText(buildStatsSummaryText());
         showToast('Map summary copied to clipboard');
       } catch {
-        showToast('Could not copy summary');
+        showToast('Could not copy the map summary');
       }
     };
   }
@@ -2027,7 +2032,7 @@ function bindEvents() {
     return chooseFromMatches(dated.filter(party => foundedYear(party) === first));
   };
   if ($('autofill-largest')) {
-    $('autofill-largest').onclick = () => runAutofill('Largest party or ruling group', (list, territory) => pickRankedForTerritory(list, territory, 0));
+    $('autofill-largest').onclick = () => runAutofill('Largest party or group', (list, territory) => pickRankedForTerritory(list, territory, 0));
   }
   if ($('autofill-second')) {
     $('autofill-second').onclick = () => runAutofill('Runner-up (#2)', (list, territory) => pickRankedForTerritory(list, territory, 1));
@@ -2039,7 +2044,7 @@ function bindEvents() {
     $('autofill-main-gov').onclick = () => runAutofill('Governing group', pickMainGovernment);
   }
   if ($('autofill-main-opp')) {
-    $('autofill-main-opp').onclick = () => runAutofill('Main opposition party', pickMainOpposition);
+    $('autofill-main-opp').onclick = () => runAutofill('Main opposition group', pickMainOpposition);
   }
   if ($('autofill-oldest')) {
     $('autofill-oldest').onclick = () => runAutofill('Oldest party', pickOldest);
@@ -2064,7 +2069,7 @@ function bindEvents() {
     });
   }
   if ($('autofill-random')) {
-    $('autofill-random').onclick = () => runAutofill('Random', list => list.length ? list[Math.floor(Math.random() * list.length)] : null);
+    $('autofill-random').onclick = () => runAutofill('Random (all)', list => list.length ? list[Math.floor(Math.random() * list.length)] : null);
   }
   if ($('autofill-ep-apply')) {
     $('autofill-ep-apply').onclick = () => {
@@ -2094,13 +2099,13 @@ function bindEvents() {
   if ($('autofill-position-apply')) {
     $('autofill-position-apply').onclick = () => {
       const pos = $('autofill-position').value;
-      runAutofill(pos, list => chooseFromMatches(list.filter(p => positionKey(p.position) === pos)));
+      runAutofill($('autofill-position').selectedOptions[0].text, list => chooseFromMatches(list.filter(p => positionKey(p.position) === pos)));
     };
   }
   if ($('autofill-color-apply')) {
     $('autofill-color-apply').onclick = () => {
       const fam = $('autofill-color').value;
-      runAutofill(`Color: ${fam}`, list => chooseFromMatches(list.filter(p => colorFamilyOf(p.color) === fam)));
+      runAutofill('Color: ' + $('autofill-color').selectedOptions[0].text, list => chooseFromMatches(list.filter(p => colorFamilyOf(p.color) === fam)));
     };
   }
   for (const button of document.querySelectorAll('[data-starter]')) {
@@ -2117,11 +2122,11 @@ function bindEvents() {
   $('undo').onclick = () => traverseHistory('undo');
   $('redo').onclick = () => traverseHistory('redo');
   $('reset').onclick = () => confirmMap({
-    title: 'Clear the entire map?', action: 'Clear map',
+    title: 'Clear map', action: 'Clear map', danger: true,
     note: 'This removes all picks and territory styles from “' + config().name + '”, including areas outside this view. Map settings and other saved maps stay unchanged.'
   }, () => {
     updateMap(item => { item.selections = {}; item.nationalScopes = {}; item.styles = {}; });
-    showToast('Map cleared. Use Undo to restore it.');
+    showToast('Map cleared. Use Undo to reverse it.');
   });
   $('zoom-in').onclick = () => map.zoomBy(1.25);
   $('zoom-out').onclick = () => map.zoomBy(0.8);
@@ -2139,7 +2144,7 @@ function bindEvents() {
     const current = config();
     const item = territories.get(activeTerritory);
     const style = current.styles[item.id] ?? {};
-    $('territory-style-title').textContent = item.name + ' style';
+    $('territory-style-title').textContent = 'Customize ' + item.name;
     $('custom-label').value = style.label ?? '';
     const party = activeParty(effectiveParty(current, item.id, item.country));
     $('custom-color').value = style.color ?? (party ? partyFill(party, current.settings) : current.settings.neutral);
@@ -2185,7 +2190,7 @@ function bindEvents() {
     $('export-status').textContent = 'Preparing image…';
     try {
       await exportMap(map.svg, { ...exportDimensions(), filename: config().name, format: $('export-format').value.toLowerCase() });
-      $('export-status').textContent = 'Download prepared.';
+      $('export-status').textContent = 'Map download started.';
       showToast('Map download started');
     } catch (error) {
       $('export-status').textContent = error.message;
