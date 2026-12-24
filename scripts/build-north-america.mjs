@@ -589,12 +589,6 @@ const CA_NATIONAL = [
     website: 'https://themilitant.com/', wikipedia: 'https://en.wikipedia.org/wiki/Communist_League_(Canada)',
   },
   {
-    id: 'ca-ycl', country: 'CA', nativeName: 'Young Communist League of Canada', abbreviation: 'YCL-LJC',
-    aliases: ['Ligue de la jeunesse communiste du Canada'], color: '#CC0000', founded: '1923',
-    position: 'far-left', ideologies: ['Communism', 'Marxism–Leninism'],
-    website: 'https://ycl-ljc.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Young_Communist_League_of_Canada',
-  },
-  {
     id: 'ca-ndpsc', country: 'CA', nativeName: 'New Democratic Party Socialist Caucus', abbreviation: 'NDPSC',
     color: '#EA580C', founded: '1998',
     position: 'left', ideologies: ['Democratic socialism', 'Eco-socialism', 'Socialism'],

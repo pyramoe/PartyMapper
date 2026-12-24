@@ -304,7 +304,7 @@ The profile displays roster roles separately from affiliations. A conference app
 - **No website found**, or only one that no longer responds: `bj-pcmlb`, `es-pcer`, `ph-mlpp`, `ph-pmlp`, `ph-pmp-manggagawa`, `ro-pcn`, `tn-lgo`, `us-nabpp` and the Indian parties except `in-cgpi`, `in-cpiml-class-struggle` and `in-rcpi`.
 - **Founding date not confirmed**: `es-movimiento-socialista`, `no-rk` and `us-mcu`.
 - **Not added, no recent activity found**: Organisation communiste de France, Futur rouge, US Marxist–Leninist Organization, Bolivia's FRP (mlm), Workers' Front of Latvia, CPI(ML) Mahadev Mukherjee, Communist Revolutionary League of India, Workers Party of India, United Communist Party of India, Communist Party of Turkey (İşçinin Sesi), Worker-communism Unity Party of Iran, Socialist Party of Aotearoa, Kommunistisk Enhet and the Communist Party of Nepal (2013).
-- **Not added, out of scope**: youth organizations, and regional or provincial branches of parties already in the catalog.
+- **Not added, out of scope**: youth organizations, and regional or provincial branches of parties already in the catalog. On 24 December 2026 the fourteen youth and women's wings still in the catalog were removed; the [work log](WORK.md) names them.
 
 ## Generic roster ideologies on 22 December 2026
 

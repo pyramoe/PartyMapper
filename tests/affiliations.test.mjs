@@ -50,6 +50,12 @@ test('every organization has evidence, a known kind and hosts that exist', () =>
   }
 });
 
+test('youth, student and women\'s wings of parties are left out', () => {
+  assert.equal(TYPES.youth, undefined);
+  for (const id of ['us-ydsa', 'de-jusos', 'de-linksjugend', 'za-ancyl', 'za-ancwl', 'no-rod-ungdom', 'fi-vasemmistonuoret', 'in-nsui', 'in-iyc', 'in-bjym', 'ru-mger', 'ca-ycl', 'kw-yakuwait', 'ua-eurasian-youth-union']) assert.equal(directory.lookup(id), undefined, id);
+  for (const party of new Set(directory.parties.values())) assert.doesNotMatch(party.organizationType ?? '', /(youth|student|women's) wing/i, party.id);
+});
+
 test('legislators resolve and can hold several affiliations at once', () => {
   const houses = new Set(chambers.map(chamber => chamber.id));
   for (const person of data.people) {

@@ -48,7 +48,9 @@ await withPage(async ({ call, run, query, text, click, errors }) => {
   // A search for a party offers its parts, and a search for a part shows just that part.
   await find('Democratic Socialists of America');
   assert.ok(await choice('us-dsa') && !await choice('us-dsa-springs'));
-  assert.ok(await choice('us-ydsa'), 'a part that matches as well is shown');
+  await find('Socialist');
+  assert.ok(await choice('us-dsa') && !await choice('us-dsa-springs'));
+  assert.ok(await choice('us-dsa-smc'), 'a part that matches as well is shown');
   await click('[data-family-more="us-dsa"]');
   assert.ok(await choice('us-dsa-springs'));
   await find('Bread & Roses');
