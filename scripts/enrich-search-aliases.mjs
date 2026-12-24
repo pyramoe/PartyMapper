@@ -5,7 +5,7 @@ import { normalizeSearch } from '../web/parties.js';
 const snapshot = readFileSync('data/wikidata-snapshot.jsonl', 'utf8').trim().split(/\r?\n/).map(line => JSON.parse(line));
 const key = p => p.country + ':' + p.qid;
 const entities = Object.groupBy(snapshot, key);
-const files = ['parties', 'territory-parties', 'north-america-parties', 'world-parties', 'curated-left'];
+const files = ['parties', 'territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'listed-parties'];
 const catalogs = files.map(name => {
   const path = 'data/' + name + '.json';
   return { path, rows: JSON.parse(readFileSync(path, 'utf8')) };

@@ -1128,6 +1128,11 @@
         "label": "2025 Greenlandic general election · Wikipedia",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390536499",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders, splitFrom, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389039147",
+        "checkedAt": "2026-12-24"
       }
     ],
     "representation": {
@@ -1157,7 +1162,18 @@
     "formerNames": [],
     "founded": "2025",
     "leader": "Karl Ingemann",
-    "leaderAsOf": "2025-03-11"
+    "leaderAsOf": "2025-03-11",
+    "founders": [
+      "Henrik Fleischer"
+    ],
+    "splitFrom": [
+      "Siumut",
+      "Naleraq"
+    ],
+    "qid": "Q132291445",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Qulleq_(political_party)"
+    ]
   },
   {
     "id": "ax-liberalerna",
@@ -2326,6 +2342,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390731418",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, position, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390731418",
+        "checkedAt": "2026-12-24"
       }
     ],
     "color": "#297887",
@@ -2354,6 +2375,11 @@
         "totalSeats": 24,
         "source": "https://en.wikipedia.org/wiki/2026_Manx_general_election"
       }
+    ],
+    "founded": "2026-08-06",
+    "position": "right",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/The_Change_Movement_(Isle_of_Man)"
     ]
   },
   {

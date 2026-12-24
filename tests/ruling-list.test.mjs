@@ -11,7 +11,7 @@ import { readData } from '../scripts/shared.mjs';
 
 const roster = readData('ruling-list');
 const seed = readData('parties');
-const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(readData);
+const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'listed-parties'].flatMap(readData);
 const rows = [...curated, ...transnationalRecords(readData('transnational-parties'), [...seed, ...curated]),
   ...coalitionCatalog(seed, curated)];
 const logos = readData('logo-index');

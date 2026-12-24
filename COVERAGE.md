@@ -1,5 +1,26 @@
 # Party data coverage
 
+## Parties from Wikipedia's country lists, 24 December 2026
+
+`data/listed-parties.json` holds 5,582 parties. Their Wikipedia articles do not give these fields:
+
+| Field | Entries without it |
+|---|---|
+| Leader | 2,733 |
+| Founders | 4,319 |
+| Founded | 656 |
+| Headquarters | 3,451 |
+| Position | 2,840 |
+| Ideologies | 1,587 |
+| Abbreviation | 2,795 |
+| Election results | 4,497 |
+| End date, of the 4,958 that have ended | 1,457 |
+
+Still to do:
+
+- Logos. Until then these parties show their initials.
+- About 4,000 names on the lists have no article of their own and are not added yet.
+
 ## Parties in national parliaments, 24 December 2026
 
 1,660 parties, alliances and caucuses have seats in one of the 305 national chambers with a seat chart. These fields are still empty, because the election articles, Wikipedia in 19 languages, Wikidata and the news pages checked do not give them:

@@ -12,7 +12,7 @@ import { readData } from '../scripts/shared.mjs';
 
 const geography = readData('geography');
 const country = id => geography.countries.find(item => item.id === id);
-const catalog = mergeCatalog(readData('parties'), ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left'].flatMap(readData), {}, {}, {});
+const catalog = mergeCatalog(readData('parties'), ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'listed-parties'].flatMap(readData), {}, {}, {});
 const parties = [...catalog.parties.values()];
 const at = (id, unit) => partyIsAvailable(catalog.lookup(id), unit);
 
