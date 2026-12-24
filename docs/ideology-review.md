@@ -4,19 +4,19 @@ Written by `node scripts/ideology-review.mjs` from data checked on 2026-12-24. T
 
 | Status | Organizations |
 |---|---:|
-| Reviewed, with a source for each added label | 3,694 |
-| Recorded labels compared with the linked article or website, nothing to add | 4,571 |
+| Reviewed, with a source for each added label | 3,726 |
+| Recorded labels compared with the linked article or website, nothing to add | 4,561 |
 | Labels only from a current international membership | 8 |
-| Labels recorded and sourced earlier, not checked again in this review | 549 |
+| Labels recorded and sourced earlier, not checked again in this review | 529 |
 | Linked pages read, no ideology stated | 198 |
-| None left after labels without a source were removed | 885 |
+| None left after labels without a source were removed | 883 |
 | No ideology and not researched yet | 208 |
 | Organizations in the catalog | 10,113 |
 | With labels from a formal membership | 602 |
-| With labels from an informal tie, shared doctrine or organizational history | 54 |
+| With labels from an informal tie, shared doctrine or organizational history | 57 |
 | With former ideologies | 309 |
 | With labels left out as uncertain | 1,597 |
-| With recorded labels that no source found so far names | 414 |
+| With recorded labels that no source found so far names | 402 |
 | With labels removed for want of a source | 1,433 |
 
 ## Organizations without an ideology
@@ -51,7 +51,7 @@ IDs marked with an asterisk have linked pages that were read and state none.
 - **BT**: bt-bhutan-gorkha-national-liberation-front, bt-bhutan-national-congress, bt-bhutanese-movement-steering-committee, bt-bndp, bt-druk-kuenphen-tshogpa
 - **BY**: epm-by-bya*, epm-by-latushka, epm-by-nastup*, epm-by-nebojsia*, epm-by-tvajholas*, epm-by-volya*
 - **CA**: ca-ab-prolife, ca-ab-rp, ca-ab-sm, ca-bc-dsov, ca-bc-freedom, ca-yt-freedom
-- **CD**: cd-2atdc, cd-a24, cd-a25, cd-a2r, cd-a3a, cd-aaad, cd-aac-alt, cd-aada, cd-aadca, cd-aaec, cd-adena, cd-aedca, cd-afc, cd-amsc, cd-anb, cd-arc, cd-ard, cd-art, cd-atdc, cd-av, cd-camp, cd-ccrs, cd-cdr, cd-code, cd-fps, cd-frn, cd-pnr, cd-ps, cd-psn, cd-umr, cd-urec
+- **CD**: cd-2atdc, cd-a24, cd-a25, cd-a2r, cd-a3a, cd-aaad, cd-aac-alt, cd-aada, cd-aadca, cd-aaec, cd-adena, cd-aedca, cd-afc, cd-amsc, cd-anb, cd-ard, cd-art, cd-atdc, cd-av, cd-camp, cd-ccrs, cd-cdr, cd-code, cd-fps, cd-frn, cd-pnr, cd-ps, cd-psn, cd-umr, cd-urec
 - **CF**: cf-3r, cf-bekou, cf-ce, cf-emergence, cf-kelemba-kps, cf-mouni, cf-pgd, cf-unir, cf-upc, cf-upr
 - **CG**: cg-agir, cg-apc, cg-car, cg-cc, cg-fdn, cg-mr, cg-msd, cg-org-2958, cg-ufd, cg-ump, cg-up, cg-vie
 - **CI**: ci-anci, ci-eds, ci-gps, ci-mfa, ci-mltci, ci-pdpi, ci-ppe, ci-renaissance, ci-udci, ci-udcy
@@ -187,7 +187,7 @@ IDs marked with an asterisk have linked pages that were read and state none.
 - **SZ**: sz-cofudeswa*, sz-house-of-dlamini, sz-org-1525*, sz-swalimo, sz-swanafro*
 - **TC**: tc-pda
 - **TD**: td-action-for-renewal-of-chad, td-al-nassour, td-and, td-ard, td-ardd*, td-cap-sur*, td-ctdd, td-fpl, td-merci, td-mnct*, td-mptr, td-mur*, td-national-democratic-and-federal-conventi, td-national-union, td-new-day, td-party-for-integral-democracy-and-indepen, td-pcs, td-people-s-movement-for-democracy-in-chad, td-rally-for-the-republic-lingui, td-rally-of-democratic-forces-in-chad, td-ufd, td-ufdr, td-untld, td-upt
-- **TG**: tg-adp, tg-atd, tg-cfn, tg-ndp, tg-net, tg-nid, tg-obuts, tg-pact, tg-prr, tg-pt, tg-purd, tg-togolese-union-for-democracy*, tg-union-for-justice-and-democracy*, tg-upr
+- **TG**: tg-adp, tg-atd, tg-cfn, tg-ndp, tg-net, tg-nid, tg-obuts, tg-pact, tg-pt, tg-purd, tg-togolese-union-for-democracy*, tg-union-for-justice-and-democracy*, tg-upr
 - **TH**: th-liberal-party*, th-mahachon-party*, th-mass-party*, th-nap, th-national-development-party*, th-ndim, th-new, th-nspp, th-pandin-thai*, th-pattana-chart-thai*, th-pct, th-ppp, th-prachatipatai-kaona*, th-rak-santi-party*, th-rjt, th-solidarity-party*, th-tcp, th-tstw, th-ttp
 - **TJ**: tj-acam, tj-freethinkers, tj-justice, tj-reforms-dev
 - **TL**: tl-pdp, tl-ptd

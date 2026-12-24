@@ -58,7 +58,6 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Party of the Alliance of Youth, Workers and Farmers of Angola | ao-pajoca | Socialism, Labourism | None |
 | Democratic Party for Progress – Angolan National Alliance | ao-pdp-ana | Democracy | Liberalism |
 | Liberal Party | ao-pl-ialp | Economic liberalism | Classical liberalism, Libertarianism, Liberalism |
-| Angolan Renaissance Party – Together for Angola | ao-praja | Reformism | Social liberalism, Liberalism |
 
 ## AR
 
@@ -344,7 +343,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Alliance of Solidarity Movements for Change | cd-amsc | Solidarity | None |
 | National Alliance of Democrats for Reconstruction | cd-anader | Democracy | Liberalism |
 | For Us to Build the Congo | cd-anb | Big tent, Development | None |
-| Alliance for Congo's Renewal | cd-arc | Democracy, Liberalism | None |
+| Alliance for Congo's Renewal | cd-arc | Democracy | Liberalism, Social market economy |
 | Action for Rupture and Development | cd-ard | Development | None |
 | Alliance for the Reform of the Republic | cd-arr | Reformism | Republicanism |
 | Action for Reconstruction and Work | cd-art | Development | None |
@@ -1062,7 +1061,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
-| Azem Party | jo-azem | Centrism, Economic reform | Liberalism |
+| Azem Party | jo-azem | Centrism, Economic reform | Liberalism, Economic liberalism, Social conservatism, Conservatism |
 | National Development Party | jo-ndp | Centrism, Developmentalism | None |
 | Vision Party | jo-vision | Centrism, Reformism | None |
 | Youth Party | jo-youth | Centrism | Youth politics |
@@ -1222,7 +1221,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 |---|---|---|---|
 | Al-Sindiyana Al-Hamra | lb-ash | Anti-imperialism, Arab left | Marxism, Socialism |
 | Beirut Madinati | lb-bm | Progressivism, Secularism | Urbanism, Anti-corruption |
-| Mada | lb-mada | Reformism | Social democracy, Secularism, Socialism |
+| Mada | lb-mada | Reformism | Social democracy, Secularism, Socialism, Social justice |
 
 ## LC
 
@@ -1678,7 +1677,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Bahujan Ekata Party Nepal | np-bahujan-ekata-party-nepal | Social justice, Minority rights | None |
 | Bahujan Samaj Party of Nepal | np-bahujan-samaj-party-of-nepal | Social justice, Minority rights | None |
 | Bouddhik Prajatantrik Parishad | np-bouddhik-prajatantrik-parishad | Democracy | None |
-| People's Socialist Party, Nepal | np-jsp | Democratic socialism, Socialism, Federalism, Secularism | Madhesi interests |
+| People's Socialist Party, Nepal | np-jsp | Democratic socialism, Socialism, Secularism | Madhesi interests, Federalism, Decentralization |
 | Khambuwan Rashtriya Morcha, Nepal | np-khambuwan-rashtriya-morcha-nepal | Indigenous rights, Federalism | Autonomism |
 | Lok Kalyankari Janta Party Nepal | np-lok-kalyankari-janta-party-nepal | Welfarism | None |
 | Mongol National Organisation | np-mongol-national-organisation | Indigenous rights | Secularism |
@@ -2125,12 +2124,13 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 |---|---|---|---|
 | Democratic Alliance for the Fatherland | tg-adp | Democracy, Patriotism | None |
 | Togolese Alliance of Democrats | tg-atd | Democracy | None |
-| Action Committee for Renewal | tg-car | Social democracy, Socialism | Democracy |
+| Action Committee for Renewal | tg-car | Social democracy, Socialism | Democracy, Republicanism, Liberalism |
 | Coordination of New Forces | tg-cfn | Democracy, Centrism | None |
 | Dynamic for the Majority of the People | tg-dmp | Democracy | Progressivism |
-| Citizens' Movement for Democracy and Development | tg-mcd | Progressivism | Democracy |
+| Democratic Forces for the Republic | tg-fdr | Social democracy, Republicanism, Socialism | Social market economy |
+| Citizens' Movement for Democracy and Development | tg-mcd | Progressivism | Democracy, Social democracy, Socialism |
 | Believers' Movement for Equality and Peace | tg-mocep | Democracy | Peace |
-| Patriotic Movement for Democracy and Development | tg-mpdd | Patriotism | Democracy |
+| Patriotic Movement for Democracy and Development | tg-mpdd | Patriotism | Democracy, Social liberalism, Liberalism |
 | Movement of Centrist Republicans | tg-mrc | Republicanism | Centrism |
 | New Popular Dynamic | tg-ndp | Populism, Democracy | None |
 | New Togolese Commitment | tg-net | Liberalism, Progressivism | None |
@@ -2138,7 +2138,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organisation to Build a United Togo | tg-obuts | Democracy, National unity | None |
 | Party of Action for Change in Togo | tg-pact | Democracy, Progressivism | None |
 | Party for Democracy and Renewal | tg-pdr | Liberalism | Democracy |
-| Party for Renewal and Redemption | tg-prr | Democracy, Reformism | None |
+| Party for Renewal and Redemption | tg-prr | Democracy, Reformism | Social democracy, Socialism |
 | Party of the Togolese | tg-pt | Democracy, Liberalism | None |
 | Party of the Union for Renovation and Development | tg-purd | Democracy, Progressivism | None |
 | Regrouping of the Live Forces of Youth for Change | tg-rfvjc | Democracy | Youth politics |
