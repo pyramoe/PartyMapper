@@ -9,8 +9,8 @@ Written by `node scripts/ideology-review.mjs` from data checked on 2026-12-24. T
 | Labels only from a current international membership | 7 |
 | Labels recorded and sourced earlier, not checked again in this review | 2,284 |
 | Linked pages read, no ideology stated | 230 |
-| No ideology and not researched yet | 211 |
-| Organizations in the catalog | 10,038 |
+| No ideology and not researched yet | 212 |
+| Organizations in the catalog | 10,039 |
 | With labels from a formal membership | 601 |
 | With labels from an informal tie, shared doctrine or organizational history | 23 |
 | With former ideologies | 297 |
@@ -40,6 +40,7 @@ IDs marked with an asterisk have linked pages that were read and state none.
 - **BJ**: bj-united-democratic-forces*
 - **BR**: br-social-democratic-party*
 - **BY**: epm-by-bya*, epm-by-nastup*, epm-by-nebojsia*, epm-by-tvajholas*, epm-by-volya*
+- **CD**: cd-frn
 - **CF**: cf-bekou, cf-emergence, cf-kelemba-kps
 - **CG**: cg-car, cg-org-2958
 - **CH**: ch-eag*, ch-org-487

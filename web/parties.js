@@ -226,9 +226,17 @@ export function partyIsBanned(party) {
   return party.status === "banned" || party.status === "banned/exiled";
 }
 
-/** Lists show active parties first, then banned ones that still operate, defunct ones and worldwide organizations. */
+/** Lists show active parties first, then banned ones that still operate, defunct ones and worldwide organizations.
+ * A banned group that holds territory stays with the active ones. */
 export function partyTier(party) {
-  return partyIsWorldwide(party) ? 3 : partyIsDefunct(party) ? 2 : partyIsBanned(party) ? 1 : 0;
+  return partyIsWorldwide(party) ? 3 : partyIsDefunct(party) ? 2 : partyIsBanned(party) && !party.territorialControl ? 1 : 0;
+}
+
+/** In a country with divided control, the government comes first and the groups that hold territory come right after it. */
+export function controlRank(party, role = party.governmentRole) {
+  if (role === "main-government") return 0;
+  if (party.territorialControl) return role === "main-opposition" ? 1 : 2;
+  return role === "government" ? 0 : 3;
 }
 
 /** Autofill places operating local parties only, banned ones included. The rest can still be picked by hand. */
@@ -667,6 +675,10 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Ties to internationals", ties.length ? ties : null);
   add("EP group", epList.length ? epList.join(", ") : null);
   add("Parliamentary role", GOVERNMENT_ROLE_DETAIL[party.governmentRole] ?? null);
+  if (party.territorialControl) {
+    const { area, url, checkedAt } = party.territorialControl;
+    add("Territory held", el("span", {}, area + " · " + checkedAt + " ", sourceLink(url, "Source")));
+  }
   add("European", affiliationLinks(euAff));
   add("International", affiliationLinks(intlAff));
   const rosters = new Map();
@@ -1049,7 +1061,9 @@ export function nestParties(ranked, lookup = () => undefined, lift = true) {
       const ids = distinct(level.flatMap(hostsOf)).filter((id) => !seen.has(id));
       // The party that an organization works in comes before an alliance it also joined.
       for (const near of [level.flatMap((item) => array(item.hosts)), ids]) {
-        const listed = near.filter((id) => ids.includes(id) && place.has(id) && partyTier(ranked[place.get(id)]) === partyTier(party)).map((id) => place.get(id));
+        const listed = near.filter((id) => ids.includes(id) && place.has(id) && partyTier(ranked[place.get(id)]) === partyTier(party)
+          // A group that holds territory is only listed inside a party or front that holds it too.
+          && (!party.territorialControl || ranked[place.get(id)].territorialControl)).map((id) => place.get(id));
         if (listed.length) return Math.min(...listed);
       }
       for (const id of ids) seen.add(id);
@@ -1181,6 +1195,7 @@ export function createPartyPanel(root, actions) {
     if (filters.scope === "national" && array(party.regions).length > 0) return false;
     if (filters.scope === "regional" && array(party.regions).length === 0) return false;
     if (filters.role === "gov" && role(party) !== "main-government" && role(party) !== "government") return false;
+    if (filters.role === "territory" && !party.territorialControl) return false;
     if (filters.role === "opp" && role(party) !== "main-opposition" && role(party) !== "opposition") return false;
     if (filters.ideology && !ideologiesOf(party).includes(filters.ideology)) return false;
     if (filters.legal && party.legalStatus !== filters.legal) return false;
@@ -1283,10 +1298,13 @@ export function createPartyPanel(root, actions) {
     const govPriority = (party) => role(party) === "main-government" ? 2 : role(party) === "government" ? 1 : 0;
     const quality = (party) => (state.usage?.[party.id] ?? 0) + (recentUsage.get(party.id) ?? 0);
     const contacts = filters.sort === "contact" ? new Map(eligible.map((party) => [party.id, latestContact(party, state.parties, state.relatedTo)?.date ?? ""])) : null;
+    const divided = !databaseOpen && eligible.some((party) => party.territorialControl);
     const compare = (a, b) => {
       const tierDiff = partyTier(a) - partyTier(b);
       if (tierDiff) return tierDiff;
       if (filters.sort === "strength") {
+        const controlDiff = divided ? controlRank(a, role(a)) - controlRank(b, role(b)) : 0;
+        if (controlDiff) return controlDiff;
         // In autocracies, absolute monarchies, or non-parliamentary regimes where the ruling movement/family
         // holds power without parliamentary election results (e.g. Taliban in AF, HTS in SY, Polisario in EH),
         // always pin the ruling group at the top when sorted by election results.
@@ -1407,6 +1425,12 @@ export function createPartyPanel(root, actions) {
           className: `pm-party-tag ${isGov ? "is-gov" : "is-opp"}`,
           title: GOVERNMENT_ROLE_DETAIL[role(party)],
         }, GOVERNMENT_ROLE_TAG[role(party)]));
+      }
+      if (party.territorialControl) {
+        tags.push(el("span", {
+          className: "pm-party-tag is-territory",
+          title: "Territory held: " + party.territorialControl.area,
+        }, "Holds territory"));
       }
       tags.push(...array(party.ideologies).slice(0, 3).map((value) => el("span", { className: "pm-party-tag" }, value)));
       const hasParl = seatStrength(party) > 0;
@@ -1531,7 +1555,8 @@ export function createPartyPanel(root, actions) {
     const hasGov = eligible.some((party) => role(party) === "main-government" || role(party) === "government");
     const hasOpp = eligible.some((party) => role(party) === "main-opposition" || role(party) === "opposition");
     const roleButtons = [];
-    if (hasGov || hasOpp) {
+    const hasTerritory = eligible.some((party) => party.territorialControl);
+    if (hasGov || hasOpp || hasTerritory) {
       const makeRole = (value, label) => {
         const toggle = button(label, () => {
           filters.role = filters.role === value ? "" : value;
@@ -1543,6 +1568,7 @@ export function createPartyPanel(root, actions) {
         return toggle;
       };
       if (hasGov) makeRole("gov", "Gov");
+      if (hasTerritory) makeRole("territory", "Holds territory");
       if (hasOpp) makeRole("opp", "Opp");
     }
     return el("div", { className: "pm-party-chips" }, ...scopeButtons, ...roleButtons,

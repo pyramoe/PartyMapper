@@ -34,7 +34,7 @@ In **Auto-fill**, **Governing group** includes nonparty authorities and factions
 
 To start quickly, choose **Who governs**, **Largest parties**, **Main opposition** or **Oldest parties** under **Start with a ready-made map**. They fill only unpicked territories. To apply a rule one territory at a time, check **Paint: apply only where I click** in **Auto-fill**, choose the rule, then click the map. Press Escape to stop.
 
-Colour the map by **Party**, **EP group**, **Spectrum**, government **Role** or founding **Era**. Except in Party mode, a key shows how many territories fall in each group. Click a group to highlight it on screen; highlights are never exported. Right-click a territory to highlight every area held by its party.
+Colour the map by **Party**, **EP group**, **Spectrum**, government **Role** or founding **Era**. **Role** also marks groups that hold territory in a civil war, such as the RSF in Sudan. Except in Party mode, a key shows how many territories fall in each group. Click a group to highlight it on screen; highlights are never exported. Right-click a territory to highlight every area held by its party.
 
 **Compare** lists the differences between this map and another saved map. You can copy the other map's picks into your unpicked territories or highlight the differences.
 
@@ -79,6 +79,7 @@ Cloudflare Pages builds with `npm run build:pages` and serves `dist/`. The bundl
 | [Geography](docs/geography.md) | Worldwide territory inventory, separate-ballot territories, subdivisions, and boundary sources |
 | [Coverage report](COVERAGE.md) | Snapshot counts, review and licensing gaps, and reconciliation |
 | [Wikidata](docs/wikidata.md) and [reference sources](docs/references.md) | Optional online acquisition and local caches |
+| [Groups that hold territory](docs/territorial-control.md) | Armed groups that control areas outside the government, with sources |
 | [Parliamentary representation](docs/parliament.md) | Chamber counts, election results, and government roles |
 | [PPDB dissolution review](docs/ppdb-dissolved-review.md) | Verdicts on parties that PPDB lists as dissolved |
 | [Communist organization activity review](docs/organization-activity-review.md) | Findings for organizations previously marked uncertain |

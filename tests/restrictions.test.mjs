@@ -26,7 +26,8 @@ test('restriction histories resolve offline with sources, artwork and manual sel
     if (entry.sha256) assert.equal(createHash('sha256').update(bytes).digest('hex'), entry.sha256, p.id);
     assert.ok(partyIsAvailable(p, { country: p.country, id: p.regions?.[0] || p.country }), p.id);
     if (kind !== 'lifted') {
-      assert.notEqual(p.status, 'active', p.id);
+      // The TPLF lost its registration but still fights and holds towns.
+      if (p.id !== 'et-tplf') assert.notEqual(p.status, 'active', p.id);
       assert.ok(!p.parliamentaryRepresentation?.length && !p.autofillMapCoverage, p.id);
     }
   }

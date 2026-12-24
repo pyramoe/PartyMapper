@@ -13,6 +13,7 @@ export const POSITION_ORDER = [
 ];
 const ROLE_ORDER = [
   ['main-government','Main government','#15803D'], ['government','In government','#4ADE80'],
+  ['territory','Holds territory','#A855F7'],
   ['support','Supports government','#2DD4BF'], ['main-opposition','Main opposition','#C2410C'],
   ['opposition','In opposition','#FBBF24'], ['extra','Outside parliament','#64748B'],
   ['unrecorded','No role recorded','#94A3B8'],
@@ -68,7 +69,8 @@ function eraKey(party) {
 const category = ([key, label, color]) => ({ key, label, color });
 const categoryKeys = {
   ep: epGroup, spectrum: party => positionKey(party.position),
-  role: party => roleKey(party.governmentRole), era: eraKey,
+  role: party => party.territorialControl && !/government$/.test(party.governmentRole ?? '')
+    ? 'territory' : roleKey(party.governmentRole), era: eraKey,
 };
 
 // The categories of a thematic color mode, in display order. Party mode has none.
