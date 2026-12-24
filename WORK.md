@@ -8,7 +8,7 @@
 - 279 parties, most of them with seats, had no role although their seat chart or alliance shows one. They now have it.
 - Kenya: members of the Ukombozi Alliance (Wiper, Jubilee, KANU, DAP-K, DP, UDP) are in opposition. The article counted them as government.
 - Ended: `mm-sac`, `sy-ahrar`, `sy-faylaq-al-sham`, `sy-levant-front`, `sy-jaysh-al-islam`. `ye-stc` has no government role and a note that its dissolution is disputed. `cl-psc` is now the Christian Party of Chile, the successor launched in June 2026. `jo-nip` was renamed and is merged into `jo-islah`.
-- A party counts as governing only once its government is confirmed. Spain (PSOE, Sumar, IU), Serbia (SNS and its partners) and Northern Cyprus (UBP, DP, YDP) show the outgoing government again, with the winners of the election in opposition. Bosnia's NiP, NS and Greens are back in government.
+- A new government is shown once it is confirmed or extremely likely: the Student List in Serbia, PP in Spain (with Vox in support) and CTP in Northern Cyprus. Bosnia's NiP, NS and Greens are back in government.
 - 27 leaders of administrations, royal houses and governing parties were added.
 - The party profile leaves out a national entry of the Wikipedia roster that contradicts the recorded role.
 

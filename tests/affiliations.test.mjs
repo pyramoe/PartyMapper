@@ -191,8 +191,10 @@ test('a newly elected parliament stands in for the outgoing one', () => {
   }
 });
 
-test('winning an election does not make a party govern before its government is confirmed', () => {
+test('a government that is confirmed or extremely likely is the one shown', () => {
   const role = id => directory.lookup(id).governmentRole;
-  assert.deepEqual(['es-psoe', 'es-pp', 'rs-sns', 'epm-rs-studlist', 'cy-nc-ubp', 'cy-nc-ctp'].map(role),
+  assert.deepEqual(['es-pp', 'es-psoe', 'epm-rs-studlist', 'rs-sns', 'cy-nc-ctp', 'cy-nc-ubp'].map(role),
     ['main-government', 'main-opposition', 'main-government', 'main-opposition', 'main-government', 'main-opposition']);
+  // New Zealand's coalition talks are open, so the government in office stays.
+  assert.equal(role('nz-nat'), 'main-government');
 });
