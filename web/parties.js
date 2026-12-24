@@ -5,7 +5,7 @@ import { sanitizeLogoSVG } from './svg-sanitize.js';
 import { preferredLogo, logoBackground, logoBackgroundMode, contrastingInk, logoLabel, presentCatalogLogo } from './logo-style.js';
 import { displayColor } from "./state.js";
 import { internationalForLabel } from './internationals.js';
-import { ideologiesOf } from './ideologies.js';
+import { ideologiesOf, ideologyOrigin, namedIdeology, splitIdeologies } from './ideologies.js';
 import { partySeats } from './autofill.js';
 
 const OWN_LOGO = /^data:image\/(?:png|jpeg|webp|gif|svg\+xml)[;,]/i;
@@ -141,9 +141,43 @@ function webAddress(value) {
   }
 }
 
+const BASIS = {
+  "self-declared": "stated by the organization", programme: "programme or publications", independent: "independent source",
+  informal: "informal tie", alignment: "shared doctrine without membership", lineage: "organizational history",
+};
+const TIES = {
+  member: "member", associate: "associate", former: "former member", sympathizer: "sympathizer", informal: "informal tie",
+  cooperation: "cooperation", alignment: "same doctrine, no membership", tradition: "same tradition, no membership", lineage: "historical lineage",
+};
+
+// The specific ideologies first, then what they imply, with the source of every tag that was
+// not in the party's own record.
+function addIdeologies(party, add) {
+  const { specific, broader } = splitIdeologies(party.ideologies);
+  const basis = new Map(array(party.ideologyBasis).map((entry) => [entry.ideology, entry.sources]));
+  const via = (tag) => {
+    const inherited = party.ownIdeologies?.includes(tag) ? [] : distinct(array(basis.get(tag)).filter((entry) => entry.basis === "inherited").map((entry) => entry.international.abbreviation || entry.international.name));
+    return inherited.length && inherited.length === basis.get(tag).length ? tag + " (via " + inherited.join(", ") + ")" : tag;
+  };
+  add("Ideology", specific.length ? specific.map(via).join("; ") : null);
+  add("Broader ideologies", broader.join("; "));
+  add("Grew out of", specific.map((tag) => ideologyOrigin(tag) && tag + " from " + ideologyOrigin(tag)).filter(Boolean).join("; "));
+  add("Former ideologies", array(party.historicalIdeologies).map((entry) => entry.ideology).join("; "));
+  const evidence = [...array(party.ideologyBasis), ...array(party.historicalIdeologies)].flatMap(({ ideology, sources }) => sources.map((source) => {
+    const parts = [ideology, source.basis === "inherited"
+      ? [TIES[source.relationship] ?? source.relationship, "of", source.international.abbreviation || source.international.name].join(" ")
+      : BASIS[source.basis] ?? source.basis, source.confidence && source.confidence + " confidence", source.note];
+    return el("span", {}, parts.filter(Boolean).join(" · "), " ", sourceLink(source.url, "Source"));
+  }));
+  add("Ideology evidence", evidence.length ? evidence : null);
+}
+
 export function searchParty(party, query, regionNames = {}) {
   const tokens = normalizeSearch(query).split(" ").filter(Boolean);
   if (!tokens.length) return true;
+  // The full name of an ideology, or a synonym such as "Grantite", finds the parties that hold it.
+  const ideology = namedIdeology(query);
+  if (ideology && ideologiesOf(party).includes(ideology)) return true;
   const values = [coalitionLabel(party), party.nativeName, party.englishName, party.transliteration, party.abbreviation, party.englishAbbreviation, ...array(party.aliases), ...array(party.formerNames),
     party.coalition && "Coalition",
     party.coalition?.jointList && "Joint election lists",
@@ -151,6 +185,7 @@ export function searchParty(party, query, regionNames = {}) {
     ...array(party.founders), party.leader, party.listLeader, party.submittedBy, ...array(party.historicalEvents),
     ...array(party.internationalAffiliations), ...array(party.europeanAffiliations),
     ...array(party.rosterLinks).map(link => link.international + " " + link.role),
+    ...array(party.internationalTies).flatMap(({ international }) => [international.name, international.abbreviation]),
     ...array(party.internationalProfiles).flatMap(entry => [entry.category, entry.tendency]),
     ...[...array(party.internationalAffiliations), ...array(party.europeanAffiliations)]
       .flatMap(label => array(internationalForLabel(label)?.aliases)),
@@ -627,7 +662,9 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   }
   const inheritedNote = (from) => from ? " (inherited from " + (from.abbreviation || from.name) + ")" : "";
   add("Position", party.position ? positionLabel(party.position) + inheritedNote(party.positionInheritedFrom) : null);
-  add("Ideology", array(party.ideologies).length ? array(party.ideologies).join("; ") + inheritedNote(party.ideologiesInheritedFrom) : null);
+  addIdeologies(party, add);
+  const ties = array(party.internationalTies).map((tie) => el("span", {}, [tie.international.name, TIES[tie.relationship] ?? tie.relationship, tie.period, tie.note].filter(Boolean).join(" · "), " ", sourceLink(tie.url, "Source")));
+  add("Ties to internationals", ties.length ? ties : null);
   add("EP group", epList.length ? epList.join(", ") : null);
   add("Parliamentary role", GOVERNMENT_ROLE_DETAIL[party.governmentRole] ?? null);
   add("European", affiliationLinks(euAff));
@@ -972,9 +1009,9 @@ function buildEditor(party, state, actions, close) {
         status: draft.status ?? "active",
         verifiedAt: string("verifiedAt") === verificationDay ? draft.verifiedAt ?? null : string("verifiedAt") || null,
         // Inherited international values stay derived unless the user changes them.
-        ideologies: draft.ideologiesInheritedFrom && string("ideologies") === array(draft.ideologies).join(", ") ? [] : dataArray(string("ideologies")),
+        ideologies: string("ideologies") !== array(draft.ideologies).join(", ") ? dataArray(string("ideologies")) : draft.custom ? draft.ownIdeologies ?? array(draft.ideologies) : draft.ideologies,
         position: draft.positionInheritedFrom && string("position") === (draft.position ?? "") ? null : string("position") || null,
-        ideologiesInheritedFrom: undefined, positionInheritedFrom: undefined, internationalProfiles: undefined,
+        ownIdeologies: undefined, ideologyBasis: undefined, historicalIdeologies: undefined, internationalTies: undefined, positionInheritedFrom: undefined, internationalProfiles: undefined,
         epGroup: string("epGroup") || null,
         europeanAffiliations: dataArray(string("europeanAffiliations")),
         internationalAffiliations: dataArray(string("internationalAffiliations")),
