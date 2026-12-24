@@ -12,27 +12,33 @@ const PARENTS = {
   'Socialist feminism': 'Socialism', 'Liberal socialism': 'Liberalism', 'Abertzale left': 'Socialism|Left-wing nationalism|Basque nationalism',
   'Chavismo': 'Socialism of the 21st century|Bolivarianism', 'Socialism of the 21st century': 'Socialism', 'Socialism from below': 'Socialism',
   'Socialism with Chinese characteristics': 'Socialism', 'Marhaenism': 'Socialism|Indonesian nationalism', 'Juche': 'Socialism', 'Songun': 'Juche',
-  'Nasserism': 'Arab nationalism|Arab socialism', "Ba'athism": 'Pan-Arabism|Arab socialism', "Neo-Ba'athism": "Ba'athism",
-  'Arab socialism': 'Socialism', 'Gaddafism': 'Socialism|Arab nationalism', 'Nkrumaism': 'African socialism|Pan-Africanism', 'Ujamaa': 'African socialism',
+  'Nasserism': 'Arab nationalism|Arab socialism', "Ba'athism": 'Pan-Arabism|Arab socialism', "Neo-Ba'athism": "Ba'athism", 'Saddamism': "Ba'athism", 'Assadism': "Neo-Ba'athism",
+  'Labour Zionism': 'Zionism|Socialism', 'Mosaddeghism': 'Iranian nationalism',
+  'Arab socialism': 'Socialism', 'Gaddafism': 'Socialism|Arab nationalism', 'Nkrumaism': 'African socialism|Pan-Africanism', 'Nkrumahism–Toureism': 'Nkrumaism|Scientific socialism', 'African Internationalism': 'Socialism|Pan-Africanism', 'Ujamaa': 'African socialism',
   'Sankarism': 'Socialism|Pan-Africanism', 'Lumumbism': 'African nationalism|Pan-Africanism', 'Socialist populism': 'Socialism',
   // Marxism and communism
   'Orthodox Marxism': 'Marxism', 'Classical Marxism': 'Marxism', 'Revolutionary Marxism': 'Marxism', 'Neo-Marxism': 'Marxism', 'Austromarxism': 'Marxism',
   'Parliamentary Marxism': 'Marxism', 'Pluralist Marxism': 'Marxism', 'Democratic Marxism': 'Marxism', 'Autonomous Marxism': 'Marxism',
-  'Marxist humanism': 'Marxism', 'Scientific socialism': 'Marxism', 'Impossibilism': 'Marxism', 'Proletarian internationalism': 'Marxism',
+  'Marxist humanism': 'Marxism', 'Dunayevskayaism': 'Marxist humanism', 'Scientific socialism': 'Marxism', 'Impossibilism': 'Marxism', 'De Leonism': 'Marxism', 'Proletarian internationalism': 'Marxism',
+  'Kautskyism': 'Orthodox Marxism', 'Mariateguism': 'Marxism', 'Workerism': 'Marxism', 'Gramscianism': 'Marxism',
   'Leninism': 'Communism|Marxism', 'Bolshevism': 'Leninism', 'Marxism–Leninism': 'Communism|Marxism', 'Stalinism': 'Marxism–Leninism', 'Neo-Stalinism': 'Stalinism',
   'Anti-revisionism': 'Marxism–Leninism', 'Hoxhaism': 'Marxism–Leninism|Anti-revisionism', 'Titoism': 'Communism|Marxism', 'Castroism': 'Communism|Marxism',
   'Guevarism': 'Communism|Marxism', 'Maoism': 'Marxism–Leninism', 'Mao Zedong Thought': 'Marxism–Leninism', 'Marxism–Leninism–Maoism': 'Maoism',
-  'Gonzalo Thought': 'Marxism–Leninism–Maoism', 'Naxalism': 'Maoism', 'Neo-Maoism': 'Maoism', 'Ho Chi Minh Thought': 'Marxism–Leninism',
+  'Gonzalo Thought': 'Marxism–Leninism–Maoism', 'Prachanda Path': 'Marxism–Leninism–Maoism', 'Naxalism': 'Maoism', 'Neo-Maoism': 'Maoism', 'Ho Chi Minh Thought': 'Marxism–Leninism',
   "People's Multiparty Democracy": 'Marxism–Leninism', 'Kádárism': 'Marxism–Leninism', 'New Synthesis': 'Communism|Marxism',
-  'Trotskyism': 'Communism|Marxism', 'Posadism': 'Trotskyism', 'Morenism': 'Trotskyism', 'Eurocommunism': 'Communism|Marxism', 'Luxemburgism': 'Communism|Marxism',
-  'Left communism': 'Communism|Marxism', 'Council communism': 'Left communism', 'Bordigism': 'Left communism', 'Damenism': 'Left communism', 'Post-Bordigism': 'Left communism',
+  'Trotskyism': 'Revolutionary Marxism|Communism', 'Orthodox Trotskyism': 'Trotskyism', 'Cannonism': 'Orthodox Trotskyism', 'Healyism': 'Orthodox Trotskyism', 'Spartacism': 'Orthodox Trotskyism',
+  'Lambertism': 'Trotskyism', 'Lorism': 'Trotskyism', 'Altamirism': 'Trotskyism', 'Mandelism': 'Trotskyism', 'Pabloism': 'Trotskyism', 'Posadism': 'Trotskyism', 'Morenism': 'Trotskyism', 'Post-Morenism': 'Trotskyism',
+  'Grantism': 'Trotskyism', 'Militant tradition': 'Trotskyism', 'Cliffism': 'Trotskyism', "Workers' Power tradition": 'Trotskyism', 'Lutte Ouvrière tradition': 'Trotskyism', 'Third camp Trotskyism': 'Trotskyism|Third camp socialism',
+  'Pathfinder tradition': 'Communism|Marxism', 'Third camp socialism': 'Marxism', 'State capitalism theory': 'Marxism',
+  'Eurocommunism': 'Communism|Marxism', 'Luxemburgism': 'Communism|Marxism',
+  'Left communism': 'Communism|Marxism', 'Council communism': 'Left communism', 'Italian Communist Left': 'Left communism', 'Bordigism': 'Italian Communist Left', 'Damenism': 'Italian Communist Left', 'Post-Bordigism': 'Left communism',
   'French Communist Left': 'Left communism', 'Dutch–German Communist Left': 'Left communism',
   'Worker-communism': 'Communism|Marxism', 'Communization theory': 'Communism', 'Parliamentary communism': 'Communism|Marxism', 'Revolutionary communism': 'Communism|Marxism',
   'National communism': 'Communism|Marxism|Nationalism',
   'National Bolshevism': 'Ultranationalism',
   // Anarchism
-  'Anarchist communism': 'Anarchism|Communism', 'Platformism': 'Anarchist communism', 'Especifismo': 'Anarchist communism', 'Anarcho-syndicalism': 'Anarchism',
-  'Green anarchism': 'Environmentalism',
+  'Social anarchism': 'Anarchism', 'Anarchist communism': 'Social anarchism|Communism', 'Platformism': 'Anarchist communism', 'Especifismo': 'Social anarchism', 'Anarcho-syndicalism': 'Social anarchism|Syndicalism',
+  'Green anarchism': 'Environmentalism', 'Insurrectionary anarchism': 'Anarchism',
   // Environmentalism
   'Green politics': 'Environmentalism', 'Green municipalism': 'Green politics', 'Green liberalism': 'Green politics', 'Green conservatism': 'Environmentalism', 'Eco-feminism': 'Environmentalism',
   // Conservatism
@@ -51,7 +57,7 @@ const PARENTS = {
   // Centre, Christian politics and agrarianism
   'Agrarian centrism': 'Agrarianism', 'Developmental centrism': 'Centrism',
   'Regional Christian democracy': 'Christian democracy', 'Agrarian Christian democracy': 'Christian democracy|Agrarianism', 'Popolarismo': 'Christian democracy',
-  'Catholic left': 'Christian left', 'Liberation theology': 'Christian left',
+  'Catholic left': 'Christian left', 'Liberation theology': 'Christian left', 'Camilism': 'Liberation theology',
   // Populism
   'National populism': 'Nationalism', 'Agrarian populism': 'Agrarianism', 'Regionalist populism': 'Regionalism',
   'Techno-populism': 'Populism',
@@ -63,7 +69,7 @@ const PARENTS = {
   'Ultranationalism': 'Nationalism', 'Nationalist statism': 'Nationalism', 'Kemalism': 'Turkish nationalism|Secularism', 'Ulusalism': 'Kemalism|Left-wing nationalism',
   'Fascism': 'Ultranationalism', 'Neo-fascism': 'Fascism', 'Neo-Nazism': 'Neo-fascism|Nazism', 'Nazism': 'Fascism', 'Falangism': 'Fascism', 'Ecofascism': 'Fascism|Environmentalism',
   'Metaxism': 'Fascism', 'Irish republicanism': 'Irish nationalism', 'Scottish unionism': 'British unionism', 'Ulster loyalism': 'British unionism', 'Left-wing Irish republicanism': 'Irish republicanism',
-  'Dissident Irish republicanism': 'Irish republicanism', 'Scottish republicanism': 'Scottish independence', 'Resource nationalism': 'Economic nationalism',
+  'Dissident Irish republicanism': 'Irish republicanism', 'Scottish republicanism': 'Scottish independence', 'Minority nationalism': 'Nationalism', 'Resource nationalism': 'Economic nationalism',
   'Left-wing Andalusian nationalism': 'Andalusian nationalism|Left-wing nationalism', 'Left-wing Galician nationalism': 'Galician nationalism|Left-wing nationalism',
   'Left-wing Albanian nationalism': 'Albanian nationalism|Left-wing nationalism',
   // Religion
@@ -76,6 +82,18 @@ const PARENTS = {
 
 // Spelling variants, synonyms and broken infobox fragments. An empty value drops the tag.
 const SYNONYMS = {
+  'Mariáteguism': 'Mariateguism', 'Mariateguismo': 'Mariateguism', 'Mariateguist': 'Mariateguism', 'Labor Zionism': 'Labour Zionism', 'Indigenismo': 'Indigenism', 'Operaismo': 'Workerism', 'Operaism': 'Workerism',
+  // Adherents and translated names of the tendencies on the left
+  'Grantite': 'Grantism', 'Grantite Trotskyism': 'Grantism', 'Cliffite': 'Cliffism', 'Cliffite Trotskyism': 'Cliffism', 'Morenist': 'Morenism', 'Morenite': 'Morenism', 'Morenoism': 'Morenism', 'Morenismo': 'Morenism',
+  'Posmorenismo': 'Post-Morenism', 'Lambertist': 'Lambertism', 'Lambertisme': 'Lambertism', 'Lambertismo': 'Lambertism', 'Mandelist': 'Mandelism', 'Mandelite': 'Mandelism', 'Pabloite': 'Pabloism', 'Pablist': 'Pabloism',
+  'Healyite': 'Healyism', 'Cannonite': 'Cannonism', 'Spartacist': 'Spartacism', 'Robertsonite': 'Spartacism', 'Posadist': 'Posadism', 'Lorismo': 'Lorism', 'Lorist': 'Lorism', 'Altamirismo': 'Altamirism',
+  'Taaffeism': 'Militant tradition', 'Taaffeite': 'Militant tradition', 'Taaffism': 'Militant tradition', 'Militant tendency': 'Militant tradition', 'Bartaism': 'Lutte Ouvrière tradition', 'Bartaite': 'Lutte Ouvrière tradition',
+  'Barnesism': 'Pathfinder tradition', 'Barnesite': 'Pathfinder tradition', 'Workers Power tradition': "Workers' Power tradition", 'Shachtmanism': 'Third camp Trotskyism', 'Trotskyist': 'Trotskyism',
+  'Hoxhaist': 'Hoxhaism', 'Bordigist': 'Bordigism', 'Damenist': 'Damenism', 'Italian left communism': 'Italian Communist Left', 'Dutch–German left communism': 'Dutch–German Communist Left',
+  'Avakianism': 'New Synthesis', 'New Communism': 'New Synthesis', 'Gonzaloism': 'Gonzalo Thought', 'Maoist': 'Maoism', 'Dengism': 'Socialism with Chinese characteristics', 'Deng Xiaoping Theory': 'Socialism with Chinese characteristics',
+  'Marxist-Leninist': 'Marxism–Leninism', 'Anti-revisionist Marxism–Leninism': 'Anti-revisionism', 'State-capitalist theory': 'State capitalism theory', 'Platformist': 'Platformism', 'Especifism': 'Especifismo', 'Especifist': 'Especifismo',
+  'Öcalanism': 'Democratic confederalism', 'Apoism': 'Democratic confederalism', 'Democratic modernity': 'Democratic confederalism', 'Nkrumahism': 'Nkrumaism', 'Nkrumah-Toureism': 'Nkrumahism–Toureism',
+  'Siloism': 'New Humanism', 'Universalist humanism': 'New Humanism', 'Multipolarism': 'Multipolarity',
   'Opposition to immigration': 'Anti-immigration',
   'Ecosocialism': 'Eco-socialism',
   'Ecofeminism': 'Eco-feminism',
@@ -241,6 +259,15 @@ const FAMILIES = [
 ].map(([word, parent, except]) => ({ test: new RegExp(`[\\s]${word}$`), parent, except }));
 const NEGATED = /^(?:anti|non|post)[- ]/;
 
+// Where an ideology came from when it is no longer a variety of that ideology. These links are shown
+// in party details only. They never add a tag, so filters and counts ignore them.
+const ORIGINS = {
+  'Pathfinder tradition': 'Cannonism', 'Spartacism': 'Cannonism', 'Healyism': 'Cannonism', 'Militant tradition': 'Grantism', 'Post-Morenism': 'Morenism', "Workers' Power tradition": 'Cliffism',
+  'Posadism': 'Pabloism', 'Dunayevskayaism': 'Trotskyism', 'New Synthesis': 'Marxism–Leninism–Maoism', 'Third-Worldism': 'Maoism', 'Council communism': 'Dutch–German Communist Left',
+  'Democratic confederalism': 'Marxism–Leninism', 'Socialism with Chinese characteristics': 'Mao Zedong Thought', 'Juche': 'Marxism–Leninism',
+};
+export const ideologyOrigin = tag => ORIGINS[tag];
+
 export const IDEOLOGY_PARENTS = new Map(Object.entries(PARENTS).map(([tag, parents]) => [tag, parents.split('|')]));
 
 export function ideologyParents(tag) {
@@ -292,6 +319,19 @@ export function completeIdeologies(tags) {
   const result = canonicalIdeologies(tags);
   for (const tag of result) for (const parent of ideologyParents(tag)) if (!result.includes(parent)) result.push(parent);
   return result;
+}
+
+// Splits a completed list into the most specific tags and the broader ones they imply.
+export function splitIdeologies(tags) {
+  const list = canonicalIdeologies(tags), implied = new Set();
+  for (const tag of list) for (const parent of completeIdeologies([tag]).slice(1)) implied.add(parent);
+  return { specific: list.filter(tag => !implied.has(tag)), broader: list.filter(tag => implied.has(tag)) };
+}
+
+// The ideology a search names by its own name or a synonym, such as "Grantite".
+export function namedIdeology(text) {
+  const key = spelling(text.trim());
+  return NAMES.get(key) ?? SYNONYM_TAGS.get(key)?.[0];
 }
 
 // Completes values that reach the catalog at runtime, such as PPDB labels and inherited ideologies.

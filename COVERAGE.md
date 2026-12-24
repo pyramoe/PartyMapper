@@ -63,11 +63,14 @@ The index holds 11,153 records. 2,291 have only a drawn stand-in and 23 have no 
 
 ## Ideology gaps, 24 December 2026
 
-- 285 of 9,102 catalog entries still have no ideology, 222 of them active. Most are electoral lists, governments, ruling bodies, or small parties in the Philippines, Chad, Kenya, Guatemala, Guinea and Papua New Guinea. Checked Wikipedia articles give no ideology for most of those that have one.
+- 473 of 10,036 organizations have no ideology. For 236 of them the linked pages were read and state none. The other 235 have no linked page and were not researched. `docs/ideology-review.md` lists them by country.
+- 2,855 organizations have ideologies recorded earlier that were not checked again, because no linked article gives an ideology field.
+- Most of the labels added on 24 December rest on Wikipedia articles that cite them, so they carry medium confidence. 1,597 organizations have labels that were left out as uncertain, listed in `data/ideology-review.json`.
+- Anarkismo and ICOA members other than `fr-ucl`, `de-dieplattform` and `uy-fau` carry both Platformism and Especifismo without a source that separates them.
+- 42 roster-only groups lost the label of a forum, meeting or uncertain connection, and no other source was found, among them `fr-org-1021` (Groupe bolchevik), whose website could not be reached.
 - `cw-pin` and `mw-uip` lost labels that no linked source supported. `bw-rap` lost them too and now shows only its PPDB labels.
 - `gr-eko` keeps both Trotskyism and Marxism–Leninism, as does `co-org-1570`, because no source checked settles it.
 - `me-snp` is recorded as centre-left. Its Wikipedia infobox says centre-left on economic and centre-right on social questions, and a record holds only one position.
-- Several Fourth International sections, such as `us-tempest`, `lb-sf` and `ph-rpm-m`, are not labelled Trotskyist because membership alone does not show it.
 
 ## Profile and separate-ballot gaps, 23 December 2026
 

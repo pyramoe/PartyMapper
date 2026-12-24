@@ -29,6 +29,17 @@ The transnational supplement can refer to an existing party by ID or define a cu
 
 [`web/ideologies.js`](../web/ideologies.js) holds the one set of ideology names, their synonyms and the hierarchy. Record an ideology only where a source states it, and leave the field empty otherwise. Put a left–right position in `position`, never in `ideologies`. When a source uses a new variant of an existing ideology, add it to `SYNONYMS` there. Code that filters, counts or groups by ideology reads `ideologiesOf(party)`, not `party.ideologies`. `tests/ideologies.test.mjs` fails when a stored profile uses a variant.
 
+Every ideology shown has a basis, and the party details name it. There are four places to record one:
+
+- `ideologies` in a party file holds the labels a party has in its own right.
+- [`data/ideology-evidence.json`](../data/ideology-evidence.json) adds labels with their evidence, keyed by party ID. A claim has `ideologies`, `basis` (`self-declared`, `programme`, `independent`, `informal`, `alignment` or `lineage`), `period` (`current` or `historical`), `confidence`, `url`, `sourceType` and, where it applies, `international`, `relationship` and `note`. A historical claim is shown under "Former ideologies" and never counts as current. `notInherited` lists labels of an international that a party rejects.
+- `relationships` in the same entry records a tie to an international that is not a membership: `informal`, `sympathizer`, `cooperation`, `alignment`, `tradition` or `former`. It is shown under "Ties to internationals", never as an affiliation.
+- `inherits` in [`data/internationals.json`](../data/internationals.json) lists what sections take from an international. `inheritance` is `strong` for centralized internationals, `conditional` where only some labels carry over, and `none` for forums, broad alliances, unions and youth networks. Attendance, invitations and signatures pass nothing. A former membership passes labels to "Former ideologies" only.
+
+Inherited and broader labels are worked out when the catalog loads (`web/internationals.js`), so they follow any change of affiliation. Never copy them into a party file. Leave out labels that only opponents use, and labels that contradict what is recorded, and list them under `uncertain` in [`data/ideology-review.json`](../data/ideology-review.json).
+
+`node scripts/ideology-review.mjs` prints the progress of the review and rewrites [the list of organizations without an ideology](ideology-review.md). `--next 20 --country PH` lists what to research next.
+
 Election results, chamber membership, and government roles can come from different dates and should retain their own evidence. Unknown seat counts and reported zero seats carry different meanings. [See the parliamentary guide](parliament.md).
 
 ## What is left out
