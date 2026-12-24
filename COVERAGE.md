@@ -80,12 +80,12 @@ The owner listed 114 organizations, most of them defunct. 75 were added, and the
 
 ## Logos on 24 December 2026
 
-The index holds 11,181 records. 2,254 have only a drawn stand-in and 22 have no artwork, and all of these show initials unless PPDB supplies published artwork. Sections below that say a party "uses an unofficial wordmark" describe the stand-in in the index; the editor shows initials for it.
+The index holds 11,184 records. 2,251 have only a drawn stand-in and 22 have no artwork, and all of these show initials unless PPDB supplies published artwork. Sections below that say a party "uses an unofficial wordmark" describe the stand-in in the index; the editor shows initials for it.
 
 - **Searched**: the Wikipedia articles of parties without a logo in every language the record links, their Wikidata items, and Commons categories. The Commons text search was often unavailable and is incomplete.
 - **Found but not added**: six tiny Wikimedia files (`Partido Patria Libre.png` and five others under 150 pixels), which only its slow server offers. Eight downloads were rejected on sight: photos, or logos of another party with a similar name (`bg-bulgarian-communist-party-marxists`, `eg-dfp`, `hn-vamos`, `hr-stranka-nezavisni`, `id-rakyat`, `it-radicals`, `ly-nda`, `pl-workers-democracy`).
 - **Wrong image removed, no replacement yet**: `au-cl`, `bw-rap`, `co-uoc`, `cw-pin`, `in-aihcp`, `iq-idu`, `ir-cpi-mlm`, `lk-mawbima-janatha-pakshaya`, `mw-uip`, `mx-hagamos`, `mx-pos`, `my-phm`, `sn-fsd-bj`, `us-md-bcp`, `vc-gp`, `ve-pcmlv`.
-- **In parliament without a logo**: 89 parties and groups with national seats, or in an alliance that holds them. Many are alliances, caucuses and one-seat parties for which searches of the web, Wikipedia and party websites showed no logo. The Gambian register has only a placeholder for `gm-nrp`. The sites of `lb-khatt-ahmar`, `ma-pe` and `td-party-for-integral-democracy-and-indepen` did not answer or had an expired certificate, and so did the encyclopedia entry on `ma-prd`. A third search on 24 December covered news sites, election commissions and the Flags of the World archive. For the other alliances in DR Congo no page shows a logo or a party to borrow from. By country: AM: `am-araj`, `am-new-era`; AR: `ar-adelante-buenos-aires`, `ar-argentina-federal`, `ar-cambia-tucuman`, `ar-coherencia`, `ar-conviccion-federal`, `ar-elijo-catamarca`, `ar-encuentro-federal`, `ar-independence`, `ar-justicia-social-federal`; CA: `ca-senate-centrist-coalition`; CD: `cd-a24`, `cd-a25`, `cd-aacrd`, `cd-aada`, `cd-ab`, `cd-allied-actions`, `cd-amsc`, `cd-an`, `cd-anb`, `cd-av`; CF: `cf-bekou`, `cf-emergence`, `cf-kelemba-kps`; CG: `cg-cpr`, `cg-mdp`, `cg-rc`, `cg-udlc`, `cg-urdc`; CI: `ci-buffle`, `ci-unpr`; CM: `cm-add`, `cm-mdr`; DJ: `dj-pnd`; EG: `eg-sadat`; GB: `gb-crossbenchers`; GM: `gm-nrp`; GN: `gn-adcboc`, `gn-nouveau-depart`, `gn-osons`; IQ: `iq-diyala-first`; KG: `kg-alatoo`; KM: `km-pri`; LB: `lb-independent-consultative-gathering`, `lb-khatt-ahmar`, `lb-mada`, `lb-national-moderation`; MA: `ma-pe`, `ma-prd`; MF: `mf-ud`; MG: `mg-gjmp`, `mg-kol`; MM: `mm-dndp`, `mm-kayin-spp`, `mm-nnp`; MR: `mr-pmm`; MU: `mu-fmp`; MW: `mw-fp`; NCL: `ncl-kanak-socialist-liberation`; PG: `pg-mlp`, `pg-nup`, `pg-odp`, `pg-our`, `pg-ptp`; PH: `ph-navoteno`; RO: `ro-upr`; SS: `ss-splm-fd`; SX: `sx-now`; TD: `td-and`, `td-ard`, `td-fpl`, `td-mdst`, `td-merci`, `td-mptr`, `td-national-democratic-and-social-conventio`, `td-party-for-integral-democracy-and-indepen`, `td-pds`, `td-udt`, `td-ufd`, `td-ufdr`; TN: `tn-al-ahrar`, `tn-for-the-people-to-triumph`, `tn-honesty-and-work`, `tn-national-independent-bloc`, `tn-voice-of-the-republic-bloc`; VU: `vu-laverwo`, `vu-ncm`; YT: `yt-nema`.
+- **In parliament without a logo**: 84 parties and groups with national seats, or in an alliance that holds them. Many are alliances, caucuses and one-seat parties for which searches of the web, Wikipedia and party websites showed no logo. The Gambian register has only a placeholder for `gm-nrp`. The site of `td-party-for-integral-democracy-and-indepen` did not answer. A third search on 24 December covered news sites, election commissions and the Flags of the World archive. A fourth search the same day covered election guides, national encyclopedias and party websites again. `sx-now` and `td-udt` have a logo that was only seen in photographs. For the other alliances in DR Congo no page shows a logo or a party to borrow from. By country: AM: `am-araj`, `am-new-era`; AR: `ar-adelante-buenos-aires`, `ar-argentina-federal`, `ar-cambia-tucuman`, `ar-coherencia`, `ar-conviccion-federal`, `ar-elijo-catamarca`, `ar-encuentro-federal`, `ar-independence`, `ar-justicia-social-federal`; CA: `ca-senate-centrist-coalition`; CD: `cd-a24`, `cd-a25`, `cd-aacrd`, `cd-aada`, `cd-ab`, `cd-allied-actions`, `cd-amsc`, `cd-an`, `cd-anb`, `cd-av`; CF: `cf-bekou`, `cf-emergence`, `cf-kelemba-kps`; CG: `cg-cpr`, `cg-mdp`, `cg-rc`, `cg-udlc`, `cg-urdc`; CI: `ci-buffle`, `ci-unpr`; CM: `cm-add`; DJ: `dj-pnd`; EG: `eg-sadat`; GB: `gb-crossbenchers`; GM: `gm-nrp`; GN: `gn-adcboc`, `gn-nouveau-depart`, `gn-osons`; IQ: `iq-diyala-first`; KG: `kg-alatoo`; KM: `km-pri`; LB: `lb-independent-consultative-gathering`, `lb-national-moderation`; MF: `mf-ud`; MG: `mg-gjmp`, `mg-kol`; MM: `mm-dndp`, `mm-kayin-spp`, `mm-nnp`; MR: `mr-pmm`; MU: `mu-fmp`; MW: `mw-fp`; NCL: `ncl-kanak-socialist-liberation`; PG: `pg-mlp`, `pg-nup`, `pg-odp`, `pg-our`, `pg-ptp`; PH: `ph-navoteno`; RO: `ro-upr`; SS: `ss-splm-fd`; SX: `sx-now`; TD: `td-and`, `td-ard`, `td-fpl`, `td-mdst`, `td-merci`, `td-mptr`, `td-national-democratic-and-social-conventio`, `td-party-for-integral-democracy-and-indepen`, `td-pds`, `td-udt`, `td-ufd`, `td-ufdr`; TN: `tn-al-ahrar`, `tn-for-the-people-to-triumph`, `tn-honesty-and-work`, `tn-national-independent-bloc`, `tn-voice-of-the-republic-bloc`; VU: `vu-laverwo`, `vu-ncm`; YT: `yt-nema`.
 - **Governing groups without a logo**: `kp-chongryon`, `kw-taalof`, `uy-cofa` and `uy-pcom`. Web searches found none, and the site of `kp-chongryon` did not answer. Wikimedia had none when the catalog was built; it refused a new check on 24 December for all but `kp-chongryon`.
 - **Borrowed logos**: 38 caucuses and coalitions in parliament have no logo of their own and show the logos of their parties: `au-labor-left`, `au-labor-right`, `au-lib-centre-right`, `au-lib-moderates`, `au-lib-national-right`, `br-psdb-cid`, `br-psol-mrb`, `br-psol-rede`, `br-renovacao`, `gb-common-sense`, `gb-lrc`, `gb-nrg`, `gb-one-nation`, `il-homat-torat-yisrael`, `iq-uitf`, `ir-iranian-principlists`, `ir-iranian-reformists`, `it-autonomies-group`, `jp-okinawa-no-kaze`, `jp-shikokai`, `lb-forces-of-change`, `lb-independent-national-bloc`, `me-snp-demos`, `mr-apf`, `mr-democratic-alternation-pole`, `rs-albanian-coalition-of-presevo-valley`, `tn-national-sovereign-line`, `ve-gpp`, `iq-saladin-unified` and nine alliances in DR Congo. Each record names the lenders in `borrowedFrom`. The two Iranian camps and `ve-gpp` show six members each, and `me-snp-demos` and `lb-forces-of-change` only the members whose logo is on file.
 - **Alliances in DR Congo**: `cd-a3a`, `cd-aac`, `cd-aac-alt`, `cd-2atdc`, `cd-afcf`, `cd-atdc` and `cd-atua` show the logo of `cd-udps`, and `cd-apamlc` that of `cd-mlc`, because talatala.cd lists them in the parliamentary group those parties lead. `cd-avk` shows the logo of `cd-unc`, as mediacongo.net does.
@@ -215,34 +215,27 @@ This review covers parties with seats in a national chamber, or in the legislatu
 
 ### No logo found
 
-These 80 profiles show an unofficial wordmark or the editor's initials. An earlier version of this list named 232 parties. That was too many, because text searches had been used where an image search was needed. Each remaining party was searched for by name in an image index, most of them two or three times, and in the Africa Elects and Oceania Elects pages and the election registers that could be read.
+These 55 profiles show an unofficial wordmark or the editor's initials. An earlier version of this list named 232 parties. That was too many, because text searches had been used where an image search was needed. Each remaining party was searched for by name in an image index, most of them two or three times, and in the Africa Elects and Oceania Elects pages and the election registers that could be read.
 
-- **CD**: `cd-ab`, `cd-atdc`, `cd-aac-alt`, `cd-a24`, `cd-anb`, `cd-aac`, `cd-aacrd`, `cd-aada`, `cd-2atdc`, `cd-av`, `cd-a3a`, `cd-an`, `cd-amsc`, `cd-atua`, `cd-acc`, `cd-a25`, `cd-avk`, `cd-apamlc`, `cd-arr`, `cd-afcf`, `cd-art`, `cd-cfc`, `cd-allied-actions`
+- **CD**: `cd-ab`, `cd-a24`, `cd-anb`, `cd-aacrd`, `cd-aada`, `cd-av`, `cd-an`, `cd-amsc`, `cd-a25`, `cd-art`, `cd-cfc`, `cd-allied-actions`
 - **CG**: `cg-urdc`, `cg-rc`, `cg-mdp`, `cg-cpr`, `cg-udlc`
 - **CI**: `ci-unpr`, `ci-buffle`
-- **CM**: `cm-mdr`
-- **ET**: `et-pec`, `et-wpdm`
 - **GM**: `gm-nrp`
-- **GN**: `gn-adcboc`, `gn-nouveau-depart`, `gn-rgt`, `gn-osons`
+- **GN**: `gn-adcboc`, `gn-nouveau-depart`, `gn-osons`
 - **IE**: `epm-ie-wua`
-- **IL**: `il-homat-torat-yisrael`
 - **IN**: `in-gnc`
-- **IQ**: `iq-saladin-unified`, `iq-diyala-first`, `iq-uitf`
+- **IQ**: `iq-diyala-first`
 - **KG**: `kg-alatoo`
 - **KM**: `km-pri`
-- **LB**: `lb-mada`, `lb-khatt-ahmar`
 - **LR**: `lr-nrp`, `lr-ldp`
-- **ME**: `me-snp-demos`
 - **MG**: `mg-gjmp`
 - **MM**: `mm-nnp`, `mm-dndp`, `mm-kayin-spp`
-- **MO**: `mo-apsse`
-- **MR**: `mr-state-justice`, `mr-pmm`, `mr-democratic-alternation-pole`
+- **MR**: `mr-pmm`
 - **MW**: `mw-fp`
 - **NCL**: `ncl-kanak-socialist-liberation`
 - **NO**: `no-flyttsamelista`
 - **PG**: `pg-odp`
 - **PH**: `ph-navoteno`
-- **RS**: `rs-albanian-coalition-of-presevo-valley`
 - **SX**: `sx-now`
 - **TD**: `td-party-for-integral-democracy-and-indepen`, `td-national-democratic-and-social-conventio`, `td-mptr`, `td-udt`, `td-and`, `td-mdst`, `td-ufdr`, `td-ufd`, `td-merci`, `td-pds`, `td-fpl`, `td-ard`
 - **VU**: `vu-laverwo`, `vu-ncm`
