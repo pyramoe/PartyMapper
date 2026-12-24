@@ -4,15 +4,15 @@ Written by `node scripts/ideology-review.mjs` from data checked on 2026-12-24. T
 
 | Status | Organizations |
 |---|---:|
-| Reviewed, with a source for each added label | 2,115 |
+| Reviewed, with a source for each added label | 2,119 |
 | Recorded labels compared with the linked article or website, nothing to add | 4,585 |
 | Labels only from a current international membership | 7 |
 | Labels recorded and sourced earlier, not checked again in this review | 2,855 |
-| Linked pages read, no ideology stated | 238 |
-| No ideology and not researched yet | 236 |
+| Linked pages read, no ideology stated | 235 |
+| No ideology and not researched yet | 235 |
 | Organizations in the catalog | 10,036 |
 | With labels from a formal membership | 601 |
-| With labels from an informal tie, shared doctrine or organizational history | 17 |
+| With labels from an informal tie, shared doctrine or organizational history | 18 |
 | With former ideologies | 293 |
 | With labels left out as uncertain | 1,597 |
 
@@ -32,14 +32,13 @@ IDs marked with an asterisk have linked pages that were read and state none.
 - **BA**: ba-cns, ba-crvene-linije*, ba-dns-nps, ba-hdu, ba-hkdu-hrast, ba-hnl, ba-hsp-as, ba-hsp-hb, ba-hsp-pravasi, ba-hum, ba-nes-pda-naprijed, ba-rps*, ba-sp-demos
 - **BB**: bb-ndp*
 - **BD**: bd-bnp-plus, bd-grand-alliance*, bd-org-1275
-- **BE**: be-org-1399*, epm-be-vivapal, epm-be-volksliga
+- **BE**: epm-be-vivapal, epm-be-volksliga
 - **BF**: bf-movement-for-democracy-in-africa*, bf-movement-of-progressive-democrats*, bf-union-for-a-new-burkina*
 - **BG**: bg-united-democratic-forces*, epm-bg-solb*
 - **BH**: bh-al-rabitah, bh-gathering-of-national-unity, bh-org-63
 - **BJ**: bj-united-democratic-forces*
 - **BR**: br-social-democratic-party*
 - **BY**: epm-by-bya*, epm-by-nastup*, epm-by-nebojsia*, epm-by-tvajholas*, epm-by-volya*
-- **CA**: ca-org-1400*
 - **CD**: cd-allied-actions
 - **CF**: cf-bekou, cf-emergence, cf-kelemba-kps
 - **CG**: cg-car, cg-org-2958
@@ -66,7 +65,7 @@ IDs marked with an asterisk have linked pages that were read and state none.
 - **GG**: gg-prc*
 - **GL**: gl-centre-party*, gl-qulleq
 - **GN**: gn-agn, gn-arp*, gn-fidel, gn-fnd, gn-nouveau-depart, gn-osons, gn-pjdg*, gn-rdn*, gn-rga*, gn-rgt*, gn-udd*, gn-ump*, gn-unr*
-- **GR**: gr-org-1308, gr-org-476*, gr-party-2
+- **GR**: gr-org-1308, gr-party-2
 - **GT**: gt-arevalo, gt-dignidad, gt-fg, gt-firmes, gt-jaguar, gt-nt, gt-org-1592, gt-pc, gt-ppcd, gt-servir, gt-sh, gt-xg
 - **GW**: gw-command, gw-hmcrnsp*
 - **GY**: gy-amfi, gy-klm, gy-lc
@@ -80,7 +79,7 @@ IDs marked with an asterisk have linked pages that were read and state none.
 - **IQ**: iq-decisive-reform-movement, iq-national-contract, iq-our-people-are-our-identity
 - **IR**: ir-leadership
 - **IS**: is-the-movement*
-- **IT**: epm-it-civicast, epm-it-freefr, epm-it-wirbuerger, it-centrodestra*, it-centrosinistra*, it-fedriga-presidente*, it-onda, it-open-fvg, it-org-1711, it-org-736, it-org-737, it-org-844
+- **IT**: epm-it-civicast, epm-it-freefr, epm-it-wirbuerger, it-centrodestra*, it-centrosinistra*, it-fedriga-presidente*, it-onda, it-open-fvg, it-org-1711, it-org-736, it-org-737
 - **JE**: epm-je-vj*, je-council, je-people-first*, je-progress-party*
 - **JO**: jo-hashemites, jo-islah
 - **JP**: jp-democratic-reform-party*, jp-independent-association*, jp-liberal-party-2012*, jp-okinawa-no-kaze*
