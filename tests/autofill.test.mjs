@@ -4,7 +4,7 @@ import { catalog } from '../scripts/catalog-coverage.mjs';
 import { affiliationOptions, pickRankedForTerritory, pickMainGovernment } from '../web/autofill.js';
 
 import { applyInternationals } from '../web/internationals.js';
-import { nestParties, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, partyTier } from '../web/parties.js';
+import { nestParties, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, partyIsOperatingLocally } from '../web/parties.js';
 import { visibleTerritories } from '../web/map.js';
 import { normalizeMap } from '../web/state.js';
 import { readData } from '../scripts/shared.mjs';
@@ -101,19 +101,20 @@ test('autofill leaves out worldwide and defunct parties but not banned ones', ()
   assert.ok(!partyCanBeAutofilled(party('active', { worldwide: true })));
   const selectable = [...new Set(catalog.parties.values())].filter(p => !p.mergedInto && partyCanBeSelected(p));
   for (const { parties: members } of affiliationOptions(selectable).organizations.values()) {
-    assert.deepEqual(members.filter(p => partyTier(p)).map(p => p.id), []);
+    assert.deepEqual(members.filter(p => !partyIsOperatingLocally(p)).map(p => p.id), []);
   }
 });
 
-test('party families never mix active, defunct and worldwide parties', () => {
+test('party families never mix active, banned, defunct and worldwide parties', () => {
   const party = (id, status, extra) => ({ id, nativeName: id, country: 'DE', status, ...extra });
   const ranked = [
-    party('alliance', 'active'), party('banned', 'banned', { hosts: ['alliance'] }), party('small', 'active', { hosts: ['old'] }),
+    party('alliance', 'active'), party('small', 'active', { hosts: ['old'] }),
+    party('banned', 'banned', { hosts: ['alliance'] }), party('banned-wing', 'banned', { hosts: ['banned'] }),
     party('old', 'defunct', { hosts: ['alliance'] }), party('old-wing', 'merged', { hosts: ['old'] }),
     party('world', 'active', { country: 'INT' }),
   ];
   for (const lift of [true, false]) {
     assert.deepEqual(nestParties(ranked, id => ranked.find(p => p.id === id), lift).map(({ party, depth }) => [party.id, depth]),
-      [['alliance', 0], ['banned', 1], ['small', 1], ['old', 0], ['old-wing', 1], ['world', 0]]);
+      [['alliance', 0], ['small', 1], ['banned', 0], ['banned-wing', 1], ['old', 0], ['old-wing', 1], ['world', 0]]);
   }
 });

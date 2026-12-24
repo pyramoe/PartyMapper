@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-24 Banned parties in the party list
+
+- Banned parties that still operate (status `banned`) now stand between the active and the defunct parties, under every sort order. The full order is active, banned, defunct, worldwide. Exiled, underground and unverified parties stay with the active ones. Auto-fill is unchanged.
+
 ## 2026-12-24 Parties in national parliaments, local sources
 
 - 28 leaders and a few founding dates, founders and headquarters from local news, party websites and Kenya's party registrar, mostly in Guinea, Kenya, Nepal and Sint Maarten. Each has its source.
