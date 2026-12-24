@@ -5,6 +5,11 @@
 - 28 leaders and a few founding dates, founders and headquarters from local news, party websites and Kenya's party registrar, mostly in Guinea, Kenya, Nepal and Sint Maarten. Each has its source.
 - `sr-vhp` has Glenn Oehlers, provisional chair since May 2026. `cd-afdc` has Modeste Bahati Lukwebo, re-elected in March 2026 but not yet confirmed by the ministry.
 
+## 2026-12-24 Logos for parties in parliament
+
+- Added the logos of the Mexican PRI, the Chinese Peasants' and Workers' Democratic Party and Guinea's RGT from their own websites, and four emblems from the register of Lesotho's electoral commission (`ls-lpc`, `ls-bcp`, `ls-rcl`, `ls-bdnp`). Nine come from Wikipedia or Wikimedia Commons: Israel's Together (`il-together`), Nepal's `np-jsp`, `pt-pirate`, `kr-dlp-2000`, and five whose wrong image had been removed (`jp-net`, `lb-sul`, `in-abhm`, `in-tvk`, `mx-uns`).
+- 122 parties and groups with national seats or in an alliance that holds them still show initials. [COVERAGE.md](COVERAGE.md#logos-on-24-december-2026) lists them.
+
 ## 2026-12-24 Data on parties in national parliaments
 
 - **Added**: 245 leaders, 312 headquarters and 208 founders on parties with national seats, each with its source. They come from Wikipedia in 19 languages, Wikidata, election articles and, for DR Congo, Thailand and Uganda, news pages. Three websites were added after checking that the page names the party.
