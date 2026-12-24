@@ -2399,6 +2399,11 @@
         "label": "PES · party directory",
         "url": "https://pes.eu/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Armenian Revolutionary Federation · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393009100",
+        "checkedAt": "2026-12-24"
       }
     ],
     "color": "#AA0000",
@@ -2460,7 +2465,9 @@
         "source": "https://en.wikipedia.org/wiki/2018_Armenian_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Hakob Ter-Khachaturyan (bureau chairperson)",
+    "leaderAsOf": "2026-12-23"
   },
   {
     "id": "am-armenia-alliance",
@@ -3099,6 +3106,11 @@
         "label": "Official website",
         "url": "https://strongarmenia.am/",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Strong Armenia · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390873813",
+        "checkedAt": "2026-12-24"
       }
     ],
     "representation": {
@@ -3134,7 +3146,9 @@
       "epm-am-strong"
     ],
     "governmentRole": "main-opposition",
-    "position": "big tent"
+    "position": "big tent",
+    "leader": "Samvel Karapetyan",
+    "leaderAsOf": "2026-12-11"
   },
   {
     "id": "at-dna",
@@ -3564,6 +3578,11 @@
       {
         "url": "https://gruene.at",
         "label": "Official website"
+      },
+      {
+        "label": "The Greens (Austria) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390528808",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -3631,7 +3650,9 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Leonore Gewessler",
+    "leaderAsOf": "2026-12-09"
   },
   {
     "id": "at-kpo",
@@ -4899,6 +4920,11 @@
         "label": "Justice, Law, Democracy Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388989099",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Adalet, Hukuk, Demokrasi Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=35840837",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -4975,7 +5001,10 @@
       "count": 15000,
       "date": "2015"
     },
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Qüdrət Həsənquliyev"
+    ]
   },
   {
     "id": "az-kxcp",
@@ -5257,6 +5286,11 @@
         "label": "Unity Party (Azerbaijan) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389022477",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Vahdet Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=36684473",
+        "checkedAt": "2026-12-24"
       }
     ],
     "representation": {
@@ -5303,7 +5337,8 @@
     ],
     "governmentRole": "opposition",
     "leader": "Tahir Kərimli (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "position": "centre"
   },
   {
     "id": "az-yap",
@@ -6067,7 +6102,9 @@
     "website": "https://hrvatskapetorka.ba",
     "headquarters": [
       "Mostar"
-    ]
+    ],
+    "leader": "Collective leadership",
+    "leaderAsOf": "2026-12-14"
   },
   {
     "id": "ba-naprijed",
@@ -6631,6 +6668,11 @@
       {
         "url": "https://sigurnasrpska.org",
         "label": "Official website"
+      },
+      {
+        "label": "Покрет Сигурна Српска · Wikipedia infobox",
+        "url": "https://sr.wikipedia.org/w/index.php?oldid=32007121",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q141415710",
@@ -6648,7 +6690,14 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2025-10-19"
+    "founded": "2025-10-19",
+    "leader": "Draško Stanivuković (president)",
+    "leaderAsOf": "2026-12-23",
+    "founders": [
+      "Draško Stanivuković",
+      "Igor Radojičić",
+      "Dejan Kojić"
+    ]
   },
   {
     "id": "ba-rks",
@@ -6740,6 +6789,11 @@
         "label": "EPP · associated member party",
         "url": "https://www.epp.eu/parties-and-partners",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Party of Democratic Action · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392758184",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -6824,7 +6878,9 @@
       }
     ],
     "governmentRole": "main-opposition",
-    "notes": "EPP · associated member party."
+    "notes": "EPP · associated member party.",
+    "leader": "Bakir Izetbegović (president)",
+    "leaderAsOf": "2026-12-22"
   },
   {
     "id": "ba-sdp-bih",
@@ -10069,12 +10125,6 @@
     "founded": "1999",
     "parliamentaryRepresentation": [
       {
-        "chamber": "National Assembly",
-        "seats": 20,
-        "checkedAt": "2024-10-27",
-        "url": "https://en.wikipedia.org/wiki/October_2024_Bulgarian_parliamentary_election"
-      },
-      {
         "chamber": "Sofia City Council",
         "seats": 8,
         "checkedAt": "2026-12-02",
@@ -10104,12 +10154,20 @@
         "source": "https://en.wikipedia.org/wiki/October_2024_Bulgarian_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition",
+    "governmentRole": "extraparliamentary",
     "leader": "Krum Zarkov",
     "headquarters": [
       "Sofia"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "historicalRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 20,
+        "checkedAt": "2024-10-27",
+        "url": "https://en.wikipedia.org/wiki/October_2024_Bulgarian_parliamentary_election"
+      }
+    ]
   },
   {
     "id": "bg-bulgaria-for-citizens-movement",
@@ -10319,6 +10377,11 @@
         "label": "Democratic Bulgaria · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029144",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Demokratisches Bulgarien · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=268563503",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -10363,7 +10426,10 @@
     "predecessors": [
       "Reformist Bloc"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Sofia"
+    ]
   },
   {
     "id": "bg-dps",
@@ -10682,12 +10748,6 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
-        "chamber": "National Assembly",
-        "seats": 18,
-        "checkedAt": "2024-10-27",
-        "url": "https://en.wikipedia.org/wiki/October_2024_Bulgarian_parliamentary_election"
-      },
-      {
         "chamber": "Sofia City Council",
         "seats": 3,
         "checkedAt": "2026-12-02",
@@ -10723,12 +10783,20 @@
         "source": "https://en.wikipedia.org/wiki/October_2024_Bulgarian_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition",
+    "governmentRole": "extraparliamentary",
     "leader": "Slavi Trifonov",
     "headquarters": [
       "Sofia"
     ],
-    "leaderAsOf": "2026-12-02"
+    "leaderAsOf": "2026-12-02",
+    "historicalRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 18,
+        "checkedAt": "2024-10-27",
+        "url": "https://en.wikipedia.org/wiki/October_2024_Bulgarian_parliamentary_election"
+      }
+    ]
   },
   {
     "id": "bg-kpb",
@@ -10997,6 +11065,11 @@
         "label": "Progressive Bulgaria · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389040855",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Bulgaria Progressista · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=152237960",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -11039,7 +11112,10 @@
     "founders": [
       "Rumen Radev"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Sofia"
+    ]
   },
   {
     "id": "bg-pp",
@@ -11366,6 +11442,11 @@
         "label": "Revival (Bulgaria) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392669550",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Препород (политичка странка) · Wikipedia infobox",
+        "url": "https://sr.wikipedia.org/w/index.php?oldid=31011936",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -11433,7 +11514,10 @@
     "splitFrom": [
       "VMRO"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "founders": [
+      "Kostadin Kostadinov"
+    ]
   },
   {
     "id": "bg-velichie",
@@ -11747,6 +11831,11 @@
         "label": "Belaya Rus · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392429824",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Belaya Rus · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=35978785",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -11814,7 +11903,10 @@
       "count": 15948,
       "date": "2023"
     },
-    "leaderAsOf": "2026-12-19"
+    "leaderAsOf": "2026-12-19",
+    "founders": [
+      "Alexander Radkov"
+    ]
   },
   {
     "id": "by-kpb",
@@ -12186,6 +12278,11 @@
         "label": "Your Party (UK) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392855008",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Your Party (UK) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393068470",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -12218,7 +12315,9 @@
     "membership": {
       "count": 55000,
       "date": "2025"
-    }
+    },
+    "leader": "Collective leadership",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "candidate-21ab4960492132693b0395e8",
@@ -12995,6 +13094,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q202638?oldid=2558847525",
         "retrievedAt": "2026-12-17T13:42:32.176Z"
+      },
+      {
+        "label": "The Liberals (Switzerland) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389149727",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -13080,7 +13184,9 @@
         "url": "https://en.wikipedia.org/wiki/FDP.The_Liberals"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Susanne Vincenz-Stauffacher, Benjamin Mühlemann (co-presidents)",
+    "leaderAsOf": "2026-12-02"
   },
   {
     "id": "ch-feministische-grune-alternative",
@@ -13659,6 +13765,11 @@
         "label": "Geneva Citizens' Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389007718",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Movimento dei Cittadini Ginevrini · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=152548952",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -13723,7 +13834,9 @@
     "membership": {
       "count": 1500,
       "date": "2015"
-    }
+    },
+    "leader": "Francisco Valentin (president)",
+    "leaderAsOf": "2026-09-20"
   },
   {
     "id": "ch-mitte",
@@ -15592,12 +15705,6 @@
     ],
     "parliamentaryRepresentation": [
       {
-        "chamber": "House of Representatives",
-        "seats": 3,
-        "checkedAt": "2021-05-30",
-        "url": "https://en.wikipedia.org/wiki/2021_Cypriot_legislative_election"
-      },
-      {
         "chamber": "Municipal Councils",
         "seats": 7,
         "checkedAt": "2026-12-02",
@@ -15620,9 +15727,17 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Cyprus"
       }
     ],
-    "governmentRole": "opposition",
+    "governmentRole": "extraparliamentary",
     "leader": "Kyriakos Tsimillis",
-    "leaderAsOf": "2026-12-09"
+    "leaderAsOf": "2026-12-09",
+    "historicalRepresentation": [
+      {
+        "chamber": "House of Representatives",
+        "seats": 3,
+        "checkedAt": "2021-05-30",
+        "url": "https://en.wikipedia.org/wiki/2021_Cypriot_legislative_election"
+      }
+    ]
   },
   {
     "id": "cy-nc-ctp",
@@ -15801,6 +15916,11 @@
         "label": "Democratic Party (Northern Cyprus) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391942084",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Demokrat Parti (KKTC) · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38784391",
+        "checkedAt": "2026-12-24"
       }
     ],
     "color": "#E5382B",
@@ -15847,7 +15967,10 @@
     "splitFrom": [
       "National Unity Party"
     ],
-    "leaderAsOf": "2026-12-16"
+    "leaderAsOf": "2026-12-16",
+    "founders": [
+      "Hakkı Atun"
+    ]
   },
   {
     "id": "cy-nc-tdp",
@@ -16118,6 +16241,11 @@
         "label": "Rebirth Party (Northern Cyprus) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391941995",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Yeniden Doğuş Partisi (KKTC) · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38784374",
+        "checkedAt": "2026-12-24"
       }
     ],
     "color": "#00CCFF",
@@ -16166,7 +16294,10 @@
     "splitFrom": [
       "Democratic Party"
     ],
-    "leaderAsOf": "2026-12-16"
+    "leaderAsOf": "2026-12-16",
+    "founders": [
+      "Erhan Arıklı"
+    ]
   },
   {
     "id": "cy-neda",
@@ -18002,6 +18133,11 @@
         "label": "Freedom and Direct Democracy · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391334192",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Свобода и прямая демократия · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=154020009",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -18073,7 +18209,11 @@
     "splitFrom": [
       "Dawn of Direct Democracy"
     ],
-    "leaderAsOf": "2026-12-13"
+    "leaderAsOf": "2026-12-13",
+    "founders": [
+      "Tomio Okamura",
+      "Radim Fiala"
+    ]
   },
   {
     "id": "cz-stan",
@@ -19082,6 +19222,11 @@
         "label": "Christian Democratic Union of Germany · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392531732",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Христианско-демократический союз Германии · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156275064",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -19179,7 +19324,10 @@
     ],
     "governmentRole": "main-government",
     "leader": "Friedrich Merz",
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "founders": [
+      "Konrad Adenauer"
+    ]
   },
   {
     "id": "de-csu",
@@ -20993,6 +21141,11 @@
         "label": "Social Democratic Party of Germany · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392100104",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Социал-демократическая партия Германии · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155783833",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -21072,7 +21225,11 @@
     "headquarters": [
       "Willy-Brandt"
     ],
-    "leaderAsOf": "2026-12-17"
+    "leaderAsOf": "2026-12-17",
+    "founders": [
+      "Wilhelm Liebknecht",
+      "August Bebel"
+    ]
   },
   {
     "id": "de-ssw",
@@ -21815,6 +21972,11 @@
         "label": "Denmark Democrats · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033813",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Demócratas de Dinamarca · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175685481",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -21889,7 +22051,10 @@
       "Venstre",
       "Danish People's Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Copenhagen"
+    ]
   },
   {
     "id": "dk-b",
@@ -22499,6 +22664,11 @@
         "label": "Folketing · government role",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391317002",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Red–Green Alliance (Denmark) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392740362",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -22565,7 +22735,9 @@
       }
     ],
     "governmentRole": "support",
-    "notes": "Former member of the Party of the European Left (departed 2024 to co-found ELA)."
+    "notes": "Former member of the Party of the European Left (departed 2024 to co-found ELA).",
+    "leader": "Pelle Dragsted (political spokesperson)",
+    "leaderAsOf": "2026-12-21"
   },
   {
     "id": "dk-f",
@@ -24543,12 +24715,6 @@
     "formerNames": [],
     "parliamentaryRepresentation": [
       {
-        "chamber": "Folketing",
-        "seats": 6,
-        "checkedAt": "2022-11-01",
-        "url": "https://en.wikipedia.org/wiki/2022_Danish_general_election"
-      },
-      {
         "chamber": "Municipal councils",
         "seats": 1,
         "checkedAt": "2026-12-02",
@@ -24571,7 +24737,7 @@
         "source": "https://en.wikipedia.org/wiki/2022_Danish_general_election"
       }
     ],
-    "governmentRole": "opposition",
+    "governmentRole": "extraparliamentary",
     "leader": "Susanne Borggaard",
     "headquarters": [
       "København K"
@@ -24580,7 +24746,15 @@
       "Pernille Vermund",
       "Peter Seier Christensen"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "historicalRepresentation": [
+      {
+        "chamber": "Folketing",
+        "seats": 6,
+        "checkedAt": "2022-11-01",
+        "url": "https://en.wikipedia.org/wiki/2022_Danish_general_election"
+      }
+    ]
   },
   {
     "id": "dk-rkp",
@@ -25139,6 +25313,11 @@
         "label": "Estonia 200 · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389027319",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Эстония 200 · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156710618",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -25184,7 +25363,9 @@
     "governmentRole": "government",
     "founders": [
       "Kristina Kallas"
-    ]
+    ],
+    "leader": "Kristina Kallas (chairperson)",
+    "leaderAsOf": "2026-12-16"
   },
   {
     "id": "ee-eer",
@@ -25505,6 +25686,11 @@
         "label": "Isamaa · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388990567",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Isamaa · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=252713493",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -25567,7 +25753,9 @@
     "founders": [
       "Taavi Veskimägi",
       "Tõnis Lukas"
-    ]
+    ],
+    "leader": "Urmas Reinsalu (chairperson)",
+    "leaderAsOf": "2025-01-26"
   },
   {
     "id": "ee-kesk",
@@ -25641,6 +25829,11 @@
         "label": "Estonian Centre Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392821784",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Центристская партия Эстонии · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155512509",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -25693,7 +25886,9 @@
     "governmentRole": "opposition",
     "splitFrom": [
       "Popular Front of Estonia"
-    ]
+    ],
+    "leader": "Mihhail Kõlvart (chairperson)",
+    "leaderAsOf": "2026-10-09"
   },
   {
     "id": "ee-koos",
@@ -26136,6 +26331,11 @@
         "label": "Social Democratic Party (Estonia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392822503",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Социал-демократическая партия Эстонии · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155775608",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -26187,7 +26387,9 @@
     "governmentRole": "opposition",
     "founders": [
       "Marju Lauristin"
-    ]
+    ],
+    "leader": "Lauri Läänemets (chairperson)",
+    "leaderAsOf": "2026-10-23"
   },
   {
     "id": "ee-vl",
@@ -26478,6 +26680,11 @@
         "label": "Third Way (Andorra) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391160739",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Terceravia · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=168200672",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -26515,7 +26722,10 @@
     "splitFrom": [
       "Liberals of Andorra"
     ],
-    "leaderAsOf": "2026-12-12"
+    "leaderAsOf": "2026-12-12",
+    "headquarters": [
+      "Andorra la Vella"
+    ]
   },
   {
     "id": "epm-ad-ul",
@@ -28977,6 +29187,11 @@
       {
         "url": "https://arfd.am",
         "label": "Official website"
+      },
+      {
+        "label": "Armenian Revolutionary Federation · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393009100",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -28994,15 +29209,18 @@
       "https://en.wikipedia.org/wiki/Armenian_Revolutionary_Federation"
     ],
     "formerNames": [],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "Parliament of Lebanon",
-        "seats": 2,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Armenian_Revolutionary_Federation"
-      }
+    "parliamentaryRepresentation": [],
+    "governmentRole": "extraparliamentary",
+    "leader": "Hakob Ter-Khachaturyan (bureau chairperson)",
+    "leaderAsOf": "2026-12-23",
+    "headquarters": [
+      "Yerevan"
     ],
-    "governmentRole": "opposition"
+    "founders": [
+      "Christapor Mikaelian",
+      "Stepan Zorian",
+      "Simon Zavarian"
+    ]
   },
   {
     "id": "epm-az-aum",
@@ -29252,17 +29470,18 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "parliamentaryRepresentation": [
+    "parliamentaryRepresentation": [],
+    "governmentRole": "extraparliamentary",
+    "leader": "Ashot Ghulian",
+    "leaderAsOf": "2026-12-01",
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 2,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Democratic_Party_of_Artsakh"
       }
-    ],
-    "governmentRole": "opposition",
-    "leader": "Ashot Ghulian",
-    "leaderAsOf": "2026-12-01"
+    ]
   },
   {
     "id": "epm-az-drp",
@@ -29584,20 +29803,21 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "parliamentaryRepresentation": [
+    "parliamentaryRepresentation": [],
+    "governmentRole": "extraparliamentary",
+    "leader": "Vitaly Balasanyan",
+    "headquarters": [
+      "Stepanakert"
+    ],
+    "leaderAsOf": "2026-12-01",
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 2,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Justice_(Artsakh)"
       }
-    ],
-    "governmentRole": "opposition",
-    "leader": "Vitaly Balasanyan",
-    "headquarters": [
-      "Stepanakert"
-    ],
-    "leaderAsOf": "2026-12-01"
+    ]
   },
   {
     "id": "epm-az-mcp",
@@ -30022,20 +30242,21 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "parliamentaryRepresentation": [
+    "parliamentaryRepresentation": [],
+    "governmentRole": "extraparliamentary",
+    "leader": "Samvel Babayan",
+    "headquarters": [
+      "Stepanakert"
+    ],
+    "leaderAsOf": "2026-12-01",
+    "historicalRepresentation": [
       {
         "chamber": "National Assembly",
         "seats": 9,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/United_Motherland"
       }
-    ],
-    "governmentRole": "opposition",
-    "leader": "Samvel Babayan",
-    "headquarters": [
-      "Stepanakert"
-    ],
-    "leaderAsOf": "2026-12-01"
+    ]
   },
   {
     "id": "epm-az-vatan",
@@ -30077,6 +30298,11 @@
         "label": "Motherland Party (Azerbaijan) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978987",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Ana Vatan Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38108436",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -30136,7 +30362,9 @@
     },
     "splitFrom": [
       "Azerbaijani Popular Front"
-    ]
+    ],
+    "leader": "Günay Ağamalı (chairperson)",
+    "leaderAsOf": "2026-10-02"
   },
   {
     "id": "epm-ba-bhi",
@@ -30409,6 +30637,11 @@
         "label": "Democratic People's Alliance · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388981162",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Демократски народни савез · Wikipedia infobox",
+        "url": "https://sr.wikipedia.org/w/index.php?oldid=31940197",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -30452,7 +30685,10 @@
     "splitFrom": [
       "Serb National Alliance"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Dragan Kostić"
+    ]
   },
   {
     "id": "epm-ba-gs",
@@ -31541,6 +31777,11 @@
         "label": "Socialist Party (Bosnia and Herzegovina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388981184",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Социјалистичка партија (Босна и Херцеговина) · Wikipedia infobox",
+        "url": "https://sr.wikipedia.org/w/index.php?oldid=31993184",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -31574,7 +31815,10 @@
     ],
     "governmentRole": "opposition",
     "leader": "Petar Đokić (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Dragutin Ilić"
+    ]
   },
   {
     "id": "epm-ba-us",
@@ -38672,6 +38916,11 @@
         "label": "Catalunya en Comú · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389025349",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Catalogne en commun · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=238416991",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -38745,7 +38994,9 @@
     ],
     "founders": [
       "Ada Colau"
-    ]
+    ],
+    "leader": "Candela López, Gemma Tarafa (coordinators)",
+    "leaderAsOf": "2026-08-06"
   },
   {
     "id": "epm-es-cs",
@@ -41339,6 +41590,11 @@
         "label": "French Future · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033144",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "L'Avenir français · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=241063449",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -41374,7 +41630,10 @@
     "governmentRole": "opposition",
     "position": "right",
     "leader": "Jean-Philippe Tanguy",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Paris"
+    ]
   },
   {
     "id": "epm-fr-ar",
@@ -42039,6 +42298,11 @@
         "label": "Debout! · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390650224",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Debout (parti politique) · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=242424636",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -42084,7 +42348,10 @@
     "splitFrom": [
       "La France Insoumise"
     ],
-    "leaderAsOf": "2026-12-10"
+    "leaderAsOf": "2026-12-10",
+    "headquarters": [
+      "Amiens"
+    ]
   },
   {
     "id": "epm-fr-dp",
@@ -45356,6 +45623,11 @@
       {
         "url": "https://parti-renaissance.fr",
         "label": "Official website"
+      },
+      {
+        "label": "Renaissance (French political party) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391909797",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -45432,7 +45704,9 @@
     "governmentRole": "main-government",
     "epGroups": [
       "Renew"
-    ]
+    ],
+    "leader": "Gabriel Attal (general secretary)",
+    "leaderAsOf": "2026-12-16"
   },
   {
     "id": "epm-fr-rev",
@@ -47792,6 +48066,11 @@
       {
         "url": "https://pbp.ie",
         "label": "Official website"
+      },
+      {
+        "label": "People Before Profit · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388998723",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -47832,7 +48111,9 @@
         "url": "https://en.wikipedia.org/wiki/People_Before_Profit"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Richard Boyd Barrett",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "epm-gb-pow",
@@ -52854,6 +53135,11 @@
         "label": "Spartans (Greek political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035560",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Spartiates (Partei) · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=266929560",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -52879,15 +53165,8 @@
         "source": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
       }
     ],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "Hellenic Parliament",
-        "seats": 12,
-        "checkedAt": "2023-06-25",
-        "url": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
-      }
-    ],
-    "governmentRole": "opposition",
+    "parliamentaryRepresentation": [],
+    "governmentRole": "extraparliamentary",
     "historicalEvents": [
       "Excluded from election in Greece (2024)."
     ],
@@ -52904,7 +53183,18 @@
     "splitFrom": [
       "Radical National Rally"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Athens"
+    ],
+    "historicalRepresentation": [
+      {
+        "chamber": "Hellenic Parliament",
+        "seats": 12,
+        "checkedAt": "2023-06-25",
+        "url": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
+      }
+    ]
   },
   {
     "id": "epm-gr-sye",
@@ -59043,6 +59333,11 @@
         "label": "Horizon Monaco · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389019594",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Horyzont Monako · Wikipedia infobox",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=73891999",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -59059,7 +59354,10 @@
     "formerNames": [],
     "parliamentaryRepresentation": [],
     "leader": "Laurent Nouvion",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Monaco"
+    ]
   },
   {
     "id": "epm-mc-nim",
@@ -59169,6 +59467,11 @@
         "label": "Priorité Monaco · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026674",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Primo! Priorité Monaco · Wikipedia infobox",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=73892004",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -59185,7 +59488,10 @@
     "formerNames": [],
     "parliamentaryRepresentation": [],
     "leader": "Stéphane Valeri",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Monaco"
+    ]
   },
   {
     "id": "epm-mc-um",
@@ -59229,6 +59535,11 @@
         "label": "Union Monégasque · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388969755",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Монакский союз · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=139436942",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -59267,7 +59578,10 @@
       "count": 500,
       "date": "2013"
     },
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Monaco"
+    ]
   },
   {
     "id": "epm-md-alde",
@@ -59375,6 +59689,16 @@
       {
         "url": "https://bloculalternativa.md/",
         "label": "Official website"
+      },
+      {
+        "label": "Блок Альтернатива · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156044418",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Blocul electoral „Alternativa” · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=260955196",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -59412,7 +59736,12 @@
       }
     ],
     "governmentRole": "opposition",
-    "position": "centre-left"
+    "position": "centre-left",
+    "leader": "Ion Ceban",
+    "leaderAsOf": "2026-11-06",
+    "headquarters": [
+      "Chișinău"
+    ]
   },
   {
     "id": "epm-md-pcp",
@@ -61302,6 +61631,11 @@
         "label": "Alliance for Albanians · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391178966",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Arnavutlar için İttifak · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=36731323",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -61346,7 +61680,10 @@
     "headquarters": [
       "Skopje"
     ],
-    "leaderAsOf": "2026-12-12"
+    "leaderAsOf": "2026-12-12",
+    "founders": [
+      "Ziadin Sela"
+    ]
   },
   {
     "id": "epm-mk-dom",
@@ -61478,6 +61815,11 @@
         "label": "Democratic Party of Serbs in Macedonia · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388981035",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Демократическая партия сербов в Македонии · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155463917",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -61514,7 +61856,11 @@
       }
     ],
     "leader": "Ivan Stoilković",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Bora Ristić",
+      "Dragiša Miletić"
+    ]
   },
   {
     "id": "epm-mk-grom",
@@ -61888,6 +62234,11 @@
         "label": "Democratic Party of Albanians · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388981030",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Демократическая партия албанцев · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155463985",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -61923,7 +62274,10 @@
     ],
     "governmentRole": "opposition",
     "leader": "Menduh Thaçi",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Arben Xhaferi"
+    ]
   },
   {
     "id": "epm-mk-spm",
@@ -62817,6 +63171,11 @@
         "label": "New Social Contract · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035902",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Nieuw Sociaal Contract · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=267990458",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -62853,12 +63212,6 @@
     ],
     "parliamentaryRepresentation": [
       {
-        "chamber": "Tweede Kamer",
-        "seats": 20,
-        "checkedAt": "2023-11-22",
-        "url": "https://en.wikipedia.org/wiki/2023_Dutch_general_election"
-      },
-      {
         "chamber": "European Parliament",
         "seats": 1,
         "checkedAt": "2026-12-02",
@@ -62866,7 +63219,7 @@
       }
     ],
     "epGroup": "EPP",
-    "governmentRole": "opposition",
+    "governmentRole": "extraparliamentary",
     "epGroups": [
       "EPP"
     ],
@@ -62874,7 +63227,18 @@
     "splitFrom": [
       "Christian Democratic Appeal"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Amersfoort"
+    ],
+    "historicalRepresentation": [
+      {
+        "chamber": "Tweede Kamer",
+        "seats": 20,
+        "checkedAt": "2023-11-22",
+        "url": "https://en.wikipedia.org/wiki/2023_Dutch_general_election"
+      }
+    ]
   },
   {
     "id": "epm-nl-splinter",
@@ -63790,6 +64154,11 @@
         "label": "Centre for Poland · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033596",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Центр для Польши · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=141692740",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -63830,7 +64199,11 @@
     "splitFrom": [
       "Civic Platform"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Ireneusz Raś",
+      "Kazimierz Michał Ujazdowski"
+    ]
   },
   {
     "id": "epm-pl-front",
@@ -65373,6 +65746,11 @@
         "label": "Centre Union (Poland) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389789379",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Unia Centrum (Polska) · Wikipedia infobox",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=81471879",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -65420,7 +65798,10 @@
     "splitFrom": [
       "Poland 2050"
     ],
-    "leaderAsOf": "2026-12-05"
+    "leaderAsOf": "2026-12-05",
+    "headquarters": [
+      "Warsaw"
+    ]
   },
   {
     "id": "epm-pl-ued",
@@ -68943,6 +69324,11 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q334410?oldid=2549991988",
         "retrievedAt": "2026-12-17T13:42:51.618Z"
+      },
+      {
+        "label": "Serbian Radical Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389741871",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -68988,7 +69374,13 @@
         "source": "https://en.wikipedia.org/wiki/2023_Serbian_parliamentary_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Vojislav Šešelj (president)",
+    "leaderAsOf": "2026-12-05",
+    "founders": [
+      "Vojislav Šešelj",
+      "Tomislav Nikolić"
+    ]
   },
   {
     "id": "epm-rs-ssp",
@@ -69111,6 +69503,11 @@
         "label": "Serbian Party Oathkeepers · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390772046",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Заветники · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155035761",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -69156,7 +69553,10 @@
     "splitFrom": [
       "Serbian Radical Party"
     ],
-    "leaderAsOf": "2026-12-10"
+    "leaderAsOf": "2026-12-10",
+    "founders": [
+      "Stefan Stamenkovski"
+    ]
   },
   {
     "id": "epm-rs-studlist",
@@ -69194,6 +69594,11 @@
       {
         "url": "https://studenti.org.rs/",
         "label": "Official website"
+      },
+      {
+        "label": "Студентска листа · Wikipedia infobox",
+        "url": "https://sr.wikipedia.org/w/index.php?oldid=31998010",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -69225,7 +69630,9 @@
         "source": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "leader": "Jovo Bakić (parliamentary leader)",
+    "leaderAsOf": "2026-12-18"
   },
   {
     "id": "epm-rs-uss",
@@ -79082,7 +79489,10 @@
     "predecessors": [
       "Adesso.sm"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "San Marino"
+    ]
   },
   {
     "id": "epm-sm-ps",
@@ -79160,7 +79570,8 @@
       "Freedom List"
     ],
     "leaderAsOf": "2026-12-20",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "founded": "2012-05-30"
   },
   {
     "id": "epm-tr-abp",
@@ -81219,6 +81630,11 @@
         "label": "Smart Politics (Ukraine) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032871",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Міжфракційне депутатське об'єднання «Розумна політика» · Wikipedia infobox",
+        "url": "https://uk.wikipedia.org/w/index.php?oldid=48129297",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -81253,7 +81669,10 @@
     "splitFrom": [
       "Servant of the People"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Kyiv"
+    ]
   },
   {
     "id": "epm-ua-strong",
@@ -81890,6 +82309,11 @@
       {
         "url": "https://adelanteandalucia.org",
         "label": "Official website"
+      },
+      {
+        "label": "Adelante Andalucía (2021) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392480353",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -81926,7 +82350,15 @@
         "url": "https://www.atlaselections.com/explore/countries/spain/elections"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "José Ignacio García",
+    "leaderAsOf": "2026-12-20",
+    "headquarters": [
+      "Seville"
+    ],
+    "founders": [
+      "Teresa Rodríguez"
+    ]
   },
   {
     "id": "es-anticapitalists",
@@ -83090,6 +83522,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q150068?oldid=2584007465"
+      },
+      {
+        "label": "Republican Left of Catalonia · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391219215",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -83162,7 +83599,9 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Oriol Junqueras (president)",
+    "leaderAsOf": "2026-12-13"
   },
   {
     "id": "es-erpv",
@@ -83438,6 +83877,11 @@
       {
         "url": "https://frontvalencia.org/",
         "label": "Official website"
+      },
+      {
+        "label": "Compromís: Front Valencià · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176546140",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -83472,7 +83916,9 @@
         "url": "https://www.atlaselections.com/explore/countries/spain/elections"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Àgueda Micó",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "es-green-left",
@@ -84060,6 +84506,11 @@
         "label": "Más Madrid · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391913874",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Más Madrid · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176751059",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q59986766",
@@ -84128,7 +84579,10 @@
     "predecessors": [
       "Ahora Madrid"
     ],
-    "leaderAsOf": "2026-12-16"
+    "leaderAsOf": "2026-12-16",
+    "headquarters": [
+      "Madrid"
+    ]
   },
   {
     "id": "es-na",
@@ -84651,6 +85105,11 @@
       {
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q43093?oldid=2580918910"
+      },
+      {
+        "label": "Basque Nationalist Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392803057",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -84724,7 +85183,9 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Aitor Esteban (president)",
+    "leaderAsOf": "2026-12-22"
   },
   {
     "id": "es-podemos",
@@ -88222,6 +88683,11 @@
         "label": "Ensemble (political coalition) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032844",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Juntos (coalizão francesa) · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=69012500",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q109929254",
@@ -88281,7 +88747,10 @@
       }
     ],
     "leader": "Gabriel Attal",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Paris"
+    ]
   },
   {
     "id": "fr-g-s",
@@ -88440,6 +88909,11 @@
         "label": "Ecology Generation · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388976513",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Экологическое поколение · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=139819034",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q1153753",
@@ -88491,7 +88965,14 @@
     "headquarters": [
       "Paris"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Brice Lalonde",
+      "Jean-Louis Borloo",
+      "Corinne Lepage",
+      "Yves Pietrasanta",
+      "Noël Mamère"
+    ]
   },
   {
     "id": "fr-gr",
@@ -88562,6 +89043,11 @@
       {
         "url": "https://lesecologistes.fr",
         "label": "Official website"
+      },
+      {
+        "label": "The Ecologists · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390529369",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -88630,7 +89116,9 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Marine Tondelier (national secretary)",
+    "leaderAsOf": "2026-12-09"
   },
   {
     "id": "fr-lfi",
@@ -88665,6 +89153,11 @@
       {
         "url": "https://lafranceinsoumise.fr/",
         "label": "Official website"
+      },
+      {
+        "label": "La France Insoumise · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389900094",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -88728,7 +89221,9 @@
         "source": "https://en.wikipedia.org/wiki/2024_French_legislative_election"
       }
     ],
-    "notes": "Former observer of the Party of the European Left (ended 2024; co-founder of ELA)."
+    "notes": "Former observer of the Party of the European Left (ended 2024; co-founder of ELA).",
+    "leader": "Manuel Bompard (national coordinator)",
+    "leaderAsOf": "2026-12-06"
   },
   {
     "id": "fr-lr",
@@ -88790,6 +89285,11 @@
         "label": "EPP · ordinary member party",
         "url": "https://www.epp.eu/parties-and-partners",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "The Republicans (France) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392363024",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -88845,7 +89345,9 @@
       }
     ],
     "governmentRole": "opposition",
-    "notes": "Historical associate member of UPLA (inherited from UMP/RPR)."
+    "notes": "Historical associate member of UPLA (inherited from UMP/RPR).",
+    "leader": "Bruno Retailleau (president)",
+    "leaderAsOf": "2026-12-19"
   },
   {
     "id": "fr-npa-a",
@@ -89014,6 +89516,16 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q192821?oldid=2565952614"
+      },
+      {
+        "label": "French Communist Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389984975",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Французская коммунистическая партия · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156716553",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -89056,7 +89568,16 @@
         "url": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Fabien Roussel (national secretary)",
+    "leaderAsOf": "2026-12-06",
+    "founders": [
+      "Ludovic-Oscar Frossard",
+      "Fernand Loriot",
+      "Marcel Cachin",
+      "Ho Chi Minh",
+      "Boris Souvarine"
+    ]
   },
   {
     "id": "fr-pcof",
@@ -89260,6 +89781,11 @@
         "label": "PES · party directory",
         "url": "https://pes.eu/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Socialist Party (France) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392403541",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -89339,7 +89865,9 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Olivier Faure (first secretary)",
+    "leaderAsOf": "2026-12-19"
   },
   {
     "id": "fr-r-ps",
@@ -89685,6 +90213,11 @@
       {
         "url": "https://rassemblementnational.fr",
         "label": "Official website"
+      },
+      {
+        "label": "National Rally · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392976836",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -89749,7 +90282,9 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "leader": "Jordan Bardella (president)",
+    "leaderAsOf": "2026-12-23"
   },
   {
     "id": "fr-the-left-corsica",
@@ -92351,6 +92886,11 @@
       {
         "url": "https://sinnfein.ie",
         "label": "Official website"
+      },
+      {
+        "label": "Sinn Féin · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392869799",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -92419,7 +92959,9 @@
         "url": "https://en.wikipedia.org/wiki/Sinn_F%C3%A9in"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Mary Lou McDonald (president)",
+    "leaderAsOf": "2026-12-22"
   },
   {
     "id": "gb-snp",
@@ -92936,6 +93478,11 @@
         "label": "Traditional Unionist Voice · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391909162",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Традиционный юнионистский голос · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156174188",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -92996,7 +93543,10 @@
     "splitFrom": [
       "Democratic Unionist Party"
     ],
-    "leaderAsOf": "2026-12-16"
+    "leaderAsOf": "2026-12-16",
+    "founders": [
+      "Jim Allister"
+    ]
   },
   {
     "id": "gb-uup",
@@ -93062,6 +93612,11 @@
         "label": "Ulster Unionist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388966027",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Ulster Birlik Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38786797",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -93133,7 +93688,10 @@
     "predecessors": [
       "Irish Unionist Alliance"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Edward James Saunderson"
+    ]
   },
   {
     "id": "gb-wpb",
@@ -93519,7 +94077,12 @@
       "https://en.wikipedia.org/wiki/Coalition_for_Change_(Georgia)"
     ],
     "founded": "2024-07-09",
-    "position": "centre to centre-right"
+    "position": "centre to centre-right",
+    "leader": "Nika Gvaramia, Nika Melia, Zurab Japaridze, Elene Khoshtaria",
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Tbilisi"
+    ]
   },
   {
     "id": "ge-droa",
@@ -94392,6 +94955,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Unity_%E2%80%93_National_Movement",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Unity – National Movement · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389038355",
+        "checkedAt": "2026-12-24"
       }
     ],
     "transliteration": "ertianoba – natsionaluri modzraoba",
@@ -94431,7 +94999,12 @@
     ],
     "governmentRole": "opposition",
     "position": "centre-right",
-    "website": "https://www.interpressnews.ge/ka/article/814152-tina-bokuchavam-ertianoba-nacionaluri-mozraobis-saarchevno-kampaniis-presspikerad-levan-sanikize-caradgina/"
+    "website": "https://www.interpressnews.ge/ka/article/814152-tina-bokuchavam-ertianoba-nacionaluri-mozraobis-saarchevno-kampaniis-presspikerad-levan-sanikize-caradgina/",
+    "leader": "Tinatin Bokuchava",
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Tbilisi"
+    ]
   },
   {
     "id": "ge-unm",
@@ -96831,6 +97404,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Dalija_Ore%C5%A1kovi%C4%87_and_People_with_a_First_and_Last_Name",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "Dalija Orešković and People with a First and Last Name · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391520169",
+        "checkedAt": "2026-12-24"
       }
     ],
     "representation": {
@@ -96861,7 +97439,12 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
-    "contextQid": "Q60602608"
+    "contextQid": "Q60602608",
+    "leader": "Dalija Orešković (president)",
+    "leaderAsOf": "2026-12-14",
+    "headquarters": [
+      "Zagreb"
+    ]
   },
   {
     "id": "hr-domino",
@@ -99052,6 +99635,11 @@
         "label": "2024 Croatian parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Workers' Front (Croatia) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389019541",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -99081,7 +99669,9 @@
         "totalSeats": 151,
         "year": 2024
       }
-    ]
+    ],
+    "leader": "Collective leadership",
+    "leaderAsOf": "2026-12-01"
   },
   {
     "id": "hr-rijeke-pravde",
@@ -99776,6 +100366,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · aliases",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389960960"
+      },
+      {
+        "label": "Fidesz–KDNP · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=267025539",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -99831,7 +100426,12 @@
       }
     ],
     "epGroup": "PfE",
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "leader": "Viktor Orbán, Bence Rétvári",
+    "leaderAsOf": "2026-12-06",
+    "headquarters": [
+      "Budapest"
+    ]
   },
   {
     "id": "hu-iszomm",
@@ -100731,6 +101331,11 @@
       {
         "url": "https://aontu.ie",
         "label": "Official website"
+      },
+      {
+        "label": "Aontú · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390339402",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -100798,7 +101403,12 @@
         "url": "https://en.wikipedia.org/wiki/Aontú"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Peadar Tóibín",
+    "leaderAsOf": "2026-12-08",
+    "headquarters": [
+      "Navan"
+    ]
   },
   {
     "id": "ie-cpi",
@@ -100952,6 +101562,11 @@
       {
         "url": "https://fiannafail.ie",
         "label": "Official website"
+      },
+      {
+        "label": "Fianna Fáil · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391708607",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -101019,7 +101634,9 @@
       }
     ],
     "governmentRole": "main-government",
-    "transnationalId": "transnational:ie-ff"
+    "transnationalId": "transnational:ie-ff",
+    "leader": "Micheál Martin",
+    "leaderAsOf": "2026-12-15"
   },
   {
     "id": "ie-fg",
@@ -101856,6 +102473,11 @@
         "label": "People Before Profit–Solidarity · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391293764",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Solidariedade - Pessoas Antes do Lucro · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=73223336",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -101899,6 +102521,11 @@
     "governmentRole": "opposition",
     "predecessors": [
       "United Left Alliance"
+    ],
+    "leader": "Collective leadership",
+    "leaderAsOf": "2026-12-13",
+    "headquarters": [
+      "Dublin"
     ]
   },
   {
@@ -102262,6 +102889,11 @@
       {
         "url": "https://sinnfein.ie",
         "label": "Official website"
+      },
+      {
+        "label": "Sinn Féin · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392869799",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -102347,7 +102979,9 @@
         "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election"
       }
     ],
-    "governmentRole": "main-opposition"
+    "governmentRole": "main-opposition",
+    "leader": "Mary Lou McDonald (president)",
+    "leaderAsOf": "2026-12-22"
   },
   {
     "id": "ie-socialist-democracy",
@@ -102454,7 +103088,10 @@
       }
     ],
     "leader": "Collective leadership",
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "headquarters": [
+      "Dublin"
+    ]
   },
   {
     "id": "ie-sp",
@@ -104055,6 +104692,11 @@
         "label": "Greens and Left Alliance · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033887",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Alleanza Verdi e Sinistra · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=153947089",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -104118,7 +104760,10 @@
       "Greens/EFA"
     ],
     "leader": "Angelo Bonelli, Nicola Fratoianni",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Rome"
+    ]
   },
   {
     "id": "it-az-iv",
@@ -104429,6 +105074,11 @@
         "label": "Solidary Democracy · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389018692",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Солидарная демократия · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155015212",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q17509941",
@@ -104483,7 +105133,10 @@
     "splitFrom": [
       "Populars for Italy"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Lorenzo Dellai"
+    ]
   },
   {
     "id": "it-europa",
@@ -105877,6 +106530,11 @@
         "label": "Us Moderates · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034080",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Nosotros Moderados · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=166028269",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -105926,7 +106584,10 @@
     "epGroup": "EPP",
     "governmentRole": "government",
     "leader": "Maurizio Lupi (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Rome"
+    ]
   },
   {
     "id": "it-pc",
@@ -108404,6 +109065,11 @@
         "label": "Respublica (Kazakh political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035002",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Respublica (kasachische Partei) · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=269988597",
+        "checkedAt": "2026-12-24"
       }
     ],
     "representation": {
@@ -108467,7 +109133,10 @@
     "founders": [
       "Aidarbek Qojanazarov"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Astana"
+    ]
   },
   {
     "id": "li-dpl",
@@ -108533,6 +109202,11 @@
         "label": "Democrats for Liechtenstein · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030893",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Demokraten pro Liechtenstein · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=269841347",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -108570,7 +109244,10 @@
     ],
     "governmentRole": "main-opposition",
     "leader": "Thomas Rehak",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Vaduz"
+    ]
   },
   {
     "id": "li-fbp",
@@ -108724,6 +109401,11 @@
       {
         "url": "https://www.freieliste.li/",
         "label": "Official website"
+      },
+      {
+        "label": "Free List (Liechtenstein) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392566116",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -108760,7 +109442,9 @@
         "url": "https://en.wikipedia.org/wiki/Free_List_(Liechtenstein)"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Daniel Walser, Isabelle von Salis, Manuela Haldner-Schierscher, Tobias Gassner, Valentin Ritter",
+    "leaderAsOf": "2026-12-20"
   },
   {
     "id": "li-vu",
@@ -109016,6 +109700,11 @@
         "label": "Union of Democrats \"For Lithuania\" · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390529881",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Demokratų sąjunga Vardan Lietuvos · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=266444474",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -109075,7 +109764,10 @@
     "splitFrom": [
       "Lithuanian Farmers and Greens Union"
     ],
-    "leaderAsOf": "2026-12-09"
+    "leaderAsOf": "2026-12-09",
+    "headquarters": [
+      "Vilnius"
+    ]
   },
   {
     "id": "lt-lithuanian-christian-democracy-party",
@@ -110164,6 +110856,11 @@
         "label": "Dawn of Nemunas · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389816159",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Nemuno aušra · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=268818343",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -110203,7 +110900,10 @@
     ],
     "governmentRole": "opposition",
     "leader": "Remigijus Žemaitaitis (chairperson)",
-    "leaderAsOf": "2026-12-05"
+    "leaderAsOf": "2026-12-05",
+    "headquarters": [
+      "Vilnius"
+    ]
   },
   {
     "id": "lt-nas",
@@ -111336,6 +112036,11 @@
         "label": "PEL · member party",
         "url": "https://www.european-left.org/about-us/our-parties/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "The Left (Luxembourg) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391970015",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -111377,7 +112082,9 @@
         "url": "https://en.wikipedia.org/wiki/The_Left_(Luxembourg)"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Collective leadership",
+    "leaderAsOf": "2026-12-17"
   },
   {
     "id": "lu-dp",
@@ -114244,6 +114951,11 @@
         "label": "Monegasque National Union · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389105527",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Union nationale monégasque · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=236118429",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -114282,7 +114994,10 @@
     "founders": [
       "Brigitte Boccone-Pagès"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Monaco"
+    ]
   },
   {
     "id": "md-alianta-moldovenii",
@@ -115008,6 +115723,11 @@
         "label": "Our Party (Moldova) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388980762",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Наша партія · Wikipedia infobox",
+        "url": "https://uk.wikipedia.org/w/index.php?oldid=48692487",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -115054,7 +115774,10 @@
     ],
     "governmentRole": "opposition",
     "leader": "Renato Usatîi",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Renato Usatîi"
+    ]
   },
   {
     "id": "md-pnm",
@@ -117375,7 +118098,9 @@
     "governmentRole": "government",
     "headquarters": [
       "Podgorica"
-    ]
+    ],
+    "leader": "Milan Knežević",
+    "leaderAsOf": "2026-12-20"
   },
   {
     "id": "mk-dd",
@@ -118174,6 +118899,11 @@
         "label": "Social Democratic Union of Macedonia · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388969725",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Социал-демократический союз Македонии · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155773681",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -118237,7 +118967,10 @@
     "predecessors": [
       "League of Communists of Macedonia"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Branko Crvenkovski"
+    ]
   },
   {
     "id": "mk-thp",
@@ -120629,6 +121362,11 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia",
         "url": "https://www.wikidata.org/wiki/Q28163962?oldid=2580914080"
+      },
+      {
+        "label": "Forum for Democracy · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392926542",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -120701,7 +121439,9 @@
         "url": "https://en.wikipedia.org/wiki/Forum_for_Democracy"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Lidewij de Vos",
+    "leaderAsOf": "2026-12-23"
   },
   {
     "id": "nl-gml",
@@ -121344,6 +122084,11 @@
         "label": "PA · directory lists predecessor PvdA, successor participation not confirmed by this entry",
         "url": "https://progressive-alliance.info/network/parties-and-organisations/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Progressief Nederland · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392911890",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -121425,7 +122170,9 @@
       "Greens/EFA"
     ],
     "governmentRole": "main-opposition",
-    "notes": "Merged successor of GroenLinks (former EGP member) and Partij van de Arbeid (PvdA) formed in July 2026 as Progressief Nederland; voted on 25 September 2026 to join the Party of European Socialists (PES) rather than retaining EGP membership. PA · directory lists predecessor PvdA, successor participation not confirmed by this entry."
+    "notes": "Merged successor of GroenLinks (former EGP member) and Partij van de Arbeid (PvdA) formed in July 2026 as Progressief Nederland; voted on 25 September 2026 to join the Party of European Socialists (PES) rather than retaining EGP membership. PA · directory lists predecessor PvdA, successor participation not confirmed by this entry.",
+    "leader": "Jesse Klaver",
+    "leaderAsOf": "2026-12-22"
   },
   {
     "id": "nl-pvdd",
@@ -121659,6 +122406,11 @@
         "label": "Party for Freedom · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392515530",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Özgürlük Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38496304",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -121723,7 +122475,10 @@
     ],
     "governmentRole": "opposition",
     "leader": "Geert Wilders",
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "founders": [
+      "Geert Wilders"
+    ]
   },
   {
     "id": "nl-revolutionary-communists",
@@ -124871,6 +125626,11 @@
         "label": "Kukiz'15 · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391103564",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Kukiz'15 · Wikipedia infobox",
+        "url": "https://uk.wikipedia.org/w/index.php?oldid=45412052",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -124920,7 +125680,10 @@
     ],
     "governmentRole": "opposition",
     "leader": "Paweł Kukiz",
-    "leaderAsOf": "2026-12-12"
+    "leaderAsOf": "2026-12-12",
+    "founders": [
+      "Paweł Kukiz"
+    ]
   },
   {
     "id": "pl-kkp",
@@ -125378,6 +126141,11 @@
         "label": "The Left (Poland) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389764452",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "New Left (Poland) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392366549",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -125465,7 +126233,10 @@
     ],
     "governmentRole": "government",
     "leader": "Włodzimierz Czarzasty, Robert Biedroń, Magdalena Biejat",
-    "leaderAsOf": "2026-12-05"
+    "leaderAsOf": "2026-12-05",
+    "headquarters": [
+      "Warsaw"
+    ]
   },
   {
     "id": "pl-lpr",
@@ -126191,6 +126962,11 @@
         "label": "Polish People's Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392241213",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Польская крестьянская партия · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=153762085",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -126300,7 +127076,14 @@
     "predecessors": [
       "United People's Party"
     ],
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "founders": [
+      "Waldemar Pawlak",
+      "Roman Bartoszcze",
+      "Janusz Wojciechowski",
+      "Jarosław Kalinowski",
+      "Janusz Piechociński"
+    ]
   },
   {
     "id": "pl-r",
@@ -126438,6 +127221,11 @@
         "label": "Partia Razem · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392560049",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Партія «Разом» · Wikipedia infobox",
+        "url": "https://uk.wikipedia.org/w/index.php?oldid=48155310",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -126497,7 +127285,10 @@
       "Young Socialists",
       "The Greens"
     ],
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "founders": [
+      "Adrian Zandberg"
+    ]
   },
   {
     "id": "pl-real-politics-union",
@@ -126707,6 +127498,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/Third_Way_(Poland)",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Trzecia Droga (Polska) · Wikipedia infobox",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=80142295",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q118905408",
@@ -126728,7 +127524,9 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2023-04-23"
+    "founded": "2023-04-23",
+    "leader": "Szymon Hołownia, Władysław Kosiniak-Kamysz",
+    "leaderAsOf": "2026-07-07"
   },
   {
     "id": "pl-up",
@@ -127198,7 +127996,9 @@
       "Luís Fazenda",
       "Miguel Portas",
       "Fernando Rosas"
-    ]
+    ],
+    "leader": "José Manuel Pureza (coordinator)",
+    "leaderAsOf": "2026-12-19"
   },
   {
     "id": "pt-ccr",
@@ -128429,7 +129229,9 @@
     "membership": {
       "count": 2724,
       "date": "2023"
-    }
+    },
+    "leader": "Inês Sousa Real (spokesperson)",
+    "leaderAsOf": "2026-12-19"
   },
   {
     "id": "pt-pcp",
@@ -132161,16 +132963,9 @@
         "source": "https://en.wikipedia.org/wiki/2023_Serbian_parliamentary_election"
       }
     ],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "National Assembly",
-        "seats": 13,
-        "checkedAt": "2023-12-17",
-        "url": "https://en.wikipedia.org/wiki/2023_Serbian_parliamentary_election"
-      }
-    ],
+    "parliamentaryRepresentation": [],
     "founded": "2023-09-01",
-    "governmentRole": "opposition",
+    "governmentRole": "extraparliamentary",
     "headquarters": [
       "Čukarica"
     ],
@@ -132182,6 +132977,16 @@
       "Siniša Ljepojević",
       "Dragan Stanojević",
       "Jovan Janjić"
+    ],
+    "leader": "Dragan Stanojević",
+    "leaderAsOf": "2026-12-10",
+    "historicalRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 13,
+        "checkedAt": "2023-12-17",
+        "url": "https://en.wikipedia.org/wiki/2023_Serbian_parliamentary_election"
+      }
     ]
   },
   {
@@ -133160,6 +133965,11 @@
         "label": "IDU · full member",
         "url": "https://idu.org/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Serbian Progressive Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392985284",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -133210,7 +134020,9 @@
       }
     ],
     "governmentRole": "main-opposition",
-    "notes": "EPP · membership suspended under Article 9 of the EPP statutes."
+    "notes": "EPP · membership suspended under Article 9 of the EPP statutes.",
+    "leader": "Aleksandar Vučić (president)",
+    "leaderAsOf": "2026-12-23"
   },
   {
     "id": "rs-solidarity",
@@ -134434,6 +135246,16 @@
       {
         "url": "https://ldpr.ru",
         "label": "Official website"
+      },
+      {
+        "label": "Liberal Democratic Party of Russia · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388968244",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q212115",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -134505,7 +135327,12 @@
         "url": "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_of_Russia"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Leonid Slutsky (chairperson)",
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Moscow"
+    ]
   },
   {
     "id": "ru-lf",
@@ -135528,7 +136355,12 @@
     ],
     "governmentRole": "opposition",
     "leader": "Sergey Mironov (chairperson)",
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "founders": [
+      "Sergey Mironov",
+      "Alexander Babakov",
+      "Igor Zotov"
+    ]
   },
   {
     "id": "ru-ur",
@@ -156607,6 +157439,11 @@
         "label": "New Slovenia · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390154436",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Yeni Slovenya · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=36964115",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -156691,7 +157528,10 @@
     "splitFrom": [
       "SLS+SKD"
     ],
-    "leaderAsOf": "2026-12-07"
+    "leaderAsOf": "2026-12-07",
+    "founders": [
+      "Andrej Bajuk"
+    ]
   },
   {
     "id": "si-pir",
@@ -159918,6 +160758,11 @@
         "label": "Grand and General Council · government role",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392523220",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Alleanza Riformista · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=150419017",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -159943,7 +160788,9 @@
         "url": "https://www.atlaselections.com/explore/countries/san-marino/elections"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Gian Nicola Berti (secretary)",
+    "leaderAsOf": "2026-04-28"
   },
   {
     "id": "sm-dml",
@@ -162215,6 +163062,11 @@
         "label": "Free Cause Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389015703",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Hür Dava Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38856430",
+        "checkedAt": "2026-12-24"
       }
     ],
     "color": "#009C43",
@@ -162280,7 +163132,10 @@
       "count": 16939,
       "date": "2026"
     },
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Mehmet Hüseyin Yılmaz"
+    ]
   },
   {
     "id": "tr-iyi",
@@ -162995,6 +163850,11 @@
         "label": "Workers' Party of Turkey (2017) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028477",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Türkiye İşçi Partisi (2017) · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38785813",
+        "checkedAt": "2026-12-24"
       }
     ],
     "ideologies": [
@@ -163062,7 +163922,12 @@
     "predecessors": [
       "HTKP"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Erkan Baş",
+      "Barış Atay",
+      "Metin Çulhaoğlu"
+    ]
   },
   {
     "id": "tr-tkep-l",
@@ -163476,6 +164341,11 @@
         "label": "New Path · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038955",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Yeni Yol · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38800894",
+        "checkedAt": "2026-12-24"
       }
     ],
     "englishName": "New Path Party",
@@ -163543,7 +164413,10 @@
     "predecessors": [
       "Felicity and Future Alliance"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Ankara"
+    ]
   },
   {
     "id": "tr-yeniyol",
@@ -163697,7 +164570,10 @@
     "splitFrom": [
       "Felicity Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Ankara"
+    ]
   },
   {
     "id": "tr-zp",
@@ -165057,6 +165933,11 @@
         "label": "Andriy Baloha's Team · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392139721",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Команда Андрея Балоги · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=154715326",
+        "checkedAt": "2026-12-24"
       }
     ],
     "representation": {
@@ -165099,7 +165980,10 @@
     ],
     "governmentRole": "opposition",
     "leader": "Andriy Baloha",
-    "leaderAsOf": "2026-12-17"
+    "leaderAsOf": "2026-12-17",
+    "founders": [
+      "Viktor Baloha"
+    ]
   },
   {
     "id": "ua-yes",
@@ -165707,6 +166591,11 @@
         "label": "Turkish Democratic Party of Kosovo · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388981625",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Турецька демократична партія Косова · Wikipedia infobox",
+        "url": "https://uk.wikipedia.org/w/index.php?oldid=46710128",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -165752,7 +166641,10 @@
     ],
     "governmentRole": "opposition",
     "leader": "Fikrim Damka (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Mahir Yağcılar"
+    ]
   },
   {
     "id": "xk-lb",
@@ -165970,6 +166862,11 @@
         "label": "PES · party directory",
         "url": "https://pes.eu/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Vetëvendosje · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392740995",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -166026,7 +166923,9 @@
         "url": "https://en.wikipedia.org/wiki/Vet%C3%ABvendosje"
       }
     ],
-    "governmentRole": "main-government"
+    "governmentRole": "main-government",
+    "leader": "Albin Kurti (chairperson)",
+    "leaderAsOf": "2026-12-21"
   },
   {
     "id": "xk-nds",
@@ -166369,6 +167268,11 @@
         "label": "Egyptian Liberal Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389011854",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "الحزب الليبرالي المصري · Wikipedia infobox",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104291",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -166400,7 +167304,10 @@
     ],
     "governmentRole": "opposition",
     "leader": "Veton Berisha",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Gjakova"
+    ]
   },
   {
     "id": "xk-prbk",
@@ -166444,6 +167351,11 @@
         "label": "United Roma Party of Kosovo · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388981673",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partia Rome e Bashkuar e Kosovës · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=261965365",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -166472,7 +167384,10 @@
     ],
     "governmentRole": "opposition",
     "leader": "Aljbert Kinoli",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Pristina"
+    ]
   },
   {
     "id": "xk-prk",
@@ -167064,7 +167979,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Movement_for_Democracy_(Greece)"
+      },
+      {
+        "label": "Democrats – Progressive Centre · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389038736",
+        "checkedAt": "2026-12-24"
       }
+    ],
+    "leader": "Stefanos Kasselakis (president)",
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Athens"
+    ],
+    "founders": [
+      "Stefanos Kasselakis"
     ]
   },
   {
@@ -181341,6 +182269,16 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028485"
+      },
+      {
+        "label": "Koalicja Polska · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=259417189",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Koalicja Polska · Wikipedia infobox",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=81573359",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -181348,7 +182286,13 @@
     "quality": "curated",
     "qid": "Q65062993",
     "colorSource": "Wikipedia · Polish Coalition",
-    "position": "centre to centre-right"
+    "position": "centre to centre-right",
+    "leader": "Władysław Kosiniak-Kamysz",
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Warsaw"
+    ],
+    "abbreviation": "KP"
   },
   {
     "id": "pl-democratic-party",
@@ -184545,6 +185489,11 @@
         "label": "Albanian Coalition of Preševo Valley · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388995799",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Coalizione Albanese della Valle di Preševo · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=153031532",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -184595,7 +185544,8 @@
     "leaderAsOf": "2026-12-01",
     "aliases": [
       "Коалиција Албанаца Прешевске долине"
-    ]
+    ],
+    "founded": "2007"
   },
   {
     "id": "rs-bosniak-democratic-union",
@@ -193449,7 +194399,18 @@
         "label": "Hart van Nederland · two members join, 20 December 2026",
         "url": "https://www.hartvannederland.nl/politiek/beleid/artikelen/twee-kamerleden-groep-markuszower-naar-nieuwe-partij-mona-keijzer",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q142407313",
+        "checkedAt": "2026-12-24"
       }
+    ],
+    "headquarters": [
+      "Utrecht"
+    ],
+    "founders": [
+      "Mona Keijzer"
     ]
   },
   {
