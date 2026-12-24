@@ -5,7 +5,7 @@ import { readData, writeAtomic } from './shared.mjs';
 
 const STATUS = {
   evidence: 'Reviewed, with a source for each added label',
-  compared: 'Recorded labels compared with the linked article or website',
+  compared: 'Recorded labels compared with the linked article or website, nothing to add',
   inherited: 'Labels only from a current international membership',
   recorded: 'Labels recorded and sourced earlier, not checked again in this review',
   nothing: 'Linked pages read, no ideology stated',
@@ -44,7 +44,7 @@ if (next) {
   for (const { id, party, status } of queue.slice(0, next)) console.log([status, id, party.englishName ?? party.nativeName, party.website ?? party.wikipedia ?? ''].join(' | '));
 } else {
   const countries = Map.groupBy(rows.filter(row => row.status === 'open' || row.status === 'nothing'), row => row.party.country);
-  const lines = ['# Ideology review', '', `Written by \`node scripts/ideology-review.mjs\` from data checked on ${review.checkedAt}. Only the first two rows were looked at in this review. The others are not verified.`, '',
+  const lines = ['# Ideology review', '', `Written by \`node scripts/ideology-review.mjs\` from data checked on ${review.checkedAt}. The comparison with articles was made by script and checked by sample. Labels in the other rows were not verified in this review.`, '',
     '| Status | Organizations |', '|---|---:|', ...totals.map(([label, value]) => `| ${label} | ${value.toLocaleString('en')} |`), '',
     '## Organizations without an ideology', '', 'IDs marked with an asterisk have linked pages that were read and state none.', '',
     ...[...countries].sort(([a], [b]) => a.localeCompare(b)).map(([country, list]) => `- **${country}**: ${list.map(row => row.id + (row.status === 'nothing' ? '*' : '')).sort().join(', ')}`), ''];
