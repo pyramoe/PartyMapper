@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-24 Logos: wrong images, one format, initials
+
+- **Wrong logos**: every displayed logo was looked at. Hezbollah Al-Hejaz has its own emblem again. 24 other records showed something else (Transport for London on the Mexican PRI, X on the Tokyo Seikatsusha Network, Apple Podcasts, WTOP News, gambling sites, stock photos, other parties). They show initials until a real logo is added, and the record names what the image was. The logo of La Fuerza de la Paz is cropped from the site banner it was stored as.
+- **New logos**: 28 parties gained one from Wikipedia or Wikimedia Commons. More were found but not downloaded yet; [COVERAGE.md](COVERAGE.md#logos-on-24-december-2026) has the counts.
+- **Initials**: a party without a real logo now shows its initials in its color everywhere. Before, some showed a drawn name card and others initials. The name cards stay in the index, and removing `unofficial` from the `standIn` pattern in `web/logo-style.js` brings them back.
+- **One format**: `scripts/normalize-logo-index.mjs` names every file by its hash and real type, turns GIFs into PNGs and gives every record the same fields. Four SVG files stored as `.png`, among them Kadima's, did not display before.
+- **Credits**: 734 records that only said "Wikipedia" now carry the author and license of their file page.
+
 ## 2026-12-24 Communist organizations, second activity review
 
 - Seventeen uncertain organizations are now active, each with a dated 2026 statement, publication or report. Sixteen are among the 142 in the [activity review](docs/organization-activity-review.md), which lists the evidence. The other is the South Korean Hell Joseon committee (`kr-org-1911`).

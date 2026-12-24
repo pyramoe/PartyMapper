@@ -1,5 +1,14 @@
 # Party data coverage
 
+## Logos on 24 December 2026
+
+The index holds 10,700 records. 2,373 have only a drawn stand-in and 30 have no artwork, and all of these show initials unless PPDB supplies published artwork. Sections below that say a party "uses an unofficial wordmark" describe the stand-in in the index; the editor shows initials for it.
+
+- **Searched**: the Wikipedia articles of parties without a logo in every language the record links, their Wikidata items, and Commons categories. The Commons text search was often unavailable and is incomplete.
+- **Found but not added**: about 100 files whose download Wikimedia rate limits held back.
+- **Wrong image removed, no replacement yet**: `au-cl`, `bw-rap`, `cn-cpwdp`, `co-uoc`, `cw-pin`, `gt-winaq`, `in-abhm`, `in-aihcp`, `in-tvk`, `iq-idu`, `ir-cpi-mlm`, `jp-net`, `lb-sul`, `lk-mawbima-janatha-pakshaya`, `mw-uip`, `mx-hagamos`, `mx-pos`, `mx-pri`, `mx-uns`, `my-phm`, `sn-fsd-bj`, `us-md-bcp`, `vc-gp`, `ve-pcmlv`.
+- **Rights**: many files are fair use on Wikipedia, which is not a general license. Each record states what its file page says.
+
 ## Regional legislatures and leaders, 23 December 2026
 
 - **Leaders**: about 3,300 active profiles still have no leader, including roughly 330 of the 1,700 parties with seats. Most have no article, share one, or are led collectively. Leaders come from Wikipedia and can be out of date: for seven parties in Papua New Guinea they disagreed with the electoral commission, whose names were kept.

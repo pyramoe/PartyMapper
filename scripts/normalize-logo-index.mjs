@@ -1,6 +1,6 @@
 /**
  * Brings every record in data/logo-index.json to one form: files named by their
- * SHA-256, PNG instead of GIF, one set of fields in one order, one source field.
+ * SHA-256 and actual type, PNG instead of GIF, one set of fields in one order, one source field.
  *
  *     node scripts/normalize-logo-index.mjs
  *
@@ -20,13 +20,24 @@ const drawn = 'https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#pa
 const isUrl = value => typeof value === 'string' && /^https?:\/\//.test(value);
 const renamed = new Map(), hashes = new Map();
 
+/** The type the bytes have, whatever the file was called. */
+function typeOf(bytes) {
+  if (bytes.readUInt32BE(0) === 0x89504e47) return 'png';
+  if (bytes.readUInt16BE(0) === 0xffd8) return 'jpg';
+  if (bytes.toString('latin1', 0, 3) === 'GIF') return 'gif';
+  if (bytes.toString('latin1', 0, 4) === 'RIFF') return 'webp';
+  if (bytes.includes('<svg')) return 'svg';
+  return null;
+}
+
 /** Returns the content-addressed address of a local file, converting and renaming it once. */
 function address(logo) {
   if (!logo?.startsWith('/data/logos/')) return logo;
   if (renamed.has(logo)) return renamed.get(logo);
-  if (canonical.test(logo) || !existsSync('.' + logo)) return logo;
-  let extension = logo.split('.').pop().replace('jpeg', 'jpg');
+  if (!existsSync('.' + logo)) return logo;
   let bytes = readFileSync('.' + logo);
+  let extension = typeOf(bytes) ?? logo.split('.').pop().replace('jpeg', 'jpg');
+  if (canonical.test(logo) && logo.endsWith('.' + extension)) return logo;
   if (extension === 'gif') {
     // The first frame, unscaled. Needs ImageMagick.
     bytes = execFileSync('convert', ['.' + logo + '[0]', '-strip', 'png:-'], { maxBuffer: 1 << 26 });
@@ -60,7 +71,7 @@ for (const [id, entry] of Object.entries(index)) {
   for (const key of ['logo', 'mapLogo', 'mapLogoBase']) if (entry[key]) {
     const before = entry[key];
     entry[key] = address(before);
-    if (key === 'logo' && /\.gif$/.test(before)) entry.originalSha256 ??= fingerprint(before);
+    if (key === 'logo' && fingerprint(before) !== fingerprint(entry[key])) entry.originalSha256 ??= fingerprint(before);
   }
   for (const row of entry.logoVariants ?? []) if (row?.src) row.src = address(row.src);
   for (let past = entry.previousArtwork; past; past = past.previousArtwork) if (past.logo) past.logo = address(past.logo);

@@ -48,6 +48,15 @@ test('indexed logos, variants and map artwork match their recorded and filename 
   }
 });
 
+test('logo files have the type their name says', () => {
+  const signature = {png: '89504e47', jpg: 'ffd8', webp: '52494646'};
+  for (const [id, {logo}] of Object.entries(readData('logo-index'))) if (logo) {
+    const bytes = readFileSync('.' + logo), type = logo.split('.').pop();
+    if (type === 'svg') assert.ok(bytes.includes('<svg'), `${id}: ${logo}`);
+    else assert.ok(bytes.toString('hex', 0, 4).startsWith(signature[type]), `${id}: ${logo}`);
+  }
+});
+
 test('reference colors resolve to their intended parties and retain the prior swatch', () => {
   const {entries} = readData('party-color-sources');
   for (const [id,entry] of Object.entries(entries)) {
