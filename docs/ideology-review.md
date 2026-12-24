@@ -4,11 +4,11 @@ Written by `node scripts/ideology-review.mjs` from data checked on 2026-12-24. T
 
 | Status | Organizations |
 |---|---:|
-| Reviewed, with a source for each added label | 2,119 |
-| Recorded labels compared with the linked article or website, nothing to add | 4,585 |
+| Reviewed, with a source for each added label | 2,117 |
+| Recorded labels compared with the linked article or website, nothing to add | 4,586 |
 | Labels only from a current international membership | 7 |
 | Labels recorded and sourced earlier, not checked again in this review | 2,855 |
-| Linked pages read, no ideology stated | 235 |
+| Linked pages read, no ideology stated | 236 |
 | No ideology and not researched yet | 235 |
 | Organizations in the catalog | 10,036 |
 | With labels from a formal membership | 601 |
@@ -93,7 +93,7 @@ IDs marked with an asterisk have linked pages that were read and state none.
 - **LR**: lr-cmc*, lr-ldp*, lr-nrp*, lr-nudp*
 - **LS**: ls-basotho-patriotic-party*
 - **LT**: epm-lt-lcp, lt-lithuanian-peasants-party*, lt-lithuanian-union-of-political-prisoners*, lt-new-democracy-party*
-- **LV**: lv-suverena-vara-apvieniba-jaunlatviesi
+- **LV**: lv-latvian-unity-party*, lv-suverena-vara-apvieniba-jaunlatviesi
 - **LY**: ly-government-of-national-stability*
 - **MA**: ma-environment-and-development-party*, ma-national-popular-movement*
 - **MD**: md-alianta-moldovenii, md-cub, md-org-2877, md-party-of-democratic-forces*, md-republican-party-of-moldova*
