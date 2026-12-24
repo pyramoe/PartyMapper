@@ -1,5 +1,21 @@
 # PartyMapper work log
 
+## 2026-12-24 Ideology review, fifth part
+
+- **New sources**: 53 organizations got labels from a source read for them. Togolese parties come from a [2023 study](https://loeildafrique.tg/wp-content/uploads/2024/01/rapport-etude-des-partis-politiques-du-togo-itg-25-janvier-2024.pdf) that prints the ideology each party gave, Congolese parties from a [Konrad Adenauer Foundation study](https://www.kas.de/c/document_library/get_file?uuid=3924e17a-bc67-8746-ad5d-c8f7cc55fa04&groupid=252038) of their programmes, and Chadian parties from the [EISA directory of 2012](https://www.eisa.org/pdf/cha2012parties.pdf). The rest come from party websites, news and research articles.
+- **Correction**: `tg-fdr` no longer shows Social democracy. The party calls itself centre-right with a social market economy.
+- **Searched without a result**: small parties in Papua New Guinea, the British Virgin Islands, Saint Martin, Sint Maarten, the Gambia, Kenya, Solomon Islands and Vanuatu. Research on Papua New Guinea says its parties are not divided by ideology.
+- **Kept without a source**: 402 organizations.
+
+## 2026-12-24 Ideology review, fourth part
+
+- **New sources**: 469 organizations got 544 sourced labels. They come from a full-text search of Wikipedia in English and the local language, 541 articles about single organizations, lists of internationals, the parties' own election issues published by [SVT](https://www.svt.se/special/partierna-i-sametingsvalet-2025/) for the Sámi parliament, Shafaq News for Iraq, and the Burma News International election report for Myanmar.
+- **Name only**: 179 organizations have a label that only their own name states, such as a regional or youth party. These have low confidence and a note that says so.
+- **Networks**: members of the International League of Peoples' Struggle and ALBA Movimientos and signatories of the World Anti-imperialist Platform show Anti-imperialism as an informal tie, because these networks define themselves by it. No other doctrine is taken from them.
+- **Removed labels**: 928 more organizations lost labels that no source names, mostly Nationalism, Socialism, Liberalism, Conservatism and Social democracy. 569 of them now have no ideology. [Every removal](docs/ideology-removals.md) is listed and can be restored. Removing them was Claude's choice.
+- **Kept without a source**: 414 organizations, listed under `unconfirmed` in `data/ideology-review.json`. They are parties with seats that still need a search each, specific doctrines of revolutionary groups, interests of a named group, and labels that come from PPDB or a parent party, and the Egyptian opposition groups added on 24 December.
+- **Corrections**: `km-chuma` no longer shows Federalism, because its source describes it as against federalism. `kr-wpk` and `epm-az-arf` show earlier doctrines as former.
+
 ## 2026-12-24 Parties from Wikipedia's country lists
 
 - Read the 344 pages linked from [Lists of political parties](https://en.wikipedia.org/wiki/Lists_of_political_parties) and added 5,581 parties with an article of their own, from 205 countries and territories, in `data/listed-parties.json`. Most have ended: 3,565 defunct, 1,098 merged, 294 inactive, 249 uncertain, 372 active and 3 banned.
@@ -94,7 +110,7 @@
 
 ## 2026-12-24 Logos of parties that ended since 1990
 
-- Added 452 logos from Wikipedia and Wikimedia Commons to parties that ended since 1990. Each image was looked at first, and 25 files, such as plain flags, state emblems and another party's mark, were left out.
+- Added 487 logos from Wikipedia and Wikimedia Commons to parties that ended since 1990. Each image was looked at first, and 25 files, such as plain flags, state emblems and another party's mark, were left out.
 - Files are thumbnails of up to 500 pixels. Each record links the file page and states its author and license.
 - `COVERAGE.md` lists the parties whose files are still to download.
 
