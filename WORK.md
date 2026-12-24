@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-24 Egyptian opposition groups
+
+- Added `eg-hope-current`, `eg-democratic-front`, `eg-src`, `eg-april-6`, `eg-genz002`, `eg-erc`, `eg-maydan`, `eg-amal-misr`, `eg-technocrats`, `eg-popular-front` and `eg-peoples-right`. The Brotherhood's London Front, Istanbul Front and Change Current are factions of `eg-mb`.
+- `eg-cdm` moved from `web/alliances.js` to `data/world-parties.json`, with its members in `web/coalitions.js`. It now lists its eight members of September 2026. The Social Democrats, Reform and Development, Tagammu and Freedom Egypt are no longer among them.
+- `eg-ncp` carries the name National Social Accord Party. It is the same party as the National Conciliation Party.
+- The Socialist Popular Alliance is led by Talaat Fahmy, not Abu Al-Izz Al-Hariri. The other records got leaders, legal status, Arabic Wikipedia links and dated sources.
+- `tests/egypt.test.mjs` checks these records. Remaining gaps are in COVERAGE.md.
+
 ## 2026-12-24 Logos of parties that ended since 1990
 
 - Added 452 logos from Wikipedia and Wikimedia Commons to parties that ended since 1990. Each image was looked at first, and 25 files, such as plain flags, state emblems and another party's mark, were left out.
