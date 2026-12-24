@@ -13,6 +13,15 @@
 - `si-left-vesna` (dissolved July 2026) and `lr-cpp` (dissolved April 2024) are now marked as ended.
 - More leaders from local news, including Kyrgyzstan's deputy groups, Estonia's ERK and DR Congo alliances. Some are from older reports; `leaderAsOf` gives the date.
 
+## 2026-12-24 Parties that ended since 1990
+
+- Added 913 parties that held national or autonomous-territory seats, or governed, and merged or dissolved since 1990. Each is selectable by hand, has the status `merged` or `defunct`, and cites fixed Wikipedia revisions and Wikidata.
+- 463 ended parties already in the catalog gained missing results, leaders, headquarters, founders, predecessors and successors. `il-kadima` now has its 2006 and 2009 results, its last leader and its headquarters.
+- 136 of the new parties use artwork that PPDB already supplied. PPDB rows that had been separate candidates now point to the new records.
+- `kr-dpk` and `kr-ppp` name the 2024 lists they shared with `kr-dak` and `kr-people-future-party`, so votes count once.
+- An ended European party without artwork shows its initials, and the artwork test now allows that.
+- Remaining gaps are in `COVERAGE.md`.
+
 ## 2026-12-24 Public counts and country lists
 
 - The README, `package.json` and the page metadata say 9,000+ records (9,088 in the editor's catalog, counted without alternative IDs). The README now counts the records that show a logo (6,686) instead of index entries, which included drawn stand-ins.

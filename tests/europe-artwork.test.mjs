@@ -26,6 +26,11 @@ test('European picker records resolve to offline artwork, including coalition ad
     if (!europe.has(p.country)) continue;
     const party = enrichFromPpdb(p, profiles.get(p.id));
     const path = party.logo;
+    // An ended party without any artwork shows its initials.
+    if (!path && ['defunct', 'merged', 'inactive'].includes(party.status)) {
+      assert.equal(preferredLogo(party), null, p.id);
+      continue;
+    }
     if (!path?.startsWith('/data/logos/') || !existsSync('.' + path)) missing.push(p.id);
     // A drawn stand-in is kept on disk, but the party shows its initials.
     assert.equal(preferredLogo(party) === null, isStandInLogo(party), p.id);

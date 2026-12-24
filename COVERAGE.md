@@ -27,6 +27,17 @@
 - **Seat counts left as they are**: a few records cover more than the chart's group, such as `fr-epr`, `fr-pcf`, `it-pd` in the Senate and Croatian parties counted with independents.
 - **Groups without a record**: Japan's Association of Patriots and Kosovo's Multiethnic group, because no reliable native name or membership was found.
 
+## Parties that ended since 1990, 24 December 2026
+
+The catalog has 913 more parties that merged or dissolved since 1990, in 136 countries and territories. 849 of them have national or autonomous-territory election results. The rest were added because their Wikipedia article reports seats or government office. 463 ended parties already in the catalog gained results, leaders, headquarters, predecessors or successors.
+
+- **Source**: each record cites a fixed revision of its English Wikipedia article, its Wikidata item where there is one, and the revision of the article each result comes from. Results come from the national election tables. A table was used only when its seats fit the chamber.
+- **Empty fields among the 913**: leader 338, founders 694, headquarters 461, position 273, ideologies 177, results 64, abbreviation 565, color 66, founding date 29, end date 1. The article states none, or states it in a form that could not be read safely.
+- **Seat conflicts**: where the election table and the party's own table differed, the larger figure was kept, because the smaller one usually left out constituency seats. Results before a party's founding year were left out.
+- **Not added, still existing or unclear end**: Communist Party of Nepal (United), Democratic Alliance (Venezuela), Democratic Party of Russia, Democratic Unity Roundtable, Janata Party, Party for Democratic Prosperity, Self-Defence of the Republic of Poland, Ukrainian People's Party, We Sammarineses, Sąjūdis and National Unification Party (Costa Rica).
+- **To review**: Wikipedia says `bj-prd` merged on 22 August 2022, but the catalog lists it as active. `gt-pc` and `gt-fg` are on Guatemala's register of 14 December 2026 while Wikipedia describes earlier parties of the same names as ended.
+- **Not covered**: parties that ended before 1990.
+
 ## Logos on 24 December 2026
 
 The index holds 10,701 records. 2,269 have only a drawn stand-in and 23 have no artwork, and all of these show initials unless PPDB supplies published artwork. Sections below that say a party "uses an unofficial wordmark" describe the stand-in in the index; the editor shows initials for it.
