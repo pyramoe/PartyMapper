@@ -1,5 +1,24 @@
 # PartyMapper work log
 
+## 2026-12-24 Egyptian opposition groups
+
+- Added `eg-hope-current`, `eg-democratic-front`, `eg-src`, `eg-april-6`, `eg-genz002`, `eg-erc`, `eg-maydan`, `eg-amal-misr`, `eg-technocrats`, `eg-popular-front` and `eg-peoples-right`. The Brotherhood's London Front, Istanbul Front and Change Current are factions of `eg-mb`.
+- `eg-cdm` moved from `web/alliances.js` to `data/world-parties.json`, with its members in `web/coalitions.js`. It now lists its eight members of September 2026. The Social Democrats, Reform and Development, Tagammu and Freedom Egypt are no longer among them.
+- `eg-ncp` carries the name National Social Accord Party. It is the same party as the National Conciliation Party.
+- The Socialist Popular Alliance is led by Talaat Fahmy, not Abu Al-Izz Al-Hariri. The other records got leaders, legal status, Arabic Wikipedia links and dated sources.
+- `tests/egypt.test.mjs` checks these records. Remaining gaps are in COVERAGE.md.
+
+## 2026-12-24 Logos of parties that ended since 1990
+
+- Added 452 logos from Wikipedia and Wikimedia Commons to parties that ended since 1990. Each image was looked at first, and 25 files, such as plain flags, state emblems and another party's mark, were left out.
+- Files are thumbnails of up to 500 pixels. Each record links the file page and states its author and license.
+- `COVERAGE.md` lists the parties whose files are still to download.
+
+## 2026-12-24 Logos from Wikimedia and for new groups in parliament
+
+- 74 parties outside parliament have a logo from Wikipedia or Wikimedia Commons. Eight more downloads were rejected because they showed a photo or another party, such as the Kuwaiti alliance for Libya's `ly-nda`. `COVERAGE.md` lists them.
+- Of the 21 groups in parliament added today, `lb-project-watan` has its own logo. `tn-national-sovereign-line`, `lb-independent-national-bloc` and `jp-okinawa-no-kaze` show their parties' logos (`borrowedFrom`). No logo or list of member parties was found for the other 17.
+
 ## 2026-12-24 Everything that sits in a national parliament
 
 - Seat numbers of about 360 records now match the current seat charts. `scripts/sync-chart-seats.mjs` does this and can be run again (`--dry-run` lists the changes). It skips ended parties and groups that are wider than one party.

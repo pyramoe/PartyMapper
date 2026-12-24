@@ -21,8 +21,6 @@ export const newAlliances = [
     'bd-lda bd-bjasad'],
   ['bd-lda', 'বাম গণতান্ত্রিক জোট', 'LDA', 'Left Democratic Alliance', '#D7141A', '2018-07-18', wiki('Left Democratic Alliance (Bangladesh)'),
     'bd-cpb bd-spb bd-spbm bd-rclb'],
-  ['eg-cdm', 'الحركة المدنية الديمقراطية', 'CDM', 'Civil Democratic Movement', '#DF3100', '2017-12-13', wiki('Civil Democratic Movement (2017)'),
-    'eg-bread-freedom eg-dostour eg-karama eg-esdp eg-freedom-egypt eg-rdp eg-spap eg-tagammu'],
   ['fr-fgr', 'Fédération de la gauche républicaine', 'FGR', 'Federation of the Republican Left', '#C9405A', '2022-04-29', wiki('Federation of the Republican Left'),
     'fr-grs fr-republic-and-socialism'],
   ['ge-opposition-alliance', 'ოპოზიციური ალიანსი', '', 'Opposition Alliance', '#2D4F8E', '2026-03-02', wiki('Opposition Alliance (Georgia)'),

@@ -15,7 +15,8 @@ test('Egyptian parties have distinct offline artwork with visible attribution, o
     const path = entry.logo;
     assert.equal(preferredLogo({...party, ...entry}), entry.author === 'PartyMapper' ? null : path, party.id);
     assert.match(path, /^\/data\/logos\//, party.id);
-    assert.ok(!paths.has(path), party.id);
+    // A faction may show the emblem of the organization it belongs to.
+    assert.ok(!paths.has(path) || entry.borrowedFrom?.length === 1, party.id);
     paths.add(path);
     assert.ok(entry.license && entry.logoSource, party.id);
     if (entry.author === 'PartyMapper') {
