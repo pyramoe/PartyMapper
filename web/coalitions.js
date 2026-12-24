@@ -1,3 +1,4 @@
+import { allianceDetails } from './alliance-details.js';
 import { alliances, newAlliances } from './alliances.js';
 
 // Reviewed independently of party imports. Membership is never inferred from names.
@@ -171,6 +172,7 @@ const lineups = [
   ['pt-cdu', 'pt-pcp pt-pev', portugal, 2025, 'list'],
   ['es-eh-bildu', 'es-sortu es-ea es-alternatiba', basque],
   ['es-iu', 'es-pce', wiki('United_Left_(Spain)')],
+  ['cf-bekou', 'cf-urca cf-mlpc', 'https://data.ipu.org/parliament/CF/CF-LC01/', 2026],
   ['epm-gb-tusc', 'gb-socialist-party-england-and-wales', 'https://www.tusc.org.uk/about/'],
   ['ie-pbp-s', 'epm-ie-pbp ie-sol', wiki('People_Before_Profit–Solidarity')],
   ['si-coalition-of-nsi-sls-and-fokus', 'si-nsi si-sls si-fokus', slovenia, 2026, 'list'],
@@ -347,6 +349,7 @@ export function coalitionCatalog(imported, curated) {
   }
   // The two sides sit as separate groups since the 2026 election.
   patch('bg-pp-db', { status: 'defunct', dissolved: '2026-04-30' }, wiki('We_Continue_the_Change_–_Democratic_Bulgaria'));
+  patch('si-left-vesna', { status: 'defunct', dissolved: '2026-07-23' }, 'https://sl.wikipedia.org/w/index.php?oldid=6718321');
   patch('my-myppp', { status: 'active', verifiedAt: '2026-12-18' }, bn);
   patch('ve-pvv', { status: 'active', verifiedAt: '2026-12-20' }, venezuelanBallot);
   patch('bg-civil-union-roma', { englishName: 'European Security and Integration',
@@ -356,6 +359,9 @@ export function coalitionCatalog(imported, curated) {
   }
   for (const [id, revision, tags] of ideologies) {
     patch(id, { ideologies: tags.split('|') }, 'https://en.wikipedia.org/w/index.php?oldid=' + revision, 'English Wikipedia (CC BY-SA 4.0) · ideologies');
+  }
+  for (const [id, language, revision, title, fields] of allianceDetails) {
+    patch(id, fields, `https://${language}.wikipedia.org/w/index.php?oldid=${revision}`, title + ' · Wikipedia infobox');
   }
   // One alliance can be read from several pages: the first row gives the year and
   // kind, later ones add members, and every page is kept as a source.

@@ -40237,6 +40237,11 @@
         "label": "2026 Andalusian regional election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Andalusian_regional_election",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Por Andalucía · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175092708",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -40264,7 +40269,9 @@
         "totalSeats": 109,
         "source": "https://en.wikipedia.org/wiki/2026_Andalusian_regional_election"
       }
-    ]
+    ],
+    "leader": "Antonio Maíllo",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "epm-es-psc",
@@ -90021,6 +90028,11 @@
       {
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q3058074?oldid=2580904310"
+      },
+      {
+        "label": "Régions et peuples solidaires · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240309783",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q3058074",
@@ -90045,7 +90057,9 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "founded": "1995"
+    "founded": "1995",
+    "leader": "François Alfonsi",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "fr-rec",
@@ -185532,6 +185546,11 @@
         "label": "Democracy and Freedom (San Marino) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390534776",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Democrazia e Libertà (San Marino) · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=152235198",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -185541,7 +185560,10 @@
     "website": "https://www.del.sm",
     "position": "centre",
     "leader": "Gian Carlo Venturini",
-    "leaderAsOf": "2026-12-09"
+    "leaderAsOf": "2026-12-09",
+    "headquarters": [
+      "Città di San Marino"
+    ]
   },
   {
     "id": "rs-vlach-national-party",
@@ -194887,6 +194909,36 @@
     ],
     "aliasIds": [
       "rs-ivica-dacic"
+    ]
+  },
+  {
+    "id": "gb-crossbenchers",
+    "country": "GB",
+    "nativeName": "Crossbenchers",
+    "englishName": "Crossbenchers",
+    "status": "active",
+    "verifiedAt": "2026-12-24",
+    "organizationType": "Parliamentary group",
+    "regions": [],
+    "distinctOrganization": true,
+    "quality": "source-checked",
+    "leader": "Charles Hay, 16th Earl of Kinnoull (convenor)",
+    "leaderAsOf": "2026-12-24",
+    "notes": "Members of the House of Lords who belong to no party. They take no common position.",
+    "sources": [
+      {
+        "label": "Crossbencher · Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388011671",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "House of Lords",
+        "seats": 154,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392662366"
+      }
     ]
   }
 ]
