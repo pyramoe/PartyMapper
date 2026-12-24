@@ -124,6 +124,14 @@ test('activity review changes statuses only where dated evidence exists', () => 
   for (const id of ['ar-org-1028', 'sv-org-2757', 've-org-2919', 'sz-org-1525']) {
     assert.equal(lookup(id).status, 'active');
   }
+  for (const id of [
+    'tn-org-1258', 'sv-org-970', 'ar-org-1121', 'mx-org-838', 'de-org-252', 'uy-org-1071', 'pa-org-783',
+    'pa-org-568', 'pe-org-784', 'kr-org-1911', 'ru-org-899', 'it-org-844', 'br-org-1266',
+    'ar-org-1338', 'br-org-1334', 'gr-org-1308', 'it-org-736',
+  ]) {
+    assert.equal(lookup(id).status, 'active', id);
+    assert.equal(lookup(id).verifiedAt, '2026-12-24', id);
+  }
   assert.equal(lookup('mx-org-521').dissolved, '2009');
   assert.equal(lookup('us-org-2865').dissolved, '2002');
   // Reassigned domains must not be offered as organization websites.

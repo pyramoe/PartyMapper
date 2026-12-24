@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 2026-12-24 Communist organizations, second activity review
+
+- Seventeen uncertain organizations are now active, each with a dated 2026 statement, publication or report. Sixteen are among the 142 in the [activity review](docs/organization-activity-review.md), which lists the evidence. The other is the South Korean Hell Joseon committee (`kr-org-1911`).
+- 115 of the 142 stay uncertain. Seventeen of those have a more specific finding, such as the date of the last statement.
+- Logos from their own websites replaced the wordmarks of `kr-org-1911`, `ru-org-899` and `de-org-252`. 133 of the 298 standalone profiles still use a wordmark.
+- The former domains of the Venezuelan CRBZ and the Swiss Sozialistische Alternative now carry gambling content and must not be used as websites.
+
 ## 2026-12-24 Dead and duplicate code
 
 - **Removed scripts**: 18 one-time passes over the older European files whose results are in the catalog. Later passes corrected those records, so running them again could undo corrections. They are named in older entries below and stay in the Git history: `populate-government-roles`, `sync-requested-left-parties`, `fix-native-names`, `sync-org-affiliates`, `sync-org-affiliates-wiki`, `sync-ep-seats`, `polish-parliament-metadata`, `refresh-parliament-seats`, `enrich-cohort-gaps`, `enrich-missing-all`, `enrich-all-parliamentary`, `enrich-election-history`, `enrich-election-results`, `enrich-wikidata-metadata`, `enrich-wikipedia-infobox`, `fill-all-logos`, `upgrade-fallback-logos` and `fetch-na-logos`.
