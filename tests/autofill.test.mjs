@@ -5,12 +5,12 @@ import { affiliationOptions, pickRankedForTerritory, pickMainGovernment } from '
 
 import { readFileSync } from 'node:fs';
 import { applyInternationals } from '../web/internationals.js';
-import { partyCanBeSelected, partyIsAvailable } from '../web/parties.js';
+import { nestParties, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, partyTier } from '../web/parties.js';
 import { visibleTerritories } from '../web/map.js';
 import { normalizeMap } from '../web/state.js';
 
 const geo = JSON.parse(readFileSync('data/geography.json', 'utf8'));
-const parties = [...new Set(catalog.parties.values())].filter(p => !p.mergedInto && (p.status === 'active' || (p.mapSelectable && p.status !== 'defunct')));
+const parties = [...new Set(catalog.parties.values())].filter(p => partyCanBeAutofilled(p) && (p.status === 'active' || p.mapSelectable));
 
 test('government and largest cover every target in both map modes', () => {
   const territories = new Map(geo.countries.flatMap(c => [c,...c.regions].map(t => [t.id, {...t,country:c.id}])));
@@ -86,4 +86,34 @@ test('affiliation options are unique, consistently named and sorted by party cou
   assert.ok(ids('PLP / Progressive Labor Party').includes('mx-progressive-labor-party'));
   assert.ok(ids('ICT / Internationalist Communist Tendency').includes('gb-cwo'));
   assert.ok(ids('DiEM25 / Democracy in Europe Movement 2025').includes('epm-at-wandel'));
+});
+
+test('autofill leaves out worldwide and defunct parties but not banned ones', () => {
+  const party = (status, extra) => ({ id: status, country: 'DE', status, mapSelectable: true, ...extra });
+  for (const status of ['active', 'banned', 'banned/exiled', 'exiled', 'underground', 'uncertain']) {
+    assert.ok(partyCanBeAutofilled(party(status)), status);
+  }
+  for (const status of ['defunct', 'dissolved', 'historical', 'inactive', 'merged']) {
+    assert.ok(partyCanBeSelected(party(status)), status);
+    assert.ok(!partyCanBeAutofilled(party(status)), status);
+  }
+  assert.ok(!partyCanBeAutofilled(party('active', { country: 'INT' })));
+  assert.ok(!partyCanBeAutofilled(party('active', { worldwide: true })));
+  const selectable = [...new Set(catalog.parties.values())].filter(p => !p.mergedInto && partyCanBeSelected(p));
+  for (const { parties: members } of affiliationOptions(selectable).organizations.values()) {
+    assert.deepEqual(members.filter(p => partyTier(p)).map(p => p.id), []);
+  }
+});
+
+test('party families never mix active, defunct and worldwide parties', () => {
+  const party = (id, status, extra) => ({ id, nativeName: id, country: 'DE', status, ...extra });
+  const ranked = [
+    party('alliance', 'active'), party('banned', 'banned', { hosts: ['alliance'] }), party('small', 'active', { hosts: ['old'] }),
+    party('old', 'defunct', { hosts: ['alliance'] }), party('old-wing', 'merged', { hosts: ['old'] }),
+    party('world', 'active', { country: 'INT' }),
+  ];
+  for (const lift of [true, false]) {
+    assert.deepEqual(nestParties(ranked, id => ranked.find(p => p.id === id), lift).map(({ party, depth }) => [party.id, depth]),
+      [['alliance', 0], ['banned', 1], ['small', 1], ['old', 0], ['old-wing', 1], ['world', 0]]);
+  }
 });

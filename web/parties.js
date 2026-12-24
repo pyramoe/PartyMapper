@@ -69,6 +69,7 @@ const defunctStatuses = ["defunct", "dissolved", "merged", "inactive", "historic
 const uncertainStatuses = ["uncertain", "pending", "unverified"];
 const isArchived = (party) => ["archived", "deleted"].includes(party.status) || party.archived === true || party.deleted === true;
 const titleCase = (label) => String(label ?? "").replace(/^./u, (character) => character.toUpperCase()).replace(/[-_]/g, " ");
+const positionLabel = (position) => String(position ?? "").replace(/^./u, (character) => character.toUpperCase());
 const isEpElection = (entry) => /european parliament/i.test(String(entry?.election ?? ""));
 const isPresidentialElection = (entry) => /\bpresidential\b/i.test(String(entry?.election ?? ""));
 const REGIONAL_PARLIAMENT_RULES = {
@@ -178,6 +179,25 @@ export function partyCanBeSelected(party) {
   return !party.catalogOnly && !isArchived(party) && (selectableStatuses.has(party.status) || party.mapSelectable === true || party.manualSelectable === true);
 }
 
+export function partyIsWorldwide(party) {
+  return party.worldwide === true || String(party.country || "").toUpperCase() === "INT";
+}
+
+/** Whether the party stopped operating. A banned, exiled or unverified party has not. */
+export function partyIsDefunct(party) {
+  return defunctStatuses.includes(party.status);
+}
+
+/** Lists show operating parties first, then defunct ones, then worldwide organizations. */
+export function partyTier(party) {
+  return partyIsWorldwide(party) ? 2 : partyIsDefunct(party) ? 1 : 0;
+}
+
+/** Autofill places operating local parties only. The rest can still be picked by hand. */
+export function partyCanBeAutofilled(party) {
+  return partyCanBeSelected(party) && !party.mergedInto && partyTier(party) === 0;
+}
+
 export function partyIsAvailable(party, territory) {
   if (!partyCanBeSelected(party)) return false;
   const region = String(territory?.id || "").toUpperCase();
@@ -185,7 +205,7 @@ export function partyIsAvailable(party, territory) {
   const separate = Array.isArray(territory?.partyCountries) && territory.partyCountries.length > 0;
   const partyCountry = String(party.country || "").toUpperCase();
   const regions = array(party.regions).map((code) => String(code).toUpperCase());
-  if (party.worldwide === true || partyCountry === "INT") {
+  if (partyIsWorldwide(party)) {
     const countries = separate ? territory.partyCountries : [territory?.country || region];
     return Boolean(territory) && !countries.some(country => party.excludedCountries?.includes(country));
   }
@@ -521,7 +541,7 @@ function localElectionDetails(group) {
       el("thead", {}, el("tr", {}, ["Council", "Votes", "Share", "Seats"].map(label => el("th", { scope: "col" }, label)))),
       el("tbody", {}, rows.map(row => el("tr", {},
         el("th", { scope: "row" }, row.area),
-        el("td", {}, row.votes.toLocaleString()),
+        el("td", {}, row.votes.toLocaleString("en")),
         el("td", {}, voteLabel({ voteShare: 100 * row.votes / row.validVotes })),
         el("td", {}, row.seats)))));
     panel.append(el("div", { className: "pm-council-scroll" }, table));
@@ -591,7 +611,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Replaced", array(party.predecessors).join(" · "));
   add("Replaced by", array(party.successors).join(" · "));
   add("Reported headquarters", array(party.headquarters).join(" · "));
-  if (party.membership) add("Reported membership", party.membership.count.toLocaleString() + " · " + party.membership.date);
+  if (party.membership) add("Reported membership", party.membership.count.toLocaleString("en") + " · " + party.membership.date);
   add(party.status === "defunct" ? "Ended" : "Dissolved", party.dissolved);
   add("Legal status", party.legalStatus);
   if (party.restriction) {
@@ -599,7 +619,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     add("Restriction history", [date, detail].join(" · "));
   }
   const inheritedNote = (from) => from ? " (inherited from " + (from.abbreviation || from.name) + ")" : "";
-  add("Position", party.position ? titleCase(party.position) + inheritedNote(party.positionInheritedFrom) : null);
+  add("Position", party.position ? positionLabel(party.position) + inheritedNote(party.positionInheritedFrom) : null);
   add("Ideology", array(party.ideologies).length ? array(party.ideologies).join("; ") + inheritedNote(party.ideologiesInheritedFrom) : null);
   add("EP group", epList.length ? epList.join(", ") : null);
   add("Parliamentary role", GOVERNMENT_ROLE_DETAIL[party.governmentRole] ?? null);
@@ -617,7 +637,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     .map((entry) => (entry.abbreviation || entry.name) + ": " + entry.category + (entry.tendency ? " · " + entry.tendency : "")).join("; "));
   add("Historical events", array(party.historicalEvents).join("; "));
   if (secColors.length) {
-    add("Secondary colours", secColors.map((c) => /^#[0-9a-f]{6}$/i.test(c)
+    add("Secondary colors", secColors.map((c) => /^#[0-9a-f]{6}$/i.test(c)
       ? el("span", { className: "pm-color-chip" }, el("span", { className: "pm-color-dot", style: `background:${c}` }), c)
       : el("span", { className: "pm-color-chip" }, c)));
   }
@@ -634,7 +654,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   }).slice(0, 6);
   const resultRows = allResults.map((entry) => el("div", { className: "pm-result-row" },
     [entry.election, entry.date, voteLabel(entry),
-      Number.isSafeInteger(entry.votes) ? `${entry.votes.toLocaleString()} ${entry.votes === 1 ? "vote" : "votes"}` : null,
+      Number.isSafeInteger(entry.votes) ? `${entry.votes.toLocaleString("en")} ${entry.votes === 1 ? "vote" : "votes"}` : null,
       entry.seats != null ? `${entry.seats} ${entry.seats === 1 ? "seat" : "seats"}` : null].filter(Boolean).join(" · "),
     sourceLink(entry.source, "Source"),
   ));
@@ -651,7 +671,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   const reportedWebsite = array(party.sources).some(s => s?.label?.startsWith("Wikidata (CC0) ·") && s.label.includes("website"));
   const siteLabel = party.website?.includes("web.archive.org/") ? "Archived website"
     : party.ppdb?.website === party.website ? "Website listed by PPDB"
-    : reportedWebsite ? "Website listed on Wikidata" : "Official site";
+    : reportedWebsite ? "Website listed on Wikidata" : "Official website";
   add("Website", sourceLink(party.website, party.websiteEvidence || siteLabel));
   add("Party color", party.color);
   add("Color reference", party.colorSource);
@@ -671,7 +691,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
 
 function voteLabel(result) {
   if (result?.voteShare > 0 && result.voteShare < 0.01) return "<0.01%";
-  return result?.voteShare != null && Number.isFinite(Number(result.voteShare)) ? Number(result.voteShare).toLocaleString(undefined, { maximumFractionDigits: 2 }) + "%" : null;
+  return result?.voteShare != null && Number.isFinite(Number(result.voteShare)) ? Number(result.voteShare).toLocaleString("en", { maximumFractionDigits: 2 }) + "%" : null;
 }
 
 
@@ -975,6 +995,7 @@ const partyOrder = (a, b) => collator.compare(partyName(a), partyName(b));
  * siblings. A part of several parties goes below the best placed one, and a part whose
  * host is not listed goes below the next host up. With `lift`, a family stands where its
  * best placed member would, so a strong party is not buried under a weak alliance.
+ * Families never mix tiers: a defunct wing of an active party stays among the defunct.
  */
 export function nestParties(ranked, lookup = () => undefined, lift = true) {
   const place = new Map();
@@ -985,7 +1006,7 @@ export function nestParties(ranked, lookup = () => undefined, lift = true) {
       const ids = distinct(level.flatMap(hostsOf)).filter((id) => !seen.has(id));
       // The party that an organization works in comes before an alliance it also joined.
       for (const near of [level.flatMap((item) => array(item.hosts)), ids]) {
-        const listed = near.filter((id) => ids.includes(id) && place.has(id)).map((id) => place.get(id));
+        const listed = near.filter((id) => ids.includes(id) && place.has(id) && partyTier(ranked[place.get(id)]) === partyTier(party)).map((id) => place.get(id));
         if (listed.length) return Math.min(...listed);
       }
       for (const id of ids) seen.add(id);
@@ -1110,7 +1131,7 @@ export function createPartyPanel(root, actions) {
     if (filters.factions && !(party.partOf ?? party.factionOf)) return false;
     if (filters.left && !isCommunistOrSocialist(party)) return false;
     if (filters.restrictions && !hasBanHistory(party)) return false;
-    if (filters.defunct && (!defunctStatuses.includes(party.status) || isArchived(party))) return false;
+    if (filters.defunct && (!partyIsDefunct(party) || isArchived(party))) return false;
     if (filters.ppdb && !party.ppdb) return false;
     if (filters.favorites && !state.favorites.includes(party.id)) return false;
     if (filters.scope === "focus" && !regionalFocus(party)) return false;
@@ -1123,7 +1144,7 @@ export function createPartyPanel(root, actions) {
     if (filters.affiliation && !formatAffiliation(party).includes(filters.affiliation)) return false;
     if (!databaseOpen || !filters.active) return true;
     if (filters.active === "archived") return isArchived(party);
-    if (filters.active === "defunct") return defunctStatuses.includes(party.status) && !isArchived(party);
+    if (filters.active === "defunct") return partyIsDefunct(party) && !isArchived(party);
     if (filters.active === "uncertain") return uncertainStatuses.includes(party.status) && !isArchived(party);
     return party.status === filters.active && !isArchived(party);
   }
@@ -1228,6 +1249,8 @@ export function createPartyPanel(root, actions) {
     const quality = (party) => (state.usage?.[party.id] ?? 0) + (recentUsage.get(party.id) ?? 0);
     const contacts = filters.sort === "contact" ? new Map(eligible.map((party) => [party.id, latestContact(party, state.parties, state.relatedTo)?.date ?? ""])) : null;
     const compare = (a, b) => {
+      const tierDiff = partyTier(a) - partyTier(b);
+      if (tierDiff) return tierDiff;
       if (filters.sort === "strength") {
         // In autocracies, absolute monarchies, or non-parliamentary regimes where the ruling movement/family
         // holds power without parliamentary election results (e.g. Taliban in AF, HTS in SY, Polisario in EH),
@@ -1254,9 +1277,6 @@ export function createPartyPanel(root, actions) {
         if (!inLatestCycle(a) && !inLatestCycle(b)) {
           const govDiff = govPriority(b) - govPriority(a);
           if (govDiff) return govDiff;
-          const isGlobal = (p) => (p.worldwide === true || String(p.country || "").toUpperCase() === "INT") ? 1 : 0;
-          const globalDiff = isGlobal(a) - isGlobal(b);
-          if (globalDiff) return globalDiff;
         }
         return partyOrder(a, b);
       }
@@ -1272,7 +1292,7 @@ export function createPartyPanel(root, actions) {
       fullOrder = { state, key: orderKey, spots: new Map(whole.map(({ party }, index) => [party, index])) };
     }
     ranked.sort((a, b) => fullOrder.spots.get(a) - fullOrder.spots.get(b));
-    count.textContent = matches.size === 1 ? "1 party" : matches.size + " parties";
+    count.textContent = matches.size === 1 ? "1 party" : matches.size.toLocaleString("en") + " parties";
     const filterCount = Object.entries(filters).filter(([key, value]) =>
       !["sort", "query"].includes(key) && !(key === "databaseCountry" && !databaseOpen) && value).length;
     const filtered = Boolean(filterCount || filters.query);
@@ -1336,13 +1356,13 @@ export function createPartyPanel(root, actions) {
           data: { regionalScope: regionInfo.codes.join(",") },
           title: `Applies only to ${regionInfo.full}`,
         }, `Regional · ${regionInfo.short}`));
-      } else if (partyCanBeSelected(party) && (party.worldwide === true || String(party.country || "").toUpperCase() === "INT")) {
+      } else if (partyCanBeSelected(party) && partyIsWorldwide(party)) {
         tags.push(el("span", {
           className: "pm-party-tag is-regional",
           title: "International organization selectable in any country or territory worldwide",
         }, "Worldwide"));
       }
-      if (party.position) tags.push(el("span", { className: "pm-party-tag is-position" }, titleCase(party.position)));
+      if (party.position) tags.push(el("span", { className: "pm-party-tag is-position" }, positionLabel(party.position)));
       for (const epTag of partyEpGroups(party)) {
         tags.push(el("span", { className: "pm-party-tag is-ep" }, epTag));
       }
@@ -1492,7 +1512,7 @@ export function createPartyPanel(root, actions) {
     }
     return el("div", { className: "pm-party-chips" }, ...scopeButtons, ...roleButtons,
       (filters.restrictions || eligible.some(hasBanHistory)) && chip("restrictions", "Ban history"),
-      (databaseOpen || eligible.some(party => defunctStatuses.includes(party.status))) && chip("defunct", "Defunct"),
+      (databaseOpen || eligible.some(partyIsDefunct)) && chip("defunct", "Defunct"),
       (filters.jointLists || eligible.some(party => party.coalition?.jointList)) && chip("jointLists", "Joint election lists"),
       (filters.factions || eligible.some(party => party.partOf ?? party.factionOf)) && chip("factions", "Caucuses & factions"),
       databaseOpen && chip("ppdb", "PPDB"),
