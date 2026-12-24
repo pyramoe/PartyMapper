@@ -87508,5 +87508,22 @@
         "retrievedAt": "2026-12-16T01:36:00.000Z"
       }
     ]
+  },
+  {
+    "id": "epm-az-dmp",
+    "country": "AZ",
+    "nativeName": "Democratic Enlightenment",
+    "supplementOf": "az-azerbaijan-democratic-enlightenment-part",
+    "abbreviation": "DMP",
+    "sources": [
+      {
+        "url": "https://europepartymap.app/parties.js?v=391813f35a66",
+        "label": "EuropePartyMap party listing"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Azerbaijan_Democratic_Enlightenment_Party",
+        "label": "Wikipedia reference linked by EuropePartyMap"
+      }
+    ]
   }
 ]
