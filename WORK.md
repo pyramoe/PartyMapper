@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 2026-12-24 Logos for parties in parliament
+
+- Added the logos of the Mexican PRI, the Chinese Peasants' and Workers' Democratic Party and Guinea's RGT from their own websites, and four emblems from the register of Lesotho's electoral commission (`ls-lpc`, `ls-bcp`, `ls-rcl`, `ls-bdnp`). The Portuguese Pirate Party's logo comes from Wikimedia Commons.
+- 98 parties and groups with national seats still show initials. [COVERAGE.md](COVERAGE.md#logos-on-24-december-2026) lists them.
+
 ## 2026-12-24 Data on parties in national parliaments
 
 - **Added**: 245 leaders, 312 headquarters and 208 founders on parties with national seats, each with its source. They come from Wikipedia in 19 languages, Wikidata, election articles and, for DR Congo, Thailand and Uganda, news pages. Three websites were added after checking that the page names the party.
