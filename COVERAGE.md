@@ -16,9 +16,7 @@
 | Election results | 7,227 |
 | End date, of the 6,359 that have ended | 2,437 |
 
-Still to do:
-
-- Logos. Every image is looked at first. Parties without one show their initials.
+Logos: 1,953 parties have one from Wikipedia or Wikimedia Commons. Each image was looked at before it was added. 6,359 parties have none on Wikipedia, or only a national flag, photo, poster, ballot icon or another party's logo, so they show their initials. About 310 of the logos are small copies, 120 pixels wide or less, because Wikipedia only has a small original or its server for originals was too slow.
 
 Not added from the lists:
 

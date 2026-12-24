@@ -7,6 +7,7 @@
 - Added 2,731 more parties that the lists name without an article. Data comes from the row of the list. A party whose list does not say whether it still exists is `uncertain`.
 - Filled empty fields of 69 existing records.
 - Left out: strictly local parties, regional branches, youth and women's wings, and earlier versions of current parties (the owner's rules).
+- Added logos for 1,953 of them from Wikipedia and Wikimedia Commons. Every image was looked at first, and flags, photos, posters, ballot icons and other parties' logos were left out.
 - Ties to internationals that have ended are written in the history, not as membership.
 - Contested ideologies that only Wikipedia gives are in `uncertain` in `data/ideology-review.json`.
 - A result with `scope: "regional"` no longer counts as the newest national election in the party list (`latestTerritoryCycleMs` in `web/parties.js`).
