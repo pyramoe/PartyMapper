@@ -76265,16 +76265,18 @@
     "logoVariants": []
   },
   "eg-amal-misr": {
-    "logo": "/data/logos/85fc6a759ac01d0bfc7ca6c6fe3e4e0f2591c5a76266ab229bda0c8a1983b12c.svg",
-    "sha256": "85fc6a759ac01d0bfc7ca6c6fe3e4e0f2591c5a76266ab229bda0c8a1983b12c",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-24T13:19:02.000Z",
+    "logo": "/data/logos/ee5bfb3684e7babce648ed09b26ca84642344cfa6696b856aab2c9c8296be326.png",
+    "sha256": "ee5bfb3684e7babce648ed09b26ca84642344cfa6696b856aab2c9c8296be326",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://www.clubhouse.com/house/%D8%AD%D8%B2%D8%A8-%D8%A3%D9%85%D9%84-%D9%85%D8%B5%D8%B1",
+    "assetUrl": "https://share.clubhouse.com/og/house/%D8%AD%D8%B2%D8%A8-%D8%A3%D9%85%D9%84-%D9%85%D8%B5%D8%B1.png",
+    "author": "Egypt’s Hope Party",
+    "license": "Party artwork; reuse terms not stated",
+    "licenseUrl": null,
+    "evidence": "Emblem from the party’s Clubhouse page. The lettering below it was partly covered and is left out",
+    "acquiredAt": "2026-12-24T13:39:15.000Z",
+    "originalSha256": "e403e7ca5b56b1c327ba9107d977811793f2d60057f2e4204c721c26363781b7",
     "logoVariants": []
   },
   "eg-ansar": {
@@ -76368,16 +76370,17 @@
     }
   },
   "eg-april-6": {
-    "logo": "/data/logos/e6e8d3b415206925a20d54e3ffaec156cfad7a6800c1311a989f9d7790ffff7d.svg",
-    "sha256": "e6e8d3b415206925a20d54e3ffaec156cfad7a6800c1311a989f9d7790ffff7d",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-24T13:19:02.000Z",
+    "logo": "/data/logos/96d30a32d3305b4cf06a06cac0016a682fcbd7742770c4a54803a57c6e1438b7.jpg",
+    "sha256": "96d30a32d3305b4cf06a06cac0016a682fcbd7742770c4a54803a57c6e1438b7",
+    "format": "jpg",
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/File:April_6_Youth_Movement.jpg",
+    "assetUrl": "https://www.marefa.org/w/images/9/99/April_6_Youth_Movement.jpg",
+    "author": "April 6 Youth Movement",
+    "license": "Fair use on English Wikipedia",
+    "licenseUrl": null,
+    "evidence": "Movement logo, copy on Marefa",
+    "acquiredAt": "2026-12-24T13:39:15.000Z",
     "logoVariants": []
   },
   "eg-arabism": {
@@ -76471,25 +76474,19 @@
     "logoVariants": []
   },
   "eg-cdm": {
-    "logo": "/data/logos/a1df8381ff059f820b7490743370f85dcd789cef15844159e8116a40e6418a7c.png",
-    "sha256": "a1df8381ff059f820b7490743370f85dcd789cef15844159e8116a40e6418a7c",
+    "logo": "/data/logos/dd1445afbd727d0f262a7189be08bb7e229f4eb4482465d1db77663f0d9ed24c.png",
+    "sha256": "dd1445afbd727d0f262a7189be08bb7e229f4eb4482465d1db77663f0d9ed24c",
     "format": "png",
     "sanitized": false,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/web/coalitions.js",
-    "author": "eg-karama: Dignity Party 'Hizb Al Karama'; eg-spap: not recorded; eg-bread-freedom: not recorded; eg-esp: not recorded; eg-dostour: not recorded; eg-ecp-comm: not recorded",
-    "license": "See the record of each party in borrowedFrom",
+    "logoSource": "https://masr360.net/2026/09/20/%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9/",
+    "assetUrl": "https://masr360.net/wp-content/uploads/2026/09/The-Civil-Democratic-Movement.jpg",
+    "author": "Civil Democratic Movement",
+    "license": "Party artwork; reuse terms not stated",
     "licenseUrl": null,
-    "evidence": "Borrowed: logo of its member parties",
-    "acquiredAt": "2026-12-24T13:19:27.177Z",
-    "logoVariants": [],
-    "borrowedFrom": [
-      "eg-karama",
-      "eg-spap",
-      "eg-bread-freedom",
-      "eg-esp",
-      "eg-dostour",
-      "eg-ecp-comm"
-    ]
+    "evidence": "Lettering cut out of the movement’s banner, on its red",
+    "acquiredAt": "2026-12-24T13:39:15.000Z",
+    "originalSha256": "501d630311b2e014b064ad1e3fb93397cda0ee811c4459c609567ede1b44a89a",
+    "logoVariants": []
   },
   "eg-civilization": {
     "logo": "/data/logos/4121cbe523b06778d32207d48213ad915f9a144ded060ab5ce024963720f3162.png",
@@ -76544,16 +76541,18 @@
     "logoVariants": []
   },
   "eg-democratic-front": {
-    "logo": "/data/logos/10f383a45feb0975bd98edfb68cbc2a3376740d134099665280d35387483df2a.svg",
-    "sha256": "10f383a45feb0975bd98edfb68cbc2a3376740d134099665280d35387483df2a",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-24T13:19:02.000Z",
+    "logo": "/data/logos/ce672463ff1a58834796967bc67143026301a4c1f8bf09ace2483d170402671c.png",
+    "sha256": "ce672463ff1a58834796967bc67143026301a4c1f8bf09ace2483d170402671c",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://www.ghadnews.net/2026/11/08/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84/",
+    "assetUrl": "https://www.ghadnews.net/wp-content/uploads/2026/11/4c716b65-4d4d-4129-a236-71baaee9cc17-scaled.webp",
+    "author": "Egyptian Democratic Front Party",
+    "license": "Party artwork; reuse terms not stated",
+    "licenseUrl": null,
+    "evidence": "Logo cut out of the picture of a party statement",
+    "acquiredAt": "2026-12-24T13:39:15.000Z",
+    "originalSha256": "f6421701af390dced6456fa66c8e2bd0dde4d4c4f159bfeba7d8f1ac205dcd88",
     "logoVariants": []
   },
   "eg-dfp": {
@@ -76876,16 +76875,17 @@
     "logoVariants": []
   },
   "eg-erc": {
-    "logo": "/data/logos/b4ef4a590f09a40fd3a23b07bb767916d84c909fe2dbe5a6deaee1bc59b29862.svg",
-    "sha256": "b4ef4a590f09a40fd3a23b07bb767916d84c909fe2dbe5a6deaee1bc59b29862",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-24T13:19:02.000Z",
+    "logo": "/data/logos/4dd158bba23c9f7e2ac9361fe2a4a14ab908e6533f5e3f19b74c683145dc87b2.jpg",
+    "sha256": "4dd158bba23c9f7e2ac9361fe2a4a14ab908e6533f5e3f19b74c683145dc87b2",
+    "format": "jpg",
+    "sanitized": false,
+    "logoSource": "https://www.youtube.com/@ERC_EGYPT",
+    "assetUrl": "https://yt3.googleusercontent.com/ytc/AIdro_noYaXAn6jhKU4v5qX_lkasvfrr8HjYi7OZRMZ2BDK6wQ=s900-c-k-c0x00ffffff-no-rj",
+    "author": "Egyptian Revolutionary Council",
+    "license": "Party artwork; reuse terms not stated",
+    "licenseUrl": null,
+    "evidence": "Picture of the council’s YouTube channel",
+    "acquiredAt": "2026-12-24T13:39:15.000Z",
     "logoVariants": []
   },
   "eg-erp-nahda": {
@@ -77183,16 +77183,17 @@
     }
   },
   "eg-genz002": {
-    "logo": "/data/logos/96fc0f00caf3b11a31b9706d884fad9e44aae706ed98e7866c11225f498f8494.svg",
-    "sha256": "96fc0f00caf3b11a31b9706d884fad9e44aae706ed98e7866c11225f498f8494",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-24T13:19:02.000Z",
+    "logo": "/data/logos/a8e21ecb1a36b68cc8b8a8d7af73fafd49418c3fe286b045b3f5fb79805d8e9b.jpg",
+    "sha256": "a8e21ecb1a36b68cc8b8a8d7af73fafd49418c3fe286b045b3f5fb79805d8e9b",
+    "format": "jpg",
+    "sanitized": false,
+    "logoSource": "https://www.youtube.com/@genz002official",
+    "assetUrl": "https://yt3.googleusercontent.com/LVNkZJqMNCWa91O2J3iEK31Mp8TyOjpXV0kPpMuKMvH7UxRPHgu2LImwyj4C87Ylc4vMqghF=s900-c-k-c0x00ffffff-no-rj",
+    "author": "GenZ002",
+    "license": "Party artwork; reuse terms not stated",
+    "licenseUrl": null,
+    "evidence": "Picture of the group’s YouTube channel",
+    "acquiredAt": "2026-12-24T13:39:15.000Z",
     "logoVariants": []
   },
   "eg-ghad-thawra": {
@@ -77481,7 +77482,7 @@
     "license": "Public domain",
     "licenseUrl": null,
     "evidence": "Borrowed: logo of its party",
-    "acquiredAt": "2026-12-24T13:19:27.177Z",
+    "acquiredAt": "2026-12-24T13:39:17.134Z",
     "logoVariants": [],
     "borrowedFrom": [
       "eg-mb"
@@ -77512,7 +77513,7 @@
     "license": "Public domain",
     "licenseUrl": null,
     "evidence": "Borrowed: logo of its party",
-    "acquiredAt": "2026-12-24T13:19:27.177Z",
+    "acquiredAt": "2026-12-24T13:39:17.134Z",
     "logoVariants": [],
     "borrowedFrom": [
       "eg-mb"
@@ -77597,16 +77598,18 @@
     "logoVariants": []
   },
   "eg-ncp": {
-    "logo": "/data/logos/26a328357d70d94ccd0040a6f67c9603eeda63d8f13c664444c15e5cc1d43ed3.svg",
-    "sha256": "26a328357d70d94ccd0040a6f67c9603eeda63d8f13c664444c15e5cc1d43ed3",
-    "format": "svg",
-    "sanitized": true,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Unofficial wordmark by PartyMapper",
-    "acquiredAt": "2026-12-24T13:19:02.000Z",
+    "logo": "/data/logos/fa1185d3f868d7799ba8869ebf2a7462ee1b41121bb60614f6d605d3150ec897.png",
+    "sha256": "fa1185d3f868d7799ba8869ebf2a7462ee1b41121bb60614f6d605d3150ec897",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://taqadoom.com/7097/",
+    "assetUrl": "https://taqadoom.com/wp-content/uploads/2024/08/IMG_20240817_215617_064.jpg",
+    "author": "National Social Accord Party",
+    "license": "Party artwork; reuse terms not stated",
+    "licenseUrl": null,
+    "evidence": "Logo cut out of the Popular Front’s founding picture. Only a small version was found",
+    "acquiredAt": "2026-12-24T13:39:15.000Z",
+    "originalSha256": "d2c51f679c18508cfed484295028537418337f65ac1eda3fe0baddb6b23c5504",
     "logoVariants": [],
     "previousArtwork": {
       "logo": "/data/logos/7ea544b4ff263299a4f5389a99a9f0ac880817f1d347c241e83565076865d2b8.svg",
@@ -77826,7 +77829,7 @@
     "license": "See the record of each party in borrowedFrom",
     "licenseUrl": null,
     "evidence": "Borrowed: logo of its member parties",
-    "acquiredAt": "2026-12-24T13:19:27.177Z",
+    "acquiredAt": "2026-12-24T13:39:17.134Z",
     "logoVariants": [],
     "borrowedFrom": [
       "eg-hope-current",
@@ -77861,16 +77864,16 @@
     }
   },
   "eg-popular-front": {
-    "logo": "/data/logos/e7aaa3e7c2adfcf85ebc2a9f0dbd04ae0c30d55792037b1c0f58f24a99cad9ae.png",
-    "sha256": "e7aaa3e7c2adfcf85ebc2a9f0dbd04ae0c30d55792037b1c0f58f24a99cad9ae",
+    "logo": "/data/logos/384828d655d864687e69701a6ae215f6b4b66109b9fcbe1306066fdc8c960d61.png",
+    "sha256": "384828d655d864687e69701a6ae215f6b4b66109b9fcbe1306066fdc8c960d61",
     "format": "png",
     "sanitized": false,
     "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/web/coalitions.js",
-    "author": "eg-karama: Dignity Party 'Hizb Al Karama'; eg-esp: not recorded; eg-spap: not recorded; eg-ecp-comm: not recorded; eg-adnp: not recorded; eg-bread-freedom: not recorded",
+    "author": "eg-karama: Dignity Party 'Hizb Al Karama'; eg-esp: not recorded; eg-spap: not recorded; eg-ecp-comm: not recorded; eg-adnp: not recorded; eg-bread-freedom: not recorded; eg-ncp: National Social Accord Party",
     "license": "See the record of each party in borrowedFrom",
     "licenseUrl": null,
     "evidence": "Borrowed: logo of its member parties",
-    "acquiredAt": "2026-12-24T13:19:27.177Z",
+    "acquiredAt": "2026-12-24T13:39:17.134Z",
     "logoVariants": [],
     "borrowedFrom": [
       "eg-karama",
@@ -77878,7 +77881,8 @@
       "eg-spap",
       "eg-ecp-comm",
       "eg-adnp",
-      "eg-bread-freedom"
+      "eg-bread-freedom",
+      "eg-ncp"
     ]
   },
   "eg-quiver": {
