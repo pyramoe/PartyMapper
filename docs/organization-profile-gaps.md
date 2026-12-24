@@ -11,6 +11,13 @@ Eight original roster IDs now resolve to existing profiles or their parent organ
 - ba-org-200 → ba-party-of-labour-of-bosnia-and-herzegovina
 - bg-org-73 → bg-party-of-the-bulgarian-communists
 
+Four more were merged into records of the same organization on 24 December 2026:
+
+- br-org-463 → br-psol-aps
+- br-org-1245 → br-pt-o-trabalho
+- py-org-2951 → py-ppp
+- us-org-1320 → us-dsa-mug
+
 The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 rows. A missing position or ideology may now be inherited from the international registry for display. The final column lists missing fields. Artwork indicates a PartyMapper wordmark. Sourced images include shared emblems, website icons and mastheads. The artwork index records provenance and rights. A website may be a historical address or a section page. Indexed Wayback captures marked unverified do not establish activity. The [activity review](organization-activity-review.md) records what was found for each organization previously marked uncertain.
 
 | Country | Catalog ID | Name | Workbook | Status | Missing fields |
@@ -64,13 +71,11 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | BR | br-org-1088 | Comité por la Refundación de la IV Internacional | ORG-1088 | uncertain | founded, website, wikipedia, qid, artwork |
 | BR | br-org-1122 | Partido Comunista (LCFI) | ORG-1122 | uncertain | wikipedia, qid |
 | BR | br-org-1200 | Socialismo ou Barbárie Brasil | ORG-1200 | active | founded, position, wikipedia, qid |
-| BR | br-org-1245 | O Trabalho | ORG-1245 | active | founded |
 | BR | br-org-1266 | Maoist Communist Committee Brazil | ORG-1266 | active | founded, position, website, wikipedia, qid, artwork |
 | BR | br-org-1334 | Révolution socialiste | ORG-1334 | active | founded, position, website, wikipedia, qid, artwork |
 | BR | br-org-2848 | Liga Socialista | ORG-2848 | uncertain | founded, position, website, wikipedia, qid, artwork |
 | BR | br-org-2910 | Tribuna Classista | ORG-2910 | active | founded, wikipedia, qid |
 | BR | br-org-2923 | Partido Pátria Livre | ORG-2923 | dissolved | — |
-| BR | br-org-463 | Ação Popular Socialista | ORG-0463 | active | none |
 | BR | br-org-830 | Communist Party of Brazil (Maoist) | ORG-0830 | uncertain | founded, position, website, wikipedia, qid, artwork |
 | BR | br-org-894 | Corrente Comunista Revolucionária | ORG-0894 | active | founded, artwork |
 | BR | br-org-967 | Voz Operária Socialista | ORG-0967 | active | founded, wikipedia, qid |
@@ -255,7 +260,6 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | PY | py-org-1026 | Insurgencia | ORG-1026, ORG-0700 | active | founded, wikipedia, qid |
 | PY | py-org-1599 | Partido de la Participación Ciudadana | ORG-1599 | active | founded, position, ideologies, website, wikipedia, qid, artwork |
 | PY | py-org-1603 | Partido Movimiento Patriótico Popular | ORG-1603 | uncertain | position, ideologies, website, wikipedia, qid, artwork |
-| PY | py-org-2951 | Partido Paraguay Pyahurã | ORG-2951 | active | position, ideologies, wikipedia, qid |
 | RE | re-org-527 | Mouvement pour une alternative réunionnaise à l'ordre néolibéral | ORG-0527 | uncertain | founded, position, ideologies, website, wikipedia, qid, artwork |
 | RS | rs-org-1508 | Не давимо Београд | ORG-1508 | dissolved | position |
 | RU | ru-org-1949 | Ассоциация движений анархистов | ORG-1949 | uncertain | wikipedia |
@@ -291,7 +295,6 @@ The 22 December Wikidata passes filled IDs, links, dates and five logos for 30 r
 | US | us-org-1125 | League for the Revolutionary Party | ORG-1125 | active | none |
 | US | us-org-1134 | International Socialist Alternative–Revolutionary | ORG-1312, ORG-1134 | active | founded, wikipedia, qid |
 | US | us-org-1229 | International Marxist-Humanist Organization | ORG-1229 | active | founded, position, wikipedia, qid |
-| US | us-org-1320 | Marxist Unity Group | ORG-1320 | active | founded, position, wikipedia, qid |
 | US | us-org-1352 | Speak Out Socialists | ORG-1352, ORG-1337 | active | founded, ideologies, wikipedia, qid |
 | US | us-org-1368 | International Communist Workers Party | ORG-1368 | active | founded, position, wikipedia, qid |
 | US | us-org-1962 | Humboldt Grassroots | ORG-1962 | uncertain | founded, website, wikipedia, qid |

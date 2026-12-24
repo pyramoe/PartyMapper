@@ -8,6 +8,28 @@
 - **One format**: `scripts/normalize-logo-index.mjs` names every file by its hash and real type, turns GIFs into PNGs and gives every record the same fields. Four SVG files stored as `.png`, among them Kadima's, did not display before.
 - **Credits**: 734 records that only said "Wikipedia" now carry the author and license of their file page.
 
+## 2026-12-24 One set of ideologies
+
+- Every ideology now has one name. Variants in spelling, dashes and wording were merged ("Kurdish minority politics", "Kurdish minority rights" and "Kurdish interests" are "Kurdish minority interests"), which takes the names in use from 1,366 to 1,179. The rules are only in `web/ideologies.js`. `scripts/clean-ideologies.mjs` is gone.
+- Positions ("Centre-left"), list roles ("Opposition", "Electoral alliance") and labels a source calls alleged, denied, past or limited to a faction are no longer ideologies. 44 parties without a position get theirs from the PPDB label instead.
+- Filters, statistics, highlights, the legend and auto-fill use `ideologiesOf`, so a party with ideologies typed in the editor is found under the shared names while its profile still shows what was typed. "Anti-independence" no longer counts as a self-rule movement.
+- Ideologies from Wikipedia and Wikidata, each with a revision link, were added to 106 parties that had none. The new alliances are in the `ideologies` table of `web/coalitions.js`.
+- Labels that came from another party were corrected on `rs-sps`, `epm-rs-js` and five New Caledonian loyalist parties, and removed from `cw-pin` and `mw-uip`, whose only linked article was about a different party. `bw-rap` had the same problem and now shows its PPDB labels.
+
+## 2026-12-24 Party records: wrong identities, duplicates and one vocabulary
+
+- **Another party's data**: `rs-sps` (Socialist Party of Serbia) carried United Serbia's name, leader, website and seats, now on `epm-rs-js`. `cw-pin`, `mw-uip`, `bw-rap`, `au-cl` and `cr-osr` had the article or Wikidata ID of an unrelated organization. `sm-demos` was Montenegro's Demos and now opens `sm-ds`. San Marino's Socialist Party and the joint Libera/PS list are separate again, as are the Albania Becomes party and its 2025 coalition. `pe-fep` is the 2015 Hope Front, not its successor.
+- **Wrong websites** removed from `hr-stranka-nezavisni`, `mk-dd`, `bf-pdp-ps`, `cf-prc` and `ba-croatian-peasant-party-new-croatian-init`, and replaced on `us-sep`. Three Pirate Party records no longer show the international movement's website and founding year.
+- **Duplicates**: 21 merged, four of them roster organizations. Old IDs resolve to the kept record through `supplementOf` or `aliasIds`.
+- **Names**: 29 native names that ran two languages together are split, with the second as an alias. Eleven English names that were transliterations are translated.
+- **Status**: `dissolved` and `historical` became `defunct`, `banned/exiled` became `banned`, `extra-parliamentary` became `unverified` with the role `extraparliamentary`. Roles use `support` and `government` instead of `parliamentary-support` and `junior-government`. Position ranges read "centre-left to left". Check dates have no time of day. Ended parties have no parliamentary role, and the seats of three Chilean 2025 coalitions are historical.
+- **PPDB review**: `gr-party` is defunct (5 July 2023), `at-the-social-liberals` and `epm-ad-unp` are inactive, and `bg-volya` is confirmed as still listed. The other 11 stay uncertain.
+- Tests cover the vocabulary. Open points are in [COVERAGE.md](COVERAGE.md).
+
+## 2026-12-24 Election result sources, batch 2
+
+Added sources to 628 election rows, which leaves 57 of 4,885 without one. 111 rows disagreed with the linked source and now carry its figures. The seat count changes in 14 of them. Current chamber seats were not changed. The Americas changes are repeated in `scripts/build-north-america.mjs`. The [gap list](docs/election-source-gaps.md) records every correction and the reason each remaining row is open.
+
 ## 2026-12-24 Communist organizations, second activity review
 
 - Seventeen uncertain organizations are now active, each with a dated 2026 statement, publication or report. Sixteen are among the 142 in the [activity review](docs/organization-activity-review.md), which lists the evidence. The other is the South Korean Hell Joseon committee (`kr-org-1911`).

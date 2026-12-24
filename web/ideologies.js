@@ -4,11 +4,11 @@
 const PARENTS = {
   // Socialism
   'Marxism': 'Socialism', 'Communism': 'Socialism', 'Social democracy': 'Socialism', 'Labourism': 'Socialism',
-  'Anti-Stalinist left': 'Socialism', 'Socialist patriotism': 'Socialism', 'Popular socialism (Nordic countries)': 'Socialism',
+  'Anti-Stalinist left': 'Socialism', 'Socialist patriotism': 'Socialism', 'Popular socialism': 'Socialism',
   'Democratic confederalism': 'Libertarian socialism', 'Socialist self-management': 'Socialism', 'Allendism': 'Socialism',
-  'Revolutionary socialist alliance': 'Revolutionary socialism', 'Christian socialism': 'Christian left', 'Catholic socialism': 'Christian socialism',
+  'Christian socialism': 'Christian left', 'Catholic socialism': 'Christian socialism',
   'Agrarian socialism': 'Agrarianism', 'Socialist republicanism': 'Socialism', 'Irish republican socialism': 'Socialist republicanism|Irish republicanism',
-  'Green left': 'Socialism|Green politics', 'Green-left electoral alliance': 'Socialism|Green politics', 'Eco-socialism': 'Environmentalism',
+  'Green left': 'Socialism|Green politics', 'Eco-socialism': 'Environmentalism',
   'Socialist feminism': 'Socialism', 'Liberal socialism': 'Liberalism', 'Abertzale left': 'Socialism|Left-wing nationalism|Basque nationalism',
   'Chavismo': 'Socialism of the 21st century|Bolivarianism', 'Socialism of the 21st century': 'Socialism', 'Socialism from below': 'Socialism',
   'Socialism with Chinese characteristics': 'Socialism', 'Marhaenism': 'Socialism|Indonesian nationalism', 'Juche': 'Socialism', 'Songun': 'Juche',
@@ -26,9 +26,9 @@ const PARENTS = {
   "People's Multiparty Democracy": 'Marxism–Leninism', 'Kádárism': 'Marxism–Leninism', 'New Synthesis': 'Communism|Marxism',
   'Trotskyism': 'Communism|Marxism', 'Posadism': 'Trotskyism', 'Morenism': 'Trotskyism', 'Eurocommunism': 'Communism|Marxism', 'Luxemburgism': 'Communism|Marxism',
   'Left communism': 'Communism|Marxism', 'Council communism': 'Left communism', 'Bordigism': 'Left communism', 'Damenism': 'Left communism', 'Post-Bordigism': 'Left communism',
-  'French Communist Left': 'Left communism', 'Dutch–German Communist Left': 'Left communism', 'Other internationalist communist tendencies': 'Left communism',
+  'French Communist Left': 'Left communism', 'Dutch–German Communist Left': 'Left communism',
   'Worker-communism': 'Communism|Marxism', 'Communization theory': 'Communism', 'Parliamentary communism': 'Communism|Marxism', 'Revolutionary communism': 'Communism|Marxism',
-  'National communism': 'Communism|Marxism|Nationalism', 'Communist alliance': 'Communism|Marxism', 'Communist-green electoral alliance': 'Communism|Marxism|Green politics',
+  'National communism': 'Communism|Marxism|Nationalism',
   'National Bolshevism': 'Ultranationalism',
   // Anarchism
   'Anarchist communism': 'Anarchism|Communism', 'Platformism': 'Anarchist communism', 'Especifismo': 'Anarchist communism', 'Anarcho-syndicalism': 'Anarchism',
@@ -37,34 +37,32 @@ const PARENTS = {
   'Green politics': 'Environmentalism', 'Green municipalism': 'Green politics', 'Green liberalism': 'Green politics', 'Green conservatism': 'Environmentalism', 'Eco-feminism': 'Environmentalism',
   // Conservatism
   'National conservatism': 'Nationalism', 'Conservative nationalism': 'Conservatism', 'Populist conservatism': 'Populism', 'Conservative populism': 'Conservatism',
-  'Left-conservative populism': 'Left conservatism|Populism', 'Conservative liberalism': 'Conservatism', 'Conservative statism': 'Conservatism', 'Conservative alliance': 'Conservatism',
-  'Conservative coalition': 'Conservatism', 'Liberal-conservative alliance': 'Liberal conservatism|Liberalism', 'Centrist-conservative alliance': 'Centrism|Conservatism',
+  'Left-conservative populism': 'Left conservatism|Populism', 'Conservative liberalism': 'Conservatism', 'Conservative statism': 'Conservatism',
   'Libertarian conservatism': 'Libertarianism', 'One-nation conservatism': 'Paternalistic conservatism', 'Red Toryism': 'Conservatism', 'Christian right': 'Conservatism',
   'Christian conservatism': 'Religious conservatism', 'Gaullism': 'Conservatism', 'Social Gaullism': 'Gaullism', 'Neo-Gaullism': 'Gaullism', 'Traditional Gaullism': 'Gaullism',
   'Paleoconservatism': 'Conservatism', 'Neoconservatism': 'Conservatism', 'Ultraconservatism': 'Conservatism', 'Theoconservatism': 'Religious conservatism',
   'Principlism': 'Conservatism', 'Trumpism': 'Conservatism|Right-wing populism',
   // Liberalism and libertarianism
-  'Neoliberalism': 'Economic liberalism', 'Ordoliberalism': 'Economic liberalism', 'Liberism': 'Economic liberalism', 'Market liberalism': 'Economic liberalism', 'Laissez-faire': 'Economic liberalism',
+  'Neoliberalism': 'Economic liberalism', 'Ordoliberalism': 'Economic liberalism', 'Laissez-faire': 'Economic liberalism',
   'Technoliberalism': 'Liberalism', 'National liberalism': 'Nationalism', 'Liberal reformism': 'Liberalism', 'Liberal centrism': 'Liberalism', 'Liberal republicanism': 'Liberalism',
-  'Liberal alliance': 'Liberalism', 'Liberal electoral alliance': 'Liberalism', 'Liberal centre-left': 'Liberalism', 'Liberal feminism': 'Liberalism',
+  'Liberal feminism': 'Liberalism',
   'Right-libertarianism': 'Libertarianism', 'Left-libertarianism': 'Libertarianism', 'Paleolibertarianism': 'Right-libertarianism', 'Anarcho-capitalism': 'Right-libertarianism',
   'Minarchism': 'Libertarianism', 'Austro-libertarianism': 'Right-libertarianism', 'Voluntaryism': 'Libertarianism',
   // Centre, Christian politics and agrarianism
-  'Centrist coalition': 'Centrism', 'Centrist alliance': 'Centrism', 'Agrarian centrism': 'Agrarianism', 'Developmental centrism': 'Centrism',
+  'Agrarian centrism': 'Agrarianism', 'Developmental centrism': 'Centrism',
   'Regional Christian democracy': 'Christian democracy', 'Agrarian Christian democracy': 'Christian democracy|Agrarianism', 'Popolarismo': 'Christian democracy',
-  'Catholic left': 'Christian left', 'Liberation theology': 'Christian left', 'Nordic agrarian parties': 'Agrarianism',
+  'Catholic left': 'Christian left', 'Liberation theology': 'Christian left',
   // Populism
-  'National populism': 'Nationalism', 'Nationalist populism': 'Nationalism', 'Agrarian populism': 'Agrarianism', 'Regionalist populism': 'Regionalism',
-  'Regionalist right-wing populism': 'Right-wing populism|Regionalism', 'Techno-populism': 'Populism',
+  'National populism': 'Nationalism', 'Agrarian populism': 'Agrarianism', 'Regionalist populism': 'Regionalism',
+  'Techno-populism': 'Populism',
   'Left-wing Peronism': 'Peronism', 'Kirchnerism': 'Peronism', 'Federal Peronism': 'Peronism', 'Revolutionary Peronism': 'Left-wing Peronism',
   // European integration
   'European federalism': 'Pro-Europeanism', 'Pan-Europeanism': 'Pro-Europeanism', 'Europeanism': 'Pro-Europeanism', 'Hard Euroscepticism': 'Euroscepticism', 'Soft Euroscepticism': 'Euroscepticism',
-  'Left-wing euroscepticism': 'Euroscepticism',
   // Nationalism and the far right
   'Pan-Arabism': 'Arab nationalism', 'Pan-Turkism': 'Nationalism', 'Pan-Iranism': 'Iranian nationalism', 'Irredentism': 'Nationalism', 'Hindutva': 'Hindu nationalism', 'German nationalism in Austria': 'German nationalism', 'Neo-Eurasianism': 'Eurasianism',
   'Ultranationalism': 'Nationalism', 'Nationalist statism': 'Nationalism', 'Kemalism': 'Turkish nationalism|Secularism', 'Ulusalism': 'Kemalism|Left-wing nationalism',
   'Fascism': 'Ultranationalism', 'Neo-fascism': 'Fascism', 'Neo-Nazism': 'Neo-fascism|Nazism', 'Nazism': 'Fascism', 'Falangism': 'Fascism', 'Ecofascism': 'Fascism|Environmentalism',
-  'Metaxism': 'Fascism', 'Irish republicanism': 'Irish nationalism', 'Left-wing Irish republicanism': 'Irish republicanism',
+  'Metaxism': 'Fascism', 'Irish republicanism': 'Irish nationalism', 'Scottish unionism': 'British unionism', 'Ulster loyalism': 'British unionism', 'Left-wing Irish republicanism': 'Irish republicanism',
   'Dissident Irish republicanism': 'Irish republicanism', 'Scottish republicanism': 'Scottish independence', 'Resource nationalism': 'Economic nationalism',
   'Left-wing Andalusian nationalism': 'Andalusian nationalism|Left-wing nationalism', 'Left-wing Galician nationalism': 'Galician nationalism|Left-wing nationalism',
   'Left-wing Albanian nationalism': 'Albanian nationalism|Left-wing nationalism',
@@ -79,15 +77,9 @@ const PARENTS = {
 // Spelling variants, synonyms and broken infobox fragments. An empty value drops the tag.
 const SYNONYMS = {
   'Opposition to immigration': 'Anti-immigration',
-  'Marxism-Leninism': 'Marxism–Leninism',
   'Ecosocialism': 'Eco-socialism',
   'Ecofeminism': 'Eco-feminism',
-  'Anarcho-Communism': 'Anarcho-communism',
-  'Anarcho-Syndicalism': 'Anarcho-syndicalism',
-  'Left Communism': 'Left communism',
-  'Right-Libertarianism': 'Right-libertarianism',
   'Right-wing libertarianism': 'Right-libertarianism',
-  'Left-Libertarianism': 'Left-libertarianism',
   'Conservative libertarianism': 'Libertarian conservatism',
   'Souverainism': 'Sovereigntism',
   'Sovereignism': 'Sovereigntism',
@@ -123,15 +115,12 @@ const SYNONYMS = {
   "Pensioners'&nbsp": "Pensioners' interests",
   'Liberal&nbsp': 'Liberalism',
   'National&nbsp': '',
-  'Marxism-Leninism-Maoism': 'Marxism–Leninism–Maoism',
-  'Soft euroscepticism': 'Soft Euroscepticism',
   'National Democracy': 'National democracy',
   'Pan-slavism': 'Pan-Slavism',
   'Turkish-Islamic synthesis': 'Turkish–Islamic synthesis',
   'Black Nationalism': 'Black nationalism',
   'Anarcho-communism': 'Anarchist communism',
   'Libertarian communism': 'Anarchist communism',
-  'Ba’athism': "Ba'athism",
   'Laborism': 'Labourism',
   'Left-conservatism': 'Left conservatism',
   'Anti-vaccine activism': 'Anti-vaccination',
@@ -152,7 +141,6 @@ const SYNONYMS = {
   'Nonpartisanship': 'Non-partisan',
   'Non-partisanship': 'Non-partisan',
   'LaRouchism': 'LaRouche movement',
-  'National socialism': 'Nazism',
   'National Socialism': 'Nazism',
   'Equalitarianism': 'Egalitarianism',
   'Conspiracism': 'Conspiracy theorism',
@@ -161,7 +149,6 @@ const SYNONYMS = {
   'Climate change denialism': 'Climate change denial',
   'Laissez faire': 'Laissez-faire',
   'Socialist sef-management': 'Socialist self-management',
-  'Democratic socialism (from 1991)': 'Democratic socialism',
   'Independentism': 'Separatism',
   'Secessionism': 'Separatism',
   'Familism': 'Familialism',
@@ -178,16 +165,7 @@ const SYNONYMS = {
   'Workers’ internationalism': 'Proletarian internationalism',
   'Women’s interests': "Women's interests",
   'Ecology': 'Environmentalism',
-  'Liberalism (HK)': 'Liberalism',
-  'Liberalism (Hong Kong)': 'Liberalism',
-  'Liberalism (Israeli)': 'Liberalism',
-  'Liberalism (self-declared)': 'Liberalism',
-  'Conservatism (Australian)': 'Conservatism',
-  'Progressivism (South Korean)': 'Progressivism',
   'Localism (HK)': 'Hong Kong localism',
-  "People's democracy (theoretical concept within Marxism–Leninism)": "People's democracy",
-  'United Armenia (Armenia-Artsakh unification)': 'United Armenia',
-  'Dissident Irish Republicanism': 'Dissident Irish republicanism',
   'Minority rights (Muslim': 'Minority rights',
   "Anti-abortionMotorists' interests": "Anti-abortion|Motorists' interests",
   'Contemporary Serb nationalism and conservative populism': 'Serbian nationalism|Conservative populism',
@@ -202,6 +180,54 @@ const SYNONYMS = {
   'Moldovan–Romanian': '',
   'Felicity Party': '',
   'DEVA Party': '',
+  // Positions belong in the position field, and labels for a list or its role are not ideologies.
+  'Centre': 'Centrism', 'Centrist': 'Centrism', 'Centrist alliance': 'Centrism', 'Centrist coalition': 'Centrism', 'Centrist reformism': 'Centrism|Reformism',
+  'Centre-left': '', 'Centre-right': '', 'Left-wing': '', 'Right-wing': '', 'Far-left': '', 'Far-right': '', 'Centre-left politics': '', 'Centre-right politics': '', 'Left-wing politics': '',
+  'Right-wing politics': '', 'Left alliance': '', 'Left-wing coalition': '', 'Left-wing electoral alliance': '', 'Radical-left alliance': '', 'Right-wing alliance': '', 'Centre-left alliance': '',
+  'Centre-right alliance': '', 'Electoral alliance': '', 'Opposition': '', 'Political opposition': '', 'Opposition alliance': '', 'Ruling party': '', 'Common front': '', 'Popular front': '',
+  'Syncretic': '', 'Transitional government': '', 'Military junta': '', 'Multiparty coordination': '', 'Trotskyist roots': '', 'Trotskyist origins': '', 'None': '', 'N/A': '', 'Unknown': '', 'Factions': '',
+  'Big-tent electoral alliance': 'Big tent', 'Big-tent civic movement': 'Big tent', 'Centre-right reformism': 'Reformism', 'Right-wing conservatism': 'Conservatism',
+  'Conservative alliance': 'Conservatism', 'Conservative coalition': 'Conservatism', 'Centrist-conservative alliance': 'Centrism|Conservatism', 'Liberal alliance': 'Liberalism',
+  'Liberal electoral alliance': 'Liberalism', 'Liberal centre-left': 'Liberalism', 'Liberal-conservative alliance': 'Liberal conservatism|Liberalism', 'Communist alliance': 'Communism',
+  'Communist-green electoral alliance': 'Communism|Green politics', 'Green-left electoral alliance': 'Green left', 'Green and centre-left federation': 'Green politics',
+  'Revolutionary socialist alliance': 'Revolutionary socialism', 'Left-wing socialism': 'Socialism', 'Left-wing localism': 'Localism', 'Left-wing regionalism': 'Regionalism',
+  'Left-wing republicanism': 'Republicanism', 'Far-right monarchism': 'Monarchism', 'Left-wing euroscepticism': 'Euroscepticism', 'Regionalist right-wing populism': 'Right-wing populism|Regionalism',
+  'Minority coalition': 'Minority interests', 'Minority electoral alliance': 'Minority interests', 'Minority conservatism': 'Minority interests|Conservatism', 'Left-wing minority politics': 'Minority interests',
+  'Other internationalist communist tendencies': 'Left communism',
+  // One name for the interests of a national, ethnic or religious minority
+  'Minority politics': 'Minority interests', 'Minority representation': 'Minority interests', 'Ethnic minority politics': 'Minority interests', 'National minority interests': 'Minority interests',
+  'Religious minority politics': 'Minority interests', 'Romani people': 'Romani minority interests', 'Romani interests': 'Romani minority interests', 'Roma minority interests': 'Romani minority interests',
+  'Bosniaks': 'Bosniak minority interests', 'Montenegrins': 'Montenegrin minority interests', 'Pannonian Rusyns': 'Rusyn minority interests', 'Carinthian Slovenes': 'Slovene minority interests',
+  'Albanians in North Macedonia': 'Albanian minority interests', 'Albanian coalition': 'Albanian minority interests', 'Ethnic Serb interests': 'Serb minority interests',
+  'Croatian minority interests': 'Croat minority interests', 'Egyptian minority interests': 'Balkan Egyptian minority interests', 'German-speaking minority interests': 'German minority interests',
+  'Frisian-speaking minority interests': 'Frisian minority interests', 'Francophone minority interests': 'Francophone interests', 'Armenian interests': 'Armenian minority interests',
+  'Kurdish rights': 'Kurdish minority interests', 'Kurdish interests': 'Kurdish minority interests', 'Zaza interests': 'Zaza minority interests', 'Arab interests': 'Arab minority interests',
+  'Israeli Arab interests': 'Arab minority interests', 'Iraqi Turkmen minority interests': 'Turkmen minority interests', 'Turkmen interests': 'Turkmen minority interests',
+  'Assyrian/Syriac minority interests': 'Assyrian minority interests', 'Assyrian/Chaldean minority interests': 'Assyrian minority interests', 'Druze interests': 'Druze minority interests',
+  'Baloch interests': 'Baloch minority interests', 'Madhesi rights': 'Madhesi interests', 'Uzbek and Turkmen interests': 'Uzbek interests|Turkmen minority interests',
+  // Two names for the same idea
+  'Anti-Imperialism': 'Anti-imperialism', 'Sarawak autonomy rights': 'Sarawak autonomism', 'Diaspora representation': 'Diaspora interests', 'Dalit politics': 'Dalit interests',
+  'Nationalist populism': 'National populism', 'Youth empowerment': 'Youth interests',
+  'Unionism in the United Kingdom': 'British unionism', 'Unionism in Wales': 'British unionism', 'Opposition to devolution in the United Kingdom': 'Anti-devolution',
+  'Anti-independentism': 'Anti-independence', 'Moldovan–Romanian unionism': 'Romanian–Moldovan unionism', 'United Ireland': 'Irish reunification', 'United Cyprus': 'Cypriot reunification',
+  'Arab unity': 'Pan-Arabism', 'European nationalism': 'Pan-European nationalism', 'Federalism in Spain': 'Federalism', 'Catalan right of self-determination': 'Self-determination',
+  'Bavaria': 'Bavarian regionalism', 'Vojvodina Autonomist Movement': 'Vojvodina autonomism', 'Székely autonomy': 'Székely autonomism', 'French Polynesian autonomy': 'French Polynesian autonomism',
+  'Sabah regionalism': 'Sabahan regionalism', 'Gorkhaland regionalism': 'Gorkhaland statehood', 'Local politics': 'Localism', 'Nordic agrarian parties': 'Nordic agrarianism', 'Agrarianism (Nordic)': 'Nordic agrarianism',
+  'Rural interests': 'Ruralism', 'Agrarian reform': 'Land reform', 'Economic patriotism': 'Economic nationalism', 'Market liberalism': 'Economic liberalism', 'Liberism': 'Economic liberalism',
+  'Welfare state': 'Welfarism', 'Welfare policies': 'Welfarism', 'Social welfare': 'Welfarism', 'Social welfarism': 'Welfarism', 'Welfare nationalism': 'Welfare chauvinism',
+  'Social solidarity': 'Solidarity', 'Labour movement': 'Labourism', 'Trade union interests': 'Trade unionism', 'Trade union movement': 'Trade unionism', 'Labour rights': "Workers' rights",
+  'Cooperative movement': 'Co-operatism', 'Single-issue': 'Single-issue politics', 'Syncretism': 'Syncretic politics', 'Satirical politics': 'Political satire', 'Seculatism': 'Secularism',
+  'Laïcité': 'Secularism', 'Catholicism': 'Political Catholicism', 'Traditional Catholicism': 'Political Catholicism', 'Christian social politics': 'Christian social teaching',
+  'Sustainability': 'Sustainable development', 'Digital democracy': 'E-democracy', 'Collaborative e-democracy': 'E-democracy', 'Transparency': 'Open government', 'Transparency of government': 'Open government',
+  'Protection of privacy': 'Privacy', 'Information privacy': 'Privacy', 'Criticism of copyright': 'Copyright reform', 'Grassroots system': 'Grassroots democracy', 'Pluralist democracy': 'Pluralism',
+  'Nonsectarianism': 'Anti-sectarianism', 'Anti-confessionalism': 'Anti-sectarianism', 'Identitarian movement': 'Identitarianism', 'Pro-Russia': 'Russophilia', 'Hard Russophilia': 'Russophilia',
+  'Anti-Russian': 'Anti-Russian sentiment', 'Hispanophobia': 'Anti-Spanish sentiment', 'Anti-caucasian': 'Anti-Caucasian sentiment', 'Right-wing antiglobalism': 'Anti-globalization',
+  'Antiglobalism': 'Anti-globalization', 'Antielitism': 'Anti-elitism', 'Antiliberalism': 'Anti-liberalism', 'Antiscience': 'Anti-science', 'Anti-LGBT': 'Anti-LGBTQ', 'Homophobia': 'Anti-LGBTQ',
+  'COVID-19 denialism': 'COVID-19 scepticism', 'COVID-19 vaccine hesitancy': 'Anti-vaccination', 'Pro-nuclear movement': 'Pro-nuclear',
+  'Opposition to high rent': 'Housing rights', 'Motoring interests': "Motorists' interests", "Reindeer herders' interests": 'Reindeer herding interests',
+  'Rural electric cooperative interests': 'Electric cooperative interests', 'Ethnic interests of the Indigenous': 'Indigenous rights', 'Pro-"Blank vote"': 'Blank vote advocacy',
+  'Democratisation': 'Democratization', 'Left-wing radicialism': 'Left-wing radicalism', 'Arab socialism Secularism': 'Arab socialism|Secularism',
+  'Direct-democracy': 'Direct democracy',
 };
 
 // "<qualifier> <family>" belongs to its family, unless the qualifier negates or changes it.
@@ -211,9 +237,9 @@ const FAMILIES = [
   ['libertarianism', 'Libertarianism', /^civil /], ['centrism', 'Centrism'], ['populism', 'Populism'], ['nationalism', 'Nationalism'], ['ultranationalism', 'Ultranationalism'],
   ['fascism', 'Fascism'], ['feminism', 'Feminism'], ['monarchism', 'Monarchism'], ['republicanism', 'Republicanism'], ['agrarianism', 'Agrarianism'], ['regionalism', 'Regionalism'],
   ['autonomism', 'Autonomism'], ['localism', 'Localism'], ['irredentism', 'Irredentism'], ['islamism', 'Islamism'], ['zionism', 'Zionism'], ['peronism', 'Peronism'],
-  ['independence', 'Separatism'], ['separatism', 'Separatism'], ['sovereignty', 'Separatism', /^(?:popular|food|national) /],
+  ['minority interests', 'Minority interests'], ['independence', 'Separatism'], ['separatism', 'Separatism'], ['sovereignty', 'Separatism', /^(?:popular|food|national) /],
 ].map(([word, parent, except]) => ({ test: new RegExp(`[\\s]${word}$`), parent, except }));
-const NEGATED = /^(?:anti|non|post)[- ]|\((?:alleged|denied)\)$/;
+const NEGATED = /^(?:anti|non|post)[- ]/;
 
 export const IDEOLOGY_PARENTS = new Map(Object.entries(PARENTS).map(([tag, parents]) => [tag, parents.split('|')]));
 
@@ -226,10 +252,39 @@ export function ideologyParents(tag) {
   return parents;
 }
 
-const SYNONYM_TAGS = new Map(Object.entries(SYNONYMS).map(([tag, value]) => [tag, value ? value.split('|') : []]));
+// Spelling differences in case, dashes and apostrophes never make a separate ideology.
+const spelling = tag => tag.toLowerCase().replace(/[‐-―]/g, '-').replace(/[‘’]/g, "'");
+const NAMES = new Map([...IDEOLOGY_PARENTS].flat(2).map(tag => [spelling(tag), tag]));
+const SYNONYM_TAGS = new Map(Object.entries(SYNONYMS).map(([tag, value]) => [spelling(tag), value ? value.split('|') : []]));
+// "Kurdish minority politics" and "Kurdish minority rights" name what "Kurdish minority interests" does.
+const MINORITY = /^(.+ minority) (?:politics|rights|representation)$/i;
+// A label the source disputes, or gives only to a faction or a past period, does not describe the party.
+const DOUBTED = /\((?:alleged|denied|disputed|factions?|minority|historical(?:ly)?|formerly|initially|until [^)]*|before [^)]*|\d{4}(?![^)]*present)[^)]*)\)$/i;
+
+function canonical(tag) {
+  const text = tag.replace(/&nbsp;/g, ' ').replace(/[‐‑]/g, '-').replace(/\{\{|\}\}/g, '').replace(/\s+/g, ' ').trim();
+  if (!text) return [];
+  const same = SYNONYM_TAGS.get(spelling(text));
+  if (same) return same.flatMap(name => name === tag ? [name] : canonical(name));
+  if (DOUBTED.test(text)) return [];
+  // "Liberalism (Polish)" describes a national variety of the same ideology.
+  const plain = text.replace(/ \([^()]*\)$/, '');
+  if (plain !== text) return canonical(plain);
+  const minority = MINORITY.exec(text);
+  if (minority) return canonical(minority[1] + ' interests');
+  return [NAMES.get(spelling(text)) ?? text[0].toUpperCase() + text.slice(1)];
+}
+
 export function canonicalIdeologies(tags) {
-  const canonical = tag => SYNONYM_TAGS.get(tag)?.flatMap(canonical) ?? [tag];
-  return [...new Set((tags ?? []).flatMap(tag => typeof tag === 'string' && tag.trim() ? canonical(tag.replace(/&nbsp;/g, ' ').trim()) : []))];
+  return [...new Set((tags ?? []).flatMap(tag => typeof tag === 'string' ? canonical(tag) : []))];
+}
+
+// Directories list positions among their ideology labels. Returns the position those labels give.
+const SCALE = ['far-left', 'left-wing', 'centre-left', 'centre', 'centre-right', 'right-wing', 'far-right'];
+export function positionFromLabels(labels) {
+  const found = SCALE.filter(place => labels?.some(label => label.toLowerCase() === place));
+  if (found.length > 1) return `${found[0]} to ${found.at(-1)}`;
+  return found[0]?.replace(/^(left|right)-wing$/, '$1');
 }
 
 // The given tags in their order, followed by every missing ancestor.
@@ -248,4 +303,19 @@ export function applyIdeologies(parties, edited = {}) {
     if (ideologies.join('\n') !== party.ideologies.join('\n')) parties.set(id, { ...party, ideologies });
   }
   return parties;
+}
+
+// The ideologies to match, count and group a party by. A party the user edited shows its tags as entered,
+// but still belongs under the shared name and every broader ideology.
+const matching = new WeakMap();
+export function ideologiesOf(party) {
+  const tags = party?.ideologies;
+  if (!Array.isArray(tags) || !tags.length) return [];
+  let result = matching.get(tags);
+  if (!result) {
+    result = completeIdeologies(tags);
+    if (!result.length) result = tags.filter(tag => typeof tag === 'string' && tag.trim());
+    matching.set(tags, result);
+  }
+  return result;
 }

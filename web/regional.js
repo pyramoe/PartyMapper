@@ -1,3 +1,5 @@
+import { ideologiesOf } from './ideologies.js';
+
 // Positive catalog signals for discovery and border detail. Never grant eligibility here.
 // Additional legislative candidacies documented in COVERAGE.md, including alliance tickets.
 const legislativeCampaigns = new Set(['epm-fr-ehbai', 'epm-fr-unser', 'fr-udb',
@@ -5,7 +7,7 @@ const legislativeCampaigns = new Set(['epm-fr-ehbai', 'epm-fr-unser', 'fr-udb',
 const selfRuleCampaigns = new Set(['epm-it-patt', 'us-tx-tnm', 'us-ca-cnp', 'fr-poc']);
 const nationalElection = /\b(?:parliamentary|federal|general|legislative|house of representatives|house party-list|lok sabha) elections?\b/i;
 const otherElection = /\b(?:municipal|local|region(?:al)?|provincial|state|county|district|city|territorial|presidential|european|assembly of|bougainvillean|bonaire|saba|sint eustatius|abkhazian|south ossetian)\b/i;
-const movement = /\b(?:separatism|independence|independentism|self[- ]determination|autonomism|autonomist|autonomy|sovereignty|secessionism|democratic confederalism)\b/i;
+const selfRule = new Set(['Separatism', 'Autonomism', 'Self-determination', 'Democratic confederalism']);
 
 export function regionalFocus(party) {
   if (!party.regions?.length) return '';
@@ -13,7 +15,7 @@ export function regionalFocus(party) {
     !result?.assembly && nationalElection.test(result?.election) && !otherElection.test(result?.election));
   const represented = party.parliamentaryRepresentation?.some(entry => entry?.seats > 0 &&
     /^(?:House of Commons|House of Councillors of Japan|Bundestag|Nationalrat|National Assembly|Congress of Deputies|Congreso de los Diputados|Lok Sabha|Chamber of Deputies|Dáil Éireann|Council of Representatives)(?:$| \()/i.test(entry.chamber));
-  const autonomy = selfRuleCampaigns.has(party.id) || party.ideologies?.some(tag => movement.test(tag) && !/^local autonomy$/i.test(tag));
+  const autonomy = selfRuleCampaigns.has(party.id) || ideologiesOf(party).some(tag => selfRule.has(tag));
   if (ballot && autonomy) return 'National election · Self-rule';
   if (ballot) return 'National election';
   if (represented) return autonomy ? 'National seats · Self-rule' : 'National seats';

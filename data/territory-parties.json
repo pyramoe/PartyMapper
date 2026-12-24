@@ -548,7 +548,7 @@
       "Christian democracy",
       "Social conservatism",
       "Christian right",
-      "Anti-LGBT",
+      "Anti-LGBTQ",
       "Regionalism"
     ],
     "website": "https://midflokkurin.fo",
@@ -813,7 +813,7 @@
         "url": "https://en.wikipedia.org/wiki/Naleraq"
       }
     ],
-    "governmentRole": "parliamentary-support"
+    "governmentRole": "support"
   },
   {
     "id": "gl-inuit-ataqatigiit",
@@ -2109,7 +2109,7 @@
       {
         "label": "2026 Manx general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Manx_general_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
       },
       {
         "label": "Manx Labour Party · Wikipedia infobox",
@@ -2206,7 +2206,7 @@
       {
         "label": "2026 Manx general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Manx_general_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
       },
       {
         "label": "Liberal Vannin Party · Wikipedia infobox",
@@ -2257,7 +2257,10 @@
     "regions": [],
     "nativeName": "Transform Isle of Man",
     "englishName": "Transform Isle of Man",
-    "ideologies": [],
+    "ideologies": [
+      "Progressivism",
+      "Christian democracy"
+    ],
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -2269,7 +2272,12 @@
       {
         "label": "2026 Manx general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Manx_general_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390335067",
+        "checkedAt": "2026-12-24"
       }
     ],
     "color": "#C80115",
@@ -2296,7 +2304,10 @@
     "nativeName": "The Change Movement",
     "abbreviation": "Change",
     "englishName": "The Change Movement",
-    "ideologies": [],
+    "ideologies": [
+      "Conservatism",
+      "Anti-environmentalism"
+    ],
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -2312,7 +2323,12 @@
       {
         "label": "2026 Manx general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Manx_general_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390731418",
+        "checkedAt": "2026-12-24"
       }
     ],
     "color": "#297887",
@@ -2677,7 +2693,8 @@
         "date": "2022-01-23",
         "election": "Parliamentary election",
         "voteShare": 39.6,
-        "seats": 24
+        "seats": 24,
+        "source": "https://doi.org/10.1017/S2047884400703570"
       },
       {
         "election": "2026 Northern Cypriot parliamentary election",
@@ -2720,7 +2737,7 @@
     "englishName": "Republican Turkish Party",
     "ideologies": [
       "Social democracy",
-      "United Cyprus",
+      "Cypriot reunification",
       "Cypriotism",
       "Cypriot nationalism",
       "Socialism",
@@ -2776,7 +2793,8 @@
         "date": "2022-01-23",
         "election": "Parliamentary election",
         "voteShare": 32,
-        "seats": 18
+        "seats": 18,
+        "source": "https://doi.org/10.1017/S2047884400703570"
       },
       {
         "election": "2026 Northern Cypriot parliamentary election",
@@ -2906,7 +2924,7 @@
     "englishName": "Independence Path",
     "ideologies": [
       "Socialism",
-      "United Cyprus"
+      "Cypriot reunification"
     ],
     "website": "https://www.bagimsizlikyolu.org",
     "status": "active",
@@ -2936,7 +2954,7 @@
       {
         "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
       },
       {
         "label": "Independence Path · Wikipedia infobox",
@@ -3021,7 +3039,7 @@
       {
         "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
       },
       {
         "label": "People's Party (Northern Cyprus) · Wikipedia infobox",
@@ -3070,7 +3088,7 @@
     "englishName": "Communal Democracy Party",
     "ideologies": [
       "Social democracy",
-      "United Cyprus",
+      "Cypriot reunification",
       "Cypriotism",
       "Cypriot nationalism",
       "Socialism",
@@ -3113,7 +3131,8 @@
         "date": "2022-01-23",
         "election": "Parliamentary election",
         "voteShare": 4.4,
-        "seats": 0
+        "seats": 0,
+        "source": "https://doi.org/10.1017/S2047884400703570"
       },
       {
         "election": "2026 Northern Cypriot parliamentary election",
@@ -3166,7 +3185,7 @@
       {
         "label": "2026 Northern Cypriot parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
       }
     ],
     "representation": {
@@ -4228,8 +4247,7 @@
     "ideologies": [
       "Conservatism",
       "Anti-independence",
-      "Gaullism",
-      "Separatism"
+      "Gaullism"
     ],
     "governmentRole": "main-government",
     "parliamentaryRepresentation": [
@@ -4284,8 +4302,7 @@
     "ideologies": [
       "Conservatism",
       "Gaullism",
-      "Anti-independence",
-      "Separatism"
+      "Anti-independence"
     ],
     "governmentRole": "government",
     "website": "http://www.rassemblement.nc",
@@ -4334,8 +4351,7 @@
     "position": "centre-right",
     "ideologies": [
       "Liberalism",
-      "Anti-independence",
-      "Separatism"
+      "Anti-independence"
     ],
     "governmentRole": "opposition",
     "parliamentaryRepresentation": [
@@ -4863,7 +4879,7 @@
       {
         "label": "2023 French Polynesian legislative election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2023_French_Polynesian_legislative_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -5260,7 +5276,7 @@
       {
         "label": "2026 Guamanian legislative election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guamanian_legislative_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
       },
       {
         "label": "Republican Party of Guam · Wikipedia infobox",
@@ -5345,7 +5361,7 @@
       {
         "label": "2026 Guamanian legislative election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Guamanian_legislative_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
       },
       {
         "label": "Democratic Party of Guam · Wikipedia infobox",
@@ -5731,7 +5747,7 @@
       {
         "label": "2026 New Caledonian legislative election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
       },
       {
         "label": "Kanak and Socialist National Liberation Front · Wikipedia infobox",
@@ -5861,7 +5877,7 @@
       "Statism",
       "Russophilia",
       "Producerism",
-      "Right-wing antiglobalism",
+      "Anti-globalization",
       "Nationalism",
       "Conservatism",
       "Populism"
@@ -5977,7 +5993,7 @@
       {
         "label": "2026 New Caledonian legislative election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
       },
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
@@ -6207,7 +6223,10 @@
     "color": "#D97706",
     "founded": "1982",
     "position": "centre",
-    "ideologies": [],
+    "ideologies": [
+      "Nationalism",
+      "Radicalism"
+    ],
     "website": "http://www.aiaapi.pf/index.php?num=17&det=0&pho=0",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Aia_Api"
@@ -6217,6 +6236,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Aia_Api"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386674426",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -6231,7 +6255,11 @@
     "englishName": "A Fano Ti’a",
     "color": "#D97706",
     "position": "centre",
-    "ideologies": [],
+    "ideologies": [
+      "French Polynesian independence",
+      "Environmentalism",
+      "Separatism"
+    ],
     "wikipedia": [
       "https://fr.wikipedia.org/wiki/A_Fano_Ti%E2%80%99a"
     ],
@@ -6283,7 +6311,10 @@
     "englishName": "Union pour la démocratie",
     "color": "#D97706",
     "position": "centre",
-    "ideologies": [],
+    "ideologies": [
+      "French Polynesian independence",
+      "Separatism"
+    ],
     "wikipedia": [
       "https://fr.wikipedia.org/wiki/Union_pour_la_d%C3%A9mocratie"
     ],
@@ -6530,7 +6561,7 @@
       {
         "label": "2026 Niuean general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Niuean_general_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],
@@ -6586,7 +6617,7 @@
       {
         "label": "2026 Tokelauan general election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2026_Tokelauan_general_election",
-        "checkedAt": "2026-12-23T00:00:00.000Z"
+        "checkedAt": "2026-12-23"
       }
     ],
     "regions": [],

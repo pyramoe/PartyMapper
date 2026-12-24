@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import { normalizeProfile } from './normalize-catalog.mjs';
+import { completeIdeologies } from '../web/ideologies.js';
 
 const VERIFIED = '2026-12-03';
 
@@ -21,7 +22,7 @@ function makeParty(p) {
     color: p.color,
     ...(p.founded ? { founded: String(p.founded) } : {}),
     ...(p.position ? { position: p.position } : {}),
-    ideologies: p.ideologies ?? [],
+    ideologies: completeIdeologies(p.ideologies),
     internationalAffiliations: p.internationalAffiliations ?? [],
     ...(p.governmentRole ? { governmentRole: p.governmentRole } : {}),
     ...(p.parliamentaryRepresentation?.length ? { parliamentaryRepresentation: p.parliamentaryRepresentation } : {}),
@@ -876,7 +877,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#0066CC', founded: '1985', position: 'centre-right', ideologies: ['Conservatism', 'Gaullism', 'Autonomism'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'Territorial Council of Saint Pierre and Miquelon', seats: 15, checkedAt: VERIFIED }],
-    results: [{ election: '2022 Saint Pierre and Miquelon territorial election', date: '2022-03-27', voteShare: 51.78, seats: 15 }],
+    results: [{ election: '2022 Saint Pierre and Miquelon territorial election', date: '2022-03-27', voteShare: 51.78, seats: 15, source: 'https://outremers360.com/bassin-atlantique-appli/territoriales-2022-a-saint-pierre-et-miquelon-la-liste-archipel-demain-garde-la-tete-de-la-collectivite' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Archipelago_Tomorrow',
   },
   {
@@ -884,13 +885,13 @@ const NA_TERRITORY_PARTIES = [
     color: '#E64A19', founded: '2000', position: 'centre-left', ideologies: ['Radicalism', 'Social liberalism'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'Territorial Council of Saint Pierre and Miquelon', seats: 4, checkedAt: VERIFIED }],
-    results: [{ election: '2022 Saint Pierre and Miquelon territorial election', date: '2022-03-27', voteShare: 36.99, seats: 4 }],
+    results: [{ election: '2022 Saint Pierre and Miquelon territorial election', date: '2022-03-27', voteShare: 38.13, seats: 4, source: 'https://outremers360.com/bassin-atlantique-appli/territoriales-2022-a-saint-pierre-et-miquelon-la-liste-archipel-demain-garde-la-tete-de-la-collectivite' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Cap_sur_l%27avenir',
   },
   {
     id: 'pm-epc', country: 'PM', nativeName: 'Ensemble pour construire', englishName: 'Together to Build', abbreviation: 'EPC',
     color: '#E11D48', founded: '2006', position: 'centre-left', ideologies: ['Social democracy'],
-    results: [{ election: '2022 Saint Pierre and Miquelon territorial election', date: '2022-03-27', voteShare: 11.23, seats: 0 }],
+    results: [{ election: '2022 Saint Pierre and Miquelon territorial election', date: '2022-03-27', voteShare: 10.09, seats: 0, source: 'https://outremers360.com/bassin-atlantique-appli/territoriales-2022-a-saint-pierre-et-miquelon-la-liste-archipel-demain-garde-la-tete-de-la-collectivite' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Together_to_Build',
   },
 
@@ -900,7 +901,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#16A34A', founded: '1991', position: 'centre-left', ideologies: ['Social democracy', 'Social liberalism', 'Regionalism'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'Regional Council of Guadeloupe', seats: 33, checkedAt: VERIFIED }],
-    results: [{ election: '2021 Guadeloupe regional election', date: '2021-06-27', voteShare: 72.40, seats: 33 }],
+    results: [{ election: '2021 Guadeloupe regional election', date: '2021-06-27', voteShare: 72.40, seats: 33, source: 'https://en.wikipedia.org/w/index.php?oldid=1360329266' }],
     wikipedia: 'https://en.wikipedia.org/wiki/United_Guadeloupe,_Solidary_and_Responsible',
   },
   {
@@ -908,7 +909,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#E11D48', position: 'centre-left', ideologies: ['Social democracy'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'Regional Council of Guadeloupe', seats: 8, checkedAt: VERIFIED }],
-    results: [{ election: '2021 Guadeloupe regional election', date: '2021-06-27', voteShare: 27.60, seats: 8 }],
+    results: [{ election: '2021 Guadeloupe regional election', date: '2021-06-27', voteShare: 27.60, seats: 8, source: 'https://en.wikipedia.org/w/index.php?oldid=1360329266' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Socialist_Party_(France)',
   },
   {
@@ -959,7 +960,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#E11D48', founded: '1958', position: 'centre-left', ideologies: ['Democratic socialism', 'Autonomism', 'Social democracy'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'Assembly of Martinique', seats: 26, checkedAt: VERIFIED }],
-    results: [{ election: '2021 Martinique territorial election', date: '2021-06-27', voteShare: 37.72, seats: 26 }],
+    results: [{ election: '2021 Martinique territorial election', date: '2021-06-27', voteShare: 37.72, seats: 26, source: 'https://en.wikipedia.org/w/index.php?oldid=1360329266' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Martinican_Progressive_Party',
   },
   {
@@ -967,7 +968,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#15803D', founded: '1978', position: 'left', ideologies: ['Martinican independence', 'Left-wing nationalism'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'Assembly of Martinique', seats: 14, checkedAt: VERIFIED }],
-    results: [{ election: '2021 Martinique territorial election', date: '2021-06-27', voteShare: 35.27, seats: 14 }],
+    results: [{ election: '2021 Martinique territorial election', date: '2021-06-27', voteShare: 35.27, seats: 14, source: 'https://en.wikipedia.org/w/index.php?oldid=1360329266' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Martinican_Independence_Movement',
   },
   {
@@ -1022,7 +1023,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#0284C7', founded: '2022', position: 'centre-right', ideologies: ['Conservatism', 'Regionalism'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'Territorial Council of Saint Barthélemy', seats: 13, checkedAt: VERIFIED }],
-    results: [{ election: '2022 Saint Barthélemy territorial election', date: '2022-03-27', voteShare: 50.84, seats: 13 }],
+    results: [{ election: '2022 Saint Barthélemy territorial election', date: '2022-03-27', voteShare: 50.84, seats: 13, source: 'https://en.wikipedia.org/w/index.php?oldid=1365640562' }],
     wikipedia: 'https://en.wikipedia.org/wiki/2022_Saint_Barth%C3%A9lemy_territorial_election',
   },
   {
@@ -1030,13 +1031,13 @@ const NA_TERRITORY_PARTIES = [
     color: '#1D4ED8', founded: '2007', position: 'centre-right', ideologies: ['Conservatism', 'Gaullism'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'Territorial Council of Saint Barthélemy', seats: 6, checkedAt: VERIFIED }],
-    results: [{ election: '2022 Saint Barthélemy territorial election', date: '2022-03-27', voteShare: 49.16, seats: 6 }],
+    results: [{ election: '2022 Saint Barthélemy territorial election', date: '2022-03-27', voteShare: 49.16, seats: 6, source: 'https://en.wikipedia.org/w/index.php?oldid=1365640562' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Saint-Barth_First!',
   },
   {
     id: 'bl-sbae', country: 'BL', nativeName: 'Saint-Barth Action Équilibre', abbreviation: 'SBAE',
     color: '#0F766E', founded: '2022', position: 'centre', ideologies: ['Centrism', 'Regionalism'],
-    results: [{ election: '2022 Saint Barthélemy territorial election', date: '2022-03-20', voteShare: 18.14, seats: 0 }],
+    results: [{ election: '2022 Saint Barthélemy territorial election', date: '2022-03-20', voteShare: 27.07, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1365640562' }],
     wikipedia: 'https://en.wikipedia.org/wiki/2022_Saint_Barth%C3%A9lemy_territorial_election',
   },
 
@@ -1046,7 +1047,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#0F766E', founded: '2022', position: 'centre', ideologies: ['Regionalism', 'Centrism'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'Territorial Council of Saint Martin', seats: 16, checkedAt: VERIFIED }],
-    results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-27', voteShare: 49.11, seats: 16 }],
+    results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-27', voteShare: 49.11, seats: 16, source: 'https://en.wikipedia.org/w/index.php?oldid=1365640597' }],
     wikipedia: 'https://en.wikipedia.org/wiki/2022_Saint_Martin_territorial_election',
   },
   {
@@ -1054,24 +1055,24 @@ const NA_TERRITORY_PARTIES = [
     color: '#1D4ED8', founded: '2012', position: 'centre-right', ideologies: ['Conservatism', 'Liberalism'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'Territorial Council of Saint Martin', seats: 5, checkedAt: VERIFIED }],
-    results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-27', voteShare: 33.42, seats: 5 }],
+    results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-27', voteShare: 33.31, seats: 5, source: 'https://en.wikipedia.org/w/index.php?oldid=1365640597' }],
     wikipedia: 'https://en.wikipedia.org/wiki/2022_Saint_Martin_territorial_election',
   },
   {
     id: 'mf-gh', country: 'MF', nativeName: 'Generation Hope', abbreviation: 'GH',
     color: '#EA580C', founded: '2017', position: 'centre', ideologies: ['Regionalism'],
     parliamentaryRepresentation: [{ chamber: 'Territorial Council of Saint Martin', seats: 2, checkedAt: VERIFIED }],
-    results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-27', voteShare: 17.47, seats: 2 }],
+    results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-27', voteShare: 17.58, seats: 2, source: 'https://en.wikipedia.org/w/index.php?oldid=1365640597' }],
   },
   {
     id: 'mf-alt', country: 'MF', nativeName: 'Alternative (Saint Martin)', abbreviation: 'ALT',
     color: '#7C3AED', founded: '2022', position: 'centre', ideologies: ['Regionalism', 'Reformism'],
-    results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-20', voteShare: 11.15, seats: 0 }],
+    results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-20', voteShare: 11.15, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1365640597' }],
   },
   {
     id: 'mf-asm', country: 'MF', nativeName: 'Avenir Saint-Martin', abbreviation: 'ASM',
     color: '#0284C7', founded: '2022', position: 'centre', ideologies: ['Regionalism'],
-    results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-20', voteShare: 6.97, seats: 0 }],
+    results: [{ election: '2022 Saint Martin territorial election', date: '2022-03-20', voteShare: 7.47, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1365640597' }],
   },
 
   // --- BERMUDA (BM) ---
@@ -1109,7 +1110,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#DC2626', founded: '2002', position: 'centre-left', ideologies: ['Social democracy', 'Social liberalism'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'Parliament of the Cayman Islands', seats: 7, checkedAt: VERIFIED }],
-    results: [{ election: '2025 Caymanian general election', date: '2025-04-30', voteShare: 27.35, seats: 7 }],
+    results: [{ election: '2025 Caymanian general election', date: '2025-04-30', voteShare: 27.37, seats: 7, source: 'https://en.wikipedia.org/w/index.php?oldid=1390536695' }],
     wikipedia: "https://en.wikipedia.org/wiki/People%27s_Progressive_Movement_(Cayman_Islands)",
   },
   {
@@ -1117,7 +1118,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#1D4ED8', founded: '2024', position: 'centre-right', ideologies: ['Conservatism', 'Economic liberalism'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'Parliament of the Cayman Islands', seats: 4, checkedAt: VERIFIED }],
-    results: [{ election: '2025 Caymanian general election', date: '2025-04-30', voteShare: 19.50, seats: 4 }],
+    results: [{ election: '2025 Caymanian general election', date: '2025-04-30', voteShare: 19.50, seats: 4, source: 'https://en.wikipedia.org/w/index.php?oldid=1390536695' }],
     wikipedia: 'https://en.wikipedia.org/wiki/2025_Caymanian_general_election',
   },
   {
@@ -1125,7 +1126,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#0F766E', founded: '2024', position: 'centre', ideologies: ['Centrism', 'Populism'],
     governmentRole: 'government',
     parliamentaryRepresentation: [{ chamber: 'Parliament of the Cayman Islands', seats: 4, checkedAt: VERIFIED }],
-    results: [{ election: '2025 Caymanian general election', date: '2025-04-30', voteShare: 27.00, seats: 4 }],
+    results: [{ election: '2025 Caymanian general election', date: '2025-04-30', voteShare: 27.00, seats: 4, source: 'https://en.wikipedia.org/w/index.php?oldid=1390536695' }],
   },
   {
     id: 'ky-udp', country: 'KY', nativeName: 'Cayman Democratic Party', abbreviation: 'CDP',
@@ -1139,7 +1140,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#EAB308', founded: '1976', position: 'centre-left', ideologies: ['Social liberalism', 'Centrism'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'House of Assembly of the Turks and Caicos Islands', seats: 16, checkedAt: VERIFIED }],
-    results: [{ election: '2025 Turks and Caicos Islands general election', date: '2025-02-07', voteShare: 58.56, seats: 16 }],
+    results: [{ election: '2025 Turks and Caicos Islands general election', date: '2025-02-07', voteShare: 58.56, seats: 16, source: 'https://en.wikipedia.org/w/index.php?oldid=1372834252' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Progressive_National_Party_(Turks_and_Caicos_Islands)',
   },
   {
@@ -1148,7 +1149,7 @@ const NA_TERRITORY_PARTIES = [
     internationalAffiliations: ['IDU / International Democracy Union'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'House of Assembly of the Turks and Caicos Islands', seats: 2, checkedAt: VERIFIED }],
-    results: [{ election: '2025 Turks and Caicos Islands general election', date: '2025-02-07', voteShare: 38.76, seats: 2 }],
+    results: [{ election: '2025 Turks and Caicos Islands general election', date: '2025-02-07', voteShare: 38.14, seats: 2, source: 'https://en.wikipedia.org/w/index.php?oldid=1372834252' }],
     wikipedia: "https://en.wikipedia.org/wiki/People%27s_Democratic_Movement_(Turks_and_Caicos_Islands)",
   },
   {
@@ -1163,7 +1164,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#15803D', founded: '1971', position: 'centre', ideologies: ['Social liberalism', 'Regionalism'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'House of Assembly of the British Virgin Islands', seats: 6, checkedAt: VERIFIED }],
-    results: [{ election: '2023 British Virgin Islands general election', date: '2023-04-24', voteShare: 31.90, seats: 6 }],
+    results: [{ election: '2023 British Virgin Islands general election', date: '2023-04-24', voteShare: 31.90, seats: 6, source: 'https://en.wikipedia.org/w/index.php?oldid=1382296471' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Virgin_Islands_Party',
   },
   {
@@ -1171,7 +1172,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#EA580C', founded: '2018', position: 'centre', ideologies: ['Centrism', 'Reformism'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'House of Assembly of the British Virgin Islands', seats: 3, checkedAt: VERIFIED }],
-    results: [{ election: '2023 British Virgin Islands general election', date: '2023-04-24', voteShare: 34.16, seats: 3 }],
+    results: [{ election: '2023 British Virgin Islands general election', date: '2023-04-24', voteShare: 34.18, seats: 3, source: 'https://en.wikipedia.org/w/index.php?oldid=1382296471' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Progressive_Virgin_Islands_Movement',
   },
   {
@@ -1179,7 +1180,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#DC2626', founded: '1999', position: 'centre-right', ideologies: ['Liberal conservatism'],
     governmentRole: 'opposition',
     parliamentaryRepresentation: [{ chamber: 'House of Assembly of the British Virgin Islands', seats: 3, checkedAt: VERIFIED }],
-    results: [{ election: '2023 British Virgin Islands general election', date: '2023-04-24', voteShare: 26.11, seats: 3 }],
+    results: [{ election: '2023 British Virgin Islands general election', date: '2023-04-24', voteShare: 26.08, seats: 3, source: 'https://en.wikipedia.org/w/index.php?oldid=1382296471' }],
     wikipedia: 'https://en.wikipedia.org/wiki/National_Democratic_Party_(British_Virgin_Islands)',
   },
   {
@@ -1196,7 +1197,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#EAB308', founded: '2000', position: 'centre-right', ideologies: ['Conservatism', 'Liberal conservatism'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'Anguilla House of Assembly', seats: 8, checkedAt: VERIFIED }],
-    results: [{ election: '2025 Anguillian general election', date: '2025-02-26', voteShare: 52.80, seats: 8 }],
+    results: [{ election: '2025 Anguillian general election', date: '2025-02-26', voteShare: 48.92, seats: 8, source: 'https://en.wikipedia.org/w/index.php?oldid=1378187214' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Anguilla_United_Front',
   },
   {
@@ -1204,7 +1205,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#1D4ED8', founded: '2019', position: 'centre-left', ideologies: ['Social liberalism', 'Progressivism'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'Anguilla House of Assembly', seats: 3, checkedAt: VERIFIED }],
-    results: [{ election: '2025 Anguillian general election', date: '2025-02-26', voteShare: 44.30, seats: 3 }],
+    results: [{ election: '2025 Anguillian general election', date: '2025-02-26', voteShare: 47.44, seats: 3, source: 'https://en.wikipedia.org/w/index.php?oldid=1378187214' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Anguilla_Progressive_Movement',
   },
   {
@@ -1219,7 +1220,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#0284C7', founded: '2024', position: 'centre', ideologies: ['Centrism', 'Social liberalism'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'Legislative Assembly of Montserrat', seats: 5, checkedAt: VERIFIED }],
-    results: [{ election: '2024 Montserratian general election', date: '2024-10-24', voteShare: 38.72, seats: 5 }],
+    results: [{ election: '2024 Montserratian general election', date: '2024-10-24', voteShare: 38.72, seats: 5, source: 'https://en.wikipedia.org/w/index.php?oldid=1354489585' }],
     wikipedia: 'https://en.wikipedia.org/wiki/United_Alliance_(Montserrat)',
   },
   {
@@ -1227,7 +1228,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#DC2626', founded: '2014', position: 'centre-right', ideologies: ['Conservatism'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'Legislative Assembly of Montserrat', seats: 3, checkedAt: VERIFIED }],
-    results: [{ election: '2024 Montserratian general election', date: '2024-10-24', voteShare: 28.91, seats: 3 }],
+    results: [{ election: '2024 Montserratian general election', date: '2024-10-24', voteShare: 28.95, seats: 3, source: 'https://en.wikipedia.org/w/index.php?oldid=1354489585' }],
     wikipedia: "https://en.wikipedia.org/wiki/People%27s_Democratic_Movement_(Montserrat)",
   },
   {
@@ -1235,7 +1236,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#15803D', founded: '2005', position: 'centre', ideologies: ['Centrism'],
     governmentRole: 'opposition',
     parliamentaryRepresentation: [{ chamber: 'Legislative Assembly of Montserrat', seats: 1, checkedAt: VERIFIED }],
-    results: [{ election: '2024 Montserratian general election', date: '2024-10-24', voteShare: 27.60, seats: 1 }],
+    results: [{ election: '2024 Montserratian general election', date: '2024-10-24', voteShare: 27.68, seats: 1, source: 'https://en.wikipedia.org/w/index.php?oldid=1354489585' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Movement_for_Change_and_Prosperity',
   },
   {
@@ -1318,7 +1319,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#FFFFFF', founded: '2010', position: 'centre', ideologies: ['Populism', 'Autonomism'],
     governmentRole: 'main-government',
     parliamentaryRepresentation: [{ chamber: 'Parliament of Curaçao', seats: 13, checkedAt: VERIFIED }],
-    results: [{ election: '2025 Curaçao general election', date: '2025-03-21', voteShare: 55.20, seats: 13 }],
+    results: [{ election: '2025 Curaçao general election', date: '2025-03-21', voteShare: 55.20, seats: 13, source: 'https://en.wikipedia.org/w/index.php?oldid=1390536518' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Movement_for_the_Future_of_Cura%C3%A7ao',
   },
   {
@@ -1327,7 +1328,7 @@ const NA_TERRITORY_PARTIES = [
     internationalAffiliations: ['CDI / Centrist Democrat International'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'Parliament of Curaçao', seats: 4, checkedAt: VERIFIED }],
-    results: [{ election: '2025 Curaçao general election', date: '2025-03-21', voteShare: 16.30, seats: 4 }],
+    results: [{ election: '2025 Curaçao general election', date: '2025-03-21', voteShare: 16.30, seats: 4, source: 'https://en.wikipedia.org/w/index.php?oldid=1390536518' }],
     wikipedia: "https://en.wikipedia.org/wiki/National_People%27s_Party_(Cura%C3%A7ao)",
   },
   {
@@ -1335,7 +1336,7 @@ const NA_TERRITORY_PARTIES = [
     color: '#EAB308', founded: '1993', position: 'centre', ideologies: ['Liberalism', 'Social liberalism'],
     governmentRole: 'opposition',
     parliamentaryRepresentation: [{ chamber: 'Parliament of Curaçao', seats: 2, checkedAt: VERIFIED }],
-    results: [{ election: '2025 Curaçao general election', date: '2025-03-21', voteShare: 10.00, seats: 2 }],
+    results: [{ election: '2025 Curaçao general election', date: '2025-03-21', voteShare: 10.00, seats: 2, source: 'https://en.wikipedia.org/w/index.php?oldid=1390536518' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Real_Alternative_Party',
   },
   {
@@ -1344,7 +1345,7 @@ const NA_TERRITORY_PARTIES = [
     internationalAffiliations: ['SI / Socialist International'],
     governmentRole: 'opposition',
     parliamentaryRepresentation: [{ chamber: 'Parliament of Curaçao', seats: 2, checkedAt: VERIFIED }],
-    results: [{ election: '2025 Curaçao general election', date: '2025-03-21', voteShare: 8.50, seats: 2 }],
+    results: [{ election: '2025 Curaçao general election', date: '2025-03-21', voteShare: 8.50, seats: 2, source: 'https://en.wikipedia.org/w/index.php?oldid=1390536518' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Partido_MAN',
   },
   {
@@ -1867,7 +1868,7 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Representatives of Antigua and Barbuda', seats: 9, checkedAt: VERIFIED }],
     results: [
       { election: '2023 Antiguan general election', date: '2023-01-18', voteShare: 47.06, seats: 9, source: 'https://en.wikipedia.org/wiki/2023_Antiguan_general_election' },
-      { election: '2018 Antiguan general election', date: '2018-03-21', voteShare: 59.24, seats: 15 },
+      { election: '2018 Antiguan general election', date: '2018-03-21', voteShare: 59.24, seats: 15, source: 'https://en.wikipedia.org/w/index.php?oldid=1375391842' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/Antigua_and_Barbuda_Labour_Party',
   },
@@ -1878,7 +1879,7 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Representatives of Antigua and Barbuda', seats: 6, checkedAt: VERIFIED }],
     results: [
       { election: '2023 Antiguan general election', date: '2023-01-18', voteShare: 45.22, seats: 6, source: 'https://en.wikipedia.org/wiki/2023_Antiguan_general_election' },
-      { election: '2018 Antiguan general election', date: '2018-03-21', voteShare: 37.09, seats: 1 },
+      { election: '2018 Antiguan general election', date: '2018-03-21', voteShare: 37.09, seats: 1, source: 'https://en.wikipedia.org/w/index.php?oldid=1375391842' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/United_Progressive_Party_(Antigua_and_Barbuda)',
   },
@@ -1893,7 +1894,7 @@ const LESSER_ANTILLES_PARTIES = [
   {
     id: 'ag-dna', country: 'AG', nativeName: 'Democratic National Alliance', abbreviation: 'DNA',
     color: '#0D9488', founded: '2017', position: 'centre', ideologies: ['Centrism', 'Social liberalism'],
-    results: [{ election: '2023 Antiguan general election', date: '2023-01-18', voteShare: 1.09, seats: 0 }],
+    results: [{ election: '2023 Antiguan general election', date: '2023-01-18', voteShare: 1.09, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1378511900' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Democratic_National_Alliance_(Antigua_and_Barbuda)',
   },
   {
@@ -1910,7 +1911,7 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'National Assembly of Saint Kitts and Nevis', seats: 6, checkedAt: VERIFIED }],
     results: [
       { election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 45.75, seats: 6, source: 'https://en.wikipedia.org/wiki/2022_Saint_Kitts_and_Nevis_general_election' },
-      { election: '2020 Saint Kitts and Nevis general election', date: '2020-06-05', voteShare: 37.11, seats: 2 },
+      { election: '2020 Saint Kitts and Nevis general election', date: '2020-06-05', voteShare: 37.35, seats: 2, source: 'https://en.wikipedia.org/w/index.php?oldid=1365640209' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis_Labour_Party',
   },
@@ -1919,7 +1920,7 @@ const LESSER_ANTILLES_PARTIES = [
     color: '#1D4ED8', founded: '1987', position: 'centre', ideologies: ['Regionalism', 'Nevisian autonomism'],
     governmentRole: 'main-opposition',
     parliamentaryRepresentation: [{ chamber: 'National Assembly of Saint Kitts and Nevis', seats: 3, checkedAt: VERIFIED }],
-    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 11.82, seats: 3 }],
+    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 11.82, seats: 3, source: 'https://en.wikipedia.org/w/index.php?oldid=1391907345' }],
     wikipedia: "https://en.wikipedia.org/wiki/Concerned_Citizens%27_Movement",
   },
   {
@@ -1927,7 +1928,7 @@ const LESSER_ANTILLES_PARTIES = [
     color: '#EA580C', founded: '2013', position: 'centre', ideologies: ['Social liberalism', 'Populism'],
     governmentRole: 'opposition',
     parliamentaryRepresentation: [{ chamber: 'National Assembly of Saint Kitts and Nevis', seats: 1, checkedAt: VERIFIED }],
-    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 17.14, seats: 1 }],
+    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 17.14, seats: 1, source: 'https://en.wikipedia.org/w/index.php?oldid=1391907345' }],
     wikipedia: "https://en.wikipedia.org/wiki/People%27s_Labour_Party_(Saint_Kitts_and_Nevis)",
   },
   {
@@ -1935,19 +1936,19 @@ const LESSER_ANTILLES_PARTIES = [
     color: '#EAB308', founded: '1965', position: 'centre-right', ideologies: ['Conservatism', 'Liberal conservatism'],
     governmentRole: 'opposition',
     parliamentaryRepresentation: [{ chamber: 'National Assembly of Saint Kitts and Nevis', seats: 1, checkedAt: VERIFIED }],
-    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 16.38, seats: 1 }],
+    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 16.13, seats: 1, source: 'https://en.wikipedia.org/w/index.php?oldid=1391907345' }],
     wikipedia: "https://en.wikipedia.org/wiki/People%27s_Action_Movement",
   },
   {
     id: 'kn-nrp', country: 'KN', nativeName: 'Nevis Reformation Party', abbreviation: 'NRP',
     color: '#15803D', founded: '1970', position: 'centre', ideologies: ['Regionalism', 'Social liberalism'],
-    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 8.38, seats: 0 }],
+    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 8.91, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1391907345' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Nevis_Reformation_Party',
   },
   {
     id: 'kn-mrm', country: 'KN', nativeName: 'Moral Restoration Movement', abbreviation: 'MRM',
     color: '#7C3AED', founded: '2022', position: 'centre-right', ideologies: ['Social conservatism'],
-    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 0.23, seats: 0 }],
+    results: [{ election: '2022 Saint Kitts and Nevis general election', date: '2022-08-05', voteShare: 0.23, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1391907345' }],
   },
 
   // --- DOMINICA (DM) ---
@@ -1958,7 +1959,7 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Assembly of Dominica', seats: 19, checkedAt: VERIFIED }],
     results: [
       { election: '2022 Dominican general election', date: '2022-12-06', voteShare: 82.38, seats: 19, source: 'https://en.wikipedia.org/wiki/2022_Dominican_general_election' },
-      { election: '2019 Dominican general election', date: '2019-12-06', voteShare: 59.01, seats: 18 },
+      { election: '2019 Dominican general election', date: '2019-12-06', voteShare: 59.01, seats: 18, source: 'https://en.wikipedia.org/w/index.php?oldid=1368403659' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/Dominica_Labour_Party',
   },
@@ -1966,13 +1967,13 @@ const LESSER_ANTILLES_PARTIES = [
     id: 'dm-uwp', country: 'DM', nativeName: "United Workers' Party", abbreviation: 'UWP',
     color: '#1D4ED8', founded: '1988', position: 'centre-right', ideologies: ['Liberal conservatism', 'Centrism'],
     governmentRole: 'main-opposition',
-    results: [{ election: '2019 Dominican general election', date: '2019-12-06', voteShare: 40.99, seats: 3 }],
+    results: [{ election: '2019 Dominican general election', date: '2019-12-06', voteShare: 40.99, seats: 3, source: 'https://en.wikipedia.org/w/index.php?oldid=1368403659' }],
     wikipedia: "https://en.wikipedia.org/wiki/United_Workers%27_Party_(Dominica)",
   },
   {
     id: 'dm-tud', country: 'DM', nativeName: 'Team Unity Dominica', abbreviation: 'TUD',
     color: '#0D9488', founded: '2022', position: 'centre', ideologies: ['Centrism', 'Reformism'],
-    results: [{ election: '2022 Dominican general election', date: '2022-12-06', voteShare: 15.27, seats: 0 }],
+    results: [{ election: '2022 Dominican general election', date: '2022-12-06', voteShare: 0.83, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1392078158' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Team_Unity_Dominica',
   },
   {
@@ -1995,7 +1996,7 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Assembly of Saint Lucia', seats: 14, checkedAt: VERIFIED }],
     results: [
       { election: '2025 Saint Lucian general election', date: '2025-12-01', voteShare: 55.77, seats: 14, source: 'https://en.wikipedia.org/wiki/2025_Saint_Lucian_general_election' },
-      { election: '2021 Saint Lucian general election', date: '2021-07-26', voteShare: 50.14, seats: 13 },
+      { election: '2021 Saint Lucian general election', date: '2021-07-26', voteShare: 50.14, seats: 13, source: 'https://en.wikipedia.org/w/index.php?oldid=1376058732' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/Saint_Lucia_Labour_Party',
   },
@@ -2007,14 +2008,14 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Assembly of Saint Lucia', seats: 1, checkedAt: VERIFIED }],
     results: [
       { election: '2025 Saint Lucian general election', date: '2025-12-01', voteShare: 37.21, seats: 1, source: 'https://en.wikipedia.org/wiki/2025_Saint_Lucian_general_election' },
-      { election: '2021 Saint Lucian general election', date: '2021-07-26', voteShare: 42.91, seats: 2 },
+      { election: '2021 Saint Lucian general election', date: '2021-07-26', voteShare: 42.91, seats: 2, source: 'https://en.wikipedia.org/w/index.php?oldid=1376058732' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/United_Workers_Party_(Saint_Lucia)',
   },
   {
     id: 'lc-ngp', country: 'LC', nativeName: 'National Green Party', abbreviation: 'NGP',
     color: '#15803D', founded: '2021', position: 'centre-left', ideologies: ['Green politics', 'Environmentalism'],
-    results: [{ election: '2021 Saint Lucian general election', date: '2021-07-26', voteShare: 0.31, seats: 0 }],
+    results: [{ election: '2021 Saint Lucian general election', date: '2021-07-26', voteShare: 0.31, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1376058732' }],
     wikipedia: 'https://en.wikipedia.org/wiki/National_Green_Party_(Saint_Lucia)',
   },
   {
@@ -2037,7 +2038,7 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Assembly of Saint Vincent and the Grenadines', seats: 14, checkedAt: VERIFIED }],
     results: [
       { election: '2025 Vincentian general election', date: '2025-11-27', voteShare: 57.74, seats: 14, source: 'https://en.wikipedia.org/wiki/2025_Vincentian_general_election' },
-      { election: '2020 Vincentian general election', date: '2020-11-05', voteShare: 50.33, seats: 6 },
+      { election: '2020 Vincentian general election', date: '2020-11-05', voteShare: 50.33, seats: 6, source: 'https://en.wikipedia.org/w/index.php?oldid=1389704988' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/New_Democratic_Party_(Saint_Vincent_and_the_Grenadines)',
   },
@@ -2049,7 +2050,7 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Assembly of Saint Vincent and the Grenadines', seats: 1, checkedAt: VERIFIED }],
     results: [
       { election: '2025 Vincentian general election', date: '2025-11-27', voteShare: 42.14, seats: 1, source: 'https://en.wikipedia.org/wiki/2025_Vincentian_general_election' },
-      { election: '2020 Vincentian general election', date: '2020-11-05', voteShare: 49.59, seats: 9 },
+      { election: '2020 Vincentian general election', date: '2020-11-05', voteShare: 49.59, seats: 9, source: 'https://en.wikipedia.org/w/index.php?oldid=1389704988' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/Unity_Labour_Party',
   },
@@ -2057,7 +2058,7 @@ const LESSER_ANTILLES_PARTIES = [
     id: 'vc-gp', country: 'VC', nativeName: 'Saint Vincent and the Grenadines Green Party', abbreviation: 'SVGGP',
     color: '#15803D', founded: '2005', position: 'centre-left', ideologies: ['Green politics', 'Environmentalism'],
     internationalAffiliations: ['GG / Global Greens'],
-    results: [{ election: '2020 Vincentian general election', date: '2020-11-05', voteShare: 0.05, seats: 0 }],
+    results: [{ election: '2020 Vincentian general election', date: '2020-11-05', voteShare: 0.05, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1389704988' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines_Green_Party',
   },
   {
@@ -2074,7 +2075,7 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Assembly of Barbados', seats: 30, checkedAt: VERIFIED }],
     results: [
       { election: '2026 Barbadian general election', date: '2026-02-11', voteShare: 69.83, seats: 30, source: 'https://en.wikipedia.org/wiki/2026_Barbadian_general_election' },
-      { election: '2022 Barbadian general election', date: '2022-01-19', voteShare: 69.26, seats: 30 },
+      { election: '2022 Barbadian general election', date: '2022-01-19', voteShare: 69.26, seats: 30, source: 'https://en.wikipedia.org/w/index.php?oldid=1390701561' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/Barbados_Labour_Party',
   },
@@ -2085,20 +2086,20 @@ const LESSER_ANTILLES_PARTIES = [
     governmentRole: 'main-opposition',
     results: [
       { election: '2026 Barbadian general election', date: '2026-02-11', voteShare: 27.31, seats: 0, source: 'https://en.wikipedia.org/wiki/2026_Barbadian_general_election' },
-      { election: '2022 Barbadian general election', date: '2022-01-19', voteShare: 26.41, seats: 0 },
+      { election: '2022 Barbadian general election', date: '2022-01-19', voteShare: 26.41, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1390701561' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/Democratic_Labour_Party_(Barbados)',
   },
   {
     id: 'bb-app', country: 'BB', nativeName: 'Alliance Party for Progress', abbreviation: 'APP',
     color: '#7C3AED', founded: '2022', position: 'centre', ideologies: ['Centrism', 'Social liberalism'],
-    results: [{ election: '2022 Barbadian general election', date: '2022-01-19', voteShare: 2.81, seats: 0 }],
+    results: [{ election: '2022 Barbadian general election', date: '2022-01-19', voteShare: 2.71, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1390701561' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Alliance_Party_for_Progress',
   },
   {
     id: 'bb-sb', country: 'BB', nativeName: 'Solutions Barbados', abbreviation: 'SB',
     color: '#0284C7', founded: '2015', position: 'centre', ideologies: ['Centrism', 'Populism'],
-    results: [{ election: '2022 Barbadian general election', date: '2022-01-19', voteShare: 0.61, seats: 0 }],
+    results: [{ election: '2022 Barbadian general election', date: '2022-01-19', voteShare: 0.69, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1390701561' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Solutions_Barbados',
   },
   {
@@ -2162,7 +2163,7 @@ const LESSER_ANTILLES_PARTIES = [
   {
     id: 'gd-grm', country: 'GD', nativeName: 'Grenada Renaissance Party', abbreviation: 'GRP',
     color: '#7C3AED', founded: '2003', position: 'centre', ideologies: ['Social liberalism'],
-    results: [{ election: '2022 Grenadian general election', date: '2022-06-23', voteShare: 0.05, seats: 0 }],
+    results: [{ election: '2022 Grenadian general election', date: '2022-06-23', voteShare: 0.05, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1387959646' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Grenada_Renaissance_Party',
   },
   {
@@ -2179,7 +2180,7 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Representatives of Trinidad and Tobago', seats: 26, checkedAt: VERIFIED }],
     results: [
       { election: '2025 Trinidad and Tobago general election', date: '2025-04-28', voteShare: 54.04, seats: 26, source: 'https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election' },
-      { election: '2020 Trinidad and Tobago general election', date: '2020-08-10', voteShare: 47.09, seats: 19 },
+      { election: '2020 Trinidad and Tobago general election', date: '2020-08-10', voteShare: 47.14, seats: 19, source: 'https://en.wikipedia.org/w/index.php?oldid=1382766142' },
     ],
     wikipedia: 'https://en.wikipedia.org/wiki/United_National_Congress',
   },
@@ -2190,7 +2191,7 @@ const LESSER_ANTILLES_PARTIES = [
     parliamentaryRepresentation: [{ chamber: 'House of Representatives of Trinidad and Tobago', seats: 13, checkedAt: VERIFIED }],
     results: [
       { election: '2025 Trinidad and Tobago general election', date: '2025-04-28', voteShare: 36.18, seats: 13, source: 'https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election' },
-      { election: '2020 Trinidad and Tobago general election', date: '2020-08-10', voteShare: 49.08, seats: 22 },
+      { election: '2020 Trinidad and Tobago general election', date: '2020-08-10', voteShare: 49.05, seats: 22, source: 'https://en.wikipedia.org/w/index.php?oldid=1382766142' },
     ],
     wikipedia: "https://en.wikipedia.org/wiki/People%27s_National_Movement",
   },
@@ -2205,7 +2206,7 @@ const LESSER_ANTILLES_PARTIES = [
   {
     id: 'tt-pf', country: 'TT', nativeName: 'Patriotic Front', abbreviation: 'PF',
     color: '#7C3AED', founded: '2019', position: 'centre', ideologies: ['Populism', 'Centrism'],
-    results: [{ election: '2025 Trinidad and Tobago general election', date: '2025-04-28', voteShare: 3.45, seats: 0 }],
+    results: [{ election: '2025 Trinidad and Tobago general election', date: '2025-04-28', voteShare: 3.42, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1390536662' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Patriotic_Front_(Trinidad_and_Tobago)',
   },
   {
@@ -2216,7 +2217,7 @@ const LESSER_ANTILLES_PARTIES = [
   {
     id: 'tt-pep', country: 'TT', nativeName: 'Progressive Empowerment Party', abbreviation: 'PEP',
     color: '#EA580C', founded: '2017', position: 'centre', ideologies: ['Populism', 'Anti-corruption'],
-    results: [{ election: '2020 Trinidad and Tobago general election', date: '2020-08-10', voteShare: 0.90, seats: 0 }],
+    results: [{ election: '2020 Trinidad and Tobago general election', date: '2020-08-10', voteShare: 0.90, seats: 0, source: 'https://en.wikipedia.org/w/index.php?oldid=1382766142' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Progressive_Empowerment_Party',
   },
   {
