@@ -11223,7 +11223,7 @@
     "englishName": "We Continue the Change–Democratic Bulgaria",
     "abbreviation": "PP-DB",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -11233,6 +11233,11 @@
       {
         "url": "https://ppdb.bg",
         "label": "Official website"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034991",
+        "checkedAt": "2026-12-24"
       }
     ],
     "transliteration": "Prodalzhavame promyanata – Demokratichna Balgariya",
@@ -11277,11 +11282,21 @@
     ],
     "results": [
       {
-        "date": "2024",
-        "election": "June 2024 Bulgarian parliamentary election",
-        "voteShare": 14.33,
-        "seats": 39,
-        "source": "https://en.wikipedia.org/wiki/June_2024_Bulgarian_parliamentary_election"
+        "election": "2026 Bulgarian parliamentary election",
+        "date": "2026-04-19",
+        "voteShare": 12.62,
+        "votes": 408846,
+        "seats": 37,
+        "totalSeats": 240,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392658563",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "date": "2024-10-27",
+        "election": "October 2024 Bulgarian parliamentary election",
+        "voteShare": 14.2,
+        "seats": 37,
+        "source": "https://en.wikipedia.org/wiki/October_2024_Bulgarian_parliamentary_election"
       },
       {
         "date": "2024-06-09",
@@ -11291,14 +11306,30 @@
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Bulgaria"
       },
       {
-        "date": "2024-10-27",
-        "election": "October 2024 Bulgarian parliamentary election",
-        "voteShare": 14.2,
-        "seats": 37,
-        "source": "https://en.wikipedia.org/wiki/October_2024_Bulgarian_parliamentary_election"
+        "date": "2024",
+        "election": "June 2024 Bulgarian parliamentary election",
+        "voteShare": 14.33,
+        "seats": 39,
+        "source": "https://en.wikipedia.org/wiki/June_2024_Bulgarian_parliamentary_election"
+      },
+      {
+        "election": "2023 Bulgarian parliamentary election",
+        "date": "2023-04-02",
+        "voteShare": 24.56,
+        "votes": 621069,
+        "seats": 64,
+        "totalSeats": 240,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391854488",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "founders": [
+      "Kiril Petkov",
+      "Assen Vassilev",
+      "Hristo Ivanov",
+      "Atanas Atanasov"
+    ]
   },
   {
     "id": "bg-the-left",
@@ -11307,7 +11338,7 @@
     "nativeName": "Левицата!",
     "englishName": "The Left!",
     "status": "merged",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -11327,6 +11358,11 @@
         "label": "News.bg · broad left agreement, cited by Wikipedia",
         "url": "https://news.bg/politics/bsp-i-levitsata-se-dogovoriha-za-shiroko-lyavo-obedinenie.html",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · split from, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035041",
+        "checkedAt": "2026-12-24"
       }
     ],
     "transliteration": "Levitsata!",
@@ -11349,6 +11385,12 @@
     "founded": "2023-02-12",
     "results": [
       {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Bulgaria",
+        "voteShare": 0.52,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Bulgaria"
+      },
+      {
         "date": "2024",
         "election": "June 2024 Bulgarian parliamentary election",
         "voteShare": 0.71,
@@ -11356,10 +11398,14 @@
         "source": "https://en.wikipedia.org/wiki/June_2024_Bulgarian_parliamentary_election"
       },
       {
-        "date": "2024-06-09",
-        "election": "2024 European Parliament election in Bulgaria",
-        "voteShare": 0.52,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Bulgaria"
+        "election": "2023 Bulgarian parliamentary election",
+        "date": "2023-04-02",
+        "voteShare": 2.23,
+        "votes": 56481,
+        "seats": 0,
+        "totalSeats": 240,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391854488",
+        "checkedAt": "2026-12-24"
       }
     ],
     "preReviewStatus": "active",
@@ -11370,6 +11416,10 @@
     ],
     "successors": [
       "БСП – Обединена левица"
+    ],
+    "splitFrom": [
+      "Stand Up.BG! We are coming!",
+      "Bulgarian Socialist Party"
     ]
   },
   {
@@ -17598,7 +17648,7 @@
     "englishName": "Pirates and Mayors",
     "abbreviation": "PirSTAN",
     "status": "defunct",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -17618,6 +17668,11 @@
         "label": "Wikipedia contributors · end of the coalition (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Pirates_and_Mayors",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392511740",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q104759380",
@@ -17644,6 +17699,19 @@
     "dissolved": "2021",
     "historicalEvents": [
       "The coalition was formed for the October 2021 election. Both parties then ruled out another joint list."
+    ],
+    "leader": "Ivan Bartoš",
+    "results": [
+      {
+        "election": "2021 Czech parliamentary election",
+        "date": "2021-10-09",
+        "voteShare": 15.62,
+        "votes": 839776,
+        "seats": 37,
+        "totalSeats": 200,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375922281",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -28075,7 +28143,7 @@
     "europeanAffiliations": [],
     "website": "https://pativunem.am",
     "status": "defunct",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -28104,6 +28172,11 @@
         "label": "Hetq · Homeland Party withdrawal, cited by Wikipedia",
         "url": "https://hetq.am/en/article/145818",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031621",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -28135,7 +28208,8 @@
     "historicalEvents": [
       "The Homeland Party left on 21 June 2022, which ended its alliance with the Republican Party of Armenia."
     ],
-    "formerGovernmentRole": "opposition"
+    "formerGovernmentRole": "opposition",
+    "leader": "Hayk Mamijanyan"
   },
   {
     "id": "epm-am-ramgavar",
@@ -29364,7 +29438,7 @@
     ],
     "europeanAffiliations": [],
     "status": "inactive",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -29388,6 +29462,11 @@
         "label": "2020 Artsakh election · last contested",
         "url": "https://en.wikipedia.org/wiki/2020_Artsakhian_general_election",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388981461",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -29407,7 +29486,8 @@
     "preReviewStatus": "active",
     "historicalEvents": [
       "Last known activity is the March 2020 election. No activity found since, and Artsakh came under Azerbaijani control in September 2023. No record of a formal dissolution."
-    ]
+    ],
+    "leader": "Hrant Melkumyan"
   },
   {
     "id": "epm-az-dpa",
@@ -30145,7 +30225,7 @@
     ],
     "europeanAffiliations": [],
     "status": "inactive",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -30165,6 +30245,11 @@
         "label": "2020 Artsakh election · last contested",
         "url": "https://en.wikipedia.org/wiki/2020_Artsakhian_general_election",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389029464",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -30183,7 +30268,8 @@
     "preReviewStatus": "active",
     "historicalEvents": [
       "Last contested election is March 2020. No later party activity found, and Artsakh came under Azerbaijani control in September 2023. No record of a formal dissolution."
-    ]
+    ],
+    "leader": "Vahan Badasyan"
   },
   {
     "id": "epm-az-um",
@@ -31219,10 +31305,14 @@
     "abbreviation": "PDA",
     "aliases": [],
     "color": "#0A5A91",
-    "ideologies": [],
+    "ideologies": [
+      "Bosniak nationalism",
+      "Conservatism",
+      "Nationalism"
+    ],
     "europeanAffiliations": [],
     "status": "merged",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -31237,6 +31327,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389019380",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, split from, position, ideologies, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389019380",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -31254,6 +31349,43 @@
     ],
     "historicalEvents": [
       "Dissolved on 27 February 2021 and succeeded by the People's European Union."
+    ],
+    "leader": "Nermin Ogrešević",
+    "headquarters": [
+      "Cazin"
+    ],
+    "splitFrom": [
+      "Party of Democratic Action"
+    ],
+    "position": "centre-right",
+    "results": [
+      {
+        "election": "2018 Bosnian general election",
+        "date": "2018-10-07",
+        "voteShare": 1.84,
+        "votes": 30482,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383908683",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2014 Bosnian general election",
+        "date": "2014-10-12",
+        "voteShare": 1.35,
+        "votes": 22088,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391011139",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2010 Bosnian general election",
+        "date": "2010-10-03",
+        "voteShare": 1.88,
+        "votes": 19254,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390119088",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -35251,7 +35383,7 @@
     "europeanAffiliations": [],
     "website": "https://aliancezacr.cz",
     "status": "defunct",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -35270,6 +35402,11 @@
         "label": "Wikipedia contributors · end of the coalition (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Alliance_for_the_Independence_of_the_Czech_Republic",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389037246",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -35299,7 +35436,8 @@
     "historicalEvents": [
       "This coalition contested the June 2024 European Parliament election."
     ],
-    "notes": "Wikipedia and PPDB date the end to 8 June 2024. Neither cites a separate announcement."
+    "notes": "Wikipedia and PPDB date the end to 8 June 2024. Neither cites a separate announcement.",
+    "leader": "Hynek Blaško"
   },
   {
     "id": "epm-cz-budoucnost",
@@ -41778,6 +41916,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390760671",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390760671",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -41807,7 +41950,8 @@
     ],
     "historicalEvents": [
       "Merged with the Independent Ecological Alliance to form Cap Ecology on 27 February 2021."
-    ]
+    ],
+    "leader": "Corinne Lepage"
   },
   {
     "id": "epm-fr-ccb",
@@ -49110,7 +49254,7 @@
     ],
     "website": "http://www.solidarityscotland.org/",
     "status": "merged",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -49133,6 +49277,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388992361",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, split from",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388992361",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -49153,6 +49302,10 @@
     ],
     "historicalEvents": [
       "Members were asked in November 2021 to deregister the party and join the Alba Party."
+    ],
+    "leader": "Tommy Sheridan",
+    "splitFrom": [
+      "Scottish Socialist Party"
     ]
   },
   {
@@ -51947,7 +52100,7 @@
     ],
     "europeanAffiliations": [],
     "status": "defunct",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -51967,6 +52120,11 @@
         "label": "SKAI · Loverdos joins New Democracy, 16 September 2025",
         "url": "https://www.skai.gr/news/politics/andreas-loverdos-prosxorise-sti-nd",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, successors, split from",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389037717",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -51985,6 +52143,16 @@
     "dissolved": "2025-09-16",
     "historicalEvents": [
       "Andreas Loverdos and other officials joined New Democracy on 16 September 2025. Papers suspending the party’s operation were filed with the Supreme Court the same day."
+    ],
+    "leader": "Andreas Loverdos",
+    "headquarters": [
+      "Athens"
+    ],
+    "successors": [
+      "New Democracy"
+    ],
+    "splitFrom": [
+      "PASOK – Movement for Change"
     ]
   },
   {
@@ -53037,7 +53205,7 @@
     ],
     "europeanAffiliations": [],
     "status": "defunct",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -53057,6 +53225,11 @@
         "label": "Proto Thema · Bogdanos closes his political office, cited by Wikipedia",
         "url": "https://www.protothema.gr/politics/article/1443027/bogdanos-kleinei-to-politiko-tou-grafeio-kai-epistrefei-sti-dimosiografia/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, predecessors, split from",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034542",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -53078,6 +53251,17 @@
     "dissolved": "2023-12-05",
     "historicalEvents": [
       "The party became inactive when Konstantinos Bogdanos left politics on 5 December 2023."
+    ],
+    "leader": "Konstantinos Bogdanos",
+    "founders": [
+      "Konstantinos Bogdanos"
+    ],
+    "predecessors": [
+      "National Accord"
+    ],
+    "splitFrom": [
+      "New Democracy",
+      "National Creation"
     ]
   },
   {
@@ -53751,7 +53935,7 @@
     "europeanAffiliations": [],
     "website": "http://novaljevica.hr/",
     "status": "merged",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -53770,6 +53954,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389024712",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389024712",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -53790,6 +53979,29 @@
     ],
     "historicalEvents": [
       "Merged into We Can! in 2025."
+    ],
+    "leader": "Ivana Kekin",
+    "results": [
+      {
+        "election": "2024 Croatian parliamentary election",
+        "date": "2024-04-17",
+        "voteShare": 9.1,
+        "votes": 193051,
+        "seats": 0,
+        "totalSeats": 151,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389024712",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2020 Croatian parliamentary election",
+        "date": "2020-07-05",
+        "voteShare": 6.99,
+        "votes": 116480,
+        "seats": 1,
+        "totalSeats": 151,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389024712",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -54060,7 +54272,7 @@
     "europeanAffiliations": [],
     "website": "https://republika.hr",
     "status": "merged",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -54079,6 +54291,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389037237",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, headquarters",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389037237",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -54111,6 +54328,13 @@
     ],
     "historicalEvents": [
       "Merged into Focus on 24 October 2026."
+    ],
+    "leader": "Damir Vanđelić",
+    "founders": [
+      "Damir Vanđelić"
+    ],
+    "headquarters": [
+      "Zagreb"
     ]
   },
   {
@@ -56050,7 +56274,7 @@
     "europeanAffiliations": [],
     "website": "https://www.alternativa.it",
     "status": "defunct",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -56069,6 +56293,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389031071",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031071",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -56086,7 +56315,8 @@
     "dissolved": "2025-07-31",
     "historicalEvents": [
       "The party voted to dissolve on 31 July 2025."
-    ]
+    ],
+    "leader": "Emanuela Corda"
   },
   {
     "id": "epm-it-campobase",
@@ -57355,7 +57585,7 @@
     "europeanAffiliations": [],
     "website": "http://paceterradignita.it/",
     "status": "defunct",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -57374,6 +57604,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389036097",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389036097",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -57391,7 +57626,8 @@
     "dissolved": "2025",
     "historicalEvents": [
       "The article describes the alliance as defunct after 2025."
-    ]
+    ],
+    "leader": "Michele Santoro"
   },
   {
     "id": "epm-it-retecivica",
@@ -61030,7 +61266,7 @@
     "europeanAffiliations": [],
     "website": "https://pravacrnagora.me/",
     "status": "merged",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -61049,6 +61285,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026789",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, headquarters, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389026789",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -61069,6 +61310,36 @@
     ],
     "historicalEvents": [
       "Dissolved on 18 December 2025 after its members joined New Serb Democracy."
+    ],
+    "leader": "Marko Milačić",
+    "founders": [
+      "Marko Milačić",
+      "Vladislav Dajković"
+    ],
+    "headquarters": [
+      "Podgorica"
+    ],
+    "results": [
+      {
+        "election": "2023 Montenegrin parliamentary election",
+        "date": "2023-06-11",
+        "voteShare": 1.2,
+        "votes": 3630,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389026789",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2020 Montenegrin parliamentary election",
+        "date": "2020-08-30",
+        "voteShare": 32.55,
+        "votes": 133261,
+        "seats": 1,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389026789",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -62518,7 +62789,7 @@
     "europeanAffiliations": [],
     "website": "https://ahwamaltin.com/",
     "status": "defunct",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -62537,6 +62808,11 @@
         "label": "MaltaToday · party folding, 21 September 2026",
         "url": "https://www.maltatoday.com.mt/news/national/144529/ultraconservative_party_awa_maltin_is_folding_up",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389032883",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -62562,7 +62838,31 @@
     "historicalEvents": [
       "The party announced its closure in September 2026 and called a committee meeting for 6 October to formalise it."
     ],
-    "notes": "A report of the 6 October meeting itself was not found."
+    "notes": "A report of the 6 October meeting itself was not found.",
+    "leader": "Paul Salomone",
+    "headquarters": [
+      "Birkirkara"
+    ],
+    "results": [
+      {
+        "election": "2026 Maltese general election",
+        "date": "2026-05-30",
+        "voteShare": 0.6,
+        "votes": 1845,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392999138",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2022 Maltese general election",
+        "date": "2022-03-26",
+        "voteShare": 0.52,
+        "votes": 1533,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1385965274",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "epm-mt-floriana",
@@ -63258,7 +63558,7 @@
     "europeanAffiliations": [],
     "website": "https://www.splinterpolitiek.nl/",
     "status": "defunct",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -63277,6 +63577,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389031240",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031240",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -63319,7 +63624,8 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Splinter_(political_party)"
       }
-    ]
+    ],
+    "leader": "Femke Merel van Kooten"
   },
   {
     "id": "epm-no-gp",
@@ -65827,7 +66133,7 @@
     ],
     "website": "http://uniaeuropejskichdemokratow.pl/",
     "status": "merged",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -65850,6 +66156,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389025227",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389025227",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -65876,6 +66187,16 @@
         "voteShare": 0.1,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election"
+      },
+      {
+        "election": "2019 Polish parliamentary election",
+        "date": "2019-10-13",
+        "voteShare": 8.6,
+        "votes": 1578523,
+        "seats": 1,
+        "totalSeats": 460,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389025227",
+        "checkedAt": "2026-12-24"
       }
     ],
     "epGroup": "EPP",
@@ -65885,7 +66206,8 @@
     ],
     "historicalEvents": [
       "Merged with Centre Poland to form the Centre Union on 12 July 2026."
-    ]
+    ],
+    "leader": "Elżbieta Bińczycka"
   },
   {
     "id": "epm-pl-wid",
@@ -66285,7 +66607,7 @@
     "europeanAffiliations": [],
     "website": "https://ergue-te.pt",
     "status": "defunct",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -66309,6 +66631,11 @@
         "label": "Diário de Notícias · extinction over unfiled accounts, 12 June 2025",
         "url": "https://www.dn.pt/pol%C3%ADtica/partido-ergue-te-ser%C3%A1-extinto-por-n%C3%A3o-presta%C3%A7%C3%A3o-de-contas-dire%C3%A7%C3%A3o-fala-em-golpe-fatal",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, predecessors, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388980897",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -66328,6 +66655,102 @@
     "dissolved": "2025",
     "historicalEvents": [
       "The Constitutional Court ordered the party’s extinction in ruling 705/2025, published on 19 August 2025, over unfiled accounts."
+    ],
+    "leader": "Rui Fonseca e Castro",
+    "predecessors": [
+      "Democratic Renewal Party"
+    ],
+    "results": [
+      {
+        "election": "2025 Portuguese legislative election",
+        "date": "2025-05-18",
+        "voteShare": 0.2,
+        "votes": 9046,
+        "seats": 0,
+        "totalSeats": 230,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388980897",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2024 Portuguese legislative election",
+        "date": "2024-03-10",
+        "voteShare": 0.1,
+        "votes": 6034,
+        "seats": 0,
+        "totalSeats": 230,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388980897",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2022 Portuguese legislative election",
+        "date": "2022-01-30",
+        "voteShare": 0.1,
+        "votes": 5236,
+        "seats": 0,
+        "totalSeats": 230,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388980897",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2019 Portuguese legislative election",
+        "date": "2019-10-06",
+        "voteShare": 0.34,
+        "votes": 16992,
+        "seats": 0,
+        "totalSeats": 230,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392565424",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2015 Portuguese legislative election",
+        "date": "2015-10-04",
+        "voteShare": 0.5,
+        "votes": 27269,
+        "seats": 0,
+        "totalSeats": 230,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388980897",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2011 Portuguese legislative election",
+        "date": "2011-06-05",
+        "voteShare": 0.33,
+        "votes": 17548,
+        "seats": 0,
+        "totalSeats": 230,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379021013",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2009 Portuguese legislative election",
+        "date": "2009-09-27",
+        "voteShare": 0.21,
+        "votes": 11503,
+        "seats": 0,
+        "totalSeats": 230,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390510036",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2005 Portuguese legislative election",
+        "date": "2005-02-20",
+        "voteShare": 0.17,
+        "votes": 9374,
+        "seats": 0,
+        "totalSeats": 230,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379020911",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2002 Portuguese legislative election",
+        "date": "2002-03-17",
+        "voteShare": 0.09,
+        "votes": 4712,
+        "seats": 0,
+        "totalSeats": 230,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392515269",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -78383,7 +78806,7 @@
     "europeanAffiliations": [],
     "website": "https://desus.si/",
     "status": "merged",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "reference-imported",
     "sources": [
       {
@@ -78402,6 +78825,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388973447",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388973447",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -78418,11 +78846,11 @@
     "formerNames": [],
     "results": [
       {
-        "date": "2019-05-26",
-        "election": "2019 European Parliament election in Slovenia",
-        "voteShare": 5.67,
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Slovenia",
+        "voteShare": 2.22,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Slovenia"
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Slovenia"
       },
       {
         "date": "2022-04-24",
@@ -78432,11 +78860,75 @@
         "source": "https://en.wikipedia.org/wiki/2022_Slovenian_parliamentary_election"
       },
       {
-        "date": "2024-06-09",
-        "election": "2024 European Parliament election in Slovenia",
-        "voteShare": 2.22,
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Slovenia",
+        "voteShare": 5.67,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Slovenia"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Slovenia"
+      },
+      {
+        "election": "2018 Slovenian parliamentary election",
+        "date": "2018-06-03",
+        "voteShare": 4.93,
+        "votes": 43889,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386351684",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2014 Slovenian parliamentary election",
+        "date": "2014-07-13",
+        "voteShare": 10.18,
+        "votes": 88968,
+        "seats": 10,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386375766",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2011 Slovenian parliamentary election",
+        "date": "2011-12-04",
+        "voteShare": 6.97,
+        "votes": 76853,
+        "seats": 6,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1304835452",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2008 Slovenian parliamentary election",
+        "date": "2008-09-21",
+        "voteShare": 7.45,
+        "votes": 78353,
+        "seats": 7,
+        "totalSeats": 88,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379525131",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2004 Slovenian parliamentary election",
+        "date": "2004-10-03",
+        "voteShare": 4.04,
+        "votes": 39150,
+        "seats": 4,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1367374300",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2000 Slovenian parliamentary election",
+        "date": "2000-10-15",
+        "voteShare": 5.17,
+        "votes": 55634,
+        "seats": 4,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390467900",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1996 Slovenian parliamentary election",
+        "date": "1996-11-10",
+        "voteShare": 4.32,
+        "votes": 46152,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1294557322",
+        "checkedAt": "2026-12-24"
       }
     ],
     "epGroup": "Renew",
@@ -78446,7 +78938,8 @@
     ],
     "historicalEvents": [
       "Merged with Good State to form the Party of Generations on 17 May 2025."
-    ]
+    ],
+    "leader": "Vlado Dimovski"
   },
   {
     "id": "epm-si-not",
@@ -78962,7 +79455,7 @@
     "europeanAffiliations": [],
     "website": "https://slovenskypatriot.sk",
     "status": "defunct",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -78981,6 +79474,11 @@
         "label": "Slovak Interior Ministry · party register",
         "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228223",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, headquarters",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389032996",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -79014,7 +79512,14 @@
     "historicalEvents": [
       "The party was dissolved and entered liquidation on 3 February 2026."
     ],
-    "notes": "The register still lists the liquidation as open."
+    "notes": "The register still lists the liquidation as open.",
+    "leader": "Miroslav Radačovský",
+    "founders": [
+      "Miroslav Radačovský"
+    ],
+    "headquarters": [
+      "Hnilec"
+    ]
   },
   {
     "id": "epm-sk-pirati",
@@ -79035,7 +79540,7 @@
     ],
     "website": "https://www.slovenskipirati.sk/",
     "status": "defunct",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -79059,6 +79564,11 @@
         "label": "FirmyPlus · company register entry, August 2026",
         "url": "https://firmyplus.sk/firma/42233836",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389007380",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -79090,7 +79600,11 @@
     "historicalEvents": [
       "The civic association behind the party is recorded as in liquidation."
     ],
-    "notes": "PPDB reports dissolution by the Interior Ministry on 23 June 2021. The date was not independently confirmed. The European Pirate Party still listed the group in December 2026."
+    "notes": "PPDB reports dissolution by the Interior Ministry on 23 June 2021. The date was not independently confirmed. The European Pirate Party still listed the group in December 2026.",
+    "leader": "Silvester Buček",
+    "headquarters": [
+      "Bratislava"
+    ]
   },
   {
     "id": "epm-sk-smerodina",
@@ -96458,7 +96972,7 @@
     "englishName": "Prasino & Mov",
     "abbreviation": "P&M",
     "status": "defunct",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -96469,6 +96983,11 @@
         "label": "Wikipedia contributors · end of the alliance (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Prasino%2BMov",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035317",
+        "checkedAt": "2026-12-24"
       }
     ],
     "transliteration": "Prasino & Mob",
@@ -96499,6 +97018,9 @@
     "dissolved": "2023-07",
     "historicalEvents": [
       "Volt Greece and the Party for the Animals left in July 2023, after the alliance won no seats in June."
+    ],
+    "headquarters": [
+      "Athens"
     ]
   },
   {
@@ -101115,14 +101637,57 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388980466",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · split from, position, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388980466",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "wikidata",
     "preReviewStatus": "active",
     "dissolved": "2013-02",
     "historicalEvents": [
       "Last statement in February 2013. It has not contested a national election since 2002."
+    ],
+    "splitFrom": [
+      "Hungarian Social Democratic Party"
+    ],
+    "position": "centre-left",
+    "results": [
+      {
+        "election": "2006 Hungarian parliamentary election",
+        "date": "2006-04-09",
+        "seats": 0,
+        "totalSeats": 386,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392915531",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2002 Hungarian parliamentary election",
+        "date": "2002-04-07",
+        "seats": 0,
+        "totalSeats": 386,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1355332041",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1998 Hungarian parliamentary election",
+        "date": "1998-05-10",
+        "seats": 0,
+        "totalSeats": 386,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392915523",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1994 Hungarian parliamentary election",
+        "date": "1994-05-08",
+        "seats": 0,
+        "totalSeats": 386,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386902592",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -104773,7 +105338,7 @@
     "englishName": "Action – Italia Viva",
     "abbreviation": "Az-IV",
     "status": "defunct",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -104784,6 +105349,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034471",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034471",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q114246565",
@@ -104808,6 +105378,19 @@
     "dissolved": "2023-10-19",
     "historicalEvents": [
       "Joint list and parliamentary group, ended in October 2023."
+    ],
+    "leader": "Carlo Calenda",
+    "results": [
+      {
+        "election": "2022 Italian general election",
+        "date": "2022-09-25",
+        "voteShare": 7.78,
+        "votes": 2339722,
+        "seats": 21,
+        "totalSeats": 400,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389034471",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -107784,7 +108367,7 @@
     "nativeName": "Italia Sovrana e Popolare",
     "englishName": "Sovereign and Popular Italy",
     "status": "defunct",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -107799,6 +108382,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034017",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034017",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q113490502",
@@ -107828,6 +108416,19 @@
     ],
     "historicalEvents": [
       "Alliance disbanded after the 2022 election. Some members formed Sovereign Popular Democracy."
+    ],
+    "leader": "Francesco Toscano",
+    "results": [
+      {
+        "election": "2022 Italian general election",
+        "date": "2022-09-25",
+        "voteShare": 1.24,
+        "votes": 404095,
+        "seats": 0,
+        "totalSeats": 400,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389034017",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -115037,7 +115638,7 @@
     "regions": [],
     "nativeName": "Alianța pentru Unirea Românilor",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -115047,6 +115648,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1393007297",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378232418",
         "checkedAt": "2026-12-24"
       }
     ],
@@ -115063,7 +115669,16 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "results": [
+      {
+        "election": "2019 Moldovan parliamentary election",
+        "date": "2019-02-24",
+        "voteShare": 5.9,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378232418",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "md-cub",
@@ -116651,7 +117266,7 @@
     "englishName": "Albanian Alternative",
     "abbreviation": "AA",
     "status": "merged",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -116670,6 +117285,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391061229",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391061229",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q4709066",
@@ -116707,6 +117327,55 @@
         "voteShare": 1.91,
         "seats": 2,
         "source": "https://en.wikipedia.org/wiki/2023_Montenegrin_parliamentary_election"
+      },
+      {
+        "election": "2020 Montenegrin parliamentary election",
+        "date": "2020-08-30",
+        "voteShare": 1.58,
+        "votes": 6488,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391061229",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2016 Montenegrin parliamentary election",
+        "date": "2016-10-16",
+        "voteShare": 0.89,
+        "votes": 3394,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391061229",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2012 Montenegrin parliamentary election",
+        "date": "2012-10-14",
+        "voteShare": 1.05,
+        "votes": 3824,
+        "seats": 1,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391061229",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2009 Montenegrin parliamentary election",
+        "date": "2009-03-29",
+        "voteShare": 0.9,
+        "votes": 2898,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391061229",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2006 Montenegrin parliamentary election",
+        "date": "2006-09-10",
+        "voteShare": 0.78,
+        "votes": 2656,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1368721568",
+        "checkedAt": "2026-12-24"
       }
     ],
     "parliamentaryRepresentation": [],
@@ -116738,7 +117407,8 @@
         "url": "https://en.wikipedia.org/wiki/Albanian_Alternative"
       }
     ],
-    "formerGovernmentRole": "opposition"
+    "formerGovernmentRole": "opposition",
+    "leader": "Nik Gjeloshaj"
   },
   {
     "id": "me-albanian-forum",
@@ -116821,7 +117491,7 @@
     "regions": [],
     "nativeName": "Aleksa i Dritan – Hrabro se broji!",
     "status": "defunct",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -116837,6 +117507,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035548",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, predecessors, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389035548",
+        "checkedAt": "2026-12-24"
       }
     ],
     "color": "#33691E",
@@ -116859,6 +117534,27 @@
     "dissolved": "2023-07",
     "historicalEvents": [
       "Coalition formed for the June 2023 election and ended in July 2023."
+    ],
+    "leader": "Aleksa Bečić",
+    "founders": [
+      "Aleksa Bečić",
+      "Dritan Abazović"
+    ],
+    "predecessors": [
+      "Peace is Our Nation",
+      "In Black and White"
+    ],
+    "results": [
+      {
+        "election": "2023 Montenegrin parliamentary election",
+        "date": "2023-06-11",
+        "voteShare": 12.5,
+        "votes": 37730,
+        "seats": 11,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035548",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -117582,7 +118278,7 @@
     "englishName": "Workers' Party",
     "abbreviation": "RP",
     "status": "merged",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -117606,6 +118302,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392498702",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392498702",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q26915597",
@@ -117633,6 +118334,52 @@
     ],
     "historicalEvents": [
       "Dissolved on 4 November 2025 after its members joined New Serb Democracy."
+    ],
+    "leader": "Maksim Vučinić",
+    "founders": [
+      "Janko Vučinić"
+    ],
+    "results": [
+      {
+        "election": "2023 Montenegrin parliamentary election",
+        "date": "2023-06-11",
+        "voteShare": 14.74,
+        "votes": 44565,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392498702",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2020 Montenegrin parliamentary election",
+        "date": "2020-08-30",
+        "voteShare": 32.55,
+        "votes": 133261,
+        "seats": 1,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392498702",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2016 Montenegrin parliamentary election",
+        "date": "2016-10-16",
+        "voteShare": 20.32,
+        "votes": 77784,
+        "seats": 1,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392498702",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2012 Montenegrin parliamentary election",
+        "date": "2012-10-14",
+        "voteShare": 22.82,
+        "votes": 82773,
+        "seats": 1,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392498702",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -120178,10 +120925,15 @@
         "label": "Wikipedia contributors · 1921 merger (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Partito_Popolare",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389033366",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "merged",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -120194,6 +120946,10 @@
     ],
     "successors": [
       "Unione Politica Maltese"
+    ],
+    "leader": "Ignazio Panzavecchia",
+    "founders": [
+      "Sigismondo Savona"
     ]
   },
   {
@@ -126628,7 +127384,7 @@
     "englishName": "Civic Platform",
     "abbreviation": "PO",
     "status": "merged",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -126647,6 +127403,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388965573",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388965573",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q156868",
@@ -126680,11 +127441,11 @@
     "founded": "2001-01-24",
     "results": [
       {
-        "date": "2019-05-26",
-        "election": "2019 European Parliament election in Poland",
-        "voteShare": 23.67,
-        "seats": 12,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Poland"
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Poland",
+        "voteShare": 30.51,
+        "seats": 17,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Poland"
       },
       {
         "date": "2023-10-15",
@@ -126694,11 +127455,56 @@
         "source": "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election"
       },
       {
-        "date": "2024-06-09",
-        "election": "2024 European Parliament election in Poland",
-        "voteShare": 30.51,
-        "seats": 17,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Poland"
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Poland",
+        "voteShare": 23.67,
+        "seats": 12,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Poland"
+      },
+      {
+        "election": "2015 Polish parliamentary election",
+        "date": "2015-10-25",
+        "voteShare": 24.09,
+        "votes": 3661474,
+        "seats": 138,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1372754803",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2011 Polish parliamentary election",
+        "date": "2011-10-09",
+        "voteShare": 39.18,
+        "votes": 5629773,
+        "seats": 207,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1330939933",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2007 Polish parliamentary election",
+        "date": "2007-10-21",
+        "voteShare": 41.51,
+        "votes": 6701010,
+        "seats": 209,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375392640",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2005 Polish parliamentary election",
+        "date": "2005-09-25",
+        "voteShare": 24.14,
+        "votes": 2849259,
+        "seats": 133,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388877560",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2001 Polish parliamentary election",
+        "date": "2001-09-23",
+        "voteShare": 12.68,
+        "votes": 1651099,
+        "seats": 65,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379108029",
+        "checkedAt": "2026-12-24"
       }
     ],
     "dissolved": "2025-10-25",
@@ -126715,6 +127521,12 @@
         "checkedAt": "2023-10-15",
         "url": "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election"
       }
+    ],
+    "leader": "Donald Tusk (chairperson)",
+    "founders": [
+      "Donald Tusk",
+      "Andrzej Olechowski",
+      "Maciej Płażyński"
     ]
   },
   {
@@ -134070,7 +134882,7 @@
     "englishName": "Serbia Against Violence",
     "abbreviation": "SPN",
     "status": "defunct",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -134088,6 +134900,11 @@
       },
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389036260",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · successors, predecessors",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389036260",
         "checkedAt": "2026-12-24"
       }
@@ -134122,6 +134939,13 @@
     "dissolved": "2024-04",
     "historicalEvents": [
       "The coalition split in April 2024 over boycotting the Belgrade election. Part of it ran as Biram borbu."
+    ],
+    "successors": [
+      "We Choose Belgrade"
+    ],
+    "predecessors": [
+      "United for the Victory of Serbia",
+      "We Must"
     ]
   },
   {
@@ -134538,7 +135362,7 @@
     "englishName": "Together",
     "abbreviation": "Z",
     "status": "merged",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -134558,6 +135382,11 @@
         "label": "Wikipedia contributors · December 2024 merger (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Together_(Serbia)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders, headquarters, predecessors, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389033760",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q112341481",
@@ -134586,6 +135415,31 @@
     ],
     "successors": [
       "Demokratska stranka"
+    ],
+    "founders": [
+      "Biljana Stojković",
+      "Nebojša Zelenović",
+      "Aleksandar Jovanović Ćuta"
+    ],
+    "headquarters": [
+      "Belgrade"
+    ],
+    "predecessors": [
+      "Together for Serbia",
+      "Ecological Uprising",
+      "Assembly of Free Serbia"
+    ],
+    "results": [
+      {
+        "election": "2023 Serbian parliamentary election",
+        "date": "2023-12-17",
+        "voteShare": 24.32,
+        "votes": 902450,
+        "seats": 0,
+        "totalSeats": 250,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389033760",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -134620,12 +135474,17 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389023405",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389023405",
+        "checkedAt": "2026-12-24"
       }
     ],
     "founded": "2014",
     "website": "https://www.zelenastranka.rs",
     "status": "merged",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "qid": "Q24027940",
     "position": "centre-left",
@@ -134648,6 +135507,29 @@
         "seats": 1,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Green_Party_(Serbia)"
+      }
+    ],
+    "leader": "Goran Čabradi",
+    "results": [
+      {
+        "election": "2020 Serbian parliamentary election",
+        "date": "2020-06-21",
+        "voteShare": 0.24,
+        "votes": 7805,
+        "seats": 0,
+        "totalSeats": 250,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389023405",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2016 Serbian parliamentary election",
+        "date": "2016-04-24",
+        "voteShare": 0.65,
+        "votes": 23890,
+        "seats": 1,
+        "totalSeats": 250,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1373330542",
+        "checkedAt": "2026-12-24"
       }
     ]
   },
@@ -135099,9 +135981,14 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389002636",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, position, abbreviation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389002636",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "wikidata",
     "preReviewStatus": "active",
     "dissolved": "2006-06-11",
@@ -135110,7 +135997,10 @@
     ],
     "historicalEvents": [
       "Merged into Yabloko in June 2006 and continued as its Green Russia faction."
-    ]
+    ],
+    "leader": "Alexey Yablokov",
+    "position": "centre-left",
+    "abbreviation": "UGR"
   },
   {
     "id": "ru-greens",
@@ -135951,7 +136841,7 @@
     "englishName": "Party of Growth",
     "abbreviation": "ROST",
     "status": "defunct",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -135966,6 +136856,11 @@
         "label": "RTVI · Supreme Court liquidates the party, 20 November 2025",
         "url": "https://rtvi.com/news/partiya-rosta-likvidirovana-sudom-po-isku-minyusta-rossii/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, successors, predecessors, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389004933",
+        "checkedAt": "2026-12-24"
       }
     ],
     "transliteration": "Partiya rosta",
@@ -136006,6 +136901,14 @@
         "voteShare": 0.53,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2021_Russian_legislative_election"
+      },
+      {
+        "election": "2016 Russian legislative election",
+        "date": "2016-09-18",
+        "seats": 0,
+        "totalSeats": 450,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386057073",
+        "checkedAt": "2026-12-24"
       }
     ],
     "preReviewStatus": "active",
@@ -136013,6 +136916,13 @@
     "dissolved": "2025-11-20",
     "historicalEvents": [
       "The Supreme Court ordered the party’s liquidation on 20 November 2025 at the Justice Ministry’s request."
+    ],
+    "leader": "Boris Titov",
+    "successors": [
+      "New People"
+    ],
+    "predecessors": [
+      "Right Cause"
     ]
   },
   {
@@ -136563,9 +137473,14 @@
         "label": "Background · en.wikipedia.org",
         "url": "https://en.wikipedia.org/wiki/Animals'_Party",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · dissolved, leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389033602",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "wikidata",
     "results": [
       {
@@ -136574,11 +137489,33 @@
         "voteShare": 0.1,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
+      },
+      {
+        "election": "2018 Swedish general election",
+        "date": "2018-09-09",
+        "voteShare": 0.06,
+        "votes": 3648,
+        "seats": 0,
+        "totalSeats": 349,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387284732",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2014 Swedish general election",
+        "date": "2014-09-14",
+        "voteShare": 0.07,
+        "votes": 4093,
+        "seats": 0,
+        "totalSeats": 349,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386055145",
+        "checkedAt": "2026-12-24"
       }
     ],
     "abbreviation": "DjuP",
     "position": "single-issue",
-    "notes": "The board announced a pause on 14 July 2022 and did not contest that autumn’s election. PPDB lists dissolution on that date. The website link points to an archived copy because the former domain now hosts unrelated content."
+    "notes": "The board announced a pause on 14 July 2022 and did not contest that autumn’s election. PPDB lists dissolution on that date. The website link points to an archived copy because the former domain now hosts unrelated content.",
+    "dissolved": "2022-07-14",
+    "leader": "Simon Knutsson"
   },
   {
     "id": "se-ap",
@@ -156800,9 +157737,14 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032866",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, headquarters, predecessors, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389032866",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "wikidata",
     "parliamentaryRepresentation": [],
     "position": "centre",
@@ -156820,6 +157762,30 @@
         "seats": 9,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Concretely"
+      }
+    ],
+    "leader": "Janez Dular",
+    "founders": [
+      "Zdravko Počivalšek",
+      "Alojz Kovšca"
+    ],
+    "headquarters": [
+      "Ljubljana"
+    ],
+    "predecessors": [
+      "Modern Centre Party",
+      "GAS"
+    ],
+    "results": [
+      {
+        "election": "2022 Slovenian parliamentary election",
+        "date": "2022-04-24",
+        "voteShare": 3.41,
+        "votes": 40612,
+        "seats": 0,
+        "totalSeats": 90,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389032866",
+        "checkedAt": "2026-12-24"
       }
     ]
   },
@@ -158784,14 +159750,72 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388980973",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, position, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388980973",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "wikidata",
     "preReviewStatus": "active",
     "dissolved": "2022-03-23",
     "historicalEvents": [
       "Dissolved in March 2022."
+    ],
+    "leader": "Pavel Petrik",
+    "position": "centre-left",
+    "results": [
+      {
+        "election": "2012 Slovak parliamentary election",
+        "date": "2012-03-10",
+        "voteShare": 0.42,
+        "votes": 10832,
+        "seats": 0,
+        "totalSeats": 150,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375248558",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2002 Slovak parliamentary election",
+        "date": "2002-09-21",
+        "voteShare": 0.99,
+        "votes": 28365,
+        "seats": 0,
+        "totalSeats": 150,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378175140",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1992 Slovak parliamentary election",
+        "date": "1992-06-06",
+        "voteShare": 2.14,
+        "votes": 66010,
+        "seats": 0,
+        "totalSeats": 150,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388199192",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1992 Czechoslovak parliamentary election",
+        "date": "1992-06-06",
+        "voteShare": 0.85,
+        "votes": 81047,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1339000404",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1990 Slovak parliamentary election",
+        "date": "1990-06-09",
+        "voteShare": 3.49,
+        "votes": 117871,
+        "seats": 6,
+        "totalSeats": 150,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1324186385",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -161032,7 +162056,7 @@
     "englishName": "We for the Republic",
     "abbreviation": "NPR",
     "status": "defunct",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -161051,6 +162075,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389031932",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, position",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031932",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q107657299",
@@ -161076,7 +162105,9 @@
     "dissolved": "2024-03-14",
     "historicalEvents": [
       "Electoral alliance, ended in March 2024."
-    ]
+    ],
+    "leader": "Denise Bronzetti",
+    "position": "centre-left"
   },
   {
     "id": "sm-pdcs",
@@ -162843,7 +163874,7 @@
     "englishName": "Future Party",
     "abbreviation": "GP",
     "status": "defunct",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -162871,6 +163902,11 @@
         "label": "Report on the party’s dissolution",
         "url": "https://www.ntv.com.tr/gundem/resmilesti-gelecek-partisi-feshedildi-1738455",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, split from, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389029032",
+        "checkedAt": "2026-12-24"
       }
     ],
     "color": "#2DB34A",
@@ -162894,6 +163930,23 @@
     "dissolved": "2026-08-22",
     "historicalEvents": [
       "An extraordinary congress voted to dissolve the party on 22 August 2026."
+    ],
+    "leader": "Ahmet Davutoğlu",
+    "founders": [
+      "Ahmet Davutoğlu"
+    ],
+    "splitFrom": [
+      "Justice and Development Party"
+    ],
+    "results": [
+      {
+        "election": "2023 Turkish parliamentary election",
+        "date": "2023-05-14",
+        "seats": 10,
+        "totalSeats": 600,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389029032",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -162904,7 +163957,7 @@
     "englishName": "Peoples' Democratic Party",
     "abbreviation": "HDP",
     "status": "merged",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
       {
@@ -162923,6 +163976,11 @@
         "label": "Wikipedia (CC BY-SA 4.0) · party status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389017653",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, predecessors, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389017653",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q15123187",
@@ -162967,6 +164025,32 @@
     ],
     "historicalEvents": [
       "Its members moved to the party now named the Peoples’ Equality and Democracy Party on 15 October 2023."
+    ],
+    "leader": "Sultan Özcan",
+    "predecessors": [
+      "Peace and Democracy Party"
+    ],
+    "results": [
+      {
+        "election": "November 2015 Turkish general election",
+        "date": "2015-11-01",
+        "voteShare": 10.76,
+        "votes": 5148085,
+        "seats": 59,
+        "totalSeats": 550,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388129861",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "June 2015 Turkish general election",
+        "date": "2015-06-07",
+        "voteShare": 13.12,
+        "votes": 6058489,
+        "seats": 80,
+        "totalSeats": 550,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1376937034",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -166373,14 +167457,62 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389010575"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389010575",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "wikidata",
     "preReviewStatus": "active",
     "dissolved": "2020",
     "historicalEvents": [
       "Abolished in 2020."
+    ],
+    "leader": "Slobodan Petrović",
+    "results": [
+      {
+        "election": "2019 Kosovan parliamentary election",
+        "date": "2019-10-06",
+        "voteShare": 0.22,
+        "votes": 1859,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374771869",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2017 Kosovan parliamentary election",
+        "date": "2017-06-11",
+        "voteShare": 0.49,
+        "votes": 3539,
+        "seats": 1,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1279949002",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2014 Kosovan parliamentary election",
+        "date": "2014-06-08",
+        "voteShare": 0.05,
+        "votes": 379,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1339431147",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2010 Kosovan parliamentary election",
+        "date": "2010-12-12",
+        "voteShare": 2.05,
+        "votes": 14352,
+        "seats": 8,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386452257",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -169009,10 +170141,15 @@
         "label": "A2 News · merger into LZHK, 31 January 2025",
         "url": "https://a2news.com/english/shqiperia/politike/bindja-demokratike-bashkohet-me-lzhk-topollaj-ofrojme-nje-opo-i1139240",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, split from, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031428",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "merged",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "qid": "Q65307660",
     "colorSource": "Wikipedia · Democratic Conviction",
@@ -169026,7 +170163,26 @@
     "successors": [
       "Lëvizja për Zhvillim Kombëtar"
     ],
-    "notes": "The January 2025 report described the merger’s legal steps as in their final phase. PPDB dates completion to 4 February 2025."
+    "notes": "The January 2025 report described the merger’s legal steps as in their final phase. PPDB dates completion to 4 February 2025.",
+    "leader": "Astrit Patozi",
+    "headquarters": [
+      "Tirana"
+    ],
+    "splitFrom": [
+      "Democratic Party"
+    ],
+    "results": [
+      {
+        "election": "2021 Albanian parliamentary election",
+        "date": "2021-04-25",
+        "voteShare": 0.52,
+        "votes": 8239,
+        "seats": 0,
+        "totalSeats": 140,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389302829",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "al-djathtas-1912",
@@ -170362,10 +171518,15 @@
         "label": "VOL.AT · CPÖ and Freisinnige unite as CFU, 29 January 2026",
         "url": "https://www.vol.at/freisinnige-und-cpoe-vereinen-sich-zur-cfu/9955664",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389000292",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "merged",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "qid": "Q578350",
     "europeanAffiliations": [
@@ -170381,6 +171542,49 @@
     ],
     "successors": [
       "Christlich Freisinnige Union"
+    ],
+    "leader": "Alfred Kuchar",
+    "results": [
+      {
+        "election": "2019 Austrian legislative election",
+        "date": "2019-09-29",
+        "voteShare": 0.01,
+        "votes": 260,
+        "seats": 0,
+        "totalSeats": 183,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374632009",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2017 Austrian legislative election",
+        "date": "2017-10-15",
+        "voteShare": 0.01,
+        "votes": 425,
+        "seats": 0,
+        "totalSeats": 183,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374859662",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2013 Austrian legislative election",
+        "date": "2013-09-29",
+        "voteShare": 0.14,
+        "votes": 6647,
+        "seats": 0,
+        "totalSeats": 183,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1369094764",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2008 Austrian legislative election",
+        "date": "2008-09-28",
+        "voteShare": 0.64,
+        "votes": 31080,
+        "seats": 0,
+        "totalSeats": 183,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1369130066",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -170990,6 +172194,11 @@
         "label": "Nashe Mnenie · formation of the bloc in October 2009",
         "url": "https://nmn.media/articles/2663",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "PPDB · byBNB · leadership",
+        "url": "https://platelru.github.io/ppdb/party/byBNB/",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "defunct",
@@ -171002,7 +172211,8 @@
     "historicalEvents": [
       "Talks on a joint presidential candidate failed in July 2010 and left the bloc paralysed. Member parties then backed separate candidates."
     ],
-    "notes": "No formal dissolution act was found. The end year reflects the failure of the bloc’s joint candidacy."
+    "notes": "No formal dissolution act was found. The end year reflects the failure of the bloc’s joint candidacy.",
+    "leader": "Alyaksandr Milinkevich"
   },
   {
     "id": "be-liberal-democrats",
@@ -182959,16 +184169,37 @@
         "label": "Ideology · English Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390725055",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390725055",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "defunct",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "quality": "curated",
     "qid": "Q131933332",
     "preReviewStatus": "active",
     "dissolved": "2015",
     "historicalEvents": [
       "Dissolved in 2015."
+    ],
+    "leader": "Mieczysław Janosz",
+    "headquarters": [
+      "Bielsko-Biała"
+    ],
+    "results": [
+      {
+        "election": "2001 Polish parliamentary election",
+        "date": "2001-09-23",
+        "voteShare": 0.01,
+        "votes": 1457,
+        "seats": 0,
+        "totalSeats": 460,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390725055",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -194103,10 +195334,24 @@
         "label": "Forced dissolution · 2025-06-17 · www.themoscowtimes.com",
         "url": "https://www.themoscowtimes.com/2025/06/17/russias-supreme-court-disbands-civic-initiative-party-a89471",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, split from, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389030876",
+        "checkedAt": "2026-12-24"
       }
     ],
     "quality": "curated",
-    "results": [],
+    "results": [
+      {
+        "election": "2016 Russian legislative election",
+        "date": "2016-09-18",
+        "seats": 0,
+        "totalSeats": 450,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389030876",
+        "checkedAt": "2026-12-24"
+      }
+    ],
     "parliamentaryRepresentation": [],
     "distinctOrganization": true,
     "position": "centre-right",
@@ -194121,7 +195366,12 @@
     "status": "defunct",
     "manualSelectable": true,
     "dissolved": "2025",
-    "legalStatus": "Forced dissolution (2025)"
+    "legalStatus": "Forced dissolution (2025)",
+    "leader": "Andrey Nechayev",
+    "splitFrom": [
+      "Civil Initiatives Committee"
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "ru-ros",
@@ -194157,10 +195407,41 @@
         "label": "Forced dissolution · 2025-07-21 · atlas.vyborov.org",
         "url": "https://atlas.vyborov.org/en/articles/58",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, predecessors, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389005677",
+        "checkedAt": "2026-12-24"
       }
     ],
     "quality": "curated",
-    "results": [],
+    "results": [
+      {
+        "election": "2003 Russian legislative election",
+        "date": "2003-12-07",
+        "votes": 5470429,
+        "seats": 38,
+        "totalSeats": 450,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389005677",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1999 Russian legislative election",
+        "date": "1999-12-19",
+        "seats": 2,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389967641",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1995 Russian legislative election",
+        "date": "1995-12-17",
+        "votes": 1112873,
+        "seats": 9,
+        "totalSeats": 450,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389005677",
+        "checkedAt": "2026-12-24"
+      }
+    ],
     "parliamentaryRepresentation": [],
     "distinctOrganization": true,
     "position": "left",
@@ -194175,7 +195456,12 @@
     "status": "defunct",
     "manualSelectable": true,
     "dissolved": "2025",
-    "legalStatus": "Forced dissolution (2025)"
+    "legalStatus": "Forced dissolution (2025)",
+    "leader": "Sergey Baburin",
+    "predecessors": [
+      "Russian Platform of the CPSU"
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "ru-civilian-power",
@@ -194216,10 +195502,34 @@
         "label": "Forced dissolution · 2025-01-15 · atlas.vyborov.org",
         "url": "https://atlas.vyborov.org/en/articles/58",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, successors, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388998934",
+        "checkedAt": "2026-12-24"
       }
     ],
     "quality": "curated",
-    "results": [],
+    "results": [
+      {
+        "election": "2016 Russian legislative election",
+        "date": "2016-09-18",
+        "seats": 0,
+        "totalSeats": 450,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386057073",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2007 Russian legislative election",
+        "date": "2007-12-02",
+        "voteShare": 1.07,
+        "votes": 733604,
+        "seats": 0,
+        "totalSeats": 450,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386441731",
+        "checkedAt": "2026-12-24"
+      }
+    ],
     "parliamentaryRepresentation": [],
     "distinctOrganization": true,
     "position": "centre to centre-right",
@@ -194237,7 +195547,12 @@
     "status": "defunct",
     "manualSelectable": true,
     "dissolved": "2025",
-    "legalStatus": "Forced dissolution (2025)"
+    "legalStatus": "Forced dissolution (2025)",
+    "leader": "Kirill Bykanin",
+    "successors": [
+      "Right Cause"
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "dk-piratpartiet",
