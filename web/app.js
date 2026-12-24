@@ -25,6 +25,7 @@ const ppdb = new Map();
 let rulingList;
 let europeanProfiles;
 let internationals = [];
+let ideologyEvidence = {};
 const sortNames = new Intl.Collator('en', { sensitivity: 'base' });
 let geography, store, state, map, partyPanel, catalog, imported, curated, review, logos;
 let activeTerritory = null;
@@ -114,7 +115,7 @@ function rebuildCatalog() {
     const party = merged.parties.get(id);
     if (party) merged.parties.set(id, enrichFromPpdb(party, row, state.overrides[id]));
   }
-  applyInternationals(merged.parties, internationals);
+  applyInternationals(merged.parties, internationals, ideologyEvidence, { ...state.overrides, ...custom });
   applyIdeologies(merged.parties, { ...state.overrides, ...custom });
   applyRepresentation(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.chambers, { ...state.overrides, ...custom });
   linkOrganizations(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.organizations, seatData.chambers, { ...state.overrides, ...custom });
@@ -2295,11 +2296,12 @@ async function start() {
     localData('/data/ruling-list.json', null),
     localData('/data/europe-profiles.json', {}), localData('/data/internationals.json', []),
     localData('/data/parliaments.json', []), localData('/data/affiliates.json', []), localData('/data/legislators.json', {}),
-    localData('/data/affiliate-parties.json', []),
+    localData('/data/affiliate-parties.json', []), localData('/data/ideology-evidence.json', {}),
   ]);
-  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster, research, registry, chambers, organizations, legislators, affiliateParties] = values;
+  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster, research, registry, chambers, organizations, legislators, affiliateParties, evidence] = values;
   seatData = { chambers, organizations, legislators };
   internationals = Array.isArray(registry) ? registry : [];
+  ideologyEvidence = evidence;
   europeanProfiles = research;
   rulingList = roster;
   geography = { ...geo, countries: [...geo.countries].sort((a, b) => sortNames.compare(a.name, b.name)) };

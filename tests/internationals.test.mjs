@@ -1,12 +1,16 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { catalog } from '../scripts/catalog-coverage.mjs';
-import { applyInternationals, internationalIndex, withInternationalProfile } from '../web/internationals.js';
+import { internationalIndex, withInternationalProfile } from '../web/internationals.js';
 import { searchParty } from '../web/parties.js';
+import { canonicalIdeologies, completeIdeologies } from '../web/ideologies.js';
 import { readData } from '../scripts/shared.mjs';
+import { appCatalog } from './app-catalog.mjs';
 
 const registry = readData('internationals');
 const curated = readData('curated-left');
+const evidence = readData('ideology-evidence');
+const applied = appCatalog().parties;
 const CATEGORIES = new Set(['Marxist–Leninist', 'Maoist', 'Anti-revisionist', 'Trotskyist', 'Left communist', 'Left socialist',
   'Revolutionary Marxist (multi-tendency)', 'Democratic socialist / broad left', 'Anti-imperialist front', 'Pan-Africanist socialist',
   'Anarchist', 'Mass / front organization',
@@ -32,7 +36,12 @@ test('every workbook international has a category, tendency and ideologies', () 
     for (const url of [entry.website, entry.wikipedia].filter(Boolean)) assert.match(url, /^https:\/\//);
     assert.ok(entry.sources.length, entry.id);
     // Youth, labour, peace and other mass bodies never pass an ideology to parties.
-    if (entry.category === 'Mass / front organization') assert.equal(entry.inheritIdeologies, false, entry.id);
+    if (entry.category === 'Mass / front organization') assert.equal(entry.inheritance, 'none', entry.id);
+    assert.ok(['strong', 'conditional', 'none'].includes(entry.inheritance), entry.id);
+    assert.equal(entry.inheritance === 'none', !entry.inherits?.length, entry.id);
+    assert.ok(['self-declared', 'independent', 'tentative'].includes(entry.ideologyReview.basis), entry.id);
+    // What a member takes over is part of what the international itself stands for.
+    for (const tag of entry.inherits ?? []) assert.ok(completeIdeologies(entry.ideologies).includes(tag), `${entry.id}: ${tag}`);
   }
 });
 
@@ -44,40 +53,110 @@ test('every roster label resolves to exactly one international', () => {
   assert.equal(new Set(all).size, all.length);
 });
 
-test('sections without their own ideology inherit it from the most specific international', () => {
-  const index = internationalIndex(registry);
-  const own = withInternationalProfile({ id: 'x', ideologies: ['Socialism'], position: 'left', rosterLinks: [{ international: 'FI / Fourth International', role: 'Section' }] }, index);
-  assert.deepEqual(own.ideologies, ['Socialism']);
-  assert.equal(own.ideologiesInheritedFrom, undefined);
-  assert.equal(own.internationalProfiles[0].category, 'Trotskyist');
-  const mixed = withInternationalProfile({ id: 'y', rosterLinks: [
-    { international: 'PI / Progressive International', role: 'Member' },
-    { international: 'FI / Fourth International', role: 'Section' },
-    { international: 'L5I / League for the Fifth International (1984–2025)', role: 'Former / historical' },
-  ] }, index);
-  assert.equal(mixed.ideologiesInheritedFrom.id, 'fi-usfi');
-  assert.ok(mixed.ideologies.includes('Trotskyism'));
-  assert.equal(mixed.position, 'far-left');
-  assert.equal(mixed.positionInheritedFrom.id, 'fi-usfi');
-  // Broad fronts can supply an ideology but not a single position.
-  const broad = withInternationalProfile({ id: 'z', rosterLinks: [{ international: 'FSP / São Paulo Forum', role: 'Member' }] }, index);
-  assert.equal(broad.ideologiesInheritedFrom.id, 'fsp');
-  assert.equal(broad.position, undefined);
+const index = internationalIndex(registry);
+const linked = (roles, rest = {}) => withInternationalProfile({ id: 'x', rosterLinks: roles.map(([international, role]) => ({ international, role })), ...rest }, index);
+const basisOf = (party, tag) => (party.ideologyBasis ?? []).find(entry => entry.ideology === tag)?.sources;
+
+test('members of a centralized international take over its doctrine and keep their own labels', () => {
+  const section = linked([['RCI / Revolutionary Communist International', 'Section']], { ideologies: ['Republicanism'], position: 'left' });
+  assert.equal(section.ideologies[0], 'Republicanism');
+  for (const tag of ['Grantism', 'Trotskyism', 'Communism', 'Marxism']) assert.ok(section.ideologies.includes(tag), tag);
+  assert.deepEqual(section.ownIdeologies, ['Republicanism']);
+  assert.equal(section.position, 'left');
+  const [source] = basisOf(section, 'Grantism');
+  assert.equal(source.basis, 'inherited');
+  assert.equal(source.international.id, 'rci');
+  assert.equal(source.relationship, 'member');
+  assert.equal(new Set(section.ideologies).size, section.ideologies.length);
 });
 
-test('the merged catalog leaves no roster profile without an ideology', () => {
-  const parties = new Map([...catalog.parties].filter(([id, party]) => party.id === id && party.rosterLinks?.length));
-  const before = [...parties.values()].filter(party => !party.ideologies?.length).length;
-  assert.ok(before > 0);
-  applyInternationals(parties, registry);
-  for (const party of parties.values()) {
-    assert.ok(party.ideologies?.length, party.id);
-    assert.ok(party.internationalProfiles?.length, party.id);
+test('broad alliances, meetings and informal ties pass nothing on', () => {
+  for (const [label, role] of [
+    ['IMCWP / International Meeting of Communist and Workers’ Parties', 'Attendance (2024)'], ['PI / Progressive International', 'Member'],
+    ['IST / International Socialist Tendency', 'Observer'], ['RCI / Revolutionary Communist International', 'Reported presence; section status unconfirmed'],
+  ]) {
+    const party = linked([[label, role]], { ideologies: ['Democratic socialism'] });
+    assert.deepEqual(party.ideologies, ['Democratic socialism'], label);
+    assert.equal(party.ideologyBasis, undefined, label);
   }
-  const inherited = [...parties.values()].filter(party => party.ideologiesInheritedFrom);
-  assert.equal(inherited.length, before);
-  const sample = inherited[0];
-  assert.ok(searchParty(sample, sample.internationalProfiles[0].category));
+});
+
+test('a former member keeps the doctrine only as history, unless evidence shows it still holds it', () => {
+  const label = 'IST / International Socialist Tendency';
+  const former = linked([[label, 'Former / historical']], { ideologies: ['Socialism'] });
+  assert.deepEqual(former.ideologies, ['Socialism']);
+  assert.ok(former.historicalIdeologies.some(entry => entry.ideology === 'Cliffism'));
+  const evidence = { claims: [{ ideologies: ['Cliffism'], basis: 'lineage', period: 'current', confidence: 'medium', url: 'https://example.org' }] };
+  const still = withInternationalProfile({ id: 'x', ideologies: ['Socialism'], rosterLinks: [{ international: label, role: 'Former / historical' }] }, index, evidence);
+  assert.ok(still.ideologies.includes('Cliffism'));
+  assert.ok(!still.historicalIdeologies?.some(entry => entry.ideology === 'Cliffism'));
+});
+
+test('verified party information wins over an international', () => {
+  const roster = [{ international: 'RCI / Revolutionary Communist International', role: 'Section' }];
+  // A Marxist–Leninist party does not become Trotskyist through a mistaken or tactical link.
+  assert.ok(!withInternationalProfile({ id: 'x', ideologies: ['Marxism–Leninism'], rosterLinks: roster }, index).ideologies.includes('Trotskyism'));
+  const refused = withInternationalProfile({ id: 'x', ideologies: ['Trotskyism'], rosterLinks: roster }, index, { notInherited: [{ ideologies: ['Grantism'], international: 'rci', url: 'https://example.org' }] });
+  assert.ok(!refused.ideologies.includes('Grantism'));
+  const edited = withInternationalProfile({ id: 'x', ideologies: ['Liberalism'], rosterLinks: roster }, index, undefined, { ideologies: ['Liberalism'] });
+  assert.deepEqual(edited.ideologies, ['Liberalism']);
+});
+
+test('changing an affiliation changes the inherited ideologies', () => {
+  const party = { id: 'x', ideologies: ['Socialism'], internationalAffiliations: ['RCI / Revolutionary Communist International'], rosterLinks: [{ international: 'RCI / Revolutionary Communist International', role: 'Section' }] };
+  assert.ok(withInternationalProfile(party, index).ideologies.includes('Grantism'));
+  const moved = { ...party, internationalAffiliations: ['IST / International Socialist Tendency'] };
+  const result = withInternationalProfile(moved, index, undefined, { internationalAffiliations: moved.internationalAffiliations });
+  assert.ok(result.ideologies.includes('Cliffism') && !result.ideologies.includes('Grantism'));
+  // The stored record never changes, so nothing goes stale.
+  assert.deepEqual(party.ideologies, ['Socialism']);
+});
+
+test('shared doctrine without membership is shown as such', () => {
+  const party = catalog.parties.get('de-revolinks');
+  const result = withInternationalProfile(party, index, evidence['de-revolinks']);
+  assert.ok(result.ideologies.includes('Cliffism') && result.ideologies.includes('Trotskyism'));
+  assert.equal(result.internationalTies[0].international.id, 'ist');
+  assert.equal(result.internationalTies[0].relationship, 'tradition');
+  assert.ok(!(result.internationalAffiliations ?? []).some(label => label.startsWith('IST')));
+  assert.ok(searchParty(result, 'Cliffite'));
+  assert.ok(searchParty(result, 'International Socialist Tendency'));
+});
+
+test('ideology evidence names known parties, canonical labels, sources and confidence', () => {
+  const ids = new Set(registry.map(entry => entry.id));
+  for (const [id, record] of Object.entries(evidence)) {
+    assert.equal(applied.get(id)?.id, id, id);
+    assert.ok(record.claims?.length || record.relationships?.length || record.notInherited?.length, id);
+    const current = [];
+    for (const claim of record.claims ?? []) {
+      assert.deepEqual(canonicalIdeologies(claim.ideologies), claim.ideologies, id);
+      assert.ok(['self-declared', 'programme', 'independent', 'informal', 'alignment', 'lineage'].includes(claim.basis), id);
+      assert.ok(['current', 'historical'].includes(claim.period), id);
+      assert.ok(['high', 'medium', 'low'].includes(claim.confidence), id);
+      if (claim.international) assert.ok(ids.has(claim.international), `${id}: ${claim.international}`);
+      current.push(...claim.ideologies.map(tag => tag + claim.period));
+    }
+    assert.equal(new Set(current).size, current.length, `${id} repeats a label`);
+    for (const tie of record.relationships ?? []) assert.ok(ids.has(tie.international) && tie.relationship && ['current', 'historical'].includes(tie.period), id);
+    for (const row of [...record.claims ?? [], ...record.relationships ?? [], ...record.notInherited ?? []]) assert.match(row.url, /^https?:\/\//, id);
+  }
+});
+
+test('the applied catalog has traceable, unique labels and no rival doctrines from an international', () => {
+  const rivals = ['Trotskyism', 'Marxism–Leninism', 'Left communism', 'Anarchism'];
+  for (const [id, party] of applied) {
+    if (party.id !== id) continue;
+    const tags = party.ideologies ?? [];
+    assert.equal(new Set(tags).size, tags.length, id);
+    assert.deepEqual(new Set(completeIdeologies(tags)), new Set(tags), id);
+    const own = new Set(party.ownIdeologies ?? tags);
+    const added = tags.filter(tag => !own.has(tag));
+    const explained = new Set(completeIdeologies([...own, ...(party.ideologyBasis ?? []).map(entry => entry.ideology)]));
+    for (const tag of added) assert.ok(explained.has(tag), `${id}: ${tag}`);
+    for (const { ideology } of party.historicalIdeologies ?? []) assert.ok(!tags.includes(ideology), `${id}: ${ideology}`);
+    if (added.length) assert.ok(rivals.filter(tag => tags.includes(tag)).length <= Math.max(1, rivals.filter(tag => own.has(tag)).length), `${id}: ${tags}`);
+  }
 });
 
 test('members of tendency-specific internationals do not keep only a generic ideology', () => {
