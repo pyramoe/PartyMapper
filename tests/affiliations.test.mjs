@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { directory } from '../scripts/catalog-coverage.mjs';
-import { applyRepresentation, createAffiliations, TYPES, majorityOf, orderGroups, seatPositions } from '../web/affiliations.js';
+import { applyRepresentation, currentChambers, createAffiliations, TYPES, majorityOf, orderGroups, seatPositions } from '../web/affiliations.js';
 
 const json = file => JSON.parse(readFileSync(new URL('../data/' + file, import.meta.url), 'utf8'));
 const chambers = json('parliaments.json'), organizations = json('affiliates.json'), legislators = json('legislators.json'), logos = json('logo-index.json');
@@ -173,4 +173,20 @@ test('Spain shows the Cortes constituted on 23 December 2026', () => {
   // Those who gave up the seat are out and their successors are in.
   const names = deputies.map(person => person.name).join('|');
   assert.ok(/Montávez/.test(names) && /García Berrio/.test(names) && !/Pedro Sánchez|Urtasun/.test(names));
+});
+
+test('a newly elected parliament stands in for the outgoing one', () => {
+  const house = { id: 'xx:house', name: 'House', groups: [] }, elected = { ...house, id: 'xx:house:elected', incoming: true };
+  assert.deepEqual(currentChambers([house, elected, { id: 'xx:old', lapsed: 'Old' }]), [elected]);
+  assert.deepEqual(currentChambers([house]), [house]);
+  assert.equal(data.chambersFor('US')[0].id, 'us:house-of-representatives:elected');
+  assert.equal(data.chambersFor('US', 'US-AZ')[0].incoming, true);
+  assert.equal(directory.lookup('nz-nat').parliamentaryRepresentation[0].seats, 40);
+  // The Senate takes its first members from the election of 20 December 2026; the president appoints the rest.
+  const senate = chambers.find(chamber => chamber.id === 'gn:senate:elected');
+  assert.equal(senate.groups.reduce((sum, group) => sum + group.seats, 0), 81);
+  for (const chamber of chambers.filter(chamber => chamber.region && chamber.incoming)) {
+    const sitting = chambers.find(row => row.id + ':elected' === chamber.id);
+    assert.equal(chamber.seats, sitting.seats, chamber.id);
+  }
 });

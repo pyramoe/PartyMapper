@@ -1,4 +1,4 @@
-// Leaders, offices, positions and dates of alliances that are defined in code, each
+// Leaders, government roles, offices, positions and dates of alliances that are defined in code, each
 // from the infobox of the Wikipedia revision beside it. Alliances kept in data/ hold
 // theirs on their own record. A field without a reliable source stays out.
 // ID, language and revision, article, fields.
@@ -6,7 +6,7 @@ export const allianceDetails = [
   ['au-coalition', 'en', 1389966951, 'Liberal–National Coalition',
     { leader: 'Angus Taylor', leaderAsOf: '2026-12-06' }],
   ['br-psol-rede', 'en', 1393016166, 'PSOL REDE Federation',
-    { leader: 'Juliano Medeiros', leaderAsOf: '2026-12-23' }],
+    { governmentRole: 'government', leader: 'Juliano Medeiros', leaderAsOf: '2026-12-23' }],
   ['my-ph', 'en', 1393023339, 'Pakatan Harapan',
     { leader: 'Anwar Ibrahim', leaderAsOf: '2026-12-23', headquarters: ['A-1-09 Merchant Square, Jalan Tropicana Selatan 1, 47410 Petaling Jaya'] }],
   ['my-bn', 'en', 1393039165, 'Barisan Nasional',
@@ -74,11 +74,11 @@ export const allianceDetails = [
   ['tr-kfda', 'en', 1389035314, 'Kurdish Freedom and Democracy Alliance',
     { position: 'left' }],
   ['br-up-federation', 'pt', 73513225, 'Federação União Progressista',
-    { leader: 'Antônio de Rueda', leaderAsOf: '2026-11-21', founded: '2025-04-29', headquarters: ['Brasília'] }],
+    { governmentRole: 'opposition', leader: 'Antônio de Rueda', leaderAsOf: '2026-11-21', founded: '2025-04-29', headquarters: ['Brasília'] }],
   ['br-renovacao', 'en', 1390312326, 'Solidary Renewal Federation',
-    { leader: 'Ovasco Resende', leaderAsOf: '2026-12-08', wikipedia: ['https://en.wikipedia.org/wiki/Solidary_Renewal_Federation'], founded: '2025-06-25', headquarters: ['Brasília'], position: 'centre-right to right', ideologies: ['National conservatism', 'Labourism'] }],
+    { governmentRole: 'opposition', leader: 'Ovasco Resende', leaderAsOf: '2026-12-08', wikipedia: ['https://en.wikipedia.org/wiki/Solidary_Renewal_Federation'], founded: '2025-06-25', headquarters: ['Brasília'], position: 'centre-right to right', ideologies: ['National conservatism', 'Labourism'] }],
   ['in-udf', 'en', 1390064788, 'United Democratic Front (Kerala)',
     { leader: 'V. D. Satheesan', leaderAsOf: '2026-12-07', wikipedia: ['https://en.wikipedia.org/wiki/United_Democratic_Front_(Kerala)'], founded: '1979', headquarters: ['Indira Bhavan, Vellayambalam, Thiruvananthapuram'], position: 'centre' }],
   ['il-together', 'en', 1392840451, "B'Yachad (political alliance)",
-    { leader: 'Naftali Bennett', leaderAsOf: '2026-12-22', wikipedia: ["https://en.wikipedia.org/wiki/B'Yachad_(political_alliance)"], founded: '2026-04-26', position: 'centre to centre-right' }],
+    { governmentRole: 'government', leader: 'Naftali Bennett', leaderAsOf: '2026-12-22', wikipedia: ["https://en.wikipedia.org/wiki/B'Yachad_(political_alliance)"], founded: '2026-04-26', position: 'centre to centre-right' }],
 ];

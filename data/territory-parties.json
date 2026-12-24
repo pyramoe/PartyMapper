@@ -4961,6 +4961,11 @@
         "label": "ʻĀmuitahiraʻa o te Nūnaʻa Māʻohi · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979910",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Assembly · seat chart",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388745784",
+        "checkedAt": "2026-12-24"
       }
     ],
     "regions": [],
@@ -4990,7 +4995,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Papeete"
-    ]
+    ],
+    "governmentRole": "opposition"
   },
   {
     "id": "pf-ia-ora",
@@ -5161,6 +5167,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Socialist_Party_(France)"
+      },
+      {
+        "label": "Territorial Assembly · seat chart",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746937",
+        "checkedAt": "2026-12-24"
       }
     ],
     "regions": [],
@@ -5175,7 +5186,8 @@
         "checkedAt": "2026-12-23",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388746937"
       }
-    ]
+    ],
+    "governmentRole": "government"
   },
   {
     "id": "fk-nonpartisan",
@@ -5847,6 +5859,11 @@
         "label": "Kanak and Socialist National Liberation Front · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982717",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Congress · seat chart",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747628",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -5891,7 +5908,8 @@
     "headquarters": [
       "Nouméa"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "governmentRole": "opposition"
   },
   {
     "id": "ncl-caledonian-people-s-movement",
@@ -5933,6 +5951,11 @@
         "label": "Caledonian People's Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035012",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "The Loyalists · member",
+        "url": "https://en.wikipedia.org/wiki/The_Loyalists_(New_Caledonia)",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -5951,7 +5974,8 @@
     "splitFrom": [
       "The Rally"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "governmentRole": "government"
   },
   {
     "id": "ncl-national-rally",
@@ -6043,6 +6067,11 @@
         "label": "Générations NC · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034211",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "The Loyalists · member",
+        "url": "https://en.wikipedia.org/wiki/The_Loyalists_(New_Caledonia)",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -6059,7 +6088,8 @@
     "splitFrom": [
       "Caledonia Together"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "governmentRole": "government"
   },
   {
     "id": "ncl-kanak-socialist-liberation",
@@ -6805,9 +6835,21 @@
         "label": "States of Guernsey",
         "url": "https://statesvoting-records.gov.gg/Propositions/Details/2800",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Wikipedia · Lindsay de Sausmarez",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1376917135",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia · Policy and Resources Committee",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381700978",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "governmentBasis": "nonparty-cabinet"
+    "governmentBasis": "nonparty-cabinet",
+    "leader": "Lindsay de Sausmarez",
+    "founded": "2016-05-01"
   },
   {
     "id": "im-council",

@@ -7,6 +7,7 @@ import { displayColor } from "./state.js";
 import { internationalForLabel } from './internationals.js';
 import { ideologiesOf } from './ideologies.js';
 import { partySeats } from './autofill.js';
+import { currentRoster } from './ruling-list.js';
 
 const OWN_LOGO = /^data:image\/(?:png|jpeg|webp|gif|svg\+xml)[;,]/i;
 
@@ -669,7 +670,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Local results", array(party.localResults).map(localElectionDetails));
   add("Status", party.status && titleCase(party.status));
   add("Reported status", party.reportedStatus && titleCase(party.reportedStatus));
-  add("Wikipedia roster", party.rulingList?.join(" • "));
+  add("Wikipedia roster", currentRoster(party).join(" • "));
   add("Last checked", party.verifiedAt?.slice(0, 10));
   add("Registration checked", party.registrationCheckedAt);
   add("Quality", party.quality ? titleCase(party.quality) : null);
