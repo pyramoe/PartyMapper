@@ -10927,7 +10927,7 @@
     "country": "AW",
     "regions": [],
     "nativeName": "RAIZ",
-    "englishName": "RAIZ",
+    "englishName": "RAIZ (Roots)",
     "abbreviation": "RAIZ",
     "color": "#15803D",
     "founded": "2017",
@@ -14868,7 +14868,10 @@
       "United Progressive Party"
     ],
     "notes": "Encyclopedia.com places the end of the ACLM in 1993.",
-    "leader": "Tim Hector"
+    "leader": "Tim Hector",
+    "founders": [
+      "Tim Hector"
+    ]
   },
   {
     "id": "kn-sknlp",
@@ -16459,7 +16462,7 @@
     "englishName": "Workers' Party of Barbados",
     "abbreviation": "WPB",
     "color": "#B91C1C",
-    "founded": "1985",
+    "founded": "1985-05-01",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -16482,13 +16485,19 @@
         "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
+    "status": "inactive",
+    "verifiedAt": "2026-12-24",
     "quality": "curated",
     "qid": "Q8216291",
     "website": "https://archive.org/stream/countryreportson1989unit/countryreportson1989unit_djvu.txt",
     "leader": "George Belle",
-    "leaderAsOf": "2026-12-01"
+    "founders": [
+      "George Belle"
+    ],
+    "historicalEvents": [
+      "Won 40 votes in the 1986 election."
+    ],
+    "notes": "No activity after the 1980s was found."
   },
   {
     "id": "gd-ndc",
@@ -16927,17 +16936,27 @@
         "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
+    "status": "merged",
+    "verifiedAt": "2026-12-24",
     "quality": "curated",
     "qid": "Q6792889",
-    "website": "https://archive.org/stream/countryreportson1989unit/countryreportson1989unit_djvu.txt",
     "colorSource": "Wikipedia · Maurice Bishop Patriotic Movement",
-    "leader": "George Louison, Kendrick Radix",
+    "leader": "Terrence Marryshow",
     "predecessors": [
       "New JEWEL Movement"
     ],
-    "leaderAsOf": "2026-12-01"
+    "dissolved": "2002",
+    "founders": [
+      "George Louison",
+      "Kendrick Radix"
+    ],
+    "successors": [
+      "People's Labour Movement"
+    ],
+    "historicalEvents": [
+      "Founded in 1984 by surviving members of the New JEWEL Movement.",
+      "Merged into the People's Labour Movement in 2002."
+    ]
   },
   {
     "id": "tt-unc",
@@ -17616,14 +17635,18 @@
         "checkedAt": "2026-12-23"
       }
     ],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
+    "status": "inactive",
+    "verifiedAt": "2026-12-24",
     "quality": "curated",
     "qid": "Q4229912",
     "website": "http://www.leninism.org/stream/98/hardial-1st-anniv.htm",
     "founders": [
       "Hardial Bains"
-    ]
+    ],
+    "historicalEvents": [
+      "Published the newspaper Class Struggle."
+    ],
+    "notes": "It faded by the end of the 1980s. No later activity was found."
   },
   {
     "id": "cu-pcc",
@@ -26557,7 +26580,7 @@
     "id": "ni-yatama",
     "country": "NI",
     "nativeName": "YATAMA",
-    "englishName": "YATAMA",
+    "englishName": "Sons of Mother Earth (YATAMA)",
     "abbreviation": "YATAMA",
     "color": "#15803D",
     "founded": "1987",
@@ -28018,7 +28041,7 @@
     "id": "gt-vamos",
     "country": "GT",
     "nativeName": "Vamos por una Guatemala Diferente",
-    "englishName": "Vamos",
+    "englishName": "Let's Go for a Different Guatemala",
     "abbreviation": "VAMOS",
     "color": "#0052A5",
     "founded": "2017",
@@ -28555,7 +28578,7 @@
     "id": "gt-todos",
     "country": "GT",
     "nativeName": "Todos",
-    "englishName": "Todos",
+    "englishName": "Todos (All)",
     "abbreviation": "TODOS",
     "color": "#7C3AED",
     "founded": "2012",
@@ -28857,7 +28880,7 @@
     "id": "gt-victoria",
     "country": "GT",
     "nativeName": "Victoria",
-    "englishName": "Victoria",
+    "englishName": "Victory",
     "abbreviation": "Victoria",
     "color": "#1D4ED8",
     "founded": "2008",
@@ -29012,7 +29035,7 @@
     "id": "gt-nosotros",
     "country": "GT",
     "nativeName": "Nosotros",
-    "englishName": "Nosotros",
+    "englishName": "Nosotros (Us)",
     "abbreviation": "Nosotros",
     "color": "#CF152C",
     "founded": "2022",
@@ -29230,7 +29253,7 @@
     "id": "gt-cambio",
     "country": "GT",
     "nativeName": "Cambio",
-    "englishName": "Cambio",
+    "englishName": "Change",
     "abbreviation": "Cambio",
     "color": "#FBD504",
     "founded": "2022",
@@ -29291,7 +29314,7 @@
     "id": "gt-winaq",
     "country": "GT",
     "nativeName": "Movimiento Político Winaq",
-    "englishName": "Winaq",
+    "englishName": "Winaq (People)",
     "abbreviation": "Winaq",
     "color": "#EB1C22",
     "founded": "2007",
@@ -29909,7 +29932,7 @@
     "id": "gt-podemos",
     "country": "GT",
     "nativeName": "Podemos",
-    "englishName": "Podemos",
+    "englishName": "Podemos (We Can)",
     "abbreviation": "Podemos",
     "color": "#0F766E",
     "founded": "2018",
@@ -33394,7 +33417,8 @@
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "englishName": "Firm"
   },
   {
     "id": "gt-poder",
@@ -33521,7 +33545,8 @@
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "englishName": "Serve"
   },
   {
     "id": "gt-fg",
@@ -33555,7 +33580,8 @@
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
       }
-    ]
+    ],
+    "englishName": "Dignity"
   },
   {
     "id": "bb-fod",
