@@ -5633,17 +5633,22 @@
     "logoVariants": []
   },
   "au-cl": {
-    "logo": "/data/logos/5acf985e52d0b4f1f85d93cd5ea5498954b804c4629152546b0196a975930291.png",
-    "sha256": "5acf985e52d0b4f1f85d93cd5ea5498954b804c4629152546b0196a975930291",
-    "format": "png",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://en.wikipedia.org/wiki/File%3ADemocratic_Socialist_Perspective_(logo).png",
-    "author": "The logo may be obtained from Democratic Socialist Perspective.",
-    "license": "Fair use",
+    "logoSource": null,
+    "author": null,
+    "license": null,
     "licenseUrl": null,
-    "evidence": "English Wikipedia (File:Democratic Socialist Perspective (logo).png)",
-    "acquiredAt": "2026-12-07T23:15:56.630Z",
-    "logoVariants": []
+    "evidence": "Initials fallback. Previous image represents the Democratic Socialist Perspective.",
+    "acquiredAt": null,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/5acf985e52d0b4f1f85d93cd5ea5498954b804c4629152546b0196a975930291.png",
+      "logoSource": "https://en.wikipedia.org/wiki/File%3ADemocratic_Socialist_Perspective_(logo).png",
+      "license": "Fair use"
+    }
   },
   "au-clp": {
     "logo": "/data/logos/eea0636897a678e213ec5ca6b3cad13875157b28fd35081216a07824ca2620d0.svg",
@@ -15885,17 +15890,22 @@
     "logoVariants": []
   },
   "bw-rap": {
-    "logo": "/data/logos/4974eba49520dbf525407b41976af600901ea5b814bb3c853da74d5d4d9da842.svg",
-    "sha256": "4974eba49520dbf525407b41976af600901ea5b814bb3c853da74d5d4d9da842",
-    "format": "svg",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://upload.wikimedia.org/wikipedia/en/c/c1/PAR_Curacao_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "logoSource": null,
     "author": null,
-    "license": "Fair use",
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Wikipedia/Commons official party logo (en.wikipedia.org)",
-    "acquiredAt": "2026-12-15T13:05:36.758Z",
-    "logoVariants": []
+    "evidence": "Initials fallback. Previous image represents PAR of Curaçao.",
+    "acquiredAt": null,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/4974eba49520dbf525407b41976af600901ea5b814bb3c853da74d5d4d9da842.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/en/c/c1/PAR_Curacao_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Fair use"
+    }
   },
   "bw-udc": {
     "logo": "/data/logos/e71a6e1da31ea5666c11a66346986c4919d5851ad4233f24e60783b2ba88c598.svg",
@@ -66412,17 +66422,22 @@
     "logoVariants": []
   },
   "cn-cpwdp": {
-    "logo": "/data/logos/317031fbe8df01e94a42c8da88e61989ba624360faa27b9e1f59e9fc1cd754e6.png",
-    "sha256": "317031fbe8df01e94a42c8da88e61989ba624360faa27b9e1f59e9fc1cd754e6",
-    "format": "png",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://www.ngd.org.cn/images/logo.png",
+    "logoSource": null,
     "author": null,
-    "license": "Official",
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Official party website (www.ngd.org.cn)",
-    "acquiredAt": "2026-12-14T18:40:44.233Z",
-    "logoVariants": []
+    "evidence": "Initials fallback. Previous image represents a university.",
+    "acquiredAt": null,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/317031fbe8df01e94a42c8da88e61989ba624360faa27b9e1f59e9fc1cd754e6.png",
+      "logoSource": "https://www.ngd.org.cn/images/logo.png",
+      "license": "Official"
+    }
   },
   "cn-czgp": {
     "logo": "/data/logos/20eef374bef6754bdf97cd88ed6d3882297937aa9d1ad57a6bb27ea92de49d51.png",
@@ -67033,17 +67048,23 @@
     "logoVariants": []
   },
   "co-lfp": {
-    "logo": "/data/logos/402c3ca968d308292beaeecbaa8caa8fe7e3c2c625c8a91e9a6317a7e0055c87.jpg",
-    "sha256": "402c3ca968d308292beaeecbaa8caa8fe7e3c2c625c8a91e9a6317a7e0055c87",
-    "format": "jpg",
+    "logo": "/data/logos/cbf87aea569408d5e6e205318bff86164c4d94832c45b8fcedc37c7d342076a9.png",
+    "sha256": "cbf87aea569408d5e6e205318bff86164c4d94832c45b8fcedc37c7d342076a9",
+    "format": "png",
     "sanitized": false,
     "logoSource": "https://lafuerzadelapaz.co/wp-content/uploads/2025/08/header_v5.jpg",
     "author": "lafuerzadelapaz.co",
     "license": "Official party logo",
     "licenseUrl": null,
-    "evidence": "Official party website (lafuerzadelapaz.co)",
+    "evidence": "Official party website (lafuerzadelapaz.co) · cropped from the site banner",
     "acquiredAt": "2026-12-07T22:55:15.821Z",
-    "logoVariants": []
+    "originalSha256": "402c3ca968d308292beaeecbaa8caa8fe7e3c2c625c8a91e9a6317a7e0055c87",
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/402c3ca968d308292beaeecbaa8caa8fe7e3c2c625c8a91e9a6317a7e0055c87.jpg",
+      "logoSource": "https://lafuerzadelapaz.co/wp-content/uploads/2025/08/header_v5.jpg",
+      "license": "Official party logo"
+    }
   },
   "co-liga": {
     "logo": "/data/logos/f177bd14712e15e41bdc15fd825812f06040e2dc018fc387bc74703bcc16fc23.png",
@@ -67646,17 +67667,22 @@
     "logoVariants": []
   },
   "co-uoc": {
-    "logo": "/data/logos/bde2615e88821cd00538c9fed9eb14565e0c808c06c449fbe7c2776399f1d638.png",
-    "sha256": "bde2615e88821cd00538c9fed9eb14565e0c808c06c449fbe7c2776399f1d638",
-    "format": "png",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://revolucionobrera.com/wp-content/uploads/elementor/thumbs/apple-podcasts-logo-6-qj77c63poy905x9q5nh9amalku5ea7py1j26pbb6i4.png",
-    "author": "revolucionobrera.com",
-    "license": "Official party logo",
+    "logoSource": null,
+    "author": null,
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Official party website (revolucionobrera.com)",
-    "acquiredAt": "2026-12-07T22:53:19.875Z",
-    "logoVariants": []
+    "evidence": "Initials fallback. Previous image represents Apple Podcasts.",
+    "acquiredAt": null,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/bde2615e88821cd00538c9fed9eb14565e0c808c06c449fbe7c2776399f1d638.png",
+      "logoSource": "https://revolucionobrera.com/wp-content/uploads/elementor/thumbs/apple-podcasts-logo-6-qj77c63poy905x9q5nh9amalku5ea7py1j26pbb6i4.png",
+      "license": "Official party logo"
+    }
   },
   "co-up": {
     "logo": "/data/logos/94039064958cddbc7a818dd414c83dae6c19dea0b7a1a31872ae7c406543051e.png",
@@ -68479,17 +68505,22 @@
     "logoVariants": []
   },
   "cw-pin": {
-    "logo": "/data/logos/b0816010770511df5f14d793a1acf7856ac8489909f3c2217539f9ce8cf1913d.svg",
-    "sha256": "b0816010770511df5f14d793a1acf7856ac8489909f3c2217539f9ce8cf1913d",
-    "format": "svg",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://en.wikipedia.org/wiki/File:%EC%A1%B0%EA%B5%AD%ED%98%81%EC%8B%A0%EB%8B%B9_%EB%A1%9C%EA%B3%A0.svg",
-    "author": "조국혁신당",
-    "license": "Public domain",
+    "logoSource": null,
+    "author": null,
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Wikipedia or Wikimedia Commons file",
+    "evidence": "Initials fallback. Previous image represents the Rebuilding Korea Party.",
     "acquiredAt": null,
-    "logoVariants": []
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/b0816010770511df5f14d793a1acf7856ac8489909f3c2217539f9ce8cf1913d.svg",
+      "logoSource": "https://en.wikipedia.org/wiki/File:%EC%A1%B0%EA%B5%AD%ED%98%81%EC%8B%A0%EB%8B%B9_%EB%A1%9C%EA%B3%A0.svg",
+      "license": "Public domain"
+    }
   },
   "cw-plkp": {
     "logo": "/data/logos/57942182e9d3a7956e9f732cfa3534545a289934ae5085dcd632cc9d1093dd76.svg",
@@ -119802,29 +119833,22 @@
     "logoVariants": []
   },
   "gt-winaq": {
-    "logo": "/data/logos/9b751718247648b012acb01ba6af119957e9ad3d412578a2dfef4fa0b35b407f.jpg",
-    "sha256": "9b751718247648b012acb01ba6af119957e9ad3d412578a2dfef4fa0b35b407f",
-    "format": "jpg",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://www.facebook.com/winaqguatemala",
-    "assetUrl": "https://scontent-arn2-1.xx.fbcdn.net/v/t39.30808-1/927504939_28766733859694150_2906627672154388482_n.avif?stp=dst-jpg_tt6&cstp=mx283x178&ctp=s283x178&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=sBsPfcUAWWwQ7kNvwH7AkKE&_nc_oc=Adro4zDXqp5tPfa0_wQ8yR4LqFl4vZnzwrsVF7RPZhcXKdBNTrvp17hQ6fQsaxdkvkM&_nc_zt=24&_nc_ht=scontent-arn2-1.xx&_nc_gid=sB8WrNpC6-WL-ZX1tcOTbg&_nc_ss=7c389&oh=00_AQWo8Hyc8G6vyZ9oer-b7kuVwFJpkdxFYAS6eqJo6dG4aA&oe=6B3057CF",
-    "author": "Winaq Guatemala",
-    "license": "Official profile artwork · no reuse license stated",
-    "licenseUrl": "https://www.facebook.com/winaqguatemala",
-    "evidence": "Facebook profile image · identified by account name and description",
-    "acquiredAt": "2026-12-22T13:24:11.313Z",
+    "logoSource": null,
+    "author": null,
+    "license": null,
+    "licenseUrl": null,
+    "evidence": "Initials fallback. Previous image represents a photograph of Tikal.",
+    "acquiredAt": null,
     "logoVariants": [],
     "previousArtwork": {
-      "logo": "/data/logos/820faee18767dafd3a4e8d5e7f2df4a937ec3edd59680a9b34aaab52585153bd.svg",
-      "logoSource": null,
-      "sha256": "820faee18767dafd3a4e8d5e7f2df4a937ec3edd59680a9b34aaab52585153bd",
-      "acquiredAt": "2026-12-07T16:08:40.412Z",
-      "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
-      "format": "svg",
-      "license": "CC0-1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "author": "PartyMapper (generated fallback emblem)",
-      "logoVariants": []
+      "logo": "/data/logos/9b751718247648b012acb01ba6af119957e9ad3d412578a2dfef4fa0b35b407f.jpg",
+      "logoSource": "https://www.facebook.com/winaqguatemala",
+      "assetUrl": "https://scontent-arn2-1.xx.fbcdn.net/v/t39.30808-1/927504939_28766733859694150_2906627672154388482_n.avif?stp=dst-jpg_tt6&cstp=mx283x178&ctp=s283x178&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=sBsPfcUAWWwQ7kNvwH7AkKE&_nc_oc=Adro4zDXqp5tPfa0_wQ8yR4LqFl4vZnzwrsVF7RPZhcXKdBNTrvp17hQ6fQsaxdkvkM&_nc_zt=24&_nc_ht=scontent-arn2-1.xx&_nc_gid=sB8WrNpC6-WL-ZX1tcOTbg&_nc_ss=7c389&oh=00_AQWo8Hyc8G6vyZ9oer-b7kuVwFJpkdxFYAS6eqJo6dG4aA&oe=6B3057CF",
+      "license": "Official profile artwork · no reuse license stated"
     }
   },
   "gu-dem": {
@@ -127085,17 +127109,22 @@
     "logoVariants": []
   },
   "in-aihcp": {
-    "logo": "/data/logos/d65f24d38e7b635f797fbb9db34a423cb352cf9ee921dddf6f5508ef298c1940.png",
-    "sha256": "d65f24d38e7b635f797fbb9db34a423cb352cf9ee921dddf6f5508ef298c1940",
-    "format": "png",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/7/7c/UPPL_Election_Symbol.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "author": "Rraz4u",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "evidence": "Wikipedia/Commons official party logo",
-    "acquiredAt": "2026-12-14T18:14:12.420Z",
-    "logoVariants": []
+    "logoSource": null,
+    "author": null,
+    "license": null,
+    "licenseUrl": null,
+    "evidence": "Initials fallback. Previous image represents the United People's Party Liberal.",
+    "acquiredAt": null,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/d65f24d38e7b635f797fbb9db34a423cb352cf9ee921dddf6f5508ef298c1940.png",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/7/7c/UPPL_Election_Symbol.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0"
+    }
   },
   "in-aimep": {
     "logo": "/data/logos/73862f40d97cc0c29b83a3b255579513a6e34bceaad343d53e796847540d0c06.jpg",
@@ -130274,17 +130303,22 @@
     "logoVariants": []
   },
   "iq-idu": {
-    "logo": "/data/logos/48de1fd5308c8844f8c66c4111e70f435b95d8f83425db99c6115d8b4dd9bf3d.png",
-    "sha256": "48de1fd5308c8844f8c66c4111e70f435b95d8f83425db99c6115d8b4dd9bf3d",
-    "format": "png",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://gambarjendral.pages.dev/logo/5.png",
+    "logoSource": null,
     "author": null,
-    "license": "Official",
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Official party website (daftarpkvgames.co.uk)",
-    "acquiredAt": "2026-12-14T18:40:44.233Z",
-    "logoVariants": []
+    "evidence": "Initials fallback. Previous image represents a gambling website.",
+    "acquiredAt": null,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/48de1fd5308c8844f8c66c4111e70f435b95d8f83425db99c6115d8b4dd9bf3d.png",
+      "logoSource": "https://gambarjendral.pages.dev/logo/5.png",
+      "license": "Official"
+    }
   },
   "iq-iip": {
     "logo": "/data/logos/51a9b98e0498003a7d39292fd80c966d512e95a11ae26f444c1c3801251ef8f5.jpg",
@@ -131251,17 +131285,22 @@
     "logoVariants": []
   },
   "ir-cpi-mlm": {
-    "logo": "/data/logos/72620b34a1f04734511cb0cdd5b386d6a9a3f9bf18242132b0fac6057bce57b8.jpg",
-    "sha256": "72620b34a1f04734511cb0cdd5b386d6a9a3f9bf18242132b0fac6057bce57b8",
-    "format": "jpg",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://cpimlm.org/wp-content/uploads/2019/05/new-comm-logo-e1556962141877.jpg",
+    "logoSource": null,
     "author": null,
-    "license": "Official",
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Official party website (cpimlm.org)",
-    "acquiredAt": "2026-12-14T18:40:44.233Z",
-    "logoVariants": []
+    "evidence": "Initials fallback. Previous image represents a book cover.",
+    "acquiredAt": null,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/72620b34a1f04734511cb0cdd5b386d6a9a3f9bf18242132b0fac6057bce57b8.jpg",
+      "logoSource": "https://cpimlm.org/wp-content/uploads/2019/05/new-comm-logo-e1556962141877.jpg",
+      "license": "Official"
+    }
   },
   "ir-democracy": {
     "logo": "/data/logos/ff26f219cd5f299da36740aa066a1c44d38033e2a9a23081f51fa5211e69e8bb.png",
@@ -143427,17 +143466,22 @@
     "logoVariants": []
   },
   "lk-mawbima-janatha-pakshaya": {
-    "logo": "/data/logos/4773775c23030471d5c4d80fff6be9f8004d0c1c8b5e157699684777bfb3bfe3.png",
-    "sha256": "4773775c23030471d5c4d80fff6be9f8004d0c1c8b5e157699684777bfb3bfe3",
-    "format": "png",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Election_Symbol_Sarva_Jana_Balaya_Sri_Lanka.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "author": "Geoarthouse1124",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "evidence": "Wikipedia/Commons official party logo (commons.wikimedia.org)",
-    "acquiredAt": "2026-12-14T16:38:23.474Z",
-    "logoVariants": []
+    "logoSource": null,
+    "author": null,
+    "license": null,
+    "licenseUrl": null,
+    "evidence": "Initials fallback. Previous image represents the Sarvajana Balaya alliance.",
+    "acquiredAt": null,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/4773775c23030471d5c4d80fff6be9f8004d0c1c8b5e157699684777bfb3bfe3.png",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Election_Symbol_Sarva_Jana_Balaya_Sri_Lanka.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0"
+    }
   },
   "lk-mep": {
     "logo": "/data/logos/3101b67b41a78eb1e4b72bf0842cdf0e4820093730c13957ef35f9af4efb8227.png",
@@ -155459,17 +155503,22 @@
     "logoVariants": []
   },
   "mw-uip": {
-    "logo": "/data/logos/f68d33b818719a1036efc95b9e3411297c256b28d41f11c429da33be76a6c69e.svg",
-    "sha256": "f68d33b818719a1036efc95b9e3411297c256b28d41f11c429da33be76a6c69e",
-    "format": "svg",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Flag_of_Massachusetts.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "author": "State of Massachusetts",
-    "license": "Public domain",
+    "logoSource": null,
+    "author": null,
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Wikipedia/Commons official party logo (en.wikipedia.org)",
-    "acquiredAt": "2026-12-15T13:19:11.202Z",
-    "logoVariants": []
+    "evidence": "Initials fallback. Previous image represents the flag of Massachusetts.",
+    "acquiredAt": null,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/f68d33b818719a1036efc95b9e3411297c256b28d41f11c429da33be76a6c69e.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Flag_of_Massachusetts.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain"
+    }
   },
   "mw-utm": {
     "logo": "/data/logos/1e6b268d609de1be054cb2d5a95de415c1a9067b994c6b879c660b28c3968a13.svg",
@@ -155636,17 +155685,22 @@
     "logoVariants": []
   },
   "mx-hagamos": {
-    "logo": "/data/logos/49d8456ea6af5675708197570753710c9fabd0cfc5c2502d73851a6c66d30394.png",
-    "sha256": "49d8456ea6af5675708197570753710c9fabd0cfc5c2502d73851a6c66d30394",
-    "format": "png",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://imagecloud.site/view/faker/babatoto-logo.png",
+    "logoSource": null,
     "author": null,
-    "license": "Official party website",
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Organization website · published logo",
+    "evidence": "Initials fallback. Previous image represents a gambling website.",
     "acquiredAt": null,
-    "logoVariants": []
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/49d8456ea6af5675708197570753710c9fabd0cfc5c2502d73851a6c66d30394.png",
+      "logoSource": "https://imagecloud.site/view/faker/babatoto-logo.png",
+      "license": "Official party website"
+    }
   },
   "mx-icc": {
     "logo": "/data/logos/da6c2865320d5463df4ebe2e0985276bde9a1fcb88e91be8e57be02a50343e57.svg",
@@ -156277,17 +156331,22 @@
     "logoVariants": []
   },
   "mx-pos": {
-    "logo": "/data/logos/e3ae4b929db7f4e6f0d40c40d2f2ff2446fd0bc6bcfa4a2f5f013baff47e7168.png",
-    "sha256": "e3ae4b929db7f4e6f0d40c40d2f2ff2446fd0bc6bcfa4a2f5f013baff47e7168",
-    "format": "png",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://static.wixstatic.com/media/d7521c_8c1fe53119db467e93d912061a4b7fff~mv2.png/v1/crop/x_0,y_178,w_595,h_460/fill/w_191,h_110,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/LOGO-URTXT-NUEVO%203%202.png",
+    "logoSource": null,
     "author": null,
-    "license": "Official party website",
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Organization website · published logo",
+    "evidence": "Initials fallback. Previous image represents an unrelated organization.",
     "acquiredAt": null,
-    "logoVariants": []
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/e3ae4b929db7f4e6f0d40c40d2f2ff2446fd0bc6bcfa4a2f5f013baff47e7168.png",
+      "logoSource": "https://static.wixstatic.com/media/d7521c_8c1fe53119db467e93d912061a4b7fff~mv2.png/v1/crop/x_0,y_178,w_595,h_460/fill/w_191,h_110,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/LOGO-URTXT-NUEVO%203%202.png",
+      "license": "Official party website"
+    }
   },
   "mx-pps": {
     "logo": "/data/logos/6f5bd7e2f73b5e6c48dbaaafaf597521232063e6a3f178d0b598cc5443aaad16.svg",
@@ -157202,17 +157261,22 @@
     "logoVariants": []
   },
   "my-phm": {
-    "logo": "/data/logos/6b8f1a909beb797de762df236ce671272a7e07d94e01f1d17a31729c78f40bbb.jpg",
-    "sha256": "6b8f1a909beb797de762df236ce671272a7e07d94e01f1d17a31729c78f40bbb",
-    "format": "jpg",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Hijau.jpg?utm_source=ms.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "author": "Cahya.nugrahaa",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "evidence": "Wikipedia/Commons official party logo (ms.wikipedia.org)",
-    "acquiredAt": "2026-12-14T18:40:44.233Z",
-    "logoVariants": []
+    "logoSource": null,
+    "author": null,
+    "license": null,
+    "licenseUrl": null,
+    "evidence": "Initials fallback. Previous image represents a photograph of a forest.",
+    "acquiredAt": null,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/6b8f1a909beb797de762df236ce671272a7e07d94e01f1d17a31729c78f40bbb.jpg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Hijau.jpg?utm_source=ms.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0"
+    }
   },
   "my-phrs": {
     "logo": "/data/logos/0be2d8969e635c4fc40a55b55db26b11654fbe55eabc1a8032e70b5173bb7be4.png",
@@ -182472,17 +182536,22 @@
     "logoVariants": []
   },
   "sn-fsd-bj": {
-    "logo": "/data/logos/29186f9701e8837f45cab6f5bcb02e9e2dcee8e2a05d7d40171057999ad3899c.png",
-    "sha256": "29186f9701e8837f45cab6f5bcb02e9e2dcee8e2a05d7d40171057999ad3899c",
-    "format": "png",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "http://www.fsdbj.com/image/elogo.png",
+    "logoSource": null,
     "author": null,
-    "license": "Official",
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Official party website (www.fsdbj.com)",
-    "acquiredAt": "2026-12-15T12:48:01.708Z",
-    "logoVariants": []
+    "evidence": "Initials fallback. Previous image represents a domain registrar.",
+    "acquiredAt": null,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/29186f9701e8837f45cab6f5bcb02e9e2dcee8e2a05d7d40171057999ad3899c.png",
+      "logoSource": "http://www.fsdbj.com/image/elogo.png",
+      "license": "Official"
+    }
   },
   "sn-gp": {
     "logo": "/data/logos/3c5a6c89316839ad5b9e06127954cee667fa3b9daaf6d6ee995e03db37e54b93.svg",
@@ -195181,17 +195250,22 @@
     "logoVariants": []
   },
   "us-md-bcp": {
-    "logo": "/data/logos/1e3a215d4339a04bacabd626259471b266670f4847e805906fb5f1abe82033ce.png",
-    "sha256": "1e3a215d4339a04bacabd626259471b266670f4847e805906fb5f1abe82033ce",
-    "format": "png",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://wtop.com/wp-content/uploads/2026/08/cropped-WTOP-Logo-2026.png",
+    "logoSource": null,
     "author": null,
-    "license": "Official party website",
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Organization website · published logo",
+    "evidence": "Initials fallback. Previous image represents WTOP News.",
     "acquiredAt": null,
-    "logoVariants": []
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/1e3a215d4339a04bacabd626259471b266670f4847e805906fb5f1abe82033ce.png",
+      "logoSource": "https://wtop.com/wp-content/uploads/2026/08/cropped-WTOP-Logo-2026.png",
+      "license": "Official party website"
+    }
   },
   "us-me-migp": {
     "logo": "/data/logos/d5d9f2c642ff2f950dcd1088bdba790356bbcb6ec28e3ca9ba17ecbc9c88b4b6.png",
@@ -197343,17 +197417,22 @@
     "logoVariants": []
   },
   "vc-gp": {
-    "logo": "/data/logos/d4d00398be94e6ace7b5c0d71d94af95cf578e6bff728c7b80d379970755e74d.webp",
-    "sha256": "d4d00398be94e6ace7b5c0d71d94af95cf578e6bff728c7b80d379970755e74d",
-    "format": "webp",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://salondelauto-gravelines.com/logo/totoslot.webp",
+    "logoSource": null,
     "author": null,
-    "license": "Official party website",
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Organization website · published logo",
+    "evidence": "Initials fallback. Previous image represents a gambling website.",
     "acquiredAt": null,
-    "logoVariants": []
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/d4d00398be94e6ace7b5c0d71d94af95cf578e6bff728c7b80d379970755e74d.webp",
+      "logoSource": "https://salondelauto-gravelines.com/logo/totoslot.webp",
+      "license": "Official party website"
+    }
   },
   "vc-ndp": {
     "logo": "/data/logos/d1c68172f47e6e4afb65c4b607c172749139cf1bea4b841e0f5be8d31e8d265b.png",
@@ -197951,17 +198030,22 @@
     "logoVariants": []
   },
   "ve-pcmlv": {
-    "logo": "/data/logos/cdae9c68044f1b74aa02ac5e04a403998f1fa9e5fef51002492617a93d8f2915.png",
-    "sha256": "cdae9c68044f1b74aa02ac5e04a403998f1fa9e5fef51002492617a93d8f2915",
-    "format": "png",
+    "logo": null,
+    "sha256": null,
+    "format": null,
     "sanitized": false,
-    "logoSource": "https://s1.wp.com/i/webclip.png",
-    "author": "wordpress.com",
-    "license": "Official party logo",
+    "logoSource": null,
+    "author": null,
+    "license": null,
     "licenseUrl": null,
-    "evidence": "Official party website (wordpress.com)",
-    "acquiredAt": "2026-12-07T22:55:12.963Z",
-    "logoVariants": []
+    "evidence": "Initials fallback. Previous image represents WordPress.",
+    "acquiredAt": null,
+    "logoVariants": [],
+    "previousArtwork": {
+      "logo": "/data/logos/cdae9c68044f1b74aa02ac5e04a403998f1fa9e5fef51002492617a93d8f2915.png",
+      "logoSource": "https://s1.wp.com/i/webclip.png",
+      "license": "Official party logo"
+    }
   },
   "ve-pcv": {
     "logo": "/data/logos/deb06a63ab2c1012fbdc16792cd90c75b4e55d76b44c31f27083fc722f8906fd.svg",
