@@ -178,6 +178,25 @@ export function partyCanBeSelected(party) {
   return !party.catalogOnly && !isArchived(party) && (selectableStatuses.has(party.status) || party.mapSelectable === true || party.manualSelectable === true);
 }
 
+export function partyIsWorldwide(party) {
+  return party.worldwide === true || String(party.country || "").toUpperCase() === "INT";
+}
+
+/** Whether the party stopped operating. A banned, exiled or unverified party has not. */
+export function partyIsDefunct(party) {
+  return defunctStatuses.includes(party.status);
+}
+
+/** Lists show operating parties first, then defunct ones, then worldwide organizations. */
+export function partyTier(party) {
+  return partyIsWorldwide(party) ? 2 : partyIsDefunct(party) ? 1 : 0;
+}
+
+/** Autofill places operating local parties only. The rest can still be picked by hand. */
+export function partyCanBeAutofilled(party) {
+  return partyCanBeSelected(party) && !party.mergedInto && partyTier(party) === 0;
+}
+
 export function partyIsAvailable(party, territory) {
   if (!partyCanBeSelected(party)) return false;
   const region = String(territory?.id || "").toUpperCase();
@@ -185,7 +204,7 @@ export function partyIsAvailable(party, territory) {
   const separate = Array.isArray(territory?.partyCountries) && territory.partyCountries.length > 0;
   const partyCountry = String(party.country || "").toUpperCase();
   const regions = array(party.regions).map((code) => String(code).toUpperCase());
-  if (party.worldwide === true || partyCountry === "INT") {
+  if (partyIsWorldwide(party)) {
     const countries = separate ? territory.partyCountries : [territory?.country || region];
     return Boolean(territory) && !countries.some(country => party.excludedCountries?.includes(country));
   }
@@ -975,6 +994,7 @@ const partyOrder = (a, b) => collator.compare(partyName(a), partyName(b));
  * siblings. A part of several parties goes below the best placed one, and a part whose
  * host is not listed goes below the next host up. With `lift`, a family stands where its
  * best placed member would, so a strong party is not buried under a weak alliance.
+ * Families never mix tiers: a defunct wing of an active party stays among the defunct.
  */
 export function nestParties(ranked, lookup = () => undefined, lift = true) {
   const place = new Map();
@@ -985,7 +1005,7 @@ export function nestParties(ranked, lookup = () => undefined, lift = true) {
       const ids = distinct(level.flatMap(hostsOf)).filter((id) => !seen.has(id));
       // The party that an organization works in comes before an alliance it also joined.
       for (const near of [level.flatMap((item) => array(item.hosts)), ids]) {
-        const listed = near.filter((id) => ids.includes(id) && place.has(id)).map((id) => place.get(id));
+        const listed = near.filter((id) => ids.includes(id) && place.has(id) && partyTier(ranked[place.get(id)]) === partyTier(party)).map((id) => place.get(id));
         if (listed.length) return Math.min(...listed);
       }
       for (const id of ids) seen.add(id);
@@ -1110,7 +1130,7 @@ export function createPartyPanel(root, actions) {
     if (filters.factions && !(party.partOf ?? party.factionOf)) return false;
     if (filters.left && !isCommunistOrSocialist(party)) return false;
     if (filters.restrictions && !hasBanHistory(party)) return false;
-    if (filters.defunct && (!defunctStatuses.includes(party.status) || isArchived(party))) return false;
+    if (filters.defunct && (!partyIsDefunct(party) || isArchived(party))) return false;
     if (filters.ppdb && !party.ppdb) return false;
     if (filters.favorites && !state.favorites.includes(party.id)) return false;
     if (filters.scope === "focus" && !regionalFocus(party)) return false;
@@ -1123,7 +1143,7 @@ export function createPartyPanel(root, actions) {
     if (filters.affiliation && !formatAffiliation(party).includes(filters.affiliation)) return false;
     if (!databaseOpen || !filters.active) return true;
     if (filters.active === "archived") return isArchived(party);
-    if (filters.active === "defunct") return defunctStatuses.includes(party.status) && !isArchived(party);
+    if (filters.active === "defunct") return partyIsDefunct(party) && !isArchived(party);
     if (filters.active === "uncertain") return uncertainStatuses.includes(party.status) && !isArchived(party);
     return party.status === filters.active && !isArchived(party);
   }
@@ -1228,6 +1248,8 @@ export function createPartyPanel(root, actions) {
     const quality = (party) => (state.usage?.[party.id] ?? 0) + (recentUsage.get(party.id) ?? 0);
     const contacts = filters.sort === "contact" ? new Map(eligible.map((party) => [party.id, latestContact(party, state.parties, state.relatedTo)?.date ?? ""])) : null;
     const compare = (a, b) => {
+      const tierDiff = partyTier(a) - partyTier(b);
+      if (tierDiff) return tierDiff;
       if (filters.sort === "strength") {
         // In autocracies, absolute monarchies, or non-parliamentary regimes where the ruling movement/family
         // holds power without parliamentary election results (e.g. Taliban in AF, HTS in SY, Polisario in EH),
@@ -1254,9 +1276,6 @@ export function createPartyPanel(root, actions) {
         if (!inLatestCycle(a) && !inLatestCycle(b)) {
           const govDiff = govPriority(b) - govPriority(a);
           if (govDiff) return govDiff;
-          const isGlobal = (p) => (p.worldwide === true || String(p.country || "").toUpperCase() === "INT") ? 1 : 0;
-          const globalDiff = isGlobal(a) - isGlobal(b);
-          if (globalDiff) return globalDiff;
         }
         return partyOrder(a, b);
       }
@@ -1336,7 +1355,7 @@ export function createPartyPanel(root, actions) {
           data: { regionalScope: regionInfo.codes.join(",") },
           title: `Applies only to ${regionInfo.full}`,
         }, `Regional · ${regionInfo.short}`));
-      } else if (partyCanBeSelected(party) && (party.worldwide === true || String(party.country || "").toUpperCase() === "INT")) {
+      } else if (partyCanBeSelected(party) && partyIsWorldwide(party)) {
         tags.push(el("span", {
           className: "pm-party-tag is-regional",
           title: "International organization selectable in any country or territory worldwide",
@@ -1492,7 +1511,7 @@ export function createPartyPanel(root, actions) {
     }
     return el("div", { className: "pm-party-chips" }, ...scopeButtons, ...roleButtons,
       (filters.restrictions || eligible.some(hasBanHistory)) && chip("restrictions", "Ban history"),
-      (databaseOpen || eligible.some(party => defunctStatuses.includes(party.status))) && chip("defunct", "Defunct"),
+      (databaseOpen || eligible.some(partyIsDefunct)) && chip("defunct", "Defunct"),
       (filters.jointLists || eligible.some(party => party.coalition?.jointList)) && chip("jointLists", "Joint election lists"),
       (filters.factions || eligible.some(party => party.partOf ?? party.factionOf)) && chip("factions", "Caucuses & factions"),
       databaseOpen && chip("ppdb", "PPDB"),

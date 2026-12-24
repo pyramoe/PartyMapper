@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-24 Defunct and worldwide parties
+
+- Auto-fill no longer places worldwide organizations or defunct parties. It used to exclude only the status `defunct`, so selectable `dissolved`, `historical`, `inactive` and `merged` records were still placed, and organization fills used the worldwide record where there was no local branch. Affiliation counts leave out the same records.
+- The party list shows operating parties first, then defunct ones, then worldwide organizations, under every sort order. Banned, exiled, underground and unverified parties count as operating. A defunct part of an active party moves out of its family into the defunct group. Search results with equally good names follow the same order.
+- Both groups can still be picked by hand. The rule is `partyTier` in `web/parties.js`.
+
 ## 2026-12-23 Spain's new Congress and Senate
 
 - The charts and member lists now show the chambers [constituted on 23 December](https://en.wikipedia.org/w/index.php?oldid=1392981737) instead of the outgoing ones. Congress: PP 133, PSOE 117, Vox 52, ERC 10, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, PNV 3, BNG, Compromís, Coalición Canaria and Podemos 2 each, UPN 1.
