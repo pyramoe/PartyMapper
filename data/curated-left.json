@@ -13324,7 +13324,7 @@
     "status": "defunct",
     "legalStatus": "deregistered",
     "quality": "curated",
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-24",
     "sources": [
       {
         "label": "Wikipedia",
@@ -13363,6 +13363,11 @@
         "label": "2012 Seimas election · national party-list results",
         "url": "https://en.wikipedia.org/wiki/2012_Lithuanian_parliamentary_election",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, predecessors",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392484966",
+        "checkedAt": "2026-12-24"
       }
     ],
     "aliases": [
@@ -13387,6 +13392,11 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2012_Lithuanian_parliamentary_election"
       }
+    ],
+    "leader": "Giedrius Grabauskas",
+    "predecessors": [
+      "Front Party",
+      "Socialist Party of Lithuania"
     ]
   },
   {
@@ -43518,13 +43528,21 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5255829",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392682038",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "https://www.dsp.org.au/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Democratic_Socialist_Perspective"
     ],
-    "qid": "Q5255829"
+    "qid": "Q5255829",
+    "leader": "Peter Boyle",
+    "color": "#FF0000",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "au-org-649",
@@ -44688,6 +44706,11 @@
         "url": "https://www.tse.jus.br/comunicacao/noticias/2019/Maio/plenario-aprova-incorporacao-do-ppl-ao-pcdob",
         "label": "Tribunal Superior Eleitoral · approval of incorporation into PCdoB, 28 May 2019",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, successors, split from, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389013018",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q5499876",
@@ -44712,7 +44735,38 @@
     "website": "http://www.partidopatrialivre.org.br/",
     "notes": "The end date records electoral court approval of incorporation into PCdoB following the 2018 party decision.",
     "mapSelectable": true,
-    "color": "#9ACD32"
+    "color": "#9ACD32",
+    "leader": "Rodrigo Vieira Pinnow",
+    "headquarters": [
+      "Brasília"
+    ],
+    "successors": [
+      "Communist Party of Brazil"
+    ],
+    "splitFrom": [
+      "Brazilian Democratic Movement Party"
+    ],
+    "results": [
+      {
+        "election": "2018 Brazilian general election",
+        "date": "2018",
+        "voteShare": 0.39,
+        "votes": 385197,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390747804",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2014 Brazilian general election",
+        "date": "2014",
+        "voteShare": 0.15,
+        "votes": 141254,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392666515",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "br-org-1049",
@@ -46583,6 +46637,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1787779?oldid=2496421569",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, split from",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392997701",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "http://www.kommunisterne.dk/",
@@ -46600,7 +46659,12 @@
     "successors": [
       "Danmarks Kommunistiske Parti"
     ],
-    "color": "#FF0000"
+    "color": "#FF0000",
+    "leader": "Rikke Carlsson",
+    "splitFrom": [
+      "Communist Party of Denmark"
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "dk-org-2860",
@@ -46872,6 +46936,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q61361605?oldid=2450467494",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389029534",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "https://nedavimobeograd.rs/",
@@ -46896,7 +46965,40 @@
     ],
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Ideology field of the Wikipedia article."
-    ]
+    ],
+    "headquarters": [
+      "Belgrade"
+    ],
+    "color": "#276030",
+    "results": [
+      {
+        "election": "2022 Serbian general election",
+        "date": "2022-04-03",
+        "voteShare": 4.84,
+        "votes": 178733,
+        "seats": 5,
+        "totalSeats": 250,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389029534",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2020 Serbian parliamentary election",
+        "date": "2020-06-21",
+        "seats": 0,
+        "totalSeats": 250,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389029534",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2016 Serbian parliamentary election",
+        "date": "2016-04-24",
+        "seats": 0,
+        "totalSeats": 250,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389029534",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "fi-org-835",
@@ -47055,6 +47157,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q16010672?oldid=2433106108",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389699971",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "https://alternativelibertaire.org/",
@@ -47065,7 +47172,9 @@
       "https://fr.wikipedia.org/wiki/Alternative_libertaire_(France)"
     ],
     "qid": "Q16010672",
-    "abbreviation": "AL"
+    "abbreviation": "AL",
+    "color": "#000000",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "fr-org-511",
@@ -47157,6 +47266,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2996657?oldid=2379273976",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · split from, color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389033571",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "http://www.c-g-a.org/",
@@ -47168,7 +47282,12 @@
     "englishName": "Coordination of Anarchist Groups",
     "successors": [
       "Union communiste libertaire"
-    ]
+    ],
+    "splitFrom": [
+      "Anarchist Federation"
+    ],
+    "color": "#FF0000",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "fr-org-1243",
@@ -47324,6 +47443,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3099321?oldid=2343057109",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389014840",
+        "checkedAt": "2026-12-24"
       }
     ],
     "wikipedia": [
@@ -47331,7 +47455,9 @@
       "https://fr.wikipedia.org/wiki/Gauche_anticapitaliste_(France)",
       "https://zh.wikipedia.org/wiki/%E5%8F%8D%E8%B5%84%E6%9C%AC%E4%B8%BB%E4%B9%89%E5%B7%A6%E7%BF%BC_(%E6%B3%95%E5%9B%BD)"
     ],
-    "qid": "Q3099321"
+    "qid": "Q3099321",
+    "color": "#FF0000",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "fr-org-510",
@@ -47378,6 +47504,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1495924?oldid=2580993261",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389006399",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "https://www.gauche-unitaire.fr/",
@@ -47389,7 +47520,10 @@
       "https://ru.wikipedia.org/wiki/%D0%A3%D0%BD%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D1%8B%D0%B5_%D0%BB%D0%B5%D0%B2%D1%8B%D0%B5",
       "https://zh.wikipedia.org/wiki/%E7%BB%9F%E4%B8%80%E5%B7%A6%E7%BF%BC"
     ],
-    "qid": "Q1495924"
+    "qid": "Q1495924",
+    "leader": "Christian Picquet",
+    "color": "#E4002A",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "fr-org-1021",
@@ -47885,6 +48019,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q862627?oldid=2554763772",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388967405",
+        "checkedAt": "2026-12-24"
       }
     ],
     "wikipedia": [
@@ -47906,7 +48045,18 @@
     "qid": "Q862627",
     "founded": "1974",
     "partyFactsId": "1506",
-    "color": "#C41E3A"
+    "color": "#C41E3A",
+    "results": [
+      {
+        "election": "2002 French legislative election",
+        "date": "2002-06-09",
+        "seats": 0,
+        "totalSeats": 577,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1360742791",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "fr-org-653",
@@ -48402,6 +48552,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q152554?oldid=2582722174",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, successors, predecessors, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392222164",
+        "checkedAt": "2026-12-24"
       }
     ],
     "wikipedia": [
@@ -48429,7 +48584,72 @@
     "aliases": [
       "PDS"
     ],
-    "color": "#FF0000"
+    "color": "#FF0000",
+    "leader": "Lothar Bisky",
+    "headquarters": [
+      "Karl-Liebknecht-Haus"
+    ],
+    "successors": [
+      "Die Linke"
+    ],
+    "predecessors": [
+      "Socialist Unity Party of Germany"
+    ],
+    "results": [
+      {
+        "election": "2005 German federal election",
+        "date": "2005-09-18",
+        "voteShare": 8.7,
+        "votes": 3764168,
+        "seats": 54,
+        "totalSeats": 614,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392222164",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2002 German federal election",
+        "date": "2002-09-22",
+        "seats": 2,
+        "totalSeats": 603,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378809500",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1998 German federal election",
+        "date": "1998-09-27",
+        "seats": 36,
+        "totalSeats": 669,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389920946",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1994 German federal election",
+        "date": "1994-10-16",
+        "seats": 30,
+        "totalSeats": 672,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1354695405",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1990 German federal election",
+        "date": "1990-12-02",
+        "seats": 17,
+        "totalSeats": 662,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391982709",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1990 East German general election",
+        "date": "1990-03-18",
+        "voteShare": 16.4,
+        "votes": 1892381,
+        "seats": 66,
+        "totalSeats": 400,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392222164",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "de-org-1353",
@@ -48958,6 +49178,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q219573?oldid=2580993450",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388967717",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "https://www.syn.gr/",
@@ -48980,7 +49205,71 @@
     ],
     "qid": "Q219573",
     "partyFactsId": "516",
-    "color": "#FFD000"
+    "color": "#FFD000",
+    "leader": "Alexis Tsipras",
+    "results": [
+      {
+        "election": "2000 Greek parliamentary election",
+        "date": "2000-04-09",
+        "voteShare": 3.2,
+        "votes": 219988,
+        "seats": 6,
+        "totalSeats": 300,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390474126",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1996 Greek parliamentary election",
+        "date": "1996-09-22",
+        "voteShare": 5.12,
+        "votes": 347236,
+        "seats": 10,
+        "totalSeats": 300,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1364788541",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1993 Greek parliamentary election",
+        "date": "1993-10-10",
+        "voteShare": 2.94,
+        "votes": 202887,
+        "seats": 0,
+        "totalSeats": 300,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1364788817",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1990 Greek parliamentary election",
+        "date": "1990-04-08",
+        "voteShare": 10.28,
+        "votes": 677059,
+        "seats": 19,
+        "totalSeats": 300,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384466687",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "November 1989 Greek parliamentary election",
+        "date": "1989-11-05",
+        "voteShare": 10.97,
+        "votes": 734552,
+        "seats": 21,
+        "totalSeats": 300,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1339532357",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "June 1989 Greek parliamentary election",
+        "date": "1989-06-18",
+        "voteShare": 13.13,
+        "votes": 855944,
+        "seats": 28,
+        "totalSeats": 300,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1372867880",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "gr-org-937",
@@ -49788,6 +50077,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1551114?oldid=2533637201",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388988609",
+        "checkedAt": "2026-12-24"
       }
     ],
     "wikipedia": [
@@ -49799,7 +50093,9 @@
       "https://fa.wikipedia.org/wiki/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87_%DA%A9%D9%85%D9%88%D9%86%DB%8C%D8%B3%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
       "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%9C%97%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E8%80%85%E8%81%94%E7%9B%9F"
     ],
-    "qid": "Q1551114"
+    "qid": "Q1551114",
+    "color": "#FF0000",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "ie-org-2850",
@@ -50522,6 +50818,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1428001?oldid=2580993813",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389080581",
+        "checkedAt": "2026-12-24"
       }
     ],
     "wikipedia": [
@@ -50546,7 +50847,49 @@
     "notes": "Reported publication: La Rinascita della Sinistra. Reported membership: 12,500",
     "partyFactsId": "1635",
     "website": "http://www.comunisti-italiani.it/",
-    "color": "#FC2D2D"
+    "color": "#FC2D2D",
+    "founders": [
+      "Armando Cossutta"
+    ],
+    "results": [
+      {
+        "election": "2013 Italian general election",
+        "date": "2013-02-25",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389080581",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2008 Italian general election",
+        "date": "2008-04-14",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389080581",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2006 Italian general election",
+        "date": "2006-04-10",
+        "voteShare": 2.3,
+        "votes": 884127,
+        "seats": 16,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389080581",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2001 Italian general election",
+        "date": "2001-05-13",
+        "voteShare": 1.7,
+        "votes": 620859,
+        "seats": 10,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389080581",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "it-org-1711",
@@ -50787,6 +51130,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4430213?oldid=2521849270",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001592",
+        "checkedAt": "2026-12-24"
       }
     ],
     "wikipedia": [
@@ -50798,7 +51146,18 @@
     ],
     "qid": "Q4430213",
     "website": "http://lsp.w3.lt",
-    "color": "#CC0000"
+    "color": "#CC0000",
+    "leader": "Giedrius Petružis",
+    "results": [
+      {
+        "election": "1996 Lithuanian parliamentary election",
+        "date": "1996-10-20",
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392367235",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "mr-org-1300",
@@ -51397,6 +51756,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1778547?oldid=2194182104",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders, color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388976459",
+        "checkedAt": "2026-12-24"
       }
     ],
     "wikipedia": [
@@ -51407,7 +51771,12 @@
       "https://no.wikipedia.org/wiki/Nepal_Kamyunishta_Parti_(Ekda_Kendra_Masal)",
       "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E5%B0%94%E5%85%B1%E4%BA%A7%E5%85%9A%EF%BC%88%E5%9B%A2%E7%BB%93%E4%B8%AD%E5%BF%83%E2%80%94%E7%81%AB%E7%82%AC%EF%BC%89"
     ],
-    "qid": "Q1778547"
+    "qid": "Q1778547",
+    "founders": [
+      "Mohan Bikram Singh"
+    ],
+    "color": "#FF0000",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "nl-org-845",
@@ -51599,6 +51968,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2601661",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388976284",
+        "checkedAt": "2026-12-24"
       }
     ],
     "wikipedia": [
@@ -51608,7 +51982,99 @@
     ],
     "partyFactsId": "44",
     "qid": "Q2601661",
-    "color": "#D4001A"
+    "color": "#D4001A",
+    "leader": "Torstein Dahle",
+    "results": [
+      {
+        "election": "2005 Norwegian parliamentary election",
+        "date": "2005-09-12",
+        "voteShare": 1.23,
+        "votes": 32355,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386020068",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2001 Norwegian parliamentary election",
+        "date": "2001-09-10",
+        "voteShare": 1.19,
+        "votes": 30015,
+        "seats": 0,
+        "totalSeats": 165,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386020501",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1997 Norwegian parliamentary election",
+        "date": "1997-09-15",
+        "voteShare": 1.67,
+        "votes": 43252,
+        "seats": 0,
+        "totalSeats": 165,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386239591",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1993 Norwegian parliamentary election",
+        "date": "1993-09-13",
+        "voteShare": 1.07,
+        "votes": 26360,
+        "seats": 1,
+        "totalSeats": 165,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386425589",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1989 Norwegian parliamentary election",
+        "date": "1989-09-11",
+        "seats": 0,
+        "totalSeats": 165,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388976284",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1985 Norwegian parliamentary election",
+        "date": "1985-09-09",
+        "voteShare": 0.57,
+        "votes": 14818,
+        "seats": 0,
+        "totalSeats": 157,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1345306198",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1981 Norwegian parliamentary election",
+        "date": "1981-09-14",
+        "voteShare": 0.73,
+        "votes": 17844,
+        "seats": 0,
+        "totalSeats": 155,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1345307031",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1977 Norwegian parliamentary election",
+        "date": "1977-09-12",
+        "voteShare": 0.63,
+        "votes": 14515,
+        "seats": 0,
+        "totalSeats": 155,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1345308141",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1973 Norwegian parliamentary election",
+        "date": "1973-09-10",
+        "voteShare": 0.43,
+        "votes": 9360,
+        "seats": 0,
+        "totalSeats": 155,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383248507",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "no-org-2950",
@@ -51676,6 +52142,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q626980?oldid=2501944479",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392121905",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "https://akp.no/",
@@ -51690,7 +52161,9 @@
       "https://no.wikipedia.org/wiki/Arbeidernes_kommunistparti"
     ],
     "qid": "Q626980",
-    "notes": "Reported publication: Klassekampen (1973-1991)"
+    "notes": "Reported publication: Klassekampen (1973-1991)",
+    "color": "#FF0000",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "pk-org-2976",
@@ -52842,6 +53315,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2386921?oldid=1902778425",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, split from",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388995136",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "https://web.archive.org/web/20120708054523/http://vpered.org.ru/",
@@ -52862,7 +53340,15 @@
       "Marxism",
       "Socialism"
     ],
-    "color": "#FB0B0B"
+    "color": "#FB0B0B",
+    "leader": "Central Council",
+    "headquarters": [
+      "Moscow"
+    ],
+    "splitFrom": [
+      "Socialist Resistance"
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "ru-org-251",
@@ -52942,6 +53428,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q113583159",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · successors, predecessors, abbreviation, color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389034160",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q113583159",
@@ -52949,7 +53440,16 @@
     "dissolved": "2023",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Marxist_Tendency"
-    ]
+    ],
+    "successors": [
+      "Organisation of Communist Internationalists"
+    ],
+    "predecessors": [
+      "Russian section of the Revolutionary Communist International"
+    ],
+    "abbreviation": "MT",
+    "color": "#E20000",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "gb-org-670",
@@ -53031,6 +53531,11 @@
         "url": "https://intfrobel.com/wp-content/uploads/2022/07/breaking-up-the-british-state.pdf#page=7",
         "label": "Scottish movement history · separate ISG established in 2011",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389015166",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "https://www.isg-fi.org.uk/",
@@ -53040,7 +53545,9 @@
       "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%9B%A2%E4%BD%93"
     ],
     "qid": "Q4288243",
-    "notes": "The 1987–2009 British FI organization was distinct from the Scottish ISG announced in 2011. The workbook mixes their details in ORG-0670. The IST link is unresolved."
+    "notes": "The 1987–2009 British FI organization was distinct from the Scottish ISG announced in 2011. The workbook mixes their details in ORG-0670. The IST link is unresolved.",
+    "color": "#663333",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "sn-org-688",
@@ -53433,6 +53940,11 @@
         "label": "Social Convergence · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Social_Convergence",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, headquarters, predecessors, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389029847",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "https://convergenciasocial.cl/",
@@ -53463,7 +53975,33 @@
     ],
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Ideology field of the Wikipedia article."
-    ]
+    ],
+    "leader": "Diego Ibáñez",
+    "founders": [
+      "Gabriel Boric"
+    ],
+    "headquarters": [
+      "Santiago"
+    ],
+    "predecessors": [
+      "Autonomist Movement",
+      "Socialism and Liberty",
+      "New Democracy",
+      "Libertarian Left"
+    ],
+    "color": "#FF1455",
+    "results": [
+      {
+        "election": "2021 Chilean general election",
+        "date": "2021",
+        "voteShare": 5.48,
+        "votes": 287190,
+        "seats": 9,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389849715",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "kr-org-531",
@@ -54255,6 +54793,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3277984?oldid=2496365537",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · successors, predecessors, color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388987507",
+        "checkedAt": "2026-12-24"
       }
     ],
     "wikipedia": [
@@ -54279,7 +54822,16 @@
     ],
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Ideology field of the Wikipedia article."
-    ]
+    ],
+    "successors": [
+      "Gorripidea"
+    ],
+    "predecessors": [
+      "Communist Movement of Euskadi",
+      "Liga Komunista Iraultzailea"
+    ],
+    "color": "#FF0000",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "se-org-2974",
@@ -54376,6 +54928,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q255650?oldid=2517638921",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1370159830",
+        "checkedAt": "2026-12-24"
       }
     ],
     "wikipedia": [
@@ -54398,7 +54955,20 @@
         "source": "europe-party-map",
         "sourceId": "CH:alinke"
       }
-    ]
+    ],
+    "results": [
+      {
+        "election": "2011 Swiss federal election",
+        "date": "2011-10-23",
+        "voteShare": 0.88,
+        "votes": 21482,
+        "seats": 0,
+        "totalSeats": 200,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1370159830",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "ch-org-487",
@@ -54706,6 +55276,11 @@
         "url": "https://web.archive.org/web/20240102045655/http://www.kp.org.tr/",
         "label": "Wayback Machine · indexed capture 2024-01-02 · contents unverified",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389018947",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "https://www.kp.org.tr/",
@@ -54721,7 +55296,31 @@
     "qid": "Q18150101",
     "notes": "Reported membership: Decrease 46",
     "dissolved": "2017-01-22",
-    "color": "#CC0000"
+    "color": "#CC0000",
+    "leader": "Erkan Yıldız",
+    "results": [
+      {
+        "election": "November 2015 Turkish general election",
+        "date": "2015-11-01",
+        "voteShare": 0.11,
+        "votes": 52527,
+        "seats": 0,
+        "totalSeats": 550,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388129861",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "June 2015 Turkish general election",
+        "date": "2015-06-07",
+        "voteShare": 0.03,
+        "votes": 13780,
+        "seats": 0,
+        "totalSeats": 550,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1376937034",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "tr-org-1019",
@@ -55407,6 +56006,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q139996038?oldid=2571998449",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1361850509",
+        "checkedAt": "2026-12-24"
       }
     ],
     "wikipedia": [
@@ -55415,7 +56019,9 @@
     "qid": "Q139996038",
     "ideologies": [
       "Socialism"
-    ]
+    ],
+    "color": "#FF0000",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "gb-org-916",
@@ -55672,6 +56278,11 @@
         "url": "https://web.archive.org/web/20231228073512/https://transformpolitics.uk/",
         "label": "Wayback Machine · indexed capture 2023-12-28 · contents unverified",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, successors, predecessors, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389036505",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q124134879",
@@ -55694,7 +56305,27 @@
     "color": "#EC548A",
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Ideology field and categories of the linked Wikipedia article."
-    ]
+    ],
+    "headquarters": [
+      "London"
+    ],
+    "successors": [
+      "Your Party"
+    ],
+    "predecessors": [
+      "Breakthrough Party",
+      "Thelma Walker#People's Alliance of the Left"
+    ],
+    "results": [
+      {
+        "election": "2024 United Kingdom general election",
+        "date": "2024-07-04",
+        "voteShare": 0.8,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389036505",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "gb-org-959",
@@ -57512,6 +58143,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1951193",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389006272",
+        "checkedAt": "2026-12-24"
       }
     ],
     "wikipedia": [
@@ -57523,7 +58159,38 @@
       "https://pt.wikipedia.org/wiki/Movimento_Al_Socialismo_(Argentina)"
     ],
     "qid": "Q1951193",
-    "color": "#FE3A3B"
+    "color": "#FE3A3B",
+    "results": [
+      {
+        "election": "2003 Argentine general election",
+        "date": "2003",
+        "voteShare": 0.21,
+        "votes": 33000,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391359566",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1993 Argentine legislative election",
+        "date": "1993-10-03",
+        "voteShare": 0.36,
+        "votes": 58705,
+        "seats": 0,
+        "totalSeats": 257,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384221539",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1983 Argentine general election",
+        "date": "1983",
+        "voteShare": 0.38,
+        "votes": 56193,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391320685",
+        "checkedAt": "2026-12-24"
+      }
+    ],
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "sv-org-2757",
@@ -57799,8 +58466,19 @@
         "label": "Wikipedia · Italian party history, 2014–16 (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Italy_%282014%29",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389019615",
+        "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "leader": "Cesare Procaccini",
+    "headquarters": [
+      "Rome"
+    ],
+    "color": "#FC2D2D",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "ar-poder-popular",
@@ -78738,9 +79416,37 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Uri_Party",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, successors, split from, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388971644",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Roh Moo-hyun",
+    "headquarters": [
+      "Seoul"
+    ],
+    "successors": [
+      "Grand Unified Democratic New Party"
+    ],
+    "splitFrom": [
+      "Democratic Party",
+      "Grand National Party",
+      "People's Party for Reform"
+    ],
+    "color": "#FFD700",
+    "results": [
+      {
+        "election": "2004 South Korean legislative election",
+        "date": "2004-04-15",
+        "seats": 152,
+        "totalSeats": 299,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390694925",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "kr-dlp-2000",
@@ -78779,9 +79485,53 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Democratic_Labor_Party_%28South_Korea%29",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, successors, predecessors, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391111823",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Kwon Young-ghil",
+    "headquarters": [
+      "Seoul"
+    ],
+    "successors": [
+      "Unified Progressive Party"
+    ],
+    "predecessors": [
+      "Construction National Victory 21"
+    ],
+    "color": "#EE7700",
+    "results": [
+      {
+        "election": "2008 South Korean legislative election",
+        "date": "2008-04-09",
+        "seats": 5,
+        "totalSeats": 299,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389040636",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2004 South Korean legislative election",
+        "date": "2004-04-15",
+        "seats": 10,
+        "totalSeats": 299,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390694925",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2000 South Korean legislative election",
+        "date": "2000-04-13",
+        "voteShare": 1.18,
+        "votes": 223261,
+        "seats": 0,
+        "totalSeats": 227,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391111823",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "kr-pfp",
@@ -78816,9 +79566,25 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/People_First_Party_%28South_Korea%29",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, successors, split from, color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388989042",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Sim Dae-pyung",
+    "headquarters": [
+      "Seoul"
+    ],
+    "successors": [
+      "Advancement Unification Party"
+    ],
+    "splitFrom": [
+      "United Liberal Democrats"
+    ],
+    "color": "#FF66CC"
   },
   {
     "id": "kr-people-2016",
@@ -78856,9 +79622,14 @@
         "label": "Ideology · English Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389022463",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders, successors, split from, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389022463",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-24",
     "ideologies": [
       "Liberalism",
       "Centrism",
@@ -78866,6 +79637,27 @@
       "Economic liberalism",
       "Social conservatism",
       "Conservatism"
+    ],
+    "founders": [
+      "Ahn Cheol-soo",
+      "Kim Han-gil"
+    ],
+    "successors": [
+      "Bareunmirae Party"
+    ],
+    "splitFrom": [
+      "Democratic Party of Korea"
+    ],
+    "color": "#006241",
+    "results": [
+      {
+        "election": "2016 South Korean legislative election",
+        "date": "2016-04-13",
+        "seats": 38,
+        "totalSeats": 300,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391279280",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -78909,9 +79701,32 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Future_Hope_Alliance",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, split from, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389006858",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Rho Cheolrae",
+    "headquarters": [
+      "Seoul"
+    ],
+    "splitFrom": [
+      "Grand National Party"
+    ],
+    "color": "#0065B3",
+    "results": [
+      {
+        "election": "2008 South Korean legislative election",
+        "date": "2008-04-09",
+        "seats": 14,
+        "totalSeats": 299,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389040636",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "kr-lkp",
@@ -78976,12 +79791,72 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Liberty_Korea_Party",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, predecessors, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389997734",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceNotes": [
       "Named the Grand National Party until 2012 and the Saenuri Party until 2017. Not the separate Saenuri Party founded in 2017 (kr-saenuri)."
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "headquarters": [
+      "Seoul"
+    ],
+    "predecessors": [
+      "New Korea Party",
+      "Democratic Party",
+      "Future Hope Alliance",
+      "Advancement Unification Party",
+      "Evergreen Korea Party"
+    ],
+    "color": "#C9151E",
+    "results": [
+      {
+        "election": "2016 South Korean legislative election",
+        "date": "2016-04-13",
+        "seats": 122,
+        "totalSeats": 300,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391279280",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2012 South Korean legislative election",
+        "date": "2012-04-11",
+        "seats": 152,
+        "totalSeats": 300,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1386452358",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2008 South Korean legislative election",
+        "date": "2008-04-09",
+        "seats": 153,
+        "totalSeats": 299,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389040636",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2004 South Korean legislative election",
+        "date": "2004-04-15",
+        "seats": 121,
+        "totalSeats": 299,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390694925",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2000 South Korean legislative election",
+        "date": "2000-04-13",
+        "voteShare": 38.96,
+        "votes": 7365359,
+        "seats": 112,
+        "totalSeats": 227,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389997734",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "jp-dpj",
@@ -79031,9 +79906,79 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Democratic_Party_of_Japan",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders, headquarters, predecessors, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391939563",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "founders": [
+      "Naoto Kan",
+      "Yukio Hatoyama",
+      "Tsutomu Hata"
+    ],
+    "headquarters": [
+      "Chiyoda"
+    ],
+    "predecessors": [
+      "Democratic Party",
+      "Good Governance Party",
+      "New Fraternity Party",
+      "Democratic Reform Party"
+    ],
+    "color": "#CE2029",
+    "results": [
+      {
+        "election": "2014 Japanese general election",
+        "date": "2014-12-14",
+        "seats": 73,
+        "totalSeats": 475,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374772973",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2012 Japanese general election",
+        "date": "2012-12-16",
+        "seats": 57,
+        "totalSeats": 480,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391097160",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2009 Japanese general election",
+        "date": "2009-08-30",
+        "seats": 308,
+        "totalSeats": 480,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390509512",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2005 Japanese general election",
+        "date": "2005-09-11",
+        "seats": 113,
+        "totalSeats": 480,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379588896",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2003 Japanese general election",
+        "date": "2003-11-09",
+        "seats": 177,
+        "totalSeats": 480,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374772956",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2000 Japanese general election",
+        "date": "2000-06-25",
+        "seats": 127,
+        "totalSeats": 480,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390476521",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "jp-dp-2016",
@@ -79076,9 +80021,31 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Democratic_Party_%28Japan,_2016%29",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390947852",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Kohei Otsuka",
+    "headquarters": [
+      "Chiyoda"
+    ],
+    "color": "#003E98",
+    "results": [
+      {
+        "election": "2017 Japanese general election",
+        "date": "2017-10-22",
+        "voteShare": 4.78,
+        "votes": 2646765,
+        "seats": 14,
+        "totalSeats": 465,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390947852",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "kz-civic",
@@ -79116,9 +80083,30 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Civic_Party_of_Kazakhstan",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, abbreviation, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985413",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Azat Peruashev (first secretary)",
+    "headquarters": [
+      "Almaty"
+    ],
+    "abbreviation": "QAP",
+    "color": "#2F2F2F",
+    "results": [
+      {
+        "election": "1999 Kazakh legislative election",
+        "date": "1999-10-10",
+        "seats": 13,
+        "totalSeats": 77,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1354274472",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "ge-nrp",
@@ -79157,9 +80145,31 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/New_Rights_Party",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, position, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388981405",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Mamuka Katsitadze",
+    "headquarters": [
+      "Tbilisi"
+    ],
+    "position": "centre-right",
+    "color": "#8CD309",
+    "results": [
+      {
+        "election": "2003 Georgian parliamentary election",
+        "date": "2003-11-02",
+        "voteShare": 7.62,
+        "votes": 140259,
+        "seats": 16,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1368296564",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "ge-cdm",
@@ -79236,9 +80246,37 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Ak_Jol",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, headquarters, predecessors, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389000560",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Igor Chudinov",
+    "founders": [
+      "Kurmanbek Bakiyev"
+    ],
+    "headquarters": [
+      "Bishkek"
+    ],
+    "predecessors": [
+      "People's Movement of Kyrgyzstan"
+    ],
+    "color": "#FF7070",
+    "results": [
+      {
+        "election": "2007 Kyrgyz parliamentary election",
+        "date": "2007-12-16",
+        "voteShare": 61.93,
+        "votes": 1245331,
+        "seats": 71,
+        "totalSeats": 90,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375215085",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "ki-btk",
@@ -79272,9 +80310,67 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Pillars_of_Truth",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, split from, color, founded, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388979561",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "England Iuta",
+    "splitFrom": [
+      "National Progressive Party"
+    ],
+    "color": "#001854",
+    "founded": "2001",
+    "results": [
+      {
+        "election": "2020 Kiribati parliamentary election",
+        "date": "2020-04-14",
+        "seats": 8,
+        "totalSeats": 44,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388979561",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2015–16 Kiribati parliamentary election",
+        "date": "2015",
+        "seats": 26,
+        "totalSeats": 44,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1385789828",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2011 Kiribati parliamentary election",
+        "date": "2011-10-21",
+        "seats": 15,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391870891",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2007 Kiribati parliamentary election",
+        "date": "2007-08-22",
+        "seats": 18,
+        "totalSeats": 44,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375064704",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2003 Kiribati parliamentary election",
+        "date": "2003",
+        "seats": 16,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391871447",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2002 Kiribati parliamentary election",
+        "date": "2002",
+        "seats": 17,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391871653",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "ki-mtm",
@@ -79310,11 +80406,60 @@
         "label": "Ideology · English Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979570",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · dissolved, successors, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388979570",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-24",
     "ideologies": [
       "Christian democracy"
+    ],
+    "dissolved": "2010-08",
+    "successors": [
+      "United Coalition Party"
+    ],
+    "color": "#008080",
+    "results": [
+      {
+        "election": "2007 Kiribati parliamentary election",
+        "date": "2007-08-22",
+        "seats": 7,
+        "totalSeats": 44,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375064704",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2003 Kiribati parliamentary election",
+        "date": "2003",
+        "seats": 24,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391871447",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2002 Kiribati parliamentary election",
+        "date": "2002",
+        "seats": 7,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391871653",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1998 Kiribati parliamentary election",
+        "date": "1998",
+        "seats": 14,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391872140",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1994 Kiribati parliamentary election",
+        "date": "1994-07-24",
+        "seats": 13,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391872390",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -79353,11 +80498,44 @@
         "label": "Ideology · English Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390652393",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, leader, headquarters, split from, position, abbreviation, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390652393",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-24",
     "ideologies": [
       "Conservatism"
+    ],
+    "founded": "1999-01-04",
+    "leader": "Axtam Tursunov",
+    "headquarters": [
+      "Tashkent"
+    ],
+    "splitFrom": [
+      "Progress of the Fatherland Party",
+      "People's Democratic Party of Uzbekistan"
+    ],
+    "position": "right",
+    "abbreviation": "FMDP",
+    "color": "#29298C",
+    "results": [
+      {
+        "election": "2004–05 Uzbek parliamentary election",
+        "date": "2004",
+        "seats": 18,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390695213",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1999 Uzbek parliamentary election",
+        "date": "1999",
+        "seats": 34,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1367573966",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -79390,9 +80568,27 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Samoan_Democratic_United_Party",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384670572",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "color": "#75FF75",
+    "results": [
+      {
+        "election": "2006 Samoan general election",
+        "date": "2006-03-31",
+        "voteShare": 25.37,
+        "votes": 21303,
+        "seats": 10,
+        "totalSeats": 49,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388851286",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "np-ncd",
@@ -79431,9 +80627,21 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Nepali_Congress_%28Democratic%29",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, split from",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388976461",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Sher Bahadur Deuba",
+    "headquarters": [
+      "Kathmandu District"
+    ],
+    "splitFrom": [
+      "Nepali Congress"
+    ]
   },
   {
     "id": "np-rppn",
@@ -79472,12 +80680,43 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Rastriya_Prajatantra_Party_Nepal",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, split from, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001474",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceNotes": [
       "Merged in 2016. A party of the same name was formed again in 2022; the dates here are those of the first party, which attended the ICAPP assembly."
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Kamal Thapa",
+    "headquarters": [
+      "Kathmandu"
+    ],
+    "splitFrom": [
+      "Rastriya Prajatantra Party"
+    ],
+    "color": "#FFA500",
+    "results": [
+      {
+        "election": "2013 Nepalese Constituent Assembly election",
+        "date": "2013-11-19",
+        "seats": 24,
+        "totalSeats": 575,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377991067",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2008 Nepalese Constituent Assembly election",
+        "date": "2008-04-10",
+        "seats": 4,
+        "totalSeats": 601,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387137354",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "np-mjfn",
@@ -79525,9 +80764,39 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Madheshi_Jana_Adhikar_Forum,_Nepal",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, leader, headquarters, position, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001444",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "founded": "2006",
+    "leader": "Upendra Yadav",
+    "headquarters": [
+      "Kathmandu"
+    ],
+    "position": "centre-left",
+    "color": "#FF4500",
+    "results": [
+      {
+        "election": "2013 Nepalese Constituent Assembly election",
+        "date": "2013-11-19",
+        "seats": 10,
+        "totalSeats": 575,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377991067",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2008 Nepalese Constituent Assembly election",
+        "date": "2008-04-10",
+        "seats": 54,
+        "totalSeats": 601,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387137354",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "np-fsfn",
@@ -79575,9 +80844,29 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Federal_Socialist_Forum,_Nepal",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, position, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389025706",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "headquarters": [
+      "Kathmandu"
+    ],
+    "position": "centre-left to left",
+    "color": "#FFC0CB",
+    "results": [
+      {
+        "election": "2017 Nepalese general election",
+        "date": "2017-11-26",
+        "seats": 16,
+        "totalSeats": 275,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374859290",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "az-alp",
@@ -79612,9 +80901,35 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Azerbaijan_Liberal_Party",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, position, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388979000",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Lala Shevket",
+    "position": "centre-right",
+    "color": "#8B0000",
+    "results": [
+      {
+        "election": "2010 Azerbaijani parliamentary election",
+        "date": "2010-11-07",
+        "voteShare": 0.09,
+        "votes": 2224,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1356585986",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2000–01 Azerbaijani parliamentary election",
+        "date": "2000-11-05",
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390466496",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "mv-pa",
@@ -79646,9 +80961,34 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/People%27s_Alliance_%28Maldives%29",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, split from, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389003530",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Ahmed Nazim",
+    "headquarters": [
+      "Male"
+    ],
+    "splitFrom": [
+      "Dhivehi Rayyithunge Party"
+    ],
+    "color": "#B55489",
+    "results": [
+      {
+        "election": "2009 Maldivian parliamentary election",
+        "date": "2009-05-09",
+        "voteShare": 5,
+        "votes": 8283,
+        "seats": 7,
+        "totalSeats": 77,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392518381",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "cy-famagusta",
@@ -79750,9 +81090,19 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Dominican_Workers%27_Party",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · predecessors, color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391483553",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "predecessors": [
+      "Red Line",
+      "Proletarian Flag"
+    ],
+    "color": "#177245"
   },
   {
     "id": "gt-convergencia",
@@ -79790,9 +81140,32 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Convergence_%28Guatemala%29",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389022174",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Sandra Morán",
+    "color": "#3481B9",
+    "results": [
+      {
+        "election": "2019 Guatemalan general election",
+        "date": "2019",
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392234487",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2015 Guatemalan general election",
+        "date": "2015",
+        "seats": 3,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392600658",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "gt-ann",
@@ -79831,17 +81204,45 @@
         "label": "Ideology · English Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985118",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, dissolved, leader, predecessors, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985118",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceNotes": [
       "Lost its registration after the September 2007 election, but people using the name still attended later meetings of the forum."
     ],
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-24",
     "ideologies": [
       "Socialism",
       "Progressivism",
       "Anti-imperialism",
       "Indigenism"
+    ],
+    "founded": "1999",
+    "dissolved": "2015",
+    "leader": "Pablo Monsanto",
+    "predecessors": [
+      "Authentic Integral Development, Guatemalan National Revolutionary Unity"
+    ],
+    "color": "#FF0000",
+    "results": [
+      {
+        "election": "2007 Guatemalan general election",
+        "date": "2007",
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375064945",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2003 Guatemalan general election",
+        "date": "2003",
+        "seats": 6,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1304701079",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -79952,12 +81353,92 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Guatemalan_Christian_Democracy",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985125",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceNotes": [
       "The CDI still shows the party on its map, although its registration was cancelled in 2008."
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "color": "#046637",
+    "results": [
+      {
+        "election": "2007 Guatemalan general election",
+        "date": "2007",
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375064945",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2003 Guatemalan general election",
+        "date": "2003",
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1304701079",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1999 Guatemalan general election",
+        "date": "1999",
+        "seats": 2,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1348252928",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1995–96 Guatemalan general election",
+        "date": "1995",
+        "seats": 3,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383922455",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1994 Guatemalan parliamentary election",
+        "date": "1994",
+        "seats": 13,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1367415890",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1990–91 Guatemalan general election",
+        "date": "1990",
+        "seats": 27,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383922290",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1985 Guatemalan general election",
+        "date": "1985",
+        "seats": 51,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383922240",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1984 Guatemalan Constitutional Assembly election",
+        "date": "1984",
+        "seats": 20,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1367413878",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1978 Guatemalan general election",
+        "date": "1978-03-05",
+        "seats": 7,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383922135",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1970 Guatemalan general election",
+        "date": "1970-03-01",
+        "voteShare": 22.05,
+        "votes": 122379,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383922020",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "ro-dsf",
@@ -80349,9 +81830,17 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Bareunmirae_Party",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, position, color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389026514",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Sohn Hak-kyu",
+    "position": "centre-right",
+    "color": "#20B2AA"
   },
   {
     "id": "np-rppd",
@@ -80393,9 +81882,31 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Rastriya_Prajatantra_Party_%28Samyukta%29",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, successors, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389026823",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "headquarters": [
+      "Chabahil"
+    ],
+    "successors": [
+      "Rastriya Prajatantra Party"
+    ],
+    "color": "#4682B4",
+    "results": [
+      {
+        "election": "2017 Nepalese general election",
+        "date": "2017-11-26",
+        "seats": 0,
+        "totalSeats": 275,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374859290",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "sg-singfirst",
@@ -80427,9 +81938,33 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Singaporeans_First",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, split from, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389018488",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Ang Yong Guan",
+    "founders": [
+      "Tan Jee Say"
+    ],
+    "splitFrom": [
+      "Singapore Democratic Party"
+    ],
+    "color": "#4365DD",
+    "results": [
+      {
+        "election": "2015 Singaporean general election",
+        "date": "2015-09-11",
+        "voteShare": 2.25,
+        "votes": 50867,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392776846",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "kg-sdpk",
@@ -80468,12 +82003,85 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Kyrgyzstan",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · dissolved, founders, headquarters, color, results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388986937",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceNotes": [
       "Split and ceased to exist around 2019. The Atambayev wing continued as the Social Democrats (kg-sdk)."
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "dissolved": "2020",
+    "founders": [
+      "Almazbek Atambayev",
+      "Jumabek Ibraimov",
+      "Abdoujapar Tagaev",
+      "Abdygany Erkebayev",
+      "Anatoly Maryshev",
+      "Ishenbai Kadyrbekov"
+    ],
+    "headquarters": [
+      "Bishkek"
+    ],
+    "color": "#186498",
+    "results": [
+      {
+        "election": "2015 Kyrgyz parliamentary election",
+        "date": "2015-10-04",
+        "voteShare": 27.62,
+        "votes": 431771,
+        "seats": 38,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1373030847",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2010 Kyrgyz parliamentary election",
+        "date": "2010-10-10",
+        "voteShare": 14.79,
+        "votes": 237634,
+        "seats": 26,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1376672575",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2007 Kyrgyz parliamentary election",
+        "date": "2007-12-16",
+        "voteShare": 9.38,
+        "votes": 188585,
+        "seats": 11,
+        "totalSeats": 90,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1375215085",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2005 Kyrgyz parliamentary election",
+        "date": "2005-02-27",
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1368569374",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2000 Kyrgyz parliamentary election",
+        "date": "2000",
+        "votes": 306239,
+        "seats": 12,
+        "totalSeats": 105,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388986937",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1995 Kyrgyz parliamentary election",
+        "date": "1995",
+        "seats": 14,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1297668769",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "affiliation-add-ahln-tn-afek",
@@ -81501,9 +83109,19 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Pirate_Party_%28Spain%29",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389008158",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "leader": "Daniel Alfredo Bonfils",
+    "headquarters": [
+      "Ulea"
+    ],
+    "color": "#660087"
   },
   {
     "id": "affiliation-check-ppeu-no-pirate-party-of-norway",
@@ -82628,9 +84246,18 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/The_National_Alliance",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders, color",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389015734",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-24",
+    "founders": [
+      "Lawrence Nginyo Kariuki"
+    ],
+    "color": "#F5051C"
   },
   {
     "id": "lr-congress-for-democratic-change",
