@@ -29,12 +29,12 @@ Control changes often. Check a recent source before you edit a row, and remove t
 | Myanmar | United Wa State Party | `mm-united-wa-state-party` | Wa State | [ISP Myanmar · parallel administrations](https://ispmyanmar.com/2026gt-02/) |
 | Niger | Jama'at Nusrat al-Islam wal-Muslimin | `ne-jnim` | Rural areas of Niger | [Crisis Group · JNIM in the Sahel](https://www.crisisgroup.org/brf/africa/burkina-faso-mali-niger/b213-handling-jnims-threat-sahels-urban-heartlands) |
 | Nigeria | Islamic State – West Africa Province | `ng-iswap` | Lake Chad islands and parts of northern Borno | [African Perceptions · northern Borno](https://africanperceptions.org/en/2026/07/power-dynamics-and-battlefield-developments-in-northern-borno-mapping-control-and-emerging-threats-in-2026/) |
-| Palestine | Hamas | `ps-hamas` | Part of the Gaza Strip | [Meir Amit Center · Hamas in Gaza](https://www.terrorism-info.org.il/en/hamas-attempts-to-delay-its-disarmament/) |
+| Palestine | Islamic Resistance Movement (Hamas) | `ps-hamas` | Part of the Gaza Strip | [Meir Amit Center · Hamas in Gaza](https://www.terrorism-info.org.il/en/hamas-attempts-to-delay-its-disarmament/) |
 | Somalia | Al-Shabaab | `so-al-shabaab` | Large parts of southern and central Somalia | [Hudson Institute · Al-Shabaab](https://www.hudson.org/national-security-defense/al-shabaabs-resilience-how-somalias-political-divisions-sustain) |
 | South Sudan | Sudan People's Liberation Movement-in-Opposition | `ss-splm-io` | Parts of Jonglei, Upper Nile and the Equatorias | [UN Security Council · S/2026/340](https://www.ecoi.net/en/file/local/2142242/n2605338.pdf) |
 | Sudan | Rapid Support Forces | `sd-rsf` | Most of Darfur and parts of Kordofan | [Anadolu · who controls what](https://www.aa.com.tr/en/middle-east/mapping-sudan-s-war-who-controls-what/4014218) |
 | Sudan | Sudan Liberation Movement (al-Nur) | `sd-slm-nur` | Parts of Jebel Marra in Central Darfur | [EUAA · Central Darfur](https://www.euaa.europa.eu/coi/26-central-darfur/261-actors-involved-and-territorial-control) |
-| Sudan | SPLM-N (al-Hilu) | `sd-splmn-hilu` | Nuba Mountains in South Kordofan | [EUAA · South Kordofan](https://www.euaa.europa.eu/coi/28-south-kordofan/281-actors-involved-and-territorial-control) |
+| Sudan | Sudan People's Liberation Movement–North (al-Hilu) | `sd-splmn-hilu` | Nuba Mountains in South Kordofan | [EUAA · South Kordofan](https://www.euaa.europa.eu/coi/28-south-kordofan/281-actors-involved-and-territorial-control) |
 | Syria | National Guard Forces of Sweida | `sy-ngf` | Suwayda city and most of its surroundings | [Enab Baladi · National Guard areas](https://english.enabbaladi.net/archives/2026/12/suwayda-government-halts-trade-with-national-guard-areas/) |
 | Yemen | Ansar Allah (Houthi movement) | `ye-houthis` | Sanaa, the northwest and the Red Sea coast | [Al Jazeera · maps of control in Yemen](https://www.aljazeera.com/news/2026/10/20/yemen-maps-show-10-years-of-changing-control) |
 

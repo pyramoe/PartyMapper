@@ -1333,7 +1333,7 @@
   {
     "id": "au-heart",
     "nativeName": "HEART Party",
-    "englishName": "HEART Party",
+    "englishName": "Health, Environment, Accountability, Rights, Transparency (HEART) Party",
     "abbreviation": "HEART",
     "color": "#E11D48",
     "founded": "2016",
@@ -2548,7 +2548,7 @@
   {
     "id": "nz-act",
     "nativeName": "ACT New Zealand",
-    "englishName": "ACT New Zealand",
+    "englishName": "ACT New Zealand (Association of Consumers and Taxpayers)",
     "abbreviation": "ACT",
     "color": "#FDE401",
     "founded": "1994",
@@ -4780,7 +4780,7 @@
   {
     "id": "jp-sanseito",
     "nativeName": "参政党",
-    "englishName": "Sanseitō",
+    "englishName": "Political Participation Party (Sanseitō)",
     "abbreviation": "Sanseitō",
     "color": "#EA5504",
     "founded": "2020-03-17",
@@ -5056,7 +5056,7 @@
   {
     "id": "jp-nhk",
     "nativeName": "NHKから国民を守る党",
-    "englishName": "NHK Party",
+    "englishName": "Party to Protect the People from NHK",
     "abbreviation": "NHK",
     "color": "#F59E0B",
     "founded": "2013",
@@ -5105,7 +5105,6 @@
       "The Party to Protect the People from NHK",
       "NHK kara Jikokumin wo Mamoru Tō",
       "NHK kara Kokumin wo Mamoru Tō",
-      "Party to Protect the People from NHK",
       "Party to Protect People from NHK",
       "The Party to Protect People from NHK",
       "The Party to Protect Citizens from NHK",
@@ -5115,7 +5114,8 @@
       "The party fighting against NHK in the trial for violating Article 72 of the Attorney Act",
       "The party that protects those who do not pay the NHK license fee",
       "Seijika joshi 48 Party",
-      "Mintsuku"
+      "Mintsuku",
+      "NHK Party"
     ],
     "leader": "Ayaka Otsu",
     "headquarters": [
@@ -10843,7 +10843,7 @@
   {
     "id": "co-uoc",
     "nativeName": "Unión Obrera Comunista (Marxista-Leninista-Maoísta)",
-    "englishName": "Communist Workers' Union (MLM)",
+    "englishName": "Communist Workers' Union (Marxist–Leninist–Maoist)",
     "abbreviation": "UOC",
     "color": "#7F1D1D",
     "founded": "1998",
@@ -10867,7 +10867,10 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Communist Workers' Union (MLM)"
+    ]
   },
   {
     "id": "cl-plrep",
@@ -13177,7 +13180,7 @@
   {
     "id": "ar-cc",
     "nativeName": "Coalición Cívica ARI",
-    "englishName": "Civic Coalition ARI",
+    "englishName": "Civic Coalition – Support for an Egalitarian Republic",
     "abbreviation": "CC-ARI",
     "color": "#6FB53E",
     "founded": "2002",
@@ -13237,6 +13240,9 @@
         "checkedAt": "2026-12-23",
         "url": "https://www.diputados.gov.ar/diputados/"
       }
+    ],
+    "aliases": [
+      "Civic Coalition ARI"
     ]
   },
   {
@@ -14699,7 +14705,7 @@
   {
     "id": "ar-rcia",
     "nativeName": "Revolución – Organización Comunista Revolucionaria",
-    "englishName": "Revolution – RCI Argentina",
+    "englishName": "Revolution – Revolutionary Communist International, Argentina",
     "abbreviation": "OCR",
     "color": "#991B1B",
     "position": "far-left",
@@ -14729,7 +14735,8 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "aliases": [
-      "Organización Comunista Militante"
+      "Organización Comunista Militante",
+      "Revolution – RCI Argentina"
     ]
   },
   {
@@ -20198,7 +20205,7 @@
   {
     "id": "ec-reto",
     "nativeName": "Movimiento RETO",
-    "englishName": "RETO Movement",
+    "englishName": "Total Renewal Movement (RETO)",
     "abbreviation": "RETO",
     "color": "#0284C7",
     "founded": "2012",
@@ -20242,7 +20249,8 @@
     "quality": "curated",
     "qid": "Q109313311",
     "aliases": [
-      "Renovación Total"
+      "Renovación Total",
+      "RETO Movement"
     ],
     "leader": "Paúl Carrasco",
     "membership": {
@@ -20677,7 +20685,7 @@
   {
     "id": "ec-suma",
     "nativeName": "Movimiento SUMA",
-    "englishName": "SUMA Movement",
+    "englishName": "United Society – More Action Party",
     "abbreviation": "SUMA",
     "color": "#87CEFA",
     "founded": "2012",
@@ -20716,7 +20724,8 @@
       "United Society Movement Plus Action",
       "United Society Movement \"More Action\"",
       "United Society More Action",
-      "United Society Plus Action"
+      "United Society Plus Action",
+      "SUMA Movement"
     ],
     "colorSource": "Wikipedia · SUMA Party",
     "leader": "Guillermo Celi",
@@ -20998,7 +21007,7 @@
   {
     "id": "ec-amigo",
     "nativeName": "Movimiento AMIGO",
-    "englishName": "AMIGO Movement",
+    "englishName": "Independent Mobilizing Action Generating Opportunities (AMIGO)",
     "abbreviation": "AMIGO",
     "color": "#EF4444",
     "founded": "2020",
@@ -21021,12 +21030,15 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q115800246"
+    "qid": "Q115800246",
+    "aliases": [
+      "AMIGO Movement"
+    ]
   },
   {
     "id": "ec-mover",
     "nativeName": "Movimiento MOVER",
-    "englishName": "MOVER",
+    "englishName": "Revolutionary and Democratic Ethical Green Movement",
     "aliases": [
       "Alianza PAIS"
     ],
@@ -21464,7 +21476,7 @@
   {
     "id": "ec-rci",
     "nativeName": "Comunistas Ecuador",
-    "englishName": "RCI Ecuador",
+    "englishName": "Revolutionary Communist International – Ecuador",
     "abbreviation": "RCI-EC",
     "color": "#B91C1C",
     "position": "far-left",
@@ -21492,7 +21504,10 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "RCI Ecuador"
+    ]
   },
   {
     "id": "py-anr",
@@ -26882,7 +26897,7 @@
   {
     "id": "ve-copei",
     "nativeName": "Comité de Organización Política Electoral Independiente",
-    "englishName": "Copei",
+    "englishName": "Independent Political Electoral Organization Committee",
     "abbreviation": "COPEI",
     "color": "#009900",
     "founded": "1946-01-13",
@@ -26942,8 +26957,7 @@
     "notes": "ODCA recognizes the opposition COPEI legítimo / COPEI ODCA leadership rather than the judicially appointed board.",
     "aliases": [
       "Social Christian Party",
-      "Green Party",
-      "Independent Political Electoral Organization Committee"
+      "Green Party"
     ],
     "colorSource": "Wikipedia · Copei",
     "leader": "Juan Carlos Alvarado, Roberto Enríquez",
@@ -28803,7 +28817,7 @@
     "id": "ar-unir",
     "country": "AR",
     "nativeName": "Partido Nacionalista Constitucional UNIR",
-    "englishName": "UNIR Constitutional Nationalist Party",
+    "englishName": "Constitutional Nationalist Party – Union for Integration and Resurgence",
     "abbreviation": "UNIR",
     "color": "#004298",
     "founded": "1982",
@@ -28849,7 +28863,8 @@
     "quality": "curated",
     "aliases": [
       "Constitutional Nationalist Party - Union for Integration and Resurgence",
-      "Partido Nacionalista Constitucional – Unión para la Integración y el Resurgimiento"
+      "Partido Nacionalista Constitucional – Unión para la Integración y el Resurgimiento",
+      "UNIR Constitutional Nationalist Party"
     ],
     "colorSource": "Wikipedia · UNIR Constitutional Nationalist Party",
     "leader": "Alberto Asseff",
@@ -29618,7 +29633,7 @@
     "id": "bo-evo",
     "country": "BO",
     "nativeName": "EVO Pueblo",
-    "englishName": "EVO Pueblo",
+    "englishName": "We Are Returning to Obeying the People (EVO Pueblo)",
     "abbreviation": "EVO",
     "color": "#09A64A",
     "founded": "2025-03-31",
@@ -30650,7 +30665,7 @@
     "id": "sr-pvf",
     "country": "SR",
     "nativeName": "Politieke Vleugel van de FAL",
-    "englishName": "Political Wing of the FAL",
+    "englishName": "Political Wing of the Federation of Farmers and Farm Workers",
     "abbreviation": "PVF",
     "color": "#1BB14E",
     "founded": "1995",
@@ -30681,13 +30696,16 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "colorSource": "Wikipedia · Political Wing of the FAL"
+    "colorSource": "Wikipedia · Political Wing of the FAL",
+    "aliases": [
+      "Political Wing of the FAL"
+    ]
   },
   {
     "id": "sr-seeka",
     "country": "SR",
     "nativeName": "Seeka",
-    "englishName": "Seeka",
+    "englishName": "Seeka (Renewal)",
     "abbreviation": "SEEKA",
     "color": "#D97706",
     "founded": "2001-11-02",
@@ -32999,7 +33017,7 @@
     "id": "tw-motorists",
     "country": "TW",
     "nativeName": "中華民國機車黨",
-    "englishName": "The Motorists' Party of ROC",
+    "englishName": "Motorists' Party of the Republic of China",
     "abbreviation": "MPROC",
     "color": "#630B79",
     "founded": "2014-07-06",
@@ -33040,7 +33058,10 @@
     "headquarters": [
       "Taipei"
     ],
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "aliases": [
+      "The Motorists' Party of ROC"
+    ]
   },
   {
     "id": "tw-ycp",
@@ -33900,7 +33921,7 @@
   {
     "id": "pg-advance",
     "nativeName": "Advance PNG Party",
-    "englishName": "Advance PNG Party",
+    "englishName": "Advance Papua New Guinea Party",
     "abbreviation": "APNG",
     "color": "#D05322",
     "founded": "2021",
@@ -34865,7 +34886,7 @@
   {
     "id": "pg-onenation",
     "nativeName": "PNG One Nation Party",
-    "englishName": "PNG One Nation Party",
+    "englishName": "Papua New Guinea One Nation Party",
     "abbreviation": "ONP",
     "color": "#BFF67E",
     "founded": "2017",
@@ -35026,7 +35047,7 @@
   {
     "id": "pg-country",
     "nativeName": "PNG Country Party",
-    "englishName": "PNG Country Party",
+    "englishName": "Papua New Guinea Country Party",
     "abbreviation": "PNGCP",
     "color": "#4F6F3C",
     "founded": "1974",
@@ -35253,7 +35274,7 @@
   {
     "id": "pg-socialist",
     "nativeName": "PNG Socialist Party",
-    "englishName": "PNG Socialist Party",
+    "englishName": "Papua New Guinea Socialist Party",
     "abbreviation": "PNGSP",
     "color": "#B91C1C",
     "founded": "2016",
@@ -35397,7 +35418,7 @@
   {
     "id": "id-golkar",
     "nativeName": "Partai Golongan Karya",
-    "englishName": "Golkar",
+    "englishName": "Party of Functional Groups",
     "abbreviation": "Golkar",
     "color": "#FFD700",
     "founded": "1964-10-20",
@@ -35465,7 +35486,6 @@
     "quality": "curated",
     "website": "https://golkarindonesia.com/",
     "aliases": [
-      "Party of Functional Groups",
       "Joint Secretariat of Functional Groups",
       "Golongan Karya Party"
     ],
@@ -38386,7 +38406,7 @@
     "id": "pg-first",
     "country": "PG",
     "nativeName": "PNG First Party",
-    "englishName": "PNG First Party",
+    "englishName": "Papua New Guinea First Party",
     "abbreviation": "PNGFP",
     "aliases": [],
     "formerNames": [],
@@ -38423,7 +38443,7 @@
     "id": "pg-hrp",
     "country": "PG",
     "nativeName": "PNG Human Rights Party",
-    "englishName": "PNG Human Rights Party",
+    "englishName": "Papua New Guinea Human Rights Party",
     "abbreviation": "PNGHRP",
     "aliases": [],
     "formerNames": [],
@@ -38461,7 +38481,7 @@
     "id": "pg-youths",
     "country": "PG",
     "nativeName": "PNG Youths Party",
-    "englishName": "PNG Youths Party",
+    "englishName": "Papua New Guinea Youths Party",
     "abbreviation": "PNGYP",
     "aliases": [],
     "formerNames": [],
@@ -38568,7 +38588,7 @@
     "id": "pg-trust",
     "country": "PG",
     "nativeName": "Trust PNG Party",
-    "englishName": "Trust PNG Party",
+    "englishName": "Trust Papua New Guinea Party",
     "abbreviation": "TPNGP",
     "aliases": [],
     "formerNames": [],
@@ -50147,7 +50167,7 @@
     "id": "mu-lalit",
     "country": "MU",
     "nativeName": "Lalit",
-    "englishName": "Lalit",
+    "englishName": "Lalit (Struggle)",
     "abbreviation": "Lalit",
     "aliases": [],
     "formerNames": [],
@@ -52095,10 +52115,11 @@
     "id": "st-mlstp",
     "country": "ST",
     "nativeName": "Movimento de Libertação de São Tomé e Príncipe – Partido Social Democrata",
-    "englishName": "MLSTP – Social Democratic Party",
+    "englishName": "Movement for the Liberation of São Tomé and Príncipe – Social Democratic Party",
     "abbreviation": "MLSTP/PSD",
     "aliases": [
-      "Movimento de Libertação de S. Tomé e Príncipe"
+      "Movimento de Libertação de S. Tomé e Príncipe",
+      "MLSTP – Social Democratic Party"
     ],
     "formerNames": [],
     "founded": "1960",
@@ -52273,11 +52294,12 @@
     "id": "st-mcips",
     "country": "ST",
     "nativeName": "Movimento de Cidadãos Independentes – Partido Socialista",
-    "englishName": "MCI – Socialist Party / National Unity Party",
+    "englishName": "Movement of Independent Citizens of São Tomé and Príncipe – Socialist Party / National Unity Party",
     "abbreviation": "MCI-PS/PUN",
     "aliases": [
       "MCISTP",
-      "Movimento de Cidadãos Independentes de São Tomé e Príncipe - Partido Socialista"
+      "Movimento de Cidadãos Independentes de São Tomé e Príncipe - Partido Socialista",
+      "MCI – Socialist Party / National Unity Party"
     ],
     "formerNames": [],
     "founded": "2018",
@@ -52998,7 +53020,7 @@
     "id": "sc-laliberte",
     "country": "SC",
     "nativeName": "Laliberté",
-    "englishName": "Laliberté",
+    "englishName": "Laliberté (Freedom)",
     "abbreviation": "Laliberté",
     "aliases": [],
     "formerNames": [],
@@ -56781,7 +56803,7 @@
     "id": "ph-akbayan",
     "country": "PH",
     "nativeName": "Akbayan Citizens' Action Party",
-    "englishName": "Akbayan",
+    "englishName": "Akbayan Citizens' Action Party",
     "abbreviation": "Akbayan",
     "aliases": [],
     "formerNames": [],
@@ -57753,11 +57775,12 @@
     "id": "ph-actcis",
     "country": "PH",
     "nativeName": "Anti-Crime and Terrorism Community Involvement and Support",
-    "englishName": "ACT-CIS Partylist",
+    "englishName": "Anti-Crime and Terrorism Community Involvement and Support",
     "abbreviation": "ACT-CIS",
     "aliases": [
       "Anti-crime And Terrorism Community Involvement And Support, Inc.",
-      "ANTI-CRIME AND TERRORISM - COMMUNITY INVOLVEMENT AND SUPPORT, INC."
+      "ANTI-CRIME AND TERRORISM - COMMUNITY INVOLVEMENT AND SUPPORT, INC.",
+      "ACT-CIS Partylist"
     ],
     "formerNames": [],
     "founded": "2012",
@@ -58091,7 +58114,7 @@
     "id": "ph-kabataan",
     "country": "PH",
     "nativeName": "Kabataan Party-list",
-    "englishName": "Kabataan",
+    "englishName": "Kabataan (Youth) Partylist",
     "abbreviation": "Kabataan",
     "aliases": [
       "KABATAAN PARTYLIST"
@@ -58165,7 +58188,7 @@
     "id": "ph-makabayan",
     "country": "PH",
     "nativeName": "Makabayang Koalisyon ng Mamamayan",
-    "englishName": "Makabayan",
+    "englishName": "Patriotic Coalition of the People",
     "abbreviation": "Makabayan",
     "aliases": [],
     "formerNames": [],
@@ -58787,7 +58810,7 @@
     "id": "ph-promdi",
     "country": "PH",
     "nativeName": "Probinsya Muna Development Initiative",
-    "englishName": "PROMDI",
+    "englishName": "Progressive Movement for the Devolution of Initiatives",
     "abbreviation": "PROMDI",
     "aliases": [],
     "formerNames": [],
@@ -63792,7 +63815,7 @@
     "id": "il-likud",
     "country": "IL",
     "nativeName": "הליכוד",
-    "englishName": "Likud",
+    "englishName": "Likud – National Liberal Movement",
     "abbreviation": "Likud",
     "aliases": [
       "Likud-National Liberal Movement",
@@ -64444,7 +64467,7 @@
     "id": "il-zehut",
     "country": "IL",
     "nativeName": "זהות",
-    "englishName": "Zehut",
+    "englishName": "Zehut (Identity)",
     "abbreviation": "Zehut",
     "aliases": [],
     "formerNames": [],
@@ -64517,7 +64540,7 @@
     "id": "il-yashar",
     "country": "IL",
     "nativeName": "ישר",
-    "englishName": "Yashar",
+    "englishName": "Yashar (Straight)",
     "abbreviation": "Yashar",
     "aliases": [
       "Yachar"
@@ -65180,11 +65203,10 @@
     "id": "il-hadash",
     "country": "IL",
     "nativeName": "חד״ש / الجبهة",
-    "englishName": "Hadash",
+    "englishName": "Democratic Front for Peace and Equality",
     "abbreviation": "Hadash",
     "aliases": [
       "Hadash – Democratic Front for Peace and Equality",
-      "Democratic Front for Peace and Equality",
       "HaHazit HaDemokratit LeShalom VeLeShivion",
       "al-Jabhah ad-Dimuqrāṭiyyah lis-Salām wal-Musāwāt"
     ],
@@ -65272,10 +65294,9 @@
     "id": "il-balad",
     "country": "IL",
     "nativeName": "בל״ד / التجمع الوطني الديمقراطي",
-    "englishName": "Balad",
+    "englishName": "National Democratic Alliance",
     "abbreviation": "Balad",
     "aliases": [
-      "National Democratic Alliance",
       "National Democratic Assembly",
       "National Democratic Rally",
       "التجمع الوطني الديمقراطي"
@@ -65359,7 +65380,7 @@
     "id": "il-taal",
     "country": "IL",
     "nativeName": "תע״ל / الحركة العربية للتغيير",
-    "englishName": "Ta'al",
+    "englishName": "Arab Movement for Renewal",
     "abbreviation": "Ta'al",
     "aliases": [],
     "formerNames": [],
@@ -65756,7 +65777,7 @@
     "id": "il-noam",
     "country": "IL",
     "nativeName": "נעם",
-    "englishName": "Noam",
+    "englishName": "Noam (Pleasantness)",
     "abbreviation": "Noam",
     "aliases": [],
     "formerNames": [],
@@ -65811,7 +65832,7 @@
     "id": "il-tzomet",
     "country": "IL",
     "nativeName": "צומת",
-    "englishName": "Tzomet",
+    "englishName": "Tzomet (Crossroads)",
     "abbreviation": "Tzomet",
     "aliases": [],
     "formerNames": [],
@@ -67864,7 +67885,7 @@
     "id": "ph-bagumbayan",
     "country": "PH",
     "nativeName": "Bagumbayan–VNP",
-    "englishName": "Bagumbayan–VNP",
+    "englishName": "Bagumbayan–Volunteers for a New Philippines",
     "abbreviation": "BVNP",
     "aliases": [],
     "formerNames": [],
@@ -68102,7 +68123,7 @@
     "id": "ph-ladlad",
     "country": "PH",
     "nativeName": "Ladlad",
-    "englishName": "Ladlad",
+    "englishName": "Ladlad (Coming Out)",
     "abbreviation": "Ladlad",
     "aliases": [
       "Ang Ladlad LGBT Party Inc",
@@ -68296,7 +68317,7 @@
     "id": "ph-sanlakas",
     "country": "PH",
     "nativeName": "Sanlakas",
-    "englishName": "Sanlakas",
+    "englishName": "Sanlakas (One Strength)",
     "abbreviation": "Sanlakas",
     "aliases": [],
     "formerNames": [],
@@ -70099,7 +70120,7 @@
     "id": "il-dor",
     "country": "IL",
     "nativeName": "Dor",
-    "englishName": "Dor",
+    "englishName": "Generation who Built the Land",
     "abbreviation": "Dor",
     "aliases": [],
     "formerNames": [],
@@ -70266,7 +70287,7 @@
     "id": "il-meimad",
     "country": "IL",
     "nativeName": "Meimad",
-    "englishName": "Meimad",
+    "englishName": "Jewish State, Democratic State (Meimad)",
     "abbreviation": "Meimad",
     "aliases": [
       "Medina Yehudit, Medina Demokratit",
@@ -74237,7 +74258,7 @@
     "id": "ps-hamas",
     "country": "PS",
     "nativeName": "حركة المقاومة الإسلامية (حماس)",
-    "englishName": "Hamas",
+    "englishName": "Islamic Resistance Movement (Hamas)",
     "abbreviation": "Hamas",
     "aliases": [],
     "formerNames": [],
@@ -74329,7 +74350,7 @@
     "id": "ps-fatah",
     "country": "PS",
     "nativeName": "حركة التحرير الوطني الفلسطيني (فتح)",
-    "englishName": "Fatah",
+    "englishName": "Palestinian National Liberation Movement (Fatah)",
     "abbreviation": "Fatah",
     "aliases": [
       "فتح",
@@ -75364,7 +75385,7 @@
     "id": "ps-saiqa",
     "country": "PS",
     "nativeName": "طلائع حرب التحرير الشعبية - قوات الصاعقة",
-    "englishName": "As-Sa'iqa",
+    "englishName": "Vanguard for the Popular Liberation War – Lightning Forces",
     "abbreviation": "As-Sa'iqa",
     "aliases": [
       "الصَّاعِقَة"
@@ -80379,7 +80400,7 @@
     "id": "iq-thabitun",
     "country": "IQ",
     "nativeName": "تحالف ثابتون",
-    "englishName": "Thabitun",
+    "englishName": "Thabitun (Steadfast)",
     "abbreviation": "Thabitun",
     "aliases": [],
     "formerNames": [],
@@ -80804,7 +80825,7 @@
     "id": "lb-hezbollah",
     "country": "LB",
     "nativeName": "حزب الله",
-    "englishName": "Hezbollah",
+    "englishName": "Hezbollah (Party of God)",
     "abbreviation": "Hezbollah",
     "aliases": [
       "Lebanese Hizbullah",
@@ -82535,7 +82556,7 @@
     "id": "lb-khatt-ahmar",
     "country": "LB",
     "nativeName": "الخط الأحمر",
-    "englishName": "Khatt Ahmar",
+    "englishName": "Khatt Ahmar (Red Line)",
     "abbreviation": "Khatt Ahmar",
     "aliases": [],
     "formerNames": [],
@@ -99416,9 +99437,11 @@
     "id": "ir-yekta",
     "country": "IR",
     "nativeName": "جبهه یکتا",
-    "englishName": "YEKTA Front",
+    "englishName": "Front of Comrades for the Effectiveness and Transformation of Islamic Iran",
     "abbreviation": "YEKTA",
-    "aliases": [],
+    "aliases": [
+      "YEKTA Front"
+    ],
     "formerNames": [],
     "founded": "2015",
     "status": "active",
@@ -100091,10 +100114,11 @@
     "id": "ir-neda",
     "country": "IR",
     "nativeName": "حزب ندای ایرانیان",
-    "englishName": "NEDA Party",
+    "englishName": "Voice of Iranians Party",
     "abbreviation": "NEDA",
     "aliases": [
-      "Nedaye Iranian Party"
+      "Nedaye Iranian Party",
+      "NEDA Party"
     ],
     "formerNames": [],
     "founded": "2014",
@@ -104260,7 +104284,7 @@
     "id": "uz-birlik",
     "country": "UZ",
     "nativeName": "Birlik Xalq Harakati",
-    "englishName": "Birlik",
+    "englishName": "Unity (Birlik) People's Movement",
     "abbreviation": "Birlik",
     "aliases": [
       "Unity"
@@ -105378,7 +105402,7 @@
     "id": "tm-agzybirlik",
     "country": "TM",
     "nativeName": "Agzybirlik",
-    "englishName": "Agzybirlik",
+    "englishName": "Agzybirlik (Unity)",
     "abbreviation": "Agzybirlik",
     "aliases": [],
     "formerNames": [],
@@ -105452,7 +105476,7 @@
     "id": "kg-mekenchil",
     "country": "KG",
     "nativeName": "Мекенчил",
-    "englishName": "Mekenchil",
+    "englishName": "\"Patriot\" Political Party (Mekenchil)",
     "abbreviation": "Mekenchil",
     "aliases": [],
     "formerNames": [],
@@ -105613,7 +105637,7 @@
     "id": "kg-eldik",
     "country": "KG",
     "nativeName": "Элдик",
-    "englishName": "Eldik",
+    "englishName": "Eldik (People's)",
     "abbreviation": "Eldik",
     "aliases": [],
     "formerNames": [],
@@ -105865,7 +105889,7 @@
     "id": "kg-ishenim",
     "country": "KG",
     "nativeName": "Ишеним",
-    "englishName": "Ishenim",
+    "englishName": "Ishenim (Trust)",
     "abbreviation": "Ishenim",
     "aliases": [],
     "formerNames": [],
@@ -106466,7 +106490,7 @@
     "id": "kg-respublika",
     "country": "KG",
     "nativeName": "Республика",
-    "englishName": "Respublika",
+    "englishName": "Respublika (Republic)",
     "abbreviation": "Respublika",
     "aliases": [
       "Respublika Party of Kyrgyzstan",
@@ -106586,7 +106610,7 @@
     "id": "kg-birimdik",
     "country": "KG",
     "nativeName": "Биримдик",
-    "englishName": "Birimdik",
+    "englishName": "Party of Democratic Socialism – Eurasian Choice \"Birimdik\" (Unity)",
     "abbreviation": "Birimdik",
     "aliases": [
       "Democratic Party",
@@ -106759,7 +106783,7 @@
     "id": "kg-ata-zhurt",
     "country": "KG",
     "nativeName": "Ата-Журт",
-    "englishName": "Ata-Zhurt",
+    "englishName": "Ata-Zhurt (Fatherland)",
     "abbreviation": "Ata-Zhurt",
     "aliases": [
       "Эл үмүтү Ата-Журт"
@@ -107594,7 +107618,7 @@
   {
     "id": "kg-akshumkar",
     "nativeName": "Акшумкар",
-    "englishName": "Akshumkar",
+    "englishName": "Akshumkar (White Falcon)",
     "abbreviation": "Akshumkar",
     "color": "#3DBCCB",
     "founded": "2007",
@@ -112910,7 +112934,7 @@
   {
     "id": "tn-errahma",
     "nativeName": "حزب الرحمة",
-    "englishName": "Errahma",
+    "englishName": "Party of Divine Mercy",
     "abbreviation": "Errahma",
     "color": "#36A68D",
     "founded": "2012",
@@ -117037,7 +117061,7 @@
   {
     "id": "mr-sawab",
     "nativeName": "حزب الصواب",
-    "englishName": "Sawab",
+    "englishName": "Party of the Right Path",
     "abbreviation": "Sawab",
     "color": "#007A3D",
     "founded": "2004",
@@ -117858,7 +117882,7 @@
   {
     "id": "dz-ahd54",
     "nativeName": "عهد 54",
-    "englishName": "Ahd 54",
+    "englishName": "Ahd 54 (Generation of '54)",
     "abbreviation": "Ahd 54",
     "color": "#2D5A20",
     "founded": "1991",
@@ -123301,7 +123325,7 @@
   {
     "id": "kp-chongryon",
     "nativeName": "재일본조선인총련합회",
-    "englishName": "Chongryon",
+    "englishName": "General Association of Korean Residents in Japan",
     "abbreviation": "Chongryon",
     "color": "#475569",
     "founded": "1955",
@@ -123692,7 +123716,7 @@
   {
     "id": "mn-hun",
     "nativeName": "ХҮН Нам",
-    "englishName": "HUN Party",
+    "englishName": "HUN Party (Human Party)",
     "abbreviation": "HUN",
     "color": "#6D28D9",
     "founded": "2011",
@@ -123764,7 +123788,8 @@
     "qid": "Q17028413",
     "aliases": [
       "National Labour Party",
-      "People Party"
+      "People Party",
+      "HUN Party"
     ],
     "leader": "Togmidyn Dorjkhand (chairperson)",
     "headquarters": [
@@ -131483,7 +131508,7 @@
   {
     "id": "kh-funcinpec",
     "nativeName": "ហ្វ៊ុនស៊ិនប៉ិច",
-    "englishName": "FUNCINPEC",
+    "englishName": "National United Front for an Independent, Neutral, Peaceful and Cooperative Cambodia",
     "abbreviation": "FUNCINPEC",
     "color": "#FACC15",
     "founded": "1981",
@@ -133178,7 +133203,7 @@
   {
     "id": "af-taliban",
     "nativeName": "د طالبانو اسلامي غورځنګ",
-    "englishName": "Taliban",
+    "englishName": "Islamic Movement of Taliban",
     "abbreviation": "Taliban",
     "color": "#FFFFFF",
     "founded": "1994",
@@ -155002,7 +155027,7 @@
   {
     "id": "bd-tbnp",
     "nativeName": "তৃণমূল বিএনপি",
-    "englishName": "Trinamool BNP",
+    "englishName": "Trinamool Bangladesh Nationalist Party",
     "abbreviation": "TBNP",
     "color": "#1E40AF",
     "founded": "2015",
@@ -155051,7 +155076,10 @@
     "predecessors": [
       "Bangladesh Manobadhikar Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "aliases": [
+      "Trinamool BNP"
+    ]
   },
   {
     "id": "bd-ksjl",
@@ -159589,7 +159617,7 @@
   {
     "id": "in-nishad",
     "nativeName": "निषाद पार्टी",
-    "englishName": "NISHAD Party",
+    "englishName": "Nirbal Indian Shoshit Hamara Aam Dal (NISHAD Party)",
     "abbreviation": "NISHAD",
     "color": "#DC2626",
     "founded": "2016",
@@ -159627,7 +159655,10 @@
     "quality": "verified",
     "qid": "Q28924658",
     "leader": "Sanjay Nishad",
-    "leaderAsOf": "2026-12-19"
+    "leaderAsOf": "2026-12-19",
+    "aliases": [
+      "NISHAD Party"
+    ]
   },
   {
     "id": "in-jansatta",
@@ -160689,7 +160720,7 @@
   {
     "id": "in-ysrcp",
     "nativeName": "యువజన శ్రామిక రైతు కాంగ్రెస్ పార్టీ",
-    "englishName": "YSR Congress Party",
+    "englishName": "Yuvajana Sramika Rythu Congress Party (Youth, Labour, and Farmer Congress Party)",
     "abbreviation": "YSRCP",
     "color": "#1569C7",
     "founded": "2011",
@@ -160759,7 +160790,10 @@
     "founders": [
       "K. Shiva Kumar"
     ],
-    "leaderAsOf": "2026-11-27"
+    "leaderAsOf": "2026-11-27",
+    "aliases": [
+      "YSR Congress Party"
+    ]
   },
   {
     "id": "in-jsp",
@@ -161382,7 +161416,7 @@
   {
     "id": "in-ssubt",
     "nativeName": "शिवसेना (उद्धव बाळासाहेब ठाकरे)",
-    "englishName": "Shiv Sena (UBT)",
+    "englishName": "Shiv Sena (Uddhav Balasaheb Thackeray)",
     "abbreviation": "SS(UBT)",
     "color": "#F97316",
     "founded": "2022",
@@ -161453,7 +161487,10 @@
     "predecessors": [
       "Shiv Sena"
     ],
-    "leaderAsOf": "2026-12-19"
+    "leaderAsOf": "2026-12-19",
+    "aliases": [
+      "Shiv Sena (UBT)"
+    ]
   },
   {
     "id": "in-ncpsp",
@@ -162281,7 +162318,7 @@
   {
     "id": "in-ajsu",
     "nativeName": "आजसू पार्टी",
-    "englishName": "AJSU Party",
+    "englishName": "All Jharkhand Students Union",
     "abbreviation": "AJSU",
     "color": "#EAB308",
     "founded": "1986",
@@ -162342,7 +162379,10 @@
       "Nirmal Mahato",
       "Surya Singh Besra"
     ],
-    "leaderAsOf": "2026-11-27"
+    "leaderAsOf": "2026-11-27",
+    "aliases": [
+      "AJSU Party"
+    ]
   },
   {
     "id": "in-jlkm",
@@ -168970,7 +169010,7 @@
   {
     "id": "sn-rewmi",
     "nativeName": "Rewmi",
-    "englishName": "Rewmi",
+    "englishName": "Rewmi (Country)",
     "abbreviation": "Rewmi",
     "color": "#E68F3F",
     "founded": "2006",
@@ -170309,7 +170349,7 @@
   {
     "id": "ml-yelema",
     "nativeName": "Yéléma",
-    "englishName": "Yéléma",
+    "englishName": "Yéléma (Change)",
     "abbreviation": "Yéléma",
     "color": "#F59E0B",
     "founded": "2010",
@@ -175219,7 +175259,7 @@
   {
     "id": "td-al-wassat",
     "nativeName": "Al-Wassat",
-    "englishName": "Al-Wassat",
+    "englishName": "Al-Wassat (The Centre)",
     "abbreviation": "Al-Wassat",
     "color": "#15803D",
     "founded": "2018",
@@ -175859,7 +175899,7 @@
   {
     "id": "ss-splm-fd",
     "nativeName": "SPLM–Former Detainees",
-    "englishName": "SPLM–Former Detainees",
+    "englishName": "Sudan People's Liberation Movement – Former Detainees",
     "abbreviation": "SPLM-FD",
     "color": "#F59E0B",
     "founded": "2014",
@@ -181450,7 +181490,7 @@
   {
     "id": "na-swapo",
     "nativeName": "SWAPO",
-    "englishName": "SWAPO",
+    "englishName": "South West Africa People's Organisation",
     "abbreviation": "SWAPO",
     "color": "#F0001C",
     "founded": "1960",
@@ -182095,7 +182135,7 @@
   {
     "id": "na-swanu",
     "nativeName": "SWANU of Namibia",
-    "englishName": "SWANU of Namibia",
+    "englishName": "South West Africa National Union",
     "abbreviation": "SWANU",
     "color": "#D21034",
     "founded": "1959",
@@ -183583,7 +183623,7 @@
   {
     "id": "zw-zanu-ndonga",
     "nativeName": "ZANU – Ndonga",
-    "englishName": "ZANU – Ndonga",
+    "englishName": "Zimbabwe African National Union – Ndonga",
     "abbreviation": "ZANU–Ndonga",
     "color": "#FFD700",
     "founded": "1977",
@@ -186020,7 +186060,7 @@
   {
     "id": "ao-praja",
     "nativeName": "Partido do Renascimento Angolano – Juntos por Angola",
-    "englishName": "PRA-JA Servir Angola",
+    "englishName": "Angolan Renaissance Party – Together for Angola",
     "abbreviation": "PRA-JA",
     "color": "#0EA5E9",
     "founded": "2019",
@@ -186041,7 +186081,10 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "aliases": [
+      "PRA-JA Servir Angola"
+    ]
   },
   {
     "id": "ao-casace",
@@ -188007,7 +188050,7 @@
   {
     "id": "mg-leader-fanilo",
     "nativeName": "LEADER-Fanilo",
-    "englishName": "LEADER-Fanilo",
+    "englishName": "Economic Liberalism and Democratic Action for National Recovery",
     "abbreviation": "LEADER-Fanilo",
     "color": "#0EA5E9",
     "founded": "1992",
@@ -189033,7 +189076,7 @@
   {
     "id": "mg-rpsd-vaovao",
     "nativeName": "RPSD Vaovao",
-    "englishName": "RPSD Vaovao",
+    "englishName": "New Rebirth of the Social Democratic Party",
     "abbreviation": "RV",
     "color": "#CA8A04",
     "founded": "1993",
@@ -190511,7 +190554,7 @@
   {
     "id": "xs-waddani",
     "nativeName": "Xisbiga Waddani",
-    "englishName": "Waddani",
+    "englishName": "Somaliland National Party (Waddani)",
     "abbreviation": "Waddani",
     "color": "#DC6015",
     "founded": "2012",
@@ -190652,7 +190695,7 @@
   {
     "id": "xs-horseed",
     "nativeName": "Ururka Horseed",
-    "englishName": "Horseed",
+    "englishName": "Horseed (Vanguard)",
     "abbreviation": "Horseed",
     "color": "#0284C7",
     "founded": "2022",
@@ -190678,7 +190721,7 @@
   {
     "id": "xs-hilaac",
     "nativeName": "Ururka Hilaac",
-    "englishName": "Hilaac",
+    "englishName": "Hilaac (Lightning)",
     "abbreviation": "Hilaac",
     "color": "#7C3AED",
     "founded": "2022",
@@ -190703,7 +190746,7 @@
   {
     "id": "xs-barwaaqo",
     "nativeName": "Ururka Barwaaqo",
-    "englishName": "Barwaaqo",
+    "englishName": "Barwaaqo (Prosperity)",
     "abbreviation": "Barwaaqo",
     "color": "#059669",
     "founded": "2022",
@@ -190885,7 +190928,7 @@
   {
     "id": "so-tayo",
     "nativeName": "Xisbiga Tayo",
-    "englishName": "Tayo",
+    "englishName": "Tayo Political Party (Quality)",
     "abbreviation": "Tayo",
     "color": "#67ABF6",
     "founded": "2012",
@@ -191395,7 +191438,7 @@
   {
     "id": "so-al-shabaab",
     "nativeName": "حركة الشباب المجاهدين",
-    "englishName": "Al-Shabaab",
+    "englishName": "Harakat al-Shabaab al-Mujahideen (Mujahideen Youth Movement)",
     "abbreviation": "Al-Shabaab",
     "color": "#111827",
     "founded": "2006",
@@ -191497,7 +191540,7 @@
   {
     "id": "so-cahdi-party",
     "nativeName": "CAHDI Party",
-    "englishName": "CAHDI Party",
+    "englishName": "Justice and Development of Democracy and Self-Respectfulness Party",
     "abbreviation": "CP",
     "color": "#048A01",
     "position": "centre",
@@ -197942,7 +197985,7 @@
     "id": "tg-juvento",
     "country": "TG",
     "nativeName": "Juvento",
-    "englishName": "Juvento",
+    "englishName": "Togolese Youth Movement (Juvento)",
     "abbreviation": "Juvento",
     "color": "#CD5C5C",
     "founded": "1951",
@@ -199450,7 +199493,7 @@
     "id": "ke-safina",
     "country": "KE",
     "nativeName": "Safina",
-    "englishName": "Safina",
+    "englishName": "Safina (Ark)",
     "abbreviation": "Safina",
     "color": "#CC6633",
     "founded": "1995",
@@ -199946,7 +199989,7 @@
     "id": "tz-chadema",
     "country": "TZ",
     "nativeName": "Chama cha Demokrasia na Maendeleo",
-    "englishName": "Chadema",
+    "englishName": "Party for Democracy and Progress",
     "abbreviation": "CHADEMA",
     "color": "#FF0000",
     "founded": "1992",
@@ -200053,7 +200096,7 @@
     "id": "tz-nccr",
     "country": "TZ",
     "nativeName": "NCCR–Mageuzi",
-    "englishName": "NCCR–Mageuzi",
+    "englishName": "National Convention for Construction and Reform – Mageuzi",
     "abbreviation": "NCCR",
     "color": "#025DC3",
     "founded": "1992",
@@ -201833,7 +201876,7 @@
     "id": "bi-cnddfdd",
     "country": "BI",
     "nativeName": "Conseil National pour la Défense de la Démocratie – Forces pour la Défense de la Démocratie",
-    "englishName": "CNDD–FDD",
+    "englishName": "National Council for the Defense of Democracy – Forces for the Defense of Democracy",
     "abbreviation": "CNDD-FDD",
     "color": "#CC0001",
     "founded": "1998",
@@ -207356,7 +207399,7 @@
   {
     "id": "cd-fpau",
     "nativeName": "Political Forces Allied with UDPS",
-    "englishName": "Political Forces Allied with UDPS",
+    "englishName": "Political Forces Allied with the Union for Democracy and Social Progress",
     "abbreviation": "FPAU",
     "color": "#DC2626",
     "founded": "2023",
@@ -207647,7 +207690,7 @@
   {
     "id": "cd-udps-k",
     "nativeName": "UDPS/Kibassa",
-    "englishName": "UDPS/Kibassa",
+    "englishName": "Union for Democracy and Social Progress/Kibassa",
     "abbreviation": "UDPS-K",
     "color": "#B91C1C",
     "founded": "1996",
@@ -220448,7 +220491,7 @@
     "id": "ge-ab-amtsakhara",
     "country": "GE",
     "nativeName": "Амцахара",
-    "englishName": "Amtsakhara",
+    "englishName": "Amtsakhara (Ancestral Lights)",
     "abbreviation": "Amtsakhara",
     "color": "#1D4ED8",
     "position": "big tent",
@@ -220882,7 +220925,7 @@
     "id": "ge-ab-apsny",
     "country": "GE",
     "nativeName": "Аԥсны",
-    "englishName": "Apsny",
+    "englishName": "Apsny (Abkhazia)",
     "abbreviation": "Apsny",
     "color": "#00A859",
     "position": "centre",
@@ -220963,7 +221006,7 @@
     "id": "ge-os-nykhas",
     "country": "GE",
     "nativeName": "Ныхас",
-    "englishName": "Nykhas",
+    "englishName": "Nykhas (Assembly)",
     "abbreviation": "Nykhas",
     "color": "#1D4ED8",
     "position": "centre-right",
@@ -221403,7 +221446,7 @@
     "id": "ge-os-iron",
     "country": "GE",
     "nativeName": "Ирон",
-    "englishName": "Iron",
+    "englishName": "Republican Socialist Party \"Iron\"",
     "abbreviation": "Iron",
     "color": "#991B1B",
     "position": "far-left",
@@ -222048,7 +222091,7 @@
     "id": "sd-splmn-hilu",
     "country": "SD",
     "nativeName": "الحركة الشعبية لتحرير السودان - شمال (الحلو)",
-    "englishName": "SPLM-N (al-Hilu)",
+    "englishName": "Sudan People's Liberation Movement–North (al-Hilu)",
     "abbreviation": "SPLM-N (Hilu)",
     "color": "#0D9488",
     "position": "centre-left",
@@ -222078,7 +222121,10 @@
       "label": "EUAA · South Kordofan",
       "url": "https://www.euaa.europa.eu/coi/28-south-kordofan/281-actors-involved-and-territorial-control",
       "checkedAt": "2026-12-24"
-    }
+    },
+    "aliases": [
+      "SPLM-N (al-Hilu)"
+    ]
   },
   {
     "id": "mm-sac",
@@ -222601,7 +222647,7 @@
     "id": "cd-wazalendo",
     "country": "CD",
     "nativeName": "Wazalendo",
-    "englishName": "Wazalendo",
+    "englishName": "Wazalendo (Patriots)",
     "abbreviation": "Wazalendo",
     "color": "#0284C7",
     "position": "big tent",
@@ -222662,7 +222708,7 @@
     "id": "cd-codeco",
     "country": "CD",
     "nativeName": "Coopérative pour le développement du Congo",
-    "englishName": "CODECO",
+    "englishName": "Cooperative for the Development of the Congo",
     "abbreviation": "CODECO",
     "color": "#7C3AED",
     "position": "big tent",
@@ -223289,7 +223335,7 @@
     "id": "ht-viv-ansanm",
     "country": "HT",
     "nativeName": "Viv Ansanm",
-    "englishName": "Viv Ansanm",
+    "englishName": "Viv Ansanm (Living Together)",
     "abbreviation": "Viv Ansanm",
     "color": "#991B1B",
     "position": "big tent",
@@ -224072,7 +224118,7 @@
     "id": "gt-raices",
     "country": "GT",
     "nativeName": "Raíces",
-    "englishName": "Raíces",
+    "englishName": "Raíces (Roots)",
     "abbreviation": "Raíces",
     "color": "#16A34A",
     "founded": "2025",
@@ -225897,15 +225943,15 @@
     "id": "by-bpf",
     "country": "BY",
     "name": "Партыя БНФ",
-    "englishName": "BPF Party",
+    "englishName": "Belarusian Popular Front Party",
     "fullName": "Партыя БНФ (Беларускі Народны Фронт)",
     "abbreviation": "BPF",
     "aliases": [
       "Partyja BNF",
       "Partiya BNF",
-      "Belarusian Popular Front Party",
       "Партия БНФ",
-      "Партыя БНФ (Беларускі Народны Фронт)"
+      "Партыя БНФ (Беларускі Народны Фронт)",
+      "BPF Party"
     ],
     "founded": "1993",
     "color": "#D22730",
@@ -226389,7 +226435,7 @@
     "id": "br-livres",
     "country": "BR",
     "name": "Livres",
-    "englishName": "Livres",
+    "englishName": "Livres (Free)",
     "fullName": "Movimento Livres",
     "abbreviation": "Livres",
     "founded": "2016",
@@ -230411,7 +230457,7 @@
     "id": "hn-luchemos",
     "country": "HN",
     "name": "Luchemos",
-    "englishName": "Luchemos",
+    "englishName": "Luchemos (Let's Fight)",
     "fullName": "Movimiento Político Luchemos",
     "abbreviation": "Luchemos",
     "color": "#B01E28",
@@ -231082,7 +231128,7 @@
     "id": "br-semear",
     "country": "BR",
     "name": "Semear",
-    "englishName": "Semear",
+    "englishName": "Semear (Sow)",
     "fullName": "Semear",
     "abbreviation": "Semear",
     "color": "#C8102E",
@@ -231753,7 +231799,7 @@
     "id": "ar-cuba-mtr",
     "country": "AR",
     "name": "Coordinadora de Unidad Barrial – Movimiento Teresa Rodríguez",
-    "englishName": "CUBA–MTR",
+    "englishName": "Neighborhood Unity Coordinator – Teresa Rodríguez Movement",
     "fullName": "Coordinadora de Unidad Barrial – Movimiento Teresa Rodríguez",
     "abbreviation": "CUBA-MTR",
     "color": "#B71C1C",
@@ -232144,7 +232190,7 @@
     "id": "pe-movadef",
     "country": "PE",
     "name": "Movimiento por Amnistía y Derechos Fundamentales",
-    "englishName": "MOVADEF",
+    "englishName": "Movement for Amnesty and Fundamental Rights",
     "fullName": "Movimiento por Amnistía y Derechos Fundamentales",
     "abbreviation": "MOVADEF",
     "founded": "2009",
@@ -232420,7 +232466,7 @@
     "id": "by-bro-cpsu",
     "country": "BY",
     "name": "Белорусская республиканская организация КПСС",
-    "englishName": "Belarusian Republican Organization of the CPSU",
+    "englishName": "Belarusian Republican Organization of the Communist Party of the Soviet Union",
     "fullName": "Белорусская республиканская организация КПСС",
     "abbreviation": "BRO-CPSU",
     "color": "#C8102E",
@@ -232446,6 +232492,9 @@
     ],
     "sourceNotes": [
       "World Anti-Imperialist Platform"
+    ],
+    "aliases": [
+      "Belarusian Republican Organization of the CPSU"
     ]
   },
   {
@@ -234955,7 +235004,7 @@
     "id": "cm-upc-manidem",
     "country": "CM",
     "name": "Union des populations du Cameroun – Manifeste national pour l'instauration de la démocratie",
-    "englishName": "UPC–MANIDEM",
+    "englishName": "Union of the Peoples of Cameroon – National Manifesto for the Establishment of Democracy",
     "fullName": "Union des populations du Cameroun – Manifeste national pour l'instauration de la démocratie",
     "abbreviation": "UPC-MANIDEM",
     "color": "#C8102E",
@@ -235258,7 +235307,7 @@
     "id": "in-cpiml-mass-line",
     "country": "IN",
     "name": "Communist Party of India (Marxist-Leninist) Mass Line",
-    "englishName": "CPI (ML) Mass Line",
+    "englishName": "Communist Party of India (Marxist–Leninist) Mass Line",
     "fullName": "Communist Party of India (Marxist-Leninist) Mass Line",
     "abbreviation": "CPI(ML) ML",
     "founded": "2024-03-05",
@@ -235300,6 +235349,9 @@
     "sourceNotes": [
       "ICOR",
       "Wikipedia"
+    ],
+    "aliases": [
+      "CPI (ML) Mass Line"
     ]
   },
   {
@@ -238703,7 +238755,7 @@
     "id": "ma-almounadila",
     "country": "MA",
     "nativeName": "المناضل-ة",
-    "englishName": "Al-Mounadil-a",
+    "englishName": "Al-Mounadil-a (The Militant)",
     "abbreviation": "Al-Mounadil-a",
     "position": "far-left",
     "color": "#DC2626",
@@ -238939,7 +238991,7 @@
     "id": "ve-luchas",
     "country": "VE",
     "nativeName": "Luchas",
-    "englishName": "Luchas",
+    "englishName": "Luchas (Struggles)",
     "abbreviation": "Luchas",
     "position": "far-left",
     "color": "#DC2626",
@@ -243511,7 +243563,7 @@
     "id": "es-valores",
     "country": "ES",
     "nativeName": "Valores",
-    "englishName": "Valores",
+    "englishName": "Valores (Values)",
     "abbreviation": "Valores",
     "aliases": [
       "Valores"
@@ -244212,10 +244264,11 @@
     "id": "es-psm",
     "country": "ES",
     "nativeName": "PSM–Entesa Nacionalista",
-    "englishName": "PSM–Nationalist Agreement",
+    "englishName": "Socialist Party of Majorca – Nationalist Agreement",
     "abbreviation": "PSM",
     "aliases": [
-      "PSM"
+      "PSM",
+      "PSM–Nationalist Agreement"
     ],
     "position": "centre to centre-left",
     "color": "#DC2626",
@@ -249753,7 +249806,7 @@
     "id": "ph-list-1tahanan",
     "country": "PH",
     "nativeName": "1Tahanan",
-    "englishName": "1Tahanan",
+    "englishName": "1Tahanan (One Home)",
     "abbreviation": "1Tahanan",
     "aliases": [
       "1TAHANAN INC."
@@ -249951,7 +250004,7 @@
     "id": "ph-list-abang-lingkod",
     "country": "PH",
     "nativeName": "Abang Lingkod",
-    "englishName": "Abang Lingkod",
+    "englishName": "Abang Lingkod (Humble Servant)",
     "abbreviation": "Abang Lingkod",
     "aliases": [
       "ABANG LINGKOD INC."
@@ -250084,7 +250137,7 @@
     "id": "ph-list-agap",
     "country": "PH",
     "nativeName": "AGAP Partylist",
-    "englishName": "AGAP Partylist",
+    "englishName": "Agricultural Sector Alliance of the Philippines",
     "abbreviation": "AGAP",
     "aliases": [
       "AGRICULTURAL SECTOR ALLIANCE OF THE PHILIPPINES"
@@ -250239,7 +250292,7 @@
     "id": "ph-list-ako-bisaya",
     "country": "PH",
     "nativeName": "Ako Bisaya",
-    "englishName": "Ako Bisaya",
+    "englishName": "Ako Bisaya (I Am Bisaya)",
     "abbreviation": "Ako Bisaya",
     "aliases": [
       "AKO BISAYA INC.",
@@ -250315,7 +250368,7 @@
     "id": "ph-list-ako-ilocano-ako",
     "country": "PH",
     "nativeName": "Ako Ilocano Ako",
-    "englishName": "Ako Ilocano Ako",
+    "englishName": "Ako Ilocano Ako (I Am Ilocano)",
     "abbreviation": "Ako Ilocano Ako",
     "aliases": [],
     "formerNames": [],
@@ -250492,7 +250545,7 @@
     "id": "ph-list-apec",
     "country": "PH",
     "nativeName": "APEC Partylist",
-    "englishName": "APEC Partylist",
+    "englishName": "Association of Philippine Electric Cooperatives",
     "abbreviation": "APEC",
     "aliases": [
       "ASSOCIATION OF PHILIPPINE ELECTRIC COOPERATIVES"
@@ -250709,7 +250762,7 @@
     "id": "ph-list-bicol-saro",
     "country": "PH",
     "nativeName": "Bicol Saro",
-    "englishName": "Bicol Saro",
+    "englishName": "Bicol Saro (One Bicol)",
     "abbreviation": "Bicol Saro",
     "aliases": [],
     "formerNames": [],
@@ -250771,7 +250824,7 @@
     "id": "ph-list-coop-natcco",
     "country": "PH",
     "nativeName": "Coop-NATCCO",
-    "englishName": "Coop-NATCCO",
+    "englishName": "National Confederation of Cooperatives Party",
     "abbreviation": "Coop-NATCCO",
     "aliases": [
       "COOPERATIVE NATCCO NETWORK PARTY",
@@ -250930,7 +250983,7 @@
     "id": "ph-list-dumper-ptda",
     "country": "PH",
     "nativeName": "DUMPER Partylist",
-    "englishName": "DUMPER Partylist",
+    "englishName": "Drivers United for Mass Progress and Equal Rights – Philippines Taxi Drivers Association",
     "abbreviation": "DUMPER PTDA",
     "aliases": [
       "DUMPER PHILIPPINES TAXI DRIVERS ASSOCIATION, INC."
@@ -251357,7 +251410,7 @@
     "id": "ph-list-kusug-tausug",
     "country": "PH",
     "nativeName": "Kusug Tausug",
-    "englishName": "Kusug Tausug",
+    "englishName": "Kusug Tausug (Tausug Power)",
     "abbreviation": "Kusug Tausug",
     "aliases": [],
     "formerNames": [],
@@ -251424,7 +251477,7 @@
     "id": "ph-list-lpgma",
     "country": "PH",
     "nativeName": "LPG Marketers Association",
-    "englishName": "LPG Marketers Association",
+    "englishName": "Liquefied Petroleum Gas Marketers Association",
     "abbreviation": "LPGMA",
     "aliases": [
       "LPG MARKETERS ASSOCIATION, INC.",
@@ -252141,7 +252194,7 @@
     "id": "ph-list-pusong-pinoy",
     "country": "PH",
     "nativeName": "Pusong Pinoy",
-    "englishName": "Pusong Pinoy",
+    "englishName": "Pusong Pinoy (Heart of Filipinos)",
     "abbreviation": "Pusong Pinoy",
     "aliases": [],
     "formerNames": [],
@@ -252195,7 +252248,7 @@
     "id": "ph-list-sagip",
     "country": "PH",
     "nativeName": "SAGIP Partylist",
-    "englishName": "SAGIP Partylist",
+    "englishName": "Social Amelioration and Genuine Intervention on Poverty",
     "abbreviation": "SAGIP",
     "aliases": [
       "SOCIAL AMELIORATION & GENUINE INTERVENTION ON POVERTY"
@@ -252410,7 +252463,7 @@
     "id": "ph-list-sss-gsis-pensyonado",
     "country": "PH",
     "nativeName": "SSS-GSIS Pensyonado",
-    "englishName": "SSS-GSIS Pensyonado",
+    "englishName": "Social Security System and Government Service Insurance System Pensioners",
     "abbreviation": "SSS-GSIS Pensyonado",
     "aliases": [],
     "formerNames": [],
@@ -252518,7 +252571,7 @@
     "id": "ph-list-tgp",
     "country": "PH",
     "nativeName": "TGP Partylist",
-    "englishName": "TGP Partylist",
+    "englishName": "Intelligence and Excellence of the Filipino (TGP)",
     "abbreviation": "TGP",
     "aliases": [
       "TALINO AT GALING NG PINOY"
@@ -254396,7 +254449,7 @@
     "country": "FI",
     "regions": [],
     "nativeName": "CWI Finland",
-    "englishName": "CWI Finland",
+    "englishName": "Committee for a Workers' International – Finland",
     "abbreviation": "CWI",
     "aliases": [
       "CWI Suomi"
@@ -254500,7 +254553,7 @@
     "country": "JP",
     "regions": [],
     "nativeName": "国際連帯（CWI日本支部）",
-    "englishName": "CWI Japan",
+    "englishName": "International Solidarity (Committee for a Workers' International in Japan)",
     "abbreviation": "CWI",
     "aliases": [
       "CWI Japan",
@@ -254596,11 +254649,12 @@
     "country": "RU",
     "regions": [],
     "nativeName": "Сторонники КРИ в России",
-    "englishName": "Supporters of CWI in Russia",
+    "englishName": "Supporters of the Committee for a Workers' International in Russia",
     "abbreviation": "КРИ",
     "aliases": [
       "CWI Russia",
-      "Комитет за рабочий интернационал"
+      "Комитет за рабочий интернационал",
+      "Supporters of CWI in Russia"
     ],
     "color": "#DC2626",
     "colorSource": "Editorial red for CWI groups without verified local artwork",
@@ -255037,7 +255091,7 @@
     "country": "IL",
     "regions": [],
     "nativeName": "קדימה",
-    "englishName": "Kadima",
+    "englishName": "Kadima (Forward)",
     "abbreviation": "Kadima",
     "aliases": [
       "Forward"
@@ -257451,7 +257505,7 @@
       "ES-NC"
     ],
     "nativeName": "Batasuna",
-    "englishName": "Batasuna",
+    "englishName": "Batasuna (Unity)",
     "abbreviation": "Batasuna",
     "aliases": [],
     "formerNames": [],
@@ -260229,7 +260283,7 @@
     "country": "SI",
     "regions": [],
     "nativeName": "Zares — socialno-liberalni",
-    "englishName": "Zares",
+    "englishName": "Zares – Social Liberals",
     "abbreviation": "Zares",
     "aliases": [],
     "formerNames": [],
@@ -260884,7 +260938,7 @@
       "FR-64"
     ],
     "nativeName": "Batasuna",
-    "englishName": "Batasuna",
+    "englishName": "Batasuna (Unity)",
     "abbreviation": "Batasuna",
     "aliases": [],
     "formerNames": [],
@@ -260947,7 +261001,7 @@
     "country": "IL",
     "regions": [],
     "nativeName": "כך",
-    "englishName": "Kach",
+    "englishName": "Kach (Thus)",
     "abbreviation": "Kach",
     "status": "defunct",
     "manualSelectable": true,
@@ -262039,7 +262093,7 @@
     "country": "EE",
     "regions": [],
     "nativeName": "Eestimaa Kommunistlik Partei",
-    "englishName": "Communist Party of Estonia (CPSU)",
+    "englishName": "Communist Party of Estonia (Communist Party of the Soviet Union)",
     "abbreviation": "EKP",
     "status": "banned",
     "manualSelectable": true,
@@ -262063,7 +262117,9 @@
     "europeanAffiliations": [],
     "qid": "Q3735405",
     "founded": "1990-03-26",
-    "aliases": [],
+    "aliases": [
+      "Communist Party of Estonia (CPSU)"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Party_of_Estonia_(CPSU)",
       "https://et.wikipedia.org/wiki/%C3%96%C3%B6partei"
@@ -268756,7 +268812,7 @@
     "id": "ph-bgc",
     "country": "PH",
     "nativeName": "BARMM Grand Coalition",
-    "englishName": "BARMM Grand Coalition",
+    "englishName": "Bangsamoro Autonomous Region in Muslim Mindanao Grand Coalition",
     "abbreviation": "BGC",
     "color": "#BE123C",
     "founded": "2024-04",
@@ -269006,7 +269062,7 @@
     "id": "ph-al-ittihad-ukb",
     "country": "PH",
     "nativeName": "Al Ittihad–UKB Party",
-    "englishName": "Al Ittihad–UKB Party",
+    "englishName": "Al-Ittihad Mindanawe Darussalam–Ungaya Ku Kawagibu Bangsamoro",
     "color": "#C2410C",
     "ideologies": [
       "Regionalism",
@@ -269683,7 +269739,7 @@
     "id": "it-onda",
     "country": "IT",
     "nativeName": "Onda",
-    "englishName": "Onda",
+    "englishName": "Onda (Wave)",
     "abbreviation": "Onda",
     "color": "#800080",
     "parliamentaryRepresentation": [
@@ -273105,7 +273161,7 @@
     "id": "mu-upr-mir-mmr",
     "country": "MU",
     "nativeName": "Union du Peuple de Rodrigues – MIR – MMR",
-    "englishName": "UPR–MIR–MMR alliance",
+    "englishName": "Rodrigues People's Union – MIR – MMR alliance",
     "abbreviation": "UPR",
     "color": "#E6007E",
     "ideologies": [
@@ -273148,6 +273204,9 @@
         "url": "https://defimedia.info/rodrigues-voici-les-dix-sept-membres-de-lassemblee-regionale",
         "checkedAt": "2026-12-23"
       }
+    ],
+    "aliases": [
+      "UPR–MIR–MMR alliance"
     ]
   },
   {
@@ -274416,7 +274475,7 @@
       "RS-CRO"
     ],
     "nativeName": "Složno za HNV",
-    "englishName": "United for the HNV",
+    "englishName": "United for the Croatian National Council",
     "color": "#0049F4",
     "position": "centre-right",
     "ideologies": [
@@ -274477,6 +274536,9 @@
     "website": "https://hkpdmatijagubec.org.rs/",
     "headquarters": [
       "Marka Oreškovića 10, Donji Tavankut"
+    ],
+    "aliases": [
+      "United for the HNV"
     ]
   },
   {
@@ -278248,7 +278310,7 @@
     "country": "PG",
     "regions": [],
     "nativeName": "PNG Prosperity Party",
-    "englishName": "PNG Prosperity Party",
+    "englishName": "Papua New Guinea Prosperity Party",
     "abbreviation": "PNGPP",
     "aliases": [],
     "formerNames": [],
@@ -289973,9 +290035,11 @@
     "country": "PT",
     "regions": [],
     "nativeName": "Coligação PSD/CDS",
-    "englishName": "Coalition PSD/CDS",
+    "englishName": "Social Democratic Party / Democratic and Social Centre – People's Party coalition",
     "abbreviation": "PPD/PSD.CDS-PP",
-    "aliases": [],
+    "aliases": [
+      "Coalition PSD/CDS"
+    ],
     "formerNames": [],
     "color": "#00AAAA",
     "status": "defunct",
@@ -300768,8 +300832,10 @@
     "country": "LV",
     "regions": [],
     "nativeName": "Tēvzemei un Brīvībai/LNNK",
-    "englishName": "For Fatherland and Freedom/LNNK",
-    "aliases": [],
+    "englishName": "For Fatherland and Freedom/Latvian National Independence Movement",
+    "aliases": [
+      "For Fatherland and Freedom/LNNK"
+    ],
     "formerNames": [],
     "color": "#FFC622",
     "status": "merged",
@@ -307273,7 +307339,7 @@
     "country": "AT",
     "regions": [],
     "nativeName": "JETZT – Liste Pilz",
-    "englishName": "JETZT",
+    "englishName": "NOW – Pilz List",
     "abbreviation": "JETZT",
     "aliases": [],
     "formerNames": [],
@@ -309912,7 +309978,7 @@
     "country": "PH",
     "regions": [],
     "nativeName": "Lakas–CMD",
-    "englishName": "Lakas–CMD",
+    "englishName": "Lakas–Christian Muslim Democrats",
     "aliases": [],
     "formerNames": [],
     "color": "#B0E0E6",
@@ -314120,8 +314186,10 @@
     "country": "VE",
     "regions": [],
     "nativeName": "Movimiento Independiente Ganamos Todos",
-    "englishName": "MIGATO",
-    "aliases": [],
+    "englishName": "We All Win Independent Movement",
+    "aliases": [
+      "MIGATO"
+    ],
     "formerNames": [],
     "color": "#1DA1F2",
     "status": "merged",
@@ -314185,7 +314253,7 @@
     "country": "KH",
     "regions": [],
     "nativeName": "ម៉ូលីណាកា",
-    "englishName": "MOULINAKA",
+    "englishName": "Movement for the National Liberation of Kampuchea",
     "abbreviation": "MOULINAKA",
     "aliases": [],
     "formerNames": [],
@@ -314381,7 +314449,7 @@
     "country": "IL",
     "regions": [],
     "nativeName": "מפ״ם",
-    "englishName": "Mapam",
+    "englishName": "United Workers Party",
     "abbreviation": "Mapam",
     "aliases": [],
     "formerNames": [],
@@ -334172,7 +334240,7 @@
     "country": "IL",
     "regions": [],
     "nativeName": "התנועה לזכויות האזרח ולשלום",
-    "englishName": "Ratz",
+    "englishName": "Movement for Civil Rights and Peace",
     "abbreviation": "Ratz",
     "aliases": [],
     "formerNames": [],
@@ -335896,7 +335964,7 @@
     "country": "RU",
     "regions": [],
     "nativeName": "\"Родина\"",
-    "englishName": "Rodina",
+    "englishName": "People's Patriotic Union \"Rodina\" (Motherland)",
     "abbreviation": "Rodina",
     "aliases": [],
     "formerNames": [],
@@ -339755,8 +339823,10 @@
     "country": "DE",
     "regions": [],
     "nativeName": "Sozialdemokratische Partei in der DDR",
-    "englishName": "Social Democratic Party in the GDR",
-    "aliases": [],
+    "englishName": "Social Democratic Party in the German Democratic Republic",
+    "aliases": [
+      "Social Democratic Party in the GDR"
+    ],
     "formerNames": [],
     "color": "#FF0000",
     "status": "merged",
@@ -345156,8 +345226,10 @@
     "country": "RO",
     "regions": [],
     "nativeName": "Alianța 2020 USR-PLUS",
-    "englishName": "USR PLUS",
-    "aliases": [],
+    "englishName": "Save Romania Union – Freedom, Unity and Solidarity Party",
+    "aliases": [
+      "USR PLUS"
+    ],
     "formerNames": [],
     "color": "#00A6FF",
     "status": "defunct",

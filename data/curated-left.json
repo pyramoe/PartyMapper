@@ -2363,7 +2363,7 @@
       "ES-NC"
     ],
     "nativeName": "Sortu",
-    "englishName": "Sortu",
+    "englishName": "Sortu (Create)",
     "aliases": [],
     "formerNames": [],
     "website": "https://sortu.eus/",
@@ -12886,7 +12886,7 @@
     "id": "az-haqiqat",
     "country": "AZ",
     "nativeName": "HAQİQAT",
-    "englishName": "HAQİQAT",
+    "englishName": "Haqiqat (Truth)",
     "abbreviation": "HAQİQAT",
     "aliases": [
       "Haqiqat",
@@ -14513,14 +14513,15 @@
     "id": "de-gik-ict",
     "country": "DE",
     "nativeName": "Gruppe Internationalistischer KommunistInnen",
-    "englishName": "Group of Internationalist Communists (ICT)",
+    "englishName": "Group of Internationalist Communists (Internationalist Communist Tendency)",
     "abbreviation": "GIK",
     "aliases": [
       "GIK (ICT)",
       "Germinal",
       "Sozialismus oder Barbarei",
       "Gruppe Internationale SozialistInnen",
-      "GIS"
+      "GIS",
+      "Group of Internationalist Communists (ICT)"
     ],
     "formerNames": [
       "Gruppe Internationale SozialistInnen (GIS)"
@@ -14564,11 +14565,12 @@
     "id": "fr-gri-ict",
     "country": "FR",
     "nativeName": "Groupe révolutionnaire internationaliste",
-    "englishName": "Internationalist Revolutionary Group (ICT)",
+    "englishName": "Internationalist Revolutionary Group (Internationalist Communist Tendency)",
     "abbreviation": "GRI",
     "aliases": [
       "Bilan & Perspectives",
-      "Bilan et Perspectives"
+      "Bilan et Perspectives",
+      "Internationalist Revolutionary Group (ICT)"
     ],
     "formerNames": [
       "Bilan & Perspectives",
@@ -51691,7 +51693,8 @@
     "dissolved": "2009",
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Described as a Trotskyist organization by its Wikipedia article."
-    ]
+    ],
+    "englishName": "Revolutionary Workers' Party – Socialist Convergence"
   },
   {
     "id": "mx-org-896",
@@ -52416,7 +52419,8 @@
       }
     ],
     "website": "https://www.facebook.com/profile.php?id=61587170235398",
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-24",
+    "englishName": "International Socialist League – Panama"
   },
   {
     "id": "pa-org-783",
@@ -56119,7 +56123,8 @@
       "RCIT / Revolutionary Communist International Tendency"
     ],
     "website": "https://rcitbritain.wordpress.com/",
-    "notes": "The latest posts read date from July 2017."
+    "notes": "The latest posts read date from July 2017.",
+    "englishName": "Revolutionary Communist International Tendency – Britain"
   },
   {
     "id": "gb-org-3145",
@@ -56840,7 +56845,7 @@
     "country": "US",
     "regions": [],
     "nativeName": "International Socialist Alternative–Revolutionary",
-    "englishName": "ISA-R",
+    "englishName": "International Socialist Alternative–Revolutionary",
     "abbreviation": "ISA-R",
     "organizationType": "Political organization / section",
     "status": "active",
@@ -57544,7 +57549,8 @@
     ],
     "internationalAffiliations": [
       "RCIT / Revolutionary Communist International Tendency"
-    ]
+    ],
+    "englishName": "Revolutionary Communist International Tendency – Yemen"
   },
   {
     "id": "zw-org-1052",
@@ -60889,7 +60895,7 @@
     "country": "EC",
     "regions": [],
     "nativeName": "ART",
-    "englishName": "ART (IWL-FI Ecuador)",
+    "englishName": "Revolutionary Articulation of Workers (IWL-FI Ecuador)",
     "abbreviation": "ART",
     "status": "active",
     "mapSelectable": true,
@@ -60919,14 +60925,17 @@
         "checkedAt": "2026-12-22"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "aliases": [
+      "ART (IWL-FI Ecuador)"
+    ]
   },
   {
     "id": "mx-cst-lit",
     "country": "MX",
     "regions": [],
     "nativeName": "CST México",
-    "englishName": "CST (IWL-FI Mexico)",
+    "englishName": "Socialist Workers' Current (IWL-FI Mexico)",
     "abbreviation": "CST",
     "status": "active",
     "mapSelectable": true,
@@ -60956,7 +60965,10 @@
         "checkedAt": "2026-12-22"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "aliases": [
+      "CST (IWL-FI Mexico)"
+    ]
   },
   {
     "id": "in-mazdoor-inqilab",
@@ -61033,7 +61045,7 @@
     "country": "RU",
     "regions": [],
     "nativeName": "ПОИ",
-    "englishName": "POI (IWL-FI Russia)",
+    "englishName": "Internationalist Workers' Party (IWL-FI Russia)",
     "abbreviation": "POI",
     "status": "active",
     "mapSelectable": true,
@@ -61063,7 +61075,10 @@
         "checkedAt": "2026-12-22"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "aliases": [
+      "POI (IWL-FI Russia)"
+    ]
   },
   {
     "id": "int-bt",
@@ -83459,7 +83474,7 @@
     "country": "PH",
     "regions": [],
     "nativeName": "Ina na Nagmamahal sa Anak",
-    "englishName": "Inang Mahal",
+    "englishName": "Inang Mahal (Beloved Mother)",
     "abbreviation": "Inang Mahal",
     "dissolved": "2026-10",
     "aliases": [
@@ -85445,7 +85460,7 @@
     "country": "ES",
     "regions": [],
     "nativeName": "Falange Española de las JONS",
-    "englishName": "Falange Española de las JONS",
+    "englishName": "Spanish Phalanx of the Councils of the National Syndicalist Offensive",
     "abbreviation": "FE de las JONS",
     "qid": "Q11681764",
     "founded": "1976-10-04",
@@ -86835,7 +86850,7 @@
     "country": "DE",
     "regions": [],
     "nativeName": "Arbeiterbund für den Wiederaufbau der KPD",
-    "englishName": "Workers’ League for the Reconstruction of the KPD",
+    "englishName": "Workers' League for the Reconstruction of the Communist Party of Germany",
     "abbreviation": "AB",
     "qid": "Q627134",
     "founded": "1973-05",
@@ -86880,7 +86895,10 @@
         "checkedAt": "2026-12-22"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "aliases": [
+      "Workers’ League for the Reconstruction of the KPD"
+    ]
   },
   {
     "id": "de-kommunistischer-aufbau",
