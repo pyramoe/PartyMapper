@@ -195,7 +195,9 @@ test('supplements preserve scope, verification and distinct local identities', (
   assert.ok(party('lv-kds').ideologies.includes('Christian democracy'));
   const manual = report.unverified.filter(id => partyCanBeSelected(party(id)));
   assert.deepEqual(manual.filter(id => party(id).country === 'EG'), ['eg-apm', 'eg-ecwp', 'eg-udep']);
-  assert.equal(manual.filter(id => party(id).country !== 'EG').length, 44);
+  // km-cnpac is on the owner's list, but no independent source for it was found.
+  assert.ok(manual.includes('km-cnpac'));
+  assert.equal(manual.filter(id => party(id).country !== 'EG').length, 45);
 });
 
 test('Zug uses a separate ballot and inherits old regional picks only once', () => {

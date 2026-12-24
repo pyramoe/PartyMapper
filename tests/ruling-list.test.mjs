@@ -5,6 +5,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { mergeCatalog } from '../web/state.js';
 import { coalitionCatalog } from '../web/coalitions.js';
 import { transnationalRecords } from '../web/transnational.js';
+import { currentRoster } from '../web/ruling-list.js';
 import { partyIsAvailable, searchParty } from '../web/parties.js';
 import { readData } from '../scripts/shared.mjs';
 
@@ -106,4 +107,12 @@ test('roster enrichment respects curated fields and local edits', () => {
   assert.equal(party.governmentRole, 'opposition');
   assert.deepEqual(party.aliases, ['Second']);
   assert.ok(!seed[0].rulingList);
+});
+
+test('an outdated national roster entry gives way to the recorded role', () => {
+  const rulingList = ['Spain · ruling', 'Asturias · ruling'];
+  assert.deepEqual(currentRoster({ country: 'ES', governmentRole: 'main-opposition', rulingList }), ['Asturias · ruling']);
+  assert.deepEqual(currentRoster({ country: 'ES', governmentRole: 'government', rulingList }), rulingList);
+  assert.deepEqual(currentRoster({ country: 'ES', rulingList }), rulingList);
+  assert.deepEqual(currentRoster({ country: 'ES' }), []);
 });

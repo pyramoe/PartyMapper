@@ -7,6 +7,7 @@ import { displayColor } from "./state.js";
 import { internationalForLabel } from './internationals.js';
 import { ideologiesOf, ideologyOrigin, namedIdeology, splitIdeologies } from './ideologies.js';
 import { partySeats } from './autofill.js';
+import { currentRoster } from './ruling-list.js';
 
 const OWN_LOGO = /^data:image\/(?:png|jpeg|webp|gif|svg\+xml)[;,]/i;
 
@@ -62,6 +63,15 @@ const englishSubtitle = (party) => {
   const english = party?.englishName?.trim();
   const primary = partyName(party);
   return english && english.toLowerCase() !== primary.toLowerCase() ? english : null;
+};
+
+// The abbreviation is left out when the title or the English name already shows it.
+const nameKey = (value) => String(value ?? "").normalize("NFKD").toLowerCase().replace(/[^\p{L}\p{N}+]/gu, "");
+const shortNames = (party) => {
+  const english = englishSubtitle(party);
+  const short = nameKey(party.abbreviation);
+  const shown = [partyName(party), english, english?.split(/ [(–]/)[0]].some((name) => nameKey(name) === short);
+  return [shown ? null : party.abbreviation, english];
 };
 const validColor = (value, fallback = "#627396") => /^#[0-9a-f]{6}$/i.test(value ?? "") ? value : fallback;
 const usableLogo = (value) => typeof value === "string" && (OWN_LOGO.test(value) || /^(?:(?:\.\/|\/)?(?:(?:data|assets|public)\/)?logos\/)[a-z0-9._/-]+\.(?:png|jpe?g|webp|gif|svg)$/i.test(value)) && !value.includes("..");
@@ -718,7 +728,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Local results", array(party.localResults).map(localElectionDetails));
   add("Status", party.status && titleCase(party.status));
   add("Reported status", party.reportedStatus && titleCase(party.reportedStatus));
-  add("Wikipedia roster", party.rulingList?.join(" • "));
+  add("Wikipedia roster", currentRoster(party).join(" • "));
   add("Last checked", party.verifiedAt?.slice(0, 10));
   add("Registration checked", party.registrationCheckedAt);
   add("Quality", party.quality ? titleCase(party.quality) : null);
@@ -1386,8 +1396,7 @@ export function createPartyPanel(root, actions) {
       const description = distinct([
         coalitionLabel(party),
         ...factionLabel(party),
-        party.abbreviation,
-        englishSubtitle(party),
+        ...shortNames(party),
         databaseOpen ? party.country : null,
       ]).join(" · ");
       const tags = [];
@@ -1710,7 +1719,7 @@ export function createPartyPanel(root, actions) {
         : state.regional ? "Regional override"
           : state.separateBallot ? "Selected party" : "National default"
       : "Inherited selection from the national pick";
-    const bannerSub = selected ? distinct([coalitionLabel(selected), selected.abbreviation, englishSubtitle(selected)]).join(" · ") : "";
+    const bannerSub = selected ? distinct([coalitionLabel(selected), ...shortNames(selected)]).join(" · ") : "";
     const banner = !databaseOpen && selected && el("div", { className: "pm-party-selection" },
       partyMark(selected),
       el("div", {},

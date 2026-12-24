@@ -4,6 +4,13 @@ import { positionKey, POSITION_ORDER } from './party-colors.js';
 
 export const SIDES = [['government', 'Government'], ['support', 'Supports the government'], ['other', 'Neither side recorded'], ['opposition', 'Opposition'], ['vacant', 'Vacant']];
 
+// The chambers that count: once a new parliament is elected it stands in for the outgoing
+// one, even before it first meets. Lapsed parliaments hold nobody's seats.
+export function currentChambers(chambers) {
+  const replaced = new Set(chambers.filter(chamber => chamber.incoming).map(chamber => chamber.id.replace(/:elected$/, '')));
+  return chambers.filter(chamber => !chamber.lapsed && (chamber.incoming || !replaced.has(chamber.id)));
+}
+
 export function createAffiliations({ chambers = [], organizations = [], legislators = {}, parties, lookup }) {
   const canonical = id => (id && lookup(id)?.id) ?? id;
   const rows = new Map();
@@ -42,6 +49,7 @@ export function createAffiliations({ chambers = [], organizations = [], legislat
   const members = new Map();
   for (const person of people) for (const id of person.labels) (members.get(id) ?? members.set(id, []).get(id)).push(person);
   const houses = new Map(chambers.map(chamber => [chamber.id, { ...chamber, groups: chamber.groups.map(group => ({ ...group, ...(group.party && { party: canonical(group.party) }) })) }]));
+  const current = new Set(currentChambers(chambers).map(chamber => chamber.id));
   // Delegates without a vote are listed as members but hold none of the counted seats.
   const sitting = person => !person.takesOffice, seated = person => sitting(person) && !person.nonVoting;
 
@@ -49,9 +57,10 @@ export function createAffiliations({ chambers = [], organizations = [], legislat
     chambers: [...houses.values()], people, rosters: legislators.rosters ?? {}, organizations: [...rows.values()],
     chamber: id => houses.get(id),
     // Countries list national chambers; a region also gets its own legislature first.
+    // A newly elected parliament comes before the outgoing one.
     chambersFor(country, region) {
       const own = [...houses.values()].filter(chamber => chamber.country === country);
-      return own.sort((a, b) => (b.region === region && Boolean(region)) - (a.region === region && Boolean(region)) || Boolean(a.region) - Boolean(b.region) || Boolean(a.incoming) - Boolean(b.incoming));
+      return own.sort((a, b) => (b.region === region && Boolean(region)) - (a.region === region && Boolean(region)) || Boolean(a.region) - Boolean(b.region) || Boolean(b.incoming) - Boolean(a.incoming));
     },
     // Every organization is a party record: its name, logo, color and type are shown
     // from there alone. The link only says where it belongs and what documents that.
@@ -79,7 +88,7 @@ export function createAffiliations({ chambers = [], organizations = [], legislat
       // Seats a party won on a shared list are in its own record, not in the seat chart.
       const above = new Set(pathsTo(id).flat());
       for (const entry of lookup(id)?.parliamentaryRepresentation ?? []) for (const chamber of houses.values()) {
-        if (counts.has(chamber.id) || chamber.lapsed || chamber.incoming || chamber.name !== entry.chamber || chamber.country !== lookup(id).country) continue;
+        if (counts.has(chamber.id) || !current.has(chamber.id) || chamber.name !== entry.chamber || chamber.country !== lookup(id).country) continue;
         const shared = chamber.groups.filter(group => above.has(group.party)).reduce((sum, group) => sum + group.seats, 0);
         if (entry.seats > 0 && entry.seats <= shared) counts.set(chamber.id, entry.seats);
       }
@@ -147,8 +156,7 @@ export const PLAIN_ROLES = { government: 'government', support: 'support', oppos
 // (dissolved, merged, inactive) records and personal edits stay as they are.
 export function applyRepresentation(parties, lookup, chambers, keep = {}) {
   const changed = [];
-  for (const chamber of chambers) {
-    if (chamber.lapsed || chamber.incoming) continue;
+  for (const chamber of currentChambers(chambers)) {
     for (const group of chamber.groups) {
       const party = group.party && lookup(group.party);
       if (!party || Object.hasOwn(keep, party.id)) continue;
@@ -205,13 +213,13 @@ export function linkOrganizations(parties, lookup, organizations, chambers, keep
     parties.set(party.id, next);
   }
   // National upper-house seats count for parties and organizations that hold no others.
-  const uppers = new Map(chambers.filter(chamber => chamber.level === 'upper' && !chamber.region).map(chamber => [chamber.country + chamber.name, chamber.id]));
-  const held = [...chambers.flatMap(chamber => (chamber.groups ?? []).map(group => [group.party, chamber.id, group.seats])),
+  const uppers = new Map(currentChambers(chambers).filter(chamber => chamber.level === 'upper' && !chamber.region).map(chamber => [chamber.country + chamber.name, chamber.id]));
+  const held = [...currentChambers(chambers).flatMap(chamber => (chamber.groups ?? []).map(group => [group.party, chamber.id, group.seats])),
     ...organizations.flatMap(row => (row.seats ?? []).map(entry => [row.id, entry.chamber, entry.seats])),
     ...[...parties.values()].flatMap(party => (party.parliamentaryRepresentation ?? []).map(entry => [party.id, uppers.get(party.country + entry.chamber), Number(entry.seats)]))];
   for (const [id, at, seats] of held) {
     const chamber = houses.get(at), party = id && lookup(id);
-    if (!party || chamber?.level !== 'upper' || chamber.region || chamber.lapsed || chamber.incoming || !(seats > (party.upperHouse?.seats ?? 0))) continue;
+    if (!party || chamber?.level !== 'upper' || chamber.region || chamber.lapsed || !(seats > (party.upperHouse?.seats ?? 0))) continue;
     parties.set(party.id, { ...party, upperHouse: { chamber: chamber.name, seats } });
   }
   // A joint list without seats of its own holds those of its member parties.

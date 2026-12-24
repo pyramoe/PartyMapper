@@ -27,3 +27,16 @@ export function applyRulingList(catalog, snapshot) {
     party.sources = evidence;
   }
 }
+
+// The roster is a dated snapshot. Its national entry is left out where the record's own,
+// newer role contradicts it; regional entries have no such record and stay.
+const COUNTRY_NAMES = new Intl.DisplayNames('en', { type: 'region' });
+const ROSTER_NAMES = { TR: 'Turkey', XK: 'Kosovo', MM: 'Myanmar', CG: 'Republic of the Congo', CD: 'Democratic Republic of the Congo', PS: 'Palestine', CI: 'Ivory Coast' };
+export function currentRoster(party) {
+  const countryName = ROSTER_NAMES[party.country] ?? (/^[A-Z]{2}$/.test(party.country ?? '') ? COUNTRY_NAMES.of(party.country).replace('&', 'and') : undefined);
+  const governing = /government$/.test(party.governmentRole ?? '');
+  return (party.rulingList ?? []).filter(entry => {
+    const [place, side] = entry.split(' · ');
+    return place !== countryName || !party.governmentRole || (side === 'ruling') === governing;
+  });
+}

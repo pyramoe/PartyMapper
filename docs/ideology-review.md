@@ -4,16 +4,16 @@ Written by `node scripts/ideology-review.mjs` from data checked on 2026-12-24. T
 
 | Status | Organizations |
 |---|---:|
-| Reviewed, with a source for each added label | 2,732 |
-| Recorded labels compared with the linked article or website, nothing to add | 4,574 |
+| Reviewed, with a source for each added label | 2,742 |
+| Recorded labels compared with the linked article or website, nothing to add | 4,571 |
 | Labels only from a current international membership | 7 |
-| Labels recorded and sourced earlier, not checked again in this review | 2,284 |
-| Linked pages read, no ideology stated | 230 |
-| No ideology and not researched yet | 212 |
-| Organizations in the catalog | 10,039 |
+| Labels recorded and sourced earlier, not checked again in this review | 2,349 |
+| Linked pages read, no ideology stated | 229 |
+| No ideology and not researched yet | 215 |
+| Organizations in the catalog | 10,113 |
 | With labels from a formal membership | 601 |
 | With labels from an informal tie, shared doctrine or organizational history | 23 |
-| With former ideologies | 297 |
+| With former ideologies | 307 |
 | With labels left out as uncertain | 1,597 |
 | With recorded labels that their readable sources do not name | 1,195 |
 
@@ -50,12 +50,13 @@ IDs marked with an asterisk have linked pages that were read and state none.
 - **CY**: cy-famagusta, cy-stand-up
 - **DE**: de-org-2861, de-org-472
 - **DK**: dk-org-843, dk-social-balance*, dk-united-democrats*
+- **DM**: dm-dlma
 - **DO**: do-independent-revolutionary-party*
 - **DZ**: dz-org-1341
 - **ES**: epm-es-cienxcien
 - **ET**: et-benishangul-gumuz-people-s-democratic-unity*, et-gambela-people-s-democratic-movement*, et-harari-national-league*, et-oromo-democratic-party*, et-pec
 - **FI**: fi-kipu*
-- **FJ**: fj-fijian-association-party*, fj-new-labour-unity-party*, fj-party-of-national-unity*, fj-soqosoqo-ni-vakavulewa-ni-taukei*, fj-united-peoples-party*
+- **FJ**: fj-btcp, fj-fijian-association-party*, fj-new-labour-unity-party*, fj-party-of-national-unity*, fj-soqosoqo-ni-vakavulewa-ni-taukei*, fj-united-peoples-party*
 - **FO**: fo-workers-union*
 - **FR**: epm-fr-batisseurs, fr-nupes*, fr-org-1021, fr-org-774, fr-union-of-the-far-right*
 - **GA**: ga-ensemble-pour-le-gabon, ga-gabonese-patriotic-party, ga-large-rainbow-rally
@@ -80,16 +81,16 @@ IDs marked with an asterisk have linked pages that were read and state none.
 - **IS**: is-the-movement*
 - **IT**: epm-it-civicast, epm-it-freefr, epm-it-wirbuerger, it-centrodestra*, it-centrosinistra*, it-fedriga-presidente*, it-onda, it-open-fvg, it-org-1711, it-org-737
 - **JE**: epm-je-vj*, je-council, je-people-first*, je-progress-party*
-- **JO**: jo-hashemites, jo-islah
+- **JO**: jo-hashemites
 - **JP**: jp-democratic-reform-party*, jp-independent-association*, jp-liberal-party-2012*, jp-okinawa-no-kaze*
 - **KE**: ke-chama-cha-kazi*, ke-dep, ke-farmers, ke-grand-dream-development-party*, ke-kenya-kwanza*, ke-kmm, ke-movement-for-democracy-and-growth*, ke-national-ordinary-people-empowerment-union*, ke-ppd, ke-tmp, ke-tua*, ke-udp*
 - **KI**: ki-btk*, ki-maurin-kiribati-party*, ki-united-coalition-party*
-- **KM**: km-dialogue-proposition-action*, km-maecha-bora*, km-national-union-for-democracy-in-the-comoros*, km-realising-freedom-s-capability*
+- **KM**: km-cnpac, km-dialogue-proposition-action*, km-maecha-bora*, km-national-union-for-democracy-in-the-comoros*, km-realising-freedom-s-capability*
 - **KR**: kr-dak*, kr-djp*, kr-org-1911*, kr-org-531
 - **KZ**: kz-asar*, kz-democratic-party*
 - **LB**: lb-change-alliance, lb-independent-consultative-gathering*, lb-independent-national-bloc*, lb-national-compatibility, lb-national-moderation, lb-osos-lebanon*, lb-project-watan*, lb-salam
 - **LK**: lk-national-unity-alliance*
-- **LR**: lr-cmc*, lr-ldp*, lr-nrp*, lr-nudp*
+- **LR**: lr-cmc*, lr-ldp*, lr-nrp*, lr-nudp*, lr-ppp
 - **LS**: ls-basotho-patriotic-party*
 - **LT**: lt-lithuanian-union-of-political-prisoners*
 - **LV**: lv-latvian-unity-party*
@@ -145,7 +146,6 @@ IDs marked with an asterisk have linked pages that were read and state none.
 - **UA**: epm-ua-azov, epm-ua-budanov, epm-ua-fedorov, epm-ua-goncharenko, epm-ua-prytula, epm-ua-usyk, epm-ua-zaluzhnyi, ua-party-of-industrialists-and-entrepreneur*, ua-ukrainian-conservative-republican-party*
 - **US**: us-citizens-party-of-the-united-states*, us-org-2855
 - **UZ**: uz-democratic-bloc, uz-progressive-bloc
-- **VC**: vc-movement-for-national-unity*
 - **VE**: ve-enamorate, ve-futuro, ve-org-1866, ve-org-2801, ve-unt-unica
 - **WS**: ws-samoan-national-development-party*, ws-samoan-united-people-s-party*, ws-sdup*
 - **XK**: xk-ashkali-united, xk-lvp, xk-lvv-list, xk-pdshk-ashkali, xk-serbian-list-for-kosovo-and-metohija*, xk-vatan

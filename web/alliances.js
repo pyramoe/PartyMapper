@@ -83,7 +83,7 @@ export const newAlliances = [
     've-pcv'],
   ['za-tripartite', 'Tripartite Alliance', '', 'Tripartite Alliance', '#1E7A3C', '1990-02-11', wiki('Tripartite Alliance'),
     'za-anc za-sacp za-cosatu'],
-  ['zm-upnd-alliance', 'UPND Alliance', '', 'UPND Alliance', '#C8202F', '2021-02-14', wiki('UPND Alliance'),
+  ['zm-upnd-alliance', 'UPND Alliance', '', 'United Party for National Development Alliance', '#C8202F', '2021-02-14', wiki('UPND Alliance'),
     'zm-upnd zm-pnup zm-alliance-for-democracy-and-development zm-mmd zm-dp zm-unip'],
   ['zm-tonse', 'Tonse Alliance', '', 'Tonse Alliance', '#2E8B57', '2024-11-07', wiki('Tonse Alliance'),
     'zm-resolute-party zm-fdd zm-zambia-republican-party'],

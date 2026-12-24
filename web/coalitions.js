@@ -62,7 +62,7 @@ const additions = [
   record('gy-lc', 'Legalize Cannabis', 'LC', apnu),
   record('gy-amfi', 'A Movement for Improvement', 'AMFI', apnu),
   record('gy-klm', 'Kingdom Liberation Movement', 'KLM', apnu),
-  record('es-ara-mes', 'Ara Més', 'Ara Més', republics, ['ES-IB']),
+  record('es-ara-mes', 'Ara Més', 'Ara Més', republics, ['ES-IB'], undefined, 'Ara Més (Now More)'),
   record('bg-sdp', 'Социалдемократическа партия', 'СДП', pb, [], null, 'Social Democratic Party'),
   record('bg-dnn', 'Движение Нашият народ', 'ДНН', pb, [], null, 'Our People Movement'),
   record('bg-dsh', 'Движение за социален хуманизъм', 'ДСХ', bsp, [], null, 'Movement for Social Humanism'),
@@ -99,14 +99,15 @@ const additions = [
   record('xk-pdshk-ashkali', 'Partia Demokratike e Ashkalinjve të Kosovës', 'PDAK', kosovo),
   record('xk-lvp', 'Lëvizja për Veprim të Përbashkët', 'LVP', kosovo),
   record('xk-ashkali-united', 'Ashkalinjtë e Bashkuar', 'AB', kosovo, [], null, 'United Ashkali'),
-  record('xk-lvv-list', 'Lëvizja Vetëvendosje! · Guxo · Alternativa · PSHDK', 'LVV+', kosovo),
+  record('xk-lvv-list', 'Lëvizja Vetëvendosje! · Guxo · Alternativa · PSHDK', 'LVV+', kosovo, [], undefined,
+    'Self-Determination Movement · Guxo · Alternative · Albanian Christian Democratic Party of Kosovo'),
   record('es-verds-equo-pv', 'VerdsEquo del País Valencià', 'VerdsEquo', compromis, ['ES-VC']),
   record('ar-fuerza-patria', 'Fuerza Patria', 'FP', 'https://votaciones.hcdn.gob.ar/estadisticas/2026', [], '#31B8F0'),
   record('bd-11pa', '১১ দলীয় নির্বাচনী ঐক্য', '11PA', 'https://www.jamaat-e-islami.org/en/news-details.php?category=2&news=4639', [], '#009062', '11 Party Alliance'),
   record('my-ldp', 'Parti Liberal Demokratik', 'LDP', sabah, ['MY-12'], null, 'Liberal Democratic Party'),
   record('my-phrs', 'Parti Harapan Rakyat Sabah', 'PHRS', sabah, ['MY-12'], null, "Sabah People’s Hope Party"),
   record('cr-adn', 'Agenda Democrática Nacional', 'ADN', 'https://tse.go.cr/estructuras_agendaDemocraticaNacional.html'),
-  record('es-alternatiba', 'Alternatiba Eraikitzen', 'Alternatiba', 'https://alternatiba.net/', ['ES-PV', 'ES-NC'], '#CE010C'),
+  record('es-alternatiba', 'Alternatiba Eraikitzen', 'Alternatiba', 'https://alternatiba.net/', ['ES-PV', 'ES-NC'], '#CE010C', 'Alternatiba (Alternative)'),
   record('in-kcj', 'Kerala Congress (Jacob)', 'KC(Jacob)', udf, ['IN-KL']),
   record('in-kdp', 'Kerala Democratic Party', 'KDP', udf, ['IN-KL']),
   record('in-cmp', 'Communist Marxist Party', 'CMP', udf, ['IN-KL']),
@@ -122,8 +123,8 @@ const additions = [
   record('au-coalition', 'Liberal–National Coalition', 'Coalition', 'https://www.liberal.org.au/our-plan/australians', [], '#0047AB'),
   record('ar-fit-u', 'Frente de Izquierda y de Trabajadores – Unidad', 'FIT-U', 'https://mst.org.ar/2026/07/04/la-izquierda-el-foro-del-fit-u-y-un-desafio-historico-que-perspectivas-que-partido-que-estrategia/', [], '#DC1921'),
   record('br-fe', 'Federação Brasil da Esperança', 'FE Brasil', brazil, [], '#DF1523'),
-  record('br-psol-rede', 'Federação PSOL REDE', 'PSOL REDE', brazil, [], '#F7DA28'),
-  record('br-psdb-cid', 'Federação PSDB Cidadania', 'PSDB Cidadania', brazil, [], '#1474B8'),
+  record('br-psol-rede', 'Federação PSOL REDE', 'PSOL REDE', brazil, [], '#F7DA28', 'Socialism and Liberty Party – Sustainability Network Federation'),
+  record('br-psdb-cid', 'Federação PSDB Cidadania', 'PSDB Cidadania', brazil, [], '#1474B8', 'Brazilian Social Democracy Party – Cidadania Federation'),
   record('br-up-federation', 'Federação União Progressista', 'União Progressista', brazil, [], '#1379B9'),
   record('br-renovacao', 'Federação Renovação Solidária', 'Renovação Solidária', brazil, [], '#EA7818'),
   record('my-ph', 'Pakatan Harapan', 'PH', 'https://www.bernama.com/en/politics/news.php?id=2649057', [], '#D7292F', 'Alliance of Hope'),
@@ -369,6 +370,15 @@ export function coalitionCatalog(imported, curated) {
   for (const [id, language, revision, title, fields] of allianceDetails) {
     patch(id, fields, `https://${language}.wikipedia.org/w/index.php?oldid=${revision}`, title + ' · Wikipedia infobox');
   }
+  // Roles of alliances and small members that no other record holds, as in the seat charts.
+  const role = (ids, governmentRole, url) => { for (const id of ids.split(' ')) patch(id, { governmentRole }, url, 'Role in parliament'); };
+  role('ke-tua ke-udp', 'opposition', 'https://allafrica.com/stories/202612140052.html');
+  role('ar-fuerza-patria ar-fit-u', 'opposition', 'https://www.diputados.gov.ar/diputados/');
+  role('br-fe', 'government', 'https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Brazil)');
+  role('br-psdb-cid', 'opposition', 'https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Brazil)');
+  role('my-grs', 'government', 'https://en.wikipedia.org/wiki/Dewan_Rakyat');
+  role('am-araj', 'opposition', 'https://en.wikipedia.org/wiki/National_Assembly_(Armenia)');
+  role('bg-sdp bg-dnn', 'government', 'https://www.cik.bg/bg/decisions/4528/2026-03-03');
   // One alliance can be read from several pages: the first row gives the year and
   // kind, later ones add members, and every page is kept as a source.
   const reviewed = new Map();
