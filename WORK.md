@@ -3629,3 +3629,10 @@ Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF,
 - **Destructive actions** share one red, and the button that confirms deleting or clearing a map is red.
 - Positions keep their hyphen (`Centre-left`) in the party list, and numbers there use English separators whatever the browser language.
 - The page description and `package.json` now give the README's counts.
+
+## 24 December 2026 — Groups that hold territory
+
+- 31 groups in 15 countries have a sourced `territorialControl` field. They show **Holds territory**, are listed right after the government when sorted by election result, and have a filter and a color in the Role view. A group holding territory is not nested inside a party or front that does not. The rule, sources and exclusions are in `docs/territorial-control.md`.
+- Added `cd-frn`, the front that absorbed the Congo River Alliance on 14 October 2026. It has no logo yet.
+- `et-tplf` is active again: it lost its registration in 2025 but still fights and holds towns in northern Tigray.
+- Autofill is unchanged.
