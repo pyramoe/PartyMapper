@@ -13,7 +13,7 @@ const seats = [{ chamber: 'xx:house', seats: 3, source: 'https://example.org', a
 const host = { id: 'host', status: 'active', governmentRole: 'main-government' };
 
 test('a cataloged organization gets its seats, role, type and parties', () => {
-  const part = link([host, { id: 'part', status: 'extra-parliamentary', governmentRole: 'extraparliamentary' }], [{ id: 'part', kind: 'tendency', within: ['host'], seats }]).get('part');
+  const part = link([host, { id: 'part', status: 'unverified', governmentRole: 'extraparliamentary' }], [{ id: 'part', kind: 'tendency', within: ['host'], seats }]).get('part');
   assert.deepEqual(part.hosts, ['host']);
   assert.deepEqual(part.factionOf, ['host']);
   assert.equal(part.status, 'active');
