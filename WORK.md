@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 2026-12-24 Parties in national parliaments, local sources
+
+- 28 leaders and a few founding dates, founders and headquarters from local news, party websites and Kenya's party registrar, mostly in Guinea, Kenya, Nepal and Sint Maarten. Each has its source.
+- `sr-vhp` has Glenn Oehlers, provisional chair since May 2026. `cd-afdc` has Modeste Bahati Lukwebo, re-elected in March 2026 but not yet confirmed by the ministry.
+
 ## 2026-12-24 Data on parties in national parliaments
 
 - **Added**: 245 leaders, 312 headquarters and 208 founders on parties with national seats, each with its source. They come from Wikipedia in 19 languages, Wikidata, election articles and, for DR Congo, Thailand and Uganda, news pages. Three websites were added after checking that the page names the party.
