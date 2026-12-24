@@ -187,14 +187,22 @@ export function partyIsDefunct(party) {
   return defunctStatuses.includes(party.status);
 }
 
-/** Lists show operating parties first, then defunct ones, then worldwide organizations. */
-export function partyTier(party) {
-  return partyIsWorldwide(party) ? 2 : partyIsDefunct(party) ? 1 : 0;
+export function partyIsBanned(party) {
+  return party.status === "banned" || party.status === "banned/exiled";
 }
 
-/** Autofill places operating local parties only. The rest can still be picked by hand. */
+/** Lists show active parties first, then banned ones that still operate, defunct ones and worldwide organizations. */
+export function partyTier(party) {
+  return partyIsWorldwide(party) ? 3 : partyIsDefunct(party) ? 2 : partyIsBanned(party) ? 1 : 0;
+}
+
+/** Autofill places operating local parties only, banned ones included. The rest can still be picked by hand. */
+export function partyIsOperatingLocally(party) {
+  return !partyIsWorldwide(party) && !partyIsDefunct(party);
+}
+
 export function partyCanBeAutofilled(party) {
-  return partyCanBeSelected(party) && !party.mergedInto && partyTier(party) === 0;
+  return partyCanBeSelected(party) && !party.mergedInto && partyIsOperatingLocally(party);
 }
 
 export function partyIsAvailable(party, territory) {

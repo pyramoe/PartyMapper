@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-24 Banned parties in the party list
+
+- Banned parties that still operate (status `banned`) now stand between the active and the defunct parties, under every sort order. The full order is active, banned, defunct, worldwide. Exiled, underground and unverified parties stay with the active ones. Auto-fill is unchanged.
+
+## 2026-12-24 Youth and women's wings removed
+
+- Fourteen wings of parties are gone, with their logos and source rows: `us-ydsa`, `de-jusos`, `de-linksjugend`, `za-ancyl`, `za-ancwl`, `no-rod-ungdom`, `fi-vasemmistonuoret`, `in-nsui`, `in-iyc`, `in-bjym`, `ru-mger`, `ca-ycl`, `kw-yakuwait` and `ua-eurasian-youth-union`. None held seats. The "Youth wing" organization type is gone too.
+- Kept: parties with youth or women in their name, youth movements that belong to no party (`de-rjd`, `ru-vesna`, `cn-tyc`, `bh-feb14`), the student society `ir-islamic-society-of-students`, trade unions and the armed wing `mm-tnla`.
+- A saved map that uses a removed ID keeps it as an unresolved pick.
+
 ## 2026-12-24 Parties in national parliaments, local sources
 
 - 28 leaders and a few founding dates, founders and headquarters from local news, party websites and Kenya's party registrar, mostly in Guinea, Kenya, Nepal and Sint Maarten. Each has its source.

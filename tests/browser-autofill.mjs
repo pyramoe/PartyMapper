@@ -174,7 +174,7 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
     }
     await click('#undo');
   }
-  // Operating parties come first, then defunct ones, then worldwide organizations, under every sort order.
+  // Active parties come first, then banned, defunct and worldwide ones, under every sort order.
   const { lookup } = appCatalog();
   await click('#map-canvas [data-territory="DE"]');
   if (!await query('select[name="sort"]')) await click('.pm-filter-toggle');
@@ -185,7 +185,7 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
       return [...document.querySelectorAll('[data-party-choice]')].map(choice => choice.dataset.partyChoice);
     });
     const tiers = ids.map(id => partyTier(lookup(id)));
-    assert.deepEqual([...new Set(tiers)], [0, 1, 2], sort);
+    assert.deepEqual([...new Set(tiers)], [0, 1, 2, 3], sort);
     assert.deepEqual(tiers, [...tiers].sort(), sort);
   }
   console.log('Auto-fill workflow passed.');
