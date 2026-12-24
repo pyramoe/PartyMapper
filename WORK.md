@@ -4,6 +4,7 @@
 
 - Read the 344 pages linked from [Lists of political parties](https://en.wikipedia.org/wiki/Lists_of_political_parties) and added 5,581 parties with an article of their own, from 205 countries and territories, in `data/listed-parties.json`. Most have ended: 3,565 defunct, 1,098 merged, 294 inactive, 249 uncertain, 372 active and 3 banned.
 - Data comes from the infobox and the results tables of each article. The address of the version read is the source.
+- Added 2,731 more parties that the lists name without an article. Data comes from the row of the list. A party whose list does not say whether it still exists is `uncertain`.
 - Filled empty fields of 69 existing records.
 - Left out: strictly local parties, regional branches, youth and women's wings, and earlier versions of current parties (the owner's rules).
 - Ties to internationals that have ended are written in the history, not as membership.
