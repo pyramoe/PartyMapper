@@ -27,7 +27,7 @@
 
 ## Logos on 24 December 2026
 
-The index holds 10,707 records. 2,339 have only a drawn stand-in and 23 have no artwork, and all of these show initials unless PPDB supplies published artwork. Sections below that say a party "uses an unofficial wordmark" describe the stand-in in the index; the editor shows initials for it.
+The index holds 10,693 records. 2,339 have only a drawn stand-in and 23 have no artwork, and all of these show initials unless PPDB supplies published artwork. Sections below that say a party "uses an unofficial wordmark" describe the stand-in in the index; the editor shows initials for it.
 
 - **Searched**: the Wikipedia articles of parties without a logo in every language the record links, their Wikidata items, and Commons categories. The Commons text search was often unavailable and is incomplete.
 - **Found but not added**: 88 Wikimedia files. Its servers let through only about one download every three minutes.
