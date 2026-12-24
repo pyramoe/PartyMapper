@@ -2973,6 +2973,17 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1388979470",
     "sourceType": "wikipedia"
+   },
+   {
+    "ideologies": [
+     "Marxism–Leninism"
+    ],
+    "basis": "lineage",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388994836",
+    "sourceType": "wikipedia",
+    "note": "Doctrine of its predecessor, the Popular Front for the Liberation of Bahrain."
    }
   ]
  },
@@ -20915,6 +20926,18 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1391995011",
     "sourceType": "wikipedia"
+   },
+   {
+    "ideologies": [
+     "Communism",
+     "Marxism–Leninism"
+    ],
+    "basis": "independent",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1391995011",
+    "sourceType": "wikipedia",
+    "note": "Until 1991."
    }
   ]
  },
@@ -24668,6 +24691,18 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1388982485",
     "sourceType": "wikipedia"
+   },
+   {
+    "ideologies": [
+     "Marxism",
+     "Maoism"
+    ],
+    "basis": "lineage",
+    "period": "historical",
+    "confidence": "low",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388982485",
+    "sourceType": "wikipedia",
+    "note": "Origins in the Kadihine movement. The article marks this as needing a citation."
    }
   ]
  },
@@ -36626,10 +36661,11 @@
      "Neo-Ba'athism"
     ],
     "basis": "independent",
-    "period": "current",
+    "period": "historical",
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1390690834",
-    "sourceType": "wikipedia"
+    "sourceType": "wikipedia",
+    "note": "The front of 1976 to 1982."
    }
   ]
  },
@@ -37285,6 +37321,184 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1392427597",
     "sourceType": "wikipedia"
+   }
+  ]
+ },
+ "ye-pvp": {
+  "checkedAt": "2026-12-24",
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "baath",
+    "relationship": "former",
+    "period": "historical",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1391882665",
+    "sourceType": "wikipedia",
+    "note": "Yemeni party of the Syrian-led Ba'ath tendency."
+   }
+  ]
+ },
+ "is-mso": {
+  "checkedAt": "2026-12-24",
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "fi-usfi",
+    "relationship": "former",
+    "period": "historical",
+    "url": "https://is.wikipedia.org/w/index.php?oldid=1948289",
+    "sourceType": "wikipedia",
+    "note": "Applied to the Fourth International in 1976."
+   }
+  ]
+ },
+ "is-cl": {
+  "checkedAt": "2026-12-24",
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "pathfinder",
+    "relationship": "former",
+    "period": "historical",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1324237029",
+    "sourceType": "wikipedia",
+    "note": "Icelandic affiliate of the Pathfinder tendency."
+   }
+  ]
+ },
+ "kh-cnup": {
+  "checkedAt": "2026-12-24",
+  "outcome": "classified",
+  "claims": [
+   {
+    "ideologies": [
+     "Marxism–Leninism",
+     "Maoism"
+    ],
+    "basis": "lineage",
+    "period": "historical",
+    "confidence": "low",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1391837098",
+    "sourceType": "wikipedia",
+    "note": "Doctrine of the Khmer Rouge leadership before 1981. The party itself professed liberal democracy."
+   }
+  ]
+ },
+ "km-fd": {
+  "checkedAt": "2026-12-24",
+  "outcome": "classified",
+  "claims": [
+   {
+    "ideologies": [
+     "Marxism–Leninism"
+    ],
+    "basis": "lineage",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1254699597",
+    "sourceType": "wikipedia",
+    "note": "Origins in the clandestine communist movement of the 1980s."
+   }
+  ]
+ },
+ "gt-far": {
+  "checkedAt": "2026-12-24",
+  "outcome": "classified",
+  "claims": [
+   {
+    "ideologies": [
+     "Trotskyism"
+    ],
+    "basis": "independent",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381356140",
+    "sourceType": "wikipedia",
+    "note": "Some factions in the 1960s."
+   }
+  ]
+ },
+ "gy-wpa": {
+  "checkedAt": "2026-12-24",
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "si",
+    "relationship": "former",
+    "period": "historical",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388979258",
+    "sourceType": "wikipedia",
+    "note": "Consultative member until 2005."
+   }
+  ]
+ },
+ "sr-palu": {
+  "checkedAt": "2026-12-24",
+  "outcome": "classified",
+  "claims": [
+   {
+    "ideologies": [
+     "Marxism",
+     "Left-wing nationalism"
+    ],
+    "basis": "lineage",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388982370",
+    "sourceType": "wikipedia",
+    "note": "Origins of the party."
+   }
+  ]
+ },
+ "gw-paigc": {
+  "checkedAt": "2026-12-24",
+  "outcome": "classified",
+  "claims": [
+   {
+    "ideologies": [
+     "Marxism",
+     "Marxism–Leninism"
+    ],
+    "basis": "independent",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388973020",
+    "sourceType": "wikipedia"
+   }
+  ]
+ },
+ "mn-mpp": {
+  "checkedAt": "2026-12-24",
+  "outcome": "classified",
+  "claims": [
+   {
+    "ideologies": [
+     "Communism",
+     "Marxism–Leninism"
+    ],
+    "basis": "independent",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1392434489",
+    "sourceType": "wikipedia",
+    "note": "Until 1990."
+   }
+  ]
+ },
+ "sc-us": {
+  "checkedAt": "2026-12-24",
+  "outcome": "classified",
+  "claims": [
+   {
+    "ideologies": [
+     "African socialism"
+    ],
+    "basis": "independent",
+    "period": "historical",
+    "confidence": "medium",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388972574",
+    "sourceType": "wikipedia",
+    "note": "One-party state, 1977 to 1991."
    }
   ]
  }

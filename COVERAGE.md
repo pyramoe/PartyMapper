@@ -43,6 +43,19 @@ The catalog has 913 more parties that merged or dissolved since 1990, in 136 cou
 - **To review**: Wikipedia says `bj-prd` merged on 22 August 2022, but the catalog lists it as active. `gt-pc` and `gt-fg` are on Guatemala's register of 14 December 2026 while Wikipedia describes earlier parties of the same names as ended.
 - **Not covered**: parties that ended before 1990.
 
+## Historical left-wing organizations, 24 December 2026
+
+The owner listed 114 organizations, most of them defunct. 75 were added, and the others were already in the catalog. The new ones are in `data/world-parties.json`. Many ended before 1990, which the section above does not cover.
+
+- **Sources**: 48 of the 75 have a Wikipedia article, cited by revision. The rest rest on academic papers, press archives, court records and local history sites, named on each record.
+- **Empty fields among the 75**: leader 23, founders 48, headquarters 60, results 66, abbreviation 7, founding date 9, end date 21, position 5, ideologies 4.
+- **No independent source**: `km-cnpac` is marked unverified. **One short mention only**: `mc-pcm`, `gm-sp`, `fj-cpf`, `om-prm`, `my-mnll`.
+- **Ideologies that differ from the owner's list**, because the sources read say otherwise: `om-ndfloag` (Ba'athist, not Marxist–Leninist), `kh-cnup` (professed liberal democracy, its Khmer Rouge lineage is recorded as former), `lr-moja` (social democratic), `er-elm` (Eritrean nationalism), `sr-vp` (communist, Maoism not found), `ye-pvp` (Neo-Ba'athist), `bs-vp` (Black Panther model, Marxism–Leninism not found). `lr-ppp`, `dm-dlma` and `fj-btcp` have none stated.
+- **Same organization**: the Gambia Underground Socialist Revolutionary Workers Party is the later name of `gm-gsp`. The Revolutionary Action Movement of Belize is `bz-ram`, whose own name was Revolitical Action Movement.
+- **Logos**: 13 have a logo or their own flag. White paper was removed around those of `gt-egp`, `om-pflo` and `gt-orpa`. The file on the French article about `sa-cpsa` shows the emblem of its youth union and was left out, as was the flag of an army on the Chinese article about `my-mnlf`.
+- **Corrected**: `gd-mbpm` merged in 2002, and `tt-cptt` and `bb-wpb` are inactive. All three were shown as active. `ye-ndfp` no longer carries the ideologies of the front of 1976 to 1982, which is now `ye-ndf`.
+- **Approximate dates** are explained in the notes of each record.
+
 ## Logos on 24 December 2026
 
 The index holds 11,168 records. 2,267 have only a drawn stand-in and 23 have no artwork, and all of these show initials unless PPDB supplies published artwork. Sections below that say a party "uses an unofficial wordmark" describe the stand-in in the index; the editor shows initials for it.

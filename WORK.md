@@ -12,6 +12,13 @@
 - 27 leaders of administrations, royal houses and governing parties were added.
 - The party profile leaves out a national entry of the Wikipedia roster that contradicts the recorded role.
 
+## 2026-12-24 Historical left-wing organizations
+
+- Added 75 organizations from the owner's list, among them liberation fronts, parties, coalitions and one student organization (`bi-meproba`). `organizationType` states which.
+- Completed or corrected 19 records that were already in the catalog. `COVERAGE.md` lists the changes and the gaps.
+- Earlier doctrines and ties go to `data/ideology-evidence.json` as historical claims, not to the record.
+- `uz-communist-party-of-uzbekistan` had the literal native name "nativename". It is now marked distinct from `uz-cpu`, because both use the same name.
+
 ## 2026-12-24 Logos for the Partido Cristiano and the Great Patriotic Pole
 
 - `cl-psc` shows the logo of the Partido Cristiano de Chile, launched in June 2026, from its website. It had the symbol of a conservative party of the last century.
@@ -3653,3 +3660,9 @@ Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF,
 - Added `cd-frn`, the front that absorbed the Congo River Alliance on 14 October 2026. It has no logo yet.
 - `et-tplf` is active again: it lost its registration in 2025 but still fights and holds towns in northern Tigray.
 - Autofill is unchanged.
+
+## 24 December 2026 — Full English names
+
+- About 300 records whose English name only repeated an abbreviation or a short name now have the full English name, for example `sd-splmn-hilu`. A one-word name keeps its form with the meaning after it, such as "Razam (Together)". Earlier English names stay searchable as aliases.
+- The party list leaves out the abbreviation when the title or English name already shows it.
+- No source with a full name was found for `co-unios`, `ar-tbt`, `ar-olp`, `ec-puede`, `ht-pont`, `pg-som`, `hk-message`, `gr-org-476`, `ve-org-1866`, `hr-hsp-hb-hdss` and `hr-uz-su-buz-dsu`.

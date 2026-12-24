@@ -411,7 +411,7 @@
     "country": "AD",
     "regions": [],
     "nativeName": "Concòrdia",
-    "englishName": "Concordia",
+    "englishName": "Concord",
     "abbreviation": "Concòrdia",
     "founded": "2019",
     "status": "active",
@@ -485,10 +485,10 @@
     "qid": "Q116153001",
     "color": "#DF786F",
     "aliases": [
-      "Concord",
       "Concorde",
       "コンコルド",
-      "和諧黨"
+      "和諧黨",
+      "Concordia"
     ],
     "aliasIds": [
       "epm-ad-concord"
@@ -3761,7 +3761,7 @@
     "country": "AT",
     "regions": [],
     "nativeName": "LINKS",
-    "englishName": "LEFT",
+    "englishName": "The Left",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -3806,7 +3806,9 @@
       "Orange"
     ],
     "internationalAffiliations": [],
-    "aliases": [],
+    "aliases": [
+      "LEFT"
+    ],
     "formerNames": [],
     "founded": "2020",
     "parliamentaryRepresentation": [
@@ -3863,7 +3865,7 @@
     "country": "AT",
     "regions": [],
     "nativeName": "NEOS – Das Neue Österreich und Liberales Forum",
-    "englishName": "NEOS",
+    "englishName": "NEOS – The New Austria and Liberal Forum",
     "abbreviation": "NEOS",
     "founded": "2012",
     "status": "active",
@@ -6209,7 +6211,8 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "englishName": "People's European Union – Movement of Democratic Action – Forward!"
   },
   {
     "id": "ba-nip",
@@ -7839,7 +7842,7 @@
       "BE-DE"
     ],
     "nativeName": "Ecolo",
-    "englishName": "Ecolo",
+    "englishName": "Confederate Ecologists for the Organisation of Original Struggles",
     "abbreviation": "Ecolo",
     "founded": "1980",
     "status": "active",
@@ -10144,7 +10147,7 @@
     "country": "BG",
     "regions": [],
     "nativeName": "БСП – Обединена левица",
-    "englishName": "BSP – United Left",
+    "englishName": "Bulgarian Socialist Party – United Left",
     "abbreviation": "BSP–OL",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -10177,7 +10180,8 @@
     ],
     "color": "#DB0F28",
     "aliases": [
-      "BSP for Bulgaria"
+      "BSP for Bulgaria",
+      "BSP – United Left"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -10626,7 +10630,7 @@
     "country": "BG",
     "regions": [],
     "nativeName": "ГЕРБ – СДС",
-    "englishName": "GERB–SDS",
+    "englishName": "Citizens for European Development of Bulgaria – Union of Democratic Forces",
     "abbreviation": "GERB–SDS",
     "founded": "2019",
     "status": "active",
@@ -11761,7 +11765,7 @@
     "country": "BG",
     "regions": [],
     "nativeName": "ВМРО – Българско национално движение",
-    "englishName": "IMRO – Bulgarian National Movement",
+    "englishName": "Internal Macedonian Revolutionary Organization – Bulgarian National Movement",
     "abbreviation": "VMRO",
     "founded": "1989",
     "status": "active",
@@ -11826,10 +11830,10 @@
     "aliases": [
       "VMRO-BND",
       "IMRO-BNM",
-      "Internal Macedonian Revolutionary Organization – Bulgarian National Movement",
       "ВМРО-БНД",
       "ВМРО",
-      "WMRO"
+      "WMRO",
+      "IMRO – Bulgarian National Movement"
     ],
     "internationalAffiliations": [],
     "formerNames": [],
@@ -13171,7 +13175,7 @@
     "country": "CH",
     "regions": [],
     "nativeName": "FDP.Die Liberalen",
-    "englishName": "FDP.The Liberals",
+    "englishName": "FDP.The Liberals (Free Democratic Party)",
     "abbreviation": "FDP",
     "founded": "2009",
     "status": "active",
@@ -13242,7 +13246,8 @@
     "color": "#0E52A0",
     "aliases": [
       "FDP.Die Liberalen / PLR.Les Libéraux-Radicaux",
-      "LRP.The Liberal-Radicals"
+      "LRP.The Liberal-Radicals",
+      "FDP.The Liberals"
     ],
     "aliasIds": [
       "epm-ch-fdp"
@@ -15674,7 +15679,7 @@
     "country": "CY",
     "regions": [],
     "nativeName": "Energoi Polites",
-    "englishName": "KEKK",
+    "englishName": "Active Citizens – Movement of Cypriot United Hunters",
     "abbreviation": "KEKK",
     "founded": "2018",
     "status": "active",
@@ -15733,7 +15738,6 @@
     "color": "#106851",
     "aliases": [
       "Ενεργοί Πολίτες – Κίνημα Ενωμένων Κυπρίων Κυνηγών",
-      "Active Citizens – Movement of Cypriot United Hunters",
       "Ενεργοί Πολίτες"
     ],
     "aliasIds": [
@@ -18565,7 +18569,7 @@
     "country": "CZ",
     "regions": [],
     "nativeName": "TOP 09",
-    "englishName": "TOP 09",
+    "englishName": "Tradition Responsibility Prosperity (TOP 09)",
     "abbreviation": "TOP 09",
     "founded": "2009-06-11",
     "status": "active",
@@ -19681,7 +19685,7 @@
     "country": "DE",
     "regions": [],
     "nativeName": "Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",
-    "englishName": "Die PARTEI",
+    "englishName": "Party for Labour, Rule of Law, Animal Protection, Promotion of Elites and Grassroots Democratic Initiative",
     "abbreviation": "Die PARTEI",
     "founded": "2004",
     "status": "active",
@@ -28829,11 +28833,12 @@
     "country": "AT",
     "regions": [],
     "nativeName": "MFG",
-    "englishName": "MFG – Austria",
+    "englishName": "MFG Austria – People Freedom Fundamental Rights",
     "abbreviation": "MFG",
     "qid": "Q108538283",
     "aliases": [
-      "MFG Österreich – Menschen Freiheit Grundrechte"
+      "MFG Österreich – Menschen Freiheit Grundrechte",
+      "MFG – Austria"
     ],
     "founded": "2021-02-02",
     "color": "#FF5824",
@@ -30212,7 +30217,7 @@
     "country": "AZ",
     "regions": [],
     "nativeName": "Müsavat Partiyası",
-    "englishName": "Musavat",
+    "englishName": "Musavat Party (Equality)",
     "abbreviation": "Musavat",
     "qid": "Q740271",
     "aliases": [],
@@ -30691,7 +30696,7 @@
     "country": "BA",
     "regions": [],
     "nativeName": "Bosanskohercegovački zeleni",
-    "englishName": "BHZ",
+    "englishName": "Bosnian-Herzegovinian Greens",
     "abbreviation": "BHZ",
     "qid": "Q116776995",
     "aliases": [],
@@ -32217,7 +32222,7 @@
     "country": "BA",
     "regions": [],
     "nativeName": "Za nove generacije",
-    "englishName": "ZNG",
+    "englishName": "For New Generations",
     "abbreviation": "ZNG",
     "qid": "Q115769633",
     "aliases": [],
@@ -32809,7 +32814,7 @@
       "BE-DE"
     ],
     "nativeName": "Pro Deutschsprachige Gemeinschaft",
-    "englishName": "ProDG",
+    "englishName": "Pro German-speaking Community",
     "abbreviation": "ProDG",
     "qid": "Q1670003",
     "aliases": [
@@ -32991,7 +32996,7 @@
       "BE-WAL"
     ],
     "nativeName": "Tous Réunis pour l'Union des Mouvements Populistes",
-    "englishName": "TRUMP",
+    "englishName": "All United for the Union of Populist Movements",
     "abbreviation": "TRUMP",
     "qid": "Q137049567",
     "aliases": [],
@@ -33372,7 +33377,7 @@
       "BE-VLG"
     ],
     "nativeName": "Voor U",
-    "englishName": "Voor U",
+    "englishName": "For You",
     "abbreviation": "Voor U",
     "qid": "Q124795644",
     "aliases": [],
@@ -34258,7 +34263,7 @@
     "country": "BG",
     "regions": [],
     "nativeName": "Сияние",
-    "englishName": "Siyanie",
+    "englishName": "Siyanie (Shine)",
     "abbreviation": "Siyanie",
     "qid": "Q139963336",
     "aliases": [],
@@ -34831,7 +34836,7 @@
     "country": "BY",
     "regions": [],
     "nativeName": "Разам",
-    "englishName": "Razam",
+    "englishName": "Razam (Together)",
     "abbreviation": "Razam",
     "qid": "Q98825298",
     "aliases": [
@@ -35602,7 +35607,7 @@
     "country": "CZ",
     "regions": [],
     "nativeName": "Budoucnost",
-    "englishName": "Budoucnost",
+    "englishName": "Budoucnost (Future)",
     "abbreviation": "Budoucnost",
     "qid": "Q97932831",
     "aliases": [],
@@ -36559,7 +36564,7 @@
     "country": "CZ",
     "regions": [],
     "nativeName": "Svobodní",
-    "englishName": "Svobodní",
+    "englishName": "Svobodní (Free Citizens)",
     "abbreviation": "Svobodní",
     "aliases": [],
     "color": "#009682",
@@ -36776,7 +36781,7 @@
     "country": "CZ",
     "regions": [],
     "nativeName": "Voluntia",
-    "englishName": "Voluntia",
+    "englishName": "Libertarian Party Voluntia",
     "abbreviation": "Voluntia",
     "qid": "Q134450728",
     "aliases": [
@@ -37145,7 +37150,7 @@
     "country": "DE",
     "regions": [],
     "nativeName": "Demokratische Allianz für Vielfalt und Aufbruch",
-    "englishName": "DAVA",
+    "englishName": "Democratic Alliance for Diversity and Awakening",
     "abbreviation": "DAVA",
     "qid": "Q124375453",
     "aliases": [],
@@ -37374,7 +37379,7 @@
     "country": "DE",
     "regions": [],
     "nativeName": "MERA25",
-    "englishName": "MERA25",
+    "englishName": "European Realistic Disobedience Front (MERA25)",
     "abbreviation": "MERA25",
     "qid": "Q117815979",
     "aliases": [
@@ -37933,7 +37938,7 @@
     "country": "DE",
     "regions": [],
     "nativeName": "Team Todenhöfer",
-    "englishName": "Team Todenhöfer",
+    "englishName": "Justice Party – Team Todenhöfer",
     "abbreviation": "Team Todenhöfer",
     "qid": "Q107353349",
     "aliases": [],
@@ -38877,7 +38882,7 @@
       "ES-CT"
     ],
     "nativeName": "Alhora",
-    "englishName": "Alhora",
+    "englishName": "Alhora (At the Same Time)",
     "abbreviation": "Alhora",
     "qid": "Q124843523",
     "aliases": [],
@@ -42066,12 +42071,11 @@
     "country": "FR",
     "regions": [],
     "nativeName": "Citoyenneté, action, participation pour le XXIe siècle",
-    "englishName": "Cap21",
+    "englishName": "Citizenship, Action, Participation for the 21st Century",
     "abbreviation": "Cap21",
     "qid": "Q1351963",
     "aliases": [
-      "Cap 21",
-      "Citizenship, Action, Participation for the 21st Century"
+      "Cap 21"
     ],
     "founded": "1996",
     "color": "#9DB55C",
@@ -46190,7 +46194,7 @@
       "FR-COR"
     ],
     "nativeName": "Core in Fronte",
-    "englishName": "Rinnovu",
+    "englishName": "National Renewal",
     "abbreviation": "Rinnovu",
     "qid": "Q109019177",
     "aliases": [],
@@ -46774,7 +46778,7 @@
     "country": "FR",
     "regions": [],
     "nativeName": "Utiles",
-    "englishName": "Utiles",
+    "englishName": "Overseas, Territories, Independents, Liberty, Ecology and Solidarity",
     "abbreviation": "Utiles",
     "qid": "Q124963155",
     "aliases": [],
@@ -47139,7 +47143,7 @@
       "GB-NIR"
     ],
     "nativeName": "Aontú",
-    "englishName": "Aontú",
+    "englishName": "Aontú (Unity)",
     "abbreviation": "Aontú",
     "qid": "Q61090509",
     "aliases": [
@@ -47673,7 +47677,7 @@
       "GB-WLS"
     ],
     "nativeName": "Gwlad",
-    "englishName": "Gwlad",
+    "englishName": "Gwlad (Country)",
     "abbreviation": "Gwlad",
     "qid": "Q75321093",
     "aliases": [
@@ -49430,7 +49434,7 @@
       "GB-NIR"
     ],
     "nativeName": "Solidarity",
-    "englishName": "Solidarity",
+    "englishName": "Solidarity – Scotland's Socialist Movement",
     "abbreviation": "Solidarity",
     "qid": "Q975284",
     "aliases": [],
@@ -50471,7 +50475,7 @@
     "country": "GE",
     "regions": [],
     "nativeName": "Аруаа",
-    "englishName": "Aruaa",
+    "englishName": "Aruaa (Defenders)",
     "abbreviation": "Aruaa",
     "qid": "Q4801990",
     "aliases": [],
@@ -50519,7 +50523,7 @@
     "country": "GE",
     "regions": [],
     "nativeName": "ჩვენ",
-    "englishName": "Chven",
+    "englishName": "Chven (Us)",
     "abbreviation": "Chven",
     "qid": "Q130308267",
     "aliases": [],
@@ -51004,7 +51008,7 @@
     "country": "GE",
     "regions": [],
     "nativeName": "გირჩი",
-    "englishName": "Girchi",
+    "englishName": "Girchi (Pine Cone)",
     "abbreviation": "Girchi",
     "qid": "Q24817923",
     "aliases": [],
@@ -52471,7 +52475,7 @@
     "country": "GR",
     "regions": [],
     "nativeName": "ΕΛ.ΑΣ.- Ελληνική Αριστερή Συμπαράταξη",
-    "englishName": "ELAS",
+    "englishName": "Greek Left Alliance",
     "abbreviation": "ELAS",
     "qid": "Q139935696",
     "aliases": [
@@ -52534,7 +52538,7 @@
     "country": "GR",
     "regions": [],
     "nativeName": "Ελπίδα για τη Δημοκρατία",
-    "englishName": "ELPIDA",
+    "englishName": "Hope for Democracy",
     "abbreviation": "ELPIDA",
     "qid": "Q139889699",
     "aliases": [
@@ -56528,7 +56532,7 @@
       "IT-TN"
     ],
     "nativeName": "Campobase",
-    "englishName": "Campobase",
+    "englishName": "Campobase (Base Camp)",
     "abbreviation": "Campobase",
     "qid": "Q115803001",
     "aliases": [],
@@ -60655,7 +60659,7 @@
     "country": "ME",
     "regions": [],
     "nativeName": "Цивис",
-    "englishName": "Civis",
+    "englishName": "Citizens' Union \"Civis\"",
     "abbreviation": "Civis",
     "qid": "Q107750721",
     "aliases": [],
@@ -60773,7 +60777,7 @@
     "country": "ME",
     "regions": [],
     "nativeName": "Демократски савез",
-    "englishName": "Demos",
+    "englishName": "Democratic Alliance (Demos)",
     "abbreviation": "DEMOS",
     "qid": "Q23014499",
     "aliases": [
@@ -62882,7 +62886,7 @@
     "country": "MK",
     "regions": [],
     "nativeName": "VMRO – People's Party",
-    "englishName": "VMRO–People's Party",
+    "englishName": "Internal Macedonian Revolutionary Organization – People's Party",
     "abbreviation": "VMRO-NP",
     "qid": "Q539282",
     "aliases": [],
@@ -63602,7 +63606,7 @@
     "country": "NL",
     "regions": [],
     "nativeName": "Nida",
-    "englishName": "Nida",
+    "englishName": "Nida (Call)",
     "abbreviation": "Nida",
     "qid": "Q15991839",
     "aliases": [],
@@ -64482,7 +64486,7 @@
     "country": "PL",
     "regions": [],
     "nativeName": "AGROunia",
-    "englishName": "AGROunia",
+    "englishName": "AGROunion",
     "abbreviation": "AGROunia",
     "qid": "Q108167823",
     "aliases": [
@@ -65646,7 +65650,7 @@
     "country": "PL",
     "regions": [],
     "nativeName": "OdNowa RP",
-    "englishName": "ONRP",
+    "englishName": "Renewal of the Republic of Poland",
     "abbreviation": "ONRP",
     "qid": "Q109592024",
     "aliases": [],
@@ -66468,7 +66472,7 @@
     "country": "PL",
     "regions": [],
     "nativeName": "Wolność i Dobrobyt",
-    "englishName": "WiD",
+    "englishName": "Freedom and Prosperity",
     "abbreviation": "WiD",
     "qid": "Q130478606",
     "aliases": [],
@@ -70896,7 +70900,7 @@
     "country": "RU",
     "regions": [],
     "nativeName": "Яблоко",
-    "englishName": "Yabloko",
+    "englishName": "Russian United Democratic Party \"Yabloko\" (Apple)",
     "abbreviation": "Yabloko",
     "qid": "Q15332",
     "aliases": [
@@ -79600,7 +79604,7 @@
     "country": "SK",
     "regions": [],
     "nativeName": "Nová Väčšina",
-    "englishName": "NOVA",
+    "englishName": "New Majority",
     "abbreviation": "NOVA",
     "qid": "Q12772632",
     "aliases": [],
@@ -81277,7 +81281,7 @@
     "country": "UA",
     "regions": [],
     "nativeName": "Депутатська група «Довіра»",
-    "englishName": "Dovira",
+    "englishName": "Dovira (Trust)",
     "abbreviation": "Dovira",
     "qid": "Q85991256",
     "aliases": [],
@@ -81457,7 +81461,7 @@
     "country": "UA",
     "regions": [],
     "nativeName": "Справедливість (депутатська група)",
-    "englishName": "Justice",
+    "englishName": "Parliamentarian Association \"Justice\"",
     "abbreviation": "Justice",
     "qid": "Q111165792",
     "aliases": [],
@@ -82880,7 +82884,7 @@
     "country": "XK",
     "regions": [],
     "nativeName": "Alternativa për Kosoven",
-    "englishName": "Alternativa",
+    "englishName": "The Alternative",
     "abbreviation": "Alternativa",
     "qid": "Q30598971",
     "aliases": [],
@@ -83820,7 +83824,7 @@
       "ES-VC"
     ],
     "nativeName": "Compromís",
-    "englishName": "Compromís",
+    "englishName": "Commitment Coalition",
     "abbreviation": "Compromís",
     "founded": "2010",
     "status": "active",
@@ -85491,7 +85495,7 @@
     "country": "ES",
     "regions": [],
     "nativeName": "Partido Animalista con el Medio Ambiente",
-    "englishName": "PACMA",
+    "englishName": "Animalist Party with the Environment",
     "abbreviation": "PACMA",
     "founded": "2003",
     "status": "active",
@@ -87198,7 +87202,7 @@
     "country": "ES",
     "regions": [],
     "nativeName": "Vox",
-    "englishName": "Vox",
+    "englishName": "Vox (Voice)",
     "abbreviation": "Vox",
     "founded": "2013",
     "status": "active",
@@ -96690,7 +96694,7 @@
     "country": "GR",
     "regions": [],
     "nativeName": "Κόσμος",
-    "englishName": "Kosmos",
+    "englishName": "Kosmos (World)",
     "abbreviation": "Kosmos",
     "founded": "2021",
     "status": "active",
@@ -97453,7 +97457,7 @@
     "country": "GR",
     "regions": [],
     "nativeName": "ΠΑΣΟΚ – Κίνημα Αλλαγής",
-    "englishName": "PASOK – Movement for Change",
+    "englishName": "Panhellenic Socialist Movement – Movement for Change",
     "abbreviation": "PASOK",
     "founded": "2017",
     "status": "active",
@@ -97563,7 +97567,8 @@
       "https://el.wikipedia.org/wiki/%CE%A0%CE%91%CE%A3%CE%9F%CE%9A_%E2%80%93_%CE%9A%CE%AF%CE%BD%CE%B7%CE%BC%CE%B1_%CE%91%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE%CF%82"
     ],
     "aliases": [
-      "Πανελλήνιο Σοσιαλιστικό Κίνημα – Κίνημα Αλλαγής"
+      "Πανελλήνιο Σοσιαλιστικό Κίνημα – Κίνημα Αλλαγής",
+      "PASOK – Movement for Change"
     ],
     "formerNames": [],
     "parliamentaryRepresentation": [
@@ -98051,7 +98056,7 @@
     "country": "HR",
     "regions": [],
     "nativeName": "Bošnjaci zajedno! – Nacionalna koordinacija Bošnjaka u Hrvatskoj",
-    "englishName": "Bošnjaci zajedno!",
+    "englishName": "Bosniaks Together!",
     "abbreviation": "Bošnjaci zajedno",
     "founded": "2023",
     "status": "active",
@@ -98348,7 +98353,7 @@
     "country": "HR",
     "regions": [],
     "nativeName": "Dom i Nacionalno Okupljanje",
-    "englishName": "DOMiNO",
+    "englishName": "Home and National Rally",
     "abbreviation": "DOMiNO",
     "founded": "2024-09-28",
     "status": "active",
@@ -99783,7 +99788,7 @@
     "country": "HR",
     "regions": [],
     "nativeName": "Savez Roma u Republici Hrvatskoj „Kali Sara“",
-    "englishName": "Kali Sara",
+    "englishName": "Croatian Romani Union \"Kali Sara\"",
     "abbreviation": "Kali Sara",
     "founded": "2005",
     "status": "active",
@@ -101263,7 +101268,7 @@
     "country": "HU",
     "regions": [],
     "nativeName": "Fidesz-KDNP",
-    "englishName": "Fidesz–KDNP",
+    "englishName": "Fidesz – Christian Democratic People's Party alliance",
     "abbreviation": "Fidesz–KDNP",
     "founded": "1988",
     "status": "active",
@@ -103604,7 +103609,7 @@
     "country": "IE",
     "regions": [],
     "nativeName": "Revolutionary Internationalist Socialist Environmentalist",
-    "englishName": "RISE",
+    "englishName": "Revolutionary Internationalist Socialist Environmentalist",
     "abbreviation": "RISE",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -108647,7 +108652,8 @@
     "color": "#0D47A1",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "englishName": "Risorgere (Rise Again)"
   },
   {
     "id": "it-rs",
@@ -113263,7 +113269,7 @@
     "country": "LU",
     "regions": [],
     "nativeName": "Fokus",
-    "englishName": "Fokus",
+    "englishName": "Fokus (Focus)",
     "abbreviation": "Fokus",
     "founded": "2022-02-21",
     "status": "active",
@@ -116335,7 +116341,7 @@
     "country": "MD",
     "regions": [],
     "nativeName": "Partidul Acțiune Comună – Congresul Civic",
-    "englishName": "PAC-CC",
+    "englishName": "Common Action Party – Civil Congress",
     "abbreviation": "PAC–CC",
     "founded": "2019",
     "status": "active",
@@ -117352,7 +117358,7 @@
     "country": "MD",
     "regions": [],
     "nativeName": "Partidul Viitorul Moldovei",
-    "englishName": "PVM",
+    "englishName": "Future of Moldova Party",
     "abbreviation": "PVM",
     "founded": "2022",
     "status": "active",
@@ -120417,7 +120423,7 @@
     "country": "MK",
     "regions": [],
     "nativeName": "ВМРО – Демократска партија за македонско национално единство",
-    "englishName": "VMRO-DPMNE",
+    "englishName": "Internal Macedonian Revolutionary Organization – Democratic Party for Macedonian National Unity",
     "abbreviation": "VMRO-DPMNE",
     "founded": "1990-06-17",
     "status": "active",
@@ -120684,7 +120690,7 @@
     "country": "MT",
     "regions": [],
     "nativeName": "ADPD – The Green Party",
-    "englishName": "AD+PD",
+    "englishName": "Democratic Alternative + Democratic Party – The Green Party",
     "abbreviation": "AD+PD",
     "founded": "2020-10-17",
     "status": "active",
@@ -121728,7 +121734,7 @@
     "country": "NL",
     "regions": [],
     "nativeName": "BIJ1",
-    "englishName": "BIJ1",
+    "englishName": "BIJ1 (Together)",
     "abbreviation": "BIJ1",
     "founded": "2016",
     "status": "active",
@@ -122378,7 +122384,7 @@
     "country": "NL",
     "regions": [],
     "nativeName": "Denk",
-    "englishName": "DENK",
+    "englishName": "Political Movement DENK (Think)",
     "abbreviation": "Denk",
     "founded": "2015",
     "status": "active",
@@ -122789,7 +122795,7 @@
     "country": "NL",
     "regions": [],
     "nativeName": "JA21",
-    "englishName": "JA21",
+    "englishName": "Conservative Liberals (JA21)",
     "abbreviation": "JA21",
     "founded": "2020",
     "status": "active",
@@ -126180,7 +126186,7 @@
     "country": "NO",
     "regions": [],
     "nativeName": "Revolusjon (RCI)",
-    "englishName": "Revolution (RCI)",
+    "englishName": "Revolution (Revolutionary Communist International)",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -126204,7 +126210,9 @@
     "website": "https://marxister.no",
     "color": "#EA1917",
     "europeanAffiliations": [],
-    "aliases": [],
+    "aliases": [
+      "Revolution (RCI)"
+    ],
     "formerNames": []
   },
   {
@@ -129340,7 +129348,7 @@
     "country": "PT",
     "regions": [],
     "nativeName": "CDS – Partido Popular",
-    "englishName": "CDS–People's Party",
+    "englishName": "Democratic and Social Centre – People's Party",
     "abbreviation": "CDS-PP",
     "founded": "1974-07-19",
     "status": "active",
@@ -129425,7 +129433,7 @@
     "aliases": [
       "Centro Democrático e Social – Partido Popular",
       "CDS-PP",
-      "Democratic and Social Centre – People's Party"
+      "CDS–People's Party"
     ],
     "formerNames": [],
     "parliamentaryRepresentation": [
@@ -130034,7 +130042,7 @@
     "country": "PT",
     "regions": [],
     "nativeName": "LIVRE",
-    "englishName": "LIVRE",
+    "englishName": "LIVRE (Free)",
     "abbreviation": "L",
     "founded": "2014",
     "status": "active",
@@ -132093,7 +132101,7 @@
     "country": "RO",
     "regions": [],
     "nativeName": "CWI în România",
-    "englishName": "CWI Romania",
+    "englishName": "Labour Militants (Committee for a Workers' International in Romania)",
     "status": "active",
     "verifiedAt": "2026-12-19",
     "quality": "source-checked",
@@ -132124,7 +132132,8 @@
     "europeanAffiliations": [],
     "aliases": [
       "Militanții Muncii",
-      "Labour Militants"
+      "Labour Militants",
+      "CWI Romania"
     ],
     "formerNames": [],
     "abbreviation": "CWI",
@@ -135580,7 +135589,8 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "englishName": "Justice and Reconciliation Party – Movement for Unification"
   },
   {
     "id": "rs-sps",
@@ -137227,7 +137237,7 @@
     "country": "RU",
     "regions": [],
     "nativeName": "Родина",
-    "englishName": "Rodina",
+    "englishName": "All-Russian Political Party \"Rodina\" (Motherland)",
     "abbreviation": "Rodina",
     "founded": "2004",
     "status": "active",
@@ -158113,7 +158123,7 @@
     "country": "SI",
     "regions": [],
     "nativeName": "Skupaj v Akcijo",
-    "englishName": "Coalition of NSi, SLS and FOKUS",
+    "englishName": "Together in Action",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
@@ -158144,7 +158154,8 @@
     ],
     "color": "#0099C7",
     "aliases": [
-      "NSi, SLS, FOKUS"
+      "NSi, SLS, FOKUS",
+      "Coalition of NSi, SLS and FOKUS"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -158863,7 +158874,8 @@
       }
     ],
     "governmentRole": "opposition",
-    "website": "https://www.facebook.com/NSiSLSFOKUS/"
+    "website": "https://www.facebook.com/NSiSLSFOKUS/",
+    "englishName": "New Slovenia, Slovenian People's Party and Focus"
   },
   {
     "id": "si-nsi",
@@ -161624,7 +161636,7 @@
     "country": "SK",
     "regions": [],
     "nativeName": "Hnutie Slovensko",
-    "englishName": "Slovakia",
+    "englishName": "Slovakia Movement",
     "abbreviation": "Slovakia",
     "founded": "2011-10-28",
     "status": "active",
@@ -162842,7 +162854,7 @@
     "country": "SM",
     "regions": [],
     "nativeName": "Movimento RETE",
-    "englishName": "RETE Movement",
+    "englishName": "Renewal – Equity – Transparency – Eco-sustainability Civic Movement",
     "abbreviation": "RETE",
     "founded": "2012",
     "status": "active",
@@ -162903,7 +162915,8 @@
     "aliases": [
       "RETE",
       "Movimento Civico RETE",
-      "Renewal, Equity, Transparency and Eco-sustainability Civic Movement"
+      "Renewal, Equity, Transparency and Eco-sustainability Civic Movement",
+      "RETE Movement"
     ],
     "aliasIds": [
       "epm-sm-rete"
@@ -166263,7 +166276,7 @@
     "country": "UA",
     "regions": [],
     "nativeName": "Всеукраїнське об’єднання «Батьківщина»",
-    "englishName": "Batkivshchyna",
+    "englishName": "All-Ukrainian Union \"Fatherland\"",
     "abbreviation": "Batkivshchyna",
     "founded": "1999-07-09",
     "status": "active",
@@ -166586,7 +166599,7 @@
     "country": "UA",
     "regions": [],
     "nativeName": "Голос",
-    "englishName": "Holos",
+    "englishName": "Holos (Voice)",
     "abbreviation": "Holos",
     "founded": "2019",
     "status": "active",
@@ -167220,7 +167233,7 @@
     "country": "UA",
     "regions": [],
     "nativeName": "Всеукраїнське об’єднання «Свобода»",
-    "englishName": "Svoboda",
+    "englishName": "All-Ukrainian Union \"Freedom\" (Svoboda)",
     "abbreviation": "Svoboda",
     "founded": "1995",
     "status": "active",
@@ -167317,7 +167330,7 @@
     "country": "UA",
     "regions": [],
     "nativeName": "Український демократичний альянс за реформи",
-    "englishName": "UDAR Vitaliia Klychka",
+    "englishName": "Ukrainian Democratic Alliance for Reform of Vitali Klitschko",
     "abbreviation": "UDAR",
     "founded": "2005",
     "status": "active",
@@ -167354,7 +167367,8 @@
     "color": "#C93732",
     "aliases": [
       "UDAR",
-      "УДАР Віталія Кличка"
+      "УДАР Віталія Кличка",
+      "UDAR Vitaliia Klychka"
     ],
     "aliasIds": [
       "epm-ua-udar"
@@ -174332,7 +174346,7 @@
     "id": "bg-volya",
     "country": "BG",
     "nativeName": "Движение Воля",
-    "englishName": "Volya",
+    "englishName": "Volya Movement (Will)",
     "color": "#64748B",
     "founded": "2007",
     "ideologies": [
@@ -174388,7 +174402,8 @@
     ],
     "leaderAsOf": "2026-12-11",
     "aliases": [
-      "За велика България"
+      "За велика България",
+      "Volya"
     ],
     "formerNames": [
       "Либерален алианс",
@@ -174659,7 +174674,7 @@
     "id": "hr-democratic-hss",
     "country": "HR",
     "nativeName": "Demokratski HSS",
-    "englishName": "Democratic HSS",
+    "englishName": "Democratic Croatian Peasant Party",
     "abbreviation": "DHSS",
     "color": "#64748B",
     "ideologies": [
@@ -174707,7 +174722,10 @@
     "splitFrom": [
       "Croatian Peasant Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "aliases": [
+      "Democratic HSS"
+    ]
   },
   {
     "id": "hr-green-party-green-alternative",
@@ -175407,7 +175425,7 @@
     "id": "cz-moravane",
     "country": "CZ",
     "nativeName": "Moravané",
-    "englishName": "Moravané",
+    "englishName": "Moravané (Moravians)",
     "abbreviation": "Moravané",
     "color": "#FFE101",
     "founded": "1994",
@@ -175688,7 +175706,7 @@
     "id": "cz-nevolte-urza-cz",
     "country": "CZ",
     "nativeName": "Nevolte Urza.cz",
-    "englishName": "Nevolte Urza.cz.",
+    "englishName": "Don't Vote Urza.cz",
     "abbreviation": "Nevolte Urza.cz",
     "color": "#F2E500",
     "founded": "2021-07-20",
@@ -175827,7 +175845,7 @@
     "id": "cz-us",
     "country": "CZ",
     "nativeName": "My",
-    "englishName": "US",
+    "englishName": "Us",
     "abbreviation": "MY",
     "color": "#64748B",
     "founded": "2019",
@@ -178304,7 +178322,7 @@
     "id": "de-peto",
     "country": "DE",
     "nativeName": "PETO – Die junge Alternative",
-    "englishName": "PETO",
+    "englishName": "PETO – The Young Alternative",
     "color": "#64748B",
     "founded": "1998",
     "ideologies": [
@@ -178340,7 +178358,10 @@
       "count": 400,
       "date": "2013"
     },
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "aliases": [
+      "PETO"
+    ]
   },
   {
     "id": "de-pirate-party",
@@ -179262,7 +179283,7 @@
     "id": "gr-lepen",
     "country": "GR",
     "nativeName": "Λαϊκή Ελληνική Πατριωτική Ένωση",
-    "englishName": "LEPEN",
+    "englishName": "Popular Greek Patriotic Union",
     "abbreviation": "LEPEN",
     "color": "#2E3093",
     "founded": "2015",
@@ -179832,7 +179853,7 @@
     "id": "it-new-psi",
     "country": "IT",
     "nativeName": "Nuovo Partito Socialista Italiano",
-    "englishName": "New PSI",
+    "englishName": "New Italian Socialist Party",
     "abbreviation": "NPSI",
     "color": "#D97706",
     "founded": "2001-01-20",
@@ -179871,7 +179892,8 @@
     "qid": "Q1631143",
     "aliases": [
       "Nuovo PSI",
-      "Partito Socialista - Nuovo PSI"
+      "Partito Socialista - Nuovo PSI",
+      "New PSI"
     ],
     "leader": "Stefano Caldoro (president)",
     "membership": {
@@ -192080,7 +192102,7 @@
     "id": "ua-zastup",
     "country": "UA",
     "nativeName": "Всеукраїнський аграрний об'єднання \"заступ\"",
-    "englishName": "Zastup",
+    "englishName": "All-Ukrainian Agrarian Association \"Spade\"",
     "color": "#4C834C",
     "founded": "2011",
     "ideologies": [
@@ -192117,8 +192139,8 @@
     "qid": "Q18346923",
     "aliases": [
       "Spade",
-      "All-Ukrainian Agrarian Association \"Spade\"",
-      "People's Initiative"
+      "People's Initiative",
+      "Zastup"
     ],
     "colorSource": "Wikipedia · Spade (political party)",
     "position": "left",
@@ -192320,7 +192342,7 @@
     "id": "ua-hromada",
     "country": "UA",
     "nativeName": "Громада",
-    "englishName": "Hromada",
+    "englishName": "All-Ukrainian Association \"Community\"",
     "color": "#FD8401",
     "founded": "1994",
     "ideologies": [
@@ -192359,7 +192381,8 @@
     "quality": "curated",
     "qid": "Q1984877",
     "aliases": [
-      "All-Ukrainian Association \"Community\""
+      "All-Ukrainian Association \"Community\"",
+      "Hromada"
     ],
     "colorSource": "Wikipedia · Hromada (political party)",
     "position": "centre-left",
@@ -194496,7 +194519,7 @@
       "GB-NIR"
     ],
     "nativeName": "Revolutionary Internationalist Socialist Environmentalist",
-    "englishName": "RISE",
+    "englishName": "Revolutionary Internationalist Socialist Environmentalist",
     "abbreviation": "RISE",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -194866,7 +194889,7 @@
     "id": "es-psuc-viu",
     "country": "ES",
     "nativeName": "Partit Socialista Unificat de Catalunya Viu",
-    "englishName": "PSUC viu",
+    "englishName": "Living Unified Socialist Party of Catalonia",
     "color": "#DC2626",
     "founded": "1997",
     "position": "far-left",
@@ -194890,7 +194913,10 @@
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q429078"
+    "qid": "Q429078",
+    "aliases": [
+      "PSUC viu"
+    ]
   },
   {
     "id": "tr-kkp",
@@ -195410,12 +195436,13 @@
     "country": "BY",
     "regions": [],
     "nativeName": "Кансерватыўна-хрысціянская партыя — БНФ",
-    "englishName": "Conservative Christian Party – BPF",
+    "englishName": "Conservative Christian Party of the Belarusian People's Front",
     "abbreviation": "КХП-БНФ",
     "aliases": [
       "CChP-BPF",
       "KChP-BNF",
-      "Консервативно-христианская партия — БНФ"
+      "Консервативно-христианская партия — БНФ",
+      "Conservative Christian Party – BPF"
     ],
     "qid": "Q2632652",
     "wikipedia": [
