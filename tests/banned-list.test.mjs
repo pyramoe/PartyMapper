@@ -15,8 +15,8 @@ const directory = mergeCatalog(rows, [...additions, ...coalitionCatalog(rows, []
 test('listed organizations retain offline artwork, attribution and picker access after merging', () => {
   const listed = [...directory.parties.values()].filter(p =>
     p.restrictionHistory?.source.endsWith('oldid=1391829092'));
-  assert.equal(listed.length, 150);
-  assert.equal(listed.filter(hasBanHistory).length, 149);
+  assert.equal(listed.length, 149);
+  assert.equal(listed.filter(hasBanHistory).length, 148);
   for (const p of listed) {
     const { jurisdiction, period, type, source } = p.restrictionHistory;
     assert.equal(jurisdiction, p.country, p.id);

@@ -167,7 +167,7 @@ export function applyRepresentation(parties, lookup, chambers, keep = {}) {
 
 // The role of an organization that holds seats: the side the seat chart gives it,
 // else that of the one party it works in. An independent ally has no such role.
-export const TYPES = { caucus: 'Caucus', faction: 'Faction', tendency: 'Internal tendency', party: 'Party', movement: 'Movement', campaign: 'Campaign group', youth: 'Youth wing', society: 'Affiliated organization', informal: 'Informal group', group: 'Parliamentary group', 'state-party': 'State or regional party', coalition: 'Coalition' };
+export const TYPES = { caucus: 'Caucus', faction: 'Faction', tendency: 'Internal tendency', party: 'Party', movement: 'Movement', campaign: 'Campaign group', society: 'Affiliated organization', informal: 'Informal group', group: 'Parliamentary group', 'state-party': 'State or regional party', coalition: 'Coalition' };
 const PART_ROLES = { 'main-government': 'government', 'junior-government': 'government', 'main-opposition': 'opposition' };
 export function roleFor(row, lookup) {
   if (!row?.seats?.length) return undefined;

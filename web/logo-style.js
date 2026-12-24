@@ -5,7 +5,8 @@ const isSvgLogo = source => typeof source === 'string'
   && (/^data:image\/svg\+xml[;,]/i.test(source) || /\.svg$/i.test(source));
 
 // Monograms and name cards drawn by PartyMapper stand in for a logo that was not found.
-// To show the name cards again, remove `unofficial` here.
+// To show the name cards again, remove `unofficial` here. To show initials for
+// caucuses and coalitions that borrow their parties' logos, add `borrowed`.
 const standIn = /generated|monogram|unofficial|initials fallback/i;
 
 export function isStandInLogo(party) {

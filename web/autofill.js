@@ -1,6 +1,6 @@
 import { assemblyOf, assemblySeats, isAssembly } from './assemblies.js';
 import { internationalForLabel } from './internationals.js';
-import { partyIsWorldwide, partyTier } from './parties.js';
+import { partyIsBanned, partyIsOperatingLocally, partyIsWorldwide } from './parties.js';
 import { organizationAffiliation, transnationalPartyKey } from './transnational.js';
 
 const NON_NATIONAL_CHAMBER = /chamber of senators|senatul|seanad|council of states|federal council|HoP |HoR FBiH|NA RS|PACE:|presidential leadership|kurdistan region|heads of state|grand council of geneva|executive council|town assembly|parliament of (wallonia|galicia|navarre|andalusia)|basque parliament|departmental council|french citizens abroad|commissioners|district presidents|city presidents|gmina|(?:bosniak|albanian|hungarian) national council|parliament of cataloni|sicilian assembly|äkims|sámi parliament|powiat|voivodes|assembly of madeira|ministers|vermont house|2016–2020|i=no|municipal|local|councillor|councilor|council led|councils led|city council|city assembl|town council|council seats|county|district council|borough council|parish|regional|\bregions\b|provinc|canton|prefect|parlament.*catal|scottish|senedd|northern ireland|london assembly|european parliament|senate|senat\b|bundesrat|house of lords|upper house|ständerat|eerste kamer|federation council|council of the republic|house of councillors|conseil de|asamblea|cortes de|parlamento de|consiglio regionale|conseil régional|assemblea|mayor|alcalde|burgomaster|kommun|regionfullmäktige|fylkesting|amtsråd|byråd|gemeinderat|stadtrat|bezirk|voivodeship|sejmik|oblast|krai|okrug|governor|juntas generales|zagreb|budapest|prague|sofia|ward|commune|dept|département|departamental|metropolitan|assembly of vojvod|general assembly of|flemish parliament|walloon parliament|brussels parliament|parliament of the french community|parliament of the german-speaking community|state parliament|landtage|landtag seats|landtag of (?!liechtenstein)|corsican|canarian|cabildo|island councils|water board|states-provincial|benelux|pccs and pfccs/i;
@@ -132,16 +132,15 @@ export function affiliationOptions(parties) {
     const key = transnationalPartyKey(party);
     const affiliation = organizationAffiliation(key);
     // Organizations are placed through their local branches, including banned ones.
-    const banned = party.status === 'banned' || party.status === 'banned/exiled';
-    if (worldwide.has(key) || (affiliation && (active || banned || party.autofillMapCoverage === true))) {
+    if (worldwide.has(key) || (affiliation && (active || partyIsBanned(party) || party.autofillMapCoverage === true))) {
       const name = party.transnationalName || party.englishName || party.nativeName;
       const organization = group(organizations, affiliation ?? 'organization:' + key,
         affiliation ?? (party.abbreviation ? `${party.abbreviation} / ${name}` : name));
       // A worldwide record names its organization but is not placed itself.
-      if (!partyTier(party)) organization.parties.add(party);
+      if (partyIsOperatingLocally(party)) organization.parties.add(party);
     }
     // Count the same parties that autofill can place, including selectable unverified ones.
-    if (!partyTier(party) && (active || party.mapSelectable)) {
+    if (partyIsOperatingLocally(party) && (active || party.mapSelectable)) {
       for (const label of [...(party.europeanAffiliations ?? []), ...(party.internationalAffiliations ?? [])]) {
         if (!SPLIT_AFFILIATIONS.has(label)) group(tagged, label, label).parties.add(party);
       }

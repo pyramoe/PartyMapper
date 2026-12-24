@@ -1,9 +1,39 @@
 # PartyMapper work log
 
+## 2026-12-24 Everything that sits in a national parliament
+
+- Seat numbers of about 360 records now match the current seat charts. `scripts/sync-chart-seats.mjs` does this and can be run again (`--dry-run` lists the changes). It skips ended parties and groups that are wider than one party.
+- 21 groups that sit in a parliament but had no record were added: blocs in Tunisia and Lebanon, provincial lists in Argentina, parties in the Central African Republic, Okinawa no Kaze in Japan and the crossbenchers of the House of Lords.
+- About 70 coalitions gained details such as founding date, leader or position. Those defined in code get theirs from `web/alliance-details.js`, each with the article revision it was read from.
+- `si-left-vesna` (dissolved July 2026) and `lr-cpp` (dissolved April 2024) are now marked as ended.
+- More leaders from local news, including Kyrgyzstan's deputy groups, Estonia's ERK and DR Congo alliances. Some are from older reports; `leaderAsOf` gives the date.
+
+## 2026-12-24 Public counts and country lists
+
+- The README, `package.json` and the page metadata say 9,000+ records (9,088 in the editor's catalog, counted without alternative IDs). The README now counts the records that show a logo (6,686) instead of index entries, which included drawn stand-ins.
+- `docs/geography.md` and the README name the subdivided countries they had left out, such as Croatia, India and Ethiopia.
+
+## 2026-12-24 Banned parties in the party list
+
+- Banned parties that still operate (status `banned`) now stand between the active and the defunct parties, under every sort order. The full order is active, banned, defunct, worldwide. Exiled, underground and unverified parties stay with the active ones. Auto-fill is unchanged.
+
+## 2026-12-24 Youth and women's wings removed
+
+- Fourteen wings of parties are gone, with their logos and source rows: `us-ydsa`, `de-jusos`, `de-linksjugend`, `za-ancyl`, `za-ancwl`, `no-rod-ungdom`, `fi-vasemmistonuoret`, `in-nsui`, `in-iyc`, `in-bjym`, `ru-mger`, `ca-ycl`, `kw-yakuwait` and `ua-eurasian-youth-union`. None held seats. The "Youth wing" organization type is gone too.
+- Kept: parties with youth or women in their name, youth movements that belong to no party (`de-rjd`, `ru-vesna`, `cn-tyc`, `bh-feb14`), the student society `ir-islamic-society-of-students`, trade unions and the armed wing `mm-tnla`.
+- A saved map that uses a removed ID keeps it as an unresolved pick.
+
 ## 2026-12-24 Parties in national parliaments, local sources
 
 - 28 leaders and a few founding dates, founders and headquarters from local news, party websites and Kenya's party registrar, mostly in Guinea, Kenya, Nepal and Sint Maarten. Each has its source.
 - `sr-vhp` has Glenn Oehlers, provisional chair since May 2026. `cd-afdc` has Modeste Bahati Lukwebo, re-elected in March 2026 but not yet confirmed by the ministry.
+
+## 2026-12-24 Logos for every group in parliament
+
+- **Own logos**: `ar-despierta-chubut` and `ar-primero-los-saltenos` (cropped from Argentina's official 2025 ballots, so they are small), `mo-apsse`, `jo-islah`, `eg-rep` and `gb-tulo-mps`. `et-pec` and `et-wpdm` show their ballot symbols for the 2026 election.
+- **`et-wpdm`** is matched to the "Wolaita Peoples Democratic Front" of electionwatch.et, the only Wolaita party with a federal seat there.
+- **Borrowed logos**: 24 caucuses and coalitions without a logo of their own show their parties' logos, side by side when there are several. `borrowedFrom` in `data/logo-index.json` names the lenders. This was Claude's choice. Adding `borrowed` to the stand-in pattern in `web/logo-style.js` brings back the initials.
+- **Not added**: `Mada Logo.svg` on Wikimedia Commons is a Saudi payment network, not the Lebanese party.
 
 ## 2026-12-24 Logos for parties in parliament
 
