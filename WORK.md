@@ -1,5 +1,16 @@
 # PartyMapper work log
 
+## 2026-12-24 Newly elected parliaments and governments
+
+- Once a new parliament is elected, it stands in for the outgoing one (`currentChambers` in `web/affiliations.js`): it opens first, and party seats come from it. The outgoing chamber stays in the chamber list, and its members are shown until the new ones are listed.
+- Added the newly elected chambers of the US states that voted on 3 November 2026 and whose composition changes, and Guinea's first Senate (provisional results).
+- The elected Brazilian chamber follows the chamber's own totals per federation. Seats are now recorded per party inside a federation, for example 70 for the PT and 11 for the PCdoB.
+- 230 or so parties with seats had no role although their seat chart shows one. They now have it.
+- Kenya: members of the Ukombozi Alliance (Wiper, Jubilee, KANU, DAP-K, DP, UDP) are in opposition. The article counted them as government.
+- Ended: `mm-sac`, `sy-ahrar`, `sy-faylaq-al-sham`, `sy-levant-front`, `sy-jaysh-al-islam`. `ye-stc` has no government role and a note that its dissolution is disputed. `cl-psc` is now the Christian Party of Chile, the successor launched in June 2026. `jo-nip` was renamed and is merged into `jo-islah`.
+- 30 or so leaders of administrations, royal houses and governing parties were added.
+- The party profile leaves out a national entry of the Wikipedia roster that contradicts the recorded role.
+
 ## 2026-12-24 Egyptian opposition groups
 
 - Added `eg-hope-current`, `eg-democratic-front`, `eg-src`, `eg-april-6`, `eg-genz002`, `eg-erc`, `eg-maydan`, `eg-amal-misr`, `eg-technocrats`, `eg-popular-front` and `eg-peoples-right`. The Brotherhood's London Front, Istanbul Front and Change Current are factions of `eg-mb`.
