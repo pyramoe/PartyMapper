@@ -1,5 +1,14 @@
 # PartyMapper work log
 
+## 2026-12-24 Ideology review, fourth part
+
+- **New sources**: 469 organizations got 544 sourced labels. They come from a full-text search of Wikipedia in English and the local language, 541 articles about single organizations, lists of internationals, the parties' own election issues published by [SVT](https://www.svt.se/special/partierna-i-sametingsvalet-2025/) for the Sámi parliament, Shafaq News for Iraq, and the Burma News International election report for Myanmar.
+- **Name only**: 179 organizations have a label that only their own name states, such as a regional or youth party. These have low confidence and a note that says so.
+- **Networks**: members of the International League of Peoples' Struggle and ALBA Movimientos and signatories of the World Anti-imperialist Platform show Anti-imperialism as an informal tie, because these networks define themselves by it. No other doctrine is taken from them.
+- **Removed labels**: 928 more organizations lost labels that no source names, mostly Nationalism, Socialism, Liberalism, Conservatism and Social democracy. 569 of them now have no ideology. [Every removal](docs/ideology-removals.md) is listed and can be restored. Removing them was Claude's choice.
+- **Kept without a source**: 414 organizations, listed under `unconfirmed` in `data/ideology-review.json`. They are parties with seats that still need a search each, specific doctrines of revolutionary groups, interests of a named group, and labels that come from PPDB or a parent party, and the Egyptian opposition groups added on 24 December.
+- **Corrections**: `km-chuma` no longer shows Federalism, because its source describes it as against federalism. `kr-wpk` and `epm-az-arf` show earlier doctrines as former.
+
 ## 2026-12-24 Fourth search for logos in parliament
 
 - **Own logos**: `ma-pe` and `ma-prd` (Hespress guide to Morocco's 2026 elections), `cm-mdr` (Osidimbea encyclopedia of Cameroon), `lb-khatt-ahmar` and `lb-mada` (their own websites).
