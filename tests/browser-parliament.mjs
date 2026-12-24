@@ -24,6 +24,15 @@ await withPage(async ({ call, run, query, text, click, change, errors }) => {
   assert.equal(await count('.seat-figure circle'), 435);
 
   // Coalition arithmetic, then an organization highlighted inside its party.
+  // The newly elected House opens first; the sitting one stays available.
+  await click('[data-seat-group="Democratic"] input');
+  assert.match(await text('.majority'), /260 of 435 seats.*Majority of 218 reached/);
+  assert.match(await text('.parliament-foot'), /Newly elected/);
+  await click('#parliament-tab-members');
+  assert.match(await text('.parliament-body'), /This is the outgoing chamber/);
+  assert.ok(await count('.person-row') > 5);
+  await click('#parliament-tab-seats');
+  await change('#parliament-chamber', 'us:house-of-representatives');
   await click('[data-seat-group="Democratic"] input');
   assert.match(await text('.majority'), /213 of 435 seats.*5 short of a majority/);
   await clickText('.majority button', 'Clear');

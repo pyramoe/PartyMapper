@@ -370,6 +370,15 @@ export function coalitionCatalog(imported, curated) {
   for (const [id, language, revision, title, fields] of allianceDetails) {
     patch(id, fields, `https://${language}.wikipedia.org/w/index.php?oldid=${revision}`, title + ' · Wikipedia infobox');
   }
+  // Roles of alliances and small members that no other record holds, as in the seat charts.
+  const role = (ids, governmentRole, url) => { for (const id of ids.split(' ')) patch(id, { governmentRole }, url, 'Role in parliament'); };
+  role('ke-tua ke-udp', 'opposition', 'https://allafrica.com/stories/202612140052.html');
+  role('ar-fuerza-patria ar-fit-u', 'opposition', 'https://www.diputados.gov.ar/diputados/');
+  role('br-fe', 'government', 'https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Brazil)');
+  role('br-psdb-cid', 'opposition', 'https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Brazil)');
+  role('my-grs', 'government', 'https://en.wikipedia.org/wiki/Dewan_Rakyat');
+  role('am-araj', 'opposition', 'https://en.wikipedia.org/wiki/National_Assembly_(Armenia)');
+  role('bg-sdp bg-dnn', 'government', 'https://www.cik.bg/bg/decisions/4528/2026-03-03');
   // One alliance can be read from several pages: the first row gives the year and
   // kind, later ones add members, and every page is kept as a source.
   const reviewed = new Map();

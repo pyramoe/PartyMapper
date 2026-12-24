@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fold, readData } from './shared.mjs';
 const file = path => new URL('../' + path, import.meta.url);
 import { directory } from './catalog-coverage.mjs';
+import { currentChambers } from '../web/affiliations.js';
 import { partySeats, isNationalChamber } from '../web/autofill.js';
 
 const FILES = ['parties', 'territory-parties', 'north-america-parties', 'world-parties'];
@@ -33,8 +34,8 @@ for (const name of FILES) {
 const roster = readData('ruling-list');
 for (const [id, row] of Object.entries(roster.profiles)) if (row.nativeName && !records.has(id)) records.set(id, row);
 const counts = { changed: 0, added: 0 }, skipped = [];
-for (const chart of readData('parliaments')) {
-  if (chart.region || chart.level === 'regional' || chart.incoming || chart.lapsed) continue;
+for (const chart of currentChambers(readData('parliaments'))) {
+  if (chart.region || chart.level === 'regional') continue;
   const upper = chart.level === 'upper';
   const totals = new Map();
   for (const group of chart.groups) {

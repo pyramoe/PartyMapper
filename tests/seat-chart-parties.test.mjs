@@ -31,7 +31,7 @@ test('reviewed chambers link their groups to the right parties', () => {
   assert.deepEqual(house.filter(group => !group.party).map(group => group.name), ['Independent']);
 });
 
-test('American charts show sitting members and keep state seats out of Congress', () => {
+test('American records follow the newly elected Congress and keep state seats out of it', () => {
   const seats = (id, party) => chamber(id).groups.filter(group => group.party === party).reduce((sum, group) => sum + group.seats, 0);
   const vermont = 'us:us-vt:vermont-house-of-representatives', alaska = 'us:us-ak:alaska-house-of-representatives';
   assert.equal(seats(vermont, 'us-vt-vpp'), 3);
@@ -41,7 +41,7 @@ test('American charts show sitting members and keep state seats out of Congress'
   for (const id of [vermont, vermont + ':elected']) assert.equal(chamber(id).seats, 150);
   assert.equal(chamber(alaska).seats, 40);
   for (const id of ['us-gop', 'us-dem']) {
-    assert.equal(directory.lookup(id).parliamentaryRepresentation[0].seats, seats('us:house-of-representatives', id), id);
+    assert.equal(directory.lookup(id).parliamentaryRepresentation[0].seats, seats('us:house-of-representatives:elected', id), id);
     assert.equal(directory.lookup(id).results[0].seats, seats('us:house-of-representatives:elected', id), id);
   }
   assert.equal(partySeats(directory.lookup('us-vt-vpp')), 0);
