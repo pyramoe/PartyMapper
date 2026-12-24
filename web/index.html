@@ -31,7 +31,7 @@
       <button id="more-tools" class="button" aria-expanded="false" aria-controls="editor-tools">More ▾</button>
       <div id="editor-tools">
       <button id="open-help" class="button" title="How to use PartyMapper (?)"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 4 2.8q-1 .4-1 2M12 17v.1"/></svg>Help</button>
-      <button id="open-quiz" class="button" title="Play the logo quiz"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3h10v6a5 5 0 0 1-10 0zM7 5H3q0 7 5 7m9-7h4q0 7-5 7m-4 2v6m-4 1h8"/></svg>Logo quiz</button>
+      <button id="open-quiz" class="button" title="Play party games"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3h10v6a5 5 0 0 1-10 0zM7 5H3q0 7 5 7m9-7h4q0 7-5 7m-4 2v6m-4 1h8"/></svg>Games</button>
       <button id="theme" class="button icon-button" title="Toggle color theme" aria-label="Toggle color theme"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></svg></button>
       <button id="open-settings" class="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3M11 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0m7 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0"/></svg>Map settings</button>
       <button id="copy-map-link" class="button" title="Copy a shareable link to this map"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 6a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg>Copy map link</button>
@@ -107,6 +107,7 @@
           </div>
         <button id="expand-map" class="button icon-button" aria-label="Expand map" aria-pressed="false" title="Expand map"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7-7 7M10 21H3v-7m0 7 7-7"/></svg></button>
         <div id="map-status" class="map-status" role="status" hidden><span></span><button id="map-status-close" class="button icon-button" aria-label="Stop" title="Stop (Esc)">×</button></div>
+        <div id="map-bar" class="map-bar" role="group" aria-label="Timeline or game" hidden></div>
         <div id="colour-key" class="colour-key" role="group" aria-label="Color key" hidden></div>
         <div id="map-hover-pill" class="map-hover-pill" hidden aria-hidden="true"><span class="hover-dot"></span><span class="hover-name"></span><span class="hover-party"></span></div>
         <div class="zoom" aria-label="Zoom controls">
@@ -174,6 +175,8 @@
       <p>Auto-fill applies a rule, such as the governing party, to every territory in view. Turn on “Paint” there to apply the rule only to the territories you click. To highlight part of the map, click a category in the color key or an entry in Stats. Highlights never appear in exports.</p>
       <h3>Look inside a parliament</h3>
       <p>Parliament shows the seats of a legislature. Tick groups to see whether they reach a majority. Members lists each person’s party, group and caucuses. Organizations shows the caucuses, factions and allied groups linked to each party.</p>
+      <h3>Play</h3>
+      <p>Games has a daily mystery party, a logo quiz, “Older or newer” and “Find the country”, which is played on an empty map and leaves yours unchanged. To replay your map by the year each party was founded, choose the Era colors or open Stats, then “Play timeline”.</p>
       <h3>Save and share</h3>
       <p>Maps save in this browser on this device. Export map has two kinds of backup: “Save map JSON” for one map with its custom parties, and “Back up all maps” for everything, including your party edits. A copied link only includes the map configuration.</p>
       <h3>Keyboard shortcuts</h3>
@@ -370,16 +373,22 @@
   </dialog>
   <dialog id="quiz-dialog" aria-labelledby="quiz-title">
     <div class="dialog-header">
-      <h2 id="quiz-title">Logo quiz</h2>
+      <h2 id="quiz-title">Games</h2>
       <div class="dialog-header-actions">
         <select id="quiz-pool" aria-label="Quiz difficulty">
           <option value="parliament">Parliamentary parties</option>
           <option value="all">All parties (hard)</option>
           <option value="left">Left and socialist parties</option>
         </select>
-        <button class="button icon-button" data-close aria-label="Close quiz">×</button>
+        <button class="button icon-button" data-close aria-label="Close games">×</button>
       </div>
     </div>
+    <div class="game-tabs"><div class="segmented" role="group" aria-label="Game">
+      <button type="button" data-game="mystery" aria-pressed="true">Mystery party</button>
+      <button type="button" data-game="logo" aria-pressed="false">Logo quiz</button>
+      <button type="button" data-game="dated" aria-pressed="false">Older or newer</button>
+      <button type="button" data-game="map">Find the country</button>
+    </div></div>
     <div id="quiz-body" class="dialog-body quiz-body"></div>
   </dialog>
   <div id="map-context-menu" class="context-menu" role="menu" hidden></div>

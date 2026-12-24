@@ -3715,3 +3715,10 @@ Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF,
 - About 300 records whose English name only repeated an abbreviation or a short name now have the full English name, for example `sd-splmn-hilu`. A one-word name keeps its form with the meaning after it, such as "Razam (Together)". Earlier English names stay searchable as aliases.
 - The party list leaves out the abbreviation when the title or English name already shows it.
 - No source with a full name was found for `co-unios`, `ar-tbt`, `ar-olp`, `ec-puede`, `ht-pont`, `pg-som`, `hk-message`, `gr-org-476`, `ve-org-1866`, `hr-hsp-hb-hdss` and `hr-uz-su-buz-dsu`.
+
+## 24 December 2026 — Games and a founding-year timeline
+
+- **Logo quiz** became **Games**: the quiz, a daily mystery party, "Older or newer" and "Find the country". Rules without any interface are in `web/game-rules.js`, the dialog in `web/games.js`, and the map game in `web/map-game.js`.
+- The mystery party is chosen from the two largest parties of each country with at least 15 seats and a complete record. The choice depends only on the date and the party IDs, so a data update that changes the pool can change that day's party for people who have not started.
+- "Find the country" draws a blank copy of the map. Any edit, undo or map switch ends the game first, so picks are never touched. It leaves out countries too small to tap and parties whose name gives the country away; native names in other scripts are not caught by that check.
+- **Play timeline** dims parties until their founding year. It uses the highlight, so exports are unaffected. Parties without a known founding year stay dimmed.

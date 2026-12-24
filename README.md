@@ -24,7 +24,7 @@ Press **Ctrl+K** (or choose the search box at the top) to jump to a country, reg
 
 1. Pick **World**, **Europe**, **North America**, or **Latin America**. Use **Map detail** to show countries, all supported subdivisions, or subdivisions for individual countries.
 2. Click the map or search for a country or region. In National mode, select a country and click **Pick a region on the map**, then click an outlined region and choose its party. You can also use the region dropdown. Click **National** to return to the country's default. Removing a regional override restores the national pick. Separate ballots have their own selections. Search the party list by name or abbreviation, or filter by ideology, affiliation, position, or role.
-3. Use **Auto-fill** to populate territories worldwide by largest party, runner-up, government or opposition role, EP group, international affiliation, ideology, political position, or color family. **Stats** summarizes the current map, and **Logo quiz** tests recognition of party emblems.
+3. Use **Auto-fill** to populate territories worldwide by largest party, runner-up, government or opposition role, EP group, international affiliation, ideology, political position, or color family. **Stats** summarizes the current map, and **Games** tests what you know about parties.
 4. Adjust labels, colors, the legend, and logo display in **Map settings**. Adjacent areas with matching or contiguous multinational parties can share a label and logo, and regional overrides are retained when you switch modes.
 5. Use **Export map** for SVG, PNG, JPEG, WebP, or PDF (presets through 8K). Export map JSON to back up or move an editable map, or export the selected parties as CSV or JSON.
 
@@ -35,6 +35,15 @@ In **Auto-fill**, **Governing group** includes nonparty authorities and factions
 To start quickly, choose **Who governs**, **Largest parties**, **Main opposition** or **Oldest parties** under **Start with a ready-made map**. They fill only unpicked territories. To apply a rule one territory at a time, check **Paint: apply only where I click** in **Auto-fill**, choose the rule, then click the map. Press Escape to stop.
 
 Colour the map by **Party**, **EP group**, **Spectrum**, government **Role** or founding **Era**. **Role** also marks groups that hold territory in a civil war, such as the RSF in Sudan. Except in Party mode, a key shows how many territories fall in each group. Click a group to highlight it on screen; highlights are never exported. Right-click a territory to highlight every area held by its party.
+
+To watch the map fill up in the order its parties were founded, choose **Era** or open **Stats**, then **Play timeline**. Drag the slider to stop at a year.
+
+**Games** has four games. They never change your map, and scores stay in your browser.
+
+- **Mystery party**: one party a day, the same for everyone on the same version. Each of eight guesses gives clues about country, position, founding year, seats and ideologies, and sharpens the logo. **Copy result** makes a summary that does not reveal the party.
+- **Logo quiz**: name the party from its logo.
+- **Older or newer**: say whether a party was founded before or after another.
+- **Find the country**: place ten parties on an empty map of the current map region. Close guesses earn points too.
 
 **Compare** lists the differences between this map and another saved map. You can copy the other map's picks into your unpicked territories or highlight the differences.
 
@@ -67,7 +76,7 @@ npm run test:browser
 npm run build:pages
 ```
 
-`npm run test:browser` runs five independent suites at the same time. It uses Chromium and checks the editor workflow with remote requests blocked. Set `PARTYMAPPER_BROWSER` if Chromium is installed at a custom path. In restricted environments, set the test-only `PARTYMAPPER_TEST_NO_SANDBOX=1` if Chromium stalls during startup.
+`npm run test:browser` runs seven independent suites at the same time. It uses Chromium and checks the editor workflow with remote requests blocked. Set `PARTYMAPPER_BROWSER` if Chromium is installed at a custom path. In restricted environments, set the test-only `PARTYMAPPER_TEST_NO_SANDBOX=1` if Chromium stalls during startup.
 
 Cloudflare Pages builds with `npm run build:pages` and serves `dist/`. The bundle includes the frontend, runtime catalogs, referenced logos, and static response headers. Verified repository changes are pushed to GitHub's `main` branch for deployment.
 
