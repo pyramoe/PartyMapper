@@ -3478,3 +3478,11 @@ Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF,
 - **Inactive** is used where a party has stopped appearing but no source records its end. `ht-verite` is absent from the official Haitian list of 320 parties dated 7 July 2026.
 - `pa-pst` no longer shows IWL-FI membership, because the current Panamanian section is the Liga de Trabajadores hacia el Socialismo. The roster evidence is kept in `data/curated-left.json`.
 - Removed the alias "Nathan Averty" from `ng-unpp`. It is a person's name from Wikidata and `scripts/enrich-catalog-profiles.mjs` could add it again.
+
+## 24 December 2026 — One pattern for similar parts of the interface
+
+- **Party panel**: its buttons, filters and editor fields use the same text size, height, corners and focus outline as the rest of the app.
+- **Wording**: "unpicked" replaces "unselected" and "empty". A territory's style is "Customize territory" everywhere, and removing a regional pick is "Remove override". Result messages of auto-fill rules use the names on their buttons. European Parliament groups are written `ABBR / Full Name`.
+- **Destructive actions** share one red, and the button that confirms deleting or clearing a map is red.
+- Positions keep their hyphen (`Centre-left`) in the party list, and numbers there use English separators whatever the browser language.
+- The page description and `package.json` now give the README's counts.

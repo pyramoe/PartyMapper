@@ -69,6 +69,7 @@ const defunctStatuses = ["defunct", "dissolved", "merged", "inactive", "historic
 const uncertainStatuses = ["uncertain", "pending", "unverified"];
 const isArchived = (party) => ["archived", "deleted"].includes(party.status) || party.archived === true || party.deleted === true;
 const titleCase = (label) => String(label ?? "").replace(/^./u, (character) => character.toUpperCase()).replace(/[-_]/g, " ");
+const positionLabel = (position) => String(position ?? "").replace(/^./u, (character) => character.toUpperCase());
 const isEpElection = (entry) => /european parliament/i.test(String(entry?.election ?? ""));
 const isPresidentialElection = (entry) => /\bpresidential\b/i.test(String(entry?.election ?? ""));
 const REGIONAL_PARLIAMENT_RULES = {
@@ -521,7 +522,7 @@ function localElectionDetails(group) {
       el("thead", {}, el("tr", {}, ["Council", "Votes", "Share", "Seats"].map(label => el("th", { scope: "col" }, label)))),
       el("tbody", {}, rows.map(row => el("tr", {},
         el("th", { scope: "row" }, row.area),
-        el("td", {}, row.votes.toLocaleString()),
+        el("td", {}, row.votes.toLocaleString("en")),
         el("td", {}, voteLabel({ voteShare: 100 * row.votes / row.validVotes })),
         el("td", {}, row.seats)))));
     panel.append(el("div", { className: "pm-council-scroll" }, table));
@@ -591,7 +592,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Replaced", array(party.predecessors).join(" · "));
   add("Replaced by", array(party.successors).join(" · "));
   add("Reported headquarters", array(party.headquarters).join(" · "));
-  if (party.membership) add("Reported membership", party.membership.count.toLocaleString() + " · " + party.membership.date);
+  if (party.membership) add("Reported membership", party.membership.count.toLocaleString("en") + " · " + party.membership.date);
   add(party.status === "defunct" ? "Ended" : "Dissolved", party.dissolved);
   add("Legal status", party.legalStatus);
   if (party.restriction) {
@@ -599,7 +600,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     add("Restriction history", [date, detail].join(" · "));
   }
   const inheritedNote = (from) => from ? " (inherited from " + (from.abbreviation || from.name) + ")" : "";
-  add("Position", party.position ? titleCase(party.position) + inheritedNote(party.positionInheritedFrom) : null);
+  add("Position", party.position ? positionLabel(party.position) + inheritedNote(party.positionInheritedFrom) : null);
   add("Ideology", array(party.ideologies).length ? array(party.ideologies).join("; ") + inheritedNote(party.ideologiesInheritedFrom) : null);
   add("EP group", epList.length ? epList.join(", ") : null);
   add("Parliamentary role", GOVERNMENT_ROLE_DETAIL[party.governmentRole] ?? null);
@@ -617,7 +618,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     .map((entry) => (entry.abbreviation || entry.name) + ": " + entry.category + (entry.tendency ? " · " + entry.tendency : "")).join("; "));
   add("Historical events", array(party.historicalEvents).join("; "));
   if (secColors.length) {
-    add("Secondary colours", secColors.map((c) => /^#[0-9a-f]{6}$/i.test(c)
+    add("Secondary colors", secColors.map((c) => /^#[0-9a-f]{6}$/i.test(c)
       ? el("span", { className: "pm-color-chip" }, el("span", { className: "pm-color-dot", style: `background:${c}` }), c)
       : el("span", { className: "pm-color-chip" }, c)));
   }
@@ -634,7 +635,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   }).slice(0, 6);
   const resultRows = allResults.map((entry) => el("div", { className: "pm-result-row" },
     [entry.election, entry.date, voteLabel(entry),
-      Number.isSafeInteger(entry.votes) ? `${entry.votes.toLocaleString()} ${entry.votes === 1 ? "vote" : "votes"}` : null,
+      Number.isSafeInteger(entry.votes) ? `${entry.votes.toLocaleString("en")} ${entry.votes === 1 ? "vote" : "votes"}` : null,
       entry.seats != null ? `${entry.seats} ${entry.seats === 1 ? "seat" : "seats"}` : null].filter(Boolean).join(" · "),
     sourceLink(entry.source, "Source"),
   ));
@@ -651,7 +652,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   const reportedWebsite = array(party.sources).some(s => s?.label?.startsWith("Wikidata (CC0) ·") && s.label.includes("website"));
   const siteLabel = party.website?.includes("web.archive.org/") ? "Archived website"
     : party.ppdb?.website === party.website ? "Website listed by PPDB"
-    : reportedWebsite ? "Website listed on Wikidata" : "Official site";
+    : reportedWebsite ? "Website listed on Wikidata" : "Official website";
   add("Website", sourceLink(party.website, party.websiteEvidence || siteLabel));
   add("Party color", party.color);
   add("Color reference", party.colorSource);
@@ -671,7 +672,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
 
 function voteLabel(result) {
   if (result?.voteShare > 0 && result.voteShare < 0.01) return "<0.01%";
-  return result?.voteShare != null && Number.isFinite(Number(result.voteShare)) ? Number(result.voteShare).toLocaleString(undefined, { maximumFractionDigits: 2 }) + "%" : null;
+  return result?.voteShare != null && Number.isFinite(Number(result.voteShare)) ? Number(result.voteShare).toLocaleString("en", { maximumFractionDigits: 2 }) + "%" : null;
 }
 
 
@@ -1272,7 +1273,7 @@ export function createPartyPanel(root, actions) {
       fullOrder = { state, key: orderKey, spots: new Map(whole.map(({ party }, index) => [party, index])) };
     }
     ranked.sort((a, b) => fullOrder.spots.get(a) - fullOrder.spots.get(b));
-    count.textContent = matches.size === 1 ? "1 party" : matches.size + " parties";
+    count.textContent = matches.size === 1 ? "1 party" : matches.size.toLocaleString("en") + " parties";
     const filterCount = Object.entries(filters).filter(([key, value]) =>
       !["sort", "query"].includes(key) && !(key === "databaseCountry" && !databaseOpen) && value).length;
     const filtered = Boolean(filterCount || filters.query);
@@ -1342,7 +1343,7 @@ export function createPartyPanel(root, actions) {
           title: "International organization selectable in any country or territory worldwide",
         }, "Worldwide"));
       }
-      if (party.position) tags.push(el("span", { className: "pm-party-tag is-position" }, titleCase(party.position)));
+      if (party.position) tags.push(el("span", { className: "pm-party-tag is-position" }, positionLabel(party.position)));
       for (const epTag of partyEpGroups(party)) {
         tags.push(el("span", { className: "pm-party-tag is-ep" }, epTag));
       }
