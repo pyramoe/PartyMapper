@@ -162595,6 +162595,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389031932",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031932",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q107657299",
@@ -162622,7 +162627,18 @@
       "Electoral alliance, ended in March 2024."
     ],
     "leader": "Denise Bronzetti",
-    "position": "centre-left"
+    "position": "centre-left",
+    "results": [
+      {
+        "election": "2019 Sammarinese general election",
+        "date": "2019",
+        "seats": 8,
+        "totalSeats": 60,
+        "voteShare": 13.13,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389031932",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "sm-pdcs",
@@ -195925,6 +195941,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, split from, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030876",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389030876",
+        "checkedAt": "2026-12-24"
       }
     ],
     "quality": "curated",
@@ -195957,7 +195978,10 @@
     "splitFrom": [
       "Civil Initiatives Committee"
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-24",
+    "founders": [
+      "Andrey Nechayev"
+    ]
   },
   {
     "id": "ru-ros",

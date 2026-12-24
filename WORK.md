@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-24 Ended parties, second search
+
+- **Filled**: 148 ended parties gained 66 leaders, 52 founder lists, 41 headquarters, 12 positions and 29 election results. The English articles were read by eye, and other fields come from Wikipedia in other languages or Wikidata. Every record cites the revision used.
+- **Corrected**: the leaders of `ng-unpp` (vandalism on Wikipedia) and `np-rjpn` were wrong, and `ba-croatian-coalition` ran two names together. `tw-china-democratic-socialist-party`, `ru-ovr`, `kh-human-rights-party` and `mm-rakhine-nationalities-development-party` showed template code as their native name.
+- **Logos**: nine more, each looked at before adding.
+
 ## 2026-12-24 Ideology review, fifth part
 
 - **New sources**: 53 organizations got labels from a source read for them. Togolese parties come from a [2023 study](https://loeildafrique.tg/wp-content/uploads/2024/01/rapport-etude-des-partis-politiques-du-togo-itg-25-janvier-2024.pdf) that prints the ideology each party gave, Congolese parties from a [Konrad Adenauer Foundation study](https://www.kas.de/c/document_library/get_file?uuid=3924e17a-bc67-8746-ad5d-c8f7cc55fa04&groupid=252038) of their programmes, and Chadian parties from the [EISA directory of 2012](https://www.eisa.org/pdf/cha2012parties.pdf). The rest come from party websites, news and research articles.
