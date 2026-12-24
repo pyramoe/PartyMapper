@@ -32,7 +32,7 @@ function roleChanges(chambers, lookup) {
   const changes = new Map();
   for (const chamber of chambers) {
     if (chamber.region || chamber.incoming || chamber.lapsed || chamber.level === 'upper' || SKIP[chamber.country]) continue;
-    // Spain keeps the convention that the winner of the latest election is shown in government.
+    // The outgoing chamber's sides give way once a new one is elected. A government changes only when it is confirmed.
     if (chambers.some(other => other.id === chamber.id + ':elected')) continue;
     const sides = Map.groupBy(chamber.groups.filter(group => group.party && lookup(group.party)), group => lookup(group.party).id);
     for (const [id, groups] of sides) {

@@ -190,3 +190,9 @@ test('a newly elected parliament stands in for the outgoing one', () => {
     assert.equal(chamber.seats, sitting.seats, chamber.id);
   }
 });
+
+test('winning an election does not make a party govern before its government is confirmed', () => {
+  const role = id => directory.lookup(id).governmentRole;
+  assert.deepEqual(['es-psoe', 'es-pp', 'rs-sns', 'epm-rs-studlist', 'cy-nc-ubp', 'cy-nc-ctp'].map(role),
+    ['main-government', 'main-opposition', 'main-government', 'main-opposition', 'main-government', 'main-opposition']);
+});

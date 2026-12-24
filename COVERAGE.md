@@ -28,7 +28,7 @@
 - **Groups without a record**: Japan's Association of Patriots and Kosovo's Multiethnic group, because no reliable native name or membership was found.
 - **Groups in government, support or opposition**: of the parties and administrations recorded as governing or supporting a government, 87 of 860 have no leader, 36 no founding date, 73 no position, 215 no website and 241 no headquarters.
 - **Guinea's new Senate**: the published results give only the initials of 12 of the parties that won a seat, so these have no record: RDK, GE, UMPG, DMM, SAD, AGIR, UMSD, MKA, RK, M5, MCPS/PMD and Mid Guinée. The president has not yet appointed the other 27 members.
-- **Not formally confirmed governments**: Spain's PP and Serbia's Student List are shown as governing after winning their elections, although neither parliament has voted a government in. Whether Vox joins the Spanish government is to be decided in January, so it is shown as supporting it.
+- **Governments still being formed**: Spain, Serbia and Northern Cyprus elected new parliaments, but no new government is confirmed. The parties of the outgoing governments are shown as governing until then. New Zealand's coalition talks also continue.
 
 ## Parties that ended since 1990, 24 December 2026
 
