@@ -3641,3 +3641,9 @@ Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF,
 - Added `cd-frn`, the front that absorbed the Congo River Alliance on 14 October 2026. It has no logo yet.
 - `et-tplf` is active again: it lost its registration in 2025 but still fights and holds towns in northern Tigray.
 - Autofill is unchanged.
+
+## 24 December 2026 — Full English names
+
+- About 300 records whose English name only repeated an abbreviation or a short name now have the full English name, for example `sd-splmn-hilu`. A one-word name keeps its form with the meaning after it, such as "Razam (Together)". Earlier English names stay searchable as aliases.
+- The party list leaves out the abbreviation when the title or English name already shows it.
+- No source with a full name was found for `co-unios`, `ar-tbt`, `ar-olp`, `ec-puede`, `ht-pont`, `pg-som`, `hk-message`, `gr-org-476`, `ve-org-1866`, `hr-hsp-hb-hdss` and `hr-uz-su-buz-dsu`.
