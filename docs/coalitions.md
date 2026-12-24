@@ -6,6 +6,8 @@ Reviewed 18 December 2026. Each coalition name links to evidence for its lineup.
 
 The member column lists independently selectable organizations. Some rosters are partial, particularly India’s national alliances, Argentina’s Fuerza Patria, Albania’s opposition alliance and Uruguay’s Frente Amplio. Coalition membership does not automatically expand a party’s standalone ballot. For example, the Basque Nationalist Party participates in Geroa Bai in Navarre but keeps its existing standalone map scope. Directory-only classifications do not appear in this table.
 
+Founding dates, leaders and other details of alliances defined in code are in [web/alliance-details.js](../web/alliance-details.js), each with the article revision it was read from.
+
 The table is a snapshot. Members added on 23 December 2026, and 38 further alliances, are in [web/alliances.js](../web/alliances.js), each beside the page it was read from. To add one, put a new alliance in `newAlliances` or more members in `alliances`. A party inside another party goes in `data/affiliate-sources.json`, followed by `npm run build:affiliates`.
 
 ## Review gaps

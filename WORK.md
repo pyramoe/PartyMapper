@@ -8,6 +8,14 @@
 - The Socialist Popular Alliance is led by Talaat Fahmy, not Abu Al-Izz Al-Hariri. The other records got leaders, legal status, Arabic Wikipedia links and dated sources.
 - `tests/egypt.test.mjs` checks these records. Remaining gaps are in COVERAGE.md.
 
+## 2026-12-24 Everything that sits in a national parliament
+
+- Seat numbers of about 360 records now match the current seat charts. `scripts/sync-chart-seats.mjs` does this and can be run again (`--dry-run` lists the changes). It skips ended parties and groups that are wider than one party.
+- 21 groups that sit in a parliament but had no record were added: blocs in Tunisia and Lebanon, provincial lists in Argentina, parties in the Central African Republic, Okinawa no Kaze in Japan and the crossbenchers of the House of Lords.
+- About 70 coalitions gained details such as founding date, leader or position. Those defined in code get theirs from `web/alliance-details.js`, each with the article revision it was read from.
+- `si-left-vesna` (dissolved July 2026) and `lr-cpp` (dissolved April 2024) are now marked as ended.
+- More leaders from local news, including Kyrgyzstan's deputy groups, Estonia's ERK and DR Congo alliances. Some are from older reports; `leaderAsOf` gives the date.
+
 ## 2026-12-24 Public counts and country lists
 
 - The README, `package.json` and the page metadata say 9,000+ records (9,088 in the editor's catalog, counted without alternative IDs). The README now counts the records that show a logo (6,686) instead of index entries, which included drawn stand-ins.
