@@ -8,7 +8,7 @@ import { alliances } from '../web/alliances.js';
 import { coalitionCatalog, coalitionLabel } from '../web/coalitions.js';
 import { readData } from '../scripts/shared.mjs';
 const seed = readData('parties');
-const curated = ['territory-parties','north-america-parties','world-parties','curated-left','affiliate-parties'].flatMap(name => {
+const curated = ['territory-parties','north-america-parties','world-parties','curated-left','listed-parties','affiliate-parties'].flatMap(name => {
   const rows = readData(name);
   return rows.parties ?? rows;
 });
@@ -53,7 +53,7 @@ test('Israel uses the 2026 ballot including lists below the threshold', () => {
 });
 
 test('coalition links resolve to independently selectable organizations', () => {
-  const named = new Set([...changes.filter(row => row.coalition), ...alliances.map(([id]) => ({ id }))].map(row => catalog.lookup(row.id)?.id).filter(Boolean));
+  const named = new Set([...curated.filter(row => row.coalition), ...changes.filter(row => row.coalition), ...alliances.map(([id]) => ({ id }))].map(row => catalog.lookup(row.id)?.id).filter(Boolean));
   assert.deepEqual(coalitions.map(party => party.id).sort(), [...named].sort());
   for (const party of coalitions) {
     const { members, url } = party.coalition;

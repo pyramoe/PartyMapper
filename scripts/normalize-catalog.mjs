@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { completeIdeologies } from '../web/ideologies.js';
 
-export const partyFiles = ['parties', 'territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'affiliate-parties'];
+export const partyFiles = ['parties', 'territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'listed-parties', 'affiliate-parties'];
 // One word for each state. Operating: active, banned, exiled, underground.
 // Ended: inactive, defunct, merged. Not established: uncertain, unverified.
 const statuses = {

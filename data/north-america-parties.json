@@ -87,6 +87,11 @@
         "label": "Republican Party (United States) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392917966",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia · earlier organization",
+        "url": "https://en.wikipedia.org/wiki/National_Union_Party_(United_States)",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -110,7 +115,10 @@
       "Amos Tuck",
       "Salmon P. Chase"
     ],
-    "leaderAsOf": "2026-12-23"
+    "leaderAsOf": "2026-12-23",
+    "formerNames": [
+      "National Union Party"
+    ]
   },
   {
     "id": "us-dem",
@@ -888,6 +896,11 @@
         "label": "Communist Party USA · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391087164",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia · earlier organization",
+        "url": "https://en.wikipedia.org/wiki/Workers_Party_of_America",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
@@ -914,7 +927,10 @@
     "predecessors": [
       "Left Wing Section of the Socialist Party"
     ],
-    "leaderAsOf": "2026-12-12"
+    "leaderAsOf": "2026-12-12",
+    "formerNames": [
+      "Workers Party of America"
+    ]
   },
   {
     "id": "us-spusa",
@@ -1898,11 +1914,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Spark_(organization)"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · splitFrom, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389011143",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "splitFrom": [
+      "Spartacist League"
+    ],
+    "qid": "Q3522801",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Spark_(American_organization)"
+    ]
   },
   {
     "id": "us-frso",
@@ -3606,12 +3634,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_League_(Canada)"
+      },
+      {
+        "label": "English Wikipedia · earlier organization",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Workers_League_(Canada)",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q7144771"
+    "qid": "Q7144771",
+    "predecessors": [
+      "Revolutionary Workers League"
+    ]
   },
   {
     "id": "ca-ndpsc",
@@ -4146,13 +4182,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Puerto_Rican_Communist_Party"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · predecessors",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388989889",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q4384925",
-    "website": "http://www.partidocomunistapr.org/"
+    "website": "http://www.partidocomunistapr.org/",
+    "predecessors": [
+      "Puerto Rican Communist Party"
+    ]
   },
   {
     "id": "pr-dem",
@@ -4490,11 +4534,26 @@
       {
         "label": "Elections Alberta · party name changes",
         "url": "https://www.elections.ab.ca/political-participants/parties/"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, predecessors, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389036994",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "headquarters": [
+      "Drayton Valley"
+    ],
+    "predecessors": [
+      "Buffalo Party of Alberta"
+    ],
+    "qid": "Q125358549",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Republican_Party_of_Alberta"
+    ]
   },
   {
     "id": "ca-ab-prolife",
@@ -4747,11 +4806,27 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Keystone_Party"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, splitFrom, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389033848",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Kevin Friesen",
+    "headquarters": [
+      "Grunthal"
+    ],
+    "splitFrom": [
+      "Progressive Conservative Party of Manitoba"
+    ],
+    "qid": "Q115810307",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Keystone_Party_of_Manitoba"
+    ]
   },
   {
     "id": "ca-nb-pa",
@@ -5139,10 +5214,23 @@
       "Conservatism"
     ],
     "internationalAffiliations": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389440340",
+        "checkedAt": "2026-12-24"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "headquarters": [
+      "Hamilton"
+    ],
+    "qid": "Q2408034",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/New_Reform_Party_of_Ontario"
+    ]
   },
   {
     "id": "ca-pe-island",
@@ -5571,11 +5659,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bloc_Montr%C3%A9al"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389033867",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Balarama Holness",
+    "headquarters": [
+      "Montreal"
+    ],
+    "qid": "Q113114649",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Bloc_Montreal"
+    ]
   },
   {
     "id": "ca-qc-un",
@@ -6420,11 +6521,24 @@
       {
         "label": "Florida Division of Elections · November 2024 party list",
         "url": "https://files.floridados.gov/media/708531/party-list-pdf-11-08-24.pdf#page=2"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389023994",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Cara Campbell",
+    "headquarters": [
+      "Fort Lauderdale"
+    ],
+    "qid": "Q28134169",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Ecology_Party_of_Florida"
+    ]
   },
   {
     "id": "us-hi-aloha",
@@ -6506,10 +6620,20 @@
     "founded": "2012",
     "position": "centre",
     "internationalAffiliations": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389280432",
+        "checkedAt": "2026-12-24"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "qid": "Q126029292",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Independent_Party_of_Louisiana"
+    ]
   },
   {
     "id": "us-me-migp",
@@ -6689,11 +6813,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Working_Class_Party_(United_States)"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389417496",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "qid": "Q30589928",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Working_Class_Party"
+    ]
   },
   {
     "id": "us-mi-ustp",
@@ -8329,11 +8462,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Guadeloupean_Communist_Party"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985645",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Alain-Félix Flémin",
+    "headquarters": [
+      "Pointe-à-Pitre"
+    ],
+    "qid": "Q2575147",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Guadeloupe_Communist_Party"
+    ]
   },
   {
     "id": "gp-uplg",
@@ -10942,11 +11088,25 @@
       {
         "label": "Government of Aruba · certified 2024 results",
         "url": "https://www.gobierno.aw/en/certification-election-results-2024"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389033099",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Ursell Arends",
+    "founders": [
+      "Tai-Foo Lee",
+      "Ursell Arends"
+    ],
+    "qid": "Q106374777",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/RAIZ"
+    ]
   },
   {
     "id": "aw-a21",
@@ -14411,10 +14571,20 @@
     ],
     "internationalAffiliations": [],
     "website": "https://unidadsocialista.org/",
-    "sources": [],
+    "sources": [
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1254300882",
+        "checkedAt": "2026-12-24"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "qid": "Q7551788",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Socialist_Unity_League_(Mexico)"
+    ]
   },
   {
     "id": "mx-opt",
@@ -32396,9 +32566,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Union_(Nicaragua)"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1253886349",
+        "checkedAt": "2026-12-24"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Nicaraguan_Christian_Democratic_Union"
+    ]
   },
   {
     "id": "jm-lands",
@@ -33444,7 +33622,27 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, leader, position, ideologies, color, successors, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389027261",
+        "checkedAt": "2026-12-24"
       }
+    ],
+    "founded": "2016-06-26",
+    "leader": "Lilian Piedad García Contreras",
+    "position": "centre-right",
+    "ideologies": [
+      "Populism",
+      "Decentralization"
+    ],
+    "color": "#FFDC2A",
+    "successors": [
+      "Serve"
+    ],
+    "qid": "Q56274979",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Citizen_Prosperity"
     ]
   },
   {
@@ -33496,7 +33694,22 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, founders, position, color, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390067816",
+        "checkedAt": "2026-12-24"
       }
+    ],
+    "founded": "2011",
+    "founders": [
+      "Mauricio Radford"
+    ],
+    "position": "centre-right to right",
+    "color": "#1F3160",
+    "qid": "Q20652377",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Force_for_Guatemala"
     ]
   },
   {

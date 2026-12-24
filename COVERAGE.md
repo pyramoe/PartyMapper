@@ -1,5 +1,30 @@
 # Party data coverage
 
+## Parties from Wikipedia's country lists, 24 December 2026
+
+`data/listed-parties.json` holds 8,312 parties. 5,581 have a Wikipedia article. 2,731 are only named in a country list, so little is known about them. Wikipedia does not give these fields:
+
+| Field | Entries without it |
+|---|---|
+| Leader | 4,900 |
+| Founders | 7,020 |
+| Founded | 2,457 |
+| Headquarters | 6,181 |
+| Position | 5,462 |
+| Ideologies | 3,736 |
+| Abbreviation | 4,682 |
+| Election results | 7,227 |
+| End date, of the 6,359 that have ended | 2,437 |
+
+Logos: 1,953 parties have one from Wikipedia or Wikimedia Commons. Each image was looked at before it was added. 6,359 parties have none on Wikipedia, or only a national flag, photo, poster, ballot icon or another party's logo, so they show their initials. About 310 of the logos are small copies, 120 pixels wide or less, because Wikipedia only has a small original or its server for originals was too slow.
+
+Not added from the lists:
+
+- Bare abbreviations, table headings, people, governments and electoral pacts written as "A–B".
+- Strictly local parties, regional branches, youth and women's wings, and earlier versions of current parties.
+- Names that match a party already in the catalog.
+- Nine Egyptian names given only in Arabic or with spelling errors, because their party could not be identified, and transliterated names that could not be matched.
+
 ## Parties in national parliaments, 24 December 2026
 
 1,660 parties, alliances and caucuses have seats in one of the 305 national chambers with a seat chart. These fields are still empty, because the election articles, Wikipedia in 19 languages, Wikidata and the news pages checked do not give them:

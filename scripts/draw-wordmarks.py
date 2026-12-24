@@ -46,7 +46,7 @@ alliances = json.loads(subprocess.run(['node', '--input-type=module', '-e',
     capture_output=True, check=True, encoding='utf8').stdout)
 count = 0
 chosen = sys.argv[2].split(',') if len(sys.argv) > 2 else None
-files = ['parties', 'world-parties', 'north-america-parties', 'curated-left'] if chosen else ['affiliate-parties']
+files = ['parties', 'world-parties', 'north-america-parties', 'curated-left', 'listed-parties'] if chosen else ['affiliate-parties']
 records = [party for file in files for party in json.load(open(f'data/{file}.json', encoding='utf8')) if not chosen or party['id'] in chosen]
 if not chosen: records += alliances
 records = list({party['id']: party for party in reversed(records)}.values())[::-1]

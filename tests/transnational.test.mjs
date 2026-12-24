@@ -10,7 +10,7 @@ import { transnationalPartyKey, transnationalRecords } from '../web/transnationa
 const load = async name => JSON.parse(await readFile(new URL(`../data/${name}.json`, import.meta.url)));
 const [groups, geography, logos, imported, ...curated] = await Promise.all([
   'transnational-parties', 'geography', 'logo-index', 'parties', 'territory-parties',
-  'north-america-parties', 'world-parties', 'curated-left',
+  'north-america-parties', 'world-parties', 'curated-left', 'listed-parties',
 ].map(load));
 const records = transnationalRecords(groups, [...imported, ...curated.flat()]);
 const catalog = (overrides = {}) => mergeCatalog(imported, [...curated.flat(), ...records], overrides, {}, logos);

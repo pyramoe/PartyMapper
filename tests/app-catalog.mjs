@@ -11,7 +11,7 @@ import { readData } from '../scripts/shared.mjs';
 const rowsOf = name => { const data = readData(name); return Array.isArray(data) ? data : data.parties ?? []; };
 
 export function appCatalog() {
-  const imported = rowsOf('parties'), curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'affiliate-parties'].flatMap(rowsOf);
+  const imported = rowsOf('parties'), curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'listed-parties', 'affiliate-parties'].flatMap(rowsOf);
   const coalitions = coalitionCatalog(imported, curated), reviewed = new Map(coalitions.flatMap(row => (row.aliasIds ?? []).map(alias => [alias, row.id])));
   curated.push(...transnationalRecords(readData('transnational-parties'), [...imported, ...curated]), ...coalitions);
   const index = readData('logo-index'), logos = index.logos ?? index, ppdb = new Map();
