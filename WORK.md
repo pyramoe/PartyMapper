@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 2026-12-24 Historical left-wing organizations
+
+- Added 75 organizations from the owner's list, among them liberation fronts, parties, coalitions and one student organization (`bi-meproba`). `organizationType` states which.
+- Completed or corrected 19 records that were already in the catalog. `COVERAGE.md` lists the changes and the gaps.
+- Earlier doctrines and ties go to `data/ideology-evidence.json` as historical claims, not to the record.
+- `uz-communist-party-of-uzbekistan` had the literal native name "nativename". It is now marked distinct from `uz-cpu`, because both use the same name.
+
 ## 2026-12-24 Specific ideologies, inheritance and sources
 
 - **Hierarchy**: `web/ideologies.js` gained about 30 specific tags, among them Grantism, Cliffism (was "Cliffite Trotskyism"), Lambertism, Healyism, Spartacism, Mandelism, Lorism, Altamirism, Post-Morenism, the Militant and Workers' Power traditions, Kautskyism, Mariateguism, Italian Communist Left, Social anarchism, Especifismo, Nkrumahism–Toureism and Labour Zionism. A tag can have several broader tags. `ORIGINS` records what a tendency grew out of, separately from what it is a kind of.
