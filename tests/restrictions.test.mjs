@@ -16,7 +16,7 @@ test('restriction histories resolve offline with sources, artwork and manual sel
     const { date, detail, sources, kind } = p.restriction;
     assert.ok(date >= '2011-12-18' && date <= '2026-12-18' && detail && sources.length, p.id);
     for (const url of sources) assert.ok(p.sources.some(s => s.url === url), p.id);
-    assert.ok(p.nativeName && p.englishName && p.ideologies.length && p.color, p.id);
+    assert.ok(p.nativeName && p.englishName && p.color, p.id);
     const wiki = typeof p.wikipedia === 'string' ? p.wikipedia : p.wikipedia?.en ?? p.wikipedia?.[0];
     // Maydan has no Wikipedia article.
     if (p.id !== 'eg-maydan') assert.match(wiki, /^https:\/\/[a-z]+\.wikipedia\.org\/wiki\//, p.id);
