@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 2026-12-24 More data for historical left-wing organizations
+
+- Added founders, leaders, headquarters, dates and events to 18 records, each with its source. `bi-meproba` and `xk-omlk` now have founding dates.
+- `bs-vp` is recorded as Marxist–Leninist and `gm-moja` too, because sources found in this search say so.
+- `mw-lesoma` had Yatuta Chisiza, who died in 1967, as leader. It now has Attati Mpakati, and its own emblem instead of a generic hammer and sickle.
+- `km-pasoco` shows its flag.
+
 ## 2026-12-24 Ideology review, third part
 
 - **New sources**: 547 organizations got 830 sourced labels. They come from their articles in other languages, articles and lists that the record cited only as a source, programmes shared by a whole group (Communist Left, anarchist federations, green and humanist parties, minority lists), party websites read up to 22 pages deep, and studies of parties in Libya, Syria and Iraq. 31 organizations have an ideology for the first time.
