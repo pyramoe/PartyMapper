@@ -59,12 +59,26 @@ test('normalization preserves evidence, date precision and mixed positions', () 
     ideologies: ['Marxism-Leninism', 'Marxism–Leninism'],
   });
   assert.deepEqual(p, {
-    founded: '1985', position: 'centre-left to left-wing', status: 'unverified',
+    founded: '1985', position: 'centre-left to left', status: 'unverified',
     wikipedia: [en, fr], sources: [source, { url: en }], ideologies: ['Marxism–Leninism', 'Communism', 'Marxism', 'Socialism'],
   });
   assert.deepEqual(normalizeProfile({ wikipedia: source.url, sources: [source] }), { sources: [source] });
   assert.deepEqual(normalizeProfile({ website: 'https://example.org/file.pdf' }),
     { sources: [{ url: 'https://example.org/file.pdf' }] });
+  assert.deepEqual(normalizeProfile({ status: 'dissolved', governmentRole: 'extra-parliamentary', verifiedAt: '2026-12-23T00:00:00.000Z' }),
+    { status: 'defunct', verifiedAt: '2026-12-23' });
+  assert.deepEqual(normalizeProfile({ status: 'extra-parliamentary', organizationType: 'Political party in Spain' }),
+    { status: 'unverified', organizationType: 'political party', governmentRole: 'extraparliamentary' });
+});
+
+test('statuses, roles and check dates use one vocabulary', () => {
+  const statuses = new Set(['active', 'banned', 'exiled', 'underground', 'inactive', 'defunct', 'merged', 'uncertain', 'unverified']);
+  const roles = new Set([undefined, 'main-government', 'government', 'support', 'main-opposition', 'opposition', 'extraparliamentary']);
+  for (const party of new Set(catalog.parties.values())) {
+    assert.ok(statuses.has(party.status), party.id + ' ' + party.status);
+    assert.ok(roles.has(party.governmentRole), party.id + ' ' + party.governmentRole);
+    if (party.verifiedAt) assert.match(party.verifiedAt, /^\d{4}-\d{2}-\d{2}$/, party.id);
+  }
 });
 
 test('all bundled IDs resolve and regional codes exist under the correct parent', () => {
@@ -173,7 +187,7 @@ test('supplements preserve scope, verification and distinct local identities', (
   assert.equal(party('rs-ks').nativeName, 'Komunisti Srbije');
   assert.equal(party('cu-plc').abbreviation, 'PLC-JM');
   assert.equal(party('cu-partido-liberal-de-cuba').status, 'exiled');
-  assert.equal(party('sd-ssu').status, 'dissolved');
+  assert.equal(party('sd-ssu').status, 'defunct');
   assert.notEqual(party('sd-ssu'), party('sd-ssdu'));
   assert.notEqual(party('td-uec'), party('td-prct'));
   assert.equal(partyIsAvailable(party('ca-nt-consensus'), {country:'CA', id:'CA-NU'}), false);
@@ -181,7 +195,7 @@ test('supplements preserve scope, verification and distinct local identities', (
   assert.ok(party('lv-kds').ideologies.includes('Christian democracy'));
   const manual = report.unverified.filter(id => partyCanBeSelected(party(id)));
   assert.deepEqual(manual.filter(id => party(id).country === 'EG'), ['eg-apm', 'eg-ecwp', 'eg-udep']);
-  assert.equal(manual.filter(id => party(id).country !== 'EG').length, 35);
+  assert.equal(manual.filter(id => party(id).country !== 'EG').length, 44);
 });
 
 test('Zug uses a separate ballot and inherits old regional picks only once', () => {

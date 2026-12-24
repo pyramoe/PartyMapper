@@ -13,7 +13,7 @@ test('seminar history is searchable independently of current affiliations and ma
   const roster = [...catalog.parties.values()].filter(p => p.historicalEvents?.some(e => e.includes(event)));
   assert.equal(roster.length, 55);
   const slf = roster.find(p => p.id === 'lt-slf');
-  assert.equal(slf.status, 'dissolved');
+  assert.equal(slf.status, 'defunct');
   assert.ok(searchParty(slf, "Lithuanian Socialist People's Front"));
   assert.ok(partyIsAvailable(slf, { country: 'LT', id: 'LT' }));
   for (const p of roster) {
@@ -57,7 +57,7 @@ test('bundled duplicate IDs resolve to the correct selectable parties', () => {
     assert.equal(national.qid, imported.find(row => row.id === nationalId).qid);
     assert.ok(![...catalog.parties.values()].some(p => p.country === country && p.qid === 'Q3664326'));
   }
-  assert.equal(catalog.lookup('dk-pirate-party').status, 'dissolved');
+  assert.equal(catalog.lookup('dk-pirate-party').status, 'defunct');
   assert.equal(catalog.lookup('de-by-piraten').id, 'de-by-piraten');
   assert.equal(catalog.lookup('gb-pirate-party').id, 'gb-pirate-party');
 

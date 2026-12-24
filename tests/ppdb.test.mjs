@@ -103,14 +103,14 @@ test('reviewed PPDB dissolution conflicts are corrected or documented', () => {
   const doc = fs.readFileSync('docs/ppdb-dissolved-review.md', 'utf8');
   const [, corrected, open] = doc.split(/^## (?:Corrected records|Still active)$/m);
   const ids = text => [...text.matchAll(/^\| `([^`]+)`/gm)].map(m => m[1]);
-  assert.equal(ids(corrected).length, 38);
+  assert.equal(ids(corrected).length, 40);
   for (const id of ids(corrected)) {
     const party = catalog.lookup(id);
     assert.ok(['defunct', 'merged', 'inactive'].includes(party.status), id);
     assert.ok(partyCanBeSelected(party), id);
     assert.ok(!party.governmentRole && !party.parliamentaryRepresentation?.length, id);
     assert.ok(party.historicalEvents?.length, id);
-    assert.ok(party.sources.some(s => s.checkedAt === '2026-12-21'), id);
+    assert.ok(party.sources.some(s => /^2026-12-2[14]$/.test(s.checkedAt)), id);
   }
   const conflicts = profiles.filter(row => row.status === 'Dissolved' && row.target
     && catalog.lookup(row.target)?.status === 'active').map(row => row.target);

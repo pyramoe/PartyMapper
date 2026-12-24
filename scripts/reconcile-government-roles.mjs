@@ -24,7 +24,7 @@ const REVIEWED = {
   'my-umno': ['opposition', 'https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946'],
   'hr-dp': ['opposition', 'https://www.thestar.com.my/news/world/2026/12/17/croatia039s-ruling-coalition-breaks-up-after-junior-partner-quits'],
 };
-const ROLE = { government: 'government', support: 'parliamentary-support', opposition: 'opposition' };
+const ROLE = { government: 'government', support: 'support', opposition: 'opposition' };
 const inOffice = role => /government$/.test(role ?? ''), against = role => /opposition$/.test(role ?? '');
 const conflicts = (side, role) => side === 'government' ? against(role) : side === 'support' ? against(role) : side === 'opposition' ? inOffice(role) : false;
 

@@ -141,7 +141,7 @@ export function seatPositions(total) {
   return { seats, radius: Math.min(0.09, closest * 0.43) };
 }
 
-const PLAIN_ROLES = { government: 'government', support: 'parliamentary-support', opposition: 'opposition' };
+const PLAIN_ROLES = { government: 'government', support: 'support', opposition: 'opposition' };
 // Older imports call some parties extra-parliamentary or of uncertain activity
 // although a sitting chamber lists their members. The seats decide; closed
 // (dissolved, merged, inactive) records and personal edits stay as they are.
@@ -152,7 +152,7 @@ export function applyRepresentation(parties, lookup, chambers, keep = {}) {
     for (const group of chamber.groups) {
       const party = group.party && lookup(group.party);
       if (!party || Object.hasOwn(keep, party.id)) continue;
-      const revive = ['uncertain', 'extra-parliamentary'].includes(party.status);
+      const revive = ['uncertain', 'unverified'].includes(party.status);
       const outside = !chamber.region && /^extra-?parliamentary$/.test(party.governmentRole ?? '');
       if (!revive && !outside) continue;
       const next = { ...party, ...(revive && { status: 'active' }) };
@@ -194,7 +194,7 @@ export function linkOrganizations(parties, lookup, organizations, chambers, keep
       const national = recorded.some(entry => entry.seats > 0 && !/regional|local|municipal|provincial|european/i.test(entry.chamber ?? ''));
       if (seats.length && !national) next.parliamentaryRepresentation = [...recorded, ...seats];
       // Sitting members or dated evidence show that it is active; a missing end date does not.
-      if ((seats.length || row.activity) && ['uncertain', 'unverified', 'extra-parliamentary', 'parliamentary'].includes(party.status)) {
+      if ((seats.length || row.activity) && ['uncertain', 'unverified'].includes(party.status)) {
         next.status = 'active';
         next.verifiedAt = row.activity?.checkedAt ?? seats[0].checkedAt;
         if (row.activity) next.sources = [...party.sources ?? [], row.activity];

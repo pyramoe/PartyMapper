@@ -224,9 +224,21 @@ A recount of the five party files found 4,022 election rows, of which 751 had no
 
 The batch covers Namibia 2024, Sri Lanka 2024, Macau 2021 and 2025, the 2023 Bhutanese primary round, Angola 2022 and Grenada 2018. A row received a link only where its share and seats match the source. Five elections use the election authority or official gazette. Angola uses a press report of the electoral commission's final results, and Grenada uses the observer mission's results table. Seven rows disagreed with an official source and now carry its figures.
 
+## Duplicates and status words, 24 December 2026
+
+The whole catalog was compared by name, abbreviation, Wikidata ID, article, website and logo. 21 duplicates were merged, which leaves 9,102 records. Old IDs still open the kept record. Pairs without proof that they are one organization stay separate:
+
+- `br-semear` (listed by ALBA Movimientos) and `br-psol-semear` (a PSOL tendency founded in March 2026).
+- `za-org-662` (International Socialists) and `za-kl` (Keep Left). Another South African group, the International Socialist Movement, is an equally possible match.
+- `co-org-1563` (Unidad Democrática) and Esperanza Democrática.
+
+`bg-pp-db` is shown as defunct from 30 April 2026, although the [review](docs/ppdb-dissolved-review.md) found that its members kept the electoral alliance. This is open. The Bulgarian and Catalan Wikipedia could not be read, so `bg-volya` and `epm-ad-unp` are still uncertain.
+
+Status words: active, banned, exiled and underground for parties that still operate; inactive, defunct and merged for those that ended; uncertain and unverified where activity is not established. `scripts/normalize-catalog.mjs` applies these and the matching words for government roles, positions and dates.
+
 ## Parties marked dissolved in PPDB
 
-The [21 December 2026 review](docs/ppdb-dissolved-review.md) checked 55 active records that PPDB lists as dissolved. It corrected 38 and found two still active. The remaining 15 are uncertain, mostly because no source for an end was found. They keep their active status, which is not evidence of current activity. Deregistered parties are marked inactive because losing registration does not establish dissolution.
+The [21 December 2026 review](docs/ppdb-dissolved-review.md) checked 55 active records that PPDB lists as dissolved. It corrected 38 and found two still active. A second check on 24 December settled two of the 15 uncertain ones, which leaves 13, mostly because no source for an end was found. They keep their active status, which is not evidence of current activity. Deregistered parties are marked inactive because losing registration does not establish dissolution.
 
 ## Communist organization rosters
 
@@ -234,7 +246,7 @@ The 21 December 2026 import initially added 304 profiles and 836 supplements. Re
 
 The import includes parties, political fronts, sections and identifiable political currents with evidence of a presence since 2000, including historical organizations. It excludes youth, student, labor, sectoral and single-issue bodies, publications and unnamed contacts. Some undated historical listings have only indirect evidence from a roster covering the period. Their dates and continuity need further review. Ambiguous territory assignments such as ORG-1159 and ORG-1165, international-only records such as ORG-1235 and unresolved collective entries remain gaps. The map uses existing territory IDs and subdivisions.
 
-After the 22 December addition, the 298 standalone profiles include 105 active, 47 dissolved, 14 historical and 132 uncertain organizations. Of these, 162 have a website, section or contact link, 89 have Wikipedia articles, 95 have Wikidata IDs and 125 have sourced artwork. The remaining 173 use unofficial PartyMapper wordmarks. See the [profile gap list](docs/organization-profile-gaps.md) and the [activity review](docs/organization-activity-review.md) of the 142 organizations previously marked uncertain. Artwork includes published logos, shared party emblems, section cards, mastheads, publication icons and identified site icons. Each has source and rights information. A site icon or non-free logo carries no presumption of a free license.
+On 24 December four of the 298 standalone profiles were merged into other records of the same organization. After the 22 December addition, the 298 standalone profiles include 105 active, 47 dissolved, 14 historical and 132 uncertain organizations. Of these, 162 have a website, section or contact link, 89 have Wikipedia articles, 95 have Wikidata IDs and 125 have sourced artwork. The remaining 173 use unofficial PartyMapper wordmarks. See the [profile gap list](docs/organization-profile-gaps.md) and the [activity review](docs/organization-activity-review.md) of the 142 organizations previously marked uncertain. Artwork includes published logos, shared party emblems, section cards, mastheads, publication icons and identified site icons. Each has source and rights information. A site icon or non-free logo carries no presumption of a free license.
 
 Dated releases, congress reports and organizational publications support activity findings. National contact listings, undated websites and international bulletins alone do not establish national activity. In particular, the CoReP directory points to Octubre Rojo in Argentina, the Colombian UIT-CI link names UNIR, and the Russian RCIT statement describes Socialist Tendency. Continuity with ORG-1015, ORG-0779 and ORG-0899 respectively remains unconfirmed. The roster evidence stays searchable without a current membership label.
 

@@ -703,8 +703,23 @@
     }
   },
   "al-shqiperia-behet": {
+    "item": "Q132861200",
+    "revision": 2576387054,
     "fields": {
-      "organizationType": "political party"
+      "founders": [
+        "Adriatik Lapaj"
+      ],
+      "headquarters": [
+        "Tirana"
+      ],
+      "organizationType": "political movement",
+      "aliases": [
+        "Albania Becomes Movement",
+        "SHB"
+      ],
+      "wikipedia": [
+        "https://sq.wikipedia.org/wiki/L%C3%ABvizja_Shqip%C3%ABria_B%C3%ABhet"
+      ]
     }
   },
   "al-volt": {
@@ -9017,23 +9032,8 @@
     }
   },
   "epm-al-nsb": {
-    "item": "Q132861200",
-    "revision": 2576387054,
     "fields": {
-      "founders": [
-        "Adriatik Lapaj"
-      ],
-      "headquarters": [
-        "Tirana"
-      ],
-      "organizationType": "political movement",
-      "aliases": [
-        "Albania Becomes Movement",
-        "SHB"
-      ],
-      "wikipedia": [
-        "https://sq.wikipedia.org/wiki/L%C3%ABvizja_Shqip%C3%ABria_B%C3%ABhet"
-      ]
+      "organizationType": "electoral alliance"
     }
   },
   "epm-al-pks": {
@@ -9907,11 +9907,6 @@
       ]
     }
   },
-  "epm-ba-sdbih": {
-    "fields": {
-      "organizationType": "Party"
-    }
-  },
   "epm-ba-sn": {
     "item": "Q120691651",
     "revision": 2196912672,
@@ -10476,14 +10471,6 @@
       "wikipedia": [
         "https://de.wikipedia.org/wiki/Alternative_Liste_(Schweiz)",
         "https://fr.wikipedia.org/wiki/Liste_alternative"
-      ]
-    }
-  },
-  "epm-ch-alinke": {
-    "fields": {
-      "organizationType": "political movement",
-      "searchTranslations": [
-        "Alternative Linke"
       ]
     }
   },
@@ -17057,10 +17044,12 @@
     }
   },
   "epm-sm-ps": {
+    "item": "Q3896810",
+    "revision": 2509376966,
     "fields": {
       "organizationType": "political party",
-      "searchTranslations": [
-        "Partito Socialista"
+      "wikipedia": [
+        "https://it.wikipedia.org/wiki/Partito_Socialista_(San_Marino)"
       ]
     }
   },
@@ -24016,11 +24005,6 @@
       "wikipedia": [
         "https://ru.wikipedia.org/wiki/%D0%95%D0%B4%D0%B8%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%93%D1%80%D1%83%D0%B7%D0%B8%D0%B8"
       ]
-    }
-  },
-  "ge-socialist-platform": {
-    "fields": {
-      "organizationType": "political platform"
     }
   },
   "ge-solidarity-alliance-of-georgia": {
@@ -35773,25 +35757,6 @@
       }
     ]
   },
-  "rs-ivica-dacic": {
-    "fields": {
-      "organizationType": "electoral alliance",
-      "wikipedia": [
-        "https://en.wikipedia.org/wiki/Ivica_Da%C4%8Di%C4%87_%E2%80%93_Factor_of_Stability!"
-      ]
-    },
-    "sources": [
-      {
-        "label": "Wikipedia · organization type",
-        "url": "https://en.wikipedia.org/wiki/Ivica_Da%C4%8Di%C4%87_%E2%80%93_Factor_of_Stability!"
-      }
-    ]
-  },
-  "rs-ivica-dacic-faktor-stabilnosti": {
-    "fields": {
-      "organizationType": "electoral list"
-    }
-  },
   "rs-klasna-solidarnost": {
     "fields": {
       "organizationType": "anarchist organization"
@@ -35802,11 +35767,6 @@
         "label": "International of Anarchist Federations · member directory"
       }
     ]
-  },
-  "rs-komunisti-srbije": {
-    "fields": {
-      "organizationType": "political party"
-    }
   },
   "rs-kp": {
     "item": "Q136514198",
@@ -39523,11 +39483,6 @@
       ]
     }
   },
-  "sm-demos": {
-    "fields": {
-      "organizationType": "political organization"
-    }
-  },
   "sm-dml": {
     "item": "Q105475605",
     "revision": 2575754503,
@@ -39549,16 +39504,6 @@
   "sm-elego": {
     "fields": {
       "organizationType": "political organization"
-    }
-  },
-  "sm-libera-ps": {
-    "item": "Q3896810",
-    "revision": 2509376966,
-    "fields": {
-      "organizationType": "political party",
-      "wikipedia": [
-        "https://it.wikipedia.org/wiki/Partito_Socialista_(San_Marino)"
-      ]
     }
   },
   "sm-npr": {
@@ -42496,6 +42441,25 @@
         "https://sq.wikipedia.org/wiki/Nisma_Qytetare_p%C3%ABr_Liri%2C_Drejt%C3%ABsi_dhe_Mbijetes%C3%AB",
         "https://sr.wikipedia.org/wiki/%D0%97%D0%B0_%D1%81%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D1%83%2C_%D0%BF%D1%80%D0%B0%D0%B2%D0%B4%D1%83_%D0%B8_%D0%BE%D0%BF%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%BA"
       ]
+    }
+  },
+  "rs-ivica-dacic-faktor-stabilnosti": {
+    "fields": {
+      "organizationType": "electoral alliance",
+      "wikipedia": [
+        "https://en.wikipedia.org/wiki/Ivica_Da%C4%8Di%C4%87_%E2%80%93_Factor_of_Stability!"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Wikipedia · organization type",
+        "url": "https://en.wikipedia.org/wiki/Ivica_Da%C4%8Di%C4%87_%E2%80%93_Factor_of_Stability!"
+      }
+    ]
+  },
+  "sm-libera-ps": {
+    "fields": {
+      "organizationType": "electoral list"
     }
   }
 }

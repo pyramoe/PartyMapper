@@ -59,7 +59,7 @@ export const newAlliances = [
     'pe-ppc pe-uyp'],
   ['ps-apf', 'تحالف القوى الفلسطينية', 'APF', 'Alliance of Palestinian Forces', '#3B7A3B', '1993-12', wiki('Alliance of Palestinian Forces'),
     'ps-hamas ps-pij ps-pflp-gc ps-saiqa ps-ppsf-kam ps-rpcp'],
-  ['rs-ivica-dacic', 'Ивица Дачић – Фактор стабилности!', '', 'Ivica Dačić – Factor of Stability!', '#B3262E', '2008', wiki('Ivica Dačić – Factor of Stability!'),
+  ['rs-ivica-dacic-faktor-stabilnosti', 'Ивица Дачић – Фактор стабилности!', '', 'Ivica Dačić – Factor of Stability!', '#B3262E', '2008', wiki('Ivica Dačić – Factor of Stability!'),
     'rs-sps epm-rs-js epm-rs-zeleni epm-rs-sdps'],
   ['sk-olano-friends', 'OĽaNO a priatelia', '', 'OĽaNO and Friends', '#8DB92E', '2023-05-26', wiki('OĽaNO and Friends'),
     'sk-slovakia sk-ku sk-zl'],
