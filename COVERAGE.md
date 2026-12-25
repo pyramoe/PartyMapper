@@ -1,5 +1,24 @@
 # Party data coverage
 
+## Profile evidence, 25 December 2026
+
+The [catalog report](data/catalog-coverage.json) covers 18,417 organizations including 8,477 marked active. Gaps overlap.
+
+| Missing from active profiles | Before | After |
+|---|---:|---:|
+| Source link | 50 | 9 |
+| Activity date | 1,015 | 725 |
+| Website | 3,772 | 3,771 |
+| Founding date | 1,300 | 1,300 |
+| Ideologies | 1,606 | 1,606 |
+| Position | 1,474 | 1,474 |
+
+The Irish [Electoral Commission](https://www.electoralcommission.ie/latest-news-and-research/the-irish-people-party-registered-to-stand-candidates/) and [Internationalist Standpoint](https://www.internationaliststandpoint.org/contact-us/) supply the two missing main-profile citations flagged by the prior import. The import report describes that earlier snapshot. The Danish and Swedish QID conflicts remain open.
+
+Nine active IDs still need a reliable identity match. These are `az-haqiqat`, `cu-pro`, `ms-plm`, `mx-ls`, `mx-nci`, `mx-pcr`, `mx-sep`, `pf-hau-maohi` and `py-pnr`. In particular, check the Montserrat ballot name, distinguish the Polynesian platform from its constituent parties, and confirm whether the Paraguayan movement and party are the same organization. Earlier reports predate the recorded founding years of `bb-ncp`, `dm-app` and `py-pj`. Those dates need reconciliation.
+
+The 183 parliamentary checks use the cited chamber snapshot date. For 107 other profiles, the activity date records participation on election day in 2025 or 2026. Neither establishes ongoing registration. Historical reports, directory entries and ideology citations support specific claims only. PPDB leadership dates retain the precision of the directory's last edit. Its reuse terms remain unresolved.
+
 ## Database browsing, 25 December 2026
 
 The database covers the runtime party catalog, review candidates, linked data and local workspace. Use the collection menu for individual results, sources, legislative data and local records. The record viewer shows nested data in full. Development caches and import reports are outside the runtime catalog.

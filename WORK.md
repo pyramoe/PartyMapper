@@ -1,5 +1,12 @@
 # PartyMapper work log
 
+## 2026-12-25 Profile evidence and leadership
+
+- Added source links to 41 previously uncited active catalog profiles and both main-file entries flagged by the last import. Preserved previous evidence and manual decisions.
+- Filled 290 missing activity dates from positive seat counts in linked chamber snapshots or dated, sourced election results. Excluded lapsed chambers, the Iraqi national election reconstruction as a current roster, and ambiguous joint-ticket results from the election fallback.
+- Added 46 named leadership entries from linked PPDB records and additional leadership, founder and website details from individual sources. Retained the original directory records, identifiers, statuses, geography and artwork.
+- Regenerated the catalog report. See [coverage](COVERAGE.md#profile-evidence-25-december-2026) for the remaining identity, date and field gaps.
+
 ## 2026-12-25 Full-screen party database
 
 Open Party database for a paginated table. Click a heading to cycle through ascending, descending and unsorted, or Shift-click to add a secondary sort. Columns lets you find, toggle and reorder fields. Filters supports all or any rules, including hidden fields, numeric bounds, text, list membership and missing values. Settings are retained per collection until page reload. Open a row to inspect the full record or access its profile. Manage parties opens the existing editor and review tools.

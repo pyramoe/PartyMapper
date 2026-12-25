@@ -22599,11 +22599,18 @@
       {
         "label": "Official website",
         "url": "https://feenelperu.pe/"
+      },
+      {
+        "label": "PPDB · peFe · leadership",
+        "url": "https://platelru.github.io/ppdb/party/peFe/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Álvaro Paz de la Barra",
+    "leaderAsOf": "2026-08"
   },
   {
     "id": "pe-demver",
@@ -22626,12 +22633,19 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Partido_Dem%C3%B3crata_Verde"
+      },
+      {
+        "label": "PPDB · pePDV · leadership",
+        "url": "https://platelru.github.io/ppdb/party/pePDV/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q136333198"
+    "qid": "Q136333198",
+    "leader": "Álex Gonzales",
+    "leaderAsOf": "2026-08"
   },
   {
     "id": "pe-fep",
@@ -23872,7 +23886,13 @@
     ],
     "country": "UY",
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Wikipedia · ideology review",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=170911837",
+        "checkedAt": "2026-12-24"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated"
@@ -29110,10 +29130,24 @@
     "position": "centre",
     "country": "PY",
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Paraguay Justicia Electoral · party directory",
+        "url": "https://www.tsje.gov.py/partidos/partido-de-la-juventud",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Última Hora · party founder",
+        "url": "https://www.ultimahora.com/el-partido-la-juventud-la-gran-sorpresa-asuncion-n946428",
+        "checkedAt": "2026-12-25"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "founders": [
+      "Ireneo Román"
+    ]
   },
   {
     "id": "py-pvp",
@@ -30239,6 +30273,11 @@
         "label": "Revolutionary Nationalist Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388970110",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "PPDB · boMNR · leadership",
+        "url": "https://platelru.github.io/ppdb/party/boMNR/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -30265,7 +30304,9 @@
     },
     "predecessors": [
       "Independent Socialist Party"
-    ]
+    ],
+    "leader": "Jhonny Torres",
+    "leaderAsOf": "2026-10-13"
   },
   {
     "id": "bo-ucs",
@@ -36496,11 +36537,18 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Partido_del_Trabajo_y_la_Equidad"
+      },
+      {
+        "label": "PPDB · arParTE · leadership",
+        "url": "https://platelru.github.io/ppdb/party/arParTE/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Claudio Ferreño",
+    "leaderAsOf": "2026-11"
   },
   {
     "id": "ar-erf",
@@ -36529,11 +36577,18 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Encuentro_Republicano_Federal"
+      },
+      {
+        "label": "PPDB · arERF · leadership",
+        "url": "https://platelru.github.io/ppdb/party/arERF/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Miguel Ángel Pichetto",
+    "leaderAsOf": "2026-11"
   },
   {
     "id": "ar-fpf",
@@ -44447,7 +44502,13 @@
     "results": [],
     "country": "ID",
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "International Marxist Tendency · Surabaya May Day rally",
+        "url": "https://marxist.com/international-marxist-tendency-intervenes-in-may-day-events-throughout-the-world",
+        "checkedAt": "2026-12-25"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-08",
     "quality": "curated",
@@ -46041,6 +46102,11 @@
         "label": "People's Alliance (Fiji) · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390107710",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390687317",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-government",
@@ -46063,7 +46129,8 @@
     "leaderAsOf": "2026-12-07",
     "founders": [
       "Sitiveni Rabuka"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "fj-pfp",
@@ -46189,6 +46256,11 @@
         "label": "National Federation Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390670121",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390687317",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "government",
@@ -46212,7 +46284,8 @@
       "Federation Party",
       "National Democratic Party"
     ],
-    "leaderAsOf": "2026-12-10"
+    "leaderAsOf": "2026-12-10",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "fj-sodelpa",
@@ -46278,6 +46351,11 @@
         "label": "Social Democratic Liberal Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389567051",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390687317",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "government",
@@ -46301,7 +46379,8 @@
     "predecessors": [
       "Soqosoqo Duavata ni Lewenivanua"
     ],
-    "leaderAsOf": "2026-12-04"
+    "leaderAsOf": "2026-12-04",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "fj-ufp",
@@ -46658,6 +46737,11 @@
         "label": "Solomon Islands Democratic Party · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392519377",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747399",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-government",
@@ -46692,7 +46776,8 @@
     "leaderAsOf": "2026-12-20",
     "founders": [
       "Gabriel Suri"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-our",
@@ -46745,6 +46830,11 @@
         "label": "Ownership, Unity and Responsibility Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389008349",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747399",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-opposition",
@@ -46761,7 +46851,8 @@
     "founders": [
       "Manasseh Sogavare"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-up",
@@ -46806,6 +46897,11 @@
         "label": "2024 Solomon Islands general election · Wikipedia",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1383078888",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747399",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "opposition",
@@ -46841,7 +46937,8 @@
       "Peter Kenilorea"
     ],
     "leader": "Peter Kenilorea Jr.",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-pfp",
@@ -46881,6 +46978,11 @@
         "label": "People First Party (Solomon Islands) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033347",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747399",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "opposition",
@@ -46912,7 +47014,8 @@
       }
     ],
     "leader": "Jimmie Rodgers",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-kadere",
@@ -46964,6 +47067,11 @@
         "label": "Kadere Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032761",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747399",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "opposition",
@@ -46996,7 +47104,8 @@
     ],
     "founders": [
       "Peter Boyers"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-sipra",
@@ -47040,6 +47149,11 @@
         "label": "Solomon Islands Party for Rural Advancement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388990898",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747399",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "opposition",
@@ -47072,7 +47186,8 @@
     ],
     "colorSource": "Wikipedia · Solomon Islands Party for Rural Advancement",
     "leader": "Gordon Darcy Lilo",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-u4c",
@@ -47117,6 +47232,11 @@
         "label": "Umi for Change Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389037353",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747399",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "opposition",
@@ -47132,7 +47252,8 @@
     "colorSource": "Wikipedia · Umi for Change Party",
     "founders": [
       "Daniel Suidani"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-dap",
@@ -47176,6 +47297,11 @@
         "label": "Democratic Alliance Party (Solomon Islands) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389613667",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747399",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "opposition",
@@ -47211,7 +47337,8 @@
     "splitFrom": [
       "Solomon Islands Democratic Party"
     ],
-    "leaderAsOf": "2026-12-04"
+    "leaderAsOf": "2026-12-04",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sb-pap",
@@ -47942,6 +48069,11 @@
         "label": "Leaders Party of Vanuatu · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389226067",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-government",
@@ -47973,7 +48105,8 @@
       }
     ],
     "leader": "Jotham Napat",
-    "leaderAsOf": "2026-12-02"
+    "leaderAsOf": "2026-12-02",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "vu-ig",
@@ -48021,6 +48154,11 @@
         "label": "Iauko Group · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389226174",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "government",
@@ -48059,7 +48197,8 @@
     "splitFrom": [
       "Vanua'aku Pati"
     ],
-    "leaderAsOf": "2026-12-02"
+    "leaderAsOf": "2026-12-02",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "vu-vp",
@@ -48122,6 +48261,11 @@
         "label": "Vanua'aku Pati · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=236081040",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "government",
@@ -48161,7 +48305,8 @@
     "leaderAsOf": "2026-12-02",
     "headquarters": [
       "Port Vila"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "vu-gjp",
@@ -48215,6 +48360,11 @@
         "label": "Land and Justice Party · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389227353",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "government",
@@ -48253,7 +48403,8 @@
     "leaderAsOf": "2026-12-02",
     "founders": [
       "Ralph Regenvanu"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "vu-rmc",
@@ -48310,6 +48461,11 @@
         "label": "Mouvement de réunification pour le changement · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=236081007",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "government",
@@ -48348,7 +48504,8 @@
     "leaderAsOf": "2026-12-02",
     "headquarters": [
       "Port Vila"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "vu-ump",
@@ -48401,6 +48558,11 @@
         "label": "Union des partis modérés · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=236118024",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-opposition",
@@ -48439,7 +48601,8 @@
     "leaderAsOf": "2026-12-02",
     "headquarters": [
       "Port Vila"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "vu-rdp",
@@ -48483,6 +48646,11 @@
         "label": "Rural Development Party (Vanuatu) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389227585",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "opposition",
@@ -48521,7 +48689,8 @@
     "splitFrom": [
       "Iauko Group"
     ],
-    "leaderAsOf": "2026-12-02"
+    "leaderAsOf": "2026-12-02",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "vu-nup",
@@ -48615,7 +48784,8 @@
     "splitFrom": [
       "Vanua'aku Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-laverwo",
@@ -48688,7 +48858,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1374858159",
         "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-nagriamel",
@@ -48787,7 +48958,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Port Vila"
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-greens",
@@ -48882,7 +49054,8 @@
     "founders": [
       "Père Gerard Leymang"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-vpdp",
@@ -48960,7 +49133,8 @@
       }
     ],
     "colorSource": "Wikipedia · Vanuatu Progressive Development Party",
-    "website": "https://www.facebook.com/VanuatuProgressiveDevelopmentParty/"
+    "website": "https://www.facebook.com/VanuatuProgressiveDevelopmentParty/",
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-ncm",
@@ -49032,7 +49206,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1374858159",
         "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-namarakieana",
@@ -49104,7 +49279,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1374858159",
         "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-vndp",
@@ -49137,6 +49313,11 @@
         "label": "Vanuatu National Development Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389022555",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Vanuatuan general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -49168,7 +49349,8 @@
     ],
     "colorSource": "Wikipedia · Vanuatu National Development Party",
     "leader": "Christophe Emelee",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-ppp",
@@ -49215,6 +49397,11 @@
         "label": "People's Progressive Party (Vanuatu) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982681",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Vanuatuan general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -49249,7 +49436,8 @@
     "splitFrom": [
       "Melanesian Progressive Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-pudp",
@@ -49277,6 +49465,11 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/People%27s_Unity_Development_Party",
         "label": "Wikipedia"
+      },
+      {
+        "label": "2025 Vanuatuan general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -49305,7 +49498,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1374858159",
         "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-vlm",
@@ -49423,7 +49617,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-veip",
@@ -49457,7 +49652,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-wn",
@@ -49509,7 +49705,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1374858159",
         "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-dac",
@@ -49543,7 +49740,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-otm",
@@ -49595,7 +49793,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1374858159",
         "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-mrpj",
@@ -49629,7 +49828,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-vsrp",
@@ -49663,7 +49863,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-om",
@@ -49697,7 +49898,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-tm",
@@ -49731,7 +49933,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-vncgp",
@@ -49765,7 +49968,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-16"
   },
   {
     "id": "vu-vlp",
@@ -50152,6 +50356,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q104853338",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Legislative Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747212",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-government",
@@ -50174,7 +50383,8 @@
     ],
     "founders": [
       "Laʻauli Leuatea Schmidt"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ws-hrpp",
@@ -50232,6 +50442,11 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q1256720",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Legislative Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747212",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-opposition",
@@ -50252,7 +50467,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Apia"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ws-sup",
@@ -50302,6 +50518,11 @@
         "label": "Samoa Uniting Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389612992",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Legislative Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747212",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "opposition",
@@ -50319,7 +50540,8 @@
     "splitFrom": [
       "Faʻatuatua i le Atua Samoa ua Tasi"
     ],
-    "leaderAsOf": "2026-12-04"
+    "leaderAsOf": "2026-12-04",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ws-slp",
@@ -50364,6 +50586,11 @@
         "label": "Samoa Labour Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389612731",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Samoan general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Samoan_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -50384,7 +50611,8 @@
     ],
     "splitFrom": [
       "Human Rights Protection Party"
-    ]
+    ],
+    "verifiedAt": "2025-08-29"
   },
   {
     "id": "ws-tprrp",
@@ -50418,7 +50646,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Samoan_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-08-29"
   },
   {
     "id": "ws-cdrp",
@@ -50452,7 +50681,8 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2025_Samoan_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-08-29"
   },
   {
     "id": "ws-sndp",
@@ -50545,6 +50775,11 @@
         "label": "Tobwaan Kiribati Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389022919",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747371",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-government",
@@ -50557,7 +50792,8 @@
       }
     ],
     "leader": "Taneti Maamau",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ki-bkm",
@@ -50608,6 +50844,11 @@
         "label": "Boutokaan Kiribati Moa Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029650",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747371",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-opposition",
@@ -50621,7 +50862,8 @@
     ],
     "colorSource": "Wikipedia · Boutokaan Kiribati Moa Party",
     "leader": "Tessie Eria Lambourne (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "to-dpfi",
@@ -50995,6 +51237,11 @@
         "label": "Cook Islands Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389423183",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389858299",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-government",
@@ -51020,7 +51267,8 @@
     "predecessors": [
       "Cook Islands Progressive Association"
     ],
-    "leaderAsOf": "2026-12-03"
+    "leaderAsOf": "2026-12-03",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ck-ciup",
@@ -51066,6 +51314,11 @@
         "label": "Cook Islands United Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033789",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389858299",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-opposition",
@@ -51093,7 +51346,8 @@
     "splitFrom": [
       "Cook Islands Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ck-dp",
@@ -51339,7 +51593,13 @@
     "secondaryColors": [],
     "regions": [],
     "parliamentaryRepresentation": [],
-    "sources": []
+    "sources": [
+      {
+        "label": "English Wikipedia · Marshall Islands party list",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Marshall_Islands",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   {
     "id": "nr-nfp",
@@ -51532,7 +51792,14 @@
     "secondaryColors": [],
     "regions": [],
     "parliamentaryRepresentation": [],
-    "sources": []
+    "sources": [
+      {
+        "label": "French Wikipedia · Pascal Vittori and Tous Calédoniens",
+        "url": "https://fr.wikipedia.org/wiki/Pascal_Vittori",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "leader": "Pascal Vittori"
   },
   {
     "id": "pf-hau-maohi",
@@ -51574,7 +51841,16 @@
     "secondaryColors": [],
     "regions": [],
     "parliamentaryRepresentation": [],
-    "sources": []
+    "sources": [
+      {
+        "label": "Radio1 Tahiti · party launch",
+        "url": "https://www.radio1.pf/tearii-alpha-lance-sa-nouvelle-alliance-pour-le-developpement-et-la-spiritualite/",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "founders": [
+      "Tearii Alpha"
+    ]
   },
   {
     "id": "pf-tahoe-tatou",
@@ -51598,7 +51874,17 @@
     "secondaryColors": [],
     "regions": [],
     "parliamentaryRepresentation": [],
-    "sources": []
+    "sources": [
+      {
+        "label": "TNTV · founders and launch",
+        "url": "https://www.tntvnews.pf/polynesie/politique/avec-tahoe-tatou-le-nouveau-parti-de-gaston-flosse-quel-avenir-pour-le-amuitahiraa/",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "founders": [
+      "Gaston Flosse",
+      "Pascale Haiti Flosse"
+    ]
   },
   {
     "id": "sb-rdpsi",
@@ -52089,6 +52375,11 @@
         "label": "People's Action Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390286020",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390918894",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-government",
@@ -52118,7 +52409,8 @@
       "Lim Chin Siong",
       "Fong Swee Suan",
       "C. V. Devan Nair"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sg-wp",
@@ -52175,6 +52467,11 @@
         "label": "Workers' Party (Singapore) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392849741",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390918894",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentRole": "main-opposition",
@@ -52197,7 +52494,8 @@
     "leaderAsOf": "2026-12-22",
     "headquarters": [
       "Singapore"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sg-psp",
@@ -52250,6 +52548,11 @@
         "label": "Progress Singapore Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389027831",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Singaporean general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -52266,7 +52569,8 @@
     "founders": [
       "Tan Cheng Bock"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-05-03"
   },
   {
     "id": "sg-rdu",
@@ -52317,6 +52621,11 @@
         "label": "Red Dot United · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029800",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Singaporean general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -52340,7 +52649,8 @@
     "splitFrom": [
       "Progress Singapore Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-05-03"
   },
   {
     "id": "sg-sdp",
@@ -52402,6 +52712,11 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · Partito Democratico di Singapore · headquarters",
         "url": "https://it.wikipedia.org/w/index.php?oldid=142801699",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "2025 Singaporean general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -52418,7 +52733,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Singapore"
-    ]
+    ],
+    "verifiedAt": "2025-05-03"
   },
   {
     "id": "sg-par",
@@ -52463,6 +52779,11 @@
         "label": "People's Alliance for Reform · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389039099",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Singaporean general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -52482,7 +52803,8 @@
       "Goh Meng Seng",
       "Mohamad Hamim bin Aliyas"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-05-03"
   },
   {
     "id": "sg-sda",
@@ -52518,6 +52840,11 @@
         "label": "Singapore Democratic Alliance · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388970379",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Singaporean general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -52530,7 +52857,8 @@
       }
     ],
     "leader": "Desmond Lim (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-05-03"
   },
   {
     "id": "sg-spp",
@@ -52579,6 +52907,11 @@
         "label": "Singapore People's Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388977604",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Singaporean general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -52601,7 +52934,8 @@
     "splitFrom": [
       "Singapore Democratic Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-05-03"
   },
   {
     "id": "sg-sup",
@@ -52641,6 +52975,11 @@
         "label": "Singapore United Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389031330",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Singaporean general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -52659,7 +52998,8 @@
     "splitFrom": [
       "Reform Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-05-03"
   },
   {
     "id": "sg-ppp",
@@ -52707,6 +53047,11 @@
         "label": "People's Power Party (Singapore) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390868469",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Singaporean general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -52726,7 +53071,8 @@
     "splitFrom": [
       "National Solidarity Party"
     ],
-    "leaderAsOf": "2026-12-11"
+    "leaderAsOf": "2026-12-11",
+    "verifiedAt": "2025-05-03"
   },
   {
     "id": "sg-nsp",
@@ -52774,6 +53120,11 @@
         "label": "National Solidarity Party (Singapore) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388977603",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Singaporean general election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -52787,7 +53138,8 @@
     ],
     "colorSource": "Wikipedia · National Solidarity Party (Singapore)",
     "leader": "Reno Fong (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-05-03"
   },
   {
     "id": "sg-pv",
@@ -53162,6 +53514,11 @@
         "label": "National Congress for Timorese Reconstruction · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389827159",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746353",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Xanana Gusmão",
@@ -53171,7 +53528,8 @@
     "leaderAsOf": "2026-12-05",
     "founders": [
       "Xanana Gusmão"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tl-fretilin",
@@ -53247,6 +53605,11 @@
         "label": "Fretilin · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389827095",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746353",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Mari Alkatiri (secretary-general)",
@@ -53260,7 +53623,8 @@
       "Nicolau dos Reis Lobato",
       "Justino Mota"
     ],
-    "leaderAsOf": "2026-12-05"
+    "leaderAsOf": "2026-12-05",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tl-pd",
@@ -53327,6 +53691,11 @@
         "label": "Democratic Party (Timor-Leste) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389827462",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746353",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Mariano Sabino Lopes",
@@ -53339,7 +53708,8 @@
     "predecessors": [
       "National Council of Timorese Resistance"
     ],
-    "leaderAsOf": "2026-12-05"
+    "leaderAsOf": "2026-12-05",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tl-khunto",
@@ -53403,13 +53773,19 @@
         "label": "KHUNTO · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389712149",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746353",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "José dos Santos Bucar",
     "headquarters": [
       "Dili"
     ],
-    "leaderAsOf": "2026-12-05"
+    "leaderAsOf": "2026-12-05",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tl-plp",
@@ -53472,6 +53848,11 @@
         "label": "People's Liberation Party (Timor-Leste) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389025955",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746353",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Taur Matan Ruak (president)",
@@ -53481,7 +53862,8 @@
     "founders": [
       "Adérito de Jesus Soares"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tl-verdes",
@@ -56440,6 +56822,11 @@
         "label": "Labour Party (Mauritius) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388977816",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747388",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Navin Ramgoolam",
@@ -56450,7 +56837,8 @@
       "Maurice Curé",
       "Emmanuel Anquetil etc."
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mu-mmm",
@@ -56519,6 +56907,11 @@
         "label": "Mauritian Militant Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388976574",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747388",
+        "checkedAt": "2026-12-23"
       }
     ],
     "headquarters": [
@@ -56527,7 +56920,8 @@
     "founders": [
       "Paul Bérenger",
       "Dev Virahsawmy"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mu-nd",
@@ -56586,6 +56980,11 @@
         "label": "New Democrats (Mauritius) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389561054",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747388",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · New Democrats (Mauritius)",
@@ -56596,7 +56995,8 @@
     "splitFrom": [
       "PMSD"
     ],
-    "leaderAsOf": "2026-12-04"
+    "leaderAsOf": "2026-12-04",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mu-rea",
@@ -56652,6 +57052,11 @@
         "label": "Rezistans ek Alternativ · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038624",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747388",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Rezistans ek Alternativ",
@@ -56659,7 +57064,8 @@
     "splitFrom": [
       "Lalit"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mu-msm",
@@ -56720,6 +57126,11 @@
         "label": "Militant Socialist Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979770",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747388",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Pravind Jugnauth",
@@ -56732,7 +57143,8 @@
     "splitFrom": [
       "Mauritian Militant Movement"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mu-pmsd",
@@ -56800,6 +57212,11 @@
         "label": "Parti mauricien social démocrate · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=241918403",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747388",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Xavier-Luc Duval MP",
@@ -56809,7 +57226,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Port Louis"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mu-opr",
@@ -56893,6 +57311,11 @@
         "label": "Rodrigues People's Organisation · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979802",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747388",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Rodrigues People's Organisation",
@@ -56900,7 +57323,8 @@
     "founders": [
       "Serge Clair"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mu-al",
@@ -56949,8 +57373,14 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alliance_Liberation"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747388",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mu-ml",
@@ -57529,6 +57959,11 @@
         "label": "Соглашение об обновлении Коморских островов · Wikipedia infobox",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=155913804",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Assembly of the Union · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746500",
+        "checkedAt": "2026-12-23"
       }
     ],
     "website": "https://crc.blogs.fr/page_2.html",
@@ -57547,7 +57982,8 @@
     "founders": [
       "Azali Assoumani",
       "Abdou Soefo"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "km-pri",
@@ -57595,8 +58031,14 @@
         "label": "Masiwa · abbreviation and congress",
         "url": "https://masiwa-comores.com/le-pari-une-renaissance/",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Assembly of the Union · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746500",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "km-orange",
@@ -57657,11 +58099,17 @@
         "label": "Orange Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389031480",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Comorian parliamentary election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Comorian_parliamentary_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "notes": "Signed a cooperation memorandum with COPPPAL at the 43rd Plenary Meeting (2026).",
     "leader": "Mohamed Daoudou (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-01-12"
   },
   {
     "id": "km-rdce",
@@ -57697,9 +58145,15 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Democratic_Rally_of_the_Comoros"
+      },
+      {
+        "label": "2025 Comorian parliamentary election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Comorian_parliamentary_election",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "colorSource": "Wikipedia · Democratic Rally of the Comoros"
+    "colorSource": "Wikipedia · Democratic Rally of the Comoros",
+    "verifiedAt": "2025-01-12"
   },
   {
     "id": "km-twamaya",
@@ -57731,7 +58185,8 @@
         "label": "2025 Comorian parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Comorian_parliamentary_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-12"
   },
   {
     "id": "km-swauti",
@@ -57763,7 +58218,8 @@
         "label": "2025 Comorian parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Comorian_parliamentary_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-01-12"
   },
   {
     "id": "km-juwa",
@@ -58079,6 +58535,11 @@
         "label": "People's National Congress (Maldives) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392652073",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "People's Majlis · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389228511",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Mohamed Muizzu (president)",
@@ -58095,7 +58556,8 @@
     "splitFrom": [
       "Progressive Party of Maldives"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mv-mdp",
@@ -58179,6 +58641,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q1778600",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "People's Majlis · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389228511",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Mohamed Nasheed (chairperson)",
@@ -58193,7 +58660,8 @@
     "founders": [
       "Mohamed Latheef",
       "Mohamed Nasheed"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mv-mda",
@@ -58248,6 +58716,11 @@
         "label": "Maldives Development Alliance · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389018060",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "People's Majlis · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389228511",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Ahmed Shiyam Mohamed",
@@ -58261,7 +58734,8 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Ahmed Shiyam Mohamed"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mv-jp",
@@ -58326,6 +58800,11 @@
         "label": "Jumhooree Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389003507",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "People's Majlis · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389228511",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Jumhooree Party",
@@ -58340,7 +58819,8 @@
     "splitFrom": [
       "Dhivehi Rayyithunge Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mv-mnp",
@@ -58398,6 +58878,11 @@
         "label": "Maldives National Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032845",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "People's Majlis · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389228511",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Maldives National Party",
@@ -58409,7 +58894,8 @@
       "count": 2768,
       "date": "2026"
     },
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "mv-democrats",
@@ -58803,6 +59289,11 @@
         "label": "African Party for the Independence of Cape Verde · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388976474",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746433",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Francisco Carvalho",
@@ -58819,7 +59310,8 @@
     "splitFrom": [
       "PAIGC"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "cv-mpd",
@@ -58887,6 +59379,11 @@
         "label": "Movement for Democracy (Cape Verde) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388974676",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746433",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Movement for Democracy (Cape Verde)",
@@ -58894,7 +59391,8 @@
     "headquarters": [
       "Praia"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "cv-ucid",
@@ -58968,6 +59466,11 @@
         "label": "Unión Caboverdiana Independiente y Democrática · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=173859684",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746433",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Democratic and Independent Cape Verdean Union",
@@ -58975,7 +59478,8 @@
       "Praia"
     ],
     "leader": "João Santos Luís (president)",
-    "leaderAsOf": "2026-06-09"
+    "leaderAsOf": "2026-06-09",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "cv-pts",
@@ -59040,6 +59544,11 @@
         "label": "People Work and Solidarity · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985727",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2026 Cape Verdean parliamentary election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Jónica Brito Tavares (president)",
@@ -59049,7 +59558,8 @@
     "founders": [
       "Onésimo Silveira"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-05-17"
   },
   {
     "id": "cv-pp",
@@ -59089,7 +59599,8 @@
         "label": "2026 Cape Verdean parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election"
       }
-    ]
+    ],
+    "verifiedAt": "2026-05-17"
   },
   {
     "id": "cv-psd",
@@ -59140,11 +59651,18 @@
         "label": "Social Democratic Party (Cape Verde) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388987843",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "PPDB · cvPSD · leadership",
+        "url": "https://platelru.github.io/ppdb/party/cvPSD/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "splitFrom": [
       "UCID"
-    ]
+    ],
+    "leader": "João Além",
+    "leaderAsOf": "2026-08"
   },
   {
     "id": "bn-nonpartisan",
@@ -59327,6 +59845,11 @@
         "label": "Movement for the Liberation of São Tomé and Príncipe – Social Democratic Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388972473",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388861859",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Movement for the Liberation of São Tomé and Príncipe – Social Democratic Party",
@@ -59334,7 +59857,8 @@
     "headquarters": [
       "São Tomé and Príncipe"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "st-adi",
@@ -59411,6 +59935,11 @@
         "label": "Ação Democrática Independente · Wikipedia infobox",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=73661576",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388861859",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Independent Democratic Action",
@@ -59418,7 +59947,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "São Tomé"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "st-mcips",
@@ -59496,6 +60026,11 @@
         "label": "Mouvement des citoyens indépendants – Parti socialiste · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=240399368",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388861859",
+        "checkedAt": "2026-12-23"
       }
     ],
     "headquarters": [
@@ -59509,7 +60044,8 @@
       "MLSTP–PSD"
     ],
     "leader": "António Monteiro",
-    "leaderAsOf": "2026-10-15"
+    "leaderAsOf": "2026-10-15",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "st-basta",
@@ -59568,13 +60104,19 @@
         "label": "Basta Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034592",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2026 São Toméan parliamentary election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Tom%C3%A9an_parliamentary_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Salvador Ramos",
     "founders": [
       "Salvador Ramos"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-09-27"
   },
   {
     "id": "st-nt",
@@ -59607,7 +60149,8 @@
         "label": "2026 São Toméan parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Tom%C3%A9an_parliamentary_election"
       }
-    ]
+    ],
+    "verifiedAt": "2026-09-27"
   },
   {
     "id": "st-pcd",
@@ -59653,13 +60196,19 @@
         "label": "Democratic Convergence Party (São Tomé and Príncipe) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388975799",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2026 São Toméan parliamentary election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Tom%C3%A9an_parliamentary_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Danilson Cotu",
     "splitFrom": [
       "MLSTP/PSD"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-09-27"
   },
   {
     "id": "st-mdfm",
@@ -59717,10 +60266,16 @@
         "label": "Force for Change Democratic Movement – Liberal Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985775",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2026 São Toméan parliamentary election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Tom%C3%A9an_parliamentary_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Tomé Vera Cruz (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-09-27"
   },
   {
     "id": "st-udd",
@@ -59909,6 +60464,11 @@
         "label": "Seychelles unies · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=234738450",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746559",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · United Seychelles",
@@ -59919,7 +60479,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Victoria"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sc-lds",
@@ -59986,6 +60547,11 @@
         "label": "Union démocratique seychelloise · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=230159954",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388746559",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Wavel Ramkalawan",
@@ -59996,7 +60562,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Mont Fleuri"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "sc-sum",
@@ -60032,7 +60599,8 @@
         "label": "2025 Seychellois general election",
         "url": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-09-25"
   },
   {
     "id": "sc-lns",
@@ -60065,7 +60633,8 @@
         "label": "2025 Seychellois general election",
         "url": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-09-25"
   },
   {
     "id": "sc-mls",
@@ -60101,7 +60670,8 @@
         "label": "2025 Seychellois general election",
         "url": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-09-25"
   },
   {
     "id": "sc-spnm",
@@ -60134,7 +60704,8 @@
         "label": "2025 Seychellois general election",
         "url": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-09-25"
   },
   {
     "id": "sc-laliberte",
@@ -60167,7 +60738,8 @@
         "label": "2025 Seychellois general election",
         "url": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-09-25"
   },
   {
     "id": "sc-snp",
@@ -60380,6 +60952,11 @@
         "label": "People's Justice Party (Malaysia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392688321",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Anwar Ibrahim (president)",
@@ -60394,7 +60971,8 @@
       "count": 1153212,
       "date": "2024"
     },
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-dap",
@@ -60473,6 +61051,11 @@
         "label": "Democratic Action Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392688261",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Gobind Singh Deo (national chairman)",
@@ -60493,7 +61076,8 @@
     "predecessors": [
       "People's Action Party of Malaya"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-amanah",
@@ -60565,6 +61149,11 @@
         "label": "National Trust Party (Malaysia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392688398",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Mohamad Sabu (president)",
@@ -60583,7 +61172,8 @@
       "PAS",
       "DAP"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-umno",
@@ -60661,6 +61251,11 @@
         "label": "UMNO · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392818083",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Ahmad Zahid Hamidi (president)",
@@ -60679,7 +61274,8 @@
       "USNO",
       "BERJAYA"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-mca",
@@ -60764,7 +61360,8 @@
     "predecessors": [
       "Malayan Chinese Association"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-mic",
@@ -60852,7 +61449,8 @@
     "predecessors": [
       "Malayan Indian Congress"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-pbrs",
@@ -60916,6 +61514,11 @@
         "label": "United Sabah People's Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392695487",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Arthur Joseph Kurup (president)",
@@ -60928,7 +61531,8 @@
     "splitFrom": [
       "United Sabah Party"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-pbb",
@@ -60995,6 +61599,11 @@
         "label": "Parti Pesaka Bumiputera Bersatu · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392831366",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Parti Pesaka Bumiputera Bersatu",
@@ -61009,7 +61618,8 @@
       "count": 379833,
       "date": "2025"
     },
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-prs",
@@ -61080,6 +61690,11 @@
         "label": "Sarawak Peoples' Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392839862",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Sarawak Peoples' Party",
@@ -61094,7 +61709,8 @@
     "splitFrom": [
       "Parti Bansa Dayak Sarawak"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-pdp",
@@ -61169,6 +61785,11 @@
         "label": "Progressive Democratic Party (Malaysia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392839895",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Progressive Democratic Party (Malaysia)",
@@ -61186,7 +61807,8 @@
     "splitFrom": [
       "Sarawak National Party"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-supp",
@@ -61255,6 +61877,11 @@
         "label": "Sarawak United Peoples' Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392839547",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Sim Kui Hian (president)",
@@ -61265,7 +61892,8 @@
       "Ong Kee Hui",
       "Stephen Yong Kuet Tze"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-pgrs",
@@ -61332,6 +61960,11 @@
         "label": "Parti Gagasan Rakyat Sabah · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392862280",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Negara · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392831865",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Hajiji Noor (president)",
@@ -61353,7 +61986,8 @@
     "predecessors": [
       "AKAR"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-upko",
@@ -61428,6 +62062,11 @@
         "label": "United Progressive Kinabalu Organisation · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392839788",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Ewon Benedick (president)",
@@ -61444,7 +62083,8 @@
       "PDS",
       "UPKO"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-pbs",
@@ -61511,6 +62151,11 @@
         "label": "United Sabah Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392839661",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Joachim Gunsalam (president)",
@@ -61530,7 +62175,8 @@
     "predecessors": [
       "United Sabah Movement"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-warisan",
@@ -61602,6 +62248,11 @@
         "label": "Heritage Party (Malaysia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392688755",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Shafie Apdal (president)",
@@ -61623,7 +62274,8 @@
     "predecessors": [
       "Sabah Heritage Development Party"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-kdm",
@@ -61688,6 +62340,11 @@
         "label": "Social Democratic Harmony Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392832836",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Priscella Peter (president)",
@@ -61702,7 +62359,8 @@
       "WARISAN",
       "BERSATU"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-star",
@@ -61766,6 +62424,11 @@
         "label": "Homeland Solidarity Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392863842",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Homeland Solidarity Party",
@@ -61783,7 +62446,8 @@
     "predecessors": [
       "State Reform Party -"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-pbm",
@@ -61844,6 +62508,11 @@
         "label": "Parti Bangsa Malaysia · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392832924",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Larry Sng Wei Shien (president)",
@@ -61860,7 +62529,8 @@
     "predecessors": [
       "Sabah People's Front"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-pas",
@@ -61930,6 +62600,11 @@
         "label": "Malaysian Islamic Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392840141",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Abdul Hadi Awang (president)",
@@ -61946,7 +62621,8 @@
     "splitFrom": [
       "United Malays National Organisation"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-bersatu",
@@ -62015,6 +62691,11 @@
         "label": "Malaysian United Indigenous Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392845210",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Muhyiddin Yassin (president)",
@@ -62032,7 +62713,8 @@
     "predecessors": [
       "Persatuan Pribumi Bersatu Malaysia"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-wawasan",
@@ -62088,6 +62770,11 @@
         "label": "National Vision Party (Malaysia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392845171",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Dewan Rakyat · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392915142",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Hamzah Zainudin (president)",
@@ -62102,7 +62789,8 @@
     "predecessors": [
       "Reset Malaysia"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-muda",
@@ -62197,7 +62885,8 @@
     "founders": [
       "Syed Saddiq",
       "Amira Aisya Abdul Aziz"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "my-gerakan",
@@ -63392,6 +64081,11 @@
         "label": "Partido Federal ng Pilipinas · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391601877",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "website": "https://pfp.ph/",
@@ -63405,7 +64099,8 @@
     "splitFrom": [
       "Coalition for Change"
     ],
-    "leaderAsOf": "2026-12-15"
+    "leaderAsOf": "2026-12-15",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-lakas",
@@ -63480,6 +64175,11 @@
         "label": "Lakas–CMD · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392184626",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Martin Romualdez (president)",
@@ -63490,7 +64190,8 @@
       "Fidel Ramos",
       "Raul Manglapus"
     ],
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-nup",
@@ -63555,6 +64256,11 @@
         "label": "National Unity Party (Philippines) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390092863",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · National Unity Party (Philippines)",
@@ -63569,7 +64275,8 @@
       "Lakas–Kampi–CMD",
       "Kampi"
     ],
-    "leaderAsOf": "2026-12-07"
+    "leaderAsOf": "2026-12-07",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-npc",
@@ -63643,6 +64350,11 @@
         "label": "Nationalist People's Coalition · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392943105",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Mark Cojuangco",
@@ -63655,7 +64367,8 @@
     "splitFrom": [
       "Nacionalista Party"
     ],
-    "leaderAsOf": "2026-12-23"
+    "leaderAsOf": "2026-12-23",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-np",
@@ -63729,6 +64442,11 @@
         "label": "Nacionalista Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389895491",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Manny Villar (president)",
@@ -63739,7 +64457,8 @@
       "Manuel L. Quezon",
       "Sergio Osmeña"
     ],
-    "leaderAsOf": "2026-12-06"
+    "leaderAsOf": "2026-12-06",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-pdp",
@@ -63821,6 +64540,11 @@
         "label": "PDP–Laban · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392790538",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Sebastian Duterte (president)",
@@ -63835,7 +64559,8 @@
       "count": 100000,
       "date": "2021"
     },
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-lp",
@@ -63912,6 +64637,11 @@
         "label": "Liberal Party (Philippines) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392187872",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Erin Tañada (president)",
@@ -63930,7 +64660,8 @@
     "splitFrom": [
       "Nacionalista"
     ],
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-akbayan",
@@ -64017,6 +64748,11 @@
         "label": "Akbayan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392667988",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Rafaela David (president)",
@@ -64034,7 +64770,8 @@
     "predecessors": [
       "Kaakbay ng Sambayanan"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-kanp",
@@ -64101,6 +64838,11 @@
         "label": "Katipunan ng Nagkakaisang Pilipino · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033133",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Senate · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388742046",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Kerby Salazar (president)",
@@ -64110,7 +64852,8 @@
     "founders": [
       "Kerby Salazar"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-pmp",
@@ -64181,6 +64924,11 @@
         "label": "Pwersa ng Masang Pilipino · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1380715535",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Senate · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388742046",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Joseph Estrada (president)",
@@ -64190,7 +64938,8 @@
     "founders": [
       "Joseph Estrada"
     ],
-    "leaderAsOf": "2026-10-17"
+    "leaderAsOf": "2026-10-17",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-aksyon",
@@ -64259,7 +65008,8 @@
     "splitFrom": [
       "LDP"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-05-12"
   },
   {
     "id": "ph-ldp",
@@ -64326,6 +65076,11 @@
         "label": "Laban ng Demokratikong Pilipino · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1380624117",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Laban ng Demokratikong Pilipino",
@@ -64338,7 +65093,8 @@
       "Ramon Mitra Jr.",
       "Peping Cojuangco"
     ],
-    "leaderAsOf": "2026-10-16"
+    "leaderAsOf": "2026-10-16",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-cdp",
@@ -64397,6 +65153,11 @@
         "label": "Centrist Democratic Party of the Philippines · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1344533932",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Centrist Democratic Party of the Philippines",
@@ -64407,7 +65168,8 @@
     "founders": [
       "Rufus Rodriguez"
     ],
-    "leaderAsOf": "2026-03-21"
+    "leaderAsOf": "2026-03-21",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-prp",
@@ -64478,7 +65240,8 @@
     "founders": [
       "Miriam Defensor Santiago"
     ],
-    "leaderAsOf": "2026-12-10"
+    "leaderAsOf": "2026-12-10",
+    "verifiedAt": "2025-05-12"
   },
   {
     "id": "ph-una",
@@ -64550,7 +65313,8 @@
     "predecessors": [
       "United Opposition"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-05-12"
   },
   {
     "id": "ph-htl",
@@ -64609,6 +65373,11 @@
         "label": "Hugpong sa Tawong Lungsod · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389023557",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Leoncio Evasco Jr. (president)",
@@ -64618,7 +65387,8 @@
     "founders": [
       "Rodrigo Duterte"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-mktznu",
@@ -64676,6 +65446,11 @@
         "label": "Makatizens United Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029605",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Abigail Binay",
@@ -64685,7 +65460,8 @@
     "founders": [
       "Abigail Binay"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-onecebu",
@@ -64750,6 +65526,11 @@
         "label": "One Cebu · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388999677",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · One Cebu",
@@ -64757,7 +65538,8 @@
     "headquarters": [
       "Cebu City"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-navoteno",
@@ -64815,6 +65597,11 @@
         "label": "Partido Navoteño · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1362373556",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Toby Tiangco (president)",
@@ -64824,7 +65611,8 @@
     "leaderAsOf": "2026-07-03",
     "founders": [
       "Toby Tiangco"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-tingog",
@@ -64898,6 +65686,11 @@
         "label": "Tingog Party List · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1376755447",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Tingog Party List",
@@ -64905,7 +65698,8 @@
     "leaderAsOf": "2026-09-26",
     "headquarters": [
       "Tacloban"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-actcis",
@@ -64977,10 +65771,16 @@
         "label": "ACT-CIS · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388342226",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Erwin Tulfo (chairperson)",
-    "leaderAsOf": "2026-11-27"
+    "leaderAsOf": "2026-11-27",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-cibac",
@@ -65053,6 +65853,11 @@
         "label": "Citizens' Battle Against Corruption · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1364735764",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Citizens' Battle Against Corruption",
@@ -65061,7 +65866,8 @@
     "leaderAsOf": "2026-07-18",
     "headquarters": [
       "Quezon City"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-act",
@@ -65143,6 +65949,11 @@
         "label": "Alliance of Concerned Teachers · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1386803145",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Alliance of Concerned Teachers",
@@ -65150,7 +65961,8 @@
     "leaderAsOf": "2026-08-11",
     "headquarters": [
       "Quezon City"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-gabriela",
@@ -65231,6 +66043,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q5512790",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Liza Maza",
@@ -65241,7 +66058,8 @@
     "founders": [
       "Maita Gomez",
       "Nelia Sancho"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-kabataan",
@@ -65312,10 +66130,16 @@
         "label": "Kabataan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388474302",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Julius Cantiga (president)",
-    "leaderAsOf": "2026-11-28"
+    "leaderAsOf": "2026-11-28",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-makabayan",
@@ -65374,7 +66198,8 @@
     "headquarters": [
       "Quezon City"
     ],
-    "leaderAsOf": "2026-12-15"
+    "leaderAsOf": "2026-12-15",
+    "verifiedAt": "2025-05-12"
   },
   {
     "id": "ph-bayanmuna",
@@ -65439,7 +66264,8 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
       }
     ],
-    "colorSource": "Wikipedia · Bayan Muna"
+    "colorSource": "Wikipedia · Bayan Muna",
+    "verifiedAt": "2025-05-12"
   },
   {
     "id": "ph-plm",
@@ -65510,7 +66336,8 @@
     "predecessors": [
       "Partido ng Manggagawa"
     ],
-    "leaderAsOf": "2026-12-13"
+    "leaderAsOf": "2026-12-13",
+    "verifiedAt": "2025-05-12"
   },
   {
     "id": "ph-pdsp",
@@ -65581,7 +66408,8 @@
       "Norberto Gonzales",
       "Romeo Intengan"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-05-12"
   },
   {
     "id": "ph-pkp1930",
@@ -65897,7 +66725,8 @@
     "founders": [
       "Renato de Villa"
     ],
-    "leaderAsOf": "2026-09-07"
+    "leaderAsOf": "2026-09-07",
+    "verifiedAt": "2025-05-12"
   },
   {
     "id": "ph-pdds",
@@ -66125,7 +66954,8 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
       }
     ],
-    "colorSource": "Wikipedia · Buhay Party-List"
+    "colorSource": "Wikipedia · Buhay Party-List",
+    "verifiedAt": "2025-05-12"
   },
   {
     "id": "th-bjt",
@@ -66197,6 +67027,11 @@
         "label": "Bhumjaithai Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392180791",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Anutin Charnvirakul",
@@ -66214,7 +67049,8 @@
       "Neutral Democratic Party",
       "Friends of Newin Group"
     ],
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-ptp",
@@ -66287,6 +67123,11 @@
         "label": "Pheu Thai Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389005232",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Julapun Amornvivat",
@@ -66303,7 +67144,8 @@
     "predecessors": [
       "People's Power Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-kt",
@@ -66351,6 +67193,11 @@
         "label": "Klatham · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=240288918",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q131747756",
@@ -66358,7 +67205,8 @@
     "leaderAsOf": "2026-10-11",
     "headquarters": [
       "Bangkok"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-pprp",
@@ -66428,6 +67276,11 @@
         "label": "Palang Pracharath Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389027108",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Trinuch Thienthong",
@@ -66441,7 +67294,8 @@
     "predecessors": [
       "National Council for Peace and Order"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-pcc",
@@ -66507,6 +67361,11 @@
         "label": "Prachachat Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392179451",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Tawee Sodsong",
@@ -66521,7 +67380,8 @@
       "Pheu Thai Party",
       "Matubhum Party"
     ],
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-econ",
@@ -66588,6 +67448,11 @@
         "label": "Economic Party (Thailand) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389310464",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Economic Party (Thailand)",
@@ -66598,7 +67463,8 @@
     "predecessors": [
       "Zen-dai Group"
     ],
-    "leaderAsOf": "2026-12-03"
+    "leaderAsOf": "2026-12-03",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-pct",
@@ -66648,6 +67514,11 @@
         "label": "Wikipedia (th, CC BY-SA 4.0) · พรรคเพื่อชาติไทย · headquarters",
         "url": "https://th.wikipedia.org/w/index.php?oldid=13110738",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q97228662",
@@ -66655,7 +67526,8 @@
     "leaderAsOf": "2026-12-24",
     "headquarters": [
       "Amnat Charoen"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-tst",
@@ -66723,6 +67595,11 @@
         "label": "Thai Sang Thai Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392235170",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Udomdej Rattanasathien",
@@ -66739,7 +67616,8 @@
     "splitFrom": [
       "Pheu Thai Party"
     ],
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-utn",
@@ -66805,6 +67683,11 @@
         "label": "United Thai Nation Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390928181",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Pirapan Salirathavibhaga",
@@ -66825,7 +67708,8 @@
     "predecessors": [
       "Terd Thai Party"
     ],
-    "leaderAsOf": "2026-12-11"
+    "leaderAsOf": "2026-12-11",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-new",
@@ -66883,13 +67767,19 @@
         "label": "New Party (Thailand) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038165",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Kriditaj Sangthanyothin",
     "headquarters": [
       "Tha It Subdistrict"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-nap",
@@ -66942,6 +67832,11 @@
         "label": "New Alternative Party (Thailand) · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026868",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · New Alternative Party (Thailand)",
@@ -66952,7 +67847,8 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Rachen Tagunviang"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-ndp",
@@ -67021,6 +67917,11 @@
         "label": "New Democracy Party (Thailand) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026870",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "website": "https://newdemocratic.org/",
@@ -67032,7 +67933,8 @@
       "count": 42770,
       "date": "2023"
     },
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-ndim",
@@ -67077,10 +67979,16 @@
         "label": "Nation TV · small parties joining the government",
         "url": "https://www.nationtv.tv/news/politics/378973614",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Preecha Khaikaew",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-nop",
@@ -67162,13 +68070,19 @@
         "label": "Wikipedia (th, CC BY-SA 4.0) · พรรคโอกาสใหม่ · headquarters",
         "url": "https://th.wikipedia.org/w/index.php?oldid=13372758",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Jatuporn Buruspat",
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Bangkok"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-rjt",
@@ -67218,6 +68132,11 @@
         "label": "Naewna · small parties joining the government",
         "url": "https://www.naewna.com/politic/947041",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q140067891",
@@ -67225,7 +68144,8 @@
       "Bangkok"
     ],
     "leader": "Bunrawi Yomchinda",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-tstw",
@@ -67270,10 +68190,16 @@
         "label": "Naewna · small parties joining the government",
         "url": "https://www.naewna.com/politic/947041",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Thawisap Tatsamai",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-ppp",
@@ -67325,10 +68251,16 @@
         "label": "Naewna · small parties joining the government",
         "url": "https://www.naewna.com/politic/947041",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Aphiwit Thipparat",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-pple",
@@ -67507,6 +68439,11 @@
         "label": "Democrat Party (Thailand) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392020029",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Abhisit Vejjajiva",
@@ -67520,7 +68457,8 @@
       "count": 65182,
       "date": "2025"
     },
-    "leaderAsOf": "2026-12-17"
+    "leaderAsOf": "2026-12-17",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-trl",
@@ -67656,6 +68594,11 @@
         "label": "Thai Liberal Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026826",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Sereepisuth Temeeyaves",
@@ -67665,7 +68608,8 @@
     "founders": [
       "Paiboon Puangthonglor"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-tp",
@@ -67738,6 +68682,11 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q116742911",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Thai Pakdee Party",
@@ -67752,7 +68701,8 @@
     "leaderAsOf": "2026-12-10",
     "headquarters": [
       "Nonthaburi"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "th-ctp",
@@ -68336,6 +69286,11 @@
         "label": "African National Congress · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392476470",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Gwede Mantashe (chairperson)",
@@ -68351,7 +69306,8 @@
       "count": 661489,
       "date": "2022"
     },
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-da",
@@ -68431,6 +69387,11 @@
         "label": "Democratic Alliance · Wikipedia infobox",
         "url": "https://de.wikipedia.org/w/index.php?oldid=267277427",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Geordin Hill-Lewis",
@@ -68442,7 +69403,8 @@
     "leaderAsOf": "2026-12-15",
     "headquarters": [
       "Cape Town"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-ifp",
@@ -68525,6 +69487,11 @@
         "label": "Inkatha Freedom Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392058774",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "notes": "IDU · observer member.",
@@ -68535,7 +69502,8 @@
     "founders": [
       "Mangosuthu Buthelezi"
     ],
-    "leaderAsOf": "2026-12-17"
+    "leaderAsOf": "2026-12-17",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-pa",
@@ -68611,6 +69579,11 @@
         "label": "Alliance patriotique (Afrique du Sud) · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=241080559",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Gayton McKenzie (president)",
@@ -68622,7 +69595,8 @@
       "Gayton McKenzie",
       "Kenny Kunene",
       "Charles Cilliers"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-vfplus",
@@ -68698,6 +69672,11 @@
         "label": "Freedom Front Plus · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391680547",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Corné Mulder",
@@ -68710,7 +69689,8 @@
     "splitFrom": [
       "Afrikaner Volksfront"
     ],
-    "leaderAsOf": "2026-12-15"
+    "leaderAsOf": "2026-12-15",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-udm",
@@ -68781,6 +69761,11 @@
         "label": "United Democratic Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388970458",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Bongani Msomi (chairperson)",
@@ -68794,7 +69779,8 @@
     "splitFrom": [
       "African National Congress"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-rise",
@@ -68871,6 +69857,11 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q122149537",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Rise Mzansi",
@@ -68881,7 +69872,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Johannesburg"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-aljama",
@@ -68951,6 +69943,11 @@
         "label": "Al Jama-ah · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390753095",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Al Jama-ah",
@@ -68961,7 +69958,8 @@
     "leaderAsOf": "2026-12-10",
     "founders": [
       "Ganief Hendricks"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-pac",
@@ -69033,6 +70031,11 @@
         "label": "Pan Africanist Congress of Azania · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388970506",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Pan Africanist Congress of Azania",
@@ -69046,7 +70049,8 @@
     "splitFrom": [
       "African National Congress"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-good",
@@ -69111,6 +70115,11 @@
         "label": "Good (political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389027672",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Patricia de Lille",
@@ -69120,7 +70129,8 @@
     "splitFrom": [
       "Democratic Alliance"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-mk",
@@ -69199,6 +70209,11 @@
         "label": "UMkhonto weSizwe Party · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391751803",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Mxolisi Phakathi (national chairperson)",
@@ -69211,7 +70226,8 @@
     "leaderAsOf": "2026-12-15",
     "founders": [
       "Jabulani Khumalo"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-eff",
@@ -69288,6 +70304,11 @@
         "label": "Economic Freedom Fighters · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390750526",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Julius Malema (president)",
@@ -69305,7 +70326,8 @@
     "splitFrom": [
       "African National Congress"
     ],
-    "leaderAsOf": "2026-12-10"
+    "leaderAsOf": "2026-12-10",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-actionsa",
@@ -69373,6 +70395,11 @@
         "label": "ActionSA · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391128184",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Herman Mashaba (president)",
@@ -69382,7 +70409,8 @@
     "splitFrom": [
       "Democratic Alliance"
     ],
-    "leaderAsOf": "2026-12-12"
+    "leaderAsOf": "2026-12-12",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-acdp",
@@ -69457,13 +70485,19 @@
         "label": "African Christian Democratic Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388970297",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Kenneth Meshoe (president)",
     "headquarters": [
       "Gauteng"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-bosa",
@@ -69534,6 +70568,11 @@
         "label": "Build One South Africa · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034456",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Mmusi Maimane",
@@ -69548,7 +70587,8 @@
     "splitFrom": [
       "Democratic Alliance"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-atm",
@@ -69619,13 +70659,19 @@
         "label": "African Transformation Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390751224",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Caesar Nongqunga",
     "headquarters": [
       "Kwa-Zulu Natal"
     ],
-    "leaderAsOf": "2026-12-10"
+    "leaderAsOf": "2026-12-10",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-ncc",
@@ -69700,6 +70746,11 @@
         "label": "National Coloured Congress · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392528643",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · National Coloured Congress",
@@ -69710,7 +70761,8 @@
     "founders": [
       "Fadiel Adams"
     ],
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-uat",
@@ -69778,6 +70830,11 @@
         "label": "United Africans Transformation · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390752310",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "National Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · United Africans Transformation",
@@ -69785,7 +70842,8 @@
     "splitFrom": [
       "ANC"
     ],
-    "leaderAsOf": "2026-12-10"
+    "leaderAsOf": "2026-12-10",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "za-sacp",
@@ -72259,6 +73317,11 @@
         "label": "Wikipedia (cs, CC BY-SA 4.0) · founded",
         "url": "https://cs.wikipedia.org/w/index.php?oldid=26381327",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Knesset · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392702979",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Zehut",
@@ -72269,7 +73332,8 @@
     "splitFrom": [
       "Likud"
     ],
-    "leaderAsOf": "2026-12-14"
+    "leaderAsOf": "2026-12-14",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "il-yashar",
@@ -73879,7 +74943,8 @@
     "leaderAsOf": "2026-12-10",
     "founders": [
       "Ofer Winter"
-    ]
+    ],
+    "verifiedAt": "2026-10-27"
   },
   {
     "id": "il-noam",
@@ -73947,7 +75012,8 @@
     "leaderAsOf": "2026-12-21",
     "founders": [
       "Avi Maoz"
-    ]
+    ],
+    "verifiedAt": "2026-10-27"
   },
   {
     "id": "il-tzomet",
@@ -74115,7 +75181,8 @@
     "leaderAsOf": "2026-12-25",
     "founders": [
       "Raphael Eitan"
-    ]
+    ],
+    "verifiedAt": "2026-10-27"
   },
   {
     "id": "il-pirate",
@@ -74251,7 +75318,8 @@
     "predecessors": [
       "Holocaust Survivors and Grown-Up Green Leaf Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-10-27"
   },
   {
     "id": "il-aleyarok",
@@ -76133,7 +77201,8 @@
     "headquarters": [
       "Quezon City"
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-akobicol",
@@ -76214,7 +77283,8 @@
     "headquarters": [
       "Legazpi"
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-kapatiran",
@@ -76798,6 +77868,11 @@
         "label": "United Bangsamoro Justice Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392675597",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Bangsamoro Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390467221",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · United Bangsamoro Justice Party",
@@ -76806,7 +77881,8 @@
     "headquarters": [
       "Maguindanao del Norte"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "ph-rpmp",
@@ -78615,11 +79691,17 @@
         "label": "Haredi Public · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041739",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2026 Israeli legislative election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "governmentRole": "extraparliamentary",
     "leader": "Moti Leitner",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-10-27"
   },
   {
     "id": "il-israelfirst",
@@ -80748,13 +81830,19 @@
         "label": "Umma Party (Jordan) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985506",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390325498",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Hamza Mansour, Hamam Saeed",
     "headquarters": [
       "Amman"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "jo-ncp",
@@ -80824,13 +81912,19 @@
         "label": "National Charter Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038404",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390325498",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Muhammad Al-Momani (secretary-general)",
     "headquarters": [
       "Amman"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "jo-eradah",
@@ -80900,6 +81994,11 @@
         "label": "Eradah Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038413",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390325498",
+        "checkedAt": "2026-12-23"
       }
     ],
     "website": "https://eradahjo.com/",
@@ -80907,7 +82006,8 @@
     "headquarters": [
       "Amman"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "jo-taqadum",
@@ -80963,10 +82063,16 @@
         "label": "2024 Jordanian general election · Wikipedia",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391461788",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390325498",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Khaled Bkar",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "jo-num",
@@ -81034,12 +82140,18 @@
         "label": "National Union Movement (Jordan) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038440",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390325498",
+        "checkedAt": "2026-12-23"
       }
     ],
     "website": "https://itehadwatani.com",
     "notes": "The Blessed Land and Jordan Youth parties merged into this party in July 2025. The seat count has not been adjusted for the merger.",
     "leader": "Muhammad Shaheen. (secretary general)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "jo-azem",
@@ -81210,10 +82322,16 @@
         "label": "2024 Jordanian general election · Wikipedia",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391461788",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390325498",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Rula Farra",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "jo-namaa",
@@ -81270,10 +82388,16 @@
         "label": "2024 Jordanian general election · Wikipedia",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391461788",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390325498",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Mohammad Rawashdeh",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "jo-jcdp",
@@ -81332,11 +82456,17 @@
         "label": "2024 Jordanian general election · Wikipedia",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391461788",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "House of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390325498",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q130296126",
     "leader": "Adnan Sawa'ir",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "jo-youth",
@@ -84380,7 +85510,8 @@
     "founders": [
       "Mohammed Shia' al-Sudani"
     ],
-    "leaderAsOf": "2026-12-23"
+    "leaderAsOf": "2026-12-23",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-sol",
@@ -84472,7 +85603,8 @@
     ],
     "founders": [
       "Nouri al-Maliki"
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-dawa",
@@ -84655,7 +85787,8 @@
       "Mohamed Al Halbousi",
       "Ali Farhan",
       "Yahia Al Mohamadi"
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-sadiqoun",
@@ -84728,7 +85861,8 @@
     ],
     "website": "https://alsadiqon.iq/",
     "leader": "Adnan Fayhan Moussa Cheri",
-    "leaderAsOf": "2026-12-23"
+    "leaderAsOf": "2026-12-23",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-badr",
@@ -84817,7 +85951,8 @@
     ],
     "founders": [
       "Mohammed Baqir al-Hakim"
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-ansf",
@@ -84891,7 +86026,8 @@
       }
     ],
     "leader": "Ammar al-Hakim, Haider al-Abadi",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-hikma",
@@ -85019,7 +86155,8 @@
     "founders": [
       "Khamis al-Khanjar"
     ],
-    "leaderAsOf": "2026-12-23"
+    "leaderAsOf": "2026-12-23",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-asas",
@@ -85080,7 +86217,8 @@
       }
     ],
     "leader": "Muhsin al-Mandalawi",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-ishraqat",
@@ -85159,7 +86297,8 @@
     ],
     "website": "https://eshraqa.org/",
     "leader": "Jaafar Aziz",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-huqooq",
@@ -85226,7 +86365,8 @@
       }
     ],
     "leader": "Hassan Muanes",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-tasmim",
@@ -85319,7 +86459,8 @@
     "splitFrom": [
       "Fatah Alliance"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-hasm",
@@ -85386,7 +86527,8 @@
       "Thabet al-Abbasi"
     ],
     "leader": "Thabet al-Abbasi",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-khadamat",
@@ -85460,7 +86602,8 @@
       "Muhammad Jamil al-Mayahi",
       "Mohammed Sahib al-Daraji"
     ],
-    "website": "https://khadamatalliance.org/"
+    "website": "https://khadamatalliance.org/",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-abshir",
@@ -85520,7 +86663,8 @@
       }
     ],
     "leader": "Humam Hamoudi",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-isci",
@@ -85647,7 +86791,8 @@
       }
     ],
     "leader": "Shibl al-Zaidi",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-anbar-identity",
@@ -85708,7 +86853,8 @@
       }
     ],
     "leader": "Mohamed al-Halbousi",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-nineveh-people",
@@ -85769,7 +86915,8 @@
       }
     ],
     "leader": "Abdullah Ajil al-Yawar",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-jamahir",
@@ -85838,7 +86985,8 @@
     ],
     "qid": "Q114978790",
     "leader": "Ahmed Abdullah al-Jubouri",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-itf",
@@ -85941,7 +87089,8 @@
     "headquarters": [
       "Kirkuk"
     ],
-    "leaderAsOf": "2026-12-03"
+    "leaderAsOf": "2026-12-03",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-babylon",
@@ -86074,7 +87223,8 @@
         "label": "2025 Iraqi parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-faw-zakho",
@@ -86154,7 +87304,8 @@
     "website": "https://fawzakho.com/",
     "qid": "Q141511764",
     "leader": "Amir Abdul-Jabbar Ismail (secretary-general)",
-    "leaderAsOf": "2026-12-07"
+    "leaderAsOf": "2026-12-07",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-kirkuk-arab",
@@ -86241,7 +87392,8 @@
     ],
     "founders": [
       "Rakan al-Jabouri"
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-yazidi",
@@ -86313,7 +87465,8 @@
     "leaderAsOf": "2026-10-30",
     "headquarters": [
       "Sinjar"
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-arab-project",
@@ -86374,7 +87527,8 @@
       }
     ],
     "leader": "Khamis al-Khanjar",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-sadrist",
@@ -86884,7 +88038,8 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Mustafa Barzani"
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-puk",
@@ -87004,7 +88159,8 @@
       "Omar Shekhmus",
       "Adel Murad",
       "Ali Askari"
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-ngm",
@@ -87117,7 +88273,8 @@
     "founders": [
       "Shaswar Abdulwahid Qadir"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-kiu",
@@ -87215,7 +88372,8 @@
     "headquarters": [
       "Erbil"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-halwest",
@@ -87310,7 +88468,8 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Ali Hama Saleh"
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-kjg",
@@ -87422,7 +88581,8 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Ali Bapir"
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-baray-gal",
@@ -87500,13 +88660,19 @@
         "label": "People's Front (Kurdistan Region) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389037133",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Iraqi parliamentary election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Lahur Sheikh Jangi",
     "splitFrom": [
       "Patriotic Union of Kurdistan"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-gorran",
@@ -87706,6 +88872,11 @@
         "label": "Kurdistan Social Democratic Party (Iraq) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388986599",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "2025 Iraqi parliamentary election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Mohammed Haji Mahmoud",
@@ -87717,7 +88888,8 @@
     "predecessors": [
       "Kurdistan Socialist Party - Iraq"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-trp",
@@ -88468,7 +89640,8 @@
       }
     ],
     "leader": "Khamis al-Khanjar",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-qimam",
@@ -88528,7 +89701,8 @@
       }
     ],
     "leader": "Mohamed al-Halbousi",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-tafawq",
@@ -88588,7 +89762,8 @@
       }
     ],
     "leader": "Faisal al-Issawi",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-nineveh-union",
@@ -88642,7 +89817,8 @@
         "label": "2025 Iraqi parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-saladin-unified",
@@ -88696,7 +89872,8 @@
         "label": "2025 Iraqi parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-diyala-first",
@@ -88763,7 +89940,8 @@
       }
     ],
     "leader": "Salah Mahdi Zaini al-Tamimi",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-saladin-partnership",
@@ -88816,7 +89994,8 @@
         "label": "2025 Iraqi parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-national-identity",
@@ -88876,7 +90055,8 @@
       }
     ],
     "leader": "Rayan al-Kildani",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-thabitun",
@@ -88937,7 +90117,8 @@
       }
     ],
     "leader": "Burhan al-Maamouri",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-idraak",
@@ -88998,7 +90179,8 @@
       }
     ],
     "leader": "Akram Sharba",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-state-support",
@@ -89060,7 +90242,8 @@
       }
     ],
     "leader": "Murtadha al-Saadi",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-al-badeel",
@@ -89101,7 +90284,8 @@
         "label": "2025 Iraqi parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election"
       }
-    ]
+    ],
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "iq-cda",
@@ -89183,7 +90367,8 @@
     "headquarters": [
       "Baghdad"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2025-11-11"
   },
   {
     "id": "lb-lf",
@@ -89284,6 +90469,11 @@
         "label": "Lübnan Kuvvetleri · Wikipedia infobox",
         "url": "https://tr.wikipedia.org/w/index.php?oldid=35620065",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392522603",
+        "checkedAt": "2026-12-23"
       }
     ],
     "governmentBasis": "largest-cabinet-party",
@@ -89295,7 +90485,8 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Bachir Gemayel"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-hezbollah",
@@ -89379,6 +90570,11 @@
         "label": "Hezbollah · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392732045",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392522603",
+        "checkedAt": "2026-12-23"
       }
     ],
     "headquarters": [
@@ -89390,7 +90586,8 @@
       "Hassan Nasrallah"
     ],
     "leader": "Naim Qassem (secretary-general)",
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-amal",
@@ -89474,6 +90671,11 @@
         "label": "Movimento Amal · Wikipedia infobox",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=65331816",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392522603",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Nabih Berri (chairman)",
@@ -89484,7 +90686,8 @@
     "founders": [
       "Musa al-Sadr",
       "Hussein el-Husseini"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-fpm",
@@ -89571,6 +90774,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q1454007",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392522603",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Jihad Salameh (secretary-general)",
@@ -89580,7 +90788,8 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Michel Aoun"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-psp",
@@ -89672,6 +90881,11 @@
         "label": "Progressive Socialist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388966428",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392522603",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Progressive Socialist Party",
@@ -89687,7 +90901,8 @@
       "Fouad Rizk",
       "George Hanna"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-kataeb",
@@ -89790,6 +91005,11 @@
         "label": "Ketaib Partisi · Wikipedia infobox",
         "url": "https://tr.wikipedia.org/w/index.php?oldid=37461296",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392522603",
+        "checkedAt": "2026-12-23"
       }
     ],
     "notes": "EPP · partner party.",
@@ -89800,7 +91020,8 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Pierre Gemayel"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-arf",
@@ -89873,6 +91094,11 @@
         "label": "الاتحاد الثوري الأرمني في لبنان · Wikipedia infobox",
         "url": "https://ar.wikipedia.org/w/index.php?oldid=78018679",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392522603",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Albert Balabanian (secretary-general)",
@@ -89884,7 +91110,8 @@
       "Christapor Mikaelian",
       "Stepan Zorian",
       "Simon Zavarian"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-marada",
@@ -90129,7 +91356,8 @@
     "headquarters": [
       "Beirut"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-ahbash",
@@ -90217,7 +91445,8 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Abdullah al-Harari"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-ig",
@@ -90283,6 +91512,11 @@
         "label": "Islamic Group of Lebanon · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388999853",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392522603",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Muhammad Taqqush",
@@ -90293,7 +91527,8 @@
       "Faysal Mawlawi",
       "Fathi Yakan"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-up",
@@ -90379,7 +91614,8 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Abdul Rahim Mourad"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-baath",
@@ -90693,7 +91929,8 @@
     "founders": [
       "Maarouf Saad"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-ndp",
@@ -90868,7 +92105,8 @@
     "founders": [
       "Omar Karami"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-lcp",
@@ -91092,7 +92330,8 @@
     ],
     "founders": [
       "Waddah Sadek"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-fm",
@@ -97362,8 +98601,14 @@
       {
         "label": "Wikipedia (List of political parties)",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Lebanon"
+      },
+      {
+        "label": "Parliament · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392522603",
+        "checkedAt": "2026-12-23"
       }
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "lb-watani",
@@ -101618,6 +102863,11 @@
         "label": "Free Egyptians Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389011389",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Senate · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388745253",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Free Egyptians Party",
@@ -101636,7 +102886,8 @@
       "count": 100000,
       "date": "2011"
     },
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "eg-mep",
@@ -103110,6 +104361,11 @@
         "label": "Democratic Generation Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389009505",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Senate · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388745253",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Democratic Generation Party",
@@ -103121,7 +104377,8 @@
     "headquarters": [
       "Cairo"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "eg-sjp",
@@ -103754,6 +105011,11 @@
         "label": "Partido Naserista Democrático Árabe · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=170614198",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Senate · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388745253",
+        "checkedAt": "2026-12-23"
       }
     ],
     "transliteration": "Al-Hizb al-Arabi al-Dimuqrati al-Nasiri",
@@ -103764,7 +105026,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Cairo"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "eg-rev-guards",
@@ -105207,6 +106470,11 @@
         "label": "Sadat Democratic Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389019821",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Senate · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388745253",
+        "checkedAt": "2026-12-23"
       }
     ],
     "transliteration": "Hizb al-Sadat al-Dimuqrati",
@@ -105214,7 +106482,8 @@
       "The party endorsed Abdel Fattah el-Sisi in 2014 and joined the For the Love of Egypt alliance ahead of the 2015 House election."
     ],
     "leader": "Effat Al Sadat",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "eg-new-ind",
@@ -105989,6 +107258,11 @@
         "label": "Al-Masryeen Party",
         "url": "https://www.almsryeen.com/",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Senate · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388745253",
+        "checkedAt": "2026-12-23"
       }
     ],
     "transliteration": "Hizb Misr al-Thawra",
@@ -105996,7 +107270,8 @@
       "The party adopted the name Egyptians Party in May 2019. Hussein Abu Al-Atta led it during the 2023 presidential campaign."
     ],
     "leader": "Hussein Abu Al-Atta",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "eg-free-egypt",
@@ -112285,8 +113560,15 @@
       {
         "label": "Wikipedia (List of political parties in Iran)",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Iran"
+      },
+      {
+        "label": "PPDB · irTBP · leadership",
+        "url": "https://platelru.github.io/ppdb/party/irTBP/",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Abdorrahman Dieji",
+    "leaderAsOf": "2026-09"
   },
   {
     "id": "ir-tpcps",
@@ -112505,6 +113787,11 @@
         "label": "New Uzbekistan Party · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391628916",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Legislative Chamber · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747711",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Saida Mirziyoyeva (chairperson)",
@@ -112517,7 +113804,8 @@
     "leaderAsOf": "2026-12-15",
     "founders": [
       "Islam Karimov"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "uz-milliy",
@@ -112586,13 +113874,19 @@
         "label": "Milliy Tiklanish · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390649397",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Legislative Chamber · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747711",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Alisher Qodirov",
     "headquarters": [
       "Tashkent"
     ],
-    "leaderAsOf": "2026-12-10"
+    "leaderAsOf": "2026-12-10",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "uz-adolat",
@@ -112660,6 +113954,11 @@
         "label": "Justice Social Democratic Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389317656",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Legislative Chamber · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747711",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Justice Social Democratic Party",
@@ -112671,7 +113970,8 @@
       "Anvar Juraboev",
       "Shukrullo Mirsaidov"
     ],
-    "leaderAsOf": "2026-12-03"
+    "leaderAsOf": "2026-12-03",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "uz-xdp",
@@ -112741,6 +114041,11 @@
         "label": "People's Democratic Party of Uzbekistan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388993781",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Legislative Chamber · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747711",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Ulugʻbek Inoyatov (president)",
@@ -112757,7 +114062,8 @@
     "predecessors": [
       "Communist Party of Uzbekistan"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "uz-epu",
@@ -112822,6 +114128,11 @@
         "label": "Ecological Party of Uzbekistan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390082717",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Legislative Chamber · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747711",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Ecological Party of Uzbekistan",
@@ -112836,7 +114147,8 @@
       "count": 240000,
       "date": "2019"
     },
-    "leaderAsOf": "2026-12-07"
+    "leaderAsOf": "2026-12-07",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "uz-erk",
@@ -113171,6 +114483,11 @@
         "label": "People's Democratic Party of Tajikistan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388970306",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Assembly of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388762006",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · People's Democratic Party of Tajikistan",
@@ -113181,7 +114498,8 @@
     "founders": [
       "Abdulmajid Dostiyev"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tj-apt",
@@ -113248,6 +114566,11 @@
         "label": "Agrarian Party of Tajikistan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389008681",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Assembly of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388762006",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Agrarian Party of Tajikistan",
@@ -113262,7 +114585,8 @@
       "count": 55000,
       "date": "2020"
     },
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tj-pert",
@@ -113327,6 +114651,11 @@
         "label": "Party of Economic Reforms of Tajikistan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033036",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Assembly of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388762006",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Party of Economic Reforms of Tajikistan",
@@ -113337,7 +114666,8 @@
     "founders": [
       "Olimjon Boboev"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tj-spt",
@@ -113404,6 +114734,11 @@
         "label": "Социалистическая партия Таджикистана · Wikipedia infobox",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=155242764",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Assembly of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388762006",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Socialist Party of Tajikistan",
@@ -113417,7 +114752,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Dushanbe"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tj-dpt",
@@ -113485,6 +114821,11 @@
         "label": "Демократическая партия Таджикистана · Wikipedia infobox",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=148317943",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Assembly of Representatives · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388762006",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Democratic Party of Tajikistan",
@@ -113495,7 +114836,8 @@
     ],
     "founders": [
       "Mahmadruzi Iskandarov"
-    ]
+    ],
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tj-cpt",
@@ -113559,6 +114901,11 @@
         "label": "Partido Comunista de Tayikistán · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=175216511",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "2025 Tajik parliamentary election · participation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2025_Tajik_parliamentary_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "headquarters": [
@@ -113568,7 +114915,8 @@
       "count": 50000,
       "date": "2025"
     },
-    "leader": "Miroj Abdulloyev"
+    "leader": "Miroj Abdulloyev",
+    "verifiedAt": "2025-03-02"
   },
   {
     "id": "tj-sdp",
@@ -113855,6 +115203,11 @@
         "label": "Democratic Party of Turkmenistan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390936620",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747568",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Ata Serdarow",
@@ -113871,7 +115224,8 @@
     "predecessors": [
       "Communist Party of Turkmenistan"
     ],
-    "leaderAsOf": "2026-12-11"
+    "leaderAsOf": "2026-12-11",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tm-apt",
@@ -113937,6 +115291,11 @@
         "label": "Agrarian Party of Turkmenistan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389031259",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747568",
+        "checkedAt": "2026-12-23"
       }
     ],
     "colorSource": "Wikipedia · Agrarian Party of Turkmenistan",
@@ -113944,7 +115303,8 @@
     "headquarters": [
       "Ashgabat"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tm-pie",
@@ -114007,6 +115367,11 @@
         "label": "Party of Industrialists and Entrepreneurs of Turkmenistan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389016166",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Assembly · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388747568",
+        "checkedAt": "2026-12-23"
       }
     ],
     "leader": "Saparmyrat Owganow (chairperson)",
@@ -114023,7 +115388,8 @@
     "predecessors": [
       "Union of Industrialists and Entrepreneurs of Turkmenistan"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "tm-rpm",
@@ -131997,12 +133363,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Free_Joseon",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "PPDB · kpFJ · leadership",
+        "url": "https://platelru.github.io/ppdb/party/kpFJ/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
-    "qid": "Q30324443"
+    "qid": "Q30324443",
+    "leader": "Adrian Hong",
+    "leaderAsOf": "2026-10"
   },
   {
     "id": "kp-nkplf",
@@ -132063,12 +133436,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fighters_for_a_Free_North_Korea",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "PPDB · kpFFNK · leadership",
+        "url": "https://platelru.github.io/ppdb/party/kpFFNK/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
-    "qid": "Q18733464"
+    "qid": "Q18733464",
+    "leader": "Park Sang-hak",
+    "leaderAsOf": "2026-10"
   },
   {
     "id": "kp-nkfc",
@@ -132097,12 +133477,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/North_Korea_Freedom_Coalition",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "PPDB · kpNKFC · leadership",
+        "url": "https://platelru.github.io/ppdb/party/kpNKFC/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
-    "qid": "Q16917999"
+    "qid": "Q16917999",
+    "leader": "Suzanne Scholte",
+    "leaderAsOf": "2026-10"
   },
   {
     "id": "mn-mpp",
@@ -141884,12 +143271,19 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · website",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390291783",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "PPDB · afAFF · leadership",
+        "url": "https://platelru.github.io/ppdb/party/afAFF/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
-    "website": "https://af-freedomfront.com/"
+    "website": "https://af-freedomfront.com/",
+    "leader": "Yasin Zia",
+    "leaderAsOf": "2026-11"
   },
   {
     "id": "af-jamiat",
@@ -163723,11 +165117,18 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nagorik_Oikya",
         "checkedAt": "2026-12-14"
+      },
+      {
+        "label": "PPDB · bdNO · leadership",
+        "url": "https://platelru.github.io/ppdb/party/bdNO/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Mahmudur Rahman Manna",
+    "leaderAsOf": "2026-12"
   },
   {
     "id": "bd-juib",
@@ -195380,6 +196781,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/PRA-JA_Servir_Angola",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "PPDB · aoPRAJA · leadership",
+        "url": "https://platelru.github.io/ppdb/party/aoPRAJA/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -195387,7 +196793,9 @@
     "quality": "verified",
     "aliases": [
       "PRA-JA Servir Angola"
-    ]
+    ],
+    "leader": "Abel Epalanga Chivukuvuku",
+    "leaderAsOf": "2026-11"
   },
   {
     "id": "ao-casace",
@@ -196386,7 +197794,13 @@
     "position": "centre",
     "country": "MW",
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "English Wikipedia · Hellen Singh and the UIP",
+        "url": "https://en.wikipedia.org/wiki/Hellen_Singh",
+        "checkedAt": "2026-12-25"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-24",
     "quality": "verified",
@@ -206048,11 +207462,18 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Benin",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "PPDB · bjMOELE · leadership",
+        "url": "https://platelru.github.io/ppdb/party/bjMOELE/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Jacques Ayadji",
+    "leaderAsOf": "2026-12"
   },
   {
     "id": "bj-mpl",
@@ -254052,6 +255473,11 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · founded",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153547010",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Regional Council of Friuli-Venezia Giulia · parliamentary representation (Wikipedia)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388763887",
+        "checkedAt": "2026-12-23"
       }
     ],
     "parliamentaryRepresentation": [
@@ -254077,7 +255503,8 @@
     "headquarters": [
       "Bertiolo"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "it-rumagna",
@@ -263452,6 +264879,11 @@
         "label": "Community Strong Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392542589",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "PPDB · auCSA · leadership",
+        "url": "https://platelru.github.io/ppdb/party/auCSA/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -263473,7 +264905,9 @@
     ],
     "headquarters": [
       "Sydney"
-    ]
+    ],
+    "leader": "Zali Steggall, Allegra Spender",
+    "leaderAsOf": "2026-11"
   },
   {
     "id": "mm-nnp",
