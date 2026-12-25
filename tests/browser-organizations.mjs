@@ -42,7 +42,7 @@ await Promise.all(shards.map(cases => withPage(async ({ run, errors }) => {
       await wait();
       const all = [...document.querySelectorAll('.pm-party-panel input[type="checkbox"], #party-panel input[type="checkbox"]')].find(box => /Show all regions/.test(box.closest('label')?.textContent ?? ''));
       if (all && !all.checked) { all.click(); await wait(); }
-      for (let more; (more = [...document.querySelectorAll('.pm-party-panel button')].find(button => /^Show .*more|^Load more/i.test(button.textContent) && !button.hidden));) { more.click(); await wait(); }
+      window.drawWholeList();
       orders[country] = rows().map(row => row.dataset.partyChoice);
       depths[country] = rows().map(row => Number(row.closest('li').dataset.depth ?? 0));
       for (const { id, name } of parties) {
