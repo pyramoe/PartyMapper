@@ -291,7 +291,7 @@ Added sources to 628 election rows, which leaves 57 of 4,885 without one. 111 ro
 
 ## 2026-12-23 Party families fold
 
-- A party with more than five parts shows the first three and a "Show … more" button. Each family opens and closes on its own, "Collapse all" and "Expand all" apply to the whole list and are remembered in the browser, and the picked party always stays visible. The left and right arrow keys close and open a family.
+- A party with more than five parts shows the first three and a "Show … more" button. Each family opens and closes on its own, "Collapse all" and "Expand all" apply to the whole list and are remembered in the browser, and the picked party always stays visible. The left and right arrow keys close and open a family. (Replaced on 24 December 2026: lists always show every party.)
 - Searching for a party also offers its parts, folded unless they match too. The count covers matches only.
 - Filters no longer move a party. When its own party is filtered out, a caucus keeps the place of its family: with Marxism–Leninism in the United States, Red Star stands where the DSA would, at the top.
 - Independent allies are now labelled "allied with" a party instead of "in" it.
@@ -3746,3 +3746,11 @@ Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF,
 - The mystery party is chosen from the two largest parties of each country with at least 15 seats and a complete record. The choice depends only on the date and the party IDs, so a data update that changes the pool can change that day's party for people who have not started.
 - "Find the country" draws a blank copy of the map. Any edit, undo or map switch ends the game first, so picks are never touched. It leaves out countries too small to tap and parties whose name gives the country away; native names in other scripts are not caught by that check.
 - **Play timeline** dims parties until their founding year. It uses the highlight, so exports are unaffected. Parties without a known founding year stay dimmed.
+
+## 24 December 2026 — Party lists always show every party
+
+- The party list no longer has "Show more parties" or "Show … more in …" buttons. It holds every party of the territory or database filter, and every caucus, wing and member party under its own party, while browsing and while searching. This replaces the shortened families of 23 December.
+- Families can still be closed by hand or with "Collapse all". That lasts until the page is reloaded, so the list always starts complete.
+- Rows are drawn in groups of 20 as they come near the screen, because the database with all countries lists over 23,000 parties. Row heights are remembered, so redrawing the list does not move it.
+- In a search, a party whose name or abbreviation was typed in full comes first, so the longer families do not push it down.
+- A party's details show all of its linked organizations instead of the first 14, and an organization shows every organization its members also belong to instead of 12.
