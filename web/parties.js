@@ -1056,6 +1056,13 @@ function buildEditor(party, state, actions, close) {
 const hostsOf = (party) => distinct([...array(party?.hosts), ...array(party?.alliances)]);
 const partyOrder = (a, b) => collator.compare(partyName(a), partyName(b));
 
+export function profileScore(party) {
+  return Number(array(party.ideologies).some(value => value?.trim()))
+    + Number(Boolean(party.website && webAddress(party.website)))
+    + Number(Boolean(primaryWikipedia(party)))
+    + Number(usableLogo(logoFor(party)));
+}
+
 /**
  * Put every part right below the party it belongs to, keeping the given order among
  * siblings. A part of several parties goes below the best placed one, and a part whose
@@ -1063,7 +1070,7 @@ const partyOrder = (a, b) => collator.compare(partyName(a), partyName(b));
  * best placed member would, so a strong party is not buried under a weak alliance.
  * Families never mix tiers: a defunct wing of an active party stays among the defunct.
  */
-export function nestParties(ranked, lookup = () => undefined, lift = true) {
+export function nestParties(ranked, lookup = () => undefined, lift = true, tier = partyTier) {
   const place = new Map();
   ranked.forEach((party, index) => { if (!place.has(party.id)) place.set(party.id, index); });
   const nearestHost = (party) => {
@@ -1072,7 +1079,7 @@ export function nestParties(ranked, lookup = () => undefined, lift = true) {
       const ids = distinct(level.flatMap(hostsOf)).filter((id) => !seen.has(id));
       // The party that an organization works in comes before an alliance it also joined.
       for (const near of [level.flatMap((item) => array(item.hosts)), ids]) {
-        const listed = near.filter((id) => ids.includes(id) && place.has(id) && partyTier(ranked[place.get(id)]) === partyTier(party)
+        const listed = near.filter((id) => ids.includes(id) && place.has(id) && tier(ranked[place.get(id)]) === tier(party)
           // A group that holds territory is only listed inside a party or front that holds it too.
           && (!party.territorialControl || ranked[place.get(id)].territorialControl)).map((id) => place.get(id));
         if (listed.length) return Math.min(...listed);
@@ -1308,8 +1315,16 @@ export function createPartyPanel(root, actions) {
     const quality = (party) => (state.usage?.[party.id] ?? 0) + (recentUsage.get(party.id) ?? 0);
     const contacts = filters.sort === "contact" ? new Map(eligible.map((party) => [party.id, latestContact(party, state.parties, state.relatedTo)?.date ?? ""])) : null;
     const divided = !databaseOpen && eligible.some((party) => party.territorialControl);
+    // Keep empty profiles below worldwide parties, even when nesting families.
+    const scores = new Map();
+    const score = (party) => {
+      if (!scores.has(party)) scores.set(party, profileScore(party));
+      return scores.get(party);
+    };
+    const listTier = (party) => partyTier(party) + (score(party) ? 0 : 4);
+    const fallback = (a, b) => score(b) - score(a) || partyOrder(a, b);
     const compare = (a, b) => {
-      const tierDiff = partyTier(a) - partyTier(b);
+      const tierDiff = listTier(a) - listTier(b);
       if (tierDiff) return tierDiff;
       if (filters.sort === "strength") {
         const controlDiff = divided ? controlRank(a, role(a)) - controlRank(b, role(b)) : 0;
@@ -1340,17 +1355,17 @@ export function createPartyPanel(root, actions) {
           const govDiff = govPriority(b) - govPriority(a);
           if (govDiff) return govDiff;
         }
-        return partyOrder(a, b);
+        return fallback(a, b);
       }
-      if (filters.sort === "frequent") return quality(b) - quality(a) || partyOrder(a, b);
-      if (contacts) return contacts.get(b.id).localeCompare(contacts.get(a.id)) || partyOrder(a, b);
+      if (filters.sort === "frequent") return quality(b) - quality(a) || fallback(a, b);
+      if (contacts) return contacts.get(b.id).localeCompare(contacts.get(a.id)) || fallback(a, b);
       return partyOrder(a, b);
     };
     // Filters never move a party: a part whose own party is filtered out keeps the
     // place that its family has in the whole list.
     const orderKey = [databaseOpen, filters.databaseCountry, filters.sort, filters.scope].join();
     if (fullOrder?.state !== state || fullOrder.key !== orderKey) {
-      const whole = nestParties([...eligible].sort(compare), (id) => everyone.get(id), filters.sort !== "name");
+      const whole = nestParties([...eligible].sort(compare), (id) => everyone.get(id), filters.sort !== "name", listTier);
       fullOrder = { state, key: orderKey, spots: new Map(whole.map(({ party }, index) => [party, index])) };
     }
     ranked.sort((a, b) => fullOrder.spots.get(a) - fullOrder.spots.get(b));
@@ -1369,7 +1384,7 @@ export function createPartyPanel(root, actions) {
       return;
     }
     const selected = !databaseOpen && (state.selectedId || state.inheritedId);
-    let nested = nestParties(ranked, (id) => everyone.get(id), false);
+    let nested = nestParties(ranked, (id) => everyone.get(id), false, listTier);
     if (filters.query) {
       // The party that was typed in full comes first, not below long families that also match.
       const query = normalizeSearch(filters.query), families = [];
