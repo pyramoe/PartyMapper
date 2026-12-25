@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-24 More auto-fill rules
+
+- **New rules**: third largest, smallest in parliament, most left-wing and most right-wing in parliament, largest coalition partner, most members, by role, by founding period, and three more positions (Big tent, any left of centre, any right of centre). Roles and periods are the same as in the map's color modes.
+- **Only parties with seats in parliament** limits every rule in the dialog, including Paint. The map menu and the ready-made maps ignore it.
+- A range such as "centre-left to left" counts as left of centre. A range that spans both sides, Big tent and Syncretic have no side.
+- An alliance and its own member party never count as each other's coalition partner.
+- Membership figures cover 116 countries and come from different years.
+
 ## 2026-12-24 Ideology review, fifth part
 
 - **New sources**: 53 organizations got labels from a source read for them. Togolese parties come from a [2023 study](https://loeildafrique.tg/wp-content/uploads/2024/01/rapport-etude-des-partis-politiques-du-togo-itg-25-janvier-2024.pdf) that prints the ideology each party gave, Congolese parties from a [Konrad Adenauer Foundation study](https://www.kas.de/c/document_library/get_file?uuid=3924e17a-bc67-8746-ad5d-c8f7cc55fa04&groupid=252038) of their programmes, and Chadian parties from the [EISA directory of 2012](https://www.eisa.org/pdf/cha2012parties.pdf). The rest come from party websites, news and research articles.

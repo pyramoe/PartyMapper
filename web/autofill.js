@@ -1,6 +1,7 @@
 import { assemblyOf, assemblySeats, isAssembly } from './assemblies.js';
 import { internationalForLabel } from './internationals.js';
 import { partyIsBanned, partyIsOperatingLocally, partyIsWorldwide } from './parties.js';
+import { foundedYear, foundingPeriods, partyRole, positionScore } from './party-colors.js';
 import { organizationAffiliation, transnationalPartyKey } from './transnational.js';
 
 const NON_NATIONAL_CHAMBER = /chamber of senators|senatul|seanad|council of states|federal council|HoP |HoR FBiH|NA RS|PACE:|presidential leadership|kurdistan region|heads of state|grand council of geneva|executive council|town assembly|parliament of (wallonia|galicia|navarre|andalusia)|basque parliament|departmental council|french citizens abroad|commissioners|district presidents|city presidents|gmina|(?:bosniak|albanian|hungarian) national council|parliament of cataloni|sicilian assembly|äkims|sámi parliament|powiat|voivodes|assembly of madeira|ministers|vermont house|2016–2020|i=no|municipal|local|councillor|councilor|council led|councils led|city council|city assembl|town council|council seats|county|district council|borough council|parish|regional|\bregions\b|provinc|canton|prefect|parlament.*catal|scottish|senedd|northern ireland|london assembly|european parliament|senate|senat\b|bundesrat|house of lords|upper house|ständerat|eerste kamer|federation council|council of the republic|house of councillors|conseil de|asamblea|cortes de|parlamento de|consiglio regionale|conseil régional|assemblea|mayor|alcalde|burgomaster|kommun|regionfullmäktige|fylkesting|amtsråd|byråd|gemeinderat|stadtrat|bezirk|voivodeship|sejmik|oblast|krai|okrug|governor|juntas generales|zagreb|budapest|prague|sofia|ward|commune|dept|département|departamental|metropolitan|assembly of vojvod|general assembly of|flemish parliament|walloon parliament|brussels parliament|parliament of the french community|parliament of the german-speaking community|state parliament|landtage|landtag seats|landtag of (?!liechtenstein)|corsican|canarian|cabildo|island councils|water board|states-provincial|benelux|pccs and pfccs/i;
@@ -105,6 +106,59 @@ export function pickRankedForTerritory(list, territory, rankIndex) {
   }
   return uniqueRank(list, partySeats, rankIndex) ?? lead;
 }
+
+const seatsIn = (party, territory) => isAssembly(territory) ? assemblySeats(party, territory.id) : partySeats(party);
+
+export const isInParliament = (party, territory) => seatsIn(party, territory) > 0;
+
+const seatedParties = (list, territory) => list.filter(p => !isIndependent(p) && isInParliament(p, territory));
+
+// Each rule below returns every party that fits it equally well. The caller settles ties.
+
+export function smallestInParliament(list, territory) {
+  const seated = seatedParties(list, territory);
+  if (seated.length < 2) return [];
+  const fewest = Math.min(...seated.map(p => seatsIn(p, territory)));
+  return seated.filter(p => seatsIn(p, territory) === fewest);
+}
+
+// Direction -1 finds the parties furthest left, 1 those furthest right.
+// A parliament whose parties all share one position has neither.
+export function outermostInParliament(list, territory, direction) {
+  const placed = seatedParties(list, territory).filter(p => positionScore(p.position) !== null);
+  const scores = placed.map(p => positionScore(p.position) * direction);
+  const furthest = Math.max(...scores);
+  return Math.min(...scores) === furthest ? [] : placed.filter((p, i) => scores[i] === furthest);
+}
+
+export function coalitionPartners(list, territory) {
+  const lead = pickMainGovernment(list, territory);
+  if (!lead) return [];
+  // An alliance and its own member parties are one side of a coalition.
+  const inside = (a, b) => [...(a.hosts ?? []), ...(a.alliances ?? [])].includes(b.id);
+  return list.filter(p => p !== lead && !inside(p, lead) && !inside(lead, p) && !isIndependent(p) &&
+    p.governmentBasis !== 'nonparty-cabinet' && partyRole(p, territory) === 'government');
+}
+
+export function mostMembers(list) {
+  const counted = list.filter(p => p.membership?.count > 0);
+  const most = Math.max(...counted.map(p => p.membership.count));
+  return counted.filter(p => p.membership.count === most);
+}
+
+export const withRole = (list, territory, role) => list.filter(p =>
+  role === 'territory' ? Boolean(p.territorialControl) : partyRole(p, territory) === role);
+
+export function foundedIn(list, period) {
+  const { from, to } = foundingPeriods.find(({ key }) => key === period);
+  return list.filter(p => {
+    const year = foundedYear(p);
+    return year !== null && year >= from && year <= to;
+  });
+}
+
+// A side holds every party whose whole range lies left or right of the centre.
+export const onSide = (list, side) => list.filter(p => Math.sign(positionScore(p.position) ?? 0) === (side === 'left-side' ? -1 : 1));
 
 // Every party under this tag belongs to one of the two rival factions listed separately.
 const SPLIT_AFFILIATIONS = new Set(["Ba'ath / Arab Socialist Ba'ath Party"]);

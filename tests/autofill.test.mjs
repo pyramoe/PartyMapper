@@ -1,7 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { catalog } from '../scripts/catalog-coverage.mjs';
-import { affiliationOptions, pickRankedForTerritory, pickMainGovernment } from '../web/autofill.js';
+import {
+  affiliationOptions, coalitionPartners, foundedIn, isInParliament, mostMembers, onSide, outermostInParliament,
+  pickRankedForTerritory, pickMainGovernment, smallestInParliament, withRole,
+} from '../web/autofill.js';
+import { foundingPeriods, positionScore } from '../web/party-colors.js';
 
 import { applyInternationals } from '../web/internationals.js';
 import { nestParties, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, partyIsOperatingLocally } from '../web/parties.js';
@@ -66,6 +70,53 @@ test('government follows officeholders before parliamentary strength inside cabi
     assert.ok(old);
     assert.equal(partyIsAvailable(old, { id:old.country, country:old.country }), false);
   }
+});
+
+test('parliament rules compare seated parties only and need a real contrast', () => {
+  const land = { id: 'XX', country: 'XX' };
+  const party = (id, seats, position, extra) =>
+    ({ id, position, parliamentaryRepresentation: seats ? [{ chamber: 'Parliament', seats }] : [], ...extra });
+  const left = party('left', 5, 'left'), centre = party('centre', 40, 'centre'), right = party('right', 5, 'centre-right to right');
+  const outside = party('outside', 0, 'far-left'), tent = party('tent', 9, 'big tent');
+  const bloc = party('bloc', 1, 'far-right', { englishName: 'Independents' });
+  const list = [left, centre, right, outside, tent, bloc];
+  assert.deepEqual(smallestInParliament(list, land), [left, right]);
+  assert.deepEqual(smallestInParliament([centre, outside, bloc], land), []);
+  assert.deepEqual(outermostInParliament(list, land, -1), [left]);
+  assert.deepEqual(outermostInParliament(list, land, 1), [right]);
+  for (const single of [[], [centre], [centre, party('other', 2, 'centre'), outside]]) {
+    assert.deepEqual(outermostInParliament(single, land, 1), []);
+  }
+  assert.ok(isInParliament(left, land) && !isInParliament(outside, land));
+  assert.deepEqual(onSide(list, 'left-side'), [left, outside]);
+  assert.deepEqual(onSide(list, 'right-side'), [right, bloc]);
+  assert.equal(positionScore('centre to centre-left'), -0.5);
+  for (const value of ['centre-left to centre-right', 'syncretic', 'left to big tent', undefined]) assert.equal(positionScore(value), null, value);
+});
+
+test('coalition partners leave out the lead and its own alliance', () => {
+  const land = { id: 'XX', country: 'XX' };
+  const party = (id, governmentRole, seats, extra) =>
+    ({ id, governmentRole, parliamentaryRepresentation: [{ chamber: 'Parliament', seats }], ...extra });
+  const lead = party('lead', 'government', 50, { headOfGovernment: true, hosts: ['alliance'] });
+  const alliance = party('alliance', 'government', 60), wing = party('wing', 'government', 4, { alliances: ['lead'] });
+  const partner = party('partner', 'government', 20), outside = party('outside', 'support', 30), rival = party('rival', 'main-opposition', 45);
+  const list = [lead, alliance, wing, partner, outside, rival];
+  assert.deepEqual(coalitionPartners(list, land), [partner]);
+  assert.deepEqual(coalitionPartners([rival], land), []);
+  assert.deepEqual(withRole(list, land, 'opposition'), [rival]);
+  assert.deepEqual(withRole([...list, { id: 'armed', territorialControl: true }], land, 'territory').map(p => p.id), ['armed']);
+});
+
+test('founding periods cover every year once and membership ignores missing figures', () => {
+  assert.equal(foundingPeriods.length, 7);
+  for (const year of [1740, 1917, 1918, 1944, 1945, 1989, 2009, 2010, 2026]) {
+    assert.equal(foundingPeriods.filter(({ key }) => foundedIn([{ founded: String(year) }], key).length).length, 1, String(year));
+  }
+  assert.deepEqual(foundedIn([{ founded: null }], foundingPeriods[0].key), []);
+  const big = { membership: { count: 900 } };
+  assert.deepEqual(mostMembers([{}, { membership: { count: 20 } }, big]), [big]);
+  assert.deepEqual(mostMembers([{}]), []);
 });
 
 test('affiliation options are unique, consistently named and sorted by party count', () => {
