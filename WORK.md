@@ -1,5 +1,14 @@
 # PartyMapper work log
 
+## 2026-12-25 More data and logos for the listed parties
+
+- Covers 3,594 parties in `data/listed-parties.json`. Parties in NATO, OECD and EU countries, communist parties and the most significant parties are handled in separate work.
+- Filled about 1,900 empty fields from Wikidata, from Wikipedia articles in other languages and from the text of the English articles. The source is on each record.
+- Found an article or Wikidata entry for 164 parties that were only named in a list.
+- Added 136 logos from Wikipedia and Wikimedia Commons after looking at each image. National flags, coats of arms, photos, ballot symbols, unofficial drawings and other parties' logos were left out. 22 candidate files could not be downloaded because Wikimedia limited the requests, among them `am-citizen-s-decision`, `ma-socialist-party`, `md-people-s-movement-antimafia` and `ua-for-united-ukraine`.
+- Linked 37 parties to their Party Database (PPDB) profile. `ar-unite-for-liberty-and-dignity` is now `uncertain`, because PPDB says it dissolved and Wikipedia says it is active.
+- Merged three duplicates: `ci-liberty-and-democracy-for-the-republic` into `ci-lider`, `id-indonesian-islamic-ummah-party` into `id-pbr` and `id-new-indonesia-association-party` into `id-pkbib`. The old IDs still work.
+
 ## 2026-12-24 Ideology review, fifth part
 
 - **New sources**: 53 organizations got labels from a source read for them. Togolese parties come from a [2023 study](https://loeildafrique.tg/wp-content/uploads/2024/01/rapport-etude-des-partis-politiques-du-togo-itg-25-janvier-2024.pdf) that prints the ideology each party gave, Congolese parties from a [Konrad Adenauer Foundation study](https://www.kas.de/c/document_library/get_file?uuid=3924e17a-bc67-8746-ad5d-c8f7cc55fa04&groupid=252038) of their programmes, and Chadian parties from the [EISA directory of 2012](https://www.eisa.org/pdf/cha2012parties.pdf). The rest come from party websites, news and research articles.

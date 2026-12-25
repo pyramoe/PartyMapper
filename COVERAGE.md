@@ -2,21 +2,21 @@
 
 ## Parties from Wikipedia's country lists, 24 December 2026
 
-`data/listed-parties.json` holds 8,312 parties. 5,581 have a Wikipedia article. 2,731 are only named in a country list, so little is known about them. Wikipedia does not give these fields:
+`data/listed-parties.json` holds 8,309 parties. 5,717 have a Wikipedia article in some language. 2,592 are only named in a country list, so little is known about them. These fields are still empty after reading Wikidata and the articles in other languages:
 
 | Field | Entries without it |
 |---|---|
-| Leader | 4,900 |
-| Founders | 7,020 |
-| Founded | 2,457 |
-| Headquarters | 6,181 |
-| Position | 5,462 |
-| Ideologies | 3,736 |
-| Abbreviation | 4,682 |
-| Election results | 7,227 |
-| End date, of the 6,359 that have ended | 2,437 |
+| Leader | 4,634 |
+| Founders | 6,786 |
+| Founded | 2,312 |
+| Headquarters | 6,014 |
+| Position | 5,345 |
+| Ideologies | 3,617 |
+| Abbreviation | 4,617 |
+| Election results | 7,224 |
+| End date, of the 6,369 that have ended | 2,345 |
 
-Logos: 1,953 parties have one from Wikipedia or Wikimedia Commons. Each image was looked at before it was added. 6,359 parties have none on Wikipedia, or only a national flag, photo, poster, ballot icon or another party's logo, so they show their initials. About 310 of the logos are small copies, 120 pixels wide or less, because Wikipedia only has a small original or its server for originals was too slow.
+Logos: 2,089 parties have one from Wikipedia or Wikimedia Commons. Each image was looked at before it was added. 6,220 parties have none on Wikipedia, or only a national flag, photo, poster, ballot icon or another party's logo, so they show their initials. About 310 of the logos are small copies, 120 pixels wide or less, because Wikipedia only has a small original or its server for originals was too slow.
 
 Not added from the lists:
 
