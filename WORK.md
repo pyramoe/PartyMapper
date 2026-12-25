@@ -3,6 +3,7 @@
 ## 2026-12-24 Ended parties, second search
 
 - **Filled**: 148 ended parties gained 66 leaders, 52 founder lists, 41 headquarters, 12 positions and 29 election results. The English articles were read by eye, and other fields come from Wikipedia in other languages or Wikidata. Every record cites the revision used.
+- **From the press and archives**: 19 more leaders and 2 founders that the Wikipedia articles of the parties do not name, from newspapers, Burmese election documents, a party database and other Wikipedia articles.
 - **Corrected**: the leaders of `ng-unpp` (vandalism on Wikipedia) and `np-rjpn` were wrong, and `ba-croatian-coalition` ran two names together. `tw-china-democratic-socialist-party`, `ru-ovr`, `kh-human-rights-party` and `mm-rakhine-nationalities-development-party` showed template code as their native name.
 - **Logos**: nine more, each looked at before adding.
 
