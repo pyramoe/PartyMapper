@@ -83,7 +83,8 @@ export function withIdeologies(party, byLabel, evidence, edited) {
   const record = (map, tag, basis) => { (map.get(tag) ?? map.set(tag, []).get(tag)).push(basis); };
   const ended = [];
   for (const claim of evidence?.claims ?? []) {
-    if (claim.confidence === 'low') continue;
+    // A low-confidence claim shows only when the organization says it itself, for example in its name.
+    if (claim.confidence === 'low' && claim.basis !== 'self-declared') continue;
     const { ideologies, ...basis } = claim;
     for (const tag of ideologies) record(claim.period === 'historical' ? past : current, tag, basis);
   }
