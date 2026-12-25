@@ -1299,7 +1299,7 @@
         "label": "Official website"
       },
       {
-        "label": "Åland Centre · Wikipedia infobox",
+        "label": "Åland Centre · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978628",
         "checkedAt": "2026-12-23"
       }
@@ -1365,7 +1365,10 @@
     ],
     "governmentRole": "government",
     "leader": "Annika Hambrudd (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Karl-Anders Bergman"
+    ]
   },
   {
     "id": "ax-obunden",
@@ -1405,7 +1408,7 @@
         "label": "Official website"
       },
       {
-        "label": "Non-aligned Coalition · Wikipedia infobox",
+        "label": "Non-aligned Coalition · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978646",
         "checkedAt": "2026-12-23"
       }
@@ -1463,7 +1466,10 @@
     "splitFrom": [
       "Åland Centre"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Bert Häggblom"
+    ]
   },
   {
     "id": "ax-s",
@@ -1818,7 +1824,7 @@
         "checkedAt": "2026-12-18"
       },
       {
-        "label": "Reform Jersey · Wikipedia infobox",
+        "label": "Reform Jersey · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389018731",
         "checkedAt": "2026-12-23"
       }
@@ -1858,7 +1864,11 @@
     "governmentRole": "main-government",
     "governmentBasis": "largest-cabinet-party",
     "leader": "Sam Mézec",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Montfort Tadier",
+      "Sam Mézec"
+    ]
   },
   {
     "id": "je-people-first",
@@ -3899,6 +3909,11 @@
         "label": "Le Progrès (Réunion) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034243",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · founders",
+        "url": "https://www.wikidata.org/wiki/Q112805929",
+        "checkedAt": "2026-12-25"
       }
     ],
     "regions": [],
@@ -3915,6 +3930,12 @@
     "qid": "Q112805929",
     "splitFrom": [
       "Socialist Party"
+    ],
+    "founders": [
+      "Patrick Lebreton",
+      "Jean-Claude Fruteau",
+      "Jean-Jacques Vlody",
+      "Michel Vergoz"
     ]
   },
   {
@@ -4347,7 +4368,7 @@
         "url": "https://en.wikipedia.org/wiki/The_Loyalists_(New_Caledonia)"
       },
       {
-        "label": "The Loyalists (New Caledonia) · Wikipedia infobox",
+        "label": "The Loyalists (New Caledonia) · Wikipedia infobox, leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391130325",
         "checkedAt": "2026-12-23"
       }
@@ -4359,7 +4380,9 @@
     "qid": "Q124809433",
     "predecessors": [
       "Future with Confidence"
-    ]
+    ],
+    "leaderAsOf": "2026-12-25",
+    "leader": "Sonia Backès"
   },
   {
     "id": "ncl-rassemblement",
@@ -4392,7 +4415,7 @@
         "retrievedAt": "2026-12-17T13:43:30.711Z"
       },
       {
-        "label": "The Rally (New Caledonia) · Wikipedia infobox",
+        "label": "The Rally (New Caledonia) · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982708",
         "checkedAt": "2026-12-23"
       }
@@ -4420,6 +4443,9 @@
         "checkedAt": "2026-12-23",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747628"
       }
+    ],
+    "founders": [
+      "Jacques Lafleur"
     ]
   },
   {
@@ -4467,7 +4493,7 @@
         "url": "https://www.wikidata.org/wiki/Q2934607?oldid=2535620058"
       },
       {
-        "label": "Caledonia Together · Wikipedia infobox",
+        "label": "Caledonia Together · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389005260",
         "checkedAt": "2026-12-23"
       }
@@ -4482,7 +4508,10 @@
     "headquarters": [
       "Nouméa"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Philippe Gomès"
+    ]
   },
   {
     "id": "ncl-uc",
@@ -4691,7 +4720,7 @@
         "url": "https://en.wikipedia.org/wiki/Oceanian_Awakening"
       },
       {
-        "label": "Oceanian Awakening · Wikipedia infobox",
+        "label": "Oceanian Awakening · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035030",
         "checkedAt": "2026-12-24"
       }
@@ -4705,6 +4734,9 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Nouméa"
+    ],
+    "founders": [
+      "Milakulo Tukumuli"
     ]
   },
   {
@@ -4808,7 +4840,7 @@
         "url": "https://en.wikipedia.org/wiki/T%C4%81vini_Huira%CA%BBatira"
       },
       {
-        "label": "Tāvini Huiraʻatira · Wikipedia infobox",
+        "label": "Tāvini Huiraʻatira · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979907",
         "checkedAt": "2026-12-23"
       }
@@ -4823,7 +4855,10 @@
     "headquarters": [
       "Tahiti"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Oscar Temaru"
+    ]
   },
   {
     "id": "pf-tapura",
@@ -5967,7 +6002,7 @@
         "checkedAt": "2026-12-23"
       },
       {
-        "label": "Caledonian People's Movement · Wikipedia infobox",
+        "label": "Caledonian People's Movement · Wikipedia infoboxdersounders, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035012",
         "checkedAt": "2026-12-23"
       },
@@ -5994,7 +6029,10 @@
       "The Rally"
     ],
     "leaderAsOf": "2026-12-01",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "founders": [
+      "Gaël Yanno"
+    ]
   },
   {
     "id": "ncl-national-rally",

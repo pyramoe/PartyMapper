@@ -449,7 +449,7 @@
       "position": "right",
       "sources": [
         {
-          "label": "Wikipedia · Production and Labour",
+          "label": "Wikipedia · Production and Labour, founders",
           "url": "https://en.wikipedia.org/w/index.php?oldid=1388989372"
         },
         {
@@ -481,7 +481,10 @@
           "url": "https://www.diputados.gov.ar/diputados/"
         }
       ],
-      "governmentRole": "support"
+      "governmentRole": "support",
+      "founders": [
+        "Roberto Basualdo"
+      ]
     },
     "ar-fuerza-patria": {
       "listed": [
@@ -723,7 +726,7 @@
       "position": "centre",
       "sources": [
         {
-          "label": "Wikipedia · SER Santa Cruz",
+          "label": "Wikipedia · SER Santa Cruz, founders",
           "url": "https://en.wikipedia.org/w/index.php?oldid=1389036763"
         },
         {
@@ -759,6 +762,9 @@
       "governmentRole": "support",
       "aliases": [
         "SER Santa Cruz"
+      ],
+      "founders": [
+        "Claudio Vidal"
       ]
     },
     "ar-mpn": {
@@ -4114,7 +4120,7 @@
       "position": "centre",
       "sources": [
         {
-          "label": "Wikipedia · FijiFirst",
+          "label": "Wikipedia · FijiFirst, leader, founders",
           "url": "https://en.wikipedia.org/w/index.php?oldid=1389018306"
         },
         {
@@ -4135,6 +4141,11 @@
           "url": "https://www.fijitimes.com.fj/fijifirst-party-is-no-more/",
           "label": "Fiji Times · winding-up order",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (de, CC BY-SA 4.0) · FijiFirst · headquarters",
+          "url": "https://de.wikipedia.org/w/index.php?oldid=253053029",
+          "checkedAt": "2026-12-25"
         }
       ],
       "previousStatus": "dissolved",
@@ -4162,7 +4173,14 @@
           "source": "https://en.wikipedia.org/wiki/FijiFirst"
         }
       ],
-      "website": "https://fijifirst.com"
+      "website": "https://fijifirst.com",
+      "headquarters": [
+        "Suva"
+      ],
+      "founders": [
+        "Frank Bainimarama"
+      ],
+      "leader": "Frank Bainimarama"
     },
     "fi-kok": {
       "listed": [
@@ -5086,9 +5104,15 @@
           "label": "Spanish Wikipedia (CC BY-SA 4.0) · headquarters",
           "url": "https://es.wikipedia.org/w/index.php?oldid=176385702",
           "checkedAt": "2026-12-24"
+        },
+        {
+          "label": "English Wikipedia (CC BY-SA 4.0) · Transitional Presidential Council · leader",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388323046",
+          "checkedAt": "2026-12-25"
         }
       ],
-      "headquarters": "Port-au-Prince"
+      "headquarters": "Port-au-Prince",
+      "leader": "Laurent Saint-Cyr"
     },
     "ht-fl": {
       "listed": [
@@ -7312,7 +7336,7 @@
       ],
       "sources": [
         {
-          "label": "Wikipedia · Movement for Democracy and Growth",
+          "label": "Wikipedia · Movement for Democracy and Growth, leader",
           "url": "https://en.wikipedia.org/w/index.php?oldid=1389034338"
         },
         {
@@ -7369,7 +7393,9 @@
         "Nairobi"
       ],
       "founded": "2016-12-07",
-      "governmentRole": "government"
+      "governmentRole": "government",
+      "leaderAsOf": "2026-12-25",
+      "leader": "David Ochieng Ouma"
     },
     "ke-tua": {
       "listed": [
@@ -9653,7 +9679,7 @@
       ],
       "sources": [
         {
-          "label": "Wikipedia · Șor Party",
+          "label": "Wikipedia · Șor Party, leader",
           "url": "https://en.wikipedia.org/w/index.php?oldid=1388980751"
         },
         {
@@ -9724,7 +9750,8 @@
         "type": "Ban or restriction",
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
       },
-      "notes": "Former affiliation: European Conservatives and Reformists Party (2018–2022)."
+      "notes": "Former affiliation: European Conservatives and Reformists Party (2018–2022).",
+      "leader": "Ilan Shor"
     },
     "md-revival": {
       "listed": [
@@ -11493,9 +11520,17 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q130348977?oldid=2536016822"
+        },
+        {
+          "label": "English Wikipedia (CC BY-SA 4.0) · 2028 Philippine presidential election · founders",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393134141",
+          "checkedAt": "2026-12-25"
         }
       ],
-      "abbreviation": "Alyansa"
+      "abbreviation": "Alyansa",
+      "founders": [
+        "Bongbong Marcos"
+      ]
     },
     "ph-pfp": {
       "listed": [
@@ -14064,10 +14099,19 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q66578996?oldid=2544483436"
+        },
+        {
+          "label": "Wikidata (CC0) · leader, headquarters",
+          "url": "https://www.wikidata.org/wiki/Q66578996",
+          "checkedAt": "2026-12-25"
         }
       ],
       "abbreviation": "TSC",
-      "websiteEvidence": "Reported website"
+      "websiteEvidence": "Reported website",
+      "headquarters": [
+        "Khartoum"
+      ],
+      "leader": "Abdel Fattah al-Burhan"
     },
     "sd-government-of-peace-and-unity": {
       "listed": [
@@ -17454,9 +17498,15 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q65154477?oldid=2343056494"
+        },
+        {
+          "label": "English Wikipedia (CC BY-SA 4.0) · 2019 New Caledonian legislative election · leader",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385790638",
+          "checkedAt": "2026-12-25"
         }
       ],
-      "websiteEvidence": "Reported website"
+      "websiteEvidence": "Reported website",
+      "leader": "Virginie Ruffenach"
     },
     "ncl-ce": {
       "listed": [
