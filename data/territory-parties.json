@@ -3055,7 +3055,7 @@
         "label": "Official website"
       },
       {
-        "label": "Wikidata (CC0) · wikipedia",
+        "label": "Wikidata (CC0) · wikipedia · organizationType",
         "url": "https://www.wikidata.org/wiki/Q22350293?oldid=2175477331"
       },
       {
@@ -3099,7 +3099,8 @@
     "headquarters": [
       "North Nicosia"
     ],
-    "leaderAsOf": "2026-12-16"
+    "leaderAsOf": "2026-12-16",
+    "organizationType": "political party"
   },
   {
     "id": "nc-tdp",
@@ -3498,7 +3499,7 @@
         "url": "https://en.wikipedia.org/wiki/Guianese_Socialist_Party"
       },
       {
-        "label": "Wikidata (CC0) · wikipedia",
+        "label": "Wikidata (CC0) · wikipedia · organizationType",
         "url": "https://www.wikidata.org/wiki/Q3366765?oldid=2549847345"
       },
       {
@@ -3520,7 +3521,8 @@
     "splitFrom": [
       "SFIO"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "organizationType": "political party"
   },
   {
     "id": "gf-walwari",
@@ -3899,7 +3901,7 @@
     "englishName": "The Progress",
     "abbreviation": "LP",
     "color": "#F43F5E",
-    "founded": "2013",
+    "founded": "2013-03-03",
     "position": "centre-left",
     "ideologies": [
       "Socialism",
@@ -3919,7 +3921,7 @@
         "checkedAt": "2026-12-22"
       },
       {
-        "label": "Wikidata (CC0) · identity",
+        "label": "Wikidata (CC0) · identity · founded",
         "url": "https://www.wikidata.org/wiki/Q112805929?oldid=2492032129",
         "retrievedAt": "2026-12-23T03:49:05.171Z"
       },
@@ -4681,7 +4683,7 @@
         "url": "https://en.wikipedia.org/wiki/Party_of_Kanak_Liberation"
       },
       {
-        "label": "Wikidata (CC0) · wikipedia",
+        "label": "Wikidata (CC0) · wikipedia · organizationType",
         "url": "https://www.wikidata.org/wiki/Q3366347?oldid=2433209543"
       },
       {
@@ -4700,7 +4702,8 @@
     "headquarters": [
       "Nouméa"
     ],
-    "leaderAsOf": "2025-09-22"
+    "leaderAsOf": "2025-09-22",
+    "organizationType": "political party"
   },
   {
     "id": "ncl-upm",
@@ -4838,6 +4841,10 @@
         "label": "Labour Party (New Caledonia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389001000",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q283184?oldid=2517414221",
+        "label": "Wikidata (CC0) · organizationType"
       }
     ],
     "regions": [],
@@ -4862,7 +4869,8 @@
     "headquarters": [
       "Nouméa"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "organizationType": "political party"
   },
   {
     "id": "pf-tavini",
@@ -5529,7 +5537,7 @@
         "url": "https://en.wikipedia.org/wiki/Republican_Party_of_Guam"
       },
       {
-        "label": "Wikidata (CC0) · aliases",
+        "label": "Wikidata (CC0) · aliases · organizationType",
         "url": "https://www.wikidata.org/wiki/Q7314652?oldid=2270629571",
         "retrievedAt": "2026-12-17T13:43:30.714Z"
       },
@@ -5562,7 +5570,8 @@
     "predecessors": [
       "Territorial Party"
     ],
-    "leaderAsOf": "2026-12-07"
+    "leaderAsOf": "2026-12-07",
+    "organizationType": "political party"
   },
   {
     "id": "gu-dem",
@@ -5614,7 +5623,7 @@
         "url": "https://en.wikipedia.org/wiki/Democratic_Party_of_Guam"
       },
       {
-        "label": "Wikidata (CC0) · aliases",
+        "label": "Wikidata (CC0) · aliases · organizationType",
         "url": "https://www.wikidata.org/wiki/Q5255716?oldid=2542554654",
         "retrievedAt": "2026-12-17T13:41:29.858Z"
       },
@@ -5648,7 +5657,8 @@
     "predecessors": [
       "Popular Party"
     ],
-    "leaderAsOf": "2026-12-14"
+    "leaderAsOf": "2026-12-14",
+    "organizationType": "political party"
   },
   {
     "id": "mp-ind",
@@ -5799,7 +5809,7 @@
         "url": "https://en.wikipedia.org/wiki/Democratic_Party_of_the_Northern_Mariana_Islands"
       },
       {
-        "label": "Wikidata (CC0) · aliases",
+        "label": "Wikidata (CC0) · aliases · organizationType",
         "url": "https://www.wikidata.org/wiki/Q5255688?oldid=2508596331",
         "retrievedAt": "2026-12-17T13:41:31.307Z"
       },
@@ -5841,7 +5851,8 @@
     "predecessors": [
       "Popular Party"
     ],
-    "leaderAsOf": "2026-12-14"
+    "leaderAsOf": "2026-12-14",
+    "organizationType": "political party"
   },
   {
     "id": "as-nonpartisan",

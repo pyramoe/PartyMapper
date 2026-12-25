@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Party types, article links and dates, 26 December 2026
+
+Of 3,124 profiles updated, 1,416 are active and 299 have a positive seat count in at least one representation record. Added 2,666 organization types and expanded Wikipedia links on 561 profiles. Replaced year-only entries with exact dates for 258 foundings and 19 dissolutions. These dates refine existing years. They do not fill unknown years. Items without a matching article or with ambiguous dates were left out of the corresponding updates.
+
 ## Further membership coverage, 25 December 2026
 
 The catalog now has figures for 1,108 of 8,476 active profiles and 1,163 across all statuses. This pass filled 22 profiles with national seats and one additional profile with regional seats. Of the 1,603 active profiles linked to national seats, 537 have figures and 1,066 remain blank.

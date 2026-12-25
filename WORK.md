@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Party types, article links and dates, 26 December 2026
+
+Matched unique Wikidata IDs against an existing Wikipedia title on the same item. Added a party category only where the sole instance claim and the English name both indicate a party, screening for alliance and list names. Appended English or local-language articles after existing links. For dates, required a single unqualified Gregorian day matching the recorded year. The source on each row links to the Wikidata revision used. Status, activity evidence and parliamentary totals are unchanged.
+
 ## 2026-12-25 Significant parties, sixth round
 
 - Searched news for the founders of active parties. Added 29 founder lists.
