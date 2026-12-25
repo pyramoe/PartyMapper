@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Membership sources and remaining gaps, 25 December 2026
+
+Of 1,603 active profiles linked to seats in current national chambers, 515 now have membership figures and 1,088 remain blank. This pass added 42 national and six additional regional parliamentary profiles. Overall, 1,069 of 8,476 active profiles have counts, with 1,124 across all statuses.
+
+These totals count profiles. The Irish and UK Sinn Féin entries share one all-island estimate. The Paraguayan party rolls identify registered affiliates eligible for internal elections, so those figures are lower bounds. Japan’s DPFP count covers registered ordinary and special members and excludes supporters. Source labels describe the scope of narrower counts. No figures were inferred from voter turnout or combined member and supporter totals. Remaining gaps include parties that publish only those combined figures and groups without separate membership rolls.
+
 ## Parliamentary membership coverage, 25 December 2026
 
 Membership is recorded for 999 of 8,476 active organizations and 1,054 profiles overall. This pass filled 45 of the 1,175 gaps among active organizations linked to seats in current national chambers. The remaining 1,130 include parliamentary groups and electoral alliances without a separate published roll.

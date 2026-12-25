@@ -53391,13 +53391,28 @@
         "url": "https://ipel.tsje.gov.py/pdf/PARTIDOS%20POLITICOS%20PARTICIPANTES%20ELECCIONES%202026-%2032%20PARTIDOS%20POLITICOS.pdf#page=1",
         "label": "TSJE Paraguay · 2026 internal elections, party 11",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Membership · TSJE · 2026 internas, registered affiliates on party roll (lower bound)",
+        "url": "https://onafip.tsje.gov.py/mesas-electores",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "ABC Color · 2026 party rolls count affiliated members, before voting",
+        "url": "https://www.abc.com.py/politica/2026/06/01/internas-padron-queda-en-4661047-electores-y-mas-partidos-suben-en-afiliados/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "internationalAffiliations": [
       "FSP / São Paulo Forum"
     ],
     "abbreviation": "PPC",
-    "verifiedAt": "2026-12-21"
+    "verifiedAt": "2026-12-21",
+    "membership": {
+      "count": 12395,
+      "date": "2026-06",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "py-org-1603",

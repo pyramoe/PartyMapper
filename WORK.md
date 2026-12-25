@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Membership sources for parliamentary parties, 25 December 2026
+
+Prioritized active parliamentary parties in democracies and added the latest post-2020 membership figure found for 70 previously blank profiles across 23 countries. Checked the dates of the counts in the original language, including the distinction between all members and dues payers in Finland and the 2018 chart in Luxembourg’s 2023 fact sheet. Excluded the latter. Moldova’s public register supplied ten dated party declarations. Paraguay’s election authority and local reporting document the affiliation rolls.
+
+Verified the counts, dates, qualifiers and source links against the merged catalog and checked each changed profile against the previous version. Existing membership entries and identifiers are unchanged.
+
 ## Parliamentary membership research, 25 December 2026
 
 Checked active profiles with missing counts, starting with parties linked to seats in the current national chambers. Added 61 dated membership records across 21 countries, including 45 parliamentary parties. Each has one source link and the latest post-2020 figure located. The sources include Slovak annual filings, Kenyan audited party reports, party announcements and local-language reporting. Checked the new counts and citations against the merged catalog.
