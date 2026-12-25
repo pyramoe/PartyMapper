@@ -1653,6 +1653,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
         "url": "https://es.wikipedia.org/w/index.php?oldid=170651910",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Australian Electoral Commission · party register",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/Party_Registration/Registered_parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -1672,7 +1677,9 @@
     ],
     "predecessors": [
       "No Pokies"
-    ]
+    ],
+    "leader": "Rebekha Sharkie",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "au-jln",
@@ -2437,6 +2444,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christianity_in_Australia"
+      },
+      {
+        "label": "Australian Electoral Commission · party register",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/Party_Registration/Registered_parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -2489,6 +2501,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1326389026",
         "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Perth"
     ]
   },
   {
@@ -6871,6 +6886,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · headquarters",
         "url": "https://de.wikipedia.org/w/index.php?oldid=272599216",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · leadership",
+        "url": "https://allianceparty.nz/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -6888,7 +6908,9 @@
     ],
     "headquarters": [
       "Christchurch"
-    ]
+    ],
+    "leader": "Victor Billot",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "nz-mana",
@@ -40035,6 +40057,11 @@
         "label": "Better Together Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390990126",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Australian Electoral Commission · party register",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/Party_Registration/Registered_parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -40048,7 +40075,10 @@
     "membership": {
       "count": 1556,
       "date": "2025"
-    }
+    },
+    "headquarters": [
+      "Melbourne"
+    ]
   },
   {
     "id": "nz-fpp",
@@ -245130,7 +245160,13 @@
       "IALP / International Alliance of Libertarian Parties"
     ],
     "website": "https://partidolibertario.pt/",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Party website · address",
+        "url": "https://partidolibertario.pt/",
+        "checkedAt": "2026-12-25"
+      }
+    ],
     "logoUrl": "/data/logos/9af9785bc8d3f2108844a412c3a0777734f07f8ccb6a8899845f37ef7b6424fe.svg",
     "nativeName": "Partido Libertário",
     "reportedStatus": "active",
@@ -245144,6 +245180,9 @@
     ],
     "sourceNotes": [
       "International Alliance of Libertarian Parties"
+    ],
+    "headquarters": [
+      "Lisbon"
     ]
   },
   {
@@ -247469,7 +247508,13 @@
     ],
     "website": "https://www.pardem.org/",
     "logoUrl": "/data/logos/a524e923db0e7aa2537f517b8ce17cf62cf8b8df6a38cfb3332e73c3975de4bd.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Annuaire des entreprises (France) · party register",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/819676222",
+        "checkedAt": "2026-12-25"
+      }
+    ],
     "nativeName": "Parti de la démondialisation",
     "reportedStatus": "active",
     "quality": "needs-review",
@@ -247482,6 +247527,9 @@
     ],
     "sourceNotes": [
       "International Peoples' Assembly"
+    ],
+    "headquarters": [
+      "Rosporden"
     ]
   },
   {
@@ -255617,9 +255665,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Tirana"
+    ]
   },
   {
     "id": "ad-peu",
@@ -255707,10 +255763,25 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.paneuropa.at/",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
     "governmentRole": "extraparliamentary",
-    "qid": "Q106957263"
+    "qid": "Q106957263",
+    "headquarters": [
+      "Vienna"
+    ],
+    "leader": "Rainhard Kloucek",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "be-peu",
@@ -255843,9 +255914,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Sofia"
+    ]
   },
   {
     "id": "hr-peu",
@@ -255888,9 +255967,24 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.hpeu.hr/",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Zagreb"
+    ],
+    "leader": "Pavo Barišić",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "cz-peu",
@@ -255933,9 +256027,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Prague"
+    ]
   },
   {
     "id": "ee-peu",
@@ -255978,9 +256080,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Tartu"
+    ]
   },
   {
     "id": "fi-peu",
@@ -256023,9 +256133,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Turku"
+    ]
   },
   {
     "id": "fr-peu",
@@ -256068,9 +256186,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Paris"
+    ]
   },
   {
     "id": "fr-lafederation",
@@ -256154,10 +256280,25 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.paneuropa.org/",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
     "governmentRole": "extraparliamentary",
-    "qid": "Q112134747"
+    "qid": "Q112134747",
+    "headquarters": [
+      "Munich"
+    ],
+    "leader": "Bernd Posselt",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "hu-peu",
@@ -256245,9 +256386,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Trieste"
+    ]
   },
   {
     "id": "it-peu-st",
@@ -256289,9 +256438,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Bolzano"
+    ]
   },
   {
     "id": "xk-peu",
@@ -256469,9 +256626,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Podgorica"
+    ]
   },
   {
     "id": "mk-peu",
@@ -256559,9 +256724,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Gliwice"
+    ]
   },
   {
     "id": "pt-peu",
@@ -256649,9 +256822,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Bucharest"
+    ]
   },
   {
     "id": "sm-peu",
@@ -256784,9 +256965,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Bratislava"
+    ]
   },
   {
     "id": "si-peu",
@@ -256829,9 +257018,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Ljubljana"
+    ]
   },
   {
     "id": "es-peu",
@@ -256874,9 +257071,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Móstoles"
+    ]
   },
   {
     "id": "se-peu",
@@ -256933,10 +257138,18 @@
         "label": "Svenska Paneuropaföreningen · history and objectives",
         "url": "https://www.paneuropa.se/p/vusion-verksamhet.html",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
     "founded": "1992",
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Stockholm"
+    ]
   },
   {
     "id": "ch-peu",
@@ -256979,9 +257192,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paneuropean_Union"
+      },
+      {
+        "label": "International Paneuropean Union · member organizations",
+        "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Bulle"
+    ]
   },
   {
     "id": "ua-peu",
@@ -257307,9 +257528,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Volt_Europa"
+      },
+      {
+        "label": "Party website · leadership",
+        "url": "https://voltireland.org/",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "leader": "Nina van den Bergh, Thijs Panneman",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "it-volt",
@@ -260245,9 +260473,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Europe%E2%80%93Democracy%E2%80%93Esperanto"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://ede-hu.hupont.hu/",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Alsóörs"
+    ]
   },
   {
     "id": "pl-ede",
@@ -261293,9 +261529,18 @@
     "sourceNotes": [
       "Anarkismo Network (2025 history); ICOA / ECOA / CALA directories"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Party website · address",
+        "url": "https://www.dieplattform.org/",
+        "checkedAt": "2026-12-25"
+      }
+    ],
     "governmentRole": "extraparliamentary",
-    "qid": "Q103948708"
+    "qid": "Q103948708",
+    "headquarters": [
+      "Dortmund"
+    ]
   },
   {
     "id": "gr-ao",
@@ -271019,6 +271264,16 @@
         "label": "Membership · Piratenpartei Deutschland, Mitgliederstatistik by Landesverband",
         "url": "https://finanzen.piratenpartei.de/statistik.php",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.piratenpartei-bayern.de/",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · leadership",
+        "url": "https://www.piratenpartei-bayern.de/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "distinctOrganization": true,
@@ -271032,7 +271287,12 @@
     "membership": {
       "count": 700,
       "date": "2026-12-23"
-    }
+    },
+    "headquarters": [
+      "Nuremberg"
+    ],
+    "leader": "Steve Lang",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "de-bb-piraten",
@@ -271071,6 +271331,16 @@
         "label": "Membership · Piratenpartei Deutschland, Mitgliederstatistik by Landesverband",
         "url": "https://finanzen.piratenpartei.de/statistik.php",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.piratenbrandenburg.de/",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · leadership",
+        "url": "https://www.piratenbrandenburg.de/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "distinctOrganization": true,
@@ -271084,7 +271354,12 @@
     "membership": {
       "count": 201,
       "date": "2026-12-23"
-    }
+    },
+    "headquarters": [
+      "Potsdam"
+    ],
+    "leader": "Sebastian Krone",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "de-potsdam-piraten",
@@ -271118,6 +271393,11 @@
         "label": "PPI · observer member",
         "url": "https://pp-international.net/pirate-parties/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://wiki.piratenbrandenburg.de/Potsdam/Vorstand",
+        "checkedAt": "2026-12-25"
       }
     ],
     "distinctOrganization": true,
@@ -271127,6 +271407,9 @@
     ],
     "internationalAffiliations": [
       "PPI / Pirate Parties International"
+    ],
+    "headquarters": [
+      "Potsdam"
     ]
   },
   {
@@ -271161,6 +271444,16 @@
         "label": "Membership · Piratenpartei Deutschland, Mitgliederstatistik by Landesverband",
         "url": "https://finanzen.piratenpartei.de/statistik.php",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://berlin.piratenpartei.de/",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · leadership",
+        "url": "https://berlin.piratenpartei.de/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "distinctOrganization": true,
@@ -271171,7 +271464,12 @@
     "membership": {
       "count": 243,
       "date": "2026-12-23"
-    }
+    },
+    "headquarters": [
+      "Berlin"
+    ],
+    "leader": "Sebastian Fichte",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "de-he-piraten",
@@ -271205,6 +271503,11 @@
         "label": "Membership · Piratenpartei Deutschland, Mitgliederstatistik by Landesverband",
         "url": "https://finanzen.piratenpartei.de/statistik.php",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.piratenpartei-hessen.de/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "distinctOrganization": true,
@@ -271215,7 +271518,10 @@
     "membership": {
       "count": 246,
       "date": "2026-12-23"
-    }
+    },
+    "headquarters": [
+      "Frankfurt am Main"
+    ]
   },
   {
     "id": "de-ni-piraten",
@@ -271293,6 +271599,16 @@
         "label": "Membership · Piratenpartei Deutschland, Mitgliederstatistik by Landesverband",
         "url": "https://finanzen.piratenpartei.de/statistik.php",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.piratenpartei-nrw.de/",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · leadership",
+        "url": "https://www.piratenpartei-nrw.de/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "distinctOrganization": true,
@@ -271303,7 +271619,12 @@
     "membership": {
       "count": 1094,
       "date": "2026-12-23"
-    }
+    },
+    "headquarters": [
+      "Düsseldorf"
+    ],
+    "leader": "Ann Keddi",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "by-mff",
@@ -294846,6 +295167,11 @@
         "label": "Bulgarians in Hungary · Government of Hungary",
         "url": "https://emberijogok.kormany.hu/ethnic-bulgarians-in-hungary",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Budapest city council · paper on the Bulgarian community",
+        "url": "https://service-einfoszab.budapest.hu/api/dvd/205569",
+        "checkedAt": "2026-12-25"
       }
     ],
     "listLeader": "Muszev Dimitrov Dancso",
@@ -294856,6 +295182,9 @@
     "leader": "Tanev Dimiter",
     "wikipedia": [
       "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1gi_Bolg%C3%A1rok_Egyes%C3%BClete"
+    ],
+    "headquarters": [
+      "Budapest"
     ]
   },
   {
@@ -363251,7 +363580,7 @@
     "status": "defunct",
     "manualSelectable": true,
     "founded": "1994-10-22",
-    "dissolved": "2016",
+    "dissolved": "2016-12-05",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "leader": "Zlatko Klarić",
@@ -363347,6 +363676,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1249902?oldid=2343087635",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Ministry of Justice (Croatia) · party register",
+        "url": "https://registri-npo-mpu.gov.hr/#!stranke",
+        "checkedAt": "2026-12-25"
       }
     ]
   },
