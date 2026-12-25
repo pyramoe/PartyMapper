@@ -256448,9 +256448,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Volt_Europa"
+      },
+      {
+        "label": "Brønnøysund Register Centre · party register",
+        "url": "https://data.brreg.no/enhetsregisteret/api/enheter/835685772",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "leader": "Markus Buschmann",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Søgne"
+    ]
   },
   {
     "id": "sk-volt",
@@ -286163,10 +286173,18 @@
         "label": "Shared Horizon · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389037313",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.orizzontecomune.com/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Franco Cuccureddu",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Sassari"
+    ]
   },
   {
     "id": "it-sinistra-futura",
@@ -286226,6 +286244,11 @@
         "label": "Future Left (Sardinia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389037284",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.sinistrafutura.it/dichiarazione-sulla-privacy-ue/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Luca Pizzuto",
@@ -286233,7 +286256,10 @@
       "Article One",
       "Italian Left"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Oristano"
+    ]
   },
   {
     "id": "it-sardegna-20venti",
@@ -286565,9 +286591,17 @@
         "label": "Official website",
         "url": "https://www.listafedriga.it/",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.listafedriga.it/wp-content/uploads/2023/06/statuto.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "website": "https://www.listafedriga.it/"
+    "website": "https://www.listafedriga.it/",
+    "headquarters": [
+      "Trieste"
+    ]
   },
   {
     "id": "it-onda",
@@ -286595,8 +286629,21 @@
         "label": "Regional Council of Trentino-Alto Adige/Südtirol · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Regional_Council_of_Trentino-Alto_Adige/S%C3%BCdtirol",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Il Dolomiti · report on Onda",
+        "url": "https://www.ildolomiti.it/politica/2026/il-pd-con-onda-degasperi-non-aspettiamo-nessuno-a-trento-dobbiamo-cambiare-atteggiamento-si-mettano-daccordo-tra-di-loro-in-provincia-e-comune",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "l’Adige · report on the founding congress",
+        "url": "https://www.ladige.it/cronaca/ecco-onda-obiettivo-le-elezioni-provinciali-2023-sul-filo-conduttore-di-ambiente-lavoro-e-stato-sociale-eaqx0asf",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Filippo Degasperi",
+    "leaderAsOf": "2026-12-25",
+    "founded": "2022"
   },
   {
     "id": "es-esquerra-menorca",
@@ -289570,6 +289617,11 @@
         "label": "Party platform",
         "url": "http://landspartietsvenskasamer.com/wp/var-politik/",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "http://landspartietsvenskasamer.com/wp/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "governmentRole": "opposition",
@@ -289578,7 +289630,10 @@
       "Outside the five-party majority formed in the Swedish Sámi Parliament in November 2025."
     ],
     "notes": "Formed before the 2001 election from Landsförbundet Svenska Samer. In 2005 it cooperated with Jakt- och Fiskesamerna instead of running its own list.",
-    "leader": "Marie Persson Njajta, Naadja Edlund Östergren"
+    "leader": "Marie Persson Njajta, Naadja Edlund Östergren",
+    "headquarters": [
+      "Tärnaby"
+    ]
   },
   {
     "id": "se-samerna",
@@ -294073,9 +294128,16 @@
         "label": "National Roma election result · Infostart",
         "url": "https://infostart.hu/belfold/2024/06/12/haromnegyedes-gyozelem-a-roma-nemzetisegi-valasztason",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Economx · report on the association",
+        "url": "https://www.economx.hu/belfold/2024/01/16/farkas-florian-sztojka-attila-roma-nemzetisegi-valasztas-783530/",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "listLeader": "Sztojka Attila"
+    "listLeader": "Sztojka Attila",
+    "leader": "Attila Sztojka",
+    "leaderAsOf": "2024-01-16"
   },
   {
     "id": "hu-roma-polgarjogi-mozgalom-baz",
@@ -294180,9 +294242,17 @@
         "label": "2024 National Romanian Self-Government election · National Election Office · 2024 national minority lists · National Election Office",
         "url": "https://vtr.valasztas.hu/nemz2024",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Federal Union of European Nationalities · member page",
+        "url": "https://old.fuen.org/european-minorities/members/map/m/single/show/member/cultural-union-of-the-romanians-in-hungary",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "listLeader": "Kozma György"
+    "listLeader": "Kozma György",
+    "headquarters": [
+      "Gyula"
+    ]
   },
   {
     "id": "hu-osszefogas-romanokert",
@@ -294921,10 +294991,20 @@
         "label": "2025 Norwegian Sámi parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Brønnøysund Register Centre · party register",
+        "url": "https://data.brreg.no/enhetsregisteret/api/enheter/971408413",
+        "checkedAt": "2026-12-25"
       }
     ],
     "color": "#0F766E",
-    "qid": "Q3358656"
+    "qid": "Q3358656",
+    "leader": "Ingvi Jan Luthersson",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Langfjordhamn"
+    ]
   },
   {
     "id": "pg-our",
@@ -365064,12 +365144,16 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · website",
         "url": "https://de.wikipedia.org/w/index.php?oldid=252924057",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Page about the party",
+        "url": "https://konstytucje.pl/wiosna-biedronia-historia-polityka-partii-roberta-biedronia-anegdoty-i-wydarzenia/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into New Left in 2021."
-    ],
-    "website": "https://konstytucje.pl/wiosna-biedronia-historia-polityka-partii-roberta-biedronia-anegdoty-i-wydarzenia/"
+    ]
   },
   {
     "id": "lk-slpfa",

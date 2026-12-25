@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## Party registers and party websites for NATO, OECD and EU countries, 25 December 2026
+
+Filled about 120 fields from the registers of Germany, Norway, Ireland and Canada, the parties' own websites and local press, starting with the parties that hold seats. Fourteen Canadian provincial parties now have a leader and headquarters and count as active. The United Party of Canada is now the Reforge Party, as in the Elections Canada register, under the same ID. Uniti per Alessandra Todde shows its ballot symbol instead of a wordmark.
+
+Twenty entries used a news article, a list or a register page as their website. Those links moved to the sources. L'Après and Drito now link to their own sites; L'Après had linked to a charity of the same name.
+
+Registered dates of state and city branches of the Pirate Party of Germany were left out, because the register gives the date of the federal party. The United Kingdom register gives registration dates, not founding dates, so it was not used. `scripts/keep-details.mjs` now keeps values sourced from registers and party websites when a data file is rebuilt.
+
 ## Further membership research, 25 December 2026
 
 Filled 39 previously blank active profiles in 21 countries, starting with parliamentary parties in democracies. Retained the latest figure located for each profile dated from 2021 onward. Sources include party accounts, annual reports, internal membership rolls and interviews in local languages. Existing counts and activity evidence are unchanged.

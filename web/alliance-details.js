@@ -4,7 +4,7 @@
 // ID, language and revision, article, fields.
 export const allianceDetails = [
   ['au-coalition', 'en', 1389966951, 'Liberal–National Coalition',
-    { leader: 'Angus Taylor', leaderAsOf: '2026-12-06' }],
+    { leader: 'Angus Taylor', leaderAsOf: '2026-12-06', headquarters: ['Canberra'] }],
   ['br-psol-rede', 'en', 1393016166, 'PSOL REDE Federation',
     { governmentRole: 'government', leader: 'Juliano Medeiros', leaderAsOf: '2026-12-23' }],
   ['my-ph', 'en', 1393023339, 'Pakatan Harapan',
@@ -80,7 +80,7 @@ export const allianceDetails = [
   ['in-udf', 'en', 1390064788, 'United Democratic Front (Kerala)',
     { leader: 'V. D. Satheesan', leaderAsOf: '2026-12-07', wikipedia: ['https://en.wikipedia.org/wiki/United_Democratic_Front_(Kerala)'], founded: '1979', headquarters: ['Indira Bhavan, Vellayambalam, Thiruvananthapuram'], position: 'centre' }],
   ['il-together', 'en', 1392840451, "B'Yachad (political alliance)",
-    { governmentRole: 'government', leader: 'Naftali Bennett', leaderAsOf: '2026-12-22', wikipedia: ["https://en.wikipedia.org/wiki/B'Yachad_(political_alliance)"], founded: '2026-04-26', position: 'centre to centre-right' }],
+    { governmentRole: 'government', leader: 'Naftali Bennett', leaderAsOf: '2026-12-22', wikipedia: ["https://en.wikipedia.org/wiki/B'Yachad_(political_alliance)"], founded: '2026-04-26', founders: ['Naftali Bennett', 'Yair Lapid'], headquarters: ["Ra'anana"], website: 'https://be-yahad.org.il/', position: 'centre to centre-right' }],
   ['bd-duf', 'en', 1389040675, 'Democratic United Front',
     { leader: 'Kazi Sajjad Zahir Chandan', wikipedia: ['https://en.wikipedia.org/wiki/Democratic_United_Front'], position: 'left to far-left' }],
   ['bd-lda', 'en', 1391876514, 'Left Democratic Alliance (Bangladesh)',
