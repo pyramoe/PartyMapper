@@ -47038,6 +47038,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, color, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029534",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "French Wikipedia (CC BY-SA 4.0) · position",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=235554980",
+        "checkedAt": "2026-12-24"
       }
     ],
     "website": "https://nedavimobeograd.rs/",
@@ -47095,7 +47100,8 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-24",
+    "position": "left"
   },
   {
     "id": "fi-org-835",
@@ -80624,7 +80630,7 @@
         "checkedAt": "2026-12-22"
       },
       {
-        "label": "Ideology · English Wikipedia (CC BY-SA 4.0), leader",
+        "label": "Ideology · English Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979570",
         "checkedAt": "2026-12-23"
       },
@@ -81075,6 +81081,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, position, color, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389025706",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata (CC0) · leader",
+        "url": "https://www.wikidata.org/wiki/Q25113120?oldid=2571916595",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -81092,7 +81103,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1374859290",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "leader": "Upendra Yadav"
   },
   {
     "id": "az-alp",
@@ -81132,6 +81144,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, position, color, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979000",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388979000",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -81155,6 +81172,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1390466496",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "founders": [
+      "Lala Shevket"
     ]
   },
   {
@@ -81371,6 +81391,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, color, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389022174",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Spanish Wikipedia (CC BY-SA 4.0) · headquarters",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176861802",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -81391,7 +81416,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392600658",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "headquarters": "Guatemala City"
   },
   {
     "id": "gt-ann",
@@ -81670,10 +81696,10 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "leader": "Vinicio Cerezo",
     "headquarters": [
       "Guatemala City"
-    ]
+    ],
+    "leader": "Vinicio Cerezo"
   },
   {
     "id": "ro-dsf",
@@ -82122,9 +82148,19 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, successors, color, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026823",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389026823",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "The Kathmandu Post · 7 August 2017 · leader",
+        "url": "https://kathmandupost.com/national/2017/08/07/rana-splits-rpp-to-form-new-party",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "headquarters": [
       "Chabahil"
     ],
@@ -82141,7 +82177,11 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1374859290",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "founders": [
+      "Pashupati SJB Rana"
+    ],
+    "leader": "Pashupati Shumsher Rana"
   },
   {
     "id": "sg-singfirst",
@@ -84503,13 +84543,19 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founders, color",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389015734",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Italian Wikipedia (CC BY-SA 4.0) · leader",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=126543678",
+        "checkedAt": "2026-12-24"
       }
     ],
     "verifiedAt": "2026-12-24",
     "founders": [
       "Lawrence Nginyo Kariuki"
     ],
-    "color": "#F5051C"
+    "color": "#F5051C",
+    "leader": "Uhuru Kenyatta"
   },
   {
     "id": "lr-congress-for-democratic-change",

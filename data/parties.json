@@ -29364,8 +29364,8 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "leader": "Ali Karimli",
-    "leaderAsOf": "2026-12-25"
+    "leaderAsOf": "2026-12-25",
+    "leader": "Ali Karimli"
   },
   {
     "id": "epm-az-arf",
@@ -35031,11 +35031,11 @@
     "preReviewStatus": "active",
     "legalStatus": "Ban (2023)",
     "notes": "EPP · observer member party.",
-    "leader": "Mikalai Kazlou",
     "leaderAsOf": "2026-12-25",
     "founders": [
       "Stanislav Bogdankevich"
-    ]
+    ],
+    "leader": "Mikalai Kazlou"
   },
   {
     "id": "epm-by-volya",
@@ -162691,6 +162691,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, position",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389031932",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389031932",
+        "checkedAt": "2026-12-24"
       }
     ],
     "qid": "Q107657299",
@@ -162718,7 +162723,18 @@
       "Electoral alliance, ended in March 2024."
     ],
     "leader": "Denise Bronzetti",
-    "position": "centre-left"
+    "position": "centre-left",
+    "results": [
+      {
+        "election": "2019 Sammarinese general election",
+        "date": "2019",
+        "seats": 8,
+        "totalSeats": 60,
+        "voteShare": 13.13,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389031932",
+        "checkedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "sm-pdcs",
@@ -192917,8 +192933,8 @@
       "Ukrainian Military Organization",
       "League of Ukrainian Nationalists"
     ],
-    "leader": "Bohdan Chervak",
-    "leaderAsOf": "2026-12-25"
+    "leaderAsOf": "2026-12-25",
+    "leader": "Bohdan Chervak"
   },
   {
     "id": "gb-labour-co-operative",
@@ -195757,11 +195773,11 @@
     },
     "status": "banned",
     "legalStatus": "Ban (2023)",
-    "leader": "Mikalai Ulakhovich",
     "leaderAsOf": "2026-12-25",
     "founders": [
       "Anatoly Barankevich"
-    ]
+    ],
+    "leader": "Mikalai Ulakhovich"
   },
   {
     "id": "by-rp",
@@ -196059,6 +196075,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, split from, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030876",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389030876",
+        "checkedAt": "2026-12-24"
       }
     ],
     "quality": "curated",
@@ -196091,7 +196112,10 @@
     "splitFrom": [
       "Civil Initiatives Committee"
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-24",
+    "founders": [
+      "Andrey Nechayev"
+    ]
   },
   {
     "id": "ru-ros",

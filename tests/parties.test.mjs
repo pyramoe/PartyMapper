@@ -25,16 +25,13 @@ test("a part goes below the nearest listed host, and loops do not lose parties",
   assert.equal(nested([{ id: "a", hosts: ["b"] }, { id: "b", hosts: ["a"] }]), "b -a");
 });
 
-test("folds long families but keeps the picked part and what was searched for", () => {
+test("lists every part, and only the picked ones of a closed family", () => {
   const rows = nestParties([{ id: "big" }, ...[1, 2, 3, 4, 5, 6].map((n) => ({ id: "p" + n, hosts: ["big"] })), { id: "deep", hosts: ["p6"] }, { id: "small" }, { id: "s1", hosts: ["small"] }]);
-  const fold = (mode, keep) => foldFamilies(rows, (party) => mode[party.id] ?? mode.all, keep).map((row) => row.more ? "+" + row.more : row.party.id).join(" ");
-  assert.equal(fold({ all: "preview" }), "big p1 p2 p3 +4 small s1");
-  assert.equal(fold({ all: "preview" }, (party) => party.id === "deep"), "big p1 p2 p3 p6 deep +2 small s1");
-  assert.equal(fold({ all: "closed" }), "big small");
-  assert.equal(fold({ all: "closed" }, (party) => party.id === "p5"), "big p5 small");
-  assert.equal(fold({ all: "full" }), "big p1 p2 p3 p4 p5 p6 deep small s1");
-  assert.equal(fold({ all: "matches", small: "full" }, (party, mode) => mode === "matches" && party.id === "p4"), "big p4 +6 small s1");
-  assert.deepEqual(foldFamilies(rows, () => "closed").map((row) => [row.inside, row.open]), [[7, false], [1, false]]);
+  const fold = (closed, keep) => foldFamilies(rows, (party) => closed.includes(party.id), keep).map((row) => row.party.id).join(" ");
+  assert.equal(fold([]), "big p1 p2 p3 p4 p5 p6 deep small s1");
+  assert.equal(fold(["big"]), "big small s1");
+  assert.equal(fold(["big", "small"], (party) => party.id === "deep"), "big p6 deep small");
+  assert.deepEqual(foldFamilies(rows, () => true).map((row) => [row.inside, row.open]), [[7, false], [1, false]]);
 });
 
 test("searches native names, abbreviations, aliases, and former names", () => {
