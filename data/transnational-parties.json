@@ -514,8 +514,20 @@
             "url": "https://en.wikipedia.org/wiki/Ba%27ath_Party_(Syrian-dominated_faction)",
             "label": "Wikipedia · Syrian branch history (CC BY-SA 4.0)",
             "checkedAt": "2026-12-20"
+          },
+          {
+            "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+            "url": "https://en.wikipedia.org/w/index.php?oldid=1392276728",
+            "checkedAt": "2026-12-24"
+          },
+          {
+            "label": "Arabic Wikipedia (CC BY-SA 4.0) · headquarters",
+            "url": "https://ar.wikipedia.org/w/index.php?oldid=76704301",
+            "checkedAt": "2026-12-24"
           }
-        ]
+        ],
+        "leader": "Bashar al-Assad (secretary general)",
+        "headquarters": "Damascus"
       },
       {
         "id": "tn-syrian-baath",
@@ -2689,7 +2701,19 @@
         "country": "CV",
         "status": "defunct",
         "mapSelectable": true,
-        "dissolved": "1981"
+        "dissolved": "1981",
+        "founders": [
+          "Amílcar Cabral",
+          "Aristides Pereira",
+          "Luís Cabral"
+        ],
+        "sources": [
+          {
+            "label": "Portuguese Wikipedia (CC BY-SA 4.0) · founders",
+            "url": "https://pt.wikipedia.org/w/index.php?oldid=73024291",
+            "checkedAt": "2026-12-24"
+          }
+        ]
       }
     ]
   },
@@ -2730,7 +2754,24 @@
         "id": "sy-baath-original",
         "country": "SY",
         "status": "defunct",
-        "mapSelectable": true
+        "mapSelectable": true,
+        "results": [
+          {
+            "election": "1954 Syrian parliamentary election",
+            "date": "1954",
+            "seats": 15,
+            "totalSeats": 142,
+            "source": "https://en.wikipedia.org/w/index.php?oldid=1388966330",
+            "checkedAt": "2026-12-24"
+          }
+        ],
+        "sources": [
+          {
+            "label": "English Wikipedia (CC BY-SA 4.0) · results",
+            "url": "https://en.wikipedia.org/w/index.php?oldid=1388966330",
+            "checkedAt": "2026-12-24"
+          }
+        ]
       },
       {
         "id": "iq-baath-original",

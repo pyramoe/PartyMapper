@@ -3166,16 +3166,17 @@
     "logoVariants": []
   },
   "ao-pajoca": {
-    "logo": "/data/logos/cc9f6afc7d0892eb1cfdfec9088f5ae7abecb4b4cd64091f308193e17d349e5e.svg",
-    "sha256": "cc9f6afc7d0892eb1cfdfec9088f5ae7abecb4b4cd64091f308193e17d349e5e",
-    "format": "svg",
+    "logo": "/data/logos/0d370f1e0f2438ca195e93ce8664553ba3d7ab0245714f159854ccd3771a4060.jpg",
+    "sha256": "0d370f1e0f2438ca195e93ce8664553ba3d7ab0245714f159854ccd3771a4060",
+    "format": "jpg",
     "sanitized": false,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Generated SVG monogram fallback emblem",
-    "acquiredAt": "2026-12-15T13:19:11.202Z",
+    "logoSource": "https://ca.wikipedia.org/wiki/Fitxer:PAJOCA.jpg",
+    "assetUrl": "https://thumb.wikimedia.org/wikipedia/ca/thumb/a/af/PAJOCA.jpg/250px-PAJOCA.jpg",
+    "author": "Jorge Candeias",
+    "license": "Fair use",
+    "licenseUrl": null,
+    "evidence": "Wikipedia or Wikimedia Commons file",
+    "acquiredAt": "2026-12-24T21:50:15.000Z",
     "logoVariants": []
   },
   "ao-pdp-ana": {
@@ -10070,6 +10071,20 @@
     "mapLogo": "/data/logos/5daf6fb38df0734086e82f921fe0c18326edc4f55e0df716c63c579e60f72fb7.webp",
     "mapLogoSource": "https://europepartymap.app/img/3d4d4ae42cbc.webp",
     "mapLogoBase": "/data/logos/663b6bfd660468bfb8fcea4ca94bc8133543db8d53bdda475c7f897380b416e8.webp"
+  },
+  "ba-serb-national-alliance": {
+    "logo": "/data/logos/189fcd0f4ac73352c490ecb946ab97d1d9aa20ba6f1c559294c68d595a9bfc25.png",
+    "sha256": "189fcd0f4ac73352c490ecb946ab97d1d9aa20ba6f1c559294c68d595a9bfc25",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://bs.wikipedia.org/wiki/Datoteka:Logo_SNS_RS.png",
+    "assetUrl": "https://thumb.wikimedia.org/wikipedia/bs/thumb/e/e0/Logo_SNS_RS.png/250px-Logo_SNS_RS.png",
+    "author": "SNS RS",
+    "license": "Poštena upotreba",
+    "licenseUrl": null,
+    "evidence": "Wikipedia or Wikimedia Commons file",
+    "acquiredAt": "2026-12-24T21:50:15.000Z",
+    "logoVariants": []
   },
   "ba-snsd": {
     "logo": "/data/logos/44fd03a2a72743c90c68e54c4279e43cfb07a641da19c74609973a144aedf89b.svg",
@@ -68385,6 +68400,20 @@
     "mapLogoSource": "https://europepartymap.app/img/0924d25b2117.webp",
     "mapLogoBase": "/data/logos/712bc514492cbf0d47d8aefaab6ef68a6e288e758f4b0e690c0934aaa4450e7c.webp"
   },
+  "ch-liberal-party-of-switzerland": {
+    "logo": "/data/logos/23714223cb60afc0faa0ea53a6b1cc2dee51864bd1e670e7a0abb4423cd437e8.jpg",
+    "sha256": "23714223cb60afc0faa0ea53a6b1cc2dee51864bd1e670e7a0abb4423cd437e8",
+    "format": "jpg",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:LPS.Logo.jpg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/LPS.Logo.jpg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikipedia or Wikimedia Commons file",
+    "acquiredAt": "2026-12-24T21:50:15.000Z",
+    "logoVariants": []
+  },
   "ch-libertarian-party-switzerland": {
     "logo": "/data/logos/92f72c6dc45649cc00f825594aff0c9b25b5aa743fcb831749ca764a3f36192e.svg",
     "sha256": "92f72c6dc45649cc00f825594aff0c9b25b5aa743fcb831749ca764a3f36192e",
@@ -120892,6 +120921,20 @@
     "licenseUrl": null,
     "evidence": "Wikipedia or Wikimedia Commons file",
     "acquiredAt": null,
+    "logoVariants": []
+  },
+  "fr-modern-left": {
+    "logo": "/data/logos/1aab1a9828c69460c4679e5ed14bc3b99cccc7417cfddbaaf230e6905a8bf992.png",
+    "sha256": "1aab1a9828c69460c4679e5ed14bc3b99cccc7417cfddbaaf230e6905a8bf992",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/File:Gauche_Moderne_Logo.png",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/en/b/be/Gauche_Moderne_Logo.png",
+    "author": null,
+    "license": "Fair use",
+    "licenseUrl": null,
+    "evidence": "Wikipedia or Wikimedia Commons file",
+    "acquiredAt": "2026-12-24T21:50:15.000Z",
     "logoVariants": []
   },
   "fr-monarchiens": {
@@ -192024,6 +192067,20 @@
     "acquiredAt": null,
     "logoVariants": []
   },
+  "pe-tpp": {
+    "logo": "/data/logos/e38a8c40e5d5bf283be811b9cc1f4ba7be30bcaa6b6d3491c62dcbd4ce878703.jpg",
+    "sha256": "e38a8c40e5d5bf283be811b9cc1f4ba7be30bcaa6b6d3491c62dcbd4ce878703",
+    "format": "jpg",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Todos_por_el_Per%C3%BA.jpg",
+    "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Todos_por_el_Per%C3%BA.jpg/500px-Todos_por_el_Per%C3%BA.jpg",
+    "author": "Infogob.pe",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "evidence": "Wikipedia or Wikimedia Commons file",
+    "acquiredAt": "2026-12-24T21:50:15.000Z",
+    "logoVariants": []
+  },
   "pe-un": {
     "logo": "/data/logos/119165f9f88f87215bbb221822bac364e770ee3c51235d2c510f4e7b55aad59c.png",
     "sha256": "119165f9f88f87215bbb221822bac364e770ee3c51235d2c510f4e7b55aad59c",
@@ -206965,6 +207022,20 @@
     "acquiredAt": "2026-12-24T20:23:38.000Z",
     "logoVariants": []
   },
+  "ru-people-s-party-of-the-russian-federation": {
+    "logo": "/data/logos/78119b0da4d52bf5e2a79d19c81c4db238656f5fe9de3d646084a12e33a98a3e.png",
+    "sha256": "78119b0da4d52bf5e2a79d19c81c4db238656f5fe9de3d646084a12e33a98a3e",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:Narod_party_logo.png",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/ru/c/c4/Narod_party_logo.png",
+    "author": "Народная партия Российской Федерации",
+    "license": "Добросовестное использование",
+    "licenseUrl": null,
+    "evidence": "Wikipedia or Wikimedia Commons file",
+    "acquiredAt": "2026-12-24T21:50:15.000Z",
+    "logoVariants": []
+  },
   "ru-people-s-patriotic-union-of-russia": {
     "logo": "/data/logos/cd79d867c966eb90a2b49eaefb91ab64cc5e39ebed95ec2707bff999194379d5.png",
     "sha256": "cd79d867c966eb90a2b49eaefb91ab64cc5e39ebed95ec2707bff999194379d5",
@@ -207521,6 +207592,20 @@
     "evidence": "Wikimedia artwork converted to PNG for offline display",
     "acquiredAt": "2026-12-20",
     "originalSha256": "17582ccafe173d5ddf96e1f82cec602b539dc3b92989e01d0ac7c57092a3de05",
+    "logoVariants": []
+  },
+  "ru-rsp": {
+    "logo": "/data/logos/b468e632e0aebae46c57b2a3856ba3d897e26c478189250b7e51889f504bc9c6.png",
+    "sha256": "b468e632e0aebae46c57b2a3856ba3d897e26c478189250b7e51889f504bc9c6",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_(1996).gif",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/ru/f/f8/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%281996%29.gif",
+    "author": "Русская социалистическая партия",
+    "license": "Добросовестное использование",
+    "licenseUrl": null,
+    "evidence": "Wikipedia or Wikimedia Commons file",
+    "acquiredAt": "2026-12-24T21:50:15.000Z",
     "logoVariants": []
   },
   "ru-russian-all-national-union": {
@@ -218483,6 +218568,20 @@
     "acquiredAt": "2026-12-24T13:53:38.000Z",
     "logoVariants": []
   },
+  "th-mahachon-party": {
+    "logo": "/data/logos/4a3d19d9c701b02de0cc0e7f41485fc453f32af40729e5d33e1944cc5148210e.png",
+    "sha256": "4a3d19d9c701b02de0cc0e7f41485fc453f32af40729e5d33e1944cc5148210e",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Mahachon_Party.png",
+    "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Mahachon_Party.png/500px-Mahachon_Party.png",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikipedia or Wikimedia Commons file",
+    "acquiredAt": "2026-12-24T21:50:15.000Z",
+    "logoVariants": []
+  },
   "th-matubhum-party": {
     "logo": "/data/logos/e13d36abc965d676a7941e22a52b86a6d04cbd6635ea5f6921aa2b00a626f0c3.jpg",
     "sha256": "e13d36abc965d676a7941e22a52b86a6d04cbd6635ea5f6921aa2b00a626f0c3",
@@ -218880,6 +218979,20 @@
     "licenseUrl": null,
     "evidence": "Wikipedia or Wikimedia Commons file",
     "acquiredAt": "2026-12-24T13:53:38.000Z",
+    "logoVariants": []
+  },
+  "th-rak-thailand-party": {
+    "logo": "/data/logos/0134a5f4c596de7f95c1c3ef8e9667263eea3ccc4aca24334074736b4c05a207.png",
+    "sha256": "0134a5f4c596de7f95c1c3ef8e9667263eea3ccc4aca24334074736b4c05a207",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Rak_Thailand_Party.png",
+    "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Rak_Thailand_Party.png/500px-Rak_Thailand_Party.png",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikipedia or Wikimedia Commons file",
+    "acquiredAt": "2026-12-24T21:50:15.000Z",
     "logoVariants": []
   },
   "th-rjt": {
