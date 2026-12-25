@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## More party registers for NATO, OECD and EU countries, 25 December 2026
+
+Filled about 190 empty fields and added 6 Turkish logos. The sources are the party registers of France, Czechia, Slovakia, Turkey, Croatia, Latvia, Estonia, Slovenia, Australia and Romania, and the imprint, contact or leadership pages of the parties. Headquarters are given as a city only, because many small parties are registered at a private address.
+
+Dates from a register were used only where the year agrees with the record or it had none. Registered parties that share a name with an ended party were left out. Yeni Türkiye Partisi (`tr-conservative-ascension-party`) now has Engin Yılmaz as leader, as in the Turkish register. The record behind the Restart Coalition no longer links to a news article as its website.
+
 ## Party registers and party websites for NATO, OECD and EU countries, 25 December 2026
 
 Filled about 120 fields from the registers of Germany, Norway, Ireland and Canada, the parties' own websites and local press, starting with the parties that hold seats. Fourteen Canadian provincial parties now have a leader and headquarters and count as active. The United Party of Canada is now the Reforge Party, as in the Elections Canada register, under the same ID. Uniti per Alessandra Todde shows its ballot symbol instead of a wordmark.
