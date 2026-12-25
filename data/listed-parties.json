@@ -24545,12 +24545,21 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q138005012?oldid=2581986847",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://redflag.org.au/article/sa-socialists-gear-up-for-march-state-election/",
+        "label": "Red Flag · more than 400 members"
       }
     ],
     "website": "https://www.sasocialists.org.au/",
     "historicalEvents": [
       "National affiliation: Australian Socialists."
-    ]
+    ],
+    "membership": {
+      "count": 400,
+      "date": "2026-02-02",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "au-sbp",
@@ -44535,8 +44544,16 @@
         "label": "English Wikipedia contributors · List of political parties in Bolivia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392303417",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://elpotosi.net/nacional/20250225_cuantos-militantes-tienen-los-partidos-habilitados-para-las-elecciones-generales.html",
+        "label": "El Potosí · registered members as reported by electoral official Tahuichi Tahuichi Quispe"
       }
-    ]
+    ],
+    "membership": {
+      "count": 88635,
+      "date": "2025-02-24"
+    }
   },
   {
     "id": "bo-building-future",
@@ -45150,6 +45167,10 @@
         "label": "Nueva Generación Patriótica · Wikipedia (es, CC BY-SA 4.0) · headquarters",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176460722",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://elpotosi.net/nacional/20250225_cuantos-militantes-tienen-los-partidos-habilitados-para-las-elecciones-generales.html",
+        "label": "El Potosí · registered members as reported by electoral official Tahuichi Tahuichi Quispe"
       }
     ],
     "qid": "Q133942010",
@@ -45165,7 +45186,11 @@
     "headquarters": [
       "La Paz"
     ],
-    "position": "centre-right"
+    "position": "centre-right",
+    "membership": {
+      "count": 135031,
+      "date": "2025-02-24"
+    }
   },
   {
     "id": "bo-pc",

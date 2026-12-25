@@ -109,7 +109,11 @@ const additions = [
   record('cr-adn', 'Agenda Democrática Nacional', 'ADN', 'https://tse.go.cr/estructuras_agendaDemocraticaNacional.html'),
   record('es-alternatiba', 'Alternatiba Eraikitzen', 'Alternatiba', 'https://alternatiba.net/', ['ES-PV', 'ES-NC'], '#CE010C', 'Alternatiba (Alternative)'),
   record('in-kcj', 'Kerala Congress (Jacob)', 'KC(Jacob)', udf, ['IN-KL']),
-  record('in-kdp', 'Kerala Democratic Party', 'KDP', udf, ['IN-KL']),
+  { ...record('in-kdp', 'Kerala Democratic Party', 'KDP', udf, ['IN-KL']),
+    founded: '2021', founders: ['Mani C. Kappan'], splitFrom: ['Nationalist Congress Party'],
+    formerNames: ['Nationalist Congress Kerala', 'Democratic Congress Kerala'],
+    position: 'centre', organizationType: 'political party',
+    wikipedia: ['https://en.wikipedia.org/wiki/Kerala_Democratic_Party'] },
   record('in-cmp', 'Communist Marxist Party', 'CMP', udf, ['IN-KL']),
   record('in-rmpi', 'Revolutionary Marxist Party of India', 'RMPI', udf, ['IN-KL', 'IN-PB']),
   record('in-isjd', 'Indian Socialist Janata Dal', 'ISJD', ldf, ['IN-KL']),
@@ -371,6 +375,7 @@ export function coalitionCatalog(imported, curated) {
     patch(id, fields, `https://${language}.wikipedia.org/w/index.php?oldid=${revision}`, title + ' · Wikipedia infobox');
   }
   // Roles of alliances and small members that no other record holds, as in the seat charts.
+  patch('in-kdp', {}, 'https://en.wikipedia.org/wiki/Kerala_Democratic_Party', 'Kerala Democratic Party · Wikipedia (CC BY-SA 4.0)');
   const role = (ids, governmentRole, url) => { for (const id of ids.split(' ')) patch(id, { governmentRole }, url, 'Role in parliament'); };
   role('ke-tua ke-udp', 'opposition', 'https://allafrica.com/stories/202612140052.html');
   role('ar-fuerza-patria ar-fit-u', 'opposition', 'https://www.diputados.gov.ar/diputados/');

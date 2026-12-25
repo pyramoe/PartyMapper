@@ -2453,6 +2453,10 @@
         "label": "Australian Electoral Commission · party register",
         "url": "https://www.aec.gov.au/Parties_and_Representatives/Party_Registration/Registered_parties/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.australianchristians.org.au/contact/",
+        "label": "Australian Christians · state office address"
       }
     ],
     "status": "active",
@@ -2507,7 +2511,8 @@
       }
     ],
     "headquarters": [
-      "Perth"
+      "Perth",
+      "Osborne Park, Western Australia"
     ]
   },
   {
@@ -31795,6 +31800,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q7318805?oldid=2509458950",
         "label": "Wikidata (CC0) · founded, wikipedia"
+      },
+      {
+        "url": "https://elpotosi.net/nacional/20250225_cuantos-militantes-tienen-los-partidos-habilitados-para-las-elecciones-generales.html",
+        "label": "El Potosí · registered members as reported by electoral official Tahuichi Tahuichi Quispe"
       }
     ],
     "status": "active",
@@ -31806,7 +31815,11 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Revolutionary_Left_Front_(Bolivia)",
       "https://es.wikipedia.org/wiki/Frente_Revolucionario_de_Izquierda"
-    ]
+    ],
+    "membership": {
+      "count": 71477,
+      "date": "2025-02-24"
+    }
   },
   {
     "id": "bo-mnr",
@@ -181009,7 +181022,8 @@
     "position": "centre",
     "ideologies": [
       "Kashmiri regionalism",
-      "Regionalism"
+      "Regionalism",
+      "Kashmiriyat"
     ],
     "internationalAffiliations": [],
     "governmentRole": "extraparliamentary",
@@ -181036,6 +181050,10 @@
         "label": "Jammu and Kashmir Awami Ittehad Party · Wikipedia",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1387697894",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jammu_and_Kashmir_Awami_Ittehad_Party",
+        "label": "Wikipedia (CC BY-SA 4.0) · Jammu and Kashmir Awami Ittehad Party"
       }
     ],
     "status": "active",
@@ -181049,7 +181067,18 @@
     "leaderAsOf": "2026-11-25",
     "headquarters": [
       "Srinagar, Jammu and Kashmir"
-    ]
+    ],
+    "founders": [
+      "Sheikh Abdul Rashid"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Jammu_and_Kashmir_Awami_Ittehad_Party"
+    ],
+    "aliases": [
+      "Jammu and Kashmir Awami Ittehad Party",
+      "JKAIP"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "in-mgp",
@@ -182098,6 +182127,10 @@
         "label": "2025 Jaintia Hills Autonomous District Council election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Jaintia_Hills_Autonomous_District_Council_election",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://theprint.in/politics/meghalayas-kejriwal-all-about-ardent-basaiawmoit-party-vpp-in-spotlight-after-shillong-win/2181793/",
+        "label": "ThePrint · VPP founder in Meghalaya"
       }
     ],
     "status": "active",
@@ -182113,7 +182146,10 @@
       "மக்களின் குரல் கட்சி"
     ],
     "leader": "Ardent Miller Basaiawmoit",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Ardent Miller Basaiawmoit"
+    ]
   },
   {
     "id": "in-udp",
@@ -186538,7 +186574,8 @@
         "seats": 130,
         "totalSeats": 165,
         "voteShare": 54.97,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390726877"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390726877",
+        "votes": 1991770
       }
     ],
     "website": "https://pastef.org",
@@ -186562,6 +186599,10 @@
         "label": "PASTEF · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033710",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.vie-publique.sn/documents/8138/decision-20-e-2024-resultats-definitifs-legislatives-anticipees-senegal-2024",
+        "label": "Conseil constitutionnel · Decision 20/E/2024, national totals and valid votes"
       }
     ],
     "status": "active",
@@ -199892,7 +199933,10 @@
     "headquarters": [
       "Windhoek"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Justus ǁGaroëb"
+    ]
   },
   {
     "id": "na-pdm",
@@ -200661,6 +200705,10 @@
         "label": "National Democratic Party of Namibia · Wikipedia infobox",
         "url": "https://de.wikipedia.org/w/index.php?oldid=272559612",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://radiowave.com.na/lukato-vows-to-tackle-housing-land-and-job-creation-in-parliament/",
+        "label": "Radiowave · NDP founder and parliamentary priorities"
       }
     ],
     "status": "active",
@@ -200670,7 +200718,10 @@
       "https://en.wikipedia.org/wiki/National_Democratic_Party_(Namibia)"
     ],
     "leader": "Martin Lukato",
-    "leaderAsOf": "2026-11-28"
+    "leaderAsOf": "2026-11-28",
+    "founders": [
+      "Martin Lukato"
+    ]
   },
   {
     "id": "na-wrp",
@@ -205137,6 +205188,10 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747377",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://times.mw/kondwani-nankhumwa-launches-peoples-development-party/",
+        "label": "The Times · launch of the People’s Development Party"
       }
     ],
     "status": "active",
@@ -205144,7 +205199,10 @@
     "quality": "verified",
     "leader": "Kondwani Nankhumwa",
     "leaderAsOf": "2026-12-24",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "founders": [
+      "Kondwani Nankhumwa"
+    ]
   },
   {
     "id": "mw-fp",
@@ -205186,12 +205244,25 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747377",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://archive.times.mw/index.php/2017/06/29/khumbo-kachali-forms-party/",
+        "label": "The Times · formation of the Freedom Party"
+      },
+      {
+        "url": "https://orpp.mw/political-parties/",
+        "label": "Malawi Office of the Registrar of Political Parties · registered leaders"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "founders": [
+      "Khumbo Kachali"
+    ],
+    "leader": "Khumbo Hastings Kachali",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "mw-ndp",
@@ -217993,6 +218064,10 @@
         "label": "Capital FM · members of the Ukombozi Alliance, December 2026",
         "url": "https://capitalfm.africa/azimio-coalition-formally-changes-name-to-ukombozi-alliance-admits-three-new-parties/",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "DAP-Kenya · official website",
+        "url": "https://www.dap-kenya.co.ke/"
       }
     ],
     "status": "active",
@@ -218006,7 +218081,8 @@
     "headquarters": [
       "Nairobi"
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "website": "https://www.dap-kenya.co.ke/"
   },
   {
     "id": "ke-mccp",
@@ -218102,7 +218178,11 @@
     "color": "#FDC818",
     "founded": "2020",
     "position": "centre",
-    "ideologies": [],
+    "ideologies": [
+      "Devolution",
+      "Constitutionalism",
+      "Social justice"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "National Assembly",
@@ -218154,6 +218234,14 @@
       {
         "url": "https://www.wikidata.org/wiki/Q114344719?oldid=2171638037",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "The Service Party · official website",
+        "url": "https://www.tsp.co.ke/"
+      },
+      {
+        "label": "The Service Party · 2021 constitution, values and objectives",
+        "url": "https://www.tsp.co.ke/wp-content/uploads/2021/11/TSP-Constitution.pdf"
       }
     ],
     "status": "active",
@@ -218172,7 +218260,8 @@
     "leader": "Mwangi Kiunjuri",
     "leaderAsOf": "2026-12-24",
     "governmentRole": "government",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "website": "https://www.tsp.co.ke/"
   },
   {
     "id": "ke-plp",
@@ -221350,7 +221439,10 @@
     "color": "#42A1CF",
     "founded": "2021",
     "position": "centre",
-    "ideologies": [],
+    "ideologies": [
+      "Devolution",
+      "Participatory democracy"
+    ],
     "country": "KE",
     "regions": [],
     "wikipedia": [
@@ -221385,6 +221477,18 @@
       {
         "url": "https://www.wikidata.org/wiki/Q114231570?oldid=1877276150",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://countytrack.co.ke/kenya-union-party/",
+        "label": "CountyTrack · Kenya Union Party leadership and formation"
+      },
+      {
+        "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/65d03ffb-44e0-4833-8609-015480d66021/content#page=6",
+        "label": "Parliament of Kenya · Kenya Union Party annual report, principal activities"
+      },
+      {
+        "label": "Kenya Union Party · official website",
+        "url": "https://kup.co.ke/"
       }
     ],
     "status": "active",
@@ -221415,7 +221519,14 @@
     "headquarters": [
       "Nairobi"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "John Lonyangapuo",
+      "David Pkosing"
+    ],
+    "leader": "John Lonyangapuo",
+    "leaderAsOf": "2026-12-25",
+    "website": "https://kup.co.ke/"
   },
   {
     "id": "ke-paa",
@@ -221795,6 +221906,14 @@
       {
         "url": "https://www.wikidata.org/wiki/Q114433595?oldid=2171638075",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "National Agenda Party of Kenya · official website",
+        "url": "https://www.agenda.or.ke/"
+      },
+      {
+        "label": "National Agenda Party of Kenya · 2024 annual report",
+        "url": "https://www.agenda.or.ke/NAP-K.pdf"
       }
     ],
     "status": "active",
@@ -221825,7 +221944,8 @@
     "headquarters": [
       "Nairobi"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "website": "https://www.agenda.or.ke/"
   },
   {
     "id": "ke-ccu",
@@ -230392,7 +230512,9 @@
         "scope": "national",
         "seats": 11,
         "totalSeats": 73,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888",
+        "votes": 237931,
+        "voteShare": 13.09
       }
     ],
     "wikipedia": [
@@ -230420,6 +230542,10 @@
         "label": "Unity Party (Liberia) · Wikipedia infobox",
         "url": "https://nl.wikipedia.org/w/index.php?oldid=59369315",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
+        "label": "Wikipedia · 2023 House of Representatives votes and percentages"
       }
     ],
     "status": "active",
@@ -230471,7 +230597,9 @@
         "scope": "national",
         "seats": 25,
         "totalSeats": 73,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888",
+        "votes": 401921,
+        "voteShare": 22.12
       }
     ],
     "wikipedia": [
@@ -230489,6 +230617,10 @@
         "label": "Coalition for Democratic Change · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026439",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
+        "label": "Wikipedia · 2023 House of Representatives votes and percentages"
       }
     ],
     "status": "active",
@@ -230521,7 +230653,9 @@
         "scope": "national",
         "seats": 6,
         "totalSeats": 73,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888",
+        "votes": 137909,
+        "voteShare": 7.59
       }
     ],
     "wikipedia": [
@@ -230539,6 +230673,10 @@
         "label": "Liberian Observer · CPP officially dissolved",
         "url": "https://www.liberianobserver.com/liberia-cpp-officially-dissolved",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
+        "label": "Wikipedia · 2023 House of Representatives votes and percentages"
       }
     ],
     "status": "defunct",
@@ -230583,7 +230721,9 @@
         "scope": "national",
         "seats": 4,
         "totalSeats": 73,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888",
+        "votes": 50408,
+        "voteShare": 2.77
       }
     ],
     "wikipedia": [
@@ -230601,6 +230741,10 @@
         "label": "Movement for Democracy and Reconstruction · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389036339",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
+        "label": "Wikipedia · 2023 House of Representatives votes and percentages"
       }
     ],
     "status": "active",
@@ -230648,7 +230792,9 @@
         "scope": "national",
         "seats": 2,
         "totalSeats": 73,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888",
+        "votes": 78913,
+        "voteShare": 4.34
       }
     ],
     "wikipedia": [
@@ -230670,6 +230816,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q18712486?oldid=2408495407",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
+        "label": "Wikipedia · 2023 House of Representatives votes and percentages"
       }
     ],
     "status": "active",
@@ -230711,7 +230861,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 73,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888",
+        "votes": 45886,
+        "voteShare": 2.53
       }
     ],
     "wikipedia": [
@@ -230733,6 +230885,14 @@
       {
         "url": "https://www.wikidata.org/wiki/Q125661916?oldid=2408495259",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
+        "label": "Wikipedia · 2023 House of Representatives votes and percentages"
+      },
+      {
+        "url": "https://ejscenter.org/ejs-amujae-leaders/telia-urey/",
+        "label": "Ellen Johnson Sirleaf Presidential Center · Telia Urey biography, ALP founder"
       }
     ],
     "status": "active",
@@ -230741,7 +230901,10 @@
     "colorSource": "Wikipedia · All Liberian Party",
     "leader": "Benoni Urey",
     "leaderAsOf": "2026-12-01",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Benoni Urey"
+    ]
   },
   {
     "id": "lr-lp",
@@ -231074,6 +231237,10 @@
         "label": "Union nationale du Liberia · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=236118413",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
+        "label": "Wikipedia · 2023 House of Representatives votes and percentages"
       }
     ],
     "status": "active",
@@ -231095,7 +231262,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 73,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888",
+        "votes": 42179,
+        "voteShare": 2.32
       }
     ],
     "colorSource": "Wikipedia · Liberia National Union",
@@ -233155,6 +233324,10 @@
         "label": "Parti de la restauration du Liberia · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=235626401",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
+        "label": "Wikipedia · 2023 House of Representatives votes and percentages"
       }
     ],
     "status": "active",
@@ -233183,7 +233356,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 73,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888",
+        "votes": 13604,
+        "voteShare": 0.75
       }
     ],
     "founded": "2017",
@@ -233222,6 +233397,10 @@
         "label": "Movement for Progressive Change · Wikipedia",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1376808117",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
+        "label": "Wikipedia · 2023 House of Representatives votes and percentages"
       }
     ],
     "status": "active",
@@ -233244,7 +233423,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 73,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888",
+        "votes": 18946,
+        "voteShare": 1.04
       }
     ],
     "colorSource": "Wikipedia · Movement for Progressive Change",
@@ -233275,6 +233456,10 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Democratic_Coalition_(Liberia)",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
+        "label": "Wikipedia · 2023 House of Representatives votes and percentages"
       }
     ],
     "status": "active",
@@ -233298,7 +233483,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 73,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387376888",
+        "votes": 18768,
+        "voteShare": 1.03
       }
     ],
     "colorSource": "Wikipedia · National Democratic Coalition (Liberia)"
@@ -271039,6 +271226,15 @@
         "voteShare": 0.97,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 1001243,
+        "voteShare": 2.75,
+        "seats": 2,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -271062,6 +271258,14 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -271080,7 +271284,8 @@
     "qid": "Q112182606",
     "leader": "Jose Marcial Villanueva (president)",
     "leaderAsOf": "2025-08-24",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-1tahanan",
@@ -271112,6 +271317,15 @@
         "voteShare": 0.78,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 10383,
+        "voteShare": 0.03,
+        "seats": 0,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -271146,6 +271360,14 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 4 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/118.%201TAHANAN.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -271162,7 +271384,8 @@
     "founded": "2015",
     "governmentRole": "government",
     "leader": "Elmer Catulpos (chairperson)",
-    "leaderAsOf": "2024-10-04"
+    "leaderAsOf": "2024-10-04",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-4k",
@@ -271213,6 +271436,10 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -271226,7 +271453,8 @@
       }
     ],
     "website": "https://4kpartylist.com/",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-abamin",
@@ -271292,6 +271520,10 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 1 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/105.%20ABAMIN.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -271310,7 +271542,8 @@
     ],
     "governmentRole": "government",
     "leader": "Maximo Rodriguez Jr. (president)",
-    "leaderAsOf": "2024-10-01"
+    "leaderAsOf": "2024-10-01",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-abang-lingkod",
@@ -271342,6 +271575,24 @@
         "voteShare": 0.69,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 296800,
+        "voteShare": 0.82,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 275199,
+        "voteShare": 0.99,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -271370,6 +271621,18 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 30 September 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/153.%20ABANG%20LINGKOD.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -271388,7 +271651,8 @@
     "qid": "Q104866766",
     "governmentRole": "government",
     "leader": "Joseph Stephen Paduano (president)",
-    "leaderAsOf": "2024-09-30"
+    "leaderAsOf": "2024-09-30",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-abono",
@@ -271419,6 +271683,24 @@
         "voteShare": 0.64,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 288752,
+        "voteShare": 0.79,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 378204,
+        "voteShare": 1.36,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -271446,6 +271728,18 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -271462,7 +271756,8 @@
       "Party-list sector · Agriculture and other marginalized populations"
     ],
     "qid": "Q4668298",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-agap",
@@ -271494,6 +271789,24 @@
         "voteShare": 1.19,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 367533,
+        "voteShare": 1.01,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 208752,
+        "voteShare": 0.75,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -271522,6 +271835,18 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -271540,7 +271865,8 @@
     "website": "http://www.agripartylist.com",
     "qid": "Q4693925",
     "founded": "2003",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-agimat",
@@ -271572,6 +271898,15 @@
         "voteShare": 1.06,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 586909,
+        "voteShare": 1.61,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -271606,6 +271941,14 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -271627,7 +271970,8 @@
     "founders": [
       "Ramon Revilla Sr."
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-ako-bisaya",
@@ -271662,6 +272006,24 @@
         "voteShare": 1.21,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 512795,
+        "voteShare": 1.41,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 394304,
+        "voteShare": 1.41,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -271700,6 +272062,18 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 2 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/124.%20AKO%20BISAYA.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -271716,7 +272090,8 @@
     "founded": "2011",
     "governmentRole": "government",
     "leader": "Sonny Lagon (chairperson)",
-    "leaderAsOf": "2024-10-02"
+    "leaderAsOf": "2024-10-02",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-ako-ilocano-ako",
@@ -271741,6 +272116,15 @@
         "voteShare": 0.76,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 387086,
+        "voteShare": 1.06,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -271765,6 +272149,14 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 1 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/32.%20AIA.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -271780,7 +272172,8 @@
     "qid": "Q115347723",
     "governmentRole": "government",
     "leader": "Ernesto Calindas (president)",
-    "leaderAsOf": "2024-10-01"
+    "leaderAsOf": "2024-10-01",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-alona",
@@ -271807,6 +272200,24 @@
         "voteShare": 0.99,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 238704,
+        "voteShare": 0.66,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 320000,
+        "voteShare": 1.15,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -271831,6 +272242,18 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 4 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/130.%20ALONA.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -271846,7 +272269,8 @@
     "qid": "Q66791322",
     "governmentRole": "government",
     "leader": "Anna Marie Suarez (president)",
-    "leaderAsOf": "2024-10-04"
+    "leaderAsOf": "2024-10-04",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-ang-probinsyano",
@@ -271879,6 +272303,24 @@
         "voteShare": 0.63,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 714634,
+        "voteShare": 1.96,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 770344,
+        "voteShare": 2.76,
+        "seats": 2,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -271911,6 +272353,18 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 26 September 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/60.%20ANG%20PROBINSIYANO.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -271932,7 +272386,8 @@
     ],
     "governmentRole": "government",
     "leader": "Alfred delos Santos (chairperson)",
-    "leaderAsOf": "2024-09-26"
+    "leaderAsOf": "2024-09-26",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-apec",
@@ -271965,6 +272420,24 @@
         "voteShare": 0.78,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 271380,
+        "voteShare": 0.75,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 480874,
+        "voteShare": 1.72,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -271993,6 +272466,18 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 23 September 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/43.%20APEC.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272011,7 +272496,8 @@
     "qid": "Q4809970",
     "governmentRole": "opposition",
     "leader": "Sergio Dagooc (president)",
-    "leaderAsOf": "2024-09-23"
+    "leaderAsOf": "2024-09-23",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-asenso-pinoy",
@@ -272023,7 +272509,10 @@
     "formerNames": [],
     "founded": "2021",
     "status": "active",
-    "ideologies": [],
+    "ideologies": [
+      "Youth interests",
+      "Families' interests"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "color": "#EE510A",
@@ -272040,6 +272529,15 @@
         "voteShare": 1.07,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 232229,
+        "voteShare": 0.64,
+        "seats": 0,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -272077,6 +272575,18 @@
       {
         "url": "https://www.wikidata.org/wiki/Q141285013?oldid=2571999987",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Asenso_Pinoy_Party",
+        "label": "Wikipedia (CC BY-SA 4.0) · Asenso Pinoy Party"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272095,7 +272605,7 @@
       "Henry Oaminal"
     ],
     "governmentRole": "government",
-    "organizationType": "political party"
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-bh",
@@ -272109,7 +272619,11 @@
     ],
     "formerNames": [],
     "status": "active",
-    "ideologies": [],
+    "ideologies": [
+      "Gender equality",
+      "Consumer protection",
+      "Children's rights"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "color": "#E02C0D",
@@ -272126,6 +272640,24 @@
         "voteShare": 0.81,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 330937,
+        "voteShare": 0.91,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 288752,
+        "voteShare": 1.04,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -272160,6 +272692,18 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272179,7 +272723,8 @@
     "headquarters": [
       "Quezon City"
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-bicol-saro",
@@ -272210,6 +272755,15 @@
         "voteShare": 0.92,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 325371,
+        "voteShare": 0.89,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -272239,6 +272793,14 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 2 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/10.%20BICOL%20SARO.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272254,7 +272816,8 @@
     "qid": "Q115804853",
     "governmentRole": "opposition",
     "leader": "Renato Magtuto (chairperson)",
-    "leaderAsOf": "2024-10-02"
+    "leaderAsOf": "2024-10-02",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-coop-natcco",
@@ -272287,6 +272850,24 @@
         "voteShare": 1.29,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 346341,
+        "voteShare": 0.95,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 417285,
+        "voteShare": 1.5,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -272325,6 +272906,18 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272346,7 +272939,7 @@
     "leader": "Alexander Raquepo (president)",
     "leaderAsOf": "2026-12-24",
     "governmentRole": "government",
-    "organizationType": "political party"
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-cws",
@@ -272380,6 +272973,24 @@
         "voteShare": 1.21,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 412333,
+        "voteShare": 1.13,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 277940,
+        "voteShare": 1,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -272408,6 +273019,18 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272426,7 +273049,8 @@
     "qid": "Q111942458",
     "leader": "Edwin Gardiola (chairperson)",
     "leaderAsOf": "2026-12-21",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-dumper-ptda",
@@ -272459,6 +273083,24 @@
         "voteShare": 0.71,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 314618,
+        "voteShare": 0.86,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 223199,
+        "voteShare": 0.8,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -272482,6 +273124,18 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272498,7 +273152,8 @@
       "Party-list sector · Taxi drivers"
     ],
     "qid": "Q112228214",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-fpj-panday-bayanihan",
@@ -272511,7 +273166,10 @@
     ],
     "formerNames": [],
     "status": "active",
-    "ideologies": [],
+    "ideologies": [
+      "Humanitarianism",
+      "Disaster relief"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "color": "#021C81",
@@ -272557,6 +273215,10 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272574,7 +273236,8 @@
     "governmentRole": "government",
     "founders": [
       "Brian Poe Llamanzares"
-    ]
+    ],
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-gp",
@@ -272591,7 +273254,10 @@
     ],
     "formerNames": [],
     "status": "active",
-    "ideologies": [],
+    "ideologies": [
+      "Anti-poverty",
+      "Farmers' interests"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "color": "#BA232D",
@@ -272608,6 +273274,24 @@
         "voteShare": 0.96,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 333817,
+        "voteShare": 0.92,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 249484,
+        "voteShare": 0.89,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -272637,6 +273321,22 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 2 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/132.%20GP.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Galing_sa_Puso_Party",
+        "label": "Wikipedia (CC BY-SA 4.0) · Galing sa Puso Party"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272653,7 +273353,7 @@
     "governmentRole": "government",
     "leader": "Jose Gay Padiernos (chairperson)",
     "leaderAsOf": "2024-10-02",
-    "organizationType": "political party"
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-kamalayan",
@@ -272662,11 +273362,14 @@
     "englishName": "Kamalayan ng Maralita at Malayang Mamamayan",
     "abbreviation": "Kamalayan",
     "aliases": [
-      "KALIPUNAN NG MARALITA AT MALAYANG MAMAMAYA, INC."
+      "KALIPUNAN NG MARALITA AT MALAYANG MAMAMAYA, INC.",
+      "Kalipunan ng Maralita at Malayang Mamamayan, Inc."
     ],
     "formerNames": [],
     "status": "active",
-    "ideologies": [],
+    "ideologies": [
+      "Anti-poverty"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "color": "#054D35",
@@ -272680,6 +273383,15 @@
         "voteShare": 0.96,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 126393,
+        "voteShare": 0.35,
+        "seats": 0,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -272704,6 +273416,18 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 7 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/125.%20KAMALAYAN.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kamalayan_Partylist",
+        "label": "Wikipedia (CC BY-SA 4.0) · Kamalayan Partylist"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272718,7 +273442,11 @@
     ],
     "governmentRole": "government",
     "leader": "Imee Charm Reyes (chairperson)",
-    "leaderAsOf": "2024-10-07"
+    "leaderAsOf": "2024-10-07",
+    "organizationType": "party-list organization",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Kamalayan_Partylist"
+    ]
   },
   {
     "id": "ph-list-kamanggagawa",
@@ -272769,6 +273497,10 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272786,7 +273518,8 @@
     "leaderAsOf": "2026-12-24",
     "founded": "2024",
     "position": "left",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-kapuso-pm",
@@ -272813,6 +273546,15 @@
         "voteShare": 0.74,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 53635,
+        "voteShare": 0.15,
+        "seats": 0,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -272842,6 +273584,14 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 3 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/54.%20KAPUSO%20PM.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272857,7 +273607,8 @@
     "website": "https://www.facebook.com/kapusopmpartylist/",
     "governmentRole": "government",
     "leader": "Rhandel Santos (chairperson)",
-    "leaderAsOf": "2024-10-03"
+    "leaderAsOf": "2024-10-03",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-km-ngayon-na",
@@ -272882,6 +273633,15 @@
         "voteShare": 0.82,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 52205,
+        "voteShare": 0.14,
+        "seats": 0,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -272911,6 +273671,14 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 26 September 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/39.%20KM%20NGAYON%20NA.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -272927,7 +273695,8 @@
     "website": "https://www.facebook.com/KMNgayonNaOfficial",
     "governmentRole": "government",
     "leader": "Kenneth Paolo Tereng (president)",
-    "leaderAsOf": "2024-09-26"
+    "leaderAsOf": "2024-09-26",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-kusug-tausug",
@@ -272959,6 +273728,24 @@
         "voteShare": 0.92,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 385770,
+        "voteShare": 1.06,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 228224,
+        "voteShare": 0.82,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -272992,6 +273779,18 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 30 September 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/75.%20KUSUG%20TAUSUG.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273007,7 +273806,8 @@
     "qid": "Q108336966",
     "governmentRole": "government",
     "leader": "Shernee Tan-Tambut (president)",
-    "leaderAsOf": "2024-09-30"
+    "leaderAsOf": "2024-09-30",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-lpgma",
@@ -273041,6 +273841,24 @@
         "voteShare": 1.31,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 453895,
+        "voteShare": 1.25,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 208219,
+        "voteShare": 0.75,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -273074,6 +273892,18 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273093,7 +273923,8 @@
     "founded": "2003",
     "leader": "Arnel Ty (president)",
     "leaderAsOf": "2026-06-07",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-magbubukid",
@@ -273142,6 +273973,10 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 1 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/44.%20MAGBUBUKID.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273157,7 +273992,8 @@
     "website": "https://magbubukid.ph/",
     "governmentRole": "government",
     "leader": "Darwin Angeles (president)",
-    "leaderAsOf": "2024-10-01"
+    "leaderAsOf": "2024-10-01",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-malasakit-bayanihan",
@@ -273187,6 +274023,15 @@
         "voteShare": 1.46,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 345199,
+        "voteShare": 0.95,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -273211,6 +274056,14 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273230,7 +274083,8 @@
     "headquarters": [
       "Davao City"
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-ml",
@@ -273289,6 +274143,10 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273305,7 +274163,8 @@
     "founded": "2024",
     "leader": "Teddy Baguilat (president)",
     "leaderAsOf": "2026-08-24",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-manila-teachers",
@@ -273337,6 +274196,24 @@
         "voteShare": 0.76,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 249525,
+        "voteShare": 0.69,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 249416,
+        "voteShare": 0.89,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -273361,6 +274238,18 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 1 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/36.%20MANILA%20TEACHERS.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273376,7 +274265,8 @@
     "qid": "Q122909061",
     "governmentRole": "government",
     "leader": "Virgilio Lacson (chairperson)",
-    "leaderAsOf": "2024-10-01"
+    "leaderAsOf": "2024-10-01",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-murang-kuryente",
@@ -273438,6 +274328,10 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 4 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/9.%20MURANG%20KURYENTE.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273457,7 +274351,8 @@
     "website": "https://murangkuryentepartylist.com/",
     "governmentRole": "government",
     "leader": "Hazel Lafuente (president)",
-    "leaderAsOf": "2024-10-04"
+    "leaderAsOf": "2024-10-04",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-nanay",
@@ -273520,6 +274415,10 @@
         "label": "Wikipedia (en, CC BY-SA 4.0) · Nanay Partylist · leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392549894",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273539,7 +274438,8 @@
     "founded": "2023",
     "governmentRole": "government",
     "leaderAsOf": "2026-12-25",
-    "leader": "Florabel Yatco (president)"
+    "leader": "Florabel Yatco (president)",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-one-coop",
@@ -273566,6 +274466,15 @@
         "voteShare": 0.84,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 64627,
+        "voteShare": 0.18,
+        "seats": 0,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -273590,6 +274499,14 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273603,7 +274520,8 @@
       }
     ],
     "website": "https://www.facebook.com/92OneCoopPartylist/",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-philreca",
@@ -273637,6 +274555,24 @@
         "voteShare": 0.66,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 243487,
+        "voteShare": 0.67,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 394966,
+        "voteShare": 1.42,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -273666,6 +274602,18 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 7 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/53%20PHILRECA.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273681,7 +274629,8 @@
     "qid": "Q108336667",
     "governmentRole": "opposition",
     "leader": "Presley de Jesus (president)",
-    "leaderAsOf": "2024-10-07"
+    "leaderAsOf": "2024-10-07",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-pinoy-workers",
@@ -273737,6 +274686,10 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 4 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/122.%20PINOY%20WORKERS.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273752,7 +274705,8 @@
     "qid": "Q135246211",
     "governmentRole": "government",
     "leader": "Norman Vincent Bungubung (president)",
-    "leaderAsOf": "2024-10-04"
+    "leaderAsOf": "2024-10-04",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-ppp",
@@ -273805,6 +274759,10 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Puwersa_ng_Pilipinong_Pandagat",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273826,7 +274784,8 @@
     "leaderAsOf": "2026-11-26",
     "headquarters": [
       "Davao City"
-    ]
+    ],
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-pusong-pinoy",
@@ -273854,6 +274813,15 @@
         "voteShare": 0.67,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 262044,
+        "voteShare": 0.72,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -273878,6 +274846,14 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 1 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/74.%20PUSONG%20PINOY.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273893,7 +274869,8 @@
     "qid": "Q115347729",
     "governmentRole": "opposition",
     "leader": "Rowena Kristina Amara Velasco (president)",
-    "leaderAsOf": "2024-10-01"
+    "leaderAsOf": "2024-10-01",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-sagip",
@@ -273925,6 +274902,24 @@
         "voteShare": 1.02,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 780456,
+        "voteShare": 2.14,
+        "seats": 2,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 257313,
+        "voteShare": 0.92,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -273948,6 +274943,18 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273966,7 +274973,8 @@
     "qid": "Q112339590",
     "leader": "Paolo Marcoleta (president)",
     "leaderAsOf": "2026-07-01",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-senior-citizens",
@@ -274001,6 +275009,24 @@
         "voteShare": 1.46,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 614671,
+        "voteShare": 1.69,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 516927,
+        "voteShare": 1.85,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -274034,6 +275060,18 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -274054,7 +275092,8 @@
     "headquarters": [
       "Quezon City"
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-solid-north",
@@ -274119,6 +275158,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q134590261?oldid=2577750748",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -274138,7 +275181,7 @@
     "governmentRole": "government",
     "leader": "Michael Acosta (president)",
     "leaderAsOf": "2024-09-30",
-    "organizationType": "political party"
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-sss-gsis-pensyonado",
@@ -274184,6 +275227,10 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -274196,7 +275243,8 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392031510"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-swerte",
@@ -274250,6 +275298,10 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 22 September 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/138.%20SWERTE.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -274265,7 +275317,8 @@
     "website": "https://www.facebook.com/swertepartylistofficial/",
     "governmentRole": "government",
     "leader": "Arlyn Ayon (president)",
-    "leaderAsOf": "2024-09-22"
+    "leaderAsOf": "2024-09-22",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-tgp",
@@ -274297,6 +275350,24 @@
         "voteShare": 1.03,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 327912,
+        "voteShare": 0.9,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 217525,
+        "voteShare": 0.78,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -274326,6 +275397,18 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 26 September 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/23.%20TGP.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -274341,7 +275424,8 @@
     "qid": "Q131384812",
     "governmentRole": "government",
     "leader": "Jeremiah Villanueva (president)",
-    "leaderAsOf": "2024-09-26"
+    "leaderAsOf": "2024-09-26",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-trabaho",
@@ -274373,6 +275457,15 @@
         "voteShare": 1.79,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 138973,
+        "voteShare": 0.38,
+        "seats": 0,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -274401,6 +275494,14 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -274419,7 +275520,8 @@
     "qid": "Q135246208",
     "leader": "Juan Paulo Amador (president)",
     "leaderAsOf": "2026-12-21",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-tucp",
@@ -274453,6 +275555,24 @@
         "voteShare": 0.79,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 260779,
+        "voteShare": 0.72,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
+      },
+      {
+        "date": "2019-05-13",
+        "election": "2019 Philippine House party-list election",
+        "votes": 256059,
+        "voteShare": 0.92,
+        "seats": 1,
+        "totalSeats": 61,
+        "source": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -274481,6 +275601,18 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
+        "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -274496,7 +275628,7 @@
     "website": "http://tucp.org.ph/tucp-partylist-the-trade-union-congress-party/",
     "qid": "Q7831992",
     "governmentRole": "government",
-    "organizationType": "political party"
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-united-senior-citizens",
@@ -274528,6 +275660,15 @@
         "voteShare": 1.35,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 320627,
+        "voteShare": 0.88,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -274556,6 +275697,14 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 28 September 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/17.%20UNITED%20SENIOR%20CITIZENS.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -274574,7 +275723,8 @@
     "qid": "Q134590163",
     "governmentRole": "government",
     "leader": "Milagros Magsaysay (president)",
-    "leaderAsOf": "2024-09-28"
+    "leaderAsOf": "2024-09-28",
+    "organizationType": "party-list organization"
   },
   {
     "id": "ph-list-uswag-ilonggo",
@@ -274607,6 +275757,15 @@
         "voteShare": 1.96,
         "seats": 1,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388341136"
+      },
+      {
+        "date": "2022-05-09",
+        "election": "2022 Philippine House party-list election",
+        "votes": 689607,
+        "voteShare": 1.89,
+        "seats": 1,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections"
       }
     ],
     "sources": [
@@ -274640,6 +275799,14 @@
         "label": "Commission on Elections (Philippines) · certificate of nomination, 5 October 2024 · leader",
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/156.%20USWAG%20ILONGGO.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
+        "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
+        "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -274662,7 +275829,8 @@
     ],
     "governmentRole": "government",
     "leader": "Arthur Defensor Jr. (chairperson)",
-    "leaderAsOf": "2024-10-05"
+    "leaderAsOf": "2024-10-05",
+    "organizationType": "party-list organization"
   },
   {
     "id": "au-community-strong",
@@ -289182,8 +290350,16 @@
         "label": "2025 Argentine legislative election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Canal 13 San Juan · launch of the Por San Juan electoral alliance",
+        "url": "https://www.canal13sanjuan.com/politica/sin-la-libertad-avanza--marcelo-orrego-presento-el-frente--por-san-juan-_a6893be2073637f8f3875afee"
       }
-    ]
+    ],
+    "founded": "2025",
+    "leader": "Marcelo Orrego",
+    "leaderAsOf": "2025-08-06",
+    "organizationType": "Electoral coalition"
   },
   {
     "id": "ar-la-neuquinidad",
@@ -289233,10 +290409,17 @@
         "label": "Europe Elects · country pages dataset",
         "url": "https://europe-elects.github.io/country-pages/",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Diario Neuquino · leadership of La Neuquinidad",
+        "url": "https://diarioneuquino.com.ar/karina-montecinos-se-suma-a-la-neuquinidad-y-genera-cortocircuitos-con-la-conduccion-nacional-de-la-cc-ari/"
       }
     ],
     "website": "https://www.facebook.com/profile.php/?id=61578077113172",
-    "founded": "2025"
+    "founded": "2025",
+    "leader": "Rolando Figueroa",
+    "leaderAsOf": "2025-07-22",
+    "organizationType": "Electoral coalition"
   },
   {
     "id": "ar-frente-civico-santiago",
@@ -291154,7 +292337,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 165,
-        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
+        "votes": 28303,
+        "voteShare": 0.78
       }
     ],
     "sources": [
@@ -291172,6 +292357,10 @@
         "label": "Farlu · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389040014",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.vie-publique.sn/documents/8138/decision-20-e-2024-resultats-definitifs-legislatives-anticipees-senegal-2024",
+        "label": "Conseil constitutionnel · Decision 20/E/2024, national totals and valid votes"
       }
     ],
     "leader": "Moustapha Diop",
@@ -291210,7 +292399,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 165,
-        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
+        "votes": 26876,
+        "voteShare": 0.74
       }
     ],
     "sources": [
@@ -291228,6 +292419,10 @@
         "label": "The Nationalists / Jël Linu Moom · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389040026",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.vie-publique.sn/documents/8138/decision-20-e-2024-resultats-definitifs-legislatives-anticipees-senegal-2024",
+        "label": "Conseil constitutionnel · Decision 20/E/2024, national totals and valid votes"
       }
     ],
     "leader": "Tahirou Sarr",
@@ -291262,7 +292457,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 165,
-        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
+        "votes": 26775,
+        "voteShare": 0.74
       }
     ],
     "sources": [
@@ -291285,6 +292482,10 @@
         "label": "Kiraay ak Natangue · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389040033",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.vie-publique.sn/documents/8138/decision-20-e-2024-resultats-definitifs-legislatives-anticipees-senegal-2024",
+        "label": "Conseil constitutionnel · Decision 20/E/2024, national totals and valid votes"
       }
     ],
     "abbreviation": "KaN",
@@ -291320,7 +292521,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 165,
-        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
+        "votes": 25822,
+        "voteShare": 0.71
       }
     ],
     "sources": [
@@ -291343,6 +292546,10 @@
         "label": "Sénégaal Kese · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389040039",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.vie-publique.sn/documents/8138/decision-20-e-2024-resultats-definitifs-legislatives-anticipees-senegal-2024",
+        "label": "Conseil constitutionnel · Decision 20/E/2024, national totals and valid votes"
       }
     ],
     "abbreviation": "SK",
@@ -291378,7 +292585,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 165,
-        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
+        "votes": 22991,
+        "voteShare": 0.63
       }
     ],
     "sources": [
@@ -291396,6 +292605,10 @@
         "label": "Sopi Senegal · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389040044",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.vie-publique.sn/documents/8138/decision-20-e-2024-resultats-definitifs-legislatives-anticipees-senegal-2024",
+        "label": "Conseil constitutionnel · Decision 20/E/2024, national totals and valid votes"
       }
     ],
     "leader": "Tafsir Thioye",
@@ -291430,7 +292643,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 165,
-        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
+        "votes": 21391,
+        "voteShare": 0.59
       }
     ],
     "sources": [
@@ -291453,6 +292668,10 @@
         "label": "And Ci Koolutè Nguir Senegal · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389040048",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.vie-publique.sn/documents/8138/decision-20-e-2024-resultats-definitifs-legislatives-anticipees-senegal-2024",
+        "label": "Conseil constitutionnel · Decision 20/E/2024, national totals and valid votes"
       }
     ],
     "abbreviation": "ACKNS",
@@ -291488,7 +292707,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 165,
-        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
+        "votes": 20765,
+        "voteShare": 0.57
       }
     ],
     "sources": [
@@ -291511,6 +292732,10 @@
         "label": "And Beesal Sénégal · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389040049",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.vie-publique.sn/documents/8138/decision-20-e-2024-resultats-definitifs-legislatives-anticipees-senegal-2024",
+        "label": "Conseil constitutionnel · Decision 20/E/2024, national totals and valid votes"
       }
     ],
     "abbreviation": "ABS",
@@ -302663,6 +303888,10 @@
         "label": "Prensa Mercosur · Campero leaves La Libertad Avanza, 19 November 2026",
         "url": "https://prensamercosur.org/2026/11/19/el-diputado-campero-se-va-del-bloque-de-la-libertad-avanza/",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Infobae · formation of the Cambia Tucumán parliamentary bloc, 19 November 2026",
+        "url": "https://www.infobae.com/politica/2026/11/19/un-aliado-de-bullrich-se-va-del-bloque-libertario-denuncio-un-acuerdo-entre-lla-y-el-pj-en-su-provincia/"
       }
     ],
     "parliamentaryRepresentation": [
@@ -302672,6 +303901,13 @@
         "checkedAt": "2026-12-23",
         "url": "https://www.diputados.gov.ar/diputados/"
       }
+    ],
+    "founded": "2026-11",
+    "founders": [
+      "Mariano Campero"
+    ],
+    "splitFrom": [
+      "La Libertad Avanza"
     ]
   },
   {

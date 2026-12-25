@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Parliamentary profiles and Nordic Council groups, 26 December 2026
+
+Matched 48 Philippine party-list organizations to the COMELEC ballot. Added results for 35 lists in 2022 and 20 in 2019, retaining subsequent results. Checked percentages against 36,416,604 and 27,884,790 valid party-list votes respectively. Added votes to existing results for 12 Senegalese and ten Liberian lists without changing seats. The Guatemalan register supplies party offices and secretaries-general. The Dominican PSC retains both earlier names. Conflicting foundation dates for the Dominican APD and Malawi Freedom Party remain unresolved.
+
+Added 30 Centre Group memberships from the group directory and 18 Social Democrat, Conservative and Nordic Freedom links from the Nordic Council's 2024 report. Left inheritance disabled. Kept dated party claims, estimates and lower bounds distinct from unqualified membership totals. Sources are linked from the affected profiles. Replayed the catalog updates against the newer upstream party registers and founder research.
+
 ## Party types, article links and dates, 26 December 2026
 
 Matched unique Wikidata IDs against an existing Wikipedia title on the same item. Added a party category only where the sole instance claim and the English name both indicate a party, screening for alliance and list names. Appended English or local-language articles after existing links. For dates, required a single unqualified Gregorian day matching the recorded year. The source on each row links to the Wikidata revision used. Status, activity evidence and parliamentary totals are unchanged.

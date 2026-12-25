@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Parliamentary profiles and Nordic Council groups, 26 December 2026
+
+Updated 186 more profiles in this pass, including 159 with a positive seat count after the editor applies chamber records. Of these 186, 25 were also in the preceding Wikidata pass. The two passes cover 3,285 distinct IDs across 201 country and territory codes. Of these, 1,574 are active and 449 have a positive seat count in the editor. The second pass added 55 Philippine party-list election results, filled 22 vote totals and 21 vote shares in Senegal and Liberia, and linked 48 parties to four Nordic Council groups. A roster entry describes an affiliation and does not assign a seat or transmit ideology.
+
+Added 28 dated membership figures. The 15 Dominican totals are disputed party submissions to the electoral authority. They may overlap and should not be summed. Restricted internal voter rolls are lower bounds. Other additions include websites, headquarters, leaders, founders, earlier names, ideology and issue labels. Among active base profiles, 1,266 still lack founding dates, 3,716 websites, 1,592 ideologies and 1,444 positions. Separate evidence can supplement what appears in the editor. The organization view uses the broader category “Party” for ph-list-ml. No new logo licenses were established in this pass.
+
 ## Party types, article links and dates, 26 December 2026
 
 Of 3,124 profiles updated, 1,416 are active and 299 have a positive seat count in at least one representation record. Added 2,666 organization types and expanded Wikipedia links on 561 profiles. Replaced year-only entries with exact dates for 258 foundings and 19 dissolutions. These dates refine existing years. They do not fill unknown years. Items without a matching article or with ambiguous dates were left out of the corresponding updates.
