@@ -3,7 +3,7 @@
 const DETAILS = ['leader', 'headquarters', 'founders', 'founded', 'dissolved', 'position', 'results',
   'formationPlaces', 'predecessors', 'successors', 'splitFrom', 'membership'];
 // Labels that the enrichment passes give their sources.
-const CITED = / · Wikipedia infobox$|^Wikipedia \(\w+, CC BY-SA 4\.0\) · |^Wikidata \(CC0\) · |^(Membership|Registered members) · /;
+const CITED = / · Wikipedia infobox$|^Wikipedia \(\w+, CC BY-SA 4\.0\) · |^Wikidata \(CC0\) · |· party register$|· own website$|^Party website|parliamentary group page$|^(Membership|Registered members) · /;
 const empty = value => value == null || value === '' || (Array.isArray(value) && !value.length);
 
 // Carry researched details, and the infobox that supports them, from the record of the last build.

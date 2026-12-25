@@ -503,10 +503,10 @@ const CA_NATIONAL = [
     website: 'https://centristcanada.ca/', wikipedia: 'https://en.wikipedia.org/wiki/Centrist_Party_of_Canada',
   },
   {
-    id: 'ca-upc', country: 'CA', nativeName: 'United Party of Canada', abbreviation: 'UP',
+    id: 'ca-upc', country: 'CA', nativeName: 'Reforge Party', aliases: ['United Party of Canada', 'UP'], abbreviation: 'Reforge',
     color: '#2563EB', founded: '2024', position: 'centre-right',
     ideologies: ['Conservatism', 'Social conservatism'],
-    website: 'https://unitedpartyofcanada.ca/', wikipedia: 'https://en.wikipedia.org/wiki/United_Party_of_Canada',
+    website: 'https://reforgeparty.ca', wikipedia: 'https://en.wikipedia.org/wiki/United_Party_of_Canada',
   },
   {
     id: 'ca-marijuana', country: 'CA', nativeName: 'Marijuana Party', abbreviation: 'MP',

@@ -1,5 +1,19 @@
 # PartyMapper work log
 
+## Party registers and party websites for NATO, OECD and EU countries, 25 December 2026
+
+Filled about 120 fields from the registers of Germany, Norway, Ireland and Canada, the parties' own websites and local press, starting with the parties that hold seats. Fourteen Canadian provincial parties now have a leader and headquarters and count as active. The United Party of Canada is now the Reforge Party, as in the Elections Canada register, under the same ID. Uniti per Alessandra Todde shows its ballot symbol instead of a wordmark.
+
+Twenty entries used a news article, a list or a register page as their website. Those links moved to the sources. L'Après and Drito now link to their own sites; L'Après had linked to a charity of the same name.
+
+Registered dates of state and city branches of the Pirate Party of Germany were left out, because the register gives the date of the federal party. The United Kingdom register gives registration dates, not founding dates, so it was not used. `scripts/keep-details.mjs` now keeps values sourced from registers and party websites when a data file is rebuilt.
+
+## 2026-12-25 Significant parties, third round
+
+- Read official party registers and party federation pages. Added 46 leaders and 12 headquarters, 14 of the leaders for smaller parties on the same registers.
+- `ls-lpc`: the leader is now Moipone Piet, as in the register of the Independent Electoral Commission of Lesotho.
+- Philippine leaders are the president or chairperson who signed the certificate of nomination in September or October 2024, so `leaderAsOf` holds that date.
+
 ## 2026-12-25 Significant parties, second round
 
 - Filled empty fields of active parties: 70 founder lists, 34 headquarters and 23 leaders. Founders come from biographies on Wikipedia, each read for the sentence that says so. Leaders and headquarters come from official party registers (Jordan, Republic of the Congo, Thailand, Kenya) and news reports.

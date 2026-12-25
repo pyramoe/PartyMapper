@@ -4374,12 +4374,20 @@
         "label": "Parlamentarische Linke · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030837",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parlamentarische Linke · own website",
+        "url": "https://www.parlamentarische-linke.de/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-23",
     "quality": "curated",
     "leader": "Dagmar Schmidt, Wiebke Esdar, Carmen Wegge (spokesperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Berlin"
+    ]
   },
   {
     "id": "de-seeheimer-kreis",
@@ -4936,6 +4944,11 @@
         "label": "Membership · Die Linke · Bericht des Parteivorstandes, national caucus membership table",
         "url": "https://www.die-linke.de/fileadmin/1_Partei/parteitage/Parteitag_Potsdam/Antragsheft3_Heft1_final.pdf#page=31",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Sozialistische Linke · own website",
+        "url": "https://sozialistische-linke.de/ueber-uns/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-23",
@@ -4943,7 +4956,10 @@
     "membership": {
       "count": 399,
       "date": "2024-12-31"
-    }
+    },
+    "headquarters": [
+      "Berlin"
+    ]
   },
   {
     "id": "de-demokratische-linke",
@@ -5962,10 +5978,16 @@
         "label": "Wikipedia (it) · Per le Autonomie",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153547833",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Italian Senate · parliamentary group page",
+        "url": "https://www.senato.it/composizione/gruppi-parlamentari/riepilogo-della-composizione/composizione?did=69",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-23",
-    "quality": "curated"
+    "quality": "curated",
+    "website": "https://www.senato.it/composizione/gruppi-parlamentari/riepilogo-della-composizione/composizione?did=69"
   },
   {
     "id": "pl-direct-democracy",
@@ -6084,10 +6106,18 @@
         "label": "Wikipedia (en) · New Poland – Centre",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1364976203",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://nowapolska.online/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-23",
-    "quality": "curated"
+    "quality": "curated",
+    "headquarters": [
+      "Warsaw"
+    ]
   },
   {
     "id": "es-left-for-independence",
