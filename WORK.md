@@ -9,6 +9,12 @@
 - **Logos**: 118 more, each looked at before adding. Posters, portraits, flags and other parties' logos were rejected.
 - **Scripts**: `scripts/build-north-america.mjs` and `scripts/keep-details.mjs` keep researched fields when the catalogs are rebuilt.
 
+## 2026-12-25 Ended parties, third search
+
+- **Filled**: about 55 ended parties gained leaders or founders. Most come from other Wikipedia articles that mention the party, such as the biography of its leader, and each cites the revision used. The others come from newspapers, Human Rights Watch and Ukrainian and Dominican news sites.
+- **Logos**: 24 more. 21 are cropped from official ballot papers of Burkina Faso (2012), Mali and Niger (2009), shown by the [University of Florida](https://tsep.africa.ufl.edu/the-ballot/). They are small, between 40 and 160 pixels wide. Two Moroccan ones come from a dictionary of the Konrad Adenauer Foundation, and `ru-rodina-2003` shows its flag from Flags of the World.
+- **Duplicate removed**: `ne-peace-justice-progress` was the same party as `ne-pjp`, which now has the correct name, Peace, Justice, Progress, and its leader Salou Djibo.
+
 ## 2026-12-25 Significant parties outside NATO, the OECD and the EU
 
 - Filled empty fields of 529 parties: 271 founders, 195 leaders, 166 headquarters, 37 positions, 23 abbreviations, 12 websites, 7 founding dates and 1 end date.
