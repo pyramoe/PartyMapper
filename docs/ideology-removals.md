@@ -1073,7 +1073,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 |---|---|---|---|
 | AI Party | jp-ai | Technocracy | E-democracy |
 | Dainiin Club | jp-dainiin | Pacifism, Separatism | None |
-| Seikatsusha Network | jp-net | Environmentalism, Feminism, Grassroots democracy | None |
+| Seikatsusha Network | jp-net | Environmentalism, Feminism, Grassroots democracy | Anti-nuclear, Participatory democracy |
 | Path to Rebirth | jp-saisei | Centrism, Reformism | None |
 
 ## KE

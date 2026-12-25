@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-25 Registry and profile checks
+
+Updated 247 profiles. Added 113 headquarters, 54 founder lists, 21 websites, 21 positions, 15 founding dates and five Wikipedia links. Checked Wikidata identities against linked articles or names and recorded revision URLs with CC0 attribution. Excluded time-limited and ambiguous officeholders. Retained existing citations and kept registration separate from formation.
+
+Checked the Fiji, Jordan and Maldives registers. Recorded one dissolution, seven dated Maldivian membership totals and the PNF president. Added programme evidence for five organizations, including the Tokyo Seikatsusha Network and Ireland's United People. Regenerated the catalog and ideology reports. See [coverage](COVERAGE.md#registry-and-profile-checks-25-december-2026) for the outstanding fields, ambiguous names and website exclusions.
+
 ## 2026-12-25 Europe-only EP colors
 
 The toolbar, command search and Map settings offer EP group colors only in Europe. Leaving Europe with EP colors selected or loading a non-European map with that setting restores Party colors.

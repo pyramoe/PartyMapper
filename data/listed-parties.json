@@ -4604,6 +4604,11 @@
         "label": "Membership · Acción por la República · Wikipedia (CC BY-SA)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176761633",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q4677212?oldid=2242401637",
+        "label": "Wikidata (CC0) · P159",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q4677212",
@@ -4620,7 +4625,10 @@
     "membership": {
       "count": 3679,
       "date": "2022"
-    }
+    },
+    "headquarters": [
+      "Buenos Aires"
+    ]
   },
   {
     "id": "ar-advance-san-luis",
@@ -6439,7 +6447,8 @@
     "membership": {
       "count": 22614,
       "date": "2022"
-    }
+    },
+    "founded": "1974"
   },
   {
     "id": "ar-federal-republican-party",
@@ -7004,6 +7013,11 @@
         "label": "Membership · Partido Verde (Argentina) · Wikipedia (CC BY-SA)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=170740547",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q108483421?oldid=2485215888",
+        "label": "Wikidata (CC0) · P571",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q108483421",
@@ -7018,7 +7032,8 @@
     "membership": {
       "count": 12381,
       "date": "2021"
-    }
+    },
+    "founded": "2015-05"
   },
   {
     "id": "ar-growing-with-everyone",
@@ -8525,6 +8540,11 @@
         "label": "Membership · Nueva Unión Ciudadana · Wikipedia (CC BY-SA)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=173433291",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q106957568?oldid=1673650370",
+        "label": "Wikidata (CC0) · P1387",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q106957568",
@@ -8539,7 +8559,8 @@
     "membership": {
       "count": 4574,
       "date": "2021"
-    }
+    },
+    "position": "centre-right"
   },
   {
     "id": "ar-new-country",
@@ -8754,6 +8775,11 @@
         "label": "Membership · Política Abierta para la Integridad Social · Wikipedia (CC BY-SA)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=174845128",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q6082225?oldid=2246371370",
+        "label": "Wikidata (CC0) · P571",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q6082225",
@@ -8769,7 +8795,8 @@
     "membership": {
       "count": 11056,
       "date": "2025"
-    }
+    },
+    "founded": "1994"
   },
   {
     "id": "ar-open-space-for-development-and-social",
@@ -10639,12 +10666,18 @@
         "label": "Membership · Fuerza Republicana · Wikipedia (CC BY-SA)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176185851",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · identity and contact",
+        "url": "https://fuerzarepublicana.com.ar/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "membership": {
       "count": 39059,
       "date": "2022"
-    }
+    },
+    "website": "https://fuerzarepublicana.com.ar/"
   },
   {
     "id": "ar-restorative-cause-party",
@@ -26455,7 +26488,8 @@
     "website": "https://westernaustraliaparty.org.au",
     "aliasIds": [
       "ppdb-auWAP"
-    ]
+    ],
+    "position": "centre"
   },
   {
     "id": "au-western-australian-liberal-party",
@@ -50481,8 +50515,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q60767913?oldid=1902692190",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Provincial electoral authority · registered party website",
+        "url": "https://www.elections.ab.ca/political-participants/parties/",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "website": "https://albertaadvantageparty.ca/"
   },
   {
     "id": "ca-advocational-international-democratic-party",
@@ -50893,6 +50933,11 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · founded",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=240087294",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · identity and contact",
+        "url": "https://www.albertaliberal.com/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -51169,7 +51214,8 @@
     ],
     "historicalEvents": [
       "National affiliation: Liberal Party of Canada (until 1976)."
-    ]
+    ],
+    "website": "https://www.albertaliberal.com/"
   },
   {
     "id": "ca-alberta-non-partisan-league",
@@ -56859,6 +56905,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5417232?oldid=2441122475",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Party website · identity and contact",
+        "url": "https://www.greenpartyofalberta.ca/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -56900,7 +56951,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389440241",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "website": "https://www.greenpartyofalberta.ca/"
   },
   {
     "id": "ca-gpm",
@@ -57190,6 +57242,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3366820?oldid=2468423677",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Party website · identity and contact",
+        "url": "https://www.saskgreen.ca/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -57256,7 +57313,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388971003",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "website": "https://www.saskgreen.ca/"
   },
   {
     "id": "ca-grey-party-of-canada",
@@ -83919,6 +83977,9 @@
     ],
     "historicalEvents": [
       "Merged into National Unification in 1934."
+    ],
+    "headquarters": [
+      "Prague"
     ]
   },
   {
@@ -84204,7 +84265,10 @@
     "historicalEvents": [
       "Merged into Party of National Unity in 1938."
     ],
-    "leader": "Rudolf Mlčoch, Josef Václav Najman"
+    "leader": "Rudolf Mlčoch, Josef Václav Najman",
+    "headquarters": [
+      "Prague"
+    ]
   },
   {
     "id": "cz-dawg",
@@ -84615,6 +84679,9 @@
     ],
     "historicalEvents": [
       "Merged into Sudeten German Party in 1933."
+    ],
+    "headquarters": [
+      "Duchcov"
     ]
   },
   {
@@ -86028,7 +86095,8 @@
     ],
     "historicalEvents": [
       "Merged into Czech National Social Party in 2022."
-    ]
+    ],
+    "position": "centre-left"
   },
   {
     "id": "cz-national-labour-party",
@@ -86162,7 +86230,10 @@
     "historicalEvents": [
       "Merged into National Partnership in 1939."
     ],
-    "abbreviation": "NSP"
+    "abbreviation": "NSP",
+    "headquarters": [
+      "Prague"
+    ]
   },
   {
     "id": "cz-national-unification",
@@ -86952,6 +87023,9 @@
     "historicalEvents": [
       "Merged into Party of National Unity in 1938.",
       "International affiliation: International Agrarian Bureau."
+    ],
+    "headquarters": [
+      "Prague"
     ]
   },
   {
@@ -87547,6 +87621,9 @@
     ],
     "historicalEvents": [
       "Merged into National Partnership in 1939."
+    ],
+    "headquarters": [
+      "Prague"
     ]
   },
   {
@@ -90998,7 +91075,10 @@
       "Merged into Free Democratic Party in 1990.",
       "National affiliation: Association of Free Democrats."
     ],
-    "color": "#FFD700"
+    "color": "#FFD700",
+    "headquarters": [
+      "Chemnitz"
+    ]
   },
   {
     "id": "de-dgk",
@@ -116500,7 +116580,8 @@
         "url": "https://www.wikidata.org/wiki/Q3782309?oldid=2343056641",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "position": "left"
   },
   {
     "id": "es-catsi",
@@ -168436,7 +168517,8 @@
     "headquarters": [
       "Athens"
     ],
-    "website": "https://komman.wordpress.com"
+    "website": "https://komman.wordpress.com",
+    "position": "far-left"
   },
   {
     "id": "gr-left-group",
@@ -171934,7 +172016,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1271133705",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "position": "right"
   },
   {
     "id": "gr-ske",
@@ -185381,6 +185464,11 @@
         "label": "Wikidata (CC0) · founded, headquarters",
         "url": "https://www.wikidata.org/wiki/Q113573472",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · identity and contact",
+        "url": "https://aneppartjan.hu/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "founded": "2023-06-12",
@@ -185390,7 +185478,8 @@
     "qid": "Q113573472",
     "wikipedia": [
       "https://hu.wikipedia.org/wiki/A_N%C3%A9p_P%C3%A1rtj%C3%A1n"
-    ]
+    ],
+    "website": "https://aneppartjan.hu/"
   },
   {
     "id": "hu-nyup",
@@ -192484,8 +192573,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q124352874?oldid=2343071329",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Party website · identity and contact",
+        "url": "https://www.farmersalliance.ie/",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "website": "https://www.farmersalliance.ie/"
   },
   {
     "id": "ie-fis-nua",
@@ -193038,6 +193133,11 @@
         "label": "Wikipedia (ru, CC BY-SA 4.0) · founded",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=155754348",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Political programme · Copyright reform",
+        "url": "https://wiki.pp-international.net/wiki/index.php?title=Pirate_Party_of_Ireland",
+        "checkedAt": "2026-12-25"
       }
     ],
     "founded": "2009",
@@ -193311,6 +193411,11 @@
       {
         "label": "Wikidata (CC0) · founded, website",
         "url": "https://www.wikidata.org/wiki/Q28195803",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Political programme · Participatory democracy",
+        "url": "https://unitedpeople.ie/participatory-democracy/",
         "checkedAt": "2026-12-25"
       }
     ],
@@ -194977,7 +195082,8 @@
     ],
     "aliasIds": [
       "ppdb-ilDM"
-    ]
+    ],
+    "position": "centre"
   },
   {
     "id": "il-democratic-movement-for-change",
@@ -195450,7 +195556,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1384312190",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "position": "right"
   },
   {
     "id": "il-gahal",
@@ -199142,7 +199249,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389964128",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "position": "right"
   },
   {
     "id": "il-on-wheels",
@@ -212959,7 +213067,8 @@
     ],
     "historicalEvents": [
       "National affiliation: Unidade Indipendentista."
-    ]
+    ],
+    "position": "far-left"
   },
   {
     "id": "it-a4",
@@ -224745,11 +224854,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3366375?oldid=2419070800",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Party website · identity and contact",
+        "url": "https://www.partitodelsud.eu/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "National affiliation: Civil Revolution (2013), Power to the People (2018), The Left (2019), People's Union (2022–2024), Greens and Left Alliance (2024)."
-    ]
+    ],
+    "website": "https://www.partitodelsud.eu/"
   },
   {
     "id": "it-pdu",
@@ -247156,7 +247271,8 @@
     ],
     "historicalEvents": [
       "Banned by the authorities."
-    ]
+    ],
+    "position": "left"
   },
   {
     "id": "kr-sp",
@@ -347589,6 +347705,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1305917504",
         "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Bratislava"
     ]
   },
   {
@@ -349028,6 +349147,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1367417101",
         "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Bratislava"
     ]
   },
   {
@@ -355395,6 +355517,11 @@
         "label": "Spanish Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=171557346",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q20024476?oldid=2017762673",
+        "label": "Wikidata (CC0) · P571",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q20024476",
@@ -355406,7 +355533,8 @@
     "headquarters": [
       "San Salvador"
     ],
-    "position": "centre-left to centre"
+    "position": "centre-left to centre",
+    "founded": "2012-10-01"
   },
   {
     "id": "sv-social-democratic-party",
@@ -378389,8 +378517,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q130307336?oldid=2286120225",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Party website · identity and contact",
+        "url": "https://www.partyparty.vote/",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "website": "https://www.partyparty.vote/"
   },
   {
     "id": "us-patriot-party",
@@ -388809,8 +388943,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q63240551?oldid=2279381592",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Party website · identity and contact",
+        "url": "https://acmovement.org.za/",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "website": "https://acmovement.org.za/"
   },
   {
     "id": "za-aco",
@@ -389796,8 +389936,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q63226537?oldid=1809303438",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Party website · identity and contact",
+        "url": "https://dlc.org.za/",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "website": "https://dlc.org.za/"
   },
   {
     "id": "za-dominion-party",

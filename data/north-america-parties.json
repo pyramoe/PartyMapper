@@ -4886,12 +4886,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Working_People%27s_Party_of_Puerto_Rico"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q3847555?oldid=2242277626",
+        "label": "Wikidata (CC0) · P159",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "website": "https://www.jacobinmag.com/2016/09/puerto-rico-debt-promesa-crisis-colonial/"
+    "website": "https://www.jacobinmag.com/2016/09/puerto-rico-debt-promesa-crisis-colonial/",
+    "headquarters": [
+      "San Juan"
+    ]
   },
   {
     "id": "pr-mst",
@@ -5386,6 +5394,11 @@
         "label": "Wikidata (CC0) · founded, website",
         "url": "https://www.wikidata.org/wiki/Q39052989",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Political programme · Anti-abortion",
+        "url": "https://prolifealberta.com/about-us/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -5647,6 +5660,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, splitFrom, identity, article",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033848",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Provincial electoral authority · registered party website",
+        "url": "https://www.electionsmanitoba.ca/en/Political_Participation/Registered_Political_Parties",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -5662,7 +5680,8 @@
     "qid": "Q115810307",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Keystone_Party_of_Manitoba"
-    ]
+    ],
+    "website": "https://keystonepartymb.ca/"
   },
   {
     "id": "ca-nb-pa",
@@ -7478,6 +7497,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, identity, article",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389023994",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Party website · identity and contact",
+        "url": "https://ecologyparty.org/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -7490,7 +7514,8 @@
     "qid": "Q28134169",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Ecology_Party_of_Florida"
-    ]
+    ],
+    "website": "https://ecologyparty.org/"
   },
   {
     "id": "us-hi-aloha",
@@ -27387,7 +27412,10 @@
       "SOVINTERN / International Socialist Network",
       "FSP / São Paulo Forum"
     ],
-    "colorSource": "Wikipedia · Broad Front for Democracy"
+    "colorSource": "Wikipedia · Broad Front for Democracy",
+    "headquarters": [
+      "Panama City"
+    ]
   },
   {
     "id": "pa-ppp",
@@ -28930,7 +28958,10 @@
       "Nationalist Republican Alliance",
       "Grand Alliance for National Unity"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "San Salvador"
+    ]
   },
   {
     "id": "sv-cd",
@@ -29815,7 +29846,10 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q673988",
-    "notes": "SI · observer party."
+    "notes": "SI · observer party.",
+    "headquarters": [
+      "Managua"
+    ]
   },
   {
     "id": "ni-cxl",
@@ -29869,7 +29903,10 @@
     },
     "preReviewStatus": "active",
     "manualSelectable": true,
-    "legalStatus": "Registration cancelled or refused (2021)"
+    "legalStatus": "Registration cancelled or refused (2021)",
+    "headquarters": [
+      "Managua"
+    ]
   },
   {
     "id": "ni-prd",
@@ -30869,6 +30906,11 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Frente_Amplio_(Honduras)"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5502797?oldid=1555066612",
+        "label": "Wikidata (CC0) · P159",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -30885,6 +30927,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1375969911",
         "checkedAt": "2026-12-23"
       }
+    ],
+    "headquarters": [
+      "Tegucigalpa"
     ]
   },
   {
@@ -34147,6 +34192,11 @@
         "label": "Repons Peyizan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392077730",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q3456317?oldid=1549486970",
+        "label": "Wikidata (CC0) · P159",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -34158,7 +34208,10 @@
     "founders": [
       "Michel Martelly"
     ],
-    "leaderAsOf": "2026-12-17"
+    "leaderAsOf": "2026-12-17",
+    "headquarters": [
+      "Port-au-Prince"
+    ]
   },
   {
     "id": "ht-christian-movement-for-a-new-haiti",
@@ -34375,7 +34428,8 @@
     "colorSource": "Wikipedia · Salvadoran Democracy",
     "website": "http://www.ds.com.sv",
     "leader": "Ezequiel Mendoza Fermán",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "position": "centre-right"
   },
   {
     "id": "sv-cambio-total",

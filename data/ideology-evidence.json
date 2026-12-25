@@ -10354,7 +10354,7 @@
   "outcome": "classified"
  },
  "ca-ab-prolife": {
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-25",
   "outcome": "classified",
   "claims": [
    {
@@ -10367,6 +10367,16 @@
     "url": "https://www.elections.ab.ca/political-participants/parties/",
     "sourceType": "web",
     "note": "Stated only by the organization's own name."
+   },
+   {
+    "ideologies": [
+     "Anti-abortion"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "high",
+    "url": "https://prolifealberta.com/about-us/",
+    "sourceType": "web"
    }
   ]
  },
@@ -40973,7 +40983,7 @@
   "outcome": "classified"
  },
  "ie-pirate-party-ireland": {
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-25",
   "outcome": "classified",
   "claims": [
    {
@@ -40986,6 +40996,16 @@
     "url": "https://en.wikipedia.org/w/index.php?oldid=1356987664",
     "sourceType": "wikipedia",
     "note": "Stated only by the organization's own name."
+   },
+   {
+    "ideologies": [
+     "Copyright reform"
+    ],
+    "basis": "programme",
+    "period": "current",
+    "confidence": "high",
+    "url": "https://wiki.pp-international.net/wiki/index.php?title=Pirate_Party_of_Ireland",
+    "sourceType": "web"
    }
   ]
  },
@@ -67755,7 +67775,7 @@
   "outcome": "classified"
  },
  "nz-oa": {
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-25",
   "outcome": "classified",
   "claims": [
    {
@@ -67769,6 +67789,16 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/wiki/Organise_Aotearoa",
     "sourceType": "wikipedia"
+   },
+   {
+    "ideologies": [
+     "Socialism"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "high",
+    "url": "https://indiannewslink.co.nz/new-socialist-organisation-launched/",
+    "sourceType": "web"
    }
   ]
  },
@@ -91858,5 +91888,38 @@
     "note": "Signed the Paris Declaration of the World Anti-imperialist Platform."
    }
   ]
+ },
+ "ie-united-people": {
+  "outcome": "classified",
+  "claims": [
+   {
+    "ideologies": [
+     "Participatory democracy"
+    ],
+    "basis": "self-declared",
+    "period": "current",
+    "confidence": "high",
+    "url": "https://unitedpeople.ie/participatory-democracy/",
+    "sourceType": "web"
+   }
+  ],
+  "checkedAt": "2026-12-25"
+ },
+ "jp-net": {
+  "outcome": "classified",
+  "claims": [
+   {
+    "ideologies": [
+     "Anti-nuclear",
+     "Participatory democracy"
+    ],
+    "basis": "programme",
+    "period": "current",
+    "confidence": "high",
+    "url": "https://www.seikatsusha.me/2019policy/",
+    "sourceType": "web"
+   }
+  ],
+  "checkedAt": "2026-12-25"
  }
 }

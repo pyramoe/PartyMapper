@@ -1,5 +1,15 @@
 # Party data coverage
 
+## Registry and profile checks, 25 December 2026
+
+The [catalog report](data/catalog-coverage.json) now lists 8,476 active records. Among them 704 have no activity date, 9 no source link, 1,292 no founding date, 3,750 no website, 1,606 no base ideology and 1,472 no recorded position. The editor also applies reviewed ideology evidence separately. The [ideology review](docs/ideology-review.md) includes those claims.
+
+The [Maldives Elections Commission](https://elections.gov.mv/en/parties) lists seven registered parties. The register gives the MDP count for 23 December. Individual party pages give the other six counts for 24 December. These replace six year-only figures and add the [People's National Front](https://elections.gov.mv/en/parties/details/13). The [Third Way Democrats](https://elections.gov.mv/en/parties/details/7) dissolved on 2 September 2025. Their historical results and sources remain available. Earlier dates of political mergers and legal deregistration can differ.
+
+The [Fijian Elections Office](https://www.feo.org.fj/feo-registered-parties/) and Jordan's [first](https://www.iec.jo/index.php/ar/party-registry/political) and [second](https://www.iec.jo/index.php/ar/party-registry/political?page=1) register pages support 18 additional activity checks. Fiji office locations refer to registered addresses. For Volt Slovenia the date is its formation as an association. For the Federal Renewal Party it is the original founding, before national expansion.
+
+The nine identities listed under Profile evidence still lack a confirmed match. Montserrat's [Positive Progression for People](https://elections.gov.ms/parties/positive-progression-for-people) received 0.2% in 2024. The record for Positive Leadership Movement gives 2.81%. No alias was added. The sites returned for Ukrainian Right Sector, Bolivia's MAS and Belarusian Revolutionary Action showed gambling content and were excluded. The [Alberta register](https://www.elections.ab.ca/political-participants/parties/) lists the Wildrose Independence leadership as vacant, conflicting with the existing named leader.
+
 ## EP group colors, 25 December 2026
 
 Only the Europe view offers EP group coloring. Group memberships, statistics and auto-fill criteria remain available as before.
