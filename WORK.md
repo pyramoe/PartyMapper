@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-25 Party list membership
+
+Added reported member counts to party rows. Sort & filter → Membership ranks individual parties from largest to smallest across profile tiers and families. Missing reports appear last. The browser test checks the displayed counts and order against the German catalog.
+
 ## 2026-12-25 Documentation guide and worked examples
 
 Expanded the [README](README.md) with a first map, local setup, a guide to all eight geographic views and an index of the research files. Added guides for [editing](docs/editor.md), [exports and recovery](docs/exports-and-backups.md), [the party database](docs/party-database.md) and [development](docs/development.md).

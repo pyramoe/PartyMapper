@@ -176,7 +176,7 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
     }
     await click('#undo');
   }
-  // Sparse profiles follow the regular status groups under every sort order.
+  // Sparse profiles follow the regular status groups except when comparing membership.
   const { lookup } = appCatalog();
   await click('#map-canvas [data-territory="DE"]');
   if (!await query('select[name="sort"]')) await click('.pm-filter-toggle');
@@ -190,6 +190,17 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
     assert.deepEqual([...new Set(tiers.filter(tier => tier < 4))], [0, 1, 2, 3], sort);
     assert.deepEqual(tiers, [...tiers].sort((a, b) => a - b), sort);
   }
+  await change('select[name="sort"]', 'membership');
+  const membershipRows = await run(() => {
+    window.drawWholeList();
+    return [...document.querySelectorAll('[data-party-choice]')].map(choice =>
+      [choice.dataset.partyChoice, choice.querySelector('.is-membership')?.textContent]);
+  });
+  const counts = membershipRows.map(([id]) => lookup(id).membership?.count ?? -1);
+  assert.ok(counts[0] > 0 && counts.at(-1) === -1);
+  assert.deepEqual(counts, [...counts].sort((a, b) => b - a));
+  assert.deepEqual(membershipRows.map(([, label]) => label),
+    counts.map(n => n < 0 ? 'Members unknown' : `${n.toLocaleString('en')} members`));
   await change('select[name="sort"]', 'strength');
   await click('#map-canvas [data-territory="DK"]');
   const denmark = await run(() => {

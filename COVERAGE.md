@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Party list membership, 25 December 2026
+
+The list uses existing membership reports. Hover over a count for its date and qualifier when available. Reporting years and definitions vary. Membership sorting labels missing figures as unknown and places them last. No counts were added or inferred.
+
 ## Using the coverage reports, 25 December 2026
 
 Use the [party database guide](docs/party-database.md#understand-the-counts) to choose the right total. The [catalog report](data/catalog-coverage.json) measures combined records and field gaps. [Import coverage](data/IMPORT-COVERAGE.md) describes the last written main-file rebuild. The [source audit](data/SOURCE-RECONCILIATION.md) counts input observations. An organization can have several sources and several saved IDs.
