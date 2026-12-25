@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-25 Europe-only EP colors
+
+The toolbar, command search and Map settings offer EP group colors only in Europe. Leaving Europe with EP colors selected or loading a non-European map with that setting restores Party colors.
+
 ## 2026-12-25 Membership figures
 
 Compared dated membership statements, linked local-language infoboxes and published registries. Kept one post-2020 figure per organization, marked estimates, lower bounds and claims where identified, and removed outdated counts from both base records and European profiles. Retained existing source links for other fields. Shared national totals were excluded from branch matches. No activity decisions changed.

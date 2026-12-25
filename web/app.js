@@ -9,7 +9,7 @@ import { assemblyOf, isAssembly, roleIn } from './assemblies.js';
 import { nameScore, partyIndex, searchIndex } from './party-search.js';
 import { BACKUP_KIND, createBackup, restoreBackup } from './backup.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
-import { defaults, displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, countriesInView, mergeCatalog, openWorkspace } from './state.js';
+import { defaults, displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, countriesInView, colourModeAvailable, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, localLogo, visibleTerritories } from './map.js';
 import { createPartyPanel, normalizeSearch, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties, exportTerritories } from './export.js';
@@ -1057,6 +1057,7 @@ function render(redrawPanel = true, pickingRegion = false) {
   }
   const colourMode = current.settings.colourMode ?? 'party';
   for (const btn of document.querySelectorAll('[data-colour-choice]')) {
+    btn.hidden = !colourModeAvailable(btn.dataset.colourChoice, regionView);
     btn.setAttribute('aria-pressed', String(btn.dataset.colourChoice === colourMode));
   }
   $('consolidate').checked = current.settings.consolidate;
@@ -1245,7 +1246,7 @@ mapActions.push(...[
 
 function buttonActions(attribute, prefix) {
   return [...document.querySelectorAll(`[${attribute}]`)].map(button => ({
-    title: prefix + button.textContent.trim(), detail: 'View', run: () => button.click(), available: () => true,
+    title: prefix + button.textContent.trim(), detail: 'View', run: () => button.click(), available: () => !button.hidden,
   }));
 }
 
@@ -1574,7 +1575,9 @@ function settingsFields() {
       const field = document.createElement(typeof type === 'object' ? 'select' : 'input');
       field.id = 'setting-' + key;
       if (typeof type === 'object') {
-        field.replaceChildren(...Object.entries(type).map(([id, name]) => new Option(name, id)));
+        field.replaceChildren(...Object.entries(type)
+          .filter(([id]) => key !== 'colourMode' || colourModeAvailable(id, config().settings.region))
+          .map(([id, name]) => new Option(name, id)));
       } else {
         field.type = type;
         if (type === 'text') field.maxLength = 160;
@@ -1768,7 +1771,13 @@ function bindEvents() {
         databaseMode = false;
         list.scrollTop = 0;
       }
-      updateMap(item => { item.settings.region = btn.dataset.regionChoice; });
+      updateMap(({ settings }) => {
+        settings.region = btn.dataset.regionChoice;
+        if (!colourModeAvailable(settings.colourMode, settings.region)) {
+          settings.colourMode = defaults.colourMode;
+          spotlight = null;
+        }
+      });
       map.resetView();
       toggleFinder(false);
     };

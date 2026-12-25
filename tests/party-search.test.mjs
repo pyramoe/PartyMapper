@@ -39,7 +39,10 @@ test('role and era colors use recorded values without inventing a status', () =>
   for (const mode of ['ep', 'spectrum', 'role', 'era']) {
     const colors = colourCategories(mode).map(item => item.color);
     assert.equal(new Set(colors).size, colors.length, mode);
-    assert.equal(normalizeMap({ selections: {}, settings: { colourMode: mode } }).settings.colourMode, mode);
+    for (const region of ['europe', 'world', 'africa', 'asia', 'oceania', 'mena', 'north-america', 'latin-america']) {
+      const map = normalizeMap({ selections: {}, regionSchema: 6, settings: { colourMode: mode, region } });
+      assert.equal(map.settings.colourMode, mode === 'ep' && region !== 'europe' ? 'party' : mode);
+    }
     assert.ok(colors.includes(partyFill({}, { colourMode: mode })));
   }
 });

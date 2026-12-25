@@ -4,6 +4,20 @@ import assert from 'node:assert/strict';
 import { withPage } from './browser-harness.mjs';
 
 await withPage(async ({ run, click, query }) => {
+  const ep = '[data-colour-choice="ep"]';
+  for (const region of ['world', 'europe', 'mena']) {
+    await click(`[data-region-choice="${region}"]`);
+    assert.equal(await query(ep + ':not([hidden])'), region === 'europe');
+    await click('#open-settings');
+    assert.equal(await query('#setting-colourMode option[value="ep"]'), region === 'europe');
+    await click('#settings-dialog [data-close]');
+    if (region === 'europe') {
+      await click(ep);
+      assert.ok(await query(ep + '[aria-pressed="true"]'));
+    } else {
+      assert.ok(await query('[data-colour-choice="party"][aria-pressed="true"]'));
+    }
+  }
   for (const [view, id] of [['africa', 'ZA'], ['asia', 'JP'], ['oceania', 'FJ'], ['mena', 'ET']]) {
     await click(`[data-region-choice="${view}"]`);
     for (const root of ['#territory-list', '.political-map']) {

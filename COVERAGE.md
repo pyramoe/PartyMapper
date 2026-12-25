@@ -1,5 +1,9 @@
 # Party data coverage
 
+## EP group colors, 25 December 2026
+
+Only the Europe view offers EP group coloring. Group memberships, statistics and auto-fill criteria remain available as before.
+
 ## Organization membership, 25 December 2026
 
 882 organizations across 99 territories have a reported count from 2021 onward. Of these, 828 are marked active. In the party database, filter **Membership / Count** for a value and compare **Membership / Date**. Each record keeps one figure, with the date precision the source supports.

@@ -542,7 +542,7 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
   });
   const linked = await persisted(saved => current(saved).name === 'Linked regional choice');
   assert.deepEqual(current(linked).nationalScopes.ES,['ES-CT']);
-  assert.equal(current(linked).settings.colourMode,'ep');
+  assert.equal(current(linked).settings.colourMode,'party');
   assert.ok(await query('#map-canvas [data-territory="ES-CT"][data-party="es-cup"]'));
   assert.ok(await query('#map-canvas [data-geometry-id="ES-GA"][data-territory="ES"]:not([data-party])'));
   assert.equal(await run(() => location.hash), '');

@@ -50,7 +50,14 @@ function splitDutchProvinces(map) {
   return map;
 }
 
+export function colourModeAvailable(mode, region) {
+  return mode !== 'ep' || region === 'europe';
+}
+
 export function migrateRegionSelections(map) {
+  if (!colourModeAvailable(map.settings?.colourMode, map.settings?.region)) {
+    map.settings.colourMode = defaults.colourMode;
+  }
   const version = Number.isInteger(map.regionSchema) ? map.regionSchema : 0;
   if (version >= 6) return map;
   if (version === 5) return splitDutchProvinces(map);
