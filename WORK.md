@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 2026-12-25 Significant parties, sixth round
+
+- Searched news for the founders of active parties. Added 29 founder lists.
+- The last searches found little. What is left is in COVERAGE.md.
+
 ## More party registers for NATO, OECD and EU countries, 25 December 2026
 
 Filled about 190 empty fields and added 6 Turkish logos. The sources are the party registers of France, Czechia, Slovakia, Turkey, Croatia, Latvia, Estonia, Slovenia, Australia and Romania, and the imprint, contact or leadership pages of the parties. Headquarters are given as a city only, because many small parties are registered at a private address.
