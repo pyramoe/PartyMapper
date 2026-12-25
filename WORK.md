@@ -9,6 +9,14 @@
 - **Logos**: 118 more, each looked at before adding. Posters, portraits, flags and other parties' logos were rejected.
 - **Scripts**: `scripts/build-north-america.mjs` and `scripts/keep-details.mjs` keep researched fields when the catalogs are rebuilt.
 
+## 2026-12-25 Significant parties outside NATO, the OECD and the EU
+
+- Filled empty fields of 529 parties: 271 founders, 195 leaders, 166 headquarters, 37 positions, 23 abbreviations, 12 websites, 7 founding dates and 1 end date.
+- Each value was read in the article text or infobox and chosen by hand. The source is the revision of the article, Wikidata, or a news page. Wikidata alone had vandalised and wrong values, so it was never copied by script.
+- Added 20 logos from Wikipedia, Wikimedia Commons and Flags of the World. Each image was looked at first.
+- `sy-snc` changed from active to defunct, because it agreed to dissolve in February 2025. It is the only existing value that changed.
+- Ideologies were left alone. Remaining gaps are in `COVERAGE.md`.
+
 ## 2026-12-25 More data and logos for the listed parties
 
 - Covers 3,594 parties in `data/listed-parties.json`. Parties in NATO, OECD and EU countries, communist parties and the most significant parties are handled in separate work.
@@ -1726,19 +1734,6 @@ Updated the toolbar, territory list, empty selection guide and light and dark th
 - Achieved **1,834 / 1,834 (100%)** all-Europe runtime local logo coverage via `scripts/fill-all-logos.mjs`: downloaded **20** Wikimedia Commons (`P154`) logos and **181** official party website logos, and generated **281** sanitized CC0 vector monogram fallback emblems (explicitly attributed in `data/logo-index.json`) for parties with no downloadable official logo. Updated colors via `scripts/update-colors.mjs`, rebuilt `COVERAGE.md` via `npm run update:parties`, and verified `npm test` (54/54) and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed.
 - Fixed Benelux border slivers and double-lines in `scripts/build-geography.mjs` and rebuilt `data/geography.json`: switched `NL` (Netherlands) and `LU` (Luxembourg) from Natural Earth 50m to the same Eurostat NUTS topology used by `BE`, `DE`, and `FR`, yielding 100% exact shared vertex-for-vertex borders across `BE–NL` (27 edges), `DE–NL` (21), `BE–LU` (5), `DE–LU` (6), and `FR–LU` (2).
 - Upgraded **80** fallback monograms to real official Wikimedia/Wikipedia logos via `scripts/upgrade-fallback-logos.mjs` (**+35** from Wikimedia Commons `P154` with 512px PNG fallback + **+45** from English Wikipedia `{{Infobox political party}}` `| logo =`), bringing real official logo coverage to **1,622 / 1,834 (88.4%)** and total local logo coverage to **1,834 / 1,834 (100%)**. Updated colors via `scripts/update-colors.mjs`, rebuilt `COVERAGE.md`, and verified `npm test` (54/54) and `npm run test:browser` (`PARTYMAPPER_TEST_NO_SANDBOX=1`, offline) passed.
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## 2 December 2026 — enriched European party directory sync & inline website/Wikipedia links
 
@@ -3570,7 +3565,6 @@ Updated the toolbar, territory list, empty selection guide and light and dark th
   - All **38/38** parties were already present with full metadata and official logos (11 already tagged, including `cu-arc` admitted observer 2021, `ve-conv` & `do-pqdc` admitted observers 2 Dec 2025).
   - Tagged the remaining **27** UPLA members and permanent guests (`ar-pro`, `ar-ucede`, `bo-adn`, `bo-mds`, `br-uniao`, `cl-rn`, `cl-udi`, `co-cd`, `co-pcc-con`, `ec-creo`, `ec-psc`, `sv-arena`, `fr-lr`, `de-csu`, `gt-unionista`, `gt-valor`, `hn-pnh`, `ni-pc`, `pa-cd`, `py-anr`, `pe-ppc`, `es-pp`, `uy-pc`, `uy-pn`, `ve-ec`, `ve-pvzla`, `ve-copei`), documenting permanent guest/associate statuses (`de-csu`, `es-pp`, `fr-lr`) and `Movimiento Dignidad Republicana` within `py-anr`.
 
-
 ## 16 December 2026 — International Communist Party (ICP / PCI) Separation & Italian Communist Left Audit
 
 - Separated the previously merged **International Communist Party (`ICP / PCI`)** records (`it-icp`, `gb-icp`) and updated deduplication/transnational logic so independent competing parties sharing official names, abbreviations, or Wikidata articles (`Q180435`) are never collapsed:
@@ -3583,7 +3577,6 @@ Updated the toolbar, territory list, empty selection guide and light and dark th
     5. **El Comunista (`PCI-EC`)** (`https://www.pcielcomunista.org/`, 1982–1983 Spanish section split): `es-pci-el-comunista`, `it-pci-el-comunista`, `ve-pci-el-comunista`, `cl-pci-el-comunista`.
   - Added **3** other active direct Bordigist Italian organizations (`it-rivoluzione-comunista` 1964, `it-quinterna-n1` 1981, `it-sinistra-comunista-internazionale` 2005 with notes on *La Freccia nel Tempo* review).
   - Updated and expanded the **broader Italian Communist Left** while keeping it distinct from strict Bordigism: enriched `it-internationalist-communist-party-battaglia-comun` (`PCInt`, 1943, `Damenism`, `ICT`) and `it-communist-struggle` (`Lotta Comunista`, 1965), added ICT sections `gb-cwo` (`Q5154532`, with official Wikipedia logo), `de-gik-ict`, `fr-gri-ict`, plus `fr-igcl` (`IGCL / GIGC`, 2012) and `us-internationalist-perspective` (`IP`, 1985).
-
 
 ## 16 December 2026 — Worldwide-Selectable International Parties & Comprehensive Bordigist/Damenist Expansion
 
@@ -3598,14 +3591,12 @@ Updated the toolbar, territory list, empty selection guide and light and dark th
   - Added `us-icp-florence`, `ch-icp-le-proletaire`, `fi-vaskom` (Nov 2026 ICT sympathizer), `it-oci-che-fare` (1983), `it-istituto-onorato-damen` (2009 independent Damenist split from *Battaglia Comunista*), `it-prospettiva-marxista`, `it-coalizione-operaia`, `es-barbaria`, `es-balance-y-avante`, `es-coc`, `pt-coletivo-ruptura` (2023, verified in Portugal rather than Brazil), `fr-theorie-communiste`, `gb-endnotes`, `us-sonoran-international`, `ir-iwo-peyke`, `kr-icp-perspective`, and `br-critica-desapiedada`.
   - Preserved required ICT publication aliases (`Battaglia Comunista`, `Prometeo`, `Bilan et Perspectives`, `Germinal`, `Sozialismus oder Barbarei`, `Revolutionary Perspectives`, `Aurora`, `Mutiny`/`Mutinerie`, `Internationalist Notes`, `1919`) and recorded historical/dissolved affiliates (such as GIO Canada dissolved 2016, IWG Canada, GIS Germany, ICG Greece, RPN Colombia, and historical Bordigist splinters like *Invariance*, *Le Fil du Temps*, *Nucleo Comunista Internazionalista*) in metadata without creating active records for dissolved organizations.
 
-
 ## 16 December 2026 — Kommunistiska Partiet (K) & RKU International/Domestic Connections Audit
 
 - Audited all **147** political parties and party-like revolutionary organizations with documented direct, indirect, domestic Swedish, and broader international connections to **Kommunistiska Partiet (K)** and **Revolutionär Kommunistisk Ungdom (RKU)** across `data/parties.json`, `data/curated-left.json`, `data/north-america-parties.json`, and `data/world-parties.json`:
   - Confirmed **139** already present across the catalogs (including `np-ncp` *Nepali Communist Party*, formed 5 November 2025 as the successor to CPN (Maoist Centre), enriched with `formerNames`; `iq-icp` enriched with `اتحاد الشعب` / *Ittihad al-Shaab* / *People's Union* list/organ aliases rather than creating a duplicate; and `ph-ndfp` repaired with missing `nativeName` so it is no longer skipped by `mergeCatalog`).
   - Added **8 missing active organizations** with metadata and sanitized SVG emblems in `data/logo-index.json`: `se-folkets-rost` (*Folkets Röst*, distinct from `Knapptryckarna`), `se-malmolistan` (*Malmölistan*, 2019 local splinter by former K Malmö chair Nils Littorin, `Q111604480`), `ru-venceremos` (*Движение «Венсеремос»*), `ru-cpsu` (*Коммунистическая партия Советского Союза*, post-1992 `Q4229915`), `be-pcb` (*Parti communiste de Belgique*, `BE-WAL`/`BE-BRU`, `Q1120545`), `rs-komunisti-srbije` (*Партија комуниста Србије / Комунисти Србије*, `Q12753978`), `ca-qc-pcq` (*Parti communiste du Québec*, `CA-QC`, `Q3366341`), and `ve-csb` (*Coordinadora Simón Bolívar*, founded 17 Dec 1993, `Q5786365`).
   - Recorded **28** verified `relationships` entries on `se-kommunistiska-partiet` linking its documented sister parties, congress guests, bilateral contacts, 2025–2026 Swedish left alliance negotiations, and domestic splinter history.
-
 
 ## 16 December 2026 — Israel 38th Government (Eisenkot Cabinet) & 26th Knesset Update
 
@@ -3614,13 +3605,11 @@ Updated the toolbar, territory list, empty selection guide and light and dark th
   - **External support / facilitation**: `il-raam` (**8 seats**, `support` — voted FOR investiture outside the cabinet; warned 14 Dec 2026 that support is conditional), `il-jointlist` (**11 seats**, `support` — `il-hadash` 5, `il-taal` 3 `support`; `il-balad` 3 `opposition` — abstained on 10 Dec 2026 to allow investiture).
   - **Opposition**: `il-likud` (**27 seats**, `main-opposition`, Leader of the Opposition Benjamin Netanyahu — tied with Yashar as joint-largest faction), `il-otzma` (**7**, `opposition`), `il-shas` (**6**, `opposition`), `il-rzp` (**6**, `opposition`), and `il-bennett` (**1 seat**, `opposition`, Naftali Bennett as lone MK after the 6 defections to Yashar).
 
-
 ## 16 December 2026 — Regionalization Audit (Spain & Subdivided Countries)
 
 - Audited all subdivided countries in `data/geography.json` and assigned exact ISO 3166-2 `regions` codes to **28** strictly regional parties that previously had `regions: []` across `data/parties.json` (**12**) and `data/world-parties.json` (**16**):
   - **Spain (`ES`, 15 parties)**: `es-ea-aragon` (`ES-AR`), `es-mxme` & `es-psm` (`ES-IB`), `es-embat`, `es-convergents`, `es-the-greens-green-alternative`, `es-som-alternativa` (`ES-CT`), `es-crv` (`ES-VC`, also repaired missing `nativeName`), `es-andalusian-left` (`ES-AN`), `es-asturian-renewal-union` & `es-bloc-for-asturias` (`ES-AS`), `es-regionalist-party-of-the-leonese-country` (`ES-CL`), `es-galician-people-s-front` & `es-land-party` (`ES-GA`), and `es-batzarre` (`ES-NC`).
   - **Other countries (13 parties)**: `fr-crpcc` (`FR-COR`, repaired `nativeName`), `fr-uc` (`FR-OCC`), `it-sl` & `it-fas` (`IT-82`), `it-oratoscana`, `it-ppa`, `it-rumagna` (`IT-0`), `gb-mk` (`GB-ENG`), `be-ucl` (`BE-WAL`, `BE-BRU`), `pl-silesian-autonomy-movement` (`PL-24`, `PL-16`), `pl-jurassic-silesian-association-european-h` (`PL-24`, repaired corrupted `{{langx` `nativeName`), `iq-knk` (`IQ-KR`, repaired `nativeName`), and `iq-kaf` (`IQ-KR`).
-
 
 ## 16 December 2026 — Contiguous Multinational Party Grouping
 
@@ -3629,7 +3618,6 @@ Updated the toolbar, territory list, empty selection guide and light and dark th
   - Added unified contiguous keys via `AFFILIATION_GROUPS` and `NAME_GROUPS` for **Volt Europa** (`transnational:volt`), **Hizb ut-Tahrir** (`transnational:hizb-ut-tahrir`), **A-APRP** (`transnational:aaprp`), **ICC** (`transnational:icc`), **EDE** (`transnational:ede`), **International Paneuropean Union** (`transnational:paneuropa`), **JNIM** (`transnational:jnim`), and **ISSP** (`transnational:issp`).
   - Added cross-border branch mappings for `ye-nasbp` (`transnational:baath`), `ie-sp` / `gb-nir-sp` (`transnational:irish-sp`), and French national parties across Metropolitan & Overseas France (`Renaissance`, `Les Écologistes`, `LFI`, `LR`, `PS`, `RN`).
   - Added unit test coverage in `tests/state.test.mjs`.
-
 
 ## 16 December 2026 — Unified Highest-Quality Logos & Colors for Multinational Parties
 
@@ -3640,7 +3628,6 @@ Updated the toolbar, territory list, empty selection guide and light and dark th
   - **A-APRP (`#C8102E`), ICC (`#991B1B`), EDE (`#009900`), International Paneuropean Union (`#003399`)**: unified colors and official emblems (`e2ced817...png`, `icc-emblem.svg`, `ede-logo.png`, `paneuropa-union.svg`), and normalized **504** entries in `data/logo-index.json` that previously stored `.url`/`.file` without `.logo`.
   - **French, UK, All-Ireland, and Middle East/Asia/Sahel cross-border parties**: upgraded `fr-ecologistes`, `fr-ps`, `fr-rn`, `fr-lr`, `fr-renaissance`, `uk-conservative`, `uk-labour`, `uk-libdem`, `uk-green-ew`, `ie-cpi`, `ie-green`, `irish-sp`, `baath`, `arf`, `syriac-union`, `islamic-dawa`, and `kdp` to their crispest official SVGs, and `fr-lfi`, `ramgavar`, and `ie-workers-party` to their highest-resolution official PNGs.
 
-
 ## 16 December 2026 — European Communist Party Official Logo Upgrade
 
 - Audited all **420** active European communist parties across `data/parties.json`, `data/curated-left.json`, `data/territory-parties.json`, and `data/world-parties.json` for missing or placeholder monogram logos (preserving the custom `ICP (PC)/(LP)/(IPCI)/(IPC)/(EC)` monograms for the 5 Bordigist ICPs):
@@ -3649,33 +3636,27 @@ Updated the toolbar, territory list, empty selection guide and light and dark th
     - **Official party websites (18)**: `es-barbaria`, `es-crt` (SVG), `es-fmlp`, `fi-ktp`, `fr-igcl`, `gb-ecosocialist-scot`, `gb-endnotes`, `gb-wrp` (SVG), `gr-aras`, `it-coalizione-operaia`, `it-prospettiva-marxista`, `it-quinterna-n1`, `it-rivoluzione-comunista`, `it-sinistra-comunista-internazionale`, `ro-psr`, `tr-antikapitalist`, `tr-kkp`, `ua-usl` (SVG).
   - Resolved the single completely logo-less European communist record (`gb-communist-league`) so **420/420** active European communist parties now have registered local logos.
 
-
 ## 16 December 2026 — European Communist & Left Duplicate Logo Resolution (Pass 3)
 
 - Fixed `data/logo-index.json` where `world-parties.json` IDs had placeholder monograms shadowing real official logos on matching sibling catalog records, copying the verified official logos onto **10** records: `de-rl` (**Revolutionäre Linke** ← `de-revolinks`), `fr-npa-r`, `bg-bl`, `cy-ykp`, `cy-bkp`, `gb-lu`, `se-fv`, `hu-eb`, `by-bpz`, and `ro-partidul-social-democrat-unit`.
 - Fetched and registered **4** additional verified official logos: `hr-workers-struggle` (*Radnička borba*, `hr.wikipedia.org` `File:Radnicka borba.png`), `it-istituto-onorato-damen` (`www.istitutoonoratodamen.it`), `rs-komunisti-srbije` (`www.komunistisrbije.rs`), and `tr-sykp` (`sykp.org.tr`).
 
-
 ## 16 December 2026 — Shoraha & Radencommunisten Correction
 
 - Corrected `int-shoraha` in `data/world-parties.json` to its own website (`https://shoraha.org/`, removing the misattributed `councilist.org` URL/alias) and added `int-radencommunisten` (**Radencommunisten / Council Communist Collective**, `https://councilist.org/`, `worldwide: true`) as its own separate worldwide-selectable council communist organization.
 
-
 ## 16 December 2026 — Remove Shoraha, Retain Enriched Radencommunisten
 
 - Removed `int-shoraha` from `data/world-parties.json` and `data/logo-index.json`, retaining only `int-radencommunisten` (**Radencommunisten**, `https://councilist.org/`, `worldwide: true`) with full metadata and its official PNG logo fetched from `councilist.org`.
-
 
 ## 16 December 2026 — Nordic Resistance Movement (NMR) & Global Ultranationalist/Third-Positionist Niche Audit
 
 - Added the **4** currently active Nordic branches of the **Nordic Resistance Movement (`NMR`, `Q10602460`, founded 1997)** in `data/world-parties.json` (`se-nmr`, `no-nmr`, `dk-nmr`, `is-nmr`), unified contiguously via `transnational:nmr` in `web/transnational.js` with `#005A32` and the Wikimedia Commons SVG `File:Logo of the Nordic Resistance Movement.svg` (documenting the September 2020 Finnish Supreme Court ban on the Finnish branch and the June 2024 US SDGT terrorist designation).
 - Added **12** verified active organizations worldwide occupying a similar far-right / neo-fascist / third-positionist / ultranationalist niche across `data/world-parties.json` (`it-casapound`, `pl-nop`, `gb-patriotic-alternative`, `bg-bnu-nd`, `es-dn`, `rs-srbska-akcija`, `ru-rim` [noting 2020 US SDGT designation], `nz-action-zealandia`, `mn-tsagaan-khass`, `cl-msp`) and `data/north-america-parties.json` (`us-patriot-front`, `us-afp`), registering official Wikipedia logos in `data/logo-index.json` and excluding confirmed dissolved/banned groups (*Die Rechte* dissolved March 2025, *DSSS* dissolved Oct 2024, *NSN/White Australia* dissolved Jan 2026 & banned May 2026, *Homeland Party* defunct Sept 2026).
 
-
 ## 16 December 2026 — Add Finnish NMR Branch
 
 - Added `fi-nmr` (**Pohjoismainen vastarintaliike** / *Suomen vastarintaliike*, `PVL`) in `data/world-parties.json` with unified `#005A32`, unified NMR SVG logo in `data/logo-index.json`, and `transnational:nmr` in `web/transnational.js` (preserving its September 2020 Finnish Supreme Court ban and June 2024 US SDGT designation in `notes`).
-
 
 ## 16 December 2026 — Wikitext Template Artifact Cleanup
 
@@ -3683,11 +3664,9 @@ Updated the toolbar, territory list, empty selection guide and light and dark th
   - Replaced **38** corrupted `nativeName` fields with authentic native-language labels fetched from Wikidata (`wbgetentities`).
   - Cleaned **17** corrupted `abbreviation` fields and **19** malformed `secondaryColors` entries (`seats1_title =`, etc.), leaving **0** wikitext template artifacts across all catalogs.
 
-
 ## 16 December 2026 — Remove Class War (South Asia)
 
 - Removed `int-class-war-south-asia` from `data/world-parties.json` and `data/logo-index.json`.
-
 
 ## 16 December 2026 — README, Docs, and Website Metadata Refresh
 
