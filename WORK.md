@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-25 Significant parties, second round
+
+- Filled empty fields of active parties: 70 founder lists, 34 headquarters and 23 leaders. Founders come from biographies on Wikipedia, each read for the sentence that says so. Leaders and headquarters come from official party registers (Jordan, Republic of the Congo, Thailand, Kenya) and news reports.
+- **Jordan**: `jo-mubadara` is new. It replaces Eradah and Taqadum, which merged on 14 October 2025. The Islamic Action Front is now the Umma Party, its name since April 2026. Six leaders were out of date and now follow the register of the election commission: `jo-iaf`, `jo-ncp`, `jo-num`, `jo-jcdp`, `jo-jcp`, `jo-wihda`.
+- Added 5 logos: `jo-mubadara`, `bw-rap`, `th-fair`, `th-nspp`, `th-tpp`. The three Thai ones replace generated emblems.
+
 ## Further membership research, 25 December 2026
 
 Filled 39 previously blank active profiles in 21 countries, starting with parliamentary parties in democracies. Retained the latest figure located for each profile dated from 2021 onward. Sources include party accounts, annual reports, internal membership rolls and interviews in local languages. Existing counts and activity evidence are unchanged.
