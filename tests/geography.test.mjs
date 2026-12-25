@@ -7,6 +7,24 @@ import { normalizeMap } from '../web/state.js';
 import { readData } from '../scripts/shared.mjs';
 
 const geography = readData('geography');
+
+test('regional views survive import and overlap without changing selections', () => {
+  const selections = { EG: 'egypt', TR: 'turkey', FJ: 'fiji' };
+  for (const [region, included, excluded] of [
+    ['africa', 'EG ZA EH KM XS RE SH YT', 'TR IR AU'],
+    ['asia', 'CN JP IN TR AM AZ GE CY KZ RU IR PS', 'EG AU FJ'],
+    ['oceania', 'AU NZ FJ WS KI NCL PF WF PN GU MP AS', 'JP ID RE'],
+    ['mena', 'DZ BH KM DJ EG IQ JO KW LB LY MR MA OM PS QA SA SO SD SY TN AE YE EH XS ER ET IL CY TR IR AM AZ GE', 'RU KZ KE PK NG'],
+  ]) {
+    const config = normalizeMap({ mode: 'national', selections, settings: { region } });
+    assert.equal(config.settings.region, region);
+    const units = visibleTerritories(geography, config);
+    const ids = new Set(units.map(unit => unit.country.id));
+    for (const id of included.split(' ')) assert.ok(ids.has(id), region + ' includes ' + id);
+    for (const id of excluded.split(' ')) assert.ok(!ids.has(id), region + ' excludes ' + id);
+    assert.deepEqual(config.selections, selections);
+  }
+});
 const countryById = id=>geography.countries.find(country=>country.id===id);
 const spain = countryById('ES');
 const spanish = config=>visibleTerritories(geography,config).filter(unit=>unit.country.id==='ES');

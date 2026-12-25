@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { foldFamilies, isCommunistOrSocialist, nestParties, normalizeSearch, partyIsAvailable, sanitizeLogo, searchParty } from "../web/parties.js";
+import { foldFamilies, isCommunistOrSocialist, nestParties, normalizeSearch, partyIsAvailable, profileRank, sanitizeLogo, searchParty } from "../web/parties.js";
 import { readData } from '../scripts/shared.mjs';
 
 const nested = (...args) => nestParties(...args).map(({ party, depth }) => "-".repeat(depth) + party.id).join(" ");
@@ -10,6 +10,19 @@ test("lists every part right below its party, in the given order", () => {
   const mug = { id: "mug", hosts: ["dsa"] }, wing = { id: "wing", hosts: ["mug"] }, star = { id: "star", hosts: ["dsa"] };
   const both = { id: "both", hosts: ["gop", "dem"] };
   assert.equal(nested([dem, both, gop, star, dsa, wing, mug], undefined, false), "dem -both gop dsa -star -mug --wing");
+});
+
+test("profile completeness does not split a family or erase status and control boundaries", () => {
+  const front = { id: "front", status: "active", ideologies: ["a", "b", "c"] };
+  const party = { id: "party", status: "active", alliances: ["front"], ideologies: ["a", "b"] };
+  const wing = { id: "wing", status: "active", hosts: ["party"] };
+  const former = { ...wing, id: "former", status: "defunct" };
+  const ally = { ...wing, id: "ally", hosts: [], partOf: ["party"] };
+  const controller = { ...wing, id: "controller", territorialControl: true };
+  assert.equal(new Set([front, party, wing].map(item => profileRank(item).tier)).size, 3);
+  assert.equal(nested([front, ally, party, wing, former, controller]), "front -party --wing ally former controller");
+  // Filtering out the intermediate host keeps its wing with the visible front.
+  assert.equal(nested([front, ally, wing], id => id === "party" ? party : undefined, false), "front -wing ally");
 });
 
 test("a family stands where its strongest member would, unless sorted by name", () => {

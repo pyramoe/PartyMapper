@@ -2185,10 +2185,6 @@
     "governmentRole": "main-government",
     "governmentBasis": "largest-cabinet-party",
     "leader": "Joney Faragher MHK",
-    "membership": {
-      "count": 45,
-      "date": "2018"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -3553,6 +3549,11 @@
         "label": "Walwari · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985639",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q3091641?oldid=2343057132",
+        "label": "Wikidata (CC0) · P159",
+        "checkedAt": "2026-12-25"
       }
     ],
     "regions": [],
@@ -3565,7 +3566,10 @@
       "Christiane Taubira",
       "Roland Delannon"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Cayenne"
+    ]
   },
   {
     "id": "gf-gr",
@@ -4192,7 +4196,6 @@
     "founded": "2014",
     "position": "centre-left",
     "ideologies": [
-      "Social democracy",
       "Regionalism",
       "Socialism"
     ],
@@ -6404,6 +6407,11 @@
         "label": "Here Ai'a · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389001606",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q3133988?oldid=2343057092",
+        "label": "Wikidata (CC0) · P112",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -6411,7 +6419,10 @@
     "quality": "curated",
     "qid": "Q3133988",
     "leader": "Gustave Taputu (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "John Teariki"
+    ]
   },
   {
     "id": "pf-aia-api",
@@ -6482,7 +6493,9 @@
     "verifiedAt": "2026-12-24",
     "quality": "curated",
     "qid": "Q141869119",
-    "founded": "2026"
+    "founded": "2026",
+    "leader": "Moetai Brotherson",
+    "leaderAsOf": "2026-12-07"
   },
   {
     "id": "pf-tapura-amui-no-te-faatereraa-manahun",
@@ -6541,7 +6554,10 @@
     "verifiedAt": "2026-12-24",
     "quality": "curated",
     "qid": "Q3550426",
-    "founded": "2004"
+    "founded": "2004",
+    "headquarters": [
+      "Papeete"
+    ]
   },
   {
     "id": "wf-oceanian-awakening",

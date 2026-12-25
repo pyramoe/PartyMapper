@@ -1,5 +1,5 @@
 import { partyFill, colourCategory } from './party-colors.js';
-import { defaults, displayColor, inheritedParty, isSeparateTerritory, isLatinAmericaCountry } from './state.js';
+import { defaults, displayColor, inheritedParty, isSeparateTerritory, countriesInView } from './state.js';
 import { isAssembly } from './assemblies.js';
 import { regionalSignatures } from './regional.js';
 import { partyCanBeSelected } from './parties.js';
@@ -68,13 +68,7 @@ function assignment(territory, country, config) {
 
 export function visibleTerritories(geography, config) {
   const regionView = config?.settings?.region ?? 'world';
-  const countries = geography.countries.filter(country => {
-    const cont = country.continent ?? 'EU';
-    if (regionView === 'europe') return cont === 'EU';
-    if (regionView === 'north-america') return cont === 'NA';
-    if (regionView === 'latin-america') return isLatinAmericaCountry(country);
-    return true;
-  });
+  const countries = countriesInView(geography.countries, regionView);
   const result = countries.flatMap(country => {
     const national = assignment(country, country, config);
     const regional = country.regions.map(region => ({
@@ -167,6 +161,11 @@ function equirectangularAll(lon, lat) {
   return [lon * RAD, -lat * RAD];
 }
 
+// Keep both sides of the date line together in the Pacific and eastern Russia.
+function eastOfGreenwich(project) {
+  return (lon, lat) => project(lon < 0 ? lon + 360 : lon, lat);
+}
+
 function fitProjection(project, frame, window) {
   const [lonMin, latMin, lonMax, latMax] = window;
   const corners = [];
@@ -206,6 +205,21 @@ function textNode(x,y,content,{ font='system-ui, sans-serif', size=12, fill='#1e
     stroke:outline, 'stroke-width':outline ? 2.8 : undefined,
     'stroke-linecap':outline ? 'round' : undefined, 'stroke-linejoin':outline ? 'round' : undefined,
   },content);
+}
+
+// Measure at a normal font size, then scale the whole label, including its
+// outline. A minimum font size in map units can dwarf a microstate.
+function fitPartyText(marker, side) {
+  const box = marker.getBBox();
+  const padding = marker.querySelector('text[stroke]') ? 1.4 : 0;
+  const scale = Math.min(1, side / (Math.max(box.width, box.height) + 2 * padding || 1));
+  const dx = -(box.x + box.width / 2), dy = -(box.y + box.height / 2);
+  for (const text of marker.querySelectorAll('text')) {
+    text.setAttribute('text-rendering', 'geometricPrecision');
+    text.setAttribute('transform', `scale(${scale}) translate(${dx} ${dy})`);
+  }
+  const width = (box.width + 2 * padding) * scale, height = (box.height + 2 * padding) * scale;
+  return {x:-width/2, y:-height/2, width, height};
 }
 
 export function localLogo(value) {
@@ -677,21 +691,25 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       placementFrame = projectionKey;
     }
     const isEurope = regionView === 'europe';
-    const isNA = regionView === 'north-america';
-    const isLatAm = regionView === 'latin-america';
     const isEqui = settings.projection === 'equirectangular';
-    const margin = (!isEurope && !isNA && !isLatAm) ? 0 : Math.min(frame.w, frame.h) * 0.022;
+    const cylindrical = isEqui ? equirectangularAll : millerAll;
+    const eastern = eastOfGreenwich(cylindrical);
+    const views = {
+      europe: [isEqui ? equirectangular : lambert, [-24, 32, 63, 73]],
+      'north-america': [isEqui ? equirectangularNA : lambertNA, [-168, 7.2, -16, 84]],
+      'latin-america': [isEqui ? equirectangularLatAm : millerAll, [-118, -56, -34, 33]],
+      africa: [cylindrical, [-26, -48, 65, 38]],
+      asia: [eastern, [19, -12, 191, 83]],
+      oceania: [eastern, [112, -56, 233, 21]],
+      mena: [cylindrical, [-18, -14, 64, 44]],
+    };
+    const regionSpec = views[regionView];
+    const margin = regionSpec ? Math.min(frame.w, frame.h) * 0.022 : 0;
     const mapFrame = {
       x: frame.x + margin, y: frame.y + margin,
       w: Math.max(1, frame.w - margin * 2), h: Math.max(1, frame.h - margin * 2),
     };
-    const mapProject = isEurope
-      ? fitProjection(isEqui ? equirectangular : lambert, mapFrame, [-24, 32, 63, 73])
-      : isNA
-        ? fitProjection(isEqui ? equirectangularNA : lambertNA, mapFrame, [-168, 7.2, -16, 84])
-        : isLatAm
-          ? fitProjection(isEqui ? equirectangularLatAm : millerAll, mapFrame, [-118, -56, -34, 33])
-          : fitProjection(isEqui ? equirectangularAll : millerAll, mapFrame, [-180, -56, 180, 84]);
+    const mapProject = fitProjection(regionSpec?.[0] ?? cylindrical, mapFrame, regionSpec?.[1] ?? [-180, -56, 180, 84]);
 
     mapFit = {...mapProject.fit, kind: mapKind};
 
@@ -709,7 +727,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const clipped = svgNode('g', { 'clip-path': 'url(#' + clipId + ')' });
     cameraLayer = svgNode('g');
     const contextLayer = svgNode('g', { 'aria-hidden': 'true', 'pointer-events': 'none' });
-    const contextShapes = (isEurope || isNA || isLatAm)
+    const contextShapes = regionSpec
       ? []
       : (geography.contextAll ?? geography.context ?? []);
     for (const shape of contextShapes) {
@@ -816,7 +834,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     labels = [];
     paintedZoom = undefined;
     worldCopies = [];
-    if (!isEurope && !isNA) {
+    if (!regionSpec || regionView === 'latin-america') {
       wrapWorldWidth = Math.abs(mapProject(180, 0)[0] - mapProject(-180, 0)[0]);
       const worldTileId = token + '-world-tile';
       const worldTile = svgNode('g', { id: worldTileId });
@@ -908,7 +926,9 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const holes = [...new Map(spots.flatMap(place => place.holes).map(hole => [JSON.stringify(hole),hole])).values()].slice(0,31);
       const logoKey = logoUnits.map(unit => unit.id).sort().join(',') + (spots.length ? spots[0].key : '');
       const hasPaths = Boolean(territory.paths?.length);
-      const adaptive=Boolean(party&&settings.logos&&settings.fitLogos!==false&&hasPaths&&(localLogo(preferredLogo(party))||settings.abbreviations));
+      const hasLogo = party && settings.logos && localLogo(preferredLogo(party));
+      const fitText = Boolean(party && settings.abbreviations && hasPaths && !hasLogo);
+      const adaptive = fitText || Boolean(hasLogo && settings.fitLogos !== false && hasPaths);
       let mx=x,my=y,logoSize=settings.logoSize,boundary;
       const fitSize = radius => {
         const maxFit = radius * 1.4;
@@ -954,7 +974,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       }
       const marker = svgNode('g',{'pointer-events':'none','data-map-label':territory.id,
         'data-label-country':territory.country.id,transform:'translate('+mx+' '+my+')'});
-      let abbreviationLabel, titleLabel;
+      let abbreviationLabel, titleLabel, labelEntry;
       const labelInk = contrastingInk(fill);
       const textStyle = { font,size:fontSize,fill:labelInk,anchor:'middle',outline:labelInk==='#ffffff'?'#172033':'#f7f9ff' };
       const logo = party && addPartyLogo(marker,party,{...settings,logoSize},token+'-party-'+(++logoCounter),svg,fill,() => {
@@ -964,6 +984,11 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         }
         abbreviationLabel?.setAttribute('y', fontSize / 3);
         titleLabel?.setAttribute('y', abbreviationLabel ? fontSize * 1.5 : fontSize / 3);
+        if (adaptive && abbreviationLabel && svg.contains(marker)) {
+          labelEntry.boundary = null;
+          marker.setAttribute('transform', `translate(${mx} ${my})`);
+          fitPartyText(marker, logoSize);
+        }
       });
       const logoHalf = logo ? numberOr(logoSize,34)/2 : 0;
       const abbreviation = settings.abbreviations && party && (!logo||settings.logoAbbreviations) ? logoLabel(party) : null;
@@ -971,7 +996,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const showTitle = (settings.countryLabels||selectionLabel) && (!territory.point || !revealWhenZoomed);
       if (abbreviation) {
         const fit = adaptive && !logo && !showTitle;
-        const size = fit ? clamp(logoSize / Math.max(2, [...abbreviation].length * 0.8), 3, fontSize*2) : fontSize;
+        const size = fit ? fontSize * 2 : fontSize;
         abbreviationLabel = textNode(0,logo?logoHalf+fontSize:size/3,abbreviation,
           fit ? {...textStyle,size,weight:750,outline:undefined} : textStyle);
         marker.append(abbreviationLabel);
@@ -983,11 +1008,11 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       }
       if (marker.childNodes.length) {
         let host = marker;
-        // Clip fitted logos strictly to their territory (or combined group) borders so they never overflow.
-        if (adaptive && logo && !abbreviation && !showTitle) {
+        // Keep fitted artwork and text inside the same outline as the land.
+        if (fitText || (adaptive && logo && !abbreviation && !showTitle)) {
           const areaClipId = token + '-area-clip-' + logoCounter;
           const areaClip = svgNode('clipPath', { id: areaClipId });
-          areaClip.append(svgNode('path', { d: pathData(logoPaths, project,formatPoint), 'fill-rule': 'evenodd' }));
+          areaClip.append(svgNode('path', { d: pathData(logoPaths, project,formatPoint), 'clip-rule': 'evenodd' }));
           defs.append(areaClip);
           const clippedMarker = svgNode('g', { 'clip-path': 'url(#' + areaClipId + ')' });
           clippedMarker.append(marker);
@@ -997,7 +1022,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         const explicit = regional && config.selections?.[territory.selectionId] != null;
         const alwaysVisible = Boolean(adaptive && logo && !abbreviation && !showTitle);
         if (alwaysVisible) marker.setAttribute('visibility','visible');
-        const labelEntry = {x:mx,y:my,node:marker,key:alwaysVisible?null:territory.id,alwaysVisible,angle:0,fixed:isInset,scalable:adaptive,
+        labelEntry = {x:mx,y:my,node:marker,key:alwaysVisible?null:territory.id,alwaysVisible,angle:0,fixed:isInset,scalable:adaptive,
+          textSide:fitText ? logoSize : null,
           halfW:logoHalf,halfH:logoHalf,
           logoScale:1,drawX:mx,drawY:my,drawAngle:0,
           boundary:!isInset && alwaysVisible ? boundary : null,width:logoSize,height:logoSize,
@@ -1068,7 +1094,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     // Measure rendered text and logos together, including per-party scale and offsets.
     for (const marker of labels) {
       if (!marker.key) continue; // Interactive microstate dots are never culled.
-      const box = marker.node.getBBox();
+      const box = marker.textSide != null ? fitPartyText(marker.node, marker.textSide) : marker.node.getBBox();
       marker.bounds = {x:box.x,y:box.y,width:box.width,height:box.height};
     }
     // Dim everything outside the spotlight on screen only. Exports carry no
@@ -1080,7 +1106,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const {zoom} = view;
       const [x,y] = middle().map((center, i) => center - zoom * (previous.place[i] * mapFit.scale + (i ? mapFit.y : mapFit.x)));
       adjustView({zoom,x,y});
-      onViewChange?.({...view});
+      onViewChange?.({...view}, 'layout');
     } else adjustView(view);
     return svg;
   }

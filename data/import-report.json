@@ -5,8 +5,8 @@
     "seed": 701,
     "reference": 4438,
     "picker": 727,
-    "curated": 88,
-    "territories": 43,
+    "curated": 2704,
+    "territories": 117,
     "wikidata": 1333
   },
   "wikidataAcquisition": {
@@ -428,18 +428,20 @@
     }
   ],
   "auditSummary": {
-    "inputRows": 7571,
+    "inputRows": 10261,
     "outcomes": {
-      "included": 723,
-      "pending-verification": 6305,
-      "excluded-defunct": 13,
+      "included": 1031,
+      "pending-verification": 7954,
+      "excluded-defunct": 107,
       "outside-scope": 20,
-      "merged-duplicate": 510
+      "merged-duplicate": 524,
+      "retained-published": 4,
+      "reserved-id": 621
     },
     "sources": {
       "base-seed": 701,
-      "curated-left": 88,
-      "territory-records": 43,
+      "curated-left": 2704,
+      "territory-records": 117,
       "ppdb": 2628,
       "europe-vote": 513,
       "europe-party-map": 1297,
@@ -448,103 +450,105 @@
       "parliament-roster": 241
     },
     "unlinkedRows": 846,
-    "potentialDuplicateGroups": 518
+    "potentialDuplicateGroups": 569
   },
-  "active": 1752,
-  "catalogActive": 1834,
-  "review": 5183,
-  "excluded": 32,
+  "published": 2291,
+  "active": 2189,
+  "preservedIds": 22125,
+  "catalogActive": 2537,
+  "review": 5182,
+  "excluded": 34,
   "countries": [
     {
       "id": "AL",
       "name": "Albania",
-      "active": 22,
+      "active": 44,
       "review": 157,
-      "logos": 22
+      "logos": 46
     },
     {
       "id": "AD",
       "name": "Andorra",
-      "active": 15,
+      "active": 14,
       "review": 81,
       "logos": 15
     },
     {
       "id": "AM",
       "name": "Armenia",
-      "active": 32,
+      "active": 55,
       "review": 127,
-      "logos": 32
+      "logos": 57
     },
     {
       "id": "AT",
       "name": "Austria",
-      "active": 23,
+      "active": 32,
       "review": 83,
-      "logos": 23
+      "logos": 36
     },
     {
       "id": "AZ",
       "name": "Azerbaijan",
-      "active": 30,
+      "active": 34,
       "review": 47,
-      "logos": 30
+      "logos": 38
     },
     {
       "id": "BY",
       "name": "Belarus",
-      "active": 11,
+      "active": 17,
       "review": 52,
-      "logos": 11
+      "logos": 29
     },
     {
       "id": "BE",
       "name": "Belgium",
-      "active": 36,
+      "active": 40,
       "review": 94,
-      "logos": 36
+      "logos": 45
     },
     {
       "id": "BA",
       "name": "Bosnia and Herzegovina",
-      "active": 49,
+      "active": 59,
       "review": 111,
-      "logos": 49
+      "logos": 60
     },
     {
       "id": "BG",
       "name": "Bulgaria",
-      "active": 40,
-      "review": 197,
-      "logos": 40
+      "active": 63,
+      "review": 196,
+      "logos": 65
     },
     {
       "id": "HR",
       "name": "Croatia",
-      "active": 54,
+      "active": 60,
       "review": 73,
-      "logos": 54
+      "logos": 63
     },
     {
       "id": "CY",
       "name": "Cyprus",
-      "active": 25,
+      "active": 26,
       "review": 38,
-      "logos": 25
+      "logos": 27
     },
     {
       "id": "CZ",
       "name": "Czechia",
-      "active": 43,
+      "active": 55,
       "review": 177,
-      "logos": 43
+      "logos": 59
     },
     {
       "id": "DK",
       "name": "Denmark",
-      "active": 38,
+      "active": 36,
       "review": 177,
-      "logos": 38
+      "logos": 42
     },
     {
       "id": "EE",
@@ -556,44 +560,44 @@
     {
       "id": "FI",
       "name": "Finland",
-      "active": 22,
+      "active": 27,
       "review": 139,
-      "logos": 22
+      "logos": 28
     },
     {
       "id": "FR",
       "name": "France",
-      "active": 109,
+      "active": 127,
       "review": 200,
-      "logos": 109
+      "logos": 145
     },
     {
       "id": "GE",
       "name": "Georgia",
-      "active": 51,
+      "active": 46,
       "review": 54,
-      "logos": 51
+      "logos": 49
     },
     {
       "id": "DE",
       "name": "Germany",
-      "active": 49,
+      "active": 87,
       "review": 60,
-      "logos": 49
+      "logos": 94
     },
     {
       "id": "GR",
       "name": "Greece",
-      "active": 48,
+      "active": 66,
       "review": 344,
-      "logos": 48
+      "logos": 75
     },
     {
       "id": "HU",
       "name": "Hungary",
       "active": 22,
       "review": 34,
-      "logos": 22
+      "logos": 25
     },
     {
       "id": "IS",
@@ -607,35 +611,35 @@
       "name": "Ireland",
       "active": 35,
       "review": 29,
-      "logos": 35
+      "logos": 40
     },
     {
       "id": "IT",
       "name": "Italy",
-      "active": 89,
+      "active": 142,
       "review": 67,
-      "logos": 89
+      "logos": 156
     },
     {
       "id": "KZ",
       "name": "Kazakhstan",
-      "active": 13,
+      "active": 12,
       "review": 21,
-      "logos": 13
+      "logos": 15
     },
     {
       "id": "XK",
       "name": "Kosovo",
-      "active": 25,
+      "active": 30,
       "review": 32,
-      "logos": 25
+      "logos": 32
     },
     {
       "id": "LV",
       "name": "Latvia",
       "active": 29,
       "review": 50,
-      "logos": 29
+      "logos": 30
     },
     {
       "id": "LI",
@@ -647,9 +651,9 @@
     {
       "id": "LT",
       "name": "Lithuania",
-      "active": 19,
+      "active": 24,
       "review": 57,
-      "logos": 19
+      "logos": 26
     },
     {
       "id": "LU",
@@ -661,16 +665,16 @@
     {
       "id": "MT",
       "name": "Malta",
-      "active": 11,
+      "active": 9,
       "review": 57,
       "logos": 11
     },
     {
       "id": "MD",
       "name": "Moldova",
-      "active": 28,
+      "active": 41,
       "review": 37,
-      "logos": 28
+      "logos": 43
     },
     {
       "id": "MC",
@@ -682,128 +686,128 @@
     {
       "id": "ME",
       "name": "Montenegro",
-      "active": 40,
+      "active": 38,
       "review": 56,
-      "logos": 40
+      "logos": 42
     },
     {
       "id": "NL",
       "name": "Netherlands",
-      "active": 36,
+      "active": 48,
       "review": 53,
-      "logos": 36
+      "logos": 49
     },
     {
       "id": "MK",
       "name": "North Macedonia",
-      "active": 37,
+      "active": 48,
       "review": 38,
-      "logos": 37
+      "logos": 49
     },
     {
       "id": "NO",
       "name": "Norway",
-      "active": 29,
+      "active": 32,
       "review": 266,
-      "logos": 29
+      "logos": 34
     },
     {
       "id": "PL",
       "name": "Poland",
-      "active": 54,
+      "active": 73,
       "review": 58,
-      "logos": 54
+      "logos": 82
     },
     {
       "id": "PT",
       "name": "Portugal",
-      "active": 31,
+      "active": 34,
       "review": 134,
-      "logos": 31
+      "logos": 36
     },
     {
       "id": "RO",
       "name": "Romania",
-      "active": 39,
+      "active": 72,
       "review": 54,
-      "logos": 39
+      "logos": 72
     },
     {
       "id": "RU",
       "name": "Russia",
-      "active": 28,
+      "active": 33,
       "review": 72,
-      "logos": 28
+      "logos": 48
     },
     {
       "id": "SM",
       "name": "San Marino",
-      "active": 15,
+      "active": 14,
       "review": 14,
       "logos": 15
     },
     {
       "id": "RS",
       "name": "Serbia",
-      "active": 66,
+      "active": 91,
       "review": 263,
-      "logos": 66
+      "logos": 96
     },
     {
       "id": "SK",
       "name": "Slovakia",
-      "active": 26,
+      "active": 27,
       "review": 71,
-      "logos": 26
+      "logos": 30
     },
     {
       "id": "SI",
       "name": "Slovenia",
-      "active": 29,
+      "active": 35,
       "review": 38,
-      "logos": 29
+      "logos": 38
     },
     {
       "id": "ES",
       "name": "Spain",
-      "active": 91,
+      "active": 141,
       "review": 182,
-      "logos": 91
+      "logos": 155
     },
     {
       "id": "SE",
       "name": "Sweden",
-      "active": 30,
+      "active": 45,
       "review": 689,
-      "logos": 30
+      "logos": 48
     },
     {
       "id": "CH",
       "name": "Switzerland",
-      "active": 28,
+      "active": 29,
       "review": 35,
-      "logos": 28
+      "logos": 33
     },
     {
       "id": "TR",
       "name": "Turkey",
-      "active": 50,
+      "active": 71,
       "review": 41,
-      "logos": 50
+      "logos": 77
     },
     {
       "id": "UA",
       "name": "Ukraine",
-      "active": 46,
+      "active": 61,
       "review": 235,
-      "logos": 46
+      "logos": 71
     },
     {
       "id": "GB",
       "name": "United Kingdom",
-      "active": 87,
+      "active": 133,
       "review": 107,
-      "logos": 87
+      "logos": 145
     },
     {
       "id": "VA",
@@ -843,23 +847,23 @@
     {
       "id": "GG",
       "name": "Guernsey",
-      "active": 3,
-      "review": 2,
-      "logos": 3
-    },
-    {
-      "id": "JE",
-      "name": "Jersey",
       "active": 4,
       "review": 2,
       "logos": 4
     },
     {
+      "id": "JE",
+      "name": "Jersey",
+      "active": 5,
+      "review": 2,
+      "logos": 5
+    },
+    {
       "id": "IM",
       "name": "Isle of Man",
-      "active": 7,
+      "active": 8,
       "review": 3,
-      "logos": 7
+      "logos": 8
     },
     {
       "id": "NC",
@@ -878,36 +882,52 @@
   ],
   "warnings": [
     {
+      "id": "bg-volya",
+      "reason": "Duplicate queue entry consolidated. Kept the existing decision and both sets of evidence."
+    },
+    {
+      "id": "bg-volya",
+      "reason": "Seed and existing status differ. Retained existing decision."
+    },
+    {
       "id": "it-usei",
-      "reason": "Seed and existing status differ; retained existing decision."
+      "reason": "Seed and existing status differ. Retained existing decision."
+    },
+    {
+      "id": "lv-sc",
+      "reason": "Seed and existing status differ. Retained existing decision."
     },
     {
       "id": "me-ash",
-      "reason": "Seed and existing status differ; retained existing decision."
+      "reason": "Seed and existing status differ. Retained existing decision."
     },
     {
       "id": "pl-r",
-      "reason": "Seed and existing status differ; retained existing decision."
+      "reason": "Seed and existing status differ. Retained existing decision."
     },
     {
       "id": "rs-sda",
-      "reason": "Seed and existing status differ; retained existing decision."
+      "reason": "Seed and existing status differ. Retained existing decision."
     },
     {
       "id": "es-te",
-      "reason": "Seed and existing status differ; retained existing decision."
+      "reason": "Seed and existing status differ. Retained existing decision."
     },
     {
       "id": "es-prc",
-      "reason": "Seed and existing status differ; retained existing decision."
+      "reason": "Seed and existing status differ. Retained existing decision."
     },
     {
       "id": "es-ea",
-      "reason": "Seed and existing status differ; retained existing decision."
+      "reason": "Seed and existing status differ. Retained existing decision."
     },
     {
       "id": "kz-aq-jol-democratic-party-of-kazakhstan",
-      "reason": "Seed and existing status differ; retained existing decision."
+      "reason": "Seed and existing status differ. Retained existing decision."
+    },
+    {
+      "id": "tr-gp",
+      "reason": "Seed and existing status differ. Retained existing decision."
     },
     {
       "source": "ppdb",
@@ -1159,7 +1179,7 @@
       "id": "candidate-fb65150aac1ee185f5071c14",
       "source": "ppdb",
       "reportedName": "Partia Balli Kombëtar Shqiptar",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-26d66fddb5550153ef4a22a4",
@@ -1218,14 +1238,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-8be848315c4076aece4c367f",
+      "id": "al-party-of-labour-of-albania",
       "source": "ppdb",
       "reportedDissolution": "33401.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a3b4650fa2845b3246fd6d84",
+      "id": "al-fdsh",
       "source": "ppdb",
       "reportedDissolution": "1992.0",
       "reportedStatus": "Dissolved",
@@ -1443,7 +1463,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-67f1356dcae671c816848980",
+      "id": "ad-rd",
       "source": "ppdb",
       "reportedDissolution": "40800.0",
       "reportedStatus": "Dissolved",
@@ -1457,28 +1477,28 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-36af84d1c56eab2745326bd2",
+      "id": "ad-nc",
       "source": "ppdb",
       "reportedDissolution": "40596.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ac45383004b0b1976ac84e34",
+      "id": "ad-s21",
       "source": "ppdb",
       "reportedDissolution": "40622.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-83110ecb1ae741d62889555c",
+      "id": "ad-andorran-democratic-centre",
       "source": "ppdb",
       "reportedDissolution": "40066.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d90d2429c1e1fbff70aba2bc",
+      "id": "ad-pd",
       "source": "ppdb",
       "reportedDissolution": "37530.0",
       "reportedStatus": "Dissolved",
@@ -1492,7 +1512,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-498ceb1c2b13f26f403b899d",
+      "id": "ad-apc",
       "source": "ppdb",
       "reportedDissolution": "40634.0",
       "reportedStatus": "Dissolved",
@@ -1541,21 +1561,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e4adfe9d26128566e6e48c6a",
+      "id": "ad-idn",
       "source": "ppdb",
       "reportedDissolution": "36800.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2d9bdf048815eccc923bd790",
+      "id": "ad-and",
       "source": "ppdb",
       "reportedDissolution": "36800.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-dd3006f06ea9c14446be74d4",
+      "id": "ad-nd",
       "source": "ppdb",
       "reportedDissolution": "36678.0",
       "reportedStatus": "Dissolved",
@@ -1632,7 +1652,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2027e3329ccf246923fd4c4d",
+      "id": "ad-renewal-party-of-ordino",
       "source": "ppdb",
       "reportedDissolution": "2003.0",
       "reportedStatus": "Dissolved",
@@ -2299,13 +2319,13 @@
       "id": "candidate-8623c8d4bae2af4a8f5111bc",
       "source": "ppdb",
       "reportedName": "Քաղաքացիական Պայմանագիր\nKaghakatsiakan Paymanagir",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-bd0ca51e3017f228f72e9a5b",
       "source": "ppdb",
       "reportedName": "Ուժեղ Հայաստան\nUzhegh Hayastan",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-fac61f15e4c970ce525d3c76",
@@ -2329,28 +2349,28 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-0b3360b888bba8838c33070d",
+      "id": "am-homeland-of-armenians-party",
       "source": "ppdb",
       "reportedDissolution": "2016.0",
       "reportedStatus": "Extra-parliamentary",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-45bd6a8fac8fa2a95957eaa4",
+      "id": "am-armenia-is-our-home",
       "source": "ppdb",
       "reportedDissolution": "28-01-2016\n06-2021",
       "reportedStatus": "Inactive",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3bee667af8c5efa11438bb71",
+      "id": "am-free-homeland-alliance",
       "source": "ppdb",
       "reportedDissolution": "04-08-2021",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-15eba67ba9e5f71695fefcf7",
+      "id": "am-shirinyan-babajanyan-alliance-of-democrats",
       "source": "ppdb",
       "reportedDissolution": "21-06-2021",
       "reportedStatus": "Dissolved",
@@ -2385,28 +2405,28 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2f7f747b9661778940ed081a",
+      "id": "am-mission-party",
       "source": "ppdb",
       "reportedDissolution": "44423.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c564d208245d47090b8770dd",
+      "id": "am-pan-armenian-national-movement",
       "source": "ppdb",
       "reportedDissolution": "41356.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-570aa19ca171f040162f22b1",
+      "id": "am-my-step-alliance",
       "source": "ppdb",
       "reportedDissolution": "44322.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4e5e0b544c7a890fc388dc01",
+      "id": "am-way-out-alliance",
       "source": "ppdb",
       "reportedDissolution": "43355.0",
       "reportedStatus": "Dissolved",
@@ -2427,7 +2447,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b168ba0965f28fe043736be2",
+      "id": "am-communist-party-of-armenia",
       "source": "ppdb",
       "reportedDissolution": "33488.0",
       "reportedStatus": "Dissolved",
@@ -2441,7 +2461,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b17087cf49e965e2d1f1092b",
+      "id": "am-national-united-party",
       "source": "ppdb",
       "reportedDissolution": "09-1987",
       "reportedStatus": "Dissolved",
@@ -2794,14 +2814,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-026a087d83a3a06223d71f79",
+      "id": "at-team-stronach",
       "source": "ppdb",
       "reportedDissolution": "43100.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d7fa0fbbdd50f5a00491de47",
+      "id": "at-jetzt",
       "source": "ppdb",
       "reportedDissolution": "44773.0",
       "reportedStatus": "Dissolved",
@@ -2815,7 +2835,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-957f06a36798156fa053a7c7",
+      "id": "at-euaus",
       "source": "ppdb",
       "reportedDissolution": "45839.0",
       "reportedStatus": "Dissolved",
@@ -2892,7 +2912,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c6b54e14afbfc5370eed32dd",
+      "id": "at-fps",
       "source": "ppdb",
       "reportedDissolution": "43548.0",
       "reportedStatus": "Dissolved",
@@ -2920,7 +2940,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-9dc589c24d681e6edc528cfd",
+      "id": "at-liberal-forum",
       "source": "ppdb",
       "reportedDissolution": "41664.0",
       "reportedStatus": "Dissolved",
@@ -2941,7 +2961,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-643e91fc8c2d8ae85167496a",
+      "id": "at-the-democrats",
       "source": "ppdb",
       "reportedDissolution": "37686.0",
       "reportedStatus": "Dissolved",
@@ -2955,7 +2975,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ed19151742aa3d785f542b82",
+      "id": "at-du",
       "source": "ppdb",
       "reportedDissolution": "36628.0",
       "reportedStatus": "Dissolved",
@@ -2983,7 +3003,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ed0e77a95f262f7685f085b4",
+      "id": "az-azerbaijan-communist-party",
       "source": "ppdb",
       "reportedDissolution": "33495.0",
       "reportedStatus": "Dissolved",
@@ -3328,7 +3348,7 @@
       "id": "candidate-117807bd9003252592fbb138",
       "source": "ppdb",
       "reportedName": "Беларуская партыя «Белая Русь»\nБелорусская партия «Белая Русь»",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-24faa637b46f77e8b45ddae5",
@@ -3345,7 +3365,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-39c0256ed793111992cea0f5",
+      "id": "by-bap",
       "source": "ppdb",
       "reportedDissolution": "45149.0",
       "reportedStatus": "Dissolved",
@@ -3373,7 +3393,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b89425d1d8a0ad1936138a21",
+      "id": "by-tell-the-truth",
       "source": "ppdb",
       "reportedDissolution": "44477.0",
       "reportedStatus": "Dissolved",
@@ -3387,49 +3407,49 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-0ba4be1df7cb208c38dc8f83",
+      "id": "by-pa",
       "source": "ppdb",
       "reportedDissolution": "40793.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4bbe030a3c6e36825872e971",
+      "id": "by-united-democratic-forces-of-belarus",
       "source": "ppdb",
       "reportedDissolution": "39383.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-91b56b20c347b6004b0ee67c",
+      "id": "by-belarusian-resistance-movement-zubr",
       "source": "ppdb",
       "reportedDissolution": "38800.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f82ef851f259051699ff3dab",
+      "id": "by-european-coalition-free-belarus",
       "source": "ppdb",
       "reportedDissolution": "06-2005",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ac9e9eda206016bfc91658c6",
+      "id": "by-people-s-coalition-5-plus",
       "source": "ppdb",
       "reportedDissolution": "11-2004",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b270b43dc305dcaefc89c3ba",
+      "id": "by-bpt",
       "source": "ppdb",
       "reportedDissolution": "38201.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3233f5da03a1cfe3cd6a4e28",
+      "id": "by-belarusian-freedom-party",
       "source": "ppdb",
       "reportedDissolution": "2003.0",
       "reportedStatus": "Dissolved",
@@ -3439,17 +3459,17 @@
       "id": "be-pvda-ptb",
       "source": "ppdb",
       "reportedName": "Partij van de Arbeid van België\nParti du travail de Belgique",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
-      "id": "candidate-f1310aaff9eb3975909bc6b8",
+      "id": "be-volksunie",
       "source": "ppdb",
       "reportedDissolution": "37177.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a7a521b954f5a9d0848a0e0e",
+      "id": "be-vlaams-blok",
       "source": "ppdb",
       "reportedDissolution": "38300.0",
       "reportedStatus": "Banned",
@@ -3949,31 +3969,31 @@
       "id": "candidate-d35a7aff2f40779a3c0462d5",
       "source": "ppdb",
       "reportedName": "Прогресивна България\r\nProgresivna Bŭlgariya",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "bg-gerb-sds",
       "source": "ppdb",
       "reportedName": "ГЕРБ–СДС",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-15cc0d325de0ef4e40d12d91",
       "source": "ppdb",
       "reportedName": "Граждани за европейско развитие на България\nGrazhdani za evropeĭsko razvitie na Bŭlgariya",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-0db004b96db257649999df39",
       "source": "ppdb",
       "reportedName": "Демократична България\nDemokratichna Bŭlgariya",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-2a73d9719c25d5531939d091",
       "source": "ppdb",
       "reportedName": "Движение за права и свободи\nDvizhenie za prava i svobodi",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-9fe55c172a91a2c7371810df",
@@ -4018,7 +4038,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-63b322b2051275bc96665821",
+      "id": "bg-bulgarian-communist-party",
       "source": "ppdb",
       "reportedDissolution": "32966.0",
       "reportedStatus": "Dissolved",
@@ -4032,14 +4052,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-fb05d558a563425bee79f203",
+      "id": "bg-rb",
       "source": "ppdb",
       "reportedDissolution": "43150.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ad8a2b7cad4f9af476a57ef6",
+      "id": "bg-lschsr",
       "source": "ppdb",
       "reportedDissolution": "44440.0",
       "reportedStatus": "Dissolved",
@@ -4053,35 +4073,35 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-af3eb318578ef1a4e85e65c2",
+      "id": "bg-pf",
       "source": "ppdb",
       "reportedDissolution": "44501.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a6cd57c892c46d89ab5dce51",
+      "id": "bg-bp",
       "source": "ppdb",
       "reportedDissolution": "44409.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c9bf4e50dea9ba5a6412cecc",
+      "id": "bg-op",
       "source": "ppdb",
       "reportedDissolution": "44232.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6ddaa00ceb960bc019b8301e",
+      "id": "bg-rzs",
       "source": "ppdb",
       "reportedDissolution": "41639.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-98b1f9fc4adc448ab446972f",
+      "id": "bg-bbb",
       "source": "ppdb",
       "reportedDissolution": "37196.0",
       "reportedStatus": "Dissolved",
@@ -4170,13 +4190,13 @@
       "id": "cz-kdu-csl",
       "source": "ppdb",
       "reportedName": "KDU-ČSL",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-a0aa7de15ed439989c9992b0",
       "source": "ppdb",
       "reportedName": "Stačilo!",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-534340e8edc4d9592a893722",
@@ -4228,21 +4248,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ac494319130f360114b1af2c",
+      "id": "cz-rozumni",
       "source": "ppdb",
       "reportedDissolution": "45638.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5819c0de6063fdd7c6ad66c7",
+      "id": "cz-ans",
       "source": "ppdb",
       "reportedDissolution": "45593.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ce49b393031205e9347646b7",
+      "id": "cz-dsss",
       "source": "ppdb",
       "reportedDissolution": "45584.0",
       "reportedStatus": "Dissolved",
@@ -4263,7 +4283,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5dc49faf3bec793a5e6d8e19",
+      "id": "cz-sos",
       "source": "ppdb",
       "reportedDissolution": "45287.0",
       "reportedStatus": "Dissolved",
@@ -4284,7 +4304,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-bb533c805e618f41d24695b2",
+      "id": "cz-o-k-strana",
       "source": "ppdb",
       "reportedDissolution": "45272.0",
       "reportedStatus": "Dissolved",
@@ -4312,21 +4332,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1c837582d99ac88f5c6407e5",
+      "id": "cz-spo",
       "source": "ppdb",
       "reportedDissolution": "44926.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-385e402fe0eae424a80917c5",
+      "id": "cz-csns-2005",
       "source": "ppdb",
       "reportedDissolution": "44709.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6acba245810f1560388a0458",
+      "id": "cz-nar-soc",
       "source": "ppdb",
       "reportedDissolution": "44709.0",
       "reportedStatus": "Dissolved",
@@ -4354,7 +4374,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a629f51fd3e69f47b199bbe1",
+      "id": "cz-real",
       "source": "ppdb",
       "reportedDissolution": "43668.0",
       "reportedStatus": "Dissolved",
@@ -4368,21 +4388,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-14b633af8c3a4bb81cd3979f",
+      "id": "cz-dawn",
       "source": "ppdb",
       "reportedDissolution": "43180.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-8b1d70e90cb3bfa6b89da1de",
+      "id": "cz-vv",
       "source": "ppdb",
       "reportedDissolution": "42321.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-eebb2fc4efa05d81ecf64869",
+      "id": "cz-rally-for-the-republic-republican-party",
       "source": "ppdb",
       "reportedDissolution": "41409.0",
       "reportedStatus": "Dissolved",
@@ -4403,7 +4423,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c2fb77da687e0b7f884750ef",
+      "id": "cz-freedom-union-democratic-union",
       "source": "ppdb",
       "reportedDissolution": "40543.0",
       "reportedStatus": "Dissolved",
@@ -4417,35 +4437,35 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-53519ad5fd516bd62a892635",
+      "id": "cz-civic-democratic-alliance",
       "source": "ppdb",
       "reportedDissolution": "39447.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3f3aca6cce17395eef323c92",
+      "id": "cz-deu",
       "source": "ppdb",
       "reportedDissolution": "37256.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-7cdab14c32f2d5516e5239d6",
+      "id": "cz-civic-movement",
       "source": "ppdb",
       "reportedDissolution": "35034.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-fb9c4362943a0e007682ecc5",
+      "id": "cz-civic-forum",
       "source": "ppdb",
       "reportedDissolution": "33735.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-0205f6d9ad7b374b9ad50eb9",
+      "id": "cz-communist-party-of-czechoslovakia",
       "source": "ppdb",
       "reportedDissolution": "33717.0",
       "reportedStatus": "Dissolved",
@@ -4459,7 +4479,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-7d663ef8a51c51593074b3cb",
+      "id": "cz-spolu",
       "source": "ppdb",
       "reportedDissolution": "46039.0",
       "reportedStatus": "Dissolved",
@@ -4487,7 +4507,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2a08e70b41018bb67cbdd0b0",
+      "id": "cz-ns",
       "source": "ppdb",
       "reportedDissolution": "41428.0",
       "reportedStatus": "Dissolved",
@@ -4710,35 +4730,35 @@
       "reason": "Unknown territory or missing name; retained in raw snapshot only."
     },
     {
-      "id": "candidate-e4ded132679ac683d8005598",
+      "id": "de-german-peace-union",
       "source": "ppdb",
       "reportedDissolution": "",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-57c4f6e6aea9b8c8c756423f",
+      "id": "de-communist-party-of-germany",
       "source": "ppdb",
       "reportedDissolution": "",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b54d7cd8cf033d88fd1b8ef5",
+      "id": "de-sew",
       "source": "ppdb",
       "reportedDissolution": "33419.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-94ac0e6b558b8f6d7e752f83",
+      "id": "de-uspd",
       "source": "ppdb",
       "reportedDissolution": "11628.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-22ddc1ecc655182be31613db",
+      "id": "de-german-hanoverian-party",
       "source": "ppdb",
       "reportedDissolution": "12236.0",
       "reportedStatus": "Dissolved",
@@ -4748,19 +4768,19 @@
       "id": "candidate-219c581956521df9e1ae6865",
       "source": "ppdb",
       "reportedName": "Νέα Δημοκρατία\nNéa Dimokratía",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-fd330fffe68f4d5f45f11ae8",
       "source": "ppdb",
       "reportedName": "ΠΑΣΟΚ – Κίνημα Αλλαγής\nPASOK – Kínima Allagís",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-7a74cd7139f79ab7f9e36f51",
       "source": "ppdb",
       "reportedName": "Κομμουνιστικό Κόμμα Ελλάδας\nKommounistikó Kómma Elládas",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-ef452aca0b021aa14089dfc1",
@@ -4812,7 +4832,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-8e618687a16a4c6f8ac7e852",
+      "id": "gr-nar",
       "source": "ppdb",
       "reportedDissolution": "45704.0",
       "reportedStatus": "Dissolved",
@@ -4826,7 +4846,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-552203f8be1871a2bf5e119d",
+      "id": "gr-aran",
       "source": "ppdb",
       "reportedDissolution": "45424.0",
       "reportedStatus": "Dissolved",
@@ -4840,7 +4860,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e407ff25ee2cb6ee408cbf76",
+      "id": "gr-greens-solidarity",
       "source": "ppdb",
       "reportedDissolution": "45347.0",
       "reportedStatus": "Dissolved",
@@ -4854,7 +4874,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4b0100161bf2ee6331493dac",
+      "id": "gr-fisy",
       "source": "ppdb",
       "reportedDissolution": "45242.0",
       "reportedStatus": "Dissolved",
@@ -4875,7 +4895,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-77ed6f378e69390b7ce548c4",
+      "id": "gr-kelan",
       "source": "ppdb",
       "reportedDissolution": "45078.0",
       "reportedStatus": "Dissolved",
@@ -4889,14 +4909,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2253514ef356e25d971ff03b",
+      "id": "gr-greek-ecologists",
       "source": "ppdb",
       "reportedDissolution": "45103.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-fa0c44cf523a0a22b4777cae",
+      "id": "gr-new-right",
       "source": "ppdb",
       "reportedDissolution": "45075.0",
       "reportedStatus": "Dissolved",
@@ -4924,7 +4944,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c271517ec818381f3ecc80ef",
+      "id": "gr-democratic-responsibility",
       "source": "ppdb",
       "reportedDissolution": "44903.0",
       "reportedStatus": "Dissolved",
@@ -4945,7 +4965,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c8c465c721936e3c7831a8ee",
+      "id": "gr-dimar",
       "source": "ppdb",
       "reportedDissolution": "44736.0",
       "reportedStatus": "Dissolved",
@@ -4959,7 +4979,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-75d811f4ffccb7a3845f1394",
+      "id": "gr-panhellenic-citizen-chariot",
       "source": "ppdb",
       "reportedDissolution": "44317.0",
       "reportedStatus": "Inactive",
@@ -5001,7 +5021,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d667ae2d64d0e5d04731d109",
+      "id": "gr-i-don-t-pay-movement",
       "source": "ppdb",
       "reportedDissolution": "44111.0",
       "reportedStatus": "Dissolved",
@@ -5015,7 +5035,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-32d5e0bab05e395efb88dbfc",
+      "id": "gr-society-political-party-of-the-successors",
       "source": "ppdb",
       "reportedDissolution": "44026.0",
       "reportedStatus": "Dissolved",
@@ -5029,7 +5049,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-734d593764d28f03dcdf5001",
+      "id": "gr-the-river",
       "source": "ppdb",
       "reportedDissolution": "43793.0",
       "reportedStatus": "Dissolved",
@@ -5043,49 +5063,49 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-35eaa93f087cbc68eab89e39",
+      "id": "gr-free-citizens",
       "source": "ppdb",
       "reportedDissolution": "43651.0",
       "reportedStatus": "Inactive",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-48052346bb552c7e7cc72029",
+      "id": "gr-anel",
       "source": "ppdb",
       "reportedDissolution": "44012.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-aebccfe1ad887c060f0a6904",
+      "id": "gr-national-hope",
       "source": "ppdb",
       "reportedDissolution": "43598.0",
       "reportedStatus": "Inactive",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ba02d135625e9bab2b9f7fb0",
+      "id": "gr-social-agreement",
       "source": "ppdb",
       "reportedDissolution": "43561.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-39c6321cb06091b00b6a07ea",
+      "id": "gr-reformers-for-democracy-and-development",
       "source": "ppdb",
       "reportedDissolution": "43542.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-bddd968629b89cda13cb7970",
+      "id": "gr-drassi",
       "source": "ppdb",
       "reportedDissolution": "43520.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d760db572ef567cb8065fe21",
+      "id": "gr-keda",
       "source": "ppdb",
       "reportedDissolution": "2019.0",
       "reportedStatus": "Dissolved",
@@ -5106,14 +5126,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b2fa0e7b38101aca047449f9",
+      "id": "gr-teleia",
       "source": "ppdb",
       "reportedDissolution": "2017.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6ac26d76963a96cc181f68c7",
+      "id": "gr-koman",
       "source": "ppdb",
       "reportedDissolution": "42547.0",
       "reportedStatus": "Inactive",
@@ -5127,7 +5147,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-0d1c901c8cae9ebee28d18f2",
+      "id": "gr-democrats-2009",
       "source": "ppdb",
       "reportedDissolution": "42248.0",
       "reportedStatus": "Inactive",
@@ -5141,21 +5161,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6d56f3b0b3ceab1b52e1e54d",
+      "id": "gr-epal",
       "source": "ppdb",
       "reportedDissolution": "2015.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-8315f68c5b7dd0d51422dbb9",
+      "id": "gr-liberal-party-1980",
       "source": "ppdb",
       "reportedDissolution": "42005.0",
       "reportedStatus": "Inactive",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5d91f12392f508eec3e40441",
+      "id": "gr-drachmi-greek-democratic-movement-five-stars",
       "source": "ppdb",
       "reportedDissolution": "42184.0",
       "reportedStatus": "Dissolved",
@@ -5190,7 +5210,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d6b40310a97a5083c2a59c63",
+      "id": "gr-agreement-for-the-new-greece",
       "source": "ppdb",
       "reportedDissolution": "41913.0",
       "reportedStatus": "Dissolved",
@@ -5211,7 +5231,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6c68da2c74d9c3a76a1abbdf",
+      "id": "gr-unitary-front",
       "source": "ppdb",
       "reportedDissolution": "41579.0",
       "reportedStatus": "Dissolved",
@@ -5225,28 +5245,28 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f7ebed5e7ee962673a0d7dc7",
+      "id": "gr-roza",
       "source": "ppdb",
       "reportedDissolution": "41464.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ac9c0948fc5f2a7af1cd0a65",
+      "id": "gr-renewing-communist-ecological-left",
       "source": "ppdb",
       "reportedDissolution": "41464.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-db7d70b91c08a1b206419263",
+      "id": "gr-rikssy",
       "source": "ppdb",
       "reportedDissolution": "41379.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-cecaeafd0ede9300ec292cb1",
+      "id": "gr-democratic-alliance",
       "source": "ppdb",
       "reportedDissolution": "41050.0",
       "reportedStatus": "Dissolved",
@@ -5260,14 +5280,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d023c5b30183ed54fee08c9d",
+      "id": "gr-panhellenic-macedonian-front",
       "source": "ppdb",
       "reportedDissolution": "39965.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5e87265f3b6e3c8abb14fa73",
+      "id": "gr-greek-unity",
       "source": "ppdb",
       "reportedDissolution": "39965.0",
       "reportedStatus": "Dissolved",
@@ -5281,7 +5301,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-25a40799a0db5ace8cbf9ea3",
+      "id": "gr-mera",
       "source": "ppdb",
       "reportedDissolution": "39894.0",
       "reportedStatus": "Dissolved",
@@ -5295,14 +5315,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f725a4dfaf5d9a10e92ee6dd",
+      "id": "gr-patris",
       "source": "ppdb",
       "reportedDissolution": "39142.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-8f8757d271cc8cb1c3dc3a70",
+      "id": "gr-democratic-regional-union",
       "source": "ppdb",
       "reportedDissolution": "2006.0",
       "reportedStatus": "Dissolved",
@@ -5316,21 +5336,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-61b263aeba772e6f6e303ef1",
+      "id": "gr-hellenic-front",
       "source": "ppdb",
       "reportedDissolution": "38487.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-38b3fa9f009a605553bc93d7",
+      "id": "gr-polan",
       "source": "ppdb",
       "reportedDissolution": "38120.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ce4e490c771d3a2e49f000fe",
+      "id": "gr-party-of-hellenism",
       "source": "ppdb",
       "reportedDissolution": "37987.0",
       "reportedStatus": "Dissolved",
@@ -5344,42 +5364,42 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5e57ec3e840680ca00db49ff",
+      "id": "gr-the-liberals",
       "source": "ppdb",
       "reportedDissolution": "37185.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-7fc7a33412ce2ef02d71b238",
+      "id": "gr-front-line",
       "source": "ppdb",
       "reportedDissolution": "36647.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-fe47c60f895f4feca322e997",
+      "id": "gr-left-struggle",
       "source": "ppdb",
       "reportedDissolution": "36281.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-706eebc8a91300aeada6fe3b",
+      "id": "gr-national-political-union-1984",
       "source": "ppdb",
       "reportedDissolution": "35330.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-7726a6889c24840679a49377",
+      "id": "gr-democratic-renewal",
       "source": "ppdb",
       "reportedDissolution": "35278.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f8155d93a3e45fdca5fa2e9a",
+      "id": "gr-movement-for-a-united-communist-party",
       "source": "ppdb",
       "reportedDissolution": "35278.0",
       "reportedStatus": "Dissolved",
@@ -5393,35 +5413,35 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-087dcc57f57fe269f003ec68",
+      "id": "gr-trust",
       "source": "ppdb",
       "reportedDissolution": "34252.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4dca86bad782241a11456615",
+      "id": "gr-fate",
       "source": "ppdb",
       "reportedDissolution": "34252.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-504d5e97a8448ccaeba6b9b2",
+      "id": "gr-okmle",
       "source": "ppdb",
       "reportedDissolution": "34060.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-7b350f4385c8759221166ffa",
+      "id": "gr-ear",
       "source": "ppdb",
       "reportedDissolution": "33783.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5ec13644ff0a9ba60328567f",
+      "id": "gr-kodiso",
       "source": "ppdb",
       "reportedDissolution": "33783.0",
       "reportedStatus": "Dissolved",
@@ -5435,21 +5455,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-64345d4b45474dc9571970d5",
+      "id": "gr-united-democratic-left",
       "source": "ppdb",
       "reportedDissolution": "33783.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-995e8c89433426dc10219d86",
+      "id": "gr-greek-radical-movement",
       "source": "ppdb",
       "reportedDissolution": "33695.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ad3a5a0cf92ea2dfbffd8f33",
+      "id": "gr-united-nationalist-movement",
       "source": "ppdb",
       "reportedDissolution": "1991.0",
       "reportedStatus": "Dissolved",
@@ -5470,28 +5490,28 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d5578df6c0d86adef97a90cf",
+      "id": "gr-kke-interior",
       "source": "ppdb",
       "reportedDissolution": "31889.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a35a679377afb0730724394f",
+      "id": "gr-progressive-party",
       "source": "ppdb",
       "reportedDissolution": "30834.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c7e551b610cd82d68c56e95c",
+      "id": "gr-progress-and-left-forces-alliance",
       "source": "ppdb",
       "reportedDissolution": "29848.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-73673c11dba79320f897e053",
+      "id": "gr-ep",
       "source": "ppdb",
       "reportedDissolution": "29342.0",
       "reportedStatus": "Dissolved",
@@ -5505,35 +5525,35 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-fc0ebb3c67f827825d287147",
+      "id": "gr-knf",
       "source": "ppdb",
       "reportedDissolution": "28620.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1f8db83bc6f46bf41202727f",
+      "id": "gr-k4a",
       "source": "ppdb",
       "reportedDissolution": "28399.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-77760b5cc32adbdf81c92e9d",
+      "id": "gr-ea",
       "source": "ppdb",
       "reportedDissolution": "28420.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3d77d662de3b2c474d76ae64",
+      "id": "gr-organisation-of-marxists-leninists-of-greece",
       "source": "ppdb",
       "reportedDissolution": "28074.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c1ff3d33d00f8aa702e26010",
+      "id": "gr-national-democratic-union",
       "source": "ppdb",
       "reportedDissolution": "28369.0",
       "reportedStatus": "Dissolved",
@@ -5547,7 +5567,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-82577038cd854c9ee311afa8",
+      "id": "gr-ek-nd",
       "source": "ppdb",
       "reportedDissolution": "27795.0",
       "reportedStatus": "Dissolved",
@@ -5575,7 +5595,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-210f39e74e108a88e5d59912",
+      "id": "gr-national-radical-union",
       "source": "ppdb",
       "reportedDissolution": "27306.0",
       "reportedStatus": "Dissolved",
@@ -5589,7 +5609,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-66ff15e78b47efbe33e99c2e",
+      "id": "gr-liberal-democratic-center",
       "source": "ppdb",
       "reportedDissolution": "24463.0",
       "reportedStatus": "Dissolved",
@@ -5645,21 +5665,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-400a41e4f5ffe43c30f93697",
+      "id": "gr-national-progressive-center-union",
       "source": "ppdb",
       "reportedDissolution": "22543.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e2926d497b098312e0b7be02",
+      "id": "gr-liberal-party",
       "source": "ppdb",
       "reportedDissolution": "22543.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1d426003b027886c61dfd943",
+      "id": "gr-people-s-party",
       "source": "ppdb",
       "reportedDissolution": "1961.0",
       "reportedStatus": "Dissolved",
@@ -5694,7 +5714,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f3f0eaf1e88a9dd7971d3ecd",
+      "id": "gr-greek-rally",
       "source": "ppdb",
       "reportedDissolution": "20458.0",
       "reportedStatus": "Dissolved",
@@ -5715,7 +5735,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-8a470daa58303349674d8c91",
+      "id": "gr-democratic-socialist-party-of-greece",
       "source": "ppdb",
       "reportedDissolution": "19489.0",
       "reportedStatus": "Dissolved",
@@ -5729,7 +5749,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-7022164fe6a4447d0d0ee012",
+      "id": "gr-new-party-1947",
       "source": "ppdb",
       "reportedDissolution": "18841.0",
       "reportedStatus": "Dissolved",
@@ -5743,7 +5763,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-20af9ecb37697afc740c3c12",
+      "id": "gr-left-liberals",
       "source": "ppdb",
       "reportedDissolution": "18841.0",
       "reportedStatus": "Dissolved",
@@ -5764,14 +5784,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a50ef51e7e8152fa990e9b08",
+      "id": "gr-national-unionist-party",
       "source": "ppdb",
       "reportedDissolution": "18648.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4b3b16c386ac6de474a7ad6c",
+      "id": "gr-pap",
       "source": "ppdb",
       "reportedDissolution": "18445.0",
       "reportedStatus": "Dissolved",
@@ -5834,14 +5854,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-02ee4d2e8b6aaea9d616e3e0",
+      "id": "gr-national-political-union",
       "source": "ppdb",
       "reportedDissolution": "17380.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3f8ca330affc898c78ab22e5",
+      "id": "gr-agrarian-party-of-greece",
       "source": "ppdb",
       "reportedDissolution": "1947.0",
       "reportedStatus": "Banned",
@@ -5862,7 +5882,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3f874e23c4387f0aedc1f9f0",
+      "id": "gr-ske",
       "source": "ppdb",
       "reportedDissolution": "1941.0",
       "reportedStatus": "Dissolved",
@@ -5904,7 +5924,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-18b6c6200c206e686d8f7e27",
+      "id": "gr-greek-national-socialist-party",
       "source": "ppdb",
       "reportedDissolution": "13366.0",
       "reportedStatus": "Banned",
@@ -5932,14 +5952,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e6a64498ee87868d06a52ec9",
+      "id": "gr-national-democratic-party",
       "source": "ppdb",
       "reportedDissolution": "13366.0",
       "reportedStatus": "Banned",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-64f0198e6a715edcdf2c26b0",
+      "id": "gr-freethinkers-party",
       "source": "ppdb",
       "reportedDissolution": "13366.0",
       "reportedStatus": "Dissolved",
@@ -5953,7 +5973,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b425db375c0b0cefd701e360",
+      "id": "gr-conservative-democratic-party",
       "source": "ppdb",
       "reportedDissolution": "1935.0",
       "reportedStatus": "Dissolved",
@@ -5974,7 +5994,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-feb3fe728f5f8d96ded9af1e",
+      "id": "gr-democratic-union",
       "source": "ppdb",
       "reportedDissolution": "10721.0",
       "reportedStatus": "Dissolved",
@@ -6044,14 +6064,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6da77f102021ea37e79e214e",
+      "id": "gr-national-party",
       "source": "ppdb",
       "reportedDissolution": "5864.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-26350e8913c1fb4ef7e46292",
+      "id": "gr-new-party",
       "source": "ppdb",
       "reportedDissolution": "3887.0",
       "reportedStatus": "Dissolved",
@@ -6065,21 +6085,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-97de75415b462a3cecb89295",
+      "id": "gr-english-party",
       "source": "ppdb",
       "reportedDissolution": "1865.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5a99f9549f82b87f0074ca87",
+      "id": "gr-russian-party",
       "source": "ppdb",
       "reportedDissolution": "1865.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f2c3aac1a07e8079a69aa10b",
+      "id": "gr-french-party",
       "source": "ppdb",
       "reportedDissolution": "1865.0",
       "reportedStatus": "Dissolved",
@@ -7379,7 +7399,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-daab6725751ef34260661d92",
+      "id": "lt-lddp",
       "source": "ppdb",
       "reportedDissolution": "37012.0",
       "reportedStatus": "Dissolved",
@@ -7400,7 +7420,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-92770116cf26197333f315a1",
+      "id": "mt-mpm",
       "source": "ppdb",
       "reportedDissolution": "44594.0",
       "reportedStatus": "Inactive",
@@ -7421,14 +7441,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-9e388efebeb3651b74cb934b",
+      "id": "mt-pd",
       "source": "ppdb",
       "reportedDissolution": "44121.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1498a36a848124e5fa15708b",
+      "id": "mt-ad",
       "source": "ppdb",
       "reportedDissolution": "44121.0",
       "reportedStatus": "Dissolved",
@@ -7442,7 +7462,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-257837211dc265b6b8a5d6cc",
+      "id": "mt-forza-nazzjonali",
       "source": "ppdb",
       "reportedDissolution": "43084.0",
       "reportedStatus": "Dissolved",
@@ -7463,14 +7483,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f1aacc69c48e29c98117bf88",
+      "id": "mt-an",
       "source": "ppdb",
       "reportedDissolution": "40283.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b06b4bdec20ed6a92667fd7d",
+      "id": "mt-libertas-malta",
       "source": "ppdb",
       "reportedDissolution": "39970.0",
       "reportedStatus": "Dissolved",
@@ -7491,35 +7511,35 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-55e250083cd07e6262941703",
+      "id": "mt-anr",
       "source": "ppdb",
       "reportedDissolution": "39234.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-dad823e05cc8d2de11501ae2",
+      "id": "mt-pdm",
       "source": "ppdb",
       "reportedDissolution": "31898.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1dee11f61293f2ae5d499075",
+      "id": "mt-pcp",
       "source": "ppdb",
       "reportedDissolution": "26085.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d3c5726f284aa5feec83c818",
+      "id": "mt-cwp",
       "source": "ppdb",
       "reportedDissolution": "1971.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-de26e5aed4a3c82a1c55cddd",
+      "id": "mt-pdn",
       "source": "ppdb",
       "reportedDissolution": "24167.0",
       "reportedStatus": "Dissolved",
@@ -7540,35 +7560,35 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-880a01753cb08dbf3461c00f",
+      "id": "mt-malta-workers-party",
       "source": "ppdb",
       "reportedDissolution": "20101.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e269d8544e12a97f378c8565",
+      "id": "mt-constitutional-party",
       "source": "ppdb",
       "reportedDissolution": "19707.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a078e9ce14f04a8f72c95282",
+      "id": "mt-jones-party",
       "source": "ppdb",
       "reportedDissolution": "18755.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-940d26fb8639be04418b779b",
+      "id": "mt-dap",
       "source": "ppdb",
       "reportedDissolution": "18507.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c3c94502fb395235c6456483",
+      "id": "mt-gozo-party",
       "source": "ppdb",
       "reportedDissolution": "18445.0",
       "reportedStatus": "Dissolved",
@@ -7596,14 +7616,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6fd952258a1a6a5dd49b4cb4",
+      "id": "mt-democratic-nationalist-party",
       "source": "ppdb",
       "reportedDissolution": "9513.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-9f85e2da47411054ad17d0a6",
+      "id": "mt-maltese-political-union",
       "source": "ppdb",
       "reportedDissolution": "9513.0",
       "reportedStatus": "Dissolved",
@@ -8144,7 +8164,7 @@
       "reason": "Unknown territory or missing name; retained in raw snapshot only."
     },
     {
-      "id": "candidate-f940dbe3d3bcb9d7202433a1",
+      "id": "pl-ukrainian-national-democratic-alliance",
       "source": "ppdb",
       "reportedDissolution": "25-09-1939\n1992",
       "reportedStatus": "Dissolved",
@@ -8154,19 +8174,19 @@
       "id": "pt-ch",
       "source": "ppdb",
       "reportedName": "Chega!",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "pt-pan",
       "source": "ppdb",
       "reportedName": "Pessoas–Animais–Natureza",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "pt-pev",
       "source": "ppdb",
       "reportedName": "Partido Ecologista \"Os Verdes\"",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-fd4e61ee7a7dafdb5f1a3234",
@@ -8176,7 +8196,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-56f6f28a4e69de98155f5ac8",
+      "id": "pt-alliance",
       "source": "ppdb",
       "reportedDissolution": "45720.0",
       "reportedStatus": "Dissolved",
@@ -8197,21 +8217,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-35c0b79bda5e739a2a553fec",
+      "id": "pt-pous",
       "source": "ppdb",
       "reportedDissolution": "44151.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ca1c76738a1e966d5325e81c",
+      "id": "pt-citizenship-and-christian-democracy",
       "source": "ppdb",
       "reportedDissolution": "44145.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ea13af59986d6b699320d647",
+      "id": "pt-pld",
       "source": "ppdb",
       "reportedDissolution": "43795.0",
       "reportedStatus": "Dissolved",
@@ -8232,42 +8252,42 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2d615b768fc5eba7efdbe56b",
+      "id": "pt-pnd",
       "source": "ppdb",
       "reportedDissolution": "42270.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a7d5d97a182ec3460a45b490",
+      "id": "pt-democratic-party-of-the-atlantic",
       "source": "ppdb",
       "reportedDissolution": "42248.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-591f081870a6715dc4226541",
+      "id": "pt-ph",
       "source": "ppdb",
       "reportedDissolution": "42144.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-db1f8504e2b4e65639fcba82",
+      "id": "pt-mep",
       "source": "ppdb",
       "reportedDissolution": "41255.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-455faf349947a3e809792fb0",
+      "id": "pt-politics-xxi",
       "source": "ppdb",
       "reportedDissolution": "39540.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-573ba41f4c7c6b1f75374ce8",
+      "id": "pt-psr",
       "source": "ppdb",
       "reportedDissolution": "39505.0",
       "reportedStatus": "Dissolved",
@@ -8281,7 +8301,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4131d6e34c38ed9e7cad3cb3",
+      "id": "pt-national-solidarity-party",
       "source": "ppdb",
       "reportedDissolution": "38727.0",
       "reportedStatus": "Dissolved",
@@ -8295,7 +8315,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-89ce70f1e370f07dab88d42e",
+      "id": "pt-udp",
       "source": "ppdb",
       "reportedDissolution": "38445.0",
       "reportedStatus": "Dissolved",
@@ -8309,14 +8329,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2b254be7274f758426184d58",
+      "id": "pt-fsp",
       "source": "ppdb",
       "reportedDissolution": "38175.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d533036b3e6fc0182609c6dc",
+      "id": "pt-democratic-renewal-party",
       "source": "ppdb",
       "reportedDissolution": "36628.0",
       "reportedStatus": "Dissolved",
@@ -8330,7 +8350,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-67f85e436d1ac0c122624daa",
+      "id": "pt-popular-unity-party",
       "source": "ppdb",
       "reportedDissolution": "27755.0",
       "reportedStatus": "Dissolved",
@@ -8351,28 +8371,28 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-9f4498a97d1eecbaa37e22a5",
+      "id": "pt-communist-party-of-portugal",
       "source": "ppdb",
       "reportedDissolution": "29281.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-da13aabca59775f07ce86a2e",
+      "id": "pt-worker-peasant-alliance",
       "source": "ppdb",
       "reportedDissolution": "1983.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-cf6d9bd1792dcde58a4f0b91",
+      "id": "pt-mes",
       "source": "ppdb",
       "reportedDissolution": "35751.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-9b816714194c5b9f67cd398f",
+      "id": "pt-portuguese-democratic-movement",
       "source": "ppdb",
       "reportedDissolution": "34421.0",
       "reportedStatus": "Dissolved",
@@ -8386,7 +8406,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a0001a1aa9e8fac02eb132db",
+      "id": "pt-pc",
       "source": "ppdb",
       "reportedDissolution": "33760.0",
       "reportedStatus": "Dissolved",
@@ -8414,7 +8434,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-518a3aab8e52f95bd4a2c80c",
+      "id": "pt-prp",
       "source": "ppdb",
       "reportedDissolution": "29377.0",
       "reportedStatus": "Dissolved",
@@ -8470,7 +8490,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f6f56a03b8b5be1862350993",
+      "id": "pt-un",
       "source": "ppdb",
       "reportedDissolution": "25600.0",
       "reportedStatus": "Dissolved",
@@ -8491,21 +8511,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3a16dbb36819bcd2c12438c0",
+      "id": "pt-movement-of-democratic-unity",
       "source": "ppdb",
       "reportedDissolution": "17533.0",
       "reportedStatus": "Banned",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-385088e0e4223f3a4c99c86b",
+      "id": "pt-movement-of-national-antifascist-unity",
       "source": "ppdb",
       "reportedDissolution": "16718.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-bc2a763adc189e96ef8b901f",
+      "id": "pt-pd",
       "source": "ppdb",
       "reportedDissolution": "9651.0",
       "reportedStatus": "Banned",
@@ -8519,14 +8539,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e2ab1c9b80f4ca1cd8cfb83e",
+      "id": "pt-portuguese-republican-party",
       "source": "ppdb",
       "reportedDissolution": "4415.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-69529f0ee064f63ff36501cc",
+      "id": "pt-psp",
       "source": "ppdb",
       "reportedDissolution": "12114.0",
       "reportedStatus": "Dissolved",
@@ -8540,42 +8560,42 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-dc40a728eec03edc7ff3c704",
+      "id": "pt-pre",
       "source": "ppdb",
       "reportedDissolution": "1919.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a03a57f9b06630a1c6c9ab0f",
+      "id": "pt-plr",
       "source": "ppdb",
       "reportedDissolution": "8439.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-95ff41c243a1b6f49ec6729e",
+      "id": "pt-pur",
       "source": "ppdb",
       "reportedDissolution": "1919.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ac0f14bac95bc77e7b7307c3",
+      "id": "pt-prn",
       "source": "ppdb",
       "reportedDissolution": "12822.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e774f520eac5fd4a8e0cd608",
+      "id": "pt-prrn",
       "source": "ppdb",
       "reportedDissolution": "8439.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-21ced7165cb0df60b0017037",
+      "id": "pt-pnr",
       "source": "ppdb",
       "reportedDissolution": "8439.0",
       "reportedStatus": "Dissolved",
@@ -8652,14 +8672,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e62c9fa5ac3d0c462aa53cd1",
+      "id": "pt-national-syndicalists",
       "source": "ppdb",
       "reportedDissolution": "1935.0",
       "reportedStatus": "Banned",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d52aaa36d5fcf5b831d26a1b",
+      "id": "pt-integralismo-lusitano",
       "source": "ppdb",
       "reportedDissolution": "11734.0",
       "reportedStatus": "Dissolved",
@@ -8673,14 +8693,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-8c7c5d0289853d08e072ba96",
+      "id": "pt-asdi",
       "source": "ppdb",
       "reportedDissolution": "31059.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-43d4dbaab71fd72303e1c315",
+      "id": "pt-left-wing-union-for-the-socialist-democracy",
       "source": "ppdb",
       "reportedDissolution": "31503.0",
       "reportedStatus": "Dissolved",
@@ -8694,7 +8714,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-7d70fc6f898f1d54452f0038",
+      "id": "pt-fup",
       "source": "ppdb",
       "reportedDissolution": "38077.0",
       "reportedStatus": "Dissolved",
@@ -8722,7 +8742,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-0528e97834ab17cdd92efc20",
+      "id": "pt-ocmlp",
       "source": "ppdb",
       "reportedDissolution": "32148.0",
       "reportedStatus": "Dissolved",
@@ -8736,7 +8756,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-86960b910e8952f3f43fa466",
+      "id": "pt-organization-for-the-reconstruction-of",
       "source": "ppdb",
       "reportedDissolution": "27755.0",
       "reportedStatus": "Dissolved",
@@ -8778,7 +8798,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-92a55134be3ff857c07b6c14",
+      "id": "pt-prt",
       "source": "ppdb",
       "reportedDissolution": "28947.0",
       "reportedStatus": "Dissolved",
@@ -8834,14 +8854,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6e9a2889ef7e7e6a0ccd1c28",
+      "id": "pt-pr",
       "source": "ppdb",
       "reportedDissolution": "3927.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-71816a5204c41edde8625d00",
+      "id": "pt-prl",
       "source": "ppdb",
       "reportedDissolution": "3927.0",
       "reportedStatus": "Dissolved",
@@ -8855,7 +8875,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-9f060e02039327ad30f036ad",
+      "id": "pt-mirn-pdp",
       "source": "ppdb",
       "reportedDissolution": "35746.0",
       "reportedStatus": "Dissolved",
@@ -8872,29 +8892,29 @@
       "id": "candidate-cfa53cece126b1f59eb6d08c",
       "source": "ppdb",
       "reportedName": "Единая Россия\nYedinaya Rossiya",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-063daf0e870a0e160e21edb3",
       "source": "ppdb",
       "reportedName": "Коммунистическая партия Российской Федерации\nKommunisticheskaya partiya Rossiyskoy Federatsiyi",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-8221704e77cf2841f3575358",
       "source": "ppdb",
       "reportedName": "Либерально-демократическая партия России\nLiberal'no-demokraticheskaya partiya Rossii",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
-      "id": "candidate-3179a6fecf2bdad6e658d075",
+      "id": "ru-cprsfsr",
       "source": "ppdb",
       "reportedDissolution": "34014.0",
       "reportedStatus": "Banned",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-0c871da48e1d9c5648484aa4",
+      "id": "ru-for-truth",
       "source": "ppdb",
       "reportedDissolution": "44249.0",
       "reportedStatus": "Dissolved",
@@ -8957,14 +8977,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-20856cb2ab61a982f5be3d5b",
+      "id": "ru-party-of-business",
       "source": "ppdb",
       "reportedDissolution": "45623.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-05d7847f6d3c62249dc3cdcb",
+      "id": "ru-pres",
       "source": "ppdb",
       "reportedDissolution": "36673.0",
       "reportedStatus": "Dissolved",
@@ -8992,7 +9012,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d0178aa41d519ef9a17010db",
+      "id": "ru-fnrd",
       "source": "ppdb",
       "reportedDissolution": "36404.0",
       "reportedStatus": "Dissolved",
@@ -9067,19 +9087,19 @@
       "id": "candidate-5c0831aac5d68eee5d20cb5b",
       "source": "ppdb",
       "reportedName": "Студентска листа – Студенти побеђују\nStudentska lista – Studenti pobeđuju",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-7d11d42c747b57497792c605",
       "source": "ppdb",
       "reportedName": "Александар Вучић – Србија не сме да стане\nAleksandar Vučić – Srbija ne sme da stane",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-fd6d98bdf96fe2821d459759",
       "source": "ppdb",
       "reportedName": "Српска напредна странка\nSrpska napredna stranka",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-c33ef39fd9d9fe3cce3d0dcf",
@@ -9096,7 +9116,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c9eb508b4e12b29d24f70d29",
+      "id": "rs-together-for-sumadija",
       "source": "ppdb",
       "reportedDissolution": "20-04-2013\n01-2020",
       "reportedStatus": "Locally-represented",
@@ -9117,7 +9137,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1eba4aecdf6cef82245b3107",
+      "id": "rs-sarmu-probo-nisi",
       "source": "ppdb",
       "reportedDissolution": "43113.0",
       "reportedStatus": "Dissolved",
@@ -9131,7 +9151,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c4934073a2d26e15a5371cf8",
+      "id": "rs-pzp",
       "source": "ppdb",
       "reportedDissolution": "45972.0",
       "reportedStatus": "Dissolved",
@@ -9222,7 +9242,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6ee2b2cb52a877b0b8d34a3f",
+      "id": "rs-bs",
       "source": "ppdb",
       "reportedDissolution": "45028.0",
       "reportedStatus": "Dissolved",
@@ -9236,7 +9256,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-459498fcf4849a5773b5c1a5",
+      "id": "rs-we-must",
       "source": "ppdb",
       "reportedDissolution": "44774.0",
       "reportedStatus": "Dissolved",
@@ -9250,21 +9270,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5999003ca27867bbf81fe7ab",
+      "id": "rs-zzs",
       "source": "ppdb",
       "reportedDissolution": "44723.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4d78f79931c684d150e9ad77",
+      "id": "rs-uzps",
       "source": "ppdb",
       "reportedDissolution": "44652.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2208dc26ff35208ab4d1a7af",
+      "id": "rs-sovereignists",
       "source": "ppdb",
       "reportedDissolution": "44654.0",
       "reportedStatus": "Dissolved",
@@ -9278,14 +9298,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-bdfb1a96ff24166d95edbbcf",
+      "id": "rs-communist-party",
       "source": "ppdb",
       "reportedDissolution": "44584.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-13ba5cb86fb419f1559a0ce7",
+      "id": "rs-spas",
       "source": "ppdb",
       "reportedDissolution": "44342.0",
       "reportedStatus": "Dissolved",
@@ -9299,7 +9319,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-cd098993bfd1e796fc689cc2",
+      "id": "rs-sdu",
       "source": "ppdb",
       "reportedDissolution": "21-04-2002\n07-09-2020",
       "reportedStatus": "Dissolved",
@@ -9313,14 +9333,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a0dcb209b697c5df0478eef6",
+      "id": "rs-independent-democratic-party-of-serbia",
       "source": "ppdb",
       "reportedDissolution": "44053.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b78eef7bc2a2c14658034fdd",
+      "id": "rs-s21",
       "source": "ppdb",
       "reportedDissolution": "44003.0",
       "reportedStatus": "Dissolved",
@@ -9334,7 +9354,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-21c8a53c9261228df33f46ef",
+      "id": "rs-the-left-of-serbia",
       "source": "ppdb",
       "reportedDissolution": "43574.0",
       "reportedStatus": "Dissolved",
@@ -9369,7 +9389,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-aaaad7b5f33bb0e4bb804e61",
+      "id": "rs-rs",
       "source": "ppdb",
       "reportedDissolution": "43161.0",
       "reportedStatus": "Dissolved",
@@ -9383,49 +9403,49 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-957c4dda1d69f55acdb90256",
+      "id": "rs-kuirs",
       "source": "ppdb",
       "reportedDissolution": "43040.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-47a898393fb3a6342d0afb92",
+      "id": "rs-christian-democratic-party-of-serbia",
       "source": "ppdb",
       "reportedDissolution": "43020.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-baf7afc368bba5106c9c69af",
+      "id": "rs-pzk",
       "source": "ppdb",
       "reportedDissolution": "20-04-2013\n02-09-2017",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-284533ba178e3c9b3b6b454e",
+      "id": "rs-bdss",
       "source": "ppdb",
       "reportedDissolution": "42980.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-bc55a4b4f09b2a2467aa8132",
+      "id": "rs-third-serbia-rich-serbia",
       "source": "ppdb",
       "reportedDissolution": "42721.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-419c392b07995ef2dc2e1b64",
+      "id": "rs-serb-democratic-party",
       "source": "ppdb",
       "reportedDissolution": "42461.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-aa26b2b83cbdd2925978d095",
+      "id": "rs-urs",
       "source": "ppdb",
       "reportedDissolution": "42321.0",
       "reportedStatus": "Dissolved",
@@ -9439,21 +9459,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4a0135624b0d2a067fbb3af2",
+      "id": "rs-hungarian-hope-movement",
       "source": "ppdb",
       "reportedDissolution": "41883.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2b4465a60da9ef72d410be32",
+      "id": "rs-council-of-serbian-unity",
       "source": "ppdb",
       "reportedDissolution": "41699.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5785faa9a247c9ba0bf18262",
+      "id": "rs-prs",
       "source": "ppdb",
       "reportedDissolution": "41671.0",
       "reportedStatus": "Dissolved",
@@ -9467,14 +9487,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2b7391da042cc8b72e80b018",
+      "id": "rs-g17-plus",
       "source": "ppdb",
       "reportedDissolution": "41385.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-43e729dc0951bd4cf8134c49",
+      "id": "rs-preokret",
       "source": "ppdb",
       "reportedDissolution": "2013.0",
       "reportedStatus": "Dissolved",
@@ -9488,7 +9508,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-64aa29b984bebc56f36c52a4",
+      "id": "rs-np",
       "source": "ppdb",
       "reportedDissolution": "41246.0",
       "reportedStatus": "Dissolved",
@@ -9530,14 +9550,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f2ed13ab3d7d4350fe97061e",
+      "id": "rs-social-liberal-party-of-sandzak",
       "source": "ppdb",
       "reportedDissolution": "40288.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e2561970b7081f1b94d190f1",
+      "id": "rs-sd",
       "source": "ppdb",
       "reportedDissolution": "40288.0",
       "reportedStatus": "Dissolved",
@@ -9551,35 +9571,35 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-07fc43ef7963f1c53873fe7a",
+      "id": "rs-socialist-people-s-party",
       "source": "ppdb",
       "reportedDissolution": "40288.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-66358b39618dd5056cc71e11",
+      "id": "rs-spo",
       "source": "ppdb",
       "reportedDissolution": "40288.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1bd158166e6a210abcda5f37",
+      "id": "rs-psp",
       "source": "ppdb",
       "reportedDissolution": "40287.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-21181525dd8bf2ef96569364",
+      "id": "rs-social-democratic-party",
       "source": "ppdb",
       "reportedDissolution": "40287.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ce3c069c8480ee18321ae132",
+      "id": "rs-ls",
       "source": "ppdb",
       "reportedDissolution": "40284.0",
       "reportedStatus": "Dissolved",
@@ -9593,91 +9613,91 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b11e6347e9b67e1e42535254",
+      "id": "rs-nrs",
       "source": "ppdb",
       "reportedDissolution": "40283.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b16bcd82ee29e2b93ed94207",
+      "id": "rs-democratic-fatherland-party",
       "source": "ppdb",
       "reportedDissolution": "40282.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-93a30a70ce1c9ddf8ca402bb",
+      "id": "rs-liberals-of-serbia",
       "source": "ppdb",
       "reportedDissolution": "40281.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e7caf5da9d166c6c7a5e095a",
+      "id": "rs-people-s-party",
       "source": "ppdb",
       "reportedDissolution": "18-12-1995\n13-04-2010",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-46f0e992ca49ad2f5a7323f4",
+      "id": "rs-sls",
       "source": "ppdb",
       "reportedDissolution": "40280.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-08158cf0a60d40be968aea6c",
+      "id": "rs-peasants-party-of-serbia",
       "source": "ppdb",
       "reportedDissolution": "40177.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b9dbcb474a0471f1f5a0a2e8",
+      "id": "rs-dzs",
       "source": "ppdb",
       "reportedDissolution": "39448.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-75aea5b99a8b25cffe14a4ec",
+      "id": "rs-ssj",
       "source": "ppdb",
       "reportedDissolution": "39439.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a929b2ed5ba457d6090691ec",
+      "id": "rs-civic-alliance-of-serbia",
       "source": "ppdb",
       "reportedDissolution": "39179.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-dbd3167c23307cf4a3a99401",
+      "id": "rs-lzs",
       "source": "ppdb",
       "reportedDissolution": "39083.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2146e1fd10226201f2901391",
+      "id": "rs-dc",
       "source": "ppdb",
       "reportedDissolution": "38374.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-114ed6813f10c641e0ea0a65",
+      "id": "rs-otpor",
       "source": "ppdb",
       "reportedDissolution": "38231.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-548d96dd09f6dfd390a922b0",
+      "id": "rs-democratic-alternative",
       "source": "ppdb",
       "reportedDissolution": "38242.0",
       "reportedStatus": "Dissolved",
@@ -9698,7 +9718,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6b9e6f9ab57db8b894bed49b",
+      "id": "rs-dos",
       "source": "ppdb",
       "reportedDissolution": "37943.0",
       "reportedStatus": "Dissolved",
@@ -9733,7 +9753,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f16a5b0000ac99035d953cd4",
+      "id": "rs-sno",
       "source": "ppdb",
       "reportedDissolution": "1996.0",
       "reportedStatus": "Dissolved",
@@ -9754,7 +9774,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-40d8b0a49a8d2ac7a36c7dec",
+      "id": "rs-uos",
       "source": "ppdb",
       "reportedDissolution": "33380.0",
       "reportedStatus": "Dissolved",
@@ -9775,21 +9795,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5c884eca233755a97abce608",
+      "id": "rs-kps",
       "source": "ppdb",
       "reportedDissolution": "33071.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1132eb95ee14c01a56aa1719",
+      "id": "rs-yugoslav-left",
       "source": "ppdb",
       "reportedDissolution": "40280.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-cc9d8153543173f7a4d36c2a",
+      "id": "rs-federal-party-of-yugoslavs",
       "source": "ppdb",
       "reportedDissolution": "40287.0",
       "reportedStatus": "Dissolved",
@@ -9817,7 +9837,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d0e9cf65e1cbc264d0c5a650",
+      "id": "sk-mes",
       "source": "ppdb",
       "reportedDissolution": "45700.0",
       "reportedStatus": "Dissolved",
@@ -9831,21 +9851,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b598a413dd09960f550ff04a",
+      "id": "sk-homeland",
       "source": "ppdb",
       "reportedDissolution": "44287.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-750f9760ff7c8e18b4eed4d0",
+      "id": "sk-ls-hzds",
       "source": "ppdb",
       "reportedDissolution": "41650.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-555e8b36df6e6d9405cd48a6",
+      "id": "sk-party-of-the-democratic-left",
       "source": "ppdb",
       "reportedDissolution": "38352.0",
       "reportedStatus": "Dissolved",
@@ -9881,7 +9901,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-46e317a8b55583734f6d5cc6",
+      "id": "es-pdecat",
       "source": "ppdb",
       "reportedDissolution": "45222.0",
       "reportedStatus": "Dissolved",
@@ -9933,10 +9953,10 @@
       "id": "es-pacma",
       "source": "ppdb",
       "reportedName": "Partido Animalista Con el Medio Ambiente",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
-      "id": "candidate-de58e3496fd82ca70ab69665",
+      "id": "es-actua",
       "source": "ppdb",
       "reportedDissolution": "44643.0",
       "reportedStatus": "Dissolved",
@@ -9950,21 +9970,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "es-mas-pais",
+      "id": "es-mas-pais-2019",
       "source": "ppdb",
       "reportedDissolution": "45206.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5131669bd2debaac0a4decde",
+      "id": "es-unidas-podemos",
       "source": "ppdb",
       "reportedDissolution": "45086.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e137b1c46b7dd2ee422cdc4f",
+      "id": "es-en-marea",
       "source": "ppdb",
       "reportedDissolution": "44100.0",
       "reportedStatus": "Dissolved",
@@ -9999,7 +10019,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-59932a31ab36e341040693b3",
+      "id": "se-folk",
       "source": "ppdb",
       "reportedDissolution": "45470.0",
       "reportedStatus": "Dissolved",
@@ -10009,13 +10029,13 @@
       "id": "candidate-ff02ed0f27f813efe1d5d90d",
       "source": "ppdb",
       "reportedName": "Landsbygdspartiet Oberoende",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-332ae017fa66499d860e0db3",
       "source": "ppdb",
       "reportedName": "Kristna värdepartiet",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-37bd1ed3d91cf251f1bbdf4c",
@@ -10025,34 +10045,28 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f20e9e9368d5eb434ef709a1",
+      "id": "se-jl",
       "source": "ppdb",
       "reportedDissolution": "41939.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d23ccdb27c04f2d485580e71",
+      "id": "se-nyd",
       "source": "ppdb",
       "reportedDissolution": "36581.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d23ccdb27c04f2d485580e71",
-      "source": "ppdb",
-      "reportedName": "Ny Demokrati",
-      "reason": "Source name changed; retained existing name pending review."
-    },
-    {
-      "id": "candidate-a8de4968b7cf605beb4aba64",
+      "id": "se-alliance",
       "source": "ppdb",
       "reportedDissolution": "43476.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-dadd2b612eb8aa1f0714fe6b",
+      "id": "se-svp",
       "source": "ppdb",
       "reportedDissolution": "42134.0",
       "reportedStatus": "Dissolved",
@@ -10087,7 +10101,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-cd9349d19b1945352ea16b6d",
+      "id": "se-vsp",
       "source": "ppdb",
       "reportedDissolution": "1963.0",
       "reportedStatus": "Dissolved",
@@ -10104,27 +10118,21 @@
       "id": "candidate-ef614bfb8ad166aefb8f3f8e",
       "source": "ppdb",
       "reportedName": "Jordbrukarnas riksförbund",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
-      "id": "candidate-339176035b18f1e207ce31e3",
+      "id": "se-hats",
       "source": "ppdb",
       "reportedDissolution": "08-1772",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-96c488b14405de258f91cf03",
+      "id": "se-caps",
       "source": "ppdb",
       "reportedDissolution": "08-1772",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
-    },
-    {
-      "id": "candidate-96c488b14405de258f91cf03",
-      "source": "ppdb",
-      "reportedName": "Mösspartiet",
-      "reason": "Source name changed; retained existing name pending review."
     },
     {
       "id": "candidate-02ba451b176149ef22c96b5a",
@@ -10148,7 +10156,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-fcc3eb32fd186b9abdc6f64b",
+      "id": "se-clerical-people-s-party",
       "source": "ppdb",
       "reportedDissolution": "1938.0",
       "reportedStatus": "Dissolved",
@@ -10169,7 +10177,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b5d9ca6a23a800dd05353a44",
+      "id": "se-rsp",
       "source": "ppdb",
       "reportedDissolution": "1953.0",
       "reportedStatus": "Dissolved",
@@ -10183,14 +10191,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-be312de52d041647a2828f01",
+      "id": "se-liquor-party",
       "source": "ppdb",
       "reportedDissolution": "2018.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c6e6eb35d71e7d14501e197c",
+      "id": "se-ska",
       "source": "ppdb",
       "reportedDissolution": "24624.0",
       "reportedStatus": "Dissolved",
@@ -10316,17 +10324,11 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-8a85343f027107b15ef06e68",
+      "id": "se-communist-unity-groups",
       "source": "ppdb",
       "reportedDissolution": "1977.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
-    },
-    {
-      "id": "candidate-8a85343f027107b15ef06e68",
-      "source": "ppdb",
-      "reportedName": "Kommunistiska enhetsgrupperna",
-      "reason": "Source name changed; retained existing name pending review."
     },
     {
       "id": "candidate-4872e9ab29f2f998d5036f63",
@@ -10336,7 +10338,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-74137916f5cda1c35aa5576a",
+      "id": "se-communist-party-in-sweden",
       "source": "ppdb",
       "reportedDissolution": "34105.0",
       "reportedStatus": "Dissolved",
@@ -10357,7 +10359,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d951f44efa921579477010b4",
+      "id": "se-popular-democrats",
       "source": "ppdb",
       "reportedDissolution": "2002.0",
       "reportedStatus": "Dissolved",
@@ -10385,34 +10387,28 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c20edd02c8083145b8212424",
+      "id": "se-revolutionary-workers-league-of-sweden",
       "source": "ppdb",
       "reportedDissolution": "30437.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c20edd02c8083145b8212424",
-      "source": "ppdb",
-      "reportedName": "Sveriges revolutionära arbetarförbund",
-      "reason": "Source name changed; retained existing name pending review."
-    },
-    {
-      "id": "candidate-51383423c73b80dfac4ecfcf",
+      "id": "se-communist-party-of-sweden",
       "source": "ppdb",
       "reportedDissolution": "9529.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-efaafd10e5fb21e9fc25e0af",
+      "id": "se-nd",
       "source": "ppdb",
       "reportedDissolution": "41752.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-102a42ff23ebf8da576387cd",
+      "id": "se-alliance-party",
       "source": "ppdb",
       "reportedDissolution": "41870.0",
       "reportedStatus": "Dissolved",
@@ -10457,7 +10453,7 @@
       "id": "candidate-aefd7402551950f8af1bed71",
       "source": "ppdb",
       "reportedName": "Medborgerlig samling",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-2817b03a106c81c57e8fd9d0",
@@ -10489,19 +10485,19 @@
       "id": "candidate-7f15380aa55b8a8b5615b119",
       "source": "ppdb",
       "reportedName": "Слуга народу\nSluha narodu",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-0d0ad96504f410bb1f34c30b",
       "source": "ppdb",
       "reportedName": "Європейська солідарність\nYevropeysʹka solidarnistʹ",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-511526c4ef7c2f1356029b21",
       "source": "ppdb",
       "reportedName": "Всеукраїнське об'єднання «Батьківщина»\nVseukrayinsʹke ob'yednannya «Batʹkivshchyna»",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-78bfbb322b8d4dfac9515366",
@@ -10518,7 +10514,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5ed14a8fbccd46caf7f093d3",
+      "id": "ua-social-national-party-of-ukraine",
       "source": "ppdb",
       "reportedDissolution": "38031.0",
       "reportedStatus": "Dissolved",
@@ -10553,14 +10549,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-0e1a6f43a4e0585a9f1deb74",
+      "id": "ua-slavic-party",
       "source": "ppdb",
       "reportedDissolution": "45642.0",
       "reportedStatus": "Banned",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c9be9276db1c5242d0d52e87",
+      "id": "ua-pr",
       "source": "ppdb",
       "reportedDissolution": "45023.0",
       "reportedStatus": "Banned",
@@ -10595,7 +10591,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-18c6205d8715da07e40b5411",
+      "id": "ua-opzzh",
       "source": "ppdb",
       "reportedDissolution": "44852.0",
       "reportedStatus": "Banned",
@@ -10658,7 +10654,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-cdafb4638b7cc88eae761de5",
+      "id": "ua-all-ukrainian-chornobyl-people-s-party",
       "source": "ppdb",
       "reportedDissolution": "44771.0",
       "reportedStatus": "Banned",
@@ -10700,7 +10696,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a5ae35bb5bf84cf13ecf6579",
+      "id": "ua-russian-bloc-2",
       "source": "ppdb",
       "reportedDissolution": "41807.0",
       "reportedStatus": "Banned",
@@ -10714,7 +10710,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-522e23bc7d4b1adba9382b17",
+      "id": "ua-communist-party-of-ukraine",
       "source": "ppdb",
       "reportedDissolution": "33480.0",
       "reportedStatus": "Banned",
@@ -10749,28 +10745,28 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-71ee8a6da501814c80e20bbb",
+      "id": "ua-front-for-change",
       "source": "ppdb",
       "reportedDissolution": "41440.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c91b2c2cdda69c069391ecb4",
+      "id": "ua-party-of-democratic-revival-of-ukraine",
       "source": "ppdb",
       "reportedDissolution": "35119.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-318bcefb84182cd197f76ddd",
+      "id": "ua-nuns",
       "source": "ppdb",
       "reportedDissolution": "41258.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b443b9eaab73b959f1138518",
+      "id": "ua-reforms-and-order-party",
       "source": "ppdb",
       "reportedDissolution": "41440.0",
       "reportedStatus": "Dissolved",
@@ -10791,7 +10787,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6c884762f9485f57285e37d1",
+      "id": "ua-yulia-tymoshenko-bloc",
       "source": "ppdb",
       "reportedDissolution": "41255.0",
       "reportedStatus": "Dissolved",
@@ -10805,7 +10801,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-8076ee31f94d7cde820df2d5",
+      "id": "ua-spu-selpu",
       "source": "ppdb",
       "reportedDissolution": "37390.0",
       "reportedStatus": "Dissolved",
@@ -10861,7 +10857,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e041a089fb99b2790d65c4ed",
+      "id": "ua-party-of-labor",
       "source": "ppdb",
       "reportedDissolution": "36848.0",
       "reportedStatus": "Dissolved",
@@ -10882,21 +10878,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-23ea2738ffeb15f6f09e8001",
+      "id": "ua-state-independence-of-ukraine",
       "source": "ppdb",
       "reportedDissolution": "37781.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-9abedfcf9e8baf8c4f9dda61",
+      "id": "ua-for-united-ukraine",
       "source": "ppdb",
       "reportedDissolution": "37427.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d80f374cf8bfdab2a72e54e7",
+      "id": "ua-labour-ukraine",
       "source": "ppdb",
       "reportedDissolution": "45335.0",
       "reportedStatus": "Dissolved",
@@ -10910,14 +10906,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-82c2cde4efcb4674b7c91ecc",
+      "id": "ua-lytvyn-bloc",
       "source": "ppdb",
       "reportedDissolution": "40501.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-887d97409f2efd10c8b621a4",
+      "id": "ua-ukrainian-peasant-democratic-party",
       "source": "ppdb",
       "reportedDissolution": "40894.0",
       "reportedStatus": "Dissolved",
@@ -10987,7 +10983,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a023297954a0be3f0972b93b",
+      "id": "ua-borotbists",
       "source": "ppdb",
       "reportedDissolution": "7385.0",
       "reportedStatus": "Dissolved",
@@ -11001,7 +10997,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-65a7c9a1b023c062a57fa47e",
+      "id": "ua-ukp",
       "source": "ppdb",
       "reportedDissolution": "9195.0",
       "reportedStatus": "Dissolved",
@@ -11071,14 +11067,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4d55959802a2f6b861df3698",
+      "id": "ua-urp",
       "source": "ppdb",
       "reportedDissolution": "18348.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6a439c6baff9097816e115de",
+      "id": "ua-ukrainian-social-democratic-party",
       "source": "ppdb",
       "reportedDissolution": "14511.0",
       "reportedStatus": "Dissolved",
@@ -11099,21 +11095,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-23a4f83a509e274c044aef9a",
+      "id": "ua-ukrainian-social-democratic-labour-party",
       "source": "ppdb",
       "reportedDissolution": "18348.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ce87d66bf474006185c3fdf3",
+      "id": "ua-revolutionary-ukrainian-party",
       "source": "ppdb",
       "reportedDissolution": "2186.0",
       "reportedStatus": "Dissolved",
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-741844585ee935de0d68a61a",
+      "id": "ua-upsr",
       "source": "ppdb",
       "reportedDissolution": "18348.0",
       "reportedStatus": "Dissolved",
@@ -11162,256 +11158,256 @@
       "id": "fr-g-s",
       "source": "europe-vote",
       "reportedName": "Generation.s",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "it-lega",
       "source": "europe-vote",
       "reportedName": "LEGA",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "es-vox",
       "source": "europe-vote",
       "reportedName": "VOX",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "nl-denk",
       "source": "europe-vote",
       "reportedName": "DENK",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "nl-ja21",
       "source": "europe-vote",
       "reportedName": "Ja21",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "lu-dg",
       "source": "europe-vote",
       "reportedName": "Dei Greng",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "cz-kdu-csl",
       "source": "europe-vote",
       "reportedName": "KDU-ČSL",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "cz-top-09",
       "source": "europe-vote",
       "reportedName": "TOP-09",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "hr-mozemo",
       "source": "europe-vote",
       "reportedName": "MOŽEMO",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "hr-most",
       "source": "europe-vote",
       "reportedName": "MOST",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "hr-fokus",
       "source": "europe-vote",
       "reportedName": "FOKUS",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "hr-centar",
       "source": "europe-vote",
       "reportedName": "CENTAR",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-6e9af74e3867b71e9f5f3494",
       "source": "europe-party-map",
       "reportedName": "Alliance 90/The Greens",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "de-die-partei",
       "source": "europe-party-map",
       "reportedName": "Die PARTEI",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "fr-lfi",
       "source": "europe-party-map",
       "reportedName": "La France Insoumise",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "fr-rec",
       "source": "europe-party-map",
       "reportedName": "Reconquête",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "pt-ch",
       "source": "europe-party-map",
       "reportedName": "Chega",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-ec6c9e408d1cb6960ba7b452",
       "source": "europe-party-map",
       "reportedName": "Farmer–Citizen Movement",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "nl-denk",
       "source": "europe-party-map",
       "reportedName": "DENK",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "mt-m",
       "source": "europe-party-map",
       "reportedName": "Momentum",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "pl-k-15",
       "source": "europe-party-map",
       "reportedName": "Kukiz'15",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "cz-kdu-csl",
       "source": "europe-party-map",
       "reportedName": "KDU-ČSL",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-ba9b69f377abe542a68e55ba",
       "source": "europe-party-map",
       "reportedName": "We Can!",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "hr-sdss",
       "source": "europe-party-map",
       "reportedName": "Independent Democratic Serb Party",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "ro-sos",
       "source": "europe-party-map",
       "reportedName": "S.O.S. Romania",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "rs-kp",
       "source": "europe-party-map",
       "reportedName": "Kreni-Promeni",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-72c1f247f541734743f0c4ca",
       "source": "europe-party-map",
       "reportedName": "Vetëvendosje",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-a219d85e82c25fc5125964ad",
       "source": "europe-party-map",
       "reportedName": "Levica",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "kz-respublica",
       "source": "europe-party-map",
       "reportedName": "Respublica",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "gr-kosmos",
       "source": "europe-party-map",
       "reportedName": "Kosmos",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "fr-resistons",
       "source": "europe-party-map",
       "reportedName": "Résistons!",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "hr-sdss",
       "source": "political-party-picker",
       "reportedName": "Independent Democratic Serb Party",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "cy-kop-sp",
       "source": "political-party-picker",
       "reportedName": "Movement of Ecologists — Citizens' Cooperation",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "cz-kdu-csl",
       "source": "political-party-picker",
       "reportedName": "KDU-ČSL",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "fr-rec",
       "source": "political-party-picker",
       "reportedName": "Reconquête",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "de-die-partei",
       "source": "political-party-picker",
       "reportedName": "Die PARTEI",
-      "reason": "Source name changed; retained existing name pending review."
-    },
-    {
-      "id": "kz-amanat",
-      "source": "political-party-picker",
-      "reportedName": "Amanat",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "pl-k-15",
       "source": "political-party-picker",
       "reportedName": "Kukiz'15",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "pt-cds-pp",
       "source": "political-party-picker",
       "reportedName": "CDS - Partido Popular",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "ro-sos",
       "source": "political-party-picker",
       "reportedName": "S.O.S. Romania",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "ro-pro",
       "source": "political-party-picker",
       "reportedName": "PRO Romania",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "rs-kp",
       "source": "political-party-picker",
       "reportedName": "Kreni-Promeni",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
-      "id": "candidate-83110ecb1ae741d62889555c",
+      "id": "gb-lab",
+      "source": "political-party-picker",
+      "reportedName": "Labour Party",
+      "reason": "Source name changed. Retained existing name pending review."
+    },
+    {
+      "id": "ad-andorran-democratic-centre",
       "source": "wikidata",
       "reportedDissolution": "+2009-01-01T00:00:00Z",
       "reportedStatus": null,
@@ -11425,14 +11421,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-36af84d1c56eab2745326bd2",
+      "id": "ad-nc",
       "source": "wikidata",
       "reportedDissolution": "+2011-02-22T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-dd3006f06ea9c14446be74d4",
+      "id": "ad-nd",
       "source": "wikidata",
       "reportedDissolution": "+2000-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -11442,31 +11438,31 @@
       "id": "candidate-19fd16c7523d6536c8d85170",
       "source": "wikidata",
       "reportedName": "Units per al progrés",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
-      "id": "candidate-67f1356dcae671c816848980",
+      "id": "ad-rd",
       "source": "wikidata",
       "reportedDissolution": "+2011-09-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ac45383004b0b1976ac84e34",
+      "id": "ad-s21",
       "source": "wikidata",
       "reportedDissolution": "+2005-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e4adfe9d26128566e6e48c6a",
+      "id": "ad-idn",
       "source": "wikidata",
       "reportedDissolution": "+1998-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d90d2429c1e1fbff70aba2bc",
+      "id": "ad-pd",
       "source": "wikidata",
       "reportedDissolution": "+2002-10-00T00:00:00Z",
       "reportedStatus": null,
@@ -11480,14 +11476,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2d9bdf048815eccc923bd790",
+      "id": "ad-and",
       "source": "wikidata",
       "reportedDissolution": "+2000-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-70b87dc08b86ca064475e399",
+      "id": "ad-gupi",
       "source": "wikidata",
       "reportedDissolution": "+2013-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -11501,21 +11497,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-244f16808b2036b2f2c0bd6d",
+      "id": "al-pfsh",
       "source": "wikidata",
       "reportedDissolution": "+1943-07-27T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a3b4650fa2845b3246fd6d84",
+      "id": "al-fdsh",
       "source": "wikidata",
       "reportedDissolution": "+1991-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-458088bc8e9397b5c82517de",
+      "id": "al-new-democratic-party",
       "source": "wikidata",
       "reportedDissolution": "+2009-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -11529,7 +11525,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4474a2f47fc7a8bc2fbe6541",
+      "id": "dk-industry-party",
       "source": "wikidata",
       "reportedDissolution": "+1924-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -11543,28 +11539,28 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-82700d15c0b46632dd242206",
+      "id": "dk-cd",
       "source": "wikidata",
       "reportedDissolution": "+2008-02-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-fe46f61a1825442263b3c7ee",
+      "id": "dk-danish-people-s-party",
       "source": "wikidata",
       "reportedDissolution": "+1943-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6fab9195f851319f843f605d",
+      "id": "dk-national-liberal-party",
       "source": "wikidata",
       "reportedDissolution": "+1882-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4b445972b09d1ffc1360d6f3",
+      "id": "dk-pensioners-party",
       "source": "wikidata",
       "reportedDissolution": "+2004-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -11592,7 +11588,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-dc62ef35125421bdd6534c24",
+      "id": "dk-lc",
       "source": "wikidata",
       "reportedDissolution": "+1969-12-01T00:00:00Z",
       "reportedStatus": null,
@@ -11604,6 +11600,12 @@
       "reportedDissolution": "+1941-10-31T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
+    },
+    {
+      "id": "dk-b",
+      "source": "wikidata",
+      "sourceId": "DK:Q12332725",
+      "reason": "Linked source has a conflicting Wikidata ID. Retained the reviewed identity."
     },
     {
       "id": "candidate-a5fec98c31e0081f17740dc4",
@@ -11627,14 +11629,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3b685077e94b9a6afa18bbd5",
+      "id": "dk-june-movement",
       "source": "wikidata",
       "reportedDissolution": "+2009-09-05T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-47b5266e0c3834807a355355",
+      "id": "dk-party-of-the-danes",
       "source": "wikidata",
       "reportedDissolution": "+2017-06-24T00:00:00Z",
       "reportedStatus": null,
@@ -11669,35 +11671,35 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-bd9da5d27de5e35c82b8fcbf",
+      "id": "dk-vs",
       "source": "wikidata",
       "reportedDissolution": "+2013-09-08T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d2fcd8a87a9239cb3745dffe",
+      "id": "dk-kap",
       "source": "wikidata",
       "reportedDissolution": "+1994-01-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d4a1672cbe6c7dc83c88677a",
+      "id": "dk-common-course",
       "source": "wikidata",
       "reportedDissolution": "+2001-11-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b857b90c35d4c4d3a5f3e1be",
+      "id": "dk-the-greens",
       "source": "wikidata",
       "reportedDissolution": "+2014-12-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e76b9f5f07654e3110c5eb47",
+      "id": "dk-farmers-party",
       "source": "wikidata",
       "reportedDissolution": "+1945-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -11725,21 +11727,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1a666c29b29e34690b639c72",
+      "id": "dk-fokus",
       "source": "wikidata",
       "reportedDissolution": "+2015-09-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-26952d9ed40f9f2e49d4812a",
+      "id": "dk-democratic-party",
       "source": "wikidata",
       "reportedDissolution": "+2015-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-226745f188810d4508a0116a",
+      "id": "dk-clear-venstre",
       "source": "wikidata",
       "reportedDissolution": "+1897-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -11753,35 +11755,35 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-73374a71c5278ba2314d5abf",
+      "id": "dk-the-citizen-list",
       "source": "wikidata",
       "reportedDissolution": "+2019-06-05T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e3ab648aeb9fa1e3df187c85",
+      "id": "dk-dnsap",
       "source": "wikidata",
       "reportedDissolution": "+1945-05-08T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-37416217d72ea84c2a4e7117",
+      "id": "dk-piratpartiet",
       "source": "wikidata",
       "reportedDissolution": "+2017-02-18T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-735599e1fcc01a21058fe8ad",
+      "id": "dk-society-of-the-friends-of-peasants",
       "source": "wikidata",
       "reportedDissolution": "+1872-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b12c3df85d82c3a2e5ca64de",
+      "id": "fi-kipu",
       "source": "wikidata",
       "reportedDissolution": "+2003-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -11816,7 +11818,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b8fd50cd46607d23459b0273",
+      "id": "fi-finland-fatherland",
       "source": "wikidata",
       "reportedDissolution": "+2007-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -11830,14 +11832,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-7b462e9b412d3ebf0bf07649",
+      "id": "fi-national-progressive-party",
       "source": "wikidata",
       "reportedDissolution": "+1951-01-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-7fde83e50fc9f25afdc8ceae",
+      "id": "fi-people-s-party",
       "source": "wikidata",
       "reportedDissolution": "+1936-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -11851,14 +11853,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-522ebd88f74e12a9bad4871b",
+      "id": "fi-pmp",
       "source": "wikidata",
       "reportedDissolution": "+1954-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a7ab27b9ff974ab6f15d1b7f",
+      "id": "fi-communist-party-of-finland",
       "source": "wikidata",
       "reportedDissolution": "+1992-01-01T00:00:00Z",
       "reportedStatus": null,
@@ -11872,77 +11874,77 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6a752ff547510d7050903a68",
+      "id": "fi-pf",
       "source": "wikidata",
       "reportedDissolution": "+1918-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-257403378546a35ee89d2bb0",
+      "id": "fi-ikl",
       "source": "wikidata",
       "reportedDissolution": "+1944-09-23T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-905b408555354a7fbf011553",
+      "id": "fi-spp",
       "source": "wikidata",
       "reportedDissolution": "+1936-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5dc013dfa27bb834b4e7b164",
+      "id": "fi-utc",
       "source": "wikidata",
       "reportedDissolution": "+1922-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-060a128f6a68c2667cc712ef",
+      "id": "fi-reform-group",
       "source": "wikidata",
       "reportedDissolution": "+2001-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-86bdb3cd9b97ab89a22e1711",
+      "id": "fi-liberal-swedish-party",
       "source": "wikidata",
       "reportedDissolution": "+1951-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-87fa52c9af2f32d60351a7fa",
+      "id": "fi-kp",
       "source": "wikidata",
       "reportedDissolution": "+1965-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4cecb4210ef261ebf364a17d",
+      "id": "fi-pjf",
       "source": "wikidata",
       "reportedDissolution": "+1918-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-33c0fb473ace0a0b935d035c",
+      "id": "fi-tpsl",
       "source": "wikidata",
       "reportedDissolution": "+1973-01-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d8fbb8756faea8a64dc04cdd",
+      "id": "fi-skt",
       "source": "wikidata",
       "reportedDissolution": "+1944-09-23T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2453efa370c4999fad6c8c97",
+      "id": "fi-finnish-rural-party",
       "source": "wikidata",
       "reportedDissolution": "+1995-05-15T00:00:00Z",
       "reportedStatus": null,
@@ -11956,14 +11958,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4bfff70a674d27e66a1fd8fd",
+      "id": "ax-freeminded-co-operation",
       "source": "wikidata",
       "reportedDissolution": "+2015-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4f01a41a1e7ff05c7876c8f3",
+      "id": "fi-socialist-workers-party-of-finland",
       "source": "wikidata",
       "reportedDissolution": "+1923-08-03T00:00:00Z",
       "reportedStatus": null,
@@ -11991,35 +11993,35 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-9b8fd2295126567b789b2a4e",
+      "id": "ax-aland-progress-group",
       "source": "wikidata",
       "reportedDissolution": "+2007-01-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d27da8b4ec6fa439a7314a1c",
+      "id": "fi-blue-reform",
       "source": "wikidata",
       "reportedDissolution": "+2023-06-11T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e03572329a64d0b18f147bf1",
+      "id": "ax-greens-on-aland",
       "source": "wikidata",
       "reportedDissolution": "+1990-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-0bbb290932c3fd15efef9626",
+      "id": "fi-pop",
       "source": "wikidata",
       "reportedDissolution": "+1992-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-655c8253892125729ece6ea7",
+      "id": "fi-democratic-alternative",
       "source": "wikidata",
       "reportedDissolution": "+1990-01-01T00:00:00Z",
       "reportedStatus": null,
@@ -12033,28 +12035,28 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-97a88c4daca6c1340f42694b",
+      "id": "fi-finnish-people-s-blue-whites",
       "source": "wikidata",
       "reportedDissolution": "+2010-01-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6e96393261055da10d076ff9",
+      "id": "fi-skyp",
       "source": "wikidata",
       "reportedDissolution": "+1983-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b0b9a043f9f799c4050d56bb",
+      "id": "fi-forces-for-change-in-finland",
       "source": "wikidata",
       "reportedDissolution": "+2007-05-04T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d408fc75aeafbb6b6d5a54eb",
+      "id": "fi-finnish-people-s-democratic-league",
       "source": "wikidata",
       "reportedDissolution": "+1990-01-01T00:00:00Z",
       "reportedStatus": null,
@@ -12068,35 +12070,35 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-98a62952ce25cd7bac02509c",
+      "id": "fi-finnish-people-first",
       "source": "wikidata",
       "reportedDissolution": "+2023-07-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-fbadfe78529280d662c16805",
+      "id": "fi-liberals",
       "source": "wikidata",
       "reportedDissolution": "+2011-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-6b0ae43ece83cbff20a7a11f",
+      "id": "fi-radical-people-s-party",
       "source": "wikidata",
       "reportedDissolution": "+1951-01-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-2c5c3c6e559eb045ff0ab9d8",
+      "id": "fi-syp",
       "source": "wikidata",
       "reportedDissolution": "+1955-01-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-9b375fb400bcfeb5f5e3da7e",
+      "id": "fi-socialist-workers-party",
       "source": "wikidata",
       "reportedDissolution": "+1979-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -12110,7 +12112,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-0280764d6c86557fe2cb23d2",
+      "id": "fi-young-finns",
       "source": "wikidata",
       "reportedDissolution": "+1999-01-01T00:00:00Z",
       "reportedStatus": null,
@@ -12124,42 +12126,42 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-bcd9418b81ea3ff86f8aee12",
+      "id": "fi-vl",
       "source": "wikidata",
       "reportedDissolution": "+1965-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-ce0477289f81ab9a8a62656a",
+      "id": "is-citizens-party",
       "source": "wikidata",
       "reportedDissolution": "+1994-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3a6cfb974219308286e3577f",
+      "id": "is-national-awakening",
       "source": "wikidata",
       "reportedDissolution": "+2000-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-8c6ca10ead0107be91886980",
+      "id": "is-liberal-party",
       "source": "wikidata",
       "reportedDissolution": "+2012-03-18T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-60a64e718b297409f887a426",
+      "id": "is-kl",
       "source": "wikidata",
       "reportedDissolution": "+2000-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-28aecd19459e40dcb7639724",
+      "id": "is-kfi",
       "source": "wikidata",
       "reportedDissolution": "+1938-10-27T00:00:00Z",
       "reportedStatus": null,
@@ -12180,14 +12182,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-318ccadfabf41cfa1854b045",
+      "id": "is-social-democratic-party",
       "source": "wikidata",
       "reportedDissolution": "+2000-05-05T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-86829f3e83ac8346d9f7013a",
+      "id": "is-party-of-nationalists",
       "source": "wikidata",
       "reportedDissolution": "+1944-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -12201,14 +12203,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3355398e31ad6cc9921e28d3",
+      "id": "is-people-s-alliance",
       "source": "wikidata",
       "reportedDissolution": "+1998-01-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-9f816128cd8d62ae8d4d952d",
+      "id": "is-the-movement",
       "source": "wikidata",
       "reportedDissolution": "+2012-03-18T00:00:00Z",
       "reportedStatus": null,
@@ -12218,7 +12220,7 @@
       "id": "is-f",
       "source": "wikidata",
       "reportedName": "Flokkur Fólksins",
-      "reason": "Source name changed; retained existing name pending review."
+      "reason": "Source name changed. Retained existing name pending review."
     },
     {
       "id": "candidate-69cd3b4fc19ebe8c38ee3296",
@@ -12228,7 +12230,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-afcc40c15fad63524d1b4a5f",
+      "id": "is-dawn",
       "source": "wikidata",
       "reportedDissolution": "+2021-11-07T00:00:00Z",
       "reportedStatus": null,
@@ -12242,21 +12244,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1d24ce1feabd6b6770bd5edd",
+      "id": "is-national-preservation-party",
       "source": "wikidata",
       "reportedDissolution": "+1968-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-9cc18c1db9ff4f4a210c7525",
+      "id": "is-right-green-people-s-party",
       "source": "wikidata",
       "reportedDissolution": "+2016-02-27T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-223bacb49f734596c115e2cc",
+      "id": "is-citizens-movement",
       "source": "wikidata",
       "reportedDissolution": "+2012-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -12270,14 +12272,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5a88770b62079d02e6fcc7cb",
+      "id": "is-best-party",
       "source": "wikidata",
       "reportedDissolution": "+2014-06-16T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-677cfa899958e8b990132ae0",
+      "id": "no-democratic-socialists",
       "source": "wikidata",
       "reportedDissolution": "+1976-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -12305,14 +12307,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-90b1f288fd1c9b82e3538458",
+      "id": "no-centre",
       "source": "wikidata",
       "reportedDissolution": "+1903-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-87c48c5434c54b467ae2125f",
+      "id": "no-nf",
       "source": "wikidata",
       "reportedDissolution": "+1979-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -12347,63 +12349,63 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-4652c255a4253fc0dc9e9b2b",
+      "id": "no-ns",
       "source": "wikidata",
       "reportedDissolution": "+1945-05-08T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-0f72f6e84dee9560a63906e3",
+      "id": "no-radical-people-s-party",
       "source": "wikidata",
       "reportedDissolution": "+1940-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-914c5b820ef98e71d2c263c3",
+      "id": "no-dpp",
       "source": "wikidata",
       "reportedDissolution": "+2001-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d3abc563e4dedeca6709b3bb",
+      "id": "no-moderate-liberal-party",
       "source": "wikidata",
       "reportedDissolution": "+1906-01-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-03ce769b1496ed0cb77bae25",
+      "id": "no-coalition-party",
       "source": "wikidata",
       "reportedDissolution": "+1909-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-5d2526e488e8e94fa73652a7",
+      "id": "no-flp",
       "source": "wikidata",
       "reportedDissolution": "+2008-12-31T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-130914f935d710ee01730af3",
+      "id": "no-dna",
       "source": "wikidata",
       "reportedDissolution": "+1976-04-30T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1263ffef6924abe6035d0fbf",
+      "id": "no-kkp",
       "source": "wikidata",
       "reportedDissolution": "+1998-09-26T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b33657e42d24a2676b866eac",
+      "id": "no-snf",
       "source": "wikidata",
       "reportedDissolution": "+1998-09-26T00:00:00Z",
       "reportedStatus": null,
@@ -12438,21 +12440,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b0b3bec30d976e9464966545",
+      "id": "no-si",
       "source": "wikidata",
       "reportedDissolution": "+1995-01-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1f54d144513932234b09edae",
+      "id": "no-np",
       "source": "wikidata",
       "reportedDissolution": "+2009-09-17T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3e1b313be3e37ef8722044f6",
+      "id": "no-future-for-finnmark",
       "source": "wikidata",
       "reportedDissolution": "+1993-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -12501,7 +12503,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-bd61c4f0e397fb81afd6e873",
+      "id": "no-ksp",
       "source": "wikidata",
       "reportedDissolution": "+2015-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -12515,7 +12517,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-8a7173f90e0afd079302343b",
+      "id": "no-pst",
       "source": "wikidata",
       "reportedDissolution": "+2009-11-17T00:00:00Z",
       "reportedStatus": null,
@@ -12529,21 +12531,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a915ef105a2177c0cbb48b8a",
+      "id": "no-free-minded-liberal-party",
       "source": "wikidata",
       "reportedDissolution": "+1945-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-873038ea171aafdda2bfd6f9",
+      "id": "no-dlf",
       "source": "wikidata",
       "reportedDissolution": "+2017-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-1e098aab9ec68a4924ab94c0",
+      "id": "no-liberal-people-s-party",
       "source": "wikidata",
       "reportedDissolution": "+1988-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -12557,7 +12559,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-eec57a45fcbc98e7acaae042",
+      "id": "no-white-electoral-alliance",
       "source": "wikidata",
       "reportedDissolution": "+1997-01-01T00:00:00Z",
       "reportedStatus": null,
@@ -12613,14 +12615,14 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3c912de6ef777fa95e760876",
+      "id": "no-reform-party",
       "source": "wikidata",
       "reportedDissolution": "+1975-05-26T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-fa670e44cdeb1113801f9d07",
+      "id": "no-social-democratic-labour-party-of-norway",
       "source": "wikidata",
       "reportedDissolution": "+1927-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -12641,7 +12643,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f4f2601d14e23027783302f8",
+      "id": "no-national-democrats",
       "source": "wikidata",
       "reportedDissolution": "+2007-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -13033,7 +13035,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f20e9e9368d5eb434ef709a1",
+      "id": "se-jl",
       "source": "wikidata",
       "reportedDissolution": "+2009-01-01T00:00:00Z",
       "reportedStatus": null,
@@ -13061,7 +13063,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-96c488b14405de258f91cf03",
+      "id": "se-caps",
       "source": "wikidata",
       "reportedDissolution": "+1770-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -13082,6 +13084,12 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
+      "id": "se-c",
+      "source": "wikidata",
+      "sourceId": "SE:Q14202541",
+      "reason": "Linked source has a conflicting Wikidata ID. Retained the reviewed identity."
+    },
+    {
       "id": "candidate-8438eda1ecc407e6b21560c5",
       "source": "wikidata",
       "reportedDissolution": "+2002-00-00T00:00:00Z",
@@ -13096,7 +13104,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-339176035b18f1e207ce31e3",
+      "id": "se-hats",
       "source": "wikidata",
       "reportedDissolution": "+1772-08-01T00:00:00Z",
       "reportedStatus": null,
@@ -13124,21 +13132,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-a479f12c00512dca90fc03d2",
+      "id": "se-kfml",
       "source": "wikidata",
       "reportedDissolution": "+1986-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-74137916f5cda1c35aa5576a",
+      "id": "se-communist-party-in-sweden",
       "source": "wikidata",
       "reportedDissolution": "+1993-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-efaafd10e5fb21e9fc25e0af",
+      "id": "se-nd",
       "source": "wikidata",
       "reportedDissolution": "+2014-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -13159,7 +13167,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-3b8c3ee236dddf6df6c5907f",
+      "id": "se-socialist-party",
       "source": "wikidata",
       "reportedDissolution": "+1948-01-01T00:00:00Z",
       "reportedStatus": null,
@@ -13187,21 +13195,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-b5d9ca6a23a800dd05353a44",
+      "id": "se-rsp",
       "source": "wikidata",
       "reportedDissolution": "+1953-01-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-950095d02561775ac470c756",
+      "id": "se-ssv",
       "source": "wikidata",
       "reportedDissolution": "+1923-01-01T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-cd9349d19b1945352ea16b6d",
+      "id": "se-vsp",
       "source": "wikidata",
       "reportedDissolution": "+1963-01-01T00:00:00Z",
       "reportedStatus": null,
@@ -13215,21 +13223,21 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-51383423c73b80dfac4ecfcf",
+      "id": "se-communist-party-of-sweden",
       "source": "wikidata",
       "reportedDissolution": "+1926-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c6e6eb35d71e7d14501e197c",
+      "id": "se-ska",
       "source": "wikidata",
       "reportedDissolution": "+1967-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-102a42ff23ebf8da576387cd",
+      "id": "se-alliance-party",
       "source": "wikidata",
       "reportedDissolution": "+2014-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -13257,28 +13265,28 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-dadd2b612eb8aa1f0714fe6b",
+      "id": "se-svp",
       "source": "wikidata",
       "reportedDissolution": "+2015-05-10T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-fcc3eb32fd186b9abdc6f64b",
+      "id": "se-clerical-people-s-party",
       "source": "wikidata",
       "reportedDissolution": "+1936-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-8a85343f027107b15ef06e68",
+      "id": "se-communist-unity-groups",
       "source": "wikidata",
       "reportedDissolution": "+1977-00-00T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-e9ff0c943cbe678bf125a431",
+      "id": "se-communist-workers-party-of-sweden",
       "source": "wikidata",
       "reportedDissolution": "+1993-01-01T00:00:00Z",
       "reportedStatus": null,
@@ -13313,7 +13321,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-f130435cf5c08e6c3066439d",
+      "id": "se-nsap",
       "source": "wikidata",
       "reportedDissolution": "+1950-01-01T00:00:00Z",
       "reportedStatus": null,
@@ -13334,7 +13342,7 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-c20edd02c8083145b8212424",
+      "id": "se-revolutionary-workers-league-of-sweden",
       "source": "wikidata",
       "reportedDissolution": "+1983-00-00T00:00:00Z",
       "reportedStatus": null,
@@ -13348,32 +13356,34 @@
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
     },
     {
-      "id": "candidate-d23ccdb27c04f2d485580e71",
+      "id": "se-nyd",
       "source": "wikidata",
       "reportedDissolution": "+2000-02-25T00:00:00Z",
       "reportedStatus": null,
       "reason": "Snapshot reports possible inactivity; retained existing decision pending evidence review."
+    },
+    {
+      "id": "ie-the-irish-people",
+      "reason": "Published active record lacks a date or source. Retained for manual verification."
+    },
+    {
+      "id": "tr-socialist-alternative",
+      "reason": "Published active record lacks a date or source. Retained for manual verification."
     }
   ],
   "changes": {
     "added": [],
-    "updated": [],
-    "removed": [
-      "it-icp",
-      "gb-icp",
-      "se-solidaritet",
-      "se-allt-at-alla",
-      "se-kaf",
-      "se-arbetarbildning",
-      "se-kompassgruppen"
-    ]
+    "updated": [
+      "bg-volya"
+    ],
+    "removed": []
   },
   "snapshotHashes": {
     "base-seed.jsonl": "ede72bb40960985f3c2fa2f032f79728e8733ec9cc453d5bacab08ba2ec29a52",
     "reference-snapshot.jsonl": "ea33f88bc39e8904aec06ad975319e4cbe49e1cfb210993a47ac7805030525d0",
     "picker-snapshot.jsonl": "d2788bceb1177a65172dd7f3d41f10ebdf977b3c529a5081fad2490b96b62f7d",
-    "curated-left.json": "2480b7a1277f8b7abd746541a648500c9f03bd7009bdef4db64d7a9b225758ad",
-    "territory-parties.json": "7eb3f15d110d1859e13ba53b71eb1d42ad0755601b0616638c8bc2e1e7e91157",
+    "curated-left.json": "b06e5325b4ebc85efdddde178f3bf34a2ee8887608f17df4fd95590ff80651d2",
+    "territory-parties.json": "8b30839f4526012b2c92b8b3c77d22a8cd5cf75ed6da95b3f3499045cd0eecb9",
     "wikidata-snapshot.jsonl": "310f9e5140e3fa07c22f6d6aebe366249a0bfba09494576f7372e68aa92960af",
     "ppdb-snapshot.jsonl": "cbe8ada681eb25497da0dc6b2da183218c7b3c28378b9a370529eb5da0a8cdc9",
     "europe-vote-snapshot.jsonl": "02ea93bc338736484e2aa73ac83ba4272e302df6bbbe75edb5470118cfb0eacb",

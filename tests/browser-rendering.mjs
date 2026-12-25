@@ -3,7 +3,36 @@
 import assert from 'node:assert/strict';
 import { withPage } from './browser-harness.mjs';
 
-await withPage(async ({ run }) => {
+await withPage(async ({ run, click, query }) => {
+  const ep = '[data-colour-choice="ep"]';
+  for (const region of ['world', 'europe', 'mena']) {
+    await click(`[data-region-choice="${region}"]`);
+    assert.equal(await query(ep + ':not([hidden])'), region === 'europe');
+    await click('#open-settings');
+    assert.equal(await query('#setting-colourMode option[value="ep"]'), region === 'europe');
+    await click('#settings-dialog [data-close]');
+    if (region === 'europe') {
+      await click(ep);
+      assert.ok(await query(ep + '[aria-pressed="true"]'));
+    } else {
+      assert.ok(await query('[data-colour-choice="party"][aria-pressed="true"]'));
+    }
+  }
+  for (const [view, id] of [['africa', 'ZA'], ['asia', 'JP'], ['oceania', 'FJ'], ['mena', 'ET']]) {
+    await click(`[data-region-choice="${view}"]`);
+    for (const root of ['#territory-list', '.political-map']) {
+      assert.ok(await query(`${root} [data-territory="${id}"]`), view + ' includes ' + id);
+      assert.ok(!await query(`${root} [data-territory="US"]`), view + ' excludes US');
+    }
+    if (view === 'oceania') {
+      assert.ok(await run(() => {
+        const map = document.querySelector('.political-map');
+        const fiji = map.querySelector('[data-territory="FJ"]').getBoundingClientRect();
+        return fiji.width > 0 && fiji.width < map.getBoundingClientRect().width / 8;
+      }), 'Fiji stays together across the date line');
+    }
+  }
+  await click('[data-region-choice="world"]');
   const denseLegend = await run(async () => {
     const {createMap} = await import('/web/map.js');
     const {defaults} = await import('/web/state.js');
@@ -62,6 +91,34 @@ await withPage(async ({ run }) => {
       let updates = 0;
       const map = createMap(container,{geography,onViewChange:() => updates++});
       const results = [];
+      for (const [country,region,logos,countryLabels] of [
+        ['GI','world',true,false], ['MC','europe',false,true], ['DE','europe',true,false],
+      ]) {
+        const party = {id:'text',country,abbreviation:'WWWWWWWW',color:'#123456',status:'active'};
+        map.render({config:{mode:'national', selections:{[country]:party.id},
+          settings:{...defaults,region,logos,countryLabels,fontSize:40}}, parties:new Map([[party.id,party]])});
+        const land = map.svg.querySelector(`[data-geometry-id="${country}"] .territory-shape`);
+        const marker = map.svg.querySelector(`[data-map-label="${country}"]`);
+        assertFit();
+        map.focusTerritory(country);
+        map.zoomBy(100);
+        assertFit();
+        map.resetView();
+        function assertFit() {
+          const texts = marker.querySelectorAll('text');
+          if (texts.length !== (countryLabels ? 2 : 1) || !marker.parentNode.hasAttribute('clip-path'))
+            throw new Error('Missing fitted text for '+country);
+          for (const text of texts) {
+            const box = text.getBBox();
+            const matrix = land.getCTM().inverse().multiply(text.getCTM());
+            if (!(box.width * matrix.a > 0)) throw new Error('Empty text for '+country);
+            for (const i of [0,1]) for (const j of [0,1]) {
+              const corner = new DOMPoint(box.x+i*box.width,box.y+j*box.height).matrixTransform(matrix);
+              if (!land.isPointInFill(corner)) throw new Error('Text exceeds '+country+' outline');
+            }
+          }
+        }
+      }
       for (const width of [40, 120]) {
         const logo = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
           `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} 40"><rect width="${width}" height="40" fill="white"/></svg>`);

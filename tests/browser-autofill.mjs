@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { visibleTerritories } from '../web/map.js';
-import { partyTier } from '../web/parties.js';
+import { profileRank } from '../web/parties.js';
 import { appCatalog } from './app-catalog.mjs';
 import { eventually, withPage } from './browser-harness.mjs';
 
@@ -46,6 +46,7 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
   await change('input[aria-label="Search parties"]', 'European People', 'input');
   assert.ok(!await query('[data-party-choice="de-eu-epp"]'));
   await click('#open-db');
+  await click('#database .db-manage');
   await change('select[name="databaseCountry"]', 'DE');
   await change('input[aria-label="Search parties"]', 'European People', 'input');
   assert.ok(!await query('[data-party-choice="de-eu-epp"]'));
@@ -175,19 +176,51 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
     }
     await click('#undo');
   }
-  // Active parties come first, then banned, defunct and worldwide ones, under every sort order.
+  // Sparse profiles follow the regular status groups except when comparing membership.
   const { lookup } = appCatalog();
   await click('#map-canvas [data-territory="DE"]');
   if (!await query('select[name="sort"]')) await click('.pm-filter-toggle');
+  const hasHierarchy = () => run(() => ({
+    nested: Boolean(document.querySelector('.pm-party-results .is-part')),
+    foldable: Boolean(document.querySelector('[data-fold]:not([hidden])')),
+  }));
   for (const sort of ['strength', 'name', 'frequent']) {
     await change('select[name="sort"]', sort);
     const ids = await run(() => {
       window.drawWholeList();
       return [...document.querySelectorAll('[data-party-choice]')].map(choice => choice.dataset.partyChoice);
     });
-    const tiers = ids.map(id => partyTier(lookup(id)));
-    assert.deepEqual([...new Set(tiers)], [0, 1, 2, 3], sort);
-    assert.deepEqual(tiers, [...tiers].sort(), sort);
+    assert.deepEqual(await hasHierarchy(), { nested: sort === 'strength', foldable: sort === 'strength' }, sort);
+    const tiers = ids.map(id => profileRank(lookup(id)).tier);
+    assert.deepEqual([...new Set(tiers.filter(tier => tier < 4))], [0, 1, 2, 3], sort);
+    assert.deepEqual(tiers, [...tiers].sort((a, b) => a - b), sort);
+  }
+  await change('select[name="sort"]', 'membership');
+  const membershipRows = await run(() => {
+    window.drawWholeList();
+    return [...document.querySelectorAll('[data-party-choice]')].map(choice =>
+      [choice.dataset.partyChoice, choice.querySelector('.is-membership')?.textContent]);
+  });
+  assert.deepEqual(await hasHierarchy(), { nested: false, foldable: false }, 'membership');
+  const counts = membershipRows.map(([id]) => lookup(id).membership?.count ?? -1);
+  assert.ok(counts[0] > 0 && counts.at(-1) === -1);
+  assert.deepEqual(counts, [...counts].sort((a, b) => b - a));
+  assert.deepEqual(membershipRows.map(([, label]) => label),
+    counts.map(n => n < 0 ? 'Members unknown' : `${n.toLocaleString('en')} members`));
+  await change('select[name="sort"]', 'strength');
+  await click('#map-canvas [data-territory="DK"]');
+  const denmark = await run(() => {
+    window.drawWholeList();
+    return [...document.querySelectorAll('[data-party-choice]')].map(choice => choice.dataset.partyChoice);
+  });
+  const tied = ['dk-visions-partiet', 'dk-the-synthetic-party', 'dk-kaf', 'dk-social-balance'];
+  assert.deepEqual(denmark.filter(id => tied.includes(id)), tied);
+  const empty = denmark.indexOf('dk-a-united-country');
+  const worldwide = denmark.findLastIndex(id => profileRank(lookup(id)).tier === 3);
+  const three = denmark.indexOf('dk-green-liberals');
+  assert.ok(three >= 0 && three < worldwide);
+  for (const id of ['dk-climate-party', 'dk-conservative-socialists']) {
+    assert.ok(worldwide < denmark.indexOf(id) && denmark.indexOf(id) < empty, id);
   }
   console.log('Auto-fill workflow passed.');
 });

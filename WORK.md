@@ -2,9 +2,145 @@
 
 ## 2026-12-25 Significant parties, second round
 
-- Filled empty fields of active parties: 72 founder lists, 38 headquarters and 24 leaders. Founders come from biographies on Wikipedia, each read for the sentence that says so. Leaders and headquarters come from official party registers (Jordan, Republic of the Congo, Thailand, Kenya) and news reports.
-- **Jordan**: `jo-mubadara` is new. It replaces Eradah and Taqadum, which merged on 14 October 2025. The Islamic Action Front is now the Umma Party, its name since April 2026. Five leaders were out of date and now follow the register of the election commission: `jo-iaf`, `jo-ncp`, `jo-num`, `jo-jcdp`, `jo-jcp`.
+- Filled empty fields of active parties: 70 founder lists, 34 headquarters and 23 leaders. Founders come from biographies on Wikipedia, each read for the sentence that says so. Leaders and headquarters come from official party registers (Jordan, Republic of the Congo, Thailand, Kenya) and news reports.
+- **Jordan**: `jo-mubadara` is new. It replaces Eradah and Taqadum, which merged on 14 October 2025. The Islamic Action Front is now the Umma Party, its name since April 2026. Six leaders were out of date and now follow the register of the election commission: `jo-iaf`, `jo-ncp`, `jo-num`, `jo-jcdp`, `jo-jcp`, `jo-wihda`.
 - Added 5 logos: `jo-mubadara`, `bw-rap`, `th-fair`, `th-nspp`, `th-tpp`. The three Thai ones replace generated emblems.
+
+## Further membership research, 25 December 2026
+
+Filled 39 previously blank active profiles in 21 countries, starting with parliamentary parties in democracies. Retained the latest figure located for each profile dated from 2021 onward. Sources include party accounts, annual reports, internal membership rolls and interviews in local languages. Existing counts and activity evidence are unchanged.
+
+PATT’s 2025 management report on page 8 and contribution table on page 5 agree on 705 membership cards. The introductory note in the latter document mistakenly repeats the euro amount as a member count. In Germany the party executive’s report identifies Die Linke’s internal caucuses separately from similarly named independent parties.
+
+## Party database result count
+
+Searches and filters now label the number of matching parties in the header. The page range includes the full matching count. Browser checks cover pagination, empty results and reset.
+
+## Independent party rows outside election sorting, 25 December 2026
+
+Only Election result groups parties under hosts. Name, Membership, Frequently used and Latest contact sort individual rows. Searching in these views includes only matching records.
+
+## Membership sources for parliamentary parties, 25 December 2026
+
+Prioritized active parliamentary parties in democracies and added the latest post-2020 membership figure found for 70 previously blank profiles across 23 countries. Checked the dates of the counts in the original language, including the distinction between all members and dues payers in Finland and the 2018 chart in Luxembourg’s 2023 fact sheet. Excluded the latter. Moldova’s public register supplied ten dated party declarations. Paraguay’s election authority and local reporting document the affiliation rolls.
+
+Verified the counts, dates, qualifiers and source links against the merged catalog and checked each changed profile against the previous version. Existing membership entries and identifiers are unchanged.
+
+## 2026-12-25 Browser verification and organization nesting
+
+The party picker now uses status to decide whether an organization can appear under its host. Profile information still helps rank the list. A focused test covers three levels of profile completeness, a hidden parent, an independent ally, a defunct wing and a group holding territory. The browser test checks the actual row depths in Sudan.
+
+The [browser runner](tests/run-browser.mjs) limits concurrency to two suites. The organization suite checks one country per browser command across three successive profiles. Startup waits for a debugging page and a rendered workspace. Reloads also require a new document. The runner reports each failure and finishes the queue without retrying suites. See the [verification guide](docs/development.md#browser-checks) for serial runs and diagnostics.
+
+Tracing a single failed IndexedDB write showed that the longer error message resized the map. The layout adjustment triggered another save, clearing the error. A layout change could also start a second write before the first one settled. The editor now saves a pending layout change only after a successful write and keeps the updated view in memory for **Retry save** if that write fails. The browser regression checks a sustained quota failure and a single failed write across resizes, including the saved value before and after each retry.
+
+Two consecutive default runs of `npm run test:browser` passed all nine suites without retries. A focused Chromium check also repeated both failure and recovery scenarios six times. The per-country organization commands completed even when the suite as a whole took almost ten minutes.
+
+## Parliamentary membership research, 25 December 2026
+
+Checked active profiles with missing counts, starting with parties linked to seats in the current national chambers. Added 61 dated membership records across 21 countries, including 45 parliamentary parties. Each has one source link and the latest post-2020 figure located. The sources include Slovak annual filings, Kenyan audited party reports, party announcements and local-language reporting. Checked the new counts and citations against the merged catalog.
+
+## 2026-12-25 Party list membership
+
+Added reported member counts to party rows. Sort & filter → Membership ranks individual parties from largest to smallest across profile tiers and families. Missing reports appear last. The browser test checks the displayed counts and order against the German catalog.
+
+## 2026-12-25 Documentation guide and worked examples
+
+Expanded the [README](README.md) with a first map, local setup, a guide to all eight geographic views and an index of the research files. Added guides for [editing](docs/editor.md), [exports and recovery](docs/exports-and-backups.md), [the party database](docs/party-database.md) and [development](docs/development.md).
+
+The Germany and Bavaria example connects a national default and a regional exception to their saved IDs, territory rows and selected-party records. Documented how backup conflicts are resolved, why catalog totals differ and which data operations write files. Corrected the new-map border default and clarified the Europe-only color mode. No application or data changes are part of this documentation update.
+
+## Multilingual profile review, 25 December 2026
+
+Compared linked articles across languages, retained revision links and attribution, and recorded 18 ideology reviews. Checked the seven profile datasets against the prior catalog for stable IDs, unchanged existing values and preserved citations. Regenerated the catalog and ideology reports. The [coverage log](COVERAGE.md) lists the remaining field gaps.
+
+Nine activity checks use the [Thai Election Commission register](https://party.ect.go.th/party-info). Three checks use [Tonga's 2025 election](https://en.wikipedia.org/wiki/2025_Tongan_general_election), [Kyrgyzstan's election commission](https://shailoo.gov.kg/ru/news/8350/) and [South African municipal results](https://www.sanews.gov.za/south-africa/iec-gazettes-names-councillors-elected-2026-local-government-polls). Only Yntymak nominated candidates in the Kyrgyz election. Candidate affiliations alone did not establish participation by other parties.
+
+The remaining checks use the dated Perfil report already attached to La Cámpora, [Gerakan Rakyat’s founding meeting](https://gerakanrakyat.org/2026/01/18/gerakan-rakyat-resmi-mendirikan-partai-sahrin-hamid-ditetapkan-sebagai-ketua-umum/) and the [Davao City candidate list](https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_R11/DAVAODELSUR_DAVAOCITY.pdf#page=2) for Hugpong ng Pagbabago.
+
+## Party list ties, 25 December 2026
+
+Ranked party lists break ties by reported membership, largest first, before profile score and name. Alphabetical sorting and family grouping stay unchanged.
+
+## 2026-12-25 Further membership research
+
+Added 110 membership figures to previously blank active records. Checked party publications, local-language reports and election authority records. Matched branches to their own counts and excluded election participation, applications, recruitment targets and undated claims. Kept each figure with its reporting date and source. No prior counts, statuses, IDs, geography or other profile fields changed.
+
+Verified the merged counts and citations against the additions. See [coverage](COVERAGE.md#additional-active-organization-membership-25-december-2026) for the remaining gaps and the secondary source used for Guatemala.
+
+## 2026-12-25 Registry and profile checks
+
+Updated 247 profiles. Added 113 headquarters, 54 founder lists, 21 websites, 21 positions, 15 founding dates and five Wikipedia links. Checked Wikidata identities against linked articles or names and recorded revision URLs with CC0 attribution. Excluded time-limited and ambiguous officeholders. Retained existing citations and kept registration separate from formation.
+
+Checked the Fiji, Jordan and Maldives registers. Recorded one dissolution, seven dated Maldivian membership totals and the PNF president. Added programme evidence for five organizations, including the Tokyo Seikatsusha Network and Ireland's United People. Regenerated the catalog and ideology reports. See [coverage](COVERAGE.md#registry-and-profile-checks-25-december-2026) for the outstanding fields, ambiguous names and website exclusions.
+
+## 2026-12-25 Europe-only EP colors
+
+The toolbar, command search and Map settings offer EP group colors only in Europe. Leaving Europe with EP colors selected or loading a non-European map with that setting restores Party colors.
+
+## 2026-12-25 Membership figures
+
+Compared dated membership statements, linked local-language infoboxes and published registries. Kept one post-2020 figure per organization, marked estimates, lower bounds and claims where identified, and removed outdated counts from both base records and European profiles. Retained existing source links for other fields. Shared national totals were excluded from branch matches. No activity decisions changed.
+
+The infobox importer now checks the reporting year, skips voter-roll and disputed figures, and can replace a count from an earlier year. Rebuilds retain membership citations. Tests cover the cutoff, voter registration and duplicate counts. See [coverage](COVERAGE.md#organization-membership-25-december-2026) for outstanding gaps.
+
+## 2026-12-25 Regional map views
+
+Added Africa, Asia, Oceania and MENA to the region picker and saved maps. The sidebar and map share membership rules. Asia and Oceania bring both sides of the date line together in both projections. See [geography](docs/geography.md) for overlaps and limits.
+
+## 2026-12-25 Profile evidence and leadership
+
+- Added source links to 41 previously uncited active catalog profiles and both main-file entries flagged by the last import. Preserved previous evidence and manual decisions.
+- Filled 290 missing activity dates from positive seat counts in linked chamber snapshots or dated, sourced election results. Excluded lapsed chambers, the Iraqi national election reconstruction as a current roster, and ambiguous joint-ticket results from the election fallback.
+- Added 46 named leadership entries from linked PPDB records and additional leadership, founder and website details from individual sources. Retained the original directory records, identifiers, statuses, geography and artwork.
+- Regenerated the catalog report. See [coverage](COVERAGE.md#profile-evidence-25-december-2026) for the remaining identity, date and field gaps.
+
+## 2026-12-25 Export options
+
+Grouped downloads by purpose and added format guidance, HD and social sizes, and adjustable JPEG, WebP and PDF quality. Territory CSV, JSON and Markdown can skip unpicked areas. PDF remains a single raster page.
+
+## 2026-12-25 Full-screen party database
+
+Open Party database for a paginated table. Click a heading to cycle through ascending, descending and unsorted, or Shift-click to add a secondary sort. Columns lets you find, toggle and reorder fields. Filters supports all or any rules, including hidden fields, numeric bounds, text, list membership and missing values. Settings are retained per collection until page reload. Open a row to inspect the full record or access its profile. Manage parties opens the existing editor and review tools.
+
+## 2026-12-25 Party list ordering
+
+- Break ties in election, usage and contact sorting by counting ideology, website, Wikipedia and logo once each, then by name. Keep explicit name sorting alphabetical within each group.
+- After worldwide parties, list profiles with only one or two distinct ideologies, then profiles missing all four fields. Keep family nesting within those groups. Exact searches still prioritize the requested name.
+
+## 2026-12-25 Party labels in small territories
+
+- Measured and centered text-only party markers inside the available land area. The abbreviation and any accompanying title scale together and share the territory clip. Fitted logos that fail to load also resize their fallback text.
+- Added browser checks for long abbreviations in Gibraltar, Monaco and Germany at overview and high zoom, including a map with logos disabled and country names enabled.
+
+## 2026-12-25 Preserve saved party identities during imports
+
+- Replayed the local snapshots in isolation. The earlier importer would have dropped 105 published IDs and left another 22 aliases unresolved. A pending row could shadow a reviewed decision, and the original seed and parliament rosters could restore superseded data.
+- Preserved published status, profile fields, missing fields, scope, source details and merge order. The rebuild now resolves aliases before admitting seed IDs and checks the combined editor catalog for lost or redirected IDs before writing. It consolidated the old `bg-volya` review entry and kept its earlier name and citation. No published IDs were added or removed.
+- Separated [generated import tables](data/IMPORT-COVERAGE.md) from [maintained coverage notes](COVERAGE.md#party-importer-25-december-2026). Added `npm run update:parties -- --dry-run` and documented the inputs, reports, warning categories and recovery procedure in the [maintenance guide](docs/data-maintenance.md#rebuild-the-main-catalog).
+- Added [regressions](tests/import.test.mjs) for deleted fields, inactive and restricted parties, alias collisions, stale review records, parliamentary corrections, byte-for-byte note preservation and pre-write failures. The full replay exercises two imports in a temporary directory and compares IDs and selection eligibility through the editor catalog.
+
+## 2026-12-25 Integration of #52 and #53
+
+- Preserved both Italian logo entries (`it-dp` and `it-ds`) and both sets of research notes. Regenerated the catalog coverage and ideology review after the two duplicate party records became supplements.
+- A full North American rebuild now keeps the 178 records maintained outside the generator. Gauche socialiste remains a supplement to `ca-qs-gs`. The generator takes a replacement only when its verification date is newer and keeps the existing activity status because the generator defaults to active.
+- Regression tests compare the rebuilt catalog with all 668 stored records and exercise an update with an older source and election result.
+
+## 2026-12-25 NATO, OECD and EU countries
+
+- **Scope**: every party, alliance and caucus of the 46 countries in NATO, the OECD or the EU, except the communist parties, which are filled separately. Ideologies were not changed.
+- Added **6,613 election results** to 1,624 party records from the election tables of their Wikipedia articles. The tables for Ireland in 2016, Canada in 1900, 1917 and 1940, and Mexico in 2024 could not be read reliably and were left out.
+- **Fields**: about 740 leaders, 610 headquarters, 390 founder lists, 310 positions, 250 websites, 780 more exact founding dates and 280 end dates. They come from Wikipedia in about 50 languages, Wikidata and the parties' own websites, and each names its source. A website was added only after it was opened and showed the party. Party leaders carry the date they were checked.
+- Of the **60 parties now marked as ended**, 39 were previously active, 19 uncertain and two unverified. 232 headquarters were street addresses, country names or template text. Prince Edward Island's Island Party and Colombia's Fair and Free Party were each listed twice.
+- **Logos**: 118 more, each looked at before adding. Posters, portraits, flags and other parties' logos were rejected.
+- **Scripts**: `scripts/build-north-america.mjs` and `scripts/keep-details.mjs` keep researched fields when the catalogs are rebuilt.
+
+## 2026-12-25 Ideology review, eighth part
+
+- **New sources**: 37 organizations got sourced labels, from their own sites, programmes, news, encyclopedias and party studies. They include Left communism for four small groups, Dalit interests for `in-hams`, Self-determination for `in-aip`, and Secularism and Decentralization for `sd-srf` and `sd-slm-tc`, which signed the charter of the Sudan Founding Alliance.
+- **Removed**: labels of 36 organizations that a web search did not confirm, such as Conservatism for four Macau associations, and "Non-partisan" on four entries for assemblies without parties, because it is not an ideology. All are in [the list of removals](docs/ideology-removals.md).
+- **Kept**: labels of `vg-pu` and `bt-bhutan-national-party` that come from the Party Database (PPDB).
+- **Searched without a result**: small parties in Papua New Guinea, Solomon Islands, Saint Martin, Kenya, Gambia, Malawi and Mauritania, better-known parties with seats in Zambia, Kiribati, Vanuatu, Tunisia, Guinea, Lesotho and the Cook Islands, and most revolutionary groups known only from a list of members.
 
 ## 2026-12-25 More data and logos for communist parties
 

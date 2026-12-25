@@ -734,7 +734,7 @@ const CA_PROVINCIAL = [
   { id: 'ca-on-fcp', country: 'CA', regions: ['CA-ON'], nativeName: 'Family Coalition Party of Ontario', abbreviation: 'FCP', color: '#6B21A8', founded: '1987', position: 'right', ideologies: ['Social conservatism'] },
 
   // --- PRINCE EDWARD ISLAND (CA-PE) ---
-  { id: 'ca-pe-island', country: 'CA', regions: ['CA-PE'], nativeName: 'Island Party of Prince Edward Island', abbreviation: 'IP', color: '#0369A1', founded: '2022', position: 'right', ideologies: ['Populism'] },
+  { id: 'ca-pe-island', country: 'CA', regions: ['CA-PE'], nativeName: 'Island Party of Prince Edward Island', abbreviation: 'IP', color: '#0369A1', founded: '2010-03-05', position: 'right', ideologies: ['Populism'] },
 
   // --- QUEBEC (CA-QC) ---
   { id: 'ca-qc-caq', country: 'CA', regions: ['CA-QC'], nativeName: 'Coalition Avenir Québec', abbreviation: 'CAQ', color: '#00A6E2', founded: '2011', position: 'centre-right', ideologies: ['Quebec nationalism', 'Autonomism', 'Conservatism'], website: 'https://coalitionavenirquebec.org/', wikipedia: 'https://en.wikipedia.org/wiki/Coalition_Avenir_Qu%C3%A9bec', qid: 'Q2348226' },
@@ -743,7 +743,7 @@ const CA_PROVINCIAL = [
   { id: 'ca-qc-pq', country: 'CA', regions: ['CA-QC'], nativeName: 'Parti Québécois', abbreviation: 'PQ', color: '#004C9D', founded: '1968', position: 'centre-left', ideologies: ['Quebec sovereignty', 'Quebec nationalism', 'Social democracy'], website: 'https://pq.org/', wikipedia: 'https://en.wikipedia.org/wiki/Parti_Qu%C3%A9b%C3%A9cois', qid: 'Q951197' },
   { id: 'ca-qc-canadian', country: 'CA', regions: ['CA-QC'], nativeName: 'Canadian Party of Quebec', abbreviation: 'CaPQ', color: '#DC2626', founded: '2022', position: 'centre', ideologies: ['Federalism', 'Minority rights'], wikipedia: 'https://en.wikipedia.org/wiki/Canadian_Party_of_Quebec' },
   { id: 'ca-qc-climat', country: 'CA', regions: ['CA-QC'], nativeName: 'Climat Québec', abbreviation: 'CQ', color: '#15803D', founded: '2021', position: 'centre-left', ideologies: ['Green politics', 'Quebec sovereignty'], wikipedia: 'https://en.wikipedia.org/wiki/Climat_Qu%C3%A9bec' },
-  { id: 'ca-qc-gs', country: 'CA', regions: ['CA-QC'], nativeName: 'Gauche socialiste', abbreviation: 'GS', color: '#B91C1C', founded: '1982', position: 'far-left', ideologies: ['Trotskyism', 'Eco-socialism', 'Quebec sovereignty'], internationalAffiliations: ['FI / Fourth International'], wikipedia: 'https://en.wikipedia.org/wiki/Gauche_socialiste_(Quebec)' },
+  // Gauche socialiste is already recorded under ca-qs-gs with ca-qc-gs as a supplement.
   { id: 'ca-qc-klasbatalo', country: 'CA', regions: ['CA-QC'], nativeName: 'Klasbatalo', abbreviation: 'KLAS', color: '#991B1B', founded: '2014', position: 'far-left', ideologies: ['Left communism', 'Communism'], internationalAffiliations: ['ICT / Internationalist Communist Tendency'] },
   { id: 'ca-qc-blocmt', country: 'CA', regions: ['CA-QC'], nativeName: 'Bloc Montréal', abbreviation: 'BM', color: '#2563EB', founded: '2022', position: 'centre', ideologies: ['Federalism', 'Regionalism'], wikipedia: 'https://en.wikipedia.org/wiki/Bloc_Montr%C3%A9al' },
   { id: 'ca-qc-un', country: 'CA', regions: ['CA-QC'], nativeName: 'Union Nationale', abbreviation: 'UN', color: '#1E3A8A', founded: '2020', position: 'right', ideologies: ['Quebec nationalism', 'Conservatism'] },
@@ -3628,27 +3628,49 @@ const generated = [
   ...BZ_PARTIES,
 ].map(makeParty);
 
-const catalogUrl = new URL('../data/north-america-parties.json', import.meta.url);
-const args = process.argv.slice(2);
-const country = args[0]?.match(/^--country=([A-Z]{2})$/)?.[1];
-if (args.length && (!country || args.length !== 1)) {
-  throw new Error('Usage: node scripts/build-north-america.mjs [--country=XX]');
+// The catalog includes manual corrections to the original snapshot. A replacement
+// needs a later verification date, and makeParty's default 'active' proves no change.
+function keepResearch(old, party) {
+  if (!party || old.verifiedAt >= party.verifiedAt) return old;
+  const cited = new Set(party.sources.map(source => `${source.label}|${source.url}`));
+  const elections = new Set((party.results ?? []).map(row => `${row.date}|${row.scope}`));
+  const results = [...(party.results ?? []), ...(old.results ?? []).filter(row => !elections.has(`${row.date}|${row.scope}`))];
+  return {
+    ...old, ...party, status: old.status ?? party.status,
+    ...(results.length ? { results } : {}),
+    sources: [...party.sources, ...(old.sources ?? []).filter(source => !cited.has(`${source.label}|${source.url}`))],
+  };
 }
-let all = generated;
-if (country) {
-  const updated = generated.filter(party => party.country === country);
-  if (!updated.length) throw new Error(`No generated parties for ${country}.`);
+
+export function buildNorthAmerica(existing, country) {
+  const updates = new Map();
+  for (const party of generated) {
+    if (country && party.country !== country) continue;
+    if (updates.has(party.id)) throw new Error('Duplicate party id: ' + party.id);
+    updates.set(party.id, party);
+  }
+  if (!updates.size) throw new Error(`No generated parties for ${country}.`);
+
+  // A full build also needs the parties maintained solely in the catalog.
+  const seen = new Set();
+  const all = existing.map(old => {
+    if (seen.has(old.id)) throw new Error('Duplicate party id: ' + old.id);
+    seen.add(old.id);
+    return keepResearch(old, updates.get(old.id));
+  });
+  for (const party of updates.values()) if (!seen.has(party.id)) all.push(party);
+  return all.map(normalizeProfile);
+}
+
+if (import.meta.main) {
+  const catalogUrl = new URL('../data/north-america-parties.json', import.meta.url);
+  const args = process.argv.slice(2);
+  const country = args[0]?.match(/^--country=([A-Z]{2})$/)?.[1];
+  if (args.length && (!country || args.length !== 1)) {
+    throw new Error('Usage: node scripts/build-north-america.mjs [--country=XX]');
+  }
   const existing = JSON.parse(await fs.readFile(catalogUrl, 'utf8'));
-  const replacedIds = new Set(updated.map(party => party.id));
-  all = [...existing.filter(party => !replacedIds.has(party.id)), ...updated];
+  const all = buildNorthAmerica(existing, country);
+  await fs.writeFile(catalogUrl, JSON.stringify(all, null, 2) + '\n');
+  console.log(`Wrote ${all.length} North American parties${country ? ` after updating ${country}` : ''}.`);
 }
-
-// Validate uniqueness
-const seen = new Set();
-for (const p of all) {
-  if (seen.has(p.id)) throw new Error('Duplicate party id: ' + p.id);
-  seen.add(p.id);
-}
-
-await fs.writeFile(catalogUrl, JSON.stringify(all.map(normalizeProfile), null, 2) + '\n');
-console.log(`Wrote ${all.length} North American parties${country ? ` after updating ${country}` : ''}.`);

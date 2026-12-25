@@ -1,6 +1,12 @@
 # Geographic coverage
 
-The bundled map provides **worldwide coverage** across **World**, **Europe**, **North America**, and **Latin America** views. Geography and party selections are stored independently, so new subdivisions or party catalogs can evolve without breaking saved maps.
+The map offers **World**, **Europe**, **North America**, **Latin America**, **Africa**, **Asia**, **Oceania** and **MENA**. Switching views preserves selections, including those outside the current view. For a practical walkthrough, see [choosing an area](editor.md#choose-the-area-you-mean) and [reading territory exports](exports-and-backups.md#read-a-territory-table).
+
+The editor applies the [same geographic filters](../web/state.js) to the map and its territory list. North America also exposes Greenland through its independent selection `DK-GL`. Latin America includes Mexico, Central America, the Caribbean and South America. A territory shared by two views keeps one selection. Adding the sizes of all views would count it twice.
+
+Africa includes Réunion, Mayotte and Saint Helena. Asia shares Russia, Kazakhstan, Turkey, Cyprus, Armenia, Azerbaijan and Georgia with Europe. Oceania includes the Pacific dependencies. Asia and Oceania wrap longitudes across the date line.
+
+MENA covers the Arab world including Comoros, the Horn of Africa (Djibouti, Eritrea, Ethiopia, Somalia and Somaliland), Western Sahara, Israel, Cyprus, Turkey, Iran and the South Caucasus (Armenia, Azerbaijan and Georgia). Russia has no separate North Caucasus geometry, so it stays outside MENA.
 
 ## Current inventory
 
@@ -13,7 +19,9 @@ Subdivided countries include:
 - **Africa**: Algeria, Ethiopia, Mauritius, São Tomé and Príncipe (`ST-P` Príncipe, which elects its own regional assembly, and `ST-0` São Tomé), Somalia, South Africa, and Sudan.
 - **Oceania**: Australia (six states and two mainland territories) and Papua New Guinea (`PG-NSB` Bougainville).
 
-Prioritize distinct national legislative candidacies, self-government or independence movements and separate ballots. Merge adjacent units with the same choices. Municipal lists alone do not justify adding boundaries. Default regional lines hide differences limited to lower-priority lists on unfilled areas. Select **All subdivisions** to see those legacy areas.
+Prioritize distinct national legislative candidacies, self-government or independence movements and separate ballots. Merge adjacent units with the same choices. Municipal lists alone do not justify adding boundaries.
+
+**Map detail** selects which countries show their regions. **Map settings → Regional borders** controls the lines drawn between them. New maps start with **All subdivisions**. **National contests & self-rule** can hide differences limited to lower-priority lists on unfilled areas. **Selection changes only** emphasizes differences in picks. Changing these lines preserves party eligibility and saved choices.
 
 The UK uses GB-CON for Cornwall with the Isles of Scilly, GB-YKS for Yorkshire, GB-NE for North East England and GB-ENG for the remainder of England. France separates FR-6AE and FR-44 from the remainder of Grand Est and Pays de la Loire. Italy replaces IT-32 with IT-BZ and IT-TN. The Netherlands separates Groningen (NL-GR), Drenthe (NL-DR), Zeeland (NL-ZE) and North Brabant (NL-NB), whose provincial parties belong to Independent Politics Netherlands; existing maps keep the NL-0 pick there. See [regional evidence and approximations](../COVERAGE.md#regional-parties-and-borders-17-december-2026).
 

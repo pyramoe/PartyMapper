@@ -1,6 +1,6 @@
 # Reference-source acquisition
 
-Run `npm run fetch:references` or `fetch-references.bat` to download the PPDB workbook and EuropeVote party table. Select one source with `--sources=ppdb` or `--sources=europe-vote`. Then run `npm run update:parties` to rebuild local review records and audits. Acquisition needs network access; ordinary application use and the rebuild remain offline.
+Run `npm run fetch:references` or `fetch-references.bat` to download the PPDB workbook and EuropeVote party table. Select one source with `--sources=ppdb` or `--sources=europe-vote`. Preview the local reconciliation with `npm run update:parties -- --dry-run`. Then run `npm run update:parties` to rebuild review records and audits. Acquisition needs network access. Ordinary application use and the rebuild work offline.
 
 ## Source evidence and scope
 
@@ -20,8 +20,10 @@ Normalized snapshots update only after the entire source has downloaded, passed 
 
 ## Rebuild behavior
 
+The [main importer](data-maintenance.md#rebuild-the-main-catalog) checks published IDs and aliases against the assembled catalog before writing. Its [generated coverage tables](../data/IMPORT-COVERAGE.md) describe local source observations. Record new research, exceptions and unresolved rights in [COVERAGE.md](../COVERAGE.md). The importer never writes that file.
+
 `data/ppdb-snapshot.jsonl` and `data/europe-vote-snapshot.jsonl` replace the corresponding rows of `data/reference-snapshot.jsonl` in the current source audit. The original bundle is untouched. Previously normalized records absent from a newer source remain retained, preserving IDs and saved-map references. An acquisition does not rewrite curated records, logos, browser corrections or map selections.
 
 New candidates stay pending. PPDB's status labels, dissolution claims and ideological tags remain source claims, not independently verified conclusions. Existing activity decisions and verification dates are not automatically refreshed. Original country labels are preserved in PPDB records and row-level outcomes. Unrecognized geography, including worldwide or historical territories outside the current code mapping, stays explicitly unresolved in the audit rather than being silently discarded or assigned to a modern country.
 
-Party Picker still has only the prior local sample. EuropePartyMap is acquired separately with `npm run fetch:europe-party-map`. The command parses the published party and artwork indexes as data, caches original and prepared logos, and keeps source URLs and hashes. Use `--match-wikidata` to resolve translated names through Wikipedia article identities where available. Imported listings without existing activity evidence remain in review.
+Party Picker still has only the prior local sample. EuropePartyMap is acquired separately with `npm run fetch:europe-party-map`. This command runs the main importer after writing its snapshot and again after artwork processing. It can change the catalog and reports during acquisition. It parses the published party and artwork indexes as data, caches original and prepared logos, and keeps source URLs and hashes. Use `--match-wikidata` to resolve translated names through Wikipedia article identities where available. Imported listings without existing activity evidence remain in review.

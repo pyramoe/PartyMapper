@@ -1,5 +1,170 @@
 # Party data coverage
 
+## Further membership coverage, 25 December 2026
+
+The catalog now has figures for 1,108 of 8,476 active profiles and 1,163 across all statuses. This pass filled 22 profiles with national seats and one additional profile with regional seats. Of the 1,603 active profiles linked to national seats, 537 have figures and 1,066 remain blank.
+
+Of the 39 additions, 17 are approximate, 12 give lower bounds and three are marked as party claims. Source labels preserve both ends of the reported ranges for One Nation and Serbia’s SNS. Restricted internal election rolls count eligible members only. Turnout, recruitment targets and undated figures were excluded. The 2023 Salvadoran report reuses a 2018 figure for Nuevas Ideas, and the Swiss FDP’s published total includes supporters. Both profiles remain blank.
+
+## Party database result count
+
+The matching party count includes all pages of the current search and filters. Other collections count records. Catalog coverage and evidence are unchanged.
+
+## Independent party rows outside election sorting, 25 December 2026
+
+German picker checks cover nested election results and flat Name, Frequently used and Membership lists. Latest contact uses the same flat rendering path when available. No catalog changes.
+
+## Membership sources and remaining gaps, 25 December 2026
+
+Of 1,603 active profiles linked to seats in current national chambers, 515 now have membership figures and 1,088 remain blank. This pass added 42 national and six additional regional parliamentary profiles. Overall, 1,069 of 8,476 active profiles have counts, with 1,124 across all statuses.
+
+These totals count profiles. The Irish and UK Sinn Féin entries share one all-island estimate. The Paraguayan party rolls identify registered affiliates eligible for internal elections, so those figures are lower bounds. Japan’s DPFP count covers registered ordinary and special members and excludes supporters. Source labels describe the scope of narrower counts. No figures were inferred from voter turnout or combined member and supporter totals. Remaining gaps include parties that publish only those combined figures and groups without separate membership rolls.
+
+## Party picker hierarchy and browser checks, 25 December 2026
+
+The organization check covers 358 affiliation rows across 53 countries, including 336 eligible selection attempts in this snapshot. Existing exclusions for inactive organizations and groups without dated activity evidence are unchanged. The check compares eligible groups with their visible hosts and verifies the relative order of selected families in the United States, Canada and Portugal.
+
+In Sudan, `sd-gslf` now appears under `sd-srf` within `sd-tasis` despite differences in profile completeness. The browser test checks the full path and keeps the existing government and territorial-control checks. This corrects presentation only. Missing activity evidence and profile fields still require research. No party ID, alias, status, source or territorial assignment changed in this fix.
+
+## Parliamentary membership coverage, 25 December 2026
+
+Membership is recorded for 999 of 8,476 active organizations and 1,054 profiles overall. This pass filled 45 of the 1,175 gaps among active organizations linked to seats in current national chambers. The remaining 1,130 include parliamentary groups and electoral alliances without a separate published roll.
+
+Dates refer to the membership period where available. Source labels identify narrower rolls such as sworn members, active members or digital registrations. Lower bounds, estimates and party claims are qualified. Excluded voter registrations, conference attendance, recruitment goals, undated totals and older figures repeated in newer reports.
+
+## Party list membership, 25 December 2026
+
+The list uses existing membership reports. Hover over a count for its date and qualifier when available. Reporting years and definitions vary. Membership sorting labels missing figures as unknown and places them last. No counts were added or inferred.
+
+## Using the coverage reports, 25 December 2026
+
+Use the [party database guide](docs/party-database.md#understand-the-counts) to choose the right total. The [catalog report](data/catalog-coverage.json) measures combined records and field gaps. [Import coverage](data/IMPORT-COVERAGE.md) describes the last written main-file rebuild. The [source audit](data/SOURCE-RECONCILIATION.md) counts input observations. An organization can have several sources and several saved IDs.
+
+The entries below record evidence at the time of each review. Later research can resolve earlier gaps without rewriting the old entry. Blank membership and seat fields remain unknown. For a particular map, [territory rows and selected-party files](docs/exports-and-backups.md#read-a-territory-table) count different things. Map views overlap and their totals cannot be added to reproduce the worldwide inventory.
+
+## Multilingual profile review, 25 December 2026
+
+The review filled 317 fields across 286 profiles, including 124 headquarters, 83 founder lists, 40 websites, 31 leaders, 20 political positions, 15 activity dates and four founding dates. Separate ideology evidence covers 18 organizations, bringing the combined total to 293 distinct IDs. For leaders sourced from Wikipedia, the revision date records when the source listed that person. It does not establish a term of office.
+
+Among 8,476 active records, the [catalog audit](data/catalog-coverage.json) still lists 689 missing verification dates, nine missing source links, 1,288 missing founding dates, 3,710 missing websites, 1,606 missing base ideology fields and 1,452 missing positions. These counts overlap. The app applies reviewed ideology evidence separately. The roster also has gaps in artwork, Wikipedia links and Wikidata identifiers.
+
+## Party list ties, 25 December 2026
+
+The party list uses existing membership counts to break ranking ties. Missing counts follow reported counts. No membership data changed in this sorting update.
+
+## Additional active organization membership, 25 December 2026
+
+110 previously blank active profiles in 29 territories now have a count. Of 8,476 active organizations, 938 have a dated figure and 7,538 remain blank. Across all statuses, 993 profiles in 101 territories have a figure. The earlier review below records its own snapshot.
+
+Sources include [Swedish Social Democrats’ annual accounts](https://www.socialdemokraterna.se/download/18.7af0222b19dd26d5524d714/1779104711924/A%CC%8Arsredovisning%202025.pdf#page=22), [German Pirate Party branch statistics](https://finanzen.piratenpartei.de/statistik.php), [DAP Malaysia’s committee report](https://dapmalaysia.org/wordpress/wp-content/uploads/2025/06/cec-report-2025-bm-updated-_ss.pdf#page=1), [Thailand’s Election Commission](https://party.ect.go.th/party-info) and [Mongolia’s party reports](https://e-election.mn/storage/uploads/process/306389cf-cef6-46f0-ae1f-bd7bb3967212.pdf#page=10). The 27 Guatemalan entries use the [14 December electoral tribunal list as reproduced by Living in Guatemala](https://livinginguatemala.com/guides/political-parties-in-guatemala/). Direct access to the tribunal PDF was blocked.
+
+The figures reflect the latest dated totals located for these organizations. Sources vary in how they define a member. Where a source distinguishes total members from dues-paying members, the total takes precedence. A minimum or an estimate is labeled in the profile.
+
+## Registry and profile checks, 25 December 2026
+
+The [catalog report](data/catalog-coverage.json) now lists 8,476 active records. Among them 704 have no activity date, 9 no source link, 1,292 no founding date, 3,750 no website, 1,606 no base ideology and 1,472 no recorded position. The editor also applies reviewed ideology evidence separately. The [ideology review](docs/ideology-review.md) includes those claims.
+
+The [Maldives Elections Commission](https://elections.gov.mv/en/parties) lists seven registered parties. The register gives the MDP count for 23 December. Individual party pages give the other six counts for 24 December. These replace six year-only figures and add the [People's National Front](https://elections.gov.mv/en/parties/details/13). The [Third Way Democrats](https://elections.gov.mv/en/parties/details/7) dissolved on 2 September 2025. Their historical results and sources remain available. Earlier dates of political mergers and legal deregistration can differ.
+
+The [Fijian Elections Office](https://www.feo.org.fj/feo-registered-parties/) and Jordan's [first](https://www.iec.jo/index.php/ar/party-registry/political) and [second](https://www.iec.jo/index.php/ar/party-registry/political?page=1) register pages support 18 additional activity checks. Fiji office locations refer to registered addresses. For Volt Slovenia the date is its formation as an association. For the Federal Renewal Party it is the original founding, before national expansion.
+
+The nine identities listed under Profile evidence still lack a confirmed match. Montserrat's [Positive Progression for People](https://elections.gov.ms/parties/positive-progression-for-people) received 0.2% in 2024. The record for Positive Leadership Movement gives 2.81%. No alias was added. The sites returned for Ukrainian Right Sector, Bolivia's MAS and Belarusian Revolutionary Action showed gambling content and were excluded. The [Alberta register](https://www.elections.ab.ca/political-participants/parties/) lists the Wildrose Independence leadership as vacant, conflicting with the existing named leader.
+
+## EP group colors, 25 December 2026
+
+Only the Europe view offers EP group coloring. Group memberships, statistics and auto-fill criteria remain available as before.
+
+## Organization membership, 25 December 2026
+
+882 organizations across 99 territories have a reported count from 2021 onward. Of these, 828 are marked active. In the party database, filter **Membership / Count** for a value and compare **Membership / Date**. Each record keeps one figure, with the date precision the source supports.
+
+The review found 280 organizations without a previous post-2020 figure and moved 140 to a later reporting period or a more precise date. It removed nine recent entries based on voter rolls, a disputed figure or a different organization. Older and undated figures are excluded. Blank means no qualifying figure was retained. Membership definitions differ, and a newer report may exist outside the sources checked.
+
+Sources include [Mexico’s INE](https://ine.mx/actores-politicos/partidos-politicos-nacionales/padron-afiliados/), [Brazil’s Chamber of Deputies](https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10), [Turkey’s registry via Anadolu](https://www.aa.com.tr/tr/gundem/turkiyede-189-siyasi-parti-faaliyet-gosteriyor/3983319), individual reports, Wikidata (CC0) and linked Wikipedia revisions (CC BY-SA). Follow the profile sources for attribution and original references.
+
+## Regional views, 25 December 2026
+
+Africa, Asia, Oceania and MENA reuse the existing territories and party records. The Caucasus in MENA covers Armenia, Azerbaijan and Georgia. The North Caucasus cannot be selected separately from Russia. These views add no new party or activity evidence.
+
+## Profile evidence, 25 December 2026
+
+The [catalog report](data/catalog-coverage.json) covers 18,417 organizations including 8,477 marked active. Gaps overlap.
+
+| Missing from active profiles | Before | After |
+|---|---:|---:|
+| Source link | 50 | 9 |
+| Activity date | 1,015 | 725 |
+| Website | 3,772 | 3,771 |
+| Founding date | 1,300 | 1,300 |
+| Ideologies | 1,606 | 1,606 |
+| Position | 1,474 | 1,474 |
+
+The Irish [Electoral Commission](https://www.electoralcommission.ie/latest-news-and-research/the-irish-people-party-registered-to-stand-candidates/) and [Internationalist Standpoint](https://www.internationaliststandpoint.org/contact-us/) supply the two missing main-profile citations flagged by the prior import. The import report describes that earlier snapshot. The Danish and Swedish QID conflicts remain open.
+
+Nine active IDs still need a reliable identity match. These are `az-haqiqat`, `cu-pro`, `ms-plm`, `mx-ls`, `mx-nci`, `mx-pcr`, `mx-sep`, `pf-hau-maohi` and `py-pnr`. In particular, check the Montserrat ballot name, distinguish the Polynesian platform from its constituent parties, and confirm whether the Paraguayan movement and party are the same organization. Earlier reports predate the recorded founding years of `bb-ncp`, `dm-app` and `py-pj`. Those dates need reconciliation.
+
+The 183 parliamentary checks use the cited chamber snapshot date. For 107 other profiles, the activity date records participation on election day in 2025 or 2026. Neither establishes ongoing registration. Historical reports, directory entries and ideology citations support specific claims only. PPDB leadership dates retain the precision of the directory's last edit. Its reuse terms remain unresolved.
+
+## Export coverage, 25 December 2026
+
+Territory downloads reflect the current view and omit duplicate insets. Skipping unpicked areas retains unresolved IDs. JSON and CSV keep territory and selection IDs separate. Markdown summarizes the display names and labels. Selected-party files cover known picks across the map. No catalog or geography changes are required for these exports.
+
+## Database browsing, 25 December 2026
+
+The database covers the runtime party catalog, review candidates, linked data and local workspace. Use the collection menu for individual results, sources, legislative data and local records. The record viewer shows nested data in full. Development caches and import reports are outside the runtime catalog.
+
+Seats uses linked lower or single chamber groups and falls back to the party profile's national representation. Vote % uses the profile's preferred election, which can differ by party and year. Enable Election and Election date for context. A dash indicates missing data. Review candidates retain their recorded status.
+
+## Party profiles, 25 December 2026
+
+In every country, parties without a website, Wikipedia page or logo need at least three distinct ideologies to stay in the regular list. Those with one or two follow worldwide parties, ahead of empty profiles. Fallback initials do not count as logos. This ordering makes no judgment about activity or source quality.
+
+## Text-only map markers, 25 December 2026
+
+Party abbreviations fit the mapped outline when artwork is absent or switched off. Tiny territories may require zooming to read the text. The full party name remains available in the territory tooltip. Party records, logo coverage and boundaries are unchanged.
+
+## Party importer, 25 December 2026
+
+This file is the maintained history of coverage, sources, licensing and unresolved research. The importer writes [current import tables](data/IMPORT-COVERAGE.md), [source reconciliation](data/SOURCE-RECONCILIATION.md) and a [change summary](data/IMPORT-CHANGELOG.md) separately. Earlier tables here describe the snapshots available when those notes were written.
+
+The corrected rebuild retained all 2,291 main profiles, including 2,189 marked active. All 22,125 IDs in the combined editor catalog still resolve to the same targets, covering 18,417 organizations and 3,708 additional IDs. The 5,182 review entries include redirects. The 34 excluded records remain separate. The older Bulgarian `bg-volya` review entry supplied the name Воля and an ATLAS citation to the published profile. Its verification date and status were preserved.
+
+The [import report](data/import-report.json) records 2,043 warnings, including 1,105 observations of possible inactivity and 846 inputs with missing names or unrecognized jurisdictions. These are counts of observations. Several can describe one party. The two main active profiles with no source in their stored list are `ie-the-irish-people` and `tr-socialist-alternative`. Earlier Wikidata links for `dk-b` and `se-c` conflict with the reviewed QIDs. The rebuild kept the recorded decisions. These four cases still need source review.
+
+## Combined catalog, 25 December 2026
+
+The [ideology review](docs/ideology-review.md) now counts 18,417 organizations after two duplicate records became supplements. It lists 349 organizations with labels still awaiting a source. The [catalog report](data/catalog-coverage.json) lists 1,015 active records without a verification date and 50 without a source link. These counts can overlap.
+
+The Belgian and Swiss UCL entries (`be-ucl` and `ch-ucl`) share the artwork of `fr-ucl`. The logo index records its source but still lacks a license for that image.
+
+## NATO, OECD and EU countries, 25 December 2026
+
+6,859 parties, alliances and caucuses in 46 countries, without the communist parties. Entries still without a value, with the number before this work in brackets:
+
+| Field | 849 with seats | 2,122 others without a recorded end (2,183 before) | 3,888 ended (3,829 before) |
+|---|---|---|---|
+| Leader | 40 (63) | 677 (892) | 1,477 (1,981) |
+| Founded | 30 (30) | 379 (448) | 401 (456) |
+| Founders | 390 (435) | 1,637 (1,803) | 2,877 (3,060) |
+| Headquarters | 107 (149) | 1,111 (1,340) | 2,138 (2,441) |
+| Website | 64 (64) | 866 (971) | 3,568 (3,713) |
+| Position | 50 (51) | 767 (828) | 1,542 (1,793) |
+| Election results | 153 (196) | 1,483 (1,832) | 2,073 (2,686) |
+| Logo | 11 (11) | 720 (781) | 2,059 (2,119) |
+| End date | | | 766 (861) |
+
+With seats and still incomplete:
+
+- **No leader**: `au-ca`, `au-community-strong`, `au-lib-moderates`, `au-lib-national-right`, `de-sozialistische-linke`, `epm-be-uf`, `epm-fr-lapres`, `epm-gb-nild`, `epm-ie-il`, `epm-it-adc`, `epm-mk-zhg`, `es-sa-unio-de-formentera`, `fi-for-aland`, `gb-new-conservatives`, `gb-nrg`, `hr-restart-coalition`, `hu-cikosz`, `hu-csongradi-ukranok`, `hu-horue`, `hu-hrvati-horvatok`, `hu-krug`, `hu-muke-egyseg`, `hu-nova-hvylja`, `hu-ormeny-kulturalis-kozpont`, `hu-osszefogas-romanokert`, `hu-roma-polgarjogi-mozgalom-baz`, `hu-romanok-kozos-lista`, `hu-szegedi-szerb-kozosseg`, `hu-szent-adalbert`, `hu-szerb-kultura-sport`, `hu-szlovakok-kozos-lista`, `hu-zora`, `it-fedriga-presidente`, `it-onda`, `it-open-fvg`, `it-uniti-per-todde`, `me-snp-demos`, `no-flyttsamelista`, `si-nsf`, `us-squad`.
+- **No founding date**: `au-labor-left`, `au-labor-right`, `au-lib-centre-right`, `au-lib-moderates`, `au-lib-national-right`, `gb-crossbenchers`, `hu-cikosz`, `hu-csongradi-ukranok`, `hu-gorog-beloiannisz-diaspora`, `hu-gorog-ifjusagi-egyesulet`, `hu-hrvati-horvatok`, `hu-krug`, `hu-mrosz`, `hu-muke-egyseg`, `hu-nova-hvylja`, `hu-ormeny-kulturalis-kozpont`, `hu-osszefogas-romanokert`, `hu-polonia-nova-bem-derenk`, `hu-roma-polgarjogi-mozgalom-baz`, `hu-romanok-kozos-lista`, `hu-syllogos-csongrad`, `hu-szegedi-szerb-kozosseg`, `hu-szent-adalbert`, `hu-szerb-kultura-sport`, `hu-szlovakok-kozos-lista`, `it-fedriga-presidente`, `it-onda`, `it-open-fvg`, `me-snp-demos`, `mk-for-a-european-future`.
+- **No position**: `epm-gb-pow`, `epm-me-sep`, `es-pirates-of-catalonia`, `fr-un-altra-strada`, `gb-crossbenchers`, `hu-bolgarok-egyesulete`, `hu-cikosz`, `hu-csongradi-ukranok`, `hu-emnosz`, `hu-gorog-beloiannisz-diaspora`, `hu-gorog-ifjusagi-egyesulet`, `hu-horue`, `hu-horvatok-szovetsege`, `hu-hrvati-horvatok`, `hu-krug`, `hu-mrosz`, `hu-muke-egyseg`, `hu-nova-hvylja`, `hu-ormeny-kulturalis-kozpont`, `hu-osszefogas-romanokert`, `hu-polonia-nova-bem-derenk`, `hu-roma-polgarjogi-mozgalom-baz`, `hu-romanok-kozos-lista`, `hu-syllogos-csongrad`, `hu-szegedi-szerb-kozosseg`, `hu-szent-adalbert`, `hu-szerb-kultura-sport`, `hu-szlovakok-kozos-lista`, `hu-szlovenek-szovetsege`, `hu-zora`, `it-controcorrente-sicilia`, `it-fedriga-presidente`, `it-onda`, `it-open-fvg`, `it-uniti-per-todde`, `jp-okinawa-no-kaze`, `me-snp-demos`, `mk-lsh`, `no-flyttsamelista`, `no-nkf`, `no-nsr`, `no-samealbmot`, `ro-upr`, `se-guovssonasti`, `se-jakt-och-fiskesamerna`, `se-landspartiet-svenska-samer`, `se-min-geaidnu`, `se-samelandspartiet`, `se-samerna`, `se-vuovdega`.
+- **No website**: `au-labor-left`, `au-labor-right`, `au-lib-centre-right`, `au-lib-moderates`, `au-lib-national-right`, `ca-senate-centrist-coalition`, `co-creemos`, `cr-cac`, `epm-al-nsb`, `epm-fr-pnc`, `epm-it-civicatn`, `epm-it-vdaaperta`, `epm-it-vita`, `epm-me-civis`, `es-comuns-sumar`, `fi-for-aland`, `fr-peyi-a`, `fr-rezistans-egalite`, `fr-un-altra-strada`, `gb-campaign-group`, `gb-common-sense`, `gb-crossbenchers`, `gb-erg`, `gb-new-conservatives`, `gb-nrg`, `gb-one-nation`, `gb-tulo-mps`, `hu-bolgarok-egyesulete`, `hu-cikosz`, `hu-csongradi-ukranok`, `hu-fidesz-kdnp`, `hu-gorog-beloiannisz-diaspora`, `hu-gorog-ifjusagi-egyesulet`, `hu-hrvati-horvatok`, `hu-krug`, `hu-muke-egyseg`, `hu-nova-hvylja`, `hu-ormeny-kulturalis-kozpont`, `hu-osszefogas-romanokert`, `hu-roma-polgarjogi-mozgalom-baz`, `hu-romanok-kozos-lista`, `hu-syllogos-csongrad`, `hu-szegedi-szerb-kozosseg`, `hu-szerb-kultura-sport`, `hu-szlovakok-kozos-lista`, `il-homat-torat-yisrael`, `il-utj`, `it-alleanza-sardegna`, `it-autonomies-group`, `it-onda`, `it-open-fvg`, `it-sardegna-20venti`, `it-uniti-per-todde`, `jp-okinawa-no-kaze`, `jp-shikokai`, `me-albanian-forum`, `me-snp-demos`, `me-zbcg`, `mk-for-a-european-future`, `mk-lsh`, `mk-your-macedonia`, `no-flyttsamelista`, `ro-upr`, `us-squad`.
+- **Why**: about half are Hungarian minority associations, Italian regional lists, or factions inside a party, which publish little and often have no leader or office of their own.
+- **Used up**: Wikipedia in about 50 languages and Wikidata. What is left needs national party registers, local news or the parties themselves.
+- **Not added**: 644 website addresses that did not answer from the cloud, and 68 small logos that only Wikimedia's blocked server for originals has.
+
+These figures are newer than the ones for the same countries in the sections below.
+
 ## Communist parties, 25 December 2026
 
 Coverage of 1,999 communist records, before and after:
@@ -31,13 +196,13 @@ This covers 1,854 parties, current and ended, that governed, held or hold nation
 | Field | Empty | Of these, active |
 |---|---|---|
 | Logo | 202 | 35 |
-| Leader | 219 | 128 |
-| Founders | 717 | 422 |
-| Headquarters | 507 | 313 |
+| Leader | 216 | 125 |
+| Founders | 711 | 417 |
+| Headquarters | 504 | 311 |
 | Founded | 51 | 41 |
 | Position | 172 | 70 |
 | Abbreviation | 169 | 20 |
-| Website | 823 | 308 |
+| Website | 818 | 303 |
 
 - **Used up**: Wikidata, English Wikipedia and up to four other Wikipedia languages for each party, a Wikimedia Commons search by English and native name, and the country pages of Flags of the World.
 - **Not applicable**: nonpartisan governments and French overseas branches of national parties have no leader, founder or headquarters of their own here. Representatives of Philippine party-lists are not recorded as leaders.
@@ -892,7 +1057,7 @@ The [alias enrichment script](scripts/enrich-search-aliases.mjs) uses the local 
 
 The 17 December 2026 editor update preserves the existing catalog, geography and activity evidence. Auto-fill previews list proposed selections in the current map region. A missing match can reflect an existing pick, geographic eligibility or missing catalog information. It does not establish that a territory has no qualifying parties.
 
-Generated by `npm run update:parties` from local snapshots. This rebuild made **no live requests** and did not reverify activity dates. Counts describe the local records, not completeness.
+The following archived figures were generated by an earlier `npm run update:parties` from local snapshots. This rebuild made **no live requests** and did not reverify activity dates. For the latest run, see [import coverage](data/IMPORT-COVERAGE.md).
 
 1834 active catalog entries in the main rebuild after deduplication; 5183 candidates awaiting review; 32 excluded records. The rebuild combines the main import and curated datasets. The editor also loads the separate [Americas catalog](data/north-america-parties.json), which is outside these totals, country tables, and source audits. See the [map inventory](docs/geography.md) and [maintenance guide](docs/data-maintenance.md). Imported active records require an existing verification date and source. The rebuild does not independently validate the cited evidence.
 

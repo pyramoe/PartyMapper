@@ -5,7 +5,8 @@
 //   node scripts/enrich-party-details.mjs --write    update the party files
 //
 // Reads data/reference-cache/infobox-leads.json: article title -> { title, revid, timestamp, text }.
-// A value already in the catalog is never replaced. Websites are left out, because
+// Only membership may replace a populated field, and only for a later year.
+// Websites are left out, because
 // enrich-article-profiles.mjs adds one only after loading the page.
 import { existsSync, writeFileSync } from 'node:fs';
 import { catalog } from './catalog-coverage.mjs';
@@ -171,7 +172,7 @@ function readMembership(box, revised) {
   const text = lines(box.membership).join(' ');
   const year = (lines(box.membership_year ?? '').join(' ').match(/\b(?:19|20)\d\d\b/) ?? text.match(/\((?:[^()]*\b)?((?:19|20)\d\d)[^()]*\)/)?.slice(1))?.[0];
   const numbers = text.replace(/\([^()]*\)/g, '').match(/\d[\d,.\u202f ]*\d|\d/g) ?? [];
-  if (!year || +year > +revised.slice(0, 4) || numbers.length !== 1 || /million|lakh|crore|thousand|households|claim|less|under|<|over|more/i.test(text)) return null;
+  if (!year || +year <= 2020 || +year > +revised.slice(0, 4) || numbers.length !== 1 || /million|lakh|crore|thousand|households|claim|less|under|<|over|more|\+/i.test(text)) return null;
   if (!/^\d{1,3}(?:[,. \u202f]\d{3})*$|^\d+$/.test(numbers[0].trim())) return null;
   const count = +numbers[0].replace(/\D/g, '');
   return count >= 2 && count < 1.2e8 && !(count >= 1900 && count <= 2027 && !/,/.test(numbers[0])) ? { count, date: year } : null;
@@ -213,7 +214,9 @@ export function readDetails(page) {
     headquarters: box.headquarters ? list(readCity(box.headquarters)) : [],
     founders: box.founder || box.founders ? readNames(box.founder ?? box.founders, 8, null) ?? [] : [],
     founded: box.founded || box.foundation ? readFounded(box.founded ?? box.foundation, page.timestamp) : null,
-    membership: readMembership(box, page.timestamp),
+    // Check citations before stripping markup. Some infoboxes use voter rolls.
+    membership: /\|\s*membership\s*=[^\n]*(?:voter (?:registration|totals|stats)|registered voters|disputed)/i.test(page.text)
+      ? null : readMembership(box, page.timestamp),
     position: box.political_position || box.position ? readPosition(box.political_position ?? box.position) : null,
     splitFrom: box.split_from ? readParties(box.split_from) : null,
     predecessors: box.predecessor ? readParties(box.predecessor) : null,
@@ -247,7 +250,8 @@ if (import.meta.main) {
     // An article about an ended party cannot describe an active one.
     if (found.ended) { ended.push([party.id, found.ended]); continue; }
     const fill = Object.fromEntries(Object.entries(found.details).filter(([key, value]) =>
-      list(value).length && !list(party[key]).length && !(key === 'leader' && party.listLeader)
+      list(value).length && (!list(party[key]).length || (key === 'membership' && value.date > party.membership.date))
+      && !(key === 'leader' && party.listLeader)
       && !(key === 'splitFrom' && party.predecessors) && !(key === 'predecessors' && party.splitFrom)));
     if (!Object.keys(fill).length) continue;
     for (const key of Object.keys(fill)) counts[key] = (counts[key] ?? 0) + 1;

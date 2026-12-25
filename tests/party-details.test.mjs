@@ -25,6 +25,29 @@ test('an article about an ended party is reported as ended', () => {
   assert.deepEqual(readDetails(page).details.membership, { count: 1250, date: '2024' });
 });
 
+test('membership requires a reporting year after 2020, independent of article revision', () => {
+  const voters = { timestamp: '2026-12-01', text: '{{Infobox political party\n| membership = 3,028<ref>Voter Registration Statistics</ref>\n| membership_year = 2026\n}}' };
+  assert.equal(readDetails(voters).details.membership, null);
+  for (const year of ['', '2020', '2021', '2027']) {
+    const page = { timestamp: '2026-12-01', text: '{{Infobox political party\n| membership = 1,250\n| membership_year = ' + year + '\n}}' };
+    assert.deepEqual(readDetails(page).details.membership, year === '2021' ? { count: 1250, date: year } : null);
+  }
+});
+
+test('catalog membership has one recent dated count per organization', async () => {
+  const { rows, catalog } = await import('../scripts/catalog-coverage.mjs');
+  const ids = new Set();
+  for (const { id, membership } of [...rows, ...Object.entries(readData('europe-profiles')).map(([id, p]) => ({ id, ...p.fields }))]) {
+    if (!membership) continue;
+    assert.ok(Number.isSafeInteger(membership.count) && membership.count > 0, id);
+    assert.match(membership.date, /^20(?:2[1-9]|[3-9]\d)(?:-\d\d(?:-\d\d)?)?$/, id);
+    const party = catalog.lookup(id);
+    assert.ok(!ids.has(party.id), id);
+    ids.add(party.id);
+    assert.deepEqual(party.membership, membership, id);
+  }
+});
+
 test('a later duplicate row does not erase seats or results', () => {
   const row = { country: 'XX', qid: 'Q1', nativeName: 'A' };
   const { parties } = mergeCatalog([], [

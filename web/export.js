@@ -251,8 +251,8 @@ function recordsCsv(columns, records) {
   return '\uFEFF' + [headers.join(','), ...rows, ''].join('\r\n');
 }
 
-export function territoriesCsv(units, lookup) {
-  const rows = units.filter(unit => !unit.hideMarker).map(unit => {
+export function territoryRecords(units, lookup, pickedOnly = false) {
+  return units.filter(unit => !unit.hideMarker && (!pickedOnly || unit.partyId)).map(unit => {
     const party = unit.partyId && lookup(unit.partyId);
     return {
       territoryId: unit.id, territory: unit.name, countryId: unit.country.id,
@@ -262,13 +262,32 @@ export function territoriesCsv(units, lookup) {
       englishName: party?.englishName, customLabel: unit.customLabel,
     };
   });
-  return recordsCsv(['territoryId', 'territory', 'countryId', 'selectionId', 'partyId',
-    'status', 'abbreviation', 'nativeName', 'englishName', 'customLabel'], rows);
 }
 
-export function exportTerritories(units, lookup, filename) {
-  save(new Blob([territoriesCsv(units, lookup)], { type: 'text/csv;charset=utf-8' }),
-    filenameWithExtension(filename + '-territories', 'csv'));
+export function territoriesCsv(units, lookup, pickedOnly = false) {
+  return recordsCsv(['territoryId', 'territory', 'countryId', 'selectionId', 'partyId',
+    'status', 'abbreviation', 'nativeName', 'englishName', 'customLabel'], territoryRecords(units, lookup, pickedOnly));
+}
+
+export function territoryTable(rows) {
+  const cell = value => String(value ?? '').replace(/[\r\n]+/g, ' ')
+    .replace(/[&<>|\\*`_~[\]]/gu, char => '&#' + char.charCodeAt(0) + ';');
+  return ['| ID | Territory | Party | Status | Map label |', '| --- | --- | --- | --- | --- |',
+    ...rows.map(row => '| ' + [row.territoryId, row.territory,
+      row.englishName || row.nativeName || row.abbreviation || row.partyId, row.status, row.customLabel]
+      .map(cell).join(' | ') + ' |'), ''].join('\n');
+}
+
+export function exportTerritories(units, lookup, filename, format = 'csv', pickedOnly = false) {
+  const name = filename + (pickedOnly ? '-picked-territories' : '-territories');
+  if (format === 'json') return exportJson(territoryRecords(units, lookup, pickedOnly), name);
+  if (format === 'md') {
+    const table = territoryTable(territoryRecords(units, lookup, pickedOnly));
+    return save(new Blob([table], { type: 'text/markdown;charset=utf-8' }), filenameWithExtension(name, 'md'));
+  }
+  if (format !== 'csv') throw new Error('Unsupported territory format.');
+  save(new Blob([territoriesCsv(units, lookup, pickedOnly)], { type: 'text/csv;charset=utf-8' }),
+    filenameWithExtension(name, 'csv'));
 }
 
 export function exportSelectedParties(parties, format = 'csv', filename = 'selected-parties') {

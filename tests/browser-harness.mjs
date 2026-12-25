@@ -42,15 +42,27 @@ export async function withPage(suite) {
     ...(process.env.PARTYMAPPER_TEST_NO_SANDBOX === '1' ? ['--no-sandbox'] : []), 'about:blank',
   ], { windowsHide: true, stdio: 'ignore' });
 
-  let socket;
+  const closed = once(browser, 'close');
+  let socket, closeBrowser;
   try {
-    const port = await eventually(async () => (await readFile(join(profile, 'DevToolsActivePort'), 'utf8')).split(/\r?\n/)[0], 'Chromium');
-    const pages = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json();
-    socket = new WebSocket(pages.find(page => page.type === 'page').webSocketDebuggerUrl);
+    // The port file can appear before the initial page is ready to attach.
+    const endpoint = await Promise.race([
+      eventually(async () => {
+        const [port] = (await readFile(join(profile, 'DevToolsActivePort'), 'utf8')).split(/\r?\n/);
+        const pages = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json();
+        return pages.find(page => page.type === 'page')?.webSocketDebuggerUrl;
+      }, 'Chromium debugging page'),
+      closed.then(([code, signal]) => { throw new Error('Chromium exited during startup: ' + (signal ?? code)); }),
+    ]);
+    socket = new WebSocket(endpoint);
     await once(socket, 'open');
     let sequence = 0;
     const pending = new Map();
     const errors = [];
+    socket.addEventListener('close', () => {
+      for (const waiting of pending.values()) waiting.reject(new Error('Chromium disconnected'));
+      pending.clear();
+    });
     socket.addEventListener('message', event => {
       const message = JSON.parse(event.data);
       if (message.method === 'Runtime.exceptionThrown') errors.push(message.params.exceptionDetails.exception?.description);
@@ -60,18 +72,20 @@ export async function withPage(suite) {
       if (message.error) waiting.reject(new Error(message.error.message));
       else waiting.resolve(message.result);
     });
-    const call = (method, params = {}) => new Promise((resolve, reject) => {
+    const call = (method, params = {}, timeout = 180000) => new Promise((resolve, reject) => {
+      if (socket.readyState !== WebSocket.OPEN) return reject(new Error('Chromium disconnected during ' + method));
       const id = ++sequence;
       const timer = setTimeout(() => {
         pending.delete(id);
         reject(new Error('Chromium command timed out: ' + method));
-      }, 180000); // The organization check spends over a minute in one call.
+      }, timeout);
       pending.set(id, {
         resolve(value) { clearTimeout(timer); resolve(value); },
         reject(error) { clearTimeout(timer); reject(error); },
       });
       socket.send(JSON.stringify({ id, method, params }));
     });
+    closeBrowser = () => call('Browser.close', {}, 5000);
     async function run(fn, ...args) {
       const result = await call('Runtime.evaluate', {
         expression: `(${fn})(...${JSON.stringify(args)})`, awaitPromise: true, returnByValue: true,
@@ -105,6 +119,22 @@ export async function withPage(suite) {
       return awaitFn(saved) ? saved : false;
     }, 'workspace save');
     const current = saved => saved.maps.find(item => item.id === saved.activeId);
+    // Page.reload can acknowledge the request while the old, ready document
+    // is still visible. Require a new document and a fully rendered workspace.
+    async function waitForApp(description, previous = null) {
+      const result = await eventually(() => run(old => {
+        if (performance.timeOrigin === old) return false;
+        if (document.querySelector('.workspace[aria-busy=false]')) return true;
+        const message = document.getElementById('party-panel')?.textContent;
+        return message?.startsWith('PartyMapper could not open') && message;
+      }, previous), description, 60000);
+      if (result !== true) throw new Error(description + ': ' + result);
+    }
+    async function reload(description, options = {}) {
+      const previous = await run(() => performance.timeOrigin);
+      await call('Page.reload', options);
+      await waitForApp(description, previous);
+    }
     async function restartServer() {
       await new Promise(resolve => server.close(resolve));
       server = makeServer();
@@ -121,17 +151,24 @@ export async function withPage(suite) {
       for (let waiting; (waiting = document.querySelector('.pm-party-results > .is-waiting'));) {
         waiting.scrollIntoView();
         document.dispatchEvent(new Event('scroll'));
+        if (waiting.isConnected) throw new Error('Party list did not draw the visible rows');
       }
       const list = document.querySelector('.pm-party-list');
       if (list) list.scrollTop = 0;
     }` });
     await call('Page.navigate', { url: 'http://127.0.0.1:' + appPort });
-    await eventually(() => query('.workspace[aria-busy=false]'), 'startup');
-    await suite({ call, run, query, text, click, button, change, persisted, current, restartServer, errors });
+    await waitForApp('startup');
+    await suite({ call, run, query, text, click, button, change, persisted, current, reload, restartServer, errors });
   } finally {
+    // Let Chrome shut its renderers and unlock its profile before reusing a slot.
+    if (closeBrowser) await closeBrowser().catch(() => {});
     socket?.close();
-    browser.kill();
     server.close();
+    if (browser.exitCode === null && browser.signalCode === null) {
+      if (closeBrowser) await once(browser, 'close', { signal: AbortSignal.timeout(5000) }).catch(() => {});
+      if (browser.exitCode === null && browser.signalCode === null) browser.kill();
+    }
+    await closed.catch(() => {});
     await rm(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }).catch(() => {});
   }
 }

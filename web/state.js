@@ -50,7 +50,14 @@ function splitDutchProvinces(map) {
   return map;
 }
 
+export function colourModeAvailable(mode, region) {
+  return mode !== 'ep' || region === 'europe';
+}
+
 export function migrateRegionSelections(map) {
+  if (!colourModeAvailable(map.settings?.colourMode, map.settings?.region)) {
+    map.settings.colourMode = defaults.colourMode;
+  }
   const version = Number.isInteger(map.regionSchema) ? map.regionSchema : 0;
   if (version >= 6) return map;
   if (version === 5) return splitDutchProvinces(map);
@@ -119,8 +126,26 @@ const LATIN_AMERICA_CODES = new Set([
   'AI', 'MS', 'AW', 'CW', 'SX', 'AG', 'KN', 'DM', 'LC', 'VC', 'BB', 'GD', 'TT', 'BQ',
 ]);
 
-export function isLatinAmericaCountry(country) {
-  return Boolean(country && LATIN_AMERICA_CODES.has(country.id));
+const SOUTH_CAUCASUS = ['AM', 'AZ', 'GE'];
+const ASIA_OVERLAP = new Set([...SOUTH_CAUCASUS, 'CY', 'KZ', 'RU', 'TR']);
+const MENA_CODES = new Set([
+  'DZ', 'BH', 'KM', 'DJ', 'EG', 'IQ', 'JO', 'KW', 'LB', 'LY', 'MR', 'MA',
+  'OM', 'PS', 'QA', 'SA', 'SO', 'SD', 'SY', 'TN', 'AE', 'YE',
+  'EH', 'XS', 'ER', 'ET', 'IL', 'CY', 'TR', 'IR', ...SOUTH_CAUCASUS,
+]);
+
+const regionFilters = {
+  europe: c => (c.continent ?? 'EU') === 'EU',
+  'north-america': c => c.continent === 'NA',
+  'latin-america': c => LATIN_AMERICA_CODES.has(c.id),
+  africa: c => c.continent === 'AF' || ['RE', 'YT', 'SH'].includes(c.id),
+  asia: c => c.continent === 'AS' || ASIA_OVERLAP.has(c.id),
+  oceania: c => c.continent === 'OC' || ['NCL', 'PF', 'WF', 'PN', 'GU', 'MP', 'AS'].includes(c.id),
+  mena: c => MENA_CODES.has(c.id),
+};
+
+export function countriesInView(countries, region) {
+  return Object.hasOwn(regionFilters, region) ? countries.filter(regionFilters[region]) : countries;
 }
 
 export function normalizeMap(raw, fallbackName = 'Imported map') {
@@ -150,7 +175,7 @@ export function normalizeMap(raw, fallbackName = 'Imported map') {
     legendCountryStyle: ['flag-code', 'flag-name', 'code', 'name', 'flag'],
     font: ['system-ui', 'Georgia', 'Arial', 'Verdana'],
     projection: ['lambert', 'equirectangular'],
-    region: ['world', 'transatlantic', 'europe', 'north-america', 'latin-america'],
+    region: ['world', 'transatlantic', ...Object.keys(regionFilters)],
     colourMode: ['party', 'ep', 'spectrum', 'role', 'era'],
   };
   const bounds = { width: [120, 8192], height: [120, 8192], borderWidth: [0, 6], regionBorderWidth: [0, 6], logoSize: [6, 90], fontSize: [8, 40] };

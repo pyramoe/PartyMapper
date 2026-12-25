@@ -102,7 +102,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
 | Cristiannan Uni Reforsando Potencial di Aruba | aw-curpa | Christian right, Social conservatism, Conservatism | None |
-| FUTURO | aw-futuro | Reformism | Social liberalism, Liberalism |
+| FUTURO | aw-futuro | Reformism, Social liberalism | Liberalism |
 | Hubentud Treciendo Cambio | aw-htc | Centrism | None |
 | Lucha pa Reforma | aw-lpr | Reformism | None |
 | RAIZ (Roots) | aw-raiz | Anti-corruption | Social democracy, Socialism, Progressivism |
@@ -233,6 +233,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
 | House of Bolkiah | bn-house-of-bolkiah | Malay Islamic Monarchy, Islamism, Conservatism | Absolute monarchy, Monarchism |
+| Non-partisan Absolute Monarchy (Legislative Council) | bn-nonpartisan | Non-partisan | Monarchism |
 
 ## BO
 
@@ -598,7 +599,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Beginning Party | eg-beginning | Egyptian nationalism, Nationalism | Centrism |
 | Egyptian Alliance Party | eg-eap | Egyptian nationalism, Nationalism | None |
 | Egypt Development Party | eg-edp-tanmeya | Developmental centrism, Centrism, Egyptian nationalism, Nationalism | None |
-| Equality and Development Party | eg-eqdev | Reformism, Social democracy, Socialism | None |
+| Equality and Development Party | eg-eqdev | Reformism, Social democracy, Socialism | Liberalism |
 | Egypt Renaissance Party | eg-erp-nahda | Reformism, Egyptian nationalism, Nationalism | None |
 | Egyptian Will Party | eg-ewp | Egyptian nationalism, Militarism, Nationalism | None |
 | Free Egyptian Building Party | eg-febp | Egyptian nationalism, Conservatism, Nationalism | None |
@@ -754,7 +755,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | All People's Party | gm-app | Centrism, Populism | None |
 | Citizens' Alliance | gm-ca | Reformism | Liberalism |
 | Gambia Alliance for National Unity | gm-ganu | Centrism | Nationalism |
-| Gambia For All | gm-gfa | Reformism | Social liberalism, Liberalism |
+| Gambia For All | gm-gfa | Reformism, Social liberalism | Liberalism |
 | Gambia Moral Congress | gm-gmc | Social conservatism, Anti-corruption | Conservatism |
 | Gambia Party for Democracy and Progress | gm-gpdp | Liberalism | Democracy |
 | National Convention Party | gm-ncp | Centrism, Liberalism | None |
@@ -926,7 +927,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Consortium of Political Parties | ht-consortium | Big tent | None |
 | Committed to Development | ht-ede | Conservatism, Liberal conservatism | None |
 | Forward | ht-en-avant | Centrism, Reformism, Liberalism | None |
-| Alternative League for Haitian Progress and Empowerment | ht-lapeh | Centrism, Reformism | None |
+| Alternative League for Haitian Progress and Empowerment | ht-lapeh | Centrism, Reformism | Liberal conservatism, Conservatism |
 | Movement for the Transformation and Valorization of Haiti | ht-mtv | Reformism, Liberalism | None |
 | PONT Political Platform | ht-pont | Centrism | None |
 | National Union for Integrity and Reconciliation | ht-unir | Centrism, Anti-corruption | None |
@@ -985,7 +986,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Mamata All India Trinamool Congress | in-maitc | Populism | Secularism, Social democracy, Regionalism, Socialism |
 | Humanist Party of India | in-ph | Secularism | New Humanism, Nonviolence |
 | Rashtriya Lok Janshakti Party | in-rljp | Social justice, Regionalism | Dalit interests |
-| Rashtriya Lok Morcha | in-rlm | Social justice, Socialism | None |
+| Rashtriya Lok Morcha | in-rlm | Social justice, Socialism | Caste-based politics |
 | Rashtriya Samaj Paksha | in-rsp-mh | Social justice, Agrarianism, Regionalism | None |
 | Rashtriya Ulama Council | in-ruc | Secularism | Minority rights |
 | Socialist Party (India) | in-spi | Secularism | Democratic socialism, Socialism |
@@ -1010,6 +1011,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Alternative Alliance | iq-al-badeel | Secularism, Civil state, Anti-corruption | None |
 | Asas Coalition | iq-asas | Reformism | Iraqi nationalism, Nationalism |
 | Feyli Kurd's National Movement | iq-fknm | Federalism | Feyli Kurd minority interests, Minority interests |
+| National Determination Alliance | iq-hasm | Conservatism | Sunni interests |
 | Idraak Movement | iq-idraak | Reformism | Iraqi nationalism, Nationalism |
 | Iraqi Democratic Union | iq-idu | Secularism, Social democracy, Socialism | None |
 | Iraqi Social Democratic Party | iq-isdp | Secularism | Social democracy, Socialism |
@@ -1018,7 +1020,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Kurdistan National Congress | iq-knk | Democratic confederalism, Libertarian socialism, Socialism | Kurdish nationalism, Self-determination, Nationalism |
 | Ezidi Freedom and Democracy Party | iq-pade | Democratic confederalism, Secularism, Socialism, Libertarian socialism | Yazidi minority interests, Minority interests |
 | Qimam Coalition | iq-qimam | Reformism | Anti-sectarianism |
-| National Sovereignty Alliance | iq-siyada | Reformism | Sunni interests, Federalism |
+| National Sovereignty Alliance | iq-siyada | Reformism, Federalism | Sunni interests |
 | Tafawq Alliance | iq-tafawq | Reformism | Sunni interests |
 | Wasit Ajmal Alliance | iq-wasit-ajmal | Developmentalism | Regionalism |
 
@@ -1071,7 +1073,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 |---|---|---|---|
 | AI Party | jp-ai | Technocracy | E-democracy |
 | Dainiin Club | jp-dainiin | Pacifism, Separatism | None |
-| Seikatsusha Network | jp-net | Environmentalism, Feminism, Grassroots democracy | None |
+| Seikatsusha Network | jp-net | Environmentalism, Feminism, Grassroots democracy | Anti-nuclear, Participatory democracy |
 | Path to Rebirth | jp-saisei | Centrism, Reformism | None |
 
 ## KE
@@ -1089,7 +1091,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Kenya African Democratic Union – Asili | ke-kadu-a | Devolution, Federalism | None |
 | Kenya National Democratic Alliance | ke-kenda | Democracy | None |
 | Kenya Social Congress | ke-ksc | Social democracy, Socialism | None |
-| Kenya Union Party | ke-kup | National unity | Devolution |
+| Kenya Union Party | ke-kup | National unity, Devolution | None |
 | Labour Party of Kenya | ke-lpk | Labourism | Social democracy, Socialism |
 | Maendeleo Democratic Party | ke-mdp | Development, Democracy | None |
 | Muungano Party | ke-muungano | Democracy, Devolution | None |
@@ -1098,6 +1100,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | National Liberal Party | ke-nlp-lib | Classical liberalism, Economic liberalism, Liberalism | Libertarianism |
 | National Party of Kenya | ke-npk | Democracy, National unity | None |
 | National Vision Party | ke-nvp | National unity, Conservatism | None |
+| Pamoja African Alliance | ke-paa | Devolution, Regionalism | None |
 | Peoples Democratic Party | ke-pdp | Democracy, Social democracy, Socialism | None |
 | Party of Independent Candidates of Kenya | ke-pick | Democracy | None |
 | People's Liberation Party | ke-plp | Social democracy, Socialism | Anti-corruption, Progressivism |
@@ -1105,6 +1108,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Restore and Build Kenya | ke-rbk | Reformism, Democracy | None |
 | Roots Party of Kenya | ke-roots | Populism, Anti-corruption | Cannabis legalization, Federalism, Anti-immigration |
 | Sisi Kwa Sisi | ke-sks | Democracy | National unity |
+| The Service Party | ke-tsp | Agrarianism, Devolution | None |
 | United Party of Independent Alliance | ke-upia | National unity | Devolution |
 | Unity Party of Kenya | ke-upk | National unity | None |
 
@@ -1348,7 +1352,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Social Centre Party | ma-pcs | Centrism, Social liberalism, Liberalism | None |
 | Democratic Independence Party | ma-pdi | Conservatism | Nationalism |
 | Environment and Sustainable Development Party | ma-pedd | Green politics | Environmentalism |
-| National Democratic Party | ma-pnd | Conservatism, Monarchism | None |
+| National Democratic Party | ma-pnd | Conservatism, Monarchism | Liberalism |
 | New Democrats Party | ma-pnd-new | Reformism | Social liberalism, Liberalism |
 | Reform and Development Party | ma-prd | Conservatism | Reformism |
 | Unity and Democracy Party | ma-pud | Centrism | Nationalism |
@@ -1371,7 +1375,10 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
 | Alternative (Saint Martin) | mf-alt | Reformism, Regionalism | None |
+| Avenir Saint-Martin | mf-asm | Regionalism | None |
+| Generation Hope | mf-gh | Regionalism | None |
 | Saint-Martin Rally | mf-rsm | Centrism | Regionalism |
+| Team Gibbs | mf-tg | Conservatism, Liberalism | None |
 
 ## MG
 
@@ -1484,13 +1491,17 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 |---|---|---|---|
 | Activism for Democracy Association | mo-ada | Pro-democracy, Social democracy, Socialism | None |
 | Association for Promotion of Civic Rights | mo-apdc | Liberalism, Human rights | None |
+| Association for Promotion of Social Services and Education | mo-apsse | Conservatism | None |
+| Employees Association Joint Candidature Commission | mo-cccae | Labourism | Socialism |
 | Macao Civic Power (Civil Watch) | mo-civico | Pro-democracy | Liberalism |
 | Democratic Society Alliance | mo-dsa | Social democracy, Socialism | None |
+| Excellent Culture and Sports Union Association | mo-ecsua | Conservatism | None |
 | Macau Ideals | mo-ideals | Liberalism, Pro-democracy | None |
 | Innovative Action | mo-innov | Reformism, Centrism | None |
 | Association for Together Efforts to Improve the Community | mo-mac | Centrism | None |
 | New Macau Liberals | mo-nml | Pro-democracy | Liberalism |
-| Macau Professional Interest Union | mo-omcy | Centrism | Conservatism |
+| Macau Professional Interest Union | mo-omcy | Centrism, Conservatism | None |
+| Macau Business Interest Union | mo-omkc | Conservatism, Economic liberalism | None |
 | Prosperous Democratic Macau Association | mo-pdma | Pro-democracy, Liberalism | None |
 | Por Macau | mo-pm | Centrism | None |
 | Supervision by the Lower Class | mo-slc | Populism, Labourism, Socialism | None |
@@ -1515,11 +1526,11 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 |---|---|---|---|
 | Centre through Action for Progress | mr-cap | Centrism, Progressivism | None |
 | Forward Mauritania | mr-forward | Socialism, Progressivism | None |
-| Kavana Movement | mr-kavana | Anti-corruption | Youth interests |
+| Kavana Movement | mr-kavana | Anti-corruption, Youth interests | None |
 | Khiar El Haq | mr-khiar | Conservatism, Islamism | None |
 | We Can Movement | mr-nastatii | Social justice, Anti-imperialism, Pan-Africanism | None |
 | Party of Construction and Progress | mr-pcp | Centrism, Progressivism | None |
-| Strong Mauritania Party | mr-pmf | Reformism | Progressivism |
+| Strong Mauritania Party | mr-pmf | Reformism, Progressivism | None |
 | Party of Unity and Development | mr-pud | Centrism, Reformism | None |
 | El Ravah | mr-ravah | Social liberalism, Liberalism | None |
 | National Cohesion for Rights and the Construction of Generations | mr-ribat | Populism, Conservatism | None |
@@ -1545,13 +1556,13 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
 | Forum for Democratic Devolution | mw-fdd | Democracy, Liberalism | None |
-| Freedom Party | mw-fp | Centrism | Liberalism |
+| Freedom Party | mw-fp | Centrism, Liberalism | None |
 | Malawi Forum for Unity and Development | mw-mafunde | Centrism, Democracy | None |
 | Malawi Democratic Party | mw-malawi-democratic-party | Centrism | None |
 | Mbakuwaku Movement for Development | mw-mbakuwaku | Populism, Reformism | None |
 | Movement for Genuine Democratic Change | mw-movement-for-genuine-democratic-change | Centrism | None |
 | National Democratic Alliance | mw-national-democratic-alliance | Centrism | None |
-| National Development Party | mw-ndp | Centrism | Social liberalism, Liberalism |
+| National Development Party | mw-ndp | Centrism, Social liberalism | Liberalism |
 | New Republican Party | mw-new-republican-party | Centrism | None |
 | People's Development Party | mw-pdp | Centrism, Reformism | None |
 | People's Transformation Party | mw-petra | Social democracy, Socialism | None |
@@ -1635,7 +1646,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Patriotic Movement for the Republic | ne-mpr | Centrism, Social liberalism, Liberalism | None |
 | Movement for the Renaissance of Niger – Niya | ne-mrn-niya | Democracy, Liberalism | None |
 | Nigerien Rally for Democracy and Peace | ne-nigerien-rally-for-democracy-and-peace | Centrism | None |
-| Party for Justice and Progress | ne-pjp | Centrism, Youth politics | None |
+| Peace, Justice, Progress | ne-pjp | Centrism, Youth politics | None |
 | Democratic and Republican Renewal | ne-rdr | Centrism, Reformism | None |
 | Union for Democracy and the Republic | ne-udr | Social democracy, Socialism | None |
 | Union of Independent Nigeriens | ne-union-of-independent-nigeriens | Centrism | None |
@@ -1646,7 +1657,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 |---|---|---|---|
 | All Blending Party | ng-abp | Big tent, Progressivism | None |
 | Advanced Congress of Democrats | ng-acd | Liberalism | Democracy |
-| Coalition for Revolution | ng-core | Democratic socialism, Anti-corruption | Revolutionary socialism, Socialism |
+| Coalition for Revolution | ng-core | Democratic socialism, Anti-corruption | Revolutionary socialism, Socialism, Pan-Africanism |
 | Democratic Alternative | ng-da | Social democracy, Socialism | Democracy |
 | Democratic People's Party | ng-dpp | Democracy | Progressivism |
 | Justice Must Prevail Party | ng-jmpp | Anti-corruption | Social justice |
@@ -1710,6 +1721,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
 | House of Busaid | om-house-of-busaid | Conservatism | Absolute monarchy, Monarchism, Ibadi Islam |
+| Non-partisan Monarchy (Consultative Assembly) | om-nonpartisan | Non-partisan | Monarchism |
 
 ## PA
 
@@ -1781,9 +1793,11 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
 | 4Ps Partylist | ph-4ps | Populism | Welfarism |
-| Anti-Crime and Terrorism Community Involvement and Support | ph-actcis | Populism | Conservatism |
+| Anti-Crime and Terrorism Community Involvement and Support | ph-actcis | Populism, Conservatism | None |
 | Akay National Political Party | ph-akay | Populism, Social liberalism, Liberalism | None |
 | International Communist Current (Philippines) | ph-icc | Council communism | Anti-parliamentarism, Internationalism, Left communism, Communism, Marxism, Socialism |
+| Agimat Partylist | ph-list-agimat | Dutertismo, Filipino nationalism | Nationalism |
+| Serbisyong Inklusibo–Alyansang Progresibo | ph-siap | Progressivism | Moro interests |
 
 ## PK
 
@@ -1837,6 +1851,12 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Youth Party | py-pj | Centrism, Reformism | None |
 | New Republic Party | py-pnr | Populism, Conservatism | None |
 
+## QA
+
+| Organization | ID | Removed | Kept |
+|---|---|---|---|
+| Non-partisan Monarchy (Consultative Assembly) | qa-nonpartisan | Non-partisan | Monarchism |
+
 ## RE
 
 | Organization | ID | Removed | Kept |
@@ -1863,7 +1883,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
-| Unified Democratic Forces | rw-fdu | Democracy, Human rights | None |
+| Unified Democratic Forces | rw-fdu | Democracy, Human rights | Grassroots democracy, Egalitarianism, Green politics, Anti-racism, Anti-fascism, Anti-authoritarianism, Environmentalism |
 | Rwanda National Congress | rw-rnc | Democracy | None |
 | Democratic Union of the Rwandan People | rw-udpr | Democracy | None |
 
@@ -1872,6 +1892,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
 | House of Saud | sa-house-of-saud | Conservatism, Social conservatism | Absolute monarchy, Monarchism, Islamism, Wahhabism, Salafism, Sunni Islamism |
+| Non-partisan Monarchy (Consultative Assembly) | sa-nonpartisan | Non-partisan | Monarchism |
 
 ## SB
 
@@ -1936,6 +1957,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
 | International Communist Current (Sweden) | se-icc | Council communism | Anti-parliamentarism, Internationalism, Left communism, Communism, Marxism, Socialism |
+| The Malmö List | se-malmolistan | Welfare chauvinism | Localism, Populism, Right-wing populism, Anti-immigration |
 | Swedish Paneuropean Society | se-peu | Pan-European nationalism, Christian democracy, Nationalism | European federalism, Pro-Europeanism |
 
 ## SG
@@ -2061,6 +2083,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 |---|---|---|---|
 | Empire Culture Empowerment | sx-ece | Regionalism | None |
 | Oualichi Movement for Change | sx-omc | Reformism | None |
+| Party for Progress | sx-pfp | Progressivism, Anti-corruption | None |
 
 ## SY
 
@@ -2111,9 +2134,9 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | People's Movement for Democracy in Chad | td-people-s-movement-for-democracy-in-chad | Centrism | None |
 | Rally for the Republic – Lingui | td-rally-for-the-republic-lingui | Centrism | None |
 | Rally of Democratic Forces in Chad | td-rally-of-democratic-forces-in-chad | Centrism | None |
-| Rally for Democracy and Progress | td-rdp | Centrism | Federalism |
+| Rally for Democracy and Progress | td-rdp | Centrism, Federalism | None |
 | Renewed African Socialist Movement | td-renewed-african-socialist-movement | Nationalism | Socialism |
-| National Rally for Development and Progress | td-viva-rndp | Centrism | Social liberalism, Liberalism |
+| National Rally for Development and Progress | td-viva-rndp | Centrism, Social liberalism | Liberalism |
 
 ## TG
 
@@ -2123,7 +2146,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Togolese Alliance of Democrats | tg-atd | Democracy | None |
 | Action Committee for Renewal | tg-car | Social democracy, Socialism | Democracy, Republicanism, Liberalism |
 | Coordination of New Forces | tg-cfn | Democracy, Centrism | None |
-| Dynamic for the Majority of the People | tg-dmp | Democracy | Progressivism |
+| Dynamic for the Majority of the People | tg-dmp | Democracy, Progressivism | None |
 | Democratic Forces for the Republic | tg-fdr | Social democracy, Republicanism, Socialism | Social market economy |
 | Citizens' Movement for Democracy and Development | tg-mcd | Progressivism | Democracy, Social democracy, Socialism |
 | Believers' Movement for Equality and Peace | tg-mocep | Democracy | Peace |
@@ -2147,6 +2170,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
 | Commoners' Party of Thailand | th-comm | Democratic socialism, Green politics, Environmentalism | Social democracy, Socialism, Progressivism, Liberal democracy |
+| Kla Tham Party | th-kt | Conservatism | Populism |
 | New Alternative Party | th-nap | Centrism | None |
 | New Dimension Party | th-ndim | Centrism | None |
 | New Party | th-new | Populism | None |
@@ -2202,7 +2226,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Third Alternative | tn-third-alt | Centrism, Liberalism | None |
 | Tunisian Movement for Freedom and Dignity | tn-tmfd | Liberalism, Human rights | None |
 | Tunisian National Front | tn-tnf | Tunisian nationalism, Nationalism | None |
-| Voice of the People of Tunisia | tn-vpt | Populism, Centrism | None |
+| Voice of the People of Tunisia | tn-vpt | Populism, Centrism | Arab nationalism, Nationalism |
 
 ## TO
 
@@ -2322,6 +2346,13 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Socialist Platform – Golpe de Timón | ve-ps-gdt | Anti-imperialism | Revolutionary socialism, Marxism, Socialism |
 | Communal Union | ve-uc | Communalism | Chavismo, Socialism of the 21st century, Bolivarianism, Socialism |
 
+## VG
+
+| Organization | ID | Removed | Kept |
+|---|---|---|---|
+| National Democratic Party | vg-ndp | Liberal conservatism | Conservatism |
+| Virgin Islands Party | vg-vip | Social liberalism, Regionalism | Liberalism |
+
 ## VU
 
 | Organization | ID | Removed | Kept |
@@ -2382,6 +2413,12 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Peace and Development Party | ye-pdp | Centrism | Islamic democracy, Islamism |
 | Presidential Leadership Council | ye-plc | Yemeni nationalism, Republicanism, Nationalism | None |
 
+## YT
+
+| Organization | ID | Removed | Kept |
+|---|---|---|---|
+| New Momentum for Mayotte | yt-nema | Social democracy | Regionalism, Socialism |
+
 ## ZA
 
 | Organization | ID | Removed | Kept |
@@ -2415,6 +2452,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | National Democratic Congress | zm-ndc | Populism, Social democracy, Socialism | None |
 | People's Alliance for Change | zm-pac | Centrism, Reformism | None |
 | Patriots for Economic Progress | zm-pep | Liberalism, Economic liberalism | None |
+| Zambia Must Prosper | zm-zambia-must-prosper | Green politics | Environmentalism |
 | Zambia Republican Party | zm-zambia-republican-party | Centrism | None |
 
 ## ZW

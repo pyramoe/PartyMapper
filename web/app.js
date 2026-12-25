@@ -9,7 +9,7 @@ import { assemblyOf, isAssembly, roleIn } from './assemblies.js';
 import { nameScore, partyIndex, searchIndex } from './party-search.js';
 import { BACKUP_KIND, createBackup, restoreBackup } from './backup.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
-import { defaults, displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
+import { defaults, displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, countriesInView, colourModeAvailable, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, localLogo, visibleTerritories } from './map.js';
 import { createPartyPanel, normalizeSearch, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties, exportTerritories } from './export.js';
@@ -24,6 +24,9 @@ import { createMapGame } from './map-game.js';
 import { timelineAt } from './game-rules.js';
 import { retiredEuropartyAffiliation, transnationalRecords } from './transnational.js';
 
+import { openDatabase } from './database.js';
+import { partyTable, records } from './database-model.js';
+
 const $ = id => document.getElementById(id);
 const selectionsHistory = new Map();
 const territories = new Map();
@@ -36,7 +39,45 @@ const sortNames = new Intl.Collator('en', { sensitivity: 'base' });
 let geography, store, state, map, partyPanel, catalog, imported, curated, review, logos;
 let activeTerritory = null;
 let databaseMode = false;
-let saveNumber = 0;
+let ppdbProfiles;
+
+function databaseParties() {
+  const parties = [...new Set(catalog.parties.values())];
+  return parties.concat(review.filter(party => !activeParty(party.id))
+    .map(party => enrichFromPpdb({ ...party, ...(logos[party.id] ?? {}) }, ppdb.get(party.id))));
+}
+
+function browseDatabase() {
+  toggleFinder(false);
+  const parties = databaseParties();
+  const collections = {
+    'Election results': () => parties.flatMap(p => (p.results ?? []).map(r => ({ party: p.id, country: p.country, ...r }))),
+    'Representation': () => parties.flatMap(p => (p.parliamentaryRepresentation ?? []).map(r => ({ party: p.id, country: p.country, ...r }))),
+    'Party sources': () => parties.flatMap(p => (p.sources ?? []).map(r => ({ party: p.id, country: p.country, ...(typeof r === 'string' ? { url: r } : r) }))),
+    Parliaments: seatData.chambers, Legislators: seatData.legislators.people, Rosters: seatData.legislators.rosters,
+    Organizations: seatData.organizations, Internationals: internationals, 'Ideology evidence': ideologyEvidence,
+    'European profiles': europeanProfiles,
+    'Ruling list': () => Object.entries(rulingList?.profiles ?? {}).map(([party, profile]) =>
+      ({ party, ...profile, listSource: rulingList.source, listCheckedAt: rulingList.checkedAt })),
+    'Logo records': logos, 'Review queue': review, 'Imported parties': imported, 'Curated parties': curated,
+    'Country geography': geography.countries,
+    'Map context': () => Object.entries(geography).filter(([key]) => key !== 'countries').map(([key, value]) => ({ key, value })),
+    'Saved maps': state.maps, 'Local parties': state.custom,
+    'Local edits': state.overrides, Workspace: () => Object.entries(state).map(([key, value]) => ({ key, value })),
+  };
+  openDatabase({
+    Parties: () => partyTable(parties, { territories, chambers: seatData.chambers, favorites: new Set(state.favorites),
+      canonical: id => catalog.aliases.get(id) ?? id }),
+    PPDB: () => records(ppdbProfiles),
+    ...Object.fromEntries(Object.entries(collections).map(([name, data]) =>
+      [name, () => records(typeof data === 'function' ? data() : data)])),
+  }, party => {
+    databaseMode = true;
+    render();
+    if (party) partyPanel.reveal(party);
+  });
+}
+let pendingSave = null;
 let lastDeleted = null;
 let searchCache = null;
 let spotlight = null; // { key, label, test(unit, party) }: dims the rest of the map on screen
@@ -138,13 +179,7 @@ function rebuildCatalog() {
 
 function regionCountries(current) {
   const regionView = current?.settings?.region ?? 'world';
-  const base = geography.countries.filter(country => {
-    const cont = country.continent ?? 'EU';
-    if (regionView === 'europe') return cont === 'EU';
-    if (regionView === 'north-america') return cont === 'NA';
-    if (regionView === 'latin-america') return isLatinAmericaCountry(country);
-    return true;
-  });
+  const base = countriesInView(geography.countries, regionView);
   if (regionView === 'north-america') {
     const gl = geography.countries.find(c => c.id === 'DK')?.regions?.find(r => r.id === 'DK-GL');
     if (gl) return [...base, { ...gl, regions: [] }].sort((a, b) => sortNames.compare(a.name, b.name));
@@ -275,22 +310,29 @@ function warnUnsaved(event) {
 }
 
 async function persist() {
-  const sequence = ++saveNumber;
+  const attempt = {};
+  pendingSave = attempt;
   window.addEventListener('beforeunload', warnUnsaved);
   $('retry-save').hidden = true;
   $('save-status').removeAttribute('title');
   $('save-status').textContent = 'Saving…';
   try {
-    await store.save(state);
-    if (sequence !== saveNumber) return;
+    // A render can recenter the map while IndexedDB is still writing. Save
+    // that view only after success, unless a newer edit took over the save.
+    do {
+      attempt.layoutChanged = false;
+      await store.save(state);
+      if (attempt !== pendingSave) return;
+    } while (attempt.layoutChanged);
     window.removeEventListener('beforeunload', warnUnsaved);
     $('save-status').textContent = 'Saved locally';
   } catch (error) {
-    if (sequence !== saveNumber) return;
+    if (attempt !== pendingSave) return;
     $('retry-save').hidden = false;
     $('save-status').textContent = 'Save failed. Retry or save map JSON from Export map.';
     $('save-status').title = error?.message || 'Local storage unavailable';
   }
+  pendingSave = null;
 }
 
 function updateMap(change, redrawPanel = true) {
@@ -409,9 +451,7 @@ function renderPanel() {
   const seatsHere = !databaseMode && item && parliament.card(item.country, regional || isSeparate ? item.id : undefined);
   $('parliament-card').hidden = !seatsHere;
   $('parliament-card').replaceChildren(...(seatsHere ? [seatsHere] : []));
-  const unique = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto || databaseMode);
-  if (databaseMode) unique.push(...review.filter(party => !activeParty(party.id))
-    .map(party => enrichFromPpdb({ ...party, ...(logos[party.id] ?? {}) }, ppdb.get(party.id))));
+  const unique = databaseMode ? databaseParties() : [...new Set(catalog.parties.values())].filter(party => !party.mergedInto);
   if (!databaseMode && !item) {
     partyPanel.render({ territory: null, database: false, parties: [], favorites: [] });
     return;
@@ -1024,6 +1064,7 @@ function render(redrawPanel = true, pickingRegion = false) {
   }
   const colourMode = current.settings.colourMode ?? 'party';
   for (const btn of document.querySelectorAll('[data-colour-choice]')) {
+    btn.hidden = !colourModeAvailable(btn.dataset.colourChoice, regionView);
     btn.setAttribute('aria-pressed', String(btn.dataset.colourChoice === colourMode));
   }
   $('consolidate').checked = current.settings.consolidate;
@@ -1212,7 +1253,7 @@ mapActions.push(...[
 
 function buttonActions(attribute, prefix) {
   return [...document.querySelectorAll(`[${attribute}]`)].map(button => ({
-    title: prefix + button.textContent.trim(), detail: 'View', run: () => button.click(), available: () => true,
+    title: prefix + button.textContent.trim(), detail: 'View', run: () => button.click(), available: () => !button.hidden,
   }));
 }
 
@@ -1541,7 +1582,9 @@ function settingsFields() {
       const field = document.createElement(typeof type === 'object' ? 'select' : 'input');
       field.id = 'setting-' + key;
       if (typeof type === 'object') {
-        field.replaceChildren(...Object.entries(type).map(([id, name]) => new Option(name, id)));
+        field.replaceChildren(...Object.entries(type)
+          .filter(([id]) => key !== 'colourMode' || colourModeAvailable(id, config().settings.region))
+          .map(([id, name]) => new Option(name, id)));
       } else {
         field.type = type;
         if (type === 'text') field.maxLength = 160;
@@ -1735,7 +1778,13 @@ function bindEvents() {
         databaseMode = false;
         list.scrollTop = 0;
       }
-      updateMap(item => { item.settings.region = btn.dataset.regionChoice; });
+      updateMap(({ settings }) => {
+        settings.region = btn.dataset.regionChoice;
+        if (!colourModeAvailable(settings.colourMode, settings.region)) {
+          settings.colourMode = defaults.colourMode;
+          spotlight = null;
+        }
+      });
       map.resetView();
       toggleFinder(false);
     };
@@ -1932,7 +1981,7 @@ function bindEvents() {
     persist();
     render(false);
   };
-  $('open-db').onclick = () => { databaseMode = true; toggleFinder(false); render(); };
+  $('open-db').onclick = browseDatabase;
   if ($('random-party')) $('random-party').onclick = pickRandomPartyForActive;
   games = createGames({
     parties: catalogParties, territoryName: territoryNameForParty, showParty, toast: showToast,
@@ -2156,8 +2205,25 @@ function bindEvents() {
     updateMap(item => { delete item.styles[activeTerritory]; }, false);
     $('territory-dialog').close();
   };
+  const formatHelp = {
+    PNG: 'Keeps text and borders sharp. Use for slides or sharing at full resolution.',
+    SVG: 'Scale borders and text without losing detail. Embedded bitmap logos keep their original resolution.',
+    JPEG: 'Smaller files for sharing. Transparent areas are filled with white.',
+    WebP: 'Compact images for websites, with optional transparency.',
+    PDF: 'One page with a JPEG image of the map. Transparent areas are filled with white.',
+  };
+  function updateExportFormat() {
+    const format = $('export-format').value;
+    $('format-help').textContent = formatHelp[format];
+    $('quality-field').hidden = !['JPEG', 'WebP', 'PDF'].includes(format);
+    $('transparent-field').hidden = ['JPEG', 'PDF'].includes(format);
+    $('download-image').textContent = 'Download ' + format;
+    $('export-status').textContent = '';
+  }
+  $('export-format').onchange = updateExportFormat;
   $('open-export').onclick = () => {
     mapGame.stop();
+    updateExportFormat();
     const { width, height, transparent } = config().settings;
     $('export-width').value = width;
     $('export-height').value = height;
@@ -2188,8 +2254,13 @@ function bindEvents() {
     $('download-image').disabled = true;
     $('export-status').textContent = 'Preparing image…';
     try {
-      await exportMap(map.svg, { ...exportDimensions(), filename: config().name, format: $('export-format').value.toLowerCase() });
-      $('export-status').textContent = 'Map download started.';
+      const format = $('export-format').value;
+      await exportMap(map.svg, {
+        ...exportDimensions(), filename: config().name, format: format.toLowerCase(),
+        transparent: !$('transparent-field').hidden && $('export-transparent').checked,
+        quality: Number($('export-quality').value),
+      });
+      $('export-status').textContent = format + ' download started.';
       showToast('Map download started');
     } catch (error) {
       $('export-status').textContent = error.message;
@@ -2217,7 +2288,10 @@ function bindEvents() {
     for (const [territory, id] of Object.entries(item.selections)) item.selections[territory] = activeParty(id)?.id ?? id;
     exportJson({ version: 1, map: item, parties: selectedRecords() }, item.name);
   };
-  $('download-territories').onclick = () => exportTerritories(visibleTerritories(geography, config()), activeParty, config().name);
+  for (const [id, format] of [['download-territories', 'csv'], ['territories-json', 'json'], ['territories-md', 'md']]) {
+    $(id).onclick = () => exportTerritories(visibleTerritories(geography, config()), activeParty,
+      config().name, format, $('picked-only').checked);
+  }
   $('download-csv').onclick = () => exportSelectedParties(selectedRecords(), 'csv');
   $('download-parties').onclick = () => exportSelectedParties(selectedRecords(), 'json');
   $('import-map').onclick = () => $('import-file').click();
@@ -2322,6 +2396,7 @@ async function start() {
   curated.push(...coalitionRows);
   logos = localLogos.logos ?? localLogos;
   review = Array.isArray(candidates) ? candidates : candidates.parties ?? [];
+  ppdbProfiles = profiles;
   for (const row of profiles) {
     const candidate = ppdbCandidate(row);
     const target = reviewedIds.get(row.target || candidate.id) || row.target;
@@ -2334,9 +2409,18 @@ async function start() {
   }
   rebuildCatalog();
   const mapsMigrated = state.maps.map(migrateEuropartySelections).some(Boolean);
-  map = createMap($('map-canvas'), { geography, onSelect: selectOnMap, onViewChange(view) {
+  map = createMap($('map-canvas'), { geography, onSelect: selectOnMap, onViewChange(view, reason) {
     if (mapGame.active) return; // The game moves the map, but the saved view stays.
     config().view = view;
+    // The failed-save message can wrap the footer and resize the map. Retain
+    // the adjusted view for Retry without letting that resize retry the write.
+    if (reason === 'layout') {
+      if (pendingSave) {
+        pendingSave.layoutChanged = true;
+        return;
+      }
+      if (!$('retry-save').hidden) return;
+    }
     persist();
   } });
   partyPanel = createPartyPanel($('party-panel'), {
@@ -2367,7 +2451,7 @@ async function start() {
     },
     openRegion(regionId) { openTerritory(regionId); },
     clearRegion(regionId) { clearParty(territories.get(regionId)); },
-    openDatabase() { databaseMode = true; render(); },
+    openDatabase: browseDatabase,
     closeDatabase() { databaseMode = false; toggleFinder(false); render(); }
   });
   bindEvents();
