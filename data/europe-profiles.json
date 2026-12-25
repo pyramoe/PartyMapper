@@ -685,7 +685,7 @@
         "Gramoz Pashko"
       ],
       "headquarters": [
-        "Zhan D'Ark Boulevard"
+        "Tirana"
       ],
       "organizationType": "political party",
       "membership": {
@@ -1984,7 +1984,7 @@
         "Anton Reinthaller"
       ],
       "headquarters": [
-        "Josefstadt"
+        "Vienna"
       ],
       "formationPlaces": [
         "Vienna"
@@ -2454,7 +2454,7 @@
     "revision": 2469875545,
     "fields": {
       "headquarters": [
-        "Klagenfurt am Wörthersee"
+        "Klagenfurt"
       ],
       "organizationType": "political party",
       "aliases": [
@@ -4630,7 +4630,7 @@
     "revision": 2471652560,
     "fields": {
       "headquarters": [
-        "Brussels metropolitan area"
+        "Brussels"
       ],
       "organizationType": "Pirate Party",
       "founded": "2009-06-28",
@@ -5403,8 +5403,16 @@
         "ПП Движение Нашият Народ",
         "ПП Движение Нашият Град"
       ],
-      "website": "https://nnarod.bg/"
-    }
+      "website": "https://nnarod.bg/",
+      "leader": "Atanas Kalchev"
+    },
+    "sources": [
+      {
+        "label": "Wikidata (CC0) · leader",
+        "url": "https://www.wikidata.org/wiki/Q123733443",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "bg-dp": {
     "item": "Q903793",
@@ -5443,8 +5451,22 @@
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Movement_for_Social_Humanism",
         "https://bg.wikipedia.org/wiki/%D0%94%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B7%D0%B0_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B5%D0%BD_%D1%85%D1%83%D0%BC%D0%B0%D0%BD%D0%B8%D0%B7%D1%8A%D0%BC"
-      ]
-    }
+      ],
+      "position": "centre-left",
+      "color": "#D71921"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · position",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=173204169",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikidata (CC0) · color",
+        "url": "https://www.wikidata.org/wiki/Q1268539",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "bg-edinenie": {
     "fields": {
@@ -5469,8 +5491,22 @@
       ],
       "ideologies": [
         "Ecology"
-      ]
-    }
+      ],
+      "website": "http://ekoglasnost.bg",
+      "color": "#008B00"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (bg, CC BY-SA 4.0) · website",
+        "url": "https://bg.wikipedia.org/w/index.php?oldid=12593369",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikidata (CC0) · color",
+        "url": "https://www.wikidata.org/wiki/Q2058305",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "bg-entire-bulgaria": {
     "fields": {
@@ -5872,8 +5908,27 @@
   },
   "bg-podem": {
     "fields": {
-      "organizationType": "constituent of a joint electoral list"
-    }
+      "organizationType": "constituent of a joint electoral list",
+      "leader": "Hristofor Dochev",
+      "founded": "2018",
+      "headquarters": [
+        "Sofia"
+      ],
+      "website": "http://pp-podem.bg",
+      "color": "#FF6347"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (bg, CC BY-SA 4.0) · leader",
+        "url": "https://bg.wikipedia.org/w/index.php?oldid=12992664",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikidata (CC0) · color",
+        "url": "https://www.wikidata.org/wiki/Q130349063",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "bg-political-movement-social-democrats": {
     "item": "Q3326759",
@@ -8211,9 +8266,6 @@
     "item": "Q50948162",
     "revision": 2571895339,
     "fields": {
-      "headquarters": [
-        "Cyprus"
-      ],
       "aliases": [
         "Ένωσις Κυπρίων",
         "Kıbrıslılar Birliği"
@@ -9436,8 +9488,24 @@
       ],
       "wikipedia": [
         "https://cs.wikipedia.org/wiki/SPOLU"
+      ],
+      "leader": "Petr Fiala",
+      "headquarters": [
+        "Prague"
       ]
-    }
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (de, CC BY-SA 4.0) · leader",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=271235629",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (el, CC BY-SA 4.0) · headquarters",
+        "url": "https://el.wikipedia.org/w/index.php?oldid=11523994",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "cz-stan": {
     "item": "Q1586610",
@@ -10034,7 +10102,7 @@
     "revision": 2565485748,
     "fields": {
       "headquarters": [
-        "Konrad-Adenauer-Haus"
+        "Konrad-Adenauer-Haus, Berlin"
       ],
       "formationPlaces": [
         "Berlin"
@@ -11221,7 +11289,7 @@
         "Oskar Lafontaine"
       ],
       "headquarters": [
-        "Karl-Liebknecht-Haus"
+        "Karl-Liebknecht-Haus, Berlin"
       ],
       "formationPlaces": [
         "Berlin"
@@ -11689,9 +11757,6 @@
     "item": "Q15839584",
     "revision": 2549841050,
     "fields": {
-      "headquarters": [
-        "Bavaria"
-      ],
       "formationPlaces": [
         "Bamberg"
       ],
@@ -12304,8 +12369,30 @@
       ],
       "wikipedia": [
         "https://de.wikipedia.org/wiki/CDU%2FCSU"
+      ],
+      "leader": "Friedrich Merz, Markus Söder",
+      "founded": "1949-09-12",
+      "headquarters": [
+        "Berlin"
       ]
-    }
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · leader",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175475111",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (pl, CC BY-SA 4.0) · founded",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=80254802",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (pt, CC BY-SA 4.0) · headquarters",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=72291869",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "de-union-nicht-genug-uberdachten-lachelns-trotz": {
     "fields": {
@@ -12336,8 +12423,7 @@
     "revision": 2548546568,
     "fields": {
       "headquarters": [
-        "Berlin",
-        "Prenzlauer Berg"
+        "Berlin"
       ],
       "predecessors": [
         "The Social Liberals"
@@ -12531,7 +12617,7 @@
     "revision": 2515304589,
     "fields": {
       "headquarters": [
-        "Christiansborg Palace"
+        "Copenhagen"
       ],
       "organizationType": "political party",
       "founded": "1905-05-21",
@@ -12848,7 +12934,7 @@
     "revision": 2553183727,
     "fields": {
       "headquarters": [
-        "Christiansborg Palace"
+        "Copenhagen"
       ],
       "organizationType": "political party",
       "membership": {
@@ -12928,7 +13014,7 @@
     "revision": 2576237417,
     "fields": {
       "headquarters": [
-        "Studiestræde"
+        "Copenhagen"
       ],
       "organizationType": "political party",
       "membership": {
@@ -12966,7 +13052,7 @@
         "Aksel Larsen"
       ],
       "headquarters": [
-        "Christiansborg Palace"
+        "Copenhagen"
       ],
       "organizationType": "political party",
       "founded": "1959-02-15",
@@ -13836,7 +13922,7 @@
     "revision": 2549942924,
     "fields": {
       "headquarters": [
-        "Videbæk Municipality"
+        "Videbæk"
       ],
       "organizationType": "political party",
       "wikipedia": [
@@ -16774,7 +16860,7 @@
     "revision": 2548548939,
     "fields": {
       "headquarters": [
-        "Dietmannsried Municipality"
+        "Dietmannsried"
       ],
       "organizationType": "political party",
       "membership": {
@@ -17612,7 +17698,7 @@
     "revision": 2528883407,
     "fields": {
       "headquarters": [
-        "Casal Socialista Joan Reventós"
+        "Barcelona"
       ],
       "formationPlaces": [
         "Barcelona"
@@ -17718,7 +17804,7 @@
     "revision": 2560419374,
     "fields": {
       "headquarters": [
-        "calle de Martín de Vargas"
+        "Madrid"
       ],
       "organizationType": "political party in Spain",
       "aliases": [
@@ -17816,7 +17902,7 @@
         "Jean Arthuis"
       ],
       "headquarters": [
-        "6th arrondissement of Paris"
+        "Paris"
       ],
       "organizationType": "political party",
       "aliases": [
@@ -17902,7 +17988,7 @@
     "revision": 2584480180,
     "fields": {
       "headquarters": [
-        "rue de Grenelle"
+        "Paris"
       ],
       "formationPlaces": [
         "Paris"
@@ -17940,7 +18026,7 @@
     "revision": 2556384905,
     "fields": {
       "headquarters": [
-        "rue Quentin-Bauchart"
+        "Paris"
       ],
       "organizationType": "political party",
       "aliases": [
@@ -18105,7 +18191,7 @@
         "Édouard Philippe"
       ],
       "headquarters": [
-        "8th arrondissement of Paris"
+        "Paris"
       ],
       "organizationType": "political party",
       "wikipedia": [
@@ -18150,7 +18236,7 @@
         "Hendrik Davi"
       ],
       "headquarters": [
-        "rue Paul-Belmondo"
+        "Paris"
       ],
       "splitFrom": [
         "La France insoumise"
@@ -18281,7 +18367,7 @@
         "François Bayrou"
       ],
       "headquarters": [
-        "rue de l'Université"
+        "Paris"
       ],
       "organizationType": "political party",
       "membership": {
@@ -18316,7 +18402,7 @@
         "Jean-Pierre Chevènement"
       ],
       "headquarters": [
-        "avenue de Corbera"
+        "Paris"
       ],
       "formationPlaces": [
         "Paris"
@@ -18424,7 +18510,7 @@
         "Jean-Luc Mélenchon"
       ],
       "headquarters": [
-        "rue Doudeauville"
+        "Paris"
       ],
       "formationPlaces": [
         "Paris"
@@ -18498,7 +18584,7 @@
         "Diana Filippova"
       ],
       "headquarters": [
-        "rue de l'Encheval"
+        "Paris"
       ],
       "organizationType": "political party",
       "wikipedia": [
@@ -18571,8 +18657,7 @@
     "revision": 2556385191,
     "fields": {
       "headquarters": [
-        "Paris",
-        "place de Valois"
+        "Paris"
       ],
       "formationPlaces": [
         "Paris"
@@ -18729,7 +18814,7 @@
     "revision": 2557758534,
     "fields": {
       "headquarters": [
-        "place du Palais-Bourbon"
+        "Paris"
       ],
       "splitFrom": [
         "The Republicans"
@@ -18769,7 +18854,7 @@
     "revision": 2343057044,
     "fields": {
       "headquarters": [
-        "rue de Berri"
+        "Paris"
       ],
       "splitFrom": [
         "Union for a Popular Movement"
@@ -18870,7 +18955,7 @@
     "revision": 2549971867,
     "fields": {
       "headquarters": [
-        "United Kingdom"
+        "London"
       ],
       "formationPlaces": [
         "London"
@@ -20742,7 +20827,7 @@
         "Māris Možvillo"
       ],
       "headquarters": [
-        "Brāļu Kaudzīšu Street"
+        "Riga"
       ],
       "organizationType": "political party"
     }
@@ -23067,7 +23152,7 @@
     "revision": 2539826555,
     "fields": {
       "headquarters": [
-        "Kızılay, Çankaya"
+        "Ankara"
       ],
       "organizationType": "political party",
       "wikipedia": [
@@ -23475,13 +23560,21 @@
         "https://eu.wikipedia.org/wiki/Alternatiba_(alderdia)"
       ],
       "leader": "Oskar Matute (spokesperson)",
-      "leaderAsOf": "2026-03-31"
+      "leaderAsOf": "2026-03-31",
+      "founders": [
+        "Oskar Matute"
+      ]
     },
     "sources": [
       {
         "label": "Wikipedia (es) · Alternatiba",
         "url": "https://es.wikipedia.org/w/index.php?oldid=172763300",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (ca, CC BY-SA 4.0) · founders",
+        "url": "https://ca.wikipedia.org/w/index.php?oldid=39283216",
+        "checkedAt": "2026-12-25"
       }
     ]
   },
@@ -23597,8 +23690,19 @@
         "Environmentalism",
         "Progressivism",
         "Sovereigntism"
-      ]
-    }
+      ],
+      "headquarters": [
+        "Palma de Mallorca"
+      ],
+      "color": "#84BC87"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · headquarters",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176884456",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-aralar": {
     "item": "Q625556",
@@ -23656,8 +23760,16 @@
       "aliases": [
         "Convocatoria por Asturies",
         "Convocatòria per Astúries"
-      ]
-    }
+      ],
+      "leader": "Ovidio Zapico González"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · leader",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174535642",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-asturian-andecha": {
     "item": "Q3293760",
@@ -23723,8 +23835,16 @@
       "ideologies": [
         "Progressivism",
         "Social democracy"
-      ]
-    }
+      ],
+      "color": "#FFAA01"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · color",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=168176154",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-authentic-phalanx": {
     "item": "Q3780794",
@@ -24029,8 +24149,34 @@
     "fields": {
       "relatedTerritories": [
         "FR"
-      ]
-    }
+      ],
+      "leader": "Artur Mas",
+      "founders": [
+        "Jordi Pujol"
+      ],
+      "founded": "1974-11-17",
+      "headquarters": [
+        "Barcelona"
+      ],
+      "position": "centre-right"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (eu, CC BY-SA 4.0) · leader",
+        "url": "https://eu.wikipedia.org/w/index.php?oldid=9675873",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (pt, CC BY-SA 4.0) · founders",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=70546574",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175691774",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-cdg": {
     "item": "Q3395246",
@@ -24090,8 +24236,16 @@
     "item": "Q116701003",
     "revision": 2558456133,
     "fields": {
-      "organizationType": "political party in Spain"
-    }
+      "organizationType": "political party in Spain",
+      "founded": "2021-10-15"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175158871",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-cha": {
     "item": "Q1089640",
@@ -24445,8 +24599,17 @@
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Regionalist_Convergence_of_Extremadura",
         "https://es.wikipedia.org/wiki/Convergencia_Regionalista_de_Extremadura"
-      ]
-    }
+      ],
+      "leader": "Tomás Martín Tamayo",
+      "color": "#808080"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · leader",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=166290341",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-crs": {
     "item": "Q5678936",
@@ -24831,8 +24994,18 @@
         "https://ca.wikipedia.org/wiki/Endavant",
         "https://eu.wikipedia.org/wiki/Endavant"
       ],
-      "position": "far-left"
-    }
+      "position": "far-left",
+      "headquarters": [
+        "Barcelona"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · headquarters",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174655351",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-ene": {
     "item": "Q3324171",
@@ -25126,8 +25299,16 @@
       },
       "aliases": [
         "Per Àvila"
-      ]
-    }
+      ],
+      "founded": "2019-01"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=172533751",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-foro": {
     "item": "Q1437906",
@@ -25248,8 +25429,17 @@
       "wikipedia": [
         "https://es.wikipedia.org/wiki/Geroa_Socialverdes",
         "https://eu.wikipedia.org/wiki/Geroa_Nafarroako_Sozialberdeak_Europan"
-      ]
-    }
+      ],
+      "leader": "Pablo Azcona Molinet",
+      "color": "#568203"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · leader",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=169346793",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-gil": {
     "item": "Q1550907",
@@ -25790,8 +25980,16 @@
       "headquarters": [
         "Palma de Mallorca"
       ],
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "leader": "Gabriel Barceló"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (ast, CC BY-SA 4.0) · leader",
+        "url": "https://ast.wikipedia.org/w/index.php?oldid=4836024",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-mgs": {
     "item": "Q3297904",
@@ -26759,7 +26957,7 @@
         "Sabino Arana"
       ],
       "headquarters": [
-        "Sabin Etxea"
+        "Sabin Etxea, Bilbao"
       ],
       "organizationType": "Basque political party",
       "aliases": [
@@ -26923,8 +27121,16 @@
         "https://en.wikipedia.org/wiki/Extremaduran_Regionalist_Party",
         "https://es.wikipedia.org/wiki/Partido_Regionalista_Extreme%C3%B1o",
         "https://ca.wikipedia.org/wiki/Partido_Regionalista_Extreme%C3%B1o"
-      ]
-    }
+      ],
+      "color": "#808080"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · color",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=162898196",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-primeira-linha": {
     "item": "Q3313953",
@@ -27083,7 +27289,7 @@
         "Pablo Iglesias Posse"
       ],
       "headquarters": [
-        "calle de Ferraz"
+        "Madrid"
       ],
       "formationPlaces": [
         "Casa Labra"
@@ -27427,16 +27633,21 @@
       "aliases": [
         "Sòria Ja!",
         "Soria Orain!"
-      ]
-    }
+      ],
+      "founded": "2001-01"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176612233",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-sortu": {
     "item": "Q2740895",
     "revision": 2580718192,
     "fields": {
-      "headquarters": [
-        "Spain"
-      ],
       "organizationType": "political party",
       "wikipedia": [
         "https://es.wikipedia.org/wiki/Sortu",
@@ -27450,7 +27661,7 @@
     "revision": 2424377735,
     "fields": {
       "headquarters": [
-        "calle de Bravo Murillo"
+        "Madrid"
       ],
       "organizationType": "political party in Spain",
       "founded": "2003-04-21",
@@ -27543,8 +27754,16 @@
       "aliases": [
         "Sumar-En Comú Podem",
         "Sumar Galicia"
-      ]
-    }
+      ],
+      "leader": "Yolanda Díaz"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · leader",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176876619",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-syndicalist-party": {
     "item": "Q3121556",
@@ -27867,8 +28086,16 @@
         "Barcelona"
       ],
       "organizationType": "political party in Catalonia",
-      "founded": "2017-06-19"
-    }
+      "founded": "2017-06-19",
+      "leader": "Helena Isábal"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · leader",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=172460538",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "es-unity-of-the-people": {
     "item": "Q3753791",
@@ -27894,12 +28121,18 @@
       "organizationType": "electoral alliance",
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Canarian_People's_Unity"
-      ]
+      ],
+      "website": "https://unidadpueblocanario.org/"
     },
     "sources": [
       {
         "label": "Wikipedia · organization type",
         "url": "https://en.wikipedia.org/wiki/Canarian_People's_Unity"
+      },
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · website",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176839271",
+        "checkedAt": "2026-12-25"
       }
     ]
   },
@@ -28047,7 +28280,8 @@
       ],
       "leader": "Natxo Serra Frontela, Cristina Rodríguez",
       "leaderAsOf": "2026-12-01",
-      "color": "#42BD6A"
+      "color": "#42BD6A",
+      "founded": "2014-10"
     },
     "sources": [
       {
@@ -28059,6 +28293,11 @@
         "label": "Wikipedia (es) · Verds (Comunidad Valenciana)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=175832425",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (fr, CC BY-SA 4.0) · founded",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=237030587",
+        "checkedAt": "2026-12-25"
       }
     ]
   },
@@ -28090,7 +28329,7 @@
         "Ignacio Camuñas Solís"
       ],
       "headquarters": [
-        "calle del Bambú"
+        "Madrid"
       ],
       "organizationType": "political party in Spain",
       "founded": "2013-12-14",
@@ -29508,12 +29747,18 @@
       "organizationType": "electoral alliance",
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Federation_of_the_Republican_Left"
-      ]
+      ],
+      "position": "left"
     },
     "sources": [
       {
         "label": "Wikipedia · organization type",
         "url": "https://en.wikipedia.org/wiki/Federation_of_the_Republican_Left"
+      },
+      {
+        "label": "Wikidata (CC0) · position",
+        "url": "https://www.wikidata.org/wiki/Q111782119",
+        "checkedAt": "2026-12-25"
       }
     ]
   },
@@ -29822,7 +30067,7 @@
         "Jean-Luc Mélenchon"
       ],
       "headquarters": [
-        "passage Dubail"
+        "Paris"
       ],
       "organizationType": "political party",
       "membership": {
@@ -29892,7 +30137,7 @@
         "Nicolas Sarkozy"
       ],
       "headquarters": [
-        "rue de Vaugirard"
+        "Paris"
       ],
       "formationPlaces": [
         "Paris"
@@ -30571,7 +30816,7 @@
         "François Mitterrand"
       ],
       "headquarters": [
-        "France"
+        "Ivry-sur-Seine"
       ],
       "formationPlaces": [
         "Alfortville"
@@ -30781,7 +31026,7 @@
         "Alain Jamet"
       ],
       "headquarters": [
-        "16th arrondissement of Paris"
+        "Paris"
       ],
       "organizationType": "political party",
       "founded": "1972-10-27",
@@ -31136,7 +31381,7 @@
         "François Asselineau"
       ],
       "headquarters": [
-        "rue Érard"
+        "Paris"
       ],
       "formationPlaces": [
         "Paris"
@@ -31707,7 +31952,7 @@
         "Robert Peel"
       ],
       "headquarters": [
-        "Conservative Campaign Headquarters"
+        "Conservative Campaign Headquarters, London"
       ],
       "formationPlaces": [
         "London"
@@ -32317,7 +32562,7 @@
     "revision": 2581011423,
     "fields": {
       "headquarters": [
-        "City of Westminster"
+        "London"
       ],
       "formationPlaces": [
         "London"
@@ -32767,8 +33012,26 @@
     "fields": {
       "relatedTerritories": [
         "IE"
-      ]
-    }
+      ],
+      "leader": "Stephen Murney",
+      "founded": "2016-09-24",
+      "headquarters": [
+        "Derry"
+      ],
+      "position": "far-left"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (de, CC BY-SA 4.0) · leader",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=267283504",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176743466",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "gb-nir-socialist-democracy": {
     "fields": {
@@ -33764,7 +34027,7 @@
     "revision": 2515924325,
     "fields": {
       "headquarters": [
-        "Clapham"
+        "London"
       ],
       "organizationType": "political party",
       "aliases": [
@@ -36365,7 +36628,7 @@
     "fields": {
       "organizationType": "political party",
       "headquarters": [
-        "Athens (formerly)"
+        "Athens"
       ]
     },
     "sources": [
@@ -36731,8 +36994,24 @@
       "founded": "2015-01-03",
       "aliases": [
         "ΚΙ.ΔΗ.ΣΟ."
+      ],
+      "leader": "Giorgos Papandreou",
+      "headquarters": [
+        "Athens"
       ]
-    }
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (de, CC BY-SA 4.0) · leader",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=266992694",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (el, CC BY-SA 4.0) · headquarters",
+        "url": "https://el.wikipedia.org/w/index.php?oldid=11883075",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "gr-na": {
     "item": "Q123688546",
@@ -39054,7 +39333,6 @@
     "revision": 2570305753,
     "fields": {
       "headquarters": [
-        "Budapest District XI",
         "Budapest"
       ],
       "successors": [
@@ -40084,8 +40362,31 @@
     "fields": {
       "relatedTerritories": [
         "GB"
-      ]
-    }
+      ],
+      "leader": "Proinsias De Rossa",
+      "founded": "1992-03-28",
+      "headquarters": [
+        "Dublin"
+      ],
+      "position": "left"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (es, CC BY-SA 4.0) · leader",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=168612445",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikidata (CC0) · founded",
+        "url": "https://www.wikidata.org/wiki/Q1185856",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (it, CC BY-SA 4.0) · headquarters",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=147285161",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "ie-democratic-socialist-party": {
     "item": "Q471405",
@@ -40465,8 +40766,16 @@
       ],
       "organizationType": "political party",
       "founded": "2016-09",
-      "position": "far-left"
-    }
+      "position": "far-left",
+      "leader": "Stephen Murney"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (de, CC BY-SA 4.0) · leader",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=267283504",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "ie-sd": {
     "item": "Q20682633",
@@ -44455,7 +44764,7 @@
     "revision": 2557636626,
     "fields": {
       "headquarters": [
-        "Via del Governo vecchio (Rome)"
+        "Rome"
       ],
       "organizationType": "political party",
       "wikipedia": [
@@ -50069,8 +50378,19 @@
       "aliases": [
         "Alternative",
         "Алтернатива"
+      ],
+      "leader": "Zekjirija Ibrahimi",
+      "headquarters": [
+        "Skopje"
       ]
-    }
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (mk, CC BY-SA 4.0) · leader",
+        "url": "https://mk.wikipedia.org/w/index.php?oldid=5469962",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "mk-besa-movement": {
     "item": "Q19604442",
@@ -50084,8 +50404,25 @@
       "founded": "2014-11",
       "aliases": [
         "Движење Беса"
-      ]
-    }
+      ],
+      "leader": "Bilal Kasami",
+      "headquarters": [
+        "Skopje"
+      ],
+      "position": "centre-right"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (mk, CC BY-SA 4.0) · leader",
+        "url": "https://mk.wikipedia.org/w/index.php?oldid=5511673",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (fr, CC BY-SA 4.0) · position",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=236974477",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "mk-bosniak-people-s-party": {
     "fields": {
@@ -50282,7 +50619,7 @@
     "revision": 2513367363,
     "fields": {
       "headquarters": [
-        "Čair Municipality"
+        "Skopje"
       ],
       "formationPlaces": [
         "Skopje"
@@ -52411,7 +52748,7 @@
     "revision": 2548330770,
     "fields": {
       "headquarters": [
-        "Oslo Municipality"
+        "Oslo"
       ],
       "founded": "2015-03",
       "wikipedia": [
@@ -52473,7 +52810,7 @@
         "Anders Lange"
       ],
       "headquarters": [
-        "Karl Johans gate"
+        "Oslo"
       ],
       "organizationType": "political party",
       "membership": {
@@ -52951,7 +53288,7 @@
     "revision": 2585092406,
     "fields": {
       "headquarters": [
-        "Akersgata"
+        "Oslo"
       ],
       "predecessors": [
         "Norsk Landmandsforbund"
@@ -53031,7 +53368,7 @@
     "revision": 2585092413,
     "fields": {
       "headquarters": [
-        "Venstres Hus"
+        "Oslo"
       ],
       "predecessors": [
         "Bondevennene"
@@ -53647,8 +53984,24 @@
         "Modern Poland",
         "NowoczesnaPL",
         "Nowoczesna Ryszarda Petru"
+      ],
+      "leader": "Adam Szłapka",
+      "headquarters": [
+        "Warsaw"
       ]
-    }
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (de, CC BY-SA 4.0) · leader",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=270030794",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (pl, CC BY-SA 4.0) · headquarters",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=81399772",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "pl-national-catholic-movement": {
     "item": "Q751684",
@@ -53922,8 +54275,7 @@
         "Ludwik Dorn"
       ],
       "headquarters": [
-        "Warsaw",
-        "84 Nowogrodzka Street in Warsaw"
+        "Warsaw"
       ],
       "predecessors": [
         "Solidarity Electoral Action"
@@ -53998,8 +54350,20 @@
     "item": "Q73386729",
     "revision": 2555068359,
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "leader": "Barbara Nowacka",
+      "founded": "2016-02-20",
+      "headquarters": [
+        "Warsaw"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (pl, CC BY-SA 4.0) · leader",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=80916223",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "pl-polish-left": {
     "item": "Q1768291",
@@ -54009,7 +54373,7 @@
         "Leszek Miller"
       ],
       "headquarters": [
-        "Krakowskie Przedmieście Street"
+        "Warsaw"
       ],
       "splitFrom": [
         "Democratic Left Alliance"
@@ -54112,7 +54476,7 @@
         "Szymon Hołownia"
       ],
       "headquarters": [
-        "Warecka Street"
+        "Warsaw"
       ],
       "organizationType": "political movement",
       "membership": {
@@ -54558,7 +54922,7 @@
     "revision": 2550457140,
     "fields": {
       "headquarters": [
-        "Nowy Świat Street"
+        "Warsaw"
       ],
       "organizationType": "political party",
       "aliases": [
@@ -54598,8 +54962,16 @@
     "item": "Q124749032",
     "revision": 2399042057,
     "fields": {
-      "organizationType": "political coalition"
-    }
+      "organizationType": "political coalition",
+      "founded": "2014-07-19"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia (pl, CC BY-SA 4.0) · founded",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=79971708",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   },
   "pl-up": {
     "item": "Q1506868",
@@ -55936,7 +56308,7 @@
     "fields": {
       "qid": "Q130225247",
       "headquarters": [
-        "Sector 5"
+        "Bucharest"
       ],
       "organizationType": "political party",
       "founded": "2023-12",
@@ -56394,7 +56766,7 @@
     "revision": 2577698831,
     "fields": {
       "headquarters": [
-        "Sector 1"
+        "Bucharest"
       ],
       "predecessors": [
         "Party of Social Democracy in Romania",
@@ -56760,8 +57132,7 @@
         "Nicușor Dan"
       ],
       "headquarters": [
-        "Bucharest",
-        "Sector 5"
+        "Bucharest"
       ],
       "predecessors": [
         "Liberty, Unity and Solidarity Party",
@@ -61595,7 +61966,7 @@
     "revision": 2581538718,
     "fields": {
       "headquarters": [
-        "Gamla stan"
+        "Stockholm"
       ],
       "organizationType": "political party",
       "aliases": [
@@ -61675,9 +62046,6 @@
     "item": "Q4701882",
     "revision": 2555632110,
     "fields": {
-      "headquarters": [
-        "Internet"
-      ],
       "organizationType": "political party"
     }
   },
@@ -61818,7 +62186,7 @@
     "revision": 2555631755,
     "fields": {
       "headquarters": [
-        "Vasagatan"
+        "Stockholm"
       ],
       "organizationType": "political party"
     }
@@ -61906,7 +62274,7 @@
     "revision": 2565857998,
     "fields": {
       "headquarters": [
-        "Stora Nygatan"
+        "Stockholm"
       ],
       "organizationType": "political party",
       "membership": {
@@ -61957,7 +62325,7 @@
     "revision": 2558898026,
     "fields": {
       "headquarters": [
-        "Gamla stan"
+        "Stockholm"
       ],
       "organizationType": "political party",
       "membership": {
@@ -62298,7 +62666,7 @@
     "revision": 2556240515,
     "fields": {
       "headquarters": [
-        "Kungsgatan"
+        "Stockholm"
       ],
       "organizationType": "political party",
       "membership": {
@@ -62693,7 +63061,7 @@
     "revision": 2553403426,
     "fields": {
       "headquarters": [
-        "Šubičeva ulica"
+        "Ljubljana"
       ],
       "organizationType": "political party",
       "wikipedia": [
@@ -63829,7 +64197,7 @@
         "Andrej Kiska"
       ],
       "headquarters": [
-        "Ružinov"
+        "Bratislava"
       ],
       "formationPlaces": [
         "Banská Bystrica"
@@ -64689,7 +65057,7 @@
         "Mustafa Kemal Atatürk"
       ],
       "headquarters": [
-        "Çankaya"
+        "Ankara"
       ],
       "formationPlaces": [
         "Ankara"
@@ -64791,7 +65159,7 @@
     "revision": 2353214883,
     "fields": {
       "headquarters": [
-        "Balgat"
+        "Ankara"
       ],
       "predecessors": [
         "Peace and Democracy Party"
@@ -64907,7 +65275,7 @@
         "Ali Babacan"
       ],
       "headquarters": [
-        "Çankaya"
+        "Ankara"
       ],
       "formationPlaces": [
         "Ankara"
@@ -64992,7 +65360,7 @@
     "revision": 2507089120,
     "fields": {
       "headquarters": [
-        "Çankaya"
+        "Ankara"
       ],
       "predecessors": [
         "True Path Party"
@@ -65153,7 +65521,7 @@
     "revision": 2550086438,
     "fields": {
       "headquarters": [
-        "Çankaya"
+        "Ankara"
       ],
       "formationPlaces": [
         "Ankara"
@@ -65204,12 +65572,18 @@
       "organizationType": "electoral alliance",
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Peoples'_Democratic_Congress"
-      ]
+      ],
+      "website": "http://www.halklarindemokratikkongresi.net/"
     },
     "sources": [
       {
         "label": "Wikipedia · organization type",
         "url": "https://en.wikipedia.org/wiki/Peoples'_Democratic_Congress"
+      },
+      {
+        "label": "Wikipedia (tr, CC BY-SA 4.0) · website",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38766033",
+        "checkedAt": "2026-12-25"
       }
     ]
   },
@@ -65286,7 +65660,7 @@
     "revision": 2539827720,
     "fields": {
       "headquarters": [
-        "Çankaya"
+        "Ankara"
       ],
       "formationPlaces": [
         "Ankara"
@@ -65377,7 +65751,7 @@
         "Meral Akşener"
       ],
       "headquarters": [
-        "Çankaya"
+        "Ankara"
       ],
       "formationPlaces": [
         "Ankara"

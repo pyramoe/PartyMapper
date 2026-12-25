@@ -734,7 +734,7 @@ const CA_PROVINCIAL = [
   { id: 'ca-on-fcp', country: 'CA', regions: ['CA-ON'], nativeName: 'Family Coalition Party of Ontario', abbreviation: 'FCP', color: '#6B21A8', founded: '1987', position: 'right', ideologies: ['Social conservatism'] },
 
   // --- PRINCE EDWARD ISLAND (CA-PE) ---
-  { id: 'ca-pe-island', country: 'CA', regions: ['CA-PE'], nativeName: 'Island Party of Prince Edward Island', abbreviation: 'IP', color: '#0369A1', founded: '2022', position: 'right', ideologies: ['Populism'] },
+  { id: 'ca-pe-island', country: 'CA', regions: ['CA-PE'], nativeName: 'Island Party of Prince Edward Island', abbreviation: 'IP', color: '#0369A1', founded: '2010-03-05', position: 'right', ideologies: ['Populism'] },
 
   // --- QUEBEC (CA-QC) ---
   { id: 'ca-qc-caq', country: 'CA', regions: ['CA-QC'], nativeName: 'Coalition Avenir Québec', abbreviation: 'CAQ', color: '#00A6E2', founded: '2011', position: 'centre-right', ideologies: ['Quebec nationalism', 'Autonomism', 'Conservatism'], website: 'https://coalitionavenirquebec.org/', wikipedia: 'https://en.wikipedia.org/wiki/Coalition_Avenir_Qu%C3%A9bec', qid: 'Q2348226' },
@@ -3634,11 +3634,27 @@ const country = args[0]?.match(/^--country=([A-Z]{2})$/)?.[1];
 if (args.length && (!country || args.length !== 1)) {
   throw new Error('Usage: node scripts/build-north-america.mjs [--country=XX]');
 }
-let all = generated;
+const existing = JSON.parse(await fs.readFile(catalogUrl, 'utf8'));
+const previous = new Map(existing.map(party => [party.id, party]));
+
+// Researched fields, sources and earlier election results were added to the catalog directly.
+function keepResearch(party) {
+  const old = previous.get(party.id);
+  if (!old) return party;
+  const urls = new Set((party.sources ?? []).map(source => source.url));
+  const elections = new Set((party.results ?? []).map(row => `${row.date}|${row.scope}`));
+  const results = [...(party.results ?? []), ...(old.results ?? []).filter(row => !elections.has(`${row.date}|${row.scope}`))];
+  return {
+    ...old, ...party,
+    ...(results.length ? { results } : {}),
+    sources: [...(party.sources ?? []), ...(old.sources ?? []).filter(source => !urls.has(source.url))],
+  };
+}
+
+let all = generated.map(keepResearch);
 if (country) {
-  const updated = generated.filter(party => party.country === country);
+  const updated = all.filter(party => party.country === country);
   if (!updated.length) throw new Error(`No generated parties for ${country}.`);
-  const existing = JSON.parse(await fs.readFile(catalogUrl, 'utf8'));
   const replacedIds = new Set(updated.map(party => party.id));
   all = [...existing.filter(party => !replacedIds.has(party.id)), ...updated];
 }

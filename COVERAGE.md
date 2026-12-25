@@ -1,5 +1,33 @@
 # Party data coverage
 
+## NATO, OECD and EU countries, 25 December 2026
+
+6,859 parties, alliances and caucuses in 46 countries, without the communist parties. Entries still without a value, with the number before this work in brackets:
+
+| Field | 849 with seats | 2,122 others that operate (2,183 before) | 3,888 ended (3,829 before) |
+|---|---|---|---|
+| Leader | 40 (63) | 677 (892) | 1,477 (1,981) |
+| Founded | 30 (30) | 379 (448) | 401 (456) |
+| Founders | 390 (435) | 1,637 (1,803) | 2,877 (3,060) |
+| Headquarters | 107 (149) | 1,111 (1,340) | 2,138 (2,441) |
+| Website | 64 (64) | 866 (971) | 3,568 (3,713) |
+| Position | 50 (51) | 767 (828) | 1,542 (1,793) |
+| Election results | 153 (196) | 1,483 (1,832) | 2,073 (2,686) |
+| Logo | 11 (11) | 720 (781) | 2,059 (2,119) |
+| End date | | | 766 (861) |
+
+With seats and still incomplete:
+
+- **No leader**: `au-ca`, `au-community-strong`, `au-lib-moderates`, `au-lib-national-right`, `de-sozialistische-linke`, `epm-be-uf`, `epm-fr-lapres`, `epm-gb-nild`, `epm-ie-il`, `epm-it-adc`, `epm-mk-zhg`, `es-sa-unio-de-formentera`, `fi-for-aland`, `gb-new-conservatives`, `gb-nrg`, `hr-restart-coalition`, `hu-cikosz`, `hu-csongradi-ukranok`, `hu-horue`, `hu-hrvati-horvatok`, `hu-krug`, `hu-muke-egyseg`, `hu-nova-hvylja`, `hu-ormeny-kulturalis-kozpont`, `hu-osszefogas-romanokert`, `hu-roma-polgarjogi-mozgalom-baz`, `hu-romanok-kozos-lista`, `hu-szegedi-szerb-kozosseg`, `hu-szent-adalbert`, `hu-szerb-kultura-sport`, `hu-szlovakok-kozos-lista`, `hu-zora`, `it-fedriga-presidente`, `it-onda`, `it-open-fvg`, `it-uniti-per-todde`, `me-snp-demos`, `no-flyttsamelista`, `si-nsf`, `us-squad`.
+- **No founding date**: `au-labor-left`, `au-labor-right`, `au-lib-centre-right`, `au-lib-moderates`, `au-lib-national-right`, `gb-crossbenchers`, `hu-cikosz`, `hu-csongradi-ukranok`, `hu-gorog-beloiannisz-diaspora`, `hu-gorog-ifjusagi-egyesulet`, `hu-hrvati-horvatok`, `hu-krug`, `hu-mrosz`, `hu-muke-egyseg`, `hu-nova-hvylja`, `hu-ormeny-kulturalis-kozpont`, `hu-osszefogas-romanokert`, `hu-polonia-nova-bem-derenk`, `hu-roma-polgarjogi-mozgalom-baz`, `hu-romanok-kozos-lista`, `hu-syllogos-csongrad`, `hu-szegedi-szerb-kozosseg`, `hu-szent-adalbert`, `hu-szerb-kultura-sport`, `hu-szlovakok-kozos-lista`, `it-fedriga-presidente`, `it-onda`, `it-open-fvg`, `me-snp-demos`, `mk-for-a-european-future`.
+- **No position**: `epm-gb-pow`, `epm-me-sep`, `es-pirates-of-catalonia`, `fr-un-altra-strada`, `gb-crossbenchers`, `hu-bolgarok-egyesulete`, `hu-cikosz`, `hu-csongradi-ukranok`, `hu-emnosz`, `hu-gorog-beloiannisz-diaspora`, `hu-gorog-ifjusagi-egyesulet`, `hu-horue`, `hu-horvatok-szovetsege`, `hu-hrvati-horvatok`, `hu-krug`, `hu-mrosz`, `hu-muke-egyseg`, `hu-nova-hvylja`, `hu-ormeny-kulturalis-kozpont`, `hu-osszefogas-romanokert`, `hu-polonia-nova-bem-derenk`, `hu-roma-polgarjogi-mozgalom-baz`, `hu-romanok-kozos-lista`, `hu-syllogos-csongrad`, `hu-szegedi-szerb-kozosseg`, `hu-szent-adalbert`, `hu-szerb-kultura-sport`, `hu-szlovakok-kozos-lista`, `hu-szlovenek-szovetsege`, `hu-zora`, `it-controcorrente-sicilia`, `it-fedriga-presidente`, `it-onda`, `it-open-fvg`, `it-uniti-per-todde`, `jp-okinawa-no-kaze`, `me-snp-demos`, `mk-lsh`, `no-flyttsamelista`, `no-nkf`, `no-nsr`, `no-samealbmot`, `ro-upr`, `se-guovssonasti`, `se-jakt-och-fiskesamerna`, `se-landspartiet-svenska-samer`, `se-min-geaidnu`, `se-samelandspartiet`, `se-samerna`, `se-vuovdega`.
+- **No website**: `au-labor-left`, `au-labor-right`, `au-lib-centre-right`, `au-lib-moderates`, `au-lib-national-right`, `ca-senate-centrist-coalition`, `co-creemos`, `cr-cac`, `epm-al-nsb`, `epm-fr-pnc`, `epm-it-civicatn`, `epm-it-vdaaperta`, `epm-it-vita`, `epm-me-civis`, `es-comuns-sumar`, `fi-for-aland`, `fr-peyi-a`, `fr-rezistans-egalite`, `fr-un-altra-strada`, `gb-campaign-group`, `gb-common-sense`, `gb-crossbenchers`, `gb-erg`, `gb-new-conservatives`, `gb-nrg`, `gb-one-nation`, `gb-tulo-mps`, `hu-bolgarok-egyesulete`, `hu-cikosz`, `hu-csongradi-ukranok`, `hu-fidesz-kdnp`, `hu-gorog-beloiannisz-diaspora`, `hu-gorog-ifjusagi-egyesulet`, `hu-hrvati-horvatok`, `hu-krug`, `hu-muke-egyseg`, `hu-nova-hvylja`, `hu-ormeny-kulturalis-kozpont`, `hu-osszefogas-romanokert`, `hu-roma-polgarjogi-mozgalom-baz`, `hu-romanok-kozos-lista`, `hu-syllogos-csongrad`, `hu-szegedi-szerb-kozosseg`, `hu-szerb-kultura-sport`, `hu-szlovakok-kozos-lista`, `il-homat-torat-yisrael`, `il-utj`, `it-alleanza-sardegna`, `it-autonomies-group`, `it-onda`, `it-open-fvg`, `it-sardegna-20venti`, `it-uniti-per-todde`, `jp-okinawa-no-kaze`, `jp-shikokai`, `me-albanian-forum`, `me-snp-demos`, `me-zbcg`, `mk-for-a-european-future`, `mk-lsh`, `mk-your-macedonia`, `no-flyttsamelista`, `ro-upr`, `us-squad`.
+- **Why**: about half are Hungarian minority associations, Italian regional lists, or factions inside a party, which publish little and often have no leader or office of their own.
+- **Used up**: Wikipedia in about 50 languages and Wikidata. What is left needs national party registers, local news or the parties themselves.
+- **Not added**: 644 website addresses that did not answer from the cloud, and 68 small logos that only Wikimedia's blocked server for originals has.
+
+These figures are newer than the ones for the same countries in the sections below.
+
 ## Parties from Wikipedia's country lists, 24 December 2026
 
 `data/listed-parties.json` holds 8,309 parties. 5,717 have a Wikipedia article in some language. 2,592 are only named in a country list, so little is known about them. These fields are still empty after reading Wikidata and the articles in other languages:

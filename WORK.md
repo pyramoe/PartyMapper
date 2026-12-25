@@ -1,5 +1,14 @@
 # PartyMapper work log
 
+## 2026-12-25 NATO, OECD and EU countries
+
+- **Scope**: every party, alliance and caucus of the 46 countries in NATO, the OECD or the EU, except the communist parties, which are filled separately. Ideologies were not changed.
+- **Election results**: about 6,600 national results for 1,620 parties, read from the election tables of their Wikipedia articles. Tables that could not be read reliably were left out: Ireland 2016, Canada 1900, 1917 and 1940, and Mexico 2024.
+- **Fields**: about 740 leaders, 610 headquarters, 390 founder lists, 310 positions, 250 websites, 780 more exact founding dates and 280 end dates. They come from Wikipedia in about 50 languages, Wikidata and the parties' own websites, and each names its source. A website was added only after it was opened and showed the party. Party leaders carry the date they were checked.
+- **Corrected**: 60 parties listed as active had ended. 232 headquarters were street addresses, country names or template text. Prince Edward Island's Island Party and Colombia's Fair and Free Party were each listed twice.
+- **Logos**: 118 more, each looked at before adding. Posters, portraits, flags and other parties' logos were rejected.
+- **Scripts**: `scripts/build-north-america.mjs` and `scripts/keep-details.mjs` keep researched fields when the catalogs are rebuilt.
+
 ## 2026-12-25 More data and logos for the listed parties
 
 - Covers 3,594 parties in `data/listed-parties.json`. Parties in NATO, OECD and EU countries, communist parties and the most significant parties are handled in separate work.
