@@ -9931,6 +9931,16 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388974246",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Russian Wikipedia (CC BY-SA 4.0) · headquarters",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=146714500",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · results",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388974246",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "defunct",
@@ -9945,6 +9955,45 @@
     "leader": "McKeeva Bush",
     "founders": [
       "McKeeva Bush"
+    ],
+    "headquarters": "George Town",
+    "results": [
+      {
+        "election": "2005 Caymanian general election",
+        "date": "2005-05-11",
+        "seats": 5,
+        "totalSeats": 15,
+        "voteShare": 30.86,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388974246",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2009 Caymanian general election",
+        "date": "2009-05-20",
+        "seats": 9,
+        "totalSeats": 15,
+        "voteShare": 44.2,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388974246",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2013 Caymanian general election",
+        "date": "2013-05-22",
+        "seats": 3,
+        "totalSeats": 18,
+        "voteShare": 27.8,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388974246",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2017 Caymanian general election",
+        "date": "2017-05-24",
+        "seats": 3,
+        "totalSeats": 19,
+        "voteShare": 24.08,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388974246",
+        "checkedAt": "2026-12-24"
+      }
     ]
   },
   {
@@ -16062,6 +16111,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389024531",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389024531",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "defunct",
@@ -16073,7 +16127,10 @@
     "historicalEvents": [
       "The party became defunct when its leader left politics on 9 October 2020."
     ],
-    "leader": "Anesia Baptiste"
+    "leader": "Anesia Baptiste",
+    "founders": [
+      "Anesia Baptiste"
+    ]
   },
   {
     "id": "bb-blp",
@@ -17535,6 +17592,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founders, split from, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389017098",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389017098",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "merged",
@@ -17566,7 +17628,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1382766142",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "leader": "Rekha Ramjit"
   },
   {
     "id": "tt-mnd",

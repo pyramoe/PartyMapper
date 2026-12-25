@@ -34,31 +34,55 @@ await withPage(async ({ call, run, query, text, click, errors }) => {
   assert.deepEqual((await listed()).slice(0, 2), ['sd-saf', 'sd-rsf']);
   assert.match(await text('[data-party-choice="sd-rsf"]'), /Holds territory/);
   await click('#territory-list [data-territory="US"]');
-  await eventually(() => choice('us-dsa'), 'the US party list');
+  await eventually(() => choice('us-gop'), 'the US party list');
+  // Every party is listed at once, parts included, and rows are drawn when they come near.
+  assert.ok(await query('.pm-party-results > .is-waiting'));
+  await run(() => {
+    document.querySelector('.pm-party-choice').focus();
+    document.activeElement.dispatchEvent(new KeyboardEvent('keydown', { key: 'End', bubbles: true, cancelable: true }));
+  });
+  assert.ok(await run(() => document.activeElement === [...document.querySelectorAll('.pm-party-choice')].at(-1) && !document.querySelector('.pm-party-results').lastElementChild.matches('.is-waiting')), 'End goes to the last party');
+  await run(() => window.drawWholeList());
+  assert.equal(Number((await text('.pm-party-count')).match(/[\d,]+/)[0].replace(',', '')), (await listed()).length);
   assert.match(await text('[data-party-choice="us-dsa"]'), /Movement allied with DEM/);
-  assert.ok(await choice('us-dsa-bread-and-roses') && !await choice('us-dsa-springs'), 'a long family is cut short');
-  await click('[data-family-more="us-dsa"]');
-  assert.ok(await choice('us-dsa-springs'));
+  assert.ok(await choice('us-dsa-bread-and-roses') && await choice('us-dsa-springs'), 'a long family is shown in full');
+  assert.ok(!await run(() => [...document.querySelectorAll('.pm-party-panel button')].some(item => /^Show .*more/.test(item.textContent))));
+  // Opening details far down the list does not move it.
+  const moved = await run(() => {
+    const list = document.querySelector('.pm-party-list'), row = document.querySelectorAll('.pm-party-row')[200];
+    row.scrollIntoView({ block: 'center' });
+    const id = row.querySelector('[data-party-detail]').dataset.partyDetail, before = row.getBoundingClientRect().top;
+    const button = () => document.querySelector(`[data-party-detail="${id}"]`);
+    button().click();
+    const after = button().closest('.pm-party-row').getBoundingClientRect().top;
+    button().click();
+    list.scrollTop = 0;
+    document.dispatchEvent(new Event('scroll'));
+    return after - before;
+  });
+  assert.ok(Math.abs(moved) < 2, 'the list moved by ' + moved);
+  await run(() => window.drawWholeList());
   await click('[data-family="us-dsa"]');
   assert.ok(!await choice('us-dsa-bread-and-roses'));
   assert.equal(await run(() => document.activeElement.dataset.family), 'us-dsa');
   await run(() => document.querySelector('[data-party-choice="us-dsa"]').focus());
   await key('ArrowRight');
+  await run(() => window.drawWholeList());
   await run(() => document.querySelector('[data-party-choice="us-dsa-springs"]').focus());
   await key('ArrowLeft');
   assert.equal(await run(() => document.activeElement.dataset.partyChoice), 'us-dsa');
   await click('.pm-fold-all');
   assert.ok(!await query('.pm-party-results .is-part'), 'every family is closed');
   await click('.pm-fold-all');
+  await run(() => window.drawWholeList());
   assert.ok(await choice('us-dsa-springs') && await choice('us-nd-demnpl'), 'every family is open');
-  // A search for a party offers its parts, and a search for a part shows just that part.
+  // A search for a party also shows its parts, and a search for a part shows just that part.
   await find('Democratic Socialists of America');
-  assert.ok(await choice('us-dsa') && !await choice('us-dsa-springs'));
-  await find('Socialist');
-  assert.ok(await choice('us-dsa') && !await choice('us-dsa-springs'));
-  assert.ok(await choice('us-dsa-smc'), 'a part that matches as well is shown');
-  await click('[data-family-more="us-dsa"]');
-  assert.ok(await choice('us-dsa-springs'));
+  assert.ok(await choice('us-dsa') && await choice('us-dsa-springs'));
+  // An exact name comes before larger parties that only match by their description.
+  await find('United Utah Party');
+  assert.equal((await listed())[0], 'us-ut-uup');
+  assert.ok((await listed()).includes('us-dem'));
   await find('Bread & Roses');
   assert.ok(await choice('us-dsa-bread-and-roses') && !await choice('us-dsa-springs'));
   await find('');
@@ -73,7 +97,6 @@ await withPage(async ({ call, run, query, text, click, errors }) => {
   assert.equal(leninists[0], 'us-dsa-red-star');
   assert.ok(leninists.includes('us-cpusa') && !leninists.includes('us-dsa'));
   await ideology('');
-  await run(() => localStorage.removeItem('partymapper-families'));
 
   // Search opens a party in its own country, and Ctrl+Enter picks it.
   await key('k', { ctrlKey: true });

@@ -24,13 +24,15 @@ Press **Ctrl+K** (or choose the search box at the top) to jump to a country, reg
 
 1. Pick **World**, **Europe**, **North America**, or **Latin America**. Use **Map detail** to show countries, all supported subdivisions, or subdivisions for individual countries.
 2. Click the map or search for a country or region. In National mode, select a country and click **Pick a region on the map**, then click an outlined region and choose its party. You can also use the region dropdown. Click **National** to return to the country's default. Removing a regional override restores the national pick. Separate ballots have their own selections. Search the party list by name or abbreviation, or filter by ideology, affiliation, position, or role.
-3. Use **Auto-fill** to populate territories worldwide by largest party, runner-up, government or opposition role, EP group, international affiliation, ideology, political position, or color family. **Stats** summarizes the current map, and **Logo quiz** tests recognition of party emblems.
+3. Use **Auto-fill** to populate territories worldwide by size, government or opposition role, EP group, international affiliation, ideology, political position, founding period, or color family. **Stats** summarizes the current map, and **Logo quiz** tests recognition of party emblems.
 4. Adjust labels, colors, the legend, and logo display in **Map settings**. Adjacent areas with matching or contiguous multinational parties can share a label and logo, and regional overrides are retained when you switch modes.
 5. Use **Export map** for SVG, PNG, JPEG, WebP, or PDF (presets through 8K). Export map JSON to back up or move an editable map, or export the selected parties as CSV or JSON.
 
 In **Find a territory**, type a name or code such as `ES-CT`. Press Enter to open the exact match or first result. Use the arrow keys to browse results and Escape to return to the search field.
 
 In **Auto-fill**, **Governing group** includes nonparty authorities and factions. **Largest party or group** uses parliamentary seats where meaningful and otherwise falls back to the governing group. See [coverage and exceptions](COVERAGE.md). To preview the result, check **Review changes before applying** to see each proposed selection. **Back** discards the preview. **Apply changes** keeps the displayed choices, including random picks. Undo reverses the whole fill in one step.
+
+Check **Only parties with seats in parliament** to leave out parties without national seats under any rule. Territories without such a party stay unpicked. **Largest coalition partner**, **Smallest in parliament** and the most left-wing and right-wing rules also leave a territory unpicked when its data has no clear answer, such as a parliament with one party.
 
 To start quickly, choose **Who governs**, **Largest parties**, **Main opposition** or **Oldest parties** under **Start with a ready-made map**. They fill only unpicked territories. To apply a rule one territory at a time, check **Paint: apply only where I click** in **Auto-fill**, choose the rule, then click the map. Press Escape to stop.
 

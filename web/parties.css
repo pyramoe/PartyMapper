@@ -226,6 +226,8 @@
   padding: .1rem;
 }
 .pm-party-results > li + li { margin-top: .3rem; }
+/* The place of a group of rows that is not drawn yet. */
+.pm-party-results > .is-waiting { height: calc(var(--rows) + var(--gaps) * .3rem); }
 /* A caucus, wing or member party sits inset below the party it is part of. */
 .pm-party-results > li.is-part {
   margin-inline-start: calc(var(--depth, 1) * 1.1rem - .3rem);
@@ -556,5 +558,4 @@
   .pm-editor-group { grid-template-columns: minmax(0, 1fr); }
 }
 
-.pm-party-more { margin-top: .5rem; }
 .pm-party-mark.is-transparent { background: transparent; }

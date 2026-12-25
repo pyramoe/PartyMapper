@@ -9,6 +9,29 @@
 - Linked 37 parties to their Party Database (PPDB) profile. `ar-unite-for-liberty-and-dignity` is now `uncertain`, because PPDB says it dissolved and Wikipedia says it is active.
 - Merged three duplicates: `ci-liberty-and-democracy-for-the-republic` into `ci-lider`, `id-indonesian-islamic-ummah-party` into `id-pbr` and `id-new-indonesia-association-party` into `id-pkbib`. The old IDs still work.
 
+## 2026-12-24 More auto-fill rules
+
+- **New rules**: third largest, smallest in parliament, most left-wing and most right-wing in parliament, largest coalition partner, most members, by role, by founding period, and three more positions (Big tent, any left of centre, any right of centre). Roles and periods are the same as in the map's color modes.
+- **Only parties with seats in parliament** limits every rule in the dialog, including Paint. The map menu and the ready-made maps ignore it.
+- A range such as "centre-left to left" counts as left of centre. A range that spans both sides, Big tent and Syncretic have no side.
+- An alliance and its own member party never count as each other's coalition partner.
+- Membership figures cover 116 countries and come from different years.
+
+## 2026-12-24 Ended parties, second search
+
+- **Filled**: 148 ended parties gained 66 leaders, 52 founder lists, 41 headquarters, 12 positions and 29 election results. The English articles were read by eye, and other fields come from Wikipedia in other languages or Wikidata. Every record cites the revision used.
+- **From the press and archives**: 19 more leaders and 2 founders that the Wikipedia articles of the parties do not name, from newspapers, Burmese election documents, a party database and other Wikipedia articles.
+- **Corrected**: the leaders of `ng-unpp` (vandalism on Wikipedia) and `np-rjpn` were wrong, and `ba-croatian-coalition` ran two names together. `tw-china-democratic-socialist-party`, `ru-ovr`, `kh-human-rights-party` and `mm-rakhine-nationalities-development-party` showed template code as their native name.
+- **Logos**: nine more, each looked at before adding.
+
+## 2026-12-24 Ideology review, sixth part
+
+- **New sources**: 878 more organizations show an ideology. Most were added from Wikipedia's country lists that day. Labels come from sentences in 299 articles, from the categories of 180 more where they fit the article's name or introduction, from studies by the [Konrad Adenauer Foundation](https://www.kas.de/documents/252038/253252/7_dokument_dok_pdf_51123_1.pdf/4c572892-7e5f-7cf4-6f87-63feefeb9969?version=1.0&t=1539648103543) and [Carnegie](https://carnegieendowment.org/research/2012/06/the-brave-new-world-of-libyas-elections?lang=en) for Libya, and from party programmes and news.
+- **Name only**: 374 of the 878 show only a doctrine that their own name states, such as a socialist or green party known from a list. These claims have low confidence and a note. `withIdeologies` in `web/internationals.js` now shows a low-confidence claim when its basis is `self-declared`, and hides the others. This was Claude's choice.
+- **Recorded but not shown**: 145 labels that only the categories of an article give.
+- **Read, nothing stated**: 844 more organizations whose article names no ideology are in `nothingFound`.
+- **Searched without a result**: small parties in Kenya, Papua New Guinea, Guinea, Madagascar, Venezuela, Azerbaijan and Denmark.
+
 ## 2026-12-24 Ideology review, fifth part
 
 - **New sources**: 53 organizations got labels from a source read for them. Togolese parties come from a [2023 study](https://loeildafrique.tg/wp-content/uploads/2024/01/rapport-etude-des-partis-politiques-du-togo-itg-25-janvier-2024.pdf) that prints the ideology each party gave, Congolese parties from a [Konrad Adenauer Foundation study](https://www.kas.de/c/document_library/get_file?uuid=3924e17a-bc67-8746-ad5d-c8f7cc55fa04&groupid=252038) of their programmes, and Chadian parties from the [EISA directory of 2012](https://www.eisa.org/pdf/cha2012parties.pdf). The rest come from party websites, news and research articles.
@@ -292,7 +315,7 @@ Added sources to 628 election rows, which leaves 57 of 4,885 without one. 111 ro
 
 ## 2026-12-23 Party families fold
 
-- A party with more than five parts shows the first three and a "Show … more" button. Each family opens and closes on its own, "Collapse all" and "Expand all" apply to the whole list and are remembered in the browser, and the picked party always stays visible. The left and right arrow keys close and open a family.
+- A party with more than five parts shows the first three and a "Show … more" button. Each family opens and closes on its own, "Collapse all" and "Expand all" apply to the whole list and are remembered in the browser, and the picked party always stays visible. The left and right arrow keys close and open a family. (Replaced on 24 December 2026: lists always show every party.)
 - Searching for a party also offers its parts, folded unless they match too. The count covers matches only.
 - Filters no longer move a party. When its own party is filtered out, a caucus keeps the place of its family: with Marxism–Leninism in the United States, Red Star stands where the DSA would, at the top.
 - Independent allies are now labelled "allied with" a party instead of "in" it.
@@ -3740,3 +3763,11 @@ Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF,
 - About 300 records whose English name only repeated an abbreviation or a short name now have the full English name, for example `sd-splmn-hilu`. A one-word name keeps its form with the meaning after it, such as "Razam (Together)". Earlier English names stay searchable as aliases.
 - The party list leaves out the abbreviation when the title or English name already shows it.
 - No source with a full name was found for `co-unios`, `ar-tbt`, `ar-olp`, `ec-puede`, `ht-pont`, `pg-som`, `hk-message`, `gr-org-476`, `ve-org-1866`, `hr-hsp-hb-hdss` and `hr-uz-su-buz-dsu`.
+
+## 24 December 2026 — Party lists always show every party
+
+- The party list no longer has "Show more parties" or "Show … more in …" buttons. It holds every party of the territory or database filter, and every caucus, wing and member party under its own party, while browsing and while searching. This replaces the shortened families of 23 December.
+- Families can still be closed by hand or with "Collapse all". That lasts until the page is reloaded, so the list always starts complete.
+- Rows are drawn in groups of 20 as they come near the screen, because the database with all countries lists over 23,000 parties. Row heights are remembered, so redrawing the list does not move it.
+- In a search, a party whose name or abbreviation was typed in full comes first, so the longer families do not push it down.
+- A party's details show all of its linked organizations instead of the first 14, and an organization shows every organization its members also belong to instead of 12.
