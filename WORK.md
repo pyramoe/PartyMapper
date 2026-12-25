@@ -8,6 +8,16 @@
 - `sy-snc` changed from active to defunct, because it agreed to dissolve in February 2025. It is the only existing value that changed.
 - Ideologies were left alone. Remaining gaps are in `COVERAGE.md`.
 
+## 2026-12-25 More data and logos for the listed parties
+
+- Covers 3,594 parties in `data/listed-parties.json`. Parties in NATO, OECD and EU countries, communist parties and the most significant parties are handled in separate work.
+- Filled about 1,900 empty fields from Wikidata, from Wikipedia articles in other languages and from the text of the English articles. The source is on each record.
+- Found an article or Wikidata entry for 164 parties that were only named in a list.
+- Added 136 logos from Wikipedia and Wikimedia Commons after looking at each image. National flags, coats of arms, photos, ballot symbols, unofficial drawings and other parties' logos were left out. 22 candidate files could not be downloaded because Wikimedia limited the requests, among them `am-citizen-s-decision`, `ma-socialist-party`, `md-people-s-movement-antimafia` and `ua-for-united-ukraine`.
+- Added the logos of `sn-mrds` and `sn-fsd-bj` from [Senegalese ballot papers of 2012](https://tsep.africa.ufl.edu/the-ballot/senegal/).
+- Linked 37 parties to their Party Database (PPDB) profile. `ar-unite-for-liberty-and-dignity` is now `uncertain`, because PPDB says it dissolved and Wikipedia says it is active.
+- Merged three duplicates: `ci-liberty-and-democracy-for-the-republic` into `ci-lider`, `id-indonesian-islamic-ummah-party` into `id-pbr` and `id-new-indonesia-association-party` into `id-pkbib`. The old IDs still work.
+
 ## 2026-12-25 Ideology review, seventh part
 
 - **New sources**: 136 more organizations show an ideology, so 3,957 of 18,423 still show none. Labels come from party websites and programmes (59 of 104 sites answered), reports and books. `mx-futuro` and `mx-hagamos` are Social democracy, from book chapters by their own members.
