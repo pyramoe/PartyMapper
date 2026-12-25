@@ -208,6 +208,21 @@ function textNode(x,y,content,{ font='system-ui, sans-serif', size=12, fill='#1e
   },content);
 }
 
+// Measure at a normal font size, then scale the whole label, including its
+// outline. A minimum font size in map units can dwarf a microstate.
+function fitPartyText(marker, side) {
+  const box = marker.getBBox();
+  const padding = marker.querySelector('text[stroke]') ? 1.4 : 0;
+  const scale = Math.min(1, side / (Math.max(box.width, box.height) + 2 * padding || 1));
+  const dx = -(box.x + box.width / 2), dy = -(box.y + box.height / 2);
+  for (const text of marker.querySelectorAll('text')) {
+    text.setAttribute('text-rendering', 'geometricPrecision');
+    text.setAttribute('transform', `scale(${scale}) translate(${dx} ${dy})`);
+  }
+  const width = (box.width + 2 * padding) * scale, height = (box.height + 2 * padding) * scale;
+  return {x:-width/2, y:-height/2, width, height};
+}
+
 export function localLogo(value) {
   if (typeof value !== 'string' || value.startsWith('//')) return null;
   if (/^data:image\/(?:png|jpeg|webp|gif|svg\+xml);base64,[a-z0-9+/=]+$/i.test(value)) return value;
@@ -908,7 +923,9 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const holes = [...new Map(spots.flatMap(place => place.holes).map(hole => [JSON.stringify(hole),hole])).values()].slice(0,31);
       const logoKey = logoUnits.map(unit => unit.id).sort().join(',') + (spots.length ? spots[0].key : '');
       const hasPaths = Boolean(territory.paths?.length);
-      const adaptive=Boolean(party&&settings.logos&&settings.fitLogos!==false&&hasPaths&&(localLogo(preferredLogo(party))||settings.abbreviations));
+      const hasLogo = party && settings.logos && localLogo(preferredLogo(party));
+      const fitText = Boolean(party && settings.abbreviations && hasPaths && !hasLogo);
+      const adaptive = fitText || Boolean(hasLogo && settings.fitLogos !== false && hasPaths);
       let mx=x,my=y,logoSize=settings.logoSize,boundary;
       const fitSize = radius => {
         const maxFit = radius * 1.4;
@@ -954,7 +971,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       }
       const marker = svgNode('g',{'pointer-events':'none','data-map-label':territory.id,
         'data-label-country':territory.country.id,transform:'translate('+mx+' '+my+')'});
-      let abbreviationLabel, titleLabel;
+      let abbreviationLabel, titleLabel, labelEntry;
       const labelInk = contrastingInk(fill);
       const textStyle = { font,size:fontSize,fill:labelInk,anchor:'middle',outline:labelInk==='#ffffff'?'#172033':'#f7f9ff' };
       const logo = party && addPartyLogo(marker,party,{...settings,logoSize},token+'-party-'+(++logoCounter),svg,fill,() => {
@@ -964,6 +981,11 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         }
         abbreviationLabel?.setAttribute('y', fontSize / 3);
         titleLabel?.setAttribute('y', abbreviationLabel ? fontSize * 1.5 : fontSize / 3);
+        if (adaptive && abbreviationLabel && svg.contains(marker)) {
+          labelEntry.boundary = null;
+          marker.setAttribute('transform', `translate(${mx} ${my})`);
+          fitPartyText(marker, logoSize);
+        }
       });
       const logoHalf = logo ? numberOr(logoSize,34)/2 : 0;
       const abbreviation = settings.abbreviations && party && (!logo||settings.logoAbbreviations) ? logoLabel(party) : null;
@@ -971,7 +993,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const showTitle = (settings.countryLabels||selectionLabel) && (!territory.point || !revealWhenZoomed);
       if (abbreviation) {
         const fit = adaptive && !logo && !showTitle;
-        const size = fit ? clamp(logoSize / Math.max(2, [...abbreviation].length * 0.8), 3, fontSize*2) : fontSize;
+        const size = fit ? fontSize * 2 : fontSize;
         abbreviationLabel = textNode(0,logo?logoHalf+fontSize:size/3,abbreviation,
           fit ? {...textStyle,size,weight:750,outline:undefined} : textStyle);
         marker.append(abbreviationLabel);
@@ -983,11 +1005,11 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       }
       if (marker.childNodes.length) {
         let host = marker;
-        // Clip fitted logos strictly to their territory (or combined group) borders so they never overflow.
-        if (adaptive && logo && !abbreviation && !showTitle) {
+        // Keep fitted artwork and text inside the same outline as the land.
+        if (fitText || (adaptive && logo && !abbreviation && !showTitle)) {
           const areaClipId = token + '-area-clip-' + logoCounter;
           const areaClip = svgNode('clipPath', { id: areaClipId });
-          areaClip.append(svgNode('path', { d: pathData(logoPaths, project,formatPoint), 'fill-rule': 'evenodd' }));
+          areaClip.append(svgNode('path', { d: pathData(logoPaths, project,formatPoint), 'clip-rule': 'evenodd' }));
           defs.append(areaClip);
           const clippedMarker = svgNode('g', { 'clip-path': 'url(#' + areaClipId + ')' });
           clippedMarker.append(marker);
@@ -997,7 +1019,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
         const explicit = regional && config.selections?.[territory.selectionId] != null;
         const alwaysVisible = Boolean(adaptive && logo && !abbreviation && !showTitle);
         if (alwaysVisible) marker.setAttribute('visibility','visible');
-        const labelEntry = {x:mx,y:my,node:marker,key:alwaysVisible?null:territory.id,alwaysVisible,angle:0,fixed:isInset,scalable:adaptive,
+        labelEntry = {x:mx,y:my,node:marker,key:alwaysVisible?null:territory.id,alwaysVisible,angle:0,fixed:isInset,scalable:adaptive,
+          textSide:fitText ? logoSize : null,
           halfW:logoHalf,halfH:logoHalf,
           logoScale:1,drawX:mx,drawY:my,drawAngle:0,
           boundary:!isInset && alwaysVisible ? boundary : null,width:logoSize,height:logoSize,
@@ -1068,7 +1091,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     // Measure rendered text and logos together, including per-party scale and offsets.
     for (const marker of labels) {
       if (!marker.key) continue; // Interactive microstate dots are never culled.
-      const box = marker.node.getBBox();
+      const box = marker.textSide != null ? fitPartyText(marker.node, marker.textSide) : marker.node.getBBox();
       marker.bounds = {x:box.x,y:box.y,width:box.width,height:box.height};
     }
     // Dim everything outside the spotlight on screen only. Exports carry no

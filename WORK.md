@@ -5,6 +5,11 @@
 - Break ties in election, usage and contact sorting by counting ideology, website, Wikipedia and logo once each, then by name. Keep explicit name sorting alphabetical within each group.
 - Place records missing all four fields after worldwide parties and keep family nesting within those groups. Exact searches still prioritize the requested name.
 
+## 2026-12-25 Party labels in small territories
+
+- Measured and centered text-only party markers inside the available land area. The abbreviation and any accompanying title scale together and share the territory clip. Fitted logos that fail to load also resize their fallback text.
+- Added browser checks for long abbreviations in Gibraltar, Monaco and Germany at overview and high zoom, including a map with logos disabled and country names enabled.
+
 ## 2026-12-25 Integration of #52 and #53
 
 - Preserved both Italian logo entries (`it-dp` and `it-ds`) and both sets of research notes. Regenerated the catalog coverage and ideology review after the two duplicate party records became supplements.

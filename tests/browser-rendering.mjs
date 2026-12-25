@@ -62,6 +62,34 @@ await withPage(async ({ run }) => {
       let updates = 0;
       const map = createMap(container,{geography,onViewChange:() => updates++});
       const results = [];
+      for (const [country,region,logos,countryLabels] of [
+        ['GI','world',true,false], ['MC','europe',false,true], ['DE','europe',true,false],
+      ]) {
+        const party = {id:'text',country,abbreviation:'WWWWWWWW',color:'#123456',status:'active'};
+        map.render({config:{mode:'national', selections:{[country]:party.id},
+          settings:{...defaults,region,logos,countryLabels,fontSize:40}}, parties:new Map([[party.id,party]])});
+        const land = map.svg.querySelector(`[data-geometry-id="${country}"] .territory-shape`);
+        const marker = map.svg.querySelector(`[data-map-label="${country}"]`);
+        assertFit();
+        map.focusTerritory(country);
+        map.zoomBy(100);
+        assertFit();
+        map.resetView();
+        function assertFit() {
+          const texts = marker.querySelectorAll('text');
+          if (texts.length !== (countryLabels ? 2 : 1) || !marker.parentNode.hasAttribute('clip-path'))
+            throw new Error('Missing fitted text for '+country);
+          for (const text of texts) {
+            const box = text.getBBox();
+            const matrix = land.getCTM().inverse().multiply(text.getCTM());
+            if (!(box.width * matrix.a > 0)) throw new Error('Empty text for '+country);
+            for (const i of [0,1]) for (const j of [0,1]) {
+              const corner = new DOMPoint(box.x+i*box.width,box.y+j*box.height).matrixTransform(matrix);
+              if (!land.isPointInFill(corner)) throw new Error('Text exceeds '+country+' outline');
+            }
+          }
+        }
+      }
       for (const width of [40, 120]) {
         const logo = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
           `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} 40"><rect width="${width}" height="40" fill="white"/></svg>`);

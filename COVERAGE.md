@@ -4,6 +4,10 @@
 
 Denmark and other countries retain their sparse records at the end of the party list. Only a visible logo counts, so fallback initials do not raise a party's rank. The ordering reflects available profile fields and makes no judgment about activity or source quality.
 
+## Text-only map markers, 25 December 2026
+
+Party abbreviations fit the mapped outline when artwork is absent or switched off. Tiny territories may require zooming to read the text. The full party name remains available in the territory tooltip. Party records, logo coverage and boundaries are unchanged.
+
 ## Combined catalog, 25 December 2026
 
 The [ideology review](docs/ideology-review.md) now counts 18,417 organizations after two duplicate records became supplements. It lists 349 organizations with labels still awaiting a source. The [catalog report](data/catalog-coverage.json) lists 1,015 active records without a verification date and 50 without a source link. These counts can overlap.
