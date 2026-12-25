@@ -7,22 +7,64 @@ The editor reads versioned data from the repository. Network acquisition is an e
 | Input | Purpose |
 | --- | --- |
 | [`data/geography.json`](../data/geography.json) | Selectable worldwide territory and subdivision IDs, geometry, and map context |
-| [`data/parties.json`](../data/parties.json) | Main imported European party catalog generated from local snapshots and existing decisions |
+| [`data/parties.json`](../data/parties.json) | Main published catalog, including hand-reviewed profiles, former parties, restrictions and redirects. It is both an input and an output of the importer. |
 | [`data/curated-left.json`](../data/curated-left.json) and [`data/territory-parties.json`](../data/territory-parties.json) | Curated left-wing and separate-territory records merged into the catalog at startup |
 | [`data/north-america-parties.json`](../data/north-america-parties.json) | Supplemental catalog for North America, the Caribbean, and Central America |
 | [`data/world-parties.json`](../data/world-parties.json) | Worldwide catalog covering Asia, Africa, South America, Oceania, Middle East, international organizations (`country: "INT"`, `worldwide: true`), and curated additions |
 | [`data/listed-parties.json`](../data/listed-parties.json) | Parties from Wikipedia's country lists of political parties that no other file has, most of them ended |
 | [`data/transnational-parties.json`](../data/transnational-parties.json) | Shared organization metadata, stable national branch IDs, evidence, and references to common artwork |
-| [`data/review.json`](../data/review.json) | Pending candidates available for database review |
+| [`data/review.json`](../data/review.json) | Candidates available for database review and reviewed redirects used to resolve old IDs |
+| [`data/ruling-list.json`](../data/ruling-list.json), [`data/europe-profiles.json`](../data/europe-profiles.json) and [`data/ppdb.json`](../data/ppdb.json) | Roster observations, researched fields and directory profiles |
+| [`data/internationals.json`](../data/internationals.json) and [`data/ideology-evidence.json`](../data/ideology-evidence.json) | International memberships, inheritance rules, dated claims and relationships |
+| [`data/parliaments.json`](../data/parliaments.json), [`data/affiliates.json`](../data/affiliates.json), [`data/affiliate-parties.json`](../data/affiliate-parties.json) and [`data/legislators.json`](../data/legislators.json) | Seat charts, organizations, their party records and member lists |
 | [`data/logo-index.json`](../data/logo-index.json) and `data/logos/` | Local artwork, variants, and source and license information |
 
 The browser merges these inputs with local custom parties and overrides in [`web/state.js`](../web/state.js) (`mergeCatalog`). Records marked `distinctOrganization: true` are never collapsed by shared `nativeName` or Wikidata `qid` (used, for example, for the five organizationally independent Bordigist International Communist Parties). Borderless international organizations marked `worldwide: true` (or `country: "INT"`) are selectable in any territory worldwide. Contiguous cross-border rendering for single-identity multinational parties is controlled by `transnationalId` and [`web/transnational.js`](../web/transnational.js). IndexedDB stores the user's workspace independently from the bundled data.
 
-## Rebuild or refresh
+## Rebuild the main catalog
 
-1. For an offline rebuild, run `npm run update:parties`. It reconciles the main imported catalog and writes the review and exclusion datasets, [the import report](../data/import-report.json), [coverage](../COVERAGE.md), and [source reconciliation](../data/SOURCE-RECONCILIATION.md).
-2. To update one country in the supplemental Americas catalog, edit [its builder](../scripts/build-north-america.mjs) and run `node scripts/build-north-america.mjs --country=BZ`, substituting the appropriate territory ID. This updates generated IDs for that country and retains other records in the snapshot. A full rebuild can replace hand-maintained data, so inspect its diff before using it. The editor and Pages build both load the supplemental file. The main importer does not read or regenerate it. [Belize coverage and sources](belize.md)
-3. Use optional online commands when a source needs refreshing. [Wikidata](wikidata.md) and [reference acquisition](references.md) explain snapshot and cache handling. The [logo guide](logos.md) covers artwork acquisition and derivatives. Inspect source reports and review proposed changes before committing.
+Use the repository root with Node.js 22 or later. Start with the checked-in catalogs, queues and snapshots. The original seed alone cannot reproduce later research or saved-map identities. If `parties.json`, `review.json` or `excluded.json` is missing, the command stops before writing. Recover the missing file from the same revision or backup as the others and reapply any saved local corrections.
+
+1. Check `git status --short` and finish any edits to the data files being imported. Inspect the input changes and any acquisition failures.
+2. Run `npm run update:parties -- --dry-run` or `update-parties.bat --dry-run`. This calculates the proposed catalog, validates identity resolution and prints a summary without writing files. The existing reports still describe the previous written run.
+3. Run `npm run update:parties` or `update-parties.bat` to apply the rebuild. Review `git diff --stat`, the changed party and queue entries, and the warnings in the import report. A second preview with unchanged inputs should show zero published additions, updates and removals.
+4. Record findings, remaining gaps and source or license decisions in [COVERAGE.md](../COVERAGE.md) and [WORK.md](../WORK.md). The importer leaves both documents untouched.
+5. Run `npm test`, `npm run test:browser` and `npm run build:pages`. Commit the reviewed inputs, outputs and notes together and push to `origin/main`.
+
+### What a rebuild reads and writes
+
+The [importer](../scripts/import.mjs) reads the preserved base seed, Party Picker and reference snapshots, available PPDB, EuropeVote, EuropePartyMap and Wikidata snapshots, and any local parliamentary rosters. A nonempty downloaded PPDB or EuropeVote snapshot replaces that source's older sample for this run. The original snapshot stays on disk. Neither import mode accesses the network or opens a browser workspace.
+
+| File in `data/` | How to use it |
+| --- | --- |
+| [parties.json](../data/parties.json) | Published profiles in merge order. The editor uses these IDs for selections, favorites and overrides. |
+| [review.json](../data/review.json) | Unresolved candidates and explicit redirects. Keep redirects even after the duplicate stops appearing in a source. |
+| [excluded.json](../data/excluded.json) | Earlier exclusions and their evidence. They stay separate from published historical profiles. |
+| [IMPORT-CHANGELOG.md](../data/IMPORT-CHANGELOG.md) and [import-report.json](../data/import-report.json) | Latest run's changes, record counts, warnings, acquisition details and snapshot hashes. `published` counts all main records. `active` counts the subset marked active. |
+| [IMPORT-COVERAGE.md](../data/IMPORT-COVERAGE.md) | Generated source, country, chamber and metadata tables. Edit [the renderer](../scripts/coverage.mjs) to change their format. Keep hand-written research in the root coverage document. |
+| [SOURCE-RECONCILIATION.md](../data/SOURCE-RECONCILIATION.md) and [source-audit.json](../data/source-audit.json) | Input outcomes, observed sources, potential duplicate groups and acquisition failures. An observation can refer to an alias of a party outside the main import. |
+
+The source audit covers the main file, curated left and territory records, and the listed snapshot inputs. The compatibility check also loads the Americas, world, listed and affiliate catalogs, coalitions, transnational branches and ruling-list records in editor order. Those supplemental files stay read-only. The worldwide totals in [catalog-coverage.json](../data/catalog-coverage.json) describe a different stage of merging. The [ideology review](ideology-review.md) counts the assembled editor catalog once per canonical ID.
+
+### Identity and evidence rules
+
+- **Published IDs stay published.** Keep the row even if it is missing from a snapshot, has ended, is restricted, or lacks a verification date or citation. Its status and selection flags control availability. The importer warns about incomplete active profiles. It never makes a missing date current.
+- **Preserve the order and the corrections.** A seed row cannot restore a deliberately removed field, expand corrected regional eligibility or overwrite a profile. Existing citations keep their labels, dates and licensing details. New unambiguous source links can add evidence. Replaying a known source ID leaves withdrawn citations and QIDs out of the profile.
+- **Distinguish names from IDs.** `aliases` and `formerNames` are searchable names. `aliasIds` preserve old saved IDs. A reviewed duplicate uses `mergedInto`, and an additional source record can use `supplementOf`. Use `successors` for a different organization that succeeds an earlier party. A status of `merged` by itself keeps the historical identity.
+- **Resolve collisions before adding records.** Published records take precedence over exclusions, then review entries. A compatible stale queue row contributes names, aliases, source links and citations. Conflicting countries, incompatible known QIDs, conflicting redirects or repeated IDs within one stored file stop the import. Keep separate organizations with intentionally shared names or QIDs marked `distinctOrganization: true`.
+- **Treat acquisitions as observations.** Within a country, prefer an existing source and source ID, then a QID, then a matching full name and region scope. Acronyms alone carry no identity decision. Matches that resolve through several aliases to one party count once. Unresolved or ambiguous candidates stay in review. New active records require dated evidence. A roster can promote a reviewed identity under the [parliamentary rules](parliament.md).
+
+### Diagnosing a failed rebuild
+
+An identity error names the old ID and its changed or missing target. Look up both IDs in all catalogs and check `aliasIds`, `mergedInto`, `supplementOf`, the country, QID and merge order. Correct the input that claimed the ID and preview again. Never remove a redirect just to satisfy the check. For invalid JSON, restore or repair the named input and retry. Parsing and compatibility checks precede any output writes. The final writes replace files individually, so inspect the diff after an interrupted write and rerun from consistent inputs.
+
+For a focused test, run `node --test tests/import.test.mjs tests/audit.test.mjs`. The [import tests](../tests/import.test.mjs) rebuild the checked-in snapshots twice in a temporary directory, compare profiles and every editor ID and alias, check manual selection eligibility, and exercise bad inputs, stale rosters and note preservation. These checks cover bundled data. Personal maps and edits belong to the browser profile and can be backed up separately through **Export map**.
+
+## Other data updates
+
+To update one country in the supplemental Americas catalog, edit [its builder](../scripts/build-north-america.mjs) and run `node scripts/build-north-america.mjs --country=BZ`, substituting the appropriate territory ID. The builder keeps records maintained outside it and only takes a replacement with a newer verification date. Review the diff, including the source history and regional scope. See [Belize coverage and sources](belize.md).
+
+Use optional online commands when a source needs refreshing. [Wikidata](wikidata.md) and [reference acquisition](references.md) explain snapshot and cache handling. The [logo guide](logos.md) covers artwork acquisition and derivatives. The EuropePartyMap acquisition runs the main importer itself. Inspect source reports and review proposed changes before committing.
 
 Keep stable IDs, aliases, previous source observations, and documented manual corrections. When resolving identities, check the jurisdiction and full names alongside source identifiers. Treat a missing dissolution date or an entry in a source list as insufficient evidence of current activity. Record the date and source for an activity decision, and preserve uncertainty in review where needed.
 

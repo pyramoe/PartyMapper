@@ -92,8 +92,11 @@ ${[...new Set([...mandatorySources, ...Object.keys(audit.summary.sources)])].map
 
 ## Interpretation
 
-- An included record has a previously recorded active decision. Linking another source to it is a duplicate resolution, not fresh activity verification.
-- Pending records remain outside ordinary contemporary selection. A link to an existing pending record does not verify its activity.
+- Counts describe input rows. Several rows can point to the same party. See [import coverage](IMPORT-COVERAGE.md) for counts of profiles and review entries.
+- \`included\` and \`merged-duplicate\` refer to an active record or an observation linked to it. A new link alone does not establish activity.
+- \`retained-published\` keeps a published record with a different status, including historical or restricted parties.
+- \`reserved-id\` identifies an existing editor ID outside the main import. The observation stays in the audit without creating another party.
+- \`pending-verification\` covers unresolved observations, including missing names. A link to a pending record does not verify its activity.
 - Excluded records retain identifiers and evidence. Unknown geography or missing names remain explicitly accounted for, with no silent discard.
 - Possible duplicates share a full name, country and region scope. They are review suggestions and are never merged by this report.
 - Ideology counts use existing explicit tags. Missing tags are reported separately and do not establish that a country lacks communist or socialist organizations.

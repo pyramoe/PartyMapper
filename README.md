@@ -1,6 +1,6 @@
 # PartyMapper
 
-PartyMapper is an offline-first worldwide editor for creating, comparing, and exporting political party maps. It covers **238 countries and territories**, **361 regional subdivisions**, 57 optional layers for overlapping parliaments such as the Sámi Parliaments, Serbia's national minority councils and India's autonomous district councils, **18,000+ party and movement records** (including borderless worldwide international organizations), and locally bundled logos for **9,200+** of them. The rest show their initials.
+PartyMapper is an offline-first worldwide editor for creating, comparing, and exporting political party maps. It covers **238 countries and territories**, **361 regional subdivisions**, and **57 optional layers** for overlapping parliaments such as the Sámi Parliaments, Serbia's national minority councils and India's autonomous district councils. The combined catalog includes **18,000+ parties and organizations**, including historical records and borderless international organizations. More than **10,000** have displayable local artwork. The rest show initials.
 
 [Open PartyMapper](https://partymapper.pyramoe.com) · [Geographic coverage](docs/geography.md) · [Party data coverage](COVERAGE.md) · [Work log](WORK.md)
 
@@ -78,9 +78,23 @@ npm run test:browser
 npm run build:pages
 ```
 
-`npm run test:browser` runs eight independent suites at the same time. It uses Chromium and checks the editor workflow with remote requests blocked. Set `PARTYMAPPER_BROWSER` if Chromium is installed at a custom path. In restricted environments, set the test-only `PARTYMAPPER_TEST_NO_SANDBOX=1` if Chromium stalls during startup.
+`npm run test:browser` runs eight suites together, followed by the organization checks across three Chromium pages. It checks the editor workflow with remote requests blocked. Set `PARTYMAPPER_BROWSER` if Chromium is installed at a custom path. In restricted environments, set the test-only `PARTYMAPPER_TEST_NO_SANDBOX=1` if Chromium stalls during startup.
 
 Cloudflare Pages builds with `npm run build:pages` and serves `dist/`. The bundle includes the frontend, runtime catalogs, referenced logos, and static response headers. Verified repository changes are pushed to GitHub's `main` branch for deployment.
+
+## Maintaining the party catalog
+
+The editor ships with its data. You can start it without running an import. To reconcile the main catalog with the snapshots already on disk, preview the changes first.
+
+```sh
+npm run update:parties -- --dry-run
+```
+
+The preview writes nothing. It reports additions, updates, removals and warnings, and checks that every existing ID and alias still resolves to the same party in a fresh workspace. On Windows, `update-parties.bat --dry-run` does the same check.
+
+Run `npm run update:parties` to write the changes. Inspect the [change summary](data/IMPORT-CHANGELOG.md), [warnings and IDs](data/import-report.json) and the Git diff before running the verification commands above. Both import modes work offline. Fetching new source material is a separate maintenance step.
+
+Published records keep their identity, activity status and manual corrections, including historical or banned parties. A new source listing alone cannot establish activity. The importer writes its own [coverage tables](data/IMPORT-COVERAGE.md). Keep research notes, unresolved gaps and licensing evidence in [COVERAGE.md](COVERAGE.md), and record the work in [WORK.md](WORK.md). See the [rebuild procedure and troubleshooting guide](docs/data-maintenance.md#rebuild-the-main-catalog) for details.
 
 ## Data documentation
 
@@ -89,6 +103,7 @@ Cloudflare Pages builds with `npm run build:pages` and serves `dist/`. The bundl
 | [Data maintenance](docs/data-maintenance.md) | Runtime catalogs, rebuilds, source evidence, transnational grouping, and adding coverage |
 | [Geography](docs/geography.md) | Worldwide territory inventory, separate-ballot territories, subdivisions, and boundary sources |
 | [Coverage report](COVERAGE.md) | Snapshot counts, review and licensing gaps, and reconciliation |
+| [Import coverage](data/IMPORT-COVERAGE.md) and [source reconciliation](data/SOURCE-RECONCILIATION.md) | Generated counts, source observations and candidate outcomes for the main import |
 | [Wikidata](docs/wikidata.md) and [reference sources](docs/references.md) | Optional online acquisition and local caches |
 | [Groups that hold territory](docs/territorial-control.md) | Armed groups that control areas outside the government, with sources |
 | [Parliamentary representation](docs/parliament.md) | Chamber counts, election results, and government roles |

@@ -10,13 +10,13 @@ import { readData } from '../scripts/shared.mjs';
 
 const rowsOf = name => { const data = readData(name); return Array.isArray(data) ? data : data.parties ?? []; };
 
-export function appCatalog() {
-  const imported = rowsOf('parties'), curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'listed-parties', 'affiliate-parties'].flatMap(rowsOf);
+export function appCatalog(imported = rowsOf('parties'), review = rowsOf('review')) {
+  const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'listed-parties', 'affiliate-parties'].flatMap(rowsOf);
   const coalitions = coalitionCatalog(imported, curated), reviewed = new Map(coalitions.flatMap(row => (row.aliasIds ?? []).map(alias => [alias, row.id])));
   curated.push(...transnationalRecords(readData('transnational-parties'), [...imported, ...curated]), ...coalitions);
   const index = readData('logo-index'), logos = index.logos ?? index, ppdb = new Map();
   for (const row of readData('ppdb')) { const candidate = ppdbCandidate(row); ppdb.set(reviewed.get(row.target || candidate.id) || row.target || candidate.id, row); }
-  const { parties, aliases } = mergeCatalog([...imported, ...rowsOf('review').filter(party => party.mergedInto)], curated, {}, {}, logos, readData('ruling-list'), readData('europe-profiles'));
+  const { parties, aliases } = mergeCatalog([...imported, ...review.filter(party => party.mergedInto)], curated, {}, {}, logos, readData('ruling-list'), readData('europe-profiles'));
   for (const [id, row] of ppdb) if (parties.has(id)) parties.set(id, enrichFromPpdb(parties.get(id), row));
   const lookup = id => parties.get(aliases.get(id) ?? id), chambers = readData('parliaments'), organizations = readData('affiliates');
   applyInternationals(parties, readData('internationals'), readData('ideology-evidence'));

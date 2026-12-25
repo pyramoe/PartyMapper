@@ -14,6 +14,13 @@ Open Party database for a paginated table. Click a heading to cycle through asce
 - Measured and centered text-only party markers inside the available land area. The abbreviation and any accompanying title scale together and share the territory clip. Fitted logos that fail to load also resize their fallback text.
 - Added browser checks for long abbreviations in Gibraltar, Monaco and Germany at overview and high zoom, including a map with logos disabled and country names enabled.
 
+## 2026-12-25 Preserve saved party identities during imports
+
+- Replayed the local snapshots in isolation. The earlier importer would have dropped 105 published IDs and left another 22 aliases unresolved. A pending row could shadow a reviewed decision, and the original seed and parliament rosters could restore superseded data.
+- Preserved published status, profile fields, missing fields, scope, source details and merge order. The rebuild now resolves aliases before admitting seed IDs and checks the combined editor catalog for lost or redirected IDs before writing. It consolidated the old `bg-volya` review entry and kept its earlier name and citation. No published IDs were added or removed.
+- Separated [generated import tables](data/IMPORT-COVERAGE.md) from [maintained coverage notes](COVERAGE.md#party-importer-25-december-2026). Added `npm run update:parties -- --dry-run` and documented the inputs, reports, warning categories and recovery procedure in the [maintenance guide](docs/data-maintenance.md#rebuild-the-main-catalog).
+- Added [regressions](tests/import.test.mjs) for deleted fields, inactive and restricted parties, alias collisions, stale review records, parliamentary corrections, byte-for-byte note preservation and pre-write failures. The full replay exercises two imports in a temporary directory and compares IDs and selection eligibility through the editor catalog.
+
 ## 2026-12-25 Integration of #52 and #53
 
 - Preserved both Italian logo entries (`it-dp` and `it-ds`) and both sets of research notes. Regenerated the catalog coverage and ideology review after the two duplicate party records became supplements.
