@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 2026-12-25 Significant parties, sixth round
+
+- Searched news for the founders of active parties. Added 29 founder lists.
+- The last searches found little. What is left is in COVERAGE.md.
+
 ## 2026-12-25 Significant parties, fifth round
 
 - Read party websites and searched news for missing founders and headquarters of active parties. Added 34 founder lists and 6 headquarters.
