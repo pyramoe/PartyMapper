@@ -604,6 +604,19 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   const layoutLegend = createLegend(container,onSelect,()=>render(lastRenderArgs));
 
   let signatureCatalog, signatures;
+  function dimOutside(ids) {
+    for (const node of svg.querySelectorAll('[data-geometry-id],[data-map-label]')) {
+      node.toggleAttribute('data-dimmed',!ids.has(node.dataset.geometryId ?? node.dataset.mapLabel));
+    }
+    for (const layer of outlines) layer.setAttribute('data-dimmed','');
+  }
+  /** Change the spotlight without drawing the map again. */
+  function setSpotlight(ids) {
+    lastRenderArgs = {...lastRenderArgs,spotlight:ids};
+    dimOutside(ids);
+  }
+
+  let outlines = [];
   function render(args) {
     lastRenderArgs = args;
     const {config,parties,activeId} = args;
@@ -1060,12 +1073,8 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     }
     // Dim everything outside the spotlight on screen only. Exports carry no
     // styles for these attributes, so they always show the whole map.
-    if (args.spotlight) {
-      for (const node of svg.querySelectorAll('[data-geometry-id],[data-map-label]')) {
-        node.toggleAttribute('data-dimmed',!args.spotlight.has(node.dataset.geometryId ?? node.dataset.mapLabel));
-      }
-      for (const layer of [regionJoins,countryLines,crossBorderJoins]) layer.setAttribute('data-dimmed','');
-    }
+    outlines = [regionJoins,countryLines,crossBorderJoins];
+    if (args.spotlight) dimOutside(args.spotlight);
     if (previous && ['x','y','w','h'].some(side => frame[side] !== previous.frame[side])) {
       // Keep that place in the middle when the map changes size.
       const {zoom} = view;
@@ -1274,7 +1283,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
   }
 
   return {
-    svg,render,zoomBy,focusTerritory,
+    svg,render,setSpotlight,zoomBy,focusTerritory,
     getView:()=>({...view}),
     setView:next=>adjustView(next??{zoom:1,x:0,y:0}),
     resetView:()=>{
