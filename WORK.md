@@ -151,6 +151,7 @@ Open Party database for a paginated table. Click a heading to cycle through asce
 - **Filled**: about 55 ended parties gained leaders or founders. Most come from other Wikipedia articles that mention the party, such as the biography of its leader, and each cites the revision used. The others come from newspapers, Human Rights Watch and Ukrainian and Dominican news sites.
 - **Logos**: 24 more. 21 are cropped from official ballot papers of Burkina Faso (2012), Mali and Niger (2009), shown by the [University of Florida](https://tsep.africa.ufl.edu/the-ballot/). They are small, between 40 and 160 pixels wide. Two Moroccan ones come from a dictionary of the Konrad Adenauer Foundation, and `ru-rodina-2003` shows its flag from Flags of the World.
 - **Duplicate removed**: `ne-peace-justice-progress` was the same party as `ne-pjp`, which now has the correct name, Peace, Justice, Progress, and its leader Salou Djibo.
+- **Last download attempt**: Wikimedia gave three of the held-back small files, and `id-ipki` and `is-liberal-party` now show theirs. 34 parties are still waiting for one and show initials. No further attempt is planned.
 
 ## 2026-12-25 Significant parties outside NATO, the OECD and the EU
 
