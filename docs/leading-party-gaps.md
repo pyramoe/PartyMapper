@@ -20,6 +20,6 @@ These 13 have no verified logo and show initials or a generated mark. United for
 | `sy-mjd` | Movement for Justice and Development in Syria | support | – | Old website exists in the Internet Archive, which was limiting requests |
 | `vg-pu` | Progressives United | third-largest or larger | 1 | BVI Beacon describes a logo of nine hands; the page refuses automated access |
 
-## Reported merger in Jordan, not yet applied
+## Merger in Jordan
 
-Search summaries say Eradah and Taqadum merged as the Mubadara Party. The source has not been read, so both remain active in the catalog.
+Eradah and Taqadum merged as the Mubadara Party on 14 October 2025. The Independent Election Commission approved the merger and treats Mubadara as their legal successor. The catalog now has `jo-mubadara`, and both older parties are marked as merged. Its 27 seats are the 19 of Eradah plus the 8 of Taqadum, because no newer count was found.
