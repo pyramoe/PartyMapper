@@ -196203,6 +196203,11 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388746570",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Independent Electoral Commission of Lesotho · party register · leader",
+        "url": "https://iec.org.ls/?p=10794",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -196226,7 +196231,7 @@
     ],
     "governmentRole": "government",
     "leaderAsOf": "2026-12-25",
-    "leader": "Kelebone Maope"
+    "leader": "Moipone Piet"
   },
   {
     "id": "ls-bdnp",
@@ -196246,12 +196251,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Basotho_Democratic_National_Party",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Independent Electoral Commission of Lesotho · party register · leader",
+        "url": "https://iec.org.ls/?p=10794",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "qid": "Q4867834"
+    "qid": "Q4867834",
+    "leader": "Pelele Letsoela",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "ls-lwp",
@@ -225877,11 +225889,21 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Sierra_Leone",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Electoral Commission for Sierra Leone · registered parties · leader, headquarters",
+        "url": "https://ec.gov.sl/registered-parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Tamba R. Sandy",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Freetown"
+    ]
   },
   {
     "id": "sl-ngc",
@@ -225907,6 +225929,11 @@
         "label": "Wikidata (CC0) · website",
         "url": "https://www.wikidata.org/wiki/Q56295205?oldid=2501944406",
         "retrievedAt": "2026-12-17T13:42:19.759Z"
+      },
+      {
+        "label": "Electoral Commission for Sierra Leone · registered parties · leader, headquarters",
+        "url": "https://ec.gov.sl/registered-parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -225916,7 +225943,12 @@
       "DUA / Democracy Union of Africa"
     ],
     "website": "http://www.ngc-sl.com/",
-    "colorSource": "Wikipedia · National Grand Coalition"
+    "colorSource": "Wikipedia · National Grand Coalition",
+    "leader": "Dennis Bright",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Freetown"
+    ]
   },
   {
     "id": "sl-pmdc",
@@ -225985,12 +226017,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Democratic_Alliance_(Sierra_Leone)",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Electoral Commission for Sierra Leone · registered parties · leader, headquarters",
+        "url": "https://ec.gov.sl/registered-parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "colorSource": "Wikipedia · National Democratic Alliance (Sierra Leone)"
+    "colorSource": "Wikipedia · National Democratic Alliance (Sierra Leone)",
+    "leader": "Augusta James-Teima",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Freetown"
+    ]
   },
   {
     "id": "sl-udm",
@@ -226010,11 +226052,21 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Sierra_Leone",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Electoral Commission for Sierra Leone · registered parties · leader, headquarters",
+        "url": "https://ec.gov.sl/registered-parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Mohamed Sowa",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Freetown"
+    ]
   },
   {
     "id": "sl-adp",
@@ -226034,11 +226086,21 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Sierra_Leone",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Electoral Commission for Sierra Leone · registered parties · leader, headquarters",
+        "url": "https://ec.gov.sl/registered-parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Mohamed K. Mansaray",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Freetown"
+    ]
   },
   {
     "id": "sl-plp",
@@ -226062,12 +226124,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Peace_and_Liberation_Party",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Electoral Commission for Sierra Leone · registered parties · leader, headquarters",
+        "url": "https://ec.gov.sl/registered-parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "colorSource": "Wikipedia · Peace and Liberation Party"
+    "colorSource": "Wikipedia · Peace and Liberation Party",
+    "leader": "Kandeh Baba Conteh",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Freetown"
+    ]
   },
   {
     "id": "sl-rufp",
@@ -226097,6 +226169,11 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · Front révolutionnaire uni · founders",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=242529279",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Electoral Commission for Sierra Leone · registered parties · leader, headquarters",
+        "url": "https://ec.gov.sl/registered-parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -226104,6 +226181,11 @@
     "quality": "verified",
     "founders": [
       "Foday Sankoh"
+    ],
+    "leader": "Kelfala Kossia",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Freetown"
     ]
   },
   {
@@ -228568,11 +228650,21 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Sierra_Leone",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Electoral Commission for Sierra Leone · registered parties · leader, headquarters",
+        "url": "https://ec.gov.sl/registered-parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Jonathan P. M. Sandy",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Freetown"
+    ]
   },
   {
     "id": "sl-pdp",
@@ -228626,11 +228718,18 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Sierra_Leone",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Electoral Commission for Sierra Leone · registered parties · leader",
+        "url": "https://ec.gov.sl/registered-parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Beresford V. Williams",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "sl-unpp",
@@ -228649,12 +228748,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_National_People%27s_Party",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Electoral Commission for Sierra Leone · registered parties · leader, headquarters",
+        "url": "https://ec.gov.sl/registered-parties/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "qid": "Q7888303"
+    "qid": "Q7888303",
+    "leader": "Gabriel Samuka",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Freetown"
+    ]
   },
   {
     "id": "sl-und",
@@ -266291,6 +266400,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 4 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/118.%201TAHANAN.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -266305,7 +266419,9 @@
     ],
     "qid": "Q115347868",
     "founded": "2015",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Elmer Catulpos (chairperson)",
+    "leaderAsOf": "2024-10-04"
   },
   {
     "id": "ph-list-4k",
@@ -266430,6 +266546,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 1 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/105.%20ABAMIN.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -266446,7 +266567,9 @@
     "founders": [
       "Rufus Rodriguez"
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Maximo Rodriguez Jr. (president)",
+    "leaderAsOf": "2024-10-01"
   },
   {
     "id": "ph-list-abang-lingkod",
@@ -266501,6 +266624,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 30 September 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/153.%20ABANG%20LINGKOD.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -266517,7 +266645,9 @@
       "Party-list sector · Farmers and fisherfolk"
     ],
     "qid": "Q104866766",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Joseph Stephen Paduano (president)",
+    "leaderAsOf": "2024-09-30"
   },
   {
     "id": "ph-list-abono",
@@ -266824,6 +266954,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 2 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/124.%20AKO%20BISAYA.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -266838,7 +266973,9 @@
     ],
     "qid": "Q66791305",
     "founded": "2011",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Sonny Lagon (chairperson)",
+    "leaderAsOf": "2024-10-02"
   },
   {
     "id": "ph-list-ako-ilocano-ako",
@@ -266882,6 +267019,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 1 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/32.%20AIA.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -266895,7 +267037,9 @@
       }
     ],
     "qid": "Q115347723",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Ernesto Calindas (president)",
+    "leaderAsOf": "2024-10-01"
   },
   {
     "id": "ph-list-alona",
@@ -266941,6 +267085,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 4 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/130.%20ALONA.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -266954,7 +267103,9 @@
       }
     ],
     "qid": "Q66791322",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Anna Marie Suarez (president)",
+    "leaderAsOf": "2024-10-04"
   },
   {
     "id": "ph-list-ang-probinsyano",
@@ -267014,6 +267165,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 26 September 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/60.%20ANG%20PROBINSIYANO.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -267033,7 +267189,9 @@
     "headquarters": [
       "Legazpi"
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Alfred delos Santos (chairperson)",
+    "leaderAsOf": "2024-09-26"
   },
   {
     "id": "ph-list-apec",
@@ -267089,6 +267247,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 23 September 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/43.%20APEC.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -267105,7 +267268,9 @@
       "Party-list sector · Electric power cooperatives"
     ],
     "qid": "Q4809970",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Sergio Dagooc (president)",
+    "leaderAsOf": "2024-09-23"
   },
   {
     "id": "ph-list-asenso-pinoy",
@@ -267323,6 +267488,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 2 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/10.%20BICOL%20SARO.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -267336,7 +267506,9 @@
       }
     ],
     "qid": "Q115804853",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Renato Magtuto (chairperson)",
+    "leaderAsOf": "2024-10-02"
   },
   {
     "id": "ph-list-coop-natcco",
@@ -267713,6 +267885,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 2 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/132.%20GP.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -267726,7 +267903,9 @@
       }
     ],
     "qid": "Q66791314",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Jose Gay Padiernos (chairperson)",
+    "leaderAsOf": "2024-10-02"
   },
   {
     "id": "ph-list-kamalayan",
@@ -267772,6 +267951,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 7 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/125.%20KAMALAYAN.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -267784,7 +267968,9 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392031510"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Imee Charm Reyes (chairperson)",
+    "leaderAsOf": "2024-10-07"
   },
   {
     "id": "ph-list-kamanggagawa",
@@ -267903,6 +268089,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 3 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/54.%20KAPUSO%20PM.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -267916,7 +268107,9 @@
       }
     ],
     "website": "https://www.facebook.com/kapusopmpartylist/",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Rhandel Santos (chairperson)",
+    "leaderAsOf": "2024-10-03"
   },
   {
     "id": "ph-list-km-ngayon-na",
@@ -267965,6 +268158,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 26 September 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/39.%20KM%20NGAYON%20NA.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -267979,7 +268177,9 @@
     ],
     "qid": "Q115347814",
     "website": "https://www.facebook.com/KMNgayonNaOfficial",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Kenneth Paolo Tereng (president)",
+    "leaderAsOf": "2024-09-26"
   },
   {
     "id": "ph-list-kusug-tausug",
@@ -268039,6 +268239,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 30 September 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/75.%20KUSUG%20TAUSUG.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -268052,7 +268257,9 @@
       }
     ],
     "qid": "Q108336966",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Shernee Tan-Tambut (president)",
+    "leaderAsOf": "2024-09-30"
   },
   {
     "id": "ph-list-lpgma",
@@ -268182,6 +268389,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 1 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/44.%20MAGBUBUKID.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -268195,7 +268407,9 @@
       }
     ],
     "website": "https://magbubukid.ph/",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Darwin Angeles (president)",
+    "leaderAsOf": "2024-10-01"
   },
   {
     "id": "ph-list-malasakit-bayanihan",
@@ -268394,6 +268608,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 1 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/36.%20MANILA%20TEACHERS.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -268407,7 +268626,9 @@
       }
     ],
     "qid": "Q122909061",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Virgilio Lacson (chairperson)",
+    "leaderAsOf": "2024-10-01"
   },
   {
     "id": "ph-list-murang-kuryente",
@@ -268464,6 +268685,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 4 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/9.%20MURANG%20KURYENTE.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -268481,7 +268707,9 @@
     ],
     "qid": "Q136684295",
     "website": "https://murangkuryentepartylist.com/",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Hazel Lafuente (president)",
+    "leaderAsOf": "2024-10-04"
   },
   {
     "id": "ph-list-nanay",
@@ -268685,6 +268913,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 7 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/53%20PHILRECA.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -268698,7 +268931,9 @@
       }
     ],
     "qid": "Q108336667",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Presley de Jesus (president)",
+    "leaderAsOf": "2024-10-07"
   },
   {
     "id": "ph-list-pinoy-workers",
@@ -268749,6 +268984,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 4 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/122.%20PINOY%20WORKERS.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -268762,7 +269002,9 @@
       }
     ],
     "qid": "Q135246211",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Norman Vincent Bungubung (president)",
+    "leaderAsOf": "2024-10-04"
   },
   {
     "id": "ph-list-ppp",
@@ -268883,6 +269125,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 1 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/74.%20PUSONG%20PINOY.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -268896,7 +269143,9 @@
       }
     ],
     "qid": "Q115347729",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "leader": "Rowena Kristina Amara Velasco (president)",
+    "leaderAsOf": "2024-10-01"
   },
   {
     "id": "ph-list-sagip",
@@ -269113,6 +269362,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 30 September 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/104.%20SOLID%20NORTH.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -269129,7 +269383,9 @@
     "headquarters": [
       "Bangued"
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Michael Acosta (president)",
+    "leaderAsOf": "2024-09-30"
   },
   {
     "id": "ph-list-sss-gsis-pensyonado",
@@ -269236,6 +269492,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 22 September 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/138.%20SWERTE.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -269249,7 +269510,9 @@
       }
     ],
     "website": "https://www.facebook.com/swertepartylistofficial/",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Arlyn Ayon (president)",
+    "leaderAsOf": "2024-09-22"
   },
   {
     "id": "ph-list-tgp",
@@ -269305,6 +269568,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 26 September 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/23.%20TGP.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -269318,7 +269586,9 @@
       }
     ],
     "qid": "Q131384812",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Jeremiah Villanueva (president)",
+    "leaderAsOf": "2024-09-26"
   },
   {
     "id": "ph-list-trabaho",
@@ -269527,6 +269797,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 28 September 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/17.%20UNITED%20SENIOR%20CITIZENS.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -269543,7 +269818,9 @@
       "Party-list sector · Senior citizens"
     ],
     "qid": "Q134590163",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Milagros Magsaysay (president)",
+    "leaderAsOf": "2024-09-28"
   },
   {
     "id": "ph-list-uswag-ilonggo",
@@ -269604,6 +269881,11 @@
         "label": "House of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Commission on Elections (Philippines) · certificate of nomination, 5 October 2024 · leader",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/COC_Partylist162/156.%20USWAG%20ILONGGO.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -269624,7 +269906,9 @@
     "founders": [
       "Jerry Treñas"
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "leader": "Arthur Defensor Jr. (chairperson)",
+    "leaderAsOf": "2024-10-05"
   },
   {
     "id": "au-community-strong",

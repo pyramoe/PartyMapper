@@ -3719,13 +3719,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Rally"
+      },
+      {
+        "label": "Rassemblement National · federation page · leader",
+        "url": "https://rassemblementnational.fr/federation/973-guyane",
+        "checkedAt": "2026-12-25"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q205150"
+    "qid": "Q205150",
+    "leader": "Aymerick Duro (departmental delegate)",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "re-plr",
@@ -3870,13 +3877,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Socialist_Party_(France)"
+      },
+      {
+        "label": "Free Dom, June 2025 · leader",
+        "url": "https://freedom.fr/ps-ericka-bareigts-reelue-premiere-secretaire-federale-avec-97-des-suffrages/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q170972"
+    "qid": "Q170972",
+    "leader": "Ericka Bareigts (first federal secretary)",
+    "leaderAsOf": "2025-06-23"
   },
   {
     "id": "re-progres",
@@ -4014,13 +4028,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Rally"
+      },
+      {
+        "label": "Rassemblement National · federation page · leader",
+        "url": "https://rassemblementnational.fr/federation/974-la-reunion",
+        "checkedAt": "2026-12-25"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q205150"
+    "qid": "Q205150",
+    "leader": "Jean-Jacques Morel (departmental delegate)",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "re-lfi",
@@ -4074,13 +4095,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/The_Ecologists"
+      },
+      {
+        "label": "Imaz Press Réunion, 16 December 2026 · leader",
+        "url": "https://imazpress.com/courrier-des-lecteurs/les-cologistes-et-lfi-cap-sur-la-presidentielle-et-les-legislatives",
+        "checkedAt": "2026-12-25"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q613786"
+    "qid": "Q613786",
+    "leader": "Geneviève Payet (regional secretary)",
+    "leaderAsOf": "2026-12-16"
   },
   {
     "id": "yt-lr",
@@ -4167,6 +4195,11 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q3326671",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Le Journal de Mayotte, 17 June 2025 · leader",
+        "url": "https://lejournaldemayotte.yt/2025/06/17/municipales-2026-le-mdm-valide-ses-premieres-investitures-a-mayotte/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "regions": [],
@@ -4184,7 +4217,9 @@
     ],
     "headquarters": [
       "Mamoudzou"
-    ]
+    ],
+    "leader": "Soula Saïd-Souffou (president)",
+    "leaderAsOf": "2025-06-17"
   },
   {
     "id": "yt-nema",
@@ -4256,13 +4291,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Rally"
+      },
+      {
+        "label": "Rassemblement National · federation page · leader, headquarters",
+        "url": "https://rassemblementnational.fr/federation/976-mayotte",
+        "checkedAt": "2026-12-25"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q205150"
+    "qid": "Q205150",
+    "leader": "Hamissi Saidali (departmental delegate)",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Sada"
+    ]
   },
   {
     "id": "yt-re",
@@ -5212,13 +5257,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+      },
+      {
+        "label": "Les Républicains · federation page · leader",
+        "url": "https://republicains.fr/federation/986/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "regions": [],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q20012759"
+    "qid": "Q20012759",
+    "leader": "Victor Brial (territorial secretary)",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "wf-ps",
@@ -6078,6 +6130,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Rally"
+      },
+      {
+        "label": "Rassemblement National · federation page · leader, headquarters",
+        "url": "https://rassemblementnational.fr/federation/988-nouvelle-caledonie",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -6093,6 +6150,11 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1385790638",
         "checkedAt": "2026-12-23"
       }
+    ],
+    "leader": "Alain Descombels (departmental delegate)",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Nouméa"
     ]
   },
   {
