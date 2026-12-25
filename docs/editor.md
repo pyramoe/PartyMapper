@@ -55,7 +55,8 @@ For a community parliament such as a Sámi Parliament, enable **Show overlapping
 **Sort & filter** narrows the choices. Depending on the area, you can filter by ideology, affiliation, political position, role, regional scope, ban history, historical status and favorites. **Nationwide parties** and **Regional parties** separate broad eligibility from restricted lists. **National contests & self-rule** helps find regional parties with national election records or autonomy and independence goals.
 
 - Use the star to save a favorite. Favorites are shared between maps in this browser workspace.
-- Expand a party or alliance to inspect affiliated groups. Left and right arrow keys close and open a family in the list. A related organization can appear separately when its status or profile puts it in a different group.
+- In **Election result** order, expand a party or alliance to inspect affiliated groups. Left and right arrow keys close and open a family in the list. A group can have less profile information than its parent and still appear under it. A defunct wing stays in the historical group. [Other conditions](party-database.md#why-a-party-is-missing) can also affect which relatives appear.
+- Choose **Membership** in **Sort & filter** to compare individual organizations by reported member count. This view lists them separately, largest first, with missing counts last. Switch back to **Election result** to see families again.
 - Check the name and date as well as the abbreviation. The same initials can refer to an active party and a historical organization.
 - Use **Clear filters** and clear the search field before concluding that a party is missing. For the underlying record, see [Why a party is missing](party-database.md#why-a-party-is-missing).
 

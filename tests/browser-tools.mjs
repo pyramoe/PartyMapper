@@ -33,6 +33,17 @@ await withPage(async ({ call, run, query, text, click, errors }) => {
   const listed = () => run(() => [...document.querySelectorAll('.pm-party-choice')].map(item => item.dataset.partyChoice));
   assert.deepEqual((await listed()).slice(0, 2), ['sd-saf', 'sd-rsf']);
   assert.match(await text('[data-party-choice="sd-rsf"]'), /Holds territory/);
+  // A sparse profile still belongs below its host in the actual rendered list.
+  const sudanPath = await run(() => {
+    window.drawWholeList();
+    const path = [];
+    for (const choice of document.querySelectorAll('[data-party-choice]')) {
+      path.length = Number(choice.closest('li').dataset.depth ?? 0);
+      path.push(choice.dataset.partyChoice);
+      if (choice.dataset.partyChoice === 'sd-gslf') return path;
+    }
+  });
+  assert.deepEqual(sudanPath, ['sd-tasis', 'sd-srf', 'sd-gslf']);
   await click('#territory-list [data-territory="US"]');
   await eventually(() => choice('us-gop'), 'the US party list');
   // Every party is listed at once, parts included, and rows are drawn when they come near.

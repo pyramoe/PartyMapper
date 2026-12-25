@@ -69,7 +69,13 @@ For ideology, compare **Ideologies** with **Ideologies (stored)** and inspect **
 4. **Check status.** Archived and catalog-only profiles stay out of ordinary selection. Some historical records permit a manual pick. Banned, underground or exiled groups can have their own activity evidence. A review candidate may still await a decision.
 5. **Check the rule.** An assignment by hand can be possible even when auto-fill skips the record. Worldwide organizations and defunct parties are excluded from broad automatic fills. Parliament-only rules need evidence of representation.
 
-The party picker and database table have separate ordering controls. The picker groups records by status and profile information. With no usable website, Wikipedia link or logo, a profile with one or two distinct ideologies comes near the end, ahead of empty profiles. A sparse profile can appear apart from a fuller parent organization. Ranking ties can use reported membership, then profile completeness and name. The **Name** option sorts alphabetically within the groups. An exact search can promote the matching family.
+### How the picker orders organizations
+
+The party picker and database table have separate ordering controls. In the picker, status and profile information affect the initial ranking. A record with no usable website, Wikipedia link or logo and just one or two distinct ideologies ranks near the end, ahead of empty profiles. Ranking ties can use reported membership, then profile completeness and name.
+
+In **Election result** order, the picker places groups under the closest visible host in the same status tier, even when the host has a more complete profile. For example, in Sudan, `sd-gslf` appears under `sd-srf`, which appears under `sd-tasis`. Filtering out a parent can move its children under a visible ancestor. An independent ally can stand separately. A defunct group stays apart from an active parent, and a group holding territory can nest only under another group holding territory.
+
+A family takes the position of its highest-ranked member. An exact search can promote a matching family. Other sort modes show individual rows and return only matches when searching. **Name** orders records alphabetically within their ranking groups. **Membership** compares organizations across all groups, largest reported count first, with missing counts last.
 
 The picker's **Election result** order can use recorded seat counts to place a party whose vote share is missing. That estimate affects ordering only. Check **Vote %** and the dated result in the database before quoting a percentage.
 

@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { eventually, withPage } from './browser-harness.mjs';
 
-await withPage(async ({ call, run, query, text, click, change, errors }) => {
+await withPage(async ({ call, run, query, text, click, change, reload, errors }) => {
   const current = () => run(async () => {
     const { openWorkspace } = await import('/web/state.js');
     const { state } = await openWorkspace();
@@ -19,8 +19,7 @@ await withPage(async ({ call, run, query, text, click, change, errors }) => {
   await click('[data-game="mystery"]');
   await guess('Fidesz');
   assert.equal(await run(() => document.querySelectorAll('.mystery-clue').length), 5);
-  await call('Page.reload');
-  await eventually(() => run(() => document.querySelector('.workspace')?.getAttribute('aria-busy') === 'false'), 'the reloaded app', 60000);
+  await reload('the reloaded app');
   await click('#open-quiz');
   assert.match(await text('.mystery-guesses'), /Fidesz/);
   const answer = await run(() => JSON.parse(localStorage.getItem('partymapper-mystery')).answer);

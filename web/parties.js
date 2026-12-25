@@ -1069,7 +1069,7 @@ export function profileRank(party) {
   const linksAndLogo = Number(Boolean(party.website && webAddress(party.website)))
     + Number(Boolean(primaryWikipedia(party)))
     + Number(usableLogo(logoFor(party)));
-  // Repeat the four status tiers within each group so families stay together only within a tier.
+  // Completeness affects sort order. Only the status tier limits nesting.
   const group = linksAndLogo || ideologies >= 3 ? 0 : ideologies ? 1 : 2;
   return { tier: group * 4 + partyTier(party), score: linksAndLogo + Number(ideologies > 0) };
 }
@@ -1079,9 +1079,10 @@ export function profileRank(party) {
  * siblings. A part of several parties goes below the best placed one, and a part whose
  * host is not listed goes below the next host up. With `lift`, a family stands where its
  * best placed member would, so a strong party is not buried under a weak alliance.
- * Families never mix tiers: a defunct wing of an active party stays among the defunct.
+ * A defunct wing of an active party stays among the defunct. A missing logo,
+ * website or ideology must never sever a documented organizational link.
  */
-export function nestParties(ranked, lookup = () => undefined, lift = true, tier = partyTier) {
+export function nestParties(ranked, lookup = () => undefined, lift = true) {
   const place = new Map();
   ranked.forEach((party, index) => { if (!place.has(party.id)) place.set(party.id, index); });
   const nearestHost = (party) => {
@@ -1090,7 +1091,7 @@ export function nestParties(ranked, lookup = () => undefined, lift = true, tier 
       const ids = distinct(level.flatMap(hostsOf)).filter((id) => !seen.has(id));
       // The party that an organization works in comes before an alliance it also joined.
       for (const near of [level.flatMap((item) => array(item.hosts)), ids]) {
-        const listed = near.filter((id) => ids.includes(id) && place.has(id) && tier(ranked[place.get(id)]) === tier(party)
+        const listed = near.filter((id) => ids.includes(id) && place.has(id) && partyTier(ranked[place.get(id)]) === partyTier(party)
           // A group that holds territory is only listed inside a party or front that holds it too.
           && (!party.territorialControl || ranked[place.get(id)].territorialControl)).map((id) => place.get(id));
         if (listed.length) return Math.min(...listed);
@@ -1379,7 +1380,7 @@ export function createPartyPanel(root, actions) {
       // Keep each party's election position even when its host is filtered out.
       const orderKey = [databaseOpen, filters.databaseCountry, filters.sort, filters.scope].join();
       if (fullOrder?.state !== state || fullOrder.key !== orderKey) {
-        const whole = nestParties([...eligible].sort(compare), (id) => everyone.get(id), true, listTier);
+        const whole = nestParties([...eligible].sort(compare), (id) => everyone.get(id), true);
         fullOrder = { state, key: orderKey, spots: new Map(whole.map(({ party }, index) => [party, index])) };
       }
       ranked.sort((a, b) => fullOrder.spots.get(a) - fullOrder.spots.get(b));
@@ -1400,7 +1401,7 @@ export function createPartyPanel(root, actions) {
     }
     const selected = !databaseOpen && (state.selectedId || state.inheritedId);
     let nested = !byElection ? ranked.map(party => ({ party, depth: 0 }))
-      : nestParties(ranked, (id) => everyone.get(id), false, listTier);
+      : nestParties(ranked, (id) => everyone.get(id), false);
     if (filters.query && byElection) {
       // The party that was typed in full comes first, not below long families that also match.
       const query = normalizeSearch(filters.query), families = [];

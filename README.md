@@ -98,7 +98,9 @@ npm run test:browser
 npm run build:pages
 ```
 
-The Node tests cover the catalog, geography, saved maps, evidence, data import and rendering logic. The browser suites use Chromium with remote requests blocked. Set `PARTYMAPPER_BROWSER` to the executable if needed. The Pages build recreates `dist/` with the static editor, runtime datasets, referenced artwork and response headers. The [developer guide](docs/development.md) maps features to code, lists focused tests and explains browser diagnostics and release checks.
+The Node tests cover the catalog, geography, saved maps, evidence, data import and rendering logic. The Pages build recreates `dist/` with the static editor, runtime datasets, referenced artwork and response headers.
+
+The browser runner checks nine workflows in isolated Chromium profiles with remote requests blocked. A successful run ends with **9/9 browser suites passed.** It runs at most two suites at once. Set `PARTYMAPPER_BROWSER_WORKERS=1` on a resource-constrained machine or `PARTYMAPPER_BROWSER` to choose an executable. The [developer guide](docs/development.md#browser-checks) explains how to run an individual suite, diagnose a timeout and verify a change.
 
 ## Maintaining the party catalog
 

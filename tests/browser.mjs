@@ -4,7 +4,7 @@ import { writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { eventually, withPage } from './browser-harness.mjs';
 
-await withPage(async ({ call, run, query, click, button, change, persisted, current, restartServer }) => {
+await withPage(async ({ call, run, query, click, button, change, persisted, current, reload, restartServer }) => {
   assert.ok(await query('#map-canvas svg path'));
   assert.equal(await run(() => document.documentElement.dataset.theme), 'dark');
   assert.deepEqual(await run(() => Array.from(document.querySelectorAll('#map-canvas [data-export-background]'),
@@ -106,8 +106,7 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
   await click('#undo');
   await persisted(data => !current(data).selections.ES);
   await resize(1440);
-  await call('Page.reload', { ignoreCache: true });
-  await eventually(() => query('.workspace[aria-busy=false]'), 'desktop after mobile workflow');
+  await reload('desktop after mobile workflow', { ignoreCache: true });
   assert.ok(await query('#territory-list [data-territory="GB"] svg'));
   await click('#expand-map');
   assert.ok(await query('.workspace.expanded #expand-map[aria-pressed=true]'));
@@ -469,8 +468,7 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
   const custom = await persisted(saved => Object.values(saved.custom).some(party => party.nativeName === 'Test local party'));
   const id = Object.values(custom.custom).find(party => party.nativeName === 'Test local party').id;
   await restartServer();
-  await call('Page.reload', { ignoreCache: true });
-  await eventually(() => query('.workspace[aria-busy=false]'), 'workspace reload');
+  await reload('workspace reload', { ignoreCache: true });
   await click('[data-territory="SE"]');
   await change('input[aria-label="Search parties"]', 'Test local party', 'input');
   assert.ok(await query('[data-party-choice="' + id + '"]'));
@@ -576,19 +574,41 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
   assert.match(linkCheck.wikiHref ?? '', /^https?:\/\/[a-z-]+\.wikipedia\.org\/wiki\//);
   assert.equal(linkCheck.wikiTarget, '_blank');
 
-  await run(() => {
-    const put = IDBObjectStore.prototype.put;
-    IDBObjectStore.prototype.put = function () {
-      IDBObjectStore.prototype.put = put;
-      throw new DOMException('Test quota exceeded', 'QuotaExceededError');
-    };
-    document.getElementById('theme').click();
-  });
-  await eventually(() => query('#retry-save:not([hidden])'), 'failed save recovery');
-  await click('#retry-save');
-  await persisted(data => data.theme !== linked.theme);
-  assert.ok(await query('#retry-save[hidden]'));
-  await click('#theme');
+  // Neither the error message wrapping in the footer nor a window resize
+  // should silently retry the failed write and hide the recovery controls.
+  let savedTheme = linked.theme;
+  for (const failure of ['quota', 'one write']) {
+    await run(failure => {
+      // Force the theme render to recenter the map before the rejected
+      // write settles, without waiting for a resize observation.
+      if (failure === 'one write') document.getElementById('expand-map').click();
+      const put = IDBObjectStore.prototype.put;
+      window.restoreStorage = () => { IDBObjectStore.prototype.put = put; };
+      IDBObjectStore.prototype.put = function (value, key) {
+        if (this.name !== 'local' || key !== 'workspace') return put.apply(this, arguments);
+        if (failure === 'one write') window.restoreStorage();
+        throw new DOMException('Test quota exceeded', 'QuotaExceededError');
+      };
+      document.getElementById('theme').click();
+    }, failure);
+    await eventually(() => query('#retry-save:not([hidden])'), 'failed save recovery after ' + failure);
+    await resize(failure === 'quota' ? 1360 : 1440);
+    await eventually(() => run(() => {
+      const canvas = document.getElementById('map-canvas');
+      const frame = canvas.querySelector('svg').viewBox.baseVal;
+      return Math.abs(frame.height / frame.width - canvas.clientHeight / canvas.clientWidth) < 0.0001;
+    }), 'the resized map after a failed save');
+    assert.ok(await query('#retry-save:not([hidden])'));
+    assert.equal(await run(() => document.getElementById('save-status').title), 'Test quota exceeded');
+    assert.equal((await persisted()).theme, savedTheme);
+    await run(() => { window.restoreStorage(); delete window.restoreStorage; });
+    await click('#retry-save');
+    savedTheme = (await persisted(data => data.theme !== savedTheme)).theme;
+    assert.ok(await query('#retry-save[hidden]'));
+  }
+  assert.equal(savedTheme, linked.theme);
+  await click('#expand-map');
+  assert.ok(await query('.workspace:not(.expanded)'));
   await click('#rename-map');
   await change('#text-value', 'Restore test', 'input');
   await click('#confirm-text');

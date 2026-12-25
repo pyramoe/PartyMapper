@@ -115,9 +115,18 @@ The import tests use temporary directories, replay the local snapshots twice and
 
 ### Browser checks
 
-The [runner](../tests/run-browser.mjs) launches eight suites in parallel, then runs the linked-organization checks across three browser pages. The [harness](../tests/browser-harness.mjs) uses a temporary browser profile, a loopback server and blocked remote requests. It looks for common Chrome, Edge and Chromium installations. Set `PARTYMAPPER_BROWSER` to the browser executable if discovery fails.
+Run `npm run test:browser` from the repository root. The [runner](../tests/run-browser.mjs) starts the organization checks first and queues the other workflows. Two workers share the queue. Each waits for its current suite to finish before starting another. The runner reports each result and finishes the queue even if a suite fails. A failed launch, signal or nonzero exit makes the whole run fail. There are no automatic retries.
 
-If startup or reload times out, check machine load and rerun the named suite by itself. A timeout and a repeatable failed assertion need different investigation. For the latter, compare the affected record, rule and expected behavior before changing code or the test.
+The [harness](../tests/browser-harness.mjs) uses temporary profiles, a loopback server and blocked remote requests. It looks for common Chrome, Edge and Chromium installations. Set `PARTYMAPPER_BROWSER` to the browser executable if discovery fails. For a machine short on memory or CPU, run the same nine suites serially. In PowerShell, use the following commands.
+
+```powershell
+$env:PARTYMAPPER_BROWSER_WORKERS = '1'
+try { npm run test:browser } finally { Remove-Item Env:PARTYMAPPER_BROWSER_WORKERS }
+```
+
+In a POSIX shell, run `PARTYMAPPER_BROWSER_WORKERS=1 npm run test:browser`. The only accepted worker counts are `1` and `2`. A full pass ends with `9/9 browser suites passed.` After changes to scheduling or synchronization, run the full command twice consecutively at its default setting.
+
+For diagnosis, run the failing suite directly. These commands start isolated profiles just like the full run.
 
 ```sh
 node tests/browser.mjs
@@ -130,6 +139,19 @@ node tests/browser-assemblies.mjs
 node tests/browser-games.mjs
 node tests/browser-organizations.mjs
 ```
+
+| Where the failure occurs | What to check |
+| --- | --- |
+| Chromium launch | Check the executable and whether the system can create a temporary profile. An early process exit is reported separately from an app startup failure. |
+| Startup or reload | The harness waits up to 60 seconds for the workspace to finish rendering. On reload, it also checks that the document changed. Inspect the loopback server, catalog loading and any browser exception. |
+| A specific action | Check the named condition and its last error. Ordinary UI polling uses a 15-second window. A Chromium command has a separate 180-second limit. Wait for the expected DOM or saved state before reading it. |
+| Organization selection or order | The organization suite checks one country per browser command across three successive fresh profiles. Set `TIMES=1` to print per-country timings. Check the affiliation, territorial eligibility, status and row depth. The tools suite checks the full Sudan hierarchy and the list's keyboard controls. |
+
+Keep the focused checks alongside the full browser runs. For picker changes, run `node --test tests/parties.test.mjs tests/listed-organizations.test.mjs`. These cover relationships in memory. The browser checks also exercise ranking, filtering and the rows actually drawn in the picker.
+
+For scheduling changes, `node --test tests/run-browser.test.mjs` exercises the runner in a temporary directory with small child programs. It checks the worker limits, confirms every suite starts exactly once and injects a nonzero exit to verify failure reporting. Use the full browser command to check the editor itself.
+
+When diagnosing a save failure, check the footer height as well as IndexedDB. A longer status message can resize the canvas. The map reports that adjustment as a layout change. If a write is pending, the editor waits for it to succeed before saving the adjusted view. While **Retry save** is visible the view stays in memory. The editing suite tests both an exhausted quota and one failed write, expands the map during a write, resizes the window, checks the previous theme on disk and verifies the retry.
 
 The harness recognizes the test-only setting `PARTYMAPPER_TEST_NO_SANDBOX=1`. It disables Chromium's sandbox for the test process. Leave it unset for normal runs.
 

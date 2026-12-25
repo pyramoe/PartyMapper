@@ -14,6 +14,12 @@ Of 1,603 active profiles linked to seats in current national chambers, 515 now h
 
 These totals count profiles. The Irish and UK Sinn Féin entries share one all-island estimate. The Paraguayan party rolls identify registered affiliates eligible for internal elections, so those figures are lower bounds. Japan’s DPFP count covers registered ordinary and special members and excludes supporters. Source labels describe the scope of narrower counts. No figures were inferred from voter turnout or combined member and supporter totals. Remaining gaps include parties that publish only those combined figures and groups without separate membership rolls.
 
+## Party picker hierarchy and browser checks, 25 December 2026
+
+The organization check covers 358 affiliation rows across 53 countries, including 336 eligible selection attempts in this snapshot. Existing exclusions for inactive organizations and groups without dated activity evidence are unchanged. The check compares eligible groups with their visible hosts and verifies the relative order of selected families in the United States, Canada and Portugal.
+
+In Sudan, `sd-gslf` now appears under `sd-srf` within `sd-tasis` despite differences in profile completeness. The browser test checks the full path and keeps the existing government and territorial-control checks. This corrects presentation only. Missing activity evidence and profile fields still require research. No party ID, alias, status, source or territorial assignment changed in this fix.
+
 ## Parliamentary membership coverage, 25 December 2026
 
 Membership is recorded for 999 of 8,476 active organizations and 1,054 profiles overall. This pass filled 45 of the 1,175 gaps among active organizations linked to seats in current national chambers. The remaining 1,130 include parliamentary groups and electoral alliances without a separate published roll.

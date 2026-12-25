@@ -77,7 +77,7 @@ function browseDatabase() {
     if (party) partyPanel.reveal(party);
   });
 }
-let saveNumber = 0;
+let pendingSave = null;
 let lastDeleted = null;
 let searchCache = null;
 let spotlight = null; // { key, label, test(unit, party) }: dims the rest of the map on screen
@@ -310,22 +310,29 @@ function warnUnsaved(event) {
 }
 
 async function persist() {
-  const sequence = ++saveNumber;
+  const attempt = {};
+  pendingSave = attempt;
   window.addEventListener('beforeunload', warnUnsaved);
   $('retry-save').hidden = true;
   $('save-status').removeAttribute('title');
   $('save-status').textContent = 'Saving…';
   try {
-    await store.save(state);
-    if (sequence !== saveNumber) return;
+    // A render can recenter the map while IndexedDB is still writing. Save
+    // that view only after success, unless a newer edit took over the save.
+    do {
+      attempt.layoutChanged = false;
+      await store.save(state);
+      if (attempt !== pendingSave) return;
+    } while (attempt.layoutChanged);
     window.removeEventListener('beforeunload', warnUnsaved);
     $('save-status').textContent = 'Saved locally';
   } catch (error) {
-    if (sequence !== saveNumber) return;
+    if (attempt !== pendingSave) return;
     $('retry-save').hidden = false;
     $('save-status').textContent = 'Save failed. Retry or save map JSON from Export map.';
     $('save-status').title = error?.message || 'Local storage unavailable';
   }
+  pendingSave = null;
 }
 
 function updateMap(change, redrawPanel = true) {
@@ -2402,9 +2409,18 @@ async function start() {
   }
   rebuildCatalog();
   const mapsMigrated = state.maps.map(migrateEuropartySelections).some(Boolean);
-  map = createMap($('map-canvas'), { geography, onSelect: selectOnMap, onViewChange(view) {
+  map = createMap($('map-canvas'), { geography, onSelect: selectOnMap, onViewChange(view, reason) {
     if (mapGame.active) return; // The game moves the map, but the saved view stays.
     config().view = view;
+    // The failed-save message can wrap the footer and resize the map. Retain
+    // the adjusted view for Retry without letting that resize retry the write.
+    if (reason === 'layout') {
+      if (pendingSave) {
+        pendingSave.layoutChanged = true;
+        return;
+      }
+      if (!$('retry-save').hidden) return;
+    }
     persist();
   } });
   partyPanel = createPartyPanel($('party-panel'), {

@@ -1106,7 +1106,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       const {zoom} = view;
       const [x,y] = middle().map((center, i) => center - zoom * (previous.place[i] * mapFit.scale + (i ? mapFit.y : mapFit.x)));
       adjustView({zoom,x,y});
-      onViewChange?.({...view});
+      onViewChange?.({...view}, 'layout');
     } else adjustView(view);
     return svg;
   }

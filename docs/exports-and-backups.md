@@ -103,7 +103,7 @@ PartyMapper stores maps in IndexedDB for the current browser profile and origin.
 
 | Symptom | What to check first |
 | --- | --- |
-| The footer shows **Save failed** | Keep the tab open. Download the current map and, if possible, a full backup. Check that the browser permits site storage and has space, then select **Retry save**. |
+| The footer shows **Save failed** | Keep the tab open. Download the current map and, if possible, a full backup. Check that the browser permits site storage and has space, then select **Retry save**. Resizing the map preserves the warning and the adjusted view. Wait for **Saved locally** before reloading. |
 | A map disappeared after switching address or browser | Return to the original browser profile, scheme, hostname and port. Export a backup there and import it at the destination. |
 | You cleared a map | Use **Undo** in that map's current session. Clearing affects all views of the map. |
 | You deleted a map | Use **Restore** under **Saved maps** before another deletion, reload or tab close. This can recover the last deleted map and its in-session history. |

@@ -14,6 +14,16 @@ Prioritized active parliamentary parties in democracies and added the latest pos
 
 Verified the counts, dates, qualifiers and source links against the merged catalog and checked each changed profile against the previous version. Existing membership entries and identifiers are unchanged.
 
+## 2026-12-25 Browser verification and organization nesting
+
+The party picker now uses status to decide whether an organization can appear under its host. Profile information still helps rank the list. A focused test covers three levels of profile completeness, a hidden parent, an independent ally, a defunct wing and a group holding territory. The browser test checks the actual row depths in Sudan.
+
+The [browser runner](tests/run-browser.mjs) limits concurrency to two suites. The organization suite checks one country per browser command across three successive profiles. Startup waits for a debugging page and a rendered workspace. Reloads also require a new document. The runner reports each failure and finishes the queue without retrying suites. See the [verification guide](docs/development.md#browser-checks) for serial runs and diagnostics.
+
+Tracing a single failed IndexedDB write showed that the longer error message resized the map. The layout adjustment triggered another save, clearing the error. A layout change could also start a second write before the first one settled. The editor now saves a pending layout change only after a successful write and keeps the updated view in memory for **Retry save** if that write fails. The browser regression checks a sustained quota failure and a single failed write across resizes, including the saved value before and after each retry.
+
+Two consecutive default runs of `npm run test:browser` passed all nine suites without retries. A focused Chromium check also repeated both failure and recovery scenarios six times. The per-country organization commands completed even when the suite as a whole took almost ten minutes.
+
 ## Parliamentary membership research, 25 December 2026
 
 Checked active profiles with missing counts, starting with parties linked to seats in the current national chambers. Added 61 dated membership records across 21 countries, including 45 parliamentary parties. Each has one source link and the latest post-2020 figure located. The sources include Slovak annual filings, Kenyan audited party reports, party announcements and local-language reporting. Checked the new counts and citations against the merged catalog.
