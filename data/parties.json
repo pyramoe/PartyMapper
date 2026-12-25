@@ -4228,6 +4228,11 @@
         "label": "PPDB · atGELB · leadership",
         "url": "https://platelru.github.io/ppdb/party/atGELB/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://die-gelben.at/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "ideologies": [
@@ -4250,7 +4255,10 @@
       }
     ],
     "leader": "Martin Gollner",
-    "leaderAsOf": "2026-11"
+    "leaderAsOf": "2026-11",
+    "headquarters": [
+      "Peuerbach"
+    ]
   },
   {
     "id": "at-grune",
@@ -17797,6 +17805,11 @@
         "label": "LDP Basel-Stadt · president (steps down at the 2027 general assembly)",
         "url": "https://www.ldp.ch/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://ldp.ch/impressum",
+        "checkedAt": "2026-12-25"
       }
     ],
     "color": "#FFDE00",
@@ -17831,7 +17844,10 @@
         "source": "https://de.wikipedia.org/wiki/Liberal-Demokratische_Partei_(Basel-Stadt)"
       }
     ],
-    "leader": "Gabriel Nigon (president)"
+    "leader": "Gabriel Nigon (president)",
+    "headquarters": [
+      "Basel"
+    ]
   },
   {
     "id": "ch-lega",
@@ -21985,6 +22001,11 @@
       {
         "url": "https://api.data.ipu.org/v1/elections/CZ-UC01-E20161007",
         "label": "IPU Parline 2016 Czech Senate election results"
+      },
+      {
+        "label": "ARES (Czechia) · party register",
+        "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=27039145",
+        "checkedAt": "2026-12-25"
       }
     ],
     "aliases": [],
@@ -21994,7 +22015,8 @@
     "position": "centre",
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2006-08-10"
   },
   {
     "id": "cz-kdu-csl",
@@ -24689,7 +24711,7 @@
     "nativeName": "Strana zelených",
     "englishName": "Green Party",
     "abbreviation": "Z",
-    "founded": "1990",
+    "founded": "1990-02-03",
     "status": "active",
     "sources": [
       {
@@ -24721,6 +24743,11 @@
       {
         "label": "Membership · Strana zelených · Wikipedia (CC BY-SA)",
         "url": "https://cs.wikipedia.org/w/index.php?oldid=26512738",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "ARES (Czechia) · party register",
+        "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=00409740",
         "checkedAt": "2026-12-25"
       }
     ],
@@ -35793,13 +35820,20 @@
         "label": "Volt Denmark · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033513",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · leadership",
+        "url": "https://www.voltdanmark.org/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata",
     "headquarters": [
       "Copenhagen"
-    ]
+    ],
+    "leader": "Ger van Eeden, Christian Madsen",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "ee-e200",
@@ -39584,6 +39618,11 @@
         "label": "PPDB · atGAZA · leadership",
         "url": "https://platelru.github.io/ppdb/party/atGAZA/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://gaza.vote",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -39598,7 +39637,10 @@
     "internationalAffiliations": [],
     "formerNames": [],
     "leader": "Irina Vana",
-    "leaderAsOf": "2026-11"
+    "leaderAsOf": "2026-11",
+    "headquarters": [
+      "Vienna"
+    ]
   },
   {
     "id": "epm-at-lmp",
@@ -39643,6 +39685,11 @@
         "label": "Madeleine Petrovic List · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038092",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://liste-petrovic.at/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -39681,7 +39728,10 @@
     "splitFrom": [
       "The Greens – The Green Alternative"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Gloggnitz"
+    ]
   },
   {
     "id": "epm-at-mfg",
@@ -44112,6 +44162,11 @@
         "label": "Wikipedia (zh, CC BY-SA 4.0) · founded",
         "url": "https://zh.wikipedia.org/w/index.php?oldid=90408705",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Companyweb · company register data",
+        "url": "https://www.companyweb.be/fr/0477648586/unie-der-franstaligen",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -44133,6 +44188,9 @@
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Union_des_Francophones"
       }
+    ],
+    "headquarters": [
+      "Wezembeek-Oppem"
     ]
   },
   {
@@ -47313,7 +47371,7 @@
     "abbreviation": "Budoucnost",
     "qid": "Q97932831",
     "aliases": [],
-    "founded": "2020-05",
+    "founded": "2020-05-22",
     "color": "#6E1645",
     "ideologies": [
       "Socialism",
@@ -47344,6 +47402,11 @@
         "label": "Budoucnost · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038357",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "ARES (Czechia) · party register",
+        "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=09182004",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -49113,6 +49176,11 @@
         "label": "Membership · Demokratische Allianz für Vielfalt und Aufbruch · Wikipedia (CC BY-SA)",
         "url": "https://de.wikipedia.org/w/index.php?oldid=271929212",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://dava-eu.org/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -49142,7 +49210,10 @@
     "membership": {
       "count": 92,
       "date": "2025-01-13"
-    }
+    },
+    "headquarters": [
+      "Frankfurt am Main"
+    ]
   },
   {
     "id": "epm-de-heimat",
@@ -49440,6 +49511,11 @@
         "label": "Shaking up Parliament – Voice of the Last Generation · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389039042",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://parlament-aufmischen.de",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -49468,7 +49544,10 @@
       "count": 41,
       "date": "2024"
     },
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Greifswald"
+    ]
   },
   {
     "id": "epm-de-mera",
@@ -55479,6 +55558,11 @@
         "label": "Membership · La Convention · Wikipedia (CC BY-SA)",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=242157793",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Annuaire des entreprises (France) · party register",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/913166724",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -55499,7 +55583,10 @@
       "count": 15000,
       "date": "2025-06",
       "qualifier": "claimed"
-    }
+    },
+    "headquarters": [
+      "Paris"
+    ]
   },
   {
     "id": "epm-fr-corslib",
@@ -56769,6 +56856,11 @@
         "label": "Wikidata (CC0) · leader",
         "url": "https://www.wikidata.org/wiki/Q3240522",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Annuaire des entreprises (France) · party register",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/917562175",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -56783,7 +56875,10 @@
     "internationalAffiliations": [],
     "formerNames": [],
     "leader": "Richard Roudier",
-    "leaderAsOf": "2026-12-25"
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Saint-Julien-de-la-Nef"
+    ]
   },
   {
     "id": "epm-fr-lfh",
@@ -58417,6 +58512,11 @@
       {
         "url": "https://stemLP.nl",
         "label": "Official website"
+      },
+      {
+        "label": "Annuaire des entreprises (France) · party register",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/827815838",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -58429,7 +58529,10 @@
       "IDU / International Democracy Union",
       "IALP / International Alliance of Libertarian Parties"
     ],
-    "formerNames": []
+    "formerNames": [],
+    "headquarters": [
+      "Paris"
+    ]
   },
   {
     "id": "epm-fr-pnc",
@@ -59322,7 +59425,7 @@
     "abbreviation": "LRDG",
     "qid": "Q55597872",
     "aliases": [],
-    "founded": "2017-12",
+    "founded": "2017-12-13",
     "color": "#FEAE53",
     "ideologies": [
       "Social justice",
@@ -59359,6 +59462,11 @@
         "label": "The Radicals of the Left · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026370",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Annuaire des entreprises (France) · party register",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/849879960",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -59384,7 +59492,10 @@
     ],
     "governmentRole": "opposition",
     "leader": "Isabelle Amaglio-Térisse, Stéphane Saint-André (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Paris"
+    ]
   },
   {
     "id": "epm-fr-ren",
@@ -59866,6 +59977,11 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · leader, position",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=242061960",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://solidariteetprogres.fr/contact",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -59881,7 +59997,10 @@
     "formerNames": [],
     "leader": "Jacques Cheminade",
     "leaderAsOf": "2026-12-25",
-    "position": "far-left"
+    "position": "far-left",
+    "headquarters": [
+      "Clichy"
+    ]
   },
   {
     "id": "epm-fr-t44",
@@ -60120,6 +60239,11 @@
         "label": "Union of French Muslim Democrats · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389037849",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Annuaire des entreprises (France) · party register",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/808702450",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -60152,7 +60276,10 @@
       }
     ],
     "leader": "Farid Omeir (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Châtellerault"
+    ]
   },
   {
     "id": "epm-fr-udr",
@@ -68164,6 +68291,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389024712",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Ministry of Justice (Croatia) · party register",
+        "url": "https://registri-npo-mpu.gov.hr/#!stranke",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -68178,7 +68310,7 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "dissolved": "2025",
+    "dissolved": "2025-10-21",
     "successors": [
       "We Can!"
     ],
@@ -71187,6 +71319,11 @@
         "label": "Sovereign Popular Democracy · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035712",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://partitodsp.it",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -71203,7 +71340,10 @@
     "internationalAffiliations": [],
     "formerNames": [],
     "leader": "Francesco Toscano (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Rome"
+    ]
   },
   {
     "id": "epm-it-ev",
@@ -72735,6 +72875,11 @@
         "label": "Open Aosta Valley · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389039400",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Gazzetta Matin · report on the office opening",
+        "url": "https://gazzettamatin.com/2022/09/13/135063",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -72771,7 +72916,10 @@
     "splitFrom": [
       "Progressive Civic Project"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Aosta"
+    ]
   },
   {
     "id": "epm-it-vdafutura",
@@ -90652,6 +90800,11 @@
         "label": "Unity (Swedish political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388989282",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.enhet.se/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -91274,7 +91427,10 @@
       }
     ],
     "leader": "Vide Geiger",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Skokloster"
+    ]
   },
   {
     "id": "epm-se-fi",
@@ -109111,6 +109267,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · leader",
         "url": "https://de.wikipedia.org/w/index.php?oldid=272935634",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.ecologieaucentre.com/contact",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -109152,7 +109313,10 @@
       }
     ],
     "leader": "Jean-Marc Governatori",
-    "leaderAsOf": "2026-12-25"
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Paris"
+    ]
   },
   {
     "id": "fr-epr",
@@ -119682,6 +119846,11 @@
         "label": "Wikipedia (hr, CC BY-SA 4.0) · founders",
         "url": "https://hr.wikipedia.org/w/index.php?oldid=7479204",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Ministry of Justice (Croatia) · party register",
+        "url": "https://registri-npo-mpu.gov.hr/#!stranke",
+        "checkedAt": "2026-12-25"
       }
     ],
     "representation": {
@@ -119729,7 +119898,8 @@
     "governmentRole": "opposition",
     "founders": [
       "Dalija Orešković"
-    ]
+    ],
+    "founded": "2019-02-14"
   },
   {
     "id": "hr-domino",
@@ -121111,6 +121281,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "Ministry of Justice (Croatia) · party register",
+        "url": "https://registri-npo-mpu.gov.hr/#!stranke",
+        "checkedAt": "2026-12-25"
       }
     ],
     "ideologies": [
@@ -121121,7 +121296,13 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "leader": "Stanko Grčić",
+    "leaderAsOf": "2026-12-25",
+    "founded": "2007-03-14",
+    "headquarters": [
+      "Zagreb"
+    ]
   },
   {
     "id": "hr-hsu",
@@ -121819,7 +122000,7 @@
     "nativeName": "Nezavisna platforma Sjever",
     "englishName": "Independent Platform North",
     "abbreviation": "NPS",
-    "founded": "2021",
+    "founded": "2021-03-08",
     "status": "active",
     "results": [
       {
@@ -121865,6 +122046,11 @@
         "label": "Independent Platform of the North · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389037365",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Ministry of Justice (Croatia) · party register",
+        "url": "https://registri-npo-mpu.gov.hr/#!stranke",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -121961,6 +122147,11 @@
         "label": "Ideology · Croatian Wikipedia (CC BY-SA 4.0)",
         "url": "https://hr.wikipedia.org/w/index.php?oldid=7482732",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Ministry of Justice (Croatia) · party register",
+        "url": "https://registri-npo-mpu.gov.hr/#!stranke",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -121984,6 +122175,11 @@
     "formerNames": [],
     "founders": [
       "Karolina Vidović Krišto"
+    ],
+    "leader": "Karolina Vidović Krišto",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Zagreb"
     ]
   },
   {
@@ -122354,8 +122550,7 @@
       }
     ],
     "governmentRole": "opposition",
-    "founded": "2010",
-    "website": "https://www.24sata.hr/news/sdp-postavio-jumbo-plakate-i-otkrio-slogan-isti-je-objavio-i-zoran-milanovic-na-facebooku-972257"
+    "founded": "2010"
   },
   {
     "id": "hr-rks",
@@ -122827,6 +123022,11 @@
       {
         "url": "https://api.data.ipu.org/v1/elections/HR-LC01-E20240417",
         "label": "IPU Parline 2024 Sabor election results"
+      },
+      {
+        "label": "Ministry of Justice (Croatia) · party register",
+        "url": "https://registri-npo-mpu.gov.hr/#!stranke",
+        "checkedAt": "2026-12-25"
       }
     ],
     "position": "centre",
@@ -122841,6 +123041,11 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election"
       }
+    ],
+    "leader": "Željko Lacković",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Đurđevac"
     ]
   },
   {
@@ -130761,12 +130966,20 @@
         "label": "Italian Pirate Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389009465",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.partito-pirata.it/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-02",
     "quality": "wikidata",
     "leader": "Maria Rosaria lo Muzio (secretary)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Rome"
+    ]
   },
   {
     "id": "it-italian-radicals",
@@ -139492,6 +139705,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · position",
         "url": "https://es.wikipedia.org/w/index.php?oldid=175986282",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "http://pid4you.lu",
+        "checkedAt": "2026-12-25"
       }
     ],
     "founded": "2013",
@@ -139520,6 +139738,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1383743622",
         "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Lausdorn"
     ]
   },
   {
@@ -141765,6 +141986,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "Enterprise Register (Latvia) · party register",
+        "url": "https://data.gov.lv/dati/dataset/uz",
+        "checkedAt": "2026-12-25"
       }
     ],
     "color": "#6767AB",
@@ -141772,7 +141998,11 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2026-06-16",
+    "headquarters": [
+      "Riga"
+    ]
   },
   {
     "id": "lv-sv",
@@ -175637,6 +175867,11 @@
         "label": "Wikipedia (sv, CC BY-SA 4.0) · leader",
         "url": "https://sv.wikipedia.org/w/index.php?oldid=59889534",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://kristnavardepartiet.se",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q18291391",
@@ -177128,7 +177363,10 @@
       }
     ],
     "leader": "Mats Selander",
-    "leaderAsOf": "2026-12-25"
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Rönninge"
+    ]
   },
   {
     "id": "se-l",
@@ -182108,6 +182346,11 @@
         "label": "Membership · MoD – Mänskliga rättigheter och Demokrati · Wikipedia (CC BY-SA)",
         "url": "https://sv.wikipedia.org/w/index.php?oldid=59783594",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://partietmod.se/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q114167741",
@@ -183282,7 +183525,10 @@
     "membership": {
       "count": 2685,
       "date": "2024"
-    }
+    },
+    "headquarters": [
+      "Svenshögen"
+    ]
   },
   {
     "id": "se-mp",
@@ -209590,6 +209836,11 @@
         "label": "My Vote Counts! · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026031",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.gilt.at/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -209620,6 +209871,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1374859662",
         "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Vienna"
     ]
   },
   {
@@ -212942,6 +213196,11 @@
         "label": "Zagorje Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389021468",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Ministry of Justice (Croatia) · party register",
+        "url": "https://registri-npo-mpu.gov.hr/#!stranke",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -212964,7 +213223,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392251758",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Danijel Antolković",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "cy-cyprus-social-ecology-movement",
@@ -215576,6 +215837,11 @@
         "label": "United Democrats (Denmark) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389023395",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "http://www.centerpartiet.dk/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -215583,7 +215849,10 @@
     "quality": "curated",
     "qid": "Q16856319",
     "leader": "Britta Johansson",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Fårup"
+    ]
   },
   {
     "id": "dk-visions-partiet",
@@ -216093,6 +216362,11 @@
         "label": "Saint-Martinois Rally · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033413",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Annuaire des entreprises (France) · party register",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/908468051",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -216110,7 +216384,10 @@
       "Sujah Reiph",
       "Alain Richardson"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Saint-Martin"
+    ]
   },
   {
     "id": "fr-souverainete-identite-et-libertes",
@@ -217713,6 +217990,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · founded",
         "url": "https://de.wikipedia.org/w/index.php?oldid=270669451",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.lobbyistenfuerkinder.de/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -217734,6 +218016,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392904216",
         "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Greven"
     ]
   },
   {
@@ -220469,6 +220754,11 @@
         "label": "3V Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032365",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.movimento3v.it",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -220483,7 +220773,10 @@
     "colorSource": "Wikipedia · 3V Movement",
     "position": "big tent",
     "leader": "Alessandra Bocchi (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Russi"
+    ]
   },
   {
     "id": "it-august-24th-movement",
@@ -223393,6 +223686,11 @@
         "label": "Jezus Leeft · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028373",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://www.jezusleeft.nl",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -223431,7 +223729,10 @@
       }
     ],
     "leader": "Florens van der Spek",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Giessenburg"
+    ]
   },
   {
     "id": "nl-liberal-democratic-party",
@@ -226652,6 +226953,11 @@
         "label": "Wikipedia (pt, CC BY-SA 4.0) · founded",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=73603348",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · address",
+        "url": "https://partidofazemos.pt",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -226659,7 +226965,10 @@
     "quality": "curated",
     "qid": "Q142279449",
     "position": "centre",
-    "founded": "2026-11-28"
+    "founded": "2026-11-28",
+    "headquarters": [
+      "Paço de Arcos"
+    ]
   },
   {
     "id": "pt-reconquista",
@@ -226856,6 +227165,11 @@
         "label": "Association of Macedonians of Romania · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389019981",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Party website · leadership",
+        "url": "https://asociatia-macedonenilor.ro/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -226937,7 +227251,9 @@
     "headquarters": [
       "Bucharest"
     ],
-    "abbreviation": "AMR"
+    "abbreviation": "AMR",
+    "leader": "Mariana Venera Popescu",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "ro-bulgarian-union-of-banat-romania",
@@ -228349,6 +228665,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389019854"
+      },
+      {
+        "label": "Polonus · magazine of the union, December 2024",
+        "url": "https://pbc.uw.edu.pl/id/eprint/36512/1/Polonus_Rumunia_2024_12.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -228451,7 +228772,12 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "abbreviation": "UPR"
+    "abbreviation": "UPR",
+    "leader": "Ghervazen Longher",
+    "leaderAsOf": "2024-12",
+    "headquarters": [
+      "Suceava"
+    ]
   },
   {
     "id": "ro-union-of-serbs-of-romania",
@@ -228834,6 +229160,11 @@
         "label": "PPI · observer member",
         "url": "https://pp-international.net/pirate-parties/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Bucharest Tribunal · party register",
+        "url": "https://www.tribunalulbucuresti.ro/images/articole/politice-partide/poz-103.pdf",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -228846,6 +229177,9 @@
     "notes": "Readmitted to the European Pirate Party (PPEU) at the 19th Council Meeting in 2025. PPI · observer member.",
     "internationalAffiliations": [
       "PPI / Pirate Parties International"
+    ],
+    "headquarters": [
+      "Cluj-Napoca"
     ]
   },
   {
@@ -231581,6 +231915,11 @@
         "label": "For the People of Slovenia · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389039650",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Ministry of the Interior (Slovenia) · party register",
+        "url": "http://mrrsp.gov.si/rdruobjave/ps/index.faces",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -231600,7 +231939,10 @@
       }
     ],
     "leader": "Borut Loboda (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Ptuj"
+    ]
   },
   {
     "id": "si-party-of-slovenian-people",
@@ -231957,6 +232299,11 @@
         "label": "Wikipedia (sl, CC BY-SA 4.0) · leader",
         "url": "https://sl.wikipedia.org/w/index.php?oldid=6785013",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Ministry of the Interior (Slovenia) · party register",
+        "url": "http://mrrsp.gov.si/rdruobjave/ps/index.faces",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -231976,7 +232323,10 @@
     ],
     "leader": "Borja Ranzinger",
     "leaderAsOf": "2026-12-25",
-    "founded": "2022-08-17"
+    "founded": "2022-08-17",
+    "headquarters": [
+      "Ljubljana"
+    ]
   },
   {
     "id": "es-party-of-the-democratic-karma",
@@ -234751,13 +235101,18 @@
         "label": "New Turkey Party (current) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389020059",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Yargıtay (Turkey) · party register",
+        "url": "https://www.yargitaycb.gov.tr/sipar/160",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q19369223",
-    "leader": "Ahmet Reyiz Yılmaz",
+    "leader": "Engin Yılmaz",
     "membership": {
       "count": 9596,
       "date": "2026"
@@ -234765,7 +235120,7 @@
     "predecessors": [
       "Nationalist and Conservative Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "tr-socialist-workers-party-of-turkey",
@@ -234967,7 +235322,7 @@
     "nativeName": "National Party",
     "englishName": "National Party",
     "color": "#64748B",
-    "founded": "2010",
+    "founded": "2010-03-15",
     "ideologies": [
       "Nationalism"
     ],
@@ -234989,6 +235344,11 @@
         "label": "National Party (Turkey) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389009217",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Yargıtay (Turkey) · party register",
+        "url": "https://www.yargitaycb.gov.tr/sipar/137",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -235106,7 +235466,7 @@
     "englishName": "Democracy Time Party",
     "abbreviation": "DEZA-PAR",
     "color": "#64748B",
-    "founded": "2016",
+    "founded": "2016-05-09",
     "ideologies": [
       "Zaza nationalism",
       "Zaza minority interests",
@@ -235130,6 +235490,11 @@
         "label": "Democracy Time Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029595",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Yargıtay (Turkey) · party register",
+        "url": "https://www.yargitaycb.gov.tr/sipar/201",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -235181,6 +235546,11 @@
         "label": "Ottoman Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035188",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Yargıtay (Turkey) · party register",
+        "url": "https://www.yargitaycb.gov.tr/sipar/205",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -235199,7 +235569,11 @@
     "splitFrom": [
       "Great Unity Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 2265,
+      "date": "2026"
+    }
   },
   {
     "id": "tr-otuken-union-party",
@@ -238872,7 +239246,7 @@
     "englishName": "Revolution Movement",
     "abbreviation": "DP",
     "color": "#E42528",
-    "founded": "2020",
+    "founded": "2020-11-18",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -238903,6 +239277,11 @@
       {
         "label": "Membership · Devrim Partisi · Wikipedia (CC BY-SA)",
         "url": "https://tr.wikipedia.org/w/index.php?oldid=37416437",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Yargıtay (Turkey) · party register",
+        "url": "https://www.yargitaycb.gov.tr/sipar/236",
         "checkedAt": "2026-12-25"
       }
     ],
