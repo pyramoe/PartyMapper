@@ -7,6 +7,7 @@ Filled about 120 fields from the registers of Germany, Norway, Ireland and Canad
 Twenty entries used a news article, a list or a register page as their website. Those links moved to the sources. L'Après and Drito now link to their own sites; L'Après had linked to a charity of the same name.
 
 Registered dates of state and city branches of the Pirate Party of Germany were left out, because the register gives the date of the federal party. The United Kingdom register gives registration dates, not founding dates, so it was not used. `scripts/keep-details.mjs` now keeps values sourced from registers and party websites when a data file is rebuilt.
+
 ## 2026-12-25 Significant parties, second round
 
 - Filled empty fields of active parties: 70 founder lists, 34 headquarters and 23 leaders. Founders come from biographies on Wikipedia, each read for the sentence that says so. Leaders and headquarters come from official party registers (Jordan, Republic of the Congo, Thailand, Kenya) and news reports.
