@@ -23,6 +23,10 @@ Nine active IDs still need a reliable identity match. These are `az-haqiqat`, `c
 
 The 183 parliamentary checks use the cited chamber snapshot date. For 107 other profiles, the activity date records participation on election day in 2025 or 2026. Neither establishes ongoing registration. Historical reports, directory entries and ideology citations support specific claims only. PPDB leadership dates retain the precision of the directory's last edit. Its reuse terms remain unresolved.
 
+## Export coverage, 25 December 2026
+
+Territory downloads reflect the current view and omit duplicate insets. Skipping unpicked areas retains unresolved IDs. JSON and CSV keep territory and selection IDs separate. Markdown summarizes the display names and labels. Selected-party files cover known picks across the map. No catalog or geography changes are required for these exports.
+
 ## Database browsing, 25 December 2026
 
 The database covers the runtime party catalog, review candidates, linked data and local workspace. Use the collection menu for individual results, sources, legislative data and local records. The record viewer shows nested data in full. Development caches and import reports are outside the runtime catalog.

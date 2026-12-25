@@ -2189,8 +2189,25 @@ function bindEvents() {
     updateMap(item => { delete item.styles[activeTerritory]; }, false);
     $('territory-dialog').close();
   };
+  const formatHelp = {
+    PNG: 'Keeps text and borders sharp. Use for slides or sharing at full resolution.',
+    SVG: 'Scale borders and text without losing detail. Embedded bitmap logos keep their original resolution.',
+    JPEG: 'Smaller files for sharing. Transparent areas are filled with white.',
+    WebP: 'Compact images for websites, with optional transparency.',
+    PDF: 'One page with a JPEG image of the map. Transparent areas are filled with white.',
+  };
+  function updateExportFormat() {
+    const format = $('export-format').value;
+    $('format-help').textContent = formatHelp[format];
+    $('quality-field').hidden = !['JPEG', 'WebP', 'PDF'].includes(format);
+    $('transparent-field').hidden = ['JPEG', 'PDF'].includes(format);
+    $('download-image').textContent = 'Download ' + format;
+    $('export-status').textContent = '';
+  }
+  $('export-format').onchange = updateExportFormat;
   $('open-export').onclick = () => {
     mapGame.stop();
+    updateExportFormat();
     const { width, height, transparent } = config().settings;
     $('export-width').value = width;
     $('export-height').value = height;
@@ -2221,8 +2238,13 @@ function bindEvents() {
     $('download-image').disabled = true;
     $('export-status').textContent = 'Preparing image…';
     try {
-      await exportMap(map.svg, { ...exportDimensions(), filename: config().name, format: $('export-format').value.toLowerCase() });
-      $('export-status').textContent = 'Map download started.';
+      const format = $('export-format').value;
+      await exportMap(map.svg, {
+        ...exportDimensions(), filename: config().name, format: format.toLowerCase(),
+        transparent: !$('transparent-field').hidden && $('export-transparent').checked,
+        quality: Number($('export-quality').value),
+      });
+      $('export-status').textContent = format + ' download started.';
       showToast('Map download started');
     } catch (error) {
       $('export-status').textContent = error.message;
@@ -2250,7 +2272,10 @@ function bindEvents() {
     for (const [territory, id] of Object.entries(item.selections)) item.selections[territory] = activeParty(id)?.id ?? id;
     exportJson({ version: 1, map: item, parties: selectedRecords() }, item.name);
   };
-  $('download-territories').onclick = () => exportTerritories(visibleTerritories(geography, config()), activeParty, config().name);
+  for (const [id, format] of [['download-territories', 'csv'], ['territories-json', 'json'], ['territories-md', 'md']]) {
+    $(id).onclick = () => exportTerritories(visibleTerritories(geography, config()), activeParty,
+      config().name, format, $('picked-only').checked);
+  }
   $('download-csv').onclick = () => exportSelectedParties(selectedRecords(), 'csv');
   $('download-parties').onclick = () => exportSelectedParties(selectedRecords(), 'json');
   $('import-map').onclick = () => $('import-file').click();

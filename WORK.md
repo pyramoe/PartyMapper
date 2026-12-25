@@ -11,6 +11,10 @@ Added Africa, Asia, Oceania and MENA to the region picker and saved maps. The si
 - Added 46 named leadership entries from linked PPDB records and additional leadership, founder and website details from individual sources. Retained the original directory records, identifiers, statuses, geography and artwork.
 - Regenerated the catalog report. See [coverage](COVERAGE.md#profile-evidence-25-december-2026) for the remaining identity, date and field gaps.
 
+## 2026-12-25 Export options
+
+Grouped downloads by purpose and added format guidance, HD and social sizes, and adjustable JPEG, WebP and PDF quality. Territory CSV, JSON and Markdown can skip unpicked areas. PDF remains a single raster page.
+
 ## 2026-12-25 Full-screen party database
 
 Open Party database for a paginated table. Click a heading to cycle through ascending, descending and unsorted, or Shift-click to add a secondary sort. Columns lets you find, toggle and reorder fields. Filters supports all or any rules, including hidden fields, numeric bounds, text, list membership and missing values. Settings are retained per collection until page reload. Open a row to inspect the full record or access its profile. Manage parties opens the existing editor and review tools.

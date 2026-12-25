@@ -469,6 +469,15 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
   await click('[data-party-choice="' + id + '"]');
   await persisted(data => current(data).selections.SE === id);
   await run(() => document.getElementById('open-export').click());
+  assert.deepEqual(await run(() => {
+    const format = document.getElementById('export-format');
+    return ['PDF', 'WebP', 'PNG'].map(value => {
+      format.value = value;
+      format.dispatchEvent(new Event('change'));
+      return [document.getElementById('download-image').textContent,
+        document.getElementById('quality-field').hidden, document.getElementById('transparent-field').hidden];
+    });
+  }), [['Download PDF', false, true], ['Download WebP', false, false], ['Download PNG', true, false]]);
   await run(() => {
     const file = new File([JSON.stringify({ version: 1, map: {
       name: 'Portable map', mode: 'custom',

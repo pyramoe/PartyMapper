@@ -1,6 +1,24 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { importJson, partyRecordsCsv, territoriesCsv } from '../web/export.js';
+import { importJson, partyRecordsCsv, territoriesCsv, territoryRecords, territoryTable } from '../web/export.js';
+
+test('filtered territory data keeps unresolved IDs and escapes Markdown cells', () => {
+  const country = { id: 'ES' };
+  const units = [
+    { country, id: 'ES-GA', name: 'Galicia', partyId: 'old', customLabel: 'A|B\n<tag>' },
+    { country, id: 'ES-CT', name: 'Catalonia', partyId: 'missing' },
+    { country, id: 'ES-MD', name: 'Madrid' },
+    { country, partyId: 'old', hideMarker: true },
+  ];
+  const lookup = id => id === 'old' ? { id: 'new', nativeName: 'É' } : undefined;
+  const rows = territoryRecords(units, lookup, true);
+  assert.deepEqual(rows.map(row => row.partyId), ['new', 'missing']);
+  assert.doesNotMatch(territoriesCsv(units, lookup, true), /Madrid/);
+  assert.deepEqual(territoryTable(rows).trim().split('\n').slice(2), [
+    '| ES-GA | Galicia | É | picked | A&#124;B &#60;tag&#62; |',
+    '| ES-CT | Catalonia | missing | unresolved |  |',
+  ]);
+});
 import { isReusableLicense, selectWikidataLogo, validatedRasterExtension } from '../scripts/logos.mjs';
 
 test('CSV preserves native names, delimiters and quotes', () => {
