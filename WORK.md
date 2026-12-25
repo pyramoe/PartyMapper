@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-25 Ideology review, seventh part
+
+- **New sources**: 136 more organizations show an ideology, so 3,957 of 18,423 still show none. Labels come from party websites and programmes (59 of 104 sites answered), reports and books. `mx-futuro` and `mx-hagamos` are Social democracy, from chapters their own candidates wrote.
+- **Name only**: most of the 136 show only a doctrine or interest that their own name states, such as a youth, Muslim, Dalit or Christian party. Every match was reviewed by hand. They have low confidence and a note. Names with only "workers", "left" or "Islamic" were left without a label.
+- **Kept without a source**: 400 organizations, two fewer.
+- **Websites removed**: `mx-hagamos` and `in-aihcp`, because both addresses now show gambling content.
+- **Searched without a result**: parties in Guatemala, Benin, Ivory Coast, Kyrgyzstan, Mongolia, Mozambique, Zambia, Thailand and Senegal, and groups in Hong Kong, India and Eritrea.
+
 ## 2026-12-24 Ideology review, sixth part
 
 - **New sources**: 878 more organizations show an ideology. Most were added from Wikipedia's country lists that day. Labels come from sentences in 299 articles, from the categories of 180 more where they fit the article's name or introduction, from studies by the [Konrad Adenauer Foundation](https://www.kas.de/documents/252038/253252/7_dokument_dok_pdf_51123_1.pdf/4c572892-7e5f-7cf4-6f87-63feefeb9969?version=1.0&t=1539648103543) and [Carnegie](https://carnegieendowment.org/research/2012/06/the-brave-new-world-of-libyas-elections?lang=en) for Libya, and from party programmes and news.
