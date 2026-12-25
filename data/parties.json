@@ -2758,7 +2758,11 @@
     "europeanAffiliations": [],
     "formerNames": [],
     "leader": "Tachat Sargsyan",
-    "leaderAsOf": "2026-12-13"
+    "leaderAsOf": "2026-12-13",
+    "membership": {
+      "count": 18000,
+      "date": "2006"
+    }
   },
   {
     "id": "am-hp",
@@ -4286,6 +4290,21 @@
       {
         "url": "https://slp.at",
         "label": "Official website"
+      },
+      {
+        "label": "Sozialistische LinksPartei · Wikipedia infobox",
+        "url": "https://nl.wikipedia.org/w/index.php?oldid=67576591",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Sozialistische Linkspartei · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=272092046",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Социалистическая левая партия (Австрия) · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=150489339",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q700400",
@@ -4307,7 +4326,12 @@
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "leader": "Sonja Grusch",
+    "headquarters": [
+      "Vienna"
+    ],
+    "founded": "2000"
   },
   {
     "id": "at-soal",
@@ -8377,6 +8401,11 @@
         "label": "CWI directory · current section review",
         "url": "https://www.socialistworld.net/sections-of-cwi/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Linkse Socialistische Partij · Wikipedia infobox",
+        "url": "https://nl.wikipedia.org/w/index.php?oldid=72110006",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q2428334",
@@ -8401,7 +8430,8 @@
     "europeanAffiliations": [],
     "formerNames": [],
     "founded": "1992",
-    "notes": "Former Belgian section of International Socialist Alternative (departed 2024; dissolved 2025, succeeded by Marxistische Activisten and ROOD / ROUGE). The Belgian party followed the majority at the 2019 CWI split."
+    "notes": "Former Belgian section of International Socialist Alternative (departed 2024; dissolved 2025, succeeded by Marxistische Activisten and ROOD / ROUGE). The Belgian party followed the majority at the 2019 CWI split.",
+    "leader": "Eric Byl"
   },
   {
     "id": "be-mr",
@@ -9232,6 +9262,11 @@
         "label": "French-speaking Brussels Parliament · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Parliament_of_the_Brussels-Capital_Region",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partei der Arbeit Belgiens · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=273008221",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -9360,7 +9395,11 @@
     ],
     "founders": [
       "Ludo Martens"
-    ]
+    ],
+    "membership": {
+      "count": 25000,
+      "date": "2025"
+    }
   },
   {
     "id": "be-sap",
@@ -14704,6 +14743,11 @@
         "label": "Progressive Party of Working People · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391932504",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "AKEL · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=37212230",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -14760,7 +14804,10 @@
     ],
     "governmentRole": "opposition",
     "leader": "Stefanos Stefanou (general secretary)",
-    "leaderAsOf": "2026-12-16"
+    "leaderAsOf": "2026-12-16",
+    "founders": [
+      "Ploutis Servas"
+    ]
   },
   {
     "id": "cy-alma",
@@ -16648,8 +16695,7 @@
     "color": "#E65100",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": [],
-    "website": "https://books.google.com/books?id=fGr6DwAAQBAJ&q=%22Workers"
+    "formerNames": []
   },
   {
     "id": "cz-ano",
@@ -17027,6 +17073,11 @@
       {
         "url": "http://www.ksc.cz",
         "label": "Official website"
+      },
+      {
+        "label": "Komunistická strana Československa (1995) · Wikipedia infobox",
+        "url": "https://cs.wikipedia.org/w/index.php?oldid=26199631",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q11742165",
@@ -17046,7 +17097,11 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "1995-03-10"
+    "founded": "1995-03-10",
+    "leader": "Roman Blaško",
+    "founders": [
+      "Miroslav Štěpán"
+    ]
   },
   {
     "id": "cz-kscm",
@@ -20203,6 +20258,11 @@
       {
         "url": "https://arbeiterinnenmacht.de",
         "label": "Official website"
+      },
+      {
+        "label": "工人力量团体 · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=83757564",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q1550937",
@@ -20224,7 +20284,8 @@
     "color": "#E13024",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "1982"
   },
   {
     "id": "de-grune",
@@ -24976,6 +25037,11 @@
       {
         "url": "https://marxist.dk",
         "label": "Official website"
+      },
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q12336267?oldid=2576958613",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q12336267",
@@ -25000,7 +25066,10 @@
     "color": "#EA1917",
     "europeanAffiliations": [],
     "aliases": [],
-    "founded": "2009-01-01"
+    "founded": "2009-01-01",
+    "headquarters": [
+      "Copenhagen"
+    ]
   },
   {
     "id": "dk-sap",
@@ -29613,6 +29682,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388981461",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "阿尔察赫共产党 · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=89918026",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -29633,7 +29707,8 @@
     "historicalEvents": [
       "Last known activity is the March 2020 election. No activity found since, and Artsakh came under Azerbaijani control in September 2023. No record of a formal dissolution."
     ],
-    "leader": "Hrant Melkumyan"
+    "leader": "Hrant Melkumyan",
+    "founded": "1996"
   },
   {
     "id": "epm-az-dpa",
@@ -46188,7 +46263,8 @@
     "formerNames": [],
     "splitFrom": [
       "New Anticapitalist Party"
-    ]
+    ],
+    "leader": "Anasse Kazib"
   },
   {
     "id": "epm-fr-rinnovu",
@@ -52809,6 +52885,11 @@
         "label": "Communist Party of Greece (Marxist–Leninist) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392237616",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "希腊共产党（马列） · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=94665005",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -52835,7 +52916,8 @@
     ],
     "splitFrom": [
       "OMLE"
-    ]
+    ],
+    "leader": "Grigoris Konstantopoulos"
   },
   {
     "id": "epm-gr-laos",
@@ -52978,6 +53060,11 @@
         "label": "Marxist–Leninist Communist Party of Greece · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388976387",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Μαρξιστικό-Λενινιστικό Κομμουνιστικό Κόμμα Ελλάδας · Wikipedia infobox",
+        "url": "https://el.wikipedia.org/w/index.php?oldid=11967094",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -53018,6 +53105,9 @@
     ],
     "splitFrom": [
       "OEML"
+    ],
+    "headquarters": [
+      "Athens"
     ]
   },
   {
@@ -58366,7 +58456,8 @@
       "https://en.wikipedia.org/wiki/People's_Union_(Italy)"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "leader": "Luigi de Magistris"
   },
   {
     "id": "epm-it-vdaaperta",
@@ -70613,6 +70704,16 @@
       {
         "url": "https://boakmirror.noblogs.org/",
         "label": "Official website"
+      },
+      {
+        "label": "Combat Organization of Anarcho-Communists · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392714109",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Organização de Combate dos Anarco-Comunistas · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=70860273",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -70627,7 +70728,11 @@
       "https://en.wikipedia.org/wiki/Combat_Organization_of_Anarcho-Communists"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "founders": [
+      "Dmitry Petrov"
+    ],
+    "founded": "2018"
   },
   {
     "id": "epm-ru-frl",
@@ -81131,6 +81236,11 @@
         "label": "Patriotic Party (Turkey) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389020181",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Vatan Partisi (2015) · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38795915",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceRecords": [
@@ -81160,7 +81270,10 @@
     "predecessors": [
       "Workers' Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Doğu Perinçek"
+    ]
   },
   {
     "id": "epm-ua-apu",
@@ -83816,6 +83929,16 @@
       {
         "url": "https://es.wikipedia.org/wiki/Iniciativa_Comunista",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q3752793?oldid=2451522789",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.iniciativacomunista.net/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "ideologies": [
@@ -83830,7 +83953,16 @@
     "color": "#1A237E",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "headquarters": [
+      "Madrid"
+    ],
+    "founded": "2008",
+    "qid": "Q3752793",
+    "wikipedia": [
+      "https://ca.wikipedia.org/wiki/Iniciativa_Comunista"
+    ],
+    "website": "https://www.iniciativacomunista.net/"
   },
   {
     "id": "es-communists-of-catalonia",
@@ -83997,6 +84129,11 @@
         "label": "Workers' Revolutionary Current · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389025585",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Corriente Revolucionaria de los Trabajadores · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175544854",
+        "checkedAt": "2026-12-25"
       }
     ],
     "ideologies": [
@@ -84020,7 +84157,8 @@
     ],
     "splitFrom": [
       "Nuevo Claridad"
-    ]
+    ],
+    "leader": "Juan Carrique Calderón"
   },
   {
     "id": "es-cup",
@@ -84958,6 +85096,16 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q5575328?oldid=2492510761"
+      },
+      {
+        "label": "Izquierda Revolucionaria · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176712583",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Revolutionary Left (Spain) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392404270",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q5575328",
@@ -84980,7 +85128,11 @@
     "aliases": [],
     "formerNames": [],
     "founded": "1976",
-    "notes": "Former Spanish section of the International Marxist Tendency (IMT) until the 2009–2010 split; now leads the International Revolutionary Left."
+    "notes": "Former Spanish section of the International Marxist Tendency (IMT) until the 2009–2010 split; now leads the International Revolutionary Left.",
+    "leader": "Juan Ignacio Ramos",
+    "headquarters": [
+      "Madrid"
+    ]
   },
   {
     "id": "es-iu",
@@ -90300,6 +90452,11 @@
       {
         "url": "https://lanticapitaliste.org",
         "label": "Official website"
+      },
+      {
+        "label": "New Anticapitalist Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392069306",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q1045425",
@@ -90331,7 +90488,8 @@
     ],
     "europeanAffiliations": [],
     "formerNames": [],
-    "founded": "2009-02-05"
+    "founded": "2009-02-05",
+    "leader": "Christine Poupin"
   },
   {
     "id": "fr-pa",
@@ -92746,6 +92904,11 @@
         "label": "Socialist Voice 49 · April 2024",
         "url": "https://internationalsocialistleague.net/wp-content/uploads/2024/04/sv-49-april-2024-web.pdf",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://internationalsocialistleague.net/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "ideologies": [
@@ -92763,7 +92926,8 @@
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "contextQid": "Q6053261"
+    "contextQid": "Q6053261",
+    "website": "https://internationalsocialistleague.net/"
   },
   {
     "id": "gb-je-reform-jersey",
@@ -93426,6 +93590,11 @@
         "label": "Revolutionary Communist Group (UK) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388970528",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Groupe révolutionnaire communiste (Royaume-Uni) · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=238787956",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q7318751",
@@ -93450,6 +93619,9 @@
     "founded": "1974",
     "splitFrom": [
       "International Socialists"
+    ],
+    "headquarters": [
+      "London"
     ]
   },
   {
@@ -94105,6 +94277,16 @@
         "label": "CWI · section directory",
         "url": "https://www.socialistworld.net/sections-of-cwi/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "সমাজতান্ত্রিক দল (ইংল্যান্ড এবং ওয়েলস) · Wikipedia infobox",
+        "url": "https://bn.wikipedia.org/w/index.php?oldid=7933777",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "社会党 (英格兰和威尔士) · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=94447222",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q367894",
@@ -94131,7 +94313,11 @@
     "europeanAffiliations": [],
     "formerNames": [],
     "founded": "1991",
-    "abbreviation": "SP"
+    "abbreviation": "SP",
+    "leader": "Hannah Sell",
+    "founders": [
+      "Peter Taaffe"
+    ]
   },
   {
     "id": "gb-socialists-for-the-independence-of-scotland",
@@ -96057,6 +96243,11 @@
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
+      },
+      {
+        "label": "Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή · Wikipedia infobox",
+        "url": "https://el.wikipedia.org/w/index.php?oldid=11920190",
+        "checkedAt": "2026-12-25"
       }
     ],
     "transliteration": "Antikapitalistiki Aristeri Synergasia gia tin Anatropi",
@@ -96117,6 +96308,9 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Greece"
       }
+    ],
+    "headquarters": [
+      "Athens"
     ]
   },
   {
@@ -96579,6 +96773,11 @@
         "label": "Movement for the Reorganization of the Communist Party of Greece 1918–1955 · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390113566",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Yunanistan Komünist Partisi'nin Yeniden Kuruluşu Hareketi 1918-55 · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=36802876",
+        "checkedAt": "2026-12-25"
       }
     ],
     "transliteration": "Kinisi gia Anasyntaxi tou KKE 1918–1955",
@@ -96608,7 +96807,10 @@
     "predecessors": [
       "Movement for a United Communist Party of Greece"
     ],
-    "leaderAsOf": "2026-12-07"
+    "leaderAsOf": "2026-12-07",
+    "headquarters": [
+      "Athens"
+    ]
   },
   {
     "id": "gr-kke",
@@ -96661,6 +96863,11 @@
         "label": "Communist Party of Greece · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391921352",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Коммунистическая партия Греции · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156651167",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -96719,7 +96926,11 @@
     ],
     "governmentRole": "opposition",
     "leader": "Dimitris Koutsoumpas (general secretary)",
-    "leaderAsOf": "2026-12-16"
+    "leaderAsOf": "2026-12-16",
+    "founders": [
+      "Demosthenes Ligdopoulos",
+      "Avraam Benaroya"
+    ]
   },
   {
     "id": "gr-koe",
@@ -96871,6 +97082,11 @@
         "label": "Popular Unity (Greece) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392549736",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Λαϊκή Ενότητα - Ανυπότακτη Αριστερά · Wikipedia infobox",
+        "url": "https://el.wikipedia.org/w/index.php?oldid=11952101",
+        "checkedAt": "2026-12-25"
       }
     ],
     "transliteration": "Laiki Enotita",
@@ -96903,7 +97119,10 @@
     "splitFrom": [
       "SYRIZA"
     ],
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "founders": [
+      "Panagiotis Lafazanis"
+    ]
   },
   {
     "id": "gr-m25",
@@ -102499,6 +102718,11 @@
       {
         "url": "https://communistparty.ie",
         "label": "Official website"
+      },
+      {
+        "label": "Communist Party of Ireland · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391929500",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q1111191",
@@ -102521,7 +102745,8 @@
     "aliases": [],
     "formerNames": [],
     "founded": "1970",
-    "transnationalId": "transnational:ie-cpi"
+    "transnationalId": "transnational:ie-cpi",
+    "leader": "Jimmy Corcoran"
   },
   {
     "id": "ie-eirigi",
@@ -107698,6 +107923,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://piattaformacomunista.com/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "ideologies": [
@@ -107714,8 +107944,11 @@
     ],
     "color": "#263238",
     "europeanAffiliations": [],
-    "aliases": [],
-    "formerNames": []
+    "aliases": [
+      "Organizzazione per il partito comunista del proletariato"
+    ],
+    "formerNames": [],
+    "website": "https://piattaformacomunista.com/"
   },
   {
     "id": "it-pcl",
@@ -107787,6 +108020,11 @@
       {
         "url": "https://rivoluzione.red",
         "label": "Official website"
+      },
+      {
+        "label": "Left Class Revolution · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392259950",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q3064725",
@@ -107814,7 +108052,10 @@
     "color": "#C40E0E",
     "europeanAffiliations": [],
     "formerNames": [],
-    "founded": "2024"
+    "founded": "2024",
+    "headquarters": [
+      "Milan"
+    ]
   },
   {
     "id": "it-pcup",
@@ -108924,6 +109165,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034017",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Italia Sovrana e Popolare · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=153497755",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q113490502",
@@ -108966,7 +109212,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389034017",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "abbreviation": "ISP"
   },
   {
     "id": "it-svp",
@@ -118593,6 +118840,11 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q3008598?oldid=2452197704"
+      },
+      {
+        "label": "Yugoslav Communist Party of Montenegro · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389014451",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q3008598",
@@ -118610,7 +118862,8 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2009-09-25"
+    "founded": "2009-09-25",
+    "leader": "Radislav Stanišić"
   },
   {
     "id": "me-narodna-koalicija-slozno-i-tacka",
@@ -130776,6 +131029,11 @@
         "label": "Portuguese Workers' Communist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391465393",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Comunista dos Trabalhadores Portugueses · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=73235567",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -130829,7 +131087,10 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
     },
     "leader": "Maria Cidália Guerreiro",
-    "leaderAsOf": "2026-12-14"
+    "leaderAsOf": "2026-12-14",
+    "founders": [
+      "Arnaldo Matos"
+    ]
   },
   {
     "id": "pt-pev",
@@ -138048,7 +138309,11 @@
     "qid": "Q2302604",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/All-Union_Communist_Party_of_Bolsheviks_(1991)"
-    ]
+    ],
+    "membership": {
+      "count": 22000,
+      "date": "2013"
+    }
   },
   {
     "id": "se-animals-party",
@@ -151603,6 +151868,11 @@
       {
         "label": "Wikidata aliases (CC0)",
         "url": "https://www.wikidata.org/wiki/Q31891806?oldid=2562963470"
+      },
+      {
+        "label": "Revolutionära kommunistiska partiet · Wikipedia infobox",
+        "url": "https://sv.wikipedia.org/w/index.php?oldid=59820228",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q31891806",
@@ -151633,7 +151903,10 @@
       "Revolution"
     ],
     "founded": "2024",
-    "notes": "The Swedish section of the Revolutionary Communist International developed from the Revolution group and adopted its party organization in 2024."
+    "notes": "The Swedish section of the Revolutionary Communist International developed from the Revolution group and adopted its party organization in 2024.",
+    "headquarters": [
+      "Hägersten"
+    ]
   },
   {
     "id": "se-s",
@@ -153856,6 +154129,11 @@
         "label": "Valmyndigheten · 2026 council mandates",
         "url": "https://www.val.se/download/18.7faaad3f1a0b0c300e41900/1791381756787/mandatfordelning-jamforelser-mellan-2022-och-2026.xlsx",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "Rättvisepartiet Socialisterna · Wikipedia infobox",
+        "url": "https://fi.wikipedia.org/w/index.php?oldid=23557797",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q1796251",
@@ -153915,6 +154193,10 @@
           }
         ]
       }
+    ],
+    "leader": "Per-Åke Westerlund",
+    "headquarters": [
+      "Farsta"
     ]
   },
   {
@@ -164186,6 +164468,11 @@
         "label": "Revolutionary Socialist Workers' Party (Turkey) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389008752",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Революционна социалистическа работническа партия (Турция) · Wikipedia infobox",
+        "url": "https://bg.wikipedia.org/w/index.php?oldid=13100875",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q13573560",
@@ -164211,7 +164498,10 @@
     "formerNames": [],
     "founded": "1997",
     "leader": "Tuna Emren, Şenol Karakaş (co-spokespersons)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Ankara"
+    ]
   },
   {
     "country": "TR",
@@ -165237,6 +165527,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.sep.org.tr/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "ideologies": [
@@ -165251,7 +165546,11 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "wikipedia": [
+      "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%8A%B3%E5%8A%A8%E8%80%85%E5%85%9A"
+    ],
+    "website": "https://www.sep.org.tr/"
   },
   {
     "id": "tr-sgb",
@@ -165510,6 +165809,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q6101876?oldid=2501944456"
+      },
+      {
+        "label": "Union of Revolutionary Communists of Turkey · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391468317",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q6101876",
@@ -165534,7 +165838,10 @@
     "color": "#F4DDB6",
     "europeanAffiliations": [],
     "formerNames": [],
-    "founded": "1979-02"
+    "founded": "1979-02",
+    "founders": [
+      "Aktan İnce"
+    ]
   },
   {
     "id": "tr-tip",
@@ -166604,6 +166911,11 @@
         "label": "Borotba · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389018262",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Borotba · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393036442",
+        "checkedAt": "2026-12-25"
       }
     ],
     "transliteration": "Borotba",
@@ -166634,7 +166946,8 @@
       "Organization of Marxists",
       "Communist Party",
       "Komsomol of Ukraine"
-    ]
+    ],
+    "leader": "Serhiy Kyrychuk"
   },
   {
     "id": "ua-civil-position",
@@ -167156,6 +167469,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://t.me/RFU_media",
+        "checkedAt": "2026-12-25"
       }
     ],
     "transliteration": "Robitnychyi front Ukrainy",
@@ -167170,7 +167488,8 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://t.me/RFU_media"
   },
   {
     "id": "ua-sn",
@@ -167622,7 +167941,10 @@
     "aliases": [],
     "formerNames": [],
     "founded": "2022",
-    "website": "https://usl.org.ua/"
+    "website": "https://usl.org.ua/",
+    "wikipedia": [
+      "https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BB%D1%96%D0%B3%D0%B0"
+    ]
   },
   {
     "id": "ua-yedynyi-tsentr",
@@ -170440,6 +170762,11 @@
         "label": "Reorganised Party of Labour of Albania · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389017759",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Arnavutluk Emek Partisi (2007) · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=36140425",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -170451,7 +170778,14 @@
       "Arnavutluk Emek Partisi"
     ],
     "leader": "Marko Dajti (first secretary)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Tirana"
+    ],
+    "founders": [
+      "Marko Dajti"
+    ],
+    "abbreviation": "PPSHR"
   },
   {
     "id": "al-g99",
@@ -172651,6 +172985,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · position, ideologies, website",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388991825"
+      },
+      {
+        "label": "Azerbaycan Vahit Komünist Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38580235",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -172658,7 +172997,8 @@
     "quality": "curated",
     "qid": "Q7887630",
     "position": "far-left",
-    "website": "http://kpaz.ru/"
+    "website": "http://kpaz.ru/",
+    "leader": "Akif Tukanov"
   },
   {
     "id": "az-national-solidarity-party-azerbaijan",
@@ -179228,6 +179568,11 @@
         "label": "Ideology · English Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389014590",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Οργάνωση Κομμουνιστών Διεθνιστών Ελλάδας · Wikipedia infobox",
+        "url": "https://el.wikipedia.org/w/index.php?oldid=11921138",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -179263,6 +179608,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1387408985",
         "checkedAt": "2026-12-23"
       }
+    ],
+    "headquarters": [
+      "Athens"
     ]
   },
   {
@@ -183479,6 +183827,11 @@
         "label": "United Communist Party (Netherlands) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391464418",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Zjednoczona Partia Komunistyczna · Wikipedia infobox",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=65366341",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -183491,7 +183844,9 @@
     "position": "far-left",
     "splitFrom": [
       "NCPN"
-    ]
+    ],
+    "leader": "Engel Modderman",
+    "abbreviation": "VCP"
   },
   {
     "id": "mk-for-a-european-future",
@@ -188775,6 +189130,11 @@
         "label": "Dawn (Slovakia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388980654",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "ÚSVIT (politická strana) · Wikipedia infobox",
+        "url": "https://cs.wikipedia.org/w/index.php?oldid=25857014",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -188791,7 +189151,12 @@
     },
     "splitFrom": [
       "Communist Party of Slovakia"
-    ]
+    ],
+    "leader": "Luciána Hoptová",
+    "founders": [
+      "Ivan Hopta"
+    ],
+    "abbreviation": "ÚSVIT"
   },
   {
     "id": "sk-life-national-party",
@@ -191542,6 +191907,11 @@
         "label": "Socialist Workers' Party of Turkey · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389025077",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Türkiye Sosyalist İşçi Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=37416594",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -191571,7 +191941,11 @@
     "predecessors": [
       "Workers Party of Turkey"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Ahmet Kaçmaz",
+      "Oya Baydar"
+    ]
   },
   {
     "id": "tr-true-path-party",
@@ -193426,13 +193800,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Ireland"
+      },
+      {
+        "label": "Communist Party of Ireland · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391929500",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-24",
     "quality": "curated",
     "qid": "Q1111191",
-    "transnationalId": "transnational:ie-cpi"
+    "transnationalId": "transnational:ie-cpi",
+    "leader": "Jimmy Corcoran"
   },
   {
     "id": "gb-equality-party",
@@ -194166,13 +194546,22 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Workers'_Party_(Ireland)"
+      },
+      {
+        "label": "Workers' Party (Ireland) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389288820",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q1860218",
-    "transnationalId": "transnational:ie-workers-party"
+    "transnationalId": "transnational:ie-workers-party",
+    "leader": "Michael McCorry",
+    "headquarters": [
+      "Dublin"
+    ]
   },
   {
     "id": "gb-the-yoruba-party-in-the-uk",
@@ -194432,6 +194821,11 @@
       {
         "url": "https://socialistparty.ie",
         "label": "Official website"
+      },
+      {
+        "label": "Solidarity (Ireland) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392268516",
+        "checkedAt": "2026-12-25"
       }
     ],
     "aliases": [
@@ -194451,7 +194845,10 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
-    "transnationalId": "transnational:ie-sp"
+    "transnationalId": "transnational:ie-sp",
+    "headquarters": [
+      "Dublin"
+    ]
   },
   {
     "id": "gb-nir-swn",
@@ -194478,6 +194875,11 @@
         "label": "Wikipedia (en) · Socialist Workers Network",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389006977",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Socialist Workers Network (Irlandia) · Wikipedia infobox",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=77166171",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q2116794",
@@ -194504,7 +194906,10 @@
     "founded": "1971",
     "transnationalId": "transnational:ie-swn",
     "leader": "Collective leadership (central committee)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Dublin"
+    ]
   },
   {
     "id": "gb-nir-socialist-democracy",
@@ -194666,6 +195071,11 @@
         "label": "Wikipedia (en) · RISE (Ireland)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390648288",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · founders",
+        "url": "https://www.wikidata.org/wiki/Q82424536?oldid=2343071349",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q82424536",
@@ -194691,7 +195101,10 @@
     "founded": "2019",
     "transnationalId": "transnational:ie-rise",
     "leader": "Paul Murphy (leader)",
-    "leaderAsOf": "2026-12-10"
+    "leaderAsOf": "2026-12-10",
+    "founders": [
+      "Paul Murphy"
+    ]
   },
   {
     "id": "gb-nir-red-network-ireland",
@@ -194708,6 +195121,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://rednetwork.net/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "ideologies": [
@@ -194723,7 +195141,8 @@
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "transnationalId": "transnational:ie-red-network-ireland"
+    "transnationalId": "transnational:ie-red-network-ireland",
+    "website": "https://rednetwork.net/"
   },
   {
     "id": "gb-nir-ifp",
@@ -194972,7 +195391,8 @@
     "splitFrom": [
       "Russian Communist Workers Party"
     ],
-    "leaderAsOf": "2026-12-09"
+    "leaderAsOf": "2026-12-09",
+    "abbreviation": "TR"
   },
   {
     "id": "es-fmlp",
@@ -195034,6 +195454,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Living_Unified_Socialist_Party_of_Catalonia"
+      },
+      {
+        "label": "Partit Socialista Unificat de Catalunya Viu · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=170303061",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -195042,7 +195467,8 @@
     "qid": "Q429078",
     "aliases": [
       "PSUC viu"
-    ]
+    ],
+    "leader": "Eduard Navarro"
   },
   {
     "id": "tr-kkp",
@@ -195112,6 +195538,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Workers_Party_of_Turkey"
+      },
+      {
+        "label": "Türkiye Komünist İşçi Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=35950048",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -195121,7 +195552,8 @@
     "internationalAffiliations": [
       "ICOR / International Coordination of Revolutionary Parties and Organizations"
     ],
-    "colorSource": "Wikipedia · Communist Workers Party of Turkey"
+    "colorSource": "Wikipedia · Communist Workers Party of Turkey",
+    "abbreviation": "TKİP"
   },
   {
     "id": "tr-mkp",
@@ -195402,6 +195834,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q114869868?oldid=2464178513",
         "retrievedAt": "2026-12-17T13:43:29.334Z"
+      },
+      {
+        "label": "Devrim Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=37416437",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -195411,6 +195848,13 @@
     "aliases": [
       "The Movement of Revolution",
       "The Party of Revolution"
+    ],
+    "leader": "Erçin Fırat",
+    "headquarters": [
+      "Ankara"
+    ],
+    "founders": [
+      "Erçin Fırat"
     ]
   },
   {
