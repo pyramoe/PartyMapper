@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Party list ties, 25 December 2026
+
+The party list uses existing membership counts to break ranking ties. Missing counts follow reported counts. No membership data changed in this sorting update.
+
 ## Additional active organization membership, 25 December 2026
 
 110 previously blank active profiles in 29 territories now have a count. Of 8,476 active organizations, 938 have a dated figure and 7,538 remain blank. Across all statuses, 993 profiles in 101 territories have a figure. The earlier review below records its own snapshot.

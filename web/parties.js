@@ -1059,6 +1059,11 @@ function buildEditor(party, state, actions, close) {
 const hostsOf = (party) => distinct([...array(party?.hosts), ...array(party?.alliances)]);
 const partyOrder = (a, b) => collator.compare(partyName(a), partyName(b));
 
+export function breakPartyListTie(a, b, rank = profileRank) {
+  return (b.membership?.count ?? -1) - (a.membership?.count ?? -1)
+    || rank(b).score - rank(a).score || partyOrder(a, b);
+}
+
 export function profileRank(party) {
   const ideologies = new Set(array(party.ideologies).map(value => value?.trim()).filter(Boolean)).size;
   const linksAndLogo = Number(Boolean(party.website && webAddress(party.website)))
@@ -1327,7 +1332,7 @@ export function createPartyPanel(root, actions) {
       return ranks.get(party);
     };
     const listTier = (party) => rank(party).tier;
-    const fallback = (a, b) => rank(b).score - rank(a).score || partyOrder(a, b);
+    const fallback = (a, b) => breakPartyListTie(a, b, rank);
     const compare = (a, b) => {
       const tierDiff = listTier(a) - listTier(b);
       if (tierDiff) return tierDiff;

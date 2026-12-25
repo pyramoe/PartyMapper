@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Party list ties, 25 December 2026
+
+Ranked party lists break ties by reported membership, largest first, before profile score and name. Alphabetical sorting and family grouping stay unchanged.
+
 ## 2026-12-25 Further membership research
 
 Added 110 membership figures to previously blank active records. Checked party publications, local-language reports and election authority records. Matched branches to their own counts and excluded election participation, applications, recruitment targets and undated claims. Kept each figure with its reporting date and source. No prior counts, statuses, IDs, geography or other profile fields changed.
