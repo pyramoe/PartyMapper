@@ -19,6 +19,9 @@ import { linkOrganizations, linkAlliances, applyRepresentation, createAffiliatio
 import { createParliament } from './parliament.js';
 import { applyIdeologies, ideologiesOf } from './ideologies.js';
 import { applyInternationals } from './internationals.js';
+import { createGames } from './games.js';
+import { createMapGame } from './map-game.js';
+import { timelineAt } from './game-rules.js';
 import { retiredEuropartyAffiliation, transnationalRecords } from './transnational.js';
 
 const $ = id => document.getElementById(id);
@@ -39,6 +42,8 @@ let searchCache = null;
 let spotlight = null; // { key, label, test(unit, party) }: dims the rest of the map on screen
 let paint = null; // { label, apply(id) }: an auto-fill rule applied by clicking
 let mapsToCompare = null;
+let games = null, mapGame = null;
+let timeline = null; // { first, last, year, timer }: replays the map by founding year, as a spotlight
 let affiliations = null, parliament = null, seatData = null;
 const config = () => state.maps.find(item => item.id === state.activeId);
 const countryFor = item => territories.get(item.country);
@@ -127,6 +132,7 @@ function rebuildCatalog() {
   state.favorites = [...new Set(state.favorites.map(id => merged.aliases.get(id) ?? id))];
   catalog = merged;
   searchCache = null;
+  games?.reset();
   buildAffiliations();
 }
 
@@ -288,6 +294,7 @@ async function persist() {
 }
 
 function updateMap(change, redrawPanel = true) {
+  mapGame.stop();
   const current = config();
   const previous = structuredClone(current);
   change(current);
@@ -301,6 +308,7 @@ function updateMap(change, redrawPanel = true) {
 }
 
 function traverseHistory(direction) {
+  mapGame.stop();
   const journal = history();
   const snapshot = journal[direction].pop();
   if (!snapshot) return;
@@ -322,6 +330,7 @@ function toggleFinder(open) {
 
 function openTerritory(id) {
   if (!territories.has(id)) return;
+  mapGame.stop();
   setExpanded(false);
   activeTerritory = id;
   databaseMode = false;
@@ -539,7 +548,9 @@ function renderStats() {
       highlight(button, target);
       legend.append(button);
     }
-    section(title).append(bar, legend);
+    const element = section(title);
+    element.append(bar, legend);
+    return element;
   };
   addBars('Political spectrum', tally.categories('spectrum'));
 
@@ -563,7 +574,7 @@ function renderStats() {
   addBars('Government and opposition', roles);
   const groups = tally.categories('ep');
   if (groups.some(({ key }) => key !== 'Unaffiliated')) addBars('European Parliament groups', groups);
-  addBars('Party founded', tally.categories('era'));
+  addBars('Party founded', tally.categories('era')).append(timelineButton('Play timeline'));
 
   const addChips = (title, totals, target) => {
     const top = [...totals].sort((a, b) => b[1] - a[1] || sortNames.compare(a[0], b[0])).slice(0, 10);
@@ -748,7 +759,8 @@ function startPaint(label, apply) {
 }
 
 function selectOnMap(id) {
-  if (paint && territories.has(id)) paint.apply(id);
+  if (mapGame.active) mapGame.answer(id);
+  else if (paint && territories.has(id)) paint.apply(id);
   else openTerritory(id);
 }
 
@@ -898,12 +910,6 @@ function pickRandomPartyForActive() {
   showToast(`${item.name}: ${chosen.nativeName || chosen.englishName}`);
 }
 
-const quizState = {
-  score: 0, total: 0, streak: 0,
-  best: Number(localStorage.getItem('partymapper-quiz-best') || 0),
-  question: null, answered: false, hintShown: false
-};
-
 // Parties filed under these country codes belong to a region on the map.
 const SEPARATE_TERRITORY_REGIONS = { FO: 'DK-FO', GL: 'DK-GL', AX: 'FI-AX', NC: 'CY-NC', PMR: 'MD-PMR', AB: 'GE-AB', OS: 'GE-OS', NSB: 'PG-NSB' };
 
@@ -917,164 +923,6 @@ function territoryIdForParty(party) {
   if (SEPARATE_TERRITORY_REGIONS[party.country]) return SEPARATE_TERRITORY_REGIONS[party.country];
   if (party.regions?.length === 1 && territories.has(party.regions[0])) return party.regions[0];
   return territories.has(party.country) ? party.country : null;
-}
-
-function nextQuizQuestion() {
-  const poolMode = $('quiz-pool')?.value || 'parliament';
-  const allReal = catalogParties().filter(p =>
-    p.status === 'active' && partyCanBeSelected(p) && preferredLogo(p)
-    && !p.institutionalEmblem && !p.solidFlagAspect && !p.evidence?.startsWith('Shared political symbol')
-  );
-  let pool = allReal;
-  if (poolMode === 'parliament') pool = allReal.filter(p => partySeats(p) > 0);
-  else if (poolMode === 'left') pool = allReal.filter(p => ['far-left', 'left'].includes(positionKey(p.position)));
-  if (pool.length < 4) pool = allReal;
-  const correct = pool[Math.floor(Math.random() * pool.length)];
-  const distractors = [];
-  const usedNames = new Set([(correct.nativeName || '').toLowerCase()]);
-  const usedLogos = new Set([preferredLogo(correct)]);
-  const shuffled = [...pool].sort(() => Math.random() - 0.5);
-  for (const cand of shuffled) {
-    if (distractors.length >= 3) break;
-    const key = (cand.nativeName || '').toLowerCase();
-    if (cand.id === correct.id || usedNames.has(key) || usedLogos.has(preferredLogo(cand))) continue;
-    usedLogos.add(preferredLogo(cand));
-    usedNames.add(key);
-    distractors.push(cand);
-  }
-  const options = [correct, ...distractors].sort(() => Math.random() - 0.5);
-  quizState.question = { correct, options };
-  quizState.answered = false;
-  quizState.hintShown = false;
-  renderQuiz();
-}
-
-function answerQuiz(choice) {
-  if (quizState.answered || !quizState.question) return;
-  quizState.answered = true;
-  quizState.total++;
-  const isRight = choice.id === quizState.question.correct.id;
-  if (isRight) {
-    quizState.score++;
-    quizState.streak++;
-    if (quizState.streak > quizState.best) {
-      quizState.best = quizState.streak;
-      try { localStorage.setItem('partymapper-quiz-best', String(quizState.best)); } catch { /* ignore */ }
-    }
-  } else {
-    quizState.streak = 0;
-  }
-  quizState.lastChoiceId = choice.id;
-  renderQuiz();
-}
-
-function renderQuiz() {
-  const body = $('quiz-body');
-  if (!body || !quizState.question) return;
-  const { correct, options } = quizState.question;
-  body.replaceChildren();
-
-  const bar = document.createElement('div');
-  bar.className = 'quiz-scoreboard';
-  for (const [label, val] of [
-    ['Score', `${quizState.score} / ${quizState.total}`],
-    ['Streak', `${quizState.streak}${quizState.streak >= 3 ? ' 🔥' : ''}`],
-    ['Best', String(quizState.best)]
-  ]) {
-    const item = document.createElement('span');
-    item.textContent = `${label}: `;
-    item.append(Object.assign(document.createElement('strong'), { textContent: val }));
-    bar.append(item);
-  }
-  body.append(bar);
-
-  const stage = document.createElement('div');
-  stage.className = 'quiz-logo-stage';
-  stage.style.backgroundColor = 'var(--logo-surface, ' + displayColor(correct) + ')';
-  const img = document.createElement('img');
-  img.addEventListener('load', () => presentCatalogLogo(img, correct).catch(() => {}), {once:true});
-  img.src = preferredLogo(correct);
-  img.alt = 'Mystery party logo';
-  stage.append(img);
-  body.append(stage);
-
-  const hintRow = document.createElement('div');
-  hintRow.className = 'quiz-hint-row';
-  if (quizState.hintShown || quizState.answered) {
-    const hint = document.createElement('span');
-    hint.className = 'quiz-hint-text';
-    const parts = [territoryNameForParty(correct)];
-    if (correct.founded) parts.push(`Founded ${String(correct.founded).slice(0, 4)}`);
-    if (correct.position) parts.push(correct.position);
-    hint.textContent = parts.join(' · ');
-    hintRow.append(hint);
-  } else {
-    const hintBtn = document.createElement('button');
-    hintBtn.type = 'button';
-    hintBtn.className = 'link-button';
-    hintBtn.textContent = 'Show hint (country & era)';
-    hintBtn.onclick = () => { quizState.hintShown = true; renderQuiz(); };
-    hintRow.append(hintBtn);
-  }
-  body.append(hintRow);
-
-  const grid = document.createElement('div');
-  grid.className = 'quiz-options';
-  options.forEach((opt, idx) => {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'quiz-option';
-    if (quizState.answered) {
-      btn.disabled = true;
-      if (opt.id === correct.id) btn.classList.add('correct');
-      else if (opt.id === quizState.lastChoiceId) btn.classList.add('wrong');
-    }
-    const num = document.createElement('kbd');
-    num.textContent = String(idx + 1);
-    const labelWrap = document.createElement('span');
-    labelWrap.className = 'quiz-option-text';
-    const strong = document.createElement('strong');
-    strong.textContent = opt.nativeName || opt.englishName;
-    labelWrap.append(strong);
-    const subParts = [];
-    if (opt.englishName && opt.englishName !== opt.nativeName) subParts.push(opt.englishName);
-    if (quizState.answered) subParts.push(territoryNameForParty(opt));
-    if (subParts.length) {
-      const sub = document.createElement('small');
-      sub.textContent = subParts.join(' · ');
-      labelWrap.append(sub);
-    }
-    btn.append(num, labelWrap);
-    btn.onclick = () => answerQuiz(opt);
-    grid.append(btn);
-  });
-  body.append(grid);
-
-  if (quizState.answered) {
-    const footer = document.createElement('div');
-    footer.className = 'quiz-footer';
-    const tid = territoryIdForParty(correct);
-    if (tid) {
-      const pickBtn = document.createElement('button');
-      pickBtn.type = 'button';
-      pickBtn.className = 'button';
-      pickBtn.textContent = `Pick on map (${territoryNameForParty(correct)})`;
-      pickBtn.onclick = () => {
-        $('quiz-dialog').close();
-        openTerritory(tid);
-        assignParty(territories.get(tid), correct);
-        map.focusTerritory(tid);
-      };
-      footer.append(pickBtn);
-    }
-    const nextBtn = document.createElement('button');
-    nextBtn.type = 'button';
-    nextBtn.className = 'button primary';
-    nextBtn.textContent = 'Next logo →';
-    nextBtn.onclick = nextQuizQuestion;
-    footer.append(nextBtn);
-    body.append(footer);
-  }
 }
 
 function closeContextMenu() {
@@ -1206,8 +1054,10 @@ function render(redrawPanel = true, pickingRegion = false) {
   const highlighted = spotlight && new Set(visibleTerritories(geography, current)
     .filter(unit => spotlight.test(unit, activeParty(unit.partyId))).map(unit => unit.id));
   renderColourKey(current);
+  renderMapBar();
   renderMapStatus(highlighted ? visible.filter(unit => highlighted.has(unit.id)).length : 0);
-  map.render({ config: current, parties: catalog.parties, activeId: regionPreview.length ? activeTerritory : mapActiveId,
+  if (mapGame.active) map.render({ config: mapGame.blankMap(current), parties: catalog.parties });
+  else map.render({ config: current, parties: catalog.parties, activeId: regionPreview.length ? activeTerritory : mapActiveId,
     regionPreview, pickingRegion, spotlight: highlighted });
   if (redrawPanel) renderPanel();
 }
@@ -1215,7 +1065,7 @@ function render(redrawPanel = true, pickingRegion = false) {
 function renderColourKey(current) {
   const key = $('colour-key');
   const mode = current.settings.colourMode ?? 'party';
-  const items = mode === 'party' || current.settings.legend ? [] : mapTally().categories(mode);
+  const items = mode === 'party' || current.settings.legend || mapGame.active ? [] : mapTally().categories(mode);
   key.hidden = !items.length;
   const focused = key.contains(document.activeElement) && document.activeElement.dataset.key;
   key.replaceChildren(...items.map(({ label, count, color, spotlight: target }) => {
@@ -1230,17 +1080,115 @@ function renderColourKey(current) {
     button.onclick = () => setSpotlight(target);
     return button;
   }));
+  if (mode === 'era' && items.length) key.prepend(timelineButton('Play timeline'));
   if (focused) key.querySelector(`[data-key="${CSS.escape(focused)}"]`)?.focus();
 }
 
 function renderMapStatus(count) {
-  $('map-status').hidden = !paint && !spotlight;
+  $('map-status').hidden = !paint && !spotlight || Boolean(timeline);
   $('map-canvas').classList.toggle('painting', Boolean(paint));
   $('map-status').firstElementChild.textContent = paint ? `Painting: ${paint.label}. Click a territory.`
     : spotlight ? `${spotlight.label} · ${count} ${count === 1 ? 'territory' : 'territories'}` : '';
 }
 
+// ---------- Timeline ----------
+
+// Replays the picks on the map in the order in which their parties were founded.
+function startTimeline() {
+  const years = mapTally().picked.map(({ party }) => foundedYear(party)).filter(Boolean);
+  if (!years.length) return showToast('Pick parties with a known founding year first.');
+  mapGame.stop();
+  paint = null;
+  if (timeline) pauseTimeline();
+  const last = new Date().getFullYear();
+  timeline = { first: Math.min(...years) - 1, last, year: Math.min(...years) - 1 };
+  setTimelineYear(timeline.year);
+  render(false);
+  playTimeline();
+  $('map-bar').querySelector('button').focus({ preventScroll: true });
+}
+
+function timelineButton(label) {
+  const button = node('button', 'timeline-start', '▶ ' + label);
+  button.type = 'button';
+  button.title = 'Replay this map by the year each party was founded';
+  button.onclick = () => { $('stats-dialog').close(); startTimeline(); };
+  return button;
+}
+
+function setTimelineYear(year) {
+  timeline.year = year;
+  spotlight = { key: 'timeline', label: String(year), test: (unit, party) => foundedYear(party) !== null && foundedYear(party) <= year };
+}
+
+function playTimeline() {
+  if (timeline.year >= timeline.last) setTimelineYear(timeline.first);
+  const pace = Math.min(200, Math.max(50, 15000 / (timeline.last - timeline.first)));
+  timeline.timer = setInterval(() => {
+    setTimelineYear(timeline.year + 1);
+    if (timeline.year >= timeline.last) pauseTimeline();
+    drawTimeline();
+  }, pace);
+  drawTimeline();
+}
+
+function pauseTimeline() {
+  clearInterval(timeline.timer);
+  timeline.timer = null;
+}
+
+// Only the dimming changes from year to year, so the map is not drawn again.
+function drawTimeline() {
+  map.setSpotlight(new Set(visibleTerritories(geography, config())
+    .filter(unit => spotlight.test(unit, activeParty(unit.partyId))).map(unit => unit.id)));
+  renderMapBar();
+}
+
+function renderMapBar() {
+  if (timeline && spotlight?.key !== 'timeline') {
+    pauseTimeline();
+    timeline = null;
+  }
+  const bar = $('map-bar');
+  bar.hidden = !timeline && !mapGame.active;
+  bar.classList.toggle('timeline', Boolean(timeline));
+  if (mapGame.active) return mapGame.render();
+  if (!timeline) return bar.replaceChildren();
+  if (!bar.querySelector('#timeline-year')) {
+    const play = Object.assign(node('button', 'button icon-button timeline-play'), { type: 'button' });
+    play.onclick = () => {
+      if (timeline.timer) { pauseTimeline(); renderMapBar(); } else playTimeline();
+    };
+    const range = Object.assign(node('input'), { id: 'timeline-year', type: 'range', min: timeline.first, max: timeline.last });
+    range.setAttribute('aria-label', 'Year');
+    range.oninput = () => { pauseTimeline(); setTimelineYear(Number(range.value)); drawTimeline(); };
+    const close = Object.assign(node('button', 'button icon-button', '×'), { type: 'button', title: 'Stop (Esc)', onclick: stopMapMode });
+    close.setAttribute('aria-label', 'Stop the timeline');
+    const text = node('div', 'map-bar-text');
+    text.append(node('strong'), node('small'));
+    bar.replaceChildren(play, text, range, close);
+  }
+  const { count, total, undated, arrivals } = timelineAt(mapTally().picked, timeline.year);
+  if (arrivals.length) timeline.latest = arrivals.map(({ unit, party }) => `${party.abbreviation || party.nativeName}, ${unit.name}`).join(' · ');
+  if (timeline.year <= timeline.first) timeline.latest = '';
+  const play = bar.querySelector('.timeline-play');
+  play.textContent = timeline.timer ? '❚❚' : '▶';
+  play.setAttribute('aria-label', timeline.timer ? 'Pause' : 'Play');
+  bar.querySelector('strong').textContent = `${timeline.year} · ${count} of ${total}`;
+  bar.querySelector('small').textContent = timeline.year >= timeline.last && undated ? `${undated} with no known founding year` : timeline.latest || 'Before the first party';
+  bar.querySelector('input').value = timeline.year;
+}
+
+function startMapGame() {
+  paint = spotlight = null;
+  activeTerritory = null;
+  databaseMode = false;
+  toggleFinder(false);
+  if (!mapGame.start()) showToast('No countries to find in this view.');
+}
+
 function stopMapMode() {
+  if (mapGame.stop()) return true;
   if (!paint && !spotlight) return false;
   if (paint) paint = null;
   else spotlight = null;
@@ -1255,8 +1203,12 @@ const mapActions = [
   ['Export map', 'open-export'], ['Map settings', 'open-settings'], ['New map', 'new-map'], ['Duplicate map', 'duplicate-map'],
   ['Rename map', 'rename-map'], ['Next unpicked territory', 'next-unpicked'], ['Party database', 'open-db'],
   ['Copy map link', 'copy-map-link'], ['Back up all maps', 'backup-all'], ['Fit map to window', 'reset-view'],
-  ['Switch light or dark theme', 'theme'], ['Logo quiz', 'open-quiz'], ['Help and shortcuts', 'open-help'],
+  ['Switch light or dark theme', 'theme'], ['Games', 'open-quiz'], ['Help and shortcuts', 'open-help'],
 ].map(([title, id]) => ({ title, detail: 'Action', run: () => $(id).click(), available: () => !$(id).disabled }));
+mapActions.push(...[
+  ['Mystery party of the day', () => games.open('mystery')], ['Logo quiz', () => games.open('logo')],
+  ['Older or newer', () => games.open('dated')], ['Find the country', startMapGame], ['Play timeline by founding year', startTimeline],
+].map(([title, run]) => ({ title, detail: 'Action', run, available: () => true })));
 
 function buttonActions(attribute, prefix) {
   return [...document.querySelectorAll(`[${attribute}]`)].map(button => ({
@@ -1492,6 +1444,7 @@ function bindCompare() {
 
 function switchMap(id) {
   if (!state.maps.some(item => item.id === id)) return;
+  mapGame.stop();
   state.activeId = id;
   activeTerritory = null;
   databaseMode = false;
@@ -1818,7 +1771,7 @@ function bindEvents() {
       const id = target.dataset.territory;
       const item = territories.get(id);
       if (!item) { hoverPill.hidden = true; return; }
-      const current = config();
+      const current = mapGame.active ? mapGame.blankMap(config()) : config();
       const pid = target.dataset.party || effectiveParty(current, id, item.country);
       const party = activeParty(pid);
       hoverDot.style.backgroundColor = current.styles[id]?.color || (party ? partyFill(party, current.settings) : current.settings.neutral);
@@ -1841,7 +1794,7 @@ function bindEvents() {
         const suffix = [party.abbreviation && party.abbreviation !== label ? `(${party.abbreviation})` : '', groups.length ? `[${groups.join(' / ')}]` : ''].filter(Boolean).join(' ');
         hoverParty.textContent = '· ' + label + (suffix ? ' ' + suffix : '');
       } else {
-        hoverParty.textContent = paint ? '· Click to paint' : '· Click to pick';
+        hoverParty.textContent = mapGame.active ? '· Click to answer' : paint ? '· Click to paint' : '· Click to pick';
       }
       hoverPill.hidden = false;
       placePreview(event);
@@ -1859,10 +1812,11 @@ function bindEvents() {
     const target = event.target.closest?.('[data-territory]');
     if (!target) return;
     event.preventDefault();
+    if (mapGame.active) return;
     openContextMenu(event, target.dataset.territory);
   });
   $('map-canvas').addEventListener('dblclick', event => {
-    if (paint) return;
+    if (paint || mapGame.active) return;
     const target = event.target.closest?.('[data-territory]');
     if (!target) return;
     const id = target.dataset.territory;
@@ -1980,28 +1934,42 @@ function bindEvents() {
   };
   $('open-db').onclick = () => { databaseMode = true; toggleFinder(false); render(); };
   if ($('random-party')) $('random-party').onclick = pickRandomPartyForActive;
-  if ($('open-quiz')) {
-    $('open-quiz').onclick = () => {
-      if (!quizState.question) nextQuizQuestion();
-      else renderQuiz();
-      $('quiz-dialog').showModal();
-    };
-  }
-  if ($('quiz-pool')) $('quiz-pool').onchange = nextQuizQuestion;
-  $('quiz-dialog')?.addEventListener('keydown', event => {
-    if (!quizState.question) return;
-    if (!quizState.answered && ['1', '2', '3', '4'].includes(event.key)) {
-      const opt = quizState.question.options[Number(event.key) - 1];
-      if (opt) { event.preventDefault(); answerQuiz(opt); }
-    } else if (!quizState.answered && event.key.toLowerCase() === 'h' && !quizState.hintShown) {
-      event.preventDefault();
-      quizState.hintShown = true;
-      renderQuiz();
-    } else if (quizState.answered && (event.key === 'Enter' || event.key === ' ')) {
-      event.preventDefault();
-      nextQuizQuestion();
-    }
+  games = createGames({
+    parties: catalogParties, territoryName: territoryNameForParty, showParty, toast: showToast,
+    countries: () => new Map(geography.countries.map(country => [country.id, country])),
+    link: () => location.origin + location.pathname,
+    pickOnMap(party) {
+      const id = territoryIdForParty(party);
+      return id && (() => {
+        openTerritory(id);
+        assignParty(territories.get(id), party);
+        map.focusTerritory(id);
+      });
+    },
+    startMapGame,
   });
+  mapGame = createMapGame($('map-bar'), {
+    parties: catalogParties, territory: id => territories.get(id),
+    countries() {
+      const shown = new Set(mapUnits({ ...config(), mode: 'national', nationalScopes: {} }).map(unit => unit.selectionId));
+      return regionCountries(config()).filter(country => shown.has(country.id));
+    },
+    draw(focus) {
+      document.querySelector('.workspace').classList.add('playing');
+      render(false);
+      if (focus) map.focusTerritory(focus);
+      else map.resetView();
+    },
+    leave() {
+      document.querySelector('.workspace').classList.remove('playing');
+      // Drawing at the restored size moves the view, so the saved one is put back last.
+      const { view } = config();
+      render();
+      config().view = view;
+      map.setView(view);
+    },
+  });
+  $('open-quiz').onclick = () => games.open();
   $('open-stats').onclick = () => { renderStats(); $('stats-dialog').showModal(); };
   if ($('copy-stats')) {
     $('copy-stats').onclick = async () => {
@@ -2189,6 +2157,7 @@ function bindEvents() {
     $('territory-dialog').close();
   };
   $('open-export').onclick = () => {
+    mapGame.stop();
     const { width, height, transparent } = config().settings;
     $('export-width').value = width;
     $('export-height').value = height;
@@ -2366,6 +2335,7 @@ async function start() {
   rebuildCatalog();
   const mapsMigrated = state.maps.map(migrateEuropartySelections).some(Boolean);
   map = createMap($('map-canvas'), { geography, onSelect: selectOnMap, onViewChange(view) {
+    if (mapGame.active) return; // The game moves the map, but the saved view stays.
     config().view = view;
     persist();
   } });
