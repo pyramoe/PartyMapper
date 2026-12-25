@@ -1,6 +1,9 @@
 import { enrichFromPpdb, ppdbCandidate } from './ppdb.js';
-import { affiliationOptions, partySeats, pickMainGovernment, pickRankedForTerritory } from './autofill.js';
-import { colourCategories, colourCategory, foundedYear, positionKey, partyEpGroups, partyFill } from './party-colors.js';
+import {
+  affiliationOptions, coalitionPartners, foundedIn, isInParliament, mostMembers, onSide, outermostInParliament, partySeats,
+  pickMainGovernment, pickRankedForTerritory, smallestInParliament, withRole,
+} from './autofill.js';
+import { colourCategories, colourCategory, foundedYear, foundingPeriods, positionKey, partyEpGroups, partyFill } from './party-colors.js';
 import { compareMaps } from './compare.js';
 import { assemblyOf, isAssembly, roleIn } from './assemblies.js';
 import { nameScore, partyIndex, searchIndex } from './party-search.js';
@@ -812,8 +815,11 @@ function completeAutofill(label, emptyOnly, assignments) {
   };
 }
 
-function autofillOrganization({ name, parties }, chooseFromMatches, only) {
-  if (!only && startPaint(name, id => autofillOrganization({ name, parties }, chooseFromMatches, [id]))) return;
+// The dialog's parliament filter does not apply to fills started elsewhere, such as the map menu.
+const parliamentOnly = () => $('autofill-dialog').open && $('autofill-parliament-only').checked;
+
+function autofillOrganization({ name, parties }, chooseFromMatches, only, seatedOnly = parliamentOnly()) {
+  if (!only && startPaint(name, id => autofillOrganization({ name, parties }, chooseFromMatches, [id], seatedOnly))) return;
   const current = config();
   const emptyOnly = !only && $('autofill-empty-only').checked;
   const assignments = new Map();
@@ -824,7 +830,7 @@ function autofillOrganization({ name, parties }, chooseFromMatches, only) {
     considered.add(id);
     if (emptyOnly && existingPick(current, territory)) return false;
     const candidates = parties.filter(party => partyIsAvailable(party, territory) &&
-      (id !== country || !party.regions?.length));
+      (id !== country || !party.regions?.length) && (!seatedOnly || isInParliament(party, territory)));
     const chosen = chooseFromMatches(candidates);
     if (chosen) assignments.set(id, [territory, chosen.id]);
     return Boolean(chosen);
@@ -843,7 +849,8 @@ function autofillOrganization({ name, parties }, chooseFromMatches, only) {
 const paintedLabel = (label, only) => only ? `${label} · ${territories.get(only[0]).name}` : label;
 
 function runAutofill(label, pickBest, options = {}) {
-  if (!options.only && startPaint(label, id => runAutofill(label, pickBest, { ...options, emptyOnly: false, only: [id] }))) return;
+  const seatedOnly = options.seatedOnly ?? parliamentOnly();
+  if (!options.only && startPaint(label, id => runAutofill(label, pickBest, { ...options, emptyOnly: false, seatedOnly, only: [id] }))) return;
   const emptyOnly = options.emptyOnly ?? ($('autofill-empty-only')?.checked ?? true);
   const current = config();
   const visible = mapUnits(current);
@@ -851,7 +858,8 @@ function runAutofill(label, pickBest, options = {}) {
   const assignments = new Map();
   // A caucus is not its party's rival, so ranking and random rules skip it.
   // Affiliation and ideology rules look for exactly such groups.
-  const standalone = list => options.withFactions ? list : list.filter(party => !party.partOf);
+  const candidates = (list, territory) => list.filter(party => (options.withFactions || !party.partOf) &&
+    (!seatedOnly || isInParliament(party, territory)));
   const targets = new Set(options.only ?? visible.map(unit => unit.selectionId));
   const eligibleTarget = territory => territory && !assignments.has(territory.id) &&
     !(emptyOnly && existingPick(current, territory));
@@ -869,14 +877,14 @@ function runAutofill(label, pickBest, options = {}) {
       }
       return true;
     });
-    const chosen = pickBest(standalone(eligible), territory);
+    const chosen = pickBest(candidates(eligible, territory), territory);
     if (!chosen) continue;
     if (isNational && Array.isArray(chosen.regions) && chosen.regions.length > 0) {
       for (const region of regularRegions) {
         const target = territories.get(region.id);
         if (!eligibleTarget(target)) continue;
         const match = chosen.regions.includes(region.id) ? chosen
-          : pickBest(allActive.filter(p => (options.withFactions || !p.partOf) && partyIsAvailable(p, target)), target);
+          : pickBest(candidates(allActive.filter(p => partyIsAvailable(p, target)), target), target);
         if (match) assignments.set(region.id, [target, match.id]);
       }
     } else {
@@ -2006,6 +2014,26 @@ function bindEvents() {
   if ($('autofill-second')) {
     $('autofill-second').onclick = () => runAutofill('Runner-up (#2)', (list, territory) => pickRankedForTerritory(list, territory, 1));
   }
+  const matchRules = {
+    'autofill-coalition': coalitionPartners,
+    'autofill-smallest': smallestInParliament,
+    'autofill-most-left': (list, territory) => outermostInParliament(list, territory, -1),
+    'autofill-most-right': (list, territory) => outermostInParliament(list, territory, 1),
+    'autofill-members': mostMembers,
+  };
+  for (const [id, matches] of Object.entries(matchRules)) {
+    $(id).onclick = () => runAutofill($(id).textContent, (list, territory) => chooseFromMatches(matches(list, territory)));
+  }
+  $('autofill-third').onclick = () => runAutofill('Third largest (#3)', (list, territory) => pickRankedForTerritory(list, territory, 2));
+  $('autofill-role-apply').onclick = () => {
+    const role = $('autofill-role');
+    runAutofill(role.selectedOptions[0].text, (list, territory) => chooseFromMatches(withRole(list, territory, role.value)));
+  };
+  $('autofill-founded').replaceChildren(...foundingPeriods.map(({ key, label }) => new Option(label, key)));
+  $('autofill-founded-apply').onclick = () => {
+    const period = $('autofill-founded').value;
+    runAutofill('Founded ' + $('autofill-founded').selectedOptions[0].text.toLowerCase(), list => chooseFromMatches(foundedIn(list, period)));
+  };
   if ($('autofill-ep-largest')) {
     $('autofill-ep-largest').onclick = () => runAutofill('Largest EP party (EU-27)', (list, territory) => pickEpForTerritory(list, territory));
   }
@@ -2068,7 +2096,8 @@ function bindEvents() {
   if ($('autofill-position-apply')) {
     $('autofill-position-apply').onclick = () => {
       const pos = $('autofill-position').value;
-      runAutofill($('autofill-position').selectedOptions[0].text, list => chooseFromMatches(list.filter(p => positionKey(p.position) === pos)));
+      runAutofill($('autofill-position').selectedOptions[0].text, list => chooseFromMatches(
+        pos.endsWith('-side') ? onSide(list, pos) : list.filter(p => positionKey(p.position) === pos)));
     };
   }
   if ($('autofill-color-apply')) {
