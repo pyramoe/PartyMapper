@@ -298,7 +298,7 @@ The owner listed 114 organizations, most of them defunct. 75 were added, and the
 
 ## Logos on 24 December 2026
 
-The index holds 13,481 records. 2,159 have only a drawn stand-in and 18 have no artwork, and all of these show initials unless PPDB supplies published artwork. Sections below that say a party "uses an unofficial wordmark" describe the stand-in in the index; the editor shows initials for it.
+The index holds 13,482 records. 2,156 have only a drawn stand-in and 17 have no artwork, and all of these show initials unless PPDB supplies published artwork. Sections below that say a party "uses an unofficial wordmark" describe the stand-in in the index; the editor shows initials for it.
 
 - **Searched**: the Wikipedia articles of parties without a logo in every language the record links, their Wikidata items, and Commons categories. The Commons text search was often unavailable and is incomplete.
 - **Found but not added**: six tiny Wikimedia files (`Partido Patria Libre.png` and five others under 150 pixels), which only its slow server offers. Eight downloads were rejected on sight: photos, or logos of another party with a similar name (`bg-bulgarian-communist-party-marxists`, `eg-dfp`, `hn-vamos`, `hr-stranka-nezavisni`, `id-rakyat`, `it-radicals`, `ly-nda`, `pl-workers-democracy`).
