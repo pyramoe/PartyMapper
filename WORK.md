@@ -2,10 +2,10 @@
 
 ## 2026-12-25 Ideology review, eighth part
 
-- **New sources**: 35 organizations got sourced labels, from their own sites, programmes, news, encyclopedias and party studies. They include Left communism for four small groups, Dalit interests for `in-hams`, Self-determination for `in-aip`, and Secularism and Decentralization for `sd-srf` and `sd-slm-tc`, which signed the charter of the Sudan Founding Alliance.
+- **New sources**: 37 organizations got sourced labels, from their own sites, programmes, news, encyclopedias and party studies. They include Left communism for four small groups, Dalit interests for `in-hams`, Self-determination for `in-aip`, and Secularism and Decentralization for `sd-srf` and `sd-slm-tc`, which signed the charter of the Sudan Founding Alliance.
 - **Removed**: labels of 36 organizations that a web search did not confirm, such as Conservatism for four Macau associations, and "Non-partisan" on four entries for assemblies without parties, because it is not an ideology. All are in [the list of removals](docs/ideology-removals.md).
 - **Kept**: labels of `vg-pu` and `bt-bhutan-national-party` that come from the Party Database (PPDB).
-- **Searched without a result**: small parties in Papua New Guinea, Solomon Islands, Saint Martin, Kenya, Gambia, Malawi and Mauritania, and most revolutionary groups known only from a list of members.
+- **Searched without a result**: small parties in Papua New Guinea, Solomon Islands, Saint Martin, Kenya, Gambia, Malawi and Mauritania, better-known parties with seats in Zambia, Kiribati, Vanuatu, Tunisia, Guinea, Lesotho and the Cook Islands, and most revolutionary groups known only from a list of members.
 ## 2026-12-25 Significant parties outside NATO, the OECD and the EU
 
 - Filled empty fields of 529 parties: 271 founders, 195 leaders, 166 headquarters, 37 positions, 23 abbreviations, 12 websites, 7 founding dates and 1 end date.

@@ -4,11 +4,11 @@ Written by `node scripts/ideology-review.mjs` from data checked on 2026-12-24. T
 
 | Status | Organizations |
 |---|---:|
-| Reviewed, with a source for each added label | 4,867 |
+| Reviewed, with a source for each added label | 4,868 |
 | Recorded labels compared with the linked article or website, nothing to add | 4,561 |
 | Labels only from a current international membership | 8 |
 | Labels recorded and sourced earlier, not checked again in this review | 5,196 |
-| Linked pages read, no ideology stated | 976 |
+| Linked pages read, no ideology stated | 975 |
 | None left after labels without a source were removed | 826 |
 | No ideology and not researched yet | 1,986 |
 | Organizations in the catalog | 18,420 |
@@ -206,7 +206,7 @@ IDs marked with an asterisk have linked pages that were read and state none.
 - **SK**: sk-alternative-for-slovakia, sk-common-sense, sk-direct-democracy, sk-european-democratic-party, sk-home-national-party, sk-initiative-of-minorities, sk-law-and-justice, sk-let-s-try-another-way, sk-mayors-and-independent-candidates, sk-modern-slovak-society, sk-modri-most-hid, sk-movement-citizen-nation-justice, sk-nation-and-justice-our-party, sk-ods-civic-democrats-of-slovakia, sk-party-of-modern-slovakia, sk-party-of-municipalities-and-cities-i-am, sk-party-of-the-roma-coalition, sk-patriotic-bloc, sk-people-s-party-fortress-slovakia, sk-roma-initiative-of-slovakia, sk-slovak-league, sk-slovak-people-s-party-andrej-hlinka, sk-slovak-revival-movement, sk-srdce-slovak-national-unity-the-party, sk-the-work-of-the-slovak-nation, sk-together-citizens-of-slovakia, sk-true-slovak-national-party*, sk-union-of-the-slovak-self-employed, sk-united-slovak-national-party, sk-united-slovakia, sk-weslovakia
 - **SL**: sl-adp, sl-c4c, sl-gap, sl-nadp, sl-nda, sl-ngc, sl-nurp, sl-pdp, sl-renip, sl-udm, sl-und, sl-unpp
 - **SM**: sm-blue-movement, sm-cd*, sm-cdr*, sm-ct, sm-ctsm, sm-dsm, sm-elego, sm-fnvccsm, sm-id-pr, sm-is, sm-labdem, sm-lsm, sm-lu, sm-mba, sm-movement-of-the-oranges, sm-msds, sm-nas, sm-new-left, sm-per, sm-pis, sm-pns, sm-popular-alliance-san-marino-historical*, sm-prs, sm-psm, sm-rd, sm-rds, sm-res, sm-san-marino-3-0, sm-sma, sm-smdv, sm-ssc, sm-submarine-movement, sm-ucs, sm-ud, sm-ufr, sm-vdg
-- **SN**: sn-african-regroupment-party-renewal*, sn-alliance-for-progress-and-justice-jef-je, sn-and-beesal*, sn-and-ci-koolute*, sn-bess-du-niakk, sn-convention-of-democrats-and-patriots*, sn-farlu*, sn-gp, sn-kiraay*, sn-maa*, sn-movement-for-rebirth, sn-movement-for-the-liberation-of, sn-mrds, sn-national-movement-of-servants-of-the-mas, sn-party-for-solidarity-and-development-of-, sn-plc, sn-ppc*, sn-rcd, sn-senegaal-kese*, sn-senegalese-democratic-bloc*, sn-senegalese-democratic-party-renewal, sn-senegalese-democratic-union-renewal, sn-senegalese-patriotic-rally-jammi-rewmi, sn-senegalese-popular-movement, sn-senegalese-solidarity-party*, sn-sopi*, sn-taxawu, sn-the-march-of-the-territories-andu-nawle*, sn-ucs, sn-union-for-progress-and-renewal, sn-uprs
+- **SN**: sn-african-regroupment-party-renewal*, sn-alliance-for-progress-and-justice-jef-je, sn-and-beesal*, sn-and-ci-koolute*, sn-bess-du-niakk, sn-convention-of-democrats-and-patriots*, sn-farlu*, sn-gp, sn-kiraay*, sn-maa*, sn-movement-for-rebirth, sn-movement-for-the-liberation-of, sn-mrds, sn-national-movement-of-servants-of-the-mas, sn-party-for-solidarity-and-development-of-, sn-plc, sn-ppc*, sn-rcd, sn-senegaal-kese*, sn-senegalese-democratic-bloc*, sn-senegalese-democratic-party-renewal, sn-senegalese-democratic-union-renewal, sn-senegalese-patriotic-rally-jammi-rewmi, sn-senegalese-popular-movement, sn-senegalese-solidarity-party*, sn-sopi*, sn-taxawu, sn-ucs, sn-union-for-progress-and-renewal, sn-uprs
 - **SO**: so-gobanimo, so-hiil-qaran, so-horusocod, so-ilays, so-mdy*, so-nagaad-party, so-udad*
 - **SR**: sr-app, sr-dnl, sr-dnw, sr-dus, sr-nop, sr-nsk, sr-optsu, sr-v7*, sr-vls
 - **SS**: ss-african-people-s-progressive-alliance, ss-democratic-forum, ss-freedom-democratic-party, ss-hope-and-salvation-front-army, ss-nas, ss-ndm, ss-people-s-united-forum, ss-south-sudan-african-national-congress, ss-south-sudan-permanent-peace-movement, ss-ssdf, ss-udsa, ss-usap, ss-ussap, ss-ussp

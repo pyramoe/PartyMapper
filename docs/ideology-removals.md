@@ -986,7 +986,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Mamata All India Trinamool Congress | in-maitc | Populism | Secularism, Social democracy, Regionalism, Socialism |
 | Humanist Party of India | in-ph | Secularism | New Humanism, Nonviolence |
 | Rashtriya Lok Janshakti Party | in-rljp | Social justice, Regionalism | Dalit interests |
-| Rashtriya Lok Morcha | in-rlm | Social justice, Socialism | None |
+| Rashtriya Lok Morcha | in-rlm | Social justice, Socialism | Caste-based politics |
 | Rashtriya Samaj Paksha | in-rsp-mh | Social justice, Agrarianism, Regionalism | None |
 | Rashtriya Ulama Council | in-ruc | Secularism | Minority rights |
 | Socialist Party (India) | in-spi | Secularism | Democratic socialism, Socialism |
