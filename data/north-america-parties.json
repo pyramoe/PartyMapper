@@ -9608,6 +9608,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Rally"
+      },
+      {
+        "label": "Rassemblement National · federation page · leader, headquarters",
+        "url": "https://rassemblementnational.fr/federation/971-guadeloupe",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -9615,7 +9620,12 @@
     "quality": "curated",
     "qid": "Q205150",
     "website": "https://rassemblementnational.fr/",
-    "founded": "1972"
+    "founded": "1972",
+    "leader": "Rody Tolassy (departmental delegate)",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Baie-Mahault"
+    ]
   },
   {
     "id": "gp-lfi",
@@ -9670,6 +9680,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+      },
+      {
+        "label": "Les Républicains · federation page · leader",
+        "url": "https://republicains.fr/federation/971/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -9677,7 +9692,9 @@
     "quality": "curated",
     "qid": "Q20012759",
     "website": "https://republicains.fr/",
-    "founded": "2015"
+    "founded": "2015",
+    "leader": "Duniere Ferus (president)",
+    "leaderAsOf": "2026-12-25"
   },
   {
     "id": "gp-eelv",

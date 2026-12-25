@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-25 Significant parties, third round
+
+- Read official party registers and party federation pages. Added 46 leaders and 12 headquarters, 14 of the leaders for smaller parties on the same registers.
+- `ls-lpc`: the leader is now Moipone Piet, as in the register of the Independent Electoral Commission of Lesotho.
+- Philippine leaders are the president or chairperson who signed the certificate of nomination in September or October 2024, so `leaderAsOf` holds that date.
+
 ## 2026-12-25 Significant parties, second round
 
 - Filled empty fields of active parties: 70 founder lists, 34 headquarters and 23 leaders. Founders come from biographies on Wikipedia, each read for the sentence that says so. Leaders and headquarters come from official party registers (Jordan, Republic of the Congo, Thailand, Kenya) and news reports.
