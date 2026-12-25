@@ -1,3 +1,4 @@
+import { roleIn } from './assemblies.js';
 import { displayColor } from './state.js';
 
 export const EP_COLORS = Object.freeze({
@@ -40,6 +41,16 @@ export function positionKey(value) {
   return tables.spectrum.has(key) ? key : 'unclassified';
 }
 
+const LEFT_TO_RIGHT = ['far-left', 'left', 'centre-left', 'centre', 'centre-right', 'right', 'far-right'];
+
+// From -3 for far-left to 3 for far-right, with the midpoint for a range such as "centre to centre-left".
+// A range that reaches both sides of the centre, and a position off the axis, has no score.
+export function positionScore(value) {
+  const scores = String(value ?? '').split(' to ').map(part => LEFT_TO_RIGHT.indexOf(positionKey(part)) - 3);
+  if (scores.includes(-4) || (Math.min(...scores) < 0 && Math.max(...scores) > 0)) return null;
+  return scores.reduce((sum, score) => sum + score, 0) / scores.length;
+}
+
 export function partyEpGroups(party) {
   const groups = party?.epGroups?.length && Array.isArray(party.epGroups)
     ? party.epGroups : [party?.epGroup || party?.europeanParliamentGroup || party?.referenceEpGroup];
@@ -55,6 +66,12 @@ function roleKey(value) {
   const key = roleAliases[value] ?? value;
   return tables.role.has(key) ? key : 'unrecorded';
 }
+
+// In government, supporting it, in opposition or outside parliament, whether or not the party leads its side.
+export const partyRole = (party, territory) => roleKey(roleIn(party, territory)).replace(/^main-/, '');
+
+export const foundingPeriods = ERA_ORDER.filter(row => row[3]).map(([key, label, , to], index, rows) =>
+  ({ key, label, from: index ? rows[index - 1][3] + 1 : 0, to }));
 
 export function foundedYear(party) {
   const match = String(party?.founded || '').match(/\b(1[789]\d{2}|20\d{2})\b/);

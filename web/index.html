@@ -86,7 +86,7 @@
         <div class="canvas-heading"><p class="field-label">Map editor</p><h1 id="map-name">Untitled map</h1></div>
         <button id="find-on-map" aria-controls="navigator" aria-expanded="false" class="link-button">Find a territory</button>
         <div class="history">
-          <button id="open-autofill" class="button" title="Auto-fill territories worldwide by largest party, government role, EP group, affiliation, or position"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3 12 10 19 12 12 14 10 21 8 14 1 12 8 10ZM19 2v6m-3-3h6"/></svg>Auto-fill</button>
+          <button id="open-autofill" class="button" title="Auto-fill territories worldwide by largest party, government role, EP group, affiliation, position, or founding period"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3 12 10 19 12 12 14 10 21 8 14 1 12 8 10ZM19 2v6m-3-3h6"/></svg>Auto-fill</button>
           <button id="open-stats" class="button" title="View map stats by EP group, position and ideology"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20v-7m7 7V4m7 16V9"/></svg>Stats</button>
           <button id="open-parliament" class="button" title="See seats, members and caucuses of a legislature"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 18a9 9 0 0 1 18 0M8 18a4 4 0 0 1 8 0M2 21h20"/></svg>Parliament</button>
           <button id="open-compare" class="button" title="See what differs between this map and another saved map"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4H4v16h5M15 4h5v16h-5M12 2v20"/></svg>Compare</button>
@@ -285,6 +285,7 @@
       <p class="autofill-lead">Largest uses parliamentary seats where meaningful. Where no clear winner exists or parties play little role, it uses the governing group.<span class="key-note"> Undo with <kbd>Ctrl+Z</kbd>.</span></p>
       <div class="autofill-options">
         <label class="check"><input type="checkbox" id="autofill-empty-only" checked> Only fill unpicked territories</label>
+        <label class="check"><input type="checkbox" id="autofill-parliament-only"> Only parties with seats in parliament</label>
         <label class="check"><input type="checkbox" id="autofill-random-tie"> Pick randomly among matches</label>
         <label class="check"><input type="checkbox" id="autofill-preview"> Review changes before applying</label>
         <label class="check"><input type="checkbox" id="autofill-paint"> Paint: apply only where I click</label>
@@ -295,9 +296,15 @@
         <div class="autofill-grid">
           <button type="button" id="autofill-largest" class="button primary">Largest party or group</button>
           <button type="button" id="autofill-second" class="button">Runner-up (#2)</button>
+          <button type="button" id="autofill-third" class="button">Third largest (#3)</button>
+          <button type="button" id="autofill-smallest" title="Choose the party with the fewest seats, where at least two parties have seats." class="button">Smallest in parliament</button>
           <button type="button" id="autofill-ep-largest" class="button">Largest EP party (EU-27)</button>
           <button type="button" id="autofill-main-gov" title="Choose the head of government’s party, then the head of state’s party, then the largest party in the cabinet by parliamentary seats." class="button">Governing group</button>
           <button type="button" id="autofill-main-opp" class="button">Main opposition group</button>
+          <button type="button" id="autofill-coalition" title="Choose the largest party in the cabinet after the governing group." class="button">Largest coalition partner</button>
+          <button type="button" id="autofill-most-left" class="button">Most left-wing in parliament</button>
+          <button type="button" id="autofill-most-right" class="button">Most right-wing in parliament</button>
+          <button type="button" id="autofill-members" title="Uses the membership figure on record. The years differ between parties." class="button">Most members</button>
           <button type="button" id="autofill-oldest" class="button">Oldest party</button>
           <button type="button" id="autofill-newest" class="button">Newest party</button>
           <button type="button" id="autofill-random-parl" class="button">Random parliamentary</button>
@@ -347,8 +354,31 @@
             <option value="right">Right</option>
             <option value="far-right">Far-right</option>
             <option value="syncretic">Syncretic</option>
+            <option value="big tent">Big tent</option>
+            <option value="left-side">Any left of centre</option>
+            <option value="right-side">Any right of centre</option>
           </select>
           <button type="button" id="autofill-position-apply" class="button">Fill</button>
+        </div>
+      </div>
+      <div class="autofill-group">
+        <h3>By role</h3>
+        <div class="autofill-row">
+          <select id="autofill-role" aria-label="Role">
+            <option value="government">In government</option>
+            <option value="support">Supports government</option>
+            <option value="opposition">In opposition</option>
+            <option value="extra">Outside parliament</option>
+            <option value="territory">Holds territory</option>
+          </select>
+          <button type="button" id="autofill-role-apply" class="button">Fill</button>
+        </div>
+      </div>
+      <div class="autofill-group">
+        <h3>By founding period</h3>
+        <div class="autofill-row">
+          <select id="autofill-founded" aria-label="Founding period"></select>
+          <button type="button" id="autofill-founded-apply" class="button">Fill</button>
         </div>
       </div>
       <div class="autofill-group">
