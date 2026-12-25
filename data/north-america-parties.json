@@ -3904,20 +3904,30 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Centrist_Party_of_Canada"
+      },
+      {
+        "label": "Elections Canada · party register",
+        "url": "https://www.elections.ca/content.aspx?section=pol&dir=par&document=index&lang=e",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-25",
     "quality": "curated",
-    "qid": "Q121296421"
+    "qid": "Q121296421",
+    "leader": "A.Q. Rana",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Toronto"
+    ]
   },
   {
     "id": "ca-upc",
     "country": "CA",
     "regions": [],
-    "nativeName": "United Party of Canada",
-    "englishName": "United Party of Canada",
-    "abbreviation": "UP",
+    "nativeName": "Reforge Party",
+    "englishName": "Reforge Party",
+    "abbreviation": "Reforge",
     "color": "#2563EB",
     "founded": "2024",
     "position": "centre-right",
@@ -3926,17 +3936,31 @@
       "Social conservatism"
     ],
     "internationalAffiliations": [],
-    "website": "https://unitedpartyofcanada.ca/",
+    "website": "https://reforgeparty.ca",
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_Party_of_Canada"
+      },
+      {
+        "label": "Elections Canada · party register",
+        "url": "https://www.elections.ca/content.aspx?section=pol&dir=par&document=index&lang=e",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-25",
     "quality": "curated",
-    "qid": "Q135475223"
+    "qid": "Q135475223",
+    "aliases": [
+      "United Party of Canada",
+      "UP"
+    ],
+    "leader": "Grant S. Abraham",
+    "leaderAsOf": "2026-12-25",
+    "headquarters": [
+      "Calgary"
+    ]
   },
   {
     "id": "ca-marijuana",
@@ -4037,12 +4061,16 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · dissolved",
         "url": "https://de.wikipedia.org/w/index.php?oldid=252535398",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Page about the party",
+        "url": "http://elections.ca/content.aspx?section=pol&dir=par&document=index&lang=e#ppc",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
     "verifiedAt": "2026-12-25",
     "quality": "curated",
-    "website": "http://elections.ca/content.aspx?section=pol&dir=par&document=index&lang=e#ppc",
     "notes": "PPI · listed as a former ordinary member.",
     "leader": "Travis McCrea",
     "headquarters": [
@@ -5802,13 +5830,17 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, split from",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389440352",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Page about the party",
+        "url": "https://www.thetelegram.com/news/time-for-newfoundland-and-labrador-to-part-with-party-lines-273505/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
     "verifiedAt": "2026-12-24",
     "quality": "curated",
     "qid": "Q65061413",
-    "website": "https://www.thetelegram.com/news/time-for-newfoundland-and-labrador-to-part-with-party-lines-273505/",
     "dissolved": "2023-03-30",
     "historicalEvents": [
       "Deregistered on 30 March 2023."
@@ -7720,12 +7752,16 @@
         "label": "Wikidata (CC0) · dissolved",
         "url": "https://www.wikidata.org/wiki/Q65084222",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Page about the party",
+        "url": "https://wtop.com/maryland/2022/07/md-gov-results-9-dems-vying-for-nomination-trump-looms-large-in-gop-race/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
     "verifiedAt": "2026-12-25",
     "quality": "curated",
-    "website": "https://wtop.com/maryland/2022/07/md-gov-results-9-dems-vying-for-nomination-trump-looms-large-in-gop-race/",
     "contextQid": "Q47486132",
     "qid": "Q65084222",
     "dissolved": "2021"
@@ -7795,13 +7831,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/United_Independent_Party"
+      },
+      {
+        "label": "Page about the party",
+        "url": "http://www.sec.state.ma.us/ele/eleenr/enridx.htm",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q18618865",
-    "website": "http://www.sec.state.ma.us/ele/eleenr/enridx.htm"
+    "qid": "Q18618865"
   },
   {
     "id": "us-mi-wcp",
@@ -8618,13 +8658,17 @@
         "label": "United Citizens Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392508165",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Page about the party",
+        "url": "https://www.southcarolinapublicradio.org/show/south-carolina-from-a-to-z/2021-04-16/u-is-for-united-citizens-party",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q7887607",
-    "website": "https://www.southcarolinapublicradio.org/show/south-carolina-from-a-to-z/2021-04-16/u-is-for-united-citizens-party",
     "colorSource": "Wikipedia · United Citizens Party",
     "splitFrom": [
       "Democratic Party"

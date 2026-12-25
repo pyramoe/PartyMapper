@@ -5,6 +5,14 @@
 - Searched news for the active parties that still had no leader or logo. Added 14 leaders and 3 logos: `cd-frn`, `ir-anro` (replaces a generated emblem) and `ir-iran-national-council`.
 - The searches now rarely find anything. What is left is in COVERAGE.md.
 
+## Party registers and party websites for NATO, OECD and EU countries, 25 December 2026
+
+Filled about 120 fields from the registers of Germany, Norway, Ireland and Canada, the parties' own websites and local press, starting with the parties that hold seats. Fourteen Canadian provincial parties now have a leader and headquarters and count as active. The United Party of Canada is now the Reforge Party, as in the Elections Canada register, under the same ID. Uniti per Alessandra Todde shows its ballot symbol instead of a wordmark.
+
+Twenty entries used a news article, a list or a register page as their website. Those links moved to the sources. L'Après and Drito now link to their own sites; L'Après had linked to a charity of the same name.
+
+Registered dates of state and city branches of the Pirate Party of Germany were left out, because the register gives the date of the federal party. The United Kingdom register gives registration dates, not founding dates, so it was not used. `scripts/keep-details.mjs` now keeps values sourced from registers and party websites when a data file is rebuilt.
+
 ## 2026-12-25 Significant parties, third round
 
 - Read official party registers and party federation pages. Added 46 leaders and 12 headquarters, 14 of the leaders for smaller parties on the same registers.
@@ -168,6 +176,7 @@ Open Party database for a paginated table. Click a heading to cycle through asce
 - **Filled**: about 55 ended parties gained leaders or founders. Most come from other Wikipedia articles that mention the party, such as the biography of its leader, and each cites the revision used. The others come from newspapers, Human Rights Watch and Ukrainian and Dominican news sites.
 - **Logos**: 24 more. 21 are cropped from official ballot papers of Burkina Faso (2012), Mali and Niger (2009), shown by the [University of Florida](https://tsep.africa.ufl.edu/the-ballot/). They are small, between 40 and 160 pixels wide. Two Moroccan ones come from a dictionary of the Konrad Adenauer Foundation, and `ru-rodina-2003` shows its flag from Flags of the World.
 - **Duplicate removed**: `ne-peace-justice-progress` was the same party as `ne-pjp`, which now has the correct name, Peace, Justice, Progress, and its leader Salou Djibo.
+- **Last download attempt**: Wikimedia gave three of the held-back small files, and `id-ipki` and `is-liberal-party` now show theirs. 34 parties are still waiting for one and show initials. No further attempt is planned.
 
 ## 2026-12-25 Significant parties outside NATO, the OECD and the EU
 

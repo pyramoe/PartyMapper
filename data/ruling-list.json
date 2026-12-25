@@ -6358,7 +6358,7 @@
       "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
-      "dissolved": "2025",
+      "dissolved": "2025-08-13",
       "color": "#1F57A1",
       "colorSource": "Wikipedia infobox",
       "qid": "Q104073895",
@@ -6368,7 +6368,7 @@
         "https://he.wikipedia.org/wiki/%D7%AA%D7%A7%D7%95%D7%95%D7%94_%D7%97%D7%93%D7%A9%D7%94"
       ],
       "website": "https://www.newhope.org.il",
-      "founded": "2020",
+      "founded": "2020-12-08",
       "ideologies": [
         "National liberalism",
         "Economic liberalism",
@@ -6385,9 +6385,24 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q104073895?oldid=2580722923"
+        },
+        {
+          "label": "Wikipedia (he, CC BY-SA 4.0) · party infobox",
+          "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%A7%D7%95%D7%95%D7%94_%D7%97%D7%93%D7%A9%D7%94",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "label": "Wikipedia (de, CC BY-SA 4.0) · party infobox",
+          "url": "https://de.wikipedia.org/wiki/Tikwa_Chadascha",
+          "checkedAt": "2026-12-25"
         }
       ],
-      "websiteEvidence": "Reported website"
+      "websiteEvidence": "Reported website",
+      "leader": "Tali Gvili",
+      "leaderAsOf": "2025-08-13",
+      "founders": [
+        "Gideon Sa'ar"
+      ]
     },
     "il-yeshatid": {
       "listed": [
@@ -6406,7 +6421,7 @@
       "status": "defunct",
       "mapSelectable": true,
       "quality": "needs-review",
-      "dissolved": "2025",
+      "dissolved": "2025-07-02",
       "color": "#00BBDF",
       "colorSource": "Wikipedia infobox",
       "qid": "Q113516842",
@@ -6416,7 +6431,7 @@
         "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%97%D7%A0%D7%94_%D7%94%D7%9E%D7%9E%D7%9C%D7%9B%D7%AA%D7%99"
       ],
       "website": "https://machane.org.il/",
-      "founded": "2022",
+      "founded": "2022-08-14",
       "ideologies": [
         "Zionism"
       ],
@@ -6429,9 +6444,34 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q113516842?oldid=2581580179"
+        },
+        {
+          "label": "Wikipedia (he, CC BY-SA 4.0) · party infobox",
+          "url": "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%97%D7%A0%D7%94_%D7%94%D7%9E%D7%9E%D7%9C%D7%9B%D7%AA%D7%99",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "label": "Wikipedia (de, CC BY-SA 4.0) · party infobox",
+          "url": "https://de.wikipedia.org/wiki/HaMahane_HaMamlachti",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "label": "Wikipedia (fr, CC BY-SA 4.0) · party infobox",
+          "url": "https://fr.wikipedia.org/wiki/Parti_de_l%27unit%C3%A9_nationale_%28Isra%C3%ABl%29",
+          "checkedAt": "2026-12-25"
         }
       ],
-      "websiteEvidence": "Reported website"
+      "websiteEvidence": "Reported website",
+      "leader": "Benny Gantz",
+      "leaderAsOf": "2025-07-02",
+      "founders": [
+        "Benny Gantz",
+        "Gideon Sa'ar",
+        "Gadi Eisenkot"
+      ],
+      "headquarters": [
+        "Tel Aviv"
+      ]
     },
     "il-yb": {
       "listed": [
@@ -16165,7 +16205,7 @@
       "nativeName": "Conservative Party of British Columbia",
       "englishName": "Conservative Party of British Columbia",
       "abbreviation": "Conservative",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#004AAD",
@@ -16194,8 +16234,19 @@
           "label": "Organization website",
           "url": "https://conservativebc.ca/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392795536",
+          "checkedAt": "2026-12-25"
         }
-      ]
+      ],
+      "leader": "Lorne Doerkson (interim)",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Campbell River"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-green-party-of-british-columbia": {
       "listed": [
@@ -16208,7 +16259,7 @@
       "nativeName": "Green Party of British Columbia",
       "englishName": "Green Party of British Columbia",
       "abbreviation": "BC Greens",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#99C955",
@@ -16237,8 +16288,19 @@
           "label": "Organization website",
           "url": "https://bcgreens.ca/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392719469",
+          "checkedAt": "2026-12-25"
         }
-      ]
+      ],
+      "leader": "Emily Lowan",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Victoria"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-progressive-conservative-party-of-manitoba": {
       "listed": [
@@ -16251,7 +16313,7 @@
       "nativeName": "Progressive Conservative Party of Manitoba",
       "englishName": "Progressive Conservative Party of Manitoba",
       "abbreviation": "PC",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#9999FF",
@@ -16284,8 +16346,19 @@
           "label": "Organization website",
           "url": "https://www.pcmanitoba.ca/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391974890",
+          "checkedAt": "2026-12-25"
         }
-      ]
+      ],
+      "leader": "Konrad Narth (interim)",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Winnipeg"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-manitoba-liberal-party": {
       "listed": [
@@ -16298,7 +16371,7 @@
       "nativeName": "Manitoba Liberal Party",
       "englishName": "Manitoba Liberal Party",
       "abbreviation": "MLP",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#FF3333",
@@ -16327,8 +16400,19 @@
           "label": "Organization website",
           "url": "https://www.manitobaliberals.ca/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391972512",
+          "checkedAt": "2026-12-25"
         }
-      ]
+      ],
+      "leader": "Willard Reaves",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Winnipeg"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-progressive-conservative-party-of-new-brunswick": {
       "listed": [
@@ -16340,7 +16424,7 @@
       ],
       "nativeName": "Progressive Conservative Party of New Brunswick",
       "englishName": "Progressive Conservative Party of New Brunswick",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#9999FF",
@@ -16374,9 +16458,20 @@
           "label": "Organization website",
           "url": "https://pcnb.ca/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391826931",
+          "checkedAt": "2026-12-25"
         }
       ],
-      "abbreviation": "PCNB"
+      "abbreviation": "PCNB",
+      "leader": "Daniel Allain",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Fredericton"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-green-party-of-new-brunswick": {
       "listed": [
@@ -16389,7 +16484,7 @@
       "nativeName": "Green Party of New Brunswick",
       "englishName": "Green Party of New Brunswick",
       "abbreviation": "Green",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#99C955",
@@ -16419,8 +16514,19 @@
           "label": "Organization website",
           "url": "https://www.greenpartynb.ca/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389961211",
+          "checkedAt": "2026-12-25"
         }
-      ]
+      ],
+      "leader": "Megan Mitton",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Fredericton"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-nl-pc": {
       "listed": [
@@ -16432,7 +16538,7 @@
       ],
       "nativeName": "Progressive Conservative Party of Newfoundland and Labrador",
       "englishName": "Progressive Conservative Party of Newfoundland and Labrador",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#9999FF",
@@ -16466,9 +16572,20 @@
           "label": "Organization website",
           "url": "https://www.pcnl.ca/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390048805",
+          "checkedAt": "2026-12-25"
         }
       ],
-      "abbreviation": "PC"
+      "abbreviation": "PC",
+      "leader": "Tony Wakeham",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "St. John's"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-ns-pc": {
       "listed": [
@@ -16480,7 +16597,7 @@
       ],
       "nativeName": "Progressive Conservative Association of Nova Scotia",
       "englishName": "Progressive Conservative Association of Nova Scotia",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#9999FF",
@@ -16514,9 +16631,20 @@
           "label": "Organization website",
           "url": "https://pcpartyns.ca/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390239034",
+          "checkedAt": "2026-12-25"
         }
       ],
-      "abbreviation": "PC"
+      "abbreviation": "PC",
+      "leader": "Tim Houston",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Halifax"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-progressive-conservative-party-of-ontario": {
       "listed": [
@@ -16529,7 +16657,7 @@
       "nativeName": "Progressive Conservative Party of Ontario",
       "englishName": "Progressive Conservative Party of Ontario",
       "abbreviation": "PC",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#9999FF",
@@ -16556,9 +16684,20 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q826977?oldid=2536179474"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392745760",
+          "checkedAt": "2026-12-25"
         }
       ],
-      "websiteEvidence": "Reported website"
+      "websiteEvidence": "Reported website",
+      "leader": "Doug Ford",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Toronto"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-ontario-liberal-party": {
       "listed": [
@@ -16571,7 +16710,7 @@
       "nativeName": "Ontario Liberal Party",
       "englishName": "Ontario Liberal Party",
       "abbreviation": "OLP",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#EA6D6A",
@@ -16604,8 +16743,19 @@
           "label": "Organization website",
           "url": "https://ontarioliberal.ca/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392343960",
+          "checkedAt": "2026-12-25"
         }
-      ]
+      ],
+      "leader": "Navdeep Bains",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Toronto"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-green-party-of-ontario": {
       "listed": [
@@ -16618,7 +16768,7 @@
       "nativeName": "Green Party of Ontario",
       "englishName": "Green Party of Ontario",
       "abbreviation": "GPO",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#98CA66",
@@ -16646,9 +16796,20 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q3366815?oldid=2446203529"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392883724",
+          "checkedAt": "2026-12-25"
         }
       ],
-      "websiteEvidence": "Reported website"
+      "websiteEvidence": "Reported website",
+      "leader": "Mike Schreiner",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Toronto"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-pe-pc": {
       "listed": [
@@ -16661,7 +16822,7 @@
       "nativeName": "Progressive Conservative Party of Prince Edward Island",
       "englishName": "Progressive Conservative Party of Prince Edward Island",
       "abbreviation": "PEIPC",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#9999FF",
@@ -16696,8 +16857,19 @@
           "label": "Organization website",
           "url": "https://www.peipc.ca/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392716146",
+          "checkedAt": "2026-12-25"
         }
-      ]
+      ],
+      "leader": "Rob Lantz",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Charlottetown"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-green-party-of-prince-edward-island": {
       "listed": [
@@ -16710,7 +16882,7 @@
       "nativeName": "Green Party of Prince Edward Island",
       "englishName": "Green Party of Prince Edward Island",
       "abbreviation": "Green",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#99C955",
@@ -16744,8 +16916,19 @@
           "label": "Organization website",
           "url": "https://www.peigreens.ca/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388988596",
+          "checkedAt": "2026-12-25"
         }
-      ]
+      ],
+      "leader": "Matt MacFarlane",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Charlottetown"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-qc-pq": {
       "listed": [
@@ -16768,7 +16951,7 @@
       "nativeName": "Parti conservateur du Québec",
       "englishName": "Conservative Party of Quebec",
       "abbreviation": "PCQ",
-      "status": "uncertain",
+      "status": "active",
       "mapSelectable": true,
       "quality": "needs-review",
       "color": "#313E6B",
@@ -16801,8 +16984,19 @@
           "label": "Organization website",
           "url": "https://conservateur.quebec/",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392357009",
+          "checkedAt": "2026-12-25"
         }
-      ]
+      ],
+      "leader": "Éric Duhaime",
+      "leaderAsOf": "2026-12-25",
+      "headquarters": [
+        "Quebec City"
+      ],
+      "verifiedAt": "2026-12-25"
     },
     "ca-qc-qs": {
       "listed": [
