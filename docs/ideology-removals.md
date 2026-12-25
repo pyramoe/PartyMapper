@@ -165,7 +165,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | National Convention of Progressive Democrats | bf-national-convention-of-progressive-democ | Centrism | None |
 | National Union for Democracy and Development | bf-national-union-for-democracy-and-develop | Centrism | None |
 | Patriotic Front for Change | bf-patriotic-front-for-change | Nationalism | None |
-| Union of Democratic Peasants / Labour Party | bf-union-of-democratic-peasants-labour-part | Socialism, Nationalism | None |
+| Union of Democratic Peasants / Labour Party | bf-union-of-democratic-peasants-labour-part | Nationalism | Labourism, Socialism |
 | Union of Independent Democrats and Progressives | bf-union-of-independent-democrats-and-progr | Nationalism | None |
 | Union for the Republic | bf-upr | Centrism | Liberalism |
 
@@ -196,7 +196,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Movement for the Rehabilitation of Citizens – Rurenzangemero | bi-mrc | Democracy, Conservatism | None |
 | Movement for Solidarity and Democracy | bi-msd | Social democracy, Human rights, Socialism | None |
 | Party for National Recovery | bi-parena | Nationalism, Conservatism | None |
-| Independent Labor Party | bi-pit | Labourism, Social democracy, Socialism | None |
+| Independent Labor Party | bi-pit | Social democracy | Labourism, Socialism |
 
 ## BJ
 
@@ -309,7 +309,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
 | Pro-Life Alberta Political Association | ca-ab-prolife | Social conservatism, Conservatism | None |
-| Republican Party of Alberta | ca-ab-rp | Alberta separatism, Conservatism, Separatism | None |
+| Republican Party of Alberta | ca-ab-rp | Conservatism | Alberta separatism, Separatism |
 | Solidarity Movement of Alberta | ca-ab-sm | Right-wing populism, Populism | None |
 | Democratic Socialists of Vancouver | ca-bc-dsov | Democratic socialism, Socialism, Eco-socialism, Green politics, Environmentalism | None |
 | Freedom Party of British Columbia | ca-bc-freedom | Right-libertarianism, Libertarianism | None |
@@ -536,7 +536,6 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Europe–Democracy–Esperanto (Germany) | de-ede | Linguistic democracy, European federalism, Pro-Europeanism | Esperantism |
 | Federation of German-speaking Anarchists | de-fda | Anti-parliamentarism | Anarchism, Synthesis anarchism, Anarchist communism, Communism, Socialism, Social anarchism |
 | International Communist Current (Germany) | de-icc | Council communism | Anti-parliamentarism, Internationalism, Left communism, Communism, Marxism, Socialism |
-| Communist Party of Germany (Red Morning) | de-kpd-rm | Communism, Marxism–Leninism, Anti-revisionism, Socialism, Marxism | None |
 | Marxist Left | de-marxistische-linke | Environmentalism | Marxism, Communism, Feminism, Socialism |
 | Paneuropean Union Germany | de-peu | Pan-European nationalism, Christian democracy, Nationalism | European federalism, Pro-Europeanism |
 | Red League | de-roter-bund | Anti-imperialism | Marxism–Leninism–Maoism, Maoism, Marxism–Leninism, Communism, Marxism, Socialism |
@@ -743,7 +742,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Great Consolidated Popular Party | gh-gcpp | Economic nationalism, Social democracy, Nationalism, Socialism | None |
 | Ghana Freedom Party | gh-gfp | Populism, Agrarianism | None |
 | Ghana Green Movement | gh-ggm | Sustainable development | Green politics, Environmentalism |
-| Liberal Party of Ghana | gh-lpg | Liberalism, Social liberalism | None |
+| Liberal Party of Ghana | gh-lpg | Social liberalism | Liberalism |
 | National Democratic Party | gh-ndp | Social democracy, Anti-corruption, Socialism | None |
 | Socialist Movement of Ghana | gh-smg | African socialism | Socialism, Marxism, Pan-Africanism, Anti-imperialism |
 | United Front Party | gh-ufp | Social democracy, Socialism | Progressivism |
@@ -1038,7 +1037,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Islamic Society of Employees | ir-isemp | Conservatism | Shia Islamism, Islamism |
 | Internationalist Workers Organization (Peyke Anternasionalisti) | ir-iwo-peyke | Anti-parliamentarism, Anti-Stalinism | Left communism, Communism, Marxism, Proletarian internationalism, Socialism |
 | Komala of the Toilers of Kurdistan | ir-komala-tk | Democratic socialism, Federalism | Socialism, Kurdish nationalism, Nationalism |
-| Komala Party of Iranian Kurdistan – Reunification Faction | ir-kpik-rf | Social democracy, Socialism, Kurdish nationalism, Nationalism, Federalism | None |
+| Komala Party of Iranian Kurdistan – Reunification Faction | ir-kpik-rf | Social democracy, Socialism, Federalism | Kurdish nationalism, Separatism, Nationalism |
 | Lorestan Party of Iran | ir-lorestan | Federalism, Secularism | Luri regionalism, Regionalism |
 | Popular Party of Reforms | ir-ppr | Islamic democracy, Islamism | Reformism |
 | South Azerbaijan National Liberation Movement | ir-sanlm | Azerbaijani nationalism, Nationalism, Secularism | Separatism |
@@ -1104,7 +1103,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | People's Liberation Party | ke-plp | Social democracy, Socialism | Anti-corruption, Progressivism |
 | Peoples Party of Kenya | ke-ppk | Populism, Democracy | None |
 | Restore and Build Kenya | ke-rbk | Reformism, Democracy | None |
-| Roots Party of Kenya | ke-roots | Populism, Anti-corruption | None |
+| Roots Party of Kenya | ke-roots | Populism, Anti-corruption | Cannabis legalization, Federalism, Anti-immigration |
 | Sisi Kwa Sisi | ke-sks | Democracy | National unity |
 | United Party of Independent Alliance | ke-upia | National unity | Devolution |
 | Unity Party of Kenya | ke-upk | National unity | None |
@@ -1119,7 +1118,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Banner National Revival Party | kg-asaba | Kyrgyz nationalism, Nationalism, Conservatism | None |
 | Azattyk Democratic Party | kg-azattyk | Liberalism, Conservatism | None |
 | Beren | kg-beren | Centrism, Social liberalism, Liberalism | None |
-| Democratic Movement of Kyrgyzstan | kg-dmk | Liberalism, Secularism | None |
+| Democratic Movement of Kyrgyzstan | kg-dmk | Liberalism, Secularism | Anti-communism |
 | El Ümütü | kg-el-umutu | Liberalism, Youth politics | None |
 | Eldik (People's) | kg-eldik | Centrism | Liberalism |
 | Erkin Kyrgyzstan Progressive and Democratic Party | kg-erkin | Kyrgyz nationalism, Nationalism, Liberal conservatism, Conservatism, Liberalism | None |
@@ -1206,7 +1205,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
 | Alga, Qazaqstan! | kz-alga | Pro-democracy | None |
-| Socialist Party of Kazakhstan | kz-spk | Social democracy, Democratic socialism, Socialism | None |
+| Socialist Party of Kazakhstan | kz-spk | Social democracy, Democratic socialism | Socialism |
 
 ## LA
 
@@ -1247,7 +1246,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Tamil People's Alliance | lk-tamil-people-s-alliance | Federalism | Tamil nationalism, Nationalism |
 | United Citizens' Front | lk-united-citizens-front | Centrism | None |
 | United Democratic Voice | lk-united-democratic-voice | Populism, Anti-corruption | None |
-| United Left Front | lk-united-left-front | Socialism, Democratic socialism | None |
+| United Left Front | lk-united-left-front | Democratic socialism | Communism, Socialism |
 | United Republican Front | lk-united-republican-front | Republicanism, Conservatism | None |
 | Upcountry National Front | lk-upcountry-national-front | Minority rights | None |
 
@@ -1305,7 +1304,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | The Foundation | ly-foundation | Centrism | None |
 | Libya Future Party | ly-future | Centrism | None |
 | Government of National Unity | ly-gnu | Big tent | National unity |
-| Libya Our Home and Tribe Party | ly-home-tribe | Conservatism, Nationalism | None |
+| Libya Our Home and Tribe Party | ly-home-tribe | Conservatism | Nationalism |
 | Libya the Hope | ly-hope | Centrism | None |
 | Justice and Democracy Party of Libya | ly-jdpl | Liberalism | Liberal democracy |
 | Libyan Amazigh Congress | ly-lac | Berberism, Secularism | None |
@@ -1316,10 +1315,9 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Libyan National Congress Party | ly-lncp | Nationalism | None |
 | Libyan National Democratic Assemblage | ly-lnda | Centrism | None |
 | Libyan National Democratic Party | ly-lndp | Centrism, Liberalism | None |
-| Libyan National Democratic Party for Justice and Development | ly-lndpjd | Liberalism | None |
 | The Libyan National Party | ly-lnp | Libyan nationalism, Nationalism | None |
 | The Message | ly-message | Islamic democracy, Islamism | None |
-| Moderate Umma Assembly | ly-mod-umma | Islamic democracy, Islamism | None |
+| Moderate Umma Assembly | ly-mod-umma | Islamic democracy | Islamism |
 | Moderate Youth Party | ly-mod-youth | Centrism | Youth interests |
 | National Coalition of Parties | ly-nat-coal | Centrism | None |
 | National Democratic Assembly | ly-nat-dem-asm | Liberalism | None |
@@ -1332,7 +1330,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | The Patriotic Reform Party | ly-pat-ref | Nationalism | Reformism, Centrism |
 | Taghyeer Party | ly-taghyeer | Reformism, Liberalism | Nationalism |
 | Tawasul Party | ly-tawasul | Centrism | None |
-| Libyan Unionist Party | ly-unionist | Federalism, Regionalism | None |
+| Libyan Unionist Party | ly-unionist | Regionalism | Federalism |
 | Unity Movement | ly-unity-mov | Nationalism | None |
 | Libyan Universal Party | ly-univ | Liberalism | None |
 | Wadi al-Hiya Alliance | ly-wadi-hiya | Centrism | Regionalism |
@@ -1755,7 +1753,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Nations' Interest Party | pg-nip | Big tent, Nationalism | None |
 | Bougainville Independence Movement | pg-nsb-bim | Bougainvillean nationalism, Nationalism | Separatism |
 | Bougainville Islands Unity Party | pg-nsb-biup | National unity | Regionalism |
-| Bougainville Labour Party | pg-nsb-blp | Social democracy, Labourism, Socialism | None |
+| Bougainville Labour Party | pg-nsb-blp | Social democracy | Labourism, Socialism |
 | New Bougainville Party | pg-nsb-nbp | Developmentalism, Bougainvillean nationalism, Nationalism | None |
 | Our Development Party | pg-odp | Developmentalism, Centrism | None |
 | Papua New Guinea One Nation Party | pg-onenation | Centrism, Civic nationalism, Nationalism | None |
@@ -1880,7 +1878,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
 | Association of Independent Members | sb-aim | Big tent | None |
-| Autonomous Solomon Islanders Party | sb-asip | Decentralization, Regionalism | None |
+| Autonomous Solomon Islanders Party | sb-asip | Decentralization, Regionalism | Autonomism |
 | Christian Progressive Party | sb-cpp | Christian democracy | Progressivism |
 | Direct Development Party | sb-ddp | Developmentalism, Big tent | None |
 | New Nation Party | sb-nnp | Reformism, Big tent | None |
@@ -2293,7 +2291,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | International People's Democratic Uhuru Movement | us-inpdum | Anti-colonialism | African Internationalism, Pan-Africanism, Socialism |
 | Independent Party of Louisiana | us-la-ind | Centrism | None |
 | U.S. Taxpayers Party of Michigan | us-mi-ustp | Paleoconservatism, Christian right, Conservatism | None |
-| Working Class Party | us-mi-wcp | Socialism, Labourism | None |
+| Working Class Party | us-mi-wcp | Labourism | Trotskyism, Revolutionary Marxism, Communism, Marxism, Socialism |
 | Malcolm X Grassroots Movement | us-mxgm | Black nationalism, Pan-Africanism, Anti-imperialism, Nationalism | None |
 | Free State Project | us-nh-fsp | Classical liberalism, Liberalism | Libertarianism |
 | Revolutionary Workers | us-revworkers | Working-class politics | Trotskyism, Revolutionary socialism, Communism, Marxism, Socialism, Revolutionary Marxism |
