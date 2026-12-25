@@ -81,4 +81,8 @@ export const allianceDetails = [
     { leader: 'V. D. Satheesan', leaderAsOf: '2026-12-07', wikipedia: ['https://en.wikipedia.org/wiki/United_Democratic_Front_(Kerala)'], founded: '1979', headquarters: ['Indira Bhavan, Vellayambalam, Thiruvananthapuram'], position: 'centre' }],
   ['il-together', 'en', 1392840451, "B'Yachad (political alliance)",
     { governmentRole: 'government', leader: 'Naftali Bennett', leaderAsOf: '2026-12-22', wikipedia: ["https://en.wikipedia.org/wiki/B'Yachad_(political_alliance)"], founded: '2026-04-26', position: 'centre to centre-right' }],
+  ['bd-duf', 'en', 1389040675, 'Democratic United Front',
+    { leader: 'Kazi Sajjad Zahir Chandan', wikipedia: ['https://en.wikipedia.org/wiki/Democratic_United_Front'], position: 'left to far-left' }],
+  ['bd-lda', 'en', 1391876514, 'Left Democratic Alliance (Bangladesh)',
+    { leader: 'Ruhin Hossain Prince', wikipedia: ['https://en.wikipedia.org/wiki/Left_Democratic_Alliance_(Bangladesh)'], position: 'far-left' }],
 ];

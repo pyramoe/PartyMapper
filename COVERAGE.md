@@ -1,5 +1,29 @@
 # Party data coverage
 
+## Communist parties, 25 December 2026
+
+Coverage of 1,999 communist records, before and after:
+
+| Field | Before | After |
+| --- | ---: | ---: |
+| Logo | 1,238 | 1,332 |
+| Website | 1,003 | 1,034 |
+| Leader | 652 | 857 |
+| Headquarters | 595 | 759 |
+| Founding date | 1,566 | 1,575 |
+| Abbreviation | 1,491 | 1,527 |
+| Position | 1,752 | 1,777 |
+| Wikipedia article | 1,450 | 1,475 |
+| Membership | 132 | 154 |
+
+- **Shared logos**: these sections show the logo of their international, because none of their own was found. International Communist League (Spartacist): `au-spartacist`; International Socialist League: `ch-mas`, `es-sol`, `cr-prt`, `pa-lis`, `co-ust`, `ec-mrt`, `fr-lis`, `lb-pps`, `py-as`; International Workers League: `ec-mas`, `bo-ls`, `tr-marxism-now`, `mx-cst-lit`, `pk-mehnat-kash-tehreek`, `sn-org-688`; International Socialist Alternative: `cn-isa`, `nz-sv`; TRCI: `ar-org-1054`, `br-org-1055`, `cl-org-1056`; International Socialist Tendency: `cy-workers-democracy`, `pl-workers-democracy`, `zw-iso`, `gh-iso`, `pk-rso`, `tr-marx21`, `bw-international-socialist-organization`; UIT-CI: `pe-us`, `br-cst`, `mx-pos`, `it-mlmr`. `be-ucl` and `ch-ucl` borrow the logo of `fr-ucl`, and `gb-nir-red-network-ireland` that of `ie-red-network-ireland`.
+- **Active, banned or underground groups without a logo** (166): `af-mloa`, `af-rtsa`, `af-settam`, `al-communist-party-of-albania-8-november`, `al-reorganised-party-of-labour-of-albania`, `am-united-communist-party-of-armenia`, `ar-org-892`, `au-ara`, `au-cl`, `az-azerbaijan-communist-party-marxism-leninism-plat`, `az-united-communist-party-of-azerbaijan`, `ba-communist-party-of-bosnia-and-herzegovina`, `ba-party-of-labour-of-bosnia-and-herzegovina`, `bd-cpbm`, `bd-cpbml-dutta`, `bd-cpbml-umar`, `bd-duf`, `bd-lda`, `bd-rclb`, `bd-sksd`, `bg-bulgarian-communist-party-marxists`, `bg-bulgarian-workers-party-communists`, `bg-bulgarian-workers-party`, `br-org-1035`, `br-org-1049`, `br-org-1266`, `br-org-894`, `br-psol-ecossocialistas`, `by-national-bolshevik-party-of-belarus`, `by-red-wedge`, `ca-cl`, `cd-pcc`, `cd-ptc`, `ch-icp-le-proletaire`, `ch-pda`, `ci-pci`, `cl-org-1089`, `cl-pci-el-comunista`, `cn-cc-mlm`, `cn-cpc-ml`, `cn-cppdmz`, `cn-zhixian`, `co-emc`, `co-sm`, `cr-ppc`, `de-svu`, `dk-revolutionary-socialists`, `do-mpd`, `do-pacoredo`, `dz-eyet`, `ee-communist-party-of-estonia`, `eg-wpp`, `es-balance-y-avante`, `es-coc`, `es-icp-el-proletario`, `es-icp-florence`, `es-movimiento-socialista`, `es-national-bolshevik-party`, `es-pci-el-comunista`, `fr-a2c`, `fr-crpcc`, `fr-pcf-mlm`, `fr-reconstruction-communiste`, `fr-theorie-communiste`, `gb-communist-league`, `gb-icp`, `gb-nir-socialist-democracy`, `gb-srp`, `ge-socialist-workers-party`, `ge-xx-century`, `hk-april-fifth`, `hn-pcmlh`, `hn-pst`, `ht-npch-ml`, `ht-org-955`, `ie-socialist-democracy`, `in-cprm`, `in-kcp`, `in-mcpm`, `in-mfb`, `int-gci-icg`, `int-icp-el-comunista`, `int-icp-florence`, `int-icp-il-comunista`, `int-igcl`, `int-internationalist-perspective`, `int-internationalist-voice`, `int-itc`, `ir-iwo-peyke`, `ir-oipfg-85`, `ir-oipfg-id`, `it-communia-network`, `it-fourth-network`, `it-oci-che-fare`, `it-org-736`, `it-pci-el-comunista`, `it-popular-resistance`, `it-sinistra-comunista-internazionale`, `jp-cwp`, `jp-jcp-af`, `jp-jcp-lf`, `jp-kakurokyo`, `jp-wcp`, `kg-cpk`, `kr-icp-perspective`, `lb-pdp`, `lk-revolutionary-workers-party`, `lu-kol`, `lv-league-of-communists-of-latvia`, `me-new-communist-party-of-montenegro`, `mx-as`, `mx-fpr`, `mx-lct`, `mx-ls`, `mx-lus`, `mx-mcm`, `mx-nci`, `mx-org-838`, `mx-pcr`, `ng-rsm`, `ng-spn`, `ni-prt`, `nl-communist-platform`, `np-communist-party-of-nepal-nationalist`, `np-cpn-rev`, `np-org-1260`, `nz-cl`, `nz-cpa`, `nz-cwg`, `nz-oa`, `pa-pcml`, `pe-pcml-icor`, `ph-anti-communist-action-philippines`, `pk-jkawp`, `pk-pmm`, `pk-ptudc`, `ro-mdl`, `ro-pcn`, `rs-ks`, `ru-cwi`, `ru-marxist-leninist-platform`, `ru-npsr`, `ru-rkp-b`, `ru-venceremos`, `sk-dawn`, `sn-african-party-for-the-independence-of-th`, `sv-org-970`, `sv-psoca`, `sy-mla`, `sy-ndr`, `tr-dhp`, `tr-icp-florence`, `tr-sgb`, `ua-rpu-ml`, `us-icp-florence`, `us-internationalist-perspective`, `us-natlfed`, `us-org-1027`, `us-org-1051`, `us-rol`, `us-workers-action`, `ve-csb`, `ve-pci-el-comunista`, `ve-pcmlv`, `zw-org-1052`, `zw-org-1093`.
+- **Images left out**: plain hammer-and-sickle or independence flags (`np-org-2969`, `de-spartacus-league`, `es-marxist-unification-movement`), logos of a newspaper or front (`mx-org-838`), and files of another organization with a similar name.
+- **Lapsed domains that now show other content**, not to be linked: pcdecml.org, pstu.com.ar, nazbol.ru, kommunist.biz, lcr-rouge.org, vsp-vernetzt.de, farc-ep.net, dkp-ml.dk, ehak.org, akoa.gr, manca-indipendentzia.org, birlesikhaziranhareketi.org, nssp.info, pc-ge.org, gci-icg.org, apruebochiledigno.cl and lalistadelpueblo.cl.
+- **Sources disagree**: the leader of `ua-kpu` (English Wikipedia names Igor Alekseyev, 13 other languages Petro Symonenko) stays empty.
+- **Possible duplicates**, not merged: `pr-pcp` and `pr-pcpr`, `bo-org-2956` and `bo-pcb-mlm`, `sv-org-970` and `cr-pt`.
+- **Read in full**: infoboxes in all Wikipedia languages, Wikidata, and the websites on record. Commons text search answered "too busy" and was read for 17 names only. Facebook and Instagram pages need a login.
+
 ## Parties from Wikipedia's country lists, 24 December 2026
 
 `data/listed-parties.json` holds 8,312 parties. 5,581 have a Wikipedia article. 2,731 are only named in a country list, so little is known about them. Wikipedia does not give these fields:

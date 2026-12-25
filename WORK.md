@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## 2026-12-25 More data and logos for communist parties
+
+- **Scope**: 1,999 records in `data/` and `web/` whose name or ideology is communist, current and ended, in every country.
+- **Fields**: filled only where empty, from the infoboxes of Wikipedia in every language and from Wikidata, each with the version read. Leaders 206, headquarters 164, founders 87, abbreviations 36, positions 23, membership 22, dissolution years 11, founding years 9. Two alliances defined in code also got theirs in `web/alliance-details.js`.
+- **Values left out**: leaders who died or left long ago in groups that still exist, places that are only a country or "illegal", and names that contradict the group's history.
+- **Links**: 33 websites, each opened first, 21 Wikidata items and 24 sets of Wikipedia articles. Two wrong websites were removed (`mx-pos`, `cy-workers-democracy`).
+- **Logos**: 94 records. Every image was looked at. 32 of them are sections without a logo of their own that show the logo of their international, credited as such in `data/logo-index.json`. This was Claude's choice.
+- **Names**: `kz-qkp`, `kg-communist-party-of-kirghizia` and `ru-ovr` had the word "nativename" as their native name.
+- `COVERAGE.md` lists what is still missing.
+
 ## 2026-12-24 Ideology review, sixth part
 
 - **New sources**: 878 more organizations show an ideology. Most were added from Wikipedia's country lists that day. Labels come from sentences in 299 articles, from the categories of 180 more where they fit the article's name or introduction, from studies by the [Konrad Adenauer Foundation](https://www.kas.de/documents/252038/253252/7_dokument_dok_pdf_51123_1.pdf/4c572892-7e5f-7cf4-6f87-63feefeb9969?version=1.0&t=1539648103543) and [Carnegie](https://carnegieendowment.org/research/2012/06/the-brave-new-world-of-libyas-elections?lang=en) for Libya, and from party programmes and news.
