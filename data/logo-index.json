@@ -67798,6 +67798,20 @@
     "acquiredAt": "2026-12-15T14:45:10.645Z",
     "logoVariants": []
   },
+  "cd-frn": {
+    "logo": "/data/logos/b262b05a51487ac7dd7c3255e7f1e0a386061c07faeaab9e7e75fc847e72b9ec.png",
+    "sha256": "b262b05a51487ac7dd7c3255e7f1e0a386061c07faeaab9e7e75fc847e72b9ec",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://www.frn-rdcongo.com/",
+    "assetUrl": "https://www.frn-rdcongo.com/assets/img/logo-frn-v2-marque-192.png",
+    "author": null,
+    "license": "No license stated on the page",
+    "licenseUrl": null,
+    "evidence": "Logo on the official website",
+    "acquiredAt": "2026-12-25T08:18:47.000Z",
+    "logoVariants": []
+  },
   "cd-lamuka": {
     "logo": "/data/logos/14a46576b6445ee60d92e931e3eeed0fe9fed48bed76f94fd2437c8ac690b961.png",
     "sha256": "14a46576b6445ee60d92e931e3eeed0fe9fed48bed76f94fd2437c8ac690b961",
@@ -150352,16 +150366,17 @@
     "logoVariants": []
   },
   "ir-anro": {
-    "logo": "/data/logos/0c86673f505bee93de9c6e275a27f97a4057fd052b432c76485c37e3641392d4.svg",
-    "sha256": "0c86673f505bee93de9c6e275a27f97a4057fd052b432c76485c37e3641392d4",
-    "format": "svg",
+    "logo": "/data/logos/8227ada67d1cf249dcd483a5102eec12d6c6ba2924c1ef9720bf5d2872346dda.png",
+    "sha256": "8227ada67d1cf249dcd483a5102eec12d6c6ba2924c1ef9720bf5d2872346dda",
+    "format": "png",
     "sanitized": false,
-    "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/docs/logos.md#parties-without-a-logo",
-    "author": "PartyMapper",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "evidence": "Generated monogram badge (no official logo on Wikimedia Commons/Wikipedia)",
-    "acquiredAt": "2026-12-09T10:55:31.281Z",
+    "logoSource": "https://diranish.com/",
+    "assetUrl": "https://diranish.com/wp-content/uploads/2024/06/cropped-AMDT-Logo_512-420x420-1-192x192.png",
+    "author": null,
+    "license": "No license stated on the page",
+    "licenseUrl": null,
+    "evidence": "Logo on the website of the organization",
+    "acquiredAt": "2026-12-25T08:18:47.000Z",
     "logoVariants": []
   },
   "ir-ansar-e-hezbollah": {
@@ -150908,6 +150923,20 @@
     "licenseUrl": null,
     "evidence": "Wikipedia/Commons official party logo (en)",
     "acquiredAt": "2026-12-09T10:55:31.281Z",
+    "logoVariants": []
+  },
+  "ir-iran-national-council": {
+    "logo": "/data/logos/cad3d1872f1598cf893746b6f0e7c27c955105b7a7c62bd6e372a215c10aefb7.jpg",
+    "sha256": "cad3d1872f1598cf893746b6f0e7c27c955105b7a7c62bd6e372a215c10aefb7",
+    "format": "jpg",
+    "sanitized": false,
+    "logoSource": "https://en.wikipedia.org/wiki/File:National_Council_of_Iran.jpg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/en/1/18/National_Council_of_Iran.jpg",
+    "author": null,
+    "license": "No license stated on the page",
+    "licenseUrl": null,
+    "evidence": "English Wikipedia file, shown in the article on the council",
+    "acquiredAt": "2026-12-25T08:18:47.000Z",
     "logoVariants": []
   },
   "ir-iran-party": {
