@@ -273,7 +273,7 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
     if (link?.note) add('Note', link.note);
     if (row.logo && row.license) add('Logo', [sourceLink(row.logoSource, row.license) ?? row.license, row.author && ` · ${row.author}`]);
     const people = data.members(id).toSorted((a, b) => Boolean(a.takesOffice) - Boolean(b.takesOffice) || a.name.localeCompare(b.name));
-    const overlap = data.overlaps(id).filter(item => !hosts.includes(item.id)).slice(0, 12);
+    const overlap = data.overlaps(id).filter(item => !hosts.includes(item.id));
     const sources = link?.sources ?? [];
     return [
       press('← All organizations', () => go({ organization: null, country: row.country in Object.fromEntries(countries.map(item => [item.id, 1])) ? row.country : view.country, shown: 60 }), { className: 'link-button organization-back' }),
@@ -336,7 +336,7 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
     const outward = id => el('button', { type: 'button', className: 'affiliation-chip', title: fullName(id), onClick: () => open({ country: party.country, tab: 'organizations', organization: id }) }, el('i', { style: `background:${color(id)}` }), name(id));
     return el('section', { className: 'party-affiliations' }, el('h4', {}, 'Linked organizations'),
       ...hostRows(party.id, outward).map(([label, list]) => el('p', {}, el('span', {}, label), list)),
-      ...divide(parts, party.id).map((list, i) => list.length > 0 && el('p', {}, el('span', {}, i ? 'Works with' : 'Includes'), list.slice(0, 14).map(outward), list.length > 14 && el('small', {}, `and ${list.length - 14} more`))),
+      ...divide(parts, party.id).map((list, i) => list.length > 0 && el('p', {}, el('span', {}, i ? 'Works with' : 'Includes'), list.map(outward))),
       press(people.length ? `See ${plural(people.length, 'legislator')} with several affiliations` : 'Open organization view', () => open({ country: party.country, tab: 'organizations', organization: party.id })));
   }
 
