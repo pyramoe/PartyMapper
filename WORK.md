@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## 2026-12-25 Significant parties outside NATO, the OECD and the EU
+
+- Filled empty fields of about 530 parties: 274 founders, 197 leaders, 168 headquarters, 37 positions, 23 abbreviations, 12 websites, 7 founding dates and 1 end date.
+- Each value was read in the article text or infobox and chosen by hand. The source is the revision of the article, Wikidata, or a news page. Wikidata alone had vandalised and wrong values, so it was never copied by script.
+- Added 20 logos from Wikipedia, Wikimedia Commons and Flags of the World. Each image was looked at first.
+- `sy-snc` changed from active to defunct, because it agreed to dissolve in February 2025. It is the only existing value that changed.
+- Ideologies were left alone. Remaining gaps are in `COVERAGE.md`.
+
 ## 2026-12-24 Ideology review, fifth part
 
 - **New sources**: 53 organizations got labels from a source read for them. Togolese parties come from a [2023 study](https://loeildafrique.tg/wp-content/uploads/2024/01/rapport-etude-des-partis-politiques-du-togo-itg-25-janvier-2024.pdf) that prints the ideology each party gave, Congolese parties from a [Konrad Adenauer Foundation study](https://www.kas.de/c/document_library/get_file?uuid=3924e17a-bc67-8746-ad5d-c8f7cc55fa04&groupid=252038) of their programmes, and Chadian parties from the [EISA directory of 2012](https://www.eisa.org/pdf/cha2012parties.pdf). The rest come from party websites, news and research articles.

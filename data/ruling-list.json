@@ -449,7 +449,7 @@
       "position": "right",
       "sources": [
         {
-          "label": "Wikipedia · Production and Labour",
+          "label": "Wikipedia · Production and Labour, founders",
           "url": "https://en.wikipedia.org/w/index.php?oldid=1388989372"
         },
         {
@@ -481,7 +481,10 @@
           "url": "https://www.diputados.gov.ar/diputados/"
         }
       ],
-      "governmentRole": "support"
+      "governmentRole": "support",
+      "founders": [
+        "Roberto Basualdo"
+      ]
     },
     "ar-fuerza-patria": {
       "listed": [
@@ -717,7 +720,7 @@
       "position": "centre",
       "sources": [
         {
-          "label": "Wikipedia · SER Santa Cruz",
+          "label": "Wikipedia · SER Santa Cruz, founders",
           "url": "https://en.wikipedia.org/w/index.php?oldid=1389036763"
         },
         {
@@ -753,6 +756,9 @@
       "governmentRole": "support",
       "aliases": [
         "SER Santa Cruz"
+      ],
+      "founders": [
+        "Claudio Vidal"
       ]
     },
     "ar-mpn": {
@@ -4108,7 +4114,7 @@
       "position": "centre",
       "sources": [
         {
-          "label": "Wikipedia · FijiFirst",
+          "label": "Wikipedia · FijiFirst, leader, founders",
           "url": "https://en.wikipedia.org/w/index.php?oldid=1389018306"
         },
         {
@@ -4129,6 +4135,11 @@
           "url": "https://www.fijitimes.com.fj/fijifirst-party-is-no-more/",
           "label": "Fiji Times · winding-up order",
           "checkedAt": "2026-12-20"
+        },
+        {
+          "label": "Wikipedia (de, CC BY-SA 4.0) · FijiFirst · headquarters",
+          "url": "https://de.wikipedia.org/w/index.php?oldid=253053029",
+          "checkedAt": "2026-12-25"
         }
       ],
       "previousStatus": "dissolved",
@@ -4156,7 +4167,14 @@
           "source": "https://en.wikipedia.org/wiki/FijiFirst"
         }
       ],
-      "website": "https://fijifirst.com"
+      "website": "https://fijifirst.com",
+      "leader": "Frank Bainimarama",
+      "founders": [
+        "Frank Bainimarama"
+      ],
+      "headquarters": [
+        "Suva"
+      ]
     },
     "fi-kok": {
       "listed": [
@@ -5075,7 +5093,15 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q124846311?oldid=2554601461"
+        },
+        {
+          "label": "Wikipedia (es, CC BY-SA 4.0) · Consejo Presidencial de Transición · headquarters",
+          "url": "https://es.wikipedia.org/w/index.php?oldid=176385702",
+          "checkedAt": "2026-12-25"
         }
+      ],
+      "headquarters": [
+        "Port-au-Prince"
       ]
     },
     "ht-fl": {
@@ -7249,7 +7275,7 @@
       ],
       "sources": [
         {
-          "label": "Wikipedia · Movement for Democracy and Growth",
+          "label": "Wikipedia · Movement for Democracy and Growth, leader",
           "url": "https://en.wikipedia.org/w/index.php?oldid=1389034338"
         },
         {
@@ -7306,7 +7332,9 @@
         "Nairobi"
       ],
       "founded": "2016-12-07",
-      "governmentRole": "government"
+      "governmentRole": "government",
+      "leader": "David Ochieng Ouma",
+      "leaderAsOf": "2026-12-25"
     },
     "ke-tua": {
       "listed": [
@@ -9581,7 +9609,7 @@
       ],
       "sources": [
         {
-          "label": "Wikipedia · Șor Party",
+          "label": "Wikipedia · Șor Party, leader",
           "url": "https://en.wikipedia.org/w/index.php?oldid=1388980751"
         },
         {
@@ -9652,7 +9680,8 @@
         "type": "Ban or restriction",
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
       },
-      "notes": "Former affiliation: European Conservatives and Reformists Party (2018–2022)."
+      "notes": "Former affiliation: European Conservatives and Reformists Party (2018–2022).",
+      "leader": "Ilan Shor"
     },
     "md-revival": {
       "listed": [
@@ -13992,10 +14021,19 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q66578996?oldid=2544483436"
+        },
+        {
+          "label": "Wikidata (CC0) · leader, headquarters",
+          "url": "https://www.wikidata.org/wiki/Q66578996",
+          "checkedAt": "2026-12-25"
         }
       ],
       "abbreviation": "TSC",
-      "websiteEvidence": "Reported website"
+      "websiteEvidence": "Reported website",
+      "leader": "Abdel Fattah al-Burhan",
+      "headquarters": [
+        "Khartoum"
+      ]
     },
     "sd-government-of-peace-and-unity": {
       "listed": [
