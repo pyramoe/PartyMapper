@@ -841,6 +841,16 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q289193?oldid=2549846016",
         "retrievedAt": "2026-12-17T13:43:33.442Z"
+      },
+      {
+        "label": "Alternativa Socialista (Estados Unidos) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175328175",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Socialist Alternative (United States) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392055011",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -851,7 +861,14 @@
       "SAlt",
       "SAlt US",
       "SAlt USA"
-    ]
+    ],
+    "headquarters": [
+      "New York City"
+    ],
+    "membership": {
+      "count": 1000,
+      "date": "2020"
+    }
   },
   {
     "id": "us-cpusa",
@@ -901,6 +918,16 @@
         "label": "English Wikipedia · earlier organization",
         "url": "https://en.wikipedia.org/wiki/Workers_Party_of_America",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Comunista de los Estados Unidos · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176468832",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partito Comunista degli Stati Uniti d'America · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=153823288",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -930,7 +957,14 @@
     "leaderAsOf": "2026-12-12",
     "formerNames": [
       "Workers Party of America"
-    ]
+    ],
+    "headquarters": [
+      "New York City"
+    ],
+    "membership": {
+      "count": 20000,
+      "date": "2024"
+    }
   },
   {
     "id": "us-spusa",
@@ -1022,13 +1056,21 @@
         "label": "Socialist Equality Party (United States) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389015231",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parti de l'égalité socialiste (États-Unis) · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=230408024",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-24",
     "quality": "curated",
     "leader": "David North (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Oak Park"
+    ]
   },
   {
     "id": "us-swp",
@@ -1168,12 +1210,34 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Freedom_Socialist_Party"
+      },
+      {
+        "label": "Freedom Socialist Party · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=269663220",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Freedom Socialist Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388969609",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikidata (CC0) · founders",
+        "url": "https://www.wikidata.org/wiki/Q4411098?oldid=2450999475",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "contextQid": "Q5500643"
+    "contextQid": "Q5500643",
+    "leader": "Doug Barnes",
+    "headquarters": [
+      "Seattle"
+    ],
+    "founders": [
+      "Clara Fraser"
+    ]
   },
   {
     "id": "us-rcp",
@@ -1257,12 +1321,35 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/American_Communist_Party"
+      },
+      {
+        "label": "American Communist Party (2024) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392948832",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "American Communist Party · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=262882046",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partido Comunista Americano · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=73805488",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q5154324"
+    "qid": "Q5154324",
+    "leader": "Haz Al-Din",
+    "headquarters": [
+      "Chicago"
+    ],
+    "founders": [
+      "Haz Al-Din",
+      "Jackson Hinkle"
+    ]
   },
   {
     "id": "us-pirate",
@@ -2027,6 +2114,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q7248756?oldid=2377430168",
         "retrievedAt": "2026-12-17T13:43:33.440Z"
+      },
+      {
+        "label": "Progressive Labor Party (United States) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388977058",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -2035,6 +2127,9 @@
     "qid": "Q7248756",
     "aliases": [
       "Progressive Labor Party (United States)"
+    ],
+    "headquarters": [
+      "Brooklyn"
     ]
   },
   {
@@ -8654,6 +8749,11 @@
         "url": "https://combat-ouvrier.com/",
         "label": "Activity · Combat ouvrier · issue 1382, 5 December 2026",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Combat ouvrier · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=239708640",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -8661,7 +8761,11 @@
     "quality": "curated",
     "website": "https://combat-ouvrier.com/",
     "qid": "Q2984984",
-    "notes": "Founded as the Ligue antillaise des travailleurs communistes. Combat ouvrier has used its current name since 1971 and operates in Martinique and Guadeloupe."
+    "notes": "Founded as the Ligue antillaise des travailleurs communistes. Combat ouvrier has used its current name since 1971 and operates in Martinique and Guadeloupe.",
+    "leader": "Ghislaine Joachim-Arnaud",
+    "headquarters": [
+      "Goyave"
+    ]
   },
   {
     "id": "mq-ppm",
@@ -9130,13 +9234,19 @@
         "url": "https://combat-ouvrier.com/",
         "label": "Activity · Combat ouvrier · issue 1382, 5 December 2026",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Combat ouvrier · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=239708640",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-21",
     "quality": "curated",
     "website": "https://combat-ouvrier.com/",
-    "qid": "Q2984984"
+    "qid": "Q2984984",
+    "leader": "Ghislaine Joachim-Arnaud"
   },
   {
     "id": "mq-rn",
@@ -14282,11 +14392,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Revolutionary_Workers%27_Party_(Mexico)"
+      },
+      {
+        "label": "Partido Revolucionario de los Trabajadores (México) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174794377",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Edgard Sánchez Ramírez",
+    "headquarters": [
+      "Mexico City"
+    ]
   },
   {
     "id": "mx-pos",
@@ -14311,7 +14430,6 @@
     "internationalAffiliations": [
       "ISL / International Socialist League"
     ],
-    "website": "https://masmexico.org/",
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
@@ -14626,10 +14744,17 @@
     "internationalAffiliations": [
       "FI / Fourth International"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Organization website",
+        "url": "https://poderpopular.mx/",
+        "checkedAt": "2026-12-25"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "website": "https://poderpopular.mx/"
   },
   {
     "id": "ag-ablp",
@@ -16563,6 +16688,11 @@
         "label": "Workers Party of Barbados · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388976159",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Партия рабочих Барбадоса · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=131303260",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "inactive",
@@ -16577,7 +16707,8 @@
     "historicalEvents": [
       "Won 40 votes in the 1986 election."
     ],
-    "notes": "No activity after the 1980s was found."
+    "notes": "No activity after the 1980s was found.",
+    "dissolved": "1986"
   },
   {
     "id": "gd-ndc",
@@ -17010,6 +17141,11 @@
         "label": "Maurice Bishop Patriotic Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388991493",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Movimiento Patriótico Maurice Bishop · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176341275",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "merged",
@@ -17032,6 +17168,9 @@
     "historicalEvents": [
       "Founded in 1984 by surviving members of the New JEWEL Movement.",
       "Merged into the People's Labour Movement in 2002."
+    ],
+    "headquarters": [
+      "St. George's"
     ]
   },
   {
@@ -23381,6 +23520,11 @@
         "label": "People's Vanguard Party (Costa Rica) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391352171",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Vanguardia Popular (Costa Rica) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176207738",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -23389,7 +23533,10 @@
     "qid": "Q2665255",
     "website": "http://www.periodicolibertad.org/",
     "leader": "Trino Barrantes Araya (general secretary)",
-    "leaderAsOf": "2026-12-13"
+    "leaderAsOf": "2026-12-13",
+    "headquarters": [
+      "San José"
+    ]
   },
   {
     "id": "cr-ppc",
@@ -23414,12 +23561,20 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Partido_del_Pueblo_Costarricense"
+      },
+      {
+        "label": "Costa Rican People's Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388988022",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q5174900"
+    "qid": "Q5174900",
+    "founders": [
+      "Manuel Mora"
+    ]
   },
   {
     "id": "cr-pt",
@@ -23513,13 +23668,19 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Nuevo_Partido_Socialista"
+      },
+      {
+        "label": "Nuevo Partido Socialista · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=168844512",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q6064396",
-    "website": "http://npssob.com/"
+    "website": "http://npssob.com/",
+    "leader": "Deby Calderón"
   },
   {
     "id": "cr-osr",
@@ -24514,6 +24675,11 @@
         "label": "IWL-FI · current sections",
         "url": "https://en.wikipedia.org/wiki/International_Workers_League_%E2%80%93_Fourth_International",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Socialista de los Trabajadores (Panamá) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=162665401",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
@@ -24528,7 +24694,8 @@
     "legalStatus": "Deregistered (1984)",
     "historicalEvents": [
       "Deregistered in November 1984 and last recorded in 1990. The IWL-FI now lists a different Panamanian section, the Liga de Trabajadores hacia el Socialismo."
-    ]
+    ],
+    "dissolved": "1984"
   },
   {
     "id": "pa-polo",
@@ -26088,13 +26255,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_El_Salvador"
+      },
+      {
+        "label": "Communist Party of El Salvador · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388978364",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q1970578",
-    "website": "http://partidocomunistadeelsalvador.blogspot.com/"
+    "website": "http://partidocomunistadeelsalvador.blogspot.com/",
+    "founders": [
+      "Miguel Mármol"
+    ]
   },
   {
     "id": "sv-psoca",
@@ -26962,6 +27137,16 @@
         "label": "Communist Party of Nicaragua · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979740",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Comunista de Nicaragua · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=173574586",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partido Comunista da Nicarágua · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=61707063",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26970,6 +27155,15 @@
     "qid": "Q720303",
     "splitFrom": [
       "Nicaraguan Socialist Party"
+    ],
+    "headquarters": [
+      "Managua"
+    ],
+    "founders": [
+      "Juan Lorío",
+      "Augusto Lorío",
+      "Elí Altamirano",
+      "Manuel Pérez Estrada"
     ]
   },
   {
@@ -27022,6 +27216,11 @@
       {
         "label": "Wikidata · identity",
         "url": "https://www.wikidata.org/wiki/Q1827173"
+      },
+      {
+        "label": "Movimiento de Acción Popular Marxista-Leninista · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175164647",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27030,7 +27229,8 @@
     "qid": "Q1827173",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Marxist%E2%80%93Leninist_Popular_Action_Movement"
-    ]
+    ],
+    "leader": "Isidro Téllez Toruño"
   },
   {
     "id": "ni-aa",
@@ -27947,6 +28147,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Honduras"
+      },
+      {
+        "label": "Partido Comunista de Honduras · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174004022",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27955,6 +28160,9 @@
     "qid": "Q2671974",
     "internationalAffiliations": [
       "SOVINTERN / International Socialist Network"
+    ],
+    "headquarters": [
+      "Tegucigalpa"
     ]
   },
   {
@@ -27977,10 +28185,17 @@
       "IWL-FI / International Workers League – Fourth International"
     ],
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Organization website",
+        "url": "https://pstlitcihonduras.blogspot.com/",
+        "checkedAt": "2026-12-25"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "website": "https://pstlitcihonduras.blogspot.com/"
   },
   {
     "id": "hn-pcmlh",
@@ -30108,6 +30323,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, predecessors",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978334",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Guatemalteco del Trabajo · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175186774",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
@@ -30128,6 +30348,9 @@
     ],
     "predecessors": [
       "Democratic Vanguard faction of the Revolutionary Action Party"
+    ],
+    "headquarters": [
+      "Guatemala City"
     ]
   },
   {
@@ -30152,6 +30375,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/African_People's_Socialist_Party"
+      },
+      {
+        "label": "African People's Socialist Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388982740",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q4689879?oldid=2507852349",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -30163,7 +30396,11 @@
       "ASI / African Socialist International"
     ],
     "logoUrl": "/data/logos/5b4bb1a0c0fa37655e5c315508f672bd59e98cc6d2917a70b9677b58ed78cbc6.png",
-    "colorSource": "Wikipedia · African People's Socialist Party"
+    "colorSource": "Wikipedia · African People's Socialist Party",
+    "leader": "Omali Yeshitela",
+    "headquarters": [
+      "St. Petersburg"
+    ]
   },
   {
     "id": "us-citizens-party-of-the-united-states",
@@ -30380,6 +30617,11 @@
         "label": "Revolutionary Black Panther Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389024262",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "革命黑豹党 · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=90614710",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -30392,7 +30634,8 @@
     "predecessors": [
       "Black Panther Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "abbreviation": "RBPP"
   },
   {
     "id": "us-spartacist-league",
@@ -31361,6 +31604,11 @@
         "label": "FSP · official member list",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391072384",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Frente Socialista · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=169581974",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -31373,6 +31621,9 @@
     ],
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Ideology field of the linked Wikipedia article, which describes a multi-tendency front."
+    ],
+    "headquarters": [
+      "San Juan"
     ]
   },
   {
@@ -32328,8 +32579,15 @@
     "sourceNotes": [
       "Fourth International official directory"
     ],
-    "sources": [],
-    "governmentRole": "extraparliamentary"
+    "sources": [
+      {
+        "label": "Groupe révolution socialiste · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240515253",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "governmentRole": "extraparliamentary",
+    "leader": "Philippe Pierre-Charles"
   },
   {
     "id": "bb-pep",
@@ -32809,8 +33067,15 @@
     "sourceNotes": [
       "International Socialist League (lis-isl.org)"
     ],
-    "sources": [],
-    "governmentRole": "extraparliamentary"
+    "sources": [
+      {
+        "label": "Partido Revolucionario de las Trabajadoras y los Trabajadores · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176699086",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "governmentRole": "extraparliamentary",
+    "leader": "Patricia María Ramos Con"
   },
   {
     "id": "pa-lis",
@@ -33300,10 +33565,18 @@
         "label": "Communist Party of Quebec · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389011026",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q3366209?oldid=2468915922",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Adrien Welsh",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Montreal"
+    ]
   },
   {
     "id": "us-patriot-front",

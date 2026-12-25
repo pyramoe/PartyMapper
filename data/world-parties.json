@@ -1816,12 +1816,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Solidarity_(Australia)"
+      },
+      {
+        "label": "团结 (澳大利亚) · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=94618043",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q7557974"
+    "qid": "Q7557974",
+    "headquarters": [
+      "Sydney"
+    ]
   },
   {
     "id": "au-isa",
@@ -1851,12 +1859,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Socialist_Action_(Australia)"
+      },
+      {
+        "label": "Socialist Action (Australia) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392677275",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q7551630"
+    "qid": "Q7551630",
+    "headquarters": [
+      "Melbourne"
+    ]
   },
   {
     "id": "au-rci",
@@ -2060,12 +2076,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Australia"
+      },
+      {
+        "label": "Parti communiste d'Australie (1920-1991) · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240192659",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1120586"
+    "qid": "Q1120586",
+    "headquarters": [
+      "Sydney"
+    ]
   },
   {
     "id": "au-cpaml",
@@ -3661,12 +3685,18 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/International_Socialist_Organisation_(New_Zealand)"
+      },
+      {
+        "label": "International Socialist Organisation (New Zealand) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388968615",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q6053278"
+    "qid": "Q6053278",
+    "leader": "Brad Aldridge"
   },
   {
     "id": "nz-seg",
@@ -3940,11 +3970,20 @@
       {
         "label": "Official website",
         "url": "https://organiseaotearoa.nz/"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q85791207?oldid=1731490034",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "qid": "Q85791207",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Organise_Aotearoa"
+    ]
   },
   {
     "id": "nz-cpa",
@@ -5728,6 +5767,16 @@
         "label": "Japan Revolutionary Communist League (Revolutionary Marxist Faction) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390349855",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "일본혁명적공산주의자동맹 혁명적마르크스주의파 · Wikipedia infobox",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=39507196",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "日本革命共产主义者同盟革命马克思主义派 · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=95343959",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -5735,7 +5784,13 @@
     "quality": "curated",
     "qid": "Q6157818",
     "leader": "Takuma Ueda (chairperson)",
-    "leaderAsOf": "2026-12-09"
+    "leaderAsOf": "2026-12-09",
+    "headquarters": [
+      "Tokyo"
+    ],
+    "founders": [
+      "Kuroda Kan'ichi"
+    ]
   },
   {
     "id": "jp-jcp-af",
@@ -5774,6 +5829,11 @@
         "label": "Japanese Communist Party (Action Faction) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388983551",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "일본공산당 (행동파) · Wikipedia infobox",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41161503",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -5783,6 +5843,9 @@
     "website": "https://www.jinminsensen.com/",
     "predecessors": [
       "Japan Communist Party"
+    ],
+    "headquarters": [
+      "Tokyo"
     ]
   },
   {
@@ -5849,11 +5912,29 @@
       {
         "label": "Official website",
         "url": "https://www.wcp-japan.org/"
+      },
+      {
+        "label": "일본 노동자공산당 · Wikipedia infobox",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=39555635",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q10901424?oldid=2308275304",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "headquarters": [
+      "Tokyo"
+    ],
+    "qid": "Q10901424",
+    "wikipedia": [
+      "https://ja.wikipedia.org/wiki/%E5%8A%B4%E5%83%8D%E8%80%85%E5%85%B1%E7%94%A3%E5%85%9A",
+      "https://zh.wikipedia.org/wiki/%E5%8B%9E%E5%8B%95%E8%80%85%E5%85%B1%E7%94%A2%E9%BB%A8"
+    ]
   },
   {
     "id": "jp-cwp",
@@ -5874,11 +5955,30 @@
       {
         "label": "Official website",
         "url": "https://www.cwp-japan.org/"
+      },
+      {
+        "label": "Communist Workers Party (Japan) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388990293",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q5154537?oldid=2463992159",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Tomochika Naito",
+    "headquarters": [
+      "Tokyo"
+    ],
+    "qid": "Q5154537",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Workers_Party_(Japan)",
+      "https://ja.wikipedia.org/wiki/%E5%85%B1%E7%94%A3%E4%B8%BB%E7%BE%A9%E5%8A%B4%E5%83%8D%E8%80%85%E5%85%9A"
+    ]
   },
   {
     "id": "jp-wsl",
@@ -9950,6 +10050,11 @@
         "label": "Commons (Colombia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026067",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Comunes · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=271010341",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -9962,7 +10067,10 @@
       "Bolivarian Movement for a New Colombia",
       "PCCC"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Bogotá"
+    ]
   },
   {
     "id": "co-nl",
@@ -12592,6 +12700,11 @@
         "label": "Patriotic Union (Chile) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026029",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Unión Patriótica (Chile) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174793757",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -12603,7 +12716,10 @@
       "count": 33246,
       "date": "2021"
     },
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Santiago"
+    ]
   },
   {
     "id": "cl-ptr",
@@ -12638,13 +12754,27 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q33162971?oldid=2431135298"
+      },
+      {
+        "label": "Revolutionary Workers Party (Chile) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389026205",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partido de Trabajadores Revolucionarios · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176848650",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q33162971",
-    "colorSource": "Wikipedia · Revolutionary Workers Party (Chile)"
+    "colorSource": "Wikipedia · Revolutionary Workers Party (Chile)",
+    "leader": "Dauno Tótoro",
+    "headquarters": [
+      "San Joaquín"
+    ]
   },
   {
     "id": "cl-mit",
@@ -12763,6 +12893,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · predecessors",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388980198",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Comunista Revolucionario (Chile, 1966) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=173488178",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
@@ -12778,7 +12913,8 @@
       "Espartaco",
       "Vanguardia Revolucionaria Marxista",
       "Unión Comunista del Norte"
-    ]
+    ],
+    "leader": "Jaime Barros Pérez Cotapos"
   },
   {
     "id": "cl-sr",
@@ -14537,12 +14673,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/New_Movement_for_Socialism"
+      },
+      {
+        "label": "Movimiento al Socialismo (1982) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=166266425",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q1951193"
+    "qid": "Q1951193",
+    "headquarters": [
+      "Buenos Aires"
+    ]
   },
   {
     "id": "ar-polob",
@@ -14712,12 +14856,21 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Partido_Comunista_(Congreso_Extraordinario)"
+      },
+      {
+        "label": "Communist Party of Argentina (Extraordinary Congress) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390941103",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q2061671"
+    "qid": "Q2061671",
+    "leader": "Pablo Pereyra",
+    "headquarters": [
+      "Buenos Aires"
+    ]
   },
   {
     "id": "ar-pstu",
@@ -15422,6 +15575,11 @@
         "label": "Free Peru · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392515026",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikidata (CC0) · founders",
+        "url": "https://www.wikidata.org/wiki/Q102333715?oldid=2541631046",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -15437,7 +15595,10 @@
       "count": 5204,
       "date": "2020"
     },
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "founders": [
+      "Vladimir Cerrón"
+    ]
   },
   {
     "id": "pe-ap",
@@ -16638,13 +16799,19 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Socialist_Workers_Party_(Peru)"
+      },
+      {
+        "label": "Partido Socialista de los Trabajadores (Perú) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176356879",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q7551821",
-    "colorSource": "Wikipedia · Socialist Workers Party (Peru)"
+    "colorSource": "Wikipedia · Socialist Workers Party (Peru)",
+    "leader": "Enrique Fernández Chacón"
   },
   {
     "id": "pe-us",
@@ -16748,6 +16915,11 @@
         "label": "Peruvian Communist Party (Marxist–Leninist) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979731",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Comunista Peruano (Marxista-Leninista) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=173235376",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -16763,7 +16935,8 @@
     "colorSource": "Wikipedia · Peruvian Communist Party (Marxist–Leninist)",
     "splitFrom": [
       "Peruvian Communist Party"
-    ]
+    ],
+    "leader": "Nilo Candela"
   },
   {
     "id": "pe-pcml-icor",
@@ -17623,6 +17796,11 @@
         "label": "Broad Front · member",
         "url": "https://en.wikipedia.org/wiki/Broad_Front_(Uruguay)",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "乌拉圭共产党 · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=94695682",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -17638,7 +17816,10 @@
       "Socialist Party of Uruguay"
     ],
     "leaderAsOf": "2026-12-01",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "founders": [
+      "Eugenio Gómez"
+    ]
   },
   {
     "id": "uy-mpp",
@@ -17975,6 +18156,11 @@
         "label": "March 26 Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985235",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Movimiento 26 de Marzo · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174780030",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -17987,7 +18173,10 @@
     "splitFrom": [
       "Tupamaros"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Montevideo"
+    ]
   },
   {
     "id": "uy-pcr",
@@ -18028,6 +18217,11 @@
         "label": "Revolutionary Communist Party of Uruguay · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391477990",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Comunista Revolucionario del Uruguay · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=173064171",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -18035,7 +18229,10 @@
     "quality": "curated",
     "qid": "Q11698026",
     "leader": "Ricardo Cohen (secretary-general)",
-    "leaderAsOf": "2026-12-14"
+    "leaderAsOf": "2026-12-14",
+    "headquarters": [
+      "Montevideo"
+    ]
   },
   {
     "id": "uy-pt",
@@ -18134,17 +18331,23 @@
     "country": "UY",
     "regions": [],
     "wikipedia": [
-      "https://es.wikipedia.org/wiki/Fracci%C3%B3n_Trotskista_-_Cuarta_Internacional"
+      "https://es.wikipedia.org/wiki/Corriente_de_Trabajadores_por_el_Socialismo"
     ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Fracci%C3%B3n_Trotskista_-_Cuarta_Internacional"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q126441902?oldid=2461050074",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "qid": "Q126441902"
   },
   {
     "id": "br-pt",
@@ -20081,6 +20284,11 @@
         "label": "Brazilian Communist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391349608",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Comunista Brasileiro · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=272732871",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20101,7 +20309,11 @@
     "headquarters": [
       "Rio de Janeiro"
     ],
-    "leaderAsOf": "2026-12-13"
+    "leaderAsOf": "2026-12-13",
+    "membership": {
+      "count": 12757,
+      "date": "2020"
+    }
   },
   {
     "id": "br-pstu",
@@ -20136,6 +20348,11 @@
         "label": "United Socialist Workers' Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390634984",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Socialista de los Trabajadores Unificado · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176720040",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20151,7 +20368,10 @@
     "splitFrom": [
       "Workers' Party"
     ],
-    "leaderAsOf": "2026-12-10"
+    "leaderAsOf": "2026-12-10",
+    "headquarters": [
+      "São Paulo"
+    ]
   },
   {
     "id": "br-pco",
@@ -20183,6 +20403,16 @@
         "label": "Workers' Cause Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388970654",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido da Causa Operária · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=73803895",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partido da Causa Operária · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=258838772",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20197,7 +20427,14 @@
     "splitFrom": [
       "Workers' Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "São Paulo"
+    ],
+    "membership": {
+      "count": 4374,
+      "date": "2020"
+    }
   },
   {
     "id": "br-pcr",
@@ -20233,12 +20470,24 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q5558709?oldid=2514953196"
+      },
+      {
+        "label": "Revolutionary Communist Party (Brazil) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389968806",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q5558709"
+    "qid": "Q5558709",
+    "headquarters": [
+      "Recife"
+    ],
+    "founders": [
+      "Emmanuel Bezerra",
+      "Manoel Lisboa de Moura"
+    ]
   },
   {
     "id": "br-mrt",
@@ -21761,6 +22010,11 @@
         "label": "Wikidata (CC0) · website, aliases",
         "url": "https://www.wikidata.org/wiki/Q598453?oldid=2549153961",
         "retrievedAt": "2026-12-17T13:41:35.354Z"
+      },
+      {
+        "label": "Partido Comunista do Equador - Sol Vermelho · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=73517341",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -21770,6 +22024,10 @@
     "website": "https://pukainti.blogspot.com/",
     "aliases": [
       "Puka Inti"
+    ],
+    "founders": [
+      "Comrade Joselo",
+      "Juan Manuel Anaguarqui"
     ]
   },
   {
@@ -24219,6 +24477,11 @@
         "label": "Communist Party of Bolivia · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392267289",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Comunista de Bolivia · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176421020",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -24227,6 +24490,10 @@
     "qid": "Q1670332",
     "splitFrom": [
       "Revolutionary Left Party"
+    ],
+    "leader": "Ignacio Mendoza Pizarro",
+    "headquarters": [
+      "La Paz"
     ]
   },
   {
@@ -24259,6 +24526,16 @@
         "label": "Revolutionary Workers' Party (Bolivia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389015175",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Obrero Revolucionario (Bolivia) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176002013",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partido Obrero Revolucionario (Bolívia) · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=71969728",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -24269,6 +24546,10 @@
     "founders": [
       "Gustavo Navarro",
       "José Aguirre Gainsborg"
+    ],
+    "leader": "Alfonso Velarde Chávez",
+    "headquarters": [
+      "La Paz"
     ]
   },
   {
@@ -24342,12 +24623,18 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Liga_Obrera_Revolucionaria"
+      },
+      {
+        "label": "Ligue ouvrière révolutionnaire pour la Quatrième Internationale · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=239804091",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q5975788"
+    "qid": "Q5975788",
+    "leader": "Violeta Tamayo"
   },
   {
     "id": "bo-ps1",
@@ -28251,6 +28538,11 @@
         "label": "Venezuelan Popular Unity · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391911469",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Unidad Popular Venezolana · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176826588",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -28260,6 +28552,9 @@
     "website": "https://upvsucre.blogspot.com.es/",
     "founders": [
       "Lina Ron"
+    ],
+    "headquarters": [
+      "Caracas"
     ]
   },
   {
@@ -28796,6 +29091,11 @@
         "label": "Communist Party of Venezuela · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392393255",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Venezuela Komünist Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=32657053",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -28810,7 +29110,10 @@
     "headquarters": [
       "Caracas"
     ],
-    "leaderAsOf": "2026-12-19"
+    "leaderAsOf": "2026-12-19",
+    "founders": [
+      "Juan Bautista Fuenmayor"
+    ]
   },
   {
     "id": "ve-mas",
@@ -28965,11 +29268,17 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Partido_Socialismo_y_Libertad"
+      },
+      {
+        "label": "Partido Socialismo y Libertad · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175400243",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Orlando Chirino"
   },
   {
     "id": "ve-lts",
@@ -29048,6 +29357,11 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q30904436?oldid=2137227723",
         "retrievedAt": "2026-12-17T13:43:53.621Z"
+      },
+      {
+        "label": "Marea Socialista · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175262497",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -29055,7 +29369,8 @@
     "quality": "curated",
     "aliases": [
       "Socialist Wave"
-    ]
+    ],
+    "leader": "Gustavo Martínez"
   },
   {
     "id": "ve-pcmlv",
@@ -30917,6 +31232,11 @@
         "label": "Workers and Entrepreneurs Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038198",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido de los Trabajadores y Emprendedores · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176612667",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -30931,7 +31251,8 @@
     ],
     "founders": [
       "Napoleón Becerra García"
-    ]
+    ],
+    "leader": "Napoleón Becerra"
   },
   {
     "id": "pe-prog",
@@ -43773,6 +44094,11 @@
         "label": "Tonga People's Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389612306",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Popular (Tonga) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=166251938",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -43791,7 +44117,8 @@
     ],
     "splitFrom": [
       "Democratic Party of the Friendly Islands"
-    ]
+    ],
+    "leader": "Pōhiva Tuʻiʻonetoa"
   },
   {
     "id": "to-tdlp",
@@ -48920,7 +49247,15 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3753663?oldid=2452179578"
+      },
+      {
+        "label": "民族解放陣線—巴林 · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=89837207",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Manama"
     ]
   },
   {
@@ -55885,10 +56220,15 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, split from, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392840949",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Huan Cheng Guan · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1368482151",
+        "checkedAt": "2026-12-25"
       }
     ],
     "preReviewStatus": "active",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "dissolved": "2026-06-13",
     "successors": [
       "National Vision Party"
@@ -55905,6 +56245,9 @@
       "Parti Gerakan Rakyat Malaysia",
       "Parti Sarawak Bersatu",
       "Parti Bansa Dayak Sarawak"
+    ],
+    "founders": [
+      "Huan Cheng Guan"
     ]
   },
   {
@@ -58763,6 +59106,11 @@
         "url": "https://www.wikidata.org/wiki/Q636521",
         "label": "Wikidata · identifier (CC0)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Partido Comunista das Filipinas · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=73714204",
+        "checkedAt": "2026-12-25"
       }
     ],
     "colorSource": "Wikipedia · Communist Party of the Philippines",
@@ -58775,7 +59123,10 @@
       "period": "1968 and 2020",
       "type": "Ban or restriction",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
-    }
+    },
+    "founders": [
+      "Jose Maria Sison"
+    ]
   },
   {
     "id": "ph-kbl",
@@ -63769,10 +64120,15 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, predecessors",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390404361",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Cape independence · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390387759",
+        "checkedAt": "2026-12-25"
       }
     ],
     "preReviewStatus": "active",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "dissolved": "2026-03-25",
     "successors": [
       "Freedom Front Plus"
@@ -63782,6 +64138,9 @@
     ],
     "leader": "Phil Craig",
     "predecessors": [
+      "Cape Independence Advocacy Group"
+    ],
+    "founders": [
       "Cape Independence Advocacy Group"
     ]
   },
@@ -65649,6 +66008,11 @@
         "label": "Maki (political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392236317",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Коммунистическая партия Израиля · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=153427742",
+        "checkedAt": "2026-12-25"
       }
     ],
     "governmentRole": "extraparliamentary",
@@ -65659,7 +66023,10 @@
     "splitFrom": [
       "Maki"
     ],
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "founders": [
+      "Samuel Mikunis"
+    ]
   },
   {
     "id": "il-bw",
@@ -68852,11 +69219,17 @@
         "label": "Bolsheviks Party of South Africa · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028186",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://bolsheviks.yolasite.com",
+        "checkedAt": "2026-12-25"
       }
     ],
     "colorSource": "Wikipedia · Bolsheviks Party of South Africa",
     "leader": "Fanie Mogotji (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "website": "https://bolsheviks.yolasite.com"
   },
   {
     "id": "za-irc",
@@ -73176,7 +73549,12 @@
     "headquarters": [
       "Amman"
     ],
-    "leaderAsOf": "2026-12-14"
+    "leaderAsOf": "2026-12-14",
+    "founders": [
+      "Fu'ad Nassar",
+      "Yaʿqūb Ziyādin",
+      "Sami Ghadban"
+    ]
   },
   {
     "id": "jo-hashd",
@@ -85031,6 +85409,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, split from, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391468862",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Comunista Sírio (Bakdash) · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=73522271",
+        "checkedAt": "2026-12-25"
       }
     ],
     "restriction": {
@@ -85063,7 +85446,10 @@
     "splitFrom": [
       "Syrian Communist Party"
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-24",
+    "founders": [
+      "Khalid Bakdash"
+    ]
   },
   {
     "id": "sy-scp-unified",
@@ -86290,6 +86676,11 @@
         "label": "People's Will Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389013621",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido de la Voluntad Popular · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=171268057",
+        "checkedAt": "2026-12-25"
       }
     ],
     "headquarters": [
@@ -86297,7 +86688,8 @@
     ],
     "splitFrom": [
       "Syrian Communist Party"
-    ]
+    ],
+    "leader": "Qadri Jamil"
   },
   {
     "id": "sy-pyd",
@@ -101815,7 +102207,10 @@
     "predecessors": [
       "Communist Party of Persia"
     ],
-    "leaderAsOf": "2026-12-17"
+    "leaderAsOf": "2026-12-17",
+    "headquarters": [
+      "Berlin"
+    ]
   },
   {
     "id": "ir-cpi-comm",
@@ -102154,7 +102549,10 @@
     "splitFrom": [
       "Worker-communist Party of Iran"
     ],
-    "leaderAsOf": "2026-12-09"
+    "leaderAsOf": "2026-12-09",
+    "founders": [
+      "Koorosh Modaressi"
+    ]
   },
   {
     "id": "ir-ipfg",
@@ -104036,7 +104434,10 @@
     "splitFrom": [
       "Organization of Iranian People's Fedai Guerrillas"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Mehdi Sāmeʿ"
+    ]
   },
   {
     "id": "ir-oipfg-85",
@@ -104746,6 +105147,13 @@
     "verifiedAt": "2026-12-23",
     "historicalEvents": [
       "Refused registration and banned in Uzbekistan. It remains a listed UCP-CPSU member."
+    ],
+    "leader": "Kaxramon Mahmudov",
+    "headquarters": [
+      "Moscow"
+    ],
+    "founders": [
+      "Kaxramon Mahmudov"
     ]
   },
   {
@@ -105200,6 +105608,11 @@
         "label": "Communist Party of Tajikistan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985422",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Comunista de Tayikistán · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175216511",
+        "checkedAt": "2026-12-25"
       }
     ],
     "headquarters": [
@@ -105208,7 +105621,8 @@
     "membership": {
       "count": 50000,
       "date": "2025"
-    }
+    },
+    "leader": "Miroj Abdulloyev"
   },
   {
     "id": "tj-sdp",
@@ -105408,16 +105822,24 @@
         "label": "Russian Wikipedia (CC BY-SA 4.0) · headquarters",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=153759282",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Pamiris · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385895100",
+        "checkedAt": "2026-12-25"
       }
     ],
     "preReviewStatus": "active",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "dissolved": "1999",
     "historicalEvents": [
       "Dissolved in 1999."
     ],
     "leader": "Atobek Amirbekov",
-    "headquarters": "Khorugh"
+    "headquarters": "Khorugh",
+    "founders": [
+      "Atobek Amirbekov"
+    ]
   },
   {
     "id": "tm-dpt",
@@ -105778,10 +106200,18 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391467551",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Comunista de la República Socialista Soviética de Turkmenistán · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176606013",
+        "checkedAt": "2026-12-25"
       }
     ],
     "founders": [
       "Serdar Rahimow"
+    ],
+    "headquarters": [
+      "Ashgabat"
     ]
   },
   {
@@ -106732,6 +107162,11 @@
         "label": "Communist Party of Kyrgyzstan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391486313",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Коммунистическая партия Кыргызстана · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=153402425",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Klara Ajybekova (secretary)",
@@ -106741,7 +107176,10 @@
     "splitFrom": [
       "Party of Communists of Kyrgyzstan"
     ],
-    "leaderAsOf": "2026-12-14"
+    "leaderAsOf": "2026-12-14",
+    "founders": [
+      "Klara Ajibekova"
+    ]
   },
   {
     "id": "kg-el-umutu",
@@ -107550,7 +107988,8 @@
     "coverageNote": "Map artwork is an unofficial PartyMapper wordmark.",
     "predecessors": [
       "Communist Party of Kazakhstan"
-    ]
+    ],
+    "leader": "Makhyzhanov Toleubek Satylkhanovich"
   },
   {
     "id": "kz-dpk",
@@ -114299,6 +114738,16 @@
         "label": "Workers' Party (Tunisia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390111906",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parti des travailleurs (Tunisie) · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=239039180",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.albadil.org/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -114310,7 +114759,15 @@
       "Tunisian Workers' Communist Party"
     ],
     "leader": "Hamma Hammami",
-    "leaderAsOf": "2026-12-07"
+    "leaderAsOf": "2026-12-07",
+    "headquarters": [
+      "Tunis"
+    ],
+    "founders": [
+      "Hamma Hammami",
+      "Mohamed Kilani"
+    ],
+    "website": "https://www.albadil.org/"
   },
   {
     "id": "tn-watad",
@@ -115953,6 +116410,11 @@
         "label": "Sudanese Communist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392670029",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Суданская коммунистическая партия · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=153427792",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -115973,7 +116435,10 @@
     "headquarters": [
       "Khartoum"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "founders": [
+      "Abdel Khaliq Mahjub"
+    ]
   },
   {
     "id": "sd-splmn",
@@ -118377,10 +118842,15 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q642594?oldid=2241779799",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Human Rights Watch · Algeria, 1997 · leader",
+        "url": "https://www.hrw.org/reports/1997/algeria/Algeria-06.htm",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "qid": "Q642594",
     "preReviewStatus": "active",
@@ -118392,7 +118862,8 @@
     "founders": [
       "Ahmed Ben Bella"
     ],
-    "headquarters": "Algiers"
+    "headquarters": "Algiers",
+    "leader": "Ahmed Ben Bella"
   },
   {
     "id": "dz-pln",
@@ -122903,12 +123374,18 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q6753621?oldid=2542585329"
+      },
+      {
+        "label": "Çin Maoist Komünist Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=34735217",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
-    "qid": "Q6753621"
+    "qid": "Q6753621",
+    "leader": "Ma Houzhi"
   },
   {
     "id": "cn-zhixian",
@@ -122973,7 +123450,11 @@
       "period": "2013",
       "type": "Ban or restriction",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
-    }
+    },
+    "leader": "Bo Xilai",
+    "founders": [
+      "Wang Zheng"
+    ]
   },
   {
     "id": "cn-sdpc",
@@ -123298,6 +123779,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q49623",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partei der Arbeit Koreas · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=272969638",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -123316,7 +123802,11 @@
     ],
     "founders": [
       "Kim Il Sung"
-    ]
+    ],
+    "membership": {
+      "count": 6500000,
+      "date": "2021"
+    }
   },
   {
     "id": "kp-ksdp",
@@ -123515,6 +124005,11 @@
         "label": "Wikipedia · Chongryon",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1385219932",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Ch'ongryŏn · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=148400052",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -123524,7 +124019,10 @@
     "headquarters": [
       "Tokyo"
     ],
-    "leader": "Ho Jong-man"
+    "leader": "Ho Jong-man",
+    "founders": [
+      "Han Duk-su"
+    ]
   },
   {
     "id": "kp-free-joseon",
@@ -127409,16 +127907,24 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388975290",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Liberalism in Hong Kong · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378447772",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "qid": "Q5894453",
     "dissolved": "2021-10-03",
     "leader": "Pun Tin-chi",
     "headquarters": [
       "Kowloon"
+    ],
+    "founders": [
+      "Hong Kong Christian Industrial Committee"
     ]
   },
   {
@@ -127814,6 +128320,11 @@
         "label": "Socialist Action (Hong Kong) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390399566",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "社会主义行动 (香港) · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=94781390",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -127822,7 +128333,10 @@
     "qid": "Q18207712",
     "colorSource": "Wikipedia · Socialist Action (Hong Kong)",
     "leader": "Sally Tang Mei-ching (chairperson)",
-    "leaderAsOf": "2026-12-09"
+    "leaderAsOf": "2026-12-09",
+    "headquarters": [
+      "Hong Kong"
+    ]
   },
   {
     "id": "hk-rcpc",
@@ -127861,6 +128375,11 @@
         "label": "Revolutionary Communist Party of China · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389800114",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "中国革命共产党 · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=96063937",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -127872,6 +128391,9 @@
     ],
     "predecessors": [
       "Communist League of China"
+    ],
+    "headquarters": [
+      "Hong Kong"
     ]
   },
   {
@@ -130448,10 +130970,15 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389022070",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Chan Chak-to · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1373739353",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "qid": "Q22079839",
     "preReviewStatus": "active",
@@ -130460,7 +130987,10 @@
       "Disbanded in 2020."
     ],
     "founded": "2014",
-    "leader": "Chan Chak-to (convenor)"
+    "leader": "Chan Chak-to (convenor)",
+    "founders": [
+      "Chan Chak-to"
+    ]
   },
   {
     "id": "hk-nhk",
@@ -133168,13 +133698,31 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Chinese_Communist_Party",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "Chinese Communist Party · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392560602",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partido Comunista de China · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176466331",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
     "qid": "Q17427",
-    "transnationalId": "transnational:ccp"
+    "transnationalId": "transnational:ccp",
+    "leader": "Xi Jinping",
+    "headquarters": [
+      "Beijing"
+    ],
+    "founders": [
+      "Chen Duxiu",
+      "Li Dazhao"
+    ]
   },
   {
     "id": "kr-wpk",
@@ -133205,13 +133753,30 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Workers'_Party_of_Korea",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "Workers' Party of Korea · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389002046",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Трудовая партия Кореи · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156691143",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
     "qid": "Q49623",
-    "transnationalId": "transnational:wpk"
+    "transnationalId": "transnational:wpk",
+    "leader": "Kim Jong-un",
+    "headquarters": [
+      "Pyongyang"
+    ],
+    "founders": [
+      "Kim Il-sung"
+    ]
   },
   {
     "id": "af-taliban",
@@ -135740,6 +136305,11 @@
         "label": "Afghanistan Liberation Organization · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391444486",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Organización de Liberación de Afganistán · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=171370391",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -135751,6 +136321,9 @@
     ],
     "predecessors": [
       "Progressive Youth Organization"
+    ],
+    "headquarters": [
+      "Kabul"
     ]
   },
   {
@@ -135900,11 +136473,20 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Settam-e-Melli",
         "checkedAt": "2026-12-14"
+      },
+      {
+        "label": "Settam-e-Melli · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392499343",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
-    "quality": "verified"
+    "quality": "verified",
+    "founders": [
+      "Tahir Badakhshi",
+      "Ghulam Dastagir Panjsheri"
+    ]
   },
   {
     "id": "af-pdpa",
@@ -135958,6 +136540,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392123568",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Democrático Popular de Afganistán · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174013027",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
@@ -135977,6 +136564,9 @@
     "founders": [
       "Nur Muhammad Taraki",
       "Babrak Karmal"
+    ],
+    "headquarters": [
+      "Kabul"
     ]
   },
   {
@@ -136913,6 +137503,11 @@
         "url": "https://www.wikidata.org/wiki/Q579029",
         "label": "Wikidata · identifier (CC0)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Partido Comunista do Butão (Marxista-Leninista-Maoista) · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=73724414",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "underground",
@@ -136932,7 +137527,11 @@
       "period": "2003",
       "type": "Ban or restriction",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
-    }
+    },
+    "leader": "Comrade Umesh",
+    "founders": [
+      "Comrade Umesh"
+    ]
   },
   {
     "id": "bt-bpp",
@@ -138268,6 +138867,11 @@
         "label": "Lanka Sama Samaja Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978003",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Lanka Sama Samaja Party · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=235794556",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -138284,7 +138888,8 @@
       "Colvin R. de Silva",
       "Philip Gunawardena",
       "Robert Gunawardena"
-    ]
+    ],
+    "leader": "Tissa Vitharana"
   },
   {
     "id": "lk-fsp",
@@ -138581,7 +139186,8 @@
     ],
     "splitFrom": [
       "Ceylon Communist Party"
-    ]
+    ],
+    "leader": "Ajith Rupasinghe Surendra"
   },
   {
     "id": "lk-epdp",
@@ -139127,7 +139733,11 @@
     "founders": [
       "Man Mohan Adhikari",
       "Madan Bhandari"
-    ]
+    ],
+    "membership": {
+      "count": 650000,
+      "date": "2025"
+    }
   },
   {
     "id": "np-ncp",
@@ -143230,6 +143840,11 @@
         "label": "People's Struggle Alliance · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389039498",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://www.psalliance.lk",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -143243,7 +143858,8 @@
     "predecessors": [
       "Socialist People's Forum"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "website": "https://www.psalliance.lk"
   },
   {
     "id": "lk-national-congress",
@@ -147592,10 +148208,15 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389013279",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "BNI · 27 March 2012 · leader",
+        "url": "https://www.bnionline.net/en/node/9547",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "merged",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "qid": "Q4729085",
     "colorSource": "Wikipedia · All Mon Region Democracy Party",
@@ -147609,7 +148230,8 @@
     ],
     "headquarters": [
       "Mawlamyaing"
-    ]
+    ],
+    "leader": "Nai Ngwe Thein"
   },
   {
     "id": "mm-lahu-national-development-party",
@@ -152276,6 +152898,11 @@
         "label": "Communist Party of Pakistan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392123129",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Коммунистическая партия Пакистана · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156659030",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -152289,7 +152916,10 @@
     "splitFrom": [
       "Communist Party of India"
     ],
-    "leaderAsOf": "2026-12-17"
+    "leaderAsOf": "2026-12-17",
+    "headquarters": [
+      "Hyderabad"
+    ]
   },
   {
     "id": "pk-pmkp",
@@ -152359,6 +152989,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founders, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389013970",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata (CC0) · leader",
+        "url": "https://www.wikidata.org/wiki/Q25113049?oldid=2081742199",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "merged",
@@ -152375,7 +153010,8 @@
     ],
     "founders": [
       "Afzal Khamosh"
-    ]
+    ],
+    "leader": "Taimur Rahman"
   },
   {
     "id": "pk-mkp",
@@ -156218,12 +156854,21 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Bangladesh",
         "checkedAt": "2026-12-14"
+      },
+      {
+        "label": "Communist Party of Bangladesh · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391876440",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
-    "qid": "Q2177973"
+    "qid": "Q2177973",
+    "leader": "Abdullah Kafee Ratan",
+    "headquarters": [
+      "Dhaka"
+    ]
   },
   {
     "id": "bd-wpb",
@@ -157767,12 +158412,21 @@
         "label": "Ideology · English Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392922003",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Revolutionary Communist International · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393165541",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
-    "qid": "Q1631185"
+    "qid": "Q1631185",
+    "membership": {
+      "count": 7100,
+      "date": "2025"
+    }
   },
   {
     "id": "in-bjp",
@@ -169044,6 +169698,16 @@
         "label": "Historical Dictionary of The Gambia",
         "url": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Гамбийская социалистическая революционная партия · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156456390",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikidata (CC0) · founders",
+        "url": "https://www.wikidata.org/wiki/Q1492961?oldid=2435905849",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
@@ -169062,6 +169726,12 @@
       "Gambia Underground Socialist Revolutionary Workers Party",
       "GUSRWP",
       "GSRP"
+    ],
+    "headquarters": [
+      "Banjul"
+    ],
+    "founders": [
+      "Gibril L George"
     ]
   },
   {
@@ -170211,10 +170881,15 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1382053561",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Amadou Thiam · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1336706661",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "qid": "Q17108709",
     "colorSource": "Wikipedia · Democratic Alliance for Peace",
@@ -170230,7 +170905,10 @@
     "manualSelectable": true,
     "dissolved": "2025",
     "legalStatus": "Forced dissolution (2025)",
-    "leader": "Aliou Boubacar Diallo"
+    "leader": "Aliou Boubacar Diallo",
+    "founders": [
+      "Aliou Boubacar Diallo"
+    ]
   },
   {
     "id": "ml-adema",
@@ -170760,10 +171438,15 @@
         "label": "Wikipedia · list or election context",
         "url": "https://en.wikipedia.org/wiki/2020_Malian_parliamentary_election",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Change Party · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1254647189",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "restriction": {
       "date": "2025-05-13",
@@ -170776,7 +171459,8 @@
     "preReviewStatus": "active",
     "manualSelectable": true,
     "dissolved": "2025",
-    "legalStatus": "Forced dissolution (2025)"
+    "legalStatus": "Forced dissolution (2025)",
+    "leader": "Moussa Mara"
   },
   {
     "id": "ml-cnid",
@@ -173065,6 +173749,11 @@
         "label": "Voltaic Revolutionary Communist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390110370",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Volta Devrimci Komünist Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=36241452",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -173073,6 +173762,9 @@
     "qid": "Q2351875",
     "splitFrom": [
       "Voltaic Communist Organization"
+    ],
+    "headquarters": [
+      "Ouagadougou"
     ]
   },
   {
@@ -174397,11 +175089,11 @@
   },
   {
     "id": "ne-pjp",
-    "nativeName": "Parti pour la justice et le progrès",
-    "englishName": "Party for Justice and Progress",
+    "nativeName": "Paix justice progrès",
+    "englishName": "Peace, Justice, Progress",
     "abbreviation": "PJP-Génération Doubara",
     "color": "#4F46E5",
-    "founded": "2019",
+    "founded": "2019-08-22",
     "position": "centre",
     "historicalRepresentation": [
       {
@@ -174425,6 +175117,8 @@
     "country": "NE",
     "regions": [],
     "wikipedia": [
+      "https://en.wikipedia.org/wiki/Peace,_Justice,_Progress",
+      "https://fr.wikipedia.org/wiki/Paix_justice_progr%C3%A8s",
       "https://en.wikipedia.org/wiki/2020%E2%80%9321_Nigerien_general_election"
     ],
     "sources": [
@@ -174437,10 +175131,20 @@
         "label": "Forced dissolution · 2025-03-26 · www.lesahel.org",
         "url": "https://www.lesahel.org/ordonnance-n-2025-06-du-26-mars-2025-portant-dissolution-des-partis-politiques/",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390199050",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q105800408?oldid=2413120464",
+        "checkedAt": "2026-12-24"
       }
     ],
     "status": "defunct",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "restriction": {
       "date": "2025-03-26",
@@ -174452,12 +175156,20 @@
     },
     "preReviewStatus": "active",
     "manualSelectable": true,
-    "dissolved": "2025",
+    "dissolved": "2025-03-26",
     "legalStatus": "Forced dissolution (2025)",
-    "previousQid": "Q85736512",
     "contextQid": "Q85736512",
     "sourceNotes": [
       "The linked election identifier describes the contest, not the party."
+    ],
+    "leader": "Salou Djibo",
+    "headquarters": [
+      "Niamey"
+    ],
+    "qid": "Q105800408",
+    "aliases": [
+      "Parti pour la justice et le progrès",
+      "Party for Justice and Progress"
     ]
   },
   {
@@ -178268,10 +178980,15 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389019585",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "LeFaso.net · 4 April 2005 · leader",
+        "url": "https://lefaso.net/Verts-du-BUrkina-Le-president-suspendu",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "qid": "Q19895204",
     "preReviewStatus": "active",
@@ -178303,7 +179020,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1367805451",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "leader": "Diaby Kassamba Ali (until 2005)"
   },
   {
     "id": "bf-unified-socialist-party",
@@ -178553,10 +179271,15 @@
         "label": "German Wikipedia (CC BY-SA 4.0) · leader, headquarters",
         "url": "https://de.wikipedia.org/w/index.php?oldid=268395483",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Rally of Nigerien Patriots · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391088445",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "qid": "Q23048037",
     "aliases": [
@@ -178605,7 +179328,10 @@
       }
     ],
     "leader": "Laouan Magagi",
-    "headquarters": "Niamey"
+    "headquarters": "Niamey",
+    "founders": [
+      "Ousmane Issoufou Oubandawaki"
+    ]
   },
   {
     "id": "ne-democratic-alternation-for-equity-in-nig",
@@ -182885,6 +183611,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q18379117",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Namibia Economic Freedom Fighters · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=253308234",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -182916,6 +183647,9 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Epafras Mukwiilongo"
+    ],
+    "headquarters": [
+      "Windhoek"
     ]
   },
   {
@@ -183006,6 +183740,11 @@
         "label": "Workers Revolutionary Party (Namibia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389007812",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Workers Revolutionary Party (Namibia) · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=267476027",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -183017,7 +183756,10 @@
     ],
     "colorSource": "Wikipedia · Workers Revolutionary Party (Namibia)",
     "leader": "Attie Beukes, Harry Boesak",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Windhoek"
+    ]
   },
   {
     "id": "na-rdp",
@@ -184134,12 +184876,29 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Zimbabwe_African_People's_Union",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Zimbabwe African People's Union · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392427597",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "União do Povo Africano do Zimbabwe · Wikipedia infobox",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=72873962",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "qid": "Q203423"
+    "qid": "Q203423",
+    "leader": "Michael Nkomo",
+    "headquarters": [
+      "Harare"
+    ],
+    "founders": [
+      "Joshua Nkomo"
+    ]
   },
   {
     "id": "zw-iso",
@@ -193402,10 +194161,15 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389005827",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Lidetu Ayalew · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389940228",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "merged",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "qid": "Q257343",
     "internationalAffiliations": [
@@ -193439,6 +194203,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1371937838",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "founders": [
+      "Lidetu Ayalew"
     ]
   },
   {
@@ -197736,16 +198503,24 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q4686168?oldid=1972489458",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Bashir Dalhatu · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1360186204",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "preReviewStatus": "active",
     "historicalEvents": [
       "Its leaders merged into the Action Congress in September 2006. A small organization remained after 2007 and is now described as defunct."
     ],
-    "headquarters": "Abuja"
+    "headquarters": "Abuja",
+    "founders": [
+      "Bashir Dalhatu"
+    ]
   },
   {
     "id": "ng-abp",
@@ -216362,10 +217137,15 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1058701280",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Léon-Alfred Opimbat · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385175699",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "merged",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "founded": "2007",
     "qid": "Q7006877",
@@ -216386,7 +217166,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1058701280",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "leader": "Léon-Alfred Opimbat"
   },
   {
     "id": "cg-ufd",
@@ -220432,13 +221213,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Workers%27_Party_(Guinea-Bissau)",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Partit dels Treballadors (Guinea-Bissau) · Wikipedia infobox",
+        "url": "https://ca.wikipedia.org/w/index.php?oldid=38266726",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "founded": "2002",
-    "qid": "Q8034725"
+    "qid": "Q8034725",
+    "leader": "Silvestre Alves",
+    "headquarters": [
+      "Bissau"
+    ]
   },
   {
     "id": "gw-pmp",
@@ -221948,16 +222738,24 @@
         "label": "IFES ElectionGuide · 2025 Bougainville election · parties",
         "url": "https://www.electionguide.org/elections/id/4670",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · 2005 Bougainvillean general election · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392958589",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "defunct",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-25",
     "quality": "verified",
     "founded": "2005",
     "qid": "Q4949385",
     "preReviewStatus": "active",
     "historicalEvents": [
       "Last contested an election in 2010. It did not contest the 2015 election and is not among the four parties registered in 2025."
+    ],
+    "founders": [
+      "James Tanis"
     ]
   },
   {
@@ -222378,6 +223176,16 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Myanmar_National_Democratic_Alliance_Army",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Myanmar National Democratic Alliance Army · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389529320",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://kokang123.blogspot.com",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -222391,7 +223199,9 @@
       "label": "ISP Myanmar · parallel administrations",
       "url": "https://ispmyanmar.com/2026gt-02/",
       "checkedAt": "2026-12-24"
-    }
+    },
+    "leader": "Peng Daxun",
+    "website": "https://kokang123.blogspot.com"
   },
   {
     "id": "mm-tnla",
@@ -223364,13 +224174,33 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Liberation_Army_(Colombia)",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Ejército de Liberación Nacional (Colombia) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176686611",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Nationella befrielsearmén · Wikipedia infobox",
+        "url": "https://sv.wikipedia.org/w/index.php?oldid=59427118",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://eln-voces.net/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "founded": "1964",
-    "qid": "Q943220"
+    "qid": "Q943220",
+    "leader": "Antonio García",
+    "founders": [
+      "Fabio Vásquez Castaño"
+    ],
+    "website": "https://eln-voces.net/"
   },
   {
     "id": "co-emc",
@@ -224320,6 +225150,11 @@
         "label": "PEL · associated member",
         "url": "https://www.european-left.org/about-us/our-parties/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Belarusian Left Party \"A Just World\" · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391335430",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "banned",
@@ -224340,7 +225175,8 @@
     },
     "preReviewStatus": "active",
     "legalStatus": "Ban (2023)",
-    "notes": "PEL · associated member."
+    "notes": "PEL · associated member.",
+    "leader": "Siarhei Kalyakin"
   },
   {
     "id": "ci-lider",
@@ -231598,6 +232434,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · predecessors, split from",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389017582",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Российский трудовой фронт · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155421026",
+        "checkedAt": "2026-12-25"
       }
     ],
     "nativeName": "Российский объединённый трудовой фронт",
@@ -231641,7 +232482,8 @@
     "splitFrom": [
       "Russian Communist Workers' Party of the Communist Party of the Soviet Union"
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-24",
+    "leader": "Aleksandr Batov"
   },
   {
     "id": "es-s21",
@@ -232234,7 +233076,13 @@
       "ILPS / International League of Peoples' Struggle"
     ],
     "logoUrl": "/data/logos/5e6dd8a31c693bead4af4e5435456ec64bd90713bb5cf07264891dc2145d700c.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Organization website",
+        "url": "https://revolutionaireeenheid.nl/",
+        "checkedAt": "2026-12-25"
+      }
+    ],
     "nativeName": "Revolutionaire Eenheid",
     "reportedStatus": "active",
     "quality": "needs-review",
@@ -232251,7 +233099,8 @@
     ],
     "sourceNotes": [
       "International League of Peoples' Struggle"
-    ]
+    ],
+    "website": "https://revolutionaireeenheid.nl/"
   },
   {
     "id": "pe-movadef",
@@ -232354,6 +233203,16 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Democratic_Front_of_the_Philippines"
+      },
+      {
+        "label": "National Democratic Front of the Philippines · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383623119",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q3707111?oldid=2498517503",
+        "checkedAt": "2026-12-25"
       }
     ],
     "nativeName": "National Democratic Front of the Philippines",
@@ -232381,7 +233240,14 @@
     "sourceNotes": [
       "International League of Peoples' Struggle",
       "Wikipedia"
-    ]
+    ],
+    "leader": "Julieta De Lima-Sison",
+    "founders": [
+      "Jose Maria Sison",
+      "Fidel Agcaoili",
+      "Luis Jalandoni"
+    ],
+    "qid": "Q3707111"
   },
   {
     "id": "ph-suara",
@@ -232722,6 +233588,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pole_of_Communist_Revival_in_France"
+      },
+      {
+        "label": "Pôle de renaissance communiste en France · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240493245",
+        "checkedAt": "2026-12-25"
       }
     ],
     "nativeName": "Pôle de renaissance communiste en France",
@@ -232745,7 +233616,8 @@
     "sourceNotes": [
       "World Anti-Imperialist Platform",
       "Wikipedia"
-    ]
+    ],
+    "leader": "Georges Gastaud"
   },
   {
     "id": "ge-sp",
@@ -234543,6 +235415,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_the_Netherlands_(1992)"
+      },
+      {
+        "label": "Neue Kommunistische Partei der Niederlande · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=261959714",
+        "checkedAt": "2026-12-25"
       }
     ],
     "nativeName": "Nieuwe Communistische Partij Nederland",
@@ -234565,7 +235442,8 @@
     "sourceNotes": [
       "IMCWP",
       "Wikipedia"
-    ]
+    ],
+    "leader": "Job Pruijser"
   },
   {
     "id": "mk-skm",
@@ -234890,6 +235768,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Turkey_(modern)"
+      },
+      {
+        "label": "Türkiye Komünist Partisi (2001) · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38855467",
+        "checkedAt": "2026-12-25"
       }
     ],
     "nativeName": "Türkiye Komünist Partisi",
@@ -234912,7 +235795,8 @@
     "sourceNotes": [
       "IMCWP",
       "Wikipedia"
-    ]
+    ],
+    "leader": "Kemal Okuyan"
   },
   {
     "id": "ua-sku",
@@ -234934,6 +235818,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Union_of_Communists_of_Ukraine"
+      },
+      {
+        "label": "Ένωση Κομμουνιστών Ουκρανίας · Wikipedia infobox",
+        "url": "https://el.wikipedia.org/w/index.php?oldid=10874903",
+        "checkedAt": "2026-12-25"
       }
     ],
     "nativeName": "Союз комуністів України",
@@ -234954,6 +235843,9 @@
     "sourceNotes": [
       "IMCWP",
       "Wikipedia"
+    ],
+    "headquarters": [
+      "Luhansk"
     ]
   },
   {
@@ -234970,7 +235862,18 @@
       "ICOR / International Coordination of Revolutionary Parties and Organizations"
     ],
     "logoUrl": "/data/logos/64ce347ab3b4e8b471f824ba1705efff2e8317c2f32092856260401f4f040c9a.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Communist Party of Bolivia (Marxist–Leninist–Maoist) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388985980",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partido Comunista de Bolivia (Marxista-Leninista-Maoísta) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176388575",
+        "checkedAt": "2026-12-25"
+      }
+    ],
     "nativeName": "Partido Comunista de Bolivia (Marxista-Leninista-Maoísta)",
     "reportedStatus": "active",
     "quality": "needs-review",
@@ -234988,6 +235891,10 @@
     ],
     "sourceNotes": [
       "ICOR"
+    ],
+    "leader": "Luis Alberto Echazú",
+    "headquarters": [
+      "La Paz"
     ]
   },
   {
@@ -235357,6 +236264,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389039739"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q135440883?oldid=2428404775",
+        "checkedAt": "2026-12-25"
       }
     ],
     "nativeName": "Communist Party of India (Marxist-Leninist) Mass Line",
@@ -235382,7 +236294,9 @@
     ],
     "aliases": [
       "CPI (ML) Mass Line"
-    ]
+    ],
+    "leader": "Pradip Singha Thakur",
+    "qid": "Q135440883"
   },
   {
     "id": "id-indorev",
@@ -235558,7 +236472,13 @@
       "ICOR / International Coordination of Revolutionary Parties and Organizations"
     ],
     "logoUrl": "/data/logos/d37469db83cca573830a7a42056d0c61f2c96a15dc399e416f04d12536d32976.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Paraguayan Communist Party (independent) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391353087",
+        "checkedAt": "2026-12-25"
+      }
+    ],
     "nativeName": "Partido Comunista Paraguayo (Independiente)",
     "reportedStatus": "active",
     "quality": "needs-review",
@@ -235574,6 +236494,9 @@
     ],
     "sourceNotes": [
       "ICOR"
+    ],
+    "founders": [
+      "Oscar Creydt"
     ]
   },
   {
@@ -241500,9 +242423,15 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Workers%27_Party_of_Communists"
+      },
+      {
+        "label": "Arbejderpartiet Kommunisterne · Wikipedia infobox",
+        "url": "https://da.wikipedia.org/w/index.php?oldid=11516760",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "leader": "Jonas Ørting"
   },
   {
     "id": "gr-anasyntaxi",
@@ -241629,7 +242558,10 @@
       "CIPOML directory"
     ],
     "sources": [],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "wikipedia": [
+      "https://sr.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B2%D0%BE%D0%BB%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D0%B8_%D1%81%D0%B0%D0%B2%D0%B5%D0%B7_%D1%80%D0%B0%D0%B4%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5"
+    ]
   },
   {
     "id": "uy-rc",
@@ -242262,7 +243194,8 @@
       "period": "2022",
       "type": "Ban or restriction",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
-    }
+    },
+    "leader": "Nataliya Vitrenko"
   },
   {
     "id": "bw-isbo",
@@ -242395,8 +243328,17 @@
     "sourceNotes": [
       "International Socialist Tendency official directory (internationalsocialists.org)"
     ],
-    "sources": [],
-    "governmentRole": "extraparliamentary"
+    "sources": [
+      {
+        "label": "Wikidata (CC0) · headquarters",
+        "url": "https://www.wikidata.org/wiki/Q16733683?oldid=2571364427",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Accra"
+    ]
   },
   {
     "id": "pk-rso",
@@ -242535,8 +243477,17 @@
     "sourceNotes": [
       "International Socialist Tendency official directory (internationalsocialists.org)"
     ],
-    "sources": [],
-    "governmentRole": "extraparliamentary"
+    "sources": [
+      {
+        "label": "Socialist Workers Thailand · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389038219",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "governmentRole": "extraparliamentary",
+    "founders": [
+      "Giles Ji Ungpakorn"
+    ]
   },
   {
     "id": "tr-marx21",
@@ -244513,9 +245464,15 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Union_communiste_libertaire"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q64524428?oldid=2375501347",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "qid": "Q64524428"
   },
   {
     "id": "de-dieplattform",
@@ -244669,9 +245626,23 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Zabalaza_Anarchist_Communist_Front"
+      },
+      {
+        "label": "Zabalaza Anarchist Communist Front · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388977890",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q8063434?oldid=2485559663",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "headquarters": [
+      "Johannesburg"
+    ],
+    "qid": "Q8063434"
   },
   {
     "id": "kr-ay",
@@ -246155,8 +247126,18 @@
     "sourceNotes": [
       "International of Anarchist Federations (i-f-a.org/members); 13th Congress Athens (April 2026)"
     ],
-    "sources": [],
-    "governmentRole": "extraparliamentary"
+    "sources": [
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q12297517?oldid=2422558383",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "governmentRole": "extraparliamentary",
+    "qid": "Q12297517",
+    "wikipedia": [
+      "https://bg.wikipedia.org/wiki/%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%B0_%D0%B0%D0%BD%D0%B0%D1%80%D1%85%D0%BE-%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%82%D0%B5_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F"
+    ]
   },
   {
     "id": "si-fao",
@@ -247479,8 +248460,14 @@
         "label": "League of Internationalist Communists / libcom.org",
         "url": "https://internationalistcommunists.org/",
         "retrievedAt": "2026-12-16T01:30:00.000Z"
+      },
+      {
+        "label": "Organization website",
+        "url": "https://communistleft.jinbo.net/",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "website": "https://communistleft.jinbo.net/"
   },
   {
     "id": "br-critica-desapiedada",
@@ -255050,6 +256037,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, successors, predecessors, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390103059",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Parti communiste du Népal (2018) · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=228853271",
+        "checkedAt": "2026-12-25"
       }
     ],
     "founded": "2018-05-17",
@@ -255097,7 +256089,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1390103059",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "leader": "K. P. Sharma Oli"
   },
   {
     "id": "ua-pr",
@@ -260955,6 +261948,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, split from, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388966213",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Chen-Yuan Lee · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378358723",
+        "checkedAt": "2026-12-25"
       }
     ],
     "founded": "1996-10-06",
@@ -260962,7 +261960,7 @@
     "manualSelectable": true,
     "dissolved": "2020-04-29",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "historicalEvents": [
       "Advocates of Taiwanese independence formed this breakaway from the Democratic Progressive Party in 1996."
     ],
@@ -261006,7 +262004,8 @@
     ],
     "splitFrom": [
       "Democratic Progressive Party"
-    ]
+    ],
+    "leader": "Chen-Yuan Lee (1996–1997), Koh Se-kai (1997–1998)"
   },
   {
     "id": "au-amep",
@@ -262392,6 +263391,11 @@
         "url": "https://www.wikidata.org/wiki/Q3735405",
         "label": "Wikidata · identifier (CC0)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Partido Comunista de Estonia (1990) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176796243",
+        "checkedAt": "2026-12-25"
       }
     ],
     "restrictionHistory": {
@@ -262400,7 +263404,8 @@
       "type": "Ban or restriction",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
     },
-    "positionSource": "PartyMapper classification based on Marxist–Leninist ideology"
+    "positionSource": "PartyMapper classification based on Marxist–Leninist ideology",
+    "leader": "Pavel Panfilov"
   },
   {
     "id": "ge-centrists",
@@ -263650,7 +264655,11 @@
       "The Other Russia",
       "National Bolshevik Front"
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-24",
+    "membership": {
+      "count": 56500,
+      "date": "2007"
+    }
   },
   {
     "id": "ru-national-socialist-society",
@@ -263935,7 +264944,8 @@
       "period": "2011",
       "type": "Ban or restriction",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
-    }
+    },
+    "leader": "Yury Mukhin"
   },
   {
     "id": "ru-dpni",
@@ -265564,6 +266574,11 @@
         "url": "https://www.wikidata.org/wiki/Q5154462",
         "label": "Wikidata · identifier (CC0)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Комуністична партія України (оновлена) · Wikipedia infobox",
+        "url": "https://uk.wikipedia.org/w/index.php?oldid=49157737",
+        "checkedAt": "2026-12-25"
       }
     ],
     "restrictionHistory": {
@@ -265571,7 +266586,11 @@
       "period": "2015",
       "type": "Ban or restriction",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
-    }
+    },
+    "leader": "Mykhailo Savenko",
+    "headquarters": [
+      "Kyiv"
+    ]
   },
   {
     "id": "ua-kprs",
@@ -265624,6 +266643,11 @@
         "url": "https://www.wikidata.org/wiki/Q19600746",
         "label": "Wikidata · identifier (CC0)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Комуністична партія робітників і селян · Wikipedia infobox",
+        "url": "https://uk.wikipedia.org/w/index.php?oldid=46423860",
+        "checkedAt": "2026-12-25"
       }
     ],
     "restrictionHistory": {
@@ -265632,7 +266656,11 @@
       "type": "Ban or restriction",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
     },
-    "positionSource": "PartyMapper classification based on Marxist–Leninist ideology"
+    "positionSource": "PartyMapper classification based on Marxist–Leninist ideology",
+    "leader": "Oleksandr Yakovenko",
+    "headquarters": [
+      "Kyiv"
+    ]
   },
   {
     "id": "ua-opposition-bloc-2019",
@@ -268428,7 +269456,7 @@
     "qid": "Q16937291",
     "parliamentaryRepresentation": [],
     "status": "defunct",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "quality": "source-checked",
     "regions": [],
     "sources": [
@@ -268456,6 +269484,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · dissolved, founders, successors, predecessors, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389012173",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "GlobalSecurity / VOA · 27 February 2012 · leader",
+        "url": "https://www.globalsecurity.org/military/library/news/2012/02/mil-120227-voa03.htm",
+        "checkedAt": "2026-12-25"
       }
     ],
     "preReviewStatus": "active",
@@ -268491,7 +269524,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389980823",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "leader": "Prince Johnson"
   },
   {
     "id": "lr-nrp",
@@ -268551,7 +269585,7 @@
     "qid": "Q6541121",
     "parliamentaryRepresentation": [],
     "status": "defunct",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "quality": "source-checked",
     "regions": [],
     "sources": [
@@ -268584,6 +269618,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1288349215",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "allAfrica · 18 October 2011 · leader",
+        "url": "https://allafrica.com/stories/201110181196.html",
+        "checkedAt": "2026-12-25"
       }
     ],
     "preReviewStatus": "active",
@@ -268620,7 +269659,8 @@
     ],
     "founders": [
       "Nathaniel Barnes"
-    ]
+    ],
+    "leader": "Nathaniel Barnes"
   },
   {
     "id": "mr-pmm",
@@ -282135,7 +283175,7 @@
     "founded": "2002",
     "dissolved": "2008",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q2838082",
@@ -282170,11 +283210,17 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1345381957",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Aujourd'hui le Maroc · Alliance des libertés · leader",
+        "url": "https://aujourdhui.ma/?p=135470",
+        "checkedAt": "2026-12-25"
       }
     ],
     "founders": [
       "Ali Bel Haj"
-    ]
+    ],
+    "leader": "Ali Belhaj"
   },
   {
     "id": "ne-alliance-of-movements-for-the-emergence",
@@ -283927,7 +284973,7 @@
     "founded": "2019-06-12",
     "dissolved": "2024-03-12",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "leader": "José Luis Espert",
     "ideologies": [
       "Classical liberalism",
@@ -283969,10 +285015,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q105099519?oldid=2484652050",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · José Luis Espert · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384863593",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into La Libertad Avanza in 2024."
+    ],
+    "founders": [
+      "José Luis Espert"
     ]
   },
   {
@@ -284031,12 +285085,38 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2099347?oldid=2586154401",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partit Comunista de l'Azerbaidjan · Wikipedia infobox",
+        "url": "https://ca.wikipedia.org/w/index.php?oldid=38086713",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partido Comunista de la República Socialista Soviética de Azerbaiyán · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176606660",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Azərbaycan Kommunist Partiyası · Wikipedia infobox",
+        "url": "https://az.wikipedia.org/w/index.php?oldid=9240310",
+        "checkedAt": "2026-12-25"
       }
     ],
     "distinctOrganization": true,
     "aliasIds": [
       "candidate-ed0e77a95f262f7685f085b4",
       "ppdb-azAKP"
+    ],
+    "leader": "Mirza Davud Huseynov",
+    "headquarters": [
+      "Baku"
+    ],
+    "founders": [
+      "Nariman Narimanov",
+      "Mirza Davud Huseynov",
+      "Dadash Bunyadzade",
+      "Aliheydar Garayev",
+      "Hamid Sultanov"
     ]
   },
   {
@@ -287319,7 +288399,7 @@
     "founded": "1946-08-15",
     "dissolved": "2020-04-29",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "founders": [
       "Carsun Chang"
     ],
@@ -287428,10 +288508,16 @@
         "label": "German Wikipedia (CC BY-SA 4.0) · headquarters, position",
         "url": "https://de.wikipedia.org/w/index.php?oldid=252845054",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Carsun Chang · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1373736761",
+        "checkedAt": "2026-12-25"
       }
     ],
     "headquarters": "Taipei",
-    "position": "centre-left"
+    "position": "centre-left",
+    "leader": "Carsun Chang"
   },
   {
     "id": "cl-ccp",
@@ -290858,7 +291944,7 @@
     "founded": "2003-04-02",
     "dissolved": "2008-04-01",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "leader": "Mauricio Macri",
     "headquarters": [
       "Buenos Aires"
@@ -290905,10 +291991,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5152905?oldid=1912495602",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Mauricio Macri · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1382726011",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Republican Proposal in 2008."
+    ],
+    "founders": [
+      "Mauricio Macri"
     ]
   },
   {
@@ -291209,12 +292303,21 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3739119?oldid=2359689360",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Kommunistische Partei (Serbien) · Wikipedia infobox",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=252537489",
+        "checkedAt": "2026-12-25"
       }
     ],
     "aliasIds": [
       "candidate-bdfb1a96ff24166d95edbbcf",
       "ppdb-rsKP2009"
-    ]
+    ],
+    "membership": {
+      "count": 6919,
+      "date": "2012"
+    }
   },
   {
     "id": "am-communist-party-of-armenia",
@@ -291334,11 +292437,25 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2662463?oldid=2579025585",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Komunistyczna Partia Białorusi (1918) · Wikipedia infobox",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=81053059",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partido Comunista de la República Socialista Soviética de Bielorrusia · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176606638",
+        "checkedAt": "2026-12-25"
       }
     ],
     "distinctOrganization": true,
     "aliasIds": [
       "ppdb-byKPB1918"
+    ],
+    "leader": "Anatoly Malofeyev",
+    "headquarters": [
+      "Minsk"
     ]
   },
   {
@@ -291532,6 +292649,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q727724?oldid=2557785305",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "捷克斯洛伐克共產黨 · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=95408865",
+        "checkedAt": "2026-12-25"
       }
     ],
     "relatedTerritories": [
@@ -291541,6 +292663,9 @@
     "aliasIds": [
       "candidate-0205f6d9ad7b374b9ad50eb9",
       "ppdb-czKSC"
+    ],
+    "founders": [
+      "Bohumír Šmeral"
     ]
   },
   {
@@ -291591,11 +292716,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1341419?oldid=2501000690",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "핀란드 공산당 · Wikipedia infobox",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41508813",
+        "checkedAt": "2026-12-25"
       }
     ],
     "distinctOrganization": true,
     "aliasIds": [
       "candidate-a7ab27b9ff974ab6f15d1b7f"
+    ],
+    "headquarters": [
+      "Helsinki"
     ]
   },
   {
@@ -291649,20 +292782,25 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2446368?oldid=2579027075",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Comunista de la República Socialista Soviética de Georgia · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176605458",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Tbilisi"
     ]
   },
   {
     "id": "kz-qkp",
     "country": "KZ",
     "regions": [],
-    "nativeName": "nativename",
+    "nativeName": "Қазақстан Коммунистік партиясы",
     "englishName": "Communist Party of Kazakhstan",
     "abbreviation": "QKP",
-    "aliases": [
-      "kk",
-      "Қазақстан Коммунистік партиясы"
-    ],
+    "aliases": [],
     "formerNames": [],
     "color": "#D40000",
     "status": "defunct",
@@ -291709,19 +292847,26 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1780608?oldid=2579025843",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Comunista de la República Socialista Soviética de Kazajistán · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176606242",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "headquarters": [
+      "Almaty"
+    ],
+    "position": "far-left",
+    "distinctOrganization": true
   },
   {
     "id": "kg-communist-party-of-kirghizia",
     "country": "KG",
     "regions": [],
-    "nativeName": "nativename",
+    "nativeName": "Кыргызстан Коммунисттик партиясы",
     "englishName": "Communist Party of Kirghizia",
-    "aliases": [
-      "ky",
-      "Кыргызстан Коммунисттик партиясы"
-    ],
+    "aliases": [],
     "formerNames": [],
     "color": "#D40000",
     "status": "defunct",
@@ -291762,7 +292907,8 @@
         "url": "https://www.wikidata.org/wiki/Q5154410?oldid=2579028759",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "distinctOrganization": true
   },
   {
     "id": "md-communist-party-of-moldavia",
@@ -291814,8 +292960,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2605592?oldid=2579028109",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partito Comunista della Moldavia · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=144855962",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "abbreviation": "PCM"
   },
   {
     "id": "np-communist-party-of-nepal",
@@ -292060,11 +293212,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1751122?oldid=2565452305",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Comunista de Eslovaquia (1939) · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=166404974",
+        "checkedAt": "2026-12-25"
       }
     ],
     "distinctOrganization": true,
     "aliasIds": [
       "ppdb-skKSS"
+    ],
+    "headquarters": [
+      "Bratislava"
     ]
   },
   {
@@ -292127,6 +293287,9 @@
     "aliasIds": [
       "candidate-522e23bc7d4b1adba9382b17",
       "ppdb-uaKPU1918"
+    ],
+    "founders": [
+      "Mykola Skrypnyk"
     ]
   },
   {
@@ -292136,7 +293299,6 @@
     "nativeName": "Oʻzbekiston Kommunistik partiyasi",
     "englishName": "Communist Party of Uzbekistan",
     "aliases": [
-      "ru",
       "Коммунистическая партия Узбекистана"
     ],
     "formerNames": [],
@@ -292174,9 +293336,23 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3218145?oldid=2577982046",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "乌兹别克斯坦共产党 · Wikipedia infobox",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=94702575",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partido Comunista de la República Socialista Soviética de Uzbekistán · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176605601",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "leader": "Islam Karimov",
+    "headquarters": [
+      "Tashkent"
+    ]
   },
   {
     "id": "nl-communist-party-of-the-netherlands",
@@ -292356,12 +293532,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q385543?oldid=2570275363",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partito Comunista dei Paesi Bassi · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=153373629",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into GroenLinks in 1991."
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "abbreviation": "CPN"
   },
   {
     "id": "ru-cprsfsr",
@@ -292414,7 +293596,11 @@
     "aliasIds": [
       "candidate-3179a6fecf2bdad6e658d075",
       "ppdb-ruKPRSFSR"
-    ]
+    ],
+    "membership": {
+      "count": 6800000,
+      "date": "1991"
+    }
   },
   {
     "id": "ru-communist-party-of-the-soviet-union",
@@ -292573,12 +293759,21 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q79854?oldid=2584137982",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Komunista ng Unyong Sobyetiko · Wikipedia infobox",
+        "url": "https://tl.wikipedia.org/w/index.php?oldid=2237399",
+        "checkedAt": "2026-12-25"
       }
     ],
     "distinctOrganization": true,
     "aliasIds": [
       "ppdb-suCPSU"
-    ]
+    ],
+    "membership": {
+      "count": 19487822,
+      "date": "1989"
+    }
   },
   {
     "id": "cl-comunes",
@@ -300590,7 +301785,15 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2453048?oldid=2458638267",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Отечественный фронт (Болгария) · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156619779",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Sofia"
     ]
   },
   {
@@ -300600,10 +301803,7 @@
     "nativeName": "Отечество — Вся Россия",
     "englishName": "Fatherland – All Russia",
     "abbreviation": "OVR",
-    "aliases": [
-      "ru",
-      "Отечество — Вся Россия"
-    ],
+    "aliases": [],
     "formerNames": [],
     "color": "#3B9EDF",
     "status": "merged",
@@ -300682,7 +301882,7 @@
     "founded": "1998",
     "dissolved": "2007",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q821076",
@@ -300716,9 +301916,17 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391012941",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Britstown · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1375156148",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "leader": "Louis Luyt"
+    "leader": "Louis Luyt",
+    "founders": [
+      "Louis Luyt"
+    ]
   },
   {
     "id": "rs-federal-party-of-yugoslavs",
@@ -304757,7 +305965,7 @@
     "founded": "1991-08-25",
     "dissolved": "2019-12-01",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "leader": "Ordeen Badri",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -304807,12 +306015,20 @@
         "label": "Spanish Wikipedia (CC BY-SA 4.0) · position",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176690737",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Duri Mohammed · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379886044",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Prosperity Party in 2019."
     ],
-    "position": "centre"
+    "position": "centre",
+    "founders": [
+      "Duri Mohammed"
+    ]
   },
   {
     "id": "in-haryana-janhit-congress",
@@ -305126,11 +306342,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2748435?oldid=2586673936",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Herri Batasuna · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=35839479",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Euskal Herritarrok in 2001."
-    ]
+    ],
+    "abbreviation": "HB"
   },
   {
     "id": "il-herut-the-national-movement",
@@ -307407,9 +308629,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q461886?oldid=2575899535",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Итальянская коммунистическая партия · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155269714",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "founders": [
+      "Amadeo Bordiga",
+      "Antonio Gramsci"
+    ]
   },
   {
     "id": "it-psdi",
@@ -308540,10 +309771,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3088569?oldid=2509032724",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "जनमोर्चा नेपाल · Wikipedia infobox",
+        "url": "https://dty.wikipedia.org/w/index.php?oldid=260255",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into UCPN in 2009."
+    ],
+    "headquarters": [
+      "Kathmandu"
     ]
   },
   {
@@ -309325,7 +310564,7 @@
     "founded": "2006-09-24",
     "dissolved": "2020-02-17",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "founders": [
       "Babulal Marandi"
     ],
@@ -309389,11 +310628,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6190965?oldid=2132691596",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Babulal Marandi · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388679928",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Bharatiya Janata Party in 2020."
-    ]
+    ],
+    "leader": "Babulal Marandi"
   },
   {
     "id": "cl-juntos-podemos-mas",
@@ -309853,7 +311098,8 @@
         "url": "https://www.wikidata.org/wiki/Q10545249?oldid=2571354572",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "leader": "Pen Sovan"
   },
   {
     "id": "mm-karen-state-national-organisation",
@@ -311544,8 +312790,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q533141?oldid=2518400496",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Коммунистическая партия Боснии и Герцеговины · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155464253",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Đuro Pucar"
   },
   {
     "id": "hr-league-of-communists-of-croatia",
@@ -311606,8 +312858,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1268048?oldid=2485109593",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Lega dei Comunisti di Croazia · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=140570303",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Ivica Račan"
   },
   {
     "id": "mk-league-of-communists-of-macedonia",
@@ -311667,9 +312925,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1563709?oldid=2511861625",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Союз коммунистов Македонии · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155463883",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "founders": [
+      "Lazar Koliševski"
+    ]
   },
   {
     "id": "me-league-of-communists-of-montenegro",
@@ -311728,8 +312994,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2625533?oldid=2580997048",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Коммунистическая партия Черногории · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155464262",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Momir Bulatović"
   },
   {
     "id": "rs-kps",
@@ -311850,8 +313122,23 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1268112?oldid=2586774813",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Коммунистическая партия Словении · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155464256",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Lega dei Comunisti della Slovenia · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=150555005",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "founders": [
+      "Edvard Kardelj",
+      "Boris Kidrič"
+    ],
+    "abbreviation": "ZKS"
   },
   {
     "id": "rs-league-of-communists-of-yugoslavia",
@@ -311916,6 +313203,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q641691?oldid=2577068024",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "League of Communists of Yugoslavia · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393151362",
+        "checkedAt": "2026-12-25"
       }
     ],
     "relatedTerritories": [
@@ -311928,6 +313220,9 @@
     ],
     "aliasIds": [
       "ppdb-yuSKJ"
+    ],
+    "headquarters": [
+      "Belgrade"
     ]
   },
   {
@@ -315366,7 +316661,7 @@
     "founded": "1997",
     "dissolved": "2007",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "leader": "José Gregorio Briceño",
     "headquarters": [
       "Monagas"
@@ -315411,10 +316706,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q9035475?oldid=2113772907",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · José Gregorio Briceño · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1349162431",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into PSUV in 2007."
+    ],
+    "founders": [
+      "José Gregorio Briceño"
     ]
   },
   {
@@ -317927,7 +319230,7 @@
     "founded": "1994",
     "dissolved": "2025",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q3326779",
@@ -317955,8 +319258,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3326779?oldid=2329142592",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · 2013 Malian parliamentary election · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386375259",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Mamadou Kassa Traoré"
   },
   {
     "id": "bf-movement-of-progressive-democrats",
@@ -318054,11 +319363,20 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q463318?oldid=2205799762",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Movimento dei Comunisti Unitari · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=153435062",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Democrats of the Left in 1998."
-    ]
+    ],
+    "headquarters": [
+      "Rome"
+    ],
+    "abbreviation": "MCU"
   },
   {
     "id": "pk-muttahida-majlis-e-amal",
@@ -318999,7 +320317,7 @@
     "founded": "1993",
     "dissolved": "2000-10",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "leader": "Ladislau Baró Solà",
     "ideologies": [
       "Liberalism",
@@ -319037,11 +320355,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6972221?oldid=2500670315",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Òscar Ribas Reig · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378344824",
+        "checkedAt": "2026-12-25"
       }
     ],
     "aliasIds": [
       "candidate-2d9bdf048815eccc923bd790",
       "ppdb-adAND"
+    ],
+    "founders": [
+      "Òscar Ribas Reig"
     ]
   },
   {
@@ -321263,7 +322589,7 @@
     "founded": "1978",
     "dissolved": "1990",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "leader": "Alejandro Maldonado",
     "ideologies": [
       "Liberalism"
@@ -321308,7 +322634,15 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q110772616?oldid=2172791381",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Alejandro Maldonado · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387031292",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "founders": [
+      "Alejandro Maldonado"
     ]
   },
   {
@@ -321627,8 +322961,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2455738?oldid=2501943362",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Frontul Salvării Naționale · Wikipedia infobox",
+        "url": "https://ro.wikipedia.org/w/index.php?oldid=17898512",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Ion Iliescu"
   },
   {
     "id": "pe-psn",
@@ -324656,7 +325996,7 @@
     "founded": "1987",
     "dissolved": "2003-07-21",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q1644044",
@@ -324688,9 +326028,15 @@
         "label": "French Wikipedia (CC BY-SA 4.0) · headquarters",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=218464055",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Sani Lakatani · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387725919",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "headquarters": "Alofi"
+    "headquarters": "Alofi",
+    "leader": "Sani Lakatani"
   },
   {
     "id": "kh-nrp",
@@ -324782,7 +326128,7 @@
     "founded": "2017-09",
     "dissolved": "2021-04",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "leader": "Vittus Qujaukitsoq",
     "ideologies": [
       "Greenlandic independence",
@@ -324838,12 +326184,20 @@
         "label": "Dutch Wikipedia (CC BY-SA 4.0) · headquarters",
         "url": "https://nl.wikipedia.org/w/index.php?oldid=72148134",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Vittus Qujaukitsoq · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1326936934",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Naleraq in 2021."
     ],
-    "headquarters": "Nuuk"
+    "headquarters": "Nuuk",
+    "founders": [
+      "Vittus Qujaukitsoq"
+    ]
   },
   {
     "id": "il-one-israel",
@@ -325065,7 +326419,7 @@
     "founded": "2010-04-23",
     "dissolved": "2018-12-13",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "headquarters": [
       "Kyiv"
     ],
@@ -325116,9 +326470,15 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q18121206?oldid=2553167955",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Ukrinform · 27 May 2016 · leader",
+        "url": "https://www.ukrinform.net/rubric-polytics/2024765-opposition-bloc-elects-two-cochairmen-at-party-congress.html",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "leader": "Yuriy Boyko, Borys Kolesnikov (co-chairs)"
   },
   {
     "id": "lt-tt",
@@ -325350,7 +326710,8 @@
         "url": "https://www.wikidata.org/wiki/Q7101945?oldid=2546207750",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "leader": "Bognessan Arsène Yé"
   },
   {
     "id": "et-oromo-democratic-party",
@@ -325444,7 +326805,7 @@
     "founded": "2005",
     "dissolved": "2012",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "founders": [
       "Bulcha Demeksa"
     ],
@@ -325482,8 +326843,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1134412?oldid=2378457026",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Bulcha Demeksa · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1347048143",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Bulcha Demeksa"
   },
   {
     "id": "et-oromo-people-s-congress",
@@ -325765,7 +327132,15 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4120518?oldid=2484859918",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Movimiento Indígena Pachakuti · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176427485",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "La Paz"
     ]
   },
   {
@@ -326962,7 +328337,7 @@
     "founded": "2001",
     "dissolved": "2025",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q3366291",
@@ -327002,9 +328377,17 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1296410199",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Daba Diawara · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1310989871",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "leader": "Daba Diawara"
+    "leader": "Daba Diawara",
+    "founders": [
+      "Daba Diawara"
+    ]
   },
   {
     "id": "jp-party-for-japanese-kokoro",
@@ -327476,7 +328859,7 @@
     "founded": "1990",
     "dissolved": "1996",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q12139017",
@@ -327505,12 +328888,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q12139017?oldid=2553399339",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "LB.ua · Volodymyr Filenko · leader",
+        "url": "https://lb.ua/file/person/1476",
+        "checkedAt": "2026-12-25"
       }
     ],
     "aliasIds": [
       "candidate-c91b2c2cdda69c069391ecb4",
       "ppdb-uaPDVU"
-    ]
+    ],
+    "leader": "Volodymyr Filenko"
   },
   {
     "id": "ru-pef",
@@ -327527,7 +328916,7 @@
     "founded": "1992-05-14",
     "dissolved": "2003-12-17",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "leader": "Konstantin Borovoi",
     "headquarters": [
       "Moscow"
@@ -327569,10 +328958,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4346039?oldid=1902914280",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Konstantin Borovoi · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383242048",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Union of Right Forces in 2003."
+    ],
+    "founders": [
+      "Konstantin Borovoi"
     ]
   },
   {
@@ -327849,11 +329246,20 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q161395?oldid=2546839206",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "מפלגת העבודה של אלבניה · Wikipedia infobox",
+        "url": "https://he.wikipedia.org/w/index.php?oldid=43263336",
+        "checkedAt": "2026-12-25"
       }
     ],
     "aliasIds": [
       "candidate-8be848315c4076aece4c367f",
       "ppdb-alPPSh"
+    ],
+    "leader": "Enver Hoxha",
+    "founders": [
+      "Enver Hoxha"
     ]
   },
   {
@@ -329169,8 +330575,23 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1034571?oldid=2571644634",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Frente Popular Patriótico · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=172185487",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Fronte Popolare Patriottico · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=153437217",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Mátyás Rákosi",
+    "headquarters": [
+      "Budapest"
+    ],
+    "abbreviation": "HNF"
   },
   {
     "id": "nc-bdh",
@@ -329307,40 +330728,8 @@
   {
     "id": "ne-peace-justice-progress",
     "country": "NE",
-    "regions": [],
     "nativeName": "Paix justice progrès",
     "englishName": "Peace, Justice, Progress",
-    "aliases": [],
-    "formerNames": [],
-    "color": "#000000",
-    "status": "defunct",
-    "manualSelectable": true,
-    "founded": "2019-08-22",
-    "dissolved": "2025-03-26",
-    "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "leader": "Salou Djibo",
-    "headquarters": [
-      "Niamey"
-    ],
-    "internationalAffiliations": [],
-    "europeanAffiliations": [],
-    "qid": "Q105800408",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Peace,_Justice,_Progress",
-      "https://fr.wikipedia.org/wiki/Paix_justice_progr%C3%A8s"
-    ],
-    "results": [
-      {
-        "election": "2020–21 Nigerien general election",
-        "date": "2020-12-27",
-        "voteShare": 2.88,
-        "votes": 135576,
-        "seats": 2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391004088",
-        "checkedAt": "2026-12-24"
-      }
-    ],
     "sources": [
       {
         "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
@@ -329352,7 +330741,8 @@
         "url": "https://www.wikidata.org/wiki/Q105800408?oldid=2413120464",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "supplementOf": "ne-pjp"
   },
   {
     "id": "rs-peasants-party-of-serbia",
@@ -330000,6 +331390,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2165306?oldid=2530893048",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Aliança Popular (Islàndia) · Wikipedia infobox",
+        "url": "https://ca.wikipedia.org/w/index.php?oldid=35579586",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
@@ -330007,7 +331402,8 @@
     ],
     "aliasIds": [
       "candidate-3355398e31ad6cc9921e28d3"
-    ]
+    ],
+    "leader": "Hannibal Valdimarsson"
   },
   {
     "id": "gh-people-s-convention-party",
@@ -330337,6 +331733,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7165633?oldid=2586197137",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Народни покрет Косова · Wikipedia infobox",
+        "url": "https://sr.wikipedia.org/w/index.php?oldid=30967154",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
@@ -330347,6 +331748,9 @@
       "National Liberation Movement of Kosovo and Other Albanian Regions of Yugoslavia",
       "Marxist–Leninist Organisation of Kosova",
       "Red Popular Front"
+    ],
+    "headquarters": [
+      "Pristina"
     ]
   },
   {
@@ -330782,11 +332186,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q478120?oldid=2585096516",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Revolucionario del Pueblo de Benín · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=169094431",
+        "checkedAt": "2026-12-25"
       }
     ],
     "aliasIds": [
       "ppdb-bjPRPB"
-    ]
+    ],
+    "leader": "Mathieu Kérékou"
   },
   {
     "id": "me-people-s-socialist-party-of-montenegro",
@@ -332072,8 +333482,28 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q537303?oldid=2580636076",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Polska Zjednoczona Partia Robotnicza · Wikipedia infobox",
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=81395961",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Польская объединённая рабочая партия · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156723617",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Parti ouvrier unifié polonais · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=239705275",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Bolesław Bierut",
+    "founders": [
+      "Bolesław Bierut"
+    ],
+    "position": "far-left"
   },
   {
     "id": "nl-ppr",
@@ -334524,11 +335954,24 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1185916?oldid=2501942363",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Democrazia Proletaria · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=153920738",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Communist Refoundation Party in 1991."
-    ]
+    ],
+    "leader": "Mario Capanna",
+    "headquarters": [
+      "Rome"
+    ],
+    "membership": {
+      "count": 10310,
+      "date": "1988"
+    }
   },
   {
     "id": "pmr-proriv",
@@ -334965,7 +336408,7 @@
     "founded": "2010-05-06",
     "dissolved": "2014-01-13",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "leader": "Dr. Aye Maung",
     "headquarters": [
       "Sittwe"
@@ -335005,10 +336448,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4926010?oldid=2399958087",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Aye Maung · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390137907",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Arakan National Party in 2014."
+    ],
+    "founders": [
+      "Aye Maung",
+      "U Oo Hla Saw"
     ]
   },
   {
@@ -335242,7 +336694,7 @@
     "founded": "2020-03-24",
     "dissolved": "2025",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q105793928",
@@ -335281,10 +336733,18 @@
         "label": "French Wikipedia (CC BY-SA 4.0) · headquarters",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=224319461",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Mohamed Boucha · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391023213",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Oumarou Alma",
-    "headquarters": "Niamey"
+    "headquarters": "Niamey",
+    "founders": [
+      "Mohamed Boucha"
+    ]
   },
   {
     "id": "fr-rpr",
@@ -336167,7 +337627,7 @@
     "founded": "2002-03",
     "dissolved": "2009-08",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "leader": "Ricardo López Murphy",
     "headquarters": [
       "Buenos Aires"
@@ -336214,10 +337674,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q962693?oldid=2326375839",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · 2003 Argentine general election · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391359566",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Republican Proposal in 2009."
+    ],
+    "founders": [
+      "Ricardo López Murphy"
     ]
   },
   {
@@ -337151,7 +338619,7 @@
     "founded": "1991",
     "dissolved": "2003",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "headquarters": [
       "Kigali"
     ],
@@ -337178,8 +338646,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3326675?oldid=2538941994",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · Faustin Twagiramungu · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1347247504",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Faustin Twagiramungu"
   },
   {
     "id": "es-erc-catsi",
@@ -337672,7 +339146,7 @@
     "founded": "2003-09-14",
     "dissolved": "2005-06-05",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "founders": [
       "Sergey Glazyev",
       "Dmitry Rogozin",
@@ -337715,9 +339189,15 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q138817156?oldid=2549101400",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · A Just Russia · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392740595",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "leader": "Alexander Babakov"
   },
   {
     "id": "ro-romanian-national-unity-party",
@@ -338160,7 +339640,8 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "leader": "Viktor Anpilov"
   },
   {
     "id": "ee-russian-party-in-estonia",
@@ -338557,7 +340038,7 @@
     "founded": "2019-05-06",
     "dissolved": "2020-04-23",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "headquarters": [
       "Kathmandu"
     ],
@@ -338592,11 +340073,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q65067705?oldid=2419829126",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · People's Socialist Party, Nepal (2020) · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392189682",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into People's Socialist Party, Nepal in 2020."
-    ]
+    ],
+    "leader": "Baburam Bhattarai, Upendra Yadav"
   },
   {
     "id": "sm-sammarinese-communist-party",
@@ -338656,8 +340143,23 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1935264?oldid=2557643804",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Comunista Sanmarinense · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=161479841",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Komunistická strana San Marina · Wikipedia infobox",
+        "url": "https://cs.wikipedia.org/w/index.php?oldid=26253759",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Giuseppe Maiani",
+    "headquarters": [
+      "San Marino"
+    ],
+    "abbreviation": "PCS"
   },
   {
     "id": "sm-sammarinese-independent-democratic-socialist",
@@ -339384,7 +340886,7 @@
     "founded": "1997-08",
     "dissolved": "2006",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "founders": [
       "Biljana Plavšić"
     ],
@@ -339439,11 +340941,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7452875?oldid=2553024379",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · 2000 Bosnian parliamentary election · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390466237",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Democratic People's Alliance in 2006."
-    ]
+    ],
+    "leader": "Biljana Plavšić"
   },
   {
     "id": "me-serb-people-s-party",
@@ -339857,7 +341365,7 @@
     "manualSelectable": true,
     "dissolved": "2023",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-25",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q22232526",
@@ -339910,9 +341418,15 @@
         "label": "Chinese Wikipedia (CC BY-SA 4.0) · headquarters",
         "url": "https://zh.wikipedia.org/w/index.php?oldid=95682624",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "The Irrawaddy · 21 November 2023 · leader",
+        "url": "https://www.irrawaddy.com/?p=131013",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "headquarters": "Laukkai"
+    "headquarters": "Laukkai",
+    "leader": "Antony Su"
   },
   {
     "id": "ua-slavic-party",
@@ -343119,8 +344633,29 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q49750?oldid=2573242088",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Almanya Sosyalist Birlik Partisi · Wikipedia infobox",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38651357",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partito Socialista Unificato di Germania · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=153944361",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Parti socialiste unifié d'Allemagne · Wikipedia infobox",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=242516520",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "founders": [
+      "Walter Ulbricht",
+      "Wilhelm Pieck"
+    ],
+    "abbreviation": "SED",
+    "position": "far-left"
   },
   {
     "id": "gt-solidarity-action-movement",
@@ -347827,10 +349362,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2630934?oldid=2583207371",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Объединённая социалистическая партия Каталонии · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=147250533",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Initiative for Catalonia in 1997."
+    ],
+    "headquarters": [
+      "Barcelona"
     ]
   },
   {
@@ -349765,6 +351308,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q201478?oldid=2484443845",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Ενιαία Δημοκρατική Αριστερά · Wikipedia infobox",
+        "url": "https://el.wikipedia.org/w/index.php?oldid=11927164",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
@@ -349773,6 +351321,9 @@
     "aliasIds": [
       "candidate-64345d4b45474dc9571970d5",
       "ppdb-grEDA"
+    ],
+    "headquarters": [
+      "Athens"
     ]
   },
   {
@@ -350101,11 +351652,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q578424?oldid=2519336283",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Sinistra Unita (San Marino) · Wikipedia infobox",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=147798667",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Democratic Socialist Left in 2017."
-    ]
+    ],
+    "abbreviation": "SU"
   },
   {
     "id": "si-united-left",
@@ -354889,6 +356446,11 @@
         "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390690834",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikidata · identifier (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q6972219?oldid=2518979321",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
@@ -354898,7 +356460,8 @@
     "notes": "The party that later took this name has a separate record, National Democratic Front Party.",
     "transliteration": "Al-Jabha al-Wataniyya al-Dimuqratiyya",
     "distinctOrganization": true,
-    "organizationType": "Political coalition"
+    "organizationType": "Political coalition",
+    "qid": "Q6972219"
   },
   {
     "id": "is-pup",
@@ -355062,6 +356625,9 @@
     "notes": "It ended in the mid-1980s. The exact year is not established.",
     "headquarters": [
       "Reykjavík"
+    ],
+    "wikipedia": [
+      "https://is.wikipedia.org/wiki/Komm%C3%BAnistasamt%C3%B6kin"
     ]
   },
   {
@@ -355231,11 +356797,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1265773?oldid=2563738077",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Союз коммунистов Косова · Wikipedia infobox",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155523030",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Kosovo branch of the League of Communists of Yugoslavia."
-    ]
+    ],
+    "leader": "Miladin Popović"
   },
   {
     "id": "xk-omlk",
@@ -358384,6 +359956,11 @@
         "label": "Dutch Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
         "url": "https://nl.wikipedia.org/w/index.php?oldid=67944036",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido Comunista de Surinam · Wikipedia infobox",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=166241829",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
@@ -358391,7 +359968,8 @@
       "Its leader Bram Behr was killed in the December murders of 8 December 1982."
     ],
     "notes": "It had ended by the close of the Cold War. The English article also names 1981 as a founding year.",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "dissolved": "1990"
   },
   {
     "id": "sr-rvp",

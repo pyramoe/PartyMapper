@@ -6,6 +6,23 @@
 - **Removed**: labels of 36 organizations that a web search did not confirm, such as Conservatism for four Macau associations, and "Non-partisan" on four entries for assemblies without parties, because it is not an ideology. All are in [the list of removals](docs/ideology-removals.md).
 - **Kept**: labels of `vg-pu` and `bt-bhutan-national-party` that come from the Party Database (PPDB).
 - **Searched without a result**: small parties in Papua New Guinea, Solomon Islands, Saint Martin, Kenya, Gambia, Malawi and Mauritania, better-known parties with seats in Zambia, Kiribati, Vanuatu, Tunisia, Guinea, Lesotho and the Cook Islands, and most revolutionary groups known only from a list of members.
+
+## 2026-12-25 More data and logos for communist parties
+
+- **Scope**: 1,999 records in `data/` and `web/` whose name or ideology is communist, current and ended, in every country.
+- **Fields**: filled only where empty, from the infoboxes of Wikipedia in every language and from Wikidata, each with the version read. Leaders 206, headquarters 164, founders 87, abbreviations 36, positions 23, membership 22, dissolution years 11, founding years 9. Two alliances defined in code also got theirs in `web/alliance-details.js`.
+- **Values left out**: leaders who died or left long ago in groups that still exist, places that are only a country or "illegal", and names that contradict the group's history.
+- **Links**: 33 websites, each opened first, 21 Wikidata items and 24 sets of Wikipedia articles. Two wrong websites were removed (`mx-pos`, `cy-workers-democracy`).
+- **Logos**: 94 records. Every image was looked at. 32 of them are sections without a logo of their own that show the logo of their international, credited as such in `data/logo-index.json`. This was Claude's choice.
+- **Names**: `kz-qkp`, `kg-communist-party-of-kirghizia` and `ru-ovr` had the word "nativename" as their native name.
+- `COVERAGE.md` lists what is still missing.
+
+## 2026-12-25 Ended parties, third search
+
+- **Filled**: about 55 ended parties gained leaders or founders. Most come from other Wikipedia articles that mention the party, such as the biography of its leader, and each cites the revision used. The others come from newspapers, Human Rights Watch and Ukrainian and Dominican news sites.
+- **Logos**: 24 more. 21 are cropped from official ballot papers of Burkina Faso (2012), Mali and Niger (2009), shown by the [University of Florida](https://tsep.africa.ufl.edu/the-ballot/). They are small, between 40 and 160 pixels wide. Two Moroccan ones come from a dictionary of the Konrad Adenauer Foundation, and `ru-rodina-2003` shows its flag from Flags of the World.
+- **Duplicate removed**: `ne-peace-justice-progress` was the same party as `ne-pjp`, which now has the correct name, Peace, Justice, Progress, and its leader Salou Djibo.
+
 ## 2026-12-25 Significant parties outside NATO, the OECD and the EU
 
 - Filled empty fields of 529 parties: 271 founders, 195 leaders, 166 headquarters, 37 positions, 23 abbreviations, 12 websites, 7 founding dates and 1 end date.

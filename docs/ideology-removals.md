@@ -1646,7 +1646,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Patriotic Movement for the Republic | ne-mpr | Centrism, Social liberalism, Liberalism | None |
 | Movement for the Renaissance of Niger – Niya | ne-mrn-niya | Democracy, Liberalism | None |
 | Nigerien Rally for Democracy and Peace | ne-nigerien-rally-for-democracy-and-peace | Centrism | None |
-| Party for Justice and Progress | ne-pjp | Centrism, Youth politics | None |
+| Peace, Justice, Progress | ne-pjp | Centrism, Youth politics | None |
 | Democratic and Republican Renewal | ne-rdr | Centrism, Reformism | None |
 | Union for Democracy and the Republic | ne-udr | Social democracy, Socialism | None |
 | Union of Independent Nigeriens | ne-union-of-independent-nigeriens | Centrism | None |

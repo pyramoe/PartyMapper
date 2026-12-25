@@ -8,10 +8,10 @@ Written by `node scripts/ideology-review.mjs` from data checked on 2026-12-24. T
 | Recorded labels compared with the linked article or website, nothing to add | 4,561 |
 | Labels only from a current international membership | 8 |
 | Labels recorded and sourced earlier, not checked again in this review | 5,196 |
-| Linked pages read, no ideology stated | 975 |
+| Linked pages read, no ideology stated | 974 |
 | None left after labels without a source were removed | 826 |
 | No ideology and not researched yet | 1,986 |
-| Organizations in the catalog | 18,420 |
+| Organizations in the catalog | 18,419 |
 | With labels from a formal membership | 625 |
 | With labels from an informal tie, shared doctrine or organizational history | 59 |
 | With former ideologies | 332 |
@@ -170,7 +170,7 @@ IDs marked with an asterisk have linked pages that were read and state none.
 - **MZ**: mz-amusi, mz-front-of-patriotic-action, mz-independent-alliance-of-mozambique, mz-national-reconciliation-party, mz-national-unity-party, mz-nd, mz-party-of-freedom-and-solidarity, mz-pasomo, mz-pcn, mz-pdd, mz-people-s-party-of-mozambique, mz-united-front-of-mozambique
 - **NA**: na-adm, na-asoli, na-democratic-action-for-namas*, na-democratic-coalition-of-namibia*, na-democratic-party-of-namibia, na-napdo*, na-nappa, na-national-progressive-party, na-nefc, na-puc, na-rehoboth-volksparty, na-united-nama-independence-people-s-party*, na-united-namib-independence-party*, na-united-namibia-people-s-party*, na-united-people-s-movement, na-unp
 - **NC**: nc-cabp*, nc-freedom-and-peace-party, nc-new-dawn-party*, nc-new-party
-- **NE**: ne-afc*, ne-alliance-for-democracy-and-the-republic, ne-alliance-for-democratic-renewal, ne-alliance-of-movements-for-the-emergence*, ne-bna*, ne-cpr, ne-democratic-alternation-for-equity-in-nig, ne-democratic-movement-for-the-emergence*, ne-fdn*, ne-mpn, ne-mpr, ne-mrn-niya, ne-national-union-of-independents*, ne-nigerien-development-party, ne-nigerien-rally-for-democracy-and-peace, ne-org-1299, ne-peace-justice-progress*, ne-pine, ne-pjp, ne-rally-for-peace-and-progress*, ne-rally-of-nigerien-patriots*, ne-rdr, ne-republican-party-for-liberty-and-progress, ne-ucfa*, ne-udr, ne-union-of-independent-nigeriens
+- **NE**: ne-afc*, ne-alliance-for-democracy-and-the-republic, ne-alliance-for-democratic-renewal, ne-alliance-of-movements-for-the-emergence*, ne-bna*, ne-cpr, ne-democratic-alternation-for-equity-in-nig, ne-democratic-movement-for-the-emergence*, ne-fdn*, ne-mpn, ne-mpr, ne-mrn-niya, ne-national-union-of-independents*, ne-nigerien-development-party, ne-nigerien-rally-for-democracy-and-peace, ne-org-1299, ne-pine, ne-pjp, ne-rally-for-peace-and-progress*, ne-rally-of-nigerien-patriots*, ne-rdr, ne-republican-party-for-liberty-and-progress, ne-ucfa*, ne-udr, ne-union-of-independent-nigeriens
 - **NG**: ng-aap, ng-abp, ng-acpn, ng-adpm, ng-aga, ng-agap, ng-all-people-s-party*, ng-andp, ng-anp, ng-apa, ng-apda, ng-apn, ng-arp, ng-aun, ng-bnpp, ng-c4c, ng-cap, ng-cnp, ng-cop, ng-cpp, ng-dpc, ng-fjp, ng-gdpn, ng-gpp, ng-great-nigeria-people-s-party*, ng-hdp, ng-lm, ng-lpn, ng-maja, ng-mmn, ng-mpn, ng-mrdd, ng-nac, ng-nadeco*, ng-national-republican-convention*, ng-ncmp, ng-nd, ng-ndlp, ng-nepp, ng-nfd, ng-ngp, ng-nigeria-people-s-congress, ng-npm, ng-npn*, ng-npp*, ng-nppp, ng-nup, ng-pdc, ng-ppc, ng-ppp, ng-psp, ng-pt, ng-rap, ng-rbnp, ng-rp, ng-snc, ng-snp, ng-tib, ng-udp, ng-umbc*, ng-up, ng-upc, ng-upp, ng-wtpn, ng-ydp, ng-yes-electorates-solidarity
 - **NI**: ni-ac*, ni-adeco*, ni-au*, ni-mun*, ni-national-convergence*, ni-national-opposition-union*, ni-pamuc*, ni-pnd, ni-ppc*, ni-pr, ni-prd, ni-pronal*, ni-puca*, ni-uno*, ni-uno-96-alliance*, ni-yapti-tasba-masraka-raya-nani-movement-party
 - **NL**: nl-free-and-social-netherlands, nl-free-minded-party, nl-jong*, nl-mens*, nl-mp*, nl-progressive-integration-party, nl-ratelband-list, nl-ucf*, nl-vdw*
