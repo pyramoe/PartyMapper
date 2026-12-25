@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Further membership research, 25 December 2026
+
+Filled 39 previously blank active profiles in 21 countries, starting with parliamentary parties in democracies. Retained the latest figure located for each profile dated from 2021 onward. Sources include party accounts, annual reports, internal membership rolls and interviews in local languages. Existing counts and activity evidence are unchanged.
+
+PATT’s 2025 management report on page 8 and contribution table on page 5 agree on 705 membership cards. The introductory note in the latter document mistakenly repeats the euro amount as a member count. In Germany the party executive’s report identifies Die Linke’s internal caucuses separately from similarly named independent parties.
+
 ## Party database result count
 
 Searches and filters now label the number of matching parties in the header. The page range includes the full matching count. Browser checks cover pagination, empty results and reset.

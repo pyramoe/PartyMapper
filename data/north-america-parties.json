@@ -19327,6 +19327,11 @@
         "label": "United National Congress · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388971812",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Trinidad and Tobago Newsday · Kamla Persad-Bissessar, over 125,000 members",
+        "url": "https://newsday.co.tt/2025/03/23/unc-diego-martin-ne-executive-members-resign/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19345,7 +19350,12 @@
     "splitFrom": [
       "NAR"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 125000,
+      "date": "2025-03-23",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "tt-pnm",
@@ -28716,6 +28726,11 @@
         "label": "Christian Democratic Party (El Salvador) · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388983727",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Acción Ciudadana · enrolled affiliates on the 2023 internal party roll (padrón)",
+        "url": "https://accion-ciudadana.org/informes/-inforrme.el.salavdor.monitoreo-de-las-elecciones.internas-de-los-partidos-2023.-accion-ciudadana.-2023.pdf#page=33",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -28733,7 +28748,12 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "José Napoleón Duarte"
-    ]
+    ],
+    "membership": {
+      "count": 18555,
+      "date": "2023",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "sv-vamos",
@@ -28792,6 +28812,11 @@
         "label": "Vamos (El Salvador) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389031230",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Acción Ciudadana · enrolled affiliates on the 2023 internal party roll (padrón)",
+        "url": "https://accion-ciudadana.org/informes/-inforrme.el.salavdor.monitoreo-de-las-elecciones.internas-de-los-partidos-2023.-accion-ciudadana.-2023.pdf#page=39",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -28803,7 +28828,12 @@
     "headquarters": [
       "San Salvador"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 908,
+      "date": "2023",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "sv-fmln",
@@ -28856,6 +28886,11 @@
         "label": "Farabundo Martí National Liberation Front · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389054269",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · La Diáspora 503 · Manuel Flores, approximately 16,000 eligible affiliates on the internal register",
+        "url": "https://ladiaspora503.online/2026/07/27/video-manuel-flores-fmln-ratifica-formula-presidencial-y-rechaza-reeleccion/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -28880,7 +28915,12 @@
     "predecessors": [
       "Unified Revolutionary Directorate"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 16000,
+      "date": "2026-07",
+      "qualifier": "approximate"
+    }
   },
   {
     "id": "sv-gana",
@@ -29007,6 +29047,11 @@
         "url": "https://esnuestrotiempo.com/",
         "label": "Organization website",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Acción Ciudadana · enrolled affiliates on the 2023 internal party roll (padrón)",
+        "url": "https://accion-ciudadana.org/informes/-inforrme.el.salavdor.monitoreo-de-las-elecciones.internas-de-los-partidos-2023.-accion-ciudadana.-2023.pdf#page=35",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -29019,7 +29064,12 @@
       "San Salvador"
     ],
     "leaderAsOf": "2026-12-08",
-    "website": "https://esnuestrotiempo.com/"
+    "website": "https://esnuestrotiempo.com/",
+    "membership": {
+      "count": 702,
+      "date": "2023",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "sv-fs",

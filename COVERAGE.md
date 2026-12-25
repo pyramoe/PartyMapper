@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Further membership coverage, 25 December 2026
+
+The catalog now has figures for 1,108 of 8,476 active profiles and 1,163 across all statuses. This pass filled 22 profiles with national seats and one additional profile with regional seats. Of the 1,603 active profiles linked to national seats, 537 have figures and 1,066 remain blank.
+
+Of the 39 additions, 17 are approximate, 12 give lower bounds and three are marked as party claims. Source labels preserve both ends of the reported ranges for One Nation and Serbia’s SNS. Restricted internal election rolls count eligible members only. Turnout, recruitment targets and undated figures were excluded. The 2023 Salvadoran report reuses a 2018 figure for Nuevas Ideas, and the Swiss FDP’s published total includes supporters. Both profiles remain blank.
+
 ## Party database result count
 
 The matching party count includes all pages of the current search and filters. Other collections count records. Catalog coverage and evidence are unchanged.
