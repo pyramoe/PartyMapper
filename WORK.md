@@ -1,5 +1,20 @@
 # PartyMapper work log
 
+## 2026-12-25 Integration of #52 and #53
+
+- Preserved both Italian logo entries (`it-dp` and `it-ds`) and both sets of research notes. Regenerated the catalog coverage and ideology review after the two duplicate party records became supplements.
+- A full North American rebuild now keeps the 178 records maintained outside the generator. Gauche socialiste remains a supplement to `ca-qs-gs`. The generator takes a replacement only when its verification date is newer and keeps the existing activity status because the generator defaults to active.
+- Regression tests compare the rebuilt catalog with all 668 stored records and exercise an update with an older source and election result.
+
+## 2026-12-25 NATO, OECD and EU countries
+
+- **Scope**: every party, alliance and caucus of the 46 countries in NATO, the OECD or the EU, except the communist parties, which are filled separately. Ideologies were not changed.
+- Added **6,613 election results** to 1,624 party records from the election tables of their Wikipedia articles. The tables for Ireland in 2016, Canada in 1900, 1917 and 1940, and Mexico in 2024 could not be read reliably and were left out.
+- **Fields**: about 740 leaders, 610 headquarters, 390 founder lists, 310 positions, 250 websites, 780 more exact founding dates and 280 end dates. They come from Wikipedia in about 50 languages, Wikidata and the parties' own websites, and each names its source. A website was added only after it was opened and showed the party. Party leaders carry the date they were checked.
+- Of the **60 parties now marked as ended**, 39 were previously active, 19 uncertain and two unverified. 232 headquarters were street addresses, country names or template text. Prince Edward Island's Island Party and Colombia's Fair and Free Party were each listed twice.
+- **Logos**: 118 more, each looked at before adding. Posters, portraits, flags and other parties' logos were rejected.
+- **Scripts**: `scripts/build-north-america.mjs` and `scripts/keep-details.mjs` keep researched fields when the catalogs are rebuilt.
+
 ## 2026-12-25 Ideology review, eighth part
 
 - **New sources**: 37 organizations got sourced labels, from their own sites, programmes, news, encyclopedias and party studies. They include Left communism for four small groups, Dalit interests for `in-hams`, Self-determination for `in-aip`, and Secularism and Decentralization for `sd-srf` and `sd-slm-tc`, which signed the charter of the Sudan Founding Alliance.
