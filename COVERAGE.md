@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Independent party rows outside election sorting, 25 December 2026
+
+German picker checks cover nested election results and flat Name, Frequently used and Membership lists. Latest contact uses the same flat rendering path when available. No catalog changes.
+
 ## Membership sources and remaining gaps, 25 December 2026
 
 Of 1,603 active profiles linked to seats in current national chambers, 515 now have membership figures and 1,088 remain blank. This pass added 42 national and six additional regional parliamentary profiles. Overall, 1,069 of 8,476 active profiles have counts, with 1,124 across all statuses.

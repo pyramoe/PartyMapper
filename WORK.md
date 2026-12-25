@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Independent party rows outside election sorting, 25 December 2026
+
+Only Election result groups parties under hosts. Name, Membership, Frequently used and Latest contact sort individual rows. Searching in these views includes only matching records.
+
 ## Membership sources for parliamentary parties, 25 December 2026
 
 Prioritized active parliamentary parties in democracies and added the latest post-2020 membership figure found for 70 previously blank profiles across 23 countries. Checked the dates of the counts in the original language, including the distinction between all members and dues payers in Finland and the 2018 chart in Luxembourg’s 2023 fact sheet. Excluded the latter. Moldova’s public register supplied ten dated party declarations. Paraguay’s election authority and local reporting document the affiliation rolls.

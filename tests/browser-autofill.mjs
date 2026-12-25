@@ -180,12 +180,17 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
   const { lookup } = appCatalog();
   await click('#map-canvas [data-territory="DE"]');
   if (!await query('select[name="sort"]')) await click('.pm-filter-toggle');
+  const hasHierarchy = () => run(() => ({
+    nested: Boolean(document.querySelector('.pm-party-results .is-part')),
+    foldable: Boolean(document.querySelector('[data-fold]:not([hidden])')),
+  }));
   for (const sort of ['strength', 'name', 'frequent']) {
     await change('select[name="sort"]', sort);
     const ids = await run(() => {
       window.drawWholeList();
       return [...document.querySelectorAll('[data-party-choice]')].map(choice => choice.dataset.partyChoice);
     });
+    assert.deepEqual(await hasHierarchy(), { nested: sort === 'strength', foldable: sort === 'strength' }, sort);
     const tiers = ids.map(id => profileRank(lookup(id)).tier);
     assert.deepEqual([...new Set(tiers.filter(tier => tier < 4))], [0, 1, 2, 3], sort);
     assert.deepEqual(tiers, [...tiers].sort((a, b) => a - b), sort);
@@ -196,6 +201,7 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
     return [...document.querySelectorAll('[data-party-choice]')].map(choice =>
       [choice.dataset.partyChoice, choice.querySelector('.is-membership')?.textContent]);
   });
+  assert.deepEqual(await hasHierarchy(), { nested: false, foldable: false }, 'membership');
   const counts = membershipRows.map(([id]) => lookup(id).membership?.count ?? -1);
   assert.ok(counts[0] > 0 && counts.at(-1) === -1);
   assert.deepEqual(counts, [...counts].sort((a, b) => b - a));

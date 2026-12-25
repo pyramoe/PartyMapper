@@ -1270,12 +1270,13 @@ export function createPartyPanel(root, actions) {
   }
 
   function refreshList() {
+    const byElection = filters.sort === "strength";
     const byMembership = filters.sort === "membership";
     const eligible = allEligible();
     const everyone = new Map(state.parties.map((party) => [party.id, party]));
     const ranked = eligible.filter(searchMatches);
     const matches = new Set(ranked);
-    if (filters.query && !byMembership) {
+    if (filters.query && byElection) {
       // Finding a party also offers its parts, folded unless they match themselves.
       const found = new Set(ranked.map((party) => party.id));
       const insideFound = (party, seen = new Set()) => hostsOf(party).some((id) => {
@@ -1337,7 +1338,7 @@ export function createPartyPanel(root, actions) {
     const compare = (a, b) => {
       const tierDiff = listTier(a) - listTier(b);
       if (tierDiff) return tierDiff;
-      if (filters.sort === "strength") {
+      if (byElection) {
         const controlDiff = divided ? controlRank(a, role(a)) - controlRank(b, role(b)) : 0;
         if (controlDiff) return controlDiff;
         // In autocracies, absolute monarchies, or non-parliamentary regimes where the ruling movement/family
@@ -1372,15 +1373,13 @@ export function createPartyPanel(root, actions) {
       if (contacts) return contacts.get(b.id).localeCompare(contacts.get(a.id)) || fallback(a, b);
       return partyOrder(a, b);
     };
-    // Filters never move a party: a part whose own party is filtered out keeps the
-    // place that its family has in the whole list.
-    const orderKey = [databaseOpen, filters.databaseCountry, filters.sort, filters.scope].join();
-    if (byMembership) {
-      // Compare individual counts across tiers, independently of hosts and alliances.
-      ranked.sort(fallback);
+    if (!byElection) {
+      ranked.sort(byMembership ? fallback : compare);
     } else {
+      // Keep each party's election position even when its host is filtered out.
+      const orderKey = [databaseOpen, filters.databaseCountry, filters.sort, filters.scope].join();
       if (fullOrder?.state !== state || fullOrder.key !== orderKey) {
-        const whole = nestParties([...eligible].sort(compare), (id) => everyone.get(id), filters.sort !== "name", listTier);
+        const whole = nestParties([...eligible].sort(compare), (id) => everyone.get(id), true, listTier);
         fullOrder = { state, key: orderKey, spots: new Map(whole.map(({ party }, index) => [party, index])) };
       }
       ranked.sort((a, b) => fullOrder.spots.get(a) - fullOrder.spots.get(b));
@@ -1400,9 +1399,9 @@ export function createPartyPanel(root, actions) {
       return;
     }
     const selected = !databaseOpen && (state.selectedId || state.inheritedId);
-    let nested = byMembership ? ranked.map(party => ({ party, depth: 0 }))
+    let nested = !byElection ? ranked.map(party => ({ party, depth: 0 }))
       : nestParties(ranked, (id) => everyone.get(id), false, listTier);
-    if (filters.query && !byMembership) {
+    if (filters.query && byElection) {
       // The party that was typed in full comes first, not below long families that also match.
       const query = normalizeSearch(filters.query), families = [];
       for (const row of nested) {
