@@ -1,74 +1,94 @@
 # PartyMapper
 
-PartyMapper is an offline-first worldwide editor for creating, comparing, and exporting political party maps. It covers **238 countries and territories**, **361 regional subdivisions**, and **57 optional layers** for overlapping parliaments such as the Sámi Parliaments, Serbia's national minority councils and India's autonomous district councils. The combined catalog includes **18,000+ parties and organizations**, including historical records and borderless international organizations. More than **10,000** have displayable local artwork. The rest show initials.
+[Open PartyMapper](https://partymapper.pyramoe.com) · [Run locally](#run-locally) · [Editor guide](docs/editor.md) · [Export and restore](docs/exports-and-backups.md) · [Party database](docs/party-database.md) · [Development](docs/development.md)
 
-[Open PartyMapper](https://partymapper.pyramoe.com) · [Geographic coverage](docs/geography.md) · [Party data coverage](COVERAGE.md) · [Work log](WORK.md)
+PartyMapper is a single-user editor for political party maps. Start with a blank map, fill it from the bundled evidence, or build a scenario by hand. You can give a country a default party, make exceptions for individual regions, compare two scenarios, and export the result as an image, a table, or an editable map.
 
-## What you can map today
+**Your work lives in the browser profile and site address you use.** The hosted editor needs no account. A local installation runs offline after setup. If you plan to switch browsers, move between the hosted and local editors, or clear site data, use **Export map → Back up all maps** first.
 
-- **World** covers sovereign states, autonomous regions, microstates, dependencies, and disputed or separate-ballot territories across Europe, the Americas, Africa, Asia, and Oceania.
-- **Europe** includes all European countries, microstates, dependencies, and regional subdivisions in 24 of them, from Germany's 16 states and Spain's 17 communities to Czechia's 14 regions.
-- **North America** includes Canada's 13 provinces and territories, the United States (50 states + DC), Mexico (3 areas), Caribbean countries and dependencies, and Central America (including Belize, Costa Rica, and Panama), plus Greenland.
-- **Latin America** focuses on South America, Central America, Mexico, and the Caribbean, with 15 areas in Argentina and two in Bolivia.
-- **Africa, Asia, and Oceania** appear in the World view. India (36 states and union territories), Ethiopia, Australia, Iran, the Philippines, Pakistan, Japan and 16 other countries there have subdivisions. [See the territory inventory and coverage boundaries](docs/geography.md).
+## Make your first map
 
-Party records include native and English names, aliases and former names, colors and border-fitted logos, ideological tags, canonical European and international affiliations (`ABBR / Full Name`), election results, legislative seats, government or opposition roles, and documented bilateral relationships. Single-identity multinational parties (such as Volt Europa, MERA25/DiEM25, Hizb ut-Tahrir, A-APRP, ICC, EDE, the International Paneuropean Union, NMR, and cross-border UK/Irish/French/Middle Eastern branches) merge contiguously across national borders with unified logos and colors, while worldwide borderless organizations (`country: "INT"`, `worldwide: true`) can be selected in any territory worldwide. [See how records are sourced and reviewed](docs/data-maintenance.md).
+Try a national choice with one regional exception. This example illustrates how the editor handles selections. It makes no claim about an election result.
 
-## Make a map
+1. Open [the editor](https://partymapper.pyramoe.com) and choose **Europe** under **Map region**. Use **+** beside **Saved maps** to start a new map if you already have one.
+2. Select **Germany**. Choose **National** in the selection panel and search for `SPD`. Pick *Sozialdemokratische Partei Deutschlands*.
+3. Choose **Bavaria** in the region menu or use **Pick a region on the map**. Pick `CSU`, *Christlich-Soziale Union in Bayern*.
+4. Switch **Map detail** to **Regional**. Bavaria has its own choice. The other 15 German states inherit Germany's choice. Choose **Remove override** in Bavaria to see the national choice return, then use **Undo** to bring back the exception.
+5. Rename the map and wait for **Saved locally**. Choose **Export map → Save map JSON** for an editable copy. Choose **Download PNG** for an image with the default PNG format selected.
 
-On phones and smaller tablets, use **Map**, **Territories**, and **Parties** to switch panels. Choose **Find a territory** to search, then tap a party to return to the map. **Sort & filter** opens more options, and **Clear filters** restores the list. Saved maps and map regions are under **Territories**. Open **More → Help** for a guide, or press **?** on a keyboard.
+On a phone, use **Map**, **Territories**, and **Parties** to switch panels. **Find a territory** opens search. On a keyboard, **Ctrl+K** or **⌘K** opens global search and **?** opens Help. The [editor guide](docs/editor.md) covers touch controls, shortcuts, filters and common surprises.
 
-On a blank map, **Preview auto-fill** turns on review before you choose a rule. **Clear map** asks for confirmation because it removes picks and territory styles in every region of the current map. Use **Undo** to reverse it.
+Want to try the same map without entering the picks? Copy the [sample map JSON](docs/exports-and-backups.md#file-format-examples) into a file named `germany.json` and choose **Export map → Import JSON**. Importing a single map adds a copy to **Saved maps**.
 
-Press **Ctrl+K** (or choose the search box at the top) to jump to a country, region, party or action.
+### Start with a rule instead
 
-1. Pick **World**, **Europe**, **North America**, **Latin America**, **Africa**, **Asia**, **Oceania**, or **MENA**. Use **Map detail** to show countries, all supported subdivisions, or subdivisions for individual countries.
-2. Click the map or search for a country or region. In National mode, select a country and click **Pick a region on the map**, then click an outlined region and choose its party. You can also use the region dropdown. Click **National** to return to the country's default. Removing a regional override restores the national pick. Separate ballots have their own selections. Search the party list by name or abbreviation, or filter by ideology, affiliation, position, or role.
-3. Use **Auto-fill** to populate territories worldwide by size, government or opposition role, EP group, international affiliation, ideology, political position, founding period, or color family. **Stats** summarizes the current map, and **Games** tests what you know about parties.
-4. Adjust labels, colors, the legend, and logo display in **Map settings**. Adjacent areas with matching or contiguous multinational parties can share a label and logo, and regional overrides are retained when you switch modes.
-5. Use **Export map** for SVG, PNG, JPEG, WebP, or PDF (presets through 8K). Export map JSON to back up or move an editable map, or export the selected parties as CSV or JSON.
+On a blank map, **Who governs**, **Largest parties**, **Main opposition** and **Oldest parties** fill unpicked territories in the current view. For a look at the proposed choices first, choose **Preview auto-fill**. Review the list and choose **Apply changes** or **Back**. A bulk fill takes one **Undo**.
 
-In **Find a territory**, type a name or code such as `ES-CT`. Press Enter to open the exact match or first result. Use the arrow keys to browse results and Escape to return to the search field.
+For a comparison, duplicate the map, open **Auto-fill** and turn off **Only fill unpicked territories** before applying a second rule. **Compare** can highlight differences or copy individual selections. **Clear map** removes picks and territory styles across all views of the current map, including places you cannot currently see.
 
-In **Auto-fill**, **Governing group** includes nonparty authorities and factions. **Largest party or group** uses parliamentary seats where meaningful and otherwise falls back to the governing group. See [coverage and exceptions](COVERAGE.md). To preview the result, check **Review changes before applying** to see each proposed selection. **Back** discards the preview. **Apply changes** keeps the displayed choices, including random picks. Undo reverses the whole fill in one step.
+## Choose a workflow
 
-Check **Only parties with seats in parliament** to leave out parties without national seats under any rule. Territories without such a party stay unpicked. **Largest coalition partner**, **Smallest in parliament** and the most left-wing and right-wing rules also leave a territory unpicked when its data has no clear answer, such as a parliament with one party.
+| I want to… | Start here |
+| --- | --- |
+| Fill a blank map with governing groups, then make changes | [Ready-made maps, preview and paint](docs/editor.md#fill-many-territories) |
+| Show separate ballots, regional parties or an overlapping parliament | [Geography and selections](docs/editor.md#choose-the-area-you-mean) |
+| Compare scenarios without disturbing my original | [Duplicate and compare](docs/editor.md#compare-two-scenarios) |
+| Change colors, fit logos, add a legend or play a timeline | [Presentation and statistics](docs/editor.md#style-and-examine-the-map) |
+| Find a record, compare membership counts or check a source | [Party database and worked examples](docs/party-database.md) |
+| Inspect a coalition, caucus, legislature or majority | [Parliament and linked organizations](docs/party-database.md#explore-a-parliament) |
+| Add a custom party or correct a profile locally | [Local changes](docs/party-database.md#make-local-changes) |
+| Share an image, spreadsheet, map link or backup | [Choose an export](docs/exports-and-backups.md#choose-an-export) |
+| Recover a deleted map or diagnose a failed save | [Recovery checklist](docs/exports-and-backups.md#recover-your-work) |
+| Change the code, refresh data or run tests | [Developer guide](docs/development.md) and [data maintenance](docs/data-maintenance.md) |
 
-To start quickly, choose **Who governs**, **Largest parties**, **Main opposition** or **Oldest parties** under **Start with a ready-made map**. They fill only unpicked territories. To apply a rule one territory at a time, check **Paint: apply only where I click** in **Auto-fill**, choose the rule, then click the map. Press Escape to stop.
+## What the map covers
 
-Colour the map by **Party**, **EP group**, **Spectrum**, government **Role** or founding **Era**. **Role** also marks groups that hold territory in a civil war, such as the RSF in Sudan. Except in Party mode, a key shows how many territories fall in each group. Click a group to highlight it on screen; highlights are never exported. Right-click a territory to highlight every area held by its party.
+The bundled [geography](data/geography.json) has **238 country-level entries**, **361 nested region shapes** and **57 optional parliamentary layers**. The editor combines **over 18,000 parties and organizations**, with local artwork for **over 10,000**. Initials can stand in for missing artwork. Historical parties, joint lists, international organizations and groups inside other parties all contribute to the total.
 
-To watch the map fill up in the order its parties were founded, choose **Era** or open **Stats**, then **Play timeline**. Drag the slider to stop at a year.
+| Map region | What to expect |
+| --- | --- |
+| World | All country-level entries, including dependencies, microstates and separate political jurisdictions |
+| Europe | European territories and shared transcontinental entries. This view also offers **EP group** colors. |
+| North America | Canada, the United States, Mexico, Greenland, Central America and Caribbean territories |
+| Latin America | South America, Mexico, Central America and the Caribbean |
+| Africa | African territories, including Réunion, Mayotte and Saint Helena |
+| Asia | Asian territories and shared entries including Turkey, Russia and the South Caucasus |
+| Oceania | Australia, New Zealand and Pacific islands and dependencies |
+| MENA | The Middle East and North Africa, with the wider area defined in the [geography guide](docs/geography.md) |
 
-**Games** has four games. They never change your map, and scores stay in your browser.
+Views overlap. Changing the view preserves picks elsewhere. **Map detail** controls subdivision display independently. Regional boundaries follow differences in party availability, separate ballots and self-government, so some areas combine several administrative units. The [territory inventory](docs/geography.md#current-inventory) explains exceptions and the sources behind the shapes.
 
-- **Mystery party**: one party a day, the same for everyone on the same version. Each of eight guesses gives clues about country, position, founding year, seats and ideologies, and sharpens the logo. **Copy result** makes a summary that does not reveal the party.
-- **Logo quiz**: name the party from its logo.
-- **Older or newer**: say whether a party was founded before or after another.
-- **Find the country**: place ten parties on an empty map of the current map region. Close guesses earn points too.
+### Read the evidence behind the map
 
-**Compare** lists the differences between this map and another saved map. You can copy the other map's picks into your unpicked territories or highlight the differences.
+A party's presence in the catalog, eligibility for manual selection and eligibility for auto-fill are separate decisions. For instance, a historical party may be available for a scenario. A recorded zero seats and a missing seat count have different meanings. A founding-year timeline uses the parties you selected, even when those choices would be historically implausible together.
 
-**Parliament** opens the legislature of the selected territory. **Seats** charts every seat and adds up a coalition against the majority. **Members** lists each person's party, parliamentary group and caucuses. **Organizations** shows the caucuses, factions and allied groups linked to each party. Member lists cover a limited set of chambers; see [coverage](COVERAGE.md).
-
-Named maps, custom parties, and party overrides are saved in IndexedDB for the browser profile and site address you use. The hosted version requires no account. **Copy map link** shares the map configuration on the current site address. Use map JSON to transfer maps with custom party records or between the hosted site and your local copy.
-
-If saving fails, use **Retry save** in the footer. For a backup of the current map, choose **Export map → Save map JSON** before closing the tab. After deleting a map, use **Restore** under Saved maps to recover it and its undo history. Only the most recent deletion can be restored, and only until the tab closes or reloads.
-
-**Export map** can also back up all saved maps and custom parties to one file. Import a map or a backup by dropping the file on the window. Restoring a backup adds its maps and never replaces the ones you have.
-
-Choose **Export map → Territories CSV** for a row per area in the current map region and detail level. The file includes unpicked territories and retains unknown party IDs as `unresolved`. The two selected-party downloads list unique known parties across the entire saved map.
+Open **Party database** to inspect records and **Parliament** for available chamber data. Check the source, jurisdiction and date of each figure before comparing parties. The [coverage history](COVERAGE.md) records evidence and unresolved gaps. The [database guide](docs/party-database.md#understand-the-counts) explains why the editor, catalog report and importer can give different totals.
 
 ## Run locally
 
-Install Node.js 22 or later. On Windows, run `setup.bat` once and then `start.bat`. On other platforms, or from a terminal on Windows:
+Use Node.js **22 or later** with npm. From a terminal, clone the repository or open an existing checkout. On Windows, `setup.bat` installs the locked dependencies and `start.bat` starts the server. In a terminal on any supported platform, run these commands from the project directory.
 
 ```sh
 npm ci --ignore-scripts
 npm start
 ```
 
-Open [127.0.0.1:4173](http://127.0.0.1:4173). The server binds to loopback and serves the editor, geography, catalogs, and logo files from disk. After setup, ordinary use works completely offline.
+Open [http://127.0.0.1:4173](http://127.0.0.1:4173). Leave the terminal running while you edit. Wait for **Saved locally** before closing the tab. Stop the server with **Ctrl+C**. Subsequent sessions only need `npm start`.
+
+The server listens on `127.0.0.1` and reads the editor, geography, catalog and logos from disk. Installation may need internet access. Ordinary local editing uses the bundled data. Opening external source links and fetching new evidence require a connection. See [local setup and troubleshooting](docs/development.md#local-development) for a different port, startup errors and workspace location.
+
+## Share or back up a map
+
+| Choose | What travels |
+| --- | --- |
+| **Copy map link** | The map configuration and party IDs at the current site address. A local loopback link points to the recipient's own computer. |
+| **Save map JSON** | One editable map and its selected party records. The receiving editor uses its existing records for known IDs. |
+| **Back up all maps** | All maps, favorites, custom parties and local party edits. Use this before migrating a workspace. |
+| **Image or PDF** | PNG, SVG, JPEG, WebP or a one-page raster PDF, with presets up to 8K |
+| **Territories in this view** | CSV, JSON or Markdown with a row per displayed area, optionally skipping unpicked areas |
+| **Selected parties across the map** | CSV or JSON with one record per known selected party across the whole saved map |
+
+Reopen map JSON or a backup with **Export map → Import JSON**, or drop the file onto the editor. A territory table or party list is for analysis. To reproduce a map later, keep its map JSON too. Read the [file formats and restoration rules](docs/exports-and-backups.md) before merging two workspaces.
 
 ## Build and verify
 
@@ -78,39 +98,33 @@ npm run test:browser
 npm run build:pages
 ```
 
-`npm run test:browser` runs eight suites together, followed by the organization checks across three Chromium pages. It checks the editor workflow with remote requests blocked. Set `PARTYMAPPER_BROWSER` if Chromium is installed at a custom path. In restricted environments, set the test-only `PARTYMAPPER_TEST_NO_SANDBOX=1` if Chromium stalls during startup.
-
-Cloudflare Pages builds with `npm run build:pages` and serves `dist/`. The bundle includes the frontend, runtime catalogs, referenced logos, and static response headers. Verified repository changes are pushed to GitHub's `main` branch for deployment.
+The Node tests cover the catalog, geography, saved maps, evidence, data import and rendering logic. The browser suites use Chromium with remote requests blocked. Set `PARTYMAPPER_BROWSER` to the executable if needed. The Pages build recreates `dist/` with the static editor, runtime datasets, referenced artwork and response headers. The [developer guide](docs/development.md) maps features to code, lists focused tests and explains browser diagnostics and release checks.
 
 ## Maintaining the party catalog
 
-The editor ships with its data. You can start it without running an import. To reconcile the main catalog with the snapshots already on disk, preview the changes first.
+The editor already ships with its data. Run an import only when maintaining the catalog. Preview local reconciliation before writing.
 
 ```sh
 npm run update:parties -- --dry-run
 ```
 
-The preview writes nothing. It reports additions, updates, removals and warnings, and checks that every existing ID and alias still resolves to the same party in a fresh workspace. On Windows, `update-parties.bat --dry-run` does the same check.
+On Windows, `update-parties.bat --dry-run` runs the same check. The preview writes nothing. It checks existing saved IDs and aliases against the assembled catalog and summarizes changes and warnings. Review the [rebuild procedure](docs/data-maintenance.md#rebuild-the-main-catalog) before running `npm run update:parties`.
 
-Run `npm run update:parties` to write the changes. Inspect the [change summary](data/IMPORT-CHANGELOG.md), [warnings and IDs](data/import-report.json) and the Git diff before running the verification commands above. Both import modes work offline. Fetching new source material is a separate maintenance step.
-
-Published records keep their identity, activity status and manual corrections, including historical or banned parties. A new source listing alone cannot establish activity. The importer writes its own [coverage tables](data/IMPORT-COVERAGE.md). Keep research notes, unresolved gaps and licensing evidence in [COVERAGE.md](COVERAGE.md), and record the work in [WORK.md](WORK.md). See the [rebuild procedure and troubleshooting guide](docs/data-maintenance.md#rebuild-the-main-catalog) for details.
+Published profiles keep reviewed corrections, including deliberately removed fields. Historical and restricted records retain their IDs. Acquiring a new source row alone cannot verify activity. The importer writes [its own tables](data/IMPORT-COVERAGE.md). Record research decisions and remaining gaps separately in [COVERAGE.md](COVERAGE.md) and [WORK.md](WORK.md).
 
 ## Data documentation
 
-| Document | What it covers |
+| Topic | Guides, evidence and reports |
 | --- | --- |
-| [Data maintenance](docs/data-maintenance.md) | Runtime catalogs, rebuilds, source evidence, transnational grouping, and adding coverage |
-| [Geography](docs/geography.md) | Worldwide territory inventory, separate-ballot territories, subdivisions, and boundary sources |
-| [Coverage report](COVERAGE.md) | Snapshot counts, review and licensing gaps, and reconciliation |
-| [Import coverage](data/IMPORT-COVERAGE.md) and [source reconciliation](data/SOURCE-RECONCILIATION.md) | Generated counts, source observations and candidate outcomes for the main import |
-| [Wikidata](docs/wikidata.md) and [reference sources](docs/references.md) | Optional online acquisition and local caches |
-| [Groups that hold territory](docs/territorial-control.md) | Armed groups that control areas outside the government, with sources |
-| [Parliamentary representation](docs/parliament.md) | Chamber counts, election results, and government roles |
-| [PPDB dissolution review](docs/ppdb-dissolved-review.md) | Verdicts on parties that PPDB lists as dissolved |
-| [Communist organization activity review](docs/organization-activity-review.md) | Findings for organizations previously marked uncertain |
-| [Logos](docs/logos.md) | Attribution, local files, SVG sanitization, map treatments, and fallbacks |
+| Data files and identity | [Maintenance procedure](docs/data-maintenance.md) · [Worldwide catalog report](data/catalog-coverage.json) · [Coverage history](COVERAGE.md) |
+| Last written import | [Changes](data/IMPORT-CHANGELOG.md) · [Coverage](data/IMPORT-COVERAGE.md) · [Warnings and hashes](data/import-report.json) · [Reconciliation](data/SOURCE-RECONCILIATION.md) |
+| Geography and control | [Boundaries and special cases](docs/geography.md) · [Groups that hold territory](docs/territorial-control.md) · [Belize research](docs/belize.md) |
+| Elections, seats and alliances | [Parliament](docs/parliament.md) · [Coalitions](docs/coalitions.md) · [Joint lists](docs/joint-lists.md) · [Election source gaps](docs/election-source-gaps.md) · [Leading party gaps](docs/leading-party-gaps.md) |
+| Activity and restrictions | [Historical organizations](docs/historical-organizations.md) · [Banned parties](docs/banned-parties.md) · [Restrictions](docs/party-restrictions.md) · [Activity review](docs/organization-activity-review.md) · [Profile gaps](docs/organization-profile-gaps.md) |
+| Ideology | [Review queue](docs/ideology-review.md) · [Removed labels](docs/ideology-removals.md) · [Evidence rules](docs/data-maintenance.md#other-data-updates) |
+| Source acquisition | [Wikidata](docs/wikidata.md) · [Reference sources](docs/references.md) · [PPDB fields](docs/ppdb-fields.json) · [PPDB coverage](docs/ppdb-coverage.csv) · [Dissolution review](docs/ppdb-dissolved-review.md) |
+| Artwork | [Logo guide](docs/logos.md) · [Attribution index](data/logo-index.json) · [PPDB artwork gaps](docs/ppdb-missing-artwork.csv) |
 
 ## License
 
-PartyMapper is developed by Moaaz Saadsson and licensed under [GNU AGPL-3.0-or-later](LICENSE). Third-party boundary data, party artwork, and reference datasets have their own terms. See the [geography sources](docs/geography.md), [coverage report](COVERAGE.md), and [logo attribution index](data/logo-index.json) for details.
+PartyMapper is developed by Moaaz Saadsson and licensed under [GNU AGPL-3.0-or-later](LICENSE). Boundary data, party artwork and reference datasets have their own terms. See the [geography sources](docs/geography.md#sources-and-regeneration), [logo attribution index](data/logo-index.json), [reference notes](docs/references.md) and [coverage history](COVERAGE.md) for attribution and outstanding reuse questions.

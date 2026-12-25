@@ -2,6 +2,8 @@
 
 The editor reads versioned data from the repository. Network acquisition is an explicit maintenance step. Opening the editor locally, editing a map, and rebuilding the main party snapshot work offline.
 
+For a correction visible only in your own browser, use [Manage parties](party-database.md#make-local-changes) and [back up the workspace](exports-and-backups.md#move-or-restore-a-workspace). The procedures below change project files. See [the developer guide](development.md#follow-a-record-from-disk-to-the-map) for the order in which the editor assembles those files.
+
 ## Files the editor uses
 
 | Input | Purpose |
@@ -19,7 +21,7 @@ The editor reads versioned data from the repository. Network acquisition is an e
 | [`data/parliaments.json`](../data/parliaments.json), [`data/affiliates.json`](../data/affiliates.json), [`data/affiliate-parties.json`](../data/affiliate-parties.json) and [`data/legislators.json`](../data/legislators.json) | Seat charts, organizations, their party records and member lists |
 | [`data/logo-index.json`](../data/logo-index.json) and `data/logos/` | Local artwork, variants, and source and license information |
 
-The browser merges these inputs with local custom parties and overrides in [`web/state.js`](../web/state.js) (`mergeCatalog`). Records marked `distinctOrganization: true` are never collapsed by shared `nativeName` or Wikidata `qid` (used, for example, for the five organizationally independent Bordigist International Communist Parties). Borderless international organizations marked `worldwide: true` (or `country: "INT"`) are selectable in any territory worldwide. Contiguous cross-border rendering for single-identity multinational parties is controlled by `transnationalId` and [`web/transnational.js`](../web/transnational.js). IndexedDB stores the user's workspace independently from the bundled data.
+The browser merges these inputs with local custom parties and overrides in [`web/state.js`](../web/state.js) (`mergeCatalog`). Records marked `distinctOrganization: true` are never collapsed by shared `nativeName` or Wikidata `qid` (used, for example, for the five organizationally independent Bordigist International Communist Parties). Borderless international organizations marked `worldwide: true` (or `country: "INT"`) are available for manual selection across ordinary territories subject to status and any `excludedCountries`. Assembly picks require explicit eligibility. Contiguous cross-border rendering for single-identity multinational parties is controlled by `transnationalId` and [`web/transnational.js`](../web/transnational.js). IndexedDB stores the user's workspace independently from the bundled data.
 
 ## Rebuild the main catalog
 
@@ -93,9 +95,21 @@ Strictly local parties, regional branches of a national party and earlier names 
 
 A result from a state, provincial or other regional election needs `scope: "regional"`. Without it, the party list takes that election for the newest national one.
 
+## Document a correction
+
+1. Locate the party by stable ID in the [database](party-database.md). Compare the assembled profile with the original input, supplementary records, redirects and any local edits. When a figure comes from the chamber data, follow the [reviewed parliamentary inputs](parliament.md#seat-charts-organizations-and-legislators).
+2. Record the source URL and the date or revision supporting the specific claim. A retrieval date, election date and activity check can all be different. For a measurement such as membership, preserve the reporting period, units, estimates and any lower bounds. Keep a branch's figures separate from national totals.
+3. Keep prior evidence and record what changed and why. Use the existing identity for a name change. For separate organizations that shared a name, check their histories and regional scope before considering a merge. Verify old IDs against representative saved maps, including regional picks.
+4. Update the report for the affected data. The main importer covers a limited set of files. Run `node scripts/catalog-coverage.mjs` for combined catalog gaps. For changes to ideology evidence, also inspect the [ideology review](ideology-review.md) and its source records. Check generated diffs for unintended edits.
+5. Add a dated note to [COVERAGE.md](../COVERAGE.md) with the affected group, evidence, remaining uncertainty and count definitions. Record implementation and checks in [WORK.md](../WORK.md). Preserve earlier findings so readers can trace how the evidence changed.
+
 ## Adding a territory or region
 
-1. Choose stable ISO alpha-2 and ISO 3166-2 identifiers where available. Document any local convention and whether a separately elected territory can inherit a parent assignment. Update the [geography builder](../scripts/build-geography.mjs) and review the generated boundaries in the relevant views.
+Before adding a country, check for parties that contest only part of it. If any exist, define the smallest useful set of subdivisions in [the geography builder](../scripts/build-geography.mjs). Merge areas with identical party availability where possible. Assign every strictly regional party its exact `regions` codes. An empty list means nationwide coverage.
+
+Use the [assembly definitions](../web/assemblies.js) for parliaments that overlap ordinary territory. Keep their picks independent of the national and regional selections. See [geographic conventions](geography.md#overlapping-parliaments) for examples.
+
+1. Choose stable ISO alpha-2 and ISO 3166-2 identifiers where available. Document any local convention and whether a separately elected territory can inherit a parent assignment. Follow [the regeneration steps](geography.md#sources-and-regeneration) to rebuild `data/geography.json` and review the boundaries in each relevant view.
 2. Add party records with their jurisdiction and regional eligibility. Preserve native names, useful aliases, and party identities. Record sources and dates for activity, results, membership, and roles as applicable.
 3. Add a local flag and verify the rendering at ordinary zoom. Where logo artwork is available, retain the source, attribution, and license evidence in the index. The editor uses an abbreviation fallback for missing artwork.
 4. Check territory selection and the party picker in the relevant modes, including regional overrides, and run `npm test`, `npm run test:browser`, and `npm run build:pages`. Record additions and open gaps in [coverage](../COVERAGE.md) and the [work log](../WORK.md).

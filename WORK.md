@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-25 Documentation guide and worked examples
+
+Expanded the [README](README.md) with a first map, local setup, a guide to all eight geographic views and an index of the research files. Added guides for [editing](docs/editor.md), [exports and recovery](docs/exports-and-backups.md), [the party database](docs/party-database.md) and [development](docs/development.md).
+
+The Germany and Bavaria example connects a national default and a regional exception to their saved IDs, territory rows and selected-party records. Documented how backup conflicts are resolved, why catalog totals differ and which data operations write files. Corrected the new-map border default and clarified the Europe-only color mode. No application or data changes are part of this documentation update.
+
 ## Party list ties, 25 December 2026
 
 Ranked party lists break ties by reported membership, largest first, before profile score and name. Alphabetical sorting and family grouping stay unchanged.
