@@ -599,7 +599,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Beginning Party | eg-beginning | Egyptian nationalism, Nationalism | Centrism |
 | Egyptian Alliance Party | eg-eap | Egyptian nationalism, Nationalism | None |
 | Egypt Development Party | eg-edp-tanmeya | Developmental centrism, Centrism, Egyptian nationalism, Nationalism | None |
-| Equality and Development Party | eg-eqdev | Reformism, Social democracy, Socialism | None |
+| Equality and Development Party | eg-eqdev | Reformism, Social democracy, Socialism | Liberalism |
 | Egypt Renaissance Party | eg-erp-nahda | Reformism, Egyptian nationalism, Nationalism | None |
 | Egyptian Will Party | eg-ewp | Egyptian nationalism, Militarism, Nationalism | None |
 | Free Egyptian Building Party | eg-febp | Egyptian nationalism, Conservatism, Nationalism | None |
@@ -927,7 +927,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Consortium of Political Parties | ht-consortium | Big tent | None |
 | Committed to Development | ht-ede | Conservatism, Liberal conservatism | None |
 | Forward | ht-en-avant | Centrism, Reformism, Liberalism | None |
-| Alternative League for Haitian Progress and Empowerment | ht-lapeh | Centrism, Reformism | None |
+| Alternative League for Haitian Progress and Empowerment | ht-lapeh | Centrism, Reformism | Liberal conservatism, Conservatism |
 | Movement for the Transformation and Valorization of Haiti | ht-mtv | Reformism, Liberalism | None |
 | PONT Political Platform | ht-pont | Centrism | None |
 | National Union for Integrity and Reconciliation | ht-unir | Centrism, Anti-corruption | None |
@@ -1352,7 +1352,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Social Centre Party | ma-pcs | Centrism, Social liberalism, Liberalism | None |
 | Democratic Independence Party | ma-pdi | Conservatism | Nationalism |
 | Environment and Sustainable Development Party | ma-pedd | Green politics | Environmentalism |
-| National Democratic Party | ma-pnd | Conservatism, Monarchism | None |
+| National Democratic Party | ma-pnd | Conservatism, Monarchism | Liberalism |
 | New Democrats Party | ma-pnd-new | Reformism | Social liberalism, Liberalism |
 | Reform and Development Party | ma-prd | Conservatism | Reformism |
 | Unity and Democracy Party | ma-pud | Centrism | Nationalism |
@@ -1883,7 +1883,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 
 | Organization | ID | Removed | Kept |
 |---|---|---|---|
-| Unified Democratic Forces | rw-fdu | Democracy, Human rights | None |
+| Unified Democratic Forces | rw-fdu | Democracy, Human rights | Grassroots democracy, Egalitarianism, Green politics, Anti-racism, Anti-fascism, Anti-authoritarianism, Environmentalism |
 | Rwanda National Congress | rw-rnc | Democracy | None |
 | Democratic Union of the Rwandan People | rw-udpr | Democracy | None |
 
@@ -2226,7 +2226,7 @@ Written by `node scripts/ideology-review.mjs` from `removed` in `data/ideology-r
 | Third Alternative | tn-third-alt | Centrism, Liberalism | None |
 | Tunisian Movement for Freedom and Dignity | tn-tmfd | Liberalism, Human rights | None |
 | Tunisian National Front | tn-tnf | Tunisian nationalism, Nationalism | None |
-| Voice of the People of Tunisia | tn-vpt | Populism, Centrism | None |
+| Voice of the People of Tunisia | tn-vpt | Populism, Centrism | Arab nationalism, Nationalism |
 
 ## TO
 

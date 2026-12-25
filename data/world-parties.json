@@ -6788,7 +6788,8 @@
     "qid": "Q85791207",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Organise_Aotearoa"
-    ]
+    ],
+    "website": "https://organiseaotearoa.nz/"
   },
   {
     "id": "nz-cpa",
@@ -9494,6 +9495,11 @@
         "label": "Japanese Communist Party (Left Faction) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389005864",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "日本共産党（左派） · Wikipedia (ja, CC BY-SA 4.0) · headquarters",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111443882",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -9502,6 +9508,9 @@
     "qid": "Q8191703",
     "splitFrom": [
       "Japanese Communist Party"
+    ],
+    "headquarters": [
+      "Shimonoseki"
     ]
   },
   {
@@ -10620,7 +10629,10 @@
     "membership": {
       "count": 286627,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "손영구"
+    ]
   },
   {
     "id": "kr-gpk",
@@ -10723,7 +10735,11 @@
     "membership": {
       "count": 8153,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "이현주",
+      "하승수"
+    ]
   },
   {
     "id": "kr-minsaeng",
@@ -11119,7 +11135,16 @@
     "membership": {
       "count": 7887,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "김은주",
+      "윤서연",
+      "이지원",
+      "원소유",
+      "장지유",
+      "김진아",
+      "이성숙"
+    ]
   },
   {
     "id": "kr-dlp",
@@ -11334,7 +11359,10 @@
     "membership": {
       "count": 19182,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "정광택"
+    ]
   },
   {
     "id": "kr-lp",
@@ -11514,7 +11542,10 @@
     "membership": {
       "count": 9871,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "한명희"
+    ]
   },
   {
     "id": "kr-ws",
@@ -12912,6 +12943,11 @@
         "label": "Trees Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390203619",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "樹黨 · Wikipedia (zh, CC BY-SA 4.0) · leader",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=96156578",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -12925,7 +12961,9 @@
     "colorSource": "Wikipedia · Trees Party",
     "headquarters": [
       "Taipei"
-    ]
+    ],
+    "leader": "潘翰疆",
+    "leaderAsOf": "2026-12-19"
   },
   {
     "id": "tw-sdp",
@@ -12961,6 +12999,11 @@
         "label": "Social Democratic Party (Taiwan) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389027633",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "社會民主黨 (臺灣) · Wikipedia (zh, CC BY-SA 4.0) · founders",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=96049840",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -12976,7 +13019,17 @@
     "headquarters": [
       "Taipei"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "范雲",
+      "陳尚志",
+      "葉大華",
+      "張正",
+      "伍維婷",
+      "呂欣潔",
+      "江俊宜",
+      "嚴婉玲"
+    ]
   },
   {
     "id": "tw-lp",
@@ -13128,12 +13181,20 @@
       {
         "label": "Wikipedia",
         "url": "https://zh.wikipedia.org/wiki/%E5%B7%A6%E7%BF%BC%E8%81%AF%E7%9B%9F_(%E8%87%BA%E7%81%A3)"
+      },
+      {
+        "label": "左翼聯盟 (臺灣) · Wikipedia (zh, CC BY-SA 4.0) · headquarters",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=95571999",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q60995813"
+    "qid": "Q60995813",
+    "headquarters": [
+      "Taipei"
+    ]
   },
   {
     "id": "tw-wp",
@@ -13161,13 +13222,21 @@
         "label": "Party website · identity and contact",
         "url": "https://www.taiwan-labor-party.org.tw/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "台灣工黨 · Wikipedia (zh, CC BY-SA 4.0) · headquarters",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=95815919",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q18577524",
-    "website": "https://www.taiwan-labor-party.org.tw/"
+    "website": "https://www.taiwan-labor-party.org.tw/",
+    "headquarters": [
+      "Taipei"
+    ]
   },
   {
     "id": "tw-tpcp",
@@ -19236,6 +19305,11 @@
         "label": "Revolutionary Left Movement (Chile) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978442",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Movimiento de Izquierda Revolucionaria (Chile) · Wikipedia (es, CC BY-SA 4.0) · headquarters",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176715374",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19251,7 +19325,10 @@
     "founders": [
       "Miguel Enríquez"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Santiago"
+    ]
   },
   {
     "id": "cl-pcr",
@@ -20153,7 +20230,10 @@
     "membership": {
       "count": 46209,
       "date": "2022"
-    }
+    },
+    "headquarters": [
+      "Buenos Aires"
+    ]
   },
   {
     "id": "ar-ne",
@@ -20206,7 +20286,10 @@
     "membership": {
       "count": 31862,
       "date": "2021"
-    }
+    },
+    "headquarters": [
+      "Buenos Aires"
+    ]
   },
   {
     "id": "ar-mpn",
@@ -20846,6 +20929,11 @@
         "label": "Union of the Democratic Centre (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978796",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.ucede.org/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20860,7 +20948,8 @@
     "headquarters": [
       "Buenos Aires"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "website": "https://www.ucede.org/"
   },
   {
     "id": "ar-pdc",
@@ -26942,7 +27031,10 @@
     "membership": {
       "count": 54956,
       "date": "2026"
-    }
+    },
+    "headquarters": [
+      "Brasília"
+    ]
   },
   {
     "id": "br-up",
@@ -28528,7 +28620,9 @@
     "founders": [
       "Daniel Mendoza"
     ],
-    "website": "https://movimientoamigo.com/"
+    "website": "https://movimientoamigo.com/",
+    "leader": "Jouber Antonio Azúa Alvia",
+    "leaderAsOf": "2026-12-04"
   },
   {
     "id": "ec-mover",
@@ -28703,6 +28797,9 @@
     },
     "headquarters": [
       "Quito"
+    ],
+    "founders": [
+      "Arturo Moreno Encalada"
     ]
   },
   {
@@ -30033,12 +30130,22 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Partido_Popular_Tekojoja"
+      },
+      {
+        "label": "Partido Popular Tekojoja · Wikipedia (es, CC BY-SA 4.0) · headquarters",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176206180",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q16886947"
+    "qid": "Q16886947",
+    "headquarters": [
+      "Asunción"
+    ],
+    "leader": "Sixto Pereira Galeano",
+    "leaderAsOf": "2026-11-08"
   },
   {
     "id": "py-pmas",
@@ -30220,7 +30327,9 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q5574275",
-    "website": "https://convergenciapopular.blogspot.com/"
+    "website": "https://convergenciapopular.blogspot.com/",
+    "leader": "Juani Casuriaga",
+    "leaderAsOf": "2026-09-15"
   },
   {
     "id": "py-ppp",
@@ -35357,7 +35466,9 @@
     ],
     "headquarters": [
       "Caracas"
-    ]
+    ],
+    "leader": "Gilberto Giménez Prieto",
+    "leaderAsOf": "2026-12-15"
   },
   {
     "id": "ve-apc",
@@ -35472,6 +35583,11 @@
         "label": "Authentic Renewal Organization · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391059702",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Organización Renovadora Auténtica · Wikipedia (es, CC BY-SA 4.0) · leader",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176708478",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -35485,7 +35601,9 @@
     "founders": [
       "Godofredo Marín",
       "Carlos Mendez"
-    ]
+    ],
+    "leader": "Roque Luis Reyes",
+    "leaderAsOf": "2026-12-12"
   },
   {
     "id": "ve-upv",
@@ -35927,11 +36045,18 @@
         "label": "IDU · full member",
         "url": "https://idu.org/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Encuentro Ciudadano · Wikipedia (es, CC BY-SA 4.0) · leader",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176140844",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Delsa Solórzano",
+    "leaderAsOf": "2026-11-04"
   },
   {
     "id": "ve-conv",
@@ -36024,6 +36149,11 @@
         "label": "Wikidata (CC0) · website, aliases · founded",
         "url": "https://www.wikidata.org/wiki/Q6025217?oldid=2216158818",
         "retrievedAt": "2026-12-17T13:41:38.457Z"
+      },
+      {
+        "label": "Movimiento por Venezuela · Wikipedia (es, CC BY-SA 4.0) · headquarters",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175827144",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -36033,6 +36163,9 @@
     "aliases": [
       "Clear Accounts",
       "Venezuelan Progressive Movement"
+    ],
+    "headquarters": [
+      "Caracas"
     ]
   },
   {
@@ -36688,7 +36821,10 @@
     "membership": {
       "count": 30161,
       "date": "2021"
-    }
+    },
+    "headquarters": [
+      "Buenos Aires"
+    ]
   },
   {
     "id": "ar-fg",
@@ -36977,7 +37113,10 @@
     "membership": {
       "count": 31327,
       "date": "2025"
-    }
+    },
+    "headquarters": [
+      "Buenos Aires"
+    ]
   },
   {
     "id": "ar-gen",
@@ -37153,6 +37292,11 @@
         "label": "Party of Culture, Education and Labour · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030601",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido de la Cultura, la Educación y el Trabajo · Wikipedia (es, CC BY-SA 4.0) · headquarters",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176445995",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -37163,7 +37307,10 @@
     "splitFrom": [
       "Justicialist Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Buenos Aires"
+    ]
   },
   {
     "id": "ar-fe",
@@ -37279,7 +37426,10 @@
     "membership": {
       "count": 1693,
       "date": "2025"
-    }
+    },
+    "headquarters": [
+      "Buenos Aires"
+    ]
   },
   {
     "id": "ar-cf",
@@ -37455,7 +37605,10 @@
     "membership": {
       "count": 23150,
       "date": "2021"
-    }
+    },
+    "headquarters": [
+      "Buenos Aires"
+    ]
   },
   {
     "id": "ar-erf",
@@ -38262,6 +38415,11 @@
         "label": "Front of Hope 2021 · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030712",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Frente de la Esperanza 2021 · Wikipedia (es, CC BY-SA 4.0) · headquarters",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176457152",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -38275,6 +38433,9 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Fernando Olivera"
+    ],
+    "headquarters": [
+      "Lima"
     ]
   },
   {
@@ -39235,11 +39396,19 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q6046713?oldid=2113773072"
+      },
+      {
+        "label": "Nueva Visión para mi País · Wikipedia (es, CC BY-SA 4.0) · headquarters",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=169264333",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "headquarters": [
+      "Caracas"
+    ]
   },
   {
     "id": "ve-ge",
@@ -39320,12 +39489,19 @@
         "label": "Wikidata (CC0) · website",
         "url": "https://www.wikidata.org/wiki/Q5793752?oldid=2113773041",
         "retrievedAt": "2026-12-17T13:41:38.469Z"
+      },
+      {
+        "label": "Cuentas Claras · Wikipedia (es, CC BY-SA 4.0) · leader",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174795883",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "website": "http://www.cuentasclarasvenezuela.org/"
+    "website": "http://www.cuentasclarasvenezuela.org/",
+    "leader": "Enzo Scarano",
+    "leaderAsOf": "2026-08-10"
   },
   {
     "id": "ve-vbr",
@@ -40350,7 +40526,10 @@
     "membership": {
       "count": 5773,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "최인식"
+    ]
   },
   {
     "id": "kr-kp",
@@ -40432,7 +40611,10 @@
     "membership": {
       "count": 5363,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "정재복"
+    ]
   },
   {
     "id": "kr-pu",
@@ -40499,7 +40681,10 @@
     "membership": {
       "count": 9717,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "신재훈"
+    ]
   },
   {
     "id": "kr-fi",
@@ -40634,7 +40819,10 @@
     "membership": {
       "count": 6711,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "윤홍식"
+    ]
   },
   {
     "id": "kr-odp22",
@@ -40972,7 +41160,10 @@
     "membership": {
       "count": 5799,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "이석인"
+    ]
   },
   {
     "id": "kr-elders",
@@ -41021,7 +41212,10 @@
     "membership": {
       "count": 7098,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "김호일"
+    ]
   },
   {
     "id": "kr-ppp2",
@@ -41368,6 +41562,11 @@
         "label": "Patriot Alliance Association · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392699715",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "中華愛國同心會 · Wikipedia (zh, CC BY-SA 4.0) · founders",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=93740211",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -41377,7 +41576,10 @@
     "headquarters": [
       "Taipei"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "founders": [
+      "周慶峻"
+    ]
   },
   {
     "id": "tw-peasant",
@@ -45468,6 +45670,11 @@
         "label": "Berkarya Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1382372227",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partai Berkarya · Wikipedia (id, CC BY-SA 4.0) · founders",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30268473",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -45479,7 +45686,10 @@
     "headquarters": [
       "Jakarta"
     ],
-    "leaderAsOf": "2026-10-28"
+    "leaderAsOf": "2026-10-28",
+    "founders": [
+      "Tommy Soeharto"
+    ]
   },
   {
     "id": "id-pkp",
@@ -45559,7 +45769,12 @@
     "membership": {
       "count": 563521,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "Edi Sudrajat",
+      "Try Sutrisno",
+      "Hayono Isman"
+    ]
   },
   {
     "id": "id-kpo-prp",
@@ -45662,7 +45877,15 @@
         "type": "wikipedia",
         "url": "https://id.wikipedia.org/wiki/Partai_Kebangkitan_Dharma_Indonesia",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Partai Kebangkitan Dharma Indonesia · Wikipedia (id, CC BY-SA 4.0) · headquarters",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=27933636",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Jakarta"
     ]
   },
   {
@@ -45746,8 +45969,18 @@
         "type": "wikipedia",
         "url": "https://id.wikipedia.org/wiki/Partai_Swara_Rakyat_Indonesia",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Partai Swara Rakyat Indonesia · Wikipedia (id, CC BY-SA 4.0) · headquarters",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30318116",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "headquarters": [
+      "Jakarta"
+    ],
+    "leader": "M. Jusuf Rizal",
+    "leaderAsOf": "2026-12-13"
   },
   {
     "id": "id-pbi",
@@ -45806,8 +46039,18 @@
         "type": "wikipedia",
         "url": "https://id.wikipedia.org/wiki/Partai_Reformasi",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Partai Reformasi · Wikipedia (id, CC BY-SA 4.0) · headquarters",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=29392484",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "headquarters": [
+      "Jakarta"
+    ],
+    "leader": "Syamsahril Kamal",
+    "leaderAsOf": "2026-06-27"
   },
   {
     "id": "id-ppb",
@@ -45840,7 +46083,15 @@
         "type": "wikipedia",
         "url": "https://id.wikipedia.org/wiki/Partai_Pemersatu_Bangsa",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Partai Pemersatu Bangsa · Wikipedia (id, CC BY-SA 4.0) · headquarters",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=26588367",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Jakarta"
     ]
   },
   {
@@ -46239,7 +46490,15 @@
         "type": "wikipedia",
         "url": "https://id.wikipedia.org/wiki/Partai_Damai_Sejahtera_Pembaharuan",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Partai Damai Sejahtera Pembaharuan · Wikipedia (id, CC BY-SA 4.0) · headquarters",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30007458",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Jakarta"
     ]
   },
   {
@@ -46388,7 +46647,15 @@
         "type": "wikipedia",
         "url": "https://id.wikipedia.org/wiki/Partai_Kongres",
         "label": "Wikipedia"
+      },
+      {
+        "label": "Partai Kongres · Wikipedia (id, CC BY-SA 4.0) · headquarters",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=29845092",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Jakarta"
     ]
   },
   {
@@ -46569,7 +46836,15 @@
         "label": "Wikidata (CC0) · aliases",
         "url": "https://www.wikidata.org/wiki/Q137803778?oldid=2479584174",
         "retrievedAt": "2026-12-17T13:43:55.111Z"
+      },
+      {
+        "label": "Partai Gerakan Mandiri Bangsa · Wikipedia (id, CC BY-SA 4.0) · headquarters",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30257406",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Jakarta"
     ]
   },
   {
@@ -46613,13 +46888,24 @@
         "label": "Membership · Partai Gerakan Rakyat · Wikipedia (CC BY-SA)",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30355518",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Gerakan Rakyat · national meeting and party formation, 18 January 2026",
+        "url": "https://gerakanrakyat.org/2026/01/18/gerakan-rakyat-resmi-mendirikan-partai-sahrin-hamid-ditetapkan-sebagai-ketua-umum/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "website": "https://partaigerakanrakyat.org/",
     "membership": {
       "count": 35378,
       "date": "2026"
-    }
+    },
+    "headquarters": [
+      "Jakarta"
+    ],
+    "leader": "Sahrin Hamid",
+    "leaderAsOf": "2026-12-23",
+    "verifiedAt": "2026-01-18"
   },
   {
     "id": "pg-gruf",
@@ -52062,6 +52348,11 @@
         "url": "https://www.wikidata.org/wiki/Q3366423?oldid=2028989243",
         "label": "Wikidata (CC0) · P112",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia · 2025 Tongan general election",
+        "url": "https://en.wikipedia.org/wiki/2025_Tongan_general_election",
+        "checkedAt": "2026-12-25"
       }
     ],
     "results": [
@@ -52083,7 +52374,8 @@
     ],
     "founders": [
       "ʻAkilisi Pohiva"
-    ]
+    ],
+    "verifiedAt": "2025-11-20"
   },
   {
     "id": "to-tpp",
@@ -57411,6 +57703,11 @@
         "label": "Nationalist Democratic Assembly · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979478",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "جمعية التجمع القومي الديمقراطي · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=78673051",
+        "checkedAt": "2026-12-25"
       }
     ],
     "colorSource": "Wikipedia · Nationalist Democratic Assembly",
@@ -57418,7 +57715,10 @@
     "headquarters": [
       "Zinj"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "حسن علي"
+    ]
   },
   {
     "id": "bh-nlfb",
@@ -64377,6 +64677,11 @@
         "label": "Malaysian Indian Muslim Congress · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392820942",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Kongres India Muslim Malaysia · Wikipedia (ms, CC BY-SA 4.0) · founders",
+        "url": "https://ms.wikipedia.org/w/index.php?oldid=6724161",
+        "checkedAt": "2026-12-25"
       }
     ],
     "colorSource": "Wikipedia · Malaysian Indian Muslim Congress",
@@ -64384,7 +64689,10 @@
     "headquarters": [
       "Kuala Lumpur"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "founders": [
+      "Badrul Zaman"
+    ]
   },
   {
     "id": "my-putra",
@@ -68151,6 +68459,11 @@
         "label": "Hugpong ng Pagbabago · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392697075",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "COMELEC · Davao City candidates by political party, 12 May 2025",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_R11/DAVAODELSUR_DAVAOCITY.pdf#page=2",
+        "checkedAt": "2026-12-25"
       }
     ],
     "colorSource": "Wikipedia · Hugpong ng Pagbabago",
@@ -68162,7 +68475,8 @@
       "count": 2,
       "date": "2025"
     },
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "verifiedAt": "2025-05-12"
   },
   {
     "id": "ph-buhay",
@@ -68479,6 +68793,11 @@
         "label": "Membership · สำนักงานคณะกรรมการการเลือกตั้ง (ECT) · กล้าธรรม",
         "url": "https://party.ect.go.th/party-info/121",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://klathamparty.com/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-25"
       }
     ],
     "qid": "Q131747756",
@@ -68491,7 +68810,8 @@
     "membership": {
       "count": 211689,
       "date": "2026-11"
-    }
+    },
+    "website": "https://klathamparty.com/"
   },
   {
     "id": "th-pprp",
@@ -69344,7 +69664,10 @@
     "membership": {
       "count": 10336,
       "date": "2026-11"
-    }
+    },
+    "headquarters": [
+      "Bangkok"
+    ]
   },
   {
     "id": "th-nop",
@@ -69590,7 +69913,10 @@
     "membership": {
       "count": 8853,
       "date": "2026-11"
-    }
+    },
+    "headquarters": [
+      "Lam Narai"
+    ]
   },
   {
     "id": "th-ppp",
@@ -70175,12 +70501,21 @@
         "label": "Membership · สำนักงานคณะกรรมการการเลือกตั้ง (ECT) · ชาติไทยพัฒนา",
         "url": "https://party.ect.go.th/party-info/12",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "พรรคชาติไทยพัฒนา · Wikipedia (th, CC BY-SA 4.0) · headquarters",
+        "url": "https://th.wikipedia.org/w/index.php?oldid=13471616",
+        "checkedAt": "2026-12-25"
       }
     ],
     "membership": {
       "count": 11003,
       "date": "2026-11"
-    }
+    },
+    "headquarters": [
+      "Bangkok"
+    ],
+    "verifiedAt": "2026-12-25"
   },
   {
     "id": "th-cp",
@@ -70243,7 +70578,11 @@
     "membership": {
       "count": 10136,
       "date": "2026-11"
-    }
+    },
+    "verifiedAt": "2026-12-25",
+    "headquarters": [
+      "Nakhon Ratchasima"
+    ]
   },
   {
     "id": "th-fair",
@@ -70290,7 +70629,11 @@
     "membership": {
       "count": 10129,
       "date": "2026-11"
-    }
+    },
+    "verifiedAt": "2026-12-25",
+    "headquarters": [
+      "Bangkok"
+    ]
   },
   {
     "id": "th-ttp",
@@ -70395,7 +70738,8 @@
     "membership": {
       "count": 12678,
       "date": "2026-11"
-    }
+    },
+    "verifiedAt": "2026-12-25"
   },
   {
     "id": "th-tpp",
@@ -70439,7 +70783,8 @@
     "membership": {
       "count": 10030,
       "date": "2026-11"
-    }
+    },
+    "verifiedAt": "2026-12-25"
   },
   {
     "id": "th-tcit",
@@ -70507,7 +70852,8 @@
     "membership": {
       "count": 22595,
       "date": "2026-11"
-    }
+    },
+    "verifiedAt": "2026-12-25"
   },
   {
     "id": "th-acp",
@@ -70556,6 +70902,16 @@
         "label": "Action Coalition Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389027071",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://act-party.org/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Election Commission of Thailand · รวมพลัง · party directory",
+        "url": "https://party.ect.go.th/party-info/70",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Danuch Tanterdtid",
@@ -70574,7 +70930,9 @@
     "predecessors": [
       "People's Democratic Reform Committee"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "website": "https://act-party.org/",
+    "verifiedAt": "2026-12-25"
   },
   {
     "id": "th-tkm",
@@ -70621,6 +70979,11 @@
         "label": "Thai Kao Mai Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028426",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Election Commission of Thailand · ไทยก้าวใหม่ · party directory",
+        "url": "https://party.ect.go.th/party-info/33",
+        "checkedAt": "2026-12-25"
       }
     ],
     "colorSource": "Wikipedia · Thai Kao Mai Party",
@@ -70632,7 +70995,8 @@
       "count": 11351,
       "date": "2025"
     },
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "verifiedAt": "2026-12-25"
   },
   {
     "id": "th-comm",
@@ -72371,6 +72735,11 @@
         "label": "Membership · SACP message to COSATU via International Communist Press",
         "url": "https://www.icp.org.tr/index.php/news/south-african-communist-party-approaches-400000-members",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "SAnews · elected municipal councillors, 2026",
+        "url": "https://www.sanews.gov.za/south-africa/iec-gazettes-names-councillors-elected-2026-local-government-polls",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Blade Nzimande (chairperson)",
@@ -72385,7 +72754,8 @@
       "count": 400000,
       "date": "2026-10",
       "qualifier": "approximate"
-    }
+    },
+    "verifiedAt": "2026-11-04"
   },
   {
     "id": "za-hope4sa",
@@ -79471,7 +79841,8 @@
     "membership": {
       "count": 11710,
       "date": "2026-11"
-    }
+    },
+    "verifiedAt": "2026-12-25"
   },
   {
     "id": "za-abc",
@@ -82089,9 +82460,17 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q12203324?oldid=2271683094"
+      },
+      {
+        "label": "تنظيم التصحيح الشعبي الناصري · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104732",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "colorSource": "Wikipedia · Nasserist Reform Organisation"
+    "colorSource": "Wikipedia · Nasserist Reform Organisation",
+    "headquarters": [
+      "Sanaa"
+    ]
   },
   {
     "id": "ye-dnp",
@@ -82148,7 +82527,19 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q12186391?oldid=2528582755",
         "retrievedAt": "2026-12-17T13:41:49.665Z"
+      },
+      {
+        "label": "الحزب الناصري الديمقراطي · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=78636885",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Sanaa"
+    ],
+    "founders": [
+      "ياسين عبده سعيد",
+      "عيسى محمد سيف"
     ]
   },
   {
@@ -82352,13 +82743,21 @@
         "label": "Union of Popular Forces · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035179",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "اتحاد القوى الشعبية (اليمن) · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77968969",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Abdussalam Razzaz (general secretary)",
     "headquarters": [
       "Sana'a"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "إبراهيم بن علي الوزير"
+    ]
   },
   {
     "id": "ye-haqq",
@@ -84244,6 +84643,11 @@
         "url": "https://www.iec.jo/index.php/ar/party-registry/political",
         "label": "Jordan Independent Election Commission · registered political parties",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "حزب الوحدة الشعبية الديمقراطي الأردني · Wikipedia (ar, CC BY-SA 4.0) · leader",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=76705169",
+        "checkedAt": "2026-12-25"
       }
     ],
     "colorSource": "Wikipedia · Jordanian Democratic Popular Unity Party",
@@ -84253,7 +84657,9 @@
     "splitFrom": [
       "PFLP"
     ],
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-25",
+    "leader": "سعيد ذياب",
+    "leaderAsOf": "2026-09-24"
   },
   {
     "id": "jo-jsdp",
@@ -86308,7 +86714,15 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Palestinian_Popular_Struggle_Front_(1991)"
+      },
+      {
+        "label": "جبهة النضال الشعبي الفلسطيني (1991) · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=76571715",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Damascus"
     ]
   },
   {
@@ -86914,6 +87328,11 @@
         "label": "Palestinian Freedom Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388999473",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "حركة الأحرار الفلسطينية · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=78636458",
+        "checkedAt": "2026-12-25"
       }
     ],
     "website": "http://www.alahrar.ps",
@@ -86921,7 +87340,13 @@
     "splitFrom": [
       "Fatah"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Gaza City"
+    ],
+    "founders": [
+      "خالد أبو هلال"
+    ]
   },
   {
     "id": "ps-pmm",
@@ -86957,7 +87382,15 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Palestinian_Mujahideen_Movement"
+      },
+      {
+        "label": "كتائب المجاهدين · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=76287100",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Gaza City"
     ]
   },
   {
@@ -87637,12 +88070,20 @@
         "label": "Wikipedia · National Wisdom Movement, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026466",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "تيار الحكمة الوطني · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77105075",
+        "checkedAt": "2026-12-25"
       }
     ],
     "colorSource": "Wikipedia · National Wisdom Movement",
     "leader": "Ammar al-Hakim",
     "founders": [
       "Ammar al-Hakim"
+    ],
+    "headquarters": [
+      "Baghdad"
     ]
   },
   {
@@ -89288,11 +89729,21 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q47487622?oldid=1876746480",
         "retrievedAt": "2026-12-17T13:43:59.410Z"
+      },
+      {
+        "label": "ائتلاف النصر · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77642770",
+        "checkedAt": "2026-12-25"
       }
     ],
     "headquarters": [
       "Baghdad"
-    ]
+    ],
+    "founders": [
+      "حيدر العبادي"
+    ],
+    "leader": "حيدر العبادي",
+    "leaderAsOf": "2026-11-18"
   },
   {
     "id": "iq-wataniya",
@@ -89422,6 +89873,11 @@
         "label": "Iraqi Islamic Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388976758",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "الحزب الإسلامي العراقي · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77105125",
+        "checkedAt": "2026-12-25"
       }
     ],
     "colorSource": "Wikipedia · Iraqi Islamic Party",
@@ -89429,6 +89885,9 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Baghdad"
+    ],
+    "founders": [
+      "نعمان عبد الرزاق السامرائي"
     ]
   },
   {
@@ -89485,10 +89944,18 @@
         "label": "Islamic Virtue Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388988049",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "حزب الفضيلة الإسلامي العراقي · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=78085222",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Ammar Tu'ma Abd-Abbas",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "محمد اليعقوبي"
+    ]
   },
   {
     "id": "iq-kdp",
@@ -94205,13 +94672,22 @@
         "label": "Azm Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026888",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "تيار العزم · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77105151",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Najib Mikati",
     "headquarters": [
       "Tripoli"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "نجيب ميقاتي",
+      "طه ميقاتي"
+    ]
   },
   {
     "id": "lb-sabaa",
@@ -98879,7 +99355,15 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q109258237?oldid=2409702022"
+      },
+      {
+        "label": "حركة رجال الكرامة · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=78085276",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "As-Suwayda"
     ]
   },
   {
@@ -99427,10 +99911,18 @@
         "label": "Iraqi Constitutional Monarchy · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390593622",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "الحركة الملكية الدستورية العراقية · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77105123",
+        "checkedAt": "2026-12-25"
       }
     ],
     "headquarters": [
       "Baghdad"
+    ],
+    "founders": [
+      "الشريف علي بن الحسين"
     ]
   },
   {
@@ -99749,10 +100241,18 @@
         "label": "Kurdish Future Movement in Syria · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389019316",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "تيار المستقبل الكردي · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104529",
+        "checkedAt": "2026-12-25"
       }
     ],
     "founders": [
       "Mashaal Tammo"
+    ],
+    "headquarters": [
+      "Qamishli"
     ]
   },
   {
@@ -100732,7 +101232,15 @@
         "label": "Wikidata (CC0) · aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3326561?oldid=2549847234",
         "retrievedAt": "2026-12-17T13:41:52.019Z"
+      },
+      {
+        "label": "حركة التوحيد الإسلامي · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=78084636",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "headquarters": [
+      "Tripoli"
     ]
   },
   {
@@ -105456,6 +105964,11 @@
         "label": "Authenticity Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389012965",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "حزب الأصالة · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104356",
+        "checkedAt": "2026-12-25"
       }
     ],
     "transliteration": "Hizb al-Asala",
@@ -105463,7 +105976,10 @@
       "The party won three seats with the Islamist Bloc in 2011–12 and nominated Abdullah Alashaal for president in 2012."
     ],
     "leader": "Ehab Shiha (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Cairo"
+    ]
   },
   {
     "id": "eg-misr-baladi",
@@ -106309,6 +106825,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389014378",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "حزب الإصلاح المصري · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104247",
+        "checkedAt": "2026-12-25"
       }
     ],
     "transliteration": "Hizb al-Islah wal-Nahda",
@@ -106316,7 +106837,10 @@
       "The 2011–12 election table attributes one Democratic Alliance seat to the Egyptian Reform Party. Sources differ on the Arabic name of the organization."
     ],
     "coverageNote": "The catalog uses حزب الإصلاح والنهضة. The linked election profile uses حزب الإصلاح. The identification remains unresolved.",
-    "leader": "Hesham Mustafa Abdel Aziz"
+    "leader": "Hesham Mustafa Abdel Aziz",
+    "headquarters": [
+      "Cairo"
+    ]
   },
   {
     "id": "eg-freedom-egypt",
@@ -106446,6 +106970,11 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · 2011–12 parliamentary results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1384365240"
+      },
+      {
+        "label": "حزب المساواة والتنمية · Wikipedia (ar, CC BY-SA 4.0) · ideology",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104306",
+        "checkedAt": "2026-12-25"
       }
     ],
     "transliteration": "Hizb al-Musawa wal-Tanmiya",
@@ -107018,6 +107547,11 @@
         "label": "Beginning Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389014401",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "حزب البداية · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104558",
+        "checkedAt": "2026-12-25"
       }
     ],
     "transliteration": "Hizb al-Bidaya",
@@ -107025,7 +107559,10 @@
       "Former NDP members organized the party in August 2011. The 2012 presidential results list Mahmoud Houssam as an independent."
     ],
     "leader": "Hossam El-Din Mahmood Jalal",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Alexandria"
+    ]
   },
   {
     "id": "eg-popular-current",
@@ -107675,6 +108212,11 @@
         "label": "Egyptian Green Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389001994",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "حزب الخضر المصري · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104251",
+        "checkedAt": "2026-12-25"
       }
     ],
     "transliteration": "Hizb al-Khudr al-Masri",
@@ -107685,7 +108227,10 @@
     "headquarters": [
       "El Giza"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "حسن رجب"
+    ]
   },
   {
     "id": "eg-watan",
@@ -107732,6 +108277,11 @@
         "label": "Homeland Party (Egypt) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389015080",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "حزب الوطن (مصر) · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=78085292",
+        "checkedAt": "2026-12-25"
       }
     ],
     "transliteration": "Hizb al-Watan",
@@ -107740,6 +108290,9 @@
     ],
     "splitFrom": [
       "Al-Nour Party"
+    ],
+    "headquarters": [
+      "Alexandria"
     ]
   },
   {
@@ -108709,6 +109262,11 @@
         "label": "Arab Party for Justice and Equality · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389014748",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "الحزب العربي للعدل والمساواة · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104550",
+        "checkedAt": "2026-12-25"
       }
     ],
     "transliteration": "Al-Hizb al-Arabi lil-Adl wal-Musawa",
@@ -108716,7 +109274,10 @@
       "The party sought to involve Arab tribes in Sinai and Upper Egypt in national politics."
     ],
     "leader": "Aly Fereig",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Cairo"
+    ]
   },
   {
     "id": "eg-spp",
@@ -110881,6 +111442,11 @@
         "label": "Society of Seminary Teachers of Qom · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388995933",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "جامعه مدرسین حوزه علمیه قم · Wikipedia (fa, CC BY-SA 4.0) · founders",
+        "url": "https://fa.wikipedia.org/w/index.php?oldid=45245960",
+        "checkedAt": "2026-12-25"
       }
     ],
     "website": "https://jameehmodarresin.org/",
@@ -110888,7 +111454,10 @@
     "headquarters": [
       "Qom"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "حسینعلی منتظری"
+    ]
   },
   {
     "id": "ir-yekta",
@@ -111567,13 +112136,19 @@
         "label": "Union of Islamic Iran People Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389921317",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.ettehaadmellat.ir/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Azar Mansouri (general secretary)",
     "headquarters": [
       "Tehran"
     ],
-    "leaderAsOf": "2026-12-06"
+    "leaderAsOf": "2026-12-06",
+    "website": "https://www.ettehaadmellat.ir/"
   },
   {
     "id": "ir-neda",
@@ -112302,7 +112877,16 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q5962890?oldid=2551295207"
+      },
+      {
+        "label": "حزب مردم ایران · Wikipedia (fa, CC BY-SA 4.0) · founders",
+        "url": "https://fa.wikipedia.org/w/index.php?oldid=44145017",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "founders": [
+      "حسین راضی",
+      "محمد نخشب"
     ]
   },
   {
@@ -113577,10 +114161,18 @@
         "label": "Fedaian Organisation (Minority) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389025755",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "سازمان فدائیان (اقلیت) · Wikipedia (fa, CC BY-SA 4.0) · founders",
+        "url": "https://fa.wikipedia.org/w/index.php?oldid=44948308",
+        "checkedAt": "2026-12-25"
       }
     ],
     "predecessors": [
       "Organization of Iranian People's Fedai Guerrillas"
+    ],
+    "founders": [
+      "اکبر کامیابی (توکل)"
     ]
   },
   {
@@ -114016,11 +114608,19 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · Partido de la Libertad del Kurdistán · leader",
         "url": "https://es.wikipedia.org/w/index.php?oldid=172857890",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "حزب آزادی کردستان · Wikipedia (fa, CC BY-SA 4.0) · founders",
+        "url": "https://fa.wikipedia.org/w/index.php?oldid=44828431",
+        "checkedAt": "2026-12-25"
       }
     ],
     "website": "https://pazadik.net/",
     "leaderAsOf": "2026-12-25",
-    "leader": "Hussein Yazdanpanah"
+    "leader": "Hussein Yazdanpanah",
+    "founders": [
+      "سعید یزدان پناه"
+    ]
   },
   {
     "id": "ir-khabat",
@@ -117579,6 +118179,11 @@
         "label": "Wikipedia (ru, CC BY-SA 4.0) · Ынтымак (партия) · founders",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=154464492",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Kyrgyz Central Election Commission · nine candidates nominated by Yntymak",
+        "url": "https://shailoo.gov.kg/ru/news/8350/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Chingiz Makeshov",
@@ -117588,7 +118193,8 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Chyngyz Makeshov"
-    ]
+    ],
+    "verifiedAt": "2025-11-30"
   },
   {
     "id": "kg-ishenim",
@@ -117925,6 +118531,11 @@
         "label": "Social Democrats (Kyrgyzstan) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032746",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Социал-демократы (Кыргызстан) · Wikipedia (ru, CC BY-SA 4.0) · headquarters",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156143334",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Temirlan Sultanbekov",
@@ -117935,7 +118546,10 @@
     "splitFrom": [
       "Social Democratic Party of Kyrgyzstan"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Bishkek"
+    ]
   },
   {
     "id": "kg-ata-meken",
@@ -118322,13 +118936,21 @@
         "label": "Ar-Namys · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978759",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Ар-Намыс · Wikipedia (ru, CC BY-SA 4.0) · founders",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156319484",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Felix Kulov",
     "headquarters": [
       "Bishkek"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Феликс Кулов"
+    ]
   },
   {
     "id": "kg-birimdik",
@@ -118435,10 +119057,18 @@
         "label": "Kyrgyzstan (political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389021647",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Кыргызстан (партия) · Wikipedia (ru, CC BY-SA 4.0) · founders",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=148002383",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Kanatbek Isaev",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Шаршенбек Абдыкеримов"
+    ]
   },
   {
     "id": "kg-onuguu",
@@ -118488,6 +119118,11 @@
         "label": "Onuguu–Progress · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389021504",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Онугуу-Прогресс · Wikipedia (ru, CC BY-SA 4.0) · founders",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=155026555",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Bakyt Torobayev",
@@ -118497,7 +119132,10 @@
     "splitFrom": [
       "Respublika"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Бакыт Торобаев"
+    ]
   },
   {
     "id": "kg-ata-zhurt",
@@ -118641,7 +119279,15 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q5255654?oldid=2555344797"
+      },
+      {
+        "label": "Демократическое движение Кыргызстана · Wikipedia (ru, CC BY-SA 4.0) · founders",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=146917888",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "founders": [
+      "Жыпар Жекшеев"
     ]
   },
   {
@@ -119355,6 +120001,11 @@
         "label": "Wikidata (CC0) · website, aliases · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q11282919?oldid=2555344774",
         "retrievedAt": "2026-12-17T13:41:55.832Z"
+      },
+      {
+        "label": "Акшумкар · Wikipedia (ru, CC BY-SA 4.0) · headquarters",
+        "url": "https://ru.wikipedia.org/w/index.php?oldid=156700672",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -119367,6 +120018,9 @@
     "colorSource": "Wikipedia · Akshumkar",
     "founders": [
       "Temir Sariyev"
+    ],
+    "headquarters": [
+      "Bishkek"
     ]
   },
   {
@@ -121495,6 +122149,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3366437?oldid=2438671406"
+      },
+      {
+        "label": "حزب الشورى والاستقلال · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104957",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -121504,6 +122163,9 @@
     "colorSource": "Wikipedia · Democratic Independence Party",
     "headquarters": [
       "Casablanca"
+    ],
+    "founders": [
+      "محمد بن الحسن الوزاني"
     ]
   },
   {
@@ -121593,6 +122255,11 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q3366321?oldid=1494510851"
+      },
+      {
+        "label": "حزب الحرية والعدالة الاجتماعية · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=78085090",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -121602,6 +122269,9 @@
     "colorSource": "Wikipedia · Party of Liberty and Social Justice",
     "headquarters": [
       "Rabat"
+    ],
+    "founders": [
+      "ميلود موسوي"
     ]
   },
   {
@@ -123833,6 +124503,11 @@
         "label": "Algerian Popular Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389015644",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "الحركة الشعبية الجزائرية · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77105102",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -123841,6 +124516,9 @@
     "qid": "Q11401464",
     "headquarters": [
       "Algiers"
+    ],
+    "founders": [
+      "عمارة بن يونس"
     ]
   },
   {
@@ -124585,6 +125263,11 @@
         "label": "Machrouu Tounes · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392526723",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "مشروع تونس · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104762",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -124599,7 +125282,10 @@
     "splitFrom": [
       "Nidaa Tounes"
     ],
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "founders": [
+      "محسن مرزوق"
+    ]
   },
   {
     "id": "tn-errahma",
@@ -124650,6 +125336,11 @@
         "label": "Errahma · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030841",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "حزب الرحمة · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77102358",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -124662,7 +125353,10 @@
     ],
     "colorSource": "Wikipedia · Errahma",
     "leader": "Saïd Jaziri",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "سعيد الجزيري"
+    ]
   },
   {
     "id": "tn-upr",
@@ -125014,6 +125708,11 @@
         "label": "Current of Love · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388374306",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "تيار المحبة · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=78189216",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -125030,7 +125729,10 @@
     ],
     "colorSource": "Wikipedia · Current of Love",
     "leader": "Mohamed Hechmi Hamdi",
-    "leaderAsOf": "2026-11-27"
+    "leaderAsOf": "2026-11-27",
+    "founders": [
+      "محمد الهاشمي الحامدي"
+    ]
   },
   {
     "id": "tn-farmers",
@@ -125267,6 +125969,11 @@
         "label": "Republican Party (Tunisia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392741798",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "الحزب الجمهوري (تونس) · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77550671",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -125278,7 +125985,10 @@
     "founders": [
       "Maya Jribi"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "headquarters": [
+      "Tunis"
+    ]
   },
   {
     "id": "tn-almassar",
@@ -127268,6 +127978,11 @@
         "label": "Sudanese Congress Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028979",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "حزب المؤتمر السوداني · Wikipedia (ar, CC BY-SA 4.0) · headquarters",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=78085233",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -127278,7 +127993,13 @@
       "SCP"
     ],
     "leader": "Khalid Omer Yousif (secretary-general)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Khartoum"
+    ],
+    "founders": [
+      "عبد المجيد إمام"
+    ]
   },
   {
     "id": "sd-pcp",
@@ -127316,6 +128037,11 @@
         "label": "Popular Congress Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389015452",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "حزب المؤتمر الشعبي · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104468",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -127329,7 +128055,10 @@
     "splitFrom": [
       "National Congress Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "حسن الترابي"
+    ]
   },
   {
     "id": "sd-scp",
@@ -127742,6 +128471,11 @@
         "label": "Binaa Sudan Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028580",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "حزب بناء السودان · Wikipedia (ar, CC BY-SA 4.0) · leader",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=78668950",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -127750,7 +128484,9 @@
     "qid": "Q65963159",
     "headquarters": [
       "Khartoum"
-    ]
+    ],
+    "leader": "وائل عمر عابدين",
+    "leaderAsOf": "2026-12-20"
   },
   {
     "id": "sd-umma-rr",
@@ -129481,6 +130217,11 @@
         "url": "https://www.wikidata.org/wiki/Q3366434?oldid=2356576668",
         "label": "Wikidata (CC0) · P159, P112",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "الحزب الوطني الديمقراطي (المغرب) · Wikipedia (ar, CC BY-SA 4.0) · ideology",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104895",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -129555,12 +130296,20 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Social_Centre_Party",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "حزب الوسط الاجتماعي (المغرب) · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104395",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
-    "qid": "Q7550459"
+    "qid": "Q7550459",
+    "founders": [
+      "لهين مديح"
+    ]
   },
   {
     "id": "ma-prd",
@@ -129746,6 +130495,11 @@
         "label": "Ahd 54 · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388971991",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "عهد 54 · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77101740",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -129754,7 +130508,10 @@
     "qid": "Q400152",
     "colorSource": "Wikipedia · Ahd 54",
     "leader": "Ali Fawzi Rebaine",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "علي فوزي رباعين"
+    ]
   },
   {
     "id": "dz-essabil",
@@ -131065,12 +131822,20 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tunisian_Pirate_Party",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "حزب القراصنة التونسي · Wikipedia (ar, CC BY-SA 4.0) · founders",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77105140",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
-    "qid": "Q1616938"
+    "qid": "Q1616938",
+    "founders": [
+      "صلاح الدين كشك"
+    ]
   },
   {
     "id": "tn-vpt",
@@ -131099,6 +131864,11 @@
         "label": "Voice of the People of Tunisia · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1288861010",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "صوت شعب تونس · Wikipedia (ar, CC BY-SA 4.0) · ideology",
+        "url": "https://ar.wikipedia.org/w/index.php?oldid=77104315",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -133759,6 +134529,11 @@
         "label": "China Democratic League · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392923654",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "中国民主同盟 · Wikipedia (zh, CC BY-SA 4.0) · founders",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=96003652",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -133773,7 +134548,12 @@
       "count": 356900,
       "date": "2023"
     },
-    "leaderAsOf": "2026-12-23"
+    "leaderAsOf": "2026-12-23",
+    "founders": [
+      "张澜",
+      "沈钧儒",
+      "章伯钧"
+    ]
   },
   {
     "id": "cn-cndca",
@@ -134290,6 +135070,11 @@
         "label": "Union of Chinese Nationalists · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389007447",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "中国泛蓝联盟 · Wikipedia (zh, CC BY-SA 4.0) · founders",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=94243934",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -134300,7 +135085,12 @@
     "headquarters": [
       "Wuhan"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "文炎",
+      "張子霖",
+      "陳榮利"
+    ]
   },
   {
     "id": "cn-ndpc",
@@ -134388,13 +135178,21 @@
         "label": "Çin Maoist Komünist Partisi · Wikipedia infobox",
         "url": "https://tr.wikipedia.org/w/index.php?oldid=34735217",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "中国毛泽东主义共产党 · Wikipedia (zh, CC BY-SA 4.0) · founders",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=93841019",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
     "qid": "Q6753621",
-    "leader": "Ma Houzhi"
+    "leader": "Ma Houzhi",
+    "founders": [
+      "马厚芝"
+    ]
   },
   {
     "id": "cn-zhixian",
@@ -134523,12 +135321,20 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Federation_for_a_Democratic_China",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "民主中国阵线 · Wikipedia (zh, CC BY-SA 4.0) · headquarters",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=96129967",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
-    "qid": "Q5440748"
+    "qid": "Q5440748",
+    "headquarters": [
+      "Toronto"
+    ]
   },
   {
     "id": "cn-snp",
@@ -139717,6 +140523,11 @@
         "label": "Hong Kong Chinese Reform Association · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389014317",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "香港華人革新協會 · Wikipedia (zh, CC BY-SA 4.0) · headquarters",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=92596614",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -139725,7 +140536,13 @@
     "qid": "Q15708824",
     "colorSource": "Wikipedia · Hong Kong Chinese Reform Association",
     "leader": "Lee Chi-keung (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Hong Kong"
+    ],
+    "founders": [
+      "馬文輝"
+    ]
   },
   {
     "id": "mo-ne",
@@ -140549,6 +141366,11 @@
         "label": "New Macau Association · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388984468",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "新澳門學社 · Wikipedia (zh, CC BY-SA 4.0) · founders",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=91542180",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -140564,6 +141386,12 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Macau"
+    ],
+    "founders": [
+      "湯家耀",
+      "吳國昌",
+      "陸偉聰",
+      "區錦新"
     ]
   },
   {
@@ -141345,13 +142173,21 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1349943117",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "香港社會工作者總工會 · Wikipedia (zh, CC BY-SA 4.0) · headquarters",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=92265936",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
     "qid": "Q5895028",
-    "founded": "1980"
+    "founded": "1980",
+    "headquarters": [
+      "Hong Kong"
+    ]
   },
   {
     "id": "hk-pvp",
@@ -141537,13 +142373,24 @@
         "label": "Wikipedia (en, CC BY-SA 4.0) · original formation",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1383310722",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "香港工商專業聯會 · Wikipedia (zh, CC BY-SA 4.0) · headquarters",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=95217253",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
     "qid": "Q5001834",
-    "founded": "1990"
+    "founded": "1990",
+    "headquarters": [
+      "Hong Kong"
+    ],
+    "founders": [
+      "羅康瑞"
+    ]
   },
   {
     "id": "hk-edconv",
@@ -141922,12 +142769,18 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Voice_of_Loving_Hong_Kong",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "愛港之聲 · Wikipedia (zh, CC BY-SA 4.0) · founded",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=95581950",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
-    "qid": "Q11073786"
+    "qid": "Q11073786",
+    "founded": "2012"
   },
   {
     "id": "hk-cttw",
@@ -144798,13 +145651,21 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Kuomintang",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "中國國民黨 · Wikipedia (zh, CC BY-SA 4.0) · headquarters",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=96214884",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
     "qid": "Q31113",
-    "transnationalId": "transnational:kmt"
+    "transnationalId": "transnational:kmt",
+    "headquarters": [
+      "Taipei"
+    ]
   },
   {
     "id": "tw-ccp",
@@ -145284,12 +146145,20 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q16200943?oldid=2577694388"
+      },
+      {
+        "label": "حزب اسلامی خالص · Wikipedia (fa, CC BY-SA 4.0) · founders",
+        "url": "https://fa.wikipedia.org/w/index.php?oldid=43374023",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
-    "colorSource": "Wikipedia · Hezb-i Islami Khalis"
+    "colorSource": "Wikipedia · Hezb-i Islami Khalis",
+    "founders": [
+      "یونس خالص"
+    ]
   },
   {
     "id": "af-wahdat",
@@ -151512,12 +152381,23 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nagarik_Unmukti_Party",
         "checkedAt": "2026-12-14"
+      },
+      {
+        "label": "नागरिक उन्मुक्ति पार्टी · Wikipedia (ne, CC BY-SA 4.0) · headquarters",
+        "url": "https://ne.wikipedia.org/w/index.php?oldid=1399772",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
-    "qid": "Q111023640"
+    "qid": "Q111023640",
+    "headquarters": [
+      "Kathmandu"
+    ],
+    "founders": [
+      "रेशम चौधरी"
+    ]
   },
   {
     "id": "np-nwpp",
@@ -151553,6 +152433,11 @@
         "label": "Nepal Workers' and Peasants' Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391485886",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://nwpp.org.np/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -151569,7 +152454,8 @@
     "splitFrom": [
       "CPN"
     ],
-    "leaderAsOf": "2026-12-14"
+    "leaderAsOf": "2026-12-14",
+    "website": "https://nwpp.org.np/"
   },
   {
     "id": "np-rjm",
@@ -151901,12 +152787,20 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bibeksheel_Sajha_Party",
         "checkedAt": "2026-12-14"
+      },
+      {
+        "label": "विवेकशील साझा पार्टी · Wikipedia (ne, CC BY-SA 4.0) · headquarters",
+        "url": "https://ne.wikipedia.org/w/index.php?oldid=1390319",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
-    "qid": "Q65397427"
+    "qid": "Q65397427",
+    "headquarters": [
+      "Lalitpur"
+    ]
   },
   {
     "id": "np-nsp",
@@ -153937,11 +154831,22 @@
         "label": "Wikipedia",
         "url": "https://fa.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D9%84_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86",
         "checkedAt": "2026-12-14"
+      },
+      {
+        "label": "حزب اعتدال افغانستان · Wikipedia (fa, CC BY-SA 4.0) · headquarters",
+        "url": "https://fa.wikipedia.org/w/index.php?oldid=30286755",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
-    "quality": "verified"
+    "quality": "verified",
+    "headquarters": [
+      "Kabul"
+    ],
+    "founders": [
+      "سید حسن صفایی"
+    ]
   },
   {
     "id": "af-welfare-party-of-afghanistan",
@@ -154080,11 +154985,19 @@
         "label": "Wikipedia",
         "url": "https://fa.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%82%D8%AA%D8%AF%D8%A7%D8%B1_%D9%85%D9%84%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86",
         "checkedAt": "2026-12-14"
+      },
+      {
+        "label": "حزب اقتدار ملی افغانستان · Wikipedia (fa, CC BY-SA 4.0) · founders",
+        "url": "https://fa.wikipedia.org/w/index.php?oldid=42331279",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
-    "quality": "verified"
+    "quality": "verified",
+    "founders": [
+      "سید مصطفی کاظمی"
+    ]
   },
   {
     "id": "af-people-s-islamic-movement-of-afghanistan",
@@ -158489,13 +159402,21 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · founded",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032145"
+      },
+      {
+        "label": "जनता प्रगतिशील पार्टी (नेपाल) · Wikipedia (ne, CC BY-SA 4.0) · headquarters",
+        "url": "https://ne.wikipedia.org/w/index.php?oldid=1399653",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
     "qid": "Q108321456",
-    "colorSource": "Wikipedia · People's Progressive Party (Nepal)"
+    "colorSource": "Wikipedia · People's Progressive Party (Nepal)",
+    "headquarters": [
+      "Kathmandu"
+    ]
   },
   {
     "id": "mm-new-democratic-party-kachin",
@@ -160515,6 +161436,11 @@
         "label": "Karen National Union · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390767484",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.knuhq.org/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -160534,7 +161460,8 @@
       "label": "DVB · KNU and KNPP",
       "url": "https://english.dvb.no/knu-and-knpp-reject-separate-peace-talks-insist-thai-mediated-dialogue-must-be-with-scef/",
       "checkedAt": "2026-12-24"
-    }
+    },
+    "website": "https://www.knuhq.org/"
   },
   {
     "id": "mm-karenni-national-progressive-party",
@@ -160619,12 +161546,21 @@
         "label": "Wikipedia",
         "url": "https://my.wikipedia.org/wiki/%E1%80%80%E1%80%99%E1%80%94%E1%80%BA_%E1%80%A1%E1%80%99%E1%80%BB%E1%80%AD%E1%80%AF%E1%80%B8%E1%80%9E%E1%80%AC%E1%80%B8_%E1%80%90%E1%80%AD%E1%80%AF%E1%80%B8%E1%80%90%E1%80%80%E1%80%BA%E1%80%9B%E1%80%B1%E1%80%B8%E1%80%95%E1%80%AB%E1%80%90%E1%80%AE",
         "checkedAt": "2026-12-14"
+      },
+      {
+        "label": "ကမန် အမျိုးသား တိုးတက်ရေးပါတီ · Wikipedia (my, CC BY-SA 4.0) · headquarters",
+        "url": "https://my.wikipedia.org/w/index.php?oldid=882555",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
-    "qid": "Q19695772"
+    "qid": "Q19695772",
+    "headquarters": [
+      "Yangon"
+    ],
+    "founded": "2010-07-05"
   },
   {
     "id": "mm-khami-national-development-party",
@@ -160812,12 +161748,20 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Myanmar_National_Truth_and_Justice_Party",
         "checkedAt": "2026-12-14"
+      },
+      {
+        "label": "Myanmar National Truth and Justice Party · Wikipedia (en, CC BY-SA 4.0) · headquarters",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389036132",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
-    "qid": "Q124212485"
+    "qid": "Q124212485",
+    "headquarters": [
+      "Laukkai"
+    ]
   },
   {
     "id": "mm-national-democratic-party-for-developmen",
@@ -165028,6 +165972,11 @@
         "label": "Sunni Tehreek · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389001946",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "پاکستان سنی تحریک · Wikipedia (ur, CC BY-SA 4.0) · headquarters",
+        "url": "https://ur.wikipedia.org/w/index.php?oldid=10489982",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -165041,7 +165990,10 @@
     "splitFrom": [
       "TLP"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Karachi"
+    ]
   },
   {
     "id": "pk-pakistan-tehreek-e-insaf-nazriati",
@@ -167261,6 +168213,11 @@
         "label": "Bangladesh Supreme Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389174083",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "বাংলাদেশ সুপ্রিম পার্টি · Wikipedia (bn, CC BY-SA 4.0) · founders",
+        "url": "https://bn.wikipedia.org/w/index.php?oldid=9127477",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -167272,7 +168229,10 @@
     "headquarters": [
       "Shah Ali Bagh"
     ],
-    "leaderAsOf": "2026-12-02"
+    "leaderAsOf": "2026-12-02",
+    "founders": [
+      "সৈয়দ সাইফুদ্দীন আহমদ"
+    ]
   },
   {
     "id": "bd-tbnp",
@@ -167880,6 +168840,11 @@
         "label": "National Awami Party (Muzaffar) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029468",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "বাংলাদেশ ন্যাশনাল আওয়ামী পার্টি · Wikipedia (bn, CC BY-SA 4.0) · headquarters",
+        "url": "https://bn.wikipedia.org/w/index.php?oldid=8000081",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -167896,7 +168861,10 @@
     "splitFrom": [
       "NAP"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Dhaka"
+    ]
   },
   {
     "id": "bd-nap-b",
@@ -167989,6 +168957,11 @@
         "label": "Ganatantri Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029456",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "গণতন্ত্রী পার্টি · Wikipedia (bn, CC BY-SA 4.0) · headquarters",
+        "url": "https://bn.wikipedia.org/w/index.php?oldid=9213640",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -167997,7 +168970,10 @@
     "qid": "Q96379070",
     "colorSource": "Wikipedia · Ganatantri Party",
     "leader": "Arosh Ali",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Dhaka"
+    ]
   },
   {
     "id": "bd-sksd",
@@ -168188,6 +169164,11 @@
         "label": "Revolutionary Workers Party of Bangladesh · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388980117",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "বাংলাদেশের বিপ্লবী ওয়ার্কার্স পার্টি · Wikipedia (bn, CC BY-SA 4.0) · founders",
+        "url": "https://bn.wikipedia.org/w/index.php?oldid=9265820",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -168201,7 +169182,10 @@
     "splitFrom": [
       "Workers Party of Bangladesh"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "খন্দকার আলী আব্বাস"
+    ]
   },
   {
     "id": "bd-rclb",
@@ -168480,12 +169464,21 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Purbo_Banglar_Communist_Party",
         "checkedAt": "2026-12-14"
+      },
+      {
+        "label": "পূর্ব বাংলার কমিউনিস্ট পার্টি · Wikipedia (bn, CC BY-SA 4.0) · founders",
+        "url": "https://bn.wikipedia.org/w/index.php?oldid=8700963",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
-    "qid": "Q18207357"
+    "qid": "Q18207357",
+    "founders": [
+      "আবদুল মতিন",
+      "আলাউদ্দিন আহমদ"
+    ]
   },
   {
     "id": "bd-cpbm",
@@ -168994,6 +169987,11 @@
         "label": "Nationalist Democratic Movement (Bangladesh) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026011",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "জাতীয়তাবাদী গণতান্ত্রিক আন্দোলন (বাংলাদেশ) · Wikipedia (bn, CC BY-SA 4.0) · headquarters",
+        "url": "https://bn.wikipedia.org/w/index.php?oldid=9329074",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -169005,7 +170003,10 @@
     "founders": [
       "Bobby Hajjaj"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Dhaka"
+    ]
   },
   {
     "id": "bd-bangladesh-congress",
@@ -172206,6 +173207,11 @@
         "label": "Gorkha Janmukti Morcha · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390518568",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "गोरखा जनमुक्ति मोर्चा · Wikipedia (hi, CC BY-SA 4.0) · headquarters",
+        "url": "https://hi.wikipedia.org/w/index.php?oldid=6206373",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -172214,7 +173220,10 @@
     "qid": "Q5586568",
     "colorSource": "Wikipedia · Gorkha Janmukti Morcha",
     "leader": "Bimal Gurung (chairperson)",
-    "leaderAsOf": "2026-12-09"
+    "leaderAsOf": "2026-12-09",
+    "headquarters": [
+      "Darjeeling"
+    ]
   },
   {
     "id": "in-dmk",
@@ -173733,6 +174742,11 @@
         "label": "Jan Suraaj Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388149324",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "जन सुराज पार्टी · Wikipedia (hi, CC BY-SA 4.0) · headquarters",
+        "url": "https://hi.wikipedia.org/w/index.php?oldid=6546733",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -173744,7 +174758,10 @@
     "founders": [
       "Prashant Kishor"
     ],
-    "leaderAsOf": "2026-11-26"
+    "leaderAsOf": "2026-11-26",
+    "headquarters": [
+      "New Delhi"
+    ]
   },
   {
     "id": "in-ssubt",
@@ -176461,6 +177478,11 @@
         "label": "Raijor Dal · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388053706",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.raijordal.org/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -176475,7 +177497,8 @@
     "founders": [
       "Akhil Gogoi"
     ],
-    "leaderAsOf": "2026-11-26"
+    "leaderAsOf": "2026-11-26",
+    "website": "https://www.raijordal.org/"
   },
   {
     "id": "in-ajp",
@@ -179142,6 +180165,11 @@
         "label": "Samata Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392431661",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "समता पार्टी · Wikipedia (hi, CC BY-SA 4.0) · headquarters",
+        "url": "https://hi.wikipedia.org/w/index.php?oldid=6559070",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -179154,7 +180182,10 @@
       "George Fernandes",
       "Nitish Kumar"
     ],
-    "leaderAsOf": "2026-12-19"
+    "leaderAsOf": "2026-12-19",
+    "headquarters": [
+      "New Delhi"
+    ]
   },
   {
     "id": "in-swaraj-india",
@@ -179563,7 +180594,10 @@
     "membership": {
       "count": 12753,
       "date": "2024"
-    }
+    },
+    "founders": [
+      "고영주"
+    ]
   },
   {
     "id": "kr-cip",
@@ -179742,6 +180776,11 @@
         "label": "National Socialism Association · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388996607",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "國家社會主義學會 · Wikipedia (zh, CC BY-SA 4.0) · founders",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=94638305",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -179752,7 +180791,11 @@
     "headquarters": [
       "Taipei"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "許娜綺",
+      "趙威"
+    ]
   },
   {
     "id": "th-pp",
@@ -179895,6 +180938,11 @@
         "label": "Parti Aspirasi Rakyat Sarawak · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392838924",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parti Aspirasi Rakyat Sarawak · Wikipedia (ms, CC BY-SA 4.0) · headquarters",
+        "url": "https://ms.wikipedia.org/w/index.php?oldid=6991699",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -179916,7 +180964,10 @@
     "predecessors": [
       "State Reform Party"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "headquarters": [
+      "Kuching"
+    ]
   },
   {
     "id": "my-pfp",
@@ -208791,12 +209842,19 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q22080481?oldid=1877003027"
+      },
+      {
+        "label": "Nouvel engagement togolais · Wikipedia (fr, CC BY-SA 4.0) · leader",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=238270921",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "colorSource": "Wikipedia · New Togolese Commitment"
+    "colorSource": "Wikipedia · New Togolese Commitment",
+    "leader": "Gerry Taama",
+    "leaderAsOf": "2026-08-01"
   },
   {
     "id": "tg-mpdd",
@@ -214502,6 +215560,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, predecessors, identity",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389009726",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.fdu-rwanda.com/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -214516,7 +215579,8 @@
       "Democratic Resistance Forces",
       "Democratic Alliance of Rwanda"
     ],
-    "qid": "Q7887686"
+    "qid": "Q7887686",
+    "website": "https://www.fdu-rwanda.com/"
   },
   {
     "id": "rw-rnc",
@@ -218642,11 +219706,19 @@
         "label": "AGF · listed member",
         "url": "https://africangreens.org/african-greens-federation-members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Alliance des écologistes congolais – Les Verts · Wikipedia (fr, CC BY-SA 4.0) · headquarters",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=237061917",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "headquarters": [
+      "Kinshasa"
+    ]
   },
   {
     "id": "cd-pcc",
@@ -218810,6 +219882,11 @@
         "label": "Wikipedia (en, CC BY-SA 4.0) · Front for the Refoundation of the Nation · founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392795652",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.frn-rdcongo.com/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -218831,7 +219908,8 @@
     },
     "founders": [
       "Joseph Kabila"
-    ]
+    ],
+    "website": "https://www.frn-rdcongo.com/"
   },
   {
     "id": "cd-m23",
@@ -221611,13 +222689,21 @@
         "label": "Ivorian Workers' Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388977015",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parti ivoirien des travailleurs · Wikipedia (fr, CC BY-SA 4.0) · headquarters",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=235626990",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "leader": "Joseph Séka Séka",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Abidjan"
+    ]
   },
   {
     "id": "ci-pcrci",
@@ -221692,12 +222778,22 @@
         "label": "Wikipedia",
         "url": "https://fr.wikipedia.org/wiki/Mouvement_des_g%C3%A9n%C3%A9rations_capables",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Mouvement des générations capables · Wikipedia (fr, CC BY-SA 4.0) · headquarters",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240920524",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "qid": "Q136525801"
+    "qid": "Q136525801",
+    "headquarters": [
+      "Abidjan"
+    ],
+    "leader": "Simone Gbagbo",
+    "leaderAsOf": "2026-11-01"
   },
   {
     "id": "ci-gps",
@@ -222675,6 +223771,11 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q88689611",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.leblocliberal.org/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -222685,7 +223786,8 @@
     "leaderAsOf": "2026-06-06",
     "headquarters": [
       "Conakry"
-    ]
+    ],
+    "website": "https://www.leblocliberal.org/"
   },
   {
     "id": "gn-frondeg",
@@ -223088,6 +224190,11 @@
         "label": "Le Dénonciateur 224",
         "url": "https://ledenonciateur224.com/index.php/guinee-ludg-annonce-sa-participation-aux-legislatives-et-communales-du-24-mai-2026-et-sonne-la-mobilisation-generale/",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Union démocratique de Guinée · Wikipedia (fr, CC BY-SA 4.0) · headquarters",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240456808",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -223114,7 +224221,10 @@
     ],
     "website": "https://www.facebook.com/p/Parti-UDG-100032847986105/",
     "leader": "Mamadou Sylla (president)",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "headquarters": [
+      "Conakry"
+    ]
   },
   {
     "id": "gn-pedn",
@@ -225319,6 +226429,11 @@
         "label": "Union for Progress and Renewal · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985954",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Union pour le progrès et le renouveau · Wikipedia (fr, CC BY-SA 4.0) · headquarters",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=236118542",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -225346,7 +226461,10 @@
       "Siradiou Diallo",
       "Mamadou Boye Bah"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Conakry"
+    ]
   },
   {
     "id": "gn-pud",
@@ -225943,13 +227061,23 @@
         "label": "Wikidata (CC0) · founding year",
         "url": "https://www.wikidata.org/wiki/Q124219849?oldid=2049905587",
         "retrievedAt": "2026-12-17T13:42:20.948Z"
+      },
+      {
+        "label": "Alliance pour le renouveau national · Wikipedia (fr, CC BY-SA 4.0) · headquarters",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=235230933",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "qid": "Q124219849",
-    "founded": "1993"
+    "founded": "1993",
+    "headquarters": [
+      "Conakry"
+    ],
+    "leader": "Sékou Koureissy Condé",
+    "leaderAsOf": "2026-04-16"
   },
   {
     "id": "gn-mpd",
@@ -227676,13 +228804,21 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q4732361?oldid=2245058558"
+      },
+      {
+        "label": "Alliance pour la démocratie et le progrès · Wikipedia (fr, CC BY-SA 4.0) · headquarters",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=186540140",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "founded": "1991",
-    "qid": "Q4732361"
+    "qid": "Q4732361",
+    "headquarters": [
+      "Bangui"
+    ]
   },
   {
     "id": "cg-pct",
@@ -230083,6 +231219,11 @@
         "label": "Union of the Gabonese People · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388987292",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Union du peuple gabonais · Wikipedia (fr, CC BY-SA 4.0) · headquarters",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240464340",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -230092,7 +231233,10 @@
     "qid": "Q3550242",
     "website": "http://upg-gabon.org/",
     "leader": "Fidèle Waura (secretary-general)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Libreville"
+    ]
   },
   {
     "id": "ga-rnb-rpg",
@@ -230732,6 +231876,11 @@
         "label": "Patriotic Front of National Salvation · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041284",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Frente Patriótica de Salvação Nacional · Wikipedia (pt, CC BY-SA 4.0) · headquarters",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=72859663",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -230741,7 +231890,10 @@
     "colorSource": "Wikipedia · Patriotic Front of National Salvation",
     "founded": "2018",
     "leader": "Baciro Djá (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Bissau"
+    ]
   },
   {
     "id": "gw-pusd",
@@ -232008,12 +233160,19 @@
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Convenci%C3%B3n_Liberal_Democr%C3%A1tica",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Convención Liberal Democrática · Wikipedia (es, CC BY-SA 4.0) · leader",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=171290969",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "qid": "Q56798489"
+    "qid": "Q56798489",
+    "leader": "Alfonso Nsue Mokuy",
+    "leaderAsOf": "2026-01-02"
   },
   {
     "id": "gq-plge",
@@ -232113,13 +233272,21 @@
         "label": "Wikidata (CC0) · founding year",
         "url": "https://www.wikidata.org/wiki/Q33093215?oldid=2517502098",
         "retrievedAt": "2026-12-17T13:42:23.275Z"
+      },
+      {
+        "label": "National Liberation Movement of Equatorial Guinea · Wikipedia (en, CC BY-SA 4.0) · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389038658",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "qid": "Q33093215",
-    "founded": "1950"
+    "founded": "1950",
+    "founders": [
+      "Acacio Mañé Ela"
+    ]
   },
   {
     "id": "gq-renage",
@@ -232385,6 +233552,11 @@
         "label": "Wikidata (CC0) · website, founding year",
         "url": "https://www.wikidata.org/wiki/Q56761074?oldid=1829541915",
         "retrievedAt": "2026-12-17T13:42:23.275Z"
+      },
+      {
+        "label": "Unión de Centro Derecha · Wikipedia (es, CC BY-SA 4.0) · leader",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=173822608",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -232396,7 +233568,9 @@
       "DUA / Democracy Union of Africa"
     ],
     "website": "http://www.ucdge.com/",
-    "founded": "2001"
+    "founded": "2001",
+    "leader": "Avelino Mocache Mehenga",
+    "leaderAsOf": "2026-06-06"
   },
   {
     "id": "ga-far",
@@ -234642,6 +235816,11 @@
         "label": "Wikipedia (ar, CC BY-SA 4.0) · جيش أراكان · headquarters",
         "url": "https://ar.wikipedia.org/w/index.php?oldid=78071037",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.arakanarmy.net/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -234659,7 +235838,8 @@
       "Laiza"
     ],
     "leaderAsOf": "2026-12-25",
-    "leader": "Twan Mrat Naing"
+    "leader": "Twan Mrat Naing",
+    "website": "https://www.arakanarmy.net/"
   },
   {
     "id": "mm-mndaa",
@@ -234736,6 +235916,11 @@
         "label": "Wikipedia (en) · Ta'ang National Liberation Army",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389021722",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "တအာင်း အမျိုးသား လွတ်မြောက်ရေး တပ်မတော် · Wikipedia (my, CC BY-SA 4.0) · headquarters",
+        "url": "https://my.wikipedia.org/w/index.php?oldid=1062097",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -234751,7 +235936,10 @@
       "label": "ISP Myanmar · parallel administrations",
       "url": "https://ispmyanmar.com/2026gt-02/",
       "checkedAt": "2026-12-24"
-    }
+    },
+    "headquarters": [
+      "Namhsan"
+    ]
   },
   {
     "id": "mm-cnf",
@@ -236975,6 +238163,11 @@
         "label": "PA · participating party",
         "url": "https://progressive-alliance.info/network/parties-and-organisations/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Liberté et démocratie pour la République · Wikipedia (fr, CC BY-SA 4.0) · headquarters",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240532982",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -236982,7 +238175,12 @@
     "quality": "verified",
     "aliasIds": [
       "ci-liberty-and-democracy-for-the-republic"
-    ]
+    ],
+    "headquarters": [
+      "Abidjan"
+    ],
+    "leader": "Roch Omer Kraidi",
+    "leaderAsOf": "2026-10-19"
   },
   {
     "id": "gt-raices",
@@ -237042,7 +238240,12 @@
     "membership": {
       "count": 41693,
       "date": "2026-12-14"
-    }
+    },
+    "headquarters": [
+      "Guatemala City"
+    ],
+    "leader": "Samuel Pérez Álvarez",
+    "leaderAsOf": "2026-12-05"
   },
   {
     "id": "cg-cc",
@@ -237493,6 +238696,11 @@
         "label": "Green Party of Bolivia · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389019252",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partido Verde de Bolivia · Wikipedia (es, CC BY-SA 4.0) · headquarters",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175290270",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -237503,7 +238711,10 @@
     "website": "https://partidoverdebolivia.org/",
     "colorSource": "Wikipedia · Green Party of Bolivia",
     "leader": "Margot Soria Saravia",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "La Paz"
+    ]
   },
   {
     "id": "ca-pvq",
@@ -255417,11 +256628,20 @@
         "label": "Wikipedia (es) · La Cámpora",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176649778",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Active · Perfil, 2 September 2026",
+        "url": "https://www.perfil.com/noticias/politica/te-presto-la-mia-como-es-la-letra-de-la-cancion-de-la-campora-contra-kicillof-que-maximo-kirchner-agito-en-san-jose-1111.phtml",
+        "checkedAt": "2026-12-23"
       }
     ],
     "qid": "Q6462157",
     "leader": "Máximo Kirchner (leader), Lucía Cámpora (secretary-general)",
-    "leaderAsOf": "2026-12-08"
+    "leaderAsOf": "2026-12-08",
+    "headquarters": [
+      "Buenos Aires"
+    ],
+    "verifiedAt": "2026-09-02"
   },
   {
     "id": "co-ptc",
@@ -262065,8 +263285,14 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Serbian_Action",
         "retrievedAt": "2026-12-16T11:45:00.000Z"
+      },
+      {
+        "url": "https://akcija.org/",
+        "label": "Organization website",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "website": "https://akcija.org/"
   },
   {
     "id": "ru-rim",
@@ -262216,7 +263442,15 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tsagaan_Khass",
         "retrievedAt": "2026-12-16T11:45:00.000Z"
+      },
+      {
+        "label": "Tsagaan Khas · Wikipedia (en, CC BY-SA 4.0) · founders",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388654702",
+        "checkedAt": "2026-12-25"
       }
+    ],
+    "founders": [
+      "Altankhuugiin Ariunbold"
     ]
   },
   {
@@ -281952,13 +283186,22 @@
         "label": "Kongunadu Makkal Desia Katchi · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388019438",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parti Nasional Rakyat Kongunadu · Wikipedia (ms, CC BY-SA 4.0) · founders",
+        "url": "https://ms.wikipedia.org/w/index.php?oldid=6634584",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "E. R. Eswaran (general secretary)",
     "headquarters": [
       "Erode"
     ],
-    "leaderAsOf": "2026-11-26"
+    "leaderAsOf": "2026-11-26",
+    "founders": [
+      "E. R. Eswaran"
+    ],
+    "position": "centre-left"
   },
   {
     "id": "in-ncpi",
@@ -282433,7 +283676,14 @@
     "membership": {
       "count": 9373,
       "date": "2022"
-    }
+    },
+    "founders": [
+      "Hidayat Muhibuddin Waly",
+      "Rasyidin Ahmad",
+      "Bulqaini Tanjungan",
+      "Nasruddin Judon",
+      "T. Zulfadli"
+    ]
   },
   {
     "id": "id-pna",
@@ -282497,11 +283747,18 @@
         "label": "Nanggroe Aceh Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1375294184",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partai Nanggroe Aceh · Wikipedia (id, CC BY-SA 4.0) · leader",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30318024",
+        "checkedAt": "2026-12-25"
       }
     ],
     "headquarters": [
       "Banda Aceh"
-    ]
+    ],
+    "leader": "Irwandi Yusuf",
+    "leaderAsOf": "2026-12-13"
   },
   {
     "id": "id-pda",
@@ -282570,12 +283827,19 @@
         "label": "Aceh Abode Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1364816654",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Partai Darul Aceh · Wikipedia (id, CC BY-SA 4.0) · leader",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30294197",
+        "checkedAt": "2026-12-25"
       }
     ],
     "website": "http://dpw-pda.blogspot.co.id",
     "headquarters": [
       "Banda Aceh"
-    ]
+    ],
+    "leader": "Abuya Habibie Waly",
+    "leaderAsOf": "2026-12-07"
   },
   {
     "id": "iq-uitf",

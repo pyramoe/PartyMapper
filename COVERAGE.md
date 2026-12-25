@@ -6,6 +6,12 @@ Use the [party database guide](docs/party-database.md#understand-the-counts) to 
 
 The entries below record evidence at the time of each review. Later research can resolve earlier gaps without rewriting the old entry. Blank membership and seat fields remain unknown. For a particular map, [territory rows and selected-party files](docs/exports-and-backups.md#read-a-territory-table) count different things. Map views overlap and their totals cannot be added to reproduce the worldwide inventory.
 
+## Multilingual profile review, 25 December 2026
+
+The review filled 317 fields across 286 profiles, including 124 headquarters, 83 founder lists, 40 websites, 31 leaders, 20 political positions, 15 activity dates and four founding dates. Separate ideology evidence covers 18 organizations, bringing the combined total to 293 distinct IDs. For leaders sourced from Wikipedia, the revision date records when the source listed that person. It does not establish a term of office.
+
+Among 8,476 active records, the [catalog audit](data/catalog-coverage.json) still lists 689 missing verification dates, nine missing source links, 1,288 missing founding dates, 3,710 missing websites, 1,606 missing base ideology fields and 1,452 missing positions. These counts overlap. The app applies reviewed ideology evidence separately. The roster also has gaps in artwork, Wikipedia links and Wikidata identifiers.
+
 ## Party list ties, 25 December 2026
 
 The party list uses existing membership counts to break ranking ties. Missing counts follow reported counts. No membership data changed in this sorting update.

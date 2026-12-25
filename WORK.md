@@ -6,6 +6,14 @@ Expanded the [README](README.md) with a first map, local setup, a guide to all e
 
 The Germany and Bavaria example connects a national default and a regional exception to their saved IDs, territory rows and selected-party records. Documented how backup conflicts are resolved, why catalog totals differ and which data operations write files. Corrected the new-map border default and clarified the Europe-only color mode. No application or data changes are part of this documentation update.
 
+## Multilingual profile review, 25 December 2026
+
+Compared linked articles across languages, retained revision links and attribution, and recorded 18 ideology reviews. Checked the seven profile datasets against the prior catalog for stable IDs, unchanged existing values and preserved citations. Regenerated the catalog and ideology reports. The [coverage log](COVERAGE.md) lists the remaining field gaps.
+
+Nine activity checks use the [Thai Election Commission register](https://party.ect.go.th/party-info). Three checks use [Tonga's 2025 election](https://en.wikipedia.org/wiki/2025_Tongan_general_election), [Kyrgyzstan's election commission](https://shailoo.gov.kg/ru/news/8350/) and [South African municipal results](https://www.sanews.gov.za/south-africa/iec-gazettes-names-councillors-elected-2026-local-government-polls). Only Yntymak nominated candidates in the Kyrgyz election. Candidate affiliations alone did not establish participation by other parties.
+
+The remaining checks use the dated Perfil report already attached to La Cámpora, [Gerakan Rakyat’s founding meeting](https://gerakanrakyat.org/2026/01/18/gerakan-rakyat-resmi-mendirikan-partai-sahrin-hamid-ditetapkan-sebagai-ketua-umum/) and the [Davao City candidate list](https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_R11/DAVAODELSUR_DAVAOCITY.pdf#page=2) for Hugpong ng Pagbabago.
+
 ## Party list ties, 25 December 2026
 
 Ranked party lists break ties by reported membership, largest first, before profile score and name. Alphabetical sorting and family grouping stay unchanged.
