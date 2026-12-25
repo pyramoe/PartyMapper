@@ -6,6 +6,24 @@
 - **Logos**: 24 more. 21 are cropped from official ballot papers of Burkina Faso (2012), Mali and Niger (2009), shown by the [University of Florida](https://tsep.africa.ufl.edu/the-ballot/). They are small, between 40 and 160 pixels wide. Two Moroccan ones come from a dictionary of the Konrad Adenauer Foundation, and `ru-rodina-2003` shows its flag from Flags of the World.
 - **Duplicate removed**: `ne-peace-justice-progress` was the same party as `ne-pjp`, which now has the correct name, Peace, Justice, Progress, and its leader Salou Djibo.
 
+## 2026-12-25 More data and logos for the listed parties
+
+- Covers 3,594 parties in `data/listed-parties.json`. Parties in NATO, OECD and EU countries, communist parties and the most significant parties are handled in separate work.
+- Filled about 1,900 empty fields from Wikidata, from Wikipedia articles in other languages and from the text of the English articles. The source is on each record.
+- Found an article or Wikidata entry for 164 parties that were only named in a list.
+- Added 136 logos from Wikipedia and Wikimedia Commons after looking at each image. National flags, coats of arms, photos, ballot symbols, unofficial drawings and other parties' logos were left out. 22 candidate files could not be downloaded because Wikimedia limited the requests, among them `am-citizen-s-decision`, `ma-socialist-party`, `md-people-s-movement-antimafia` and `ua-for-united-ukraine`.
+- Added the logos of `sn-mrds` and `sn-fsd-bj` from [Senegalese ballot papers of 2012](https://tsep.africa.ufl.edu/the-ballot/senegal/).
+- Linked 37 parties to their Party Database (PPDB) profile. `ar-unite-for-liberty-and-dignity` is now `uncertain`, because PPDB says it dissolved and Wikipedia says it is active.
+- Merged three duplicates: `ci-liberty-and-democracy-for-the-republic` into `ci-lider`, `id-indonesian-islamic-ummah-party` into `id-pbr` and `id-new-indonesia-association-party` into `id-pkbib`. The old IDs still work.
+
+## 2026-12-25 Ideology review, seventh part
+
+- **New sources**: 136 more organizations show an ideology, so 3,957 of 18,423 still show none. Labels come from party websites and programmes (59 of 104 sites answered), reports and books. `mx-futuro` and `mx-hagamos` are Social democracy, from book chapters by their own members.
+- **Name only**: most of the 136 show only a doctrine or interest that their own name states, such as a youth, Muslim, Dalit or Christian party. Every match was reviewed by hand. They have low confidence and a note. Names with only "workers", "left" or "Islamic" were left without a label.
+- **Kept without a source**: 400 organizations, two fewer.
+- **Websites removed**: `mx-hagamos` and `in-aihcp`, because both addresses now show gambling content.
+- **Searched without a result**: parties in Guatemala, Benin, Ivory Coast, Kyrgyzstan, Mongolia, Mozambique, Zambia, Thailand and Senegal, and groups in Hong Kong, India and Eritrea.
+
 ## 2026-12-24 More auto-fill rules
 
 - **New rules**: third largest, smallest in parliament, most left-wing and most right-wing in parliament, largest coalition partner, most members, by role, by founding period, and three more positions (Big tent, any left of centre, any right of centre). Roles and periods are the same as in the map's color modes.
