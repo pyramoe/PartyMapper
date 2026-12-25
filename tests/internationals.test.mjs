@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { catalog } from '../scripts/catalog-coverage.mjs';
-import { internationalIndex, withInternationalProfile } from '../web/internationals.js';
+import { internationalIndex, withIdeologies, withInternationalProfile } from '../web/internationals.js';
 import { searchParty } from '../web/parties.js';
 import { canonicalIdeologies, completeIdeologies } from '../web/ideologies.js';
 import { readData } from '../scripts/shared.mjs';
@@ -171,4 +171,11 @@ test('members of tendency-specific internationals do not keep only a generic ide
   const network = catalog.parties.get('se-org-2974');
   for (const name of ['Communism', 'Trotskyism', 'Marxism']) assert.ok(network.ideologies.includes(name), name);
   assert.equal(network.position, 'far-left');
+});
+
+test('a low-confidence claim shows only when the organization states it itself', () => {
+  const claim = basis => ({ ideologies: ['Socialism'], basis, period: 'current', confidence: 'low', url: 'https://example.org' });
+  const shown = basis => canonicalIdeologies(withIdeologies({ id: 'xx-test', name: 'Test' }, new Map(), { claims: [claim(basis)] }).ideologies ?? []);
+  assert.deepEqual(shown('self-declared'), ['Socialism']);
+  assert.deepEqual(shown('independent'), []);
 });
