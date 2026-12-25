@@ -278,6 +278,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · headquarters",
         "url": "https://de.wikipedia.org/w/index.php?oldid=269996001",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Libertarian National Committee, total national membership",
+        "url": "https://lp.org/wp-content/uploads/LNC-Meeting_2025-05-17-18_FINAL.pdf#page=173",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -294,7 +299,11 @@
     "leaderAsOf": "2026-12-23",
     "headquarters": [
       "Washington, D.C."
-    ]
+    ],
+    "membership": {
+      "count": 236887,
+      "date": "2025-03"
+    }
   },
   {
     "id": "us-gpus",
@@ -4071,11 +4080,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_Party_(Canada,_2024)"
+      },
+      {
+        "label": "Membership · Revolution Festival, The Communist",
+        "url": "https://communist.red/revolution-festival-2026-upon-our-shoulders-rests-the-fate-of-humanity/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "membership": {
+      "count": 1000,
+      "date": "2026-11",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "ca-sa",
@@ -16259,14 +16278,24 @@
       "RCI / Revolutionary Communist International"
     ],
     "website": "https://marxismo.mx/",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Membership · RCI Mexico, Una semana de crecimiento histórico",
+        "url": "https://marxismo.mx/una-semana-de-crecimiento-historico-para-la-icr/",
+        "checkedAt": "2026-12-25"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "aliases": [
       "Partido Comunista Revolucionario",
       "La Izquierda Socialista"
-    ]
+    ],
+    "membership": {
+      "count": 800,
+      "date": "2026-11"
+    }
   },
   {
     "id": "mx-mts",
@@ -31228,6 +31257,11 @@
         "label": "Vamos (Guatemala) · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176578367",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -31247,7 +31281,11 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Guatemala City"
-    ]
+    ],
+    "membership": {
+      "count": 40728,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-une",
@@ -31508,6 +31546,11 @@
         "label": "Cabal (parti politique) · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=234530584",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -31531,7 +31574,11 @@
     ],
     "founders": [
       "Edmond Mulet"
-    ]
+    ],
+    "membership": {
+      "count": 35411,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-viva",
@@ -31599,6 +31646,11 @@
         "label": "Visión con Valores · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176513105",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -31615,7 +31667,11 @@
     "leaderAsOf": "2026-12-12",
     "headquarters": [
       "Guatemala City"
-    ]
+    ],
+    "membership": {
+      "count": 29680,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-valor",
@@ -31684,6 +31740,11 @@
         "label": "Valor (partido político) · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176430923",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -31706,7 +31767,11 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Guatemala City"
-    ]
+    ],
+    "membership": {
+      "count": 31112,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-todos",
@@ -31768,6 +31833,11 @@
         "label": "Todos (Guatemala) · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176728766",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -31790,7 +31860,11 @@
     ],
     "founders": [
       "Roberto Alejos"
-    ]
+    ],
+    "membership": {
+      "count": 29951,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-unionista",
@@ -31855,6 +31929,11 @@
         "label": "Unionist Party (Guatemala) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985115",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -31870,7 +31949,11 @@
     "predecessors": [
       "National Advancement Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 31254,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-vos",
@@ -31927,6 +32010,11 @@
         "label": "Will, Opportunity and Solidarity · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034835",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -31936,7 +32024,11 @@
     "registrationCheckedAt": "2026-12-17",
     "colorSource": "Wikipedia · Will, Opportunity and Solidarity",
     "leader": "Orlando Blanco",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 32311,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-bien",
@@ -31998,6 +32090,11 @@
         "label": "Bienestar Nacional · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026980",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -32011,7 +32108,11 @@
     "colorSource": "Wikipedia · Bienestar Nacional",
     "website": "https://bien.gt/",
     "leader": "Fidel Reyes Lee",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 28715,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-victoria",
@@ -32070,6 +32171,11 @@
         "label": "Victoria (partido político) · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=174859626",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -32085,7 +32191,11 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Escuintla"
-    ]
+    ],
+    "membership": {
+      "count": 28415,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-creo",
@@ -32153,6 +32263,11 @@
         "label": "Compromiso, Renovación y Orden · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176513096",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -32166,7 +32281,11 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Guatemala City"
-    ]
+    ],
+    "membership": {
+      "count": 31454,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-nosotros",
@@ -32225,6 +32344,11 @@
         "label": "Nosotros (political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034563",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -32241,7 +32365,11 @@
     "splitFrom": [
       "National Unity of Hope"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 29693,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-azul",
@@ -32300,6 +32428,11 @@
         "label": "Partido Azul (Guatemala) · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176734907",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -32316,7 +32449,11 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Isaac Farchi"
-    ]
+    ],
+    "membership": {
+      "count": 30793,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-elefante",
@@ -32372,6 +32509,11 @@
         "label": "Elephant Community · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035676",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -32384,7 +32526,11 @@
     ],
     "website": "https://comunidadelefante.com/",
     "leader": "Hugo Peña Medina",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 32343,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-cambio",
@@ -32436,6 +32582,11 @@
         "label": "Cambio (political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034567",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -32445,7 +32596,11 @@
     "registrationCheckedAt": "2026-12-17",
     "colorSource": "Wikipedia · Cambio (political party)",
     "leader": "Jorge Baldizón Vargas, Manuel Baldizón Vargas",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 29138,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-winaq",
@@ -32514,6 +32669,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q8023686",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -32537,7 +32697,11 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Rigoberta Menchú"
-    ]
+    ],
+    "membership": {
+      "count": 28573,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-urng",
@@ -36719,8 +36883,17 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 31522,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-firmes",
@@ -36736,9 +36909,18 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "englishName": "Firm"
+    "englishName": "Firm",
+    "membership": {
+      "count": 31736,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-poder",
@@ -36759,11 +36941,20 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389856912",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "ideologies": [
       "Conservatism"
-    ]
+    ],
+    "membership": {
+      "count": 29705,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-ppcd",
@@ -36779,8 +36970,17 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 28871,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-jaguar",
@@ -36796,8 +36996,17 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 30786,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-xg",
@@ -36813,8 +37022,17 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 32545,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-pc",
@@ -36835,6 +37053,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founded, leader, position, ideologies, color, successors, identity, article",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389027261",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "founded": "2016-06-26",
@@ -36851,7 +37074,11 @@
     "qid": "Q56274979",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Citizen_Prosperity"
-    ]
+    ],
+    "membership": {
+      "count": 29022,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-nt",
@@ -36867,8 +37094,17 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 31586,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-servir",
@@ -36884,9 +37120,18 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "englishName": "Serve"
+    "englishName": "Serve",
+    "membership": {
+      "count": 33807,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-fg",
@@ -36907,6 +37152,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founded, founders, position, color, identity, article",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390067816",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "founded": "2011",
@@ -36918,7 +37168,11 @@
     "qid": "Q20652377",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Force_for_Guatemala"
-    ]
+    ],
+    "membership": {
+      "count": 30560,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "gt-dignidad",
@@ -36934,9 +37188,18 @@
         "label": "Tribunal Supremo Electoral · registered parties, 14 December 2026, pp. 1–2",
         "url": "https://tse.org.gt/images/descargas/LPP14122026.pdf",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Membership · Tribunal Supremo Electoral de Guatemala via Living in Guatemala, resumen de afiliados",
+        "url": "https://livinginguatemala.com/guides/political-parties-in-guatemala/",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "englishName": "Dignity"
+    "englishName": "Dignity",
+    "membership": {
+      "count": 29808,
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "bb-fod",

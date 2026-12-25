@@ -1,5 +1,13 @@
 # Party data coverage
 
+## Additional active organization membership, 25 December 2026
+
+110 previously blank active profiles in 29 territories now have a count. Of 8,476 active organizations, 938 have a dated figure and 7,538 remain blank. Across all statuses, 993 profiles in 101 territories have a figure. The earlier review below records its own snapshot.
+
+Sources include [Swedish Social Democrats’ annual accounts](https://www.socialdemokraterna.se/download/18.7af0222b19dd26d5524d714/1779104711924/A%CC%8Arsredovisning%202025.pdf#page=22), [German Pirate Party branch statistics](https://finanzen.piratenpartei.de/statistik.php), [DAP Malaysia’s committee report](https://dapmalaysia.org/wordpress/wp-content/uploads/2025/06/cec-report-2025-bm-updated-_ss.pdf#page=1), [Thailand’s Election Commission](https://party.ect.go.th/party-info) and [Mongolia’s party reports](https://e-election.mn/storage/uploads/process/306389cf-cef6-46f0-ae1f-bd7bb3967212.pdf#page=10). The 27 Guatemalan entries use the [14 December electoral tribunal list as reproduced by Living in Guatemala](https://livinginguatemala.com/guides/political-parties-in-guatemala/). Direct access to the tribunal PDF was blocked.
+
+The figures reflect the latest dated totals located for these organizations. Sources vary in how they define a member. Where a source distinguishes total members from dues-paying members, the total takes precedence. A minimum or an estimate is labeled in the profile.
+
 ## Registry and profile checks, 25 December 2026
 
 The [catalog report](data/catalog-coverage.json) now lists 8,476 active records. Among them 704 have no activity date, 9 no source link, 1,292 no founding date, 3,750 no website, 1,606 no base ideology and 1,472 no recorded position. The editor also applies reviewed ideology evidence separately. The [ideology review](docs/ideology-review.md) includes those claims.

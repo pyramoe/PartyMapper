@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-25 Further membership research
+
+Added 110 membership figures to previously blank active records. Checked party publications, local-language reports and election authority records. Matched branches to their own counts and excluded election participation, applications, recruitment targets and undated claims. Kept each figure with its reporting date and source. No prior counts, statuses, IDs, geography or other profile fields changed.
+
+Verified the merged counts and citations against the additions. See [coverage](COVERAGE.md#additional-active-organization-membership-25-december-2026) for the remaining gaps and the secondary source used for Guatemala.
+
 ## 2026-12-25 Registry and profile checks
 
 Updated 247 profiles. Added 113 headquarters, 54 founder lists, 21 websites, 21 positions, 15 founding dates and five Wikipedia links. Checked Wikidata identities against linked articles or names and recorded revision URLs with CC0 attribution. Excluded time-limited and ambiguous officeholders. Retained existing citations and kept registration separate from formation.

@@ -4725,13 +4725,23 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q1940405",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Mittelstands- und Wirtschaftsunion, Bundesmittelstandstag",
+        "url": "https://www.mit-bund.de/sites/mit/files/20250926_pm_connemann_im_amt_bestaetigt.pdf#page=1",
+        "checkedAt": "2026-12-25"
       }
     ],
     "verifiedAt": "2026-12-23",
     "quality": "curated",
     "headquarters": [
       "Berlin"
-    ]
+    ],
+    "membership": {
+      "count": 25000,
+      "date": "2025-09-26",
+      "qualifier": "approximate"
+    }
   },
   {
     "id": "de-kpf",
