@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Parliamentary membership coverage, 25 December 2026
+
+Membership is recorded for 999 of 8,476 active organizations and 1,054 profiles overall. This pass filled 45 of the 1,175 gaps among active organizations linked to seats in current national chambers. The remaining 1,130 include parliamentary groups and electoral alliances without a separate published roll.
+
+Dates refer to the membership period where available. Source labels identify narrower rolls such as sworn members, active members or digital registrations. Lower bounds, estimates and party claims are qualified. Excluded voter registrations, conference attendance, recruitment goals, undated totals and older figures repeated in newer reports.
+
 ## Party list membership, 25 December 2026
 
 The list uses existing membership reports. Hover over a count for its date and qualifier when available. Reporting years and definitions vary. Membership sorting labels missing figures as unknown and places them last. No counts were added or inferred.

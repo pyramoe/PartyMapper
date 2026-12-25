@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Parliamentary membership research, 25 December 2026
+
+Checked active profiles with missing counts, starting with parties linked to seats in the current national chambers. Added 61 dated membership records across 21 countries, including 45 parliamentary parties. Each has one source link and the latest post-2020 figure located. The sources include Slovak annual filings, Kenyan audited party reports, party announcements and local-language reporting. Checked the new counts and citations against the merged catalog.
+
 ## 2026-12-25 Party list membership
 
 Added reported member counts to party rows. Sort & filter → Membership ranks individual parties from largest to smallest across profile tiers and families. Missing reports appear last. The browser test checks the displayed counts and order against the German catalog.

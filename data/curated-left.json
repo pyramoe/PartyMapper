@@ -8154,6 +8154,11 @@
         "label": "Communist Party of Slovakia · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391466764",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Ministerstvo vnútra SR · KSS, výročná správa 2025, počet členov",
+        "url": "https://www.minv.sk/swift_data/source/statna_komisia_pre_volby/30_annual_report/ar2025/VS25r_KSS.pdf#page=5",
+        "checkedAt": "2026-12-25"
       }
     ],
     "quality": "verified",
@@ -8168,7 +8173,11 @@
     ],
     "notes": "PEL · observer.",
     "leader": "Jozef Hrdlička",
-    "leaderAsOf": "2026-12-14"
+    "leaderAsOf": "2026-12-14",
+    "membership": {
+      "count": 1022,
+      "date": "2025-12-31"
+    }
   },
   {
     "id": "mk-levica",
