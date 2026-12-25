@@ -8,6 +8,14 @@
 - `sy-snc` changed from active to defunct, because it agreed to dissolve in February 2025. It is the only existing value that changed.
 - Ideologies were left alone. Remaining gaps are in `COVERAGE.md`.
 
+## 2026-12-24 More auto-fill rules
+
+- **New rules**: third largest, smallest in parliament, most left-wing and most right-wing in parliament, largest coalition partner, most members, by role, by founding period, and three more positions (Big tent, any left of centre, any right of centre). Roles and periods are the same as in the map's color modes.
+- **Only parties with seats in parliament** limits every rule in the dialog, including Paint. The map menu and the ready-made maps ignore it.
+- A range such as "centre-left to left" counts as left of centre. A range that spans both sides, Big tent and Syncretic have no side.
+- An alliance and its own member party never count as each other's coalition partner.
+- Membership figures cover 116 countries and come from different years.
+
 ## 2026-12-24 Ended parties, second search
 
 - **Filled**: 148 ended parties gained 66 leaders, 52 founder lists, 41 headquarters, 12 positions and 29 election results. The English articles were read by eye, and other fields come from Wikipedia in other languages or Wikidata. Every record cites the revision used.
