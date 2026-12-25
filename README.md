@@ -22,7 +22,7 @@ On a blank map, **Preview auto-fill** turns on review before you choose a rule. 
 
 Press **Ctrl+K** (or choose the search box at the top) to jump to a country, region, party or action.
 
-1. Pick **World**, **Europe**, **North America**, or **Latin America**. Use **Map detail** to show countries, all supported subdivisions, or subdivisions for individual countries.
+1. Pick **World**, **Europe**, **North America**, **Latin America**, **Africa**, **Asia**, **Oceania**, or **MENA**. Use **Map detail** to show countries, all supported subdivisions, or subdivisions for individual countries.
 2. Click the map or search for a country or region. In National mode, select a country and click **Pick a region on the map**, then click an outlined region and choose its party. You can also use the region dropdown. Click **National** to return to the country's default. Removing a regional override restores the national pick. Separate ballots have their own selections. Search the party list by name or abbreviation, or filter by ideology, affiliation, position, or role.
 3. Use **Auto-fill** to populate territories worldwide by size, government or opposition role, EP group, international affiliation, ideology, political position, founding period, or color family. **Stats** summarizes the current map, and **Games** tests what you know about parties.
 4. Adjust labels, colors, the legend, and logo display in **Map settings**. Adjacent areas with matching or contiguous multinational parties can share a label and logo, and regional overrides are retained when you switch modes.

@@ -3,7 +3,22 @@
 import assert from 'node:assert/strict';
 import { withPage } from './browser-harness.mjs';
 
-await withPage(async ({ run }) => {
+await withPage(async ({ run, click, query }) => {
+  for (const [view, id] of [['africa', 'ZA'], ['asia', 'JP'], ['oceania', 'FJ'], ['mena', 'ET']]) {
+    await click(`[data-region-choice="${view}"]`);
+    for (const root of ['#territory-list', '.political-map']) {
+      assert.ok(await query(`${root} [data-territory="${id}"]`), view + ' includes ' + id);
+      assert.ok(!await query(`${root} [data-territory="US"]`), view + ' excludes US');
+    }
+    if (view === 'oceania') {
+      assert.ok(await run(() => {
+        const map = document.querySelector('.political-map');
+        const fiji = map.querySelector('[data-territory="FJ"]').getBoundingClientRect();
+        return fiji.width > 0 && fiji.width < map.getBoundingClientRect().width / 8;
+      }), 'Fiji stays together across the date line');
+    }
+  }
+  await click('[data-region-choice="world"]');
   const denseLegend = await run(async () => {
     const {createMap} = await import('/web/map.js');
     const {defaults} = await import('/web/state.js');

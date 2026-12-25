@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Regional views, 25 December 2026
+
+Africa, Asia, Oceania and MENA reuse the existing territories and party records. The Caucasus in MENA covers Armenia, Azerbaijan and Georgia. The North Caucasus cannot be selected separately from Russia. These views add no new party or activity evidence.
+
 ## Profile evidence, 25 December 2026
 
 The [catalog report](data/catalog-coverage.json) covers 18,417 organizations including 8,477 marked active. Gaps overlap.

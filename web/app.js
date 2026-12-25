@@ -9,7 +9,7 @@ import { assemblyOf, isAssembly, roleIn } from './assemblies.js';
 import { nameScore, partyIndex, searchIndex } from './party-search.js';
 import { BACKUP_KIND, createBackup, restoreBackup } from './backup.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
-import { defaults, displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, isLatinAmericaCountry, mergeCatalog, openWorkspace } from './state.js';
+import { defaults, displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, countriesInView, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, localLogo, visibleTerritories } from './map.js';
 import { createPartyPanel, normalizeSearch, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties, exportTerritories } from './export.js';
@@ -179,13 +179,7 @@ function rebuildCatalog() {
 
 function regionCountries(current) {
   const regionView = current?.settings?.region ?? 'world';
-  const base = geography.countries.filter(country => {
-    const cont = country.continent ?? 'EU';
-    if (regionView === 'europe') return cont === 'EU';
-    if (regionView === 'north-america') return cont === 'NA';
-    if (regionView === 'latin-america') return isLatinAmericaCountry(country);
-    return true;
-  });
+  const base = countriesInView(geography.countries, regionView);
   if (regionView === 'north-america') {
     const gl = geography.countries.find(c => c.id === 'DK')?.regions?.find(r => r.id === 'DK-GL');
     if (gl) return [...base, { ...gl, regions: [] }].sort((a, b) => sortNames.compare(a.name, b.name));

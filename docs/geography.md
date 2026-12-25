@@ -1,6 +1,10 @@
 # Geographic coverage
 
-The bundled map provides **worldwide coverage** across **World**, **Europe**, **North America**, and **Latin America** views. Geography and party selections are stored independently, so new subdivisions or party catalogs can evolve without breaking saved maps.
+The map offers **World**, **Europe**, **North America**, **Latin America**, **Africa**, **Asia**, **Oceania** and **MENA**. Switching views preserves selections, including those outside the current view.
+
+Africa includes Réunion, Mayotte and Saint Helena. Asia shares Russia, Kazakhstan, Turkey, Cyprus, Armenia, Azerbaijan and Georgia with Europe. Oceania includes the Pacific dependencies. Asia and Oceania wrap longitudes across the date line.
+
+MENA covers the Arab world including Comoros, the Horn of Africa (Djibouti, Eritrea, Ethiopia, Somalia and Somaliland), Western Sahara, Israel, Cyprus, Turkey, Iran and the South Caucasus (Armenia, Azerbaijan and Georgia). Russia has no separate North Caucasus geometry, so it stays outside MENA.
 
 ## Current inventory
 

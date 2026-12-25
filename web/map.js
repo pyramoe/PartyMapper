@@ -1,5 +1,5 @@
 import { partyFill, colourCategory } from './party-colors.js';
-import { defaults, displayColor, inheritedParty, isSeparateTerritory, isLatinAmericaCountry } from './state.js';
+import { defaults, displayColor, inheritedParty, isSeparateTerritory, countriesInView } from './state.js';
 import { isAssembly } from './assemblies.js';
 import { regionalSignatures } from './regional.js';
 import { partyCanBeSelected } from './parties.js';
@@ -68,13 +68,7 @@ function assignment(territory, country, config) {
 
 export function visibleTerritories(geography, config) {
   const regionView = config?.settings?.region ?? 'world';
-  const countries = geography.countries.filter(country => {
-    const cont = country.continent ?? 'EU';
-    if (regionView === 'europe') return cont === 'EU';
-    if (regionView === 'north-america') return cont === 'NA';
-    if (regionView === 'latin-america') return isLatinAmericaCountry(country);
-    return true;
-  });
+  const countries = countriesInView(geography.countries, regionView);
   const result = countries.flatMap(country => {
     const national = assignment(country, country, config);
     const regional = country.regions.map(region => ({
@@ -165,6 +159,11 @@ function equirectangularLatAm(lon, lat) {
 
 function equirectangularAll(lon, lat) {
   return [lon * RAD, -lat * RAD];
+}
+
+// Keep both sides of the date line together in the Pacific and eastern Russia.
+function eastOfGreenwich(project) {
+  return (lon, lat) => project(lon < 0 ? lon + 360 : lon, lat);
 }
 
 function fitProjection(project, frame, window) {
@@ -692,21 +691,25 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
       placementFrame = projectionKey;
     }
     const isEurope = regionView === 'europe';
-    const isNA = regionView === 'north-america';
-    const isLatAm = regionView === 'latin-america';
     const isEqui = settings.projection === 'equirectangular';
-    const margin = (!isEurope && !isNA && !isLatAm) ? 0 : Math.min(frame.w, frame.h) * 0.022;
+    const cylindrical = isEqui ? equirectangularAll : millerAll;
+    const eastern = eastOfGreenwich(cylindrical);
+    const views = {
+      europe: [isEqui ? equirectangular : lambert, [-24, 32, 63, 73]],
+      'north-america': [isEqui ? equirectangularNA : lambertNA, [-168, 7.2, -16, 84]],
+      'latin-america': [isEqui ? equirectangularLatAm : millerAll, [-118, -56, -34, 33]],
+      africa: [cylindrical, [-26, -48, 65, 38]],
+      asia: [eastern, [19, -12, 191, 83]],
+      oceania: [eastern, [112, -56, 233, 21]],
+      mena: [cylindrical, [-18, -14, 64, 44]],
+    };
+    const regionSpec = views[regionView];
+    const margin = regionSpec ? Math.min(frame.w, frame.h) * 0.022 : 0;
     const mapFrame = {
       x: frame.x + margin, y: frame.y + margin,
       w: Math.max(1, frame.w - margin * 2), h: Math.max(1, frame.h - margin * 2),
     };
-    const mapProject = isEurope
-      ? fitProjection(isEqui ? equirectangular : lambert, mapFrame, [-24, 32, 63, 73])
-      : isNA
-        ? fitProjection(isEqui ? equirectangularNA : lambertNA, mapFrame, [-168, 7.2, -16, 84])
-        : isLatAm
-          ? fitProjection(isEqui ? equirectangularLatAm : millerAll, mapFrame, [-118, -56, -34, 33])
-          : fitProjection(isEqui ? equirectangularAll : millerAll, mapFrame, [-180, -56, 180, 84]);
+    const mapProject = fitProjection(regionSpec?.[0] ?? cylindrical, mapFrame, regionSpec?.[1] ?? [-180, -56, 180, 84]);
 
     mapFit = {...mapProject.fit, kind: mapKind};
 
@@ -724,7 +727,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     const clipped = svgNode('g', { 'clip-path': 'url(#' + clipId + ')' });
     cameraLayer = svgNode('g');
     const contextLayer = svgNode('g', { 'aria-hidden': 'true', 'pointer-events': 'none' });
-    const contextShapes = (isEurope || isNA || isLatAm)
+    const contextShapes = regionSpec
       ? []
       : (geography.contextAll ?? geography.context ?? []);
     for (const shape of contextShapes) {
@@ -831,7 +834,7 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     labels = [];
     paintedZoom = undefined;
     worldCopies = [];
-    if (!isEurope && !isNA) {
+    if (!regionSpec || regionView === 'latin-america') {
       wrapWorldWidth = Math.abs(mapProject(180, 0)[0] - mapProject(-180, 0)[0]);
       const worldTileId = token + '-world-tile';
       const worldTile = svgNode('g', { id: worldTileId });

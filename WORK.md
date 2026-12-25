@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-25 Regional map views
+
+Added Africa, Asia, Oceania and MENA to the region picker and saved maps. The sidebar and map share membership rules. Asia and Oceania bring both sides of the date line together in both projections. See [geography](docs/geography.md) for overlaps and limits.
+
 ## 2026-12-25 Profile evidence and leadership
 
 - Added source links to 41 previously uncited active catalog profiles and both main-file entries flagged by the last import. Preserved previous evidence and manual decisions.
