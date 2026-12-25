@@ -7,6 +7,14 @@
 - **Corrected**: the leaders of `ng-unpp` (vandalism on Wikipedia) and `np-rjpn` were wrong, and `ba-croatian-coalition` ran two names together. `tw-china-democratic-socialist-party`, `ru-ovr`, `kh-human-rights-party` and `mm-rakhine-nationalities-development-party` showed template code as their native name.
 - **Logos**: nine more, each looked at before adding.
 
+## 2026-12-24 Ideology review, sixth part
+
+- **New sources**: 878 more organizations show an ideology. Most were added from Wikipedia's country lists that day. Labels come from sentences in 299 articles, from the categories of 180 more where they fit the article's name or introduction, from studies by the [Konrad Adenauer Foundation](https://www.kas.de/documents/252038/253252/7_dokument_dok_pdf_51123_1.pdf/4c572892-7e5f-7cf4-6f87-63feefeb9969?version=1.0&t=1539648103543) and [Carnegie](https://carnegieendowment.org/research/2012/06/the-brave-new-world-of-libyas-elections?lang=en) for Libya, and from party programmes and news.
+- **Name only**: 374 of the 878 show only a doctrine that their own name states, such as a socialist or green party known from a list. These claims have low confidence and a note. `withIdeologies` in `web/internationals.js` now shows a low-confidence claim when its basis is `self-declared`, and hides the others. This was Claude's choice.
+- **Recorded but not shown**: 145 labels that only the categories of an article give.
+- **Read, nothing stated**: 844 more organizations whose article names no ideology are in `nothingFound`.
+- **Searched without a result**: small parties in Kenya, Papua New Guinea, Guinea, Madagascar, Venezuela, Azerbaijan and Denmark.
+
 ## 2026-12-24 Ideology review, fifth part
 
 - **New sources**: 53 organizations got labels from a source read for them. Togolese parties come from a [2023 study](https://loeildafrique.tg/wp-content/uploads/2024/01/rapport-etude-des-partis-politiques-du-togo-itg-25-janvier-2024.pdf) that prints the ideology each party gave, Congolese parties from a [Konrad Adenauer Foundation study](https://www.kas.de/c/document_library/get_file?uuid=3924e17a-bc67-8746-ad5d-c8f7cc55fa04&groupid=252038) of their programmes, and Chadian parties from the [EISA directory of 2012](https://www.eisa.org/pdf/cha2012parties.pdf). The rest come from party websites, news and research articles.
