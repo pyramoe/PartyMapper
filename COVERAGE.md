@@ -26,21 +26,21 @@ Coverage of 1,999 communist records, before and after:
 
 ## Parties from Wikipedia's country lists, 24 December 2026
 
-`data/listed-parties.json` holds 8,312 parties. 5,581 have a Wikipedia article. 2,731 are only named in a country list, so little is known about them. Wikipedia does not give these fields:
+`data/listed-parties.json` holds 8,309 parties. 5,717 have a Wikipedia article in some language. 2,592 are only named in a country list, so little is known about them. These fields are still empty after reading Wikidata and the articles in other languages:
 
 | Field | Entries without it |
 |---|---|
-| Leader | 4,900 |
-| Founders | 7,020 |
-| Founded | 2,457 |
-| Headquarters | 6,181 |
-| Position | 5,462 |
-| Ideologies | 3,736 |
-| Abbreviation | 4,682 |
-| Election results | 7,227 |
-| End date, of the 6,359 that have ended | 2,437 |
+| Leader | 4,634 |
+| Founders | 6,786 |
+| Founded | 2,312 |
+| Headquarters | 6,014 |
+| Position | 5,345 |
+| Ideologies | 3,617 |
+| Abbreviation | 4,617 |
+| Election results | 7,224 |
+| End date, of the 6,369 that have ended | 2,345 |
 
-Logos: 1,953 parties have one from Wikipedia or Wikimedia Commons. Each image was looked at before it was added. 6,359 parties have none on Wikipedia, or only a national flag, photo, poster, ballot icon or another party's logo, so they show their initials. About 310 of the logos are small copies, 120 pixels wide or less, because Wikipedia only has a small original or its server for originals was too slow.
+Logos: 2,089 parties have one from Wikipedia or Wikimedia Commons. Each image was looked at before it was added. 6,220 parties have none on Wikipedia, or only a national flag, photo, poster, ballot icon or another party's logo, so they show their initials. About 310 of the logos are small copies, 120 pixels wide or less, because Wikipedia only has a small original or its server for originals was too slow.
 
 Not added from the lists:
 
@@ -113,7 +113,7 @@ The index holds 13,180 records. 2,250 have only a drawn stand-in and 22 have no 
 
 - **Searched**: the Wikipedia articles of parties without a logo in every language the record links, their Wikidata items, and Commons categories. The Commons text search was often unavailable and is incomplete.
 - **Found but not added**: six tiny Wikimedia files (`Partido Patria Libre.png` and five others under 150 pixels), which only its slow server offers. Eight downloads were rejected on sight: photos, or logos of another party with a similar name (`bg-bulgarian-communist-party-marxists`, `eg-dfp`, `hn-vamos`, `hr-stranka-nezavisni`, `id-rakyat`, `it-radicals`, `ly-nda`, `pl-workers-democracy`).
-- **Wrong image removed, no replacement yet**: `au-cl`, `bw-rap`, `co-uoc`, `cw-pin`, `in-aihcp`, `iq-idu`, `ir-cpi-mlm`, `lk-mawbima-janatha-pakshaya`, `mw-uip`, `mx-hagamos`, `mx-pos`, `my-phm`, `sn-fsd-bj`, `us-md-bcp`, `vc-gp`, `ve-pcmlv`.
+- **Wrong image removed, no replacement yet**: `au-cl`, `bw-rap`, `co-uoc`, `cw-pin`, `in-aihcp`, `iq-idu`, `ir-cpi-mlm`, `lk-mawbima-janatha-pakshaya`, `mw-uip`, `mx-hagamos`, `mx-pos`, `my-phm`, `us-md-bcp`, `vc-gp`, `ve-pcmlv`.
 - **In parliament without a logo**: 84 parties and groups with national seats, or in an alliance that holds them. Many are alliances, caucuses and one-seat parties for which searches of the web, Wikipedia and party websites showed no logo. The Gambian register has only a placeholder for `gm-nrp`. The site of `td-party-for-integral-democracy-and-indepen` did not answer. A third search on 24 December covered news sites, election commissions and the Flags of the World archive. A fourth search the same day covered election guides, national encyclopedias and party websites again. `sx-now` and `td-udt` have a logo that was only seen in photographs. For the other alliances in DR Congo no page shows a logo or a party to borrow from. By country: AM: `am-araj`, `am-new-era`; AR: `ar-adelante-buenos-aires`, `ar-argentina-federal`, `ar-cambia-tucuman`, `ar-coherencia`, `ar-conviccion-federal`, `ar-elijo-catamarca`, `ar-encuentro-federal`, `ar-independence`, `ar-justicia-social-federal`; CA: `ca-senate-centrist-coalition`; CD: `cd-a24`, `cd-a25`, `cd-aacrd`, `cd-aada`, `cd-ab`, `cd-allied-actions`, `cd-amsc`, `cd-an`, `cd-anb`, `cd-av`; CF: `cf-bekou`, `cf-emergence`, `cf-kelemba-kps`; CG: `cg-cpr`, `cg-mdp`, `cg-rc`, `cg-udlc`, `cg-urdc`; CI: `ci-buffle`, `ci-unpr`; CM: `cm-add`; DJ: `dj-pnd`; EG: `eg-sadat`; GB: `gb-crossbenchers`; GM: `gm-nrp`; GN: `gn-adcboc`, `gn-nouveau-depart`, `gn-osons`; IQ: `iq-diyala-first`; KG: `kg-alatoo`; KM: `km-pri`; LB: `lb-independent-consultative-gathering`, `lb-national-moderation`; MF: `mf-ud`; MG: `mg-gjmp`, `mg-kol`; MM: `mm-dndp`, `mm-kayin-spp`, `mm-nnp`; MR: `mr-pmm`; MU: `mu-fmp`; MW: `mw-fp`; NCL: `ncl-kanak-socialist-liberation`; PG: `pg-mlp`, `pg-nup`, `pg-odp`, `pg-our`, `pg-ptp`; PH: `ph-navoteno`; RO: `ro-upr`; SS: `ss-splm-fd`; SX: `sx-now`; TD: `td-and`, `td-ard`, `td-fpl`, `td-mdst`, `td-merci`, `td-mptr`, `td-national-democratic-and-social-conventio`, `td-party-for-integral-democracy-and-indepen`, `td-pds`, `td-udt`, `td-ufd`, `td-ufdr`; TN: `tn-al-ahrar`, `tn-for-the-people-to-triumph`, `tn-honesty-and-work`, `tn-national-independent-bloc`, `tn-voice-of-the-republic-bloc`; VU: `vu-laverwo`, `vu-ncm`; YT: `yt-nema`.
 - **Governing groups without a logo**: `kp-chongryon`, `kw-taalof`, `uy-cofa` and `uy-pcom`. Web searches found none, and the site of `kp-chongryon` did not answer. Wikimedia had none when the catalog was built; it refused a new check on 24 December for all but `kp-chongryon`.
 - **Borrowed logos**: 38 caucuses and coalitions in parliament have no logo of their own and show the logos of their parties: `au-labor-left`, `au-labor-right`, `au-lib-centre-right`, `au-lib-moderates`, `au-lib-national-right`, `br-psdb-cid`, `br-psol-mrb`, `br-psol-rede`, `br-renovacao`, `gb-common-sense`, `gb-lrc`, `gb-nrg`, `gb-one-nation`, `il-homat-torat-yisrael`, `iq-uitf`, `ir-iranian-principlists`, `ir-iranian-reformists`, `it-autonomies-group`, `jp-okinawa-no-kaze`, `jp-shikokai`, `lb-forces-of-change`, `lb-independent-national-bloc`, `me-snp-demos`, `mr-apf`, `mr-democratic-alternation-pole`, `rs-albanian-coalition-of-presevo-valley`, `tn-national-sovereign-line`, `ve-gpp`, `iq-saladin-unified` and nine alliances in DR Congo. Each record names the lenders in `borrowedFrom`. The two Iranian camps and `ve-gpp` show six members each, and `me-snp-demos` and `lb-forces-of-change` only the members whose logo is on file.
