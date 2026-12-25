@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Party database result count
+
+The matching party count includes all pages of the current search and filters. Other collections count records. Catalog coverage and evidence are unchanged.
+
 ## Independent party rows outside election sorting, 25 December 2026
 
 German picker checks cover nested election results and flat Name, Frequently used and Membership lists. Latest contact uses the same flat rendering path when available. No catalog changes.

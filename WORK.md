@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Party database result count
+
+Searches and filters now label the number of matching parties in the header. The page range includes the full matching count. Browser checks cover pagination, empty results and reset.
+
 ## Independent party rows outside election sorting, 25 December 2026
 
 Only Election result groups parties under hosts. Name, Membership, Frequently used and Latest contact sort individual rows. Searching in these views includes only matching records.

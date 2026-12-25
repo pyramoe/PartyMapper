@@ -164,7 +164,18 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
     const countries = [...document.querySelectorAll('#database td[data-column="$country"]')];
     return countries.length && countries.every(td => td.textContent === 'Georgia');
   }), 'database country filter');
+  const databaseCount = () => run(() => document.querySelector('#database .db-count').textContent);
+  const filteredCount = await databaseCount();
+  assert.match(filteredCount, /^[\d,]+ matching parties · [\d,]+ total$/);
+  const total = filteredCount.split(' ')[0];
+  await change('#database [aria-label="Rows per page"]', '25');
+  assert.equal(await run(() => document.querySelector('#database .db-range').textContent), '1–25 of ' + total);
+  await click('#database [aria-label="Next page"]');
+  assert.equal(await databaseCount(), filteredCount);
+  await change('#database [aria-label="Search database"]', 'no-such-party-987654', 'input');
+  await eventually(async () => (await databaseCount()).startsWith('0 matching parties'), 'empty database count');
   await click('#database .db-reset');
+  assert.equal(await databaseCount(), filteredCount.split(' · ')[1].replace(' total', ' parties'));
   await click('#database .db-manage');
   await change('select[name="databaseCountry"]', 'GE');
   await button('PPDB');

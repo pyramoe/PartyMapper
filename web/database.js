@@ -117,8 +117,14 @@ export function openDatabase(sources, manage) {
 
   function render() {
     const start = page * state.size, end = Math.min(start + state.size, result.length);
-    find('.db-count').textContent = count(result.length) + ' of ' + count(rows.length);
-    find('.db-range').textContent = result.length ? count(start + 1) + '–' + count(end) : '0';
+    const total = count(result.length);
+    const unit = dataset === 'Parties'
+      ? (result.length === 1 ? 'party' : 'parties')
+      : (result.length === 1 ? 'record' : 'records');
+    find('.db-count').textContent = state.query.trim() || state.filters.length
+      ? `${total} matching ${unit} · ${count(rows.length)} total`
+      : `${total} ${unit}`;
+    find('.db-range').textContent = result.length ? `${count(start + 1)}–${count(end)} of ${total}` : '0';
     prev.disabled = !page;
     next.disabled = end >= result.length;
     find('.db-filters').textContent = 'Filters' + (state.filters.length ? ' (' + state.filters.length + ')' : '');
