@@ -543,6 +543,11 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · founded",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=242470478",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Democratic Socialists of America · Wikipedia (CC BY-SA)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393157252",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -564,11 +569,12 @@
     "founders": [
       "Michael Harrington"
     ],
+    "leaderAsOf": "2026-12-23",
     "membership": {
       "count": 130000,
-      "date": "2026"
-    },
-    "leaderAsOf": "2026-12-23"
+      "date": "2026-10",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "us-fwd",
@@ -916,11 +922,7 @@
     ],
     "headquarters": [
       "New York City"
-    ],
-    "membership": {
-      "count": 1000,
-      "date": "2020"
-    }
+    ]
   },
   {
     "id": "us-cpusa",
@@ -980,6 +982,11 @@
         "label": "Partito Comunista degli Stati Uniti d'America · Wikipedia infobox",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153823288",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Communist Party USA · Wikipedia (CC BY-SA)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391087164",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -1014,8 +1021,9 @@
       "New York City"
     ],
     "membership": {
-      "count": 20000,
-      "date": "2024"
+      "count": 11000,
+      "date": "2026",
+      "qualifier": "active members, party claim"
     }
   },
   {
@@ -1348,10 +1356,6 @@
     "headquarters": [
       "Chicago"
     ],
-    "membership": {
-      "count": 300,
-      "date": "2010"
-    },
     "predecessors": [
       "Revolutionary Youth Movement"
     ],
@@ -1609,6 +1613,11 @@
         "label": "Revolutionary Communists of America · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510645",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Revolutionary Communists of America · Wikipedia (CC BY-SA)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393153412",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -1620,7 +1629,8 @@
     ],
     "membership": {
       "count": 1100,
-      "date": "2026"
+      "date": "2026-05",
+      "qualifier": "approximate"
     }
   },
   {
@@ -2343,7 +2353,8 @@
     "qid": "Q3487422",
     "membership": {
       "count": 200,
-      "date": "2026"
+      "date": "2026",
+      "qualifier": "approximate"
     },
     "predecessors": [
       "Socialist Party of America"
@@ -2793,7 +2804,8 @@
     ],
     "membership": {
       "count": 400000,
-      "date": "2025"
+      "date": "2025",
+      "qualifier": "approximate"
     },
     "leaderAsOf": "2026-12-17"
   },
@@ -2998,10 +3010,6 @@
     "founders": [
       "Lucien Bouchard"
     ],
-    "membership": {
-      "count": 23000,
-      "date": "2014"
-    },
     "leaderAsOf": "2026-12-06"
   },
   {
@@ -3462,10 +3470,6 @@
     "headquarters": [
       "Ottawa"
     ],
-    "membership": {
-      "count": 6000,
-      "date": "2015"
-    },
     "leaderAsOf": "2026-12-15",
     "results": [
       {
@@ -4569,10 +4573,6 @@
     "founders": [
       "Luis A. Ferré"
     ],
-    "membership": {
-      "count": 297998,
-      "date": "2020"
-    },
     "splitFrom": [
       "Republican Statehood Party"
     ],
@@ -5193,10 +5193,6 @@
     "headquarters": [
       "Edmonton"
     ],
-    "membership": {
-      "count": 6543,
-      "date": "2018"
-    },
     "predecessors": [
       "Alberta Party",
       "Alliance Party of Alberta",
@@ -5255,10 +5251,6 @@
     "headquarters": [
       "Olds"
     ],
-    "membership": {
-      "count": 600,
-      "date": "2001"
-    },
     "leaderAsOf": "2026-12-03"
   },
   {
@@ -6048,10 +6040,6 @@
     "founders": [
       "Ed Deibel"
     ],
-    "membership": {
-      "count": 300,
-      "date": "2018"
-    },
     "leaderAsOf": "2026-12-21"
   },
   {
@@ -6202,6 +6190,11 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · founded",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=241390351",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Coalition avenir Québec · Wikipedia (CC BY-SA)",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=241390351",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -6221,15 +6214,15 @@
       "François Legault",
       "Charles Sirois"
     ],
-    "membership": {
-      "count": 20576,
-      "date": "2026"
-    },
     "splitFrom": [
       "Parti Québécois",
       "Quebec Liberal Party"
     ],
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "membership": {
+      "count": 20576,
+      "date": "2026-03"
+    }
   },
   {
     "id": "ca-qc-plq",
@@ -6336,6 +6329,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · leader",
         "url": "https://de.wikipedia.org/w/index.php?oldid=271358583",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Québec solidaire · Wikipedia (CC BY-SA)",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=242290140",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -6349,12 +6347,13 @@
     "founders": [
       "Françoise David"
     ],
+    "leader": "Sol Zanetti, Ruba Ghazal",
+    "leaderAsOf": "2026-12-25",
     "membership": {
       "count": 20000,
-      "date": "2026"
-    },
-    "leader": "Sol Zanetti, Ruba Ghazal",
-    "leaderAsOf": "2026-12-25"
+      "date": "2026-03",
+      "qualifier": "approximate"
+    }
   },
   {
     "id": "ca-qc-pq",
@@ -6692,10 +6691,6 @@
     "headquarters": [
       "Regina"
     ],
-    "membership": {
-      "count": 27125,
-      "date": "2017"
-    },
     "splitFrom": [
       "Progressive Conservative Party",
       "Liberal Party"
@@ -6909,10 +6904,6 @@
     "headquarters": [
       "Whitehorse"
     ],
-    "membership": {
-      "count": 1577,
-      "date": "2020"
-    },
     "leaderAsOf": "2026-12-21"
   },
   {
@@ -7419,10 +7410,6 @@
     "headquarters": [
       "Washington, D.C."
     ],
-    "membership": {
-      "count": 4140,
-      "date": "2023"
-    },
     "predecessors": [
       "DC Statehood Party"
     ],
@@ -7641,10 +7628,6 @@
     "headquarters": [
       "Portland"
     ],
-    "membership": {
-      "count": 30687,
-      "date": "2026"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -7722,11 +7705,7 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "qid": "Q3366809",
-    "membership": {
-      "count": 3210,
-      "date": "2026"
-    }
+    "qid": "Q3366809"
   },
   {
     "id": "us-ma-uip",
@@ -8420,10 +8399,6 @@
     "headquarters": [
       "Salem"
     ],
-    "membership": {
-      "count": 7713,
-      "date": "2026"
-    },
     "leader": "Collective leadership (coordinating committee of seven co-chairs)",
     "leaderAsOf": "2026-12-05"
   },
@@ -8724,10 +8699,6 @@
       "Richard Davis",
       "Jim Bennett"
     ],
-    "membership": {
-      "count": 3028,
-      "date": "2026"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -8981,10 +8952,6 @@
       "Denise Giardina",
       "Frank Young"
     ],
-    "membership": {
-      "count": 2788,
-      "date": "2026"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -14208,6 +14175,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176887460",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Registered members · Instituto Nacional Electoral",
+        "url": "https://ine.mx/actores-politicos/partidos-politicos-nacionales/padron-afiliados/",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -14220,14 +14192,14 @@
     "founders": [
       "Andrés Manuel López Obrador"
     ],
-    "membership": {
-      "count": 11629541,
-      "date": "2026"
-    },
     "splitFrom": [
       "Party of the Democratic Revolution"
     ],
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "membership": {
+      "count": 11629541,
+      "date": "2026-08-31"
+    }
   },
   {
     "id": "mx-pan",
@@ -14369,7 +14341,7 @@
         "election": "1988 Mexican general election",
         "date": "1988-07-06",
         "votes": 3276824,
-        "voteShare": 18.0,
+        "voteShare": 18,
         "seats": 101,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1382536269",
         "checkedAt": "2026-12-25"
@@ -14519,6 +14491,11 @@
         "label": "National Action Party (Mexico) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391809519",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Acción Nacional · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176887487",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -14528,14 +14505,14 @@
     "headquarters": [
       "Mexico City"
     ],
-    "membership": {
-      "count": 366104,
-      "date": "2026"
-    },
     "leaderAsOf": "2026-12-16",
     "founders": [
       "Manuel Gómez Morín"
-    ]
+    ],
+    "membership": {
+      "count": 366104,
+      "date": "2026"
+    }
   },
   {
     "id": "mx-pvem",
@@ -14693,6 +14670,11 @@
         "label": "Ecologist Green Party of Mexico · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390556430",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Verde Ecologista de México · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176887497",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -14707,11 +14689,11 @@
     "founders": [
       "Jorge González Torres"
     ],
+    "leaderAsOf": "2026-12-09",
     "membership": {
       "count": 1061319,
       "date": "2026"
-    },
-    "leaderAsOf": "2026-12-09"
+    }
   },
   {
     "id": "mx-pt",
@@ -14780,6 +14762,11 @@
         "label": "Labor Party (Mexico) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392788217",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido del Trabajo (México) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176887508",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -14789,11 +14776,11 @@
     "headquarters": [
       "Mexico City"
     ],
+    "leaderAsOf": "2026-12-22",
     "membership": {
       "count": 590797,
       "date": "2026"
-    },
-    "leaderAsOf": "2026-12-22"
+    }
   },
   {
     "id": "mx-pri",
@@ -15118,6 +15105,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176888860",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Partido Revolucionario Institucional · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176888860",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -15136,14 +15128,14 @@
     "founders": [
       "Plutarco Elías Calles"
     ],
-    "membership": {
-      "count": 819103,
-      "date": "2026"
-    },
     "splitFrom": [
       "Laborist Party"
     ],
-    "leaderAsOf": "2026-12-09"
+    "leaderAsOf": "2026-12-09",
+    "membership": {
+      "count": 819103,
+      "date": "2026"
+    }
   },
   {
     "id": "mx-mc",
@@ -15280,6 +15272,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176887502",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Movimiento Ciudadano (partido político de México) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176887502",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -15295,14 +15292,14 @@
     "founders": [
       "Dante Delgado Rannauro"
     ],
-    "membership": {
-      "count": 318642,
-      "date": "2026"
-    },
     "splitFrom": [
       "Institutional Revolutionary Party"
     ],
-    "leaderAsOf": "2026-12-19"
+    "leaderAsOf": "2026-12-19",
+    "membership": {
+      "count": 318642,
+      "date": "2026"
+    }
   },
   {
     "id": "mx-prd",
@@ -15461,6 +15458,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · headquarters",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176887513",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Wikidata P2124 (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q767010?oldid=2563150012",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -15476,7 +15478,11 @@
     ],
     "headquarters": [
       "Mexico City"
-    ]
+    ],
+    "membership": {
+      "count": 999249,
+      "date": "2023-08-31"
+    }
   },
   {
     "id": "mx-pes",
@@ -15904,6 +15910,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · leader, founded, headquarters",
         "url": "https://es.wikipedia.org/w/index.php?oldid=175832314",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Partido Sinaloense · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175832314",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -15917,7 +15928,11 @@
     "qid": "Q15984892",
     "wikipedia": [
       "https://es.wikipedia.org/wiki/Partido_Sinaloense"
-    ]
+    ],
+    "membership": {
+      "count": 145977,
+      "date": "2021"
+    }
   },
   {
     "id": "mx-uns",
@@ -15972,10 +15987,6 @@
     "founders": [
       "José Antonio Urquiza"
     ],
-    "membership": {
-      "count": 500000,
-      "date": "1940"
-    },
     "leader": "Gabriel Bravo Acuña",
     "leaderAsOf": "2026-12-25"
   },
@@ -19237,10 +19248,6 @@
     "founders": [
       "Basdeo Panday"
     ],
-    "membership": {
-      "count": 120000,
-      "date": "2020"
-    },
     "splitFrom": [
       "NAR"
     ],
@@ -19934,6 +19941,11 @@
         "label": "Communist Party of Cuba · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392213724",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Communist Party of Cuba · Wikipedia (CC BY-SA)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392213724",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19950,14 +19962,15 @@
     "founders": [
       "Fidel Castro"
     ],
-    "membership": {
-      "count": 700000,
-      "date": "2022"
-    },
     "predecessors": [
       "United Party of the Socialist Revolution of Cuba"
     ],
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "membership": {
+      "count": 700000,
+      "date": "2022",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "cu-unpacu",
@@ -24720,7 +24733,8 @@
     ],
     "membership": {
       "count": 100000,
-      "date": "2025"
+      "date": "2025",
+      "qualifier": "approximate"
     },
     "leaderAsOf": "2026-12-18",
     "founders": [
@@ -26574,6 +26588,11 @@
         "label": "Réaliser les objectifs · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=235783289",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Realizando Metas · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=170845400",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26589,17 +26608,17 @@
     "founders": [
       "Ricardo Martinelli"
     ],
-    "membership": {
-      "count": 285715,
-      "date": "2025"
-    },
     "splitFrom": [
       "Democratic Change"
     ],
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Panama City"
-    ]
+    ],
+    "membership": {
+      "count": 285715,
+      "date": "2025-11"
+    }
   },
   {
     "id": "pa-vamos",
@@ -26732,6 +26751,11 @@
         "label": "Democratic Revolutionary Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388972661",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Revolucionario Democrático · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176840082",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26748,11 +26772,11 @@
     "founders": [
       "Omar Torrijos"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 599496,
-      "date": "2025"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 571408,
+      "date": "2025-11"
+    }
   },
   {
     "id": "pa-cd",
@@ -26820,6 +26844,11 @@
         "label": "Democratic Change (Panama) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985192",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Cambio Democrático (Panamá) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176862605",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26834,11 +26863,11 @@
     "founders": [
       "Ricardo Martinelli"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 265932,
-      "date": "2025"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 259422,
+      "date": "2025-11"
+    }
   },
   {
     "id": "pa-panamenista",
@@ -26897,6 +26926,11 @@
         "label": "Panameñista Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390120076",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Panameñista · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=173931576",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26921,14 +26955,14 @@
     "founders": [
       "Harmodio Arias Madrid"
     ],
-    "membership": {
-      "count": 225595,
-      "date": "2025"
-    },
     "predecessors": [
       "Acción Comunal"
     ],
-    "leaderAsOf": "2026-12-07"
+    "leaderAsOf": "2026-12-07",
+    "membership": {
+      "count": 220286,
+      "date": "2025-11"
+    }
   },
   {
     "id": "pa-moca",
@@ -26985,6 +27019,11 @@
         "label": "Movimiento Otro Camino · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=171009368",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Movimiento Otro Camino · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=171009368",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26994,14 +27033,14 @@
     "website": "https://www.otrocamino.org/",
     "colorSource": "Wikipedia · Another Way Movement",
     "leader": "Ricardo Lombana",
-    "membership": {
-      "count": 46615,
-      "date": "2022"
-    },
     "leaderAsOf": "2026-12-02",
     "headquarters": [
       "Panama City"
-    ]
+    ],
+    "membership": {
+      "count": 35697,
+      "date": "2025-11"
+    }
   },
   {
     "id": "pa-pp",
@@ -27062,6 +27101,11 @@
         "label": "People's Party (Panama) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388976486",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Popular (Panamá) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176882313",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27080,11 +27124,11 @@
     "headquarters": [
       "Panama City"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 17408,
-      "date": "2023"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 21328,
+      "date": "2025-11"
+    }
   },
   {
     "id": "pa-alianza",
@@ -27140,6 +27184,11 @@
         "label": "Partido Alianza · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176853147",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Partido Alianza · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176853147",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27162,7 +27211,11 @@
     "leaderAsOf": "2026-12-22",
     "headquarters": [
       "Panama City"
-    ]
+    ],
+    "membership": {
+      "count": 25686,
+      "date": "2025-11"
+    }
   },
   {
     "id": "pa-molirena",
@@ -27231,6 +27284,11 @@
         "label": "Nationalist Republican Liberal Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388976344",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Movimiento Liberal Republicano Nacionalista · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=171443381",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27242,7 +27300,11 @@
     "headquarters": [
       "Panama City"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 81057,
+      "date": "2025-11"
+    }
   },
   {
     "id": "pa-pais",
@@ -28277,10 +28339,6 @@
     "headquarters": [
       "San Salvador"
     ],
-    "membership": {
-      "count": 507633,
-      "date": "2019"
-    },
     "splitFrom": [
       "Farabundo Martí National Liberation Front"
     ],
@@ -28353,6 +28411,11 @@
         "label": "Nationalist Republican Alliance · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388971615",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Alianza Republicana Nacionalista · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176489443",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -28366,11 +28429,11 @@
     "founders": [
       "Roberto D'Aubuisson"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
       "count": 116000,
       "date": "2024"
-    },
-    "leaderAsOf": "2026-12-01"
+    }
   },
   {
     "id": "sv-pcn",
@@ -28445,10 +28508,6 @@
     "founders": [
       "Julio Adalberto Rivera"
     ],
-    "membership": {
-      "count": 7200,
-      "date": "2019"
-    },
     "splitFrom": [
       "Christian Democratic Party"
     ],
@@ -31219,6 +31278,11 @@
         "label": "Unidad Nacional de la Esperanza · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176616007",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Unidad Nacional de la Esperanza · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176616007",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -31229,17 +31293,17 @@
     "registrationCheckedAt": "2026-12-17",
     "colorSource": "Wikipedia · National Unity of Hope",
     "leader": "Sandra Torres",
-    "membership": {
-      "count": 89696,
-      "date": "2023"
-    },
     "splitFrom": [
       "New Nation Alternative"
     ],
     "leaderAsOf": "2026-12-05",
     "headquarters": [
       "Guatemala City"
-    ]
+    ],
+    "membership": {
+      "count": 89696,
+      "date": "2023"
+    }
   },
   {
     "id": "gt-semilla",
@@ -33298,10 +33362,6 @@
       "Greg Hurles",
       "James Mason"
     ],
-    "membership": {
-      "count": 400,
-      "date": "2011"
-    },
     "splitFrom": [
       "NSWPP"
     ],
@@ -33584,10 +33644,6 @@
     "headquarters": [
       "North Haven"
     ],
-    "membership": {
-      "count": 1435,
-      "date": "2026"
-    },
     "leader": "Keith Foster, Ronna Stuller (co-chairs)",
     "leaderAsOf": "2026-12-01",
     "abbreviation": "GPCT"
@@ -36517,6 +36573,11 @@
         "label": "Wikipedia (pt, CC BY-SA 4.0) · founded, website",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=73678428",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Patriot Front · Wikipedia (CC BY-SA)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392645130",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Thomas Rousseau",
@@ -36524,7 +36585,11 @@
     "founders": [
       "Thomas Rousseau"
     ],
-    "website": "https://patriotfront.us/"
+    "website": "https://patriotfront.us/",
+    "membership": {
+      "count": 540,
+      "date": "2026"
+    }
   },
   {
     "id": "us-afp",

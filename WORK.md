@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## 2026-12-25 Membership figures
+
+Compared dated membership statements, linked local-language infoboxes and published registries. Kept one post-2020 figure per organization, marked estimates, lower bounds and claims where identified, and removed outdated counts from both base records and European profiles. Retained existing source links for other fields. Shared national totals were excluded from branch matches. No activity decisions changed.
+
+The infobox importer now checks the reporting year, skips voter-roll and disputed figures, and can replace a count from an earlier year. Rebuilds retain membership citations. Tests cover the cutoff, voter registration and duplicate counts. See [coverage](COVERAGE.md#organization-membership-25-december-2026) for outstanding gaps.
+
 ## 2026-12-25 Regional map views
 
 Added Africa, Asia, Oceania and MENA to the region picker and saved maps. The sidebar and map share membership rules. Asia and Oceania bring both sides of the date line together in both projections. See [geography](docs/geography.md) for overlaps and limits.

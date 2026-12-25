@@ -2080,6 +2080,11 @@
         "label": "Left Party (Turkey) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978146",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Sol Parti (Türkiye) · Wikipedia (CC BY-SA)",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38767646",
+        "checkedAt": "2026-12-25"
       }
     ],
     "quality": "verified",
@@ -2105,7 +2110,11 @@
       }
     ],
     "leader": "Önder İşleyen",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 6053,
+      "date": "2026"
+    }
   },
   {
     "id": "ch-parti-du-travail",
@@ -3197,6 +3206,11 @@
         "label": "Wikipedia (cs, CC BY-SA 4.0) · founders",
         "url": "https://cs.wikipedia.org/w/index.php?oldid=25063646",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Sinistra Italiana · Wikipedia (CC BY-SA)",
+        "url": "https://it.wikipedia.org/w/index.php?oldid=153941570",
+        "checkedAt": "2026-12-25"
       }
     ],
     "quality": "verified",
@@ -3223,14 +3237,14 @@
       }
     ],
     "leader": "Nichi Vendola (president)",
-    "membership": {
-      "count": 19346,
-      "date": "2017"
-    },
     "leaderAsOf": "2026-12-14",
     "founders": [
       "Nichi Vendola"
-    ]
+    ],
+    "membership": {
+      "count": 5336,
+      "date": "2023"
+    }
   },
   {
     "id": "nl-socialistische-partij",
@@ -5570,6 +5584,11 @@
         "label": "Communist Party of Turkey (modern) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390961864",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Türkiye Komünist Partisi (2001) · Wikipedia (CC BY-SA)",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38855467",
+        "checkedAt": "2026-12-25"
       }
     ],
     "quality": "verified",
@@ -7693,7 +7712,8 @@
     "leader": "Beata Karoń (chairman)",
     "membership": {
       "count": 300,
-      "date": "2025"
+      "date": "2025",
+      "qualifier": "approximate"
     },
     "leaderAsOf": "2026-12-14"
   },
@@ -8318,6 +8338,11 @@
         "label": "German Communist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392479182",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Deutsche Kommunistische Partei · Wikipedia (CC BY-SA)",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=272865800",
+        "checkedAt": "2026-12-25"
       }
     ],
     "quality": "verified",
@@ -8330,7 +8355,11 @@
     "predecessors": [
       "Communist Party of Germany"
     ],
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "membership": {
+      "count": 2682,
+      "date": "2025"
+    }
   },
   {
     "id": "fr-prcf",
@@ -8754,6 +8783,11 @@
         "label": "Socialist Party of Latvia · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388967756",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Latvijas Sociālistiskā partija · Wikipedia (CC BY-SA)",
+        "url": "https://lv.wikipedia.org/w/index.php?oldid=4571090",
+        "checkedAt": "2026-12-25"
       }
     ],
     "quality": "verified",
@@ -8769,7 +8803,11 @@
     "predecessors": [
       "Communist Party of Latvia"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 256,
+      "date": "2026"
+    }
   },
   {
     "id": "ch-partito-comunista",
@@ -8850,10 +8888,6 @@
     "headquarters": [
       "Locarno"
     ],
-    "membership": {
-      "count": 120,
-      "date": "2018"
-    },
     "leaderAsOf": "2026-08-08"
   },
   {
@@ -9197,6 +9231,11 @@
         "label": "Labourist Movement Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389025081",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Emekçi Hareket Partisi · Wikipedia (CC BY-SA)",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38847369",
+        "checkedAt": "2026-12-25"
       }
     ],
     "quality": "verified",
@@ -9205,16 +9244,16 @@
     "headquarters": [
       "Ankara"
     ],
-    "membership": {
-      "count": 361,
-      "date": "2026"
-    },
     "predecessors": [
       "Revolutionary Youth Federation of Turkey",
       "Freedom and Solidarity Party",
       "Socialist Democracy Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 361,
+      "date": "2026"
+    }
   },
   {
     "id": "tr-tip",
@@ -11902,7 +11941,7 @@
         "election": "2006 Swedish general election",
         "date": "2006-09-17",
         "votes": 202,
-        "voteShare": 0.0,
+        "voteShare": 0,
         "seats": 0,
         "totalSeats": 349,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1387865177",
@@ -47086,7 +47125,7 @@
         "election": "2006 Colombian parliamentary election",
         "date": "2006-03-12",
         "votes": 294,
-        "voteShare": 0.0,
+        "voteShare": 0,
         "seats": 0,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1327892681",
         "checkedAt": "2026-12-25"
@@ -48830,11 +48869,7 @@
       }
     ],
     "verifiedAt": "2026-12-24",
-    "leader": "Olivier Besancenot",
-    "membership": {
-      "count": 3100,
-      "date": "2006"
-    }
+    "leader": "Olivier Besancenot"
   },
   {
     "id": "fr-org-653",
@@ -49659,11 +49694,7 @@
     "founded": "1994",
     "headquarters": [
       "Mannheim"
-    ],
-    "membership": {
-      "count": 76,
-      "date": "2013"
-    }
+    ]
   },
   {
     "id": "de-org-936",
@@ -52948,11 +52979,7 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "verifiedAt": "2026-12-24",
-    "membership": {
-      "count": 1400,
-      "date": "2002"
-    }
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "no-org-2950",
@@ -88189,11 +88216,7 @@
     "verifiedAt": "2026-12-22",
     "aliases": [
       "Workers’ League for the Reconstruction of the KPD"
-    ],
-    "membership": {
-      "count": 130,
-      "date": "2012"
-    }
+    ]
   },
   {
     "id": "de-kommunistischer-aufbau",
@@ -88375,10 +88398,6 @@
       "Took part in the Fourth International until the 1990s. No current affiliation was found."
     ],
     "verifiedAt": "2026-12-22",
-    "membership": {
-      "count": 30,
-      "date": "2016"
-    },
     "predecessors": [
       "International Marxist Group"
     ]
@@ -88438,10 +88457,6 @@
       "Split from the Socialist Workers Party."
     ],
     "verifiedAt": "2026-12-22",
-    "membership": {
-      "count": 250,
-      "date": "2016"
-    },
     "splitFrom": [
       "Socialist Workers Party"
     ]
@@ -89113,6 +89128,11 @@
         "label": "Socialist Republican Party (Turkey) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389025124",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Sosyalist Cumhuriyet Partisi · Wikipedia (CC BY-SA)",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38847385",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sourceNotes": [
@@ -89123,14 +89143,14 @@
       "İsmail Durna"
     ],
     "leader": "Gurkan Koc (president)",
-    "membership": {
-      "count": 694,
-      "date": "2026"
-    },
     "splitFrom": [
       "Workers' Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 694,
+      "date": "2026"
+    }
   },
   {
     "id": "no-rk",

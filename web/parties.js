@@ -672,7 +672,10 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Replaced", array(party.predecessors).join(" · "));
   add("Replaced by", array(party.successors).join(" · "));
   add("Reported headquarters", array(party.headquarters).join(" · "));
-  if (party.membership) add("Reported membership", party.membership.count.toLocaleString("en") + " · " + party.membership.date);
+  if (party.membership) {
+    const { count, date, qualifier } = party.membership;
+    add("Reported membership", [count.toLocaleString("en"), qualifier, date].filter(Boolean).join(" · "));
+  }
   add(party.status === "defunct" ? "Ended" : "Dissolved", party.dissolved);
   add("Legal status", party.legalStatus);
   if (party.restriction) {

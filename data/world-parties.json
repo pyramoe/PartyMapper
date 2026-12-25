@@ -1344,10 +1344,6 @@
     "headquarters": [
       "Canberra"
     ],
-    "membership": {
-      "count": 15000,
-      "date": "2020"
-    },
     "leaderAsOf": "2026-12-22"
   },
   {
@@ -1561,10 +1557,6 @@
     "founders": [
       "Bob Katter"
     ],
-    "membership": {
-      "count": 1500,
-      "date": "2013"
-    },
     "leaderAsOf": "2026-12-03"
   },
   {
@@ -8255,6 +8247,11 @@
         "label": "Conservative Party of Japan · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035994",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · 日本保守党 (2023-) · Wikipedia (CC BY-SA)",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=112143885",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -8270,11 +8267,12 @@
       "Naoki Hyakuta",
       "Kaori Arimoto"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 65000,
-      "date": "2024"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 53971,
+      "date": "2024",
+      "qualifier": "dues-paid"
+    }
   },
   {
     "id": "jp-sdp",
@@ -8775,10 +8773,6 @@
     "headquarters": [
       "Tokyo"
     ],
-    "membership": {
-      "count": 1000,
-      "date": "2012"
-    },
     "leader": "Akiko Kando",
     "leaderAsOf": "2026-12-25"
   },
@@ -9677,11 +9671,7 @@
     "qid": "Q3240310",
     "headquarters": [
       "New York"
-    ],
-    "membership": {
-      "count": 10,
-      "date": "2017"
-    }
+    ]
   },
   {
     "id": "jp-sa",
@@ -9782,6 +9772,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founders",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=43020793",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 더불어민주당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=43020793",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -9801,16 +9796,16 @@
     "headquarters": [
       "Seoul"
     ],
-    "membership": {
-      "count": 5129314,
-      "date": "2023"
-    },
     "leaderAsOf": "2026-12-21",
     "founders": [
       "Kim Han-gil",
       "Ahn Cheol-soo",
       "Moon Jae-in"
-    ]
+    ],
+    "membership": {
+      "count": 4995756,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-ppp",
@@ -9894,6 +9889,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founders",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=42930769",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 국민의힘 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42930769",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -9908,15 +9908,15 @@
     "headquarters": [
       "Seoul"
     ],
-    "membership": {
-      "count": 4449281,
-      "date": "2023"
-    },
     "leaderAsOf": "2026-12-11",
     "founders": [
       "Hwang Kyo-ahn",
       "Kim Jong-in"
-    ]
+    ],
+    "membership": {
+      "count": 4449281,
+      "date": "2025"
+    }
   },
   {
     "id": "kr-rkp",
@@ -9971,6 +9971,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founded",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=42876905",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 조국혁신당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42876905",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -9984,7 +9989,11 @@
     ],
     "founders": [
       "Cho Kuk"
-    ]
+    ],
+    "membership": {
+      "count": 158017,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-rp",
@@ -10056,6 +10065,11 @@
         "label": "Wikipedia (ja, CC BY-SA 4.0) · founded",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110854070",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 개혁신당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=43017473",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -10069,17 +10083,17 @@
     "founders": [
       "Lee Jun-seok"
     ],
-    "membership": {
-      "count": 106183,
-      "date": "2025"
-    },
     "splitFrom": [
       "People Power Party"
     ],
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Seoul"
-    ]
+    ],
+    "membership": {
+      "count": 150000,
+      "date": "2026-05"
+    }
   },
   {
     "id": "kr-pp",
@@ -10214,6 +10228,11 @@
         "label": "기본소득당 · Wikipedia infobox",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=42621279",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · 기본소득당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42621279",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -10221,10 +10240,6 @@
     "quality": "curated",
     "qid": "Q85974516",
     "leader": "Oh Jun-ho",
-    "membership": {
-      "count": 23271,
-      "date": "2023"
-    },
     "splitFrom": [
       "Labor Party"
     ],
@@ -10241,7 +10256,11 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391552922",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 23954,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-sdp",
@@ -10285,6 +10304,11 @@
         "label": "사회민주당 (2024년 대한민국) · Wikipedia infobox",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=42621250",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · 사회민주당 (2024년 대한민국) · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42621250",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -10298,7 +10322,11 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Seoul"
-    ]
+    ],
+    "membership": {
+      "count": 5206,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-nfdp",
@@ -10352,6 +10380,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founded, headquarters",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=42992150",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 새미래민주당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42992150",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -10363,17 +10396,17 @@
     "founders": [
       "Lee Nak-yon"
     ],
-    "membership": {
-      "count": 100000,
-      "date": "2025"
-    },
     "splitFrom": [
       "Democratic Party of Korea"
     ],
     "leaderAsOf": "2026-12-12",
     "headquarters": [
       "Seoul"
-    ]
+    ],
+    "membership": {
+      "count": 100000,
+      "date": "2025-04"
+    }
   },
   {
     "id": "kr-jp",
@@ -10446,6 +10479,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founders",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=43032695",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 정의당 (대한민국) · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=43032695",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -10462,7 +10500,11 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Roh Hoe-chan"
-    ]
+    ],
+    "membership": {
+      "count": 45760,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-lup",
@@ -10518,6 +10560,11 @@
         "label": "Korean Wikipedia (CC BY-SA 4.0) · founded, former names, website",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=42992071",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · 자유통일당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42992071",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -10532,7 +10579,11 @@
     ],
     "headquarters": [
       "Seoul"
-    ]
+    ],
+    "membership": {
+      "count": 286627,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-gpk",
@@ -10581,6 +10632,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founded",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=41904581",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 녹색당 (대한민국) · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41904581",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -10594,10 +10650,6 @@
     "headquarters": [
       "Seoul"
     ],
-    "membership": {
-      "count": 10085,
-      "date": "2016"
-    },
     "leaderAsOf": "2026-12-01",
     "results": [
       {
@@ -10630,7 +10682,11 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1386452358",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 8153,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-minsaeng",
@@ -10667,6 +10723,11 @@
       },
       {
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founders, founded, headquarters",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42375826",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 민주평화당 (2020년) · Wikipedia (CC BY-SA)",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=42375826",
         "checkedAt": "2026-12-25"
       }
@@ -10709,7 +10770,11 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391552922",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 382642,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-orp",
@@ -10824,6 +10889,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founders, headquarters",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=42992154",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 국가혁명당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42992154",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -10859,7 +10929,11 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391552922",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 500957,
+      "date": "2025-09"
+    }
   },
   {
     "id": "kr-ptp",
@@ -10966,6 +11040,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · headquarters",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=41719723",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 여성의당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41719723",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -10999,7 +11078,11 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391552922",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 7887,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-dlp",
@@ -11092,6 +11175,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founded, headquarters",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=41966317",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 미래당 (대한민국) · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41966317",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -11126,7 +11214,11 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391552922",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 12823,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-saenuri",
@@ -11159,6 +11251,11 @@
       },
       {
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founded, headquarters",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=43021560",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 새누리당 (2017년) · Wikipedia (CC BY-SA)",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=43021560",
         "checkedAt": "2026-12-25"
       }
@@ -11196,7 +11293,11 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391552922",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 19182,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-lp",
@@ -11243,6 +11344,11 @@
         "label": "Wikipedia (hu, CC BY-SA 4.0) · founded",
         "url": "https://hu.wikipedia.org/w/index.php?oldid=28814093",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 노동당 (대한민국) · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42134710",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -11256,10 +11362,6 @@
     "headquarters": [
       "Seoul"
     ],
-    "membership": {
-      "count": 11045,
-      "date": "2020"
-    },
     "predecessors": [
       "New Progressive Party"
     ],
@@ -11298,7 +11400,11 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391279280",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 11621,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-pdp",
@@ -11343,6 +11449,11 @@
         "label": "People's Democracy Party (South Korea) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390322183",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · 민중민주당 (2016년) · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42134553",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -11362,11 +11473,11 @@
     "headquarters": [
       "Seoul"
     ],
+    "leaderAsOf": "2026-12-08",
     "membership": {
       "count": 9871,
       "date": "2024"
-    },
-    "leaderAsOf": "2026-12-08"
+    }
   },
   {
     "id": "kr-ws",
@@ -11784,6 +11895,11 @@
         "label": "Kuomintang · Wikipedia infobox",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=73419083",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · 中國國民黨 · Wikipedia (CC BY-SA)",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=96214884",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -11798,7 +11914,11 @@
     ],
     "founders": [
       "Sun Yat-sen"
-    ]
+    ],
+    "membership": {
+      "count": 331145,
+      "date": "2025"
+    }
   },
   {
     "id": "tw-tpp",
@@ -11870,6 +11990,11 @@
         "label": "Taiwanische Volkspartei · Wikipedia infobox",
         "url": "https://de.wikipedia.org/w/index.php?oldid=259442259",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · 台灣民眾黨 · Wikipedia (CC BY-SA)",
+        "url": "https://zh.wikipedia.org/w/index.php?oldid=96221898",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -11884,14 +12009,14 @@
     "founders": [
       "Ko Wen-je"
     ],
-    "membership": {
-      "count": 32500,
-      "date": "2023"
-    },
     "leaderAsOf": "2026-12-20",
     "headquarters": [
       "Taipei"
-    ]
+    ],
+    "membership": {
+      "count": 32546,
+      "date": "2025-08-10"
+    }
   },
   {
     "id": "tw-npp",
@@ -12374,10 +12499,6 @@
     "headquarters": [
       "Taipei"
     ],
-    "membership": {
-      "count": 500,
-      "date": "2020"
-    },
     "splitFrom": [
       "Kuomintang"
     ],
@@ -12884,10 +13005,6 @@
     "headquarters": [
       "Taipei"
     ],
-    "membership": {
-      "count": 400,
-      "date": "2019"
-    },
     "leaderAsOf": "2026-12-15"
   },
   {
@@ -13419,6 +13536,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176553990",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Centro Democrático (Colombia) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176553990",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -13436,10 +13558,6 @@
     "headquarters": [
       "Bogotá"
     ],
-    "membership": {
-      "count": 685000,
-      "date": "2026"
-    },
     "splitFrom": [
       "Social Party of National Unity"
     ],
@@ -13448,7 +13566,11 @@
       "Álvaro Uribe Vélez",
       "Óscar Iván Zuluaga",
       "Francisco Santos"
-    ]
+    ],
+    "membership": {
+      "count": 685000,
+      "date": "2026"
+    }
   },
   {
     "id": "co-plc",
@@ -14670,6 +14792,11 @@
         "label": "Independent Movement of Absolute Renovation · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388983519",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Político MIRA · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176409364",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -14693,7 +14820,11 @@
         "checkedAt": "2026-12-23",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391877134"
       }
-    ]
+    ],
+    "membership": {
+      "count": 201532,
+      "date": "2022"
+    }
   },
   {
     "id": "co-comunes",
@@ -16368,6 +16499,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · headquarters, website",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176879790",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Partido Cristiano de Chile · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176890720",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -16381,7 +16517,11 @@
     "headquarters": [
       "Chillán"
     ],
-    "website": "https://partidocristiano.cl/"
+    "website": "https://partidocristiano.cl/",
+    "membership": {
+      "count": 5602,
+      "date": "2026-07"
+    }
   },
   {
     "id": "cl-udi",
@@ -18951,6 +19091,11 @@
         "label": "Partido de Trabajadores Revolucionarios · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176848650",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Partido de Trabajadores Revolucionarios · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176848650",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -18961,7 +19106,11 @@
     "leader": "Dauno Tótoro",
     "headquarters": [
       "San Joaquín"
-    ]
+    ],
+    "membership": {
+      "count": 9344,
+      "date": "2025-10"
+    }
   },
   {
     "id": "cl-mit",
@@ -19324,6 +19473,11 @@
         "label": "A Liberdade Avança · Wikipedia infobox",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=73050304",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Cámara Nacional Electoral via APF",
+        "url": "https://www.apfdigital.com.ar/noticias/2026/12/14/482821-solo-el-22por_ciento-del-padron-del-pais-esta-afiliado-a-un-partido-politico",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19338,14 +19492,14 @@
       "Javier Milei",
       "Victoria Villarruel"
     ],
-    "membership": {
-      "count": 64078,
-      "date": "2024"
-    },
     "leaderAsOf": "2026-12-22",
     "headquarters": [
       "Buenos Aires"
-    ]
+    ],
+    "membership": {
+      "count": 86029,
+      "date": "2025-12"
+    }
   },
   {
     "id": "ar-pj",
@@ -19418,6 +19572,11 @@
         "label": "Justicialist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391717900",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Cámara Nacional Electoral via APF",
+        "url": "https://www.apfdigital.com.ar/noticias/2026/12/14/482821-solo-el-22por_ciento-del-padron-del-pais-esta-afiliado-a-un-partido-politico",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19433,11 +19592,11 @@
       "Juan Perón",
       "Eva Perón"
     ],
+    "leaderAsOf": "2026-12-15",
     "membership": {
-      "count": 3102341,
-      "date": "2024"
-    },
-    "leaderAsOf": "2026-12-15"
+      "count": 3038487,
+      "date": "2025-12"
+    }
   },
   {
     "id": "ar-pro",
@@ -19488,6 +19647,11 @@
         "label": "Chamber of Deputies of the Nation · seat chart",
         "url": "https://www.diputados.gov.ar/diputados/",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Cámara Nacional Electoral via APF",
+        "url": "https://www.apfdigital.com.ar/noticias/2026/12/14/482821-solo-el-22por_ciento-del-padron-del-pais-esta-afiliado-a-un-partido-politico",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19498,10 +19662,6 @@
     "headquarters": [
       "Buenos Aires"
     ],
-    "membership": {
-      "count": 115481,
-      "date": "2017"
-    },
     "leaderAsOf": "2026-12-21",
     "founders": [
       "Mauricio Macri"
@@ -19514,7 +19674,11 @@
         "url": "https://www.diputados.gov.ar/diputados/"
       }
     ],
-    "governmentRole": "support"
+    "governmentRole": "support",
+    "membership": {
+      "count": 169337,
+      "date": "2025-12"
+    }
   },
   {
     "id": "ar-ucr",
@@ -19569,6 +19733,11 @@
         "label": "Wikipedia (en, CC BY-SA 4.0) · Radical Civic Union · founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392983585",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Cámara Nacional Electoral via APF",
+        "url": "https://www.apfdigital.com.ar/noticias/2026/12/14/482821-solo-el-22por_ciento-del-padron-del-pais-esta-afiliado-a-un-partido-politico",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19580,10 +19749,6 @@
     "headquarters": [
       "Buenos Aires"
     ],
-    "membership": {
-      "count": 1816169,
-      "date": "2023"
-    },
     "splitFrom": [
       "Civic Union"
     ],
@@ -19599,7 +19764,11 @@
     "governmentRole": "support",
     "founders": [
       "Leandro N. Alem"
-    ]
+    ],
+    "membership": {
+      "count": 1743492,
+      "date": "2025-12"
+    }
   },
   {
     "id": "ar-fr",
@@ -19635,6 +19804,11 @@
         "label": "Renewal Front · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392564025",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Frente Renovador · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176805525",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19649,14 +19823,14 @@
     "founders": [
       "Sergio Massa"
     ],
-    "membership": {
-      "count": 28000,
-      "date": "2022"
-    },
     "splitFrom": [
       "Justicialist Party"
     ],
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "membership": {
+      "count": 34388,
+      "date": "2025"
+    }
   },
   {
     "id": "ar-cc",
@@ -19691,6 +19865,11 @@
         "label": "Civic Coalition ARI · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391506705",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Coalición Cívica ARI · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176833920",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19706,10 +19885,6 @@
     "founders": [
       "Elisa Carrió"
     ],
-    "membership": {
-      "count": 51646,
-      "date": "2017"
-    },
     "splitFrom": [
       "Radical Civic Union"
     ],
@@ -19724,7 +19899,11 @@
     ],
     "aliases": [
       "Civic Coalition ARI"
-    ]
+    ],
+    "membership": {
+      "count": 32036,
+      "date": "2025"
+    }
   },
   {
     "id": "ar-ps",
@@ -19770,6 +19949,11 @@
         "label": "Socialist Party (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388977706",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Cámara Nacional Electoral via APF",
+        "url": "https://www.apfdigital.com.ar/noticias/2026/12/14/482821-solo-el-22por_ciento-del-padron-del-pais-esta-afiliado-a-un-partido-politico",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19787,11 +19971,11 @@
     "founders": [
       "Juan B. Justo"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 106880,
-      "date": "2022"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 102111,
+      "date": "2025-12"
+    }
   },
   {
     "id": "ar-fpg",
@@ -19834,6 +20018,11 @@
         "label": "Patria Grande Front · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029511",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Patria Grande (partido político) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=173587676",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19845,7 +20034,11 @@
     ],
     "colorSource": "Wikipedia · Patria Grande Front",
     "leader": "Juan Grabois",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 18105,
+      "date": "2021"
+    }
   },
   {
     "id": "ar-kolina",
@@ -19878,6 +20071,11 @@
         "label": "Kolina · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030537",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Kolina · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175347810",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19887,14 +20085,14 @@
     "website": "http://www.kolina.com.ar/",
     "colorSource": "Wikipedia · Kolina",
     "leader": "Alicia Kirchner",
-    "membership": {
-      "count": 49174,
-      "date": "2017"
-    },
     "splitFrom": [
       "Justicialist Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 46209,
+      "date": "2022"
+    }
   },
   {
     "id": "ar-ne",
@@ -19930,6 +20128,11 @@
         "label": "New Encounter · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029618",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Nuevo Encuentro · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=173555462",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -19938,11 +20141,11 @@
     "qid": "Q6046888",
     "colorSource": "Wikipedia · New Encounter",
     "leader": "Martín Sabbatella (president)",
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 38459,
-      "date": "2017"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 31862,
+      "date": "2021"
+    }
   },
   {
     "id": "ar-mpn",
@@ -19983,6 +20186,11 @@
         "label": "Neuquén People's Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978838",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Cámara Nacional Electoral via APF",
+        "url": "https://www.apfdigital.com.ar/noticias/2026/12/14/482821-solo-el-22por_ciento-del-padron-del-pais-esta-afiliado-a-un-partido-politico",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20003,7 +20211,11 @@
       "Elías Sapag",
       "Amado Sapag"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 88875,
+      "date": "2025-12"
+    }
   },
   {
     "id": "ar-jsrn",
@@ -20049,10 +20261,6 @@
     "headquarters": [
       "Viedma"
     ],
-    "membership": {
-      "count": 4126,
-      "date": "2017"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -20093,6 +20301,11 @@
         "label": "Partido Encuentro Misionero · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=175619838",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Partido Encuentro Misionero · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175619838",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20114,14 +20327,14 @@
       }
     ],
     "leader": "Carlos Rovira (president)",
-    "membership": {
-      "count": 27461,
-      "date": "2022"
-    },
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Posadas"
-    ]
+    ],
+    "membership": {
+      "count": 36497,
+      "date": "2025"
+    }
   },
   {
     "id": "ar-mid",
@@ -20159,6 +20372,11 @@
         "label": "Chamber of Deputies of the Nation · seat chart",
         "url": "https://www.diputados.gov.ar/diputados/",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Movimiento de Integración y Desarrollo · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176744335",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20171,10 +20389,6 @@
     "headquarters": [
       "Buenos Aires"
     ],
-    "membership": {
-      "count": 41182,
-      "date": "2016"
-    },
     "splitFrom": [
       "Intransigent Radical Civic Union"
     ],
@@ -20190,7 +20404,11 @@
     "governmentRole": "support",
     "founders": [
       "Arturo Frondizi"
-    ]
+    ],
+    "membership": {
+      "count": 32030,
+      "date": "2023"
+    }
   },
   {
     "id": "ar-pl",
@@ -20233,6 +20451,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · Partido Libertario · headquarters",
         "url": "https://de.wikipedia.org/w/index.php?oldid=265806445",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Partido Libertario (Argentina) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176862444",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20244,17 +20467,17 @@
     ],
     "colorSource": "Wikipedia · Libertarian Party (Argentina)",
     "leader": "Nicolás Emma (president)",
-    "membership": {
-      "count": 21841,
-      "date": "2023"
-    },
     "splitFrom": [
       "Liberal Libertarian Party"
     ],
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Buenos Aires"
-    ]
+    ],
+    "membership": {
+      "count": 28744,
+      "date": "2023"
+    }
   },
   {
     "id": "ar-pts",
@@ -20305,6 +20528,11 @@
         "label": "Socialist Workers' Party (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978805",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido de los Trabajadores Socialistas · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176767187",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20322,7 +20550,11 @@
     "splitFrom": [
       "Movement for Socialism"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 15903,
+      "date": "2025"
+    }
   },
   {
     "id": "ar-po",
@@ -20365,6 +20597,11 @@
         "label": "Wikipedia (es) · Partido Obrero (Argentina)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176343497",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Cámara Nacional Electoral via APF",
+        "url": "https://www.apfdigital.com.ar/noticias/2026/12/14/482821-solo-el-22por_ciento-del-padron-del-pais-esta-afiliado-a-un-partido-politico",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20379,7 +20616,11 @@
       "Buenos Aires"
     ],
     "leader": "Gabriel Solano (president)",
-    "leaderAsOf": "2026-11-17"
+    "leaderAsOf": "2026-11-17",
+    "membership": {
+      "count": 49495,
+      "date": "2025-12"
+    }
   },
   {
     "id": "ar-is",
@@ -20424,6 +20665,11 @@
         "label": "Wikipedia (es) · Izquierda Socialista (Argentina)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176285943",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Izquierda Socialista (Argentina) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176285943",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20433,15 +20679,15 @@
     "headquarters": [
       "Buenos Aires"
     ],
-    "membership": {
-      "count": 30523,
-      "date": "2017"
-    },
     "splitFrom": [
       "MST"
     ],
     "leader": "Juan Carlos Giordano (leader)",
-    "leaderAsOf": "2026-11-13"
+    "leaderAsOf": "2026-11-13",
+    "membership": {
+      "count": 20562,
+      "date": "2025"
+    }
   },
   {
     "id": "ar-mst",
@@ -20486,6 +20732,11 @@
         "label": "Workers' Socialist Movement (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390922483",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Movimiento Socialista de los Trabajadores · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174277104",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20497,14 +20748,14 @@
     "headquarters": [
       "Buenos Aires"
     ],
-    "membership": {
-      "count": 39507,
-      "date": "2017"
-    },
     "splitFrom": [
       "Movement for Socialism"
     ],
-    "leaderAsOf": "2026-12-11"
+    "leaderAsOf": "2026-12-11",
+    "membership": {
+      "count": 36545,
+      "date": "2024"
+    }
   },
   {
     "id": "ar-ucede",
@@ -20548,10 +20799,6 @@
     "headquarters": [
       "Buenos Aires"
     ],
-    "membership": {
-      "count": 18390,
-      "date": "2017"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -20591,6 +20838,11 @@
         "label": "Christian Democratic Party (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978765",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Demócrata Cristiano (Argentina) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176674600",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20609,7 +20861,11 @@
       "Justicialist Party",
       "National Democratic Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 31900,
+      "date": "2025"
+    }
   },
   {
     "id": "ar-pd",
@@ -20638,6 +20894,11 @@
         "label": "Democratic Party (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389009306",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Cámara Nacional Electoral via APF",
+        "url": "https://www.apfdigital.com.ar/noticias/2026/12/14/482821-solo-el-22por_ciento-del-padron-del-pais-esta-afiliado-a-un-partido-politico",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20651,7 +20912,11 @@
     "predecessors": [
       "National Autonomist Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 74422,
+      "date": "2025-12"
+    }
   },
   {
     "id": "ar-ru",
@@ -20686,6 +20951,11 @@
         "label": "United Republicans · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389036297",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Republicanos Unidos · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174684050",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20704,7 +20974,11 @@
     "splitFrom": [
       "Republican Proposal"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 24985,
+      "date": "2022"
+    }
   },
   {
     "id": "ar-lds",
@@ -20739,6 +21013,11 @@
         "label": "Freemen of the South Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389006169",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Cámara Nacional Electoral via APF",
+        "url": "https://www.apfdigital.com.ar/noticias/2026/12/14/482821-solo-el-22por_ciento-del-padron-del-pais-esta-afiliado-a-un-partido-politico",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20749,11 +21028,11 @@
     "headquarters": [
       "Buenos Aires"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 47596,
-      "date": "2016"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 109773,
+      "date": "2025-12"
+    }
   },
   {
     "id": "ar-ph",
@@ -20790,6 +21069,11 @@
         "label": "Humanist Party (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390684361",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Humanista (Argentina) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175313156",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20801,11 +21085,11 @@
     "headquarters": [
       "Buenos Aires"
     ],
+    "leaderAsOf": "2026-12-10",
     "membership": {
-      "count": 18548,
-      "date": "2016"
-    },
-    "leaderAsOf": "2026-12-10"
+      "count": 6222,
+      "date": "2021"
+    }
   },
   {
     "id": "ar-pirata",
@@ -20938,6 +21222,11 @@
         "label": "Communist Party of Argentina · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391349321",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Comunista (Argentina) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176832189",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -20949,14 +21238,14 @@
     "headquarters": [
       "Buenos Aires"
     ],
-    "membership": {
-      "count": 22523,
-      "date": "2016"
-    },
     "splitFrom": [
       "Socialist Party"
     ],
-    "leaderAsOf": "2026-12-13"
+    "leaderAsOf": "2026-12-13",
+    "membership": {
+      "count": 13719,
+      "date": "2024"
+    }
   },
   {
     "id": "ar-pcr",
@@ -20994,6 +21283,11 @@
         "label": "Revolutionary Communist Party (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391918565",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Comunista Revolucionario (Argentina) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176788659",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -21007,14 +21301,14 @@
     "headquarters": [
       "Buenos Aires"
     ],
-    "membership": {
-      "count": 21671,
-      "date": "2016"
-    },
     "splitFrom": [
       "Communist Party of Argentina"
     ],
-    "leaderAsOf": "2026-12-16"
+    "leaderAsOf": "2026-12-16",
+    "membership": {
+      "count": 47134,
+      "date": "2024"
+    }
   },
   {
     "id": "ar-pcce",
@@ -21048,6 +21342,11 @@
         "label": "Communist Party of Argentina (Extraordinary Congress) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390941103",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Partido Comunista (Congreso Extraordinario) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174838834",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -21057,7 +21356,11 @@
     "leader": "Pablo Pereyra",
     "headquarters": [
       "Buenos Aires"
-    ]
+    ],
+    "membership": {
+      "count": 4383,
+      "date": "2021"
+    }
   },
   {
     "id": "ar-pstu",
@@ -21136,10 +21439,6 @@
     "founders": [
       "Luis Zamora"
     ],
-    "membership": {
-      "count": 3796,
-      "date": "2016"
-    },
     "splitFrom": [
       "Movimiento al Socialismo"
     ],
@@ -21778,10 +22077,6 @@
     "headquarters": [
       "Lima"
     ],
-    "membership": {
-      "count": 5204,
-      "date": "2020"
-    },
     "leaderAsOf": "2026-12-20",
     "founders": [
       "Vladimir Cerrón"
@@ -22024,10 +22319,6 @@
     "founders": [
       "Alberto Andrade"
     ],
-    "membership": {
-      "count": 121577,
-      "date": "2020"
-    },
     "splitFrom": [
       "Christian People's Party"
     ],
@@ -22141,6 +22432,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q855669",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Alianza Popular Revolucionaria Americana · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176826094",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -22156,14 +22452,14 @@
     "headquarters": [
       "Lima"
     ],
-    "membership": {
-      "count": 50000,
-      "date": "2022"
-    },
     "leaderAsOf": "2026-12-09",
     "founders": [
       "Víctor Raúl Haya de la Torre"
-    ]
+    ],
+    "membership": {
+      "count": 71883,
+      "date": "2025"
+    }
   },
   {
     "id": "pe-ppc",
@@ -22224,10 +22520,6 @@
     "founders": [
       "Luis Bedoya Reyes"
     ],
-    "membership": {
-      "count": 278672,
-      "date": "2020"
-    },
     "splitFrom": [
       "Christian Democratic Party"
     ],
@@ -22395,10 +22687,6 @@
     "founders": [
       "Ezequiel Ataucusi Gamonal"
     ],
-    "membership": {
-      "count": 42083,
-      "date": "2020"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -24629,6 +24917,11 @@
         "label": "Партия трудящихся (Бразилия) · Wikipedia infobox",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=155886074",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -24639,14 +24932,14 @@
     "headquarters": [
       "Brasília"
     ],
-    "membership": {
-      "count": 1653361,
-      "date": "2024"
-    },
     "leaderAsOf": "2026-12-21",
     "founders": [
       "Luiz Inácio Lula da Silva"
-    ]
+    ],
+    "membership": {
+      "count": 1659277,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-pl",
@@ -24710,6 +25003,11 @@
         "label": "Liberal Party (Brazil) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392560874",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Liberal (2006) · Wikipedia (CC BY-SA)",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=73744016",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -24720,11 +25018,11 @@
     "headquarters": [
       "Brasília"
     ],
+    "leaderAsOf": "2026-12-20",
     "membership": {
-      "count": 939614,
-      "date": "2024"
-    },
-    "leaderAsOf": "2026-12-20"
+      "count": 966170,
+      "date": "2026-11"
+    }
   },
   {
     "id": "br-uniao",
@@ -24792,6 +25090,11 @@
         "label": "União Brasil · Wikipedia infobox",
         "url": "https://de.wikipedia.org/w/index.php?oldid=271672416",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -24810,7 +25113,11 @@
     "leaderAsOf": "2026-12-20",
     "headquarters": [
       "Brasília"
-    ]
+    ],
+    "membership": {
+      "count": 1062092,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-pp",
@@ -24853,6 +25160,11 @@
         "label": "Progressistas · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392536666",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -24867,10 +25179,6 @@
     "headquarters": [
       "Brasília"
     ],
-    "membership": {
-      "count": 1293592,
-      "date": "2022"
-    },
     "leaderAsOf": "2026-12-20",
     "parliamentaryRepresentation": [
       {
@@ -24879,7 +25187,11 @@
         "checkedAt": "2026-12-24",
         "url": "https://apuracoes.defatoonline.com.br/2026/bancadas"
       }
-    ]
+    ],
+    "membership": {
+      "count": 1279375,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-psd",
@@ -24950,6 +25262,11 @@
         "label": "Chamber of Deputies · seat chart",
         "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=600",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -24969,7 +25286,11 @@
     "founders": [
       "Gilberto Kassab"
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "membership": {
+      "count": 465060,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-rep",
@@ -25020,6 +25341,11 @@
         "label": "Republicans (Brazil) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392541735",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25039,11 +25365,11 @@
     "founders": [
       "Marcelo Crivella"
     ],
+    "leaderAsOf": "2026-12-20",
     "membership": {
-      "count": 495136,
-      "date": "2022"
-    },
-    "leaderAsOf": "2026-12-20"
+      "count": 564518,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-mdb",
@@ -25100,6 +25426,11 @@
         "label": "Chamber of Deputies · seat chart",
         "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=600",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25118,7 +25449,11 @@
     "headquarters": [
       "Brasília"
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "membership": {
+      "count": 2007683,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-pode",
@@ -25175,6 +25510,11 @@
         "label": "Chamber of Deputies · seat chart",
         "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=600",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25189,15 +25529,15 @@
     "headquarters": [
       "Brasília"
     ],
-    "membership": {
-      "count": 404107,
-      "date": "2022"
-    },
     "splitFrom": [
       "Brazilian Labour Party"
     ],
     "leaderAsOf": "2026-12-20",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "membership": {
+      "count": 794208,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-psol",
@@ -25262,6 +25602,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q1754827",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25273,17 +25618,17 @@
     "headquarters": [
       "Brasília"
     ],
-    "membership": {
-      "count": 291552,
-      "date": "2023"
-    },
     "splitFrom": [
       "Workers' Party"
     ],
     "leaderAsOf": "2026-12-09",
     "founders": [
       "Heloísa Helena"
-    ]
+    ],
+    "membership": {
+      "count": 291077,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-rede",
@@ -25318,6 +25663,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q10358279",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25344,7 +25694,11 @@
         "checkedAt": "2026-12-24",
         "url": "https://apuracoes.defatoonline.com.br/2026/bancadas"
       }
-    ]
+    ],
+    "membership": {
+      "count": 55559,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-psb",
@@ -25400,6 +25754,11 @@
         "label": "Brazilian Socialist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389911732",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25414,7 +25773,11 @@
     "splitFrom": [
       "National Democratic Union"
     ],
-    "leaderAsOf": "2026-12-06"
+    "leaderAsOf": "2026-12-06",
+    "membership": {
+      "count": 636558,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-psdb",
@@ -25475,6 +25838,11 @@
         "label": "Бразильская социал-демократическая партия · Wikipedia infobox",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=156127630",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25492,7 +25860,11 @@
     "leaderAsOf": "2026-12-20",
     "founders": [
       "Fernando Henrique Cardoso"
-    ]
+    ],
+    "membership": {
+      "count": 1254498,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-cid",
@@ -25534,6 +25906,11 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · Citoyenneté (parti politique) · headquarters",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=242520530",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25550,17 +25927,17 @@
       "Socialist People's Party"
     ],
     "leader": "Comte Bittencourt (president)",
-    "membership": {
-      "count": 431846,
-      "date": "2023"
-    },
     "splitFrom": [
       "Brazilian Communist Party"
     ],
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Brasília"
-    ]
+    ],
+    "membership": {
+      "count": 411763,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-novo",
@@ -25617,6 +25994,11 @@
         "label": "Chamber of Deputies · seat chart",
         "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=600",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25632,12 +26014,12 @@
     "headquarters": [
       "São Paulo"
     ],
-    "membership": {
-      "count": 70000,
-      "date": "2025"
-    },
     "leaderAsOf": "2026-12-06",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "membership": {
+      "count": 84244,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-sd",
@@ -25689,6 +26071,11 @@
         "label": "Solidariedade (partido político) · Wikipedia infobox",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=73654133",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25699,17 +26086,17 @@
     "headquarters": [
       "Brasília"
     ],
-    "membership": {
-      "count": 257638,
-      "date": "2022"
-    },
     "splitFrom": [
       "Democratic Labour Party"
     ],
     "leaderAsOf": "2026-12-08",
     "founders": [
       "Paulinho da Força"
-    ]
+    ],
+    "membership": {
+      "count": 372997,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-prd",
@@ -25740,6 +26127,11 @@
         "label": "Democratic Renewal Party (Brazil) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389992133",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25751,10 +26143,6 @@
     "headquarters": [
       "Brasília"
     ],
-    "membership": {
-      "count": 1334065,
-      "date": "2023"
-    },
     "leaderAsOf": "2026-12-06",
     "parliamentaryRepresentation": [
       {
@@ -25763,7 +26151,11 @@
         "checkedAt": "2026-12-24",
         "url": "https://apuracoes.defatoonline.com.br/2026/bancadas"
       }
-    ]
+    ],
+    "membership": {
+      "count": 1274070,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-pdt",
@@ -25825,6 +26217,11 @@
         "label": "Democratic Labour Party (Brazil) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392735653",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25840,17 +26237,17 @@
     "founders": [
       "Leonel Brizola"
     ],
-    "membership": {
-      "count": 1106481,
-      "date": "2023"
-    },
     "splitFrom": [
       "Brazilian Democratic Movement"
     ],
     "predecessors": [
       "Brazilian Labour Party"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "membership": {
+      "count": 1066862,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-avante",
@@ -25905,6 +26302,11 @@
         "label": "Chamber of Deputies · seat chart",
         "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=600",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25919,15 +26321,15 @@
     "headquarters": [
       "Belo Horizonte"
     ],
-    "membership": {
-      "count": 216733,
-      "date": "2023"
-    },
     "splitFrom": [
       "Brazilian Labour Party"
     ],
     "leaderAsOf": "2026-12-08",
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "membership": {
+      "count": 242775,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-pcdob",
@@ -25974,6 +26376,11 @@
         "label": "Communist Party of Brazil · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390349766",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -25988,10 +26395,6 @@
     "headquarters": [
       "Brasília"
     ],
-    "membership": {
-      "count": 391474,
-      "date": "2024"
-    },
     "splitFrom": [
       "Brazilian Communist Party"
     ],
@@ -26003,7 +26406,11 @@
         "checkedAt": "2026-12-24",
         "url": "https://apuracoes.defatoonline.com.br/2026/bancadas"
       }
-    ]
+    ],
+    "membership": {
+      "count": 383237,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-pv",
@@ -26049,6 +26456,11 @@
         "label": "Green Party (Brazil) · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389992034",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26075,7 +26487,11 @@
       "Carlos Minc",
       "Domingos Fernandes",
       "José Luiz Penna"
-    ]
+    ],
+    "membership": {
+      "count": 339191,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-missao",
@@ -26126,6 +26542,11 @@
         "label": "Chamber of Deputies · seat chart",
         "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=600",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26137,7 +26558,11 @@
     "headquarters": [
       "Brasília"
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "membership": {
+      "count": 53468,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-prtb",
@@ -26175,6 +26600,11 @@
         "label": "Brazilian Labour Renewal Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391133674",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26192,7 +26622,11 @@
     "splitFrom": [
       "Renovator Labour Party"
     ],
-    "leaderAsOf": "2026-12-12"
+    "leaderAsOf": "2026-12-12",
+    "membership": {
+      "count": 142240,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-dc",
@@ -26227,6 +26661,11 @@
         "label": "Christian Democracy (Brazil) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392667278",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26247,14 +26686,14 @@
     "headquarters": [
       "São Paulo"
     ],
-    "membership": {
-      "count": 171465,
-      "date": "2023"
-    },
     "predecessors": [
       "Christian Democratic Party"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "membership": {
+      "count": 182088,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-mobiliza",
@@ -26288,6 +26727,11 @@
         "label": "National Mobilization · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388969506",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26299,11 +26743,11 @@
     "headquarters": [
       "São Paulo"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 202532,
-      "date": "2023"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 206148,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-agir",
@@ -26333,6 +26777,11 @@
         "label": "Act (Brazil) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392712704",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26343,14 +26792,14 @@
     "headquarters": [
       "Brasília"
     ],
-    "membership": {
-      "count": 191744,
-      "date": "2023"
-    },
     "splitFrom": [
       "PDT"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "membership": {
+      "count": 193550,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-pmb",
@@ -26379,6 +26828,11 @@
         "label": "Democrat (Brazil) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389024482",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Democrata (Brasil) · Wikipedia (CC BY-SA)",
+        "url": "https://pt.wikipedia.org/w/index.php?oldid=73550085",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26386,11 +26840,11 @@
     "quality": "curated",
     "qid": "Q24478299",
     "leader": "Suêd Haidar Nogueira (president)",
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 56166,
-      "date": "2024"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 54956,
+      "date": "2026"
+    }
   },
   {
     "id": "br-up",
@@ -26427,6 +26881,11 @@
         "label": "Popular Unity (Brazil) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392713111",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26440,7 +26899,11 @@
     "headquarters": [
       "Brasília"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "membership": {
+      "count": 17413,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-pcb",
@@ -26496,6 +26959,11 @@
         "label": "Partido Comunista Brasileiro · Wikipedia infobox",
         "url": "https://de.wikipedia.org/w/index.php?oldid=272732871",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26518,8 +26986,8 @@
     ],
     "leaderAsOf": "2026-12-13",
     "membership": {
-      "count": 12757,
-      "date": "2020"
+      "count": 11703,
+      "date": "2026-10"
     }
   },
   {
@@ -26560,6 +27028,11 @@
         "label": "Partido Socialista de los Trabajadores Unificado · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176720040",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26568,17 +27041,17 @@
     "qid": "Q2453869",
     "colorSource": "Wikipedia · United Socialist Workers' Party",
     "leader": "José Maria de Almeida (president)",
-    "membership": {
-      "count": 15873,
-      "date": "2019"
-    },
     "splitFrom": [
       "Workers' Party"
     ],
     "leaderAsOf": "2026-12-10",
     "headquarters": [
       "São Paulo"
-    ]
+    ],
+    "membership": {
+      "count": 14613,
+      "date": "2026-10"
+    }
   },
   {
     "id": "br-pco",
@@ -26620,6 +27093,11 @@
         "label": "Partido da Causa Operária · Wikipedia infobox",
         "url": "https://de.wikipedia.org/w/index.php?oldid=258838772",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
+        "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26639,8 +27117,8 @@
       "São Paulo"
     ],
     "membership": {
-      "count": 4374,
-      "date": "2020"
+      "count": 6985,
+      "date": "2026-10"
     }
   },
   {
@@ -26911,6 +27389,11 @@
         "label": "National Democratic Action (Ecuador) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035916",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Acción Democrática Nacional (Ecuador) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176617716",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -26928,7 +27411,11 @@
     "predecessors": [
       "Forward Ecuadorian Forward Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 155825,
+      "date": "2026"
+    }
   },
   {
     "id": "ec-rc",
@@ -26998,6 +27485,11 @@
         "label": "Citizen Revolution Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028347",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Wikidata P2124 (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q55407092?oldid=2575754668",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27016,14 +27508,14 @@
     "founders": [
       "Iván Espinel"
     ],
-    "membership": {
-      "count": 200000,
-      "date": "2022"
-    },
     "splitFrom": [
       "PAIS Alliance"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 270000,
+      "date": "2023"
+    }
   },
   {
     "id": "ec-reto",
@@ -27076,10 +27568,6 @@
       "RETO Movement"
     ],
     "leader": "Paúl Carrasco",
-    "membership": {
-      "count": 176546,
-      "date": "2018"
-    },
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Paúl Carrasco"
@@ -27154,6 +27642,11 @@
         "label": "Pachakutik · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176581692",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Pachakutik · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176581692",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27163,14 +27656,14 @@
     "website": "http://pachakutik.org/",
     "colorSource": "Wikipedia · Pachakutik",
     "leader": "Guillermo Churuchumbi (national coordinator)",
-    "membership": {
-      "count": 159961,
-      "date": "2016"
-    },
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Quito"
-    ]
+    ],
+    "membership": {
+      "count": 135800,
+      "date": "2026"
+    }
   },
   {
     "id": "ec-psc",
@@ -27221,6 +27714,11 @@
         "label": "Christian Social Party (Ecuador) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978726",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Social Cristiano (Ecuador) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176596769",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27235,11 +27733,11 @@
       "Camilo Ponce Enríquez",
       "Sixto Durán Ballén"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 161669,
-      "date": "2022"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 146513,
+      "date": "2026"
+    }
   },
   {
     "id": "ec-psp",
@@ -27297,6 +27795,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q570082",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Partido Sociedad Patriótica · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176581527",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27314,7 +27817,11 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Lucio Gutiérrez"
-    ]
+    ],
+    "membership": {
+      "count": 159153,
+      "date": "2026"
+    }
   },
   {
     "id": "ec-up",
@@ -27392,10 +27899,6 @@
     "headquarters": [
       "Quito"
     ],
-    "membership": {
-      "count": 199945,
-      "date": "2016"
-    },
     "predecessors": [
       "MPD"
     ],
@@ -27543,6 +28046,11 @@
         "label": "SUMA Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389037531",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido SUMA · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176581762",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27561,11 +28069,11 @@
     "headquarters": [
       "Quito"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 153414,
-      "date": "2016"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 139594,
+      "date": "2026"
+    }
   },
   {
     "id": "ec-avanza",
@@ -27594,6 +28102,11 @@
         "label": "Advance (Ecuador) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389039331",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Avanza · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176581574",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27610,14 +28123,14 @@
     "founders": [
       "Ramiro González Jaramillo"
     ],
-    "membership": {
-      "count": 180191,
-      "date": "2016"
-    },
     "splitFrom": [
       "Democratic Left"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 146592,
+      "date": "2026"
+    }
   },
   {
     "id": "ec-id",
@@ -27662,6 +28175,11 @@
         "label": "Democratic Left (Ecuador) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388969495",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Izquierda Democrática (Ecuador) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176581604",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27673,14 +28191,14 @@
     "founders": [
       "Rodrigo Borja Cevallos"
     ],
-    "membership": {
-      "count": 181804,
-      "date": "2022"
-    },
     "splitFrom": [
       "Ecuadorian Radical Liberal Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 167032,
+      "date": "2026"
+    }
   },
   {
     "id": "ec-creo",
@@ -27728,6 +28246,11 @@
         "label": "Creating Opportunities · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389015178",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Movimiento CREO · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176581737",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27746,14 +28269,14 @@
     "founders": [
       "Guillermo Lasso"
     ],
-    "membership": {
-      "count": 184299,
-      "date": "2016"
-    },
     "predecessors": [
       "Popular Democracy"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 3583,
+      "date": "2026"
+    }
   },
   {
     "id": "ec-cd",
@@ -27787,6 +28310,11 @@
         "label": "Democratic Center (Ecuador) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391801320",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Movimiento Centro Democrático · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176794526",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27805,7 +28333,11 @@
     "headquarters": [
       "Guayaquil"
     ],
-    "leaderAsOf": "2026-12-16"
+    "leaderAsOf": "2026-12-16",
+    "membership": {
+      "count": 30548,
+      "date": "2026"
+    }
   },
   {
     "id": "ec-ds",
@@ -27854,6 +28386,11 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Movimiento_AMIGO"
+      },
+      {
+        "label": "Membership · Movimiento AMIGO · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176591446",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -27862,7 +28399,11 @@
     "qid": "Q115800246",
     "aliases": [
       "AMIGO Movement"
-    ]
+    ],
+    "membership": {
+      "count": 144763,
+      "date": "2026"
+    }
   },
   {
     "id": "ec-mover",
@@ -28012,6 +28553,11 @@
         "label": "Wikipedia (en) · People, Equality and Democracy",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035517",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Pueblo, Igualdad y Democracia · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176747199",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -28020,7 +28566,11 @@
     "qid": "Q123573761",
     "website": "https://movimientopid.com/",
     "leader": "Arturo Moreno Encalada (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 103708,
+      "date": "2026"
+    }
   },
   {
     "id": "ec-pse",
@@ -28064,6 +28614,11 @@
         "label": "Ecuadorian Socialist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985053",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Socialista Ecuatoriano · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176812728",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -28080,11 +28635,11 @@
     "headquarters": [
       "Quito"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 175039,
-      "date": "2016"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 155791,
+      "date": "2026"
+    }
   },
   {
     "id": "ec-pce",
@@ -28492,6 +29047,11 @@
         "label": "Authentic Radical Liberal Party · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388975013",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Liberal Radical Auténtico · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176314507",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -28503,10 +29063,6 @@
     "headquarters": [
       "Asunción"
     ],
-    "membership": {
-      "count": 1548023,
-      "date": "2022"
-    },
     "splitFrom": [
       "Radical Liberal Party"
     ],
@@ -28516,7 +29072,11 @@
       "Carmen Casco de Lara Castro",
       "Carlos Alberto González",
       "Miguel Ángel Martínez Yaryes"
-    ]
+    ],
+    "membership": {
+      "count": 1531879,
+      "date": "2026"
+    }
   },
   {
     "id": "py-pcn",
@@ -29217,6 +29777,11 @@
         "label": "Chamber of Deputies · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388743807",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Partido País Solidario · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176352554",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -29240,7 +29805,11 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388743807"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "membership": {
+      "count": 21159,
+      "date": "2026"
+    }
   },
   {
     "id": "py-prf",
@@ -29612,6 +30181,11 @@
         "label": "Christian Democratic Party (Bolivia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979697",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Demócrata Cristiano (Bolivia) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176275031",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -29630,11 +30204,11 @@
       "Javier Caballero",
       "Emanuel Andrade"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 42603,
+      "count": 42525,
       "date": "2025"
-    },
-    "leaderAsOf": "2026-12-01"
+    }
   },
   {
     "id": "bo-libre",
@@ -29801,6 +30375,11 @@
         "label": "Фронт национального единства (Боливия) · Wikipedia infobox",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=155773049",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Frente de Unidad Nacional · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176856264",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -29809,10 +30388,6 @@
     "qid": "Q202609",
     "website": "http://www.unidad-nacional.com/",
     "leader": "Samuel Doria Medina",
-    "membership": {
-      "count": 75765,
-      "date": "2025"
-    },
     "splitFrom": [
       "Revolutionary Left Movement"
     ],
@@ -29822,7 +30397,11 @@
     ],
     "founders": [
       "Samuel Doria Medina"
-    ]
+    ],
+    "membership": {
+      "count": 75541,
+      "date": "2025"
+    }
   },
   {
     "id": "bo-ap",
@@ -29951,6 +30530,11 @@
         "label": "APB Súmate · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=175566273",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · APB Súmate · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175566273",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -29961,17 +30545,17 @@
     "founders": [
       "Manfred Reyes Villa"
     ],
-    "membership": {
-      "count": 110878,
-      "date": "2025"
-    },
     "predecessors": [
       "New Republican Force"
     ],
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Cochabamba"
-    ]
+    ],
+    "membership": {
+      "count": 110878,
+      "date": "2025"
+    }
   },
   {
     "id": "bo-mas",
@@ -30037,6 +30621,11 @@
         "label": "Movimiento al Socialismo · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391152203",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Movimiento al Socialismo (Bolivia) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176073677",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -30050,14 +30639,14 @@
     "founders": [
       "Filemon Escobar"
     ],
-    "membership": {
-      "count": 1082645,
-      "date": "2025"
-    },
     "splitFrom": [
       "Assembly for the Sovereignty of the Peoples"
     ],
-    "leaderAsOf": "2026-12-12"
+    "leaderAsOf": "2026-12-12",
+    "membership": {
+      "count": 1074173,
+      "date": "2025"
+    }
   },
   {
     "id": "bo-cc",
@@ -30278,6 +30867,11 @@
         "label": "PPDB · boMNR · leadership",
         "url": "https://platelru.github.io/ppdb/party/boMNR/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Movimiento Nacionalista Revolucionario · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176275224",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -30298,15 +30892,15 @@
       "Wálter Guevara",
       "José Cuadros Quiroga"
     ],
-    "membership": {
-      "count": 78775,
-      "date": "2025"
-    },
     "predecessors": [
       "Independent Socialist Party"
     ],
     "leader": "Jhonny Torres",
-    "leaderAsOf": "2026-10-13"
+    "leaderAsOf": "2026-10-13",
+    "membership": {
+      "count": 78615,
+      "date": "2025"
+    }
   },
   {
     "id": "bo-ucs",
@@ -30446,6 +31040,11 @@
         "label": "Social Democratic Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389017376",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Movimiento Demócrata Social · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174964485",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -30461,7 +31060,11 @@
     "predecessors": [
       "Popular Consensus"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 238002,
+      "date": "2025"
+    }
   },
   {
     "id": "bo-mts",
@@ -30493,6 +31096,11 @@
         "label": "Third System Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392122588",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Movimiento Tercer Sistema (Bolivia) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176534660",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -30502,7 +31110,11 @@
     "colorSource": "Wikipedia · Third System Movement",
     "website": "https://www.tercersistema.net",
     "leader": "Félix Patzi",
-    "leaderAsOf": "2026-12-17"
+    "leaderAsOf": "2026-12-17",
+    "membership": {
+      "count": 109518,
+      "date": "2025"
+    }
   },
   {
     "id": "bo-fpv",
@@ -35715,6 +36327,11 @@
         "label": "Intransigent Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978769",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Intransigente · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175420188",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -35731,7 +36348,11 @@
     "predecessors": [
       "Intransigent Radical Civic Union"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 37481,
+      "date": "2021"
+    }
   },
   {
     "id": "ar-pf",
@@ -35769,6 +36390,11 @@
         "label": "Federal Party (Argentina, 1973) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389276485",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Federal (Argentina, 1973) · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174598871",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -35779,7 +36405,11 @@
     "headquarters": [
       "Buenos Aires"
     ],
-    "leaderAsOf": "2026-12-02"
+    "leaderAsOf": "2026-12-02",
+    "membership": {
+      "count": 26224,
+      "date": "2024"
+    }
   },
   {
     "id": "ar-upf",
@@ -35807,11 +36437,20 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Federal_Popular_Union"
+      },
+      {
+        "label": "Membership · Unión Popular Federal · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=170791781",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "membership": {
+      "count": 33596,
+      "date": "2021"
+    }
   },
   {
     "id": "ar-unir",
@@ -35856,6 +36495,11 @@
         "label": "UNIR Constitutional Nationalist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030555",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Nacionalista Constitucional - UNIR · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176602100",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -35868,11 +36512,11 @@
     ],
     "colorSource": "Wikipedia · UNIR Constitutional Nationalist Party",
     "leader": "Alberto Asseff",
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 26624,
-      "date": "2017"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 30161,
+      "date": "2021"
+    }
   },
   {
     "id": "ar-fg",
@@ -35911,6 +36555,11 @@
         "label": "Broad Front (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978779",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Cámara Nacional Electoral via APF",
+        "url": "https://www.apfdigital.com.ar/noticias/2026/12/14/482821-solo-el-22por_ciento-del-padron-del-pais-esta-afiliado-a-un-partido-politico",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -35918,14 +36567,14 @@
     "quality": "curated",
     "colorSource": "Wikipedia · Broad Front (Argentina)",
     "leader": "Mario Secco (president)",
-    "membership": {
-      "count": 152902,
-      "date": "2014"
-    },
     "splitFrom": [
       "Justicialist Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 120904,
+      "date": "2025-12"
+    }
   },
   {
     "id": "ar-pv",
@@ -35965,6 +36614,11 @@
         "label": "Victory Party (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030594",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido de la Victoria · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175536740",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -35973,14 +36627,14 @@
     "website": "http://www.partidodelavictoria.com.ar/",
     "colorSource": "Wikipedia · Victory Party (Argentina)",
     "leader": "Diana Conti",
-    "membership": {
-      "count": 34914,
-      "date": "2017"
-    },
     "splitFrom": [
       "Justicialist Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 38967,
+      "date": "2022"
+    }
   },
   {
     "id": "ar-mav",
@@ -36019,10 +36673,6 @@
     "quality": "curated",
     "colorSource": "Wikipedia · Neighbourhood Action Movement",
     "leader": "Martín Dandach (president)",
-    "membership": {
-      "count": 12773,
-      "date": "2017"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -36062,6 +36712,11 @@
         "label": "Light Blue and White Union · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030629",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Unión Celeste y Blanco · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174766255",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -36069,11 +36724,11 @@
     "quality": "curated",
     "website": "http://www.unioncelesteyblanco.com/",
     "leader": "Francisco de Narváez",
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 20062,
-      "date": "2017"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 22409,
+      "date": "2025"
+    }
   },
   {
     "id": "ar-psol",
@@ -36116,6 +36771,11 @@
         "label": "Solidary Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030566",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Solidario · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176698717",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -36123,11 +36783,11 @@
     "quality": "curated",
     "colorSource": "Wikipedia · Solidary Party",
     "leader": "Carlos Heller (president)",
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 30200,
-      "date": "2017"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 31327,
+      "date": "2025"
+    }
   },
   {
     "id": "ar-gen",
@@ -36173,6 +36833,11 @@
         "label": "Generation for a National Encounter · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030590",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Generación para un Encuentro Nacional · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176886286",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -36181,14 +36846,14 @@
     "website": "http://www.partidogen.org/",
     "colorSource": "Wikipedia · Generation for a National Encounter",
     "leader": "Margarita Stolbizer",
-    "membership": {
-      "count": 35799,
-      "date": "2017"
-    },
     "splitFrom": [
       "Radical Civic Union"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 34605,
+      "date": "2021"
+    }
   },
   {
     "id": "ar-forja",
@@ -36229,6 +36894,11 @@
         "label": "FORJA Concertation Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030578",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido de la Concertación FORJA · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=175015908",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -36244,7 +36914,11 @@
     "predecessors": [
       "Plural Consensus"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 28972,
+      "date": "2022"
+    }
   },
   {
     "id": "ar-cet",
@@ -36293,10 +36967,6 @@
     "quality": "curated",
     "colorSource": "Wikipedia · Party of Culture, Education and Labour",
     "leader": "Hugo Moyano",
-    "membership": {
-      "count": 23345,
-      "date": "2017"
-    },
     "splitFrom": [
       "Justicialist Party"
     ],
@@ -36338,6 +37008,11 @@
         "label": "Faith Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389036229",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Fe · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=172143959",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -36348,7 +37023,11 @@
       "Fe Party"
     ],
     "leader": "Cecilio Salazar (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 49086,
+      "date": "2021"
+    }
   },
   {
     "id": "ar-p3p",
@@ -36385,6 +37064,11 @@
         "label": "Third Position Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030592",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partido Tercera Posición · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176207981",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -36392,14 +37076,14 @@
     "quality": "curated",
     "colorSource": "Wikipedia · Third Position Party",
     "leader": "Graciela Camaño",
-    "membership": {
-      "count": 20231,
-      "date": "2017"
-    },
     "splitFrom": [
       "Justicialist Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 1693,
+      "date": "2025"
+    }
   },
   {
     "id": "ar-cf",
@@ -36444,6 +37128,11 @@
         "label": "Federal Commitment · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389021220",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Compromiso Federal · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176299128",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -36454,7 +37143,11 @@
     "headquarters": [
       "San Luis Province"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 32550,
+      "date": "2023"
+    }
   },
   {
     "id": "ar-psur",
@@ -36495,6 +37188,11 @@
         "label": "Proyecto Sur · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389011809",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Movimiento Proyecto Sur · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=174044247",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -36509,7 +37207,11 @@
     "founders": [
       "Pino Solanas"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 14489,
+      "date": "2021"
+    }
   },
   {
     "id": "ar-parte",
@@ -36542,13 +37244,22 @@
         "label": "PPDB · arParTE · leadership",
         "url": "https://platelru.github.io/ppdb/party/arParTE/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Partido del Trabajo y la Equidad · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176554584",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "leader": "Claudio Ferreño",
-    "leaderAsOf": "2026-11"
+    "leaderAsOf": "2026-11",
+    "membership": {
+      "count": 23150,
+      "date": "2021"
+    }
   },
   {
     "id": "ar-erf",
@@ -36582,13 +37293,22 @@
         "label": "PPDB · arERF · leadership",
         "url": "https://platelru.github.io/ppdb/party/arERF/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Encuentro Republicano Federal · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176720645",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "leader": "Miguel Ángel Pichetto",
-    "leaderAsOf": "2026-11"
+    "leaderAsOf": "2026-11",
+    "membership": {
+      "count": 20855,
+      "date": "2021"
+    }
   },
   {
     "id": "ar-fpf",
@@ -36623,6 +37343,11 @@
         "label": "Patriot Front (Argentina) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390908573",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Frente Patriota Federal · Wikipedia (CC BY-SA)",
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176697868",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -36632,16 +37357,16 @@
     "headquarters": [
       "Buenos Aires"
     ],
-    "membership": {
-      "count": 7817,
-      "date": "2020"
-    },
     "predecessors": [
       "Bandera Vecinal",
       "Gente en Acción",
       "Partido Nuevo Triunfo"
     ],
-    "leaderAsOf": "2026-12-11"
+    "leaderAsOf": "2026-12-11",
+    "membership": {
+      "count": 14440,
+      "date": "2022"
+    }
   },
   {
     "id": "bo-evo",
@@ -37348,10 +38073,6 @@
     "quality": "curated",
     "colorSource": "Wikipedia · Front of Hope 2021",
     "leader": "Fernando Olivera (president)",
-    "membership": {
-      "count": 17933,
-      "date": "2020"
-    },
     "predecessors": [
       "Hope Front"
     ],
@@ -38548,10 +39269,6 @@
     "headquarters": [
       "Brisbane"
     ],
-    "membership": {
-      "count": 80000,
-      "date": "2022"
-    },
     "leaderAsOf": "2026-12-11",
     "founders": [
       "Clive Palmer"
@@ -38951,6 +39668,11 @@
         "label": "Wikipedia (ja, CC BY-SA 4.0) · headquarters",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111494636",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 維新政党・新風 · Wikipedia (CC BY-SA)",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111494636",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -38965,7 +39687,12 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Nakagyō Ward"
-    ]
+    ],
+    "membership": {
+      "count": 263,
+      "date": "2022",
+      "qualifier": "dues-paid"
+    }
   },
   {
     "id": "jp-ainu",
@@ -39192,10 +39919,6 @@
       "Kan'ichi Kuroda",
       "Nobuyoshi Honda"
     ],
-    "membership": {
-      "count": 4700,
-      "date": "2020"
-    },
     "splitFrom": [
       "Japan Revolutionary Communist League"
     ]
@@ -39403,6 +40126,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founded",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=42927505",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 가가국민참여신당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42927505",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -39413,7 +40141,11 @@
     "headquarters": [
       "Seoul"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 5773,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-kp",
@@ -39477,6 +40209,11 @@
         "label": "Korea Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041759",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · 가나반공정당코리아 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41296108",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -39486,11 +40223,11 @@
     "headquarters": [
       "Seoul"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
       "count": 5363,
       "date": "2024"
-    },
-    "leaderAsOf": "2026-12-01"
+    }
   },
   {
     "id": "kr-pu",
@@ -39538,6 +40275,11 @@
         "label": "People Union · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041720",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · 국민연합 (대한민국) · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42469287",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -39548,11 +40290,11 @@
     "headquarters": [
       "Seoul"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
       "count": 9717,
       "date": "2024"
-    },
-    "leaderAsOf": "2026-12-01"
+    }
   },
   {
     "id": "kr-fi",
@@ -39669,6 +40411,11 @@
         "label": "Hongik Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041952",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · 홍익당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41785754",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -39678,11 +40425,11 @@
     "headquarters": [
       "Seoul"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
       "count": 6711,
       "date": "2024"
-    },
-    "leaderAsOf": "2026-12-01"
+    }
   },
   {
     "id": "kr-odp22",
@@ -39721,6 +40468,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founded",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=41686443",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 열린민주당 (2022년) · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41686443",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -39733,14 +40485,14 @@
     "founders": [
       "Kim Sang-gyun"
     ],
-    "membership": {
-      "count": 6243,
-      "date": "2024"
-    },
     "predecessors": [
       "Open Democratic Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 6243,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-kffp",
@@ -39788,6 +40540,11 @@
         "label": "Korea's Farmer and Fisherman's Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041707",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · 한국농어민당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41493250",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -39797,7 +40554,11 @@
     "headquarters": [
       "Seoul"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 5204,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-ourfuture",
@@ -39933,6 +40694,11 @@
         "label": "Unification Korea Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041809",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · 통일한국당 (2021년) · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41492249",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -39942,14 +40708,14 @@
     "headquarters": [
       "Seoul"
     ],
-    "membership": {
-      "count": 12002,
-      "date": "2024"
-    },
     "predecessors": [
       "Korea National Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 12002,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-gagahoho",
@@ -39982,6 +40748,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · headquarters",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=41427135",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 대한당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41427135",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -39989,7 +40760,11 @@
     "quality": "curated",
     "headquarters": [
       "Seoul"
-    ]
+    ],
+    "membership": {
+      "count": 5799,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-elders",
@@ -40022,6 +40797,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · headquarters",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=42694191",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 미래연대 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42694191",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -40029,7 +40809,11 @@
     "quality": "curated",
     "headquarters": [
       "Seoul"
-    ]
+    ],
+    "membership": {
+      "count": 7098,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-ppp2",
@@ -40078,6 +40862,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founded",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=41491716",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 중도혁신당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41491716",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -40087,11 +40876,11 @@
     "headquarters": [
       "Seoul"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
       "count": 5233,
       "date": "2024"
-    },
-    "leaderAsOf": "2026-12-01"
+    }
   },
   {
     "id": "kr-rokp",
@@ -40128,6 +40917,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · headquarters",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=41435372",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 대한민국당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41435372",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -40136,7 +40930,11 @@
     "website": "http://대한민국당.com/",
     "headquarters": [
       "Seoul"
-    ]
+    ],
+    "membership": {
+      "count": 6821,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-tomorrow",
@@ -40168,6 +40966,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founders, founded, headquarters",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=41934075",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 친미연합 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=41934075",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -40178,7 +40981,11 @@
     ],
     "headquarters": [
       "Seoul"
-    ]
+    ],
+    "membership": {
+      "count": 14986,
+      "date": "2024"
+    }
   },
   {
     "id": "tw-covup",
@@ -40716,10 +41523,6 @@
     "colorSource": "Wikipedia · Pangu Pati",
     "leader": "James Marape",
     "headquarters": "Mutual Rumana Haus, Waigani Drive, Port Moresby",
-    "membership": {
-      "count": 2000,
-      "date": "1968"
-    },
     "founders": [
       "Michael Somare",
       "Albert Maori Kiki",
@@ -41558,11 +42361,7 @@
     "website": "https://www.pngallegianceparty.org",
     "founders": [
       "Bryan Kramer"
-    ],
-    "membership": {
-      "count": 9000,
-      "date": "2018"
-    }
+    ]
   },
   {
     "id": "pg-greens",
@@ -42831,6 +43630,11 @@
         "label": "Indonesian Democratic Party of Struggle · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388968266",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Demokrasi Indonesia Perjuangan · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30197400",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -42845,14 +43649,14 @@
     "headquarters": [
       "Central Jakarta"
     ],
-    "membership": {
-      "count": 472643,
-      "date": "2024"
-    },
     "splitFrom": [
       "Indonesian Democratic Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 472643,
+      "date": "2024"
+    }
   },
   {
     "id": "id-golkar",
@@ -42918,6 +43722,11 @@
         "label": "Golkar · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392789381",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Golongan Karya · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30346644",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -42932,11 +43741,11 @@
     "headquarters": [
       "Jakarta"
     ],
+    "leaderAsOf": "2026-12-22",
     "membership": {
       "count": 832842,
       "date": "2024"
-    },
-    "leaderAsOf": "2026-12-22"
+    }
   },
   {
     "id": "id-gerindra",
@@ -43009,6 +43818,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q4261459",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Partai Gerakan Indonesia Raya · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30196610",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43024,15 +43838,15 @@
     "headquarters": [
       "Jakarta"
     ],
-    "membership": {
-      "count": 495699,
-      "date": "2024"
-    },
     "leaderAsOf": "2026-12-10",
     "founders": [
       "Prabowo Subianto",
       "Fadli Zon"
-    ]
+    ],
+    "membership": {
+      "count": 495699,
+      "date": "2024"
+    }
   },
   {
     "id": "id-pkb",
@@ -43098,6 +43912,11 @@
         "label": "National Awakening Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391897465",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Kebangkitan Bangsa · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30346655",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43108,11 +43927,11 @@
     "headquarters": [
       "Jakarta"
     ],
+    "leaderAsOf": "2026-12-16",
     "membership": {
-      "count": 388638,
-      "date": "2022"
-    },
-    "leaderAsOf": "2026-12-16"
+      "count": 386021,
+      "date": "2023"
+    }
   },
   {
     "id": "id-nasdem",
@@ -43185,6 +44004,11 @@
         "label": "NasDem Party · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392821555",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai NasDem · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30272620",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43200,14 +44024,14 @@
     "headquarters": [
       "Jakarta"
     ],
-    "membership": {
-      "count": 395949,
-      "date": "2022"
-    },
     "leaderAsOf": "2026-12-22",
     "founders": [
       "Surya Paloh"
-    ]
+    ],
+    "membership": {
+      "count": 391597,
+      "date": "2023"
+    }
   },
   {
     "id": "id-pks",
@@ -43271,6 +44095,11 @@
         "label": "Prosperous Justice Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388984571",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Keadilan Sejahtera · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=29903277",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43281,11 +44110,11 @@
     "headquarters": [
       "Jakarta"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
       "count": 285828,
-      "date": "2022"
-    },
-    "leaderAsOf": "2026-12-01"
+      "date": "2023"
+    }
   },
   {
     "id": "id-demokrat",
@@ -43351,6 +44180,11 @@
         "label": "Democratic Party (Indonesia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388976021",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Demokrat · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30343243",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43364,11 +44198,11 @@
     "headquarters": [
       "Jakarta"
     ],
+    "leaderAsOf": "2026-12-01",
     "membership": {
-      "count": 345359,
-      "date": "2022"
-    },
-    "leaderAsOf": "2026-12-01"
+      "count": 343312,
+      "date": "2023"
+    }
   },
   {
     "id": "id-pan",
@@ -43432,6 +44266,11 @@
         "label": "National Mandate Party · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1371616659",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Amanat Nasional · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30210066",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43442,14 +44281,14 @@
     "headquarters": [
       "South Jakarta"
     ],
-    "membership": {
-      "count": 567415,
-      "date": "2022"
-    },
     "leaderAsOf": "2026-08-27",
     "founders": [
       "Amien Rais"
-    ]
+    ],
+    "membership": {
+      "count": 562541,
+      "date": "2023"
+    }
   },
   {
     "id": "id-ppp",
@@ -43512,6 +44351,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q2669302",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Partai Persatuan Pembangunan · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30351292",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43526,10 +44370,6 @@
     "headquarters": [
       "Central Jakarta"
     ],
-    "membership": {
-      "count": 444496,
-      "date": "2022"
-    },
     "leaderAsOf": "2026-12-21",
     "founders": [
       "Mohammad Syafaat Mintaredja",
@@ -43537,7 +44377,11 @@
       "Anwar Tjokroaminoto",
       "Rusli Halil",
       "Masjkur"
-    ]
+    ],
+    "membership": {
+      "count": 443197,
+      "date": "2023"
+    }
   },
   {
     "id": "id-psi",
@@ -43604,6 +44448,11 @@
         "label": "Indonesian Solidarity Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388274311",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Solidaritas Indonesia · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30185913",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43617,11 +44466,12 @@
     "headquarters": [
       "Central Jakarta"
     ],
+    "leaderAsOf": "2026-11-27",
     "membership": {
-      "count": 385481,
-      "date": "2023"
-    },
-    "leaderAsOf": "2026-11-27"
+      "count": 400000,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "id-perindo",
@@ -43686,6 +44536,11 @@
         "label": "Perindo Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388833771",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Persatuan Indonesia · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30347512",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43702,11 +44557,11 @@
     "headquarters": [
       "Jakarta"
     ],
+    "leaderAsOf": "2026-11-30",
     "membership": {
-      "count": 323353,
+      "count": 323239,
       "date": "2023"
-    },
-    "leaderAsOf": "2026-11-30"
+    }
   },
   {
     "id": "id-gelora",
@@ -43754,6 +44609,11 @@
         "label": "Gelora Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1385543635",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Gelombang Rakyat Indonesia · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30340885",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43767,7 +44627,11 @@
     "headquarters": [
       "Jakarta"
     ],
-    "leaderAsOf": "2026-11-13"
+    "leaderAsOf": "2026-11-13",
+    "membership": {
+      "count": 282933,
+      "date": "2023"
+    }
   },
   {
     "id": "id-hanura",
@@ -43834,6 +44698,11 @@
         "label": "People's Conscience Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1381499474",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Hati Nurani Rakyat · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30346662",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43844,11 +44713,11 @@
     "headquarters": [
       "Jakarta"
     ],
+    "leaderAsOf": "2026-10-22",
     "membership": {
-      "count": 362891,
-      "date": "2022"
-    },
-    "leaderAsOf": "2026-10-22"
+      "count": 361776,
+      "date": "2023"
+    }
   },
   {
     "id": "id-buruh",
@@ -43891,6 +44760,11 @@
         "label": "Labour Party (Indonesia, 2021) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390054984",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Buruh (Indonesia, 2021) · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30326568",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43905,7 +44779,11 @@
     "predecessors": [
       "Labour Party"
     ],
-    "leaderAsOf": "2026-12-07"
+    "leaderAsOf": "2026-12-07",
+    "membership": {
+      "count": 570176,
+      "date": "2023"
+    }
   },
   {
     "id": "id-ummat",
@@ -43953,6 +44831,11 @@
         "label": "Ummah Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390530128",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Ummat · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30340896",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -43966,7 +44849,11 @@
     "headquarters": [
       "Jakarta"
     ],
-    "leaderAsOf": "2026-12-09"
+    "leaderAsOf": "2026-12-09",
+    "membership": {
+      "count": 612901,
+      "date": "2023"
+    }
   },
   {
     "id": "id-pbb",
@@ -44034,6 +44921,11 @@
         "label": "Crescent Star Party (Indonesia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1385544848",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Bulan Bintang · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30222568",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -44047,7 +44939,11 @@
     "predecessors": [
       "Masyumi"
     ],
-    "leaderAsOf": "2026-11-13"
+    "leaderAsOf": "2026-11-13",
+    "membership": {
+      "count": 405441,
+      "date": "2023"
+    }
   },
   {
     "id": "id-garuda",
@@ -44427,6 +45323,11 @@
         "label": "Indonesian Justice and Unity Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1360593261",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Keadilan dan Persatuan · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30161813",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -44440,11 +45341,11 @@
     "headquarters": [
       "Jakarta"
     ],
+    "leaderAsOf": "2026-06-22",
     "membership": {
-      "count": 553594,
-      "date": "2022"
-    },
-    "leaderAsOf": "2026-06-22"
+      "count": 563521,
+      "date": "2024"
+    }
   },
   {
     "id": "id-kpo-prp",
@@ -45493,9 +46394,18 @@
         "label": "Indonesian Wikipedia (CC BY-SA 4.0) · website",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30351689",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Gerakan Rakyat · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30355518",
+        "checkedAt": "2026-12-25"
       }
     ],
-    "website": "https://partaigerakanrakyat.org/"
+    "website": "https://partaigerakanrakyat.org/",
+    "membership": {
+      "count": 35378,
+      "date": "2026"
+    }
   },
   {
     "id": "pg-gruf",
@@ -54579,10 +55489,6 @@
       "Domingos da Conceição Pereira",
       "Alpido Abrão Martins"
     ],
-    "membership": {
-      "count": 2500,
-      "date": "2001"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -57970,7 +58876,8 @@
     "leader": "Azali Assoumani",
     "membership": {
       "count": 30000,
-      "date": "2023"
+      "date": "2023",
+      "qualifier": "approximate"
     },
     "splitFrom": [
       "Democratic Front of the Comoros"
@@ -61066,10 +61973,6 @@
       "Chen Man Hin",
       "Devan Nair"
     ],
-    "membership": {
-      "count": 173000,
-      "date": "2019"
-    },
     "splitFrom": [
       "People's Action Party"
     ],
@@ -67032,6 +67935,11 @@
         "label": "House of Representatives · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Wikidata P2124 (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q855111?oldid=2580026150",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Anutin Charnvirakul",
@@ -67041,16 +67949,16 @@
     "founders": [
       "Newin Chidchob"
     ],
-    "membership": {
-      "count": 61703,
-      "date": "2023"
-    },
     "predecessors": [
       "Neutral Democratic Party",
       "Friends of Newin Group"
     ],
     "leaderAsOf": "2026-12-18",
-    "verifiedAt": "2026-12-23"
+    "verifiedAt": "2026-12-23",
+    "membership": {
+      "count": 63341,
+      "date": "2025"
+    }
   },
   {
     "id": "th-ptp",
@@ -70899,10 +71807,6 @@
     "headquarters": [
       "Gauteng"
     ],
-    "membership": {
-      "count": 220000,
-      "date": "2015"
-    },
     "predecessors": [
       "International Socialist League"
     ],
@@ -73781,6 +74685,11 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · founded",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=242174305",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Wikidata P2124 (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q126948059?oldid=2580713694",
+        "checkedAt": "2026-12-25"
       }
     ],
     "notes": "Led by Yair Golan (Labor–Meretz merger). Won 8 seats on 27 October 2026 and joined Gadi Eisenkot's 38th government coalition on 10 December 2026.",
@@ -73793,11 +74702,11 @@
       "Yair Golan",
       "Tomer Reznik"
     ],
+    "leaderAsOf": "2026-12-15",
     "membership": {
       "count": 112376,
-      "date": "2026"
-    },
-    "leaderAsOf": "2026-12-15"
+      "date": "2026-07-14"
+    }
   },
   {
     "id": "il-raam",
@@ -75768,20 +76677,25 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q109534518",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 한류연합당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42777098",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Kim Young-jong",
     "headquarters": [
       "Seoul"
     ],
-    "membership": {
-      "count": 9317,
-      "date": "2024"
-    },
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Kim Min-chan"
-    ]
+    ],
+    "membership": {
+      "count": 9317,
+      "date": "2024"
+    }
   },
   {
     "id": "tw-zsmp",
@@ -77630,10 +78544,6 @@
     "headquarters": [
       "Metro Manila"
     ],
-    "membership": {
-      "count": 22000,
-      "date": "2009"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -85296,10 +86206,6 @@
     "founders": [
       "Usâma Salîm Muhammad"
     ],
-    "membership": {
-      "count": 17600,
-      "date": "2005"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -93287,10 +94193,6 @@
     "founders": [
       "Mohsen Ibrahim"
     ],
-    "membership": {
-      "count": 2000,
-      "date": "1980"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -102882,10 +103784,6 @@
     "founders": [
       "Naguib Sawiris"
     ],
-    "membership": {
-      "count": 100000,
-      "date": "2011"
-    },
     "leaderAsOf": "2026-12-01",
     "verifiedAt": "2026-12-23"
   },
@@ -103158,10 +104056,6 @@
     "headquarters": [
       "Cairo"
     ],
-    "membership": {
-      "count": 5088,
-      "date": "2011"
-    },
     "splitFrom": [
       "Muslim Brotherhood in Egypt"
     ],
@@ -110007,10 +110901,6 @@
     "founders": [
       "Sadegh Kharazi"
     ],
-    "membership": {
-      "count": 2300,
-      "date": "2015"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -110227,10 +111117,6 @@
       }
     ],
     "leader": "Ahmad Hakimipour (general secretary)",
-    "membership": {
-      "count": 283,
-      "date": "2001"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -112141,10 +113027,6 @@
     "founders": [
       "Qazi Muhammad"
     ],
-    "membership": {
-      "count": 1200,
-      "date": "2008"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -112276,10 +113158,6 @@
     "headquarters": [
       "Iraqi Kurdistan"
     ],
-    "membership": {
-      "count": 200,
-      "date": "2001"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -113153,10 +114031,6 @@
     ],
     "colorSource": "Wikipedia · Islamic Association of Iranian Medical Society",
     "leader": "Mohammadreza Zafarghandi (secretary-general)",
-    "membership": {
-      "count": 700,
-      "date": "2013"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -114143,10 +115017,6 @@
     "founders": [
       "Boriy Alikhanov"
     ],
-    "membership": {
-      "count": 240000,
-      "date": "2019"
-    },
     "leaderAsOf": "2026-12-07",
     "verifiedAt": "2026-12-23"
   },
@@ -114581,10 +115451,6 @@
     "founders": [
       "Amir Qaroqulov"
     ],
-    "membership": {
-      "count": 55000,
-      "date": "2020"
-    },
     "leaderAsOf": "2026-12-01",
     "verifiedAt": "2026-12-23"
   },
@@ -115217,10 +116083,6 @@
     "founders": [
       "Saparmurat Niyazov"
     ],
-    "membership": {
-      "count": 211000,
-      "date": "2019"
-    },
     "predecessors": [
       "Communist Party of Turkmenistan"
     ],
@@ -115381,10 +116243,6 @@
     "founders": [
       "Ovezmammed Mammedov"
     ],
-    "membership": {
-      "count": 14500,
-      "date": "2016"
-    },
     "predecessors": [
       "Union of Industrialists and Entrepreneurs of Turkmenistan"
     ],
@@ -116735,11 +117593,7 @@
     ],
     "founders": [
       "Ainuru Altybaeva"
-    ],
-    "membership": {
-      "count": 6000,
-      "date": "2020"
-    }
+    ]
   },
   {
     "id": "kg-kyrgyzstan",
@@ -117445,11 +118299,7 @@
     "qid": "Q20181608",
     "founders": [
       "Aron Atabek"
-    ],
-    "membership": {
-      "count": 30000,
-      "date": "2000"
-    }
+    ]
   },
   {
     "id": "kz-spk",
@@ -118398,10 +119248,6 @@
     "headquarters": [
       "Rabat"
     ],
-    "membership": {
-      "count": 177000,
-      "date": "2020"
-    },
     "leaderAsOf": "2026-12-20",
     "founders": [
       "Fouad Ali El Himma"
@@ -120235,10 +121081,6 @@
     "headquarters": [
       "Algiers"
     ],
-    "membership": {
-      "count": 1000000,
-      "date": "2019"
-    },
     "predecessors": [
       "CRUA"
     ],
@@ -122891,10 +123733,6 @@
     "founders": [
       "Youssef Chahed"
     ],
-    "membership": {
-      "count": 84291,
-      "date": "2019"
-    },
     "leaderAsOf": "2026-06-10"
   },
   {
@@ -123195,10 +124033,6 @@
     "founders": [
       "Beji Caid Essebsi"
     ],
-    "membership": {
-      "count": 110000,
-      "date": "2014"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -131817,6 +132651,11 @@
         "label": "Chinese Communist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392560602",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · CPC Organization Department statistical bulletin",
+        "url": "https://legalinfo.moj.gov.cn/pub/sfbzhfx/ttzdxw/202606/t20260630_537001.html",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -131839,7 +132678,11 @@
     "founders": [
       "Chen Duxiu",
       "Li Dazhao"
-    ]
+    ],
+    "membership": {
+      "count": 101286000,
+      "date": "2025-12-31"
+    }
   },
   {
     "id": "cn-jiusan",
@@ -132599,10 +133442,6 @@
     "headquarters": [
       "Wuhan"
     ],
-    "membership": {
-      "count": 5000,
-      "date": "2010"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -133117,7 +133956,8 @@
     ],
     "membership": {
       "count": 6500000,
-      "date": "2021"
+      "date": "2021",
+      "qualifier": "approximate"
     }
   },
   {
@@ -133192,10 +134032,6 @@
     "founders": [
       "Cho Man-sik"
     ],
-    "membership": {
-      "count": 30000,
-      "date": "2007"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -135036,6 +135872,11 @@
         "label": "Демократический альянс за улучшение и прогресс Гонконга · Wikipedia infobox",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=156734150",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Wikidata P2124 (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q21916?oldid=2374042699",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -135048,14 +135889,14 @@
     "headquarters": [
       "North Point"
     ],
-    "membership": {
-      "count": 44663,
-      "date": "2020"
-    },
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Jasper Tsang"
-    ]
+    ],
+    "membership": {
+      "count": 52811,
+      "date": "2023-12"
+    }
   },
   {
     "id": "hk-bpa",
@@ -135215,10 +136056,6 @@
     "headquarters": [
       "Hong Kong"
     ],
-    "membership": {
-      "count": 420000,
-      "date": "2020"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -135296,10 +136133,6 @@
     "headquarters": [
       "Hong Kong"
     ],
-    "membership": {
-      "count": 500,
-      "date": "2017"
-    },
     "predecessors": [
       "Co-operative",
       "Resources Centre",
@@ -135461,10 +136294,6 @@
     "headquarters": [
       "Hong Kong"
     ],
-    "membership": {
-      "count": 850,
-      "date": "2019"
-    },
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Regina Ip"
@@ -135969,10 +136798,6 @@
     "headquarters": [
       "Kowloon"
     ],
-    "membership": {
-      "count": 68,
-      "date": "2016"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -136033,7 +136858,8 @@
     "leader": "Marco Liu (convenor)",
     "membership": {
       "count": 100,
-      "date": "2021"
+      "date": "2021",
+      "qualifier": "approximate"
     },
     "leaderAsOf": "2026-12-01"
   },
@@ -136427,10 +137253,6 @@
     "headquarters": [
       "Kowloon"
     ],
-    "membership": {
-      "count": 200,
-      "date": "2011"
-    },
     "leaderAsOf": "2026-12-20"
   },
   {
@@ -136646,10 +137468,6 @@
     "headquarters": [
       "Tsuen Wan"
     ],
-    "membership": {
-      "count": 48,
-      "date": "2018"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -136717,10 +137535,6 @@
     "headquarters": [
       "Kowloon"
     ],
-    "membership": {
-      "count": 80,
-      "date": "2018"
-    },
     "leaderAsOf": "2026-12-20",
     "predecessors": [
       "Association for Democracy and Justice"
@@ -137443,11 +138257,7 @@
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
-    "qid": "Q19852761",
-    "membership": {
-      "count": 60,
-      "date": "2016"
-    }
+    "qid": "Q19852761"
   },
   {
     "id": "hk-hkip",
@@ -137610,10 +138420,6 @@
       "Wong Chau-chi",
       "Chen Jianwen"
     ],
-    "membership": {
-      "count": 13,
-      "date": "2020"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -137848,10 +138654,6 @@
     "headquarters": [
       "Quarry Bay"
     ],
-    "membership": {
-      "count": 5020,
-      "date": "2019"
-    },
     "leaderAsOf": "2026-12-19"
   },
   {
@@ -138179,10 +138981,6 @@
     "headquarters": [
       "Macau"
     ],
-    "membership": {
-      "count": 50000,
-      "date": "2010"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -138257,7 +139055,8 @@
     "leader": "Ng Siu-lai (president)",
     "membership": {
       "count": 40000,
-      "date": "2021"
+      "date": "2021",
+      "qualifier": "minimum"
     },
     "leaderAsOf": "2026-12-01"
   },
@@ -138415,7 +139214,8 @@
     ],
     "membership": {
       "count": 40000,
-      "date": "2021"
+      "date": "2021",
+      "qualifier": "minimum"
     }
   },
   {
@@ -140814,6 +141614,11 @@
         "label": "Communist Party of Vietnam · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392214438",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · 14th National Congress via Xinhua",
+        "url": "https://english.news.cn/20260122/63177b23b2ab4035a616793abe3883e5/c.html",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -140831,11 +141636,12 @@
     "founders": [
       "Hồ Chí Minh"
     ],
+    "leaderAsOf": "2026-12-18",
     "membership": {
       "count": 5600000,
-      "date": "2026"
-    },
-    "leaderAsOf": "2026-12-18"
+      "date": "2026-01",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "vn-viettan",
@@ -141504,10 +142310,6 @@
     "founders": [
       "Norodom Sihanouk"
     ],
-    "membership": {
-      "count": 500000,
-      "date": "2019"
-    },
     "predecessors": [
       "Sangkum"
     ],
@@ -141875,10 +142677,6 @@
     "headquarters": [
       "Phnom Penh"
     ],
-    "membership": {
-      "count": 10000,
-      "date": "2016"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -142140,10 +142938,6 @@
       "Yang Saing Koma",
       "Sam Inn"
     ],
-    "membership": {
-      "count": 10000,
-      "date": "2018"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -148874,6 +149668,11 @@
         "label": "Rastriya Swatantra Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390713793",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Rastriya Swatantra Party · Wikipedia (CC BY-SA)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390713793",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -148888,7 +149687,12 @@
     "founders": [
       "Rabi Lamichhane"
     ],
-    "leaderAsOf": "2026-12-10"
+    "leaderAsOf": "2026-12-10",
+    "membership": {
+      "count": 390112,
+      "date": "2026-07-01",
+      "qualifier": "verified members"
+    }
   },
   {
     "id": "np-nc",
@@ -148971,6 +149775,11 @@
         "label": "Nepali Congress · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389751032",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · party statement via Ratopati",
+        "url": "https://english.ratopati.com/story/82472/2371-more-voters-in-the-15th-general-convention-than-in-the-14th",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -148995,7 +149804,12 @@
     "leaderAsOf": "2026-12-05",
     "founders": [
       "B. P. Koirala"
-    ]
+    ],
+    "membership": {
+      "count": 969842,
+      "date": "2026-10",
+      "qualifier": "active members, party claim"
+    }
   },
   {
     "id": "np-uml",
@@ -151361,10 +152175,6 @@
     "headquarters": [
       "Yangon"
     ],
-    "membership": {
-      "count": 500000,
-      "date": "2015"
-    },
     "predecessors": [
       "Burma Socialist Programme Party"
     ],
@@ -159990,6 +160800,11 @@
         "label": "Jamiat Ulema-e-Islam – F · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389009175",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Jamiat Ulema-e-Islam – F · Wikipedia (CC BY-SA)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389009175",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -160006,7 +160821,12 @@
     "predecessors": [
       "JUI"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 4400000,
+      "date": "2025",
+      "qualifier": "approximate"
+    }
   },
   {
     "id": "pk-pmlq",
@@ -167769,11 +168589,7 @@
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
-    "qid": "Q1631185",
-    "membership": {
-      "count": 7100,
-      "date": "2025"
-    }
+    "qid": "Q1631185"
   },
   {
     "id": "in-bjp",
@@ -168040,6 +168856,11 @@
         "label": "Bharatiya Janata Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392732401",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · BJP president via PTI",
+        "url": "https://www.theweek.in/wire-updates/national/2025/09/14/mds17-ap-ld-nadda.html",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -168079,7 +168900,12 @@
     ],
     "predecessors": [
       "Bharatiya Jana Sangh"
-    ]
+    ],
+    "membership": {
+      "count": 140000000,
+      "date": "2025-09-14",
+      "qualifier": "party claim"
+    }
   },
   {
     "id": "in-inc",
@@ -168268,6 +169094,11 @@
         "label": "Thengal Kachari Autonomous Council · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Thengal_Kachari_Autonomous_Council",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Times of India",
+        "url": "https://timesofindia.indiatimes.com/india/congress-enrols-2-6-crore-members-stage-set-for-party-polls/articleshow/90870893.cms",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -168296,7 +169127,12 @@
     ],
     "founders": [
       "A. O. Hume"
-    ]
+    ],
+    "membership": {
+      "count": 26000000,
+      "date": "2022-04",
+      "qualifier": "approximate"
+    }
   },
   {
     "id": "in-cpim",
@@ -170856,6 +171692,11 @@
         "label": "Tamilaga Vettri Kazhagam · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391607812",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · तमिलगा वेत्री कड़गम · Wikipedia (CC BY-SA)",
+        "url": "https://hi.wikipedia.org/w/index.php?oldid=6572127",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -170874,7 +171715,12 @@
     "founders": [
       "C. Joseph Vijay"
     ],
-    "leaderAsOf": "2026-12-15"
+    "leaderAsOf": "2026-12-15",
+    "membership": {
+      "count": 15000000,
+      "date": "2025-09",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "in-mnm",
@@ -175937,11 +176783,7 @@
     ],
     "founders": [
       "Prabhat Ranjan Sarkar"
-    ],
-    "membership": {
-      "count": 764432,
-      "date": "2017"
-    }
+    ]
   },
   {
     "id": "in-aas",
@@ -177599,6 +178441,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · founded, headquarters",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=42096039",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · 자유민주당 (2021년 대한민국) · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42096039",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -177622,7 +178469,11 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392974219",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "membership": {
+      "count": 12753,
+      "date": "2024"
+    }
   },
   {
     "id": "kr-cip",
@@ -177689,6 +178540,11 @@
         "label": "National Sovereignty Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041635",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · 국민주권당 · Wikipedia (CC BY-SA)",
+        "url": "https://ko.wikipedia.org/w/index.php?oldid=42134682",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -177700,14 +178556,14 @@
     "headquarters": [
       "Seoul"
     ],
-    "membership": {
-      "count": 5135,
-      "date": "2024"
-    },
     "splitFrom": [
       "Progressive Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 5135,
+      "date": "2024"
+    }
   },
   {
     "id": "tw-cpp",
@@ -177797,10 +178653,6 @@
     "headquarters": [
       "Taipei"
     ],
-    "membership": {
-      "count": 20,
-      "date": "2007"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -198200,10 +199052,6 @@
       "Eduardo Mondlane",
       "Samora Machel"
     ],
-    "membership": {
-      "count": 1400000,
-      "date": "2002"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -198949,10 +199797,6 @@
     "founders": [
       "Didier Ratsiraka"
     ],
-    "membership": {
-      "count": 455000,
-      "date": "1995"
-    },
     "leaderAsOf": "2026-12-01"
   },
   {
@@ -202314,6 +203158,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q78108696",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Membership · Prosperity Party via ENA",
+        "url": "https://www.ena.et/web/eng/w/eng_9359879",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -202329,17 +203178,18 @@
     "headquarters": [
       "Addis Ababa"
     ],
-    "membership": {
-      "count": 11000000,
-      "date": "2022"
-    },
     "predecessors": [
       "EPRDF"
     ],
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Abiy Ahmed"
-    ]
+    ],
+    "membership": {
+      "count": 15900000,
+      "date": "2026-08",
+      "qualifier": "party claim"
+    }
   },
   {
     "id": "et-nama",
@@ -219140,10 +219990,6 @@
     ],
     "website": "https://www.rhdpofficiel.ci/",
     "leader": "Alassane Ouattara",
-    "membership": {
-      "count": 1351243,
-      "date": "2020"
-    },
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Abidjan"
@@ -225698,10 +226544,6 @@
     "founders": [
       "Marien Ngouabi"
     ],
-    "membership": {
-      "count": 250000,
-      "date": "2005"
-    },
     "predecessors": [
       "National Movement of the Revolution"
     ],
@@ -231387,10 +232229,6 @@
     "founders": [
       "Alan Alborov"
     ],
-    "membership": {
-      "count": 790,
-      "date": "2017"
-    },
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Tskhinvali"
@@ -231608,10 +232446,6 @@
     "founders": [
       "Stanislav Kochiev"
     ],
-    "membership": {
-      "count": 1500,
-      "date": "2004"
-    },
     "predecessors": [
       "South Ossetian Regional Committee of the Communist Party of Georgia"
     ],
@@ -234447,6 +235281,11 @@
         "label": "Wikipedia (pt, CC BY-SA 4.0) · founded",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=71338045",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Latvijas Sociāldemokrātiskā Strādnieku partija · Wikipedia (CC BY-SA)",
+        "url": "https://lv.wikipedia.org/w/index.php?oldid=4571093",
+        "checkedAt": "2026-12-25"
       }
     ],
     "status": "active",
@@ -234577,14 +235416,14 @@
       "Pauls Kalniņš",
       "Valdis Šteins"
     ],
-    "membership": {
-      "count": 633,
-      "date": "2017"
-    },
     "splitFrom": [
       "Social-Democracy of the Latvian Territory"
     ],
-    "leaderAsOf": "2026-12-12"
+    "leaderAsOf": "2026-12-12",
+    "membership": {
+      "count": 488,
+      "date": "2026"
+    }
   },
   {
     "id": "eh-msp",
@@ -235460,10 +236299,6 @@
     "headquarters": [
       "Montreal"
     ],
-    "membership": {
-      "count": 1148,
-      "date": "2020"
-    },
     "leaderAsOf": "2026-12-04"
   },
   {
@@ -236994,6 +237829,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Union_(Latvia)"
+      },
+      {
+        "label": "Membership · Kristīgi demokrātiskā savienība · Wikipedia (CC BY-SA)",
+        "url": "https://lv.wikipedia.org/w/index.php?oldid=4580884",
+        "checkedAt": "2026-12-25"
       }
     ],
     "logoUrl": "/data/logos/519ee2efb7f7951eef6b7a405fc58454bb260dd3722878a008efd296d4556319.png",
@@ -237051,7 +237891,11 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "qid": "Q763974"
+    "qid": "Q763974",
+    "membership": {
+      "count": 184,
+      "date": "2024"
+    }
   },
   {
     "id": "pe-pdc",
@@ -238033,6 +238877,11 @@
         "label": "Wikipedia (tr, CC BY-SA 4.0) · leader, founders, founded, headquarters",
         "url": "https://tr.wikipedia.org/w/index.php?oldid=38714004",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Liberal Demokrat Parti (Türkiye) · Wikipedia (CC BY-SA)",
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38714004",
+        "checkedAt": "2026-12-25"
       }
     ],
     "logoUrl": "/data/logos/c4dd8e27dcb6c350e0e38345f99a4809ef62a4d1f87e365bedca564d600645fb.png",
@@ -238126,7 +238975,11 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "qid": "Q1509049"
+    "qid": "Q1509049",
+    "membership": {
+      "count": 2858,
+      "date": "2026"
+    }
   },
   {
     "id": "ua-epu",
@@ -238901,6 +239754,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · leader, headquarters",
         "url": "https://es.wikipedia.org/w/index.php?oldid=173677237",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Parti pirate Suisse · Wikipedia (CC BY-SA)",
+        "url": "https://fr.wikipedia.org/w/index.php?oldid=240724204",
+        "checkedAt": "2026-12-25"
       }
     ],
     "logoUrl": "/data/logos/1db9d65b7e49cf9da55fd5dddad84a40aa55d0700e9d8c447474df8007aa877b.svg",
@@ -238955,7 +239813,11 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "qid": "Q672479"
+    "qid": "Q672479",
+    "membership": {
+      "count": 1926,
+      "date": "2025-04-04"
+    }
   },
   {
     "id": "tr-pirate",
@@ -275548,6 +276410,11 @@
         "label": "Wikipedia (ru, CC BY-SA 4.0) · Аграрная партия Молдовы · founders",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=142951441",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Wikidata P2124 (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q3776593?oldid=2560137430",
+        "checkedAt": "2026-12-25"
       }
     ],
     "restrictionHistory": {
@@ -275582,7 +276449,11 @@
         "source": "https://en.wikipedia.org/wiki/Agrarian_Party_of_Moldova"
       }
     ],
-    "leader": "Anatol Popușoi"
+    "leader": "Anatol Popușoi",
+    "membership": {
+      "count": 75,
+      "date": "2025-08-24"
+    }
   },
   {
     "id": "pt-christian-democratic-party",
@@ -275898,11 +276769,7 @@
       "The Other Russia",
       "National Bolshevik Front"
     ],
-    "verifiedAt": "2026-12-24",
-    "membership": {
-      "count": 56500,
-      "date": "2007"
-    }
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "ru-national-socialist-society",
@@ -280207,13 +281074,22 @@
         "label": "Aceh Just and Prosperous Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389036719",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Membership · Partai Adil Sejahtera Aceh · Wikipedia (CC BY-SA)",
+        "url": "https://id.wikipedia.org/w/index.php?oldid=30215626",
+        "checkedAt": "2026-12-25"
       }
     ],
     "leader": "Tu Bulqaini Tanjongan (chairperson)",
     "headquarters": [
       "Banda Aceh"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 9373,
+      "date": "2022"
+    }
   },
   {
     "id": "id-pna",
@@ -293232,10 +294108,6 @@
     "headquarters": [
       "Moscow"
     ],
-    "membership": {
-      "count": 164089,
-      "date": "2008"
-    },
     "ideologies": [
       "Agrarianism",
       "Centrism"
@@ -293884,10 +294756,6 @@
     "headquarters": [
       "Lima"
     ],
-    "membership": {
-      "count": 19283,
-      "date": "2020"
-    },
     "ideologies": [
       "Liberalism",
       "Centrism"
@@ -295298,10 +296166,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "leader": "Tengku Razaleigh Hamzah",
-    "membership": {
-      "count": 46,
-      "date": "1998"
-    },
     "ideologies": [
       "Islamism"
     ],
@@ -296918,10 +297782,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Martin Landolt",
-    "membership": {
-      "count": 6500,
-      "date": "2015"
-    },
     "ideologies": [
       "Liberal conservatism",
       "Conservatism"
@@ -297445,10 +298305,6 @@
     "headquarters": [
       "Minsk"
     ],
-    "membership": {
-      "count": 8500,
-      "date": "2009"
-    },
     "ideologies": [
       "Agrarian socialism",
       "Pro-Lukashenko",
@@ -298762,10 +299618,6 @@
     "headquarters": [
       "Sofia"
     ],
-    "membership": {
-      "count": 1000000,
-      "date": "1989"
-    },
     "ideologies": [
       "Communism",
       "Marxism–Leninism",
@@ -300440,10 +301292,6 @@
     "headquarters": [
       "Rome"
     ],
-    "membership": {
-      "count": 2109670,
-      "date": "1990"
-    },
     "ideologies": [
       "Christian democracy"
     ],
@@ -301169,10 +302017,6 @@
     "headquarters": [
       "Bern"
     ],
-    "membership": {
-      "count": 100000,
-      "date": "2015"
-    },
     "ideologies": [
       "Christian democracy",
       "Social conservatism",
@@ -301498,10 +302342,6 @@
     "headquarters": [
       "East Berlin"
     ],
-    "membership": {
-      "count": 140000,
-      "date": "1987"
-    },
     "ideologies": [
       "Christian democracy",
       "Christian socialism",
@@ -301702,10 +302542,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Víctor Osorio Reyes",
-    "membership": {
-      "count": 2078,
-      "date": "2009"
-    },
     "ideologies": [
       "Socialism of the 21st century",
       "Christian socialism",
@@ -303042,10 +303878,6 @@
     "dissolved": "2007-12-31",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "membership": {
-      "count": 300,
-      "date": "2007"
-    },
     "ideologies": [
       "Conservative liberalism",
       "Conservatism",
@@ -303914,10 +304746,6 @@
     "headquarters": [
       "Quito"
     ],
-    "membership": {
-      "count": 161676,
-      "date": "2016"
-    },
     "ideologies": [
       "Economic liberalism"
     ],
@@ -304056,10 +304884,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Miklós Duray",
-    "membership": {
-      "count": 6000,
-      "date": "1997"
-    },
     "ideologies": [
       "Hungarian nationalism",
       "Nationalism"
@@ -304484,11 +305308,7 @@
     "aliasIds": [
       "candidate-bdfb1a96ff24166d95edbbcf",
       "ppdb-rsKP2009"
-    ],
-    "membership": {
-      "count": 6919,
-      "date": "2012"
-    }
+    ]
   },
   {
     "id": "am-communist-party-of-armenia",
@@ -304510,10 +305330,6 @@
     "headquarters": [
       "Yerevan"
     ],
-    "membership": {
-      "count": 170500,
-      "date": "1986"
-    },
     "ideologies": [
       "Communism",
       "Marxism–Leninism",
@@ -305767,11 +306583,7 @@
     "aliasIds": [
       "candidate-3179a6fecf2bdad6e658d075",
       "ppdb-ruKPRSFSR"
-    ],
-    "membership": {
-      "count": 6800000,
-      "date": "1991"
-    }
+    ]
   },
   {
     "id": "ru-communist-party-of-the-soviet-union",
@@ -305940,11 +306752,7 @@
     "distinctOrganization": true,
     "aliasIds": [
       "ppdb-suCPSU"
-    ],
-    "membership": {
-      "count": 19487822,
-      "date": "1989"
-    }
+    ]
   },
   {
     "id": "cl-comunes",
@@ -305965,10 +306773,6 @@
     "headquarters": [
       "Santiago"
     ],
-    "membership": {
-      "count": 15111,
-      "date": "2020"
-    },
     "ideologies": [
       "Socialism of the 21st century",
       "Autonomism",
@@ -306385,10 +307189,6 @@
     "headquarters": [
       "Bucharest"
     ],
-    "membership": {
-      "count": 55000,
-      "date": "2014"
-    },
     "ideologies": [
       "Social conservatism",
       "National conservatism",
@@ -307302,10 +308102,6 @@
     "headquarters": [
       "Daugavpils"
     ],
-    "membership": {
-      "count": 230,
-      "date": "2011"
-    },
     "position": "big tent",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -307552,10 +308348,6 @@
     "headquarters": [
       "Rome"
     ],
-    "membership": {
-      "count": 430000,
-      "date": "2007"
-    },
     "ideologies": [
       "Social liberalism",
       "Christian left",
@@ -308136,10 +308928,6 @@
     "headquarters": [
       "East Berlin"
     ],
-    "membership": {
-      "count": 10000,
-      "date": "1989"
-    },
     "ideologies": [
       "Christian democracy",
       "Anti-communism"
@@ -308210,10 +308998,6 @@
     "headquarters": [
       "Zagreb"
     ],
-    "membership": {
-      "count": 17300,
-      "date": "2011"
-    },
     "ideologies": [
       "Liberal conservatism",
       "Conservatism"
@@ -308456,10 +309240,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Ulrich Junghanns",
-    "membership": {
-      "count": 122000,
-      "date": "1988"
-    },
     "ideologies": [
       "Agrarianism"
     ],
@@ -309004,10 +309784,6 @@
     "headquarters": [
       "Santiago"
     ],
-    "membership": {
-      "count": 23567,
-      "date": "2020"
-    },
     "ideologies": [
       "Regionalism",
       "Christian humanism",
@@ -309453,10 +310229,6 @@
     "headquarters": [
       "Bucharest"
     ],
-    "membership": {
-      "count": 218013,
-      "date": "2014"
-    },
     "ideologies": [
       "Liberal conservatism",
       "Christian democracy",
@@ -312725,10 +313497,6 @@
     "headquarters": [
       "Rome"
     ],
-    "membership": {
-      "count": 615414,
-      "date": "2007"
-    },
     "ideologies": [
       "Social democracy",
       "Socialism"
@@ -313592,10 +314360,6 @@
     "headquarters": [
       "Tallinn"
     ],
-    "membership": {
-      "count": 534,
-      "date": "2019"
-    },
     "ideologies": [
       "Conservatism",
       "Conservative liberalism",
@@ -313815,10 +314579,6 @@
     "headquarters": [
       "Addis Ababa"
     ],
-    "membership": {
-      "count": 6000000,
-      "date": "2011"
-    },
     "ideologies": [
       "Social democracy",
       "Ethnic federalism",
@@ -314126,10 +314886,6 @@
     "headquarters": [
       "Rome"
     ],
-    "membership": {
-      "count": 2600,
-      "date": "2006"
-    },
     "ideologies": [
       "Social liberalism",
       "Radicalism",
@@ -314900,10 +315656,6 @@
     "headquarters": [
       "Rome"
     ],
-    "membership": {
-      "count": 31000,
-      "date": "2004"
-    },
     "ideologies": [
       "Green politics",
       "Eco-socialism",
@@ -316043,10 +316795,6 @@
     "headquarters": [
       "Rome"
     ],
-    "membership": {
-      "count": 400000,
-      "date": "2007"
-    },
     "ideologies": [
       "Liberal conservatism",
       "Christian democracy",
@@ -317560,10 +318308,6 @@
     "headquarters": [
       "Buenos Aires"
     ],
-    "membership": {
-      "count": 153000,
-      "date": "2012"
-    },
     "ideologies": [
       "Peronism",
       "Kirchnerism",
@@ -318929,10 +319673,6 @@
     "headquarters": [
       "Utrecht"
     ],
-    "membership": {
-      "count": 62766,
-      "date": "2026"
-    },
     "ideologies": [
       "Green politics",
       "Progressivism",
@@ -319066,13 +319806,22 @@
         "label": "Wikipedia (nl, CC BY-SA 4.0) · position",
         "url": "https://nl.wikipedia.org/w/index.php?oldid=72320660",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Wikidata P2124 (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q667680?oldid=2580676191",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Progressief Nederland in 2026."
     ],
     "leader": "Katinka Eikelenboom",
-    "position": "left"
+    "position": "left",
+    "membership": {
+      "count": 62766,
+      "date": "2026-01-01"
+    }
   },
   {
     "id": "kr-hdp",
@@ -320695,10 +321444,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Hugo Ortiz de Filippi",
-    "membership": {
-      "count": 40852,
-      "date": "2009"
-    },
     "ideologies": [
       "Regionalism",
       "Reformism"
@@ -321061,10 +321806,6 @@
     "headquarters": [
       "Jakarta"
     ],
-    "membership": {
-      "count": 45000,
-      "date": "1934"
-    },
     "ideologies": [
       "Islamic socialism",
       "Socialism"
@@ -321827,10 +322568,6 @@
     "headquarters": [
       "Rome"
     ],
-    "membership": {
-      "count": 2252446,
-      "date": "1947"
-    },
     "ideologies": [
       "Communism",
       "Marxism–Leninism",
@@ -322192,10 +322929,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Enrico Boselli",
-    "membership": {
-      "count": 71783,
-      "date": "2006"
-    },
     "ideologies": [
       "Social democracy",
       "Socialism"
@@ -322278,10 +323011,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Raffaele Costa",
-    "membership": {
-      "count": 173722,
-      "date": "1958"
-    },
     "ideologies": [
       "Liberalism"
     ],
@@ -322808,10 +323537,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Ottaviano Del Turco (secretary)",
-    "membership": {
-      "count": 674057,
-      "date": "1991"
-    },
     "ideologies": [
       "Social democracy",
       "Democratic socialism",
@@ -325476,10 +326201,6 @@
     "headquarters": [
       "The Hague"
     ],
-    "membership": {
-      "count": 63909,
-      "date": "2026"
-    },
     "ideologies": [
       "Social democracy",
       "Socialism"
@@ -325752,13 +326473,22 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · leader, website",
         "url": "https://de.wikipedia.org/w/index.php?oldid=272095457",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Wikidata P2124 (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q275441?oldid=2581010236",
+        "checkedAt": "2026-12-25"
       }
     ],
     "historicalEvents": [
       "Merged into Progressief Nederland in 2026."
     ],
     "leader": "Esther-Mirjam Sent",
-    "website": "https://progressiefnederland.nl/"
+    "website": "https://progressiefnederland.nl/",
+    "membership": {
+      "count": 63909,
+      "date": "2026-01-01"
+    }
   },
   {
     "id": "za-labour-party",
@@ -326788,10 +327518,6 @@
     "founders": [
       "Filip Filipović"
     ],
-    "membership": {
-      "count": 2117083,
-      "date": "1981"
-    },
     "ideologies": [
       "Communism",
       "Marxism–Leninism",
@@ -326946,10 +327672,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Nichi Vendola",
-    "membership": {
-      "count": 34279,
-      "date": "2013"
-    },
     "ideologies": [
       "Democratic socialism",
       "Eco-socialism",
@@ -327704,10 +328426,6 @@
     "dissolved": "1990-03-27",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "membership": {
-      "count": 106000,
-      "date": "1987"
-    },
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "successors": [
@@ -330101,10 +330819,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Marjan Šarec",
-    "membership": {
-      "count": 300,
-      "date": "2018"
-    },
     "ideologies": [
       "Social liberalism",
       "Populism",
@@ -332328,10 +333042,6 @@
     "headquarters": [
       "Bratislava"
     ],
-    "membership": {
-      "count": 5516,
-      "date": "2020"
-    },
     "ideologies": [
       "Liberal conservatism",
       "Hungarian minority interests",
@@ -333690,10 +334400,6 @@
     "headquarters": [
       "Madrid"
     ],
-    "membership": {
-      "count": 20600,
-      "date": "2019"
-    },
     "ideologies": [
       "Green politics",
       "Direct democracy",
@@ -333810,10 +334516,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Ignazio La Russa",
-    "membership": {
-      "count": 250000,
-      "date": "2004"
-    },
     "ideologies": [
       "National conservatism",
       "Conservatism",
@@ -337862,10 +338564,6 @@
     "headquarters": [
       "Chișinău"
     ],
-    "membership": {
-      "count": 4465,
-      "date": "2019"
-    },
     "ideologies": [
       "Christian democracy"
     ],
@@ -338152,10 +338850,6 @@
     "headquarters": [
       "Riga"
     ],
-    "membership": {
-      "count": 1097,
-      "date": "2005"
-    },
     "ideologies": [
       "Social democracy",
       "Russian minority interests",
@@ -338223,10 +338917,6 @@
     "headquarters": [
       "Rome"
     ],
-    "membership": {
-      "count": 100000,
-      "date": "2014"
-    },
     "ideologies": [
       "Conservatism",
       "Christian democracy"
@@ -340905,10 +341595,6 @@
     "headquarters": [
       "Vilnius"
     ],
-    "membership": {
-      "count": 12043,
-      "date": "2018"
-    },
     "ideologies": [
       "Right-wing populism",
       "Soft Euroscepticism",
@@ -341362,10 +342048,6 @@
     "headquarters": [
       "Moscow"
     ],
-    "membership": {
-      "count": 120000,
-      "date": "1999"
-    },
     "ideologies": [
       "Liberalism",
       "Liberal conservatism",
@@ -342154,10 +342836,6 @@
     "headquarters": [
       "Yerevan"
     ],
-    "membership": {
-      "count": 10000,
-      "date": "1996"
-    },
     "ideologies": [
       "Liberal democracy",
       "Anti-communism"
@@ -342351,10 +343029,6 @@
     "headquarters": [
       "Kuala Lumpur"
     ],
-    "membership": {
-      "count": 200000,
-      "date": "1996"
-    },
     "ideologies": [
       "Ketuanan Melayu",
       "Malay nationalism",
@@ -342437,10 +343111,6 @@
     "headquarters": [
       "Warsaw"
     ],
-    "membership": {
-      "count": 8000,
-      "date": "1991"
-    },
     "ideologies": [
       "Left-wing nationalism",
       "Economic nationalism",
@@ -343649,10 +344319,6 @@
     "headquarters": [
       "Tirana"
     ],
-    "membership": {
-      "count": 147000,
-      "date": "1986"
-    },
     "ideologies": [
       "Communism",
       "Marxism–Leninism",
@@ -343978,10 +344644,6 @@
     "headquarters": [
       "Moscow"
     ],
-    "membership": {
-      "count": 31000,
-      "date": "1995"
-    },
     "ideologies": [
       "Conservatism",
       "Federalism",
@@ -347031,10 +347693,6 @@
     "headquarters": [
       "Moscow"
     ],
-    "membership": {
-      "count": 82000,
-      "date": "2007"
-    },
     "ideologies": [
       "National conservatism",
       "Russian nationalism",
@@ -347727,10 +348385,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Paweł Kowal",
-    "membership": {
-      "count": 2300,
-      "date": "2012"
-    },
     "ideologies": [
       "Conservatism",
       "Christian democracy",
@@ -347956,10 +348610,6 @@
     "headquarters": [
       "Warsaw"
     ],
-    "membership": {
-      "count": 10000,
-      "date": "1991"
-    },
     "ideologies": [
       "Political satire",
       "Anti-communism"
@@ -348109,10 +348759,6 @@
     "headquarters": [
       "Warsaw"
     ],
-    "membership": {
-      "count": 3000000,
-      "date": "1980"
-    },
     "ideologies": [
       "Communism",
       "Marxism–Leninism",
@@ -349945,10 +350591,6 @@
     "headquarters": [
       "Ottawa"
     ],
-    "membership": {
-      "count": 40000,
-      "date": "2003"
-    },
     "ideologies": [
       "Conservatism",
       "Liberal conservatism",
@@ -350764,11 +351406,7 @@
     "leader": "Mario Capanna",
     "headquarters": [
       "Rome"
-    ],
-    "membership": {
-      "count": 10310,
-      "date": "1988"
-    }
+    ]
   },
   {
     "id": "pmr-proriv",
@@ -351422,10 +352060,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "leader": "Jean-Charles Allavena",
-    "membership": {
-      "count": 500,
-      "date": "2013"
-    },
     "ideologies": [
       "Conservatism",
       "Fiscal conservatism",
@@ -353110,10 +353744,6 @@
     "dissolved": "2003-12-31",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "membership": {
-      "count": 12474,
-      "date": "2000"
-    },
     "ideologies": [
       "Christian democracy"
     ],
@@ -353237,10 +353867,6 @@
     "dissolved": "2003-12-31",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "membership": {
-      "count": 12940,
-      "date": "2000"
-    },
     "ideologies": [
       "Christian democracy",
       "Social conservatism",
@@ -355716,10 +356342,6 @@
     "headquarters": [
       "Kuching"
     ],
-    "membership": {
-      "count": 399978,
-      "date": "2008"
-    },
     "ideologies": [
       "Multiracialism",
       "Sarawak regionalism",
@@ -356764,10 +357386,6 @@
     "headquarters": [
       "Bratislava"
     ],
-    "membership": {
-      "count": 1231,
-      "date": "2020"
-    },
     "ideologies": [
       "Liberal conservatism",
       "Christian democracy",
@@ -359374,10 +359992,6 @@
     "headquarters": [
       "Lviv"
     ],
-    "membership": {
-      "count": 1000,
-      "date": "2004"
-    },
     "ideologies": [
       "Neo-fascism",
       "Ukrainian nationalism",
@@ -359636,10 +360250,6 @@
     "headquarters": [
       "Rome"
     ],
-    "membership": {
-      "count": 46000,
-      "date": "1996"
-    },
     "ideologies": [
       "Social democracy",
       "Socialism"
@@ -359859,10 +360469,6 @@
     "headquarters": [
       "East Berlin"
     ],
-    "membership": {
-      "count": 2129250,
-      "date": "1989"
-    },
     "ideologies": [
       "Communism",
       "Marxism–Leninism",
@@ -362404,10 +363010,6 @@
     "dissolved": "2009-10-10",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "membership": {
-      "count": 18700,
-      "date": "2006"
-    },
     "ideologies": [
       "Social democracy",
       "Socialism"
@@ -362798,10 +363400,6 @@
     "headquarters": [
       "Rome"
     ],
-    "membership": {
-      "count": 1150000,
-      "date": "2011"
-    },
     "ideologies": [
       "Liberal conservatism",
       "Christian democracy",
@@ -363278,10 +363876,6 @@
     "headquarters": [
       "Garliava"
     ],
-    "membership": {
-      "count": 2070,
-      "date": "2024"
-    },
     "ideologies": [
       "Populism",
       "Anti-corruption"
@@ -363351,10 +363945,19 @@
         "label": "Wikipedia (lt, CC BY-SA 4.0) · website",
         "url": "https://lt.wikipedia.org/w/index.php?oldid=7959693",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Membership · Wikidata P2124 (CC0)",
+        "url": "https://www.wikidata.org/wiki/Q1261824?oldid=2456221005",
+        "checkedAt": "2026-12-25"
       }
     ],
     "position": "centre-right",
-    "website": "http://www.drasoskeliaspartija.lt/"
+    "website": "http://www.drasoskeliaspartija.lt/",
+    "membership": {
+      "count": 2070,
+      "date": "2024-10-17"
+    }
   },
   {
     "id": "rs-third-serbia-rich-serbia",
@@ -364416,10 +365019,6 @@
     "headquarters": [
       "Kyiv"
     ],
-    "membership": {
-      "count": 8000,
-      "date": "2006"
-    },
     "ideologies": [
       "Ukrainian nationalism",
       "Antisemitism",
@@ -364824,10 +365423,6 @@
       "Michel Mousel",
       "Huguette Bouchardeau"
     ],
-    "membership": {
-      "count": 20000,
-      "date": "1960"
-    },
     "ideologies": [
       "Democratic socialism",
       "Social democracy",
@@ -365497,10 +366092,6 @@
     "founders": [
       "Jacques Chirac"
     ],
-    "membership": {
-      "count": 143000,
-      "date": "2014"
-    },
     "ideologies": [
       "Conservatism",
       "Neo-Gaullism",
@@ -366412,10 +367003,6 @@
     "headquarters": [
       "Banská Bystrica"
     ],
-    "membership": {
-      "count": 32,
-      "date": "2008"
-    },
     "ideologies": [
       "Left-wing populism",
       "Populism"
@@ -367211,10 +367798,6 @@
     "dissolved": "1992",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "membership": {
-      "count": 1500,
-      "date": "1989"
-    },
     "ideologies": [
       "Socialism"
     ],
@@ -368234,10 +368817,6 @@
     "headquarters": [
       "Kota Kinabalu"
     ],
-    "membership": {
-      "count": 423493,
-      "date": "2016"
-    },
     "ideologies": [
       "Nationalism",
       "Sabahan regionalism",
@@ -368962,10 +369541,6 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "leader": "Frank Vanhecke",
-    "membership": {
-      "count": 18000,
-      "date": "2004"
-    },
     "ideologies": [
       "Flemish nationalism",
       "Anti-immigration",
@@ -373173,10 +373748,6 @@
     "position": "left",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
-    "membership": {
-      "count": 16000,
-      "date": "1957"
-    },
     "qid": "Q4721260",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Brunei_People's_Party",
@@ -373385,10 +373956,6 @@
     "relatedTerritories": [
       "SG"
     ],
-    "membership": {
-      "count": 40000,
-      "date": "1939"
-    },
     "qid": "Q2448312",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Malayan_Communist_Party",
@@ -375235,10 +375802,6 @@
     "successors": [
       "Guatemalan National Revolutionary Unity"
     ],
-    "membership": {
-      "count": 10000,
-      "date": "1981"
-    },
     "qid": "Q2060360",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Guerrilla_Army_of_the_Poor",
@@ -375751,10 +376314,6 @@
     "predecessors": [
       "Marxist–Leninist Centre Suriname"
     ],
-    "membership": {
-      "count": 25,
-      "date": "1985"
-    },
     "qid": "Q2091265",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Party_of_Suriname",

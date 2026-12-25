@@ -1,5 +1,13 @@
 # Party data coverage
 
+## Organization membership, 25 December 2026
+
+882 organizations across 99 territories have a reported count from 2021 onward. Of these, 828 are marked active. In the party database, filter **Membership / Count** for a value and compare **Membership / Date**. Each record keeps one figure, with the date precision the source supports.
+
+The review found 280 organizations without a previous post-2020 figure and moved 140 to a later reporting period or a more precise date. It removed nine recent entries based on voter rolls, a disputed figure or a different organization. Older and undated figures are excluded. Blank means no qualifying figure was retained. Membership definitions differ, and a newer report may exist outside the sources checked.
+
+Sources include [Mexico’s INE](https://ine.mx/actores-politicos/partidos-politicos-nacionales/padron-afiliados/), [Brazil’s Chamber of Deputies](https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10), [Turkey’s registry via Anadolu](https://www.aa.com.tr/tr/gundem/turkiyede-189-siyasi-parti-faaliyet-gosteriyor/3983319), individual reports, Wikidata (CC0) and linked Wikipedia revisions (CC BY-SA). Follow the profile sources for attribution and original references.
+
 ## Regional views, 25 December 2026
 
 Africa, Asia, Oceania and MENA reuse the existing territories and party records. The Caucasus in MENA covers Armenia, Azerbaijan and Georgia. The North Caucasus cannot be selected separately from Russia. These views add no new party or activity evidence.
