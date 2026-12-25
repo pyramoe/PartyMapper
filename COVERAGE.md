@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Database browsing, 25 December 2026
+
+The database covers the runtime party catalog, review candidates, linked data and local workspace. Use the collection menu for individual results, sources, legislative data and local records. The record viewer shows nested data in full. Development caches and import reports are outside the runtime catalog.
+
+Seats uses linked lower or single chamber groups and falls back to the party profile's national representation. Vote % uses the profile's preferred election, which can differ by party and year. Enable Election and Election date for context. A dash indicates missing data. Review candidates retain their recorded status.
+
 ## Party profiles, 25 December 2026
 
 In every country, parties without a website, Wikipedia page or logo need at least three distinct ideologies to stay in the regular list. Those with one or two follow worldwide parties, ahead of empty profiles. Fallback initials do not count as logos. This ordering makes no judgment about activity or source quality.

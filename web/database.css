@@ -1,0 +1,70 @@
+#database {
+  width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0;
+  border: none; border-radius: 0; overflow: hidden; background: var(--page);
+}
+#database[open] { display: flex; flex-direction: column; }
+#database header, #database footer, .db-tools, .db-list > div, .db-list label {
+  display: flex; align-items: center; gap: 10px;
+}
+#database header, #database footer, .db-tools {
+  background: var(--panel); padding: 12px 20px; flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+}
+#database h2 { font-size: 18px; letter-spacing: -.025em; }
+.db-count, .db-hint, #database h3, .db-detail h2 { margin-right: auto; }
+.db-count, .db-hint, .db-range, .db-missing { color: var(--muted); font-size: 12px; }
+.db-tools input { flex: 1; min-width: 150px; }
+#database select { width: auto; max-width: 100%; }
+#database button[aria-expanded=true], #database th[aria-sort] button { color: var(--accent); background: var(--accent-soft); }
+#database aside {
+  padding: 0 16px 14px; background: var(--panel); max-height: 44dvh; overflow: auto;
+  border-bottom: 1px solid var(--line-strong); box-shadow: var(--shadow-sm);
+}
+#database aside header { padding: 8px 0; border: 0; }
+#database aside > input { width: min(320px, 55%); }
+#database aside > * { margin-right: 6px; }
+.db-list { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(260px,100%),1fr)); gap: 3px 16px; margin-top: 10px; }
+.db-list > div { gap: 3px; min-height: 36px; border-bottom: 1px solid var(--line); }
+.db-list label { flex: 1; font-size: 13px; overflow-wrap: anywhere; cursor: pointer; }
+.db-list .button, .db-grid td .button { min-height: 28px; padding: 3px 8px; }
+.db-rules > div { display: grid; grid-template-columns: 2fr 1fr 2fr auto; gap: 6px; max-width: 850px; margin-top: 8px; }
+.db-rules > div > * { min-width: 0; }
+.db-rules button { grid-column: 4; }
+.db-grid { flex: 1; overflow: auto; background: var(--panel); }
+.db-grid table { border-spacing: 0; table-layout: fixed; width: 100%; font-size: 13px; text-align: left; }
+.db-grid th { position: sticky; top: 0; background: var(--page); z-index: 2; border-bottom: 1px solid var(--line-strong); }
+.db-grid th:first-child { width: 58px; color: var(--muted); font-size: 12px; text-align: center; }
+.db-grid th .button {
+  width: 100%; border: none; border-radius: 0; background: transparent; padding: 10px;
+  justify-content: space-between; box-shadow: none; white-space: normal; text-align: left; overflow-wrap: anywhere;
+}
+.db-grid th .button:hover { background: var(--hover); }
+.db-grid th span { color: var(--muted); }
+.db-grid td { padding: 9px 10px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.db-grid td > div, .db-grid td strong, .db-grid td small {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.db-grid td small { color: var(--muted); font-size: 12px; margin-top: 2px; }
+.db-grid tbody tr { cursor: pointer; }
+.db-grid tbody tr:hover { background: var(--hover); }
+.db-grid td[data-column="$seats"], .db-grid td[data-column="$vote"] { font-variant-numeric: tabular-nums; text-align: right; padding-right: 20px; }
+.db-status { background: var(--page); padding: 4px 9px; font-size: 12px; border-radius: 12px; text-transform: capitalize; }
+.db-status.active { color: #11704c; background: #d7f6e8; }
+[data-theme=dark] .db-status.active { color: #8de8be; background: #133b36; }
+.db-grid p { padding: 30px; text-align: center; }
+#database footer { border-top: 1px solid var(--line); padding-block: 8px; }
+.db-detail { max-width: min(850px,95vw); }
+.db-detail header { position: sticky; top: 0; }
+.db-detail pre { padding: 16px; font-size: 13px; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 850px) {
+  #database header, #database footer, .db-tools { padding: 8px; gap: 6px; }
+  .db-hint, #database header img { display: none; }
+  .db-range { margin-right: auto; }
+  #database .button { padding-inline: 8px; font-size: 12px; }
+  .db-tools input { flex-basis: 100%; }
+  #database .db-tools select { width: 100%; }
+  .db-rules > div { grid-template-columns: 1fr 1fr auto; }
+  .db-rules input { grid-column: span 2; }
+  .db-rules button { grid-column: 3; grid-row: 1; }
+  #database aside { max-height: 35dvh; }
+}

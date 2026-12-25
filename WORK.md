@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## 2026-12-25 Full-screen party database
+
+Open Party database for a paginated table. Click a heading to cycle through ascending, descending and unsorted, or Shift-click to add a secondary sort. Columns lets you find, toggle and reorder fields. Filters supports all or any rules, including hidden fields, numeric bounds, text, list membership and missing values. Settings are retained per collection until page reload. Open a row to inspect the full record or access its profile. Manage parties opens the existing editor and review tools.
+
 ## 2026-12-25 Party list ordering
 
 - Break ties in election, usage and contact sorting by counting ideology, website, Wikipedia and logo once each, then by name. Keep explicit name sorting alphabetical within each group.

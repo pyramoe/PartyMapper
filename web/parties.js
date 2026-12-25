@@ -125,7 +125,7 @@ const latestTerritoryCycleMs = (parties, territory = null) => {
   }
   return maxMs;
 };
-const latestResult = (party, territory = null, latestCycleMs = NaN) => {
+export const latestResult = (party, territory = null, latestCycleMs = NaN) => {
   const all = [...array(party.results)].filter(Boolean).sort(byNewest);
   const rule = parliamentRule(territory);
   if (rule) {
@@ -513,7 +513,7 @@ function partyEpGroups(party) {
   return distinct(textValues(party.epGroup || party.europeanParliamentGroup));
 }
 
-function formatAffiliation(party) {
+export function formatAffiliation(party) {
   const ep = partyEpGroups(party).map((value) => EP_GROUP_FULL[value] ?? value);
   return distinct([...textValues(party.internationalAffiliations), ...textValues(party.europeanAffiliations), ...ep]);
 }

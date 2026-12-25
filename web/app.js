@@ -24,6 +24,9 @@ import { createMapGame } from './map-game.js';
 import { timelineAt } from './game-rules.js';
 import { retiredEuropartyAffiliation, transnationalRecords } from './transnational.js';
 
+import { openDatabase } from './database.js';
+import { partyTable, records } from './database-model.js';
+
 const $ = id => document.getElementById(id);
 const selectionsHistory = new Map();
 const territories = new Map();
@@ -36,6 +39,44 @@ const sortNames = new Intl.Collator('en', { sensitivity: 'base' });
 let geography, store, state, map, partyPanel, catalog, imported, curated, review, logos;
 let activeTerritory = null;
 let databaseMode = false;
+let ppdbProfiles;
+
+function databaseParties() {
+  const parties = [...new Set(catalog.parties.values())];
+  return parties.concat(review.filter(party => !activeParty(party.id))
+    .map(party => enrichFromPpdb({ ...party, ...(logos[party.id] ?? {}) }, ppdb.get(party.id))));
+}
+
+function browseDatabase() {
+  toggleFinder(false);
+  const parties = databaseParties();
+  const collections = {
+    'Election results': () => parties.flatMap(p => (p.results ?? []).map(r => ({ party: p.id, country: p.country, ...r }))),
+    'Representation': () => parties.flatMap(p => (p.parliamentaryRepresentation ?? []).map(r => ({ party: p.id, country: p.country, ...r }))),
+    'Party sources': () => parties.flatMap(p => (p.sources ?? []).map(r => ({ party: p.id, country: p.country, ...(typeof r === 'string' ? { url: r } : r) }))),
+    Parliaments: seatData.chambers, Legislators: seatData.legislators.people, Rosters: seatData.legislators.rosters,
+    Organizations: seatData.organizations, Internationals: internationals, 'Ideology evidence': ideologyEvidence,
+    'European profiles': europeanProfiles,
+    'Ruling list': () => Object.entries(rulingList?.profiles ?? {}).map(([party, profile]) =>
+      ({ party, ...profile, listSource: rulingList.source, listCheckedAt: rulingList.checkedAt })),
+    'Logo records': logos, 'Review queue': review, 'Imported parties': imported, 'Curated parties': curated,
+    'Country geography': geography.countries,
+    'Map context': () => Object.entries(geography).filter(([key]) => key !== 'countries').map(([key, value]) => ({ key, value })),
+    'Saved maps': state.maps, 'Local parties': state.custom,
+    'Local edits': state.overrides, Workspace: () => Object.entries(state).map(([key, value]) => ({ key, value })),
+  };
+  openDatabase({
+    Parties: () => partyTable(parties, { territories, chambers: seatData.chambers, favorites: new Set(state.favorites),
+      canonical: id => catalog.aliases.get(id) ?? id }),
+    PPDB: () => records(ppdbProfiles),
+    ...Object.fromEntries(Object.entries(collections).map(([name, data]) =>
+      [name, () => records(typeof data === 'function' ? data() : data)])),
+  }, party => {
+    databaseMode = true;
+    render();
+    if (party) partyPanel.reveal(party);
+  });
+}
 let saveNumber = 0;
 let lastDeleted = null;
 let searchCache = null;
@@ -409,9 +450,7 @@ function renderPanel() {
   const seatsHere = !databaseMode && item && parliament.card(item.country, regional || isSeparate ? item.id : undefined);
   $('parliament-card').hidden = !seatsHere;
   $('parliament-card').replaceChildren(...(seatsHere ? [seatsHere] : []));
-  const unique = [...new Set(catalog.parties.values())].filter(party => !party.mergedInto || databaseMode);
-  if (databaseMode) unique.push(...review.filter(party => !activeParty(party.id))
-    .map(party => enrichFromPpdb({ ...party, ...(logos[party.id] ?? {}) }, ppdb.get(party.id))));
+  const unique = databaseMode ? databaseParties() : [...new Set(catalog.parties.values())].filter(party => !party.mergedInto);
   if (!databaseMode && !item) {
     partyPanel.render({ territory: null, database: false, parties: [], favorites: [] });
     return;
@@ -1932,7 +1971,7 @@ function bindEvents() {
     persist();
     render(false);
   };
-  $('open-db').onclick = () => { databaseMode = true; toggleFinder(false); render(); };
+  $('open-db').onclick = browseDatabase;
   if ($('random-party')) $('random-party').onclick = pickRandomPartyForActive;
   games = createGames({
     parties: catalogParties, territoryName: territoryNameForParty, showParty, toast: showToast,
@@ -2322,6 +2361,7 @@ async function start() {
   curated.push(...coalitionRows);
   logos = localLogos.logos ?? localLogos;
   review = Array.isArray(candidates) ? candidates : candidates.parties ?? [];
+  ppdbProfiles = profiles;
   for (const row of profiles) {
     const candidate = ppdbCandidate(row);
     const target = reviewedIds.get(row.target || candidate.id) || row.target;
@@ -2367,7 +2407,7 @@ async function start() {
     },
     openRegion(regionId) { openTerritory(regionId); },
     clearRegion(regionId) { clearParty(territories.get(regionId)); },
-    openDatabase() { databaseMode = true; render(); },
+    openDatabase: browseDatabase,
     closeDatabase() { databaseMode = false; toggleFinder(false); render(); }
   });
   bindEvents();

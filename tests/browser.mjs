@@ -154,6 +154,18 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
     .map(item => item.dataset.partyChoice));
   assert.deepEqual(await pirateChoices(), ['nl-pirate-party-of-the-netherlands']);
   await click('#open-db');
+  assert.ok(await query('#database[open] tbody .pm-party-mark'));
+  await captureLayout('database');
+  await click('#database [data-column="$vote"]');
+  await click('#database .db-filters');
+  await button('+ Add filter');
+  await change('#database [aria-label="Filter value"]', 'Georgia', 'input');
+  await eventually(() => run(() => {
+    const countries = [...document.querySelectorAll('#database td[data-column="$country"]')];
+    return countries.length && countries.every(td => td.textContent === 'Georgia');
+  }), 'database country filter');
+  await click('#database .db-reset');
+  await click('#database .db-manage');
   await change('select[name="databaseCountry"]', 'GE');
   await button('PPDB');
   await change('input[aria-label="Search parties"]', 'abAND', 'input');
@@ -431,6 +443,7 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
   await change('input[aria-label="Search parties"]', candidate.nativeName, 'input');
   assert.equal(await query('[data-party-choice="' + candidate.id + '"]'), false);
   await click('#open-db');
+  await click('#database .db-manage');
   await change('select[name="databaseCountry"]', 'SE');
   assert.equal(await query('select[name="active"]'), false);
   assert.equal(await query('select[name="legal"]'), false);

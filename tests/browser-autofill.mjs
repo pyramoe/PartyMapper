@@ -46,6 +46,7 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
   await change('input[aria-label="Search parties"]', 'European People', 'input');
   assert.ok(!await query('[data-party-choice="de-eu-epp"]'));
   await click('#open-db');
+  await click('#database .db-manage');
   await change('select[name="databaseCountry"]', 'DE');
   await change('input[aria-label="Search parties"]', 'European People', 'input');
   assert.ok(!await query('[data-party-choice="de-eu-epp"]'));
