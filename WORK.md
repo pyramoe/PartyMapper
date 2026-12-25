@@ -10,6 +10,14 @@
 - Linked 37 parties to their Party Database (PPDB) profile. `ar-unite-for-liberty-and-dignity` is now `uncertain`, because PPDB says it dissolved and Wikipedia says it is active.
 - Merged three duplicates: `ci-liberty-and-democracy-for-the-republic` into `ci-lider`, `id-indonesian-islamic-ummah-party` into `id-pbr` and `id-new-indonesia-association-party` into `id-pkbib`. The old IDs still work.
 
+## 2026-12-25 Ideology review, seventh part
+
+- **New sources**: 136 more organizations show an ideology, so 3,957 of 18,423 still show none. Labels come from party websites and programmes (59 of 104 sites answered), reports and books. `mx-futuro` and `mx-hagamos` are Social democracy, from book chapters by their own members.
+- **Name only**: most of the 136 show only a doctrine or interest that their own name states, such as a youth, Muslim, Dalit or Christian party. Every match was reviewed by hand. They have low confidence and a note. Names with only "workers", "left" or "Islamic" were left without a label.
+- **Kept without a source**: 400 organizations, two fewer.
+- **Websites removed**: `mx-hagamos` and `in-aihcp`, because both addresses now show gambling content.
+- **Searched without a result**: parties in Guatemala, Benin, Ivory Coast, Kyrgyzstan, Mongolia, Mozambique, Zambia, Thailand and Senegal, and groups in Hong Kong, India and Eritrea.
+
 ## 2026-12-24 More auto-fill rules
 
 - **New rules**: third largest, smallest in parliament, most left-wing and most right-wing in parliament, largest coalition partner, most members, by role, by founding period, and three more positions (Big tent, any left of centre, any right of centre). Roles and periods are the same as in the map's color modes.
