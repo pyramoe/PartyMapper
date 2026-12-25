@@ -6,6 +6,14 @@
 - **Logos**: 24 more. 21 are cropped from official ballot papers of Burkina Faso (2012), Mali and Niger (2009), shown by the [University of Florida](https://tsep.africa.ufl.edu/the-ballot/). They are small, between 40 and 160 pixels wide. Two Moroccan ones come from a dictionary of the Konrad Adenauer Foundation, and `ru-rodina-2003` shows its flag from Flags of the World.
 - **Duplicate removed**: `ne-peace-justice-progress` was the same party as `ne-pjp`, which now has the correct name, Peace, Justice, Progress, and its leader Salou Djibo.
 
+## 2026-12-25 Significant parties outside NATO, the OECD and the EU
+
+- Filled empty fields of 529 parties: 271 founders, 195 leaders, 166 headquarters, 37 positions, 23 abbreviations, 12 websites, 7 founding dates and 1 end date.
+- Each value was read in the article text or infobox and chosen by hand. The source is the revision of the article, Wikidata, or a news page. Wikidata alone had vandalised and wrong values, so it was never copied by script.
+- Added 20 logos from Wikipedia, Wikimedia Commons and Flags of the World. Each image was looked at first.
+- `sy-snc` changed from active to defunct, because it agreed to dissolve in February 2025. It is the only existing value that changed.
+- Ideologies were left alone. Remaining gaps are in `COVERAGE.md`.
+
 ## 2026-12-25 More data and logos for the listed parties
 
 - Covers 3,594 parties in `data/listed-parties.json`. Parties in NATO, OECD and EU countries, communist parties and the most significant parties are handled in separate work.
