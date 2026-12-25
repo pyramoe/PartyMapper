@@ -118,7 +118,7 @@
 
 ## 2026-12-24 Logos of parties that ended since 1990
 
-- Added 452 logos from Wikipedia and Wikimedia Commons to parties that ended since 1990. Each image was looked at first, and 25 files, such as plain flags, state emblems and another party's mark, were left out.
+- Added 487 logos from Wikipedia and Wikimedia Commons to parties that ended since 1990. Each image was looked at first, and 25 files, such as plain flags, state emblems and another party's mark, were left out.
 - Files are thumbnails of up to 500 pixels. Each record links the file page and states its author and license.
 - `COVERAGE.md` lists the parties whose files are still to download.
 
