@@ -7,6 +7,7 @@ import { displayColor } from "./state.js";
 import { internationalForLabel } from './internationals.js';
 import { ideologiesOf, ideologyOrigin, namedIdeology, splitIdeologies } from './ideologies.js';
 import { partySeats } from './autofill.js';
+import { partyIndex } from './party-search.js';
 import { currentRoster } from './ruling-list.js';
 
 const OWN_LOGO = /^data:image\/(?:png|jpeg|webp|gif|svg\+xml)[;,]/i;
@@ -1099,15 +1100,11 @@ export function nestParties(ranked, lookup = () => undefined, lift = true) {
   return walk(roots, 0);
 }
 
-const PREVIEW_PARTS = 3, SMALL_FAMILY = 5;
-
 /**
- * Fold the families of a nested list. `modeOf(party)` is "full", "closed", "matches"
- * (only the parts that `keep` asks for) or "preview", which shortens long families.
- * `keep(party, mode)` names parts that stay visible in a folded family. Returns the rows
- * to draw: parties, and a `more` row where a family is cut short.
+ * Leave the parts of closed families out of a nested list. `keep(party)` names parts that
+ * stay visible in a closed family. Returns one row for every party that is listed.
  */
-export function foldFamilies(nested, modeOf, keep = () => false) {
+export function foldFamilies(nested, isClosed, keep = () => false) {
   const roots = [], path = [];
   for (const { party, depth } of nested) {
     const node = { party, depth, parts: [] };
@@ -1116,17 +1113,18 @@ export function foldFamilies(nested, modeOf, keep = () => false) {
     path.length = depth + 1;
   }
   const size = (nodes) => nodes.reduce((sum, node) => sum + 1 + size(node.parts), 0);
-  const kept = (node, mode) => keep(node.party, mode) || node.parts.some((part) => kept(part, mode));
-  const draw = (node) => {
-    const { party, depth, parts } = node, mode = parts.length ? modeOf(party) : "full";
-    const all = mode === "full" || mode === "preview" && parts.length <= SMALL_FAMILY;
-    const shown = parts.filter((part, index) => all || mode === "preview" && index < PREVIEW_PARTS || kept(part, mode));
-    const hidden = size(parts.filter((part) => !shown.includes(part)));
-    const open = mode !== "closed" && shown.length > 0;
-    return [{ party, depth, inside: size(parts), open }, ...shown.flatMap(draw), ...(open && hidden ? [{ more: hidden, party, depth: depth + 1 }] : [])];
+  const kept = (node) => keep(node.party) || node.parts.some(kept);
+  const draw = ({ party, depth, parts }) => {
+    const open = parts.length > 0 && !isClosed(party);
+    return [{ party, depth, inside: size(parts), open }, ...(open ? parts : parts.filter(kept)).flatMap(draw)];
   };
   return roots.flatMap(draw);
 }
+
+// Every party has its place in the list from the start, but rows are only drawn, this many
+// at a time, once they come within this many pixels of the screen. Until then one empty
+// item holds the place of the group, with a usual height for each row not drawn before.
+const ROWS_AT_ONCE = 20, DRAW_AHEAD = 1200, USUAL_HEIGHT = 88;
 
 /** Attach the selector and database editor to one persistent DOM mount point. */
 export function createPartyPanel(root, actions) {
@@ -1144,18 +1142,20 @@ export function createPartyPanel(root, actions) {
   let filtersOpen = false;
   let filtersOpenOnMap = false;
   let status;
-  let visibleLimit = 90;
-  // Which families are folded: by hand while browsing, by hand in this search, and all others.
+  // The listed parties, the empty items of the groups not drawn yet, and how tall each row
+  // was when last drawn.
+  let rows = [], waiting = [], drawRow;
+  const rowHeights = new Map();
+  // Which families are closed: by hand while browsing, by hand in this search, and all others.
   const families = new Map(), foundFamilies = new Map();
-  let allFamilies = "preview", foldAll;
+  let allClosed = false, foldAll;
   let fullOrder = null;
-  try {
-    const saved = localStorage.getItem("partymapper-families");
-    if (["closed", "full"].includes(saved)) allFamilies = saved;
-  } catch { /* storage is optional */ }
   const recentUsage = new Map();
 
   root.classList.add("pm-party-panel");
+  // Which element scrolls depends on the screen size, so listen for all of them.
+  document.addEventListener("scroll", drawNearby, { capture: true, passive: true });
+  const resized = new ResizeObserver(drawNearby);
 
   function emptyFilters() {
     return { query: "", ideology: "", legal: "", affiliation: "", left: false, restrictions: false, defunct: false, jointLists: false, factions: false, ppdb: false, favorites: false, scope: "", role: "", sort: "strength", active: "", databaseCountry: state?.territory?.country ?? "" };
@@ -1225,7 +1225,6 @@ export function createPartyPanel(root, actions) {
       if (field.value !== filters[name]) filters[name] = field.value;
       field.addEventListener("change", () => {
         filters[name] = field.value;
-        visibleLimit = 90;
         if (name === "databaseCountry") refreshTools();
         refreshList();
       });
@@ -1363,33 +1362,35 @@ export function createPartyPanel(root, actions) {
     clearFilters.hidden = !filtered;
     foldAll.hidden = true;
     if (!ranked.length) {
+      rows = [];
       list.replaceChildren(el("p", { className: "pm-party-empty" }, filtered
         ? "No matches. Try a shorter name or clear the filters."
         : databaseOpen ? "There are no party records for this country." : "No verified active parties are available for this territory."));
       return;
     }
     const selected = !databaseOpen && (state.selectedId || state.inheritedId);
-    const nested = nestParties(ranked, (id) => everyone.get(id), false);
-    const modeOf = (party) => filters.query ? foundFamilies.get(party.id) ?? "matches" : families.get(party.id) ?? allFamilies;
-    const folded = foldFamilies(nested, modeOf, (party, mode) => party.id === selected || party.id === expanded || mode === "matches" && matches.has(party)
-      // Shortening an alliance never hides a member party that sits in parliament.
-      || mode === "preview" && !(party.partOf ?? party.factionOf) && latestSeats(party) > 0);
+    let nested = nestParties(ranked, (id) => everyone.get(id), false);
+    if (filters.query) {
+      // The party that was typed in full comes first, not below long families that also match.
+      const query = normalizeSearch(filters.query), families = [];
+      for (const row of nested) {
+        if (row.depth) families.at(-1).push(row);
+        else families.push([row]);
+      }
+      const named = ({ party }) => matches.has(party) && partyIndex([party])[0].names.includes(query);
+      const first = new Set(families.filter((family) => family.some(named)));
+      nested = [...first, ...families.filter((family) => !first.has(family))].flat();
+    }
+    const isClosed = (party) => filters.query ? foundFamilies.get(party.id) ?? false : families.get(party.id) ?? allClosed;
+    const folded = foldFamilies(nested, isClosed, (party) => party.id === selected || party.id === expanded || Boolean(filters.query) && matches.has(party));
     const hosts = folded.filter((row) => row.inside);
     foldAll.hidden = Boolean(filters.query) || !hosts.length;
     const anyOpen = hosts.some((row) => row.open);
     foldAll.textContent = anyOpen ? "Collapse all" : "Expand all";
     foldAll.title = anyOpen ? "Show only the parties themselves" : "Show every caucus, wing and member party";
-    foldAll.dataset.fold = anyOpen ? "closed" : "full";
+    foldAll.dataset.fold = anyOpen ? "closed" : "open";
     const inset = (depth) => depth ? { className: "is-part", data: { depth }, style: "--depth:" + Math.min(depth, 3) } : {};
-    const rows = folded.slice(0, visibleLimit).map(({ party, depth, inside, open, more }) => {
-      if (more) {
-        const host = party.abbreviation || partyName(party);
-        return el("li", inset(depth), button(`Show ${more} more in ${host}`, () => {
-          const before = new Set([...list.querySelectorAll(".pm-party-choice")].map((item) => item.dataset.partyChoice));
-          setFamily(party.id, "full");
-          visibleChoices().find((item) => !before.has(item.dataset.partyChoice))?.focus();
-        }, { className: "pm-family-toggle", data: { familyMore: party.id } }));
-      }
+    drawRow = ({ party, depth, inside, open }) => {
       const favorite = state.favorites.includes(party.id);
       const result = latestResult(party, activeTerritory, latestCycleMs);
       const selectedHere = party.id === selected;
@@ -1473,7 +1474,7 @@ export function createPartyPanel(root, actions) {
       const showDetails = button(show ? "−" : "⋯", () => {
         expanded = show ? null : party.id;
         refreshList();
-        [...list.querySelectorAll("[data-party-detail]")].find((item) => item.dataset.partyDetail === party.id)?.focus();
+        rowOf(party.id)?.querySelector("[data-party-detail]").focus();
       }, { className: "pm-party-icon", title: "Party details", "aria-label": "Details for " + partyName(party), "aria-expanded": String(show), data: { partyDetail: party.id } });
       const siteHref = webAddress(party.website);
       const wikiHref = primaryWikipedia(party);
@@ -1506,34 +1507,89 @@ export function createPartyPanel(root, actions) {
         ),
       );
       const toggle = inside > 0 && button(`${open ? "▾" : "▸"} ${inside} ${inside === 1 ? "group" : "groups"} inside`, () => {
-        setFamily(party.id, open ? "closed" : "full");
-        [...list.querySelectorAll("[data-family]")].find((item) => item.dataset.family === party.id)?.focus({ preventScroll: true });
+        setFamily(party.id, open);
+        rowOf(party.id)?.querySelector("[data-family]")?.focus({ preventScroll: true });
       }, { className: "pm-family-toggle", "aria-expanded": String(open), "aria-label": `${inside} ${inside === 1 ? "group" : "groups"} inside ${partyName(party)}`, data: { family: party.id } });
-      return el("li", inset(depth), row, toggle);
-    });
-    const more = folded.length > visibleLimit && button("Show more parties", () => {
-      const shown = visibleChoices().length;
-      visibleLimit += 90;
-      refreshList();
-      visibleChoices()[shown]?.focus();
-    }, { className: "pm-party-button pm-party-more" });
-    list.replaceChildren(el("ol", { className: "pm-party-results" }, rows), more || document.createDocumentFragment());
+      return el("li", { ...inset(depth), data: { ...inset(depth).data, partyRow: party.id } }, row, toggle);
+    };
+    rememberHeights();
+    rows = folded;
+    waiting = [];
+    for (let start = 0; start < rows.length; start += ROWS_AT_ONCE) {
+      const group = rows.slice(start, start + ROWS_AT_ONCE);
+      const height = group.reduce((sum, { party }) => sum + (rowHeights.get(party.id) ?? USUAL_HEIGHT), 0);
+      waiting.push(el("li", { "aria-hidden": "true", className: "is-waiting", style: `--rows:${height}px;--gaps:${group.length - 1}` }));
+    }
+    list.replaceChildren(el("ol", { className: "pm-party-results" }, waiting));
+    drawNearby();
   }
 
-  function setFamily(id, mode) {
-    (filters.query ? foundFamilies : families).set(id, mode);
+  /** Keep the height of every drawn row, so that redrawing the list does not move it. */
+  function rememberHeights() {
+    if (!rows.length || !list.clientWidth) return;
+    for (const { item, party } of rows) {
+      if (!item) continue;
+      if (item.querySelector(".pm-party-row-details")) rowHeights.delete(party.id);
+      else rowHeights.set(party.id, item.getBoundingClientRect().height);
+    }
+  }
+
+  /** Draw a group of rows. Returns whether it was still waiting. */
+  function drawGroup(group) {
+    if (!waiting[group]) return false;
+    const drawn = rows.slice(group * ROWS_AT_ONCE, (group + 1) * ROWS_AT_ONCE);
+    for (const row of drawn) row.item = drawRow(row);
+    waiting[group].replaceWith(...drawn.map((row) => row.item));
+    waiting[group] = null;
+    return true;
+  }
+
+  /** Draw the rows on the screen and just outside it. */
+  function drawNearby() {
+    if (!rows.length || !list?.isConnected || !waiting.some(Boolean)) return;
+    // A hidden list has no positions to go by. The resize that shows it comes back here.
+    if (!list.clientWidth) {
+      drawGroup(0);
+      return;
+    }
+    const topOf = (group) => (waiting[group] ?? rows[group * ROWS_AT_ONCE].item).getBoundingClientRect().top;
+    // Drawn rows can be shorter than the place held for them, which brings more of them near.
+    for (let drawn = true; drawn;) {
+      drawn = false;
+      // Find the last group that starts above the area to draw.
+      let low = 0, high = waiting.length - 1;
+      while (low < high) {
+        const middle = low + high + 1 >> 1;
+        if (topOf(middle) < -DRAW_AHEAD) low = middle;
+        else high = middle - 1;
+      }
+      const near = [low];
+      while (near.at(-1) + 1 < waiting.length && topOf(near.at(-1) + 1) < innerHeight + DRAW_AHEAD) near.push(near.at(-1) + 1);
+      for (const group of near) drawn = drawGroup(group) || drawn;
+    }
+  }
+
+  function setFamily(id, closed) {
+    (filters.query ? foundFamilies : families).set(id, closed);
     refreshList();
   }
 
-  function visibleChoices() {
-    return [...list.querySelectorAll(".pm-party-choice")];
+  /** The list item of a party, drawn even when it is far from the screen. */
+  function rowOf(id) {
+    const index = rows.findIndex((row) => row.party.id === id);
+    if (index < 0) return null;
+    drawGroup(Math.floor(index / ROWS_AT_ONCE));
+    return rows[index].item;
+  }
+
+  function focusChoice(index) {
+    if (rows[index]) rowOf(rows[index].party.id).querySelector(".pm-party-choice").focus();
   }
 
   function chips() {
     function chip(key, label) {
       const toggle = button(label, () => {
         filters[key] = !filters[key];
-        visibleLimit = 90;
         toggle.setAttribute("aria-pressed", String(filters[key]));
         refreshList();
       }, { className: "pm-party-chip", "aria-pressed": String(filters[key]) });
@@ -1547,7 +1603,6 @@ export function createPartyPanel(root, actions) {
       const makeScope = (value, label) => {
         const toggle = button(label, () => {
           filters.scope = filters.scope === value ? "" : value;
-          visibleLimit = 90;
           for (const btn of scopeButtons) btn.setAttribute("aria-pressed", String(btn.dataset.scopeFilter === filters.scope));
           refreshList();
         }, { className: "pm-party-chip", "aria-pressed": String(filters.scope === value), data: { scopeFilter: value } });
@@ -1569,7 +1624,6 @@ export function createPartyPanel(root, actions) {
       const makeRole = (value, label) => {
         const toggle = button(label, () => {
           filters.role = filters.role === value ? "" : value;
-          visibleLimit = 90;
           for (const btn of roleButtons) btn.setAttribute("aria-pressed", String(btn.dataset.roleFilter === filters.role));
           refreshList();
         }, { className: "pm-party-chip", "aria-pressed": String(filters.role === value), data: { roleFilter: value } });
@@ -1602,7 +1656,6 @@ export function createPartyPanel(root, actions) {
           filtersOpen = databaseOpen || filtersOpenOnMap;
         }
         filters = emptyFilters();
-        visibleLimit = 90;
         expanded = null;
         if (!databaseOpen || databaseChanged) editor = null;
       } else if (list?.isConnected) {
@@ -1626,7 +1679,6 @@ export function createPartyPanel(root, actions) {
       }
       databaseOpen = !databaseOpen;
       filters = emptyFilters();
-      visibleLimit = 90;
       expanded = null;
       render();
       if (databaseOpen) search?.focus();
@@ -1651,57 +1703,56 @@ export function createPartyPanel(root, actions) {
       filters.query = search.value;
       foundFamilies.clear();
       list.scrollTop = 0;
-      visibleLimit = 90;
       refreshList();
     });
     search.addEventListener("keydown", (event) => {
       if (event.key === "ArrowDown" || event.key === "Enter") {
         event.preventDefault();
-        visibleChoices()[0]?.focus();
+        focusChoice(0);
       }
     });
+    rememberHeights();
+    rows = [];
     list = el("div", { className: "pm-party-list" });
+    resized.disconnect();
+    resized.observe(list);
     list.addEventListener("keydown", (event) => {
       // Right opens the family of the focused party. Left closes it, or goes up to its party.
       if (["ArrowLeft", "ArrowRight"].includes(event.key) && event.target.matches(".pm-party-choice")) {
         const row = event.target.closest("li"), id = event.target.dataset.partyChoice;
         const toggle = row.querySelector("[data-family]"), open = toggle?.getAttribute("aria-expanded") === "true";
-        const focus = (item) => visibleChoices().find((choice) => choice.dataset.partyChoice === item)?.focus();
         if (event.key === "ArrowRight" ? toggle : open) {
           event.preventDefault();
-          setFamily(id, event.key === "ArrowRight" ? "full" : "closed");
-          focus(id);
+          setFamily(id, event.key === "ArrowLeft");
+          rowOf(id)?.querySelector(".pm-party-choice").focus();
         } else if (event.key === "ArrowLeft" && row.dataset.depth) {
           event.preventDefault();
-          let host = row;
-          do host = host.previousElementSibling; while (host && Number(host.dataset.depth ?? 0) >= Number(row.dataset.depth));
-          host?.querySelector(".pm-party-choice")?.focus();
+          let host = rows.findIndex((entry) => entry.party.id === id);
+          const { depth } = rows[host];
+          do host--; while (rows[host]?.depth >= depth);
+          focusChoice(host);
         }
         return;
       }
       if (!["ArrowDown", "ArrowUp", "Home", "End"].includes(event.key)) return;
-      const choices = visibleChoices();
-      const index = choices.indexOf(event.target);
+      const index = rows.findIndex((row) => row.party.id === event.target.dataset.partyChoice);
       if (index < 0) return;
       event.preventDefault();
-      if (event.key === "Home") choices[0]?.focus();
-      else if (event.key === "End") choices.at(-1)?.focus();
+      if (event.key === "Home") focusChoice(0);
+      else if (event.key === "End") focusChoice(rows.length - 1);
       else if (event.key === "ArrowUp" && index === 0) search.focus();
-      else choices[index + (event.key === "ArrowDown" ? 1 : -1)]?.focus();
+      else focusChoice(index + (event.key === "ArrowDown" ? 1 : -1));
     });
     count = el("p", { className: "pm-party-count", "aria-live": "polite" });
     clearFilters = button("Clear filters", () => {
       filters = { ...emptyFilters(), sort: filters.sort, databaseCountry: "" };
-      visibleLimit = 90;
       expanded = null;
       render();
       search.focus();
     }, { className: "link-button pm-clear-filters" });
     foldAll = button("Collapse all", () => {
-      allFamilies = foldAll.dataset.fold;
+      allClosed = foldAll.dataset.fold === "closed";
       families.clear();
-      try { localStorage.setItem("partymapper-families", allFamilies); } catch { /* storage is optional */ }
-      visibleLimit = 90;
       refreshList();
     }, { className: "link-button pm-fold-all", hidden: true });
     filterToggle = button("Sort & filter", () => {
@@ -1757,7 +1808,10 @@ export function createPartyPanel(root, actions) {
     root.replaceChildren(heading, banner || document.createDocumentFragment(), regionalSummary || document.createDocumentFragment(), status,
       el("div", { className: "pm-search-row" }, search, filterToggle), filterGroup, resultsHeader, list);
     refreshList();
-    if (scrollTop) list.scrollTop = scrollTop;
+    if (scrollTop) {
+      list.scrollTop = scrollTop;
+      drawNearby();
+    }
     if (oldSearchRange) {
       search.focus();
       search.setSelectionRange(...oldSearchRange);
@@ -1770,10 +1824,9 @@ export function createPartyPanel(root, actions) {
     editor = null;
     filters = { ...emptyFilters(), query: partyName(party), databaseCountry: databaseOpen ? party.country : "" };
     foundFamilies.clear();
-    visibleLimit = 90;
     expanded = party.id;
     render();
-    const row = [...list.querySelectorAll("[data-party-choice]")].find((item) => item.dataset.partyChoice === party.id);
+    const row = rowOf(party.id)?.querySelector(".pm-party-choice");
     row?.focus({ preventScroll: true });
     row?.scrollIntoView({ block: "nearest" });
   }

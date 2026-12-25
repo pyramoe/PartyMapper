@@ -135,6 +135,7 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
       await click('#map-canvas [data-territory="SY"]');
       await click('.pm-filter-toggle');
       await button('Defunct');
+      await run(() => window.drawWholeList());
       await click('[data-party-choice="sy-hts"]');
       await persisted(saved => current(saved).selections.SY === 'sy-hts');
       const result = await run(async () => {
@@ -181,7 +182,7 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
   for (const sort of ['strength', 'name', 'frequent']) {
     await change('select[name="sort"]', sort);
     const ids = await run(() => {
-      for (let more; (more = document.querySelector('.pm-party-more'));) more.click();
+      window.drawWholeList();
       return [...document.querySelectorAll('[data-party-choice]')].map(choice => choice.dataset.partyChoice);
     });
     const tiers = ids.map(id => partyTier(lookup(id)));

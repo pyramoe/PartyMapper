@@ -565,8 +565,14 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q124084162?oldid=2453179801"
+        },
+        {
+          "label": "Spanish Wikipedia (CC BY-SA 4.0) · leader",
+          "url": "https://es.wikipedia.org/w/index.php?oldid=176875064",
+          "checkedAt": "2026-12-24"
         }
-      ]
+      ],
+      "leader": "Miguel Ángel Pichetto"
     },
     "ar-ucr": {
       "listed": [
@@ -5075,8 +5081,14 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q124846311?oldid=2554601461"
+        },
+        {
+          "label": "Spanish Wikipedia (CC BY-SA 4.0) · headquarters",
+          "url": "https://es.wikipedia.org/w/index.php?oldid=176385702",
+          "checkedAt": "2026-12-24"
         }
-      ]
+      ],
+      "headquarters": "Port-au-Prince"
     },
     "ht-fl": {
       "listed": [
@@ -5985,9 +5997,60 @@
         {
           "label": "Wikidata (CC0) · organization profile",
           "url": "https://www.wikidata.org/wiki/Q47487535?oldid=2032317523"
+        },
+        {
+          "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389026463",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "label": "Arabic Wikipedia (CC BY-SA 4.0) · founders",
+          "url": "https://ar.wikipedia.org/w/index.php?oldid=77963875",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "label": "Arabic Wikipedia (CC BY-SA 4.0) · headquarters",
+          "url": "https://ar.wikipedia.org/w/index.php?oldid=77963875",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "label": "French Wikipedia (CC BY-SA 4.0) · position",
+          "url": "https://fr.wikipedia.org/w/index.php?oldid=239151922",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "label": "English Wikipedia (CC BY-SA 4.0) · results",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389026463",
+          "checkedAt": "2026-12-24"
         }
       ],
-      "websiteEvidence": "Reported website"
+      "websiteEvidence": "Reported website",
+      "leader": "Hadi Al-Amiri",
+      "founders": [
+        "Hadi Al-Amiri"
+      ],
+      "headquarters": "Baghdad",
+      "position": "right",
+      "results": [
+        {
+          "election": "2018 Iraqi parliamentary election",
+          "date": "2018",
+          "seats": 48,
+          "totalSeats": 329,
+          "voteShare": 13.16,
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1389026463",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "election": "2021 Iraqi parliamentary election",
+          "date": "2021-10-10",
+          "seats": 17,
+          "totalSeats": 329,
+          "voteShare": 5.23,
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1389026463",
+          "checkedAt": "2026-12-24"
+        }
+      ]
     },
     "iq-azem": {
       "listed": [

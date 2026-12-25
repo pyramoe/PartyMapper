@@ -115,6 +115,16 @@ export async function withPage(suite) {
     await call('Network.enable');
     await call('Network.setBlockedURLs', { urls: ['https://*'] });
     await call('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
+    // The party list draws rows as they come near the screen. This scrolls through all of it.
+    await call('Page.enable');
+    await call('Page.addScriptToEvaluateOnNewDocument', { source: `window.drawWholeList = () => {
+      for (let waiting; (waiting = document.querySelector('.pm-party-results > .is-waiting'));) {
+        waiting.scrollIntoView();
+        document.dispatchEvent(new Event('scroll'));
+      }
+      const list = document.querySelector('.pm-party-list');
+      if (list) list.scrollTop = 0;
+    }` });
     await call('Page.navigate', { url: 'http://127.0.0.1:' + appPort });
     await eventually(() => query('.workspace[aria-busy=false]'), 'startup');
     await suite({ call, run, query, text, click, button, change, persisted, current, restartServer, errors });
