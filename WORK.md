@@ -1,5 +1,10 @@
 # PartyMapper work log
 
+## 2026-12-25 Significant parties, fifth round
+
+- Read party websites and searched news for missing founders and headquarters of active parties. Added 34 founder lists and 6 headquarters.
+- What is left is in COVERAGE.md.
+
 ## 2026-12-25 Significant parties, fourth round
 
 - Searched news for the active parties that still had no leader or logo. Added 14 leaders and 3 logos: `cd-frn`, `ir-anro` (replaces a generated emblem) and `ir-iran-national-council`.
