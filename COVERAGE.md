@@ -2,7 +2,7 @@
 
 ## Party profiles, 25 December 2026
 
-Denmark and other countries retain their sparse records at the end of the party list. Only a visible logo counts, so fallback initials do not raise a party's rank. The ordering reflects available profile fields and makes no judgment about activity or source quality.
+In every country, parties without a website, Wikipedia page or logo need at least three distinct ideologies to stay in the regular list. Those with one or two follow worldwide parties, ahead of empty profiles. Fallback initials do not count as logos. This ordering makes no judgment about activity or source quality.
 
 ## Text-only map markers, 25 December 2026
 

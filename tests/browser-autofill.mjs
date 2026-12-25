@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { visibleTerritories } from '../web/map.js';
-import { partyTier, profileScore } from '../web/parties.js';
+import { profileRank } from '../web/parties.js';
 import { appCatalog } from './app-catalog.mjs';
 import { eventually, withPage } from './browser-harness.mjs';
 
@@ -175,7 +175,7 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
     }
     await click('#undo');
   }
-  // Empty profiles follow all populated status groups under every sort order.
+  // Sparse profiles follow the regular status groups under every sort order.
   const { lookup } = appCatalog();
   await click('#map-canvas [data-territory="DE"]');
   if (!await query('select[name="sort"]')) await click('.pm-filter-toggle');
@@ -185,9 +185,9 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
       window.drawWholeList();
       return [...document.querySelectorAll('[data-party-choice]')].map(choice => choice.dataset.partyChoice);
     });
-    const tiers = ids.map(id => profileScore(lookup(id)) ? partyTier(lookup(id)) : 4);
+    const tiers = ids.map(id => profileRank(lookup(id)).tier);
     assert.deepEqual([...new Set(tiers.filter(tier => tier < 4))], [0, 1, 2, 3], sort);
-    assert.deepEqual(tiers, [...tiers].sort(), sort);
+    assert.deepEqual(tiers, [...tiers].sort((a, b) => a - b), sort);
   }
   await change('select[name="sort"]', 'strength');
   await click('#map-canvas [data-territory="DK"]');
@@ -197,8 +197,12 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
   });
   const tied = ['dk-visions-partiet', 'dk-the-synthetic-party', 'dk-kaf', 'dk-social-balance'];
   assert.deepEqual(denmark.filter(id => tied.includes(id)), tied);
-  const firstEmpty = denmark.indexOf('dk-a-united-country');
-  const worldwide = denmark.findLastIndex(id => partyTier(lookup(id)) === 3);
-  assert.ok(worldwide >= 0 && firstEmpty > worldwide);
+  const empty = denmark.indexOf('dk-a-united-country');
+  const worldwide = denmark.findLastIndex(id => profileRank(lookup(id)).tier === 3);
+  const three = denmark.indexOf('dk-green-liberals');
+  assert.ok(three >= 0 && three < worldwide);
+  for (const id of ['dk-climate-party', 'dk-conservative-socialists']) {
+    assert.ok(worldwide < denmark.indexOf(id) && denmark.indexOf(id) < empty, id);
+  }
   console.log('Auto-fill workflow passed.');
 });

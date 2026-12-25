@@ -1056,11 +1056,14 @@ function buildEditor(party, state, actions, close) {
 const hostsOf = (party) => distinct([...array(party?.hosts), ...array(party?.alliances)]);
 const partyOrder = (a, b) => collator.compare(partyName(a), partyName(b));
 
-export function profileScore(party) {
-  return Number(array(party.ideologies).some(value => value?.trim()))
-    + Number(Boolean(party.website && webAddress(party.website)))
+export function profileRank(party) {
+  const ideologies = new Set(array(party.ideologies).map(value => value?.trim()).filter(Boolean)).size;
+  const linksAndLogo = Number(Boolean(party.website && webAddress(party.website)))
     + Number(Boolean(primaryWikipedia(party)))
     + Number(usableLogo(logoFor(party)));
+  // Repeat the four status tiers within each group so families stay together only within a tier.
+  const group = linksAndLogo || ideologies >= 3 ? 0 : ideologies ? 1 : 2;
+  return { tier: group * 4 + partyTier(party), score: linksAndLogo + Number(ideologies > 0) };
 }
 
 /**
@@ -1315,14 +1318,13 @@ export function createPartyPanel(root, actions) {
     const quality = (party) => (state.usage?.[party.id] ?? 0) + (recentUsage.get(party.id) ?? 0);
     const contacts = filters.sort === "contact" ? new Map(eligible.map((party) => [party.id, latestContact(party, state.parties, state.relatedTo)?.date ?? ""])) : null;
     const divided = !databaseOpen && eligible.some((party) => party.territorialControl);
-    // Keep empty profiles below worldwide parties, even when nesting families.
-    const scores = new Map();
-    const score = (party) => {
-      if (!scores.has(party)) scores.set(party, profileScore(party));
-      return scores.get(party);
+    const ranks = new Map();
+    const rank = (party) => {
+      if (!ranks.has(party)) ranks.set(party, profileRank(party));
+      return ranks.get(party);
     };
-    const listTier = (party) => partyTier(party) + (score(party) ? 0 : 4);
-    const fallback = (a, b) => score(b) - score(a) || partyOrder(a, b);
+    const listTier = (party) => rank(party).tier;
+    const fallback = (a, b) => rank(b).score - rank(a).score || partyOrder(a, b);
     const compare = (a, b) => {
       const tierDiff = listTier(a) - listTier(b);
       if (tierDiff) return tierDiff;

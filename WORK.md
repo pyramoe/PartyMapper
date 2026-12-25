@@ -3,7 +3,7 @@
 ## 2026-12-25 Party list ordering
 
 - Break ties in election, usage and contact sorting by counting ideology, website, Wikipedia and logo once each, then by name. Keep explicit name sorting alphabetical within each group.
-- Place records missing all four fields after worldwide parties and keep family nesting within those groups. Exact searches still prioritize the requested name.
+- After worldwide parties, list profiles with only one or two distinct ideologies, then profiles missing all four fields. Keep family nesting within those groups. Exact searches still prioritize the requested name.
 
 ## 2026-12-25 Party labels in small territories
 
